@@ -1,0 +1,4903 @@
+Abercrombie	-3339	14955	New South Wales	29
+Aberdare	-3284	15138	New South Wales	29
+Aberdeen	-3217	15089	New South Wales	29
+Aberfeldie	-3776	14490	Victoria	30
+Aberfoyle Park	-3508	13859	South Australia	26
+Aberglasslyn	-3270	15153	New South Wales	29
+Abermain	-3281	15143	New South Wales	29
+Abbey	-3366	11526	Western Australia	25
+Abbotsbury	-3387	15086	New South Wales	29
+Abbotsford	-3385	15113	New South Wales	29
+Abbotsford	-3780	14500	Victoria	30
+Acacia Gardens	-3373	15092	New South Wales	29
+Acacia Hills	-1279	13113	Northern Territory	24
+Acacia Ridge	-2758	15303	Queensland	27
+Acton	-3528	14912	Australian Capital Territory	29
+Acton Park	-4288	14748	Tasmania	28
+Adamstown	-3294	15173	New South Wales	29
+Adamstown Heights	-3295	15171	New South Wales	29
+Adare	-2751	15230	Queensland	27
+Adelaide	-3493	13860	South Australia	26
+Adelaide city centre	-3493	13860	South Australia	26
+Adelaide Hills	-3491	13871	South Australia	26
+Adelong	-3530	14807	New South Wales	29
+Advancetown	-2807	15327	Queensland	27
+Agnes Banks	-3361	15072	New South Wales	29
+Agnes Water	-2421	15190	Queensland	27
+Ainslie	-3526	14914	Australian Capital Territory	29
+Aintree	-3772	14467	Victoria	30
+Airds	-3409	15083	New South Wales	29
+Aireys Inlet	-3846	14410	Victoria	30
+Airlie Beach	-2027	14871	Queensland	27
+Airport West	-3772	14488	Victoria	30
+Aitkenvale	-1930	14677	Queensland	27
+Axedale	-3680	14452	Victoria	30
+Allambie Heights	-3377	15125	New South Wales	29
+Allansford	-3839	14259	Victoria	30
+Allanson	-3334	11610	Western Australia	25
+Alawa	-1238	13087	Northern Territory	24
+Allawah	-3397	15111	New South Wales	29
+Albanvale	-3775	14477	Victoria	30
+Albany	-3503	11788	Western Australia	25
+Albany city centre	-3502	11788	Western Australia	25
+Albany Creek	-2735	15297	Queensland	27
+Alberton	-2770	15325	Queensland	27
+Alberton	-3486	13852	South Australia	26
+Albert Park	-3784	14495	Victoria	30
+Albert Park	-3487	13852	South Australia	26
+Albion	-3778	14482	Victoria	30
+Albion Park	-3457	15078	New South Wales	29
+Albion Park Rail	-3457	15079	New South Wales	29
+Albury	-3607	14692	New South Wales	29
+Aldavilla	-3108	15277	New South Wales	29
+Alderley	-2743	15300	Queensland	27
+Aldershot	-2546	15266	Queensland	27
+Aldgate	-3502	13873	South Australia	26
+Aldinga	-3528	13848	South Australia	26
+Aldinga Beach	-3528	13846	South Australia	26
+Alexander Heights	-3183	11587	Western Australia	25
+Alexandra	-3719	14571	Victoria	30
+Alexandra Headland	-2667	15310	Queensland	27
+Alexandra Hills	-2753	15323	Queensland	27
+Alexandria	-3390	15120	New South Wales	29
+Allenby Gardens	-3490	13855	South Australia	26
+Allenstown	-2339	15050	Queensland	27
+Alfords Point	-3399	15103	New South Wales	29
+Alfred Cove	-3203	11581	Western Australia	25
+Alfredton	-3757	14382	Victoria	30
+Algester	-2761	15303	Queensland	27
+Alice River	-1933	14661	Queensland	27
+Alice Springs	-2370	13388	Northern Territory	24
+Alice Springs city centre	-2370	13388	Northern Territory	24
+Alligator Creek	-2133	14920	Queensland	27
+Alligator Creek	-1939	14694	Queensland	27
+Alkimos	-3163	11569	Western Australia	25
+Aloomba	-1711	14583	Queensland	27
+Allora	-2803	15198	Queensland	27
+Alphington	-3778	14503	Victoria	30
+Alstonville	-2884	15344	New South Wales	29
+Altona	-3787	14483	Victoria	30
+Altona Meadows	-3788	14478	Victoria	30
+Altona North	-3783	14485	Victoria	30
+Alton Downs	-2330	15035	Queensland	27
+Alyangula	-1385	13642	Northern Territory	24
+Amamoor	-2635	15268	Queensland	27
+Amaroo	-3517	14913	Australian Capital Territory	29
+Ambarvale	-3409	15080	New South Wales	29
+Ambleside	-4120	14637	Tasmania	28
+Anna Bay	-3278	15209	New South Wales	29
+Anakie	-3792	14425	Victoria	30
+Annandale	-3388	15117	New South Wales	29
+Annandale	-1932	14679	Queensland	27
+Annangrove	-3366	15095	New South Wales	29
+Andergrove	-2108	14918	Queensland	27
+Andrews Farm	-3468	13866	South Australia	26
+Annerley	-2751	15303	Queensland	27
+Angaston	-3450	13905	South Australia	26
+Angle Park	-3486	13856	South Australia	26
+Anglesea	-3841	14419	Victoria	30
+Angle Vale	-3464	13865	South Australia	26
+Anmatjere	-2225	13342	Northern Territory	24
+Anstead	-2754	15286	Queensland	27
+Anula	-1239	13089	Northern Territory	24
+Appin	-3420	15079	New South Wales	29
+Applecross	-3202	11583	Western Australia	25
+Apple Tree Creek	-2522	15223	Queensland	27
+Apollo Bay	-3876	14367	Victoria	30
+Araluen	-2370	13385	Northern Territory	24
+Araluen	-2616	15265	Queensland	27
+Arana Hills	-2740	15296	Queensland	27
+Aranda	-3526	14908	Australian Capital Territory	29
+Ararat	-3729	14293	Victoria	30
+Aratula	-2798	15253	Queensland	27
+Arrawarra	-3006	15319	New South Wales	29
+Arrawarra Headland	-3007	15320	New South Wales	29
+Arcadia	-3362	15103	New South Wales	29
+Arcadia vale	-3306	15158	New South Wales	29
+Archerfield	-2757	15301	Queensland	27
+Ardeer	-3778	14480	Victoria	30
+Ardlethan	-3436	14690	New South Wales	29
+Ardross	-3203	11584	Western Australia	25
+Ardrossan	-3442	13792	South Australia	26
+Argenton	-3294	15163	New South Wales	29
+Argyle	-3355	11577	Western Australia	25
+Armadale	-3215	11601	Western Australia	25
+Armadale	-3786	14502	Victoria	30
+Armidale	-3050	15167	New South Wales	29
+Armstrong Beach	-2145	14929	Queensland	27
+Armstrong Creek	-3823	14437	Victoria	30
+Arncliffe	-3394	15115	New South Wales	29
+Arno Bay	-3390	13657	South Australia	26
+Aroona	-2678	15312	Queensland	27
+Artarmon	-3382	15118	New South Wales	29
+Arundel	-2794	15336	Queensland	27
+Ashburton	-3787	14508	Victoria	30
+Ashbury	-3390	15112	New South Wales	29
+Ashby	-3173	11580	Western Australia	25
+Ascot	-3670	14433	Victoria	30
+Ascot	-3194	11592	Western Australia	25
+Ascot	-2743	15306	Queensland	27
+Ascot Park	-3499	13856	South Australia	26
+Ascot Vale	-3778	14492	Victoria	30
+Ashcroft	-3392	15090	New South Wales	29
+Ashfield	-3389	15112	New South Wales	29
+Ashfield	-2487	15240	Queensland	27
+Ashfield	-3192	11594	Western Australia	25
+Ashford	-2932	15109	New South Wales	29
+Ashford	-3495	13857	South Australia	26
+Ashgrove	-2745	15299	Queensland	27
+Asquith	-3369	15112	New South Wales	29
+Ashmont	-3512	14733	New South Wales	29
+Ashmore	-2799	15338	Queensland	27
+Aspendale	-3803	14510	Victoria	30
+Aspendale Gardens	-3802	14512	Victoria	30
+Aspley	-2737	15302	Queensland	27
+Ashtonfield	-3277	15161	New South Wales	29
+Ashwood	-3787	14511	Victoria	30
+Attadale	-3202	11580	Western Australia	25
+Athelstone	-3487	13870	South Australia	26
+Atherton	-1727	14548	Queensland	27
+Athol Park	-3486	13854	South Australia	26
+Attunga	-3093	15085	New South Wales	29
+Atwell	-3214	11587	Western Australia	25
+Attwood	-3767	14489	Victoria	30
+Aubin Grove	-3217	11586	Western Australia	25
+Auburn	-3403	13869	South Australia	26
+Auburn	-3385	15103	New South Wales	29
+Auchenflower	-2747	15299	Queensland	27
+Augusta	-3432	11516	Western Australia	25
+Augustine Heights	-2766	15288	Queensland	27
+Auldana	-3492	13869	South Australia	26
+Aurukun	-1336	14173	Queensland	27
+Austinmer	-3431	15093	New South Wales	29
+Austins Ferry	-4277	14725	Tasmania	28
+Austral	-3393	15081	New South Wales	29
+Australind	-3328	11572	Western Australia	25
+Aveley	-3178	11599	Western Australia	25
+Avenel	-3690	14523	Victoria	30
+Avenell Heights	-2489	15237	Queensland	27
+Avoca	-3709	14347	Victoria	30
+Avoca	-2488	15231	Queensland	27
+Avoca Beach	-3347	15143	New South Wales	29
+Avondale	-2474	15216	Queensland	27
+Avondale	-3452	15075	New South Wales	29
+Avondale Heights	-3776	14486	Victoria	30
+Avonsleigh	-3791	14548	Victoria	30
+Ayr	-1957	14741	Queensland	27
+Babinda	-1734	14592	Queensland	27
+Bacchus Marsh	-3767	14444	Victoria	30
+Badger Creek	-3770	14552	Victoria	30
+Bagdad	-4263	14722	Tasmania	28
+Bahrs Scrub	-2773	15317	Queensland	27
+Bairnsdale	-3782	14761	Victoria	30
+Bakers Creek	-2122	14915	Queensland	27
+Bakers Hill	-3175	11646	Western Australia	25
+Bakewell	-1250	13099	Northern Territory	24
+Baxter	-3820	14515	Victoria	30
+Balaclava	-3787	14500	Victoria	30
+Ballajura	-3184	11590	Western Australia	25
+Balaklava	-3415	13841	South Australia	26
+Ballan	-3760	14423	Victoria	30
+Ballarat	-3757	14385	Victoria	30
+Ballarat Central	-3756	14385	Victoria	30
+Ballarat East	-3757	14387	Victoria	30
+Ballarat North	-3754	14387	Victoria	30
+Balcatta	-3188	11583	Western Australia	25
+Balcolyn	-3310	15155	New South Wales	29
+Bald Hills	-2732	15301	Queensland	27
+Baldivis	-3233	11583	Western Australia	25
+Balga	-3185	11584	Western Australia	25
+Balgal Beach	-1902	14641	Queensland	27
+Balgowlah	-3379	15126	New South Wales	29
+Balgowlah Heights	-3381	15126	New South Wales	29
+Balgownie	-3440	15088	New South Wales	29
+Balhannah	-3499	13883	South Australia	26
+Ballina	-2886	15357	New South Wales	29
+Balingup	-3380	11597	Western Australia	25
+Balmain	-3385	15118	New South Wales	29
+Balmain East	-3386	15119	New South Wales	29
+Balmoral	-2745	15307	Queensland	27
+Balnarring	-3837	14513	Victoria	30
+Balranald	-3464	14356	New South Wales	29
+Balwyn	-3781	14508	Victoria	30
+Balwyn North	-3779	14509	Victoria	30
+Bamaga	-1089	14239	Queensland	27
+Bandiana	-3615	14693	Victoria	30
+Bangalow	-2869	15352	New South Wales	29
+Bangholme	-3804	14519	Victoria	30
+Bangor	-3402	15103	New South Wales	29
+Banjup	-3214	11589	Western Australia	25
+Banks	-3547	14910	Australian Capital Territory	29
+Banksia	-3395	15114	New South Wales	29
+Banksia Beach	-2704	15314	Queensland	27
+Banksia Grove	-3170	11581	Western Australia	25
+Banksia Park	-3481	13874	South Australia	26
+Bankstown	-3392	15103	New South Wales	29
+Bannockburn	-3805	14417	Victoria	30
+Bannockburn	-2776	15319	Queensland	27
+Banora Point	-2821	15354	New South Wales	29
+Banyo	-2738	15308	Queensland	27
+Barraba	-3039	15061	New South Wales	29
+Barrack Heights	-3456	15086	New South Wales	29
+Barrack Point	-3456	15087	New South Wales	29
+Baradine	-3095	14907	New South Wales	29
+Barragup	-3255	11578	Western Australia	25
+Barham	-3563	14413	New South Wales	29
+Baranduda	-3619	14695	Victoria	30
+Bar Beach	-3294	15177	New South Wales	29
+Barcaldine	-2355	14529	Queensland	27
+Barden Ridge	-3403	15101	New South Wales	29
+Bardia	-3398	15086	New South Wales	29
+Bardon	-2746	15298	Queensland	27
+Bardwell Park	-3394	15113	New South Wales	29
+Bardwell Valley	-3393	15114	New South Wales	29
+Barellan	-3428	14657	New South Wales	29
+Barellan Point	-2757	15284	Queensland	27
+Bargara	-2481	15246	Queensland	27
+Bargo	-3429	15058	New South Wales	29
+Barlows Hill	-2311	15075	Queensland	27
+Barmaryee	-2313	15072	Queensland	27
+Barmera	-3426	14046	South Australia	26
+Barnawartha	-3610	14668	Victoria	30
+Barney Point	-2385	15127	Queensland	27
+Barnsley	-3293	15158	New South Wales	29
+Barooga	-3591	14570	New South Wales	29
+Barton	-3530	14914	Australian Capital Territory	29
+Barwon Heads	-3827	14449	Victoria	30
+Bassendean	-3191	11594	Western Australia	25
+Bass Hill	-3390	15100	New South Wales	29
+Basin Pocket	-2760	15277	Queensland	27
+Basin View	-3509	15056	New South Wales	29
+Batchelor	-1305	13103	Northern Territory	24
+Bateau Bay	-3338	15147	New South Wales	29
+Batehaven	-3574	15020	New South Wales	29
+Bateman	-3206	11585	Western Australia	25
+Batemans Bay	-3571	15018	New South Wales	29
+Battery Hill	-2678	15313	Queensland	27
+Battery Point	-4289	14733	Tasmania	28
+Batesford	-3809	14428	Victoria	30
+Batlow	-3552	14815	New South Wales	29
+Bathurst	-3342	14958	New South Wales	29
+Bathurst city centre	-3342	14958	New South Wales	29
+Baulkham Hills	-3376	15099	New South Wales	29
+Bauple	-2581	15262	Queensland	27
+Bawley Point	-3552	15039	New South Wales	29
+Baynton	-2075	11680	Western Australia	25
+Bayonet Head	-3497	11793	Western Australia	25
+Bayswater	-3785	14527	Victoria	30
+Bayswater	-3192	11592	Western Australia	25
+Bayswater North	-3783	14528	Victoria	30
+Bay View	-3366	15130	New South Wales	29
+Bayview Heights	-1696	14573	Queensland	27
+Beachlands	-2879	11460	Western Australia	25
+Beachmere	-2713	15305	Queensland	27
+Beacon Hill	-3375	15126	New South Wales	29
+Beaconsfield	-4120	14682	Tasmania	28
+Beaconsfield	-3805	14537	Victoria	30
+Beaconsfield	-3207	11576	Western Australia	25
+Beaconsfield	-3391	15120	New South Wales	29
+Beaconsfield	-2109	14917	Queensland	27
+Beaconsfield Upper	-3799	14541	Victoria	30
+Beachport	-3748	14001	South Australia	26
+Beaudesert	-2799	15300	Queensland	27
+Beaufort	-3743	14338	Victoria	30
+Beaumaris	-3799	14503	Victoria	30
+Beaumont	-3495	13866	South Australia	26
+Beaumont Hills	-3370	15094	New South Wales	29
+Beauty Point	-4116	14682	Tasmania	28
+Beechboro	-3187	11594	Western Australia	25
+Beecher	-2390	15120	Queensland	27
+Beckenham	-3202	11596	Western Australia	25
+Beechmont	-2812	15319	Queensland	27
+Beecroft	-3375	15106	New South Wales	29
+Beechwood	-3144	15268	New South Wales	29
+Beechworth	-3636	14669	Victoria	30
+Bedford	-3191	11589	Western Australia	25
+Bedfordale	-3217	11605	Western Australia	25
+Bedford Park	-3502	13857	South Australia	26
+Bega	-3667	14984	New South Wales	29
+Bexley	-3395	15112	New South Wales	29
+Bexley North	-3394	15111	New South Wales	29
+Belair	-3500	13862	South Australia	26
+Bellamack	-1252	13098	Northern Territory	24
+Bellambi	-3437	15092	New South Wales	29
+Bellara	-2706	15315	Queensland	27
+Bella Vista	-3374	15095	New South Wales	29
+Bellbird	-3286	15132	New South Wales	29
+Bellbird Heights	-3285	15133	New South Wales	29
+Bellbird Park	-2764	15289	Queensland	27
+Bellbowrie	-2756	15288	Queensland	27
+Bellbrae	-3833	14427	Victoria	30
+Belconnen	-3524	14907	Australian Capital Territory	29
+Beldon	-3177	11576	Western Australia	25
+Bellerive	-4288	14737	Tasmania	28
+Bellevue	-3190	11603	Western Australia	25
+Bellevue Heights	-3503	13858	South Australia	26
+Bellevue Hill	-3388	15125	New South Wales	29
+Belfield	-3390	15108	New South Wales	29
+Bellfield	-3775	14504	Victoria	30
+Belgian Gardens	-1925	14679	Queensland	27
+Belgrave	-3791	14535	Victoria	30
+Belgrave Heights	-3793	14534	Victoria	30
+Belgrave South	-3793	14533	Victoria	30
+Beeliar	-3213	11581	Western Australia	25
+Belimbla Park	-3408	15054	New South Wales	29
+Bellingen	-3045	15290	New South Wales	29
+Belli Park	-2651	15282	Queensland	27
+Bellmere	-2708	15289	Queensland	27
+Belmont	-3817	14434	Victoria	30
+Belmont	-3303	15166	New South Wales	29
+Belmont	-2750	15313	Queensland	27
+Belmont	-3194	11593	Western Australia	25
+Belmont North	-3302	15167	New South Wales	29
+Belmont South	-3305	15166	New South Wales	29
+Belmore	-3392	15109	New South Wales	29
+Bell Park	-3811	14434	Victoria	30
+Bell Post Hill	-3810	14432	Victoria	30
+Belrose	-3374	15121	New South Wales	29
+Belvedere	-1752	14599	Queensland	27
+Bemboka	-3663	14957	New South Wales	29
+Benalla	-3655	14598	Victoria	30
+Benaraby	-2400	15133	Queensland	27
+Bendigo	-3676	14428	Victoria	30
+Bendigo city centre	-3676	14428	Victoria	30
+Bennett Springs	-3186	11595	Western Australia	25
+Beenleigh	-2771	15320	Queensland	27
+Benowa	-2801	15339	Queensland	27
+Bensville	-3350	15138	New South Wales	29
+Bentleigh	-3792	14504	Victoria	30
+Bentleigh East	-3792	14505	Victoria	30
+Bentley	-3200	11592	Western Australia	25
+Bentley Park	-1700	14574	Queensland	27
+Berala	-3387	15103	New South Wales	29
+Beerburrum	-2696	15295	Queensland	27
+Beresfield	-3280	15165	New South Wales	29
+Beresford	-2876	11462	Western Australia	25
+Berri	-3428	14060	South Australia	26
+Berridale	-3637	14883	New South Wales	29
+Berriedale	-4282	14725	Tasmania	28
+Berrigan	-3566	14581	New South Wales	29
+Berrima	-3449	15034	New South Wales	29
+Berrimah	-1244	13093	Northern Territory	24
+Berrinba	-2766	15308	Queensland	27
+Berkeley	-3448	15085	New South Wales	29
+Berkeley Vale	-3335	15143	New South Wales	29
+Berkshire Park	-3367	15078	New South Wales	29
+Bermagui	-3642	15006	New South Wales	29
+Berowra	-3362	15115	New South Wales	29
+Berowra Heights	-3361	15114	New South Wales	29
+Berserker	-2336	15052	Queensland	27
+Bertram	-3224	11585	Western Australia	25
+Beerwah	-2686	15296	Queensland	27
+Berwick	-3803	14535	Victoria	30
+Berry	-3478	15069	New South Wales	29
+Berry Springs	-1270	13101	Northern Territory	24
+Bees Creek	-1258	13106	Northern Territory	24
+Beswick	-1456	13312	Northern Territory	24
+Beulah Park	-3492	13865	South Australia	26
+Beveridge	-3748	14498	Victoria	30
+Beverley	-3211	11693	Western Australia	25
+Beverley	-3490	13855	South Australia	26
+Beverley Park	-3398	15113	New South Wales	29
+Beverly Hills	-3395	15108	New South Wales	29
+Biboohra	-1686	14543	Queensland	27
+Bibra Lake	-3210	11582	Western Australia	25
+Bicheno	-4187	14830	Tasmania	28
+Bickley	-3200	11611	Western Australia	25
+Bicton	-3203	11578	Western Australia	25
+Bidwill	-3373	15082	New South Wales	29
+Biggenden	-2551	15204	Queensland	27
+Biggera Waters	-2793	15340	Queensland	27
+Bilambil Heights	-2822	15348	New South Wales	29
+Bilbul	-3427	14614	New South Wales	29
+Bilgola Plateau	-3365	15131	New South Wales	29
+Bilinga	-2817	15352	Queensland	27
+Bilingurr	-1791	12223	Western Australia	25
+Biloela	-2440	15052	Queensland	27
+Bilpin	-3350	15053	New South Wales	29
+Binalong	-3467	14863	New South Wales	29
+Binnaway	-3155	14938	New South Wales	29
+Bindoon	-3139	11610	Western Australia	25
+Bingara	-2987	15057	New South Wales	29
+Binningup	-3315	11570	Western Australia	25
+Birchgrove	-3385	15118	New South Wales	29
+Birchip	-3598	14292	Victoria	30
+Birdwood	-3482	13896	South Australia	26
+Birdwoodton	-3420	14207	Victoria	30
+Birregurra	-3834	14378	Victoria	30
+Birkdale	-2748	15322	Queensland	27
+Birkenhead	-3484	13850	South Australia	26
+Birmingham Gardens	-3289	15169	New South Wales	29
+Birrong	-3389	15102	New South Wales	29
+Birtinya	-2674	15312	Queensland	27
+Bittern	-3833	14517	Victoria	30
+Blackall	-2442	14546	Queensland	27
+Blackalls Park	-3300	15158	New South Wales	29
+Blackburn	-3782	14515	Victoria	30
+Blackburn North	-3781	14515	Victoria	30
+Blackburn South	-3784	14516	Victoria	30
+Blackbutt	-2689	15210	Queensland	27
+Blackbutt	-3457	15084	New South Wales	29
+Black Head	-3207	15253	New South Wales	29
+Blackheath	-3364	15028	New South Wales	29
+Blackett	-3374	15082	New South Wales	29
+Black Forest	-3496	13858	South Australia	26
+Black Hill	-3755	14387	Victoria	30
+Black Hill	-3284	15162	New South Wales	29
+Blackmans Bay	-4300	14732	Tasmania	28
+Black Mountain	-2640	15288	Queensland	27
+Black River	-1923	14662	Queensland	27
+Black Rock	-3797	14502	Victoria	30
+Blacks Beach	-2105	14919	Queensland	27
+Blacksmiths	-3307	15166	New South Wales	29
+Blackstone	-2763	15281	Queensland	27
+Blackstone Heights	-4146	14708	Tasmania	28
+Blacktown	-3377	15092	New South Wales	29
+Blackwall	-3350	15133	New South Wales	29
+Blackwater	-2358	14888	Queensland	27
+Blackwood	-3502	13861	South Australia	26
+Blair Athol	-3065	15020	New South Wales	29
+Blair Athol	-3486	13860	South Australia	26
+Blair Athol	-3406	15080	New South Wales	29
+Blairgowrie	-3836	14478	Victoria	30
+Blakehurst	-3399	15111	New South Wales	29
+Blakeview	-3468	13871	South Australia	26
+Blaxland	-3375	15060	New South Wales	29
+Blayney	-3353	14925	New South Wales	29
+Bli Bli	-2662	15304	Queensland	27
+Bligh Park	-3364	15080	New South Wales	29
+Blind Bight	-3821	14534	Victoria	30
+Bloomsbury	-2072	14860	Queensland	27
+Blue Bay	-3335	15150	New South Wales	29
+Blue Haven	-3321	15150	New South Wales	29
+Blue Mountain Heights	-2750	15196	Queensland	27
+Blue Mountains	-3371	15033	New South Wales	29
+Bluewater	-1918	14656	Queensland	27
+Bluewater Park	-1921	14651	Queensland	27
+Bluff	-2358	14907	Queensland	27
+Bluff Point	-2874	11462	Western Australia	25
+Boambee	-3034	15307	New South Wales	29
+Boambee East	-3035	15307	New South Wales	29
+Boat Harbour	-3279	15211	New South Wales	29
+Bodalla	-3609	15005	New South Wales	29
+Boddington	-3280	11648	Western Australia	25
+Boggabilla	-2860	15036	New South Wales	29
+Boggabri	-3071	15004	New South Wales	29
+Bogangar	-2833	15357	New South Wales	29
+Bohle Plains	-1931	14669	Queensland	27
+Booie	-2654	15194	Queensland	27
+Bokarina	-2674	15313	Queensland	27
+Booker Bay	-3351	15135	New South Wales	29
+Box Hill	-3782	14513	Victoria	30
+Box Hill North	-3780	14513	Victoria	30
+Box Hill South	-3783	14512	Victoria	30
+Boolarra	-3838	14628	Victoria	30
+Boolaroo	-3295	15163	New South Wales	29
+Bolton Point	-3300	15161	New South Wales	29
+Bolwarra	-3828	14162	Victoria	30
+Bolwarra	-3272	15157	New South Wales	29
+Bolwarra Heights	-3270	15159	New South Wales	29
+Bomaderry	-3485	15061	New South Wales	29
+Bombala	-3691	14924	New South Wales	29
+Boonah	-2800	15268	Queensland	27
+Bonbeach	-3807	14512	Victoria	30
+Boondall	-2735	15306	Queensland	27
+Bondi	-3389	15126	New South Wales	29
+Bondi Beach	-3389	15128	New South Wales	29
+Bondi Junction	-3389	15125	New South Wales	29
+Bondoola	-2317	15068	Queensland	27
+Bonegilla	-3614	14701	Victoria	30
+Bonnells Bay	-3311	15153	New South Wales	29
+Bonner	-3516	14914	Australian Capital Territory	29
+Bonnet Bay	-3401	15105	New South Wales	29
+Bongaree	-2708	15316	Queensland	27
+Bonnie Doon	-3702	14587	Victoria	30
+Bonogin	-2814	15335	Queensland	27
+Bonville	-3038	15306	New South Wales	29
+Bonny Hills	-3159	15284	New South Wales	29
+Bonnyrigg	-3389	15089	New South Wales	29
+Bonnyrigg Heights	-3389	15087	New South Wales	29
+Bonython	-3543	14908	Australian Capital Territory	29
+Booragoon	-3204	11583	Western Australia	25
+Booragul	-3297	15161	New South Wales	29
+Booral	-2536	15291	Queensland	27
+Bordertown	-3631	14077	South Australia	26
+Borroloola	-1607	13631	Northern Territory	24
+Boorooma	-3507	14736	New South Wales	29
+Boronia	-3787	14528	Victoria	30
+Boronia Heights	-2769	15302	Queensland	27
+Boorowa	-3444	14872	New South Wales	29
+Boort	-3612	14372	Victoria	30
+Bossley Park	-3386	15088	New South Wales	29
+Botanic Ridge	-3814	14527	Victoria	30
+Botany	-3395	15120	New South Wales	29
+Boulder	-3078	12149	Western Australia	25
+Bouldercombe	-2357	15047	Queensland	27
+Bourke	-3009	14594	New South Wales	29
+Bourkelands	-3516	14735	New South Wales	29
+Bouvard	-3268	11562	Western Australia	25
+Booval	-2761	15279	Queensland	27
+Bow Bowing	-3402	15084	New South Wales	29
+Bowden	-3490	13858	South Australia	26
+Bowen	-2001	14825	Queensland	27
+Bowenfels	-3348	15013	New South Wales	29
+Bowen Hills	-2744	15304	Queensland	27
+Bowen Mountain	-3357	15063	New South Wales	29
+Bowning	-3474	14881	New South Wales	29
+Bowral	-3448	15042	New South Wales	29
+Bowraville	-3065	15285	New South Wales	29
+Boya	-3192	11606	Western Australia	25
+Boyanup	-3348	11573	Western Australia	25
+Boyland	-2795	15313	Queensland	27
+Boyne Island	-2395	15135	Queensland	27
+Boyup Brook	-3383	11639	Western Australia	25
+Brabham	-3183	11597	Western Australia	25
+Bracken Ridge	-2732	15303	Queensland	27
+Bradbury	-3409	15082	New South Wales	29
+Braddon	-3527	14914	Australian Capital Territory	29
+Brahma Lodge	-3478	13865	South Australia	26
+Braidwood	-3544	14980	New South Wales	29
+Braitling	-2368	13387	Northern Territory	24
+Brandon	-1955	14735	Queensland	27
+Brandy Hill	-3269	15170	New South Wales	29
+Branxton	-3266	15135	New South Wales	29
+Branyan	-2491	15227	Queensland	27
+Brassall	-2760	15275	Queensland	27
+Braybrook	-3779	14485	Victoria	30
+Bray Park	-2834	15338	New South Wales	29
+Bray Park	-2729	15297	Queensland	27
+Breakfast Point	-3384	15111	New South Wales	29
+Breakwater	-3818	14437	Victoria	30
+Breddan	-1998	14629	Queensland	27
+Brendale	-2732	15298	Queensland	27
+Brentwood	-3204	11585	Western Australia	25
+Brewarrina	-2996	14686	New South Wales	29
+Briagolong	-3784	14707	Victoria	30
+Briar Hill	-3771	14512	Victoria	30
+Bridgeman Downs	-2736	15299	Queensland	27
+Bridgetown	-3396	11614	Western Australia	25
+Bridgewater	-3501	13877	South Australia	26
+Bridgewater	-4274	14723	Tasmania	28
+Bridport	-4100	14739	Tasmania	28
+Brigadoon	-3177	11607	Western Australia	25
+Bright	-3673	14696	Victoria	30
+Brighton	-3502	13852	South Australia	26
+Brighton	-3791	14500	Victoria	30
+Brighton	-2730	15306	Queensland	27
+Brighton	-4270	14724	Tasmania	28
+Brighton East	-3790	14502	Victoria	30
+Brighton-Le-Sands	-3396	15115	New South Wales	29
+Brightwaters	-3311	15154	New South Wales	29
+Brightview	-2750	15248	Queensland	27
+Bringelly	-3393	15073	New South Wales	29
+Brinkin	-1237	13087	Northern Territory	24
+Brinsmead	-1690	14572	Queensland	27
+Brisbane	-2747	15303	Queensland	27
+Brisbane central business district	-2747	15303	Queensland	27
+Broadbeach	-2803	15343	Queensland	27
+Broadbeach Waters	-2803	15343	Queensland	27
+Broadford	-3720	14505	Victoria	30
+Broadmeadow	-3292	15173	New South Wales	29
+Broadmeadows	-3768	14492	Victoria	30
+Broadwater	-2901	15344	New South Wales	29
+Broadwater	-3366	11528	Western Australia	25
+Broadview	-3488	13861	South Australia	26
+Broadwood	-3079	12145	Western Australia	25
+Brockman	-2488	11365	Western Australia	25
+Brookdale	-3217	11600	Western Australia	25
+Broke	-3275	15110	New South Wales	29
+Broken Hill	-3197	14145	New South Wales	31
+Brookfield	-2750	15290	Queensland	27
+Brookfield	-3770	14456	Victoria	30
+Brooklyn	-3355	15122	New South Wales	29
+Brooklyn	-4107	14591	Tasmania	28
+Brooklyn	-3782	14484	Victoria	30
+Brooklyn Park	-3493	13854	South Australia	26
+Brookton	-3237	11701	Western Australia	25
+Brookvale	-3376	15127	New South Wales	29
+Brookwater	-2766	15290	Queensland	27
+Broome	-1796	12224	Western Australia	25
+Brompton	-3489	13858	South Australia	26
+Bronte	-3390	15127	New South Wales	29
+Broughton	-2012	14643	Queensland	27
+Broulee	-3585	15017	New South Wales	29
+Brown Hill	-3755	14392	Victoria	30
+Brownsville	-3448	15081	New South Wales	29
+Bruce	-3524	14909	Australian Capital Territory	29
+Bruce Rock	-3188	11815	Western Australia	25
+Brunswick	-3777	14497	Victoria	30
+Brunswick	-3323	11586	Western Australia	25
+Brunswick Heads	-2854	15355	New South Wales	29
+Brunswick East	-3777	14497	Victoria	30
+Brunswick West	-3776	14494	Victoria	30
+Bruthen	-3771	14783	Victoria	30
+Bucca	-2487	15210	Queensland	27
+Bucca	-3016	15310	New South Wales	29
+Buccan	-2775	15313	Queensland	27
+Bucasia	-2103	14916	Queensland	27
+Buderim	-2668	15306	Queensland	27
+Budgewoi	-3323	15155	New South Wales	29
+Buddina	-2670	15313	Queensland	27
+Buff Point	-3322	15153	New South Wales	29
+Buxton	-3426	15053	New South Wales	29
+Bulla	-3764	14481	Victoria	30
+Bullaburra	-3373	15042	New South Wales	29
+Bulahdelah	-3241	15221	New South Wales	29
+Bull Creek	-3206	11586	Western Australia	25
+Bulleen	-3777	14508	Victoria	30
+Bullengarook	-3752	14448	Victoria	30
+Bulgarra	-2073	11686	Western Australia	25
+Bulli	-3434	15091	New South Wales	29
+Bulimba	-2745	15306	Queensland	27
+Buln Buln	-3810	14593	Victoria	30
+Bullsbrook	-3167	11600	Western Australia	25
+Bunbury	-3333	11564	Western Australia	25
+Bundaberg	-2487	15235	Queensland	27
+Bundaberg East	-2486	15238	Queensland	27
+Bundaberg North	-2485	15235	Queensland	27
+Bundaberg South	-2487	15236	Queensland	27
+Bundaberg West	-2487	15234	Queensland	27
+Bundall	-2801	15340	Queensland	27
+Bundamba	-2761	15281	Queensland	27
+Bundanoon	-3466	15030	New South Wales	29
+Bundarra	-3017	15108	New South Wales	29
+Bundeena	-3408	15115	New South Wales	29
+Bundoora	-3770	14506	Victoria	30
+Bungalow	-1694	14576	Queensland	27
+Bungarribee	-3378	15087	New South Wales	29
+Bungendore	-3525	14944	New South Wales	29
+Bungundarra	-2305	15064	Queensland	27
+Buninyong	-3765	14388	Victoria	30
+Bunya	-2737	15294	Queensland	27
+Bunyip	-3810	14572	Victoria	30
+Burra	-3367	13893	South Australia	26
+Burra	-3556	14922	New South Wales	29
+Burradoo	-3450	15041	New South Wales	29
+Burraneer	-3406	15114	New South Wales	29
+Burbank	-2756	15315	Queensland	27
+Burdell	-1925	14670	Queensland	27
+Burekup	-3331	11581	Western Australia	25
+Burrill Lake	-3539	15045	New South Wales	29
+Burringbar	-2844	15347	New South Wales	29
+Burleigh Heads	-2810	15345	Queensland	27
+Burleigh Waters	-2810	15342	Queensland	27
+Burnett Heads	-2476	15241	Queensland	27
+Burnie	-4106	14590	Tasmania	28
+Burnie city centre	-4106	14591	Tasmania	28
+Burnley	-3783	14502	Victoria	30
+Burns Beach	-3172	11572	Western Australia	25
+Burnside	-3775	14475	Victoria	30
+Burnside	-2663	15294	Queensland	27
+Burnside Heights	-3773	14475	Victoria	30
+Buronga	-3417	14217	New South Wales	29
+Burpengary	-2716	15296	Queensland	27
+Burpengary East	-2714	15300	Queensland	27
+Burswood	-3196	11590	Western Australia	25
+Burton	-3473	13860	South Australia	26
+Burua	-2395	15122	Queensland	27
+Burrum Heads	-2518	15261	Queensland	27
+Burwood	-3388	15110	New South Wales	29
+Burwood	-3785	14512	Victoria	30
+Burwood East	-3785	14515	Victoria	30
+Burwood Heights	-3389	15110	New South Wales	29
+Busby	-3391	15088	New South Wales	29
+Busselton	-3365	11535	Western Australia	25
+Busselton city centre	-3365	11535	Western Australia	25
+Bushfield	-3833	14252	Victoria	30
+Bushland Beach	-1919	14668	Queensland	27
+Buttaba	-3305	15158	New South Wales	29
+Butler	-3164	11570	Western Australia	25
+Byford	-3222	11601	Western Australia	25
+Byron Bay	-2865	15361	New South Wales	29
+Bywong	-3516	14933	New South Wales	29
+Cabarita	-3385	15112	New South Wales	29
+Cabarlah	-2743	15200	Queensland	27
+Cable Beach	-1796	12221	Western Australia	25
+Caboolture	-2708	15295	Queensland	27
+Caboolture South	-2709	15295	Queensland	27
+Cabramatta	-3390	15093	New South Wales	29
+Cabramatta West	-3389	15091	New South Wales	29
+Cadell	-3404	13976	South Australia	26
+Caddens	-3377	15074	New South Wales	29
+Chadstone	-3789	14510	Victoria	30
+Chain Valley Bay	-3317	15157	New South Wales	29
+Cairnlea	-3776	14479	Victoria	30
+Cairns	-1692	14577	Queensland	27
+Cairns City	-1692	14577	Queensland	27
+Cairns North	-1690	14576	Queensland	27
+Callaghan	-3289	15171	New South Wales	29
+Calala	-3117	15098	New South Wales	29
+Callala Bay	-3500	15072	New South Wales	29
+Callala Beach	-3501	15070	New South Wales	29
+Calamvale	-2762	15305	Queensland	27
+California Gully	-3673	14426	Victoria	30
+Callington	-3512	13904	South Australia	26
+Calliope	-2401	15120	Queensland	27
+Calista	-3224	11580	Western Australia	25
+Caloundra	-2680	15312	Queensland	27
+Caloundra West	-2681	15311	Queensland	27
+Calwell	-3544	14911	Australian Capital Territory	29
+Camballin	-1799	12419	Western Australia	25
+Chambers Flat	-2775	15308	Queensland	27
+Camberwell	-3784	14507	Victoria	30
+Cambewarra Village	-3482	15056	New South Wales	29
+Cambooya	-2771	15186	Queensland	27
+Cambridge	-4283	14745	Tasmania	28
+Cambridge Gardens	-3374	15072	New South Wales	29
+Cambridge Park	-3375	15072	New South Wales	29
+Camden	-3405	15070	New South Wales	29
+Camden Haven	-3164	15279	New South Wales	29
+Camden Park	-3497	13854	South Australia	26
+Camden South	-3408	15069	New South Wales	29
+Cammeray	-3382	15122	New South Wales	29
+Cameron Park	-3291	15161	New South Wales	29
+Camillo	-3211	11600	Western Australia	25
+Camira	-2763	15292	Queensland	27
+Camooweal	-1992	13812	Queensland	27
+Campania	-4266	14742	Tasmania	28
+Campbell	-3529	14915	Australian Capital Territory	29
+Campbellfield	-3766	14496	Victoria	30
+Campbells Creek	-3709	14420	Victoria	30
+Campbell Town	-4193	14749	Tasmania	28
+Campbelltown	-3488	13867	South Australia	26
+Campbelltown	-3407	15082	New South Wales	29
+Camperdown	-3823	14315	Victoria	30
+Camperdown	-3389	15118	New South Wales	29
+Camp Hill	-2749	15308	Queensland	27
+Champion Lakes	-3212	11599	Western Australia	25
+Camp Mountain	-2740	15288	Queensland	27
+Campsie	-3391	15110	New South Wales	29
+Canada Bay	-3386	15111	New South Wales	29
+Canadian	-3758	14388	Victoria	30
+Canberra	-3528	14913	Australian Capital Territory	29
+Canberra City	-3528	14913	Australian Capital Territory	29
+Candelo	-3677	14969	New South Wales	29
+Chandler	-2751	15315	Queensland	27
+Chandlers Hill	-3509	13862	South Australia	26
+Caniaba	-2883	15320	New South Wales	29
+Cannington	-3202	11594	Western Australia	25
+Canning Vale	-3206	11592	Western Australia	25
+Canley Heights	-3388	15092	New South Wales	29
+Canley Vale	-3389	15095	New South Wales	29
+Cannon Hill	-2747	15309	Queensland	27
+Cannons Creek	-3821	14532	Victoria	30
+Cannonvale	-2028	14870	Queensland	27
+Cannon Valley	-2032	14865	Queensland	27
+Canowindra	-3356	14866	New South Wales	29
+Canterbury	-3391	15112	New South Wales	29
+Canterbury	-3782	14508	Victoria	30
+Canton Beach	-3327	15155	New South Wales	29
+Canungra	-2802	15317	Queensland	27
+Capalaba	-2754	15320	Queensland	27
+Capel	-3356	11556	Western Australia	25
+Capella	-2309	14802	Queensland	27
+Chapel Hill	-2750	15295	Queensland	27
+Capel Sound	-3837	14488	Victoria	30
+Cape Paterson	-3867	14562	Victoria	30
+Cape Woolamai	-3854	14534	Victoria	30
+Chapman	-3536	14904	Australian Capital Territory	29
+Captains Flat	-3559	14945	New South Wales	29
+Carramar	-3169	11577	Western Australia	25
+Carramar	-3388	15096	New South Wales	29
+Carrara	-2802	15337	Queensland	27
+Caravonica	-1687	14568	Queensland	27
+Carbrook	-2768	15325	Queensland	27
+Cardiff	-3294	15165	New South Wales	29
+Cardiff Heights	-3294	15167	New South Wales	29
+Cardiff South	-3295	15166	New South Wales	29
+Cardigan	-3753	14375	Victoria	30
+Cardigan Village	-3752	14371	Victoria	30
+Cardross	-3431	14213	Victoria	30
+Cardup	-3226	11599	Western Australia	25
+Cardwell	-1827	14603	Queensland	27
+Carey Bay	-3303	15161	New South Wales	29
+Carey Park	-3335	11565	Western Australia	25
+Cargo	-3342	14881	New South Wales	29
+Carrick	-4153	14701	Tasmania	28
+Carina Heights	-2751	15309	Queensland	27
+Carindale	-2751	15310	Queensland	27
+Carine	-3185	11578	Western Australia	25
+Caringbah	-3404	15112	New South Wales	29
+Caringbah South	-3406	15112	New South Wales	29
+Carrington	-3292	15176	New South Wales	29
+Carisbrook	-3705	14382	Victoria	30
+Charleston	-3492	13890	South Australia	26
+Charlestown	-3297	15169	New South Wales	29
+Charles Sturt University	-3506	14735	New South Wales	29
+Charleville	-2641	14624	Queensland	27
+Carlingford	-3378	15105	New South Wales	29
+Carlisle	-3198	11592	Western Australia	25
+Carlton	-4286	14766	Tasmania	28
+Carlton	-3780	14497	Victoria	30
+Carlton	-3397	15112	New South Wales	29
+Charlton	-3626	14335	Victoria	30
+Carlton North	-3779	14497	Victoria	30
+Carmel	-3202	11610	Western Australia	25
+Charmhaven	-3323	15150	New South Wales	29
+Carnarvon	-2488	11366	Western Australia	25
+Carnegie	-3789	14506	Victoria	30
+Carnes Hill	-3394	15085	New South Wales	29
+Charnwood	-3520	14903	Australian Capital Territory	29
+Caroline Springs	-3774	14474	Victoria	30
+Carseldine	-2735	15302	Queensland	27
+Carss Park	-3399	15112	New South Wales	29
+Charters Towers	-2008	14626	Queensland	27
+Charters Towers City	-2008	14626	Queensland	27
+Cartwright	-3392	15089	New South Wales	29
+Carrum	-3808	14513	Victoria	30
+Carrum Downs	-3810	14517	Victoria	30
+Carwoola	-3538	14932	New South Wales	29
+Casey	-3517	14909	Australian Capital Territory	29
+Casino	-2886	15305	New South Wales	29
+Cashmere	-2730	15291	Queensland	27
+Castaways Beach	-2643	15310	Queensland	27
+Casterton	-3758	14140	Victoria	30
+Castle Cove	-3379	15121	New South Wales	29
+Castlecrag	-3380	15122	New South Wales	29
+Castle Hill	-3373	15100	New South Wales	29
+Castle Hill	-1926	14680	Queensland	27
+Castlemaine	-3707	14422	Victoria	30
+Castlereagh	-3369	15068	New South Wales	29
+Castletown	-3383	12192	Western Australia	25
+Casuarina	-2830	15357	New South Wales	29
+Casuarina	-3224	11587	Western Australia	25
+Casula	-3395	15090	New South Wales	29
+Cattai	-3355	15091	New South Wales	29
+Catalina	-3573	15018	New South Wales	29
+Catherine Field	-3400	15077	New South Wales	29
+Chatswood	-3380	15118	New South Wales	29
+Chatswood West	-3379	15116	New South Wales	29
+Chatsworth	-2614	15262	Queensland	27
+Caulfield	-3788	14502	Victoria	30
+Caulfield East	-3788	14504	Victoria	30
+Caulfield North	-3787	14502	Victoria	30
+Caulfield South	-3790	14503	Victoria	30
+Cawarral	-2327	15067	Queensland	27
+Caversham	-3188	11597	Western Australia	25
+Caves Beach	-3311	15164	New South Wales	29
+Cecil Hills	-3389	15085	New South Wales	29
+Cecil Park	-3387	15084	New South Wales	29
+Cedar Creek	-2733	15282	Queensland	27
+Cedar Creek	-2786	15320	Queensland	27
+Cedar Grove	-2787	15298	Queensland	27
+Cedar Vale	-2789	15303	Queensland	27
+Ceduna	-3213	13367	South Australia	26
+Chelmer	-2751	15298	Queensland	27
+Chelsea	-3805	14512	Victoria	30
+Chelsea Heights	-3803	14513	Victoria	30
+Cheltenham	-3487	13852	South Australia	26
+Cheltenham	-3797	14505	Victoria	30
+Cheltenham	-3376	15107	New South Wales	29
+Centenary Heights	-2759	15196	Queensland	27
+Centennial Park	-3390	15123	New South Wales	29
+Centennial Park	-3502	11788	Western Australia	25
+Central Coast	-3343	15137	New South Wales	29
+Cherbourg	-2629	15195	Queensland	27
+Chermside	-2738	15303	Queensland	27
+Chermside West	-2738	15302	Queensland	27
+Cervantes	-3050	11507	Western Australia	25
+Cherrybrook	-3372	15105	New South Wales	29
+Cherry Gardens	-3506	13866	South Australia	26
+Cessnock	-3283	15136	New South Wales	29
+Chester Hill	-3388	15100	New South Wales	29
+Chewton	-3708	14426	Victoria	30
+Chidlow	-3186	11627	Western Australia	25
+Chifley	-3397	15124	New South Wales	29
+Chifley	-3535	14908	Australian Capital Territory	29
+Chigwell	-4281	14724	Tasmania	28
+Childers	-2524	15228	Queensland	27
+Chiltern	-3615	14661	Victoria	30
+Chinchilla	-2674	15063	Queensland	27
+Chinderah	-2825	15354	New South Wales	29
+Chippendale	-3389	15120	New South Wales	29
+Chipping Norton	-3392	15096	New South Wales	29
+Chirnside Park	-3774	14531	Victoria	30
+Chisholm	-3541	14913	Australian Capital Territory	29
+Chiswick	-3385	15114	New South Wales	29
+Chittaway Bay	-3333	15143	New South Wales	29
+Chittaway Point	-3332	15144	New South Wales	29
+Chittering	-3147	11608	Western Australia	25
+City Beach	-3193	11576	Western Australia	25
+City of Port Phillip	-3783	14494	Victoria	30
+Clagiraba	-2799	15324	Queensland	27
+Clapham	-3499	13860	South Australia	26
+Clare	-3383	13861	South Australia	26
+Claremont	-3198	11578	Western Australia	25
+Claremont	-4278	14725	Tasmania	28
+Claremont Meadows	-3378	15075	New South Wales	29
+Clarence Gardens	-3498	13858	South Australia	26
+Clarence Park	-3496	13858	South Australia	26
+Clarence Town	-3258	15178	New South Wales	29
+Clarendon	-3512	13863	South Australia	26
+Clarendon Vale	-4289	14744	Tasmania	28
+Clarenza	-2970	15300	New South Wales	29
+Clareville	-3363	15132	New South Wales	29
+Clarinda	-3794	14510	Victoria	30
+Clarkson	-3168	11572	Western Australia	25
+Clayfield	-2742	15306	Queensland	27
+Claymore	-3405	15081	New South Wales	29
+Clayton	-3792	14512	Victoria	30
+Clayton South	-3793	14512	Victoria	30
+Clear Island Waters	-2805	15340	Queensland	27
+Clear Mountain	-2731	15288	Queensland	27
+Clearview	-3486	13861	South Australia	26
+Clemton Park	-3393	15110	New South Wales	29
+Clermont	-2282	14764	Queensland	27
+Cleve	-3370	13650	South Australia	26
+Cleveland	-2753	15327	Queensland	27
+Cliftleigh	-3279	15152	New South Wales	29
+Clifton	-2793	15191	Queensland	27
+Clifton Beach	-1676	14567	Queensland	27
+Clifton Beach	-4299	14752	Tasmania	28
+Clifton Grove	-3325	14916	New South Wales	29
+Clifton Hill	-3779	14500	Victoria	30
+Clifton Springs	-3816	14456	Victoria	30
+Clinton	-2388	15122	Queensland	27
+Cloncurry	-2071	14051	Queensland	27
+Clontarf	-3381	15125	New South Wales	29
+Clontarf	-2725	15308	Queensland	27
+Closeburn	-2733	15286	Queensland	27
+Clovelly	-3391	15126	New South Wales	29
+Clovelly Park	-3500	13857	South Australia	26
+Cloverdale	-3196	11594	Western Australia	25
+Cluden	-1932	14682	Queensland	27
+Clunes	-3729	14379	Victoria	30
+Clunes	-2873	15341	New South Wales	29
+Clyde	-3813	14533	Victoria	30
+Clyde North	-3812	14533	Victoria	30
+Coalfalls	-2761	15275	Queensland	27
+Coal Point	-3304	15161	New South Wales	29
+Cobar	-3150	14583	New South Wales	29
+Cobargo	-3639	14989	New South Wales	29
+Cobden	-3833	14307	Victoria	30
+Coober Pedy	-2901	13475	South Australia	26
+Cobbitty	-3402	15068	New South Wales	29
+Cobblebank	-3771	14460	Victoria	30
+Cobram	-3592	14564	Victoria	30
+Coburg	-3775	14497	Victoria	30
+Coburg North	-3773	14496	Victoria	30
+Coochiemudlo Island	-2757	15333	Queensland	27
+Cockatoo	-3794	14549	Victoria	30
+Cockatoo Valley	-3462	13884	South Australia	26
+Cockburn Central	-3212	11585	Western Australia	25
+Coconut Grove	-1240	13085	Northern Territory	24
+Coodanup	-3255	11575	Western Australia	25
+Cooee	-4104	14587	Tasmania	28
+Cooee Bay	-2314	15076	Queensland	27
+Coes Creek	-2665	15295	Queensland	27
+Coffin Bay	-3458	13532	South Australia	26
+Coffs Harbour	-3030	15311	New South Wales	29
+Coogee	-3212	11577	Western Australia	25
+Coogee	-3392	15126	New South Wales	29
+Cohuna	-3581	14422	Victoria	30
+Cook	-3526	14907	Australian Capital Territory	29
+Cookernup	-3299	11588	Western Australia	25
+Cooks Gap	-3236	14971	New South Wales	29
+Cooks Hill	-3293	15177	New South Wales	29
+Cooktown	-1547	14525	Queensland	27
+Colac	-3834	14358	Victoria	30
+Coolah	-3183	14972	New South Wales	29
+Coolalinga	-1252	13104	Northern Territory	24
+Coolamon	-3482	14720	New South Wales	29
+Coolangatta	-2817	15353	Queensland	27
+Collarenebri	-2954	14858	New South Wales	29
+Coolaroo	-3766	14493	Victoria	30
+Collaroy	-3373	15130	New South Wales	29
+Collaroy Plateau	-3373	15129	New South Wales	29
+Coolbellup	-3208	11581	Western Australia	25
+Coolbinia	-3191	11585	Western Australia	25
+Coldstream	-3772	14538	Victoria	30
+Coleambally	-3480	14588	New South Wales	29
+Colebee	-3373	15085	New South Wales	29
+Coledale	-3429	15094	New South Wales	29
+College Grove	-3338	11566	Western Australia	25
+College Park	-3491	13862	South Australia	26
+Coleraine	-3760	14169	Victoria	30
+Coolgardie	-3095	12116	Western Australia	25
+Collie	-3336	11616	Western Australia	25
+Collingwood	-3780	14499	Victoria	30
+Collingwood Heights	-3499	11792	Western Australia	25
+Collingwood Park	-2761	15286	Queensland	27
+Collinsvale	-4284	14720	Tasmania	28
+Collinsville	-2055	14784	Queensland	27
+Collinswood	-3489	13861	South Australia	26
+Cooloola Cove	-2599	15299	Queensland	27
+Collombatti	-3098	15283	New South Wales	29
+Colonel Light Gardens	-3499	13860	South Australia	26
+Cooloongup	-3230	11578	Western Australia	25
+Colo Vale	-3440	15049	New South Wales	29
+Coolum Beach	-2653	15309	Queensland	27
+Colyton	-3378	15080	New South Wales	29
+Cooma	-3624	14912	New South Wales	29
+Coombabah	-2791	15337	Queensland	27
+Coomba Park	-3224	15246	New South Wales	29
+Coombs	-3532	14904	Australian Capital Territory	29
+Coomealla	-3410	14209	New South Wales	29
+Coomera	-2784	15334	Queensland	27
+Comet	-2360	14855	Queensland	27
+Coominya	-2739	15250	Queensland	27
+Como	-3400	15106	New South Wales	29
+Como	-3199	11586	Western Australia	25
+Compton	-3782	14068	South Australia	26
+Coonabarabran	-3128	14928	New South Wales	29
+Coonamble	-3095	14839	New South Wales	29
+Concord	-3385	15110	New South Wales	29
+Concord West	-3385	15109	New South Wales	29
+Condell Park	-3392	15101	New South Wales	29
+Conder	-3546	14910	Australian Capital Territory	29
+Coondle	-3148	11643	Western Australia	25
+Condobolin	-3309	14715	New South Wales	29
+Condon	-1933	14672	Queensland	27
+Connells Point	-3399	15109	New South Wales	29
+Connewarre	-3827	14440	Victoria	30
+Congupna	-3630	14543	Victoria	30
+Coniston	-3445	15088	New South Wales	29
+Connolly	-3175	11575	Western Australia	25
+Conondale	-2674	15272	Queensland	27
+Constitution Hill	-3379	15098	New South Wales	29
+Coppabella	-2195	14830	Queensland	27
+Copacabana	-3349	15144	New South Wales	29
+Coopernook	-3183	15261	New South Wales	29
+Coopers Plains	-2756	15304	Queensland	27
+Coraki	-2899	15328	New South Wales	29
+Coral Bay	-2314	11378	Western Australia	25
+Coral Cove	-2488	15248	Queensland	27
+Coramba	-3022	15301	New South Wales	29
+Cooran	-2634	15282	Queensland	27
+Cooranbong	-3308	15145	New South Wales	29
+Cordeaux Heights	-3444	15084	New South Wales	29
+Corrigin	-3233	11787	Western Australia	25
+Corrimal	-3438	15090	New South Wales	29
+Corinda	-2754	15298	Queensland	27
+Corindi	-3003	15320	New South Wales	29
+Corindi Beach	-3002	15319	New South Wales	29
+Corinella	-3841	14543	Victoria	30
+Corio	-3808	14438	Victoria	30
+Corlette	-3272	15211	New South Wales	29
+Cornubia	-2767	15322	Queensland	27
+Cooroibah	-2636	15299	Queensland	27
+Coromandel Valley	-3505	13862	South Australia	26
+Coronet Bay	-3844	14545	Victoria	30
+Corowa	-3600	14639	New South Wales	29
+Cooroy	-2642	15291	Queensland	27
+Coorparoo	-2749	15306	Queensland	27
+Corryong	-3620	14790	Victoria	30
+Cossack	-1446	13217	Northern Territory	24
+Cootamundra	-3464	14803	New South Wales	29
+Cootharaba	-2627	15297	Queensland	27
+Cottesloe	-3199	11576	Western Australia	25
+Cottles Bridge	-3761	14522	Victoria	30
+Cotswold Hills	-2752	15190	Queensland	27
+Coutts Crossing	-2983	15289	New South Wales	29
+Cowan	-3360	15117	New South Wales	29
+Cowandilla	-3493	13856	South Australia	26
+Cowaramup	-3385	11510	Western Australia	25
+Cowell	-3368	13692	South Australia	26
+Cowes	-3845	14524	Victoria	30
+Cowra	-3384	14870	New South Wales	29
+Cooya Beach	-1645	14541	Queensland	27
+Crace	-3520	14911	Australian Capital Territory	29
+Crackenback	-3644	14850	New South Wales	29
+Crafers	-3499	13872	South Australia	26
+Crafers West	-3499	13868	South Australia	26
+Craigburn Farm	-3504	13860	South Australia	26
+Craigie	-3179	11577	Western Australia	25
+Craigieburn	-3760	14495	Victoria	30
+Craiglie	-1654	14547	Queensland	27
+Craigmore	-3470	13871	South Australia	26
+Craignish	-2528	15272	Queensland	27
+Cranbourne	-3811	14528	Victoria	30
+Cranbourne East	-3812	14530	Victoria	30
+Cranbourne North	-3808	14530	Victoria	30
+Cranbourne South	-3814	14524	Victoria	30
+Cranbourne West	-3810	14527	Victoria	30
+Cranbrook	-1931	14675	Queensland	27
+Cranebrook	-3371	15071	New South Wales	29
+Cranley	-2752	15192	Queensland	27
+Crawley	-3198	11582	Western Australia	25
+Cremorne	-3783	14499	Victoria	30
+Cremorne	-3383	15123	New South Wales	29
+Cremorne	-4296	14753	Tasmania	28
+Cremorne Point	-3384	15123	New South Wales	29
+Crescent Head	-3119	15297	New South Wales	29
+Crestmead	-2769	15308	Queensland	27
+Crestwood	-3535	14922	New South Wales	29
+Creswick	-3742	14389	Victoria	30
+Cressy	-4169	14708	Tasmania	28
+Crib Point	-3835	14520	Victoria	30
+Cringila	-3447	15087	New South Wales	29
+Christie Downs	-3513	13850	South Australia	26
+Christies Beach	-3514	13847	South Australia	26
+Crookwell	-3446	14947	New South Wales	29
+Cromer	-3373	15127	New South Wales	29
+Cronulla	-3406	15115	New South Wales	29
+Crosslands	-3144	15272	New South Wales	29
+Croudace Bay	-3300	15165	New South Wales	29
+Crows Nest	-2726	15205	Queensland	27
+Crows Nest	-3382	15120	New South Wales	29
+Croydon	-3780	14528	Victoria	30
+Croydon	-3388	15112	New South Wales	29
+Croydon Hills	-3777	14527	Victoria	30
+Croydon North	-3777	14529	Victoria	30
+Croydon Park	-3488	13857	South Australia	26
+Croydon South	-3782	14528	Victoria	30
+Crystal Brook	-3335	13821	South Australia	26
+Cudal	-3329	14874	New South Wales	29
+Cudgen	-2827	15355	New South Wales	29
+Culburra Beach	-3493	15076	New South Wales	29
+Culcairn	-3567	14704	New South Wales	29
+Cullinane	-1751	14602	Queensland	27
+Cumbalum	-2882	15353	New South Wales	29
+Cumberland Park	-3497	13859	South Australia	26
+Chum Creek	-3761	14549	Victoria	30
+Cummins	-3426	13573	South Australia	26
+Cunnamulla	-2807	14568	Queensland	27
+Cunderdin	-3165	11723	Western Australia	25
+Cundletown	-3189	15252	New South Wales	29
+Curra	-2607	15258	Queensland	27
+Currajong	-1928	14678	Queensland	27
+Currambine	-3173	11575	Western Australia	25
+Currans Hill	-3404	15077	New South Wales	29
+Churchill	-2764	15275	Queensland	27
+Churchill	-3831	14641	Victoria	30
+Churchlands	-3192	11579	Western Australia	25
+Church Point	-3365	15128	New South Wales	29
+Currie	-3993	14385	Tasmania	28
+Currimundi	-2677	15312	Queensland	27
+Curl Curl	-3377	15129	New South Wales	29
+Curlewis	-3112	15027	New South Wales	29
+Curtin	-3532	14908	Australian Capital Territory	29
+Currumbin	-2814	15348	Queensland	27
+Currumbin Valley	-2821	15339	Queensland	27
+Currumbin Waters	-2815	15347	Queensland	27
+Chuwar	-2757	15278	Queensland	27
+Cygnet	-4315	14707	Tasmania	28
+Daceyville	-3393	15123	New South Wales	29
+Daglish	-3195	11581	Western Australia	25
+D'Aguilar	-2698	15280	Queensland	27
+Daisy Hill	-2763	15316	Queensland	27
+Dakabin	-2723	15299	Queensland	27
+Dallas	-3767	14494	Victoria	30
+Dalby	-2718	15126	Queensland	27
+Daleys Point	-3350	15136	New South Wales	29
+Dalkeith	-3200	11580	Western Australia	25
+Dalmeny	-3617	15013	New South Wales	29
+Dalwallinu	-3028	11666	Western Australia	25
+Dalyellup	-3341	11562	Western Australia	25
+Dalyston	-3857	14555	Victoria	30
+Dampier	-2066	11671	Western Australia	25
+Dampier Peninsula	-1693	12287	Western Australia	25
+Dandenong	-3798	14520	Victoria	30
+Dandenong North	-3797	14521	Victoria	30
+Dapto	-3450	15079	New South Wales	29
+Darra	-2757	15295	Queensland	27
+Darch	-3181	11585	Western Australia	25
+Dardanup	-3340	11575	Western Australia	25
+Dardanup West	-3339	11573	Western Australia	25
+Dareton	-3409	14204	New South Wales	29
+Darley	-3766	14444	Victoria	30
+Darling Downs	-3219	11599	Western Australia	25
+Darling Heights	-2760	15193	Queensland	27
+Darling Point	-3387	15124	New South Wales	29
+Darlington	-3503	13856	South Australia	26
+Darlington	-3192	11608	Western Australia	25
+Darlington	-3389	15120	New South Wales	29
+Darlington Point	-3457	14600	New South Wales	29
+Darlinghurst	-3388	15122	New South Wales	29
+Darnum	-3819	14601	Victoria	30
+Dharruk	-3375	15082	New South Wales	29
+Daruka	-3104	15097	New South Wales	29
+Darwin	-1246	13084	Northern Territory	24
+Darwin River	-1282	13097	Northern Territory	24
+Dawesville	-3263	11563	Western Australia	25
+Davidson	-3374	15120	New South Wales	29
+Davistown	-3349	15136	New South Wales	29
+Davoren Park	-3469	13867	South Australia	26
+Daw Park	-3499	13858	South Australia	26
+Dayboro	-2720	15282	Queensland	27
+Daylesford	-3734	14414	Victoria	30
+Dayton	-3185	11597	Western Australia	25
+Deagon	-2733	15306	Queensland	27
+Deakin	-3532	14910	Australian Capital Territory	29
+Dean Park	-3374	15086	New South Wales	29
+Deebing Heights	-2767	15275	Queensland	27
+Deception Bay	-2719	15303	Queensland	27
+Delacombe	-3759	14381	Victoria	30
+Delahey	-3772	14478	Victoria	30
+Delaneys Creek	-2700	15280	Queensland	27
+Deloraine	-4152	14666	Tasmania	28
+Delungra	-2965	15083	New South Wales	29
+Denham	-2593	11353	Western Australia	25
+Denham Court	-3398	15085	New South Wales	29
+Denhams Beach	-3575	15021	New South Wales	29
+Deniliquin	-3553	14495	New South Wales	29
+Dennington	-3836	14243	Victoria	30
+Denistone	-3380	15109	New South Wales	29
+Denistone East	-3380	15110	New South Wales	29
+Denistone West	-3380	15108	New South Wales	29
+Denman	-3239	15069	New South Wales	29
+Denmark	-3496	11735	Western Australia	25
+Deepdale	-2878	11468	Western Australia	25
+Depot Hill	-2339	15052	Queensland	27
+Deeragun	-1925	14668	Queensland	27
+Derby	-1730	12363	Western Australia	25
+Dereel	-3782	14377	Victoria	30
+Derrimut	-3779	14477	Victoria	30
+Dernancourt	-3486	13868	South Australia	26
+Deer Park	-3777	14477	Victoria	30
+Derwent Park	-4284	14729	Tasmania	28
+Desert Springs	-2372	13389	Northern Territory	24
+Dee Why	-3375	15129	New South Wales	29
+Devon Meadows	-3817	14530	Victoria	30
+Devon Park	-3489	13858	South Australia	26
+Devonport	-4118	14635	Tasmania	28
+Diamond Beach	-3204	15253	New South Wales	29
+Diamond Creek	-3767	14515	Victoria	30
+Dianella	-3189	11587	Western Australia	25
+Dickson	-3525	14914	Australian Capital Territory	29
+Dicky Beach	-2678	15314	Queensland	27
+Diddillibah	-2664	15305	Queensland	27
+Diggers Rest	-3763	14472	Victoria	30
+Dilston	-4133	14707	Tasmania	28
+Dimboola	-3646	14203	Victoria	30
+Dimbulah	-1715	14511	Queensland	27
+Dinner Plain	-3702	14724	Victoria	30
+Dingley Village	-3798	14513	Victoria	30
+Dinmore	-2760	15283	Queensland	27
+Dirranbandi	-2859	14823	Queensland	27
+Direk	-3472	13860	South Australia	26
+Djugun	-1795	12223	Western Australia	25
+Docklands	-3781	14495	Victoria	30
+Dodges Ferry	-4285	14762	Tasmania	28
+Doolandella	-2761	15299	Queensland	27
+Dolans Bay	-3407	15113	New South Wales	29
+Dolls Point	-3399	15114	New South Wales	29
+Doomadgee	-1794	13883	Queensland	27
+Don	-4117	14632	Tasmania	28
+Donald	-3637	14298	Victoria	30
+Doonan	-2644	15299	Queensland	27
+Doncaster	-3779	14512	Victoria	30
+Doncaster East	-3779	14515	Victoria	30
+Dondingalong	-3113	15275	New South Wales	29
+Dongara	-2924	11493	Western Australia	25
+Doonside	-3377	15087	New South Wales	29
+Donvale	-3779	14517	Victoria	30
+Don Valley	-3774	14559	Victoria	30
+Donnybrook	-3357	11582	Western Australia	25
+Donnybrook	-2701	15307	Queensland	27
+Dora Creek	-3308	15150	New South Wales	29
+Doreen	-3760	14515	Victoria	30
+Dorrigo	-3034	15271	New South Wales	29
+Double Bay	-3388	15124	New South Wales	29
+Doubleview	-3190	11578	Western Australia	25
+Douglas	-1932	14675	Queensland	27
+Douglas-Daly	-1380	13135	Northern Territory	24
+Douglas Park	-3418	15071	New South Wales	29
+Dover	-4331	14701	Tasmania	28
+Dover Heights	-3387	15128	New South Wales	29
+Dover Gardens	-3502	13854	South Australia	26
+Doveton	-3799	14524	Victoria	30
+Downer	-3524	14914	Australian Capital Territory	29
+Draper	-2735	15291	Queensland	27
+Drayton	-2760	15190	Queensland	27
+Drewvale	-2765	15305	Queensland	27
+Driver	-1249	13098	Northern Territory	24
+Dromana	-3833	14496	Victoria	30
+Dromedary	-4273	14717	Tasmania	28
+Drouin	-3814	14586	Victoria	30
+Drumcondra	-3813	14435	Victoria	30
+Drummond Cove	-2867	11461	Western Australia	25
+Drummoyne	-3385	15115	New South Wales	29
+Drysdale	-3817	14457	Victoria	30
+Dubbo	-3224	14860	New South Wales	29
+Dudley	-3299	15172	New South Wales	29
+Dudley Park	-3255	11573	Western Australia	25
+Dudley Park	-3488	13858	South Australia	26
+Duffy	-3533	14903	Australian Capital Territory	29
+Dugandan	-2802	15267	Queensland	27
+Dulong	-2663	15291	Queensland	27
+Dulwich	-3494	13863	South Australia	26
+Dulwich Hill	-3390	15114	New South Wales	29
+Dunbogan	-3165	15282	New South Wales	29
+Duncraig	-3183	11578	Western Australia	25
+Dundas Valley	-3379	15105	New South Wales	29
+Dundowran	-2529	15277	Queensland	27
+Dundowran Beach	-2527	15276	Queensland	27
+Dunedoo	-3202	14939	New South Wales	29
+Dungog	-3240	15175	New South Wales	29
+Dunkeld	-3765	14234	Victoria	30
+Dunlop	-3519	14902	Australian Capital Territory	29
+Dunolly	-3686	14373	Victoria	30
+Dunoon	-2868	15332	New South Wales	29
+Dunsborough	-3361	11510	Western Australia	25
+Duns Creek	-3263	15163	New South Wales	29
+Dunwich	-2750	15340	Queensland	27
+Durack	-1247	13097	Northern Territory	24
+Durack	-2759	15299	Queensland	27
+Dural	-3368	15102	New South Wales	29
+Duri	-3121	15082	New South Wales	29
+Dutton Park	-2750	15303	Queensland	27
+Dwellingup	-3271	11606	Western Australia	25
+Dynnyrne	-4291	14732	Tasmania	28
+Dysart	-2259	14835	Queensland	27
+Eagleby	-2768	15322	Queensland	27
+Eaglehawk	-3672	14425	Victoria	30
+Eaglemont	-3776	14506	Victoria	30
+Eagle Point	-3790	14768	Victoria	30
+Eagle Vale	-3404	15081	New South Wales	29
+Earlville	-1695	14573	Queensland	27
+Earlwood	-3392	15113	New South Wales	29
+East Albury	-3608	14693	New South Wales	29
+East Tamworth	-3109	15094	New South Wales	29
+East Bairnsdale	-3783	14766	Victoria	30
+East Ballina	-2886	15359	New South Wales	29
+East Bendigo	-3674	14432	Victoria	30
+East Branxton	-3265	15137	New South Wales	29
+East Brisbane	-2748	15304	Queensland	27
+East Bunbury	-3334	11566	Western Australia	25
+East Cannington	-3201	11596	Western Australia	25
+East Carnarvon	-2486	11368	Western Australia	25
+East Corrimal	-3438	15091	New South Wales	29
+East Deep Creek	-2620	15272	Queensland	27
+East Devonport	-4119	14639	Tasmania	28
+Eastern Creek	-3381	15086	New South Wales	29
+Eastern Heights	-2763	15278	Queensland	27
+East Fremantle	-3204	11577	Western Australia	25
+Eastgardens	-3395	15123	New South Wales	29
+East Geelong	-3816	14437	Victoria	30
+East Gosford	-3344	15135	New South Wales	29
+East Hills	-3396	15099	New South Wales	29
+East Innisfail	-1753	14603	Queensland	27
+East Ipswich	-2761	15277	Queensland	27
+East Jindabyne	-3640	14865	New South Wales	29
+East Kempsey	-3108	15285	New South Wales	29
+East Killara	-3376	15118	New South Wales	29
+East Kurrajong	-3351	15079	New South Wales	29
+Eastlakes	-3393	15121	New South Wales	29
+East Launceston	-4144	14715	Tasmania	28
+East Lindfield	-3377	15119	New South Wales	29
+East Lismore	-2883	15329	New South Wales	29
+East Mackay	-2115	14920	Queensland	27
+East Maitland	-3275	15158	New South Wales	29
+East Melbourne	-3782	14499	Victoria	30
+East Toowoomba	-2757	15197	Queensland	27
+East Perth	-3196	11587	Western Australia	25
+East Ryde	-3381	15113	New South Wales	29
+East Side	-2369	13389	Northern Territory	24
+East Warburton	-3774	14574	Victoria	30
+East Victoria Park	-3199	11590	Western Australia	25
+Eastwood	-3379	15108	New South Wales	29
+Eastwood	-3494	13862	South Australia	26
+Eaton	-3332	11571	Western Australia	25
+Eaton	-1241	13088	Northern Territory	24
+Eatons Hill	-2734	15296	Queensland	27
+Ebenezer	-3352	15089	New South Wales	29
+Echuca	-3614	14475	Victoria	30
+Echuca Village	-3613	14482	Victoria	30
+Echunga	-3510	13880	South Australia	26
+Eden	-3707	14990	New South Wales	29
+Eden Hill	-3189	11595	Western Australia	25
+Eden Hills	-3502	13860	South Australia	26
+Edenhope	-3704	14130	Victoria	30
+Eden Park	-3748	14508	Victoria	30
+Edens Landing	-2770	15317	Queensland	27
+Edensor Park	-3388	15088	New South Wales	29
+Edgecliff	-3388	15124	New South Wales	29
+Edge Hill	-1690	14575	Queensland	27
+Edgewater	-3177	11578	Western Australia	25
+Edgeworth	-3293	15162	New South Wales	29
+Edithvale	-3804	14511	Victoria	30
+Edmondson Park	-3396	15086	New South Wales	29
+Edmonton	-1702	14574	Queensland	27
+Edwardstown	-3498	13857	South Australia	26
+Eglinton	-3338	14955	New South Wales	29
+Eglinton	-3159	11569	Western Australia	25
+Eidsvold	-2537	15112	Queensland	27
+Eight Mile Plains	-2758	15310	Queensland	27
+Eighty Mile Beach	-1924	12161	Western Australia	25
+Eildon	-3723	14591	Victoria	30
+Eimeo	-2104	14918	Queensland	27
+Exeter	-3461	15032	New South Wales	29
+Exeter	-4130	14695	Tasmania	28
+Exeter	-3484	13849	South Australia	26
+Exmouth	-2193	11412	Western Australia	25
+Ellalong	-3292	15131	New South Wales	29
+Elanora	-2814	15345	Queensland	27
+Elanora Heights	-3370	15128	New South Wales	29
+Elderslie	-3406	15071	New South Wales	29
+Eleebana	-3299	15164	New South Wales	29
+Ellenbrook	-3177	11597	Western Australia	25
+Ellen Grove	-2762	15294	Queensland	27
+Elermore Vale	-3292	15168	New South Wales	29
+Elizabeth	-3472	13867	South Australia	26
+Elizabeth Bay	-3387	15123	New South Wales	29
+Elizabeth Downs	-3470	13869	South Australia	26
+Elizabeth East	-3473	13868	South Australia	26
+Elizabeth Grove	-3474	13867	South Australia	26
+Elizabeth Hills	-3390	15085	New South Wales	29
+Elizabeth North	-3471	13868	South Australia	26
+Elizabeth Park	-3471	13869	South Australia	26
+Elizabeth South	-3473	13866	South Australia	26
+Elizabeth Vale	-3475	13867	South Australia	26
+Elimbah	-2702	15295	Queensland	27
+Elliminyt	-3837	14358	Victoria	30
+Elliott Heads	-2492	15249	Queensland	27
+Ellis Lane	-3403	15068	New South Wales	29
+Eli Waters	-2528	15281	Queensland	27
+Elmore	-3649	14461	Victoria	30
+Elphinstone	-3710	14433	Victoria	30
+Elsternwick	-3789	14500	Victoria	30
+Eltham	-3773	14515	Victoria	30
+Eltham North	-3770	14515	Victoria	30
+Elwood	-3788	14498	Victoria	30
+Emmaville	-2944	15160	New South Wales	29
+Embleton	-3190	11591	Western Australia	25
+Emerald	-3793	14544	Victoria	30
+Emerald	-2352	14816	Queensland	27
+Emerald Beach	-3016	15318	New South Wales	29
+Emerton	-3374	15081	New South Wales	29
+Empire Bay	-3349	15136	New South Wales	29
+Emu Heights	-3373	15065	New South Wales	29
+Emu Park	-2326	15083	Queensland	27
+Emu Plains	-3375	15067	New South Wales	29
+Encounter Bay	-3557	13860	South Australia	26
+Endeavour Hills	-3798	14526	Victoria	30
+Enfield	-3773	14379	Victoria	30
+Enfield	-3485	13860	South Australia	26
+Enfield	-3389	15109	New South Wales	29
+Engadine	-3407	15101	New South Wales	29
+Enmore	-3390	15117	New South Wales	29
+Enoggera	-2743	15297	Queensland	27
+Eppalock	-3685	14446	Victoria	30
+Epping	-3765	14503	Victoria	30
+Epping	-3377	15108	New South Wales	29
+Epsom	-3672	14432	Victoria	30
+Erakala	-2113	14912	Queensland	27
+Erina	-3343	15139	New South Wales	29
+Erindale	-3493	13866	South Australia	26
+Ermington	-3381	15105	New South Wales	29
+Erowal Bay	-3510	15065	New South Wales	29
+Erskine	-3256	11571	Western Australia	25
+Erskine Park	-3381	15080	New South Wales	29
+Erskineville	-3390	15119	New South Wales	29
+Eerwah Vale	-2648	15291	Queensland	27
+Eschol Park	-3403	15081	New South Wales	29
+Essendon	-3775	14491	Victoria	30
+Essendon North	-3774	14491	Victoria	30
+Essendon West	-3775	14488	Victoria	30
+Esk	-2724	15242	Queensland	27
+Esperance	-3386	12189	Western Australia	25
+Estella	-3507	14736	New South Wales	29
+Ettalong	-3351	15134	New South Wales	29
+Ettalong Beach	-3351	15133	New South Wales	29
+Ethelton	-3485	13849	South Australia	26
+Etna Creek	-2322	15047	Queensland	27
+Eton	-2126	14897	Queensland	27
+Eudlo	-2673	15295	Queensland	27
+Eudunda	-3418	13908	South Australia	26
+Eugowra	-3343	14837	New South Wales	29
+Eulomogo	-3227	14868	New South Wales	29
+Eumemmerring	-3800	14525	Victoria	30
+Eumundi	-2648	15295	Queensland	27
+Eureka	-3756	14388	Victoria	30
+Euroa	-3676	14557	Victoria	30
+Euston	-3457	14274	New South Wales	29
+Evandale	-4157	14725	Tasmania	28
+Evandale	-3491	13864	South Australia	26
+Evans Head	-2912	15343	New South Wales	29
+Evanston	-3462	13873	South Australia	26
+Evanston Gardens	-3462	13872	South Australia	26
+Evanston Park	-3462	13874	South Australia	26
+Evatt	-3521	14907	Australian Capital Territory	29
+Eveleigh	-3390	15119	New South Wales	29
+Everard Park	-3495	13857	South Australia	26
+Everton Hills	-2739	15297	Queensland	27
+Everton Park	-2741	15299	Queensland	27
+Ewingsdale	-2864	15355	New South Wales	29
+Eynesbury	-3780	14457	Victoria	30
+Fadden	-3540	14912	Australian Capital Territory	29
+Failford	-3209	15245	New South Wales	29
+Fairfield	-3387	15095	New South Wales	29
+Fairfield	-2751	15302	Queensland	27
+Fairfield	-3778	14502	Victoria	30
+Fairfield East	-3387	15097	New South Wales	29
+Fairfield Heights	-3386	15094	New South Wales	29
+Fairfield West	-3387	15092	New South Wales	29
+Fairlight	-3380	15127	New South Wales	29
+Fairview Park	-3480	13873	South Australia	26
+Fairy Meadow	-3439	15089	New South Wales	29
+Falcon	-3258	11566	Western Australia	25
+Falls Creek	-3497	15060	New South Wales	29
+Falls Creek	-3687	14728	Victoria	30
+Fannie Bay	-1242	13084	Northern Territory	24
+Farrar	-1248	13100	Northern Territory	24
+Farrer	-3538	14910	Australian Capital Territory	29
+Farleigh	-2111	14910	Queensland	27
+Farmborough Heights	-3445	15081	New South Wales	29
+Farnborough	-2309	15074	Queensland	27
+Fassifern	-3298	15158	New South Wales	29
+Faulconbridge	-3370	15053	New South Wales	29
+Fawkner	-3772	14497	Victoria	30
+Federal	-2865	15345	New South Wales	29
+Felixstow	-3489	13865	South Australia	26
+Fennell Bay	-3299	15160	New South Wales	29
+Fern Bay	-3286	15181	New South Wales	29
+Ferndale	-3203	11592	Western Australia	25
+Fern Hill	-3438	15089	New South Wales	29
+Fern Tree	-4292	14726	Tasmania	28
+Ferntree Gully	-3788	14530	Victoria	30
+Fernvale	-2745	15265	Queensland	27
+Ferny Creek	-3788	14533	Victoria	30
+Ferny Grove	-2740	15293	Queensland	27
+Ferny Hills	-2740	15294	Queensland	27
+Ferryden Park	-3487	13856	South Australia	26
+Figtree	-3444	15086	New South Wales	29
+Figtree	-2846	15289	New South Wales	29
+Fig Tree Pocket	-2753	15296	Queensland	27
+Finch Hatton	-2114	14863	Queensland	27
+Findon	-3490	13853	South Australia	26
+Fingal	-3841	14485	Victoria	30
+Fingal Bay	-3275	15217	New South Wales	29
+Fingal Head	-2820	15357	New South Wales	29
+Finley	-3565	14557	New South Wales	29
+Firle	-3490	13865	South Australia	26
+Fish Creek	-3868	14608	Victoria	30
+Fisher	-3536	14906	Australian Capital Territory	29
+Fishing Point	-3305	15159	New South Wales	29
+Fitzgibbon	-2734	15303	Queensland	27
+Fitzroy	-3780	14498	Victoria	30
+Fitzroy	-3490	13859	South Australia	26
+Fitzroy Crossing	-1820	12557	Western Australia	25
+Fitzroy North	-3779	14498	Victoria	30
+Five Dock	-3387	15113	New South Wales	29
+Flagstaff Hill	-3505	13858	South Australia	26
+Flaxton	-2666	15286	Queensland	27
+Flemington	-3779	14493	Victoria	30
+Fletcher	-3287	15164	New South Wales	29
+Flinders	-3847	14502	Victoria	30
+Flinders	-3458	15086	New South Wales	29
+Flinders Park	-3491	13854	South Australia	26
+Flinders View	-2765	15277	Queensland	27
+Flora Hill	-3678	14430	Victoria	30
+Floraville	-3301	15166	New South Wales	29
+Floreat	-3194	11579	Western Australia	25
+Florey	-3523	14905	Australian Capital Territory	29
+Flowerdale	-3733	14533	Victoria	30
+Flynn	-3521	14904	Australian Capital Territory	29
+Forbes	-3338	14801	New South Wales	29
+Forcett	-4280	14763	Tasmania	28
+Forde	-3517	14915	Australian Capital Territory	29
+Forrest	-3531	14913	Australian Capital Territory	29
+Forestdale	-2766	15300	Queensland	27
+Forrestdale	-3216	11593	Western Australia	25
+Forresters Beach	-3341	15148	New South Wales	29
+Forrestfield	-3198	11601	Western Australia	25
+Forest Glen	-2669	15300	Queensland	27
+Forest Hill	-3515	14747	New South Wales	29
+Forest Hill	-2759	15236	Queensland	27
+Forest Hill	-3783	14518	Victoria	30
+Forest Lake	-2763	15297	Queensland	27
+Forest Lodge	-3388	15118	New South Wales	29
+Forest Reefs	-3346	14908	New South Wales	29
+Forestville	-3377	15121	New South Wales	29
+Forestville	-3495	13858	South Australia	26
+Forster	-3218	15252	New South Wales	29
+Forth	-4121	14623	Tasmania	28
+Fortitude Valley	-2746	15303	Queensland	27
+Foster	-3865	14620	Victoria	30
+Footscray	-3780	14490	Victoria	30
+Fountaindale	-3335	15140	New South Wales	29
+Franklin	-4309	14701	Tasmania	28
+Franklin	-3520	14914	Australian Capital Territory	29
+Frankston	-3814	14512	Victoria	30
+Frankston East	-3813	14513	Victoria	30
+Frankston North	-3812	14515	Victoria	30
+Frankston South	-3817	14514	Victoria	30
+Fraser	-3519	14905	Australian Capital Territory	29
+Frederickton	-3104	15288	New South Wales	29
+Freeling	-3445	13881	South Australia	26
+Freemans Reach	-3356	15080	New South Wales	29
+Fremantle	-3206	11575	Western Australia	25
+Frenchs Forest	-3375	15122	New South Wales	29
+Frenchville	-2335	15054	Queensland	27
+Freshwater	-1688	14572	Queensland	27
+Freshwater	-3378	15129	New South Wales	29
+Frewville	-3495	13863	South Australia	26
+Fullarton	-3495	13863	South Australia	26
+Fullerton Cove	-3284	15184	New South Wales	29
+Fulham	-3810	14698	Victoria	30
+Fulham	-3493	13851	South Australia	26
+Fulham Gardens	-3491	13851	South Australia	26
+Furnissdale	-3256	11576	Western Australia	25
+Gabbadah	-3129	11551	Western Australia	25
+Gagebrook	-4275	14727	Tasmania	28
+Gailes	-2761	15291	Queensland	27
+Galiwinku	-1203	13556	Northern Territory	24
+Galston	-3365	15105	New South Wales	29
+Ganmain	-3479	14704	New South Wales	29
+Gapuwiyak	-1250	13581	Northern Territory	24
+Garran	-3534	14911	Australian Capital Territory	29
+Garbutt	-1927	14678	Queensland	27
+Garden Island	-3224	11570	Western Australia	25
+Garden Suburb	-3294	15168	New South Wales	29
+Gardenvale	-3790	14501	Victoria	30
+Garfield	-3809	14568	Victoria	30
+Gateshead	-3298	15169	New South Wales	29
+Gatton	-2756	15228	Queensland	27
+Gaven	-2796	15333	Queensland	27
+Gawler	-3460	13875	South Australia	26
+Gawler	-4119	14616	Tasmania	28
+Gawler Belt	-3458	13873	South Australia	26
+Gawler city centre	-3460	13874	South Australia	26
+Gawler East	-3460	13876	South Australia	26
+Gawler South	-3461	13874	South Australia	26
+Gawler West	-3460	13873	South Australia	26
+Gayndah	-2563	15161	Queensland	27
+Gaythorne	-2742	15298	Queensland	27
+Geebung	-2737	15305	Queensland	27
+Geilston Bay	-4283	14735	Tasmania	28
+Geelong	-3815	14436	Victoria	30
+Geelong city centre	-3815	14436	Victoria	30
+Geelong West	-3814	14435	Victoria	30
+Gelorup	-3342	11564	Western Australia	25
+Gembrook	-3795	14556	Victoria	30
+Geneva	-2862	15299	New South Wales	29
+Geographe	-3364	11538	Western Australia	25
+Georges Hall	-3391	15099	New South Wales	29
+George Town	-4111	14683	Tasmania	28
+Georgetown	-3291	15173	New South Wales	29
+Gepps Cross	-3484	13860	South Australia	26
+Geraldton	-2878	11461	Western Australia	25
+Geraldton city centre	-2878	11461	Western Australia	25
+Gerringong	-3475	15083	New South Wales	29
+Gerroa	-3477	15081	New South Wales	29
+Gerogery	-3583	14699	New South Wales	29
+Geurie	-3240	14883	New South Wales	29
+Geeveston	-4316	14693	Tasmania	28
+Gidgegannup	-3175	11619	Western Australia	25
+Gilberton	-3490	13861	South Australia	26
+Gillen	-2371	13387	Northern Territory	24
+Gilles Plains	-3485	13865	South Australia	26
+Gilgai	-2985	15112	New South Wales	29
+Gilgandra	-3171	14866	New South Wales	29
+Gillieston Heights	-3276	15153	New South Wales	29
+Gilmore	-3542	14913	Australian Capital Territory	29
+Gilston	-2803	15330	Queensland	27
+Gin Gin	-2499	15196	Queensland	27
+Gingin	-3135	11590	Western Australia	25
+Giralang	-3521	14910	Australian Capital Territory	29
+Girards Hill	-2882	15328	New South Wales	29
+Girraween	-3380	15094	New South Wales	29
+Girraween	-1253	13110	Northern Territory	24
+Girrawheen	-3184	11584	Western Australia	25
+Girgarre	-3640	14495	Victoria	30
+Gisborne	-3749	14459	Victoria	30
+Gisborne South	-3754	14460	Victoria	30
+Gladesville	-3383	15113	New South Wales	29
+Gladstone	-3327	13836	South Australia	26
+Gladstone	-2385	15126	Queensland	27
+Gladstone Central	-2384	15125	Queensland	27
+Gladstone Park	-3769	14489	Victoria	30
+Glandore	-3496	13857	South Australia	26
+Glanville	-3484	13849	South Australia	26
+Glass House Mountains	-2690	15295	Queensland	27
+Glebe	-3388	15118	New South Wales	29
+Glebe	-4287	14733	Tasmania	28
+Gledhow	-3501	11783	Western Australia	25
+Glen Alpine	-3409	15079	New South Wales	29
+Glenalta	-3501	13863	South Australia	26
+Glen Aplin	-2873	15188	Queensland	27
+Glenbrook	-3377	15062	New South Wales	29
+Glencoe	-3770	14062	South Australia	26
+Glendale	-3293	15164	New South Wales	29
+Glendalough	-3192	11582	Western Australia	25
+Glenden	-2135	14811	Queensland	27
+Glendenning	-3375	15085	New South Wales	29
+Gleneagle	-2793	15298	Queensland	27
+Glen Eden	-2390	15127	Queensland	27
+Glenella	-2112	14914	Queensland	27
+Glenelg	-3498	13851	South Australia	26
+Glenelg East	-3498	13853	South Australia	26
+Glenelg North	-3497	13852	South Australia	26
+Glenelg South	-3499	13851	South Australia	26
+Glenferrie	-3783	14505	Victoria	30
+Glenfield	-3397	15090	New South Wales	29
+Glenfield	-2869	11462	Western Australia	25
+Glenfield Park	-3514	14733	New South Wales	29
+Glen Forrest	-3192	11611	Western Australia	25
+Glengarry	-3812	14657	Victoria	30
+Glengowrie	-3499	13854	South Australia	26
+Glenhaven	-3370	15100	New South Wales	29
+Glen Huntly	-3789	14504	Victoria	30
+Glen Huon	-4303	14697	Tasmania	28
+Glen Innes	-2973	15174	New South Wales	29
+Glenning Valley	-3335	15143	New South Wales	29
+Glen Iris	-3334	11567	Western Australia	25
+Glen Iris	-3787	14507	Victoria	30
+Glenmore Park	-3379	15067	New South Wales	29
+Glenorchy	-4283	14728	Tasmania	28
+Glenore Grove	-2753	15240	Queensland	27
+Glenorie	-3360	15101	New South Wales	29
+Glen Osmond	-3496	13865	South Australia	26
+Glenreagh	-3005	15298	New South Wales	29
+Glenrowan	-3646	14622	Victoria	30
+Glenroy	-3770	14493	Victoria	30
+Glenroy	-3605	14691	New South Wales	29
+Glenside	-3494	13863	South Australia	26
+Glenunga	-3495	13864	South Australia	26
+Glenvale	-2757	15189	Queensland	27
+Glen Waverley	-3788	14516	Victoria	30
+Glenview	-2677	15302	Queensland	27
+Glenwood	-3373	15093	New South Wales	29
+Glossodia	-3354	15077	New South Wales	29
+Glossop	-3428	14054	South Australia	26
+Gloucester	-3201	15196	New South Wales	29
+Glynde	-3490	13865	South Australia	26
+Gnangara	-3178	11587	Western Australia	25
+Gnarabup	-3399	11500	Western Australia	25
+Gnowangerup	-3394	11801	Western Australia	25
+Gooburrum	-2482	15233	Queensland	27
+Goodna	-2761	15290	Queensland	27
+Goodwood	-4283	14729	Tasmania	28
+Goodwood	-3495	13859	South Australia	26
+Googong	-3544	14921	New South Wales	29
+Gold Coast	-2800	15343	Queensland	27
+Golden Bay	-3243	11576	Western Australia	25
+Golden Beach	-2682	15312	Queensland	27
+Golden Grove	-3478	13873	South Australia	26
+Golden Point	-3757	14387	Victoria	30
+Golden Square	-3677	14425	Victoria	30
+Goldsborough	-1715	14574	Queensland	27
+Gol Gol	-3418	14222	New South Wales	29
+Goolwa	-3550	13878	South Australia	26
+Goolwa Beach	-3550	13877	South Australia	26
+Goolwa North	-3549	13881	South Australia	26
+Goolwa South	-3551	13878	South Australia	26
+Goomalling	-3130	11683	Western Australia	25
+Goombungee	-2731	15185	Queensland	27
+Goomeri	-2618	15207	Queensland	27
+Goondi Bend	-1752	14601	Queensland	27
+Goondi Hill	-1753	14602	Queensland	27
+Goondiwindi	-2855	15031	Queensland	27
+Goonellabah	-2882	15332	New South Wales	29
+Gordon	-3758	14411	Victoria	30
+Gordon	-3376	15115	New South Wales	29
+Gordon	-3546	14908	Australian Capital Territory	29
+Gordon Park	-2742	15303	Queensland	27
+Gordonvale	-1710	14578	Queensland	27
+Gormans Hill	-3347	14960	New South Wales	29
+Goornong	-3662	14451	Victoria	30
+Gorokan	-3326	15151	New South Wales	29
+Gooseberry Hill	-3195	11605	Western Australia	25
+Gosford	-3342	15134	New South Wales	29
+Gosnells	-3208	11601	Western Australia	25
+Goulburn	-3475	14972	New South Wales	29
+Gowanbrae	-3771	14489	Victoria	30
+Gowrie	-3541	14911	Australian Capital Territory	29
+Gowrie Junction	-2748	15188	Queensland	27
+Gracemere	-2344	15046	Queensland	27
+Graceville	-2752	15298	Queensland	27
+Grafton	-2968	15293	New South Wales	29
+Grahamvale	-3635	14544	Victoria	30
+Grange	-3490	13849	South Australia	26
+Grange	-2742	15302	Queensland	27
+Grantham	-2758	15220	Queensland	27
+Granton	-4275	14723	Tasmania	28
+Grantville	-3841	14553	Victoria	30
+Granville	-3384	15101	New South Wales	29
+Granville	-2554	15273	Queensland	27
+Grasmere	-3502	11776	Western Australia	25
+Grasmere	-3405	15067	New South Wales	29
+Grasstree Beach	-2136	14931	Queensland	27
+Gravelly Beach	-4129	14698	Tasmania	28
+Gray	-1249	13098	Northern Territory	24
+Grays Point	-3406	15109	New South Wales	29
+Gregory Hills	-3403	15077	New South Wales	29
+Greenacre	-3390	15106	New South Wales	29
+Greenacres	-3487	13863	South Australia	26
+Greenbank	-2772	15298	Queensland	27
+Greendale	-3756	14430	Victoria	30
+Grenfell	-3390	14816	New South Wales	29
+Greenfield Park	-3387	15089	New South Wales	29
+Greenfields	-3252	11576	Western Australia	25
+Green Hill	-3106	15280	New South Wales	29
+Greenhills Beach	-3404	15116	New South Wales	29
+Greenleigh	-3537	14925	New South Wales	29
+Greenmount	-3190	11605	Western Australia	25
+Greenmount	-2779	15190	Queensland	27
+Greenock	-3446	13893	South Australia	26
+Green Point	-3344	15137	New South Wales	29
+Green Point	-3225	15252	New South Wales	29
+Greensborough	-3770	14510	Victoria	30
+Greenslopes	-2751	15305	Queensland	27
+Greenvale	-3763	14487	Victoria	30
+Green Valley	-3390	15087	New South Wales	29
+Greenway	-3542	14907	Australian Capital Territory	29
+Greenwell Point	-3491	15073	New South Wales	29
+Greenwich	-3384	15118	New South Wales	29
+Greenwith	-3477	13871	South Australia	26
+Greenwood	-3183	11580	Western Australia	25
+Greta	-3268	15139	New South Wales	29
+Greystanes	-3382	15095	New South Wales	29
+Griffin	-2727	15304	Queensland	27
+Griffith	-3429	14605	New South Wales	29
+Griffith	-3533	14914	Australian Capital Territory	29
+Grindelwald	-4135	14701	Tasmania	28
+Grose Vale	-3358	15067	New South Wales	29
+Grose Wold	-3360	15068	New South Wales	29
+Grovedale	-3820	14435	Victoria	30
+Gruyere	-3773	14545	Victoria	30
+Guanaba	-2794	15324	Queensland	27
+Guildford	-3190	11597	Western Australia	25
+Guildford West	-3385	15096	New South Wales	29
+Gulargambone	-3134	14847	New South Wales	29
+Gulfview Heights	-3480	13867	South Australia	26
+Gulgong	-3236	14953	New South Wales	29
+Gulliver	-1929	14678	Queensland	27
+Gulmarrad	-2949	15323	New South Wales	29
+Gumdale	-2749	15315	Queensland	27
+Gumeracha	-3482	13888	South Australia	26
+Gunn	-1249	13099	Northern Territory	24
+Gunbalanya	-1232	13305	Northern Territory	24
+Gunbower	-3596	14437	Victoria	30
+Gundagai	-3506	14810	New South Wales	29
+Gundaroo	-3503	14925	New South Wales	29
+Gunnedah	-3098	15026	New South Wales	29
+Gungahlin	-3519	14914	Australian Capital Territory	29
+Gunning	-3478	14927	New South Wales	29
+Guyra	-3022	15167	New South Wales	29
+Gwandalan	-3314	15158	New South Wales	29
+Gwelup	-3187	11579	Western Australia	25
+Gwynneville	-3442	15089	New South Wales	29
+Gymea	-3404	15109	New South Wales	29
+Gymea Bay	-3405	15109	New South Wales	29
+Gympie	-2619	15266	Queensland	27
+Habana	-2103	14908	Queensland	27
+Haberfield	-3388	15114	New South Wales	29
+Hackham	-3516	13853	South Australia	26
+Hackham West	-3514	13851	South Australia	26
+Hackett	-3525	14916	Australian Capital Territory	29
+Hackney	-3491	13862	South Australia	26
+Hadfield	-3771	14494	Victoria	30
+Haddon	-3760	14372	Victoria	30
+Hadspen	-4150	14707	Tasmania	28
+Hahndorf	-3503	13881	South Australia	26
+Hail Creek	-2157	14842	Queensland	27
+Hazelbrook	-3372	15046	New South Wales	29
+Hazelmere	-3192	11601	Western Australia	25
+Hazelwood North	-3827	14648	Victoria	30
+Hazelwood Park	-3494	13866	South Australia	26
+Hallam	-3802	14527	Victoria	30
+Halekulani	-3322	15155	New South Wales	29
+Hallett Cove	-3508	13851	South Australia	26
+Hallidays Point	-3207	15250	New South Wales	29
+Halls Creek	-1822	12767	Western Australia	25
+Halls Head	-3254	11570	Western Australia	25
+Hallsville	-3101	15087	New South Wales	29
+Hamersley	-3185	11581	Western Australia	25
+Hamilton	-3774	14202	Victoria	30
+Hamilton	-2744	15306	Queensland	27
+Hamilton	-3292	15175	New South Wales	29
+Hamilton East	-3293	15175	New South Wales	29
+Hamilton Hill	-3208	11578	Western Australia	25
+Hamilton North	-3291	15174	New South Wales	29
+Hamilton Valley	-3604	14692	New South Wales	29
+Hamley Bridge	-3436	13868	South Australia	26
+Hamlyn Heights	-3812	14433	Victoria	30
+Hamlyn Terrace	-3325	15148	New South Wales	29
+Hammond Park	-3217	11585	Western Australia	25
+Hammondville	-3395	15095	New South Wales	29
+Hampden	-2107	14893	Queensland	27
+Hampstead Gardens	-3487	13863	South Australia	26
+Hampton	-3795	14500	Victoria	30
+Hampton East	-3794	14503	Victoria	30
+Hampton Park	-3803	14525	Victoria	30
+Hannans	-3072	12145	Western Australia	25
+Hanwood	-3433	14604	New South Wales	29
+Happy Valley	-3508	13853	South Australia	26
+Happy Valley	-2075	13949	Queensland	27
+Harcourt	-3700	14426	Victoria	30
+Harrington	-3188	15266	New South Wales	29
+Harrington Park	-3402	15074	New South Wales	29
+Harrisdale	-3211	11594	Western Australia	25
+Harrison	-3520	14916	Australian Capital Territory	29
+Harris Park	-3382	15101	New South Wales	29
+Harristown	-2758	15193	Queensland	27
+Harrisville	-2781	15266	Queensland	27
+Harkaway	-3800	14535	Victoria	30
+Harlaxton	-2753	15197	Queensland	27
+Harvey	-3308	11592	Western Australia	25
+Hassall Grove	-3373	15084	New South Wales	29
+Hastings	-3830	14518	Victoria	30
+Hastings Point	-2836	15357	New South Wales	29
+Hatton Vale	-2757	15247	Queensland	27
+Haven	-3676	14219	Victoria	30
+Havenview	-4108	14591	Tasmania	28
+Hawker	-3525	14904	Australian Capital Territory	29
+Hawks Nest	-3267	15218	New South Wales	29
+Hawthorn	-3782	14504	Victoria	30
+Hawthorn	-3497	13861	South Australia	26
+Hawthorndene	-3502	13863	South Australia	26
+Hawthorne	-2747	15306	Queensland	27
+Hawthorn East	-3782	14505	Victoria	30
+Hawthorn South	-3783	14504	Victoria	30
+Hay	-3451	14484	New South Wales	29
+Hayborough	-3553	13865	South Australia	26
+Haymarket	-3388	15121	New South Wales	29
+Haynes	-3216	11598	Western Australia	25
+Hay Point	-2130	14927	Queensland	27
+Haywards Bay	-3454	15079	New South Wales	29
+Healesville	-3765	14552	Victoria	30
+Healy	-2075	13950	Queensland	27
+Heathcote	-3692	14471	Victoria	30
+Heathcote	-3408	15101	New South Wales	29
+Heatherbrae	-3279	15174	New South Wales	29
+Heatherton	-3797	14510	Victoria	30
+Heathfield	-3503	13872	South Australia	26
+Heatley	-1929	14675	Queensland	27
+Heathmont	-3783	14525	Victoria	30
+Heathpool	-3493	13865	South Australia	26
+Heathridge	-3176	11576	Western Australia	25
+Heathwood	-2763	15299	Queensland	27
+Hebersham	-3375	15082	New South Wales	29
+Heckenberg	-3391	15089	New South Wales	29
+Hectorville	-3489	13866	South Australia	26
+Heddon Greta	-3280	15151	New South Wales	29
+Heidelberg	-3775	14507	Victoria	30
+Heidelberg Heights	-3774	14506	Victoria	30
+Heidelberg West	-3774	14504	Victoria	30
+Helena Valley	-3192	11604	Western Australia	25
+Helensburgh	-3418	15100	New South Wales	29
+Helensvale	-2792	15333	Queensland	27
+Helidon	-2755	15212	Queensland	27
+Hemmant	-2745	15313	Queensland	27
+Hendra	-2742	15307	Queensland	27
+Henley Beach	-3492	13849	South Australia	26
+Henley Beach South	-3493	13850	South Australia	26
+Henley Brook	-3181	11599	Western Australia	25
+Henty	-3552	14703	New South Wales	29
+Hepburn	-3732	14413	Victoria	30
+Herbert	-1253	13116	Northern Territory	24
+Herberton	-1737	14538	Queensland	27
+Herdsmans Cove	-4275	14726	Tasmania	28
+Heritage Park	-2768	15306	Queensland	27
+Hermannsburg	-2395	13278	Northern Territory	24
+Hermit Park	-1929	14680	Queensland	27
+Herne Hill	-3183	11602	Western Australia	25
+Herne Hill	-3813	14432	Victoria	30
+Herston	-2744	15302	Queensland	27
+Hervey Bay	-2529	15277	Queensland	27
+Hewett	-3458	13875	South Australia	26
+Heyfield	-3798	14679	Victoria	30
+Heywood	-3813	14163	Victoria	30
+Highgate	-3194	11587	Western Australia	25
+Highgate	-3496	13862	South Australia	26
+Highgate Hill	-2749	15302	Queensland	27
+Highbury	-3485	13870	South Australia	26
+Highett	-3795	14505	Victoria	30
+Highfields	-2746	15195	Queensland	27
+Highfields	-3295	15171	New South Wales	29
+Higgins	-3523	14903	Australian Capital Territory	29
+Highland Park	-2801	15333	Queensland	27
+Highton	-3817	14431	Victoria	30
+Highvale	-2737	15280	Queensland	27
+High Wycombe	-3194	11600	Western Australia	25
+Hillarys	-3181	11574	Western Australia	25
+Hillbank	-3474	13869	South Australia	26
+Hilbert	-3218	11598	Western Australia	25
+Hillcrest	-3486	13864	South Australia	26
+Hillcrest	-2767	15303	Queensland	27
+Hillcrest	-4106	14589	Tasmania	28
+Hillier	-3462	13868	South Australia	26
+Hillman	-3228	11576	Western Australia	25
+Hillsborough	-3297	15167	New South Wales	29
+Hillsdale	-3395	15123	New South Wales	29
+Hillside	-3769	14474	Victoria	30
+Hillston	-3348	14554	New South Wales	29
+Hilton	-3493	13856	South Australia	26
+Hilton	-3206	11578	Western Australia	25
+Hill Top	-3435	15050	New South Wales	29
+Hillwood	-4124	14698	Tasmania	28
+Hillvue	-3113	15091	New South Wales	29
+Hinchinbrook	-3392	15086	New South Wales	29
+Hindmarsh Island	-3551	13887	South Australia	26
+Hmas Cerberus	-3836	14520	Victoria	30
+Hobart	-4288	14733	Tasmania	28
+Hobart city centre	-4288	14733	Tasmania	28
+Hobartville	-3360	15074	New South Wales	29
+Hocking	-3177	11582	Western Australia	25
+Hodgson Vale	-2767	15193	Queensland	27
+Hoddles Creek	-3783	14558	Victoria	30
+Hoxton Park	-3393	15085	New South Wales	29
+Holland Park	-2752	15307	Queensland	27
+Holland Park West	-2753	15306	Queensland	27
+Holbrook	-3572	14732	New South Wales	29
+Holden Hill	-3485	13867	South Australia	26
+Holder	-3533	14905	Australian Capital Territory	29
+Holgate	-3340	15142	New South Wales	29
+Holmesville	-3292	15158	New South Wales	29
+Holmview	-2772	15317	Queensland	27
+Holloways Beach	-1684	14574	Queensland	27
+Holroyd	-3383	15100	New South Wales	29
+Holsworthy	-3398	15097	New South Wales	29
+Holt	-3522	14901	Australian Capital Territory	29
+Holtze	-1245	13101	Northern Territory	24
+Hollywell	-2790	15340	Queensland	27
+Homebush	-3387	15108	New South Wales	29
+Homebush West	-3386	15107	New South Wales	29
+Home Hill	-1966	14741	Queensland	27
+Honeywood	-4273	14728	Tasmania	28
+Hope Island	-2787	15335	Queensland	27
+Hoppers Crossing	-3788	14470	Victoria	30
+Hopetoun	-3395	12013	Western Australia	25
+Hopetoun	-3573	14237	Victoria	30
+Hopetoun Park	-3769	14450	Victoria	30
+Hope Vale	-1530	14511	Queensland	27
+Hope Valley	-3483	13870	South Australia	26
+Horn	-1061	14228	Queensland	27
+Horningsea Park	-3394	15085	New South Wales	29
+Hornsby	-3370	15110	New South Wales	29
+Hornsby Heights	-3367	15109	New South Wales	29
+Horsham	-3671	14220	Victoria	30
+Horseshoe Bay	-1912	14686	Queensland	27
+Horsfield Bay	-3349	15130	New South Wales	29
+Horsley	-3449	15078	New South Wales	29
+Horsley Park	-3384	15085	New South Wales	29
+Hotham Heights	-3699	14715	Victoria	30
+Houghton	-3483	13876	South Australia	26
+Howard	-2532	15256	Queensland	27
+Howard Springs	-1250	13104	Northern Territory	24
+Howden	-4303	14729	Tasmania	28
+Hove	-3501	13852	South Australia	26
+Hovea	-3188	11610	Western Australia	25
+Howlong	-3598	14663	New South Wales	29
+Howrah	-4289	14741	Tasmania	28
+Hugh	-2429	13356	Northern Territory	24
+Hughenden	-2084	14420	Queensland	27
+Hughes	-3533	14909	Australian Capital Territory	29
+Hughesdale	-3790	14508	Victoria	30
+Humpty Doo	-1258	13110	Northern Territory	24
+Hunchy	-2668	15291	Queensland	27
+Hunters Hill	-3383	15115	New South Wales	29
+Hunterview	-3254	15118	New South Wales	29
+Huntfield Heights	-3515	13851	South Australia	26
+Huntingdale	-3791	14511	Victoria	30
+Huntingdale	-3208	11597	Western Australia	25
+Huntleys Cove	-3384	15114	New South Wales	29
+Huntly	-3666	14433	Victoria	30
+Huonville	-4303	14705	Tasmania	28
+Hurlstone Park	-3391	15113	New South Wales	29
+Hurstbridge	-3764	14519	Victoria	30
+Hurstville	-3397	15110	New South Wales	29
+Hurstville Grove	-3398	15109	New South Wales	29
+Huskisson	-3504	15067	New South Wales	29
+Hyde Park	-1928	14680	Queensland	27
+Hyde Park	-3495	13860	South Australia	26
+Idalia	-1931	14681	Queensland	27
+Illawong	-3400	15103	New South Wales	29
+Ilkley	-2673	15300	Queensland	27
+Ilparpa	-2375	13382	Northern Territory	24
+Iluka	-2940	15335	New South Wales	29
+Iluka	-3174	11573	Western Australia	25
+Imbil	-2646	15268	Queensland	27
+Inala	-2760	15297	Queensland	27
+Innaloo	-3189	11580	Western Australia	25
+Indented Head	-3814	14471	Victoria	30
+Indooroopilly	-2750	15298	Queensland	27
+Innes Park	-2487	15248	Queensland	27
+Ingham	-1865	14616	Queensland	27
+Ingleburn	-3400	15087	New South Wales	29
+Ingle Farm	-3483	13863	South Australia	26
+Ingleside	-3368	15126	New South Wales	29
+Inglewood	-3658	14387	Victoria	30
+Inglewood	-2842	15108	Queensland	27
+Inglewood	-3192	11588	Western Australia	25
+Innisfail	-1752	14603	Queensland	27
+Innisfail Estate	-1752	14604	Queensland	27
+Injinoo	-1106	14226	Queensland	27
+Inverell	-2977	15111	New South Wales	29
+Invergordon	-3617	14558	Victoria	30
+Invergowrie	-3051	15151	New South Wales	29
+Inverleigh	-3810	14405	Victoria	30
+Inverloch	-3863	14572	Victoria	30
+Invermay	-4142	14713	Tasmania	28
+Invermay	-3752	14388	Victoria	30
+Invermay Park	-3753	14386	Victoria	30
+Inverness	-2312	15072	Queensland	27
+Ipswich	-2762	15276	Queensland	27
+Ironbank	-3505	13868	South Australia	26
+Ironbark	-2756	15267	Queensland	27
+Ironbark	-3675	14426	Victoria	30
+Irymple	-3424	14217	Victoria	30
+Isabella Plains	-3543	14909	Australian Capital Territory	29
+Isaacs	-3537	14912	Australian Capital Territory	29
+Islington	-3291	15175	New South Wales	29
+Ivanhoe	-3777	14504	Victoria	30
+Ivanhoe East	-3777	14506	Victoria	30
+Jabiru	-1267	13284	Northern Territory	24
+Jacana	-3769	14491	Victoria	30
+Jacka	-3516	14913	Australian Capital Territory	29
+Jackass Flat	-3672	14429	Victoria	30
+Jacobs Well	-2778	15336	Queensland	27
+Jamberoo	-3465	15077	New South Wales	29
+Jamboree Heights	-2756	15293	Queensland	27
+Jamestown	-3321	13861	South Australia	26
+Jamisontown	-3377	15068	New South Wales	29
+Jannali	-3402	15106	New South Wales	29
+Jandakot	-3210	11587	Western Australia	25
+Jandowae	-2678	15111	Queensland	27
+Jane Brook	-3186	11605	Western Australia	25
+Jan Juc	-3834	14430	Victoria	30
+Jarrahdale	-3234	11606	Western Australia	25
+Zeehan	-4188	14534	Tasmania	28
+Jensen	-1925	14665	Queensland	27
+Jerrabomberra	-3538	14920	New South Wales	29
+Jeeralang Junction	-3835	14641	Victoria	30
+Jerilderie	-3536	14573	New South Wales	29
+Jervis Bay Village	-3513	15070	Australian Capital Territory	29
+Jesmond	-3290	15169	New South Wales	29
+Zetland	-3391	15121	New South Wales	29
+Jewells	-3301	15168	New South Wales	29
+Jilliby	-3323	15142	New South Wales	29
+Zilzie	-2329	15080	Queensland	27
+Zillmere	-2736	15304	Queensland	27
+Jimboomba	-2783	15303	Queensland	27
+Jindabyne	-3642	14862	New South Wales	29
+Jindalee	-2753	15294	Queensland	27
+Jindalee	-3165	11569	Western Australia	25
+Jindera	-3595	14689	New South Wales	29
+Jingili	-1239	13087	Northern Territory	24
+Johnston	-1249	13101	Northern Territory	24
+Jolimont	-3782	14498	Victoria	30
+Jolimont	-3195	11581	Western Australia	25
+Joondalup	-3174	11577	Western Australia	25
+Joondanna	-3191	11584	Western Australia	25
+Jones Hill	-2623	15267	Queensland	27
+Jordan Springs	-3372	15073	New South Wales	29
+Joslin	-3490	13863	South Australia	26
+Joyner	-2728	15294	Queensland	27
+Jubilee Pocket	-2029	14873	Queensland	27
+Zuccoli	-1251	13101	Northern Territory	24
+Julatten	-1661	14534	Queensland	27
+Julia Creek	-2066	14174	Queensland	27
+Junction Hill	-2964	15292	New South Wales	29
+Junction Village	-3814	14530	Victoria	30
+Junee	-3487	14758	New South Wales	29
+Junortoun	-3677	14436	Victoria	30
+Jurien Bay	-3031	11504	Western Australia	25
+Kadina	-3396	13772	South Australia	26
+Kahibah	-3296	15171	New South Wales	29
+Kakadu	-1287	13247	Northern Territory	24
+Kalamunda	-3197	11606	Western Australia	25
+Kallangur	-2725	15299	Queensland	27
+Kallaroo	-3179	11575	Western Australia	25
+Kalaru	-3673	14993	New South Wales	29
+Kalbar	-2794	15262	Queensland	27
+Kalbarri	-2771	11417	Western Australia	25
+Kaleen	-3522	14911	Australian Capital Territory	29
+Kalgan	-3488	11801	Western Australia	25
+Kalgoorlie	-3075	12147	Western Australia	25
+Kalimna	-3787	14797	Victoria	30
+Kalinga	-2741	15305	Queensland	27
+Kallista	-3790	14538	Victoria	30
+Kalkie	-2484	15239	Queensland	27
+Kalorama	-3782	14537	Victoria	30
+Kambah	-3539	14906	Australian Capital Territory	29
+Kambalda East	-3121	12167	Western Australia	25
+Kambalda West	-3120	12163	Western Australia	25
+Kamerunga	-1687	14570	Queensland	27
+Kanahooka	-3449	15081	New South Wales	29
+Kandanga	-2639	15268	Queensland	27
+Kandos	-3286	14997	New South Wales	29
+Kangarilla	-3515	13866	South Australia	26
+Kangaroo Flat	-3680	14425	Victoria	30
+Kangaroo Ground	-3769	14523	Victoria	30
+Kangaroo Point	-3400	15110	New South Wales	29
+Kangaroo Point	-2748	15304	Queensland	27
+Kangaroo Valley	-3474	15054	New South Wales	29
+Kanimbla	-1692	14572	Queensland	27
+Kaniva	-3638	14124	Victoria	30
+Kanmantoo	-3507	13901	South Australia	26
+Kanwal	-3325	15149	New South Wales	29
+Kapooka	-3516	14728	New South Wales	29
+Kapunda	-3434	13892	South Australia	26
+Karabar	-3538	14923	New South Wales	29
+Karalee	-2756	15282	Queensland	27
+Karama	-1240	13092	Northern Territory	24
+Karana Downs	-2755	15281	Queensland	27
+Karangi	-3027	15305	New South Wales	29
+Karratha	-2074	11685	Western Australia	25
+Karratha Industrial Estate	-2077	11687	Western Australia	25
+Karawara	-3201	11588	Western Australia	25
+Kardinya	-3207	11581	Western Australia	25
+Kareela	-3401	15108	New South Wales	29
+Karrinyup	-3187	11578	Western Australia	25
+Kariong	-3344	15129	New South Wales	29
+Karloo	-2879	11464	Western Australia	25
+Karnup	-3242	11579	Western Australia	25
+Karoonda	-3509	13989	South Australia	26
+Karuah	-3265	15196	New South Wales	29
+Karumba	-1749	14084	Queensland	27
+Katanning	-3369	11756	Western Australia	25
+Katherine	-1447	13226	Northern Territory	24
+Katherine East	-1447	13229	Northern Territory	24
+Katherine South	-1447	13226	Northern Territory	24
+Katoomba	-3372	15031	New South Wales	29
+Katunga	-3601	14547	Victoria	30
+Kawana	-2334	15050	Queensland	27
+Kawungan	-2530	15285	Queensland	27
+Kealba	-3774	14483	Victoria	30
+Kearneys Spring	-2760	15194	Queensland	27
+Kearns	-3402	15080	New South Wales	29
+Kearsley	-3285	15140	New South Wales	29
+Kedron	-2740	15303	Queensland	27
+Keilor	-3772	14483	Victoria	30
+Keilor Downs	-3772	14481	Victoria	30
+Keilor East	-3773	14487	Victoria	30
+Keilor Lodge	-3770	14480	Victoria	30
+Keilor Park	-3772	14485	Victoria	30
+Keiraville	-3442	15087	New South Wales	29
+Keith	-3610	14035	South Australia	26
+Kellerberrin	-3163	11772	Western Australia	25
+Kelmscott	-3212	11603	Western Australia	25
+Kelso	-3342	14960	New South Wales	29
+Kelso	-1939	14672	Queensland	27
+Kelvin Grove	-2745	15301	Queensland	27
+Kellyville	-3371	15095	New South Wales	29
+Kellyville Ridge	-3370	15092	New South Wales	29
+Kemps Creek	-3388	15079	New South Wales	29
+Kempsey	-3108	15283	New South Wales	29
+Kempsey city centre	-3108	15284	New South Wales	29
+Kendall	-3163	15270	New South Wales	29
+Kendenup	-3448	11763	Western Australia	25
+Kenilworth	-2660	15273	Queensland	27
+Kennington	-3677	14430	Victoria	30
+Kenmore	-2751	15294	Queensland	27
+Kenmore Hills	-2750	15293	Queensland	27
+Kensington	-3392	15122	New South Wales	29
+Kensington	-3779	14493	Victoria	30
+Kensington	-2492	15232	Queensland	27
+Kensington Gardens	-3493	13866	South Australia	26
+Kensington Grove	-2753	15247	Queensland	27
+Kensington Park	-3492	13865	South Australia	26
+Kentlyn	-3406	15087	New South Wales	29
+Kent Town	-3492	13862	South Australia	26
+Kenthurst	-3366	15101	New South Wales	29
+Kenwick	-3203	11597	Western Australia	25
+Keperra	-2741	15295	Queensland	27
+Kepnock	-2488	15238	Queensland	27
+Kerang	-3573	14392	Victoria	30
+Kersbrook	-3478	13885	South Australia	26
+Keswick	-3494	13857	South Australia	26
+Kettering	-4313	14725	Tasmania	28
+Kew	-3781	14503	Victoria	30
+Kew	-3164	15273	New South Wales	29
+Kewarra Beach	-1678	14568	Queensland	27
+Kewdale	-3198	11595	Western Australia	25
+Kew East	-3780	14505	Victoria	30
+Keysborough	-3799	14517	Victoria	30
+Keysbrook	-3243	11597	Western Australia	25
+Kialla	-3645	14541	Victoria	30
+Kiama	-3467	15085	New South Wales	29
+Kiama Downs	-3463	15085	New South Wales	29
+Kiama Heights	-3470	15084	New South Wales	29
+Kianga	-3619	15013	New South Wales	29
+Kiara	-3188	11594	Western Australia	25
+Kidman Park	-3491	13853	South Australia	26
+Kiels Mountain	-2666	15301	Queensland	27
+Kilaben Bay	-3302	15159	New South Wales	29
+Killara	-3614	14695	Victoria	30
+Killara	-3377	15116	New South Wales	29
+Killarney	-2833	15229	Queensland	27
+Killarney Heights	-3377	15122	New South Wales	29
+Killarney Vale	-3336	15146	New South Wales	29
+Kilburn	-3486	13859	South Australia	26
+Killcare Heights	-3352	15137	New South Wales	29
+Kilcoy	-2694	15257	Queensland	27
+Killingworth	-3293	15156	New South Wales	29
+Kilkenny	-3488	13855	South Australia	26
+Kilkivan	-2609	15223	Queensland	27
+Kilmore	-3730	14495	Victoria	30
+Kilsyth	-3780	14532	Victoria	30
+Kilsyth South	-3782	14532	Victoria	30
+Kimba	-3314	13642	South Australia	26
+Kincumber	-3348	15142	New South Wales	29
+Kincumber South	-3349	15138	New South Wales	29
+Kingaroy	-2654	15184	Queensland	27
+King Creek	-3149	15276	New South Wales	29
+Kinglake	-3753	14534	Victoria	30
+Kinglake West	-3747	14523	Victoria	30
+King Leopold Ranges	-1711	12548	Western Australia	25
+Kings Beach	-2680	15314	Queensland	27
+Kingsbury	-3771	14504	Victoria	30
+Kingscliff	-2826	15358	New South Wales	29
+Kingscote	-3566	13764	South Australia	26
+Kingsford	-3392	15123	New South Wales	29
+Kingsford	-2486	11370	Western Australia	25
+Kingsgrove	-3394	15110	New South Wales	29
+Kings Langley	-3375	15094	New South Wales	29
+Kingsley	-3181	11580	Western Australia	25
+Kings Meadows	-4147	14716	Tasmania	28
+Kings Park	-3773	14478	Victoria	30
+Kings Park	-3374	15091	New South Wales	29
+Kings Park	-3496	13859	South Australia	26
+Kings Point	-3537	15043	New South Wales	29
+Kingston	-4298	14730	Tasmania	28
+Kingston	-3423	14035	South Australia	26
+Kingston	-2767	15312	Queensland	27
+Kingston	-3532	14915	Australian Capital Territory	29
+Kingston Beach	-4298	14732	Tasmania	28
+Kingston Park	-3504	13852	South Australia	26
+Kingston South East	-3683	13985	South Australia	26
+Kingsthorpe	-2748	15181	Queensland	27
+Kingsville	-3781	14488	Victoria	30
+Kingswood Park	-3377	15071	New South Wales	29
+Kinka Beach	-2322	15080	Queensland	27
+Kin Kin	-2627	15288	Queensland	27
+Kin Kora	-2388	15125	Queensland	27
+Kinross	-3172	11574	Western Australia	25
+Kippa-Ring	-2723	15308	Queensland	27
+Kirrawee	-3404	15107	New South Wales	29
+Kirribilli	-3385	15122	New South Wales	29
+Kirkham	-3404	15071	New South Wales	29
+Kirkwood	-2390	15124	Queensland	27
+Kirwan	-1930	14673	Queensland	27
+Kleinton	-2743	15195	Queensland	27
+Klemzig	-3488	13864	South Australia	26
+Knoxfield	-3789	14525	Victoria	30
+Koah	-1689	14555	Queensland	27
+Kogarah	-3397	15114	New South Wales	29
+Kogarah Bay	-3398	15112	New South Wales	29
+Kojonup	-3383	11716	Western Australia	25
+Koolewong	-3346	15132	New South Wales	29
+Koonawarra	-3450	15081	New South Wales	29
+Koondoola	-3184	11587	Western Australia	25
+Koondrook	-3563	14412	Victoria	30
+Koongal	-2337	15055	Queensland	27
+Koongamia	-3191	11604	Western Australia	25
+Kooralbyn	-2808	15284	Queensland	27
+Kooringal	-3514	14738	New South Wales	29
+Koroit	-3829	14237	Victoria	30
+Korora	-3025	15311	New South Wales	29
+Korumburra	-3843	14582	Victoria	30
+Kosciuszko National Park	-3626	14848	New South Wales	29
+Kotara	-3294	15170	New South Wales	29
+Kotara South	-3295	15169	New South Wales	29
+Kootingal	-3106	15105	New South Wales	29
+Koumala	-2162	14925	Queensland	27
+Kowanyama	-1547	14175	Queensland	27
+Koo-Wee-Rup	-3820	14549	Victoria	30
+Kooyong	-3795	14505	Victoria	30
+Kooyong	-3784	14504	Victoria	30
+Quairading	-3201	11740	Western Australia	25
+Quakers Hill	-3373	15088	New South Wales	29
+Quarry Hill	-3678	14428	Victoria	30
+Kudla	-3464	13870	South Australia	26
+Queanbeyan	-3535	14923	New South Wales	29
+Queanbeyan East	-3535	14925	New South Wales	29
+Queanbeyan West	-3535	14920	New South Wales	29
+Queenscliff	-3827	14466	Victoria	30
+Queenscliff	-3378	15128	New South Wales	29
+Queens Park	-3200	11595	Western Australia	25
+Queens Park	-3390	15125	New South Wales	29
+Queenstown	-4208	14556	Tasmania	28
+Queenstown	-3486	13851	South Australia	26
+Queenton	-2007	14628	Queensland	27
+Quilpie	-2661	14427	Queensland	27
+Quindalup	-3364	11515	Western Australia	25
+Quinns Rocks	-3167	11570	Western Australia	25
+Quirindi	-3151	15068	New South Wales	29
+Kulnura	-3321	15118	New South Wales	29
+Kuluin	-2666	15306	Queensland	27
+Qunaba	-2483	15242	Queensland	27
+Kundabung	-3121	15283	New South Wales	29
+Kununurra	-1578	12874	Western Australia	25
+Quorn	-3235	13804	South Australia	26
+Kurraba Point	-3384	15122	New South Wales	29
+Kuraby	-2761	15309	Queensland	27
+Kurrajong	-3356	15067	New South Wales	29
+Kurrajong Heights	-3353	15063	New South Wales	29
+Kurrajong Hills	-3353	15065	New South Wales	29
+Kurralta Park	-3495	13857	South Australia	26
+Kuranda	-1682	14564	Queensland	27
+Kureelpa	-2661	15289	Queensland	27
+Kurri Kurri	-3282	15148	New South Wales	29
+Kurrimine Beach	-1778	14611	Queensland	27
+Kurmond	-3355	15069	New South Wales	29
+Kurnell	-3401	15121	New South Wales	29
+Kurunjang	-3768	14460	Victoria	30
+Kurwongbah	-2723	15298	Queensland	27
+Kuttabul	-2103	14890	Queensland	27
+Kwinana	-3223	11578	Western Australia	25
+Kyabram	-3631	14505	Victoria	30
+Kyeemagh	-3395	15116	New South Wales	29
+Kyle Bay	-3399	15110	New South Wales	29
+Kyneton	-3724	14445	Victoria	30
+Kyogle	-2862	15300	New South Wales	29
+Labrador	-2794	15340	Queensland	27
+Lachlan	-4283	14705	Tasmania	28
+Lagrange	-1868	12178	Western Australia	25
+Laidley	-2763	15239	Queensland	27
+Lajamanu	-1834	13064	Northern Territory	24
+Lake Albert	-3517	14738	New South Wales	29
+Lake Argyle	-1612	12874	Western Australia	25
+Lake Boga	-3546	14363	Victoria	30
+Lake Cargelligo	-3330	14637	New South Wales	29
+Lake Cathie	-3155	15285	New South Wales	29
+Lake Clifton	-3281	11569	Western Australia	25
+Lake Gardens	-3755	14382	Victoria	30
+Lake Grace	-3310	11846	Western Australia	25
+Lake Haven	-3324	15150	New South Wales	29
+Lake Heights	-3448	15087	New South Wales	29
+Lake Illawarra	-3455	15086	New South Wales	29
+Lakelands	-3296	15165	New South Wales	29
+Lakelands	-3247	11577	Western Australia	25
+Lake Macdonald	-2638	15293	Queensland	27
+Lakemba	-3392	15108	New South Wales	29
+Lake Munmorah	-3320	15158	New South Wales	29
+Lakes Creek	-2336	15058	Queensland	27
+Lakes Entrance	-3787	14800	Victoria	30
+Lake Tabourie	-3544	15040	New South Wales	29
+Lake Tyers Beach	-3786	14807	Victoria	30
+Lake Wendouree	-3755	14385	Victoria	30
+Lakewood	-3163	15276	New South Wales	29
+Lake Wyangan	-3423	14602	New South Wales	29
+Lalor	-3767	14502	Victoria	30
+Lalor Park	-3376	15093	New South Wales	29
+Lambton	-3292	15170	New South Wales	29
+Lammermoor	-2316	15076	Queensland	27
+Lameroo	-3533	14052	South Australia	26
+Lamington	-3073	12146	Western Australia	25
+Llanarth	-3340	14955	New South Wales	29
+Lancefield	-3728	14474	Victoria	30
+Lancelin	-3102	11534	Western Australia	25
+Llandilo	-3371	15075	New South Wales	29
+Landsborough	-2681	15296	Queensland	27
+Landsdale	-3181	11587	Western Australia	25
+Lane Cove	-3382	15117	New South Wales	29
+Lane Cove North	-3381	15117	New South Wales	29
+Lane Cove West	-3382	15115	New South Wales	29
+Langford	-3204	11594	Western Australia	25
+Lang Lang	-3827	14556	Victoria	30
+Langwarrin	-3817	14517	Victoria	30
+Langwarrin South	-3819	14519	Victoria	30
+Lansdowne	-1443	13239	Northern Territory	24
+Lansdowne	-3178	15253	New South Wales	29
+Lansvale	-3390	15095	New South Wales	29
+Lapstone	-3377	15064	New South Wales	29
+Lara	-3802	14441	Victoria	30
+Larrakeyah	-1246	13083	Northern Territory	24
+Larapinta	-2369	13383	Northern Territory	24
+Largs	-3270	15160	New South Wales	29
+Largs Bay	-3483	13849	South Australia	26
+Largs North	-3482	13849	South Australia	26
+Latham	-3522	14903	Australian Capital Territory	29
+Lathlain	-3197	11591	Western Australia	25
+Latrobe	-4125	14642	Tasmania	28
+Lauderdale	-4291	14749	Tasmania	28
+Launceston	-4144	14713	Tasmania	28
+Launceston city centre	-4143	14714	Tasmania	28
+Launching Place	-3778	14557	Victoria	30
+Laura	-3319	13830	South Australia	26
+Laura	-1552	14420	Queensland	27
+Lavender Bay	-3384	15121	New South Wales	29
+Laverton	-2863	12240	Western Australia	25
+Laverton	-3786	14477	Victoria	30
+Lavington	-3604	14694	New South Wales	29
+Lawnton	-2728	15298	Queensland	27
+Lawrence	-2949	15310	New South Wales	29
+Lawson	-3372	15043	New South Wales	29
+Leabrook	-3493	13866	South Australia	26
+Leanyer	-1237	13090	Northern Territory	24
+Leda	-3227	11580	Western Australia	25
+Leederville	-3194	11584	Western Australia	25
+Legana	-4137	14705	Tasmania	28
+Leichhardt	-3388	15116	New South Wales	29
+Leichhardt	-2762	15273	Queensland	27
+Leinster	-2792	12070	Western Australia	25
+Leitchville	-3590	14430	Victoria	30
+Leeming	-3208	11587	Western Australia	25
+Lemon Tree Passage	-3273	15204	New South Wales	29
+Lenah Valley	-4287	14728	Tasmania	28
+Leneva	-3622	14690	Victoria	30
+Lennox Head	-2879	15359	New South Wales	29
+Lenswood	-3492	13883	South Australia	26
+Leonay	-3377	15065	New South Wales	29
+Leongatha	-3848	14595	Victoria	30
+Leonora	-2889	12133	Western Australia	25
+Leopold	-3819	14447	Victoria	30
+Leppington	-3397	15080	New South Wales	29
+Leschenault	-3325	11573	Western Australia	25
+Lesmurdie	-3200	11605	Western Australia	25
+Lethbridge	-3797	14414	Victoria	30
+Lethbridge Park	-3374	15080	New South Wales	29
+Leeton	-3455	14640	New South Wales	29
+Leumeah	-3405	15083	New South Wales	29
+Leura	-3372	15033	New South Wales	29
+Lewisham	-4283	14762	Tasmania	28
+Lewisham	-3390	15115	New South Wales	29
+Lewiston	-3460	13859	South Australia	26
+Liberty Grove	-3384	15108	New South Wales	29
+Lidcombe	-3386	15104	New South Wales	29
+Lightning Ridge	-2943	14798	New South Wales	29
+Lilli Pilli	-3407	15112	New South Wales	29
+Lilli Pilli	-3578	15023	New South Wales	29
+Lilydale	-4125	14722	Tasmania	28
+Lilydale	-3775	14535	Victoria	30
+Lilyfield	-3387	15117	New South Wales	29
+Linden Park	-3494	13865	South Australia	26
+Lindfield	-3378	15117	New South Wales	29
+Lindisfarne	-4285	14736	Tasmania	28
+Linton	-3769	14356	Victoria	30
+Lisarow	-3338	15137	New South Wales	29
+Lismore	-2881	15328	New South Wales	29
+Lismore Heights	-2880	15330	New South Wales	29
+Lithgow	-3348	15015	New South Wales	29
+Little Bay	-3398	15124	New South Wales	29
+Little Grove	-3507	11787	Western Australia	25
+Littlehampton	-3504	13886	South Australia	26
+Little Mountain	-2678	15309	Queensland	27
+Little River	-3797	14450	Victoria	30
+Littleton	-3350	15014	New South Wales	29
+Liverpool	-3392	15093	New South Wales	29
+Lobethal	-3490	13887	South Australia	26
+Loch	-3837	14571	Victoria	30
+Lochinvar	-3270	15146	New South Wales	29
+Lockhart	-3522	14672	New South Wales	29
+Lockhart River	-1279	14334	Queensland	27
+Lockington	-3627	14454	Victoria	30
+Lockleys	-3493	13853	South Australia	26
+Lockridge	-3188	11595	Western Australia	25
+Lockrose	-2749	15246	Queensland	27
+Lockwood	-3681	14416	Victoria	30
+Lockwood South	-3684	14416	Victoria	30
+Lockyer	-3501	11786	Western Australia	25
+Lockyer Waters	-2745	15241	Queensland	27
+Loch Sport	-3804	14759	Victoria	30
+Loftus	-3404	15105	New South Wales	29
+Logan Central	-2764	15311	Queensland	27
+Logan City	-2764	15311	Queensland	27
+Loganholme	-2768	15319	Queensland	27
+Loganlea	-2768	15313	Queensland	27
+Logan Reserve	-2772	15309	Queensland	27
+Logan Village	-2777	15311	Queensland	27
+Loxton	-3445	14057	South Australia	26
+Loxton North	-3442	14062	South Australia	26
+Loomberah	-3128	15102	New South Wales	29
+Londonderry	-3365	15074	New South Wales	29
+Long Beach	-3571	15024	New South Wales	29
+Longford	-4161	14712	Tasmania	28
+Longford	-3816	14709	Victoria	30
+Long Jetty	-3336	15149	New South Wales	29
+Longreach	-2344	14425	Queensland	27
+Longueville	-3383	15117	New South Wales	29
+Long Gully	-3674	14426	Victoria	30
+Longwarry	-3811	14577	Victoria	30
+Lorn	-3273	15157	New South Wales	29
+Lorne	-3854	14398	Victoria	30
+Lota	-2747	15319	Queensland	27
+Louth Park	-3277	15155	New South Wales	29
+Lovedale	-3277	15136	New South Wales	29
+Loveday	-3428	14043	South Australia	26
+Lovely Banks	-3807	14433	Victoria	30
+Lower Beechmont	-2805	15325	Queensland	27
+Lower Chittering	-3158	11612	Western Australia	25
+Lower King	-3496	11794	Western Australia	25
+Lower Mitcham	-3498	13860	South Australia	26
+Lower Plenty	-3773	14512	Victoria	30
+Lower Portland	-3345	15088	New South Wales	29
+Low Head	-4108	14681	Tasmania	28
+Lowood	-2747	15258	Queensland	27
+Lloyd	-3515	14734	New South Wales	29
+Lucas	-3755	14378	Victoria	30
+Lucinda	-1853	14633	Queensland	27
+Lucindale	-3697	14037	South Australia	26
+Lucknow	-3782	14765	Victoria	30
+Luddenham	-3388	15069	New South Wales	29
+Ludmilla	-1242	13086	Northern Territory	24
+Lugarno	-3398	15104	New South Wales	29
+Lurnea	-3394	15090	New South Wales	29
+Lutana	-4283	14731	Tasmania	28
+Lutwyche	-2742	15303	Queensland	27
+Lynbrook	-3806	14526	Victoria	30
+Lyndoch	-3460	13889	South Australia	26
+Lyneham	-3524	14913	Australian Capital Territory	29
+Lynwood	-3204	11593	Western Australia	25
+Lyons	-3534	14907	Australian Capital Territory	29
+Lyons	-1236	13089	Northern Territory	24
+Lysterfield	-3793	14530	Victoria	30
+Lysterfield South	-3796	14527	Victoria	30
+Machans Beach	-1686	14574	Queensland	27
+Macarthur	-3803	14200	Victoria	30
+Macarthur	-3541	14913	Australian Capital Territory	29
+MacDonald Park	-3466	13864	South Australia	26
+Macedon	-3742	14456	Victoria	30
+Macgregor	-2756	15307	Queensland	27
+Macgregor	-3521	14901	Australian Capital Territory	29
+Mackay	-2115	14917	Queensland	27
+Mackay City	-2114	14919	Queensland	27
+Mackay Harbour	-2111	14921	Queensland	27
+Mackenzie	-2754	15312	Queensland	27
+Macksville	-3071	15292	New South Wales	29
+Macquarie	-3525	14906	Australian Capital Territory	29
+Macquarie Fields	-3399	15089	New South Wales	29
+Macquarie Hills	-3295	15164	New South Wales	29
+Macquarie Links	-3398	15087	New South Wales	29
+Macquarie Park	-3378	15113	New South Wales	29
+Maclean	-2946	15320	New South Wales	29
+Macleay Island	-2761	15336	Queensland	27
+Macleod	-3772	14507	Victoria	30
+Macclesfield	-3517	13884	South Australia	26
+Macclesfield	-3788	14548	Victoria	30
+Macmasters Beach	-3350	15142	New South Wales	29
+Madeley	-3181	11583	Western Australia	25
+Maddingley	-3769	14443	Victoria	30
+Maddington	-3205	11598	Western Australia	25
+Madora Bay	-3247	11575	Western Australia	25
+Maffra	-3797	14698	Victoria	30
+Magill	-3491	13867	South Australia	26
+Magnetic Island	-1916	14685	Queensland	27
+Magra	-4275	14707	Tasmania	28
+Mahogany Creek	-3191	11614	Western Australia	25
+Mahomets Flats	-2879	11461	Western Australia	25
+Maida Vale	-3195	11603	Western Australia	25
+Maiden Gully	-3675	14421	Victoria	30
+Maidstone	-3778	14487	Victoria	30
+Main Beach	-2798	15343	Queensland	27
+Maitland	-3437	13767	South Australia	26
+Maitland	-3273	15156	New South Wales	29
+Maitland city centre	-3273	15155	New South Wales	29
+Malabar	-3396	15125	New South Wales	29
+Mallabula	-3273	15201	New South Wales	29
+Mallacoota	-3756	14975	Victoria	30
+Malak	-1239	13090	Northern Territory	24
+Mallala	-3444	13851	South Australia	26
+Malanda	-1735	14560	Queensland	27
+Maldon	-3700	14407	Victoria	30
+Maleny	-2676	15285	Queensland	27
+Malmsbury	-3719	14438	Victoria	30
+Malua Bay	-3579	15023	New South Wales	29
+Malvern	-3786	14503	Victoria	30
+Malvern	-3496	13861	South Australia	26
+Malvern East	-3787	14504	Victoria	30
+Mandurah	-3253	11572	Western Australia	25
+Mandurah city centre	-3253	11573	Western Australia	25
+Mandurang	-3682	14430	Victoria	30
+Mannering Park	-3316	15153	New South Wales	29
+Mangerton	-3444	15087	New South Wales	29
+Mango Hill	-2724	15302	Queensland	27
+Mangrove Mountain	-3330	15120	New South Wales	29
+Manifold Heights	-3814	14433	Victoria	30
+Manilla	-3075	15072	New South Wales	29
+Manildra	-3318	14869	New South Wales	29
+Manning	-3202	11587	Western Australia	25
+Manningham	-3488	13862	South Australia	26
+Maningrida	-1205	13423	Northern Territory	24
+Manjimup	-3424	11615	Western Australia	25
+Manly	-3380	15129	New South Wales	29
+Manly Vale	-3378	15126	New South Wales	29
+Manly West	-2747	15317	Queensland	27
+Manoora	-1692	14574	Queensland	27
+Mansfield	-3705	14609	Victoria	30
+Mansfield	-2754	15310	Queensland	27
+Mansfield Park	-3486	13855	South Australia	26
+Mannum	-3492	13930	South Australia	26
+Manunda	-1692	14575	Queensland	27
+Manyana	-3526	15052	New South Wales	29
+Mapleton	-2662	15287	Queensland	27
+Marrakai	-1275	13148	Northern Territory	24
+Marangaroo	-3183	11584	Western Australia	25
+Marrangaroo	-3343	15012	New South Wales	29
+Marrara	-1240	13089	Northern Territory	24
+Maraylya	-3359	15092	New South Wales	29
+Marayong	-3375	15089	New South Wales	29
+Marble Bar	-2117	11974	Western Australia	25
+Marburg	-2757	15260	Queensland	27
+Marcoola	-2658	15309	Queensland	27
+Marcus Beach	-2645	15310	Queensland	27
+Marden	-3490	13864	South Australia	26
+Mardi	-3329	15140	New South Wales	29
+Mareeba	-1699	14542	Queensland	27
+Margaret River	-3396	11508	Western Australia	25
+Margate	-4303	14726	Tasmania	28
+Margate	-2725	15310	Queensland	27
+Marian	-2114	14894	Queensland	27
+Maribyrnong	-3777	14488	Victoria	30
+Marrickville	-3391	15116	New South Wales	29
+Mariginiup	-3171	11584	Western Australia	25
+Marino	-3504	13851	South Australia	26
+Marion	-3500	13855	South Australia	26
+Marks Point	-3306	15165	New South Wales	29
+Marleston	-3495	13856	South Australia	26
+Marlo	-3780	14853	Victoria	30
+Marlow Lagoon	-1249	13096	Northern Territory	24
+Marmion	-3184	11576	Western Australia	25
+Marmong Point	-3298	15162	New South Wales	29
+Maroochydore	-2666	15310	Queensland	27
+Maroochy River	-2658	15302	Queensland	27
+Marong	-3673	14413	Victoria	30
+Maroota	-3346	15098	New South Wales	29
+Maroubra	-3395	15123	New South Wales	29
+Marsden	-2767	15310	Queensland	27
+Marsden Park	-3369	15084	New South Wales	29
+Marsfield	-3378	15111	New South Wales	29
+Martin	-3208	11605	Western Australia	25
+Marulan	-3471	15001	New South Wales	29
+Marryatville	-3493	13865	South Australia	26
+Maryborough	-3705	14374	Victoria	30
+Maryborough	-2554	15270	Queensland	27
+Maryborough West	-2551	15267	Queensland	27
+Marybrook	-3365	11520	Western Australia	25
+Maryknoll	-3804	14559	Victoria	30
+Maryland	-3288	15166	New South Wales	29
+Maryville	-3291	15176	New South Wales	29
+Mascot	-3393	15119	New South Wales	29
+Maslin Beach	-3523	13848	South Australia	26
+Mataranka	-1492	13306	Northern Territory	24
+Matcham	-3342	15142	New South Wales	29
+Mathoura	-3582	14490	New South Wales	29
+Matraville	-3396	15123	New South Wales	29
+Maudsland	-2795	15327	Queensland	27
+Mawson	-3536	14910	Australian Capital Territory	29
+Mawson Lakes	-3482	13861	South Australia	26
+Mayfield	-4139	14713	Tasmania	28
+Mayfield	-3290	15174	New South Wales	29
+Mayfield East	-3290	15175	New South Wales	29
+Mayfield West	-3289	15173	New South Wales	29
+Maylands	-3193	11589	Western Australia	25
+Maylands	-3491	13864	South Australia	26
+Mays Hill	-3382	15099	New South Wales	29
+McDowall	-2738	15299	Queensland	27
+McGraths Hill	-3362	15083	New South Wales	29
+McKail	-3499	11783	Western Australia	25
+McKellar	-3522	14908	Australian Capital Territory	29
+McKinlay	-2127	14130	Queensland	27
+McKinnon	-3791	14504	Victoria	30
+McLaren Flat	-3522	13858	South Australia	26
+McLaren Vale	-3522	13854	South Australia	26
+McLeans Ridges	-2880	15338	New South Wales	29
+McMahons Point	-3384	15120	New South Wales	29
+McMinns Lagoon	-1255	13108	Northern Territory	24
+McCracken	-3554	13863	South Australia	26
+McCrae	-3835	14493	Victoria	30
+Meadowbank	-3382	15109	New South Wales	29
+Meadowbrook	-2766	15314	Queensland	27
+Meadow Heights	-3765	14492	Victoria	30
+Meadows	-3518	13876	South Australia	26
+Meadow Springs	-3250	11575	Western Australia	25
+Medina	-3223	11580	Western Australia	25
+Medindie	-3490	13860	South Australia	26
+Medlow Bath	-3367	15028	New South Wales	29
+Medowie	-3274	15187	New South Wales	29
+Meekatharra	-2660	11849	Western Australia	25
+Melba	-3521	14905	Australian Capital Territory	29
+Melbourne	-3781	14496	Victoria	30
+Melbourne Airport	-3767	14485	Victoria	30
+Melbourne City Centre	-3782	14497	Victoria	30
+Melrose Park	-3381	15107	New South Wales	29
+Melrose Park	-3498	13858	South Australia	26
+Melton	-3768	14459	Victoria	30
+Melton South	-3771	14457	Victoria	30
+Melton West	-3768	14457	Victoria	30
+Melville	-3204	11580	Western Australia	25
+Menai	-3402	15102	New South Wales	29
+Menangle	-3413	15074	New South Wales	29
+Mendooran	-3182	14912	New South Wales	29
+Menindee	-3239	14242	New South Wales	29
+Meningie	-3569	13934	South Australia	26
+Meeniyan	-3858	14602	Victoria	30
+Menzies	-2072	13950	Queensland	27
+Menzies Creek	-3792	14540	Victoria	30
+Menora	-3192	11586	Western Australia	25
+Mentone	-3798	14507	Victoria	30
+Merbein	-3417	14207	Victoria	30
+Merredin	-3148	11827	Western Australia	25
+Meredith	-3785	14408	Victoria	30
+Merewether	-3295	15174	New South Wales	29
+Merewether Heights	-3295	15174	New South Wales	29
+Meridan Plains	-2677	15306	Queensland	27
+Merrigum	-3637	14513	Victoria	30
+Merrijig	-3710	14625	Victoria	30
+Merrimac	-2805	15337	Queensland	27
+Merimbula	-3689	14991	New South Wales	29
+Meringandan West	-2742	15189	Queensland	27
+Merriwa	-3214	15036	New South Wales	29
+Merriwa	-3166	11571	Western Australia	25
+Mermaid Beach	-2804	15343	Queensland	27
+Mermaid Waters	-2805	15343	Queensland	27
+Mernda	-3760	14510	Victoria	30
+Merrylands	-3383	15098	New South Wales	29
+Merrylands West	-3383	15097	New South Wales	29
+Metford	-3276	15161	New South Wales	29
+Metung	-3789	14785	Victoria	30
+Miami	-2807	15344	Queensland	27
+Miandetta	-4120	14635	Tasmania	28
+Michelago	-3572	14917	New South Wales	29
+Mickleham	-3754	14490	Victoria	30
+Midland	-3189	11601	Western Australia	25
+Middle Cove	-3379	15121	New South Wales	29
+Middle Dural	-3364	15102	New South Wales	29
+Middlemount	-2281	14870	Queensland	27
+Middle Park	-2756	15292	Queensland	27
+Middle Park	-3785	14496	Victoria	30
+Middle Ridge	-2761	15197	Queensland	27
+Middle Swan	-3185	11602	Western Australia	25
+Middleton	-3551	13870	South Australia	26
+Middleton Beach	-3502	11791	Western Australia	25
+Middleton Grange	-3392	15084	New South Wales	29
+Midvale	-3189	11603	Western Australia	25
+Midway Point	-4279	14753	Tasmania	28
+Millaa Millaa	-1751	14561	Queensland	27
+Milang	-3541	13897	South Australia	26
+Millars Well	-2074	11682	Western Australia	25
+Milawa	-3643	14643	Victoria	30
+Millbank	-2488	15232	Queensland	27
+Millbridge	-3331	11574	Western Australia	25
+Millchester	-2009	14628	Queensland	27
+Mildura	-3419	14216	Victoria	30
+Mile End	-3493	13857	South Australia	26
+Millendon	-3181	11604	Western Australia	25
+Miller	-3392	15088	New South Wales	29
+Millers Point	-3386	15120	New South Wales	29
+Miles	-2666	15019	Queensland	27
+Millfield	-3289	15126	New South Wales	29
+Millgrove	-3776	14565	Victoria	30
+Millicent	-3759	14035	South Australia	26
+Milingimbi	-1210	13492	Northern Territory	24
+Millmerran	-2788	15127	Queensland	27
+Millner	-1239	13086	Northern Territory	24
+Milpara	-3499	11787	Western Australia	25
+Mill Park	-3767	14507	Victoria	30
+Milperra	-3394	15098	New South Wales	29
+Milsons Point	-3385	15121	New South Wales	29
+Millstream	-1765	14541	Queensland	27
+Millswood	-3496	13859	South Australia	26
+Milton	-3532	15044	New South Wales	29
+Milton	-2747	15300	Queensland	27
+Millthorpe	-3345	14919	New South Wales	29
+Minnamurra	-3462	15085	New South Wales	29
+Minchinbury	-3379	15083	New South Wales	29
+Mindarie	-3169	11571	Western Australia	25
+Minden	-2756	15254	Queensland	27
+Miners Rest	-3748	14380	Victoria	30
+Miniyeri	-1523	13408	Northern Territory	24
+Minlaton	-3477	13760	South Australia	26
+Minmi	-3288	15162	New South Wales	29
+Minto	-3403	15085	New South Wales	29
+Minyama	-2670	15312	Queensland	27
+Mirrabooka	-3311	15155	New South Wales	29
+Mirrabooka	-3186	11587	Western Australia	25
+Mira Mar	-3502	11790	Western Australia	25
+Miranda	-3404	15110	New South Wales	29
+Mirani	-2116	14886	Queensland	27
+Mirboo North	-3840	14616	Victoria	30
+Miriam Vale	-2433	15156	Queensland	27
+Mission Beach	-1787	14610	Queensland	27
+Mission River	-1260	14196	Queensland	27
+Mittagong	-3445	15045	New South Wales	29
+Mitcham	-3498	13862	South Australia	26
+Mitcham	-3782	14520	Victoria	30
+Mitchell	-2968	15212	New South Wales	29
+Mitchell	-2648	14797	Queensland	27
+Mitchell	-3343	14956	New South Wales	29
+Mitchell Park	-3501	13856	South Australia	26
+Mitchell Park	-3751	14378	Victoria	30
+Mitchelton	-2742	15297	Queensland	27
+Moama	-3610	14476	New South Wales	29
+Moana	-3519	13848	South Australia	26
+Modanville	-2872	15330	New South Wales	29
+Modbury	-3483	13868	South Australia	26
+Modbury Heights	-3481	13869	South Australia	26
+Modbury North	-3483	13867	South Australia	26
+Moe	-3818	14626	Victoria	30
+Moe South	-3821	14625	Victoria	30
+Moffat Beach	-2679	15314	Queensland	27
+Moggill	-2758	15287	Queensland	27
+Moil	-1239	13088	Northern Territory	24
+Moolap	-3818	14443	Victoria	30
+Mole Creek	-4158	14640	Tasmania	28
+Molendinar	-2797	15336	Queensland	27
+Mooloolaba	-2668	15312	Queensland	27
+Molong	-3309	14887	New South Wales	29
+Mollymook	-3534	15047	New South Wales	29
+Mollymook Beach	-3533	15047	New South Wales	29
+Moonah	-4285	14730	Tasmania	28
+Monash	-3424	14056	South Australia	26
+Monash	-3542	14909	Australian Capital Territory	29
+Mona Vale	-3368	15130	New South Wales	29
+Moonbah	-3648	14855	New South Wales	29
+Moonbi	-3102	15107	New South Wales	29
+Monbulk	-3787	14543	Victoria	30
+Moonee Beach	-3021	15315	New South Wales	29
+Moonee Ponds	-3777	14492	Victoria	30
+Monkland	-2621	15268	Queensland	27
+Mons	-2669	15303	Queensland	27
+Moonta	-3407	13759	South Australia	26
+Moonta Bay	-3405	13757	South Australia	26
+Montagu Bay	-4286	14736	Tasmania	28
+Mont Albert	-3782	14511	Victoria	30
+Mont Albert North	-3780	14511	Victoria	30
+Montefiores	-3253	14893	New South Wales	29
+Montello	-4106	14590	Tasmania	28
+Monterey	-3397	15115	New South Wales	29
+Montmorency	-3772	14512	Victoria	30
+Monto	-2486	15112	Queensland	27
+Montrose	-3782	14535	Victoria	30
+Montrose	-4283	14725	Tasmania	28
+Montville	-2668	15288	Queensland	27
+Moora	-3064	11600	Western Australia	25
+Moorabbin	-3794	14506	Victoria	30
+Moorak	-3786	14074	South Australia	26
+Moranbah	-2200	14805	Queensland	27
+Morangup	-3167	11629	Western Australia	25
+Morawa	-2921	11601	Western Australia	25
+Morayfield	-2711	15295	Queensland	27
+Mordialloc	-3800	14508	Victoria	30
+Moore	-3099	15091	New South Wales	29
+Moree	-2946	14984	New South Wales	29
+Moorebank	-3394	15096	New South Wales	29
+Moore Park Beach	-2471	15221	Queensland	27
+Moresby	-2874	11467	Western Australia	25
+Moores Pocket	-2760	15278	Queensland	27
+Moreton Island	-2722	15339	Queensland	27
+Morgantown	-2488	11366	Western Australia	25
+Moriac	-3824	14417	Victoria	30
+Morisset	-3311	15149	New South Wales	29
+Morisset Park	-3312	15154	New South Wales	29
+Morley	-3189	11591	Western Australia	25
+Morningside	-2746	15308	Queensland	27
+Mornington	-3822	14504	Victoria	30
+Mornington	-2073	13950	Queensland	27
+Mornington	-4286	14740	Tasmania	28
+Mooroobool	-1693	14573	Queensland	27
+Moorooduc	-3822	14512	Victoria	30
+Moorooka	-2753	15302	Queensland	27
+Mooroolbark	-3778	14532	Victoria	30
+Mooroopna	-3640	14535	Victoria	30
+Morpeth	-3273	15163	New South Wales	29
+Morphett Vale	-3513	13852	South Australia	26
+Morphettville	-3499	13854	South Australia	26
+Mortdale	-3397	15107	New South Wales	29
+Mortlake	-3808	14281	Victoria	30
+Mortlake	-3384	15111	New South Wales	29
+Morts Estate	-3347	15017	New South Wales	29
+Moruya	-3591	15008	New South Wales	29
+Moruya Heads	-3592	15015	New South Wales	29
+Morwell	-3823	14639	Victoria	30
+Mosman	-3384	15124	New South Wales	29
+Mossman	-1646	14537	Queensland	27
+Mosman Park	-3201	11576	Western Australia	25
+Moss Vale	-3455	15037	New South Wales	29
+Mossy Point	-3584	15018	New South Wales	29
+Mothar Mountain	-2625	15277	Queensland	27
+Moulden	-1251	13097	Northern Territory	24
+Mountain Creek	-2670	15310	Queensland	27
+Mountain River	-4295	14713	Tasmania	28
+Mount Annan	-3405	15076	New South Wales	29
+Mount Tarcoola	-2880	11463	Western Australia	25
+Mount Austin	-3514	14735	New South Wales	29
+Mount Hawthorn	-3192	11584	Western Australia	25
+Mount Barker	-3507	13887	South Australia	26
+Mount Barker	-3463	11767	Western Australia	25
+Mount Beauty	-3674	14718	Victoria	30
+Mount Buller	-3715	14644	Victoria	30
+Mount Claremont	-3196	11578	Western Australia	25
+Mount Clarence	-3502	11789	Western Australia	25
+Mount Clear	-3760	14388	Victoria	30
+Mount Colah	-3368	15112	New South Wales	29
+Mount Coolum	-2657	15309	Queensland	27
+Mount Compass	-3535	13862	South Australia	26
+Mount Cotton	-2763	15323	Queensland	27
+Mount Cottrell	-3782	14458	Victoria	30
+Mount Crosby	-2754	15281	Queensland	27
+Mount Dandenong	-3783	14537	Victoria	30
+Mount Druitt	-3377	15082	New South Wales	29
+Mount Duneed	-3824	14434	Victoria	30
+Mount Egerton	-3763	14410	Victoria	30
+Mount Helen	-3762	14388	Victoria	30
+Mount Helena	-3188	11621	Western Australia	25
+Mount Eliza	-3818	14508	Victoria	30
+Mount Evelyn	-3778	14538	Victoria	30
+Mount Gambier	-3783	14078	South Australia	26
+Mount Gravatt	-2753	15308	Queensland	27
+Mount Gravatt East	-2754	15308	Queensland	27
+Mount Isa	-2073	13950	Queensland	27
+Mount Johns	-2372	13391	Northern Territory	24
+Mount Julian	-2038	14862	Queensland	27
+Mount Keira	-3440	15085	New South Wales	29
+Mount Kembla	-3443	15082	New South Wales	29
+Mount Kuring-Gai	-3364	15113	New South Wales	29
+Mount Lawley	-3193	11587	Western Australia	25
+Mount Lewis	-3392	15105	New South Wales	29
+Mount Lofty	-2755	15197	Queensland	27
+Mount Louisa	-1927	14675	Queensland	27
+Mount Low	-1923	14667	Queensland	27
+Mount Macedon	-3740	14458	Victoria	30
+Mount Magnet	-2806	11785	Western Australia	25
+Mount Martha	-3827	14502	Victoria	30
+Mount Melville	-3502	11787	Western Australia	25
+Mount Morgan	-2365	15039	Queensland	27
+Mount Nasura	-3214	11602	Western Australia	25
+Mount Nathan	-2796	15327	Queensland	27
+Mount Nelson	-4292	14732	Tasmania	28
+Mount Ommaney	-2755	15293	Queensland	27
+Mount Torrens	-3488	13896	South Australia	26
+Mount Ousley	-3440	15089	New South Wales	29
+Mount Perry	-2518	15165	Queensland	27
+Mount Pleasant	-3477	13905	South Australia	26
+Mount Pleasant	-3346	15136	New South Wales	29
+Mount Pleasant	-3758	14387	Victoria	30
+Mount Pleasant	-2112	14916	Queensland	27
+Mount Pleasant	-3204	11585	Western Australia	25
+Mount Pleasant	-3440	15087	New South Wales	29
+Mount Pritchard	-3390	15090	New South Wales	29
+Mount Richon	-3217	11602	Western Australia	25
+Mount Riverview	-3373	15064	New South Wales	29
+Mount Saint Thomas	-3444	15087	New South Wales	29
+Mount Samson	-2730	15285	Queensland	27
+Mount Sheridan	-1699	14573	Queensland	27
+Mount Stuart	-4287	14730	Tasmania	28
+Mount Hunter	-3407	15064	New South Wales	29
+Mount Hutton	-3298	15167	New South Wales	29
+Mount Warren Park	-2773	15321	Queensland	27
+Mount Warrigal	-3455	15084	New South Wales	29
+Mount Waverley	-3788	14513	Victoria	30
+Mount Vernon	-3386	15081	New South Wales	29
+Mount Victoria	-3359	15026	New South Wales	29
+Moura	-2457	14997	Queensland	27
+Mourilyan	-1758	14604	Queensland	27
+Mowbray	-4140	14715	Tasmania	28
+Mowbray	-1656	14548	Queensland	27
+Muchea	-3158	11597	Western Australia	25
+Mudgee	-3259	14959	New South Wales	29
+Mudgeeraba	-2808	15337	Queensland	27
+Mudjimba	-2661	15310	Queensland	27
+Muirhead	-1236	13089	Northern Territory	24
+Mullaloo	-3178	11574	Western Australia	25
+Mulambin	-2319	15079	Queensland	27
+Mullaway	-3008	15320	New South Wales	29
+Mulbring	-3290	15149	New South Wales	29
+Mullewa	-2854	11551	Western Australia	25
+Mulgoa	-3384	15065	New South Wales	29
+Mulgrave	-3793	14518	Victoria	30
+Mullion Creek	-3313	14913	New South Wales	29
+Mullumbimby	-2855	15350	New South Wales	29
+Mullumbimby Creek	-2855	15344	New South Wales	29
+Mulwala	-3599	14601	New South Wales	29
+Mundaring	-3190	11617	Western Australia	25
+Mundijong	-3229	11599	Western Australia	25
+Mundingburra	-1930	14679	Queensland	27
+Mundoolun	-2790	15307	Queensland	27
+Mundubbera	-2559	15130	Queensland	27
+Mungindi	-2898	14899	New South Wales	29
+Munno Para	-3467	13870	South Australia	26
+Munno Para West	-3466	13867	South Australia	26
+Munruben	-2775	15303	Queensland	27
+Munster	-3214	11580	Western Australia	25
+Murarrie	-2746	15310	Queensland	27
+Murray	-1932	14679	Queensland	27
+Murray Bridge	-3512	13927	South Australia	26
+Murrays Beach	-3312	15162	New South Wales	29
+Murchison	-3662	14522	Victoria	30
+Murdoch	-3207	11584	Western Australia	25
+Murgon	-2624	15194	Queensland	27
+Murphys Creek	-2746	15205	Queensland	27
+Murtoa	-3662	14247	Victoria	30
+Murrumba Downs	-2727	15301	Queensland	27
+Murrumbateman	-3497	14903	New South Wales	29
+Murrumbeena	-3790	14507	Victoria	30
+Murrurundi	-3176	15084	New South Wales	29
+Murwillumbah	-2833	15339	New South Wales	29
+Muswellbrook	-3226	15089	New South Wales	29
+Myaree	-3204	11582	Western Australia	25
+Mylor	-3504	13876	South Australia	26
+Myocum	-2860	15351	New South Wales	29
+Myponga	-3540	13847	South Australia	26
+Myrtle Bank	-3496	13863	South Australia	26
+Myrtleford	-3656	14672	Victoria	30
+Mysterton	-1929	14680	Queensland	27
+Nabiac	-3210	15238	New South Wales	29
+Nagambie	-3679	14515	Victoria	30
+Nailsworth	-3488	13861	South Australia	26
+Nairne	-3503	13891	South Australia	26
+Nakara	-1237	13088	Northern Territory	24
+Nambour	-2663	15296	Queensland	27
+Nambucca	-3063	15298	New South Wales	29
+Nambucca Heads	-3064	15301	New South Wales	29
+Nana Glen	-3013	15302	New South Wales	29
+Nanango	-2667	15200	Queensland	27
+Nangwarry	-3755	14081	South Australia	26
+Nanum	-1265	14186	Queensland	27
+Nannup	-3398	11576	Western Australia	25
+Napperby	-3316	13812	South Australia	26
+Napoleons	-3767	14383	Victoria	30
+Narrabeen	-3371	15130	New South Wales	29
+Narrabri	-3032	14978	New South Wales	29
+Narrabundah	-3534	14915	Australian Capital Territory	29
+Naracoorte	-3696	14074	South Australia	26
+Narrandera	-3475	14655	New South Wales	29
+Narangba	-2720	15296	Queensland	27
+Narara	-3340	15134	New South Wales	29
+Narrawallee	-3531	15046	New South Wales	29
+Narraweena	-3376	15128	New South Wales	29
+Narellan	-3404	15073	New South Wales	29
+Narellan Vale	-3405	15074	New South Wales	29
+Naremburn	-3382	15120	New South Wales	29
+Narre Warren	-3803	14530	Victoria	30
+Narre Warren North	-3798	14532	Victoria	30
+Narre Warren South	-3804	14529	Victoria	30
+Nar Nar Goon	-3808	14557	Victoria	30
+Nar Nar Goon North	-3802	14557	Victoria	30
+Narrogin	-3293	11718	Western Australia	25
+Narooma	-3622	15013	New South Wales	29
+Narromine	-3223	14824	New South Wales	29
+Narwee	-3395	15107	New South Wales	29
+Nathalia	-3606	14520	Victoria	30
+Nathan	-2756	15306	Queensland	27
+Nebo	-2168	14868	Queensland	27
+Nedlands	-3198	11581	Western Australia	25
+Nelson Bay	-3272	15214	New South Wales	29
+Nelly Bay	-1916	14685	Queensland	27
+Nemingha	-3112	15099	New South Wales	29
+Nerang	-2799	15334	Queensland	27
+Neerim South	-3802	14595	Victoria	30
+Nerrina	-3755	14388	Victoria	30
+Netherby	-3497	13863	South Australia	26
+Netley	-3495	13855	South Australia	26
+Neutral Bay	-3384	15122	New South Wales	29
+New Auckland	-2388	15124	Queensland	27
+New Beith	-2777	15294	Queensland	27
+New Berrima	-3450	15034	New South Wales	29
+Newborough	-3817	14629	Victoria	30
+Newcastle	-3293	15178	New South Wales	29
+Newcastle East	-3293	15179	New South Wales	29
+Newcastle West	-3292	15176	New South Wales	29
+Newcomb	-3817	14439	Victoria	30
+New Farm	-2747	15305	Queensland	27
+New Gisborne	-3746	14460	Victoria	30
+Newington	-3756	14382	Victoria	30
+Newington	-3383	15106	New South Wales	29
+New Lambton	-3293	15171	New South Wales	29
+New Lambton Heights	-3292	15169	New South Wales	29
+Newlands Arm	-3793	14769	Victoria	30
+Newman	-2336	11974	Western Australia	25
+New Mapoon	-1087	14238	Queensland	27
+Newmarket	-2744	15301	Queensland	27
+Newnham	-4139	14711	Tasmania	28
+New Norfolk	-4278	14706	Tasmania	28
+New Port	-3484	13849	South Australia	26
+Newport	-3784	14488	Victoria	30
+Newport	-3366	15131	New South Wales	29
+Newport	-2721	15310	Queensland	27
+Newstead	-4144	14716	Tasmania	28
+Newstead	-3711	14406	Victoria	30
+Newstead	-2745	15304	Queensland	27
+Newton	-3488	13868	South Australia	26
+New Town	-4286	14731	Tasmania	28
+Newtown	-3390	15118	New South Wales	29
+Newtown	-2762	15278	Queensland	27
+Newtown	-2756	15193	Queensland	27
+Newtown	-3815	14434	Victoria	30
+Ngukurr	-1473	13473	Northern Territory	24
+Ngunnawal	-3517	14911	Australian Capital Territory	29
+Nhill	-3633	14165	Victoria	30
+Nhulunbuy	-1218	13678	Northern Territory	24
+Niagara Park	-3338	15135	New South Wales	29
+Nickol	-2075	11680	Western Australia	25
+Nicholls	-3519	14910	Australian Capital Territory	29
+Nicholson	-3782	14773	Victoria	30
+Nichols Point	-3421	14221	Victoria	30
+Niddrie	-3774	14489	Victoria	30
+Nightcliff	-1238	13085	Northern Territory	24
+Nikenbah	-2532	15280	Queensland	27
+Nimbin	-2860	15322	New South Wales	29
+Ninderry	-2654	15298	Queensland	27
+Ningi	-2706	15308	Queensland	27
+Noarlunga Downs	-3515	13850	South Australia	26
+Noble Park	-3797	14517	Victoria	30
+Noble Park North	-3795	14519	Victoria	30
+Nobby	-2786	15190	Queensland	27
+Nollamara	-3188	11585	Western Australia	25
+Nome	-1936	14695	Queensland	27
+Noranda	-3187	11590	Western Australia	25
+Noraville	-3327	15155	New South Wales	29
+Nords Wharf	-3313	15161	New South Wales	29
+Norlane	-3810	14435	Victoria	30
+Norman Gardens	-2333	15053	Queensland	27
+Normanhurst	-3372	15110	New South Wales	29
+Norman Park	-2748	15306	Queensland	27
+Normanton	-1767	14108	Queensland	27
+Normanville	-3545	13832	South Australia	26
+Norseman	-3220	12178	Western Australia	25
+North Adelaide	-3491	13859	South Australia	26
+North Albury	-3606	14693	New South Wales	29
+Northam	-3165	11667	Western Australia	25
+Northampton	-2835	11464	Western Australia	25
+North Tamworth	-3108	15092	New South Wales	29
+North Arm	-2652	15296	Queensland	27
+North Avoca	-3346	15144	New South Wales	29
+North Balgowlah	-3379	15125	New South Wales	29
+North Batemans Bay	-3569	15019	New South Wales	29
+North Beach	-3186	11576	Western Australia	25
+North Bendigo	-3674	14429	Victoria	30
+North Boambee Valley	-3031	15307	New South Wales	29
+North Bondi	-3389	15128	New South Wales	29
+North Bourke	-3005	14595	New South Wales	29
+North Booval	-2760	15279	Queensland	27
+Northbridge	-3381	15122	New South Wales	29
+Northbridge	-3195	11586	Western Australia	25
+North Brighton	-3791	14501	Victoria	30
+North Brighton	-3500	13852	South Australia	26
+North Casino	-2880	15307	New South Wales	29
+North Coogee	-3210	11576	Western Australia	25
+Northcote	-3777	14500	Victoria	30
+North Curl Curl	-3376	15130	New South Wales	29
+North Dandalup	-3252	11597	Western Australia	25
+North Epping	-3376	15109	New South Wales	29
+Northfield	-3485	13863	South Australia	26
+North Fremantle	-3203	11575	Western Australia	25
+Northgate	-3486	13863	South Australia	26
+North Geelong	-3811	14435	Victoria	30
+North Gosford	-3341	15135	New South Wales	29
+North Haven	-3164	15281	New South Wales	29
+North Haven	-3479	13849	South Australia	26
+North Hobart	-4287	14732	Tasmania	28
+North Ipswich	-2760	15276	Queensland	27
+North Isis	-2518	15226	Queensland	27
+North Lake	-3208	11584	Western Australia	25
+North Lakes	-2722	15302	Queensland	27
+North Lambton	-3291	15171	New South Wales	29
+North Lismore	-2879	15328	New South Wales	29
+North Mackay	-2112	14918	Queensland	27
+North Macksville	-3069	15294	New South Wales	29
+North Maclean	-2777	15302	Queensland	27
+North Maleny	-2675	15286	Queensland	27
+North Manly	-3378	15127	New South Wales	29
+Northmead	-3378	15100	New South Wales	29
+North Melbourne	-3780	14495	Victoria	30
+North Moonta	-3405	13759	South Australia	26
+North Narrabeen	-3371	15130	New South Wales	29
+North Narooma	-3620	15012	New South Wales	29
+North Nowra	-3486	15057	New South Wales	29
+Norton Summit	-3492	13872	South Australia	26
+North Toowoomba	-2754	15196	Queensland	27
+North Parramatta	-3379	15100	New South Wales	29
+North Perth	-3193	11585	Western Australia	25
+North Plympton	-3496	13855	South Australia	26
+North Richmond	-3358	15072	New South Wales	29
+North Rocks	-3377	15102	New South Wales	29
+North Rothbury	-3269	15134	New South Wales	29
+North Ryde	-3380	15112	New South Wales	29
+North St Marys	-3375	15078	New South Wales	29
+North Strathfield	-3386	15109	New South Wales	29
+North Sydney	-3384	15121	New South Wales	29
+North Turramurra	-3371	15115	New South Wales	29
+North Wahroonga	-3371	15112	New South Wales	29
+North Warrandyte	-3773	14522	Victoria	30
+North Ward	-1925	14681	Queensland	27
+North West Cape	-2193	11403	Western Australia	25
+North Willoughby	-3380	15120	New South Wales	29
+Northwood	-3383	15118	New South Wales	29
+North Wollongong	-3441	15090	New South Wales	29
+North Wonthaggi	-3858	14559	Victoria	30
+North Yunderup	-3258	11579	Western Australia	25
+Norville	-2489	15234	Queensland	27
+Norwood	-4146	14718	Tasmania	28
+Norwood	-3493	13863	South Australia	26
+Noosa Heads	-2639	15309	Queensland	27
+Noosaville	-2640	15307	Queensland	27
+Notting Hill	-3790	14514	Victoria	30
+Novar Gardens	-3497	13853	South Australia	26
+Nowra	-3488	15060	New South Wales	29
+Nowra Hill	-3493	15057	New South Wales	29
+Nudgee	-2737	15308	Queensland	27
+Nullagine	-2189	12011	Western Australia	25
+Nulkaba	-3281	15135	New South Wales	29
+Nulsen	-3386	12187	Western Australia	25
+Numurkah	-3609	14544	Victoria	30
+Nunawading	-3782	14517	Victoria	30
+Nundah	-2740	15306	Queensland	27
+Nunderi	-2832	15346	New South Wales	29
+Nundle	-3146	15113	New South Wales	29
+Nuriootpa	-3447	13900	South Australia	26
+Nyah	-3518	14338	Victoria	30
+Nyah West	-3519	14335	Victoria	30
+Nyngan	-3156	14719	New South Wales	29
+Nyora	-3833	14567	Victoria	30
+Oakbank	-3498	13885	South Australia	26
+Oakdale	-3408	15051	New South Wales	29
+Oakden	-3485	13864	South Australia	26
+Oakdowns	-4290	14746	Tasmania	28
+Oakey	-2743	15172	Queensland	27
+Oak Flats	-3456	15082	New South Wales	29
+Oakford	-3220	11593	Western Australia	25
+Oaklands Park	-3501	13854	South Australia	26
+Oakleigh	-3790	14509	Victoria	30
+Oakleigh East	-3790	14512	Victoria	30
+Oakleigh South	-3792	14509	Victoria	30
+Oak Park	-3772	14492	Victoria	30
+Oakhurst	-2551	15264	Queensland	27
+Oakhurst	-3374	15084	New South Wales	29
+Oakville	-3362	15088	New South Wales	29
+Oatlands	-4230	14737	Tasmania	28
+Oatlands	-3380	15103	New South Wales	29
+Oatley	-3398	15107	New South Wales	29
+Oberon	-3370	14986	New South Wales	29
+Ocean Beach	-3501	11729	Western Australia	25
+Ocean Grove	-3826	14452	Victoria	30
+Ocean Reef	-3176	11574	Western Australia	25
+Ocean Shores	-2851	15354	New South Wales	29
+Ocean View	-2713	15281	Queensland	27
+O'Connor	-3526	14911	Australian Capital Territory	29
+Officer	-3806	14541	Victoria	30
+O'Halloran Hill	-3507	13855	South Australia	26
+Oxenford	-2789	15331	Queensland	27
+Oxley	-3645	14637	Victoria	30
+Oxley	-2755	15298	Queensland	27
+Oxley	-3541	14908	Australian Capital Territory	29
+Oxley Park	-3377	15080	New South Wales	29
+Oxley Vale	-3106	15090	New South Wales	29
+Old Bar	-3197	15259	New South Wales	29
+Old Beach	-4278	14727	Tasmania	28
+Old Erowal Bay	-3508	15065	New South Wales	29
+Old Guildford	-3386	15098	New South Wales	29
+Old Noarlunga	-3518	13850	South Australia	26
+Old Reynella	-3510	13853	South Australia	26
+Old Toongabbie	-3379	15097	New South Wales	29
+Olinda	-3785	14537	Victoria	30
+O'Malley	-3535	14911	Australian Capital Territory	29
+One Mile	-2763	15274	Queensland	27
+One Tree Hill	-3470	13877	South Australia	26
+Onkaparinga Hills	-3514	13857	South Australia	26
+Oonoonba	-1930	14682	Queensland	27
+Onslow	-2164	11511	Western Australia	25
+Ooralea	-2117	14915	Queensland	27
+Orana	-3500	11786	Western Australia	25
+Orange	-3328	14910	New South Wales	29
+Orange Grove	-3203	11601	Western Australia	25
+Orangeville	-3403	15060	New South Wales	29
+Oran Park	-3401	15074	New South Wales	29
+Orbost	-3770	14846	Victoria	30
+Orchard Hills	-3378	15071	New South Wales	29
+Orelia	-3223	11582	Western Australia	25
+Orford	-4256	14787	Tasmania	28
+Orient Point	-3491	15075	New South Wales	29
+Ormeau	-2777	15324	Queensland	27
+Ormeau Hills	-2780	15326	Queensland	27
+Ormiston	-2752	15325	Queensland	27
+Ormond	-3790	14503	Victoria	30
+Orroroo	-3273	13861	South Australia	26
+Osborne	-3480	13850	South Australia	26
+Osborne Park	-3190	11581	Western Australia	25
+O'Sullivan Beach	-3512	13847	South Australia	26
+Otago	-4281	14730	Tasmania	28
+Ottoway	-3485	13854	South Australia	26
+Ourimbah	-3331	15133	New South Wales	29
+Ouyen	-3507	14232	Victoria	30
+Ovingham	-3490	13859	South Australia	26
+Oyster Bay	-3400	15108	New South Wales	29
+Pacific Haven	-2527	15255	Queensland	27
+Pacific Heights	-2310	15074	Queensland	27
+Pacific Paradise	-2662	15308	Queensland	27
+Pacific Pines	-2794	15331	Queensland	27
+Padbury	-3181	11577	Western Australia	25
+Paddington	-3388	15123	New South Wales	29
+Paddington	-2746	15300	Queensland	27
+Padstow	-3396	15103	New South Wales	29
+Padstow Heights	-3397	15104	New South Wales	29
+Page	-3524	14905	Australian Capital Territory	29
+Pagewood	-3394	15121	New South Wales	29
+Pakenham	-3807	14547	Victoria	30
+Pakenham Upper	-3802	14552	Victoria	30
+Paxton	-3291	15128	New South Wales	29
+Pallarenda	-1920	14677	Queensland	27
+Palm Beach	-3360	15132	New South Wales	29
+Palm Beach	-2812	15347	Queensland	27
+Palm Cove	-1675	14567	Queensland	27
+Palmers Island	-2942	15329	New South Wales	29
+Palmerston	-1249	13098	Northern Territory	24
+Palmerston	-3519	14912	Australian Capital Territory	29
+Palm Island	-1874	14658	Queensland	27
+Palmview	-2675	15306	Queensland	27
+Palmwoods	-2669	15296	Queensland	27
+Palmyra	-3205	11579	Western Australia	25
+Pambula	-3693	14987	New South Wales	29
+Pambula Beach	-3694	14990	New South Wales	29
+Panania	-3395	15100	New South Wales	29
+Pannawonica	-2164	11632	Western Australia	25
+Panorama	-3499	13860	South Australia	26
+Panton Hill	-3764	14524	Victoria	30
+Paraburdoo	-2320	11767	Western Australia	25
+Paradise	-3487	13867	South Australia	26
+Paradise Point	-2789	15339	Queensland	27
+Parafield Gardens	-3478	13861	South Australia	26
+Para Hills	-3481	13866	South Australia	26
+Para Hills West	-3480	13864	South Australia	26
+Paralowie	-3476	13861	South Australia	26
+Parramatta	-3382	15100	New South Wales	29
+Parramatta Park	-1693	14577	Queensland	27
+Parap	-1243	13084	Northern Territory	24
+Para Vista	-3482	13866	South Australia	26
+Parrearra	-2671	15312	Queensland	27
+Paringa	-3418	14079	South Australia	26
+Park Avenue	-2335	15052	Queensland	27
+Parkdale	-3799	14508	Victoria	30
+Parkerville	-3187	11614	Western Australia	25
+Parkes	-3314	14818	New South Wales	29
+Park Grove	-4105	14588	Tasmania	28
+Parkinson	-2764	15303	Queensland	27
+Parklands	-3250	11577	Western Australia	25
+Parklea	-3372	15092	New South Wales	29
+Park Holme	-3499	13855	South Australia	26
+Park Orchards	-3778	14521	Victoria	30
+Park Ridge	-2772	15303	Queensland	27
+Park Ridge South	-2773	15303	Queensland	27
+Parkside	-3495	13861	South Australia	26
+Parkside	-2074	13949	Queensland	27
+Parkhurst	-2330	15052	Queensland	27
+Parkville	-3778	14495	Victoria	30
+Parkwood	-2795	15336	Queensland	27
+Parkwood	-3205	11592	Western Australia	25
+Parmelia	-3226	11582	Western Australia	25
+Pasadena	-3500	13859	South Australia	26
+Pascoe Vale	-3773	14493	Victoria	30
+Pascoe Vale South	-3774	14495	Victoria	30
+Paterson	-3261	15162	New South Wales	29
+Patterson Lakes	-3807	14514	Victoria	30
+Payneham	-3490	13864	South Australia	26
+Payneham South	-3490	13864	South Australia	26
+Paynesville	-3792	14772	Victoria	30
+Peachester	-2685	15288	Queensland	27
+Peak Crossing	-2778	15273	Queensland	27
+Peak Hill	-3272	14819	New South Wales	29
+Peakhurst	-3396	15105	New South Wales	29
+Peakhurst Heights	-3398	15106	New South Wales	29
+Pearce	-3167	11602	Western Australia	25
+Pearce	-3536	14908	Australian Capital Territory	29
+Pearcedale	-3820	14523	Victoria	30
+Pearl Beach	-3354	15130	New South Wales	29
+Pearsall	-3178	11582	Western Australia	25
+Pheasants Nest	-3426	15063	New South Wales	29
+Pegs Creek	-2074	11683	Western Australia	25
+Pelaw Main	-3284	15148	New South Wales	29
+Pelican	-3307	15165	New South Wales	29
+Pelican Point	-3332	11569	Western Australia	25
+Pelican Waters	-2683	15310	Queensland	27
+Pemberton	-3444	11604	Western Australia	25
+Pemulwuy	-3382	15092	New South Wales	29
+Pennant Hills	-3374	15107	New South Wales	29
+Pendle Hill	-3380	15096	New South Wales	29
+Penfield	-3470	13864	South Australia	26
+Penguin	-4112	14607	Tasmania	28
+Pennington	-3486	13853	South Australia	26
+Penola	-3738	14084	South Australia	26
+Penrith	-3375	15070	New South Wales	29
+Penshurst	-3788	14229	Victoria	30
+Penshurst	-3397	15108	New South Wales	29
+Peppermint Grove	-3200	11577	Western Australia	25
+Peeramon	-1731	14561	Queensland	27
+Peregian Beach	-2648	15310	Queensland	27
+Peregian Springs	-2649	15308	Queensland	27
+Perth	-3195	11586	Western Australia	25
+Perth	-4157	14717	Tasmania	28
+Perth city centre	-3195	11585	Western Australia	25
+Perthville	-3349	14955	New South Wales	29
+Peterborough	-3297	13884	South Australia	26
+Peterhead	-3483	13850	South Australia	26
+Petermann	-2429	13152	Northern Territory	24
+Petersham	-3389	15115	New South Wales	29
+Petrie	-2727	15298	Queensland	27
+Petrie Terrace	-2746	15301	Queensland	27
+Pialba	-2529	15284	Queensland	27
+Piara Waters	-3213	11592	Western Australia	25
+Piccadilly	-3074	12146	Western Australia	25
+Pickering Brook	-3205	11620	Western Australia	25
+Picnic Point	-3398	15100	New South Wales	29
+Picton	-3417	15061	New South Wales	29
+Pie Creek	-2623	15261	Queensland	27
+Phillip	-3535	14909	Australian Capital Territory	29
+Phillip	-3113	15085	New South Wales	29
+Phillip Bay	-3398	15123	New South Wales	29
+Phillip Island	-3848	14523	Victoria	30
+Pimlico	-1928	14679	Queensland	27
+Pimpama	-2782	15330	Queensland	27
+Pinnaroo	-3526	14091	South Australia	26
+Pine Mountain	-2755	15270	Queensland	27
+Pingelly	-3253	11708	Western Australia	25
+Pinjarra	-3263	11587	Western Australia	25
+Pinjarra Hills	-2754	15291	Queensland	27
+Pink Lake	-3385	12186	Western Australia	25
+Pioneer	-2072	13951	Queensland	27
+Pitt Town	-3359	15086	New South Wales	29
+Pittsworth	-2772	15163	Queensland	27
+Pittwater	-3367	15130	New South Wales	29
+Placid Hills	-2756	15223	Queensland	27
+Plainland	-2757	15242	Queensland	27
+Pleasure Point	-3397	15098	New South Wales	29
+Plenty	-3767	14512	Victoria	30
+Plumpton	-3375	15084	New South Wales	29
+Plumpton	-3769	14469	Victoria	30
+Plympton	-3496	13855	South Australia	26
+Plympton Park	-3498	13855	South Australia	26
+Point Clare	-3344	15133	New South Wales	29
+Point Cook	-3791	14475	Victoria	30
+Point Frederick	-3344	15134	New South Wales	29
+Point Lookout	-2743	15354	Queensland	27
+Point Lonsdale	-3828	14461	Victoria	30
+Point Piper	-3387	15125	New South Wales	29
+Point Vernon	-2526	15282	Queensland	27
+Pokolbin	-3280	15128	New South Wales	29
+Pomona	-2637	15286	Queensland	27
+Poona	-2572	15291	Queensland	27
+Pontville	-4269	14727	Tasmania	28
+Pooraka	-3482	13863	South Australia	26
+Porepunkah	-3670	14691	Victoria	30
+Pormpuraaw	-1490	14162	Queensland	27
+Port Hacking	-3407	15113	New South Wales	29
+Port Adelaide	-3485	13850	South Australia	26
+Portarlington	-3812	14466	Victoria	30
+Port Augusta	-3250	13777	South Australia	26
+Port Augusta West	-3249	13776	South Australia	26
+Port Broughton	-3360	13794	South Australia	26
+Port Campbell	-3862	14300	Victoria	30
+Port Denison	-2927	11492	Western Australia	25
+Port Douglas	-1648	14547	Queensland	27
+Port Hedland	-2031	11861	Western Australia	25
+Port Elliot	-3553	13868	South Australia	26
+Port Fairy	-3839	14224	Victoria	30
+Port Kembla	-3448	15090	New South Wales	29
+Port Kennedy	-3237	11575	Western Australia	25
+Portland	-3835	14160	Victoria	30
+Portland	-3336	14998	New South Wales	29
+Portland North	-3831	14157	Victoria	30
+Portland West	-3835	14157	Victoria	30
+Port Lincoln	-3473	13587	South Australia	26
+Port MacDonnell	-3805	14070	South Australia	26
+Port Macquarie	-3143	15291	New South Wales	29
+Port Melbourne	-3784	14494	Victoria	30
+Port Noarlunga	-3515	13847	South Australia	26
+Port Noarlunga South	-3517	13847	South Australia	26
+Port Pirie	-3319	13802	South Australia	26
+Port Pirie South	-3320	13801	South Australia	26
+Port Pirie West	-3318	13800	South Australia	26
+Port Sorell	-4117	14655	Tasmania	28
+Port Hughes	-3408	13755	South Australia	26
+Port Wakefield	-3418	13815	South Australia	26
+Port Willunga	-3526	13846	South Australia	26
+Potts Hill	-3389	15103	New South Wales	29
+Potts Point	-3387	15123	New South Wales	29
+Pottsville	-2839	15356	New South Wales	29
+Pottsville Beach	-2839	15357	New South Wales	29
+Poowong	-3834	14576	Victoria	30
+Prahran	-3785	14499	Victoria	30
+Prairiewood	-3386	15091	New South Wales	29
+Preston	-3775	14502	Victoria	30
+Preston	-2766	15199	Queensland	27
+Prestons	-3394	15087	New South Wales	29
+Primbee	-3450	15088	New South Wales	29
+Primrose Sands	-4289	14767	Tasmania	28
+Prince Henry Heights	-2755	15199	Queensland	27
+Princes Hill	-3778	14497	Victoria	30
+Proserpine	-2040	14858	Queensland	27
+Prospect	-3488	13859	South Australia	26
+Prospect	-3380	15091	New South Wales	29
+Prospect Vale	-4148	14710	Tasmania	28
+Puckapunyal	-3699	14504	Victoria	30
+Pukatja	-2628	13213	South Australia	26
+Pullenvale	-2752	15289	Queensland	27
+Punchbowl	-3393	15105	New South Wales	29
+Purga	-2766	15272	Queensland	27
+Putney	-3383	15111	New South Wales	29
+Pyalong	-3711	14485	Victoria	30
+Pymble	-3374	15114	New South Wales	29
+Pyramid Hill	-3606	14411	Victoria	30
+Pyrmont	-3387	15119	New South Wales	29
+Raby	-3402	15082	New South Wales	29
+Raceview	-2763	15278	Queensland	27
+Raglan	-3342	14967	New South Wales	29
+Railton	-4135	14642	Tasmania	28
+Railway Estate	-1928	14682	Queensland	27
+Rainbow	-3590	14200	Victoria	30
+Rainbow Beach	-2590	15309	Queensland	27
+Rainbow Flat	-3203	15248	New South Wales	29
+Razorback	-3415	15065	New South Wales	29
+Raleigh	-3044	15297	New South Wales	29
+Ramingining	-1233	13493	Northern Territory	24
+Ramsgate	-3398	15114	New South Wales	29
+Ramsgate Beach	-3399	15115	New South Wales	29
+Randwick	-3391	15125	New South Wales	29
+Ranelagh	-4301	14704	Tasmania	28
+Rangeway	-2879	11463	Western Australia	25
+Rangeville	-2758	15198	Queensland	27
+Rangewood	-1931	14664	Queensland	27
+Rankin Park	-3293	15168	New South Wales	29
+Rapid Creek	-1238	13086	Northern Territory	24
+Rasmussen	-1935	14672	Queensland	27
+Rathmines	-3304	15158	New South Wales	29
+Ravenhall	-3777	14475	Victoria	30
+Ravenshoe	-1761	14548	Queensland	27
+Ravensthorpe	-3358	12005	Western Australia	25
+Ravenswood	-3170	14784	New South Wales	29
+Ravenswood	-4142	14718	Tasmania	28
+Ravenswood	-3258	11583	Western Australia	25
+Raworth	-3273	15162	New South Wales	29
+Raymond Terrace	-3276	15175	New South Wales	29
+Redan	-3758	14384	Victoria	30
+Redbank	-2760	15287	Queensland	27
+Redbank Plains	-2765	15286	Queensland	27
+Redcliffe	-3194	11595	Western Australia	25
+Red Cliffs	-3431	14219	Victoria	30
+Red Head	-3206	15254	New South Wales	29
+Redhead	-3301	15171	New South Wales	29
+Redfern	-3389	15120	New South Wales	29
+Red Hill	-3835	14502	Victoria	30
+Red Hill	-2032	14850	Queensland	27
+Red Hill	-2745	15300	Queensland	27
+Red Hill	-3533	14912	Australian Capital Territory	29
+Red Hill South	-3838	14503	Victoria	30
+Redland Bay	-2761	15330	Queensland	27
+Redlynch	-1693	14570	Queensland	27
+Redridge	-2517	15236	Queensland	27
+Red Rock	-2998	15323	New South Wales	29
+Redwood Park	-3481	13871	South Australia	26
+Reedy Creek	-2811	15340	Queensland	27
+Regency Downs	-2753	15244	Queensland	27
+Regents Park	-3388	15102	New South Wales	29
+Regents Park	-2768	15304	Queensland	27
+Regentville	-3378	15067	New South Wales	29
+Reid	-3529	14914	Australian Capital Territory	29
+Renmark	-3418	14075	South Australia	26
+Renmark North	-3413	14071	South Australia	26
+Renmark West	-3417	14071	South Australia	26
+Renown Park	-3489	13858	South Australia	26
+Renwick	-3445	15047	New South Wales	29
+Repton	-3044	15304	New South Wales	29
+Research	-3770	14518	Victoria	30
+Reservoir	-3772	14500	Victoria	30
+Reesville	-2676	15279	Queensland	27
+Revesby	-3395	15102	New South Wales	29
+Revesby Heights	-3397	15102	New South Wales	29
+Reynella	-3509	13853	South Australia	26
+Reynella East	-3509	13856	South Australia	26
+Richardson	-3543	14911	Australian Capital Territory	29
+Richlands	-2760	15295	Queensland	27
+Richmond	-4274	14744	Tasmania	28
+Richmond	-3782	14500	Victoria	30
+Richmond	-3360	15075	New South Wales	29
+Richmond	-2073	14314	Queensland	27
+Richmond	-3494	13856	South Australia	26
+Ridgehaven	-3482	13870	South Australia	26
+Ridgewood	-3166	11572	Western Australia	25
+Ridgley	-4115	14583	Tasmania	28
+Ridleyton	-3489	13857	South Australia	26
+Ringwood	-3782	14523	Victoria	30
+Ringwood East	-3782	14525	Victoria	30
+Ringwood North	-3780	14523	Victoria	30
+Rippleside	-3813	14435	Victoria	30
+Ripley	-2772	15283	Queensland	27
+Ripponlea	-3788	14500	Victoria	30
+Risdon Park	-3320	13799	South Australia	26
+Risdon Park South	-3321	13799	South Australia	26
+Risdon Vale	-4281	14736	Tasmania	28
+River Heads	-2542	15291	Queensland	27
+Riverglades	-3510	13930	South Australia	26
+Riverhills	-2756	15291	Queensland	27
+Riverside	-4142	14705	Tasmania	28
+Riverstone	-3368	15087	New South Wales	29
+Riverton	-3416	13875	South Australia	26
+Riverton	-3203	11590	Western Australia	25
+Rivervale	-3196	11591	Western Australia	25
+Riverview	-2760	15285	Queensland	27
+Riverview	-3382	15116	New South Wales	29
+Riverwood	-3395	15105	New South Wales	29
+Rivett	-3535	14904	Australian Capital Territory	29
+Robe	-3716	13976	South Australia	26
+Robertson	-3459	15059	New South Wales	29
+Robertson	-2757	15306	Queensland	27
+Robina	-2807	15339	Queensland	27
+Robin Hill	-3342	14953	New South Wales	29
+Robinson	-3503	11783	Western Australia	25
+Robinvale	-3458	14277	Victoria	30
+Rochedale	-2757	15313	Queensland	27
+Rochedale South	-2760	15312	Queensland	27
+Rocherlea	-4138	14716	Tasmania	28
+Rochester	-3636	14470	Victoria	30
+Rockhampton	-2338	15051	Queensland	27
+Rockbank	-3773	14467	Victoria	30
+Rockdale	-3395	15113	New South Wales	29
+Rockingham	-3228	11573	Western Australia	25
+Rockingham city centre	-3228	11574	Western Australia	25
+Rocklea	-2754	15300	Queensland	27
+Rockville	-2754	15194	Queensland	27
+Rhodes	-3383	15109	New South Wales	29
+Rodd Point	-3387	15114	New South Wales	29
+Roebourne	-2077	11715	Western Australia	25
+Roebuck	-1817	12250	Western Australia	25
+Roelands	-3328	11582	Western Australia	25
+Rozelle	-3386	15117	New South Wales	29
+Rokeby	-4290	14745	Tasmania	28
+Roxburgh Park	-3763	14493	Victoria	30
+Roxby Downs	-3056	13690	South Australia	26
+Roleystone	-3211	11607	Western Australia	25
+Roma	-2657	14879	Queensland	27
+Romaine	-4110	14589	Tasmania	28
+Romsey	-3735	14474	Victoria	30
+Ropes Crossing	-3373	15079	New South Wales	29
+Ross	-2374	13390	Northern Territory	24
+Rosanna	-3774	14507	Victoria	30
+Ross Creek	-3765	14375	Victoria	30
+Rose Bay	-3387	15127	New South Wales	29
+Rosebery	-4178	14554	Tasmania	28
+Rosebery	-1251	13099	Northern Territory	24
+Rosebud	-3836	14491	Victoria	30
+Rosebud West	-3836	14488	Victoria	30
+Rosedale	-3815	14679	Victoria	30
+Rosehill	-3382	15102	New South Wales	29
+Roselands	-3393	15107	New South Wales	29
+Rosemeadow	-3410	15079	New South Wales	29
+Rosemount	-2663	15300	Queensland	27
+Rosenthal Heights	-2824	15201	Queensland	27
+Rose Park	-3493	13863	South Australia	26
+Rosetta	-4282	14725	Tasmania	28
+Rosewater	-3485	13852	South Australia	26
+Roseville	-3378	15118	New South Wales	29
+Roseville Chase	-3378	15120	New South Wales	29
+Rosewood	-2763	15259	Queensland	27
+Roseworthy	-3453	13875	South Australia	26
+Rosslea	-1930	14680	Queensland	27
+Rosslyn	-2317	15078	Queensland	27
+Rosslyn Park	-3492	13868	South Australia	26
+Rossmore	-3394	15077	New South Wales	29
+Rossmoyne	-3204	11587	Western Australia	25
+Rosny	-4287	14736	Tasmania	28
+Rostrevor	-3489	13869	South Australia	26
+Rottnest Island	-3200	11554	Western Australia	25
+Rothwell	-2721	15305	Queensland	27
+Rooty Hill	-3377	15083	New South Wales	29
+Rouse Hill	-3368	15092	New South Wales	29
+Rowes Bay	-1924	14679	Queensland	27
+Rowville	-3793	14523	Victoria	30
+Royalla	-3552	14915	New South Wales	29
+Royal Park	-3487	13851	South Australia	26
+Royston Park	-3490	13863	South Australia	26
+Rubyvale	-2342	14770	Queensland	27
+Runaway Bay	-2791	15340	Queensland	27
+Runcorn	-2760	15308	Queensland	27
+Rupanyup	-3663	14263	Victoria	30
+Rural View	-2106	14916	Queensland	27
+Rushcutters Bay	-3387	15123	New South Wales	29
+Ruse	-3407	15084	New South Wales	29
+Russell Lea	-3386	15114	New South Wales	29
+Russell Island	-2765	15338	Queensland	27
+Russell Vale	-3436	15089	New South Wales	29
+Rushworth	-3659	14502	Victoria	30
+Rutherford	-3272	15153	New South Wales	29
+Rutherglen	-3605	14646	Victoria	30
+Rydalmere	-3381	15104	New South Wales	29
+Ryde	-3382	15111	New South Wales	29
+Rye	-3839	14481	Victoria	30
+Rhyll	-3846	14530	Victoria	30
+Rylstone	-3280	14997	New South Wales	29
+Sadadeen	-2370	13390	Northern Territory	24
+Shadforth	-3496	11727	Western Australia	25
+Sadleir	-3392	15089	New South Wales	29
+Sadliers Crossing	-2761	15275	Queensland	27
+Safety Bay	-3230	11574	Western Australia	25
+Safety Beach	-3832	14500	Victoria	30
+Shailer Park	-2765	15318	Queensland	27
+Sailors Gully	-3671	14424	Victoria	30
+Saint Albans	-3773	14480	Victoria	30
+Saint Andrews	-3760	14527	Victoria	30
+Saint Andrews Beach	-3841	14482	Victoria	30
+Saint Helena	-3770	14513	Victoria	30
+Saint Ives	-3373	15116	New South Wales	29
+Saint Kilda	-3787	14498	Victoria	30
+Saint Leonards	-4146	14720	Tasmania	28
+Saint Leonards	-3817	14472	Victoria	30
+Saint Marys	-4158	14819	Tasmania	28
+Saint Peters	-3392	15118	New South Wales	29
+Salamander Bay	-3272	15208	New South Wales	29
+Sale	-3811	14707	Victoria	30
+Salisbury	-3477	13863	South Australia	26
+Salisbury	-2755	15303	Queensland	27
+Salisbury Downs	-3477	13862	South Australia	26
+Salisbury East	-3479	13865	South Australia	26
+Salisbury Heights	-3476	13868	South Australia	26
+Salisbury North	-3475	13862	South Australia	26
+Salisbury Park	-3476	13867	South Australia	26
+Salisbury Plain	-3477	13866	South Australia	26
+Salt Ash	-3278	15192	New South Wales	29
+Salter Point	-3202	11587	Western Australia	25
+Shalvey	-3373	15081	New South Wales	29
+Samford	-2737	15289	Queensland	27
+Samford Valley	-2737	15287	Queensland	27
+Samson	-3207	11580	Western Australia	25
+Samson Vale	-2727	15285	Queensland	27
+Sancrox	-3143	15280	New South Wales	29
+Sanctuary Point	-3510	15063	New South Wales	29
+Sandford	-4293	14750	Tasmania	28
+Sandgate	-2732	15307	Queensland	27
+Sandover	-2196	13551	Northern Territory	24
+Sandringham	-3795	14501	Victoria	30
+Sandringham	-3399	15114	New South Wales	29
+Sandstone Point	-2708	15313	Queensland	27
+Sandhurst	-3808	14521	Victoria	30
+Sandy Bay	-4289	14732	Tasmania	28
+Sandy Beach	-3015	15319	New South Wales	29
+Sandy Creek	-2685	15264	Queensland	27
+San Remo	-3853	14538	Victoria	30
+San Remo	-3321	15152	New South Wales	29
+San Remo	-3249	11574	Western Australia	25
+Sans Souci	-3399	15113	New South Wales	29
+Santa Teresa	-2413	13437	Northern Territory	24
+Sapphire	-2346	14772	Queensland	27
+Sapphire Beach	-3023	15314	New South Wales	29
+Saratoga	-3348	15135	New South Wales	29
+Sarina	-2142	14922	Queensland	27
+Sarina Beach	-2139	14931	Queensland	27
+Sharon	-2488	15227	Queensland	27
+Sarsfield	-3775	14772	Victoria	30
+Sassafras	-3787	14535	Victoria	30
+Shaw	-1926	14670	Queensland	27
+Sawtell	-3036	15310	New South Wales	29
+Sawyers Valley	-3190	11620	Western Australia	25
+Scamander	-4146	14826	Tasmania	28
+Scarborough	-3190	11576	Western Australia	25
+Scarborough	-2720	15311	Queensland	27
+Scarness	-2528	15286	Queensland	27
+Scarsdale	-3768	14367	Victoria	30
+Schofields	-3372	15087	New South Wales	29
+Scone	-3205	15087	New South Wales	29
+Scoresby	-3790	14523	Victoria	30
+Scotland Island	-3364	15129	New South Wales	29
+Scottsdale	-4116	14752	Tasmania	28
+Scotts Head	-3075	15300	New South Wales	29
+Scullin	-3523	14904	Australian Capital Territory	29
+Seabrook	-3788	14476	Victoria	30
+Seacliff	-3503	13852	South Australia	26
+Seacliff Park	-3503	13853	South Australia	26
+Seacombe Gardens	-3502	13855	South Australia	26
+Seacombe Heights	-3503	13855	South Australia	26
+Seaford	-3519	13848	South Australia	26
+Seaford	-3810	14513	Victoria	30
+Seaford Meadows	-3517	13849	South Australia	26
+Seaford Rise	-3519	13848	South Australia	26
+Seaforth	-2090	14897	Queensland	27
+Seaforth	-3380	15124	New South Wales	29
+Seaham	-3266	15173	New South Wales	29
+Seaholme	-3786	14485	Victoria	30
+Sea Lake	-3550	14285	Victoria	30
+Shearwater	-4116	14653	Tasmania	28
+Seaton	-3490	13852	South Australia	26
+Seaview Downs	-3504	13854	South Australia	26
+Sebastopol	-3759	14384	Victoria	30
+Secret Harbour	-3241	11576	Western Australia	25
+Sedgwick	-3688	14432	Victoria	30
+Seddon	-3781	14489	Victoria	30
+Sheffield	-4140	14634	Tasmania	28
+Sefton	-3389	15101	New South Wales	29
+Sefton Park	-3487	13860	South Australia	26
+Sheidow Park	-3508	13853	South Australia	26
+Selby	-3792	14538	Victoria	30
+Shell Cove	-3459	15086	New South Wales	29
+Sheldon	-2758	15320	Queensland	27
+Shelley	-3203	11589	Western Australia	25
+Shellharbour	-3458	15087	New South Wales	29
+Sellicks Beach	-3534	13845	South Australia	26
+Shelly Beach	-2680	15315	Queensland	27
+Shelly Beach	-3337	15149	New South Wales	29
+Semaphore	-3484	13848	South Australia	26
+Semaphore Park	-3485	13848	South Australia	26
+Semaphore South	-3485	13848	South Australia	26
+Shenton Park	-3196	11580	Western Australia	25
+Shepparton	-3638	14540	Victoria	30
+Shepparton East	-3640	14548	Victoria	30
+Serpentine	-3236	11598	Western Australia	25
+Seven Hills	-3378	15093	New South Wales	29
+Seven Hills	-2748	15307	Queensland	27
+Seven Mile Beach	-4286	14751	Tasmania	28
+Seventeen Mile Rocks	-2755	15296	Queensland	27
+Seville	-3780	14549	Victoria	30
+Seville East	-3777	14550	Victoria	30
+Seville Grove	-3214	11599	Western Australia	25
+Seymour	-3703	14514	Victoria	30
+Silkstone	-2762	15279	Queensland	27
+Silvan	-3782	14542	Victoria	30
+Silverdale	-3392	15061	New South Wales	29
+Silver Sands	-3251	11574	Western Australia	25
+Silverwater	-3383	15105	New South Wales	29
+Simpson	-3850	14325	Victoria	30
+Sinagra	-3174	11581	Western Australia	25
+Sinnamon Park	-2754	15295	Queensland	27
+Sinclair	-3386	12187	Western Australia	25
+Singleton	-3257	15117	New South Wales	29
+Singleton	-3244	11576	Western Australia	25
+Singleton Heights	-3254	15116	New South Wales	29
+Sippy Downs	-2672	15305	Queensland	27
+Skennars Head	-2883	15360	New South Wales	29
+Skipton	-3769	14336	Victoria	30
+Skye	-3811	14522	Victoria	30
+Slacks Creek	-2765	15315	Queensland	27
+Slade Point	-2108	14922	Queensland	27
+Smithfield	-3468	13868	South Australia	26
+Smithfield	-3385	15093	New South Wales	29
+Smithfield Plains	-3468	13868	South Australia	26
+Smithton	-4085	14512	Tasmania	28
+Smithtown	-3101	15295	New South Wales	29
+Smiths Lake	-3238	15250	New South Wales	29
+Smoky Bay	-3238	13393	South Australia	26
+Smythes Creek	-3760	14378	Victoria	30
+Smythesdale	-3764	14369	Victoria	30
+Snake Valley	-3761	14359	Victoria	30
+Snug	-4307	14725	Tasmania	28
+Shoal Bay	-3272	15217	New South Wales	29
+Shoalhaven Heads	-3485	15075	New South Wales	29
+Shoal Point	-2100	14915	Queensland	27
+Shoalwater	-3229	11571	Western Australia	25
+Soldiers Hill	-3755	14386	Victoria	30
+Soldiers Hill	-2071	13949	Queensland	27
+Soldiers Point	-3271	15207	New South Wales	29
+Solomontown	-3319	13802	South Australia	26
+Somers	-3838	14516	Victoria	30
+Somersby	-3337	15128	New South Wales	29
+Somerset	-4104	14583	Tasmania	28
+Somerton Park	-3500	13852	South Australia	26
+Somerville	-3822	14517	Victoria	30
+Somerville	-3077	12145	Western Australia	25
+Shoreham	-3843	14505	Victoria	30
+Sorell	-4278	14756	Tasmania	28
+Sorrento	-3834	14474	Victoria	30
+Sorrento	-3183	11575	Western Australia	25
+Shorewell Park	-4107	14588	Tasmania	28
+Shorncliffe	-2733	15308	Queensland	27
+Shortland	-3288	15169	New South Wales	29
+South Albury	-3609	14691	New South Wales	29
+South Tamworth	-3111	15092	New South Wales	29
+South Arm	-4303	14742	Tasmania	28
+Southbank	-3782	14496	Victoria	30
+South Bathurst	-3344	14957	New South Wales	29
+South Bingera	-2497	15222	Queensland	27
+South Bowenfels	-3352	15012	New South Wales	29
+South Brighton	-3503	13853	South Australia	26
+South Brisbane	-2748	15302	Queensland	27
+Southbrook	-2768	15172	Queensland	27
+South Bunbury	-3335	11563	Western Australia	25
+South Carnarvon	-2489	11366	Western Australia	25
+South Coogee	-3393	15126	New South Wales	29
+Southern Cross	-3123	11932	Western Australia	25
+Southern Cross	-2003	14618	Queensland	27
+Southern River	-3211	11596	Western Australia	25
+South Fremantle	-3207	11575	Western Australia	25
+South Geelong	-3816	14436	Victoria	30
+South Gladstone	-2386	15127	Queensland	27
+South Golden Beach	-2850	15355	New South Wales	29
+South Grafton	-2971	15293	New South Wales	29
+South Granville	-3386	15101	New South Wales	29
+South Guildford	-3191	11597	Western Australia	25
+South Gundagai	-3508	14810	New South Wales	29
+South Hedland	-2041	11860	Western Australia	25
+South Hobart	-4289	14731	Tasmania	28
+South Hurstville	-3398	15111	New South Wales	29
+South Innisfail	-1754	14603	Queensland	27
+South Kalgoorlie	-3077	12147	Western Australia	25
+South Kempsey	-3112	15283	New South Wales	29
+South Kingsville	-3783	14487	Victoria	30
+South Kolan	-2493	15217	Queensland	27
+South Lake	-3211	11584	Western Australia	25
+South Launceston	-4146	14715	Tasmania	28
+South Lismore	-2882	15326	New South Wales	29
+South Mackay	-2116	14918	Queensland	27
+South Maclean	-2779	15302	Queensland	27
+South Maroota	-3350	15096	New South Wales	29
+South Melbourne	-3783	14497	Victoria	30
+South Mission Beach	-1795	14608	Queensland	27
+South Morang	-3765	14510	Victoria	30
+South Murwillumbah	-2834	15340	New South Wales	29
+South Nanango	-2675	15197	Queensland	27
+South Nowra	-3490	15060	New South Wales	29
+South Townsville	-1927	14683	Queensland	27
+South Toowoomba	-2757	15195	Queensland	27
+South Penrith	-3377	15069	New South Wales	29
+South Perth	-3198	11587	Western Australia	25
+South Plympton	-3498	13856	South Australia	26
+Southport	-2797	15340	Queensland	27
+South Ripley	-2772	15282	Queensland	27
+Southside	-2621	15265	Queensland	27
+South Spreyton	-4126	14635	Tasmania	28
+South Turramurra	-3375	15111	New South Wales	29
+South Wentworthville	-3382	15096	New South Wales	29
+South West Rocks	-3089	15304	New South Wales	29
+South Wharf	-3783	14495	Victoria	30
+South Windsor	-3362	15080	New South Wales	29
+South Yarra	-3784	14499	Victoria	30
+South Yunderup	-3259	11578	Western Australia	25
+Spalding	-2874	11464	Western Australia	25
+Spearwood	-3211	11578	Western Australia	25
+Spence	-3520	14906	Australian Capital Territory	29
+Spencer Park	-3501	11790	Western Australia	25
+Speers Point	-3296	15163	New South Wales	29
+Speewah	-1689	14561	Queensland	27
+Spotswood	-3783	14489	Victoria	30
+Spreyton	-4124	14635	Tasmania	28
+Springbrook	-2819	15326	Queensland	27
+Spring Creek	-2745	15233	Queensland	27
+Springdale Heights	-3603	14695	New South Wales	29
+Spring Farm	-3407	15071	New South Wales	29
+Springfield	-3498	13863	South Australia	26
+Springfield	-2765	15292	Queensland	27
+Springfield Lakes	-2767	15292	Queensland	27
+Spring Hill	-2746	15302	Queensland	27
+Springsure	-2411	14809	Queensland	27
+Springton	-3471	13909	South Australia	26
+Springvale	-3795	14515	Victoria	30
+Springvale	-3517	14733	New South Wales	29
+Springvale South	-3797	14515	Victoria	30
+Springwood	-3370	15055	New South Wales	29
+Springwood	-2761	15313	Queensland	27
+Stafford	-2741	15301	Queensland	27
+Stafford Heights	-2739	15301	Queensland	27
+St Agnes	-3483	13871	South Australia	26
+St Albans	-3774	14480	Victoria	30
+St Albans Park	-3819	14439	Victoria	30
+St Andrews	-3402	15083	New South Wales	29
+Stanford Merthyr	-3282	15149	New South Wales	29
+Stanhope	-3645	14498	Victoria	30
+Stanhope Gardens	-3372	15093	New South Wales	29
+Stanley	-4076	14530	Tasmania	28
+Stanmore	-3389	15116	New South Wales	29
+Stansbury	-3491	13780	South Australia	26
+Stanthorpe	-2865	15193	Queensland	27
+Stanwell Park	-3423	15099	New South Wales	29
+Stanwell Tops	-3422	15098	New South Wales	29
+Stawell	-3706	14278	Victoria	30
+St Clair	-3380	15078	New South Wales	29
+St Clair	-3487	13854	South Australia	26
+Steiglitz	-2775	15335	Queensland	27
+St Helena	-3769	14512	Victoria	30
+St Helens	-4132	14824	Tasmania	28
+St Helens Park	-3410	15081	New South Wales	29
+Stepney	-3491	13863	South Australia	26
+St George	-2795	14861	Queensland	27
+St George Ranges	-1898	12501	Western Australia	25
+St Georges	-3495	13865	South Australia	26
+St. Georges Basin	-3509	15060	New South Wales	29
+Stieglitz	-4132	14831	Tasmania	28
+Stirling	-3500	13872	South Australia	26
+Stirling	-3188	11581	Western Australia	25
+Stirling	-3535	14905	Australian Capital Territory	29
+Stirling North	-3248	13784	South Australia	26
+St Ives Chase	-3370	15116	New South Wales	29
+St James	-3200	11591	Western Australia	25
+St Johns Park	-3388	15090	New South Wales	29
+St Kilda East	-3787	14500	Victoria	30
+St Kilda West	-3786	14497	Victoria	30
+St Leonards	-3382	15120	New South Wales	29
+St Marys	-3500	13858	South Australia	26
+St Morris	-3491	13865	South Australia	26
+Stockleigh	-2777	15307	Queensland	27
+Stockton	-3291	15178	New South Wales	29
+Stokers Siding	-2841	15341	New South Wales	29
+Stoneville	-3188	11617	Western Australia	25
+Stonyfell	-3493	13868	South Australia	26
+Stony Rise	-4120	14633	Tasmania	28
+St Peters	-3490	13862	South Australia	26
+Strahan	-4215	14533	Tasmania	28
+Strathalbyn	-3526	13889	South Australia	26
+Strathalbyn	-2875	11465	Western Australia	25
+Stratham	-3346	11559	Western Australia	25
+Strathdale	-3677	14432	Victoria	30
+Strathdickie	-2033	14862	Queensland	27
+Strathfield	-3388	15108	New South Wales	29
+Strathfieldsaye	-3681	14435	Victoria	30
+Strathfield South	-3389	15108	New South Wales	29
+Stratford	-3796	14708	Victoria	30
+Strathmerton	-3593	14548	Victoria	30
+Strathmore	-3774	14492	Victoria	30
+Strathmore Heights	-3771	14490	Victoria	30
+Stratton	-3187	11604	Western Australia	25
+Strathpine	-2730	15299	Queensland	27
+Streaky Bay	-3280	13421	South Australia	26
+Stretton	-2762	15307	Queensland	27
+Stroud	-3240	15197	New South Wales	29
+Stuart	-1935	14684	Queensland	27
+Stuart Park	-1245	13084	Northern Territory	24
+Stuarts Point	-3082	15299	New South Wales	29
+St Huberts Island	-3350	15135	New South Wales	29
+Sturt	-3502	13855	South Australia	26
+Subiaco	-3195	11583	Western Australia	25
+Success	-3214	11585	Western Australia	25
+Suffolk Park	-2869	15361	New South Wales	29
+Sulphur Creek	-4109	14602	Tasmania	28
+Summer Hill	-3389	15114	New South Wales	29
+Summerhill	-4147	14713	Tasmania	28
+Summerland Point	-3314	15157	New South Wales	29
+Summerholm	-2762	15245	Queensland	27
+Summertown	-3496	13873	South Australia	26
+Sumner	-2757	15293	Queensland	27
+Sunbury	-3758	14473	Victoria	30
+Sunrise Beach	-2642	15310	Queensland	27
+Sunset	-2071	13951	Queensland	27
+Sunset Beach	-2872	11462	Western Australia	25
+Sunshine	-3778	14483	Victoria	30
+Sunshine Acres	-2536	15279	Queensland	27
+Sunshine Bay	-3575	15021	New South Wales	29
+Sunshine Beach	-2641	15311	Queensland	27
+Sunshine Coast	-2666	15308	Queensland	27
+Sunshine North	-3777	14483	Victoria	30
+Sunshine West	-3779	14482	Victoria	30
+Sun Valley	-2388	15126	Queensland	27
+Sunnybank	-2758	15306	Queensland	27
+Sunnybank Hills	-2761	15305	Queensland	27
+Surrey Downs	-3480	13871	South Australia	26
+Surrey Hills	-3782	14510	Victoria	30
+Surfers Paradise	-2800	15343	Queensland	27
+Surfside	-3570	15020	New South Wales	29
+Surry Hills	-3388	15121	New South Wales	29
+Sussex Inlet	-3516	15059	New South Wales	29
+Sutherland	-3403	15106	New South Wales	29
+Sutton	-3517	14925	New South Wales	29
+Sutton Town	-3780	14078	South Australia	26
+Swanbourne	-3197	11577	Western Australia	25
+Swan Hill	-3534	14355	Victoria	30
+Swan Reach	-3783	14787	Victoria	30
+Swansea	-4212	14807	Tasmania	28
+Swansea	-3309	15164	New South Wales	29
+Swansea Heads	-3310	15166	New South Wales	29
+Swan View	-3188	11605	Western Australia	25
+Svensson Heights	-2489	15233	Queensland	27
+Sydenham	-3770	14477	Victoria	30
+Sydenham	-3392	15117	New South Wales	29
+Sydney	-3387	15121	New South Wales	29
+Sydney Central Business District	-3386	15121	New South Wales	29
+Sydney Olympic Park	-3385	15107	New South Wales	29
+Sylvania	-3401	15110	New South Wales	29
+Sylvania Waters	-3402	15111	New South Wales	29
+Symonston	-3535	14916	Australian Capital Territory	29
+Thabeban	-2490	15235	Queensland	27
+Taabinga	-2658	15183	Queensland	27
+Table Top	-3597	14700	New South Wales	29
+Tacoma	-3329	15146	New South Wales	29
+Thagoona	-2763	15263	Queensland	27
+Tahmoor	-3422	15059	New South Wales	29
+Taigum	-2734	15304	Queensland	27
+Tailem Bend	-3525	13946	South Australia	26
+Takura	-2532	15270	Queensland	27
+Tallai	-2806	15333	Queensland	27
+Tallangatta	-3622	14718	Victoria	30
+Tallarook	-3709	14510	Victoria	30
+Tallebudgera	-2815	15343	Queensland	27
+Tallebudgera Valley	-2819	15335	Queensland	27
+Tallong	-3472	15008	New South Wales	29
+Tallwoods Village	-3206	15251	New South Wales	29
+Tallygaroopna	-3625	14543	Victoria	30
+Tamarama	-3390	15127	New South Wales	29
+Tamaree	-2613	15266	Queensland	27
+Tamborine	-2788	15313	Queensland	27
+Tamborine Mountain	-2797	15320	Queensland	27
+Tamworth	-3109	15093	New South Wales	29
+Tanah Merah	-2767	15317	Queensland	27
+Tanami	-1998	12972	Northern Territory	24
+Tanawha	-2672	15303	Queensland	27
+Tanby	-2323	15075	Queensland	27
+Tangambalanga	-3625	14703	Victoria	30
+Thangool	-2449	15057	Queensland	27
+Tanilba Bay	-3275	15200	New South Wales	29
+Tanjil South	-3812	14625	Victoria	30
+Tannum Sands	-2395	15137	Queensland	27
+Tanunda	-3452	13896	South Australia	26
+Taperoo	-3480	13850	South Australia	26
+Tapping	-3172	11580	Western Australia	25
+Tapitallee	-3483	15054	New South Wales	29
+Tara	-2728	15046	Queensland	27
+Tarragindi	-2753	15305	Queensland	27
+Taranganba	-2314	15075	Queensland	27
+Tarrawanna	-3438	15089	New South Wales	29
+Tharbogang	-3427	14599	New South Wales	29
+Tarcoola Beach	-2881	11462	Western Australia	25
+Taree	-3191	15245	New South Wales	29
+Taren Point	-3402	15112	New South Wales	29
+Taringa	-2749	15298	Queensland	27
+Tarneit	-3784	14466	Victoria	30
+Tarro	-3280	15167	New South Wales	29
+Taroom	-2564	14980	Queensland	27
+Taroomball	-2317	15074	Queensland	27
+Taroona	-4295	14735	Tasmania	28
+Tascott	-3345	15131	New South Wales	29
+Tatton	-3516	14736	New South Wales	29
+Tathra	-3673	14998	New South Wales	29
+Tatura	-3644	14523	Victoria	30
+Tawonga	-3669	14714	Victoria	30
+Taylors Hill	-3771	14475	Victoria	30
+Taylors Lakes	-3770	14479	Victoria	30
+Tea Gardens	-3266	15215	New South Wales	29
+Tea Tree Gully	-3482	13873	South Australia	26
+Thebarton	-3492	13857	South Australia	26
+The Basin	-3785	14532	Victoria	30
+The Caves	-2318	15047	Queensland	27
+Tecoma	-3790	14534	Victoria	30
+The Dawn	-2624	15268	Queensland	27
+The Gap	-2744	15294	Queensland	27
+The Gap	-2371	13387	Northern Territory	24
+The Gardens	-1245	13084	Northern Territory	24
+The Gemfields	-2353	14780	Queensland	27
+The Hill	-3293	15178	New South Wales	29
+The Junction	-3294	15176	New South Wales	29
+Telarah	-3273	15153	New South Wales	29
+The Leap	-2108	14902	Queensland	27
+Telegraph Point	-3132	15280	New South Wales	29
+Telfer	-2121	12326	Western Australia	25
+Telina	-2389	15125	Queensland	27
+Telopea	-3379	15104	New South Wales	29
+Temora	-3445	14754	New South Wales	29
+Tempe	-3392	15116	New South Wales	29
+Templestowe	-3775	14515	Victoria	30
+Templestowe Lower	-3777	14512	Victoria	30
+Tenambit	-3274	15161	New South Wales	29
+Tennant Creek	-1965	13419	Northern Territory	24
+The Narrows	-1243	13086	Northern Territory	24
+Teneriffe	-2746	15305	Queensland	27
+Tenterfield	-2905	15202	New South Wales	29
+The Entrance	-3334	15150	New South Wales	29
+The Entrance North	-3334	15150	New South Wales	29
+Tennyson	-2753	15300	Queensland	27
+Tennyson	-3489	13849	South Australia	26
+Tennyson Point	-3383	15112	New South Wales	29
+The Oaks	-3408	15057	New South Wales	29
+Theodore	-2495	15007	Queensland	27
+Theodore	-3545	14912	Australian Capital Territory	29
+The Palms	-2620	15259	Queensland	27
+The Patch	-3789	14540	Victoria	30
+The Ponds	-3370	15091	New South Wales	29
+Teralba	-3297	15160	New South Wales	29
+Terang	-3824	14292	Victoria	30
+The Range	-2339	15050	Queensland	27
+Terranora	-2824	15350	New South Wales	29
+Theresa Park	-3401	15063	New South Wales	29
+Terrigal	-3345	15145	New South Wales	29
+Teringie	-3491	13870	South Australia	26
+The Rock	-3527	14711	New South Wales	29
+The Rocks	-3386	15121	New South Wales	29
+Terry Hills	-3368	15123	New South Wales	29
+Teesdale	-3803	14405	Victoria	30
+Tewantin	-2639	15303	Queensland	27
+Thevenard	-3215	13365	South Australia	26
+The Vines	-3175	11600	Western Australia	25
+Tiaro	-2573	15258	Queensland	27
+Tieri	-2304	14834	Queensland	27
+Tighes Hill	-3291	15175	New South Wales	29
+Timboon	-3848	14298	Victoria	30
+Tinana	-2555	15267	Queensland	27
+Tinana South	-2559	15267	Queensland	27
+Tinbeerwah	-2640	15298	Queensland	27
+Tin Can Bay	-2592	15300	Queensland	27
+Tindal	-1453	13238	Northern Territory	24
+Tingha	-2996	15121	New South Wales	29
+Tingalpa	-2747	15313	Queensland	27
+Tingira Heights	-3300	15167	New South Wales	29
+Tinonee	-3194	15241	New South Wales	29
+Tintenbar	-2880	15352	New South Wales	29
+Tintinara	-3589	14006	South Australia	26
+Thirlmere	-3420	15057	New South Wales	29
+Thirroul	-3432	15092	New South Wales	29
+Tiwi	-1236	13088	Northern Territory	24
+Tivoli	-2759	15277	Queensland	27
+Tocumwal	-3581	14557	New South Wales	29
+Toodyay	-3155	11647	Western Australia	25
+Toogoolawah	-2709	15238	Queensland	27
+Toogoom	-2526	15269	Queensland	27
+Toll	-2005	14625	Queensland	27
+Toolamba	-3650	14535	Victoria	30
+Tolland	-3515	14735	New South Wales	29
+Toolern Vale	-3760	14460	Victoria	30
+Tolga	-1719	14548	Queensland	27
+Tolmans Hill	-4291	14731	Tasmania	28
+Toolooa	-2389	15127	Queensland	27
+Tomakin	-3582	15019	New South Wales	29
+Thomastown	-3768	14502	Victoria	30
+Tomerong	-3505	15059	New South Wales	29
+Tom Price	-2269	11779	Western Australia	25
+Thomson	-3817	14438	Victoria	30
+Toongabbie	-3805	14662	Victoria	30
+Toongabbie	-3378	15095	New South Wales	29
+Toongabbie West	-3378	15093	New South Wales	29
+Tongala	-3625	14496	Victoria	30
+Top Camp	-2764	15194	Queensland	27
+Toora	-3866	14633	Victoria	30
+Tooradin	-3821	14538	Victoria	30
+Toorak	-3784	14501	Victoria	30
+Toorak Gardens	-3493	13864	South Australia	26
+Torbanlea	-2535	15259	Queensland	27
+Toorbul	-2703	15310	Queensland	27
+Torrens	-3537	14909	Australian Capital Territory	29
+Torrens Park	-3498	13861	South Australia	26
+Torrensville	-3492	13856	South Australia	26
+Torrington	-2754	15189	Queensland	27
+Torquay	-3833	14433	Victoria	30
+Torquay	-2528	15288	Queensland	27
+Toormina	-3035	15309	New South Wales	29
+Thornbury	-3776	14501	Victoria	30
+Thorneside	-2749	15320	Queensland	27
+Thornlands	-2756	15326	Queensland	27
+Thornleigh	-3373	15108	New South Wales	29
+Thornlie	-3206	11596	Western Australia	25
+Thornton	-3278	15163	New South Wales	29
+Toronto	-3301	15159	New South Wales	29
+Tootgarook	-3838	14485	Victoria	30
+Toukley	-3326	15154	New South Wales	29
+Townsend	-2947	15322	New South Wales	29
+Townsville	-1927	14681	Queensland	27
+Townview	-2073	13950	Queensland	27
+Toowoomba	-2756	15195	Queensland	27
+Toowoon Bay	-3336	15150	New South Wales	29
+Toowong	-2748	15298	Queensland	27
+Towradgi	-3439	15090	New South Wales	29
+Trafalgar	-3821	14615	Victoria	30
+Trangie	-3203	14798	New South Wales	29
+Tranmere	-4292	14742	Tasmania	28
+Tranmere	-3491	13866	South Australia	26
+Traralgon	-3820	14654	Victoria	30
+Traralgon South	-3829	14655	Victoria	30
+Travancore	-3778	14494	Victoria	30
+Tregear	-3375	15079	New South Wales	29
+Trentham	-3739	14432	Victoria	30
+Trevallyn	-4144	14710	Tasmania	28
+Triabunna	-4251	14791	Tasmania	28
+Trigg	-3187	11576	Western Australia	25
+Trinity Beach	-1679	14570	Queensland	27
+Trinity Gardens	-3491	13864	South Australia	26
+Trinity Park	-1681	14571	Queensland	27
+Trott Park	-3508	13854	South Australia	26
+Truganina	-3782	14475	Victoria	30
+Trunding	-1263	14187	Queensland	27
+Trundle	-3292	14771	New South Wales	29
+Truro	-3441	13913	South Australia	26
+Tuart Hill	-3190	11583	Western Australia	25
+Tuggerah	-3331	15143	New South Wales	29
+Tuggeranong Administrative District	-3542	14907	Australian Capital Territory	29
+Tuggerawong	-3328	15148	New South Wales	29
+Tugun	-2815	15350	Queensland	27
+Tullamarine	-3770	14488	Victoria	30
+Tullimbar	-3458	15074	New South Wales	29
+Tully	-1793	14592	Queensland	27
+Tumbarumba	-3578	14801	New South Wales	29
+Tumbi Vmbi	-3337	15145	New South Wales	29
+Tumby Bay	-3438	13610	South Australia	26
+Tumut	-3531	14822	New South Wales	29
+Tuncurry	-3217	15250	New South Wales	29
+Tura Beach	-3686	14993	New South Wales	29
+Turramurra	-3373	15113	New South Wales	29
+Turrella	-3393	15114	New South Wales	29
+Thurgoona	-3604	14700	New South Wales	29
+Turner	-3527	14912	Australian Capital Territory	29
+Turners Beach	-4116	14623	Tasmania	28
+Tuross Head	-3605	15013	New South Wales	29
+Thursday Island	-1058	14222	Queensland	27
+Turvey Park	-3513	14736	New South Wales	29
+Tusmore	-3494	13865	South Australia	26
+Tweed Heads	-2818	15355	New South Wales	29
+Tweed Heads South	-2820	15354	New South Wales	29
+Tweed Heads West	-2819	15352	New South Wales	29
+Twin Waters	-2663	15308	Queensland	27
+Two Rocks	-3150	11559	Western Australia	25
+Two Wells	-3459	13851	South Australia	26
+Tyabb	-3825	14518	Victoria	30
+Tyalgum	-2836	15321	New South Wales	29
+Tyers	-3815	14648	Victoria	30
+Tylden	-3733	14441	Victoria	30
+Uki	-2841	15334	New South Wales	29
+Ulladulla	-3536	15047	New South Wales	29
+Ulmarra	-2963	15303	New South Wales	29
+Ultimo	-3388	15120	New South Wales	29
+Ulverstone	-4116	14618	Tasmania	28
+Umina Beach	-3352	15131	New South Wales	29
+Unanderra	-3445	15085	New South Wales	29
+Underdale	-3492	13855	South Australia	26
+Underwood	-2761	15311	Queensland	27
+Ungarie	-3364	14698	New South Wales	29
+Unley	-3495	13860	South Australia	26
+Unley Park	-3496	13861	South Australia	26
+Upper Brookfield	-2747	15287	Queensland	27
+Upper Burnie	-4107	14590	Tasmania	28
+Upper Caboolture	-2712	15288	Queensland	27
+Upper Coomera	-2788	15329	Queensland	27
+Upper Kedron	-2742	15292	Queensland	27
+Upper Lansdowne	-3171	15247	New South Wales	29
+Upper Mount Gravatt	-2756	15308	Queensland	27
+Upper Orara	-3028	15300	New South Wales	29
+Upper Sturt	-3502	13868	South Australia	26
+Upper Swan	-3177	11603	Western Australia	25
+Upwey	-3790	14533	Victoria	30
+Uraidla	-3496	13874	South Australia	26
+Uralla	-3064	15150	New South Wales	29
+Urangan	-2529	15291	Queensland	27
+Uranquinty	-3519	14725	New South Wales	29
+Urraween	-2530	15282	Queensland	27
+Urrbrae	-3497	13864	South Australia	26
+Urunga	-3050	15301	New South Wales	29
+Usher	-3338	11563	Western Australia	25
+Utakarra	-2878	11465	Western Australia	25
+Wacol	-2758	15293	Queensland	27
+Vacy	-3253	15157	New South Wales	29
+Wadalba	-3327	15146	New South Wales	29
+Wadeye	-1424	12952	Northern Territory	24
+Wagaman	-1238	13089	Northern Territory	24
+Wagga Wagga	-3513	14735	New South Wales	29
+Wagin	-3331	11734	Western Australia	25
+Waggrakine	-2872	11464	Western Australia	25
+Wahgunyah	-3601	14640	Victoria	30
+Wahroonga	-3372	15112	New South Wales	29
+Waikerie	-3418	13999	South Australia	26
+Waikiki	-3232	11575	Western Australia	25
+Waitara	-3371	15110	New South Wales	29
+Wakeley	-3387	15091	New South Wales	29
+Wakerley	-2748	15316	Queensland	27
+Valla Beach	-3059	15301	New South Wales	29
+Wallabi Point	-3200	15257	New South Wales	29
+Wallacia	-3387	15064	New South Wales	29
+Wallaga Lake	-3639	15007	New South Wales	29
+Wallalong	-3270	15165	New South Wales	29
+Wallan	-3742	14498	Victoria	30
+Wallaroo	-3394	13763	South Australia	26
+Wallaroo	-3515	14901	New South Wales	29
+Walla Walla	-3576	14690	New South Wales	29
+Walcha	-3098	15159	New South Wales	29
+Waldara	-3632	14628	Victoria	30
+Valentine	-3302	15164	New South Wales	29
+Vale Park	-3489	13863	South Australia	26
+Wallerawang	-3341	15006	New South Wales	29
+Valley Heights	-3370	15058	New South Wales	29
+Valley View	-3484	13866	South Australia	26
+Walgett	-3002	14812	New South Wales	29
+Wallington	-3823	14451	Victoria	30
+Walliston	-3200	11607	Western Australia	25
+Walkamin	-1714	14542	Queensland	27
+Walkerston	-2116	14906	Queensland	27
+Walkervale	-2488	15236	Queensland	27
+Walkley Heights	-3484	13864	South Australia	26
+Walloon	-2761	15266	Queensland	27
+Wallsend	-3290	15166	New South Wales	29
+Wamberal	-3342	15145	New South Wales	29
+Wamboin	-3525	14933	New South Wales	29
+Wamuran	-2704	15287	Queensland	27
+Wannanup	-3260	11564	Western Australia	25
+Wandal	-2337	15049	Queensland	27
+Wandana Heights	-3818	14430	Victoria	30
+Wandi	-3219	11588	Western Australia	25
+Wandina	-2882	11463	Western Australia	25
+Wandin North	-3778	14543	Victoria	30
+Wandoan	-2612	14996	Queensland	27
+Wandong	-3737	14503	Victoria	30
+Wanneroo	-3175	11580	Western Australia	25
+Wangan	-1758	14601	Queensland	27
+Wangaratta	-3636	14632	Victoria	30
+Wangi Wangi	-3307	15160	New South Wales	29
+Wanguri	-1237	13089	Northern Territory	24
+Wanniassa	-3540	14909	Australian Capital Territory	29
+Wantirna	-3785	14522	Victoria	30
+Wantirna South	-3788	14522	Victoria	30
+Warabrook	-3289	15171	New South Wales	29
+Warracknabeal	-3625	14239	Victoria	30
+Warradale	-3500	13853	South Australia	26
+Warragamba	-3389	15060	New South Wales	29
+Warragul	-3816	14593	Victoria	30
+Waramanga	-3535	14906	Australian Capital Territory	29
+Warana	-2672	15313	Queensland	27
+Warrandyte	-3775	14523	Victoria	30
+Warrandyte South	-3776	14525	Victoria	30
+Warrane	-4286	14738	Tasmania	28
+Warranwood	-3777	14525	Victoria	30
+Waratah	-3291	15173	New South Wales	29
+Waratah West	-3290	15171	New South Wales	29
+Warrawee	-3373	15112	New South Wales	29
+Warrawong	-3448	15089	New South Wales	29
+Warburton	-2613	12658	Western Australia	25
+Warburton	-3775	14569	Victoria	30
+Wardell	-2895	15346	New South Wales	29
+Wareemba	-3386	15113	New South Wales	29
+Warren	-3170	14783	New South Wales	29
+Warrenheip	-3757	14393	Victoria	30
+Warrenup	-3498	11785	Western Australia	25
+Warialda	-2954	15058	New South Wales	29
+Warriewood	-3369	15130	New South Wales	29
+Warilla	-3455	15086	New South Wales	29
+Warrimoo	-3372	15060	New South Wales	29
+Warrnambool	-3838	14249	Victoria	30
+Warnbro	-3234	11575	Western Australia	25
+Warner	-2731	15295	Queensland	27
+Warners Bay	-3297	15165	New South Wales	29
+Warnervale	-3325	15145	New South Wales	29
+Warneet	-3822	14531	Victoria	30
+Waroona	-3284	11592	Western Australia	25
+Varsity Lakes	-2809	15341	Queensland	27
+Warwick	-2822	15203	Queensland	27
+Warwick	-3184	11581	Western Australia	25
+Warwick Farm	-3391	15094	New South Wales	29
+Vasse	-3369	11527	Western Australia	25
+Wasleys	-3447	13869	South Australia	26
+Watanobbi	-3327	15142	New South Wales	29
+Waterford	-3202	11589	Western Australia	25
+Waterford West	-2769	15313	Queensland	27
+Waterloo Corner	-3472	13858	South Australia	26
+Watermans Bay	-3185	11576	Western Australia	25
+Waterways	-3801	14513	Victoria	30
+Waterview Heights	-2970	15284	New South Wales	29
+Wattle Camp	-2646	15196	Queensland	27
+Wattleglen	-3767	14518	Victoria	30
+Wattle Grove	-3201	11600	Western Australia	25
+Wattle Grove	-3395	15094	New South Wales	29
+Wattle Park	-3493	13868	South Australia	26
+Wattle Ponds	-3252	15119	New South Wales	29
+Watson	-3524	14915	Australian Capital Territory	29
+Watsonia	-3772	14508	Victoria	30
+Watsonia North	-3770	14508	Victoria	30
+Watsons Bay	-3384	15128	New South Wales	29
+Vaucluse	-3386	15128	New South Wales	29
+Wauchope	-3146	15273	New South Wales	29
+Waurn Ponds	-3822	14428	Victoria	30
+Wavell Heights	-2739	15305	Queensland	27
+Waverley	-4144	14719	Tasmania	28
+Waverton	-3384	15120	New South Wales	29
+Wayville	-3494	13859	South Australia	26
+Wedderburn	-3642	14361	Victoria	30
+Wedderburn	-3413	15082	New South Wales	29
+Weipa	-1262	14188	Queensland	27
+Weir Views	-3773	14458	Victoria	30
+Welland	-3490	13856	South Australia	26
+Wellard	-3227	11583	Western Australia	25
+Welby	-3444	15043	New South Wales	29
+Wellesley Islands	-1663	13940	Queensland	27
+Wellington	-3256	14895	New South Wales	29
+Wellington Point	-2748	15325	Queensland	27
+Wembley	-3193	11582	Western Australia	25
+Wembley Downs	-3191	11577	Western Australia	25
+Wendouree	-3753	14383	Victoria	30
+Ventnor	-3847	14517	Victoria	30
+Wentworth	-3411	14191	New South Wales	29
+Wentworth Falls	-3371	15038	New South Wales	29
+Wentworth Point	-3383	15107	New South Wales	29
+Wentworthville	-3381	15097	New South Wales	29
+Venus Bay	-3870	14582	Victoria	30
+Werribee	-3790	14467	Victoria	30
+Werri Beach	-3474	15083	New South Wales	29
+Werribee South	-3795	14472	Victoria	30
+Verrierdale	-2648	15300	Queensland	27
+Werrington	-3376	15075	New South Wales	29
+Werrington County	-3375	15074	New South Wales	29
+Werrington Downs	-3374	15073	New South Wales	29
+Werris Creek	-3135	15065	New South Wales	29
+Vermont	-3784	14519	Victoria	30
+Vermont South	-3786	14518	Victoria	30
+Werombi	-3398	15058	New South Wales	29
+Wesburn	-3777	14563	Victoria	30
+West Albury	-3608	14689	New South Wales	29
+West Tamworth	-3110	15091	New South Wales	29
+West Arnhem	-1224	13406	Northern Territory	24
+West Haven	-3164	15278	New South Wales	29
+West Ballina	-2886	15353	New South Wales	29
+West Bathurst	-3341	14956	New South Wales	29
+West Beach	-3495	13851	South Australia	26
+West Beach	-3387	12189	Western Australia	25
+Westbourne Park	-3497	13860	South Australia	26
+Westbrook	-2762	15187	Queensland	27
+Westbury	-4153	14684	Tasmania	28
+West Busselton	-3366	11532	Western Australia	25
+Westcourt	-2680	15015	Queensland	27
+Westcourt	-1693	14575	Queensland	27
+West Croydon	-3489	13856	South Australia	26
+Westdale	-3109	15086	New South Wales	29
+West End	-2748	15301	Queensland	27
+West End	-1927	14679	Queensland	27
+West End	-2878	11458	Western Australia	25
+West Footscray	-3780	14488	Victoria	30
+West Gladstone	-2386	15125	Queensland	27
+West Gosford	-3343	15132	New South Wales	29
+West Hindmarsh	-3491	13856	South Australia	26
+West Kempsey	-3106	15283	New South Wales	29
+Westlake	-2755	15291	Queensland	27
+West Lakes	-3487	13849	South Australia	26
+West Lakes Shore	-3486	13849	South Australia	26
+West Lamington	-3075	12145	Western Australia	25
+West Launceston	-4145	14713	Tasmania	28
+West Leederville	-3194	11583	Western Australia	25
+Westleigh	-3371	15107	New South Wales	29
+West Mackay	-2115	14916	Queensland	27
+Westmead	-3380	15099	New South Wales	29
+Westmeadows	-3768	14489	Victoria	30
+West Melbourne	-3781	14495	Victoria	30
+Westminster	-3187	11584	Western Australia	25
+West Moonah	-4285	14728	Tasmania	28
+West Nowra	-3489	15058	New South Wales	29
+West Hobart	-4288	14731	Tasmania	28
+West Toodyay	-3153	11642	Western Australia	25
+West Hoxton	-3393	15083	New South Wales	29
+Weston	-3534	14906	Australian Capital Territory	29
+West Pennant Hills	-3375	15105	New South Wales	29
+West Perth	-3195	11584	Western Australia	25
+West Pymble	-3377	15113	New South Wales	29
+Westrichmond	-3494	13855	South Australia	26
+West Rockhampton	-2338	15048	Queensland	27
+West Ryde	-3381	15107	New South Wales	29
+West Stowe	-2391	15113	Queensland	27
+West Strahan	-4215	14532	Tasmania	28
+West Swan	-3185	11598	Western Australia	25
+West Ulverstone	-4115	14613	Tasmania	28
+West Wallsend	-3290	15158	New South Wales	29
+West Wodonga	-3612	14685	Victoria	30
+West Wollongong	-3442	15086	New South Wales	29
+West Woombye	-2667	15293	Queensland	27
+West Wyalong	-3392	14720	New South Wales	29
+Weetangera	-3525	14905	Australian Capital Territory	29
+Veteran	-2616	15269	Queensland	27
+Wetherill Park	-3384	15090	New South Wales	29
+Wee Waa	-3023	14944	New South Wales	29
+Whalan	-3376	15080	New South Wales	29
+Wheeler Heights	-3373	15128	New South Wales	29
+Wheelers Hill	-3790	14518	Victoria	30
+Whitebridge	-3297	15172	New South Wales	29
+White Gum Valley	-3206	11577	Western Australia	25
+White Hills	-3673	14431	Victoria	30
+White Rock	-1697	14576	Queensland	27
+Whiteside	-2726	15291	Queensland	27
+Whitfield	-1690	14573	Queensland	27
+Whittington	-3818	14439	Victoria	30
+Whittlesea	-3751	14512	Victoria	30
+Whitsundays	-2012	14891	Queensland	32
+Whyalla	-3303	13756	South Australia	26
+Whyalla Jenkins	-3302	13751	South Australia	26
+Whyalla Norrie	-3303	13754	South Australia	26
+Whyalla Playford	-3303	13756	South Australia	26
+Whyalla Stuart	-3302	13752	South Australia	26
+Wickham	-2067	11714	Western Australia	25
+Wickham	-3292	15176	New South Wales	29
+Wickham	-1255	13092	Northern Territory	24
+Victor Harbor	-3555	13862	South Australia	26
+Victoria Park	-3198	11591	Western Australia	25
+Victoria Point	-2758	15331	Queensland	27
+Victory Heights	-3078	12147	Western Australia	25
+Victory Heights	-2617	15269	Queensland	27
+Widgee	-2622	15243	Queensland	27
+Viewbank	-3774	14509	Victoria	30
+Wights Mountain	-2739	15286	Queensland	27
+Willagee	-3205	11581	Western Australia	25
+Willaston	-3459	13874	South Australia	26
+Willaura	-3755	14274	Victoria	30
+Villawood	-3388	15098	New South Wales	29
+Wilberforce	-3356	15084	New South Wales	29
+Wilcannia	-3156	14338	New South Wales	29
+Willetton	-3205	11589	Western Australia	25
+Wiley Park	-3392	15107	New South Wales	29
+Williams	-3303	11688	Western Australia	25
+Williams Landing	-3786	14474	Victoria	30
+Williamstown	-3467	13889	South Australia	26
+Williamstown	-3786	14490	Victoria	30
+Williamstown North	-3786	14488	Victoria	30
+Williamtown	-3281	15184	New South Wales	29
+Wilmington	-3265	13810	South Australia	26
+Willmot	-3373	15079	New South Wales	29
+Willoughby	-3380	15120	New South Wales	29
+Willoughby East	-3380	15121	New South Wales	29
+Willow Vale	-3444	15047	New South Wales	29
+Willow Vale	-2784	15326	Queensland	27
+Willowbank	-2768	15267	Queensland	27
+Willow Grove	-3808	14620	Victoria	30
+Wilson	-3202	11591	Western Australia	25
+Wilsonton	-2754	15192	Queensland	27
+Wilsonton Heights	-2753	15192	Queensland	27
+Wilston	-2743	15302	Queensland	27
+Wilton	-3424	15070	New South Wales	29
+Willunga	-3527	13855	South Australia	26
+Willyung	-3494	11788	Western Australia	25
+Winchelsea	-3824	14398	Victoria	30
+Vincent	-1928	14676	Queensland	27
+Vincentia	-3507	15067	New South Wales	29
+Windale	-3299	15168	New South Wales	29
+Windang	-3453	15087	New South Wales	29
+Windaroo	-2775	15319	Queensland	27
+Windella	-3270	15148	New South Wales	29
+Windermere Park	-3312	15153	New South Wales	29
+Windradyne	-3341	14955	New South Wales	29
+Windsor	-3361	15081	New South Wales	29
+Windsor	-3785	14499	Victoria	30
+Windsor	-2744	15303	Queensland	27
+Windsor Downs	-3366	15081	New South Wales	29
+Windsor Gardens	-3487	13865	South Australia	26
+Winnellie	-1243	13089	Northern Territory	24
+Vineyard	-3365	15085	New South Wales	29
+Wingham	-3187	15237	New South Wales	29
+Wingello	-3469	15016	New South Wales	29
+Winmalee	-3368	15061	New South Wales	29
+Winston	-2070	13950	Queensland	27
+Winston Hills	-3378	15098	New South Wales	29
+Winton	-2238	14304	Queensland	27
+Winthrop	-3205	11583	Western Australia	25
+Violet Town	-3664	14572	Victoria	30
+Virginia	-3467	13856	South Australia	26
+Virginia	-2738	15307	Queensland	27
+Virginia	-1252	13103	Northern Territory	24
+Wishart	-2755	15310	Queensland	27
+Vista	-3484	13872	South Australia	26
+Witta	-2670	15282	Queensland	27
+Withcott	-2755	15202	Queensland	27
+Witheren	-2804	15319	Queensland	27
+Withers	-3337	11563	Western Australia	25
+Viveash	-3188	11600	Western Australia	25
+Woodberry	-3279	15168	New South Wales	29
+Woodbine	-3405	15082	New South Wales	29
+Woodbridge	-3189	11599	Western Australia	25
+Woodburn	-2907	15335	New South Wales	29
+Woodcroft	-3510	13856	South Australia	26
+Woodcroft	-3376	15088	New South Wales	29
+Woodend	-3735	14453	Victoria	30
+Woodend	-2761	15275	Queensland	27
+Woodford	-3373	15048	New South Wales	29
+Woodford	-2695	15278	Queensland	27
+Woodforde	-3491	13869	South Australia	26
+Woodgate	-2511	15256	Queensland	27
+Woodhill	-2790	15297	Queensland	27
+Wodonga	-3612	14689	Victoria	30
+Woodpark	-3384	15096	New South Wales	29
+Woodridge	-2763	15310	Queensland	27
+Woodridge	-3133	11560	Western Australia	25
+Woodrising	-3299	15161	New South Wales	29
+Woodroffe	-1250	13098	Northern Territory	24
+Woodside	-3495	13888	South Australia	26
+Woodstock	-3374	14885	New South Wales	29
+Woodvale	-3179	11580	Western Australia	25
+Woodville	-3488	13854	South Australia	26
+Woodville Gardens	-3487	13855	South Australia	26
+Woodville North	-3487	13854	South Australia	26
+Woodville Park	-3489	13855	South Australia	26
+Woodville South	-3488	13853	South Australia	26
+Woodville West	-3489	13853	South Australia	26
+Woody Point	-2726	15310	Queensland	27
+Woollahra	-3389	15124	New South Wales	29
+Woolamia	-3502	15065	New South Wales	29
+Wollert	-3758	14503	Victoria	30
+Woolgoolga	-3011	15320	New South Wales	29
+Wolli Creek	-3393	15115	New South Wales	29
+Woolner	-1244	13085	Northern Territory	24
+Woolloomooloo	-3387	15122	New South Wales	29
+Woolloongabba	-2749	15304	Queensland	27
+Wollongbar	-2882	15340	New South Wales	29
+Wollongong	-3442	15089	New South Wales	29
+Wollongong city centre	-3443	15089	New South Wales	29
+Woolooware	-3405	15114	New South Wales	29
+Wooloowin	-2742	15304	Queensland	27
+Wollstonecraft	-3383	15119	New South Wales	29
+Wolumla	-3683	14981	New South Wales	29
+Woolwich	-3384	15117	New South Wales	29
+Woombah	-2936	15328	New South Wales	29
+Wombarra	-3428	15095	New South Wales	29
+Woombye	-2666	15297	Queensland	27
+Wondai	-2632	15187	Queensland	27
+Wondecla	-1742	14540	Queensland	27
+Wondunna	-2532	15286	Queensland	27
+Wongaling Beach	-1791	14610	Queensland	27
+Wongan Hills	-3089	11672	Western Australia	25
+Wonga Park	-3773	14527	Victoria	30
+Woongarra	-2490	15242	Queensland	27
+Woongarrah	-3324	15148	New South Wales	29
+Wongarbon	-3233	14876	New South Wales	29
+Wongawallan	-2788	15323	Queensland	27
+Woonona	-3435	15091	New South Wales	29
+Wonthaggi	-3861	14559	Victoria	30
+Wonthella	-2877	11463	Western Australia	25
+Woorabinda	-2413	14946	Queensland	27
+Woorree	-2877	11466	Western Australia	25
+Woree	-1695	14575	Queensland	27
+Worrigee	-3490	15063	New South Wales	29
+Woorim	-2707	15320	Queensland	27
+Woori Yallock	-3778	14554	Victoria	30
+Wooroloo	-3180	11631	Western Australia	25
+Worrolong	-3781	14085	South Australia	26
+Worongary	-2805	15335	Queensland	27
+Woronora	-3402	15104	New South Wales	29
+Woronora Heights	-3404	15103	New South Wales	29
+Voyager Point	-3396	15097	New South Wales	29
+Woy Woy	-3348	15132	New South Wales	29
+Wright	-3532	14903	Australian Capital Territory	29
+Wudinna	-3305	13546	South Australia	26
+Wulagi	-1238	13090	Northern Territory	24
+Wulguru	-1933	14682	Queensland	27
+Wulkuraka	-2761	15272	Queensland	27
+Wuuluman	-3255	14908	New South Wales	29
+Wundowie	-3176	11638	Western Australia	25
+Wurtulla	-2676	15313	Queensland	27
+Wurruk	-3812	14703	Victoria	30
+Wurrumiyanga	-1176	13063	Northern Territory	24
+Wyalong	-3393	14724	New South Wales	29
+Wycheproof	-3608	14323	Victoria	30
+Wyee	-3318	15149	New South Wales	29
+Wyee Point	-3315	15151	New South Wales	29
+Wyndham	-1549	12812	Western Australia	25
+Wyndham Vale	-3789	14462	Victoria	30
+Wynnum	-2745	15316	Queensland	27
+Wynnum West	-2746	15315	Queensland	27
+Wynn Vale	-3480	13869	South Australia	26
+Wynyard	-4099	14573	Tasmania	28
+Wyoming	-3340	15136	New South Wales	29
+Wyong	-3328	15142	New South Wales	29
+Wyongah	-3327	15149	New South Wales	29
+Wyreema	-2766	15186	Queensland	27
+Wy Yung	-3780	14758	Victoria	30
+Yabulu	-1920	14659	Queensland	27
+Yackandandah	-3631	14684	Victoria	30
+Yagoona	-3390	15102	New South Wales	29
+Yakamia	-3500	11788	Western Australia	25
+Yallambie	-3773	14509	Victoria	30
+Yalgoo	-2834	11668	Western Australia	25
+Yallingup	-3365	11504	Western Australia	25
+Yallourn North	-3816	14636	Victoria	30
+Yalyalup	-3367	11541	Western Australia	25
+Yamanto	-2766	15274	Queensland	27
+Yamba	-2944	15336	New South Wales	29
+Yanchep	-3155	11563	Western Australia	25
+Yanco	-3460	14641	New South Wales	29
+Yanderra	-3432	15058	New South Wales	29
+Yandina	-2656	15296	Queensland	27
+Yandina Creek	-2654	15304	Queensland	27
+Yangebup	-3212	11582	Western Australia	25
+Yankalilla	-3546	13835	South Australia	26
+Yarrabah	-1699	14590	Queensland	27
+Yarrabilba	-2781	15311	Queensland	27
+Yarra Glen	-3766	14537	Victoria	30
+Yarragon	-3821	14606	Victoria	30
+Yarra Junction	-3778	14561	Victoria	30
+Yarralumla	-3530	14911	Australian Capital Territory	29
+Yarram	-3856	14668	Victoria	30
+Yarraman	-2684	15198	Queensland	27
+Yarrambat	-3764	14513	Victoria	30
+Yarramundi	-3362	15067	New South Wales	29
+Yarrawarrah	-3405	15104	New South Wales	29
+Yarravel	-3104	15276	New South Wales	29
+Yarraville	-3782	14490	Victoria	30
+Yarrawonga	-3602	14600	Victoria	30
+Yaroomba	-2655	15310	Queensland	27
+Yarroweyah	-3592	14556	Victoria	30
+Yass	-3484	14891	New South Wales	29
+Yatala	-2772	15322	Queensland	27
+Yea	-3721	14543	Victoria	30
+Yellingbo	-3785	14553	Victoria	30
+Yellow Rock	-3370	15063	New South Wales	29
+Yenda	-3425	14620	New South Wales	29
+Yennora	-3386	15097	New South Wales	29
+Yeppoon	-2313	15074	Queensland	27
+Yeppoon city centre	-2313	15074	Queensland	27
+Yerrinbool	-3437	15054	New South Wales	29
+Yeronga	-2752	15302	Queensland	27
+Yeerongpilly	-2753	15301	Queensland	27
+Yinnar	-3832	14633	Victoria	30
+Yinnar South	-3838	14638	Victoria	30
+Yirrkala	-1225	13689	Northern Territory	24
+Yoogali	-3430	14608	New South Wales	29
+Yokine	-3190	11585	Western Australia	25
+York	-3189	11677	Western Australia	25
+Yorketown	-3502	13760	South Australia	26
+Yorkeys Knob	-1680	14572	Queensland	27
+Young	-3431	14830	New South Wales	29
+Youngs	-3502	11752	Western Australia	25
+Youngtown	-4148	14717	Tasmania	28
+Yowie Bay	-3405	15110	New South Wales	29
+Yuendumu	-2226	13179	Northern Territory	24
+Yulara	-2524	13099	Northern Territory	24
+Yungaburra	-1727	14558	Queensland	27

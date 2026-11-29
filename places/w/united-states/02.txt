@@ -1,0 +1,5200 @@
+Lancaster	3762	-8458	Kentucky	119
+Lancaster	3971	-8260	Ohio	119
+Lancaster	3472	-8077	South Carolina	119
+Lancaster	3259	-9676	Texas	352
+Lancaster	4246	-7167	Massachusetts	119
+Lancaster	4052	-9253	Missouri	352
+Lancaster	4449	-7157	New Hampshire	119
+Lancaster	4290	-7867	New York	119
+Lancaster	4004	-7631	Pennsylvania	119
+Lancaster	4285	-9071	Wisconsin	352
+Lancaster	3470	-11814	California	366
+Lancaster Mill	3471	-8079	South Carolina	119
+Landen	3931	-8428	Ohio	119
+Landenberg	3978	-7577	Pennsylvania	119
+Lander	4283	-10873	Wyoming	367
+Landfall	4495	-9298	Minnesota	352
+Landing	4091	-7467	New Jersey	119
+Landis	3555	-8061	North Carolina	119
+Landisville	4010	-7641	Pennsylvania	119
+Landmark	3461	-9232	Arkansas	352
+Land O' Lakes	2822	-8246	Florida	119
+Landover	3893	-7690	Maryland	119
+Landover Hills	3894	-7689	Maryland	119
+Landrum	3518	-8219	South Carolina	119
+Lanesboro	4372	-9198	Minnesota	352
+Lanesborough	4252	-7323	Massachusetts	119
+Lanesville	3824	-8599	Indiana	355
+Lanett	3287	-8519	Alabama	119
+Langdon	4876	-9837	North Dakota	352
+Langdon	4317	-7238	New Hampshire	119
+Langdon Place	3829	-8558	Kentucky	355
+Langeloth	4037	-8041	Pennsylvania	119
+Langley	3646	-9505	Oklahoma	352
+Langley	3352	-8184	South Carolina	119
+Langley	4804	-12241	Washington	366
+Langley Park	3899	-7698	Maryland	119
+Langhorne	4017	-7492	Pennsylvania	119
+Langhorne Manor	4017	-7492	Pennsylvania	119
+Langston	3595	-9726	Oklahoma	352
+Langston Hughes	3934	-7668	Maryland	119
+Lanham	3897	-7686	Maryland	119
+Lanham-Seabrook	3897	-7685	Maryland	119
+Lanikai	2139	-15771	Hawaii	376
+Llano	3076	-9868	Texas	352
+Llano Grande	2613	-9797	Texas	352
+Lannon	4315	-8817	Wisconsin	352
+Lansdale	4024	-7528	Pennsylvania	119
+Lansdowne	3925	-7666	Maryland	119
+Lansdowne	3994	-7527	Pennsylvania	119
+L'Anse	4676	-8845	Michigan	361
+Lansford	4083	-7588	Pennsylvania	119
+Lansing	3925	-9490	Kansas	352
+Lansing	4336	-9122	Iowa	352
+Lansing	4156	-8754	Illinois	352
+Lansing	4273	-8456	Michigan	361
+Lansing	4248	-7648	New York	119
+Lansing	4008	-8079	Ohio	119
+Lantana	2659	-8005	Florida	119
+Lantana	3309	-9712	Texas	352
+Laona	4556	-8867	Wisconsin	352
+La Paz	4146	-8631	Indiana	353
+La Paz Valley	3358	-11424	Arizona	365
+La Palma	3385	-11805	California	366
+La Paloma	2605	-9767	Texas	352
+Lapel	4007	-8585	Indiana	353
+Lapeer	4305	-8332	Michigan	361
+La Pine	4367	-12150	Oregon	366
+Laplace	3007	-9048	Louisiana	352
+La Plata	3853	-7698	Maryland	119
+La Plata	4002	-9249	Missouri	352
+La Plata	3693	-10819	New Mexico	367
+La Porte	2967	-9502	Texas	352
+La Porte	4161	-8671	Indiana	352
+Laporte	4063	-10514	Colorado	367
+La Porte City	4231	-9219	Iowa	352
+La Prairie	4723	-9349	Minnesota	352
+La Presa	3271	-11700	California	366
+La Pryor	2894	-9985	Texas	352
+La Puebla	3599	-10600	New Mexico	367
+La Puente	3402	-11795	California	366
+La Puerta	2634	-9875	Texas	352
+Lapwai	4640	-11680	Idaho	366
+Laramie	4131	-10559	Wyoming	367
+Larchmont	4093	-7375	New York	119
+Larchmont	3408	-11832	California	366
+Larch Way	4784	-12225	Washington	366
+Larchwood	4345	-9643	Iowa	352
+Laredo	2751	-9951	Texas	352
+Larga Vista	2750	-9943	Texas	352
+Largo	2791	-8279	Florida	119
+Largo	3890	-7683	Maryland	119
+Larimore	4791	-9763	North Dakota	352
+La Riviera	3857	-12136	California	366
+Larkfield-Wikiup	3851	-12275	California	366
+Larkspur	3793	-12254	California	366
+Larksville	4125	-7593	Pennsylvania	119
+Larned	3818	-9910	Kansas	352
+Larose	2957	-9038	Louisiana	352
+La Rue	4058	-8338	Ohio	119
+La Salle	4133	-8909	Illinois	352
+La Salle	4035	-10470	Colorado	367
+Las Animas	3807	-10322	Colorado	367
+Lasara	2646	-9791	Texas	352
+Las Cruces	3231	-10678	New Mexico	367
+La Selva Beach	3694	-12186	California	366
+Las Flores	3404	-11864	California	366
+Las Flores	3359	-11763	California	366
+Las Quintas Fronterizas	2869	-10047	Texas	352
+Las Quintas Fronterizas Colonia	2869	-10047	Texas	352
+Las Lomas	2636	-9878	Texas	352
+Las Lomas	3687	-12173	California	366
+Las Maravillas	3474	-10667	New Mexico	367
+Las Palmas II	2620	-9774	Texas	352
+Las Vegas	3559	-10522	New Mexico	367
+Las Vegas	3617	-11514	Nevada	366
+Latta	3434	-7943	South Carolina	119
+Latham	4275	-7376	New York	119
+Latimer	3053	-8887	Mississippi	352
+Lattimer	4099	-7596	Pennsylvania	119
+La Tina Ranch	2622	-9747	Texas	352
+Lattingtown	4090	-7360	New York	119
+Laton	3643	-11969	California	366
+Latrobe	4032	-7938	Pennsylvania	119
+Lathrop	3955	-9433	Missouri	352
+Lathrop	3782	-12128	California	366
+Lathrup Village	4250	-8322	Michigan	361
+Lauderdale	4500	-9321	Minnesota	352
+Lauderdale-by-the-Sea	2619	-8010	Florida	119
+Lauderdale Lakes	2617	-8021	Florida	119
+Lauderhill	2614	-8021	Florida	119
+Laughlin	3517	-11457	Nevada	366
+Laughlin Air Force Base	2936	-10078	Texas	352
+La Union	3195	-10666	New Mexico	367
+Launiupoko	2085	-15664	Hawaii	376
+Laupahoehoe	1999	-15524	Hawaii	376
+Lauraville	3935	-7657	Maryland	119
+Laurel	3856	-7557	Delaware	119
+Laurel	2714	-8246	Florida	119
+Laurel	3950	-8519	Indiana	353
+Laurel	3910	-7685	Maryland	119
+Laurel	3169	-8913	Mississippi	352
+Laurel	3764	-7751	Virginia	119
+Laurel	4243	-9709	Nebraska	352
+Laurel	4097	-7256	New York	119
+Laurel	4567	-10877	Montana	367
+Laurel Lake	3934	-7503	New Jersey	119
+Laurel Bay	3245	-8078	South Carolina	119
+Laureldale	4039	-7592	Pennsylvania	119
+Laureles	2611	-9749	Texas	352
+Laurel Hill	3097	-8646	Florida	352
+Laurel Hill	3481	-7955	North Carolina	119
+Laurel Hill	3872	-7724	Virginia	119
+Laurel Hollow	4086	-7347	New York	119
+Laurel Park	3531	-8249	North Carolina	119
+Laurel Park	3764	-7750	Virginia	119
+Laurel Park	3669	-7980	Virginia	119
+Laurel Run	4122	-7586	Pennsylvania	119
+Laurel Springs	3982	-7501	New Jersey	119
+Laurelton	4067	-7375	New York	119
+Laurelville	3947	-8274	Ohio	119
+Laurence Harbor	4046	-7425	New Jersey	119
+Laurens	3450	-8201	South Carolina	119
+Laurens	4285	-9485	Iowa	352
+Laurie	3820	-9283	Missouri	352
+Laurinburg	3477	-7946	North Carolina	119
+Laurium	4724	-8844	Michigan	361
+Laurys Station	4072	-7553	Pennsylvania	119
+Lavaca	3534	-9417	Arkansas	352
+Lawai	2192	-15950	Hawaii	376
+La Vale	3966	-7881	Maryland	119
+Lavalette	3832	-8245	West Virginia	119
+Lavallette	3997	-7407	New Jersey	119
+Lavelle	4076	-7638	Pennsylvania	119
+Laveen	3336	-11217	Arizona	365
+La Vergne	3602	-8658	Tennessee	352
+LaVerkin	3720	-11327	Utah	367
+La Verne	3410	-11777	California	366
+Laverne	3671	-9989	Oklahoma	352
+La Vernia	2936	-9812	Texas	352
+La Veta	3751	-10501	Colorado	367
+La Villa	2630	-9793	Texas	352
+La Villita	3610	-10605	New Mexico	367
+La Vista	4118	-9603	Nebraska	352
+Lawndale	3541	-8156	North Carolina	119
+Lawndale	4005	-7509	Pennsylvania	119
+Lawndale	3389	-11835	California	366
+Lawnside	3987	-7503	New Jersey	119
+Lawnton	4026	-7680	Pennsylvania	119
+Lavon	3303	-9643	Texas	352
+Lavonia	3444	-8311	Georgia	119
+Lawrence	3984	-8603	Indiana	353
+Lawrence	3897	-9524	Kansas	352
+Lawrence	4271	-7116	Massachusetts	119
+Lawrence	4222	-8605	Michigan	361
+Lawrence	4062	-7373	New York	119
+Lawrence	4031	-8012	Pennsylvania	119
+Lawrenceburg	3909	-8485	Indiana	119
+Lawrenceburg	3804	-8490	Kentucky	119
+Lawrenceburg	3524	-8733	Tennessee	352
+Lawrence Park	4035	-7680	Pennsylvania	119
+Lawrence Park	4215	-8002	Pennsylvania	119
+Lawrenceville	3396	-8399	Georgia	119
+Lawrenceville	3873	-8768	Illinois	352
+Lawrenceville	3676	-7785	Virginia	119
+Lawrenceville	4030	-7473	New Jersey	119
+Lawrenceville	4047	-7996	Pennsylvania	119
+Lawrenceville	4200	-7713	Pennsylvania	119
+Lawson	3944	-9420	Missouri	352
+Lawson Heights	4029	-7939	Pennsylvania	119
+Lawtell	3052	-9218	Louisiana	352
+Lawtey	3004	-8207	Florida	119
+Lawton	3461	-9839	Oklahoma	352
+Lawton	4248	-9618	Iowa	352
+Lawton	4217	-8585	Michigan	361
+Layhill	3909	-7704	Maryland	119
+Laymantown	3737	-7986	Virginia	119
+Layton	4106	-11197	Utah	367
+Laytonville	3969	-12348	California	366
+Lee	4230	-7325	Massachusetts	119
+Lee	4536	-6829	Maine	119
+Lee	4312	-7101	New Hampshire	119
+Lee Acres	3515	-10665	New Mexico	367
+Lee Acres	3670	-10804	New Mexico	367
+Leachville	3594	-9026	Arkansas	352
+Lead	4435	-10377	South Dakota	367
+Leadville	3925	-10629	Colorado	367
+Leadville North	3926	-10630	Colorado	367
+Leadwood	3787	-9059	Missouri	352
+League City	2951	-9509	Texas	352
+Lea Hill	4733	-12218	Washington	366
+Leakesville	3116	-8856	Mississippi	352
+Lealman	2782	-8268	Florida	119
+Leander	3058	-9785	Texas	352
+Leary	3149	-8451	Georgia	119
+Leavenworth	3931	-9492	Kansas	352
+Leavenworth	4760	-12066	Washington	366
+Leavittsburg	4125	-8088	Ohio	119
+Leawood	3897	-9462	Kansas	352
+Leawood	3704	-9450	Missouri	352
+Lebanon	3860	-8981	Illinois	352
+Lebanon	3757	-8525	Kentucky	119
+Lebanon	3768	-9266	Missouri	352
+Lebanon	3944	-8420	Ohio	119
+Lebanon	3621	-8629	Tennessee	352
+Lebanon	3690	-8208	Virginia	119
+Lebanon	4005	-8647	Indiana	353
+Lebanon	4339	-7085	Maine	119
+Lebanon	4364	-7225	New Hampshire	119
+Lebanon	4064	-7484	New Jersey	119
+Lebanon	4034	-7641	Pennsylvania	119
+Lebanon	4454	-12291	Oregon	366
+Lebanon Junction	3783	-8573	Kentucky	119
+Lebanon South	4033	-7641	Pennsylvania	119
+Lebec	3484	-11886	California	366
+Lebo	3842	-9585	Kansas	352
+Lecanto	2885	-8249	Florida	119
+Leechburg	4063	-7961	Pennsylvania	119
+LeChee	3503	-11075	Arizona	365
+LeChee	3686	-11144	Arizona	367
+Le Center	4439	-9373	Minnesota	352
+Le Claire	4160	-9034	Iowa	352
+Lecompte	3109	-9240	Louisiana	352
+Lecompton	3904	-9539	Kansas	352
+Ledbetter	3705	-8848	Kentucky	352
+Leeds	3355	-8654	Alabama	352
+Leeds	4430	-7012	Maine	119
+Leeds	3724	-11336	Utah	367
+Ledyard	4144	-7201	Connecticut	119
+Lefors	3544	-10081	Texas	352
+Legend Lake	4489	-8854	Wisconsin	352
+Le Grand	4201	-9278	Iowa	352
+Le Grand	3723	-12025	California	366
+Lehi	4039	-11185	Utah	367
+Lehigh Acres	2663	-8162	Florida	119
+Lehighton	4083	-7571	Pennsylvania	119
+Leicester	4225	-7191	Massachusetts	119
+Leicester	4387	-7311	Vermont	119
+Leighton	3470	-8753	Alabama	352
+Leilani Estates	1947	-15492	Hawaii	376
+Leipsic	4110	-8398	Ohio	119
+Leisure City	2550	-8043	Florida	119
+Leisure Knoll	4002	-7429	New Jersey	119
+Leisuretowne	3989	-7470	New Jersey	119
+Leisure Village	4004	-7418	New Jersey	119
+Leisure Village East	4003	-7416	New Jersey	119
+Leisure Village West-Pine Lake Park	4000	-7427	New Jersey	119
+Leisure World	3910	-7707	Maryland	119
+Leitchfield	3748	-8629	Kentucky	352
+Leitersburg	3969	-7762	Maryland	119
+Leith-Hatfield	3988	-7973	Pennsylvania	119
+Lexington	3497	-8737	Alabama	352
+Lexington	3799	-8448	Kentucky	119
+Lexington	3918	-9388	Missouri	352
+Lexington	3311	-9005	Mississippi	352
+Lexington	3582	-8025	North Carolina	119
+Lexington	3501	-9734	Oklahoma	352
+Lexington	3398	-8124	South Carolina	119
+Lexington	3565	-8839	Tennessee	352
+Lexington	3042	-9701	Texas	352
+Lexington	3778	-7944	Virginia	119
+Lexington	4064	-8878	Illinois	352
+Lexington	4245	-7122	Massachusetts	119
+Lexington	4327	-8253	Michigan	361
+Lexington	4514	-9316	Minnesota	352
+Lexington	4078	-9974	Nebraska	352
+Lexington	4068	-8258	Ohio	119
+Lexington-Fayette	3805	-8446	Kentucky	119
+Lexington Hills	3716	-12197	California	366
+Lexington Park	3827	-7645	Maryland	119
+Lexington Park	4005	-7505	Pennsylvania	119
+Leland	3341	-9090	Mississippi	352
+Leland	3426	-7804	North Carolina	119
+Leland	4161	-8880	Illinois	352
+Leland Grove	3978	-8968	Illinois	352
+Lely	2610	-8173	Florida	119
+Lely Resort	2608	-8170	Florida	119
+Lemannville	3011	-9092	Louisiana	352
+Le Mars	4279	-9617	Iowa	352
+Lemay	3853	-9028	Missouri	352
+Leming	2907	-9848	Texas	352
+Lemmon	4594	-10216	South Dakota	367
+Lemon Grove	2756	-8168	Florida	119
+Lemon Grove	3274	-11703	California	366
+Lemont	4167	-8800	Illinois	352
+Lemont	4081	-7782	Pennsylvania	119
+Lemont Furnace	3991	-7967	Pennsylvania	119
+Lemmon Valley	3964	-11984	Nevada	366
+Lemoore	3630	-11978	California	366
+Lemoore Station	3626	-11990	California	366
+Lemoyne	4024	-7689	Pennsylvania	119
+Lempster	4324	-7221	New Hampshire	119
+Lena	4238	-8982	Illinois	352
+Lena	4495	-8805	Wisconsin	352
+Lenape Heights	4076	-7952	Pennsylvania	119
+Lenexa	3895	-9473	Kansas	352
+Lenkerville	4053	-7696	Pennsylvania	119
+Lenoir	3591	-8154	North Carolina	119
+Lenoir City	3580	-8426	Tennessee	119
+Lennox	4335	-9689	South Dakota	352
+Lennox	3394	-11835	California	366
+Lenox	3127	-8346	Georgia	119
+Lenox	4088	-9456	Iowa	352
+Lenox	4236	-7328	Massachusetts	119
+Lennon	4298	-8393	Michigan	361
+Lents	4548	-12257	Oregon	366
+Lenwood	3488	-11710	California	366
+Leo-Cedarville	4121	-8502	Indiana	353
+Leola	3417	-9259	Arkansas	352
+Leola	4009	-7618	Pennsylvania	119
+Leominster	4253	-7176	Massachusetts	119
+Leon	3769	-9678	Kansas	352
+Leon	4074	-9375	Iowa	352
+Leonard	3338	-9625	Texas	352
+Leonardo	4042	-7406	New Jersey	119
+Leonardtown	3829	-7664	Maryland	119
+Leona Valley	3462	-11829	California	366
+Leonia	4086	-7399	New Jersey	119
+Leon Valley	2950	-9862	Texas	352
+Leonville	3047	-9198	Louisiana	352
+Leoti	3848	-10136	Kansas	352
+Lepanto	3561	-9033	Arkansas	352
+Le Roy	4035	-8876	Illinois	352
+Le Roy	4351	-9250	Minnesota	352
+Le Roy	4298	-7798	New York	119
+LeRoy	3808	-9563	Kansas	352
+Leroy	3150	-8798	Alabama	352
+Lesage	3851	-8230	West Virginia	119
+Leesburg	3418	-8576	Alabama	352
+Leesburg	2881	-8188	Florida	119
+Leesburg	3173	-8417	Georgia	119
+Leesburg	3935	-8355	Ohio	119
+Leesburg	3912	-7756	Virginia	119
+Leesburg	4133	-8585	Indiana	353
+Leslie	4245	-8443	Michigan	361
+Lesslie	3489	-8096	South Carolina	119
+Leesport	4045	-7597	Pennsylvania	119
+Lester Prairie	4488	-9404	Minnesota	352
+Le Sueur	4446	-9392	Minnesota	352
+Lee's Summit	3891	-9438	Missouri	352
+Leesville	3114	-9326	Louisiana	352
+Leesville	3392	-8151	South Carolina	119
+Leeton	3858	-9369	Missouri	352
+Leetonia	4088	-8076	Ohio	119
+Leetsdale	4056	-8021	Pennsylvania	119
+Leupp	3530	-11101	Arizona	367
+Levan	3956	-11186	Utah	367
+Levant	4487	-6893	Maine	119
+Levelland	3359	-10238	Texas	352
+Level Green	4039	-7972	Pennsylvania	119
+Level Park-Oak Park	4236	-8527	Michigan	361
+Level Plains	3130	-8578	Alabama	352
+Leverett	4245	-7250	Massachusetts	119
+Lewes	3877	-7514	Delaware	119
+Levindale	3935	-7666	Maryland	119
+Lewisburg	3699	-8695	Kentucky	352
+Lewisburg	3985	-8454	Ohio	119
+Lewisburg	3545	-8679	Tennessee	352
+Lewisburg	3780	-8045	West Virginia	119
+Lewisburg	4096	-7688	Pennsylvania	119
+Lewis Center	4020	-8301	Ohio	119
+Lewisport	3794	-8690	Kentucky	352
+Lewis Run	4187	-7866	Pennsylvania	119
+Lewiston	4410	-7021	Maine	119
+Lewiston	4488	-8431	Michigan	361
+Lewiston	4398	-9187	Minnesota	352
+Lewiston	4317	-7904	New York	119
+Lewiston	4071	-12281	California	366
+Lewiston	4642	-11702	Idaho	366
+Lewiston	4198	-11186	Utah	367
+Lewiston Orchards	4638	-11698	Idaho	366
+Lewiston Woodville	3612	-7718	North Carolina	119
+Lewistown	4039	-9015	Illinois	352
+Lewistown	4009	-9181	Missouri	352
+Lewistown	4060	-7757	Pennsylvania	119
+Lewistown	4706	-10943	Montana	367
+Lewisville	3336	-9358	Arkansas	352
+Lewisville	3610	-8042	North Carolina	119
+Lewisville	3305	-9699	Texas	352
+Lewisville	4581	-12252	Washington	366
+Levittown	4073	-7351	New York	119
+Levittown	4016	-7483	Pennsylvania	119
+Leyden	4270	-7263	Massachusetts	119
+Liberal	3756	-9452	Missouri	352
+Liberal	3704	-10092	Kansas	352
+Liberty	3988	-9111	Illinois	352
+Liberty	3964	-8493	Indiana	353
+Liberty	3732	-8494	Kentucky	119
+Liberty	3925	-9442	Missouri	352
+Liberty	3116	-9081	Mississippi	352
+Liberty	3585	-7957	North Carolina	119
+Liberty	3479	-8269	South Carolina	119
+Liberty	3006	-9480	Texas	352
+Liberty	4439	-6930	Maine	119
+Liberty	4180	-7475	New York	119
+Liberty	4033	-7986	Pennsylvania	119
+Liberty	4352	-9073	Wisconsin	352
+Liberty	4133	-11186	Utah	367
+Liberty Center	4144	-8401	Ohio	119
+Liberty City	3245	-9495	Texas	352
+Liberty Hill	3066	-9792	Texas	352
+Liberty Lake	4768	-11712	Washington	366
+Libertytown	3949	-7724	Maryland	119
+Libertyville	4228	-8795	Illinois	352
+Libby	4839	-11556	Montana	367
+Licking	3750	-9186	Missouri	352
+Lidgerwood	4608	-9715	North Dakota	352
+Lido Beach	4059	-7363	New York	119
+Ligonier	4147	-8559	Indiana	353
+Ligonier	4024	-7924	Pennsylvania	119
+Light Oak	3528	-8148	North Carolina	119
+Lighthouse Point	2628	-8009	Florida	119
+Light Street	4104	-7642	Pennsylvania	119
+Lihue	2198	-15937	Hawaii	376
+Lilbourn	3659	-8962	Missouri	352
+Lilburn	3389	-8414	Georgia	119
+Lilesville	3497	-7998	North Carolina	119
+Lillian	3041	-8744	Alabama	352
+Liliha - Kapalama	2134	-15785	Hawaii	376
+Lillington	3540	-7882	North Carolina	119
+Lilly	4043	-7862	Pennsylvania	119
+Lilydale	4492	-9313	Minnesota	352
+Lily Lake	4195	-8848	Illinois	352
+Lima	3992	-7544	Pennsylvania	119
+Lima	4290	-7761	New York	119
+Lima	4074	-8411	Ohio	119
+Lime Lake	4243	-7848	New York	119
+Limerick	4369	-7079	Maine	119
+Limerick	4023	-7552	Pennsylvania	119
+Lime Ridge	4103	-7634	Pennsylvania	119
+Limestone	3632	-9575	Oklahoma	352
+Limestone	4691	-6783	Maine	119
+Limestone	4113	-8797	Illinois	352
+Limestone Creek	2694	-8014	Florida	119
+Limington	4373	-7071	Maine	119
+Limon	3926	-10369	Colorado	367
+Linn	2656	-9812	Texas	352
+Linn	3849	-9185	Missouri	352
+Lincoln	3361	-8612	Alabama	352
+Lincoln	3595	-9442	Arkansas	352
+Lincoln	3904	-9814	Kansas	352
+Lincoln	3839	-9333	Missouri	352
+Lincoln	4015	-8936	Illinois	352
+Lincoln	4243	-7130	Massachusetts	119
+Lincoln	4536	-6851	Maine	119
+Lincoln	4080	-9667	Nebraska	352
+Lincoln	4405	-7167	New Hampshire	119
+Lincoln	4032	-7985	Pennsylvania	119
+Lincoln	4411	-7300	Vermont	119
+Lincoln	3889	-12129	California	366
+Lincoln	4351	-11196	Idaho	372
+Lincoln	4695	-11268	Montana	367
+Lincoln	4676	-10070	North Dakota	352
+Lincoln	4192	-7144	Rhode Island	119
+Lincoln Beach	4485	-12405	Oregon	366
+Lincoln City	4496	-12402	Oregon	366
+Lincolndale	4132	-7372	New York	119
+Lincoln Heights	3889	-7693	District of Columbia	119
+Lincoln Heights	3924	-8446	Ohio	119
+Lincoln Heights	4077	-8248	Ohio	119
+Lincolnia	3882	-7714	Virginia	119
+Lincoln Park	3287	-8433	Georgia	119
+Lincoln Park	4192	-8765	Illinois	352
+Lincoln Park	4225	-8318	Michigan	361
+Lincoln Park	4092	-7430	New Jersey	119
+Lincoln Park	4195	-7399	New York	119
+Lincoln Park	4031	-7599	Pennsylvania	119
+Lincoln Park	3843	-10522	Colorado	367
+Lincolnshire	4219	-8791	Illinois	352
+Lincoln Square	4198	-8769	Illinois	352
+Lincolnton	3379	-8248	Georgia	119
+Lincolnton	3547	-8125	North Carolina	119
+Lincoln Village	3995	-8313	Ohio	119
+Lincoln Village	3801	-12133	California	366
+Lincolnville	3301	-8016	South Carolina	119
+Lincolnville	4428	-6901	Maine	119
+Lincolnwood	4200	-8773	Illinois	352
+Lincroft	4033	-7412	New Jersey	119
+Lind	4697	-11862	Washington	366
+Linda	3913	-12155	California	366
+Lindale	3419	-8517	Georgia	119
+Lindale	3252	-9541	Texas	352
+Linden	3231	-8780	Alabama	352
+Linden	3562	-8784	Tennessee	352
+Linden	3301	-9437	Texas	352
+Linden	4019	-8690	Indiana	353
+Linden	4281	-8378	Michigan	361
+Linden	4062	-7424	New Jersey	119
+Linden	4292	-9027	Wisconsin	352
+Linden	3429	-11016	Arizona	365
+Linden	3802	-12108	California	366
+Lindenhurst	4241	-8803	Illinois	352
+Lindenhurst	4069	-7337	New York	119
+Lindenwold	3982	-7500	New Jersey	119
+Lindley	4203	-7714	New York	119
+Lindon	4034	-11172	Utah	367
+Lindsay	3483	-9760	Oklahoma	352
+Lindsay	3364	-9722	Texas	352
+Lindsay	3620	-11909	California	366
+Lindsborg	3857	-9767	Kansas	352
+Lindstrom	4539	-9285	Minnesota	352
+Linnell Camp	3631	-11922	California	366
+Linesville	4166	-8042	Pennsylvania	119
+Linneus	4604	-6796	Maine	119
+Lineville	3331	-8575	Alabama	352
+Linganore	3941	-7730	Maryland	119
+Linglestown	4033	-7679	Pennsylvania	119
+Lino Lakes	4516	-9309	Minnesota	352
+Linthicum	3921	-7665	Maryland	119
+Linton	3903	-8717	Indiana	353
+Linton	4627	-10023	North Dakota	352
+Linton Hall	3876	-7757	Virginia	119
+Linntown	4096	-7690	Pennsylvania	119
+Linn Valley	3838	-9471	Kansas	352
+Linwood	3934	-7458	New Jersey	119
+Linwood	3983	-7543	Pennsylvania	119
+Lionville	4005	-7566	Pennsylvania	119
+Lipscomb	3343	-8693	Alabama	352
+Lisbon	3986	-8364	Ohio	119
+Lisbon	4160	-7201	Connecticut	119
+Lisbon	4192	-9139	Iowa	352
+Lisbon	4403	-7010	Maine	119
+Lisbon	4644	-9768	North Dakota	352
+Lisbon	4421	-7191	New Hampshire	119
+Lisbon	4077	-8077	Ohio	119
+Lisbon Falls	4400	-7006	Maine	119
+Lisle	4180	-8807	Illinois	352
+Lisman	3217	-8828	Alabama	352
+Litchfield	3918	-8965	Illinois	352
+Litchfield	4175	-7319	Connecticut	119
+Litchfield	4204	-8476	Michigan	361
+Litchfield	4513	-9453	Minnesota	352
+Litchfield	4284	-7148	New Hampshire	119
+Litchfield Park	3349	-11236	Arizona	365
+Lithia Springs	3379	-8466	Georgia	119
+Lititz	4016	-7631	Pennsylvania	119
+Little Canada	4503	-9309	Minnesota	352
+Little Cottonwood Creek Valley	4060	-11183	Utah	367
+Little Chute	4428	-8832	Wisconsin	352
+Little Falls	4373	-7043	Maine	119
+Little Falls	4598	-9436	Minnesota	352
+Little Falls	4087	-7421	New Jersey	119
+Little Falls	4304	-7486	New York	119
+Little Ferry	4085	-7404	New Jersey	119
+Littlefield	3392	-10232	Texas	352
+Little Flock	3639	-9414	Arkansas	352
+Littlefork	4840	-9356	Minnesota	352
+Little Havana	2577	-8023	Florida	119
+Little Italy	3929	-7660	Maryland	119
+Little Elm	3316	-9694	Texas	352
+Little Neck	4076	-7373	New York	119
+Little River	3840	-9801	Kansas	352
+Little River	3387	-7861	South Carolina	119
+Little River-Academy	3099	-9736	Texas	352
+Little Rock	3475	-9229	Arkansas	352
+Little Rock	4787	-9511	Minnesota	352
+Littlerock	3452	-11798	California	366
+Little Rock Air Force Base	3489	-9216	Arkansas	352
+Little Round Lake	4596	-9137	Wisconsin	352
+Little Silver	4034	-7405	New Jersey	119
+Littlestown	3974	-7709	Pennsylvania	119
+Littleton	3643	-7791	North Carolina	119
+Littleton	4623	-6784	Maine	119
+Littleton	4431	-7177	New Hampshire	119
+Littleton	3961	-10502	Colorado	367
+Littleton Common	4255	-7147	Massachusetts	119
+Littletown	3213	-11087	Arizona	365
+Little Valley	4225	-7881	New York	119
+Littleville	3459	-8768	Alabama	352
+Littleville	3425	-8758	Alabama	352
+Lithonia	3371	-8411	Georgia	119
+Lithopolis	3980	-8281	Ohio	119
+Live Oak	3029	-8298	Florida	119
+Live Oak	2957	-9834	Texas	352
+Live Oak	3698	-12198	California	366
+Live Oak	3928	-12166	California	366
+Livermore	3749	-8713	Kentucky	352
+Livermore	4438	-7025	Maine	119
+Livermore	3768	-12177	California	366
+Livermore Falls	4448	-7019	Maine	119
+Liverpool	2929	-9528	Texas	352
+Liverpool	4311	-7622	New York	119
+Liverpool	4057	-7699	Pennsylvania	119
+Livingston	3258	-8819	Alabama	352
+Livingston	3897	-8976	Illinois	352
+Livingston	3050	-9075	Louisiana	352
+Livingston	3638	-8532	Tennessee	352
+Livingston	3071	-9493	Texas	352
+Livingston	4080	-7431	New Jersey	119
+Livingston	4290	-9043	Wisconsin	352
+Livingston	3739	-12072	California	366
+Livingston	4566	-11056	Montana	367
+Livingston Manor	4190	-7483	New York	119
+Livingston Wheeler	3239	-10420	New Mexico	367
+Livonia	3056	-9156	Louisiana	352
+Livonia	4237	-8335	Michigan	361
+Livonia	4282	-7767	New York	119
+Loa	3840	-11164	Utah	367
+Loami	3968	-8985	Illinois	352
+Lobelville	3577	-8778	Tennessee	352
+Lochbuie	4001	-10472	Colorado	367
+Lochearn	3934	-7672	Maryland	119
+Lockhart	3101	-8635	Alabama	352
+Lockhart	2862	-8144	Florida	119
+Lockhart	2988	-9767	Texas	352
+Lock Haven	4114	-7745	Pennsylvania	119
+Lockeford	3816	-12115	California	366
+Lockesburg	3397	-9417	Arkansas	352
+Lockland	3923	-8446	Ohio	119
+Lockney	3412	-10144	Texas	352
+Lockport	2965	-9054	Louisiana	352
+Lockport	4159	-8806	Illinois	352
+Lockport	4317	-7869	New York	119
+Lockport Heights	2965	-9055	Louisiana	352
+Lockwood	3739	-9395	Missouri	352
+Lockwood	4582	-10841	Montana	367
+Loch Lomond	3879	-7748	Virginia	119
+Loch Lloyd	3883	-9460	Missouri	352
+Loch Lynn Heights	3939	-7937	Maryland	119
+Lochmoor Waterway Estates	2664	-8191	Florida	119
+Loch Raven	3936	-7658	Maryland	119
+Lochsloy	4805	-12203	Washington	366
+Locust	3526	-8043	North Carolina	119
+Locust Fork	3391	-8662	Alabama	352
+Locust Grove	3335	-8411	Georgia	119
+Locust Grove	3620	-9517	Oklahoma	352
+Locust Point	3927	-7659	Maryland	119
+Locust Point Industrial Area	3927	-7659	Maryland	119
+Locust Valley	4088	-7360	New York	119
+Lodi	4088	-7408	New Jersey	119
+Lodi	4103	-8201	Ohio	119
+Lodi	4331	-8953	Wisconsin	352
+Lodi	3813	-12127	California	366
+Lofall	4781	-12266	Washington	366
+Logan	3966	-9957	Kansas	352
+Logan	3954	-8241	Ohio	119
+Logan	3785	-8199	West Virginia	119
+Logan	4164	-9579	Iowa	352
+Logan	4003	-7515	Pennsylvania	119
+Logan	3537	-10341	New Mexico	367
+Logan	4174	-11183	Utah	367
+Logan Elm Village	3957	-8295	Ohio	119
+Logan Square	4192	-8770	Illinois	352
+Logan Square	3996	-7517	Pennsylvania	119
+Logansport	3198	-9400	Louisiana	352
+Logansport	4075	-8636	Indiana	353
+Loganville	3384	-8390	Georgia	119
+Loganville	3986	-7671	Pennsylvania	119
+Log Cabin	3222	-9602	Texas	352
+Loghill Village	3820	-10778	Colorado	367
+Log Lane Village	4027	-10383	Colorado	367
+Loogootee	3868	-8691	Indiana	354
+Lookingglass	4318	-12349	Oregon	366
+Lookout Mountain	3498	-8536	Georgia	119
+Lookout Mountain	3499	-8535	Tennessee	119
+Loxahatchee Groves	2668	-8028	Florida	119
+Loxley	3062	-8775	Alabama	352
+Loleta	4064	-12423	California	366
+Lolita	2884	-9654	Texas	352
+Lolo	4676	-11408	Montana	367
+Loma	3920	-10881	Colorado	367
+Loma Linda	3699	-9459	Missouri	352
+Loma Linda	3405	-11726	California	366
+Loma Rica	3931	-12142	California	366
+Lombard	4188	-8801	Illinois	352
+Lometa	3122	-9839	Texas	352
+Lomira	4359	-8844	Wisconsin	352
+Loomis	3882	-12119	California	366
+Lomita	3379	-11832	California	366
+Lompico	3711	-12205	California	366
+Lompoc	3464	-12046	California	366
+Lonaconing	3957	-7898	Maryland	119
+London	3533	-9325	Arkansas	352
+London	3713	-8408	Kentucky	119
+London	3989	-8345	Ohio	119
+London	3648	-11944	California	366
+Londonderry	4287	-7137	New Hampshire	119
+Londonderry	4323	-7281	Vermont	119
+Londontowne	3893	-7655	Maryland	119
+Lone Grove	3418	-9726	Oklahoma	352
+Lone Jack	3887	-9417	Missouri	352
+Lone Oak	3520	-8536	Tennessee	352
+Lone Oak	3300	-9594	Texas	352
+Lone Pine	3661	-11806	California	366
+Lone Rock	4318	-9020	Wisconsin	352
+Lone Star	3379	-9539	Texas	352
+Lone Star	3294	-9471	Texas	352
+Lone Tree	4149	-9143	Iowa	352
+Lone Tree	3955	-10489	Colorado	367
+Long Beach	3846	-7647	Maryland	119
+Long Beach	3035	-8915	Mississippi	352
+Long Beach	3391	-7812	North Carolina	119
+Long Beach	4174	-8686	Indiana	352
+Long Beach	4059	-7366	New York	119
+Long Beach	3377	-11819	California	366
+Long Beach	4635	-12405	Washington	366
+Longboat Key	2741	-8266	Florida	119
+Long Branch	4030	-7399	New Jersey	119
+Longbranch	4721	-12276	Washington	366
+Long Creek	3981	-8885	Illinois	352
+Longfellow Community	4494	-9323	Minnesota	352
+Long Hill	4135	-7205	Connecticut	119
+Long Island City	4074	-7395	New York	119
+Long Lake	4237	-8813	Illinois	352
+Long Lake	4499	-9357	Minnesota	352
+Long Lake	4397	-7442	New York	119
+Longmeadow	4205	-7258	Massachusetts	119
+Longmont	4017	-10510	Colorado	367
+Long Neck	3862	-7515	Delaware	119
+Longport	3931	-7452	New Jersey	119
+Long Prairie	4597	-9487	Minnesota	352
+Long Grove	4170	-9058	Iowa	352
+Long Grove	4218	-8800	Illinois	352
+Longtown	3525	-9551	Oklahoma	352
+Long Valley	4079	-7478	New Jersey	119
+Longview	3573	-8138	North Carolina	119
+Longview	3250	-9474	Texas	352
+Longview	4614	-12294	Washington	366
+Longview Heights	4618	-12296	Washington	366
+Longville	3061	-9323	Louisiana	352
+Longwood	2870	-8134	Florida	119
+Longwood - Winton Grove	3766	-12211	California	366
+Loon Lake	4806	-11763	Washington	366
+Lonoke	3478	-9190	Arkansas	352
+Lonsdale	4448	-9343	Minnesota	352
+Lopatcong Overlook	4070	-7515	New Jersey	119
+Lopezville	2624	-9816	Texas	352
+Lorain	4145	-8218	Ohio	119
+Lorain	4030	-7889	Pennsylvania	119
+Loraine	3241	-10071	Texas	352
+Lorane	4029	-7585	Pennsylvania	119
+Lordsburg	3235	-10871	New Mexico	367
+Lordstown	4117	-8086	Ohio	119
+Loreauville	3006	-9174	Louisiana	352
+Lorena	3139	-9722	Texas	352
+Lorenzo	3367	-10154	Texas	352
+Lorenz Park	4226	-7377	New York	119
+Loretto	3764	-8540	Kentucky	119
+Loretto	3508	-8744	Tennessee	352
+Loretto	4505	-9364	Minnesota	352
+Loretto	4050	-7863	Pennsylvania	119
+Loris	3406	-7889	South Carolina	119
+Lorton	3870	-7723	Virginia	119
+Los Alamitos	3380	-11807	California	366
+Los Alamos	3474	-12028	California	366
+Los Alamos	3589	-10631	New Mexico	367
+Los Altos	3739	-12211	California	366
+Los Altos Hills	3738	-12214	California	366
+Los Angeles	3405	-11824	California	366
+Los Banos	3706	-12085	California	366
+Los Berros	3508	-12054	California	366
+Los Chavez	3473	-10676	New Mexico	367
+Los Serranos	3397	-11771	California	366
+Los Fresnos	2607	-9748	Texas	352
+Los Gatos	3723	-12197	California	366
+Los Indios	2605	-9774	Texas	352
+Los Luceros	3611	-10605	New Mexico	367
+Los Lunas	3481	-10673	New Mexico	367
+Los Molinos	4002	-12210	California	366
+Los Olivos	3467	-12011	California	366
+Los Osos	3531	-12083	California	366
+Los Ranchos de Albuquerque	3516	-10664	New Mexico	367
+Lost City	3599	-9514	Oklahoma	352
+Lost Creek	3030	-9784	Texas	352
+Lost Hills	3562	-11969	California	366
+Lost Nation	4191	-8937	Illinois	352
+Lott	3120	-9704	Texas	352
+Loudon	3573	-8433	Tennessee	119
+Loudon	4329	-7147	New Hampshire	119
+Loudonville	4064	-8223	Ohio	119
+Loudoun Valley Estates	3898	-7751	Virginia	119
+Loughman	2824	-8157	Florida	119
+Louisa	3811	-8260	Kentucky	119
+Louisa	3803	-7800	Virginia	119
+Louisburg	3862	-9468	Kansas	352
+Louisburg	3610	-7830	North Carolina	119
+Louise	2911	-9640	Texas	352
+Louisiana	3945	-9105	Missouri	352
+Louisville	3300	-8241	Georgia	119
+Louisville	3877	-8850	Illinois	352
+Louisville	3825	-8576	Kentucky	355
+Louisville	3312	-8906	Mississippi	352
+Louisville	3582	-8405	Tennessee	119
+Louisville	4100	-9616	Nebraska	352
+Louisville	4084	-8126	Ohio	119
+Louisville	3998	-10513	Colorado	367
+Loup City	4128	-9897	Nebraska	352
+Lowden	4186	-9093	Iowa	352
+Lovejoy	3344	-8431	Georgia	119
+Lovell	4413	-7089	Maine	119
+Lovell	4484	-10839	Wyoming	367
+Lowell	3626	-9413	Arkansas	352
+Lowell	3527	-8110	North Carolina	119
+Lowell	3953	-8151	Ohio	119
+Lowell	4129	-8742	Indiana	352
+Lowell	4263	-7132	Massachusetts	119
+Lowell	4293	-8534	Michigan	361
+Lowell	4392	-12278	Oregon	366
+Lovelady	3113	-9545	Texas	352
+Loveland	3927	-8426	Ohio	119
+Loveland	4040	-10507	Colorado	367
+Loveland Park	3930	-8426	Ohio	119
+Lovelock	4018	-11847	Nevada	366
+Lowellville	4104	-8054	Ohio	119
+Lower Aiea	2138	-15793	Hawaii	376
+Lower Allen	4023	-7690	Pennsylvania	119
+Lower Allston	4236	-7113	Massachusetts	119
+Lower Brule	4408	-9958	South Dakota	352
+Lower Burrell	4055	-7976	Pennsylvania	119
+Lower Grand Lagoon	3014	-8575	Florida	352
+Lower Lake	3891	-12261	California	366
+Lower McCully	2129	-15783	Hawaii	376
+Lower Moyamensing	3992	-7516	Pennsylvania	119
+Lower Palolo	2129	-15780	Hawaii	376
+Lower Pawaa	2130	-15784	Hawaii	376
+Lower Pearl City	2140	-15796	Hawaii	376
+Lower Waiau	2140	-15797	Hawaii	376
+Lower West Side	4185	-8767	Illinois	352
+Lower Wilhelmina	2128	-15779	Hawaii	376
+Lowes Island	3906	-7735	Virginia	119
+Loves Park	4232	-8906	Illinois	352
+Lowesville	3542	-8101	North Carolina	119
+Lovettsville	3927	-7764	Virginia	119
+Lowville	4379	-7549	New York	119
+Lovilia	4114	-9290	Iowa	352
+Loving	3229	-10410	New Mexico	367
+Lovingston	3776	-7887	Virginia	119
+Lovington	3972	-8863	Illinois	352
+Lovington	3294	-10335	New Mexico	367
+Low Mountain	3594	-11011	Arizona	367
+Lowry City	3814	-9373	Missouri	352
+Lowry Crossing	3315	-9655	Texas	352
+Loyal	4474	-9050	Wisconsin	352
+Loyall	3685	-8335	Kentucky	119
+Loyalhanna	4032	-7936	Pennsylvania	119
+Loyalton	3968	-12024	California	366
+Lloyd Harbor	4090	-7346	New York	119
+Loyola	3735	-12210	California	366
+Loyola/Notre Dame	3935	-7662	Maryland	119
+Lubeck	3924	-8163	West Virginia	119
+Lubbock	3358	-10186	Texas	352
+Lucama	3565	-7801	North Carolina	119
+Lucas	3308	-9658	Texas	352
+Lucas	4071	-8242	Ohio	119
+Lucas Valley-Marinwood	3804	-12258	California	366
+Lucasville	3888	-8300	Ohio	119
+Lucedale	3093	-8859	Mississippi	352
+Lucerne	3638	-11966	California	366
+Lucerne	3909	-12280	California	366
+Lucerne	4373	-10818	Wyoming	367
+Lucerne Mines	4056	-7915	Pennsylvania	119
+Lucerne Valley	3444	-11697	California	366
+Luck	4558	-9248	Wisconsin	352
+Luckey	4145	-8349	Ohio	119
+Ludington	4396	-8645	Michigan	361
+Ludlow	3909	-8455	Kentucky	119
+Ludlow	3997	-7515	Pennsylvania	119
+Ludlow	4216	-7248	Massachusetts	119
+Ludlow	4340	-7270	Vermont	119
+Ludowici	3171	-8174	Georgia	119
+Luella	3357	-9655	Texas	352
+Luella Anderson Subdivision	4493	-9320	Minnesota	352
+Lufkin	3134	-9473	Texas	352
+Lugoff	3423	-8069	South Carolina	119
+Luzerne	4000	-7996	Pennsylvania	119
+Luzerne	4129	-7590	Pennsylvania	119
+Lukachukai	3642	-10923	Arizona	367
+Luxemburg	4454	-8770	Wisconsin	352
+Luxora	3576	-8993	Arkansas	352
+Lula	3439	-8367	Georgia	119
+Luling	2993	-9037	Louisiana	352
+Luling	2968	-9765	Texas	352
+Lumber City	3193	-8268	Georgia	119
+Lumberport	3937	-8035	West Virginia	119
+Lumberton	3100	-8945	Mississippi	352
+Lumberton	3462	-7901	North Carolina	119
+Lumberton	3997	-7481	New Jersey	119
+Lumberton	3027	-9420	Texas	352
+Lumpkin	3205	-8480	Georgia	119
+Luna Pier	4181	-8344	Michigan	361
+Lunenburg	4259	-7172	Massachusetts	119
+Lunenburg	4446	-7168	Vermont	119
+Luray	3867	-7846	Virginia	119
+Lusby	3835	-7644	Maryland	119
+Lusk	4276	-10445	Wyoming	367
+Lutcher	3004	-9070	Louisiana	352
+Luther	3566	-9720	Oklahoma	352
+Luthersville	3321	-8474	Georgia	119
+Lutherville	3942	-7663	Maryland	119
+Lutherville-Timonium	3944	-7661	Maryland	119
+Lutz	2815	-8246	Florida	119
+Luttrell	3620	-8374	Tennessee	119
+Luverne	3172	-8626	Alabama	352
+Luverne	4365	-9621	Minnesota	352
+Lydia	2992	-9178	Louisiana	352
+Lydia	3429	-8011	South Carolina	119
+Lyerly	3440	-8540	Georgia	119
+Lyford	2641	-9779	Texas	352
+Lykens	4057	-7670	Pennsylvania	119
+Lyle	4351	-9294	Minnesota	352
+Lyles	3592	-8735	Tennessee	352
+Lyman	3049	-8913	Mississippi	352
+Lyman	3495	-8213	South Carolina	119
+Lyman	4133	-11029	Wyoming	367
+Lyme	4381	-7216	New Hampshire	119
+Lynn	3405	-8755	Alabama	352
+Lynn	4005	-8494	Indiana	353
+Lynn	4247	-7095	Massachusetts	119
+Lynbrook	4065	-7367	New York	119
+Lynch	3697	-8292	Kentucky	119
+Lynchburg	3496	-9010	Mississippi	352
+Lynchburg	3244	-9055	Mississippi	352
+Lynchburg	3924	-8379	Ohio	119
+Lynchburg	3528	-8637	Tennessee	352
+Lynchburg	3741	-7914	Virginia	119
+Lyncourt	4308	-7613	New York	119
+Lyndeborough	4291	-7177	New Hampshire	119
+Lynden	4895	-12245	Washington	366
+Lyndon	3861	-9568	Kansas	352
+Lyndon	3826	-8560	Kentucky	355
+Lyndon	4172	-8993	Illinois	352
+Lyndon	4231	-7835	New York	119
+Lyndon	4451	-7201	Vermont	119
+Lyndonville	4333	-7839	New York	119
+Lyndonville	4453	-7200	Vermont	119
+Lyndhurst	3803	-7895	Virginia	119
+Lyndhurst	4081	-7412	New Jersey	119
+Lyndhurst	4152	-8149	Ohio	119
+Lynnfield	4254	-7105	Massachusetts	119
+Lynn Haven	3025	-8565	Florida	352
+Lynnview	3818	-8571	Kentucky	355
+Lynnville	3820	-8730	Indiana	352
+Lynnwood	4782	-12232	Washington	366
+Lynwood	4153	-8754	Illinois	352
+Lynwood	4168	-8839	Illinois	352
+Lynwood	3393	-11821	California	366
+Lynnwood-Pricedale	4013	-7985	Pennsylvania	119
+Lyons	3220	-8232	Georgia	119
+Lyons	3899	-8708	Indiana	353
+Lyons	3835	-9820	Kansas	352
+Lyons	4181	-8782	Illinois	352
+Lyons	4298	-8495	Michigan	361
+Lyons	4194	-9648	Nebraska	352
+Lyons	4306	-7699	New York	119
+Lyons	4170	-8407	Ohio	119
+Lyons	4022	-10527	Colorado	367
+Lyons	4477	-12262	Oregon	366
+Lyons Falls	4363	-7537	New York	119
+Lytle	2923	-9880	Texas	352
+Lytle Creek	3426	-11750	California	366
+Mabank	3237	-9610	Texas	352
+Mabel	4352	-9177	Minnesota	352
+Maben	3356	-8908	Mississippi	352
+Mableton	3382	-8458	Georgia	119
+Mabscott	3777	-8121	West Virginia	119
+Mabton	4621	-12000	Washington	366
+MacArthur	3776	-8121	West Virginia	119
+Macdona	2933	-9869	Texas	352
+Macedon	4307	-7730	New York	119
+Macedonia	4131	-8151	Ohio	119
+Machesney Park	4235	-8904	Illinois	352
+Machias	4472	-6746	Maine	119
+Machias	4798	-12205	Washington	366
+Machiasport	4470	-6739	Maine	119
+Mack	3916	-8465	Ohio	119
+Mackinaw	4054	-8936	Illinois	352
+Mackinaw City	4578	-8473	Michigan	361
+Macksville	3796	-9897	Kansas	352
+Macclenny	3028	-8212	Florida	119
+Macomb	4046	-9067	Illinois	352
+Macon	3284	-8363	Georgia	119
+Macon	3971	-8900	Illinois	352
+Macon	3974	-9247	Missouri	352
+Macon	3311	-8856	Mississippi	352
+Macungie	4052	-7556	Pennsylvania	119
+Macy	4211	-9636	Nebraska	352
+Madawaska	4736	-6832	Maine	119
+Madawaska	4688	-6795	Maine	119
+Madbury	4317	-7092	New Hampshire	119
+Madeira	3919	-8436	Ohio	119
+Madeira Beach	2780	-8280	Florida	119
+Madelia	4405	-9442	Minnesota	352
+Madera	3696	-12006	California	366
+Madera Acres	3702	-12007	California	366
+Madill	3409	-9677	Oklahoma	352
+Madison	3470	-8675	Alabama	352
+Madison	3501	-9072	Arkansas	352
+Madison	3047	-8341	Florida	119
+Madison	3360	-8347	Georgia	119
+Madison	3868	-9016	Illinois	352
+Madison	3874	-8538	Indiana	353
+Madison	3814	-9614	Kansas	352
+Madison	3947	-9221	Missouri	352
+Madison	3246	-9012	Mississippi	352
+Madison	3639	-7996	North Carolina	119
+Madison	3807	-8182	West Virginia	119
+Madison	4128	-7260	Connecticut	119
+Madison	4480	-6988	Maine	119
+Madison	4501	-9620	Minnesota	352
+Madison	4183	-9746	Nebraska	352
+Madison	4390	-7115	New Hampshire	119
+Madison	4076	-7442	New Jersey	119
+Madison	4177	-8105	Ohio	119
+Madison	4401	-9711	South Dakota	352
+Madison	4307	-8940	Wisconsin	352
+Madison	3868	-12197	California	366
+Madison Center	4128	-7260	Connecticut	119
+Madison-Eastend	3930	-7658	Maryland	119
+Madison Heights	3743	-7912	Virginia	119
+Madison Heights	4249	-8311	Michigan	361
+Madison Lake	4420	-9382	Minnesota	352
+Madison Park	4045	-7431	New Jersey	119
+Madison Park	3930	-7663	Maryland	119
+Madisonville	3733	-8750	Kentucky	352
+Madisonville	3040	-9016	Louisiana	352
+Madisonville	3552	-8436	Tennessee	119
+Madisonville	3095	-9591	Texas	352
+Madras	4463	-12113	Oregon	366
+Madrid	4188	-9382	Iowa	352
+Madrid	4475	-7513	New York	119
+Madrone	3459	-10673	New Mexico	367
+Maeser	4048	-10959	Utah	367
+Magazine	3515	-9381	Arkansas	352
+Magalia	3981	-12158	California	366
+Magdalena	3412	-10724	New Mexico	367
+Magee	3187	-8973	Mississippi	352
+Maggie Valley	3552	-8310	North Carolina	119
+Magna	4071	-11210	Utah	367
+Magnolia	3327	-9324	Arkansas	352
+Magnolia	3744	-8574	Kentucky	119
+Magnolia	3114	-9046	Mississippi	352
+Magnolia	3490	-7805	North Carolina	119
+Magnolia	3995	-7466	New Jersey	119
+Magnolia	3985	-7504	New Jersey	119
+Magnolia	3021	-9575	Texas	352
+Magnolia	4065	-8130	Ohio	119
+Magnolia Springs	3040	-8778	Alabama	352
+Mahanoy City	4081	-7614	Pennsylvania	119
+Maharishi Vedic City	4105	-9199	Iowa	352
+Mahinahina	2096	-15667	Hawaii	376
+Mahnomen	4732	-9597	Minnesota	352
+Mahomet	4020	-8840	Illinois	352
+Mahopac	4137	-7373	New York	119
+Mahtomedi	4507	-9295	Minnesota	352
+Mahwah	4109	-7414	New Jersey	119
+Maiden	3558	-8121	North Carolina	119
+Maize	3778	-9747	Kansas	352
+Ma'ili	2142	-15818	Hawaii	376
+Maine	4503	-8969	Wisconsin	352
+Maineville	3932	-8422	Ohio	119
+Maitland	2863	-8136	Florida	119
+Mazeppa	4427	-9254	Minnesota	352
+Mazomanie	4318	-8979	Wisconsin	352
+Mazon	4124	-8842	Illinois	352
+Makaha	2147	-15821	Hawaii	376
+Makaha Valley	2148	-15820	Hawaii	376
+Makakilo	2135	-15809	Hawaii	376
+Makakilo City	2135	-15809	Hawaii	376
+Makakilo / Kapolei / Honokai Hale	2134	-15810	Hawaii	376
+Makanda	3762	-8921	Illinois	352
+Makawao	2086	-15631	Hawaii	376
+Makiki / Lower Punchbowl / Tantalus	2132	-15783	Hawaii	376
+Max Meadows	3697	-8095	Virginia	119
+Maxton	3474	-7935	North Carolina	119
+Maxwell	4189	-9340	Iowa	352
+Maxwell	3928	-12219	California	366
+Makua Valley	2152	-15822	Hawaii	376
+Maquoketa	4207	-9067	Iowa	352
+Malabar	2800	-8057	Florida	119
+Malad City	4219	-11225	Idaho	372
+Malaga	3668	-11973	California	366
+Malakoff	3217	-9601	Texas	352
+Malden	3656	-8997	Missouri	352
+Malden	4243	-7107	Massachusetts	119
+Malibu	3403	-11878	California	366
+Malin	4201	-12141	Oregon	366
+Malmstrom Air Force Base	4751	-11118	Montana	367
+Malone	3096	-8516	Florida	352
+Malone	4485	-7429	New York	119
+Mallory	3773	-8184	West Virginia	119
+Malta	3965	-8186	Ohio	119
+Malta	4193	-8886	Illinois	352
+Malta	4836	-10787	Montana	367
+Maltby	4781	-12211	Washington	366
+Malvern	3114	-8552	Alabama	352
+Malvern	3436	-9281	Arkansas	352
+Malvern	4100	-9559	Iowa	352
+Malvern	4069	-8118	Ohio	119
+Malvern	4004	-7551	Pennsylvania	119
+Malverne	4068	-7367	New York	119
+Malverne Park Oaks	4063	-7367	New York	119
+Mamaroneck	4095	-7373	New York	119
+Mamers	3542	-7893	North Carolina	119
+Mammoth	4020	-7946	Pennsylvania	119
+Mammoth	3272	-11064	Arizona	365
+Mammoth Lakes	3765	-11897	California	366
+Mammoth Spring	3650	-9154	Arkansas	352
+Mamou	3063	-9242	Louisiana	352
+Man	3774	-8188	West Virginia	119
+Manahawkin	3970	-7426	New Jersey	119
+Manana Housing	2140	-15798	Hawaii	376
+Manassa	3717	-10594	Colorado	367
+Manassas	3875	-7748	Virginia	119
+Manassas Park	3878	-7747	Virginia	119
+Manasquan	4013	-7405	New Jersey	119
+Manasota Key	2693	-8235	Florida	119
+Manatee Road	2951	-8291	Florida	119
+Manawa	4446	-8892	Wisconsin	352
+Manayunk	4002	-7521	Pennsylvania	119
+Manchaca	3014	-9783	Texas	352
+Mancelona	4490	-8506	Michigan	361
+Manchester	3286	-8462	Georgia	119
+Manchester	3715	-8376	Kentucky	119
+Manchester	3966	-7688	Maryland	119
+Manchester	3860	-9051	Missouri	352
+Manchester	3869	-8361	Ohio	119
+Manchester	3548	-8609	Tennessee	352
+Manchester	4178	-7252	Connecticut	119
+Manchester	4248	-9146	Iowa	352
+Manchester	4432	-6986	Maine	119
+Manchester	4215	-8404	Michigan	361
+Manchester	4300	-7145	New Hampshire	119
+Manchester	4297	-7723	New York	119
+Manchester	4094	-8157	Ohio	119
+Manchester	4006	-7672	Pennsylvania	119
+Manchester	4316	-7307	Vermont	119
+Manchester	4369	-8905	Wisconsin	352
+Manchester	4756	-12255	Washington	366
+Manchester-by-the-Sea	4258	-7077	Massachusetts	119
+Manchester Center	4318	-7306	Vermont	119
+Mancos	3734	-10829	Colorado	367
+Mandan	4683	-10089	North Dakota	375
+Mandaree	4773	-10268	North Dakota	352
+Manderson-White Horse Creek	4324	-10249	South Dakota	367
+Mandeville	3036	-9007	Louisiana	352
+Mannford	3613	-9635	Oklahoma	352
+Mangham	3231	-9177	Louisiana	352
+Mango	2798	-8231	Florida	119
+Mangonia Park	2676	-8007	Florida	119
+Mangum	3487	-9950	Oklahoma	352
+Manhasset	4080	-7370	New York	119
+Manhasset Hills	4076	-7368	New York	119
+Manhattan	3918	-9657	Kansas	352
+Manhattan	4142	-8799	Illinois	352
+Manhattan	4078	-7397	New York	119
+Manhattan	4586	-11133	Montana	367
+Manhattan Beach	3388	-11841	California	366
+Manhattan Valley	4079	-7396	New York	119
+Manheim	4016	-7639	Pennsylvania	119
+Manila	3588	-9017	Arkansas	352
+Manila	4085	-12416	California	366
+Manilla	4189	-9523	Iowa	352
+Manning	3370	-8021	South Carolina	119
+Manning	4191	-9506	Iowa	352
+Mannington	3953	-8034	West Virginia	119
+Manistee	4424	-8632	Michigan	361
+Manistique	4596	-8625	Michigan	361
+Manito	4043	-8978	Illinois	352
+Manitou Beach-Devils Lake	4198	-8429	Michigan	361
+Manitou Springs	3886	-10492	Colorado	367
+Manitowoc	4409	-8766	Wisconsin	352
+Manzanita	4572	-12394	Oregon	366
+Mankato	3979	-9821	Kansas	352
+Mankato	4416	-9401	Minnesota	352
+Manlius	4300	-7598	New York	119
+Manly	4329	-9320	Iowa	352
+Manoa	2132	-15780	Hawaii	376
+Manor	3034	-9756	Texas	352
+Manor	4033	-7967	Pennsylvania	119
+Manorhaven	4084	-7371	New York	119
+Manorville	4087	-7281	New York	119
+Manns Harbor	3589	-7576	North Carolina	119
+Mansfield	3506	-9425	Arkansas	352
+Mansfield	3204	-9370	Louisiana	352
+Mansfield	3711	-9258	Missouri	352
+Mansfield	3256	-9714	Texas	352
+Mansfield	4021	-8851	Illinois	352
+Mansfield	4203	-7122	Massachusetts	119
+Mansfield	4076	-8252	Ohio	119
+Mansfield	4181	-7708	Pennsylvania	119
+Mansfield Center	4177	-7220	Connecticut	119
+Mansfield Center	4202	-7122	Massachusetts	119
+Mansfield City	4177	-7223	Connecticut	119
+Manson	4253	-9453	Iowa	352
+Manson	4788	-12016	Washington	366
+Mansura	3106	-9205	Louisiana	352
+Mannsville	3419	-9688	Oklahoma	352
+Mantachie	3432	-8849	Mississippi	352
+Manteca	3780	-12122	California	366
+Manteno	4125	-8783	Illinois	352
+Manteo	3591	-7568	North Carolina	119
+Manti	3927	-11164	Utah	367
+Manton	4441	-8540	Michigan	361
+Mantorville	4407	-9276	Minnesota	352
+Mantua	3996	-7519	Pennsylvania	119
+Mantua	3885	-7726	Virginia	119
+Mantua	4008	-8168	Ohio	119
+Mantua	4128	-8122	Ohio	119
+Mantua	4150	-11194	Utah	367
+Manvel	2946	-9536	Texas	352
+Manville	4054	-7459	New Jersey	119
+Many	3157	-9348	Louisiana	352
+Many Farms	3635	-10962	Arizona	367
+Maple Bluff	4312	-8938	Wisconsin	352
+Maple Glen	4002	-7998	Pennsylvania	119
+Maple Glen	4018	-7518	Pennsylvania	119
+Maple Grove	4507	-9346	Minnesota	352
+Maple Grove	4419	-8792	Wisconsin	352
+Maple Heights	4142	-8157	Ohio	119
+Maple Heights-Lake Desire	4744	-12210	Washington	366
+Maple Hill	3908	-9603	Kansas	352
+Maple Lake	4523	-9400	Minnesota	352
+Maple Park	4191	-8860	Illinois	352
+Maple Plain	4501	-9366	Minnesota	352
+Maple Rapids	4310	-8469	Michigan	361
+Maple Ridge	4092	-8105	Ohio	119
+Maple Shade	3995	-7499	New Jersey	119
+Maplesville	3279	-8687	Alabama	352
+Mapleton	4217	-9579	Iowa	352
+Mapleton	4668	-6816	Maine	119
+Mapleton	4393	-9396	Minnesota	352
+Mapleton	4689	-9705	North Dakota	352
+Mapleton	4013	-11158	Utah	367
+Maple Valley	4739	-12205	Washington	366
+Maplewood	3861	-9032	Missouri	352
+Maplewood	4495	-9300	Minnesota	352
+Maplewood	4073	-7427	New Jersey	119
+Maplewood	4740	-12256	Washington	366
+Marana	3244	-11123	Arizona	365
+Marathon	2471	-8109	Florida	119
+Marathon	4244	-7603	New York	119
+Marathon	4493	-8984	Wisconsin	352
+Marble	4732	-9330	Minnesota	352
+Marble Cliff	3999	-8306	Ohio	119
+Marble Falls	3058	-9828	Texas	352
+Marble Falls	3608	-9315	Arkansas	352
+Marblehead	4250	-7086	Massachusetts	119
+Marblehead	4154	-8274	Ohio	119
+Marble Hill	3731	-8997	Missouri	352
+Marbleton	4255	-11011	Wyoming	367
+Marbletown	4188	-7411	New York	119
+Marbury	3270	-8647	Alabama	352
+March Air Force Base	3389	-11726	California	366
+Marceline	3971	-9295	Missouri	352
+Marcellus	4203	-8582	Michigan	361
+Marcellus	4298	-7634	New York	119
+Marco	2597	-8173	Florida	119
+Marco Island	2594	-8172	Florida	119
+Marcus	4283	-9581	Iowa	352
+Marcus Hook	3982	-7542	Pennsylvania	119
+Marengo	3837	-8634	Indiana	357
+Marengo	4180	-9207	Iowa	352
+Marengo	4225	-8861	Illinois	352
+Marrero	2990	-9010	Louisiana	352
+Marfa	3031	-10402	Texas	352
+Margaret	3369	-8647	Alabama	352
+Margaretville	4215	-7465	New York	119
+Margate	2624	-8021	Florida	119
+Margate City	3933	-7450	New Jersey	119
+Marianna	3477	-9076	Arkansas	352
+Marianna	3077	-8523	Florida	352
+Marianne	4125	-7943	Pennsylvania	119
+Mariaville Lake	4282	-7413	New York	119
+Maricopa	3306	-11205	Arizona	365
+Maricopa	3506	-11940	California	366
+Mariemont	3915	-8437	Ohio	119
+Marienville	4147	-7912	Pennsylvania	119
+Marietta	3395	-8455	Georgia	119
+Marietta	3942	-8145	Ohio	119
+Marietta	3394	-9712	Oklahoma	352
+Marietta	4006	-7655	Pennsylvania	119
+Marietta	4879	-12258	Washington	366
+Marietta-Alderwood	4879	-12255	Washington	366
+Marina	3668	-12180	California	366
+Marina del Rey	3398	-11845	California	366
+Marin City	3787	-12251	California	366
+Marine	3879	-8978	Illinois	352
+Marine City	4272	-8249	Michigan	361
+Marine Corps Base Hawaii - MCBH	2144	-15775	Hawaii	376
+Marine on Saint Croix	4520	-9277	Minnesota	352
+Mariners Harbor	4064	-7416	New York	119
+Mariner's Ridge	2129	-15770	Hawaii	376
+Marinette	4510	-8763	Wisconsin	352
+Maringouin	3049	-9152	Louisiana	352
+Marion	3263	-8732	Alabama	352
+Marion	3521	-9020	Arkansas	352
+Marion	3773	-8893	Illinois	352
+Marion	3835	-9702	Kansas	352
+Marion	3733	-8808	Kentucky	352
+Marion	3290	-9224	Louisiana	352
+Marion	3242	-8865	Mississippi	352
+Marion	3568	-8201	North Carolina	119
+Marion	3986	-7770	Pennsylvania	119
+Marion	3418	-7940	South Carolina	119
+Marion	2957	-9814	Texas	352
+Marion	3683	-8151	Virginia	119
+Marion	4203	-9160	Iowa	352
+Marion	4056	-8566	Indiana	353
+Marion	4170	-7076	Massachusetts	119
+Marion	4410	-8515	Michigan	361
+Marion	4314	-7719	New York	119
+Marion	4059	-8313	Ohio	119
+Marion	4342	-9726	South Dakota	352
+Marion	4467	-8889	Wisconsin	352
+Marion	4811	-11466	Montana	367
+Marion	4068	-11128	Utah	367
+Marion Center	4170	-7076	Massachusetts	119
+Marion Heights	4080	-7646	Pennsylvania	119
+Marion Oaks	2901	-8218	Florida	119
+Marionville	3700	-9364	Missouri	352
+Marriott-Slaterville	4125	-11203	Utah	367
+Mariposa	3748	-11997	California	366
+Marissa	3825	-8975	Illinois	352
+Mark	4126	-8925	Illinois	352
+Markham	2896	-9607	Texas	352
+Markham	4159	-8769	Illinois	352
+Marked Tree	3553	-9042	Arkansas	352
+Markesan	4371	-8899	Wisconsin	352
+Markle	4082	-8534	Indiana	353
+Markleville	3998	-8561	Indiana	353
+Marks	3426	-9027	Mississippi	352
+Marksville	3113	-9207	Louisiana	352
+Marquette	3856	-9783	Kansas	352
+Marquette	4654	-8740	Michigan	361
+Marquette Heights	4062	-8960	Illinois	352
+Marlboro	4032	-7425	New Jersey	119
+Marlboro	4161	-7397	New York	119
+Marlboro Meadows	3884	-7671	Maryland	119
+Marlborough	3857	-9034	Missouri	352
+Marlborough	4235	-7155	Massachusetts	119
+Marlborough	4290	-7221	New Hampshire	119
+Marlboro Village	3883	-7677	Maryland	119
+Marlette	4333	-8308	Michigan	361
+Marlin	3131	-9690	Texas	352
+Marlin	4068	-7625	Pennsylvania	119
+Marlinton	3822	-8009	West Virginia	119
+Marlow	3465	-9796	Oklahoma	352
+Marlow	4312	-7220	New Hampshire	119
+Marlow Heights	3883	-7695	Maryland	119
+Marlton	3877	-7679	Maryland	119
+Marlton	3989	-7492	New Jersey	119
+Mar-Mac	3533	-7806	North Carolina	119
+Marmaduke	3619	-9038	Arkansas	352
+Marmet	3825	-8157	West Virginia	119
+Marne	4007	-8231	Ohio	119
+Maroa	4004	-8896	Illinois	352
+Marrowstone	4805	-12269	Washington	366
+Mars	4070	-8001	Pennsylvania	119
+Marshall	3591	-9263	Arkansas	352
+Marshall	3939	-8769	Illinois	352
+Marshall	3912	-9320	Missouri	352
+Marshall	3580	-8268	North Carolina	119
+Marshall	3254	-9437	Texas	352
+Marshall	3886	-7786	Virginia	119
+Marshall	4227	-8496	Michigan	361
+Marshall	4445	-9579	Minnesota	352
+Marshall	4317	-8907	Wisconsin	352
+Marshall Creek	3302	-9721	Texas	352
+Marshallton	4079	-7654	Pennsylvania	119
+Marshalltown	4205	-9291	Iowa	352
+Marshallville	3246	-8394	Georgia	119
+Marshallville	4090	-8173	Ohio	119
+Marseilles	4133	-8871	Illinois	352
+Marshfield	3734	-9291	Missouri	352
+Marshfield	4209	-7071	Massachusetts	119
+Marshfield	4473	-6748	Maine	119
+Marshfield	4467	-9017	Wisconsin	352
+Marshfield Hills	4215	-7074	Massachusetts	119
+Mars Hill	3583	-8255	North Carolina	119
+Mars Hill	4652	-6787	Maine	119
+Marsing	4355	-11681	Idaho	372
+Marstons Mills	4166	-7042	Massachusetts	119
+Marshville	3499	-8037	North Carolina	119
+Mart	3154	-9683	Texas	352
+Martha Lake	4785	-12224	Washington	366
+Marthasville	3863	-9106	Missouri	352
+Martin	3757	-8275	Kentucky	119
+Martin	3209	-9322	Louisiana	352
+Martin	3634	-8885	Tennessee	352
+Martin	4317	-10173	South Dakota	367
+Martin City	4839	-11404	Montana	367
+Martindale	2985	-9784	Texas	352
+Martinez	3352	-8208	Georgia	119
+Martinez	3802	-12213	California	366
+Martin Lake	4538	-9309	Minnesota	352
+Martins Additions	3898	-7707	Maryland	119
+Martinsburg	3946	-7796	West Virginia	119
+Martinsburg	4031	-7832	Pennsylvania	119
+Martins Creek	4078	-7519	Pennsylvania	119
+Martins Ferry	4010	-8072	Ohio	119
+Martinsville	3934	-8788	Illinois	352
+Martinsville	3943	-8643	Indiana	353
+Martinsville	3669	-7987	Virginia	119
+Martinsville	4060	-7456	New Jersey	119
+Marvell	3456	-9091	Arkansas	352
+Marvin	3499	-8081	North Carolina	119
+Mary Esther	3041	-8667	Florida	352
+Maryland City	3909	-7682	Maryland	119
+Maryland Heights	3871	-9043	Missouri	352
+Maryland Junction	3963	-7878	West Virginia	119
+Marysville	3984	-9665	Kansas	352
+Marysville	4291	-8249	Michigan	361
+Marysville	4024	-8337	Ohio	119
+Marysville	4034	-7693	Pennsylvania	119
+Marysville	3915	-12159	California	366
+Marysville	4805	-12218	Washington	366
+Maryvale	3350	-11218	Arizona	365
+Maryville	3872	-8996	Illinois	352
+Maryville	3576	-8397	Tennessee	119
+Maryville	4035	-9487	Missouri	352
+Massac	3703	-8869	Kentucky	352
+Massanetta Springs	3840	-7883	Virginia	119
+Massanutten	3841	-7874	Virginia	119
+Massapequa	4068	-7347	New York	119
+Massapequa Park	4068	-7346	New York	119
+Masaryktown	2844	-8246	Florida	119
+Mascot	3606	-8375	Tennessee	119
+Mascotte	2858	-8189	Florida	119
+Mascoutah	3849	-8979	Illinois	352
+Massena	4493	-7489	New York	119
+Massillon	4080	-8152	Ohio	119
+Mason	3936	-8431	Ohio	119
+Mason	3541	-8953	Tennessee	352
+Mason	3075	-9923	Texas	352
+Mason	3902	-8203	West Virginia	119
+Mason	4258	-8444	Michigan	361
+Mason	4274	-7177	New Hampshire	119
+Masonboro	3418	-7785	North Carolina	119
+Mason City	4315	-9320	Iowa	352
+Mason City	4020	-8970	Illinois	352
+Masontown	3985	-7990	Pennsylvania	119
+Masontown	3955	-7980	West Virginia	119
+Masonville	3768	-8703	Kentucky	352
+Mashpee	4165	-7048	Massachusetts	119
+Mashpee Neck	4161	-7046	Massachusetts	119
+Maspeth	4072	-7391	New York	119
+Mastic	4080	-7284	New York	119
+Mastic Beach	4077	-7285	New York	119
+Masthope	4154	-7503	Pennsylvania	119
+Masury	4121	-8054	Ohio	119
+Matador	3401	-10082	Texas	352
+Matagorda	2869	-9597	Texas	352
+Matamoras	4044	-7693	Pennsylvania	119
+Matamoras	4137	-7470	Pennsylvania	119
+Mattapan	4227	-7109	Massachusetts	119
+Mattapoisett	4166	-7082	Massachusetts	119
+Mattapoisett Center	4167	-7081	Massachusetts	119
+Mattawa	4674	-11990	Washington	366
+Mattawamkeag	4551	-6835	Maine	119
+Matawan	4041	-7423	New Jersey	119
+Mattawan	4221	-8578	Michigan	361
+Matheny	3766	-8160	West Virginia	119
+Matheny	3617	-11935	California	366
+Mather	3993	-8007	Pennsylvania	119
+Matherville	4126	-9061	Illinois	352
+Matteson	4150	-8771	Illinois	352
+Mathews	3227	-8600	Alabama	352
+Mathews	2969	-9055	Louisiana	352
+Mathews	3744	-7632	Virginia	119
+Matthews	3676	-8959	Missouri	352
+Matthews	3512	-8072	North Carolina	119
+Matthews	4039	-8550	Indiana	353
+Matinecock	4088	-7358	New York	119
+Mathis	2809	-9783	Texas	352
+Mathiston	3354	-8912	Mississippi	352
+Mattituck	4099	-7253	New York	119
+Matlacha	2663	-8207	Florida	119
+Matoaca	3723	-7748	Virginia	119
+Mattoon	3948	-8837	Illinois	352
+Mattydale	4310	-7615	New York	119
+Maud	3513	-9678	Oklahoma	352
+Maud	3333	-9434	Texas	352
+Maugansville	3969	-7774	Maryland	119
+Mauldin	3478	-8231	South Carolina	119
+Maumee	4156	-8365	Ohio	119
+Maumelle	3487	-9240	Arkansas	352
+Maunawili	2137	-15777	Hawaii	376
+Maurertown	3893	-7846	Virginia	119
+Maurice	3011	-9212	Louisiana	352
+Mauriceville	3020	-9387	Texas	352
+Maury	3548	-7759	North Carolina	119
+Maury City	3581	-8923	Tennessee	352
+Mauston	4380	-9008	Wisconsin	352
+Maybee	4200	-8352	Michigan	361
+Maybrook	4148	-7422	New York	119
+May Creek	4785	-12167	Washington	366
+Mayer	4488	-9389	Minnesota	352
+Mayer	3440	-11224	Arizona	365
+Mayersville	3290	-9105	Mississippi	352
+Mayesville	3399	-8021	South Carolina	119
+Mayfield	3674	-8864	Kentucky	352
+Mayfield	3949	-8437	Ohio	119
+Mayfield	4310	-7426	New York	119
+Mayfield	4155	-8144	Ohio	119
+Mayfield	4154	-7554	Pennsylvania	119
+Mayfield	4014	-7960	Pennsylvania	119
+Mayfield	3911	-11171	Utah	367
+Mayfield	3933	-7658	Maryland	119
+Mayfield Heights	4152	-8146	Ohio	119
+Mayflower	3496	-9243	Arkansas	352
+Mayflower Village	3412	-11801	California	366
+Maynard	4243	-7145	Massachusetts	119
+Maynardville	3625	-8380	Tennessee	119
+Mayo	3005	-8317	Florida	119
+Mayo	3889	-7651	Maryland	119
+Mayo	3508	-8186	South Carolina	119
+Mayodan	3641	-7997	North Carolina	119
+Mayor Wright Housing	2132	-15786	Hawaii	376
+Maypearl	3231	-9701	Texas	352
+Mays Chapel	3943	-7665	Maryland	119
+Mays Landing	3945	-7473	New Jersey	119
+Maysville	3425	-8356	Georgia	119
+Maysville	3864	-8374	Kentucky	119
+Maysville	3989	-9436	Missouri	352
+Maysville	3490	-7723	North Carolina	119
+Maysville	3482	-9741	Oklahoma	352
+Maytown	4008	-7658	Pennsylvania	119
+Mayville	4334	-8335	Michigan	361
+Mayville	4750	-9732	North Dakota	352
+Mayville	4225	-7950	New York	119
+Mayville	4349	-8854	Wisconsin	352
+Maywood	4188	-8784	Illinois	352
+Maywood	4090	-7406	New Jersey	119
+Maywood	3399	-11819	California	366
+Maywood Park	4555	-12256	Oregon	366
+McAdenville	3526	-8108	North Carolina	119
+McAdoo	4090	-7599	Pennsylvania	119
+McCall	4491	-11610	Idaho	372
+McAllen	2620	-9823	Texas	352
+McAlester	3493	-9577	Oklahoma	352
+McAlisterville	4064	-7727	Pennsylvania	119
+McAlmont	3481	-9218	Arkansas	352
+McCamey	3114	-10222	Texas	352
+McCammon	4265	-11219	Idaho	372
+McArthur	3925	-8248	Ohio	119
+McCaysville	3499	-8437	Georgia	119
+McBain	4419	-8521	Michigan	361
+McBee	3447	-8026	South Carolina	119
+McDade	3028	-9724	Texas	352
+McDonald	4116	-8072	Ohio	119
+McDonald	4037	-8023	Pennsylvania	119
+McDonald Chapel	3352	-8693	Alabama	352
+McDonough	3345	-8415	Georgia	119
+McElderry Park	3930	-7658	Maryland	119
+McElhattan	4116	-7736	Pennsylvania	119
+McHenry	4233	-8827	Illinois	352
+McEwen	3611	-8763	Tennessee	352
+McFarland	4301	-8929	Wisconsin	352
+McFarland	3568	-11923	California	366
+McGehee	3363	-9140	Arkansas	352
+McGill	3940	-11478	Nevada	366
+McGovern	4023	-8022	Pennsylvania	119
+McGraw	4260	-7609	New York	119
+McGregor	2656	-8191	Florida	119
+McGregor	3144	-9741	Texas	352
+McGregor	4302	-9118	Iowa	352
+McGuire AFB	4004	-7458	New Jersey	119
+McIntosh	4764	-9589	Minnesota	352
+McIntosh	3486	-10605	New Mexico	367
+McIntyre	3285	-8319	Georgia	119
+McKee	3743	-8400	Kentucky	119
+McKenna	4693	-12256	Washington	366
+McKenzie	3154	-8671	Alabama	352
+McKenzie	3613	-8852	Tennessee	352
+McKeesport	4035	-7986	Pennsylvania	119
+McKees Rocks	4047	-8007	Pennsylvania	119
+McKinney	3320	-9662	Texas	352
+McKinney Acres	3230	-10253	Texas	352
+McKinley Heights	4118	-8072	Ohio	119
+McKinley Park	4183	-8767	Illinois	352
+McKinleyville	4095	-12410	California	366
+McKownville	4268	-7385	New York	119
+McQueeney	2959	-9803	Texas	352
+McLaughlin	4581	-10081	South Dakota	367
+McLean	3893	-7718	Virginia	119
+McLean	4031	-8917	Illinois	352
+McLean	3523	-10060	Texas	352
+McLeansboro	3809	-8854	Illinois	352
+McLeansville	3611	-7966	North Carolina	119
+McCleary	4705	-12327	Washington	366
+McClellan Park	3866	-12140	California	366
+McClellanville	3309	-7946	South Carolina	119
+McLendon-Chisholm	3284	-9638	Texas	352
+McCloud	4126	-12214	California	366
+McLoud	3544	-9709	Oklahoma	352
+McLouth	3920	-9521	Kansas	352
+McClure	4137	-8394	Ohio	119
+McClure	4071	-7731	Pennsylvania	119
+McMechen	3999	-8073	West Virginia	119
+McMillin	4714	-12224	Washington	366
+McMinnville	3568	-8577	Tennessee	352
+McMinnville	4521	-12320	Oregon	366
+McMurray	4028	-8008	Pennsylvania	119
+McNary	3407	-10986	Arizona	365
+McCook	4020	-10063	Nebraska	352
+McColl	3467	-7955	South Carolina	119
+McCoole	3945	-7897	Maryland	119
+McComb	3124	-9045	Mississippi	352
+McComb	4111	-8379	Ohio	119
+McConnell	3783	-8197	West Virginia	119
+McConnell AFB	3763	-9726	Kansas	352
+McConnellsburg	3993	-7800	Pennsylvania	119
+McConnellstown	4045	-7808	Pennsylvania	119
+McConnelsville	3965	-8185	Ohio	119
+McCord	3668	-9704	Oklahoma	352
+McChord Air Force Base	4713	-12249	Washington	366
+McCordsville	3991	-8592	Indiana	353
+McCormick	3391	-8229	South Carolina	119
+McPherson	3837	-9766	Kansas	352
+McRae	3511	-9182	Arkansas	352
+McRae	3207	-8290	Georgia	119
+McRoberts	3721	-8267	Kentucky	119
+McCrory	3526	-9120	Arkansas	352
+McSherrystown	3981	-7701	Pennsylvania	119
+McCullom Lake	4237	-8829	Illinois	352
+McCully - Moiliili	2129	-15783	Hawaii	376
+McCurtain	3515	-9497	Oklahoma	352
+Mead	4123	-9649	Nebraska	352
+Mead	4023	-10500	Colorado	367
+Mead	4777	-11735	Washington	366
+Meade	3729	-10034	Kansas	352
+Meadow	3334	-10221	Texas	352
+Meadow Vale	3828	-8557	Kentucky	355
+Meadowbrook	3340	-8670	Alabama	352
+Meadowbrook	3373	-11729	California	366
+Meadowbrook	3745	-7747	Virginia	119
+Meadowdale	4786	-12231	Washington	366
+Meadow Glade	4576	-12256	Washington	366
+Meadowview	3676	-8186	Virginia	119
+Meadow View Addition	4362	-9671	South Dakota	352
+Meadow Vista	3900	-12102	California	366
+Meadow Lake	3480	-10654	New Mexico	367
+Meadow Lakes	6162	-14960	Alaska	377
+Meadowlakes	3056	-9830	Texas	352
+Meadow Lands	4022	-8022	Pennsylvania	119
+Meadow Oaks	2835	-8260	Florida	119
+Meadowood	4084	-7989	Pennsylvania	119
+Meadow Woods	2839	-8137	Florida	119
+Meadows Place	2965	-9559	Texas	352
+Meads	3841	-8271	Kentucky	119
+Mead Valley	3383	-11730	California	366
+Meadview	3600	-11407	Arizona	365
+Meadville	4164	-8015	Pennsylvania	119
+Mebane	3610	-7927	North Carolina	119
+Mecca	3357	-11608	California	366
+Mechanic Falls	4411	-7039	Maine	119
+Mechanicsburg	3981	-8940	Illinois	352
+Mechanicsburg	4007	-8356	Ohio	119
+Mechanicsburg	4021	-7701	Pennsylvania	119
+Mechanicstown	4144	-7439	New York	119
+Mechanicsville	3844	-7674	Maryland	119
+Mechanicsville	3761	-7737	Virginia	119
+Mechanicsville	4190	-9125	Iowa	352
+Mechanicsville	4097	-7659	Pennsylvania	119
+Mechanicville	4290	-7369	New York	119
+Medaryville	4108	-8689	Indiana	363
+Medfield	4219	-7131	Massachusetts	119
+Medfield	3934	-7664	Maryland	119
+Medford	3681	-9773	Oklahoma	352
+Medford	4242	-7111	Massachusetts	119
+Medford	4417	-9325	Minnesota	352
+Medford	4082	-7300	New York	119
+Medford	4514	-9034	Wisconsin	352
+Medford	4233	-12288	Oregon	366
+Medford	3928	-7655	Maryland	119
+Medford Lakes	3986	-7480	New Jersey	119
+Media	3992	-7539	Pennsylvania	119
+Mediapolis	4101	-9116	Iowa	352
+Medical Lake	4757	-11768	Washington	366
+Medicine Lodge	3728	-9858	Kansas	352
+Medina	3580	-8877	Tennessee	352
+Medina	2980	-9925	Texas	352
+Medina	2692	-9926	Texas	352
+Medina	4504	-9358	Minnesota	352
+Medina	4322	-7839	New York	119
+Medina	4114	-8186	Ohio	119
+Medina	4762	-12223	Washington	366
+Medinah	4198	-8805	Illinois	352
+Medley	2584	-8033	Florida	119
+Medora	3883	-8617	Indiana	353
+Medulla	2797	-8197	Florida	119
+Medway	4214	-7140	Massachusetts	119
+Medway	4561	-6853	Maine	119
+Meggett	3272	-8024	South Carolina	119
+Mehlville	3851	-9032	Missouri	352
+Meigs	3107	-8409	Georgia	119
+Meiners Oaks	3445	-11928	California	366
+Meeker	3550	-9690	Oklahoma	352
+Meeker	4004	-10791	Colorado	367
+Mexia	3168	-9648	Texas	352
+Mexico	3917	-9188	Missouri	352
+Mexico	4082	-8612	Indiana	353
+Mexico	4456	-7055	Maine	119
+Mexico	4346	-7623	New York	119
+Mexico Beach	2995	-8542	Florida	352
+Mequon	4322	-8803	Wisconsin	352
+Melba	4338	-11653	Idaho	372
+Melbourne	3606	-9191	Arkansas	352
+Melbourne	2808	-8061	Florida	119
+Melbourne	4194	-9310	Iowa	352
+Melbourne Beach	2807	-8056	Florida	119
+Melbourne Village	2809	-8067	Florida	119
+Melcher-Dallas	4122	-9324	Iowa	352
+Mellen	4633	-9066	Wisconsin	352
+Melissa	3329	-9657	Texas	352
+Melody Hill	3803	-8752	Indiana	352
+Melrose	4246	-7107	Massachusetts	119
+Melrose	4567	-9481	Minnesota	352
+Melrose	4082	-7391	New York	119
+Melrose	3443	-10363	New Mexico	367
+Melrose	4325	-12346	Oregon	366
+Melrose Park	2611	-8019	Florida	119
+Melrose Park	4190	-8786	Illinois	352
+Melrose Park	4291	-7654	New York	119
+Melville	3069	-9174	Louisiana	352
+Melville	4079	-7342	New York	119
+Melville	4159	-7128	Rhode Island	119
+Melvindale	4228	-8318	Michigan	361
+Mellwood	3881	-7682	Maryland	119
+Meeme	4392	-8783	Wisconsin	352
+Memphis	2754	-8256	Florida	119
+Memphis	3848	-8576	Indiana	355
+Memphis	3515	-9005	Tennessee	352
+Memphis	4290	-8277	Michigan	361
+Memphis	4046	-9217	Missouri	352
+Memphis	3472	-10053	Texas	352
+Mena	3459	-9424	Arkansas	352
+Menahga	4675	-9510	Minnesota	352
+Menan	4372	-11199	Idaho	372
+Menands	4269	-7372	New York	119
+Menard	3092	-9979	Texas	352
+Menasha	4420	-8845	Wisconsin	352
+Mendham	4078	-7460	New Jersey	119
+Mendenhall	3196	-8987	Mississippi	352
+Mendocino	3931	-12380	California	366
+Mendon	4009	-9128	Illinois	352
+Mendon	4211	-7155	Massachusetts	119
+Mendon	4201	-8545	Michigan	361
+Mendon	4067	-8452	Ohio	119
+Mendon	4365	-7293	Vermont	119
+Mendon	4171	-11198	Utah	367
+Mendota	4155	-8912	Illinois	352
+Mendota	3675	-12038	California	366
+Mendota Heights	4488	-9314	Minnesota	352
+Menifee	3373	-11715	California	366
+Menlo Park	3745	-12218	California	366
+Menno	4324	-9758	South Dakota	352
+Menominee	4511	-8761	Michigan	364
+Menomonee Falls	4318	-8812	Wisconsin	352
+Menomonie	4488	-9192	Wisconsin	352
+Mentone	4117	-8603	Indiana	353
+Mentone	3407	-11713	California	366
+Mentor	4167	-8134	Ohio	119
+Mentor-on-the-Lake	4171	-8136	Ohio	119
+Meraux	2993	-8992	Louisiana	352
+Merchantville	3995	-7507	New Jersey	119
+Merced	3730	-12048	California	366
+Mercedes	2615	-9791	Texas	352
+Mercer	4468	-6994	Maine	119
+Mercer	4123	-8024	Pennsylvania	119
+Mercer	4617	-9006	Wisconsin	352
+Mercer Island	4757	-12222	Washington	366
+Mercersburg	3983	-7790	Pennsylvania	119
+Mercerville	4024	-7469	New Jersey	119
+Mercerville-Hamilton Square	4023	-7467	New Jersey	119
+Meredith	4366	-7150	New Hampshire	119
+Meredosia	3983	-9056	Illinois	352
+Merriam	3902	-9469	Kansas	352
+Merriam Woods	3671	-9316	Missouri	352
+Merrick	4066	-7355	New York	119
+Meriden	3919	-9557	Kansas	352
+Meriden	4154	-7281	Connecticut	119
+Meridian	3236	-8870	Mississippi	352
+Meridian	3443	-9798	Oklahoma	352
+Meridian	3192	-9766	Texas	352
+Meridian	4085	-7996	Pennsylvania	119
+Meridian	3954	-10485	Colorado	367
+Meridian	4361	-11639	Idaho	372
+Meridian Hills	3989	-8616	Indiana	353
+Meridian Station	3255	-8862	Mississippi	352
+Meridianville	3485	-8657	Alabama	352
+Merrifield	3887	-7723	Virginia	119
+Merrill	4272	-9625	Iowa	352
+Merrill	4341	-8433	Michigan	361
+Merrill	4518	-8968	Wisconsin	352
+Merrill	4203	-12160	Oregon	366
+Merrillan	4445	-9084	Wisconsin	352
+Merrillville	4148	-8733	Indiana	352
+Merrimac	3845	-7808	Virginia	119
+Merrimac	3719	-8043	Virginia	119
+Merrimac	4283	-7100	Massachusetts	119
+Merrimack	4287	-7149	New Hampshire	119
+Merrionette Park	4168	-8770	Illinois	352
+Merritt Island	2836	-8069	Florida	119
+Merritt Park	4154	-7387	New York	119
+Merkel	3247	-10001	Texas	352
+Merlin	4252	-12342	Oregon	366
+Mermaid	4008	-7518	Pennsylvania	119
+Mermentau	3019	-9258	Louisiana	352
+Mer Rouge	3278	-9179	Louisiana	352
+Mertzon	3126	-10082	Texas	352
+Mertztown	4051	-7567	Pennsylvania	119
+Merton	4315	-8831	Wisconsin	352
+Merrydale	3050	-9111	Louisiana	352
+Merryville	3075	-9354	Louisiana	352
+Mesa	3342	-11182	Arizona	365
+Mesa del Caballo	3429	-11130	Arizona	365
+Mesa Verde	3361	-11473	California	366
+Mescal	3199	-11044	Arizona	365
+Mescalero	3316	-10577	New Mexico	367
+Mesilla	3227	-10680	New Mexico	367
+Mesita	3502	-10731	New Mexico	367
+Mesquite	3277	-9660	Texas	352
+Mesquite	3216	-10670	New Mexico	367
+Mesquite	3681	-11407	Nevada	366
+Meshoppen	4161	-7605	Pennsylvania	119
+Metairie	2998	-9015	Louisiana	352
+Metairie Terrace	2998	-9016	Louisiana	352
+Metamora	4079	-8936	Illinois	352
+Metamora	4294	-8329	Michigan	361
+Metamora	4171	-8391	Ohio	119
+Mettawa	4223	-8793	Illinois	352
+Metcalfe	3345	-9101	Mississippi	352
+Metter	3240	-8206	Georgia	119
+Metzger	4545	-12276	Oregon	366
+Metlakatla	5513	-13158	Alaska	370
+Metolius	4459	-12118	Oregon	366
+Metompkin	3777	-7560	Virginia	119
+Metropolis	3715	-8873	Illinois	352
+Metuchen	4054	-7436	New Jersey	119
+Methuen	4273	-7119	Massachusetts	119
+Meyersdale	3981	-7902	Pennsylvania	119
+Meyers Lake	4081	-8142	Ohio	119
+Miami	2577	-8019	Florida	119
+Miami	3687	-9488	Oklahoma	352
+Miami	3340	-11087	Arizona	365
+Miami	3569	-10064	Texas	352
+Miami Beach	2579	-8013	Florida	119
+Miami Gardens	2598	-8020	Florida	119
+Miami Gardens	2594	-8025	Florida	119
+Miami Heights	3917	-8472	Ohio	119
+Miami Lakes	2591	-8031	Florida	119
+Miamisburg	3964	-8429	Ohio	119
+Miami Shores	2586	-8019	Florida	119
+Miami Springs	2582	-8029	Florida	119
+Miamitown	3922	-8470	Ohio	119
+Micanopy	2950	-8228	Florida	119
+Michie	3506	-8844	Tennessee	352
+Michigan Center	4223	-8433	Michigan	361
+Michigan City	4171	-8690	Indiana	352
+Micco	2788	-8050	Florida	119
+Mid-Cambridge	4237	-7111	Massachusetts	119
+Mid-City	3404	-11836	California	366
+Midfield	3346	-8691	Alabama	352
+Mid-Govans	3936	-7661	Maryland	119
+Midland	3523	-8050	North Carolina	119
+Midland	4362	-8425	Michigan	361
+Midland	4063	-8045	Pennsylvania	119
+Midland	4026	-8022	Pennsylvania	119
+Midland	3200	-10208	Texas	352
+Midland	4717	-12240	Washington	366
+Midland Beach	4057	-7409	New York	119
+Midland City	3132	-8549	Alabama	352
+Midland Park	4099	-7414	New Jersey	119
+Middle Amana	4180	-9190	Iowa	352
+Middle East	3930	-7659	Maryland	119
+Middleborough	4189	-7091	Massachusetts	119
+Middleborough Center	4189	-7093	Massachusetts	119
+Middlebourne	3949	-8090	West Virginia	119
+Middleburg	3007	-8186	Florida	119
+Middleburg	3897	-7774	Virginia	119
+Middleburg	4079	-7705	Pennsylvania	119
+Middleburgh	4260	-7433	New York	119
+Middleburg Heights	4136	-8181	Ohio	119
+Middlebury	3926	-8712	Indiana	353
+Middlebury	4153	-7313	Connecticut	119
+Middlebury	4168	-8571	Indiana	353
+Middlebury (village)	4402	-7317	Vermont	119
+Middlebush	4050	-7453	New Jersey	119
+Middlefield	4235	-7302	Massachusetts	119
+Middlefield	4146	-8107	Ohio	119
+Middle Inlet	4529	-8799	Wisconsin	352
+Middle Island	4088	-7294	New York	119
+Middle Point	4086	-8445	Ohio	119
+Middleport	3900	-8205	Ohio	119
+Middleport	4279	-7556	New York	119
+Middleport	4321	-7848	New York	119
+Middle River	3933	-7644	Maryland	119
+Middlesboro	3661	-8372	Kentucky	119
+Middlesex	3579	-7820	North Carolina	119
+Middlesex	4057	-7449	New Jersey	119
+Middlesex	4429	-7268	Vermont	119
+Middleton	3506	-8889	Tennessee	352
+Middleton	4260	-7102	Massachusetts	119
+Middleton	4310	-8950	Wisconsin	352
+Middleton	4371	-11662	Idaho	372
+Middletown	3945	-7572	Delaware	119
+Middletown	3825	-8554	Kentucky	355
+Middletown	3944	-7754	Maryland	119
+Middletown	3952	-8440	Ohio	119
+Middletown	3903	-7828	Virginia	119
+Middletown	4156	-7265	Connecticut	119
+Middletown	4006	-8554	Indiana	353
+Middletown	4299	-8414	Michigan	361
+Middletown	4039	-7412	New Jersey	119
+Middletown	4145	-7442	New York	119
+Middletown	4020	-7673	Pennsylvania	119
+Middletown	4064	-7533	Pennsylvania	119
+Middletown	4155	-7129	Rhode Island	119
+Middletown	3875	-12261	California	366
+Middle Valley	3520	-8518	Tennessee	119
+Middle Village	4072	-7388	New York	119
+Middleville	4271	-8546	Michigan	361
+Middleville	4314	-7497	New York	119
+Midlothian	3248	-9699	Texas	352
+Midlothian	3751	-7765	Virginia	119
+Midlothian	4163	-8772	Illinois	352
+Midpines	3754	-11992	California	366
+Midtown	3588	-8456	Tennessee	119
+Mid-Town Belvedere	3930	-7662	Maryland	119
+Midtown-Edmondson	3930	-7665	Maryland	119
+Midvale	4044	-8137	Ohio	119
+Midvale	4061	-11190	Utah	367
+Midway	3639	-9246	Arkansas	352
+Midway	3050	-8445	Florida	119
+Midway	2879	-8123	Florida	119
+Midway	3181	-8143	Georgia	119
+Midway	3815	-8468	Kentucky	119
+Midway	3169	-9215	Louisiana	352
+Midway	3595	-8022	North Carolina	119
+Midway	3981	-7700	Pennsylvania	119
+Midway	3630	-8242	Tennessee	119
+Midway	4037	-8029	Pennsylvania	119
+Midway	3329	-10445	New Mexico	367
+Midway	4051	-11147	Utah	367
+Midway	3041	-8701	Florida	352
+Midway City	3374	-11799	California	366
+Midway North	2619	-9802	Texas	352
+Midway South	2616	-9802	Texas	352
+Midwest City	3545	-9740	Oklahoma	352
+Mifflin	4057	-7740	Pennsylvania	119
+Mifflinburg	4092	-7705	Pennsylvania	119
+Mifflintown	4057	-7740	Pennsylvania	119
+Mifflinville	4103	-7631	Pennsylvania	119
+Mignon	3318	-8626	Alabama	352
+Mikoma	3395	-9028	Mississippi	352
+Milaca	4576	-9365	Minnesota	352
+Mila Doce	2623	-9796	Texas	352
+Milam	3143	-9385	Texas	352
+Milan	3202	-8306	Georgia	119
+Milan	3912	-8513	Indiana	353
+Milan	3592	-8876	Tennessee	352
+Milan	4145	-9057	Illinois	352
+Milan	4209	-8368	Michigan	361
+Milan	4020	-9313	Missouri	352
+Milan	4457	-7119	New Hampshire	119
+Milan	4130	-8261	Ohio	119
+Milan	3517	-10789	New Mexico	367
+Milbank	4522	-9664	South Dakota	352
+Millbourne	3996	-7525	Pennsylvania	119
+Millbrae	3760	-12239	California	366
+Milbridge	4454	-6788	Maine	119
+Millbrook	3248	-8636	Alabama	352
+Millbrook	4179	-7369	New York	119
+Millburn	4072	-7430	New Jersey	119
+Millbury	4219	-7176	Massachusetts	119
+Millbury	4157	-8342	Ohio	119
+Mill City	4475	-12248	Oregon	366
+Mill Creek	3997	-7522	Pennsylvania	119
+Mill Creek	3873	-7997	West Virginia	119
+Mill Creek	4786	-12220	Washington	366
+Millcreek	4069	-11188	Utah	367
+Mill Creek East	4784	-12219	Washington	366
+Milledgeville	3308	-8323	Georgia	119
+Milledgeville	4196	-8977	Illinois	352
+Millen	3280	-8195	Georgia	119
+Miller	3721	-9384	Missouri	352
+Miller	4452	-9899	South Dakota	352
+Miller Place	4096	-7300	New York	119
+Millersburg	3830	-8415	Kentucky	119
+Millersburg	4153	-8569	Indiana	353
+Millersburg	4055	-8192	Ohio	119
+Millersburg	4054	-7696	Pennsylvania	119
+Millersburg	4468	-12306	Oregon	366
+Millers Creek	3619	-8124	North Carolina	119
+Millers Falls	4258	-7249	Massachusetts	119
+Millersport	3990	-8253	Ohio	119
+Millerstown	4055	-7715	Pennsylvania	119
+Millersville	4000	-7635	Pennsylvania	119
+Millersville	3637	-8671	Tennessee	352
+Millerton	4195	-7351	New York	119
+Miles	3160	-10018	Texas	352
+Milesburg	4094	-7778	Pennsylvania	119
+Miles City	4641	-10584	Montana	367
+Milford	3891	-7543	Delaware	119
+Milford	3917	-9691	Kansas	352
+Milford	3918	-8429	Ohio	119
+Milford	3995	-7910	Pennsylvania	119
+Milford	3212	-9695	Texas	352
+Milford	4122	-7306	Connecticut	119
+Milford	4332	-9515	Iowa	352
+Milford	4063	-8770	Illinois	352
+Milford	4141	-8585	Indiana	353
+Milford	4214	-7152	Massachusetts	119
+Milford	4495	-6864	Maine	119
+Milford	4259	-8360	Michigan	361
+Milford	4077	-9705	Nebraska	352
+Milford	4284	-7165	New Hampshire	119
+Milford	4057	-7509	New Jersey	119
+Milford	4132	-7480	Pennsylvania	119
+Milford	4310	-8885	Wisconsin	352
+Milford	3840	-11301	Utah	367
+Milford Center	4018	-8344	Ohio	119
+Milford Mill	3935	-7677	Maryland	119
+Milford Square	4044	-7540	Pennsylvania	119
+Mill Hall	4111	-7748	Pennsylvania	119
+Millheim	4089	-7748	Pennsylvania	119
+Millhill	3928	-7666	Maryland	119
+Milliken	4033	-10486	Colorado	367
+Mililani Mauka / Launani Valley	2148	-15799	Hawaii	376
+Mililani Town	2145	-15802	Hawaii	376
+Millingport	3538	-8031	North Carolina	119
+Millington	3926	-7584	Maryland	119
+Millington	3534	-8990	Tennessee	352
+Millington	4156	-8860	Illinois	352
+Millington	4328	-8353	Michigan	361
+Millinocket	4566	-6871	Maine	119
+Millis	4217	-7136	Massachusetts	119
+Millis-Clicquot	4216	-7135	Massachusetts	119
+Mill Neck	4089	-7356	New York	119
+Milner	3312	-8420	Georgia	119
+Milnor	4626	-9746	North Dakota	352
+Milo	4129	-9344	Iowa	352
+Milo	4525	-6899	Maine	119
+Milpitas	3743	-12191	California	366
+Mill Plain	4564	-12249	Washington	366
+Millport	3356	-8808	Alabama	352
+Milroy	3950	-8547	Indiana	353
+Milroy	4071	-7759	Pennsylvania	119
+Millry	3163	-8831	Alabama	352
+Mills	4284	-10637	Wyoming	367
+Millsboro	3859	-7529	Delaware	119
+Millsboro	3999	-7999	Pennsylvania	119
+Mills River	3539	-8257	North Carolina	119
+Millstadt	3846	-9009	Illinois	352
+Milton	3878	-7531	Delaware	119
+Milton	3063	-8704	Florida	352
+Milton	3872	-8537	Kentucky	119
+Milton	3010	-9208	Louisiana	352
+Milton	3843	-8213	West Virginia	119
+Milton	4225	-7107	Massachusetts	119
+Milton	4341	-7099	New Hampshire	119
+Milton	4303	-7385	New York	119
+Milton	4166	-7396	New York	119
+Milton	4101	-7685	Pennsylvania	119
+Milton	4464	-7311	Vermont	119
+Milton	4278	-8894	Wisconsin	352
+Milton	4725	-12231	Washington	366
+Milton	3413	-8430	Georgia	119
+Milton Center	4225	-7108	Massachusetts	119
+Milton-Freewater	4593	-11839	Oregon	366
+Milton-Montford	3930	-7658	Maryland	119
+Milton Upper Mills	4226	-7110	Massachusetts	119
+Miltonvale	3935	-9745	Kansas	352
+Milton Village	4227	-7107	Massachusetts	119
+Milltown	3834	-8628	Indiana	357
+Milltown	4046	-7444	New Jersey	119
+Milltown	4553	-9251	Wisconsin	352
+Millvale	4048	-7998	Pennsylvania	119
+Mill Valley	3791	-12254	California	366
+Milwaukee	4304	-8791	Wisconsin	352
+Milwaukie	4545	-12264	Oregon	366
+Millville	3855	-7512	Delaware	119
+Millville	3940	-7504	New Jersey	119
+Millville	3939	-8465	Ohio	119
+Millville	4203	-7158	Massachusetts	119
+Millville	4102	-7930	Pennsylvania	119
+Millville	4112	-7653	Pennsylvania	119
+Millville	4055	-12218	California	366
+Millville	4168	-11182	Utah	367
+Millwood	3391	-8038	South Carolina	119
+Millwood	4035	-7928	Pennsylvania	119
+Millwood	4768	-11728	Washington	366
+Mimbres	3286	-10798	New Mexico	367
+Mims	2867	-8084	Florida	119
+Minatare	4181	-10350	Nebraska	367
+Minco	3531	-9794	Oklahoma	352
+Minden	3262	-9329	Louisiana	352
+Minden	4147	-9554	Iowa	352
+Minden	4050	-9895	Nebraska	352
+Minden	3895	-11977	Nevada	366
+Minneapolis	3912	-9771	Kansas	352
+Minneapolis	4498	-9326	Minnesota	352
+Minnehaha	4566	-12263	Washington	366
+Mineola	3266	-9549	Texas	352
+Mineola	4075	-7364	New York	119
+Minneola	2857	-8175	Florida	119
+Minneola	3744	-10002	Kansas	352
+Minneota	4456	-9599	Minnesota	352
+Miner	3689	-8954	Missouri	352
+Mineral City	4060	-8136	Ohio	119
+Mineral Point	4286	-9018	Wisconsin	352
+Mineral Ridge	4114	-8077	Ohio	119
+Mineral Springs	3388	-9391	Arkansas	352
+Mineral Springs	3494	-8067	North Carolina	119
+Mineral Wells	3281	-9811	Texas	352
+Mineral Wells	3918	-8151	West Virginia	119
+Minersville	4069	-7626	Pennsylvania	119
+Minersville	3821	-11292	Utah	367
+Minerva	4073	-8111	Ohio	119
+Minerva Park	4008	-8294	Ohio	119
+Minnesota Lake	4384	-9383	Minnesota	352
+Minetto	4340	-7648	New York	119
+Minnetonka	4491	-9350	Minnesota	352
+Minnetonka Beach	4494	-9358	Minnesota	352
+Minnetonka Mills	4494	-9344	Minnesota	352
+Minnetrista	4494	-9372	Minnesota	352
+Mineville	4409	-7352	New York	119
+Minford	3886	-8286	Ohio	119
+Mingo Junction	4032	-8061	Ohio	119
+Mingoville	4093	-7765	Pennsylvania	119
+Minier	4043	-8931	Illinois	352
+Minkler	3672	-11946	California	366
+Minoa	4308	-7600	New York	119
+Minooka	4146	-8826	Illinois	352
+Minong	4610	-9182	Wisconsin	352
+Minonk	4090	-8903	Illinois	352
+Minor	3354	-8694	Alabama	352
+Minorca	3158	-9148	Louisiana	352
+Minor Hill	3506	-8716	Tennessee	352
+Minot	4409	-7032	Maine	119
+Minot	4823	-10130	North Dakota	352
+Minot Air Force Base	4842	-10134	North Dakota	352
+Minster	4039	-8438	Ohio	119
+Mint Hill	3518	-8065	North Carolina	119
+Minto	4829	-9737	North Dakota	352
+Minturn	3959	-10643	Colorado	367
+Mio	4465	-8413	Michigan	361
+Miracle Valley	3138	-11015	Arizona	365
+Miramar	2599	-8023	Florida	119
+Miramar Beach	3037	-8636	Florida	352
+Mira Mesa	3292	-11714	California	366
+Mira Monte	3443	-11929	California	366
+Miranda	4023	-12382	California	366
+Mirrormont	4746	-12200	Washington	366
+Mishawaka	4166	-8616	Indiana	353
+Misenheimer	3548	-8029	North Carolina	119
+Mishicot	4424	-8764	Wisconsin	352
+Mission	3903	-9466	Kansas	352
+Mission	2622	-9833	Texas	352
+Mission	4567	-11868	Oregon	366
+Mission	4331	-10066	South Dakota	352
+Mission Bend	2969	-9566	Texas	352
+Mission Canyon	3445	-11971	California	366
+Mission District	3776	-12242	California	366
+Mission Hill	4233	-7111	Massachusetts	119
+Mission Hills	3902	-9462	Kansas	352
+Mission Hills	3469	-12044	California	366
+Mission Viejo	3360	-11767	California	366
+Missoula	4687	-11399	Montana	367
+Missouri City	2962	-9554	Texas	352
+Missouri Valley	4156	-9589	Iowa	352
+Mitchell	3876	-9009	Illinois	352
+Mitchell	3873	-8647	Indiana	353
+Mitchell	4371	-9803	South Dakota	352
+Mitchell	4194	-10381	Nebraska	367
+Mitchellville	3892	-7681	Maryland	119
+Mitchellville	4167	-9336	Iowa	352
+Mi-Wuk Village	3807	-12018	California	366
+Moab	3857	-10955	Utah	367
+Moanalua	2137	-15789	Hawaii	376
+Moanalua Valley	2135	-15789	Hawaii	376
+Moapa Town	3668	-11459	Nevada	366
+Moapa Valley	3658	-11447	Nevada	366
+Moberly	3942	-9244	Missouri	352
+Mobile	3069	-8804	Alabama	352
+Mobridge	4554	-10043	South Dakota	352
+Mocanaqua	4114	-7614	Pennsylvania	119
+Mocksville	3589	-8056	North Carolina	119
+Modena	3996	-7580	Pennsylvania	119
+Modena Park	4008	-7499	Pennsylvania	119
+Modesto	3764	-12100	California	366
+Moodus	4150	-7245	Connecticut	119
+Moody	3359	-8649	Alabama	352
+Moody	3131	-9736	Texas	352
+Moody A F B	3098	-8322	Georgia	119
+Moenkopi	3611	-11122	Arizona	365
+Mogadore	4105	-8140	Ohio	119
+Mogul	3951	-11993	Nevada	366
+Mohall	4876	-10151	North Dakota	352
+Mohave Valley	3493	-11459	Arizona	365
+Mohawk	4301	-7500	New York	119
+Mohnton	4029	-7598	Pennsylvania	119
+Mo'ili'ili	2129	-15783	Hawaii	376
+Mojave	3505	-11817	California	366
+Mokelumne Hill	3830	-12071	California	366
+Mokena	4153	-8789	Illinois	352
+Moxee City	4655	-12038	Washington	366
+Mokuleia	2158	-15815	Hawaii	376
+Molalla	4515	-12258	Oregon	366
+Moline	4151	-9052	Illinois	352
+Moline Acres	3875	-9024	Missouri	352
+Molino	3072	-8731	Florida	352
+Momence	4117	-8766	Illinois	352
+Mona	3982	-11186	Utah	367
+Monaca	4069	-8027	Pennsylvania	119
+Moonachie	4084	-7405	New Jersey	119
+Monahans	3159	-10289	Texas	352
+Monarch Mill	3472	-8158	South Carolina	119
+Moncks Corner	3320	-8001	South Carolina	119
+Moncure	3562	-7908	North Carolina	119
+Mondawmin	3932	-7666	Maryland	119
+Mondovi	4457	-9167	Wisconsin	352
+Monee	4142	-8774	Illinois	352
+Monessen	4015	-7989	Pennsylvania	119
+Monett	3693	-9393	Missouri	352
+Monette	3589	-9034	Arkansas	352
+Monfort Heights	3919	-8460	Ohio	119
+Monmouth	4091	-9065	Illinois	352
+Monmouth	4424	-7004	Maine	119
+Monmouth	4485	-12323	Oregon	366
+Monmouth Beach	4033	-7398	New Jersey	119
+Monmouth Junction	4038	-7455	New Jersey	119
+Monon	4087	-8688	Indiana	353
+Monona	4305	-9139	Iowa	352
+Monona	4306	-8933	Wisconsin	352
+Monongah	3946	-8022	West Virginia	119
+Monongahela	4020	-7993	Pennsylvania	119
+Mono Vista	3800	-12027	California	366
+Monroe	3379	-8371	Georgia	119
+Monroe	3251	-9212	Louisiana	352
+Monroe	3499	-8055	North Carolina	119
+Monroe	3944	-8436	Ohio	119
+Monroe	4152	-9310	Iowa	352
+Monroe	4075	-8494	Indiana	353
+Monroe	4029	-8674	Indiana	353
+Monroe	4462	-6902	Maine	119
+Monroe	4192	-8340	Michigan	361
+Monroe	4426	-7205	New Hampshire	119
+Monroe	4133	-7419	New York	119
+Monroe	4260	-8964	Wisconsin	352
+Monroe	3863	-11212	Utah	367
+Monroe	4431	-12330	Oregon	366
+Monroe	4786	-12197	Washington	366
+Monroe City	3862	-8735	Indiana	354
+Monroe City	3965	-9173	Missouri	352
+Monroe North	4788	-12199	Washington	366
+Monroeton	4171	-7647	Pennsylvania	119
+Monroeville	3153	-8732	Alabama	352
+Monroeville	4097	-8487	Indiana	353
+Monroeville	4124	-8270	Ohio	119
+Monroeville	4042	-7979	Pennsylvania	119
+Monrovia	3958	-8648	Indiana	353
+Monrovia	3415	-11800	California	366
+Monsey	4111	-7407	New York	119
+Monson	4210	-7232	Massachusetts	119
+Monson	4529	-6950	Maine	119
+Monson Center	4210	-7230	Massachusetts	119
+Montague	4254	-7254	Massachusetts	119
+Montague	4342	-8636	Michigan	361
+Montague	4173	-12253	California	366
+Mont Alto	3984	-7756	Pennsylvania	119
+Montalvin	3800	-12233	California	366
+Montana City	4654	-11193	Montana	367
+Montandon	4097	-7685	Pennsylvania	119
+Montara	3754	-12252	California	366
+Montauk	4104	-7195	New York	119
+Mont Belvieu	2985	-9489	Texas	352
+Montcalm	3735	-8125	West Virginia	119
+Montclair	3861	-7734	Virginia	119
+Montclair	4083	-7421	New Jersey	119
+Montclair	3408	-11769	California	366
+Monteagle	3524	-8584	Tennessee	352
+Monte Alto	2637	-9797	Texas	352
+Montebello	4114	-7412	New York	119
+Montebello	3401	-11811	California	366
+Montecito	3444	-11963	California	366
+Montegut	3007	-9050	Louisiana	352
+Montegut	2947	-9056	Louisiana	352
+Montezuma	3231	-8403	Georgia	119
+Montezuma	3979	-8737	Indiana	353
+Montezuma	4159	-9253	Iowa	352
+Montezuma	3760	-10044	Kansas	352
+Montello	4379	-8932	Wisconsin	352
+Monterey	3615	-8527	Tennessee	352
+Monterey	4218	-7321	Massachusetts	119
+Monterey	3660	-12189	California	366
+Monterey Park	3406	-11812	California	366
+Monterey Park	3476	-10664	New Mexico	367
+Monte Rio	3847	-12301	California	366
+Montesano	4698	-12360	Washington	366
+Monte Sereno	3724	-12199	California	366
+Montevallo	3310	-8686	Alabama	352
+Montevideo	4495	-9572	Minnesota	352
+Monte Vista	3758	-10615	Colorado	367
+Montfort	4297	-9043	Wisconsin	352
+Montgomery	3237	-8630	Alabama	352
+Montgomery	3194	-8112	Georgia	119
+Montgomery	3167	-9289	Louisiana	352
+Montgomery	3923	-8435	Ohio	119
+Montgomery	3039	-9570	Texas	352
+Montgomery	3818	-8133	West Virginia	119
+Montgomery	4173	-8835	Illinois	352
+Montgomery	4221	-7281	Massachusetts	119
+Montgomery	4444	-9358	Minnesota	352
+Montgomery	4153	-7424	New York	119
+Montgomery	4117	-7688	Pennsylvania	119
+Montgomery	4490	-7264	Vermont	119
+Montgomery City	3898	-9150	Missouri	352
+Montgomery Village	3918	-7720	Maryland	119
+Montgomeryville	4025	-7524	Pennsylvania	119
+Monticello	3260	-9139	Louisiana	352
+Monticello	3363	-9179	Arkansas	352
+Monticello	3055	-8387	Florida	119
+Monticello	3330	-8368	Georgia	119
+Monticello	3683	-8485	Kentucky	360
+Monticello	3049	-9105	Louisiana	352
+Monticello	3155	-9011	Mississippi	352
+Monticello	4224	-9119	Iowa	352
+Monticello	4003	-8857	Illinois	352
+Monticello	4075	-8676	Indiana	353
+Monticello	4631	-6784	Maine	119
+Monticello	4531	-9379	Minnesota	352
+Monticello	4166	-7469	New York	119
+Monticello	4275	-8959	Wisconsin	352
+Monticello	3787	-10934	Utah	367
+Montz	3001	-9047	Louisiana	352
+Montour Falls	4235	-7685	New York	119
+Montoursville	4125	-7692	Pennsylvania	119
+Montpelier	4055	-8528	Indiana	353
+Montpelier	4158	-8461	Ohio	119
+Montpelier	4426	-7258	Vermont	119
+Montpelier	4232	-11130	Idaho	372
+Montreal	4643	-9025	Wisconsin	352
+Montreat	3564	-8230	North Carolina	119
+Montrose	3752	-7738	Virginia	119
+Montrose	4053	-9141	Iowa	352
+Montrose	4318	-8389	Michigan	361
+Montrose	4506	-9391	Minnesota	352
+Montrose	4125	-7393	New York	119
+Montrose	4031	-7599	Pennsylvania	119
+Montrose	4183	-7588	Pennsylvania	119
+Montrose	3848	-10788	Colorado	367
+Montrose-Ghent	4115	-8164	Ohio	119
+Montrose Manor	4030	-7599	Pennsylvania	119
+Montura	2664	-8110	Florida	119
+Montvale	3738	-7973	Virginia	119
+Montvale	4105	-7402	New Jersey	119
+Montverde	2860	-8167	Florida	119
+Mont Vernon	4289	-7167	New Hampshire	119
+Montville Center	4148	-7215	Connecticut	119
+Monument	3909	-10487	Colorado	367
+Monument Beach	4172	-7061	Massachusetts	119
+Monument Hills	3866	-12188	California	366
+Mora	4588	-9329	Minnesota	352
+Mora	3597	-10533	New Mexico	367
+Morada	3804	-12125	California	366
+Moraga	3783	-12213	California	366
+Moraine	3971	-8422	Ohio	119
+Moran	3792	-9517	Kansas	352
+Moravia	4089	-9282	Iowa	352
+Moravia	4271	-7642	New York	119
+Moravian Falls	3610	-8118	North Carolina	119
+Moravia-Walther	3934	-7656	Maryland	119
+Moorcroft	4426	-10495	Wyoming	367
+Moore	3534	-9749	Oklahoma	352
+Moorhead	3345	-9051	Mississippi	352
+Moorhead	4687	-9677	Minnesota	352
+Moreauville	3103	-9198	Louisiana	352
+Moorefield	3906	-7897	West Virginia	119
+Moore Haven	2683	-8109	Florida	119
+Morehead	3818	-8343	Kentucky	119
+Morehead	3727	-8718	Kentucky	352
+Morehead City	3472	-7673	North Carolina	119
+Morehouse	3685	-8969	Missouri	352
+Mooreland	3644	-9920	Oklahoma	352
+Moreland	4322	-11244	Idaho	372
+Moreland Hills	4145	-8143	Ohio	119
+Morrell Park	3926	-7666	Maryland	119
+Morrell Park	4007	-7499	Pennsylvania	119
+Morenci	4172	-8422	Michigan	361
+Morenci	3305	-10933	Arizona	365
+Moreno Valley	3394	-11723	California	366
+Mooresburg	3635	-8323	Tennessee	119
+Moores Hill	3911	-8509	Indiana	119
+Moores Mill	3484	-8652	Alabama	352
+Moorestown-Lenola	3997	-7496	New Jersey	119
+Mooresville	3961	-8637	Indiana	353
+Mooresville	3558	-8081	North Carolina	119
+Moretown	4425	-7276	Vermont	119
+Mooreville	3427	-8858	Mississippi	352
+Morgan	3154	-8460	Georgia	119
+Morgan	4442	-9493	Minnesota	352
+Morgan	4104	-11168	Utah	367
+Morgan City	2970	-9121	Louisiana	352
+Morgandale	4127	-8078	Ohio	119
+Morganfield	3768	-8792	Kentucky	352
+Morgan Hill	3713	-12165	California	366
+Morganza	3074	-9159	Louisiana	352
+Morgan Park	4169	-8767	Illinois	352
+Morgans Point Resort	3115	-9746	Texas	352
+Morgan State University	3935	-7658	Maryland	119
+Morganton	3575	-8168	North Carolina	119
+Morgantown	3937	-8626	Indiana	353
+Morgantown	3723	-8668	Kentucky	352
+Morgantown	3157	-9135	Mississippi	352
+Morgantown	3963	-7996	West Virginia	119
+Morgantown	4016	-7589	Pennsylvania	119
+Morganville	4038	-7424	New Jersey	119
+Moriarty	3499	-10605	New Mexico	367
+Morrice	4284	-8418	Michigan	361
+Moriches	4081	-7282	New York	119
+Morrill	4444	-6915	Maine	119
+Morrill	4196	-10393	Nebraska	367
+Morrilton	3515	-9274	Arkansas	352
+Mooringsport	3269	-9396	Louisiana	352
+Morris	3375	-8681	Alabama	352
+Morris	3561	-9586	Oklahoma	352
+Morris	4136	-8842	Illinois	352
+Morris	4559	-9591	Minnesota	352
+Morris	4255	-7525	New York	119
+Morrisania	4083	-7391	New York	119
+Morrisdale	4095	-7823	Pennsylvania	119
+Morris Heights	4085	-7392	New York	119
+Morrison	3630	-9701	Oklahoma	352
+Morrison	3560	-8592	Tennessee	352
+Morrison	4181	-8997	Illinois	352
+Morrisonville	3942	-8946	Illinois	352
+Morrisonville	4469	-7356	New York	119
+Morris Park	4085	-7385	New York	119
+Morris Plains	4082	-7448	New Jersey	119
+Morristown	3967	-8570	Indiana	353
+Morristown	3621	-8329	Tennessee	119
+Morristown	4423	-9344	Minnesota	352
+Morristown	4080	-7448	New Jersey	119
+Morristown	4456	-7262	Vermont	119
+Morrisville	3582	-7883	North Carolina	119
+Morrisville	3989	-8016	Pennsylvania	119
+Morrisville	4290	-7564	New York	119
+Morrisville	4021	-7479	Pennsylvania	119
+Morrisville	4456	-7260	Vermont	119
+Morley	3704	-8961	Missouri	352
+Morning Glory	3157	-10622	Texas	367
+Morningside	3883	-7689	Maryland	119
+Morningside Heights	4081	-7396	New York	119
+Morning Sun	4110	-9126	Iowa	352
+Morro Bay	3537	-12085	California	366
+Morocco	4095	-8745	Indiana	352
+Morongo Valley	3405	-11658	California	366
+Moroni	3952	-11159	Utah	367
+Morrow	3358	-8434	Georgia	119
+Morrow	3935	-8413	Ohio	119
+Moorpark	3429	-11888	California	366
+Morse	3012	-9250	Louisiana	352
+Morton	3235	-8965	Mississippi	352
+Morton	3991	-7532	Pennsylvania	119
+Morton	4061	-8946	Illinois	352
+Morton	4004	-7518	Pennsylvania	119
+Morton	3373	-10276	Texas	352
+Morton	4656	-12228	Washington	366
+Morton Grove	4204	-8778	Illinois	352
+Mortons Gap	3724	-8748	Kentucky	352
+Morven	3094	-8350	Georgia	119
+Moss Beach	3753	-12251	California	366
+Moss Bluff	3030	-9319	Louisiana	352
+Moscow	3506	-8940	Tennessee	352
+Moscow	4507	-6989	Maine	119
+Moscow	4134	-7552	Pennsylvania	119
+Moscow	4673	-11700	Idaho	366
+Moscow Mills	3895	-9092	Missouri	352
+Moose Creek	6471	-14714	Alaska	377
+Mosheim	3619	-8296	Tennessee	119
+Moose Lake	4645	-9276	Minnesota	352
+Mosher	3930	-7666	Maryland	119
+Mosses	3217	-8667	Alabama	352
+Moses Lake	4713	-11928	Washington	366
+Moses Lake North	4719	-11932	Washington	366
+Moose Wilson Road	4353	-11084	Wyoming	367
+Moosic	4135	-7574	Pennsylvania	119
+Mosinee	4479	-8970	Wisconsin	352
+Moss Point	3041	-8853	Mississippi	352
+Moosup	4171	-7188	Connecticut	119
+Mossyrock	4653	-12249	Washington	366
+Mott	4637	-10233	North Dakota	367
+Mott Haven	4081	-7392	New York	119
+Motley	3707	-7934	Virginia	119
+Motley	4634	-9465	Minnesota	352
+Moulton	3448	-8729	Alabama	352
+Moulton	2957	-9714	Texas	352
+Moulton	4069	-9268	Iowa	352
+Moultonborough	4375	-7140	New Hampshire	119
+Moultrie	3118	-8379	Georgia	119
+Mound	4494	-9367	Minnesota	352
+Mound Bayou	3388	-9073	Mississippi	352
+Mound City	3709	-8916	Illinois	352
+Mound City	3814	-9481	Kansas	352
+Mound City	4013	-9523	Missouri	352
+Moundridge	3820	-9752	Kansas	352
+Mounds	3711	-8920	Illinois	352
+Mounds	3588	-9606	Oklahoma	352
+Mounds View	4510	-9321	Minnesota	352
+Moundsville	3992	-8074	West Virginia	119
+Moundville	3300	-8763	Alabama	352
+Mount Aetna	3960	-7762	Maryland	119
+Mountainair	3452	-10624	New Mexico	367
+Mountainaire	3509	-11167	Arizona	365
+Mountain Brook	3350	-8675	Alabama	352
+Mountainburg	3564	-9417	Arkansas	352
+Mountain City	3492	-8339	Georgia	119
+Mountain City	3647	-8180	Tennessee	119
+Mountain City	3004	-9789	Texas	352
+Mountain Gate	4072	-12233	California	366
+Mountain Green	4114	-11179	Utah	367
+Mountain Grove	3713	-9226	Missouri	352
+Mountain Home	3634	-9239	Arkansas	352
+Mountain Home	3537	-8249	North Carolina	119
+Mountain Home	4313	-11569	Idaho	372
+Mountainhome	4117	-7527	Pennsylvania	119
+Mountain House	3778	-12154	California	366
+Mountain Iron	4753	-9262	Minnesota	352
+Mountain Lake	4394	-9493	Minnesota	352
+Mountain Lake Park	3940	-7938	Maryland	119
+Mountain Lakes	4089	-7443	New Jersey	119
+Mountain Lodge Park	4139	-7414	New York	119
+Mountain Mesa	3564	-11841	California	366
+Mountain Park	3384	-8413	Georgia	119
+Mountain Park	3408	-8441	Georgia	119
+Mountain Pine	3457	-9317	Arkansas	352
+Mountain Ranch	3823	-12054	California	366
+Mountain Road	3676	-7899	Virginia	119
+Mountainside	4067	-7436	New Jersey	119
+Mountain Top	4117	-7588	Pennsylvania	119
+Mountain View	3587	-9212	Arkansas	352
+Mountain View	3700	-9170	Missouri	352
+Mountain View	3568	-8137	North Carolina	119
+Mountain View	3510	-9875	Oklahoma	352
+Mountain View	3801	-12212	California	366
+Mountain View	3739	-12208	California	366
+Mountain View	3977	-10506	Colorado	367
+Mountain View	4127	-11034	Wyoming	367
+Mountain View	1956	-15511	Hawaii	376
+Mountain View Acres	3450	-11735	California	366
+Mountain Village	3793	-10786	Colorado	367
+Mountain Village	6209	-16373	Alaska	378
+Mount Airy	3452	-8350	Georgia	119
+Mount Airy	3938	-7715	Maryland	119
+Mount Airy	3650	-8061	North Carolina	119
+Mount Angel	4507	-12280	Oregon	366
+Mount Arlington	4093	-7463	New Jersey	119
+Mount Ayr	4071	-9424	Iowa	352
+Mount Calvary	4383	-8825	Wisconsin	352
+Mount Carmel	3841	-8776	Illinois	352
+Mount Carmel	3911	-8430	Ohio	119
+Mount Carmel	3550	-8801	Tennessee	352
+Mount Carmel	3655	-8266	Tennessee	119
+Mount Carmel	4127	-8294	Ohio	119
+Mount Carmel	4080	-7641	Pennsylvania	119
+Mount Carroll	4210	-8998	Illinois	352
+Mount Clemens	4260	-8288	Michigan	361
+Mount Cobb	4141	-7549	Pennsylvania	119
+Mount Crested Butte	3891	-10696	Colorado	367
+Mount Dora	2880	-8164	Florida	119
+Mount Healthy	3923	-8455	Ohio	119
+Mount Healthy Heights	3927	-8457	Ohio	119
+Mount Ephraim	3988	-7509	New Jersey	119
+Mount Hermon	3668	-7942	Virginia	119
+Mount Hermon	3705	-12206	California	366
+Mount Gay-Shamrock	3784	-8203	West Virginia	119
+Mount Gilead	3521	-8000	North Carolina	119
+Mount Gilead	4055	-8283	Ohio	119
+Mount Greenwood	4170	-8771	Illinois	352
+Mount Ida	3456	-9363	Arkansas	352
+Mount Ivy	4119	-7403	New York	119
+Mount Jackson	3875	-7864	Virginia	119
+Mount Jewett	4173	-7864	Pennsylvania	119
+Mount Zion	3363	-8519	Georgia	119
+Mount Zion	3336	-8301	Georgia	119
+Mount Zion	3977	-8887	Illinois	352
+Mount Joy	4011	-7650	Pennsylvania	119
+Mount Juliet	3620	-8652	Tennessee	352
+Mount Kisco	4120	-7373	New York	119
+Mountlake Terrace	4779	-12231	Washington	366
+Mount Laurel	3993	-7489	New Jersey	119
+Mount Lebanon	4036	-8005	Pennsylvania	119
+Mount Lena	3956	-7763	Maryland	119
+Mount Morris	3973	-8007	Pennsylvania	119
+Mount Morris	4205	-8943	Illinois	352
+Mount Morris	4312	-8369	Michigan	361
+Mount Morris	4273	-7787	New York	119
+Mount Morris	4411	-8919	Wisconsin	352
+Mount Hood Village	4536	-12198	Oregon	366
+Mount Olive	3367	-8686	Alabama	352
+Mount Olive	3907	-8973	Illinois	352
+Mount Olive	3176	-8966	Mississippi	352
+Mount Olive	3520	-7807	North Carolina	119
+Mount Oliver	4041	-7999	Pennsylvania	119
+Mount Holly	3530	-8102	North Carolina	119
+Mount Holly	3999	-7479	New Jersey	119
+Mount Holly	4345	-7282	Vermont	119
+Mount Holly	3931	-7668	Maryland	119
+Mount Olympus	4069	-11179	Utah	367
+Mount Holly Springs	4012	-7719	Pennsylvania	119
+Mount Hope	3787	-9767	Kansas	352
+Mount Hope	3790	-8116	West Virginia	119
+Mount Orab	3903	-8392	Ohio	119
+Mount Horeb	4301	-8974	Wisconsin	352
+Mount Penn	4033	-7589	Pennsylvania	119
+Mount Pleasant	3893	-7704	District of Columbia	119
+Mount Pleasant	3540	-8044	North Carolina	119
+Mount Pleasant	3973	-7708	Pennsylvania	119
+Mount Pleasant	3279	-7986	South Carolina	119
+Mount Pleasant	3553	-8721	Tennessee	352
+Mount Pleasant	3316	-9497	Texas	352
+Mount Pleasant	4096	-9156	Iowa	352
+Mount Pleasant	4360	-8477	Michigan	361
+Mount Pleasant	4006	-7518	Pennsylvania	119
+Mount Pleasant	4015	-7954	Pennsylvania	119
+Mount Pleasant	3955	-11146	Utah	367
+Mount Pleasant	4270	-8786	Wisconsin	352
+Mount Plymouth	2881	-8153	Florida	119
+Mount Pocono	4112	-7536	Pennsylvania	119
+Mount Prospect	4207	-8794	Illinois	352
+Mount Pulaski	4001	-8928	Illinois	352
+Mount Rainier	3894	-7696	Maryland	119
+Mount Repose	3920	-8422	Ohio	119
+Mount Shasta	4131	-12231	California	366
+Mount Savage	3970	-7888	Maryland	119
+Mount Sidney	3826	-7896	Virginia	119
+Mount Sinai	4095	-7303	New York	119
+Mount Sterling	3999	-9076	Illinois	352
+Mount Sterling	3806	-8394	Kentucky	119
+Mount Sterling	3972	-8327	Ohio	119
+Mount Union	4038	-7788	Pennsylvania	119
+Mount Washington	3805	-8555	Kentucky	119
+Mount Washington	3936	-7667	Maryland	119
+Mount Vernon	3429	-8579	Alabama	352
+Mount Vernon	3109	-8801	Alabama	352
+Mount Vernon	3218	-8259	Georgia	119
+Mount Vernon	3832	-8890	Illinois	352
+Mount Vernon	3793	-8790	Indiana	352
+Mount Vernon	3803	-8450	Kentucky	119
+Mount Vernon	3735	-8434	Kentucky	119
+Mount Vernon	3825	-7582	Maryland	119
+Mount Vernon	3710	-9382	Missouri	352
+Mount Vernon	3319	-9522	Texas	352
+Mount Vernon	3930	-7662	Maryland	119
+Mount Vernon	4192	-9142	Iowa	352
+Mount Vernon	4067	-8582	Indiana	353
+Mount Vernon	4450	-6999	Maine	119
+Mount Vernon	4091	-7384	New York	119
+Mount Vernon	4039	-8249	Ohio	119
+Mount Vernon	4442	-11911	Oregon	366
+Mount Vernon	4842	-12233	Washington	366
+Mount Vernon	3871	-7710	Virginia	119
+Mount Vernon Triangle	3890	-7702	District of Columbia	119
+Mount Victory	4053	-8352	Ohio	119
+Mountville	4004	-7643	Pennsylvania	119
+Mount Winans	3926	-7664	Maryland	119
+Mount Vista	4573	-12263	Washington	366
+Mount Wolf	4006	-7670	Pennsylvania	119
+Mowbray Mountain	3528	-8522	Tennessee	119
+Moweaqua	3962	-8902	Illinois	352
+Moville	4249	-9607	Iowa	352
+Moyie Springs	4873	-11619	Idaho	366
+Moyock	3652	-7618	North Carolina	119
+Muddy	4562	-10676	Montana	367
+Muenster	3365	-9738	Texas	352
+Muhlenberg Park	4038	-7594	Pennsylvania	119
+Muir	4300	-8494	Michigan	361
+Mukilteo	4794	-12230	Washington	366
+Mukwonago	4287	-8833	Wisconsin	352
+Mullan	4747	-11580	Idaho	366
+Mulberry	3550	-9405	Arkansas	352
+Mulberry	2790	-8197	Florida	119
+Mulberry	3756	-9462	Kansas	352
+Mulberry	3624	-8118	North Carolina	119
+Mulberry	3919	-8424	Ohio	119
+Mulberry	3395	-8033	South Carolina	119
+Mulberry	4034	-8667	Indiana	353
+Mulberry Grove	3893	-8927	Illinois	352
+Muldraugh	3794	-8599	Kentucky	119
+Muldrow	3541	-9460	Oklahoma	352
+Mullens	3758	-8138	West Virginia	119
+Muleshoe	3423	-10272	Texas	352
+Mulga	3355	-8697	Alabama	352
+Mullica Hill	3974	-7522	New Jersey	119
+Mulliken	4276	-8490	Michigan	361
+Mulino	4522	-12258	Oregon	366
+Mullins	3421	-7925	South Carolina	119
+Mulvane	3747	-9724	Kansas	352
+Muncie	4019	-8539	Indiana	353
+Muncy	4121	-7679	Pennsylvania	119
+Munday	3345	-9962	Texas	352
+Mundelein	4226	-8800	Illinois	352
+Munds Park	3495	-11164	Arizona	365
+Mundys Corner	4044	-7884	Pennsylvania	119
+Munford	3353	-8595	Alabama	352
+Munford	3545	-8982	Tennessee	352
+Munfordville	3727	-8589	Kentucky	352
+Munhall	4039	-7990	Pennsylvania	119
+Muniz	2626	-9809	Texas	352
+Munising	4641	-8665	Michigan	361
+Munroe Falls	4114	-8144	Ohio	119
+Munsey Park	4080	-7368	New York	119
+Munsons Corners	4258	-7621	New York	119
+Munster	4156	-8751	Indiana	352
+Murray	3661	-8831	Kentucky	352
+Murray	4104	-9395	Iowa	352
+Murray	4067	-11189	Utah	367
+Murray Hill	3829	-8559	Kentucky	355
+Murraysville	3430	-7785	North Carolina	119
+Murrayville	3959	-9025	Illinois	352
+Murchison	3228	-9575	Texas	352
+Murrells Inlet	3355	-7904	South Carolina	119
+Murfreesboro	3406	-9369	Arkansas	352
+Murfreesboro	3644	-7710	North Carolina	119
+Murfreesboro	3585	-8639	Tennessee	352
+Murrieta	3355	-11721	California	366
+Murrieta Hot Springs	3356	-11716	California	366
+Murillo Colonia	2626	-9811	Texas	352
+Murphy	3849	-9049	Missouri	352
+Murphy	3509	-8403	North Carolina	119
+Murphy	3302	-9661	Texas	352
+Murphys	3814	-12046	California	366
+Murphysboro	3776	-8934	Illinois	352
+Murphys Estates	3360	-8194	South Carolina	119
+Murrysville	4043	-7970	Pennsylvania	119
+Muscatine	4142	-9104	Iowa	352
+Muscle Shoals	3474	-8767	Alabama	352
+Muscoda	4318	-9044	Wisconsin	352
+Muscoy	3415	-11734	California	366
+Muse	4029	-8020	Pennsylvania	119
+Muskego	4291	-8814	Wisconsin	352
+Muskegon	4323	-8625	Michigan	361
+Muskegon Heights	4320	-8624	Michigan	361
+Muskogee	3575	-9537	Oklahoma	352
+Mustang	3538	-9772	Oklahoma	352
+Mustang Ridge	3006	-9769	Texas	352
+Muttontown	4082	-7355	New York	119
+Myers Corner	4161	-7387	New York	119
+Myerstown	4037	-7630	Pennsylvania	119
+Myersville	3951	-7757	Maryland	119
+Myrtle	3456	-8912	Mississippi	352
+Myrtle Beach	3369	-7889	South Carolina	119
+Myrtle Creek	4302	-12329	Oregon	366
+Myrtle Grove	3042	-8731	Florida	352
+Myrtle Grove	3413	-7788	North Carolina	119
+Myrtle Point	4306	-12414	Oregon	366
+Myrtle Springs	3261	-9593	Texas	352
+Myrtletown	4079	-12413	California	366
+Mystic	4135	-7197	Connecticut	119
+Mystic Island	3954	-7438	New Jersey	119
+Myton	4019	-11006	Utah	367
+Naches	4673	-12070	Washington	366
+Naco	3134	-10995	Arizona	365
+Nacogdoches	3160	-9466	Texas	352
+Nags Head	3596	-7562	North Carolina	119
+Nahant	4243	-7092	Massachusetts	119
+Nahunta	3120	-8198	Georgia	119
+Nazareth	4074	-7531	Pennsylvania	119
+Naknek	5873	-15701	Alaska	377
+Naalehu	1907	-15558	Hawaii	376
+Nambe	3589	-10598	New Mexico	367
+Nampa	4354	-11656	Idaho	372
+Nanakuli	2139	-15815	Hawaii	376
+Nanawale Estates	1951	-15491	Hawaii	376
+Nanticoke	4121	-7600	Pennsylvania	119
+Nantucket	4128	-7010	Massachusetts	119
+Nanty Glo	4047	-7883	Pennsylvania	119
+Nanuet	4109	-7401	New York	119
+Napa	3830	-12229	California	366
+Nappanee	4144	-8600	Indiana	353
+Napanoch	4174	-7437	New York	119
+Napavine	4657	-12291	Washington	366
+Naperville	4179	-8815	Illinois	352
+Napi Headquarters	3665	-10822	New Mexico	367
+Napili-Honokowai	2098	-15668	Hawaii	376
+Naples	2614	-8180	Florida	119
+Naples	3320	-9468	Texas	352
+Naples	4262	-7740	New York	119
+Naples	4043	-10950	Utah	367
+Naples Manor	2609	-8173	Florida	119
+Naples Park	2626	-8181	Florida	119
+Napoleon	4216	-8425	Michigan	361
+Napoleon	4651	-9977	North Dakota	352
+Napoleon	4139	-8413	Ohio	119
+Napoleonville	2994	-9102	Louisiana	352
+Narragansett	4145	-7145	Rhode Island	119
+Narragansett Pier	4143	-7146	Rhode Island	119
+Naranja	2552	-8042	Florida	119
+Narberth	4001	-7526	Pennsylvania	119
+Narrows	3733	-8081	Virginia	119
+Narrows	3721	-7996	Virginia	119
+Nash	3344	-9413	Texas	352
+Nash	3227	-9681	Texas	352
+Nassau	3875	-7519	Delaware	119
+Nassau	4252	-7361	New York	119
+Nassau Bay	2954	-9509	Texas	352
+Nassau Village-Ratliff	3051	-8181	Florida	119
+Nashotah	4310	-8840	Wisconsin	352
+Nashua	4295	-9254	Iowa	352
+Nashua	4277	-7147	New Hampshire	119
+Nashwauk	4738	-9317	Minnesota	352
+Nashville	3395	-9385	Arkansas	352
+Nashville	3121	-8325	Georgia	119
+Nashville	3834	-8938	Illinois	352
+Nashville	3921	-8625	Indiana	353
+Nashville	3597	-7797	North Carolina	119
+Nashville	3617	-8678	Tennessee	352
+Nashville	4260	-8509	Michigan	361
+Nashville	4552	-8902	Wisconsin	352
+Natalbany	3055	-9049	Louisiana	352
+Natalia	2919	-9886	Texas	352
+Natchez	3168	-9304	Louisiana	352
+Natchez	3156	-9140	Mississippi	352
+Natchitoches	3176	-9309	Louisiana	352
+Natick	4228	-7135	Massachusetts	119
+National City	3268	-11710	California	366
+National Harbor	3878	-7702	Maryland	119
+National Park	3987	-7518	New Jersey	119
+Natrona Heights	4062	-7973	Pennsylvania	119
+Naturita	3822	-10857	Colorado	367
+Naugatuck	4149	-7305	Connecticut	119
+Nauvoo	4055	-9138	Illinois	352
+Navajo	3590	-10903	New Mexico	367
+Navajo	3695	-10706	New Mexico	367
+Naval Academy	3899	-7649	Maryland	119
+Navarre	3040	-8686	Florida	352
+Navarre	4072	-8152	Ohio	119
+Navassa	3426	-7801	North Carolina	119
+Navasota	3039	-9609	Texas	352
+Navesink	4040	-7404	New Jersey	119
+Navy Yard City	4755	-12266	Washington	366
+Naylor	3658	-9060	Missouri	352
+Naytahwaush	4726	-9563	Minnesota	352
+Neah Bay	4837	-12462	Washington	366
+Near North Side	4190	-8763	Illinois	352
+Near South Side	4186	-8762	Illinois	352
+Nebraska City	4068	-9586	Nebraska	352
+Necedah	4403	-9007	Wisconsin	352
+Needham	4228	-7123	Massachusetts	119
+Nederland	2997	-9399	Texas	352
+Nederland	3996	-10551	Colorado	367
+Needles	3485	-11461	California	366
+Nedrow	4298	-7614	New York	119
+Needville	2940	-9584	Texas	352
+Neffs	4003	-8082	Ohio	119
+Negaunee	4650	-8761	Michigan	361
+Neillsville	4456	-9060	Wisconsin	352
+Nekoosa	4431	-8990	Wisconsin	352
+Nellieburg	3241	-8878	Mississippi	352
+Neligh	4213	-9803	Nebraska	352
+Nellis Air Force Base	3625	-11506	Nevada	366
+Nelliston	4293	-7461	New York	119
+Nelson	3438	-8437	Georgia	119
+Nelson	4299	-7213	New Hampshire	119
+Nelsonia	3782	-7559	Virginia	119
+Nelsonville	3946	-8223	Ohio	119
+Nelsonville	4142	-7395	New York	119
+Nellysford	3789	-7887	Virginia	119
+Nemacolin	3988	-7992	Pennsylvania	119
+Neenah	4419	-8846	Wisconsin	352
+Nenahnezad	3674	-10842	New Mexico	367
+Neodesha	3742	-9568	Kansas	352
+Neoga	3932	-8845	Illinois	352
+Neola	4145	-9562	Iowa	352
+Neopit	4498	-8883	Wisconsin	352
+Neosho	3687	-9437	Missouri	352
+Neosho	4331	-8852	Wisconsin	352
+Nephi	3971	-11184	Utah	367
+Neponsit	4057	-7386	New York	119
+Neptune Beach	3031	-8140	Florida	119
+Neptune City	4020	-7403	New Jersey	119
+Ness City	3845	-9991	Kansas	352
+Nesconset	4085	-7315	New York	119
+Nescopeck	4105	-7622	Pennsylvania	119
+Nesquehoning	4086	-7581	Pennsylvania	119
+Netarts	4543	-12395	Oregon	366
+Netcong	4090	-7471	New Jersey	119
+Nettie	3822	-8069	West Virginia	119
+Nettleton	3409	-8862	Mississippi	352
+Neuse Forest	3496	-7694	North Carolina	119
+Nevada	3784	-9435	Missouri	352
+Nevada	3304	-9637	Texas	352
+Nevada	4202	-9345	Iowa	352
+Nevada	4082	-8313	Ohio	119
+Nevada City	3926	-12102	California	366
+New Albany	3829	-8582	Indiana	355
+New Albany	3449	-8901	Mississippi	352
+New Albany	4008	-8281	Ohio	119
+New Alexandria	4040	-7942	Pennsylvania	119
+Newark	3570	-9144	Arkansas	352
+Newark	3968	-7575	Delaware	119
+Newark	3300	-9748	Texas	352
+Newark	4154	-8858	Illinois	352
+Newark	4074	-7417	New Jersey	119
+Newark	4305	-7710	New York	119
+Newark	4006	-8240	Ohio	119
+Newark	3753	-12204	California	366
+Newark Valley	4222	-7618	New York	119
+New Washington	3856	-8554	Indiana	355
+New Washington	4096	-8285	Ohio	119
+New Athens	3833	-8988	Illinois	352
+New Waterford	4085	-8061	Ohio	119
+New Auburn	4520	-9156	Wisconsin	352
+New Augusta	3120	-8904	Mississippi	352
+New Waverly	3054	-9548	Texas	352
+Newaygo	4342	-8580	Michigan	361
+New Baden	3854	-8970	Illinois	352
+New Baltimore	3926	-8467	Ohio	119
+New Baltimore	3877	-7773	Virginia	119
+New Baltimore	4268	-8274	Michigan	361
+New Beaver	4088	-8037	Pennsylvania	119
+New Bedford	4164	-7093	Massachusetts	119
+New Bedford	4110	-8050	Pennsylvania	119
+Newberg	4530	-12297	Oregon	366
+New Berlin	3973	-8991	Illinois	352
+New Berlin	2946	-9810	Texas	352
+New Berlin	4262	-7533	New York	119
+New Berlin	4088	-7699	Pennsylvania	119
+New Berlin	4298	-8811	Wisconsin	352
+New Berlinville	4035	-7563	Pennsylvania	119
+New Bern	3511	-7704	North Carolina	119
+Newbern	3611	-8926	Tennessee	352
+Newberry	2965	-8261	Florida	119
+Newberry	3427	-8162	South Carolina	119
+Newberry	4636	-8551	Michigan	361
+New Bethlehem	4100	-7933	Pennsylvania	119
+New Bloomfield	3872	-9209	Missouri	352
+New Bloomfield	4042	-7719	Pennsylvania	119
+Newborn	3352	-8370	Georgia	119
+New Boston	3875	-8294	Ohio	119
+New Boston	3346	-9442	Texas	352
+New Boston	4117	-9100	Illinois	352
+New Boston	4298	-7169	New Hampshire	119
+New Braintree	4232	-7213	Massachusetts	119
+New Braunfels	2970	-9812	Texas	352
+New Bremen	4044	-8438	Ohio	119
+New Brighton	4507	-9320	Minnesota	352
+New Brighton	4064	-7409	New York	119
+New Brighton	4073	-8031	Pennsylvania	119
+New Britain	4166	-7278	Connecticut	119
+New Britain	4030	-7518	Pennsylvania	119
+New Brockton	3139	-8593	Alabama	352
+New Brunswick	4049	-7445	New Jersey	119
+New Buffalo	4179	-8674	Michigan	361
+Newburg	3816	-8566	Kentucky	355
+Newburg	4343	-8805	Wisconsin	352
+Newburgh	3794	-8741	Indiana	352
+Newburgh	4150	-7401	New York	119
+Newburgh Heights	4145	-8166	Ohio	119
+New Burlington	3926	-8456	Ohio	119
+Newbury	4332	-7204	New Hampshire	119
+Newburyport	4281	-7088	Massachusetts	119
+New California	4016	-8324	Ohio	119
+New Canaan	4115	-7349	Connecticut	119
+New Caney	3016	-9521	Texas	352
+New Chapel Hill	3231	-9517	Texas	352
+New Carlisle	3994	-8403	Ohio	119
+New Carlisle	4170	-8651	Indiana	353
+New Carrollton	3897	-7688	Maryland	119
+New Cassel	4076	-7357	New York	119
+New Castle	3966	-7556	Delaware	119
+New Castle	3993	-8537	Indiana	353
+New Castle	3843	-8517	Kentucky	119
+New Castle	4307	-7072	New Hampshire	119
+New Castle	4100	-8035	Pennsylvania	119
+New Castle	3957	-10754	Colorado	367
+Newcastle	3525	-9760	Oklahoma	352
+Newcastle	3319	-9874	Texas	352
+Newcastle	4404	-6954	Maine	119
+Newcastle	3887	-12113	California	366
+Newcastle	4754	-12216	Washington	366
+Newcastle	4385	-10420	Wyoming	367
+New Castle Northwest	4102	-8036	Pennsylvania	119
+New Century	3882	-9490	Kansas	352
+New Chicago	4156	-8727	Indiana	352
+New City	4181	-8766	Illinois	352
+New City	4115	-7399	New York	119
+New Columbia	4104	-7687	Pennsylvania	119
+Newcomerstown	4027	-8161	Ohio	119
+New Concord	3999	-8173	Ohio	119
+New Cumberland	4023	-7688	Pennsylvania	119
+New Cumberland	4050	-8061	West Virginia	119
+New Cuyama	3495	-11969	California	366
+New Deal	3374	-10184	Texas	352
+New Dorp	4057	-7412	New York	119
+New Dorp Beach	4057	-7410	New York	119
+New Durham	4344	-7117	New Hampshire	119
+New Eagle	4021	-7995	Pennsylvania	119
+New Egypt	4007	-7453	New Jersey	119
+Newell	4261	-9500	Iowa	352
+Newell	4008	-7990	Pennsylvania	119
+Newell	4062	-8060	West Virginia	119
+Newell	4471	-10342	South Dakota	367
+New Ellenton	3342	-8169	South Carolina	119
+Newellton	3207	-9124	Louisiana	352
+New England	4654	-10287	North Dakota	367
+New Fairfield	4147	-7349	Connecticut	119
+New Fairview	3310	-9745	Texas	352
+Newfane	4329	-7871	New York	119
+Newfield	3955	-7503	New Jersey	119
+Newfield	4365	-7085	Maine	119
+Newfield Hamlet	4236	-7659	New York	119
+New Florence	3891	-9145	Missouri	352
+New Florence	4038	-7908	Pennsylvania	119
+New Franklin	3902	-9274	Missouri	352
+New Franklin	4094	-8154	Ohio	119
+New Freedom	3974	-7670	Pennsylvania	119
+New Glarus	4281	-8964	Wisconsin	352
+New Gloucester	4396	-7028	Maine	119
+Newhall	4200	-9197	Iowa	352
+New Hamilton	3374	-8844	Mississippi	352
+New Hampton	4306	-9232	Iowa	352
+New Harmony	3813	-8794	Indiana	352
+New Hartford	4257	-9262	Iowa	352
+New Hartford	4307	-7529	New York	119
+New Hartford Center	4188	-7298	Connecticut	119
+New Haven	3766	-8559	Kentucky	119
+New Haven	3861	-9122	Missouri	352
+New Haven	3928	-8474	Ohio	119
+New Haven	3899	-8197	West Virginia	119
+New Haven	4131	-7293	Connecticut	119
+New Haven	4107	-8501	Indiana	353
+New Haven	4273	-8280	Michigan	361
+New Haven	4309	-8415	Michigan	361
+New Hempstead	4115	-7403	New York	119
+New Whiteland	3956	-8610	Indiana	353
+New Holland	3955	-8326	Ohio	119
+New Holland	4010	-7609	Pennsylvania	119
+New Holstein	4395	-8808	Wisconsin	352
+New Hope	3454	-8639	Alabama	352
+New Hope	3347	-8833	Mississippi	352
+New Hope	3501	-8566	Tennessee	352
+New Hope	3321	-9657	Texas	352
+New Hope	3820	-7891	Virginia	119
+New Hope	4504	-9339	Minnesota	352
+New Hope	4036	-7495	Pennsylvania	119
+New Hope	4236	-12337	Oregon	366
+New Hope (historical)	3323	-9699	Texas	352
+New Hyde Park	4074	-7369	New York	119
+New Iberia	3000	-9182	Louisiana	352
+New Vienna	3932	-8369	Ohio	119
+Newville	3142	-8534	Alabama	352
+Newville	4017	-7740	Pennsylvania	119
+New Wilmington	4112	-8033	Pennsylvania	119
+New Windsor	3954	-7711	Maryland	119
+New Windsor	4120	-9044	Illinois	352
+New Windsor	4148	-7402	New York	119
+New Vineyard	4480	-7012	Maine	119
+Newington	3874	-7718	Virginia	119
+Newington	4170	-7272	Connecticut	119
+Newington	4310	-7083	New Hampshire	119
+New Ipswich	4275	-7185	New Hampshire	119
+New Jerusalem	4045	-7575	Pennsylvania	119
+New Johnsonville	3602	-8797	Tennessee	352
+New Kensington	4057	-7976	Pennsylvania	119
+New Kingman-Butler	3527	-11403	Arizona	365
+Newkirk	3688	-9705	Oklahoma	352
+New Knoxville	4049	-8431	Ohio	119
+Newland	3609	-8193	North Carolina	119
+New Llano	3111	-9327	Louisiana	352
+New Lebanon	3975	-8438	Ohio	119
+New Lexington	3971	-8221	Ohio	119
+New Lenox	4151	-8797	Illinois	352
+New Limerick	4610	-6796	Maine	119
+New Lisbon	4388	-9017	Wisconsin	352
+New London	3959	-9140	Missouri	352
+New London	3544	-8022	North Carolina	119
+New London	3224	-9494	Texas	352
+New London	4136	-7210	Connecticut	119
+New London	4093	-9140	Iowa	352
+New London	4530	-9494	Minnesota	352
+New London	4341	-7199	New Hampshire	119
+New London	4109	-8240	Ohio	119
+New London	4439	-8874	Wisconsin	352
+New Lothrop	4312	-8397	Michigan	361
+New Madison	3997	-8471	Ohio	119
+New Madrid	3659	-8953	Missouri	352
+Newman	3980	-8799	Illinois	352
+Newman	3731	-12102	California	366
+Newman Grove	4175	-9778	Nebraska	352
+Newmanstown	4035	-7621	Pennsylvania	119
+New Market	3491	-8643	Alabama	352
+New Market	3995	-8692	Indiana	353
+New Market	3938	-7727	Maryland	119
+New Market	3610	-8355	Tennessee	119
+New Market	3865	-7867	Virginia	119
+New Market	4457	-9335	Minnesota	352
+New Market	4022	-7685	Pennsylvania	119
+Newmarket	4308	-7094	New Hampshire	119
+New Marlborough	4212	-7323	Massachusetts	119
+New Martinsville	3964	-8086	West Virginia	119
+New Matamoras	3952	-8107	Ohio	119
+New Miami	3943	-8454	Ohio	119
+New Middletown	4096	-8056	Ohio	119
+New Milford	4158	-7341	Connecticut	119
+New Milford	4219	-8907	Illinois	352
+New Milford	4094	-7402	New Jersey	119
+New Milford	4187	-7573	Pennsylvania	119
+Newnan	3338	-8480	Georgia	119
+New Northwood	3935	-7659	Maryland	119
+New Oxford	3986	-7706	Pennsylvania	119
+New Orleans	2995	-9008	Louisiana	352
+New Palestine	3972	-8589	Indiana	353
+New Paltz	4175	-7409	New York	119
+New Paris	3986	-8479	Ohio	119
+New Paris	4150	-8583	Indiana	353
+New Pekin	3851	-8602	Indiana	353
+New Philadelphia	4049	-8145	Ohio	119
+New Philadelphia	4072	-7612	Pennsylvania	119
+New Plymouth	4397	-11682	Idaho	372
+Newport	3560	-9128	Arkansas	352
+Newport	3971	-7561	Delaware	119
+Newport	3909	-8450	Kentucky	119
+Newport	3479	-7686	North Carolina	119
+Newport	3939	-8123	Ohio	119
+Newport	3499	-8110	South Carolina	119
+Newport	3597	-8319	Tennessee	119
+Newport	4484	-6927	Maine	119
+Newport	4487	-9300	Minnesota	352
+Newport	4337	-7217	New Hampshire	119
+Newport	4319	-7501	New York	119
+Newport	4048	-7713	Pennsylvania	119
+Newport	4149	-7131	Rhode Island	119
+Newport	4494	-7221	Vermont	119
+Newport	4464	-12405	Oregon	366
+Newport	4757	-12218	Washington	366
+Newport	4818	-11704	Washington	366
+Newport Beach	3362	-11793	California	366
+Newport East	4152	-7129	Rhode Island	119
+New Portland	4488	-7010	Maine	119
+Newport News	3698	-7643	Virginia	119
+New Port Richey	2824	-8272	Florida	119
+New Port Richey East	2826	-8269	Florida	119
+New Prague	4454	-9358	Minnesota	352
+New Preston	4168	-7335	Connecticut	119
+New Providence	4070	-7440	New Jersey	119
+New Richland	4389	-9349	Minnesota	352
+New Richmond	3895	-8428	Ohio	119
+New Richmond	4512	-9254	Wisconsin	352
+New River	3392	-11214	Arizona	365
+New Roads	3070	-9144	Louisiana	352
+New Rochelle	4091	-7378	New York	119
+New Rockford	4768	-9914	North Dakota	352
+New Salem	3992	-7984	Pennsylvania	119
+New Salem	3990	-7679	Pennsylvania	119
+New Salem	4250	-7233	Massachusetts	119
+New Salem	4099	-7924	Pennsylvania	119
+New Salem	4684	-10141	North Dakota	375
+New Salisbury	3831	-8609	Indiana	355
+New Sharon	4147	-9265	Iowa	352
+New Sharon	4464	-7002	Maine	119
+New Sarpy	2998	-9039	Louisiana	352
+New Seabury	4157	-7048	Massachusetts	119
+New Site	3304	-8577	Alabama	352
+New Square	4114	-7403	New York	119
+New Smyrna Beach	2903	-8093	Florida	119
+New Shoreham	4117	-7156	Rhode Island	119
+New South Memphis	3509	-9006	Tennessee	352
+New Southwest/Mount Clare	3928	-7664	Maryland	119
+New Springville	4059	-7416	New York	119
+New Stanton	4022	-7961	Pennsylvania	119
+New Straitsville	3958	-8224	Ohio	119
+New Stuyahok	5945	-15731	Alaska	377
+New Summerfield	3198	-9509	Texas	352
+New Sweden Station	4695	-6810	Maine	119
+New Tazewell	3644	-8360	Tennessee	119
+New Territory	2959	-9568	Texas	352
+Newton	3134	-8561	Alabama	352
+Newton	3131	-8434	Georgia	119
+Newton	3805	-9735	Kansas	352
+Newton	3232	-8916	Mississippi	352
+Newton	3567	-8122	North Carolina	119
+Newton	3085	-9376	Texas	352
+Newton	3899	-8816	Illinois	352
+Newton	4170	-9305	Iowa	352
+Newton	4234	-7121	Massachusetts	119
+Newton	4287	-7103	New Hampshire	119
+Newton	4106	-7475	New Jersey	119
+Newton	4186	-11199	Utah	367
+Newton Center	4233	-7120	Massachusetts	119
+Newton Corner	4236	-7120	Massachusetts	119
+Newton Falls	4119	-8098	Ohio	119
+Newton Grove	3525	-7835	North Carolina	119
+Newton Highlands	4232	-7120	Massachusetts	119
+Newton Lower Falls	4233	-7125	Massachusetts	119
+Newton Upper Falls	4231	-7122	Massachusetts	119
+Newtonville	4235	-7120	Massachusetts	119
+New Town	4798	-10249	North Dakota	352
+Newtown	3912	-8436	Ohio	119
+Newtown	4023	-7494	Pennsylvania	119
+Newtown	4141	-7330	Connecticut	119
+Newtown	2140	-15794	Hawaii	376
+Newtown Grant	4026	-7495	Pennsylvania	119
+New Tripoli	4068	-7575	Pennsylvania	119
+New Tulsa	3608	-9567	Oklahoma	352
+New Ulm	4431	-9446	Minnesota	352
+New Underwood	4409	-10284	South Dakota	367
+New Union	3553	-8608	Tennessee	352
+New York City	4071	-7401	New York	119
+New York Mills	4652	-9538	Minnesota	352
+New York Mills	4311	-7529	New York	119
+Niagara	4577	-8799	Wisconsin	352
+Niagara Falls	4309	-7906	New York	119
+Niantic	3985	-8917	Illinois	352
+Niantic	4133	-7219	Connecticut	119
+Nibley	4167	-11183	Utah	367
+Nice	3912	-12285	California	366
+Nicetown	4001	-7516	Pennsylvania	119
+Nicetown-Tioga	4001	-7516	Pennsylvania	119
+Niceville	3052	-8648	Florida	352
+Nickerson	3815	-9808	Kansas	352
+Nicholasville	3788	-8457	Kentucky	119
+Nicollet	4428	-9419	Minnesota	352
+Nicholls	3152	-8263	Georgia	119
+Nichols Hills	3555	-9755	Oklahoma	352
+Nicholson	3411	-8343	Georgia	119
+Nicholson	3048	-8969	Mississippi	352
+Nicholson	4163	-7578	Pennsylvania	119
+Nicoma Park	3549	-9732	Oklahoma	352
+Niederwald	3001	-9773	Texas	352
+Nikiski	6069	-15129	Alaska	377
+Nixa	3704	-9329	Missouri	352
+Nixon	2927	-9776	Texas	352
+Nixon	4078	-7993	Pennsylvania	119
+Niland	3324	-11552	California	366
+Niles	4202	-8780	Illinois	352
+Niles	4183	-8625	Michigan	361
+Niles	4118	-8077	Ohio	119
+Ninnekah	3495	-9792	Oklahoma	352
+Ninety Six	3418	-8202	South Carolina	119
+Ninilchik	6005	-15167	Alaska	377
+Niota	3551	-8455	Tennessee	119
+Nipomo	3504	-12048	California	366
+Nissequogue	4090	-7320	New York	119
+Niskayuna	4278	-7385	New York	119
+Nisqually Indian Community	4703	-12269	Washington	366
+Nisswa	4652	-9429	Minnesota	352
+Nittany	4100	-7756	Pennsylvania	119
+Nitro	3841	-8184	West Virginia	119
+Niu Valley	2128	-15774	Hawaii	376
+Niverville	4244	-7366	New York	119
+Niwot	4010	-10517	Colorado	367
+Noank	4133	-7199	Connecticut	119
+Noatak	6757	-16297	Alaska	378
+Noble	3870	-8822	Illinois	352
+Noble	3514	-9739	Oklahoma	352
+Nobleboro	4408	-6949	Maine	119
+Noblestown	4039	-8020	Pennsylvania	119
+Noblesville	4005	-8601	Indiana	353
+Nocatee	2716	-8188	Florida	119
+Nocatee	3008	-8140	Florida	119
+Nocona	3379	-9773	Texas	352
+Nocona Hills	3385	-9765	Texas	352
+Noel	3655	-9449	Missouri	352
+Noe Valley	3775	-12243	California	366
+Nogales	3134	-11093	Arizona	365
+Nokesville	3870	-7758	Virginia	119
+Nokomis	2712	-8244	Florida	119
+Nokomis	3930	-8929	Illinois	352
+Nooksack	4893	-12232	Washington	366
+Noxen	4142	-7606	Pennsylvania	119
+Nolanville	3108	-9761	Texas	352
+Nolensville	3595	-8667	Tennessee	352
+NoMa	3890	-7701	District of Columbia	119
+Nome	3004	-9442	Texas	352
+Nome	6450	-16541	Alaska	378
+Nonantum	4236	-7120	Massachusetts	119
+Noonday	3224	-9541	Texas	352
+Nora Springs	4314	-9300	Iowa	352
+Norborne	3930	-9368	Missouri	352
+Norco	3000	-9041	Louisiana	352
+Norco	3393	-11755	California	366
+Norcross	3394	-8421	Georgia	119
+Norfolk	3685	-7629	Virginia	119
+Norfolk	4199	-7320	Connecticut	119
+Norfolk	4212	-7133	Massachusetts	119
+Norfolk	4203	-9742	Nebraska	352
+Norfolk	4480	-7499	New York	119
+Norridge	4196	-8783	Illinois	352
+Norridgewock	4471	-6979	Maine	119
+Norris	3476	-8275	South Carolina	119
+Norris	3620	-8407	Tennessee	119
+Norris City	3798	-8833	Illinois	352
+Norristown	4012	-7534	Pennsylvania	119
+Norland	2595	-8021	Florida	119
+Norlina	3645	-7820	North Carolina	119
+Normal	4051	-8899	Illinois	352
+Norman	3522	-9744	Oklahoma	352
+Normandy	3872	-9030	Missouri	352
+Normandy	4010	-7500	Pennsylvania	119
+Normandy Park	4744	-12234	Washington	366
+Normangee	3103	-9611	Texas	352
+Norman Park	3127	-8369	Georgia	119
+Norphlet	3332	-9266	Arkansas	352
+North	3362	-8110	South Carolina	119
+North Adams	4270	-7311	Massachusetts	119
+North Alamo	2622	-9813	Texas	352
+North Amherst	4241	-7253	Massachusetts	119
+North Amityville	4070	-7343	New York	119
+Northampton	4233	-7264	Massachusetts	119
+Northampton	4089	-7269	New York	119
+Northampton	4069	-7550	Pennsylvania	119
+North Andover	4270	-7114	Massachusetts	119
+North Andrews Gardens	2619	-8014	Florida	119
+North Apollo	4060	-7956	Pennsylvania	119
+North Arlington	4079	-7413	New Jersey	119
+North Attleborough Center	4197	-7132	Massachusetts	119
+North Auburn	3893	-12108	California	366
+North Augusta	3350	-8197	South Carolina	119
+North Aurora	4181	-8833	Illinois	352
+North Babylon	4072	-7332	New York	119
+North Ballston Spa	4302	-7385	New York	119
+North Baltimore	4118	-8368	Ohio	119
+North Barrington	4221	-8814	Illinois	352
+North Bath	4393	-6982	Maine	119
+North Bay Shore	4075	-7326	New York	119
+North Bay Village	2585	-8015	Florida	119
+North Beach	3871	-7653	Maryland	119
+North Beach Haven	3957	-7423	New Jersey	119
+North Bel Air	3954	-7635	Maryland	119
+North Belle Vernon	4013	-7987	Pennsylvania	119
+North Bellmore	4069	-7353	New York	119
+North Bellport	4077	-7294	New York	119
+North Bend	3915	-8475	Ohio	119
+North Bend	4146	-9678	Nebraska	352
+North Bend	4341	-12422	Oregon	366
+North Bend	4750	-12179	Washington	366
+North Bennington	4293	-7324	Vermont	119
+North Bergen	4080	-7401	New Jersey	119
+North Berwick	4330	-7073	Maine	119
+North Bethesda	3904	-7712	Maryland	119
+North Bibb	3320	-8715	Alabama	352
+North Bonneville	4564	-12197	Washington	366
+Northborough	4232	-7164	Massachusetts	119
+North Boston	4269	-7878	New York	119
+North Braddock	4040	-7984	Pennsylvania	119
+North Branch	4323	-8320	Michigan	361
+North Branch	4551	-9298	Minnesota	352
+North Branford	4133	-7277	Connecticut	119
+North Brentwood	3895	-7695	Maryland	119
+Northbridge	4215	-7165	Massachusetts	119
+North Brighton	4236	-7114	Massachusetts	119
+Northbrook	3925	-8458	Ohio	119
+Northbrook	4213	-8783	Illinois	352
+North Brookfield	4227	-7208	Massachusetts	119
+North Brooksville	2857	-8241	Florida	119
+North Browning	4857	-11301	Montana	367
+North Brunswick	4045	-7448	New Jersey	119
+North Caldwell	4086	-7426	New Jersey	119
+North Canton	4088	-8140	Ohio	119
+North Cape May	3898	-7496	New Jersey	119
+North Charleroi	4015	-7991	Pennsylvania	119
+North Charleston	3285	-7997	South Carolina	119
+Northchase	3431	-7788	North Carolina	119
+North Castle	4114	-7368	New York	119
+North Catasauqua	4066	-7548	Pennsylvania	119
+North Center	4195	-8768	Illinois	352
+North Chevy Chase	3900	-7707	Maryland	119
+North Chicago	4233	-8784	Illinois	352
+North Chicopee	4218	-7260	Massachusetts	119
+North College Hill	3922	-8455	Ohio	119
+North Collins	4260	-7894	New York	119
+North Conway	4405	-7113	New Hampshire	119
+North Corbin	3696	-8409	Kentucky	119
+North Courtland	3467	-8733	Alabama	352
+North Creek	4370	-7399	New York	119
+North Creek	4782	-12218	Washington	366
+Northcrest	3164	-9710	Texas	352
+North Crossett	3317	-9194	Arkansas	352
+Northdale	2809	-8251	Florida	119
+North Decatur	3379	-8431	Georgia	119
+North DeLand	2905	-8130	Florida	119
+North Druid Hills	3382	-8431	Georgia	119
+North Eagle Butte	4500	-10123	South Dakota	367
+North East	3960	-7594	Maryland	119
+North East	4222	-7983	Pennsylvania	119
+North Eastham	4187	-6999	Massachusetts	119
+Northeast Ithaca	4247	-7646	New York	119
+North Edwards	3502	-11783	California	366
+North Elba	4424	-7395	New York	119
+North El Monte	3410	-11802	California	366
+North End	4237	-7105	Massachusetts	119
+North English	4151	-9208	Iowa	352
+North Enid	3644	-9787	Oklahoma	352
+North Terre Haute	3953	-8736	Indiana	353
+Northern Cambria	4066	-7878	Pennsylvania	119
+Northern Liberties	3997	-7515	Pennsylvania	119
+North Fairfield	4110	-8261	Ohio	119
+North Fair Oaks	3747	-12220	California	366
+North Falmouth	4165	-7062	Massachusetts	119
+Northfield	3829	-8564	Kentucky	355
+Northfield	3937	-7455	New Jersey	119
+Northfield	4210	-8778	Illinois	352
+Northfield	4270	-7245	Massachusetts	119
+Northfield	4446	-9316	Minnesota	352
+Northfield	4343	-7159	New Hampshire	119
+Northfield	4077	-7432	New Jersey	119
+Northfield	4135	-8153	Ohio	119
+Northfield	4415	-7266	Vermont	119
+North Fond du Lac	4381	-8848	Wisconsin	352
+North Fork	3400	-10996	Arizona	365
+North Fork Village	3934	-8303	Ohio	119
+North Fort Lewis	4712	-12259	Washington	366
+North Fort Myers	2667	-8188	Florida	119
+North Freedom	4346	-8987	Wisconsin	352
+North Gate	3791	-12200	California	366
+Northgate	3925	-8459	Ohio	119
+North Gates	4318	-7770	New York	119
+Northglenn	3989	-10499	Colorado	367
+North Granby	4200	-7283	Connecticut	119
+North Great River	4075	-7317	New York	119
+North Grosvenor Dale	4199	-7190	Connecticut	119
+North Haledon	4096	-7419	New Jersey	119
+North Hampton	4297	-7083	New Hampshire	119
+North Harford Road	3937	-7655	Maryland	119
+North Hartsville	3439	-8007	South Carolina	119
+North Haven	4139	-7286	Connecticut	119
+North Haven	4101	-7231	New York	119
+North Hero	4483	-7327	Vermont	119
+North Highlands	3869	-12137	California	366
+North High Shoals	3382	-8351	Georgia	119
+North Hills	3932	-8151	West Virginia	119
+North Hills	4078	-7368	New York	119
+North Hills	3424	-11848	California	366
+North Hollywood	3417	-11838	California	366
+North Hornell	4235	-7766	New York	119
+North Hudson	4499	-9276	Wisconsin	352
+North Irwin	4034	-7971	Pennsylvania	119
+North Zanesville	3998	-8200	Ohio	119
+North Judson	4122	-8678	Indiana	362
+North Kansas City	3913	-9456	Missouri	352
+North Kensington	3904	-7707	Maryland	119
+North Key Largo	2527	-8032	Florida	119
+North Kingstown	4155	-7147	Rhode Island	119
+North Kingsville	4191	-8069	Ohio	119
+North La Crosse	4385	-9125	Wisconsin	352
+North La Junta	3800	-10353	Colorado	367
+Northlake	3457	-8268	South Carolina	119
+Northlake	3313	-9727	Texas	352
+Northlake	4192	-8790	Illinois	352
+North Lakeport	3909	-12291	California	366
+Northlakes	3578	-8138	North Carolina	119
+North Lakeville	4186	-7094	Massachusetts	119
+North Las Vegas	3620	-11512	Nevada	366
+North Lauderdale	2622	-8023	Florida	119
+North Laurel	3914	-7687	Maryland	119
+North Lawndale	4186	-8772	Illinois	352
+North Lewisburg	4022	-8356	Ohio	119
+North Liberty	4175	-9160	Iowa	352
+North Liberty	4153	-8643	Indiana	353
+North Lindenhurst	4071	-7338	New York	119
+North Little Rock	3477	-9227	Arkansas	352
+North Logan	4177	-11180	Utah	367
+North Lynbrook	4067	-7367	New York	119
+North Madison	3877	-8540	Indiana	353
+North Madison	4182	-8106	Ohio	119
+North Manchester	4100	-8577	Indiana	353
+North Mankato	4417	-9403	Minnesota	352
+North Massapequa	4070	-7346	New York	119
+North Merrick	4069	-7356	New York	119
+North Miami	2589	-8019	Florida	119
+North Miami Beach	2593	-8016	Florida	119
+North Middletown	3815	-8411	Kentucky	119
+North Middletown	4044	-7412	New Jersey	119
+North Muskegon	4326	-8627	Michigan	361
+North Myrtle Beach	3382	-7868	South Carolina	119
+North New Hyde Park	4074	-7369	New York	119
+North Newton	3807	-9735	Kansas	352
+North Oaks	4510	-9308	Minnesota	352
+North Ogden	4131	-11196	Utah	367
+North Olmsted	4142	-8192	Ohio	119
+North Omak	4845	-11944	Washington	366
+Norton	3983	-9989	Kansas	352
+Norton	3693	-8263	Virginia	119
+Norton	4197	-7119	Massachusetts	119
+Norton	4103	-8164	Ohio	119
+North Tonawanda	4304	-7886	New York	119
+Norton Center	4197	-7119	Massachusetts	119
+Norton Shores	4317	-8626	Michigan	361
+Nortonville	3942	-9533	Kansas	352
+Nortonville	3719	-8745	Kentucky	352
+North Topsail Beach	3449	-7743	North Carolina	119
+North Palm Beach	2682	-8008	Florida	119
+North Patchogue	4079	-7301	New York	119
+North Pearsall	2891	-9910	Texas	352
+North Pekin	4062	-8962	Illinois	352
+North Pembroke	4209	-7079	Massachusetts	119
+North Peoria	4072	-8958	Illinois	352
+North Perry	4181	-8112	Ohio	119
+North Philipsburg	4091	-7821	Pennsylvania	119
+North Plainfield	4063	-7443	New Jersey	119
+North Plains	4560	-12299	Oregon	366
+North Platte	4112	-10077	Nebraska	352
+North Plymouth	4197	-7068	Massachusetts	119
+North Pole	6475	-14735	Alaska	377
+North Port	2704	-8224	Florida	119
+Northport	3323	-8758	Alabama	352
+Northport	4434	-6896	Maine	119
+Northport	4513	-8562	Michigan	361
+Northport	4090	-7334	New York	119
+North Portland	4561	-12270	Oregon	366
+North Potomac	3908	-7726	Maryland	119
+North Prairie	4293	-8841	Wisconsin	352
+North Providence	4185	-7147	Rhode Island	119
+North Puyallup	4721	-12228	Washington	366
+North Randall	4143	-8153	Ohio	119
+North Reading	4258	-7108	Massachusetts	119
+North Redington Beach	2782	-8282	Florida	119
+North Richland Hills	3283	-9723	Texas	352
+North Richmond	3796	-12237	California	366
+Northridge	3999	-8378	Ohio	119
+Northridge	3981	-8420	Ohio	119
+Northridge	3423	-11854	California	366
+North Ridgeville	4139	-8202	Ohio	119
+North Riverside	4184	-8782	Illinois	352
+North River Shores	2722	-8027	Florida	119
+North Rock Springs	4164	-10927	Wyoming	367
+North Roland Park/Poplar Hill	3937	-7664	Maryland	119
+North Rose	4319	-7689	New York	119
+North Troy	4499	-7240	Vermont	119
+North Royalton	4131	-8172	Ohio	119
+North Saint Paul	4501	-9299	Minnesota	352
+North Salem	3986	-8664	Indiana	353
+North Salt Lake	4085	-11191	Utah	367
+North San Pedro	2780	-9768	Texas	352
+North Sarasota	2737	-8252	Florida	119
+North Scituate	4222	-7079	Massachusetts	119
+North Scituate	4183	-7159	Rhode Island	119
+North Sea	4093	-7241	New York	119
+North Seekonk	4189	-7133	Massachusetts	119
+North Sioux City	4253	-9648	South Dakota	352
+North Smithfield	4197	-7155	Rhode Island	119
+North Shore	3708	-7966	Virginia	119
+North Spearfish	4451	-10389	South Dakota	367
+North Springfield	3880	-7720	Virginia	119
+North Springfield	4333	-7253	Vermont	119
+North Stamford	4114	-7354	Connecticut	119
+North Star	3976	-7572	Delaware	119
+North Syracuse	4313	-7613	New York	119
+Northumberland	4456	-7156	New Hampshire	119
+Northumberland	4313	-7359	New York	119
+Northumberland	4089	-7680	Pennsylvania	119
+North Tunica	3470	-9038	Mississippi	352
+North Tustin	3376	-11779	California	366
+North Vacherie	3000	-9071	Louisiana	352
+Northvale	4101	-7395	New Jersey	119
+North Wales	4021	-7528	Pennsylvania	119
+North Valley	3517	-10662	New Mexico	367
+North Valley Stream	4069	-7370	New York	119
+North Walpole	4314	-7245	New Hampshire	119
+North Wantagh	4069	-7351	New York	119
+North Warren	4187	-7915	Pennsylvania	119
+North Webster	4133	-8570	Indiana	353
+North Weeki Wachee	2855	-8256	Florida	119
+North Vernon	3901	-8562	Indiana	353
+North Versailles	4038	-7981	Pennsylvania	119
+Northwest	3431	-7816	North Carolina	119
+Northwest Harbor	4101	-7222	New York	119
+Northwest Harborcreek	4215	-7999	Pennsylvania	119
+Northwest Harwich	4169	-7010	Massachusetts	119
+Northwest Harwinton	4178	-7308	Connecticut	119
+Northwest Community Action	3931	-7667	Maryland	119
+Northwest Ithaca	4247	-7654	New York	119
+Northwest One	3890	-7701	District of Columbia	119
+North Westport	4166	-7109	Massachusetts	119
+Northview	4305	-8560	Michigan	361
+North Wildwood	3900	-7480	New Jersey	119
+Northville	4243	-8348	Michigan	361
+Northville	4323	-7417	New York	119
+Northville	4097	-7262	New York	119
+North Wilkesboro	3616	-8115	North Carolina	119
+North Windham	4383	-7044	Maine	119
+Northwood	4344	-9322	Iowa	352
+Northwood	4773	-9757	North Dakota	352
+Northwood	4319	-7115	New Hampshire	119
+Northwood	4047	-8373	Ohio	119
+Northwood	4161	-8347	Ohio	119
+Northwood	3371	-11776	California	366
+Northwoods	3870	-9028	Missouri	352
+North Woodstock	4403	-7169	New Hampshire	119
+North Yelm	4696	-12260	Washington	366
+North York	3998	-7673	Pennsylvania	119
+Norwalk	4112	-7341	Connecticut	119
+Norwalk	4148	-9368	Iowa	352
+Norwalk	4124	-8262	Ohio	119
+Norwalk	4383	-9062	Wisconsin	352
+Norwalk	3390	-11808	California	366
+Norway	4190	-9192	Iowa	352
+Norway	4421	-7054	Maine	119
+Norway	4579	-8790	Michigan	364
+Norwell	4216	-7079	Massachusetts	119
+Norvelt	4021	-7950	Pennsylvania	119
+Norwich	4152	-7208	Connecticut	119
+Norwich	4253	-7552	New York	119
+Norwich	4372	-7231	Vermont	119
+Noorvik	6684	-16103	Alaska	377
+Norwood	3711	-9241	Missouri	352
+Norwood	3522	-8012	North Carolina	119
+Norwood	3916	-8446	Ohio	119
+Norwood	3989	-7530	Pennsylvania	119
+Norwood	4219	-7120	Massachusetts	119
+Norwood	4100	-7396	New Jersey	119
+Norwood	4475	-7499	New York	119
+Norwood	3813	-10829	Colorado	367
+Norwood Court	3872	-9029	Missouri	352
+Norwood (historical)	4477	-9393	Minnesota	352
+Norwood Young America	4477	-9392	Minnesota	352
+Notasulga	3256	-8567	Alabama	352
+Nottingham	4311	-7110	New Hampshire	119
+Notre Dame	4170	-8624	Indiana	353
+Notus	4373	-11680	Idaho	372
+Nowata	3670	-9564	Oklahoma	352
+Novato	3811	-12257	California	366
+Novi	4248	-8348	Michigan	361
+Nowthen	4533	-9347	Minnesota	352
+Noyack	4100	-7234	New York	119
+Nuangola	4116	-7598	Pennsylvania	119
+Nuuanu - Punchbowl	2134	-15783	Hawaii	376
+Nucla	3827	-10855	Colorado	367
+Nuevo	3380	-11715	California	366
+Nunapitchuk	6090	-16246	Alaska	378
+Nunda	4258	-7794	New York	119
+Nurillo	2627	-9812	Texas	352
+Nutter Fort	3926	-8032	West Virginia	119
+Nutley	4082	-7416	New Jersey	119
+Nyack	4109	-7392	New York	119
+Nyssa	4388	-11699	Oregon	372
+Oakham	4235	-7205	Massachusetts	119
+Oak Harbor	4151	-8315	Ohio	119
+Oak Harbor	4829	-12264	Washington	366
+Oak Bluffs	4145	-7056	Massachusetts	119
+Oakboro	3523	-8033	North Carolina	119
+Oak Brook	4183	-8793	Illinois	352
+Oakbrook	3900	-8469	Kentucky	119
+Oakbrook Terrace	4185	-8796	Illinois	352
+Oak City	3937	-11234	Utah	367
+Oak Cliff Place	2993	-9563	Texas	352
+Oak Creek	4289	-8786	Wisconsin	352
+Oak Creek	4027	-10696	Colorado	367
+Oak Creek	3367	-11777	California	366
+Oakdale	3082	-9266	Louisiana	352
+Oakdale	4496	-9296	Minnesota	352
+Oakdale	4225	-7378	New York	119
+Oakdale	4074	-7314	New York	119
+Oakdale	4040	-8019	Pennsylvania	119
+Oakdale	4099	-7592	Pennsylvania	119
+Oakdale	3777	-12085	California	366
+Oakenshawe	3933	-7661	Maryland	119
+Oakes	4614	-9809	North Dakota	352
+Oakfield	4610	-6815	Maine	119
+Oakfield	4307	-7827	New York	119
+Oakfield	4369	-8855	Wisconsin	352
+Oak Forest	4160	-8774	Illinois	352
+Oak Glen	3405	-11695	California	366
+Oak Grove	3319	-8630	Alabama	352
+Oak Grove	3667	-8744	Kentucky	352
+Oak Grove	3734	-8675	Kentucky	352
+Oak Grove	3286	-9139	Louisiana	352
+Oak Grove	3901	-9413	Missouri	352
+Oak Grove	3378	-8097	South Carolina	119
+Oak Grove	3641	-8242	Tennessee	119
+Oak Grove	3254	-9632	Texas	352
+Oak Grove	3898	-7740	Virginia	119
+Oak Grove	4141	-9057	Illinois	352
+Oak Grove	4534	-9333	Minnesota	352
+Oak Grove	4542	-12264	Oregon	366
+Oak Grove	3398	-8114	South Carolina	119
+Oak Grove Heights	3612	-9051	Arkansas	352
+Oak Hill	2886	-8085	Florida	119
+Oak Hill	3889	-8257	Ohio	119
+Oak Hill	3609	-8678	Tennessee	352
+Oak Hill	3797	-8115	West Virginia	119
+Oak Hill	4422	-8630	Michigan	361
+Oak Hill	4041	-8224	Ohio	119
+Oak Hill	3893	-7740	Virginia	119
+Oak Hill Park	4229	-7119	Massachusetts	119
+Oak Hills	4082	-7991	Pennsylvania	119
+Oak Hills	3438	-11738	California	366
+Oak Hills	4554	-12284	Oregon	366
+Oak Hills Place	3036	-9109	Louisiana	352
+Oak Island	3392	-7816	North Carolina	119
+Oakland	2856	-8163	Florida	119
+Oakland	3965	-8803	Illinois	352
+Oakland	3941	-7941	Maryland	119
+Oakland	3858	-9039	Missouri	352
+Oakland	3406	-8992	Mississippi	352
+Oakland	3410	-9679	Oklahoma	352
+Oakland	3398	-8049	South Carolina	119
+Oakland	3523	-8952	Tennessee	352
+Oakland	4258	-9344	Iowa	352
+Oakland	4131	-9540	Iowa	352
+Oakland	4454	-6972	Maine	119
+Oakland	4184	-9647	Nebraska	352
+Oakland	4101	-7426	New Jersey	119
+Oakland	4031	-7889	Pennsylvania	119
+Oakland	4099	-8037	Pennsylvania	119
+Oakland	4195	-7560	Pennsylvania	119
+Oakland	3780	-12227	California	366
+Oakland	4342	-12330	Oregon	366
+Oakland City	3834	-8735	Indiana	352
+Oakland Park	2617	-8013	Florida	119
+Oak Lawn	4171	-8776	Illinois	352
+Oaklee	3927	-7668	Maryland	119
+Oak Leaf	3252	-9685	Texas	352
+Oakleaf Plantation	3017	-8184	Florida	119
+Oak Level	3682	-7994	Virginia	119
+Oakley	3800	-12171	California	366
+Oakley	3913	-10086	Kansas	352
+Oakley	4224	-11388	Idaho	372
+Oakley	4071	-11130	Utah	367
+Oaklyn	3990	-7508	New Jersey	119
+Oakman	3371	-8739	Alabama	352
+Oakmont	4052	-7984	Pennsylvania	119
+Oak Park	3831	-8570	Indiana	355
+Oak Park	4189	-8778	Illinois	352
+Oak Park	4246	-8318	Michigan	361
+Oak Park	3418	-11876	California	366
+Oak Park Heights	4503	-9279	Minnesota	352
+Oak Point	3319	-9699	Texas	352
+Oakport	4693	-9678	Minnesota	352
+Oak Ridge	2847	-8142	Florida	119
+Oak Ridge	3617	-7999	North Carolina	119
+Oak Ridge	3601	-8427	Tennessee	119
+Oak Ridge	3266	-9626	Texas	352
+Oakridge	4375	-12246	Oregon	366
+Oak Ridge North	3016	-9544	Texas	352
+Oak Run	4096	-9015	Illinois	352
+Oakton	3888	-7730	Virginia	119
+Oaktown	3887	-8744	Indiana	354
+Oak Trail Shores	3249	-9783	Texas	352
+Oakhurst	3608	-9606	Oklahoma	352
+Oakhurst	4027	-7402	New Jersey	119
+Oakhurst	3733	-11965	California	366
+Oak Valley	3980	-7516	New Jersey	119
+Oak View	3440	-11930	California	366
+Oakville	3847	-9030	Missouri	352
+Oakville	4159	-7309	Connecticut	119
+Oakville	4684	-12323	Washington	366
+Oakwood	3423	-8388	Georgia	119
+Oakwood	3355	-8397	Georgia	119
+Oakwood	3973	-8417	Ohio	119
+Oakwood	3158	-9585	Texas	352
+Oakwood	4012	-8778	Illinois	352
+Oakwood	4056	-7412	New York	119
+Oakwood	4137	-8151	Ohio	119
+Oakwood	4110	-8438	Ohio	119
+Oakwood	4101	-8038	Pennsylvania	119
+Oakwood Hills	4225	-8824	Illinois	352
+Oasis	3347	-11610	California	366
+Oatfield	4541	-12260	Oregon	366
+Oberlin	3062	-9276	Louisiana	352
+Oberlin	4129	-8222	Ohio	119
+Oberlin	4024	-7681	Pennsylvania	119
+Oberlin	3982	-10053	Kansas	352
+Obetz	3988	-8295	Ohio	119
+Obion	3626	-8919	Tennessee	352
+Oblong	3900	-8791	Illinois	352
+O'Brien	4207	-12370	Oregon	366
+Ocala	2919	-8214	Florida	119
+Oceana	3769	-8162	West Virginia	119
+Ocean Acres	3974	-7428	New Jersey	119
+Ocean Bluff-Brant Rock	4210	-7066	Massachusetts	119
+Ocean City	3044	-8661	Florida	352
+Ocean City	3834	-7508	Maryland	119
+Ocean City	3928	-7457	New Jersey	119
+Ocean Gate	3993	-7413	New Jersey	119
+Ocean Grove	4173	-7121	Massachusetts	119
+Ocean Grove	4021	-7401	New Jersey	119
+Ocean Isle Beach	3389	-7843	North Carolina	119
+Oceano	3510	-12061	California	366
+Ocean Park	4649	-12405	Washington	366
+Ocean Pines	3840	-7516	Maryland	119
+Ocean Pointe	2131	-15804	Hawaii	376
+Oceanport	4032	-7402	New Jersey	119
+Ocean Ridge	2653	-8005	Florida	119
+Oceanside	4064	-7364	New York	119
+Oceanside	3320	-11738	California	366
+Ocean Shores	4697	-12416	Washington	366
+Ocean Springs	3041	-8883	Mississippi	352
+Ocean View	3855	-7509	Delaware	119
+Occidental	3841	-12295	California	366
+Ocilla	3159	-8325	Georgia	119
+Ochlocknee	3097	-8406	Georgia	119
+Ocoee	2857	-8154	Florida	119
+Occoquan	3868	-7726	Virginia	119
+Oconomowoc	4311	-8850	Wisconsin	352
+Oconomowoc Lake	4310	-8846	Wisconsin	352
+Oconto	4489	-8786	Wisconsin	352
+Oconto Falls	4487	-8814	Wisconsin	352
+Ocracoke	3511	-7598	North Carolina	119
+Odebolt	4231	-9525	Iowa	352
+Odell	4100	-8853	Illinois	352
+Odell	4563	-12154	Oregon	366
+Odem	2795	-9758	Texas	352
+Odenton	3908	-7670	Maryland	119
+Odenville	3368	-8640	Alabama	352
+Odessa	2819	-8259	Florida	119
+Odessa	3900	-9395	Missouri	352
+Odessa	4234	-7679	New York	119
+Odessa	3185	-10237	Texas	352
+Odessa	4733	-11869	Washington	366
+Odin	3862	-8905	Illinois	352
+Odon	3884	-8699	Indiana	354
+O'Donnell	3296	-10183	Texas	352
+O'Donnell Heights	3928	-7654	Maryland	119
+Odum	3167	-8203	Georgia	119
+Oelwein	4267	-9191	Iowa	352
+O'Fallon	3859	-8991	Illinois	352
+O'Fallon	3881	-9070	Missouri	352
+Offutt Air Force Base	4112	-9592	Nebraska	352
+Ogallala	4113	-10172	Nebraska	367
+Ogden	3911	-9671	Kansas	352
+Ogden	3427	-7782	North Carolina	119
+Ogden	4204	-9403	Iowa	352
+Ogden	4011	-8796	Illinois	352
+Ogden	4122	-11197	Utah	367
+Ogden Dunes	4162	-8719	Indiana	352
+Ogdensburg	4108	-7459	New Jersey	119
+Ogdensburg	4469	-7549	New York	119
+Oglala	4319	-10274	South Dakota	367
+Oglesby	4130	-8906	Illinois	352
+Oglethorpe	3229	-8406	Georgia	119
+Ogontz	4005	-7515	Pennsylvania	119
+Ogunquit	4325	-7060	Maine	119
+Ohatchee	3378	-8600	Alabama	352
+Ohio City	4148	-8171	Ohio	119
+Ohio City	4077	-8462	Ohio	119
+Ohioville	4068	-8049	Pennsylvania	119
+Ohkay Owingeh	3605	-10607	New Mexico	367
+Oil City	3274	-9397	Louisiana	352
+Oil City	4143	-7971	Pennsylvania	119
+Oildale	3542	-11902	California	366
+Oilton	3608	-9658	Oklahoma	352
+Ojai	3445	-11924	California	366
+Ozark	3146	-8564	Alabama	352
+Ozark	3549	-9383	Arkansas	352
+Ozark	3702	-9321	Missouri	352
+Ozawkie	3923	-9547	Kansas	352
+Ojo Amarillo	3669	-10837	New Mexico	367
+Ozona	3071	-10120	Texas	352
+Ozone Park	4068	-7384	New York	119
+Ojus	2595	-8015	Florida	119
+Okanogan	4836	-11958	Washington	366
+Okarche	3573	-9798	Oklahoma	352
+Okauchee Lake	4312	-8844	Wisconsin	352
+Okawville	3843	-8955	Illinois	352
+Okay	3585	-9532	Oklahoma	352
+Okeechobee	2724	-8083	Florida	119
+Okemah	3543	-9631	Oklahoma	352
+Okemos	4272	-8443	Michigan	361
+Okeene	3612	-9832	Oklahoma	352
+Oklahoma	4058	-7957	Pennsylvania	119
+Oklahoma	4111	-7873	Pennsylvania	119
+Oklahoma City	3547	-9752	Oklahoma	352
+Okmulgee	3562	-9596	Oklahoma	352
+Okoboji	4339	-9515	Iowa	352
+Okolona	3814	-8569	Kentucky	355
+Okolona	3400	-8876	Mississippi	352
+Oxford	3361	-8583	Alabama	352
+Oxford	3622	-9193	Arkansas	352
+Oxford	3362	-8387	Georgia	119
+Oxford	3727	-9717	Kansas	352
+Oxford	3869	-7617	Maryland	119
+Oxford	3437	-8952	Mississippi	352
+Oxford	3631	-7859	North Carolina	119
+Oxford	3951	-8475	Ohio	119
+Oxford	3979	-7598	Pennsylvania	119
+Oxford	4143	-7312	Connecticut	119
+Oxford	4172	-9179	Iowa	352
+Oxford	4052	-8725	Indiana	353
+Oxford	4212	-7186	Massachusetts	119
+Oxford	4413	-7049	Maine	119
+Oxford	4282	-8326	Michigan	361
+Oxford	4025	-9963	Nebraska	352
+Oxford	4080	-7499	New Jersey	119
+Oxford	4244	-7560	New York	119
+Oxford	4378	-8957	Wisconsin	352
+Oxford Circle	4005	-7507	Pennsylvania	119
+Oxnard	3420	-11918	California	366
+Oxoboxo River	4144	-7213	Connecticut	119
+Oxon Hill	3880	-7699	Maryland	119
+Oxon Hill-Glassmanor	3880	-7697	Maryland	119
+Oquawka	4093	-9095	Illinois	352
+Oquirrh	4063	-11203	Utah	367
+Ola	3503	-9322	Arkansas	352
+Olla	3190	-9224	Louisiana	352
+Olanta	3394	-7993	South Carolina	119
+Olathe	3888	-9482	Kansas	352
+Olathe	3860	-10798	Colorado	367
+Olcott	4334	-7871	New York	119
+Old Bethpage	4076	-7345	New York	119
+Old Bridge	4041	-7437	New Jersey	119
+Old Brookville	4083	-7360	New York	119
+Old City	3995	-7515	Pennsylvania	119
+Oldenburg	3934	-8520	Indiana	353
+Old Field	4096	-7313	New York	119
+Old Fig Garden	3680	-11981	California	366
+Old Forge	4371	-7497	New York	119
+Old Forge	4137	-7573	Pennsylvania	119
+Old Fort	3563	-8218	North Carolina	119
+Old Greenwich	4102	-7356	Connecticut	119
+Old Jamestown	3883	-9029	Missouri	352
+Old Jefferson	3038	-9102	Louisiana	352
+Old Mystic	4139	-7196	Connecticut	119
+Old Orchard	4066	-7526	Pennsylvania	119
+Old Orchard Beach	4352	-7038	Maine	119
+Old River-Winfree	2987	-9483	Texas	352
+Old Saybrook	4129	-7238	Connecticut	119
+Old Saybrook Center	4129	-7237	Connecticut	119
+Oldsmar	2803	-8267	Florida	119
+Old Tappan	4101	-7399	New Jersey	119
+Old Town	3929	-7661	Maryland	119
+Old Town	4493	-6865	Maine	119
+Old Washington	3862	-8381	Kentucky	119
+Old Westbury	4079	-7360	New York	119
+Olean	4208	-7843	New York	119
+Oley	4039	-7579	Pennsylvania	119
+Olga	2672	-8171	Florida	119
+Olin	4200	-9114	Iowa	352
+Olinda, CDP	2082	-15629	Hawaii	376
+Oolitic	3890	-8653	Indiana	353
+Olivarez	2623	-9799	Texas	352
+Olive Branch	3717	-8935	Illinois	352
+Olive Branch	3496	-8983	Mississippi	352
+Olive Hill	3830	-8317	Kentucky	119
+Olivehurst	3910	-12155	California	366
+Oliver	3992	-7972	Pennsylvania	119
+Oliver	3931	-7660	Maryland	119
+Oliver Springs	3604	-8434	Tennessee	119
+Olivet	3955	-7515	New Jersey	119
+Olivet	3521	-8820	Tennessee	352
+Olivet	4244	-8492	Michigan	361
+Olivette	3867	-9038	Missouri	352
+Olivia	4478	-9499	Minnesota	352
+Oljato-Monument Valley	3703	-11025	Utah	367
+Olmito	2602	-9753	Texas	352
+Olmos Park	2948	-9849	Texas	352
+Olmsted Falls	4138	-8191	Ohio	119
+Olney	3873	-8809	Illinois	352
+Olney	3915	-7707	Maryland	119
+Olney	3337	-9875	Texas	352
+Olney	4004	-7512	Pennsylvania	119
+Oologah	3645	-9571	Oklahoma	352
+Olomana	2138	-15776	Hawaii	376
+Olpe	3826	-9617	Kansas	352
+Ooltewah	3508	-8506	Tennessee	119
+Olton	3418	-10213	Texas	352
+Olustee	3455	-9942	Oklahoma	352
+Olympia	4704	-12290	Washington	366
+Olympia Fields	4151	-8767	Illinois	352
+Olympia Heights	2573	-8036	Florida	119
+Olympian Village	3814	-9046	Missouri	352
+Olyphant	4147	-7560	Pennsylvania	119
+Omaha	3318	-9474	Texas	352
+Omaha	4126	-9594	Nebraska	352
+Omak	4841	-11953	Washington	366
+'Oma'o	2193	-15949	Hawaii	376
+Omao-Kukuiula	2190	-15949	Hawaii	376
+Omar	3776	-8200	West Virginia	119
+Omega	3134	-8359	Georgia	119
+Omro	4404	-8874	Wisconsin	352
+Onaga	3949	-9617	Kansas	352
+Onalaska	3081	-9512	Texas	352
+Onalaska	4388	-9124	Wisconsin	352
+Onalaska	4658	-12272	Washington	366
+Onamia	4607	-9367	Minnesota	352
+Onancock	3771	-7575	Virginia	119
+Onarga	4072	-8801	Illinois	352
+Onawa	4203	-9610	Iowa	352
+Onaway	4536	-8422	Michigan	361
+Oneida	3650	-8451	Tennessee	119
+Oneida	4107	-9023	Illinois	352
+Oneida	4309	-7565	New York	119
+Oneida	4450	-8818	Wisconsin	352
+Oneida Castle	4308	-7563	New York	119
+O'Neill	4246	-9865	Nebraska	352
+Oneonta	3395	-8647	Alabama	352
+Oneonta	4245	-7506	New York	119
+Onida	4471	-10006	South Dakota	352
+Onion Creek	3014	-9778	Texas	352
+Onley	3769	-7572	Virginia	119
+Onset	4174	-7066	Massachusetts	119
+Onsted	4201	-8419	Michigan	361
+Ontario	4322	-7728	New York	119
+Ontario	4076	-8259	Ohio	119
+Ontario	4373	-9059	Wisconsin	352
+Ontario	3406	-11765	California	366
+Ontario	4403	-11696	Oregon	372
+Ontonagon	4687	-8931	Michigan	361
+On Top of the World	2912	-8229	Florida	119
+Opp	3128	-8626	Alabama	352
+Opal	3862	-7780	Virginia	119
+Opa-locka	2590	-8025	Florida	119
+Opelika	3265	-8538	Alabama	352
+Oppelo	3510	-9277	Arkansas	352
+Opelousas	3053	-9208	Louisiana	352
+Opportunity	4765	-11724	Washington	366
+Oracle	3261	-11077	Arizona	365
+Oradell	4096	-7404	New Jersey	119
+Oran	3709	-8966	Missouri	352
+Orange	3009	-9374	Texas	352
+Orange	3825	-7811	Virginia	119
+Orange	4128	-7303	Connecticut	119
+Orange	4259	-7231	Massachusetts	119
+Orange	4077	-7423	New Jersey	119
+Orange	4145	-8148	Ohio	119
+Orange	3379	-11785	California	366
+Orange Beach	3029	-8757	Alabama	352
+Orangeburg	3349	-8086	South Carolina	119
+Orangeburg	4105	-7395	New York	119
+Orange City	2895	-8130	Florida	119
+Orange City	4301	-9606	Iowa	352
+Orange Cove	3662	-11931	California	366
+Orange Grove	2796	-9794	Texas	352
+Orange Grove Mobile Manor	3260	-11466	Arizona	365
+Orange Lake	4154	-7410	New York	119
+Orange Park	3017	-8171	Florida	119
+Orangetree	2629	-8159	Florida	119
+Orangevale	3868	-12123	California	366
+Orangeville	4247	-8964	Illinois	352
+Orangeville	4108	-7641	Pennsylvania	119
+Orangeville	3923	-11105	Utah	367
+Orchard City	3883	-10797	Colorado	367
+Orchard Grass Hills	3832	-8552	Kentucky	119
+Orchard Hills	4059	-7953	Pennsylvania	119
+Orchard Lake	4258	-8336	Michigan	361
+Orchard Mesa	3905	-10853	Colorado	367
+Orchard Homes	4686	-11405	Montana	367
+Orchard Park	4277	-7874	New York	119
+Orchard Ridge	3931	-7656	Maryland	119
+Orchards	4567	-12256	Washington	366
+Orchidlands Estates	1956	-15502	Hawaii	376
+Orcutt	3487	-12044	California	366
+Ord	4160	-9893	Nebraska	352
+Orderville	3728	-11264	Utah	367
+Ordway	3822	-10376	Colorado	367
+Oreana	3994	-8887	Illinois	352
+Ore City	3280	-9472	Texas	352
+Oregon	3999	-9514	Missouri	352
+Oregon	4201	-8933	Illinois	352
+Oregon	4164	-8349	Ohio	119
+Oregon	4293	-8938	Wisconsin	352
+Oregon City	4536	-12261	Oregon	366
+Oreland	4012	-7518	Pennsylvania	119
+Orem	4030	-11169	Utah	367
+Orford	4391	-7214	New Hampshire	119
+Orfordville	4263	-8925	Wisconsin	352
+Orrick	3921	-9412	Missouri	352
+Orient	4114	-7230	New York	119
+Oriental	3503	-7669	North Carolina	119
+Orient Heights	4239	-7100	Massachusetts	119
+Original Northwood	3934	-7660	Maryland	119
+Orinda	3788	-12218	California	366
+Orrington	4473	-6883	Maine	119
+Oriole Beach	3037	-8709	Florida	352
+Orion	4135	-9038	Illinois	352
+Oriskany	4316	-7533	New York	119
+Oriskany Falls	4294	-7546	New York	119
+Orland	4457	-6874	Maine	119
+Orland	3975	-12220	California	366
+Orland Hills	4159	-8784	Illinois	352
+Orlando	2854	-8138	Florida	119
+Orland Park	4163	-8785	Illinois	352
+Orleans	3866	-8645	Indiana	353
+Orleans	4345	-9509	Iowa	352
+Orleans	4179	-6999	Massachusetts	119
+Orleans	4482	-7223	Vermont	119
+Orlinda	3660	-8672	Tennessee	352
+Orlovista	2854	-8146	Florida	119
+Ormond Beach	2929	-8106	Florida	119
+Ormond-by-the-Sea	2935	-8107	Florida	119
+Orofino	4648	-11626	Idaho	366
+Orono	4488	-6867	Maine	119
+Orono	4497	-9360	Minnesota	352
+Oronoco	4417	-9253	Minnesota	352
+Oronogo	3719	-9447	Missouri	352
+Orosi	3654	-11929	California	366
+Oro Valley	3239	-11097	Arizona	365
+Oroville	3951	-12156	California	366
+Oroville	4894	-11944	Washington	366
+Oroville East	3951	-12148	California	366
+Orting	4710	-12220	Washington	366
+Ortonville	4285	-8344	Michigan	361
+Ortonville	4530	-9644	Minnesota	352
+Orwell	4154	-8087	Ohio	119
+Orwigsburg	4065	-7610	Pennsylvania	119
+Orrville	4084	-8176	Ohio	119
+Osage	4328	-9281	Iowa	352
+Osage Beach	3813	-9265	Missouri	352
+Osage City	3863	-9583	Kansas	352
+Osakis	4587	-9515	Minnesota	352
+Osawatomie	3850	-9495	Kansas	352
+Osborne	3944	-9870	Kansas	352
+Osborne	4053	-8017	Pennsylvania	119
+Osburn	4751	-11600	Idaho	366
+Osceola	3571	-8997	Arkansas	352
+Osceola	3805	-9370	Missouri	352
+Osceola	4103	-9377	Iowa	352
+Osceola	4167	-8608	Indiana	353
+Osceola	4118	-9755	Nebraska	352
+Osceola	4532	-9270	Wisconsin	352
+Osceola Mills	4085	-7827	Pennsylvania	119
+Oscoda	4442	-8333	Michigan	361
+Osseo	4512	-9340	Minnesota	352
+Osseo	4457	-9123	Wisconsin	352
+Osgood	3913	-8529	Indiana	353
+Ossian	4315	-9176	Iowa	352
+Ossian	4088	-8517	Indiana	353
+Ossineke	4490	-8344	Michigan	361
+Ossining	4116	-7386	New York	119
+Osino	4093	-11566	Nevada	366
+Ossipee	3617	-7951	North Carolina	119
+Ossipee	4369	-7112	New Hampshire	119
+Oskaloosa	3922	-9531	Kansas	352
+Oskaloosa	4130	-9264	Iowa	352
+Oshkosh	4402	-8854	Wisconsin	352
+Oshkosh	4140	-10234	Nebraska	367
+Osmond	4236	-9760	Nebraska	352
+Osprey	2720	-8249	Florida	119
+Oostburg	4362	-8779	Wisconsin	352
+Osterville	4163	-7039	Massachusetts	119
+Ostrander	4027	-8321	Ohio	119
+Ossun	3028	-9211	Louisiana	352
+Oswego	3717	-9511	Kansas	352
+Oswego	4168	-8835	Illinois	352
+Oswego	4346	-7651	New York	119
+Ottawa	3862	-9527	Kansas	352
+Ottawa	4135	-8884	Illinois	352
+Ottawa	4102	-8405	Ohio	119
+Ottawa Hills	4166	-8364	Ohio	119
+Otego	4240	-7517	New York	119
+Othello	4683	-11918	Washington	366
+Otterbein	4049	-8710	Indiana	353
+Otterbein	3928	-7662	Maryland	119
+Ottertail	4643	-9556	Minnesota	352
+Otis	4160	-8691	Indiana	352
+Otis	4219	-7309	Massachusetts	119
+Otis	4471	-6845	Maine	119
+Otis Orchards-East Farms	4771	-11708	Washington	366
+Otisville	4317	-8352	Michigan	361
+Otisville	4147	-7454	New York	119
+Otho	4242	-9415	Iowa	352
+Ottoville	4093	-8434	Ohio	119
+Otsego	4246	-8570	Michigan	361
+Otsego	4527	-9359	Minnesota	352
+Ottumwa	4102	-9241	Iowa	352
+Ouray	3802	-10767	Colorado	367
+Our Town	3283	-8596	Alabama	352
+Owasso	3627	-9585	Oklahoma	352
+Owatonna	4408	-9323	Minnesota	352
+Owego	4210	-7626	New York	119
+Owen	4495	-9056	Wisconsin	352
+Owensboro	3777	-8711	Kentucky	352
+Owens Cross Roads	3459	-8646	Alabama	352
+Owensville	3827	-8769	Indiana	352
+Owensville	3835	-9150	Missouri	352
+Owensville	3912	-8414	Ohio	119
+Owenton	3854	-8484	Kentucky	119
+Overbrook	3878	-9556	Kansas	352
+Overbrook	3999	-7524	Pennsylvania	119
+Overland	3870	-9036	Missouri	352
+Overland Park	3898	-9467	Kansas	352
+Overlea	3936	-7652	Maryland	119
+Overlea	3936	-7653	Maryland	119
+Overton	3227	-9498	Texas	352
+Overton	4074	-9954	Nebraska	352
+Ovid	4301	-8437	Michigan	361
+Ovid	4268	-7682	New York	119
+Oviedo	2867	-8121	Florida	119
+Ovilla	3253	-9689	Texas	352
+Owings	3872	-7660	Maryland	119
+Owings Mills	3942	-7678	Maryland	119
+Owingsville	3814	-8376	Kentucky	119
+Owls Head	4408	-6906	Maine	119
+Owosso	4300	-8418	Michigan	361
+Owyhee	4195	-11610	Nevada	366
+Oyster Bay	4087	-7353	New York	119
+Oyster Bay Cove	4087	-7351	New York	119
+Oyster Creek	2900	-9533	Texas	352
+Pablo	4760	-11412	Montana	367
+Pace	3060	-8716	Florida	352
+Pacheco	3798	-12208	California	366
+Pacific	3848	-9074	Missouri	352
+Pacific	4726	-12225	Washington	366
+Pacifica	3761	-12249	California	366
+Pacific Grove	3662	-12192	California	366
+Pacific City	4520	-12396	Oregon	366
+Pacific Palisades	3405	-11853	California	366
+Pacific Palisades	2143	-15795	Hawaii	376
+Pacolet	3490	-8176	South Carolina	119
+Pacolet Mills	3492	-8174	South Carolina	119
+Paden City	3960	-8094	West Virginia	119
+Paddock Lake	4258	-8811	Wisconsin	352
+Paducah	3708	-8860	Kentucky	352
+Paducah	3401	-10030	Texas	352
+Page	3691	-11146	Arizona	365
+Pagedale	3868	-9031	Missouri	352
+Pageland	3477	-8039	South Carolina	119
+Page Park	2658	-8186	Florida	119
+Pagosa Springs	3727	-10701	Colorado	367
+Pahala	1920	-15548	Hawaii	376
+Pahoa	1949	-15494	Hawaii	376
+Pahokee	2682	-8067	Florida	119
+Pahrump	3621	-11598	Nevada	366
+Paia	2090	-15637	Hawaii	376
+Paincourtville	2999	-9106	Louisiana	352
+Painesville	4172	-8125	Ohio	119
+Paint	4024	-7885	Pennsylvania	119
+Painted Hills	3940	-8635	Indiana	353
+Painted Post	4216	-7709	New York	119
+Paintsville	3781	-8281	Kentucky	119
+Paisley	2898	-8154	Florida	119
+Pajarito Mesa	3498	-10680	New Mexico	367
+Pajaro	3690	-12175	California	366
+Paxtang	4026	-7683	Pennsylvania	119
+Paxton	3098	-8631	Florida	352
+Paxton	4046	-8810	Illinois	352
+Paxton	4231	-7193	Massachusetts	119
+Paxton	4112	-10136	Nebraska	367
+Paxtonia	4032	-7679	Pennsylvania	119
+Palacios	2871	-9622	Texas	352
+Palama	2132	-15786	Hawaii	376
+Palatine	4211	-8803	Illinois	352
+Palatine Bridge	4291	-7457	New York	119
+Palatka	2965	-8164	Florida	119
+Palenville	4217	-7402	New York	119
+Palermo	4441	-6947	Maine	119
+Palermo	3944	-12154	California	366
+Palestine	3497	-9090	Arkansas	352
+Palestine	3900	-8761	Illinois	352
+Palestine	3176	-9563	Texas	352
+Palisade	3911	-10835	Colorado	367
+Palisades Park	4085	-7400	New Jersey	119
+Palm Aire	2621	-8019	Florida	119
+Palm Bay	2803	-8059	Florida	119
+Palm Beach	2671	-8004	Florida	119
+Palm Beach Gardens	2682	-8014	Florida	119
+Palm Beach Shores	2678	-8004	Florida	119
+Palm City	2717	-8027	Florida	119
+Palm Coast	2958	-8121	Florida	119
+Palmdale	4030	-7662	Pennsylvania	119
+Palmdale	3458	-11812	California	366
+Palm Desert	3372	-11638	California	366
+Palmer	3535	-8557	Tennessee	352
+Palmer	3243	-9667	Texas	352
+Palmer	4216	-7233	Massachusetts	119
+Palmer	6160	-14911	Alaska	377
+Palmer Heights	4069	-7526	Pennsylvania	119
+Palmer Lake	3912	-10492	Colorado	367
+Palmerton	4080	-7561	Pennsylvania	119
+Palmetto	2752	-8257	Florida	119
+Palmetto	3352	-8467	Georgia	119
+Palmetto Bay	2562	-8032	Florida	119
+Palmetto Estates	2562	-8036	Florida	119
+Palm Harbor	2808	-8276	Florida	119
+Palmhurst	2626	-9832	Texas	352
+Palmona Park	2669	-8190	Florida	119
+Palm River-Clair Mel	2792	-8238	Florida	119
+Palm Shores	2818	-8065	Florida	119
+Palm Springs	2664	-8010	Florida	119
+Palm Springs	3383	-11655	California	366
+Palm Springs North	2594	-8033	Florida	119
+Palm Valley	3018	-8139	Florida	119
+Palm Valley	2620	-9775	Texas	352
+Palmview	2623	-9837	Texas	352
+Palmview South	2622	-9838	Texas	352
+Palmyra	3943	-9000	Illinois	352
+Palmyra	3841	-8611	Indiana	355
+Palmyra	3979	-9152	Missouri	352
+Palmyra	4185	-8958	Illinois	352
+Palmyra	4485	-6936	Maine	119
+Palmyra	4070	-9639	Nebraska	352
+Palmyra	4001	-7503	New Jersey	119
+Palmyra	4306	-7723	New York	119
+Palmyra	4031	-7659	Pennsylvania	119
+Palmyra	4288	-8859	Wisconsin	352
+Palo	4207	-9180	Iowa	352
+Palo Alto	4069	-7617	Pennsylvania	119
+Palo Alto	3744	-12214	California	366
+Palo Cedro	4056	-12224	California	366
+Palolo	2131	-15778	Hawaii	376
+Paloma Creek	3323	-9694	Texas	352
+Paloma Creek South	3321	-9694	Texas	352
+Palos Heights	4167	-8780	Illinois	352
+Palos Hills	4170	-8782	Illinois	352
+Palos Park	4167	-8783	Illinois	352
+Palos Verdes Estates	3380	-11839	California	366
+Palouse	4691	-11708	Washington	366
+Pampa	3554	-10096	Texas	352
+Pamplico	3400	-7957	South Carolina	119
+Pana	3939	-8908	Illinois	352
+Panaca	3779	-11439	Nevada	366
+Panacea	3004	-8439	Florida	119
+Panama	3517	-9467	Oklahoma	352
+Panama City	3016	-8566	Florida	352
+Panama City Beach	3018	-8581	Florida	352
+Pandora	4095	-8396	Ohio	119
+Pangburn	3543	-9184	Arkansas	352
+Panguitch	3782	-11244	Utah	367
+Panhandle	3535	-10138	Texas	352
+Pannill Fork	3671	-8001	Virginia	119
+Panora	4169	-9436	Iowa	352
+Panorama Village	3038	-9549	Texas	352
+Pantego	3271	-9716	Texas	352
+Panthersville	3371	-8427	Georgia	119
+Pantops	3803	-7846	Virginia	119
+Panway/Braddish Avenue	3931	-7666	Maryland	119
+Paola	3857	-9488	Kansas	352
+Paoli	3856	-8647	Indiana	353
+Paoli	3483	-9726	Oklahoma	352
+Paoli	4004	-7548	Pennsylvania	119
+Paonia	3887	-10759	Colorado	367
+Papa'ikou	1979	-15509	Hawaii	376
+Papillion	4115	-9604	Nebraska	352
+Pharr	2619	-9818	Texas	352
+Parachute	3945	-10805	Colorado	367
+Paradis	2988	-9043	Louisiana	352
+Paradise	4001	-7613	Pennsylvania	119
+Paradise	3976	-12162	California	366
+Paradise	3610	-11515	Nevada	366
+Paradise	4157	-11184	Utah	367
+Paradise Heights	2862	-8154	Florida	119
+Paradise Hills	3520	-10670	New Mexico	367
+Paradise Valley	3353	-11194	Arizona	365
+Paragon	3940	-8656	Indiana	353
+Paragonah	3789	-11278	Utah	367
+Paragon Estates	3998	-10517	Colorado	367
+Paragould	3606	-9050	Arkansas	352
+Paraje	3506	-10748	New Mexico	367
+Paramount	3389	-11816	California	366
+Paramount-Long Meadow	3968	-7769	Maryland	119
+Paramus	4094	-7408	New Jersey	119
+Parchment	4233	-8557	Michigan	361
+Pardeesville	4100	-7597	Pennsylvania	119
+Pardeeville	4354	-8930	Wisconsin	352
+Paris	3529	-9373	Arkansas	352
+Paris	3961	-8770	Illinois	352
+Paris	3821	-8425	Kentucky	119
+Paris	3948	-9200	Missouri	352
+Paris	3630	-8833	Tennessee	352
+Paris	3366	-9556	Texas	352
+Paris	4426	-7050	Maine	119
+Paris	4040	-8051	Pennsylvania	119
+Paris	4223	-11140	Idaho	372
+Parrish	3373	-8728	Alabama	352
+Parishville	4463	-7481	New York	119
+Parkchester	4084	-7386	New York	119
+Park Circle	3933	-7666	Maryland	119
+Park City	3780	-9732	Kansas	352
+Park City	3709	-8605	Kentucky	352
+Park City	3508	-8657	Tennessee	352
+Park City	4235	-8788	Illinois	352
+Park City	4563	-10892	Montana	367
+Park City	4065	-11150	Utah	367
+Park Crest	4082	-7605	Pennsylvania	119
+Parkdale	4427	-8630	Michigan	361
+Parker	3013	-8560	Florida	352
+Parker	3485	-8245	South Carolina	119
+Parker	3306	-9662	Texas	352
+Parker	4110	-7968	Pennsylvania	119
+Parker	4340	-9714	South Dakota	352
+Parker	3415	-11429	Arizona	365
+Parker	3952	-10476	Colorado	367
+Parker City	4019	-8520	Indiana	353
+Parkersburg	3927	-8156	West Virginia	119
+Parkersburg	4258	-9279	Iowa	352
+Parkers Settlement	3805	-8772	Indiana	352
+Parkers Prairie	4615	-9533	Minnesota	352
+Parker Strip	3422	-11420	Arizona	365
+Parkesburg	3996	-7592	Pennsylvania	119
+Park Falls	4593	-9044	Wisconsin	352
+Park Forest	4149	-8767	Illinois	352
+Park Forest Village	4081	-7792	Pennsylvania	119
+Park Hill	3586	-9496	Oklahoma	352
+Park Hills	3907	-8453	Kentucky	119
+Park Hills	3785	-9052	Missouri	352
+Parkin	3526	-9057	Arkansas	352
+Park Lake	3835	-8547	Kentucky	119
+Parkland	2631	-8024	Florida	119
+Parkland	4716	-12243	Washington	366
+Parklane	3934	-7666	Maryland	119
+Park Layne	3989	-8404	Ohio	119
+Parkman	4513	-6943	Maine	119
+Park Rapids	4692	-9506	Minnesota	352
+Park Ridge	4201	-8784	Illinois	352
+Park Ridge	4104	-7404	New Jersey	119
+Park Ridge	4452	-8955	Wisconsin	352
+Park River	4840	-9774	North Dakota	352
+Parks	3021	-9183	Louisiana	352
+Parks	3526	-11195	Arizona	365
+Parksdale	3695	-12002	California	366
+Parkside	3986	-7538	Pennsylvania	119
+Parkside	4110	-7525	Pennsylvania	119
+Parkside	3774	-12249	California	366
+Parksley	3778	-7565	Virginia	119
+Park Slope	4067	-7399	New York	119
+Parkston	4340	-9798	South Dakota	352
+Parkway	3850	-12146	California	366
+Parkway Village	3821	-8574	Kentucky	355
+Park View	3893	-7702	District of Columbia	119
+Park View	4169	-9055	Iowa	352
+Parkview/Woodbrook	3932	-7665	Maryland	119
+Parkville	3938	-7654	Maryland	119
+Parkville	3920	-9468	Missouri	352
+Parkville	3978	-7696	Pennsylvania	119
+Parkville	4753	-9258	Minnesota	352
+Parkwood	3693	-12004	California	366
+Parkwood	4753	-12261	Washington	366
+Parkwood Manor	4009	-7497	Pennsylvania	119
+Parlier	3661	-11953	California	366
+Parma	3661	-8982	Missouri	352
+Parma	4226	-8460	Michigan	361
+Parma	4140	-8172	Ohio	119
+Parma	4379	-11694	Idaho	372
+Parma Heights	4139	-8176	Ohio	119
+Parmelee	4332	-10103	South Dakota	352
+Parole	3898	-7654	Maryland	119
+Parowan	3784	-11283	Utah	367
+Parshall	4795	-10213	North Dakota	352
+Parsippany	4086	-7443	New Jersey	119
+Parsons	3734	-9526	Kansas	352
+Parsons	3565	-8813	Tennessee	352
+Parsons	3910	-7968	West Virginia	119
+Parsonsfield	4373	-7093	Maine	119
+Parryville	4082	-7567	Pennsylvania	119
+Pasadena	3912	-7657	Maryland	119
+Pasadena	2969	-9521	Texas	352
+Pasadena	3415	-11814	California	366
+Pasadena Hills	3871	-9029	Missouri	352
+Pasadena Hills	2828	-8222	Florida	119
+Passaic	4086	-7413	New Jersey	119
+Passapatanzy	3830	-7731	Virginia	119
+Pasatiempo	3700	-12203	California	366
+Pascagoula	3037	-8856	Mississippi	352
+Paschall	3992	-7524	Pennsylvania	119
+Pasco	4624	-11910	Washington	366
+Pascoag	4196	-7170	Rhode Island	119
+Pass Christian	3032	-8925	Mississippi	352
+Paso Robles	3563	-12069	California	366
+Pastoria	3775	-7563	Virginia	119
+Patagonia	3154	-11076	Arizona	365
+Pataskala	4000	-8267	Ohio	119
+Patchogue	4077	-7302	New York	119
+Patten	4600	-6845	Maine	119
+Pateros	4805	-11990	Washington	366
+Paterson	4092	-7417	New Jersey	119
+Patterson	3139	-8214	Georgia	119
+Patterson	2969	-9130	Louisiana	352
+Patterson	3747	-12113	California	366
+Patterson Heights	4074	-8033	Pennsylvania	119
+Patterson Park Neighborhood	3929	-7657	Maryland	119
+Patterson Place	3929	-7658	Maryland	119
+Patterson Springs	3524	-8151	North Carolina	119
+Patterson Tract	3638	-11930	California	366
+Pattison	2983	-9599	Texas	352
+Patoka	3876	-8910	Illinois	352
+Patoka	3841	-8759	Indiana	352
+Patton	4063	-7865	Pennsylvania	119
+Patton Village	3019	-9517	Texas	352
+Patton Village	4014	-12015	California	366
+Patrick Springs	3664	-8020	Virginia	119
+Pa'auilo	2004	-15537	Hawaii	376
+Paul	4261	-11378	Idaho	372
+Paulden	3489	-11247	Arizona	365
+Paulding	4114	-8458	Ohio	119
+Paulina	3003	-9071	Louisiana	352
+Paullina	4298	-9569	Iowa	352
+Paulsboro	3983	-7524	New Jersey	119
+Paul Smiths	4444	-7425	New York	119
+Pauls Valley	3474	-9722	Oklahoma	352
+Pauoa	2132	-15784	Hawaii	376
+Pawcatuck	4138	-7183	Connecticut	119
+Pawhuska	3667	-9634	Oklahoma	352
+Pavilion	4288	-7802	New York	119
+Pawlet	4335	-7318	Vermont	119
+Pawling	4156	-7360	New York	119
+Pawnee	3959	-8958	Illinois	352
+Pawnee	3634	-9680	Oklahoma	352
+Pawnee City	4011	-9615	Nebraska	352
+Pavo	3096	-8374	Georgia	119
+Paw Paw	3955	-8015	West Virginia	119
+Paw Paw	4169	-8898	Illinois	352
+Paw Paw	4222	-8589	Michigan	361
+Paw Paw Lake	4221	-8627	Michigan	361
+Pawtucket	4188	-7138	Rhode Island	119
+Payette	4408	-11693	Idaho	372
+Payne	4108	-8473	Ohio	119
+Payne Springs	3228	-9607	Texas	352
+Paynesville	4538	-9471	Minnesota	352
+Payson	3982	-9124	Illinois	352
+Payson	3423	-11133	Arizona	365
+Payson	4004	-11173	Utah	367
+Peabody	3817	-9711	Kansas	352
+Peabody	4253	-7093	Massachusetts	119
+Peaceful Valley	4894	-12215	Washington	366
+Peach Lake	4137	-7358	New York	119
+Peach Springs	3553	-11343	Arizona	365
+Peachtree City	3340	-8460	Georgia	119
+Peachtree Corners	3397	-8422	Georgia	119
+Peapack	4072	-7466	New Jersey	119
+Pea Ridge	3392	-9134	Arkansas	352
+Pea Ridge	3645	-9412	Arkansas	352
+Pea Ridge	3841	-8232	West Virginia	119
+Pearisburg	3733	-8074	Virginia	119
+Pearl	3227	-9013	Mississippi	352
+Pearland	2956	-9529	Texas	352
+Pearl Beach	4263	-8260	Michigan	361
+Pearl City	4227	-8983	Illinois	352
+Pearl City	2140	-15798	Hawaii	376
+Pearlington	3025	-8961	Mississippi	352
+Pearl River	3038	-8975	Louisiana	352
+Pearl River	3278	-8923	Mississippi	352
+Pearl River	4106	-7402	New York	119
+Pearsall	2889	-9910	Texas	352
+Pearson	3130	-8285	Georgia	119
+Pebble Creek	2815	-8235	Florida	119
+Peebles	3895	-8341	Ohio	119
+Pecan Acres	3297	-9747	Texas	352
+Pecan Grove	2963	-9573	Texas	352
+Pecan Hill	3249	-9679	Texas	352
+Pecan Plantation	3236	-9768	Texas	352
+Pecatonica	4231	-8936	Illinois	352
+Peck	4326	-8282	Michigan	361
+Peconic	4105	-7246	New York	119
+Pecos	3557	-10568	New Mexico	367
+Pecos	3142	-10349	Texas	352
+Peculiar	3872	-9446	Missouri	352
+Pedley	3398	-11748	California	366
+Pedricktown	3976	-7541	New Jersey	119
+Pegram	3610	-8705	Tennessee	352
+Peggs	3608	-9510	Oklahoma	352
+Pekin	4057	-8964	Illinois	352
+Peekskill	4129	-7392	New York	119
+Pequot Lakes	4660	-9431	Minnesota	352
+Pe Ell	4657	-12330	Washington	366
+Pella	4141	-9292	Iowa	352
+Pelahatchie	3231	-8980	Mississippi	352
+Pell Lake	4254	-8835	Wisconsin	352
+Phelan	3443	-11757	California	366
+Pell City	3359	-8629	Alabama	352
+Peletier	3473	-7708	North Carolina	119
+Pelham	3329	-8681	Alabama	352
+Pelham	3113	-8415	Georgia	119
+Pelham	4239	-7240	Massachusetts	119
+Pelham	4273	-7132	New Hampshire	119
+Pelham	4091	-7381	New York	119
+Pelham Manor	4090	-7381	New York	119
+Pelican Bay	2623	-8181	Florida	119
+Pelican Bay	3292	-9752	Texas	352
+Pelican Rapids	4657	-9608	Minnesota	352
+Pelion	3376	-8124	South Carolina	119
+Phelps	3751	-8215	Kentucky	119
+Phelps	4296	-7706	New York	119
+Pelsor	3579	-9304	Arkansas	352
+Pellston	4555	-8479	Michigan	361
+Pemberton	3997	-7468	New Jersey	119
+Pemberton Heights	3996	-7468	New Jersey	119
+Pemberwick	4103	-7366	Connecticut	119
+Pemberville	4141	-8346	Ohio	119
+Pembina	4897	-9724	North Dakota	352
+Pembroke	3214	-8162	Georgia	119
+Pembroke	3678	-8736	Kentucky	352
+Pembroke	3468	-7920	North Carolina	119
+Pembroke	3732	-8064	Virginia	119
+Pembroke	4495	-6716	Maine	119
+Pembroke	4315	-7146	New Hampshire	119
+Pembroke Park	2599	-8017	Florida	119
+Pembroke Pines	2600	-8022	Florida	119
+Pena Blanca	3557	-10634	New Mexico	367
+Pen Argyl	4087	-7525	Pennsylvania	119
+Penasco	3617	-10569	New Mexico	367
+Penbrook	4028	-7685	Pennsylvania	119
+Penndel	4015	-7492	Pennsylvania	119
+Pender	4211	-9671	Nebraska	352
+Pendleton	4000	-8575	Indiana	353
+Pendleton	3465	-8278	South Carolina	119
+Pendleton	4567	-11879	Oregon	366
+Penn Estates	4104	-7524	Pennsylvania	119
+Penney Farms	2998	-8181	Florida	119
+Penn-Fallsway	3930	-7661	Maryland	119
+Penngrove	3830	-12267	California	366
+Penn Hills	4050	-7984	Pennsylvania	119
+Penhook	3698	-7963	Virginia	119
+Phenix City	3247	-8500	Alabama	119
+Pennington	4033	-7479	New Jersey	119
+Pennington Gap	3676	-8303	Virginia	119
+Peninsula	4124	-8155	Ohio	119
+Penitas	2623	-9844	Texas	352
+Pen Lucy	3934	-7660	Maryland	119
+Pen Mar	3972	-7751	Pennsylvania	119
+Penobscot	4446	-6871	Maine	119
+Pennock	4515	-9518	Minnesota	352
+Penn North	3931	-7664	Maryland	119
+Penrose	3842	-10502	Colorado	367
+Penrose/Fayette Street Outreach	3929	-7666	Maryland	119
+Penryn	4021	-7637	Pennsylvania	119
+Penryn	3885	-12117	California	366
+Pensacola	3042	-8722	Florida	352
+Pennsauken	3996	-7506	New Jersey	119
+Pennsboro	3929	-8097	West Virginia	119
+Pennsburg	4039	-7549	Pennsylvania	119
+Pennsbury Village	4043	-8010	Pennsylvania	119
+Penns Creek	4086	-7706	Pennsylvania	119
+Penns Grove	3973	-7547	New Jersey	119
+Pennside	4034	-7588	Pennsylvania	119
+Pennsport	3993	-7515	Pennsylvania	119
+Pennsville	3965	-7552	New Jersey	119
+Pennsylvania Avenue SE	3887	-7696	District of Columbia	119
+Pentwater	4378	-8643	Michigan	361
+Penn Valley	3920	-12119	California	366
+Pennville	3979	-7700	Pennsylvania	119
+Pennville	4049	-8515	Indiana	353
+Pennwyn	4029	-7598	Pennsylvania	119
+Penn Wynne	3999	-7528	Pennsylvania	119
+Penn Yan	4266	-7705	New York	119
+Pennypack	4007	-7505	Pennsylvania	119
+Pennypack Woods	4005	-7502	Pennsylvania	119
+Peoria	4069	-8959	Illinois	352
+Peoria	3358	-11224	Arizona	365
+Peoria Heights	4075	-8957	Illinois	352
+Peosta	4245	-9085	Iowa	352
+Peotone	4133	-8779	Illinois	352
+Pepeekeo	1983	-15511	Hawaii	376
+Pepperell	4267	-7159	Massachusetts	119
+Peppermill Village	3889	-7689	Maryland	119
+Pepper Pike	4148	-8146	Ohio	119
+Pepin	4444	-9215	Wisconsin	352
+Peralta	3484	-10669	New Mexico	367
+Perham	4659	-9557	Minnesota	352
+Percy	3802	-8962	Illinois	352
+Perdido Beach	3034	-8750	Alabama	352
+Perezville	2622	-9840	Texas	352
+Peridot	3331	-11046	Arizona	365
+Perring Loch	3935	-7658	Maryland	119
+Perris	3378	-11723	California	366
+Perkasie	4037	-7529	Pennsylvania	119
+Perkins	3597	-9703	Oklahoma	352
+Perkins Homes	3929	-7660	Maryland	119
+Perth	4302	-7419	New York	119
+Perth Amboy	4051	-7427	New Jersey	119
+Peru	4133	-8913	Illinois	352
+Peru	4075	-8607	Indiana	353
+Peru	4244	-7305	Massachusetts	119
+Peru	4451	-7041	Maine	119
+Peru	4047	-9573	Nebraska	352
+Peru	4458	-7353	New York	119
+Peru	4308	-7641	New York	119
+Perry	3012	-8358	Florida	119
+Perry	3246	-8373	Georgia	119
+Perry	3908	-9539	Kansas	352
+Perry	3943	-9168	Missouri	352
+Perry	3629	-9729	Oklahoma	352
+Perry	4184	-9411	Iowa	352
+Perry	4498	-6708	Maine	119
+Perry	4283	-8422	Michigan	361
+Perry	4272	-7801	New York	119
+Perry	4176	-8114	Ohio	119
+Perry	4146	-11203	Utah	367
+Perry Hall	3941	-7646	Maryland	119
+Perry Heights	4080	-8147	Ohio	119
+Perryman	3947	-7620	Maryland	119
+Perryopolis	4009	-7975	Pennsylvania	119
+Perry Park	3926	-10499	Colorado	367
+Perrysburg	4156	-8363	Ohio	119
+Perrysville	4066	-8231	Ohio	119
+Perryton	3640	-10080	Texas	352
+Perryville	3500	-9280	Arkansas	352
+Perryville	3765	-8495	Kentucky	119
+Perryville	3956	-7607	Maryland	119
+Perryville	3772	-8986	Missouri	352
+Pescadero	3725	-12238	California	366
+Pesotum	3991	-8827	Illinois	352
+Peshtigo	4505	-8775	Wisconsin	352
+Petal	3135	-8926	Mississippi	352
+Petaluma	3823	-12264	California	366
+Peterborough	4287	-7195	New Hampshire	119
+Peters	3798	-12105	California	366
+Petersburg	3849	-8728	Indiana	358
+Petersburg	3907	-8487	Kentucky	119
+Petersburg	3532	-8664	Tennessee	352
+Petersburg	3723	-7740	Virginia	119
+Petersburg	3899	-7912	West Virginia	119
+Petersburg	4001	-8985	Illinois	352
+Petersburg	4190	-8371	Michigan	361
+Petersburg	3387	-10160	Texas	352
+Petersburg	5681	-13296	Alaska	369
+Peterstown	3740	-8080	West Virginia	119
+Pettit	3576	-9497	Oklahoma	352
+Petoskey	4537	-8496	Michigan	361
+Petrolia	3401	-9823	Texas	352
+Petros	3610	-8444	Tennessee	119
+Pettus	2862	-9780	Texas	352
+Petworth	3895	-7702	District of Columbia	119
+Pewaukee	4308	-8826	Wisconsin	352
+Pevely	3828	-9040	Missouri	352
+Pewee Valley	3831	-8549	Kentucky	119
+Pflugerville	3044	-9762	Texas	352
+Picayune	3053	-8968	Mississippi	352
+Pickens	3288	-8997	Mississippi	352
+Pickens	3488	-8271	South Carolina	119
+Pickensville	3323	-8827	Alabama	352
+Pickerington	3988	-8275	Ohio	119
+Picnic Point	4788	-12233	Washington	366
+Picnic Point-North Lynnwood	4786	-12229	Washington	366
+Pico Rivera	3398	-11810	California	366
+Picture Rocks	4128	-7671	Pennsylvania	119
+Picture Rocks	3235	-11125	Arizona	365
+Piedmont	3392	-8561	Alabama	352
+Piedmont	3715	-9070	Missouri	352
+Piedmont	3564	-9775	Oklahoma	352
+Piedmont	3470	-8246	South Carolina	119
+Piedmont	3745	-8126	West Virginia	119
+Piedmont	3948	-7905	West Virginia	119
+Piedmont	3782	-12223	California	366
+Piedmont	4423	-10339	South Dakota	367
+Pierce	4220	-9753	Nebraska	352
+Pierce	4064	-10476	Colorado	367
+Pierce City	3695	-9400	Missouri	352
+Pierceton	4120	-8571	Indiana	353
+Pierre	4437	-10035	South Dakota	352
+Pierre Part	2997	-9120	Louisiana	352
+Pierz	4598	-9410	Minnesota	352
+Piermont	4397	-7208	New Hampshire	119
+Piermont	4104	-7392	New York	119
+Pierron	3878	-8960	Illinois	352
+Pierson	2924	-8147	Florida	119
+Pigeon	4383	-8327	Michigan	361
+Pigeon Creek	4111	-8167	Ohio	119
+Pigeon Forge	3579	-8355	Tennessee	119
+Piggott	3638	-9019	Arkansas	352
+Pike Creek	3973	-7570	Delaware	119
+Pike Creek Valley	3974	-7570	Delaware	119
+Pike Road	3228	-8610	Alabama	352
+Pikesville	3937	-7672	Maryland	119
+Piketon	3907	-8301	Ohio	119
+Pikeville	3748	-8252	Kentucky	119
+Pikeville	3550	-7798	North Carolina	119
+Pikeville	3561	-8519	Tennessee	352
+Pixley	3597	-11929	California	366
+Piqua	4014	-8424	Ohio	119
+Philadelphia	3277	-8912	Mississippi	352
+Philadelphia	3995	-7516	Pennsylvania	119
+Philadelphia	3568	-8440	Tennessee	119
+Philadelphia	4415	-7571	New York	119
+Phil Campbell	3435	-8771	Alabama	352
+Philip	4404	-10167	South Dakota	367
+Philippi	3915	-8004	West Virginia	119
+Phillips	4570	-9040	Wisconsin	352
+Phillips	4482	-7034	Maine	119
+Philipsburg	4090	-7822	Pennsylvania	119
+Philipsburg	4633	-11329	Montana	367
+Phillipsburg	3144	-8352	Georgia	119
+Phillipsburg	3976	-9932	Kansas	352
+Phillipsburg	3990	-8440	Ohio	119
+Phillipsburg	4069	-7519	New Jersey	119
+Phillipston	4255	-7213	Massachusetts	119
+Philmont	4225	-7365	New York	119
+Philo	3986	-8191	Ohio	119
+Philo	4001	-8816	Illinois	352
+Philomath	4454	-12337	Oregon	366
+Pilot Grove	3887	-9291	Missouri	352
+Pilot Knob	3762	-9064	Missouri	352
+Pilot Mountain	3639	-8047	North Carolina	119
+Pilot Point	3340	-9696	Texas	352
+Pilot Rock	4548	-11883	Oregon	366
+Pilot Station	6194	-16288	Alaska	378
+Pima	3290	-10983	Arizona	365
+Pimaco Two	3195	-11045	Arizona	365
+Pimmit Hills	3891	-7720	Virginia	119
+Pimlico Good Neighbors	3935	-7668	Maryland	119
+Pinnacle	3633	-8043	North Carolina	119
+Pinardville	4299	-7151	New Hampshire	119
+Pinch	3841	-8148	West Virginia	119
+Pinckard	3131	-8555	Alabama	352
+Pinckney	4246	-8395	Michigan	361
+Pinckneyville	3808	-8938	Illinois	352
+Pinconning	4385	-8396	Michigan	361
+Pine	3438	-11146	Arizona	365
+Pine Beach	3994	-7417	New Jersey	119
+Pine Bluff	3423	-9200	Arkansas	352
+Pinebluff	3511	-7947	North Carolina	119
+Pine Bluffs	4118	-10407	Wyoming	367
+Pine Brook Hill	4005	-10531	Colorado	367
+Pine Bush	4161	-7430	New York	119
+Pine Castle	2847	-8137	Florida	119
+Pine City	4583	-9297	Minnesota	352
+Pine Crest	3628	-8413	Tennessee	119
+Pine Crest	3630	-8232	Tennessee	119
+Pinecrest	2567	-8031	Florida	119
+Pinedale	4287	-10986	Wyoming	367
+Pine Forest	3311	-9538	Texas	352
+Pine Forest	3018	-9403	Texas	352
+Pine Grove	3957	-8068	West Virginia	119
+Pine Grove	4055	-7638	Pennsylvania	119
+Pine Grove	3841	-12066	California	366
+Pine Grove Mills	4073	-7789	Pennsylvania	119
+Pine Haven	4436	-10481	Wyoming	367
+Pine Hill	3198	-8759	Alabama	352
+Pine Hill	3978	-7499	New Jersey	119
+Pine Hills	2856	-8145	Florida	119
+Pine Hills	4073	-12415	California	366
+Pinehurst	3520	-7947	North Carolina	119
+Pinehurst	3017	-9568	Texas	352
+Pinehurst	3011	-9377	Texas	352
+Pinehurst	4253	-7123	Massachusetts	119
+Pinehurst	4754	-11624	Idaho	366
+Pine Island	3006	-9604	Texas	352
+Pine Island	4420	-9265	Minnesota	352
+Pine Island Center	2661	-8212	Florida	119
+Pine Island Ridge	2609	-8027	Florida	119
+Pine Knoll Shores	3470	-7681	North Carolina	119
+Pine Knot	3665	-8444	Kentucky	119
+Pine Lake	3379	-8421	Georgia	119
+Pine Lake Park	4000	-7426	New Jersey	119
+Pine Lakes	2894	-8143	Florida	119
+Pineland	3125	-9397	Texas	352
+Pinellas Park	2784	-8270	Florida	119
+Pine Lawn	3870	-9028	Missouri	352
+Pine Level	3258	-8647	Alabama	352
+Pine Level	3551	-7824	North Carolina	119
+Pine Manor	2657	-8188	Florida	119
+Pine Mountain	3368	-8411	Georgia	119
+Pine Mountain	3286	-8485	Georgia	119
+Pine Mountain Club	3485	-11915	California	366
+Pine Plains	4198	-7366	New York	119
+Pine Prairie	3078	-9243	Louisiana	352
+Pine Ridge	2894	-8247	Florida	119
+Pine Ridge	2623	-8180	Florida	119
+Pine Ridge	4303	-10256	South Dakota	367
+Pine Ridge	4115	-7499	Pennsylvania	119
+Pineridge	3391	-8110	South Carolina	119
+Pine Ridge at Crestwood	3995	-7432	New Jersey	119
+Pine River	4672	-9440	Minnesota	352
+Pinesdale	4633	-11422	Montana	367
+Pinetop-Lakeside	3414	-10996	Arizona	365
+Pinetops	3579	-7764	North Carolina	119
+Pine Valley	4223	-7685	New York	119
+Pine Valley	3282	-11653	California	366
+Pineview	3211	-8350	Georgia	119
+Pineville	3676	-8369	Kentucky	119
+Pineville	3132	-9243	Louisiana	352
+Pineville	3659	-9438	Missouri	352
+Pineville	3508	-8089	North Carolina	119
+Pineville	3758	-8154	West Virginia	119
+Pinewood	2587	-8022	Florida	119
+Pinewood	3374	-8046	South Carolina	119
+Pinewood Estates	3016	-9432	Texas	352
+Piney	3450	-9313	Arkansas	352
+Piney Green	3472	-7732	North Carolina	119
+Piney Point	3814	-7651	Maryland	119
+Piney Point Village	2976	-9552	Texas	352
+Piney View	3784	-8113	West Virginia	119
+Pingree Grove	4207	-8841	Illinois	352
+Pink	3526	-9712	Oklahoma	352
+Pink Hill	3506	-7775	North Carolina	119
+Pinole	3800	-12230	California	366
+Pinon	3610	-11023	Arizona	367
+Pinon Hills	3443	-11765	California	366
+Pinopolis	3323	-8004	South Carolina	119
+Pinson	3369	-8668	Alabama	352
+Pioche	3793	-11445	Nevada	366
+Pioneer	4168	-8455	Ohio	119
+Pioneer	3843	-12057	California	366
+Pioneer Junction	4834	-11552	Montana	367
+Pioneer Village	3806	-8568	Kentucky	119
+Pippa Passes	3733	-8287	Kentucky	119
+Piper City	4076	-8819	Illinois	352
+Piperton	3505	-8962	Tennessee	352
+Pipestone	4400	-9632	Minnesota	352
+Phippsburg	4382	-6981	Maine	119
+Pirtleville	3136	-10956	Arizona	365
+Piru	3442	-11879	California	366
+Piscataway	4050	-7440	New Jersey	119
+Pisgah	3468	-8585	Alabama	352
+Pisgah	3200	-8612	Alabama	352
+Pismo Beach	3514	-12064	California	366
+Pistakee Highlands	4241	-8821	Illinois	352
+Pitcairn	4040	-7978	Pennsylvania	119
+Pitkin	3094	-9294	Louisiana	352
+Pitman	3973	-7513	New Jersey	119
+Pittman Center	3576	-8340	Tennessee	119
+Pittsboro	3986	-8647	Indiana	353
+Pittsboro	3572	-7918	North Carolina	119
+Pittsburg	3778	-8885	Illinois	352
+Pittsburg	3741	-9470	Kansas	352
+Pittsburg	3300	-9497	Texas	352
+Pittsburg	4505	-7139	New Hampshire	119
+Pittsburg	3803	-12188	California	366
+Pittsburgh	4044	-8000	Pennsylvania	119
+Pittsfield	3961	-9081	Illinois	352
+Pittsfield	4245	-7325	Massachusetts	119
+Pittsfield	4478	-6938	Maine	119
+Pittsfield	4331	-7132	New Hampshire	119
+Pittsfield	4377	-7281	Vermont	119
+Pittsfield	4460	-8825	Wisconsin	352
+Pittsford	4309	-7752	New York	119
+Pittsford	4371	-7303	Vermont	119
+Pittston	4422	-6976	Maine	119
+Pittston	4133	-7579	Pennsylvania	119
+Pittsville	3840	-7541	Maryland	119
+Pittsville	4444	-9012	Wisconsin	352
+Pittville	4006	-7514	Pennsylvania	119
+Placedo	2869	-9683	Texas	352
+Placentia	3387	-11787	California	366
+Placerville	3873	-12080	California	366
+Placid Lakes	2724	-8141	Florida	119
+Placitas	3531	-10642	New Mexico	367
+Placitas	3267	-10717	New Mexico	367
+Plain	4328	-9004	Wisconsin	352
+Plain City	4011	-8327	Ohio	119
+Plain City	4130	-11209	Utah	367
+Plain Dealing	3291	-9370	Louisiana	352
+Plainedge	4072	-7348	New York	119
+Plainfield	3970	-8640	Indiana	353
+Plainfield	4168	-7192	Connecticut	119
+Plainfield	4163	-8820	Illinois	352
+Plainfield	4063	-7441	New Jersey	119
+Plainfield	4421	-8949	Wisconsin	352
+Plainfield Village	4168	-7192	Connecticut	119
+Plains	3203	-8439	Georgia	119
+Plains	4128	-7585	Pennsylvania	119
+Plains	3726	-10059	Kansas	352
+Plains	3319	-10283	Texas	352
+Plains	4746	-11488	Montana	367
+Plainsboro Center	4033	-7459	New Jersey	119
+Plainwell	4244	-8565	Michigan	361
+Plain View	3525	-7856	North Carolina	119
+Plainview	3499	-9330	Arkansas	352
+Plainview	4416	-9217	Minnesota	352
+Plainview	4235	-9779	Nebraska	352
+Plainview	4078	-7347	New York	119
+Plainview	3614	-11913	California	366
+Plainview	3418	-10171	Texas	352
+Plainview	3618	-8380	Tennessee	119
+Plainville	3923	-9930	Kansas	352
+Plainville	4167	-7286	Connecticut	119
+Plainville	4200	-7133	Massachusetts	119
+Plaistow	4284	-7109	New Hampshire	119
+Plaquemine	3029	-9123	Louisiana	352
+Planada	3729	-12032	California	366
+Plandome	4081	-7370	New York	119
+Plandome Heights	4080	-7370	New York	119
+Plandome Manor	4082	-7370	New York	119
+Plankinton	4372	-9849	South Dakota	352
+Plano	3688	-8642	Kentucky	352
+Plano	3302	-9670	Texas	352
+Plano	4166	-8854	Illinois	352
+Plantation	2613	-8023	Florida	119
+Plantation	2498	-8055	Florida	119
+Plantation	2707	-8237	Florida	119
+Plantation	3828	-8559	Kentucky	355
+Plantation Mobile Home Park	2670	-8013	Florida	119
+Plant City	2802	-8211	Florida	119
+Plantersville	3421	-8866	Mississippi	352
+Platte	4339	-9884	South Dakota	352
+Plateau	3074	-8806	Alabama	352
+Platte City	3937	-9478	Missouri	352
+Plattekill	4162	-7408	New York	119
+Platteville	4273	-9048	Wisconsin	352
+Platteville	4021	-10482	Colorado	367
+Plattsburg	3957	-9445	Missouri	352
+Plattsburgh	4470	-7345	New York	119
+Plattsburgh West	4468	-7350	New York	119
+Plattsmouth	4101	-9588	Nebraska	352
+Pleak	2949	-9581	Texas	352
+Pleasant Gap	4087	-7775	Pennsylvania	119
+Pleasant Garden	3596	-7976	North Carolina	119
+Pleasant Grove	3349	-8697	Alabama	352
+Pleasant Grove	3995	-8196	Ohio	119
+Pleasant Grove	4036	-11174	Utah	367
+Pleasant Hill	3944	-9087	Illinois	352
+Pleasant Hill	3182	-9351	Louisiana	352
+Pleasant Hill	3879	-9427	Missouri	352
+Pleasant Hill	3587	-7948	North Carolina	119
+Pleasant Hill	3626	-8088	North Carolina	119
+Pleasant Hill	3613	-8817	Tennessee	352
+Pleasant Hill	3598	-8519	Tennessee	352
+Pleasant Hill	3101	-9480	Texas	352
+Pleasant Hill	4158	-9352	Iowa	352
+Pleasant Hill	4061	-8875	Illinois	352
+Pleasant Hill	4005	-8434	Ohio	119
+Pleasant Hill	4034	-7644	Pennsylvania	119
+Pleasant Hill	3795	-12206	California	366
+Pleasant Hills	3948	-7639	Maryland	119
+Pleasant Hills	3924	-8452	Ohio	119
+Pleasant Hills	4034	-7996	Pennsylvania	119
+Pleasant Lake	4550	-9429	Minnesota	352
+Pleasanton	3818	-9471	Kansas	352
+Pleasanton	2897	-9848	Texas	352
+Pleasanton	3766	-12187	California	366
+Pleasant Hope	3746	-9327	Missouri	352
+Pleasant Plains	3893	-7703	District of Columbia	119
+Pleasant Plains	3987	-8992	Illinois	352
+Pleasant Plains	4045	-7456	New Jersey	119
+Pleasant Plains	4052	-7422	New York	119
+Pleasant Prairie	4255	-8793	Wisconsin	352
+Pleasant Ridge	4247	-8314	Michigan	361
+Pleasant Run	3930	-8456	Ohio	119
+Pleasant Run Farm	3930	-8455	Ohio	119
+Pleasant Valley	3922	-9448	Missouri	352
+Pleasant Valley	3946	-8014	West Virginia	119
+Pleasant Valley	4174	-7382	New York	119
+Pleasant Valley	6488	-14687	Alaska	377
+Pleasant View	3639	-8704	Tennessee	352
+Pleasant View	4061	-7957	Pennsylvania	119
+Pleasant View	4132	-11199	Utah	367
+Pleasant View Gardens	3929	-7660	Maryland	119
+Pleasantville	3939	-7452	New Jersey	119
+Pleasantville	3981	-8252	Ohio	119
+Pleasantville	4139	-9327	Iowa	352
+Pleasantville	4113	-7379	New York	119
+Pleasantville	4159	-7958	Pennsylvania	119
+Pleasure Ridge Park	3815	-8586	Kentucky	355
+Pleasureville	3835	-8512	Kentucky	119
+Plentywood	4877	-10456	Montana	367
+Plover	4446	-8954	Wisconsin	352
+Plum	4050	-7975	Pennsylvania	119
+Plumas Lake	3902	-12156	California	366
+Plum City	4463	-9219	Wisconsin	352
+Plum Creek	3713	-8050	Virginia	119
+Plummer	4734	-11689	Idaho	366
+Plumerville	3516	-9264	Arkansas	352
+Plum Grove	3220	-9699	Texas	352
+Plum Grove	3021	-9509	Texas	352
+Plumsteadville	4039	-7515	Pennsylvania	119
+Plymouth	3587	-7675	North Carolina	119
+Plymouth	4167	-7305	Connecticut	119
+Plymouth	4134	-8631	Indiana	353
+Plymouth	4196	-7067	Massachusetts	119
+Plymouth	4477	-6921	Maine	119
+Plymouth	4237	-8347	Michigan	361
+Plymouth	4501	-9346	Minnesota	352
+Plymouth	4376	-7169	New Hampshire	119
+Plymouth	4100	-8267	Ohio	119
+Plymouth	4124	-7594	Pennsylvania	119
+Plymouth	4375	-8798	Wisconsin	352
+Plymouth	3848	-12084	California	366
+Plymouth Meeting	4010	-7527	Pennsylvania	119
+Plympton	4195	-7081	Massachusetts	119
+Plymptonville	4105	-7845	Pennsylvania	119
+Poca	3847	-8181	West Virginia	119
+Pocahontas	3626	-9097	Arkansas	352
+Pocahontas	3883	-8954	Illinois	352
+Pocahontas	4274	-9467	Iowa	352
+Pocasset	4169	-7062	Massachusetts	119
+Pocatello	4287	-11245	Idaho	372
+Pocola	3523	-9448	Oklahoma	352
+Pocomoke City	3808	-7557	Maryland	119
+Pocono Mountain Lake Estates	4108	-7570	Pennsylvania	119
+Pocono Mountain Lake Estates	4116	-7496	Pennsylvania	119
+Pocono Pines	4111	-7545	Pennsylvania	119
+Pocono Ranch Lands	4116	-7495	Pennsylvania	119
+Pocono Springs	4127	-7541	Pennsylvania	119
+Phoenix	4161	-8763	Illinois	352
+Phoenix	4323	-7630	New York	119
+Phoenix	3345	-11207	Arizona	365
+Phoenix	4228	-12282	Oregon	366
+Phoenix Lake	3801	-12031	California	366
+Phoenixville	4013	-7551	Pennsylvania	119
+Poestenkill	4269	-7356	New York	119
+Pohakupu	2138	-15775	Hawaii	376
+Poinciana	2814	-8146	Florida	119
+Point	3293	-9587	Texas	352
+Point Baker	3069	-8705	Florida	352
+Pointblank	3075	-9521	Texas	352
+Point Breeze	3993	-7518	Pennsylvania	119
+Point Clear	3047	-8792	Alabama	352
+Point Comfort	2868	-9656	Texas	352
+Point Lookout	4059	-7358	New York	119
+Point MacKenzie	6136	-14998	Alaska	377
+Point Marion	3974	-7990	Pennsylvania	119
+Point of Rocks	3928	-7754	Maryland	119
+Point Hope	6835	-16673	Alaska	378
+Point Pleasant	3884	-8214	West Virginia	119
+Point Pleasant	4008	-7407	New Jersey	119
+Point Pleasant Beach	4009	-7405	New Jersey	119
+Point Reyes Station	3807	-12281	California	366
+Point Roberts	4899	-12308	Washington	366
+Point Venture	3038	-9800	Texas	352
+Po'ipu	2187	-15945	Hawaii	376
+Pojoaque	3589	-10602	New Mexico	367
+Poquonock Bridge	4135	-7202	Connecticut	119
+Poquoson	3712	-7635	Virginia	119
+Poquott	4095	-7308	New York	119
+Poland	4406	-7039	Maine	119
+Poland	4323	-7506	New York	119
+Poland	4102	-8061	Ohio	119
+Pooler	3212	-8125	Georgia	119
+Poolesville	3915	-7742	Maryland	119
+Polk	4137	-7993	Pennsylvania	119
+Polk City	2818	-8182	Florida	119
+Polk City	4177	-9371	Iowa	352
+Polkton	3501	-8020	North Carolina	119
+Polkville	3542	-8164	North Carolina	119
+Polkville	3219	-8969	Mississippi	352
+Polo	3955	-9404	Missouri	352
+Polo	4199	-8958	Illinois	352
+Pollock Pines	3876	-12059	California	366
+Polonia	4457	-8941	Wisconsin	352
+Polson	4769	-11416	Montana	367
+Pomeroy	3903	-8203	Ohio	119
+Pomeroy	4255	-9468	Iowa	352
+Pomeroy	4647	-11760	Washington	366
+Pomfret	3858	-7703	Maryland	119
+Pomona	3861	-9545	Kansas	352
+Pomona	3860	-9545	Kansas	352
+Pomona	3687	-9191	Missouri	352
+Pomona	3948	-7458	New Jersey	119
+Pomona	4117	-7404	New York	119
+Pomona	3406	-11775	California	366
+Pomona Park	2950	-8159	Florida	119
+Pompano Beach	2624	-8012	Florida	119
+Pompano Beach Highlands	2628	-8011	Florida	119
+Pompton Lakes	4101	-7429	New Jersey	119
+Ponca	4256	-9671	Nebraska	352
+Ponca City	3671	-9709	Oklahoma	352
+Poncha Springs	3851	-10608	Colorado	367
+Ponchatoula	3044	-9044	Louisiana	352
+Ponce de Leon	3072	-8594	Florida	352
+Ponce Inlet	2910	-8094	Florida	119
+Pond Creek	3667	-9780	Oklahoma	352
+Ponder	3318	-9729	Texas	352
+Ponderay	4831	-11653	Idaho	366
+Ponderosa Park	3941	-10465	Colorado	367
+Ponderosa Pine	3498	-10632	New Mexico	367
+Ponemah	4802	-9491	Minnesota	352
+Ponte Vedra Beach	3024	-8139	Florida	119
+Pontiac	4088	-8863	Illinois	352
+Pontiac	4264	-8329	Michigan	361
+Pontoon Beach	3873	-9008	Illinois	352
+Pontotoc	3425	-8900	Mississippi	352
+Pope Air Force Base  (historical)	3517	-7901	North Carolina	119
+Poplar	3997	-7515	Pennsylvania	119
+Poplar	4658	-9180	Wisconsin	352
+Poplar	4811	-10520	Montana	367
+Poplar Bluff	3676	-9039	Missouri	352
+Poplar-Cotton Center	3606	-11915	California	366
+Poplar Grove	4237	-8882	Illinois	352
+Poplarville	3084	-8953	Mississippi	352
+Poppleton	3929	-7663	Maryland	119
+Porcupine	4324	-10233	South Dakota	367
+Port Hadlock-Irondale	4803	-12279	Washington	366
+Portage	4158	-8718	Indiana	352
+Portage	4220	-8558	Michigan	361
+Portage	4039	-7867	Pennsylvania	119
+Portage	4354	-8946	Wisconsin	352
+Portage Lakes	4101	-8153	Ohio	119
+Portage Park	4196	-8777	Illinois	352
+Portageville	3643	-8970	Missouri	352
+Portal	3254	-8193	Georgia	119
+Port Allegany	4181	-7828	Pennsylvania	119
+Port Allen	3045	-9121	Louisiana	352
+Portales	3419	-10333	New Mexico	367
+Port Angeles	4812	-12343	Washington	366
+Port Angeles East	4811	-12337	Washington	366
+Port Aransas	2783	-9706	Texas	352
+Port Arthur	2989	-9394	Texas	352
+Port Austin	4405	-8299	Michigan	361
+Port Barre	3056	-9195	Louisiana	352

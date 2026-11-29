@@ -1,0 +1,246 @@
+Adugiri	2544	9022	218	8
+Amlarem	2529	9212	2361	18
+Ampati	2546	8993	1650	11
+Baghamara	2519	9065			t
+Bajengdoba	2589	9050	4952	10
+Bangsi	2586	9074	4952	14
+Bapung	2541	9231	2361	12
+Bara Pani	2568	9193	177	7
+Barato	2561	9246	5660	29
+Barni Hat	2604	9187	2905	12
+Bataw	2523	9224	2361	23
+Betagithim	2526	9049	3677	18
+Betasing	2550	8996	1650	10
+Bishwarpur	2500	9245	5731	16
+Bhoilymbong	2571	9202	177	14
+Borpani	2565	9188	5658	3
+Chenggalgiri	2574	9029	218	27
+Cheran	2573	9069	4952	21
+Cerapunci	2530	9170			aCherrapunjee
+Cerapundzi	2530	9170			aCherrapunjee
+Cerapundzis	2530	9170			aCherrapunjee
+Cherrapunjee	2530	9170			t
+Chibilbang	2571	9075	4952	26
+Chibongbonggiri	2568	9020	218	18
+cillan	2557	9188			aShillong
+Chokpot	2532	9044	3677	25
+Chongphotgiri	2530	9020	218	23
+Churabudigiri	2548	9010	218	11
+Chutmang Agimpal	2530	9077	3677	17
+Dabigiri	2577	9022	218	28
+Dagal Apal	2580	9058	4952	11
+Dainadubi	2590	9078	5746	9
+Dalu	2521	9023	218	34
+Dambo Rongjeng	2565	9080	4159	25
+Dambu	2566	9084	4159	29
+Damra	2593	9077	5746	5
+Dangar Dombah	2519	9139	4197	25
+Darugiri	2562	9077	4159	21
+Dawki	2518	9202	2361	33
+Demdema	2584	9006	2933	22
+Diengsaw	2524	9189	3173	21
+Digligiri	2541	8986	1650	14
+Dingpasoh	2559	9204	5659	12
+Diwon	2597	9202	1286	16
+Dzhovai	2544	9219			aJowai
+Dzhovaj	2544	9219			aJowai
+Dommati	2584	9164	1286	25
+Gambegre	2546	9012	218	10
+Gandopar	2562	9005	218	19
+Garobadha	2557	9000	1650	15
+Gasuapara	2519	9035	3677	30
+Genapara	2530	9002	1650	30
+Harli Bagan	2598	9181	1286	11
+Jakrem	2539	9150	3173	22
+Jalalpur	2502	9247	5755	17
+Jarain	2532	9213	2361	14
+Jatah	2541	9205	2361	14
+Jawai	2544	9219			aJowai
+Zikzak	2539	8991	1650	17
+Jirang	2591	9158	5772	20
+Jongohetpara	2545	9001	1650	17
+Jowai	2544	9219			t
+Kadalkazhikaraparattu	834	7715	1160	1
+Khaddum	2515	9245	5755	30
+Khainduli	2573	9244	5660	19
+Khamari	2594	9067	4952	7
+Karukol	2529	9069	3677	12
+Kherapara	2534	9019	218	19
+Khliehriat	2536	9237	2361	20
+Kobak	2530	9280	5804	24
+Kriet	2557	9180	4294	3
+Ksehkma Bazar	2589	9212	1286	25
+Kulailangsngun	2539	9131	1285	15
+Kyrdem	2569	9208	5659	18
+Laitkynsew	2522	9166	4197	5
+Laitlyngkot	2544	9184	4294	14
+Laitmawsiang	2540	9161	3173	14
+Laitumkhrah	2557	9190			t
+Lakadong	2518	9227	2361	29
+Langdiangngan	2528	9099	3677	36
+Laskein	2552	9242	2361	25
+Lawmei	2556	9181	4294	3
+Lobang	2544	9267	5804	11
+Lumshken	2532	9226	2361	14
+Lyngiong	2542	9170	3173	14
+Lyngkhai	2550	9161	1745	8
+Mahendraganj	2530	8985	1650	26
+Mairang	2556	9164			t
+Manda	2573	9046	4952	24
+Mangsang	2568	9087	4159	33
+Manikarchar	2553	8986			aMankachar
+Mankachar	2553	8986			t
+Mawdem	2581	9148	5772	31
+Mawdem	2523	9197	3173	29
+Mawdoh	2567	9141	1285	23
+Mawhati	2581	9208	177	21
+Mawiong	2557	9170	1745	7
+Mawkarah	2570	9157	1745	17
+Mawkdok	2542	9180	4294	17
+Mawkynrew	2544	9200	4160	17
+Mawkyrwat	2536	9146	3173	25
+Mawlai	2562	9188			aMawlai-Mawiong
+Mawlai-Mawiong	2562	9188			t
+Mawlangwir	2536	9144	1285	25
+Mawlat	2536	9197	2361	24
+Mawliba	2555	9119	1285	9
+Mawlyngkhung	2567	9190	5658	6
+Mawmarin	2541	9110	1285	21
+Mawphaniaw	2569	9161	1745	14
+Mawpat	2560	9193			t
+Mawphlang	2545	9176	4294	14
+Mawrongor	2547	9143	1285	17
+Mawryngkneng	2556	9206	5659	15
+Mawskei	2586	9155	5772	25
+Mawsmai	2610	9188	2905	9
+Mawsynram	2530	9158	3173	11
+Mawshynrut	2566	9106	1285	26
+Mawthadraishan	2552	9146	1745	19
+Mawthrap	2557	9161	1745	3
+Mellim	2550	9009	218	11
+Miklipara	2505	9243	2213	21
+Mokalaw	2553	9244	2361	27
+Moshrat	2558	9252	5804	23
+Mukhla	2548	9222	2361	6
+Muphlang	2541	9218	2361	3
+Mutah	2564	9228	2361	24
+Mutong	2534	9259	5804	24
+Mylliem	2550	9182	4294	7
+Mynska	2545	9244	2361	25
+Mynsning	2538	9255	5804	24
+Mynso	2555	9233	2361	19
+namgasto'ina	2552	9126			aNongstoin
+nampo	2590	9188			aNongpoh
+nangapo	2590	9188			aNongpoh
+nangstoyin	2552	9126			aNongstoin
+Nartap	2586	9190	1286	6
+Nartiang	2557	9221	2361	15
+Nengkhra Agalgiri	2552	9069	4159	8
+Nidanpur	2593	9012	2933	16
+Nolikata	2524	9126	1285	30
+Nonghab	2595	9203	1286	16
+Nongbah	2552	9225	2361	11
+Nongbarehrim	2524	9203	2361	27
+Nongianglang	2579	9109	1285	35
+Nongjri	2575	9191	177	3
+Nongjrong	2571	9249	5660	18
+Nongkia	2522	9147	4197	18
+Nongkhlaw	2568	9164	1745	14
+Nongkrem	2550	9188	4160	8
+Nongkrem	2572	9146	1745	25
+Nongkrong	2558	9108	1285	20
+Nongkynshi	2552	9154	1745	10
+Nonglwai	2545	9133	1285	9
+Nongmen	2534	9090	3677	31
+Nongmynsong	2556	9191			aNongthymmai
+Nongpoh	2590	9188			t
+Nongpokh	2590	9188			aNongpoh
+Nongpur	2569	9105	1285	28
+Nongsning	2525	9240	2361	30
+Nongspung	2545	9160	1745	13
+Nongstoin	2552	9126			t
+Nongstojn	2552	9126			aNongstoin
+Nongtkhjmai	2556	9191			aNongthymmai
+Nongtraw	2568	9202	5659	14
+Nongthymmai	2556	9191			t
+Nongumlong	2556	9183			t
+Nongwalbibra	2547	9070	4159	9
+Pala	2542	9257	5804	20
+Pambriew	2542	9136	1285	14
+Pamdkhar	2573	9238	5660	23
+Pamsanngul	2541	9166	3173	12
+Panikunda	2521	9102	3677	37
+Patakata	2585	8999	2933	18
+Patharkhnang	2562	9115	1285	16
+Pdengshakap	2523	9215	2361	23
+Phlangmawphra	2529	9127	1285	25
+Photspi	2526	9152	4197	15
+Psiar	2559	9258	5804	18
+Phulbari	2589	9004	2933	16
+Pynthormukhrah	2557	9190			aLaitumkhrah
+Pynursla	2531	9190	3173	21
+Rambrai	2565	9132	1285	16
+Rangmaw	2537	9152	3173	20
+Rangsapara	2550	9110	1285	16
+Rangshken	2547	9173	1745	14
+Rangthong	2534	9138	1285	23
+Rembigiri	2587	9035	5776	18
+Resubelpara	2590	9061			t
+Rewak Songmong	2529	9067	3677	12
+Rimrangpara	2533	9028	218	22
+Ringkhap Songmong	2530	9044	3677	24
+Romgiri	2573	9014	218	25
+Rongchugiri	2569	9015	218	21
+Rongjeng	2561	9087	4159	28
+Rongmachokgiri	2580	9007	2933	25
+Rongra	2519	9078	3677	14
+Rongram	2560	9026	218	11
+Rongra Asimgiri	2539	9043	4159	22
+Rongrenggiri	2553	9057	4159	6
+Rongsanggiri	2549	9001	1650	16
+Sahryngkham	2555	9196	4160	6
+Saipung	2531	9267	5804	23
+Saitthad	2554	9254	5804	21
+Sajrang	2579	9175	177	15
+Samanda	2558	9049	4159	16
+Shangpung	2548	9235	2361	17
+Sangsik	2553	9086	4159	25
+Shella	2518	9164			t
+Selbalgiri	2534	9005	218	25
+Selsella	2564	9004	218	21
+Siejlieh	2554	9125	1285	3
+Shillong	2557	9188			t
+Silongas	2557	9188			aShillong
+Singrimari	2573	8990	1650	22
+SHL	2557	9188			aShillong
+Smit	2550	9190	4160	7
+Sohiong	2550	9171	1745	11
+Sohrarim	2535	9173	3173	7
+Songsak	2564	9061	4159	16
+Suanggiri	2551	9080	4159	18
+Sutnga	2537	9244	2361	26
+Thadlaskein	2550	9217	2361	8
+Tarangbiang	2521	9221	2361	26
+Tasku	2595	9175	1286	14
+Thayang	2595	9212	5816	21
+Thibapara	2524	9022	218	30
+Tikrikila	2594	9022	5776	12
+Thongbolgiri	2560	9040	218	22
+Tongseng	2532	9250	5804	32
+Tura	2551	9020			t
+Thuruk	2532	9271	5804	21
+Ukiam	2582	9132	1285	34
+Umjah	2549	9111	1285	15
+Umlaiteng	2580	9207	177	19
+Umlympung	2547	9182	4294	10
+Umlyngka	2556	9183			aNongumlong
+Umpli	2587	9188	1286	3
+Umpling	2556	9191			aNongthymmai
+Umran	2577	9188	177	4
+Umroi	2574	9189			aUmsning
+Umshem	2572	9129	1285	23
+Umsning	2574	9189			t
+Umsohphie	2565	9181	5658	7
+Wahjajer	2553	9216	2361	11
+Waitang	2532	9282	5804	23
+Williamnagar	2550	9062			t

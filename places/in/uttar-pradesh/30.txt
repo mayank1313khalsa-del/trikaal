@@ -1,0 +1,4193 @@
+Purwa Lokai	2646	8197	1486	19
+Purwa Lokai	2609	8179	3832	8
+Purwa Lokai	2661	8208	3336	5
+Purwa Lokhai	2681	8143	5	10
+Purwa Lokharia	2674	8133	5	10
+Purwa Loki Das	2800	8103	3831	3
+Purwa Lonar	2652	8141	1771	20
+Purwa Lonia	2633	8113	957	15
+Purwa Lonian	2799	8103	3831	4
+Purwa Lonian	2799	8106	2946	3
+Purwa Lonian	2797	8107	2946	4
+Purwa Lonian	2797	8104	3831	5
+Purwa Lonian	2794	8104	2946	8
+Purwa Lonian	2798	8110	2946	3
+Purwa Lonian	2788	8101	2946	15
+Purwa Lonian	2788	8107	2946	13
+Purwa Lonian	2781	8113	2946	21
+Purwa Lonian	2777	8110	1874	20
+Purwa Lonian	2777	8114	1874	25
+Purwa Lonian	2787	8113	2946	15
+Purwa Lonian	2792	8119	2946	13
+Purwa Lonian	2789	8122	2946	18
+Purwa Lonian	2796	8104	3831	6
+Purwa Lonian	2739	8102	3294	12
+Purwa Lonian	2739	8118	1759	13
+Purwa Lonian	2680	8255	2612	8
+Purwa Lonian	2687	8262	3502	13
+Purwa Lonian	2784	8080	2076	7
+Purwa Lonian	2714	8114	2827	8
+Purwa Lonian	2753	8126	3294	26
+Purwa Lonian	2721	8138	876	14
+Purwa Lorahl	2602	8323	3709	7
+Purwa Losha	2659	8148	5	31
+Purwa Lotan	2643	8197	1486	19
+Purwa Lotan	2662	8201	3336	12
+Purwa Lotan	2660	8201	3336	13
+Purwa Lotan	2657	8203	3336	11
+Purwa Lotan	2651	8213	3336	9
+Purwa Lotan	2659	8215	3336	1
+Purwa Lotan	2655	8219	3336	8
+Purwa Lotan	2645	8202	3336	20
+Purwa Lotan Kori	2728	8222	3625	17
+Purwa Lotan Singh	2616	8189	3832	9
+Purwa Alpa	2614	8098	3057	10
+Purwa Alpi	2616	8091	3057	16
+Purwa Alpi	2607	8177	3832	11
+Purwa Alpi	2609	8187	3782	5
+Purwa Alpi	2662	8245	2692	9
+Purwa Ludar	2663	8240	2692	7
+Purwa Lughania	2782	8090	1874	13
+Purwa Luhar	2632	8229	2890	19
+Purwa Lukai	2795	8112	2946	5
+Purwa Lukai	2602	8191	3782	4
+Purwa Lukharia	2685	8109	2691	9
+Purwa Lun	2783	8076	2076	8
+Purwa Lunia	2607	8197	3782	7
+Purwa Lunia	2770	8215	3387	21
+Purwa Lunia	2717	8208	2708	14
+Purwa Lunia	2704	8216	1649	7
+Purwa Lunia	2602	8265	620	5
+Purwa Lunia	2604	8273	620	5
+Purwa Lunia	2649	8285	3731	20
+Purwa Lunia	2665	8319	1781	14
+Purwa Lunia	2646	8302	3731	15
+Purwa Lunia	2645	8302	3731	14
+Purwa Lunia	2644	8302	3731	14
+Purwa Lunia	2642	8301	3731	12
+Purwa Lunia	2643	8312	1772	19
+Purwa Lunia	2633	8313	1772	8
+Purwa Lunia	2630	8311	1772	4
+Purwa Lunia	2629	8315	1772	5
+Purwa Lunia	2641	8316	1772	17
+Purwa Lunia	2646	8316	3585	21
+Purwa Lunia	2627	8320	3329	8
+Purwa Lunia	2628	8322	3329	9
+Purwa Lunia	2634	8323	2713	13
+Purwa Lunia	2613	8304	1292	9
+Purwa Lunia	2611	8302	1292	8
+Purwa Lunia	2610	8306	1292	6
+Purwa Lunia	2610	8306	1292	5
+Purwa Lunia	2608	8307	1292	3
+Purwa Lunia	2608	8307	1292	3
+Purwa Lunia	2603	8304	1292	4
+Purwa Lunia	2602	8301	1292	6
+Purwa Lunia	2602	8304	1292	5
+Purwa Lunia	2600	8315	3709	8
+Purwa Lunia	2621	8317	3329	6
+Purwa Lunia	2612	8325	1534	6
+Purwa Lunia	2610	8302	1292	6
+Purwa Lunia	2611	8309	1292	7
+Purwa Lunia	2621	8316	1772	7
+Purwa Lunia	2609	8317	3709	3
+Purwa Lunia	2610	8313	3709	6
+Purwa Lunia	2605	8314	3709	5
+Purwa Lunia	2608	8320	3709	2
+Purwa Lunia	2609	8310	1292	6
+Purwa Lunia	2626	8327	3329	8
+Purwa Lunia	2646	8341	3585	12
+Purwa Lunia	2750	8095	3294	5
+Purwa Lunian	2675	8140	5	12
+Purwa Lunian	2716	8165	3088	5
+Purwa Lunian	2708	8204	2708	10
+Purwa Lunian	2692	8208	1345	8
+Purwa Lunian	2668	8204	3336	13
+Purwa Lunian	2664	8203	3336	11
+Purwa Lunian	2666	8202	3336	13
+Purwa Lunian	2664	8205	3336	10
+Purwa Lunian	2655	8212	3336	5
+Purwa Lunian	2659	8209	3336	4
+Purwa Lunian	2673	8210	2845	7
+Purwa Lunian	2642	8209	423	18
+Purwa Lunian	2640	8214	423	18
+Purwa Lunian	2644	8224	2692	20
+Purwa Lunian	2613	8216	423	16
+Purwa Lunian	2655	8237	2692	2
+Purwa Lunian	2674	8243	2612	7
+Purwa Lunian	2656	8244	2692	6
+Purwa Lunian	2638	8228	2890	22
+Purwa Lunian	2631	8229	2340	18
+Purwa Lunian	2640	8237	3899	17
+Purwa Lunian	2629	8240	2890	7
+Purwa Lunian	2630	8240	2890	8
+Purwa Lunian	2637	8248	3899	8
+Purwa Lunian	2633	8248	2890	6
+Purwa Lunian	2625	8229	2340	12
+Purwa Lunian	2621	8249	2890	7
+Purwa Lunian	2796	8091	2076	12
+Purwa Lunian Hajaria	2794	8093	2076	13
+Purwa Lunjar	2655	8239	2692	2
+Purwa Lunla	2634	8312	1772	9
+Purwa Ama	2658	8202	3336	12
+Purwa Machal	2662	8201	3336	13
+Purwa Machal	2645	8222	3336	18
+Purwa Machli	2636	8205	423	12
+Purwa Madhai	2639	8200	423	16
+Purwa Madhai	2633	8231	2890	17
+Purwa Madhai	2695	8317	1585	6
+Purwa Madhai	2635	8311	1772	10
+Purwa Madhai	2633	8318	1772	11
+Purwa Madan	2655	8206	3336	9
+Purwa Madan Singh	2719	8223	1649	15
+Purwa Madar	2638	8187	1486	7
+Purwa Madar	2601	8177	1857	11
+Purwa Madara	2761	8189	2525	12
+Purwa Madar Bakhsh	2718	8220	1649	14
+Purwa Madar Behar	2782	8109	2946	20
+Purwa Madari	2658	7998	786	13
+Purwa Madari	2660	7974	2382	5
+Purwa Madari	2614	8089	3057	16
+Purwa Madari	2609	8179	3832	8
+Purwa Madaripur	2721	8094	552	14
+Purwa Mada Singh	2653	8130	1771	17
+Purwa Madat Ali	2631	8211	423	6
+Purwa Madat Ali	2678	8171	305	23
+Purwa Madhkar	2625	8167	2472	12
+Purwa Madho	2678	7971	2514	17
+Purwa Madho	2745	8122	1759	20
+Purwa Madho	2674	8146	5	17
+Purwa Madho	2650	8199	3336	18
+Purwa Madho	2600	8188	3782	6
+Purwa Madho	2608	8191	3782	3
+Purwa Madho	2659	8214	3336	1
+Purwa Madho	2667	8220	3336	11
+Purwa Madho	2648	8203	3336	16
+Purwa Madho	2641	8207	423	17
+Purwa Madho	2638	8274	2457	8
+Purwa Madho	2603	8321	3709	5
+Purwa Madho	2630	8329	2713	8
+Purwa Madhokar	2644	8205	3336	20
+Purwa Madho Singh	2626	8188	3832	14
+Purwa Madho Singh	2655	8209	3336	6
+Purwa Madho Singh	2752	8138	3663	22
+Purwa Madraha	2663	8337	3585	9
+Purwa Madhu	2665	7986	2382	16
+Purwa Madhu	2647	8216	3336	14
+Purwa Mafi	2696	8203	1345	15
+Purwa Mafi	2676	8303	2126	4
+Purwa Mafi	2603	8323	3709	6
+Purwa Mafi	2608	8320	3709	2
+Purwa Magaha	2626	8242	2890	5
+Purwa Magan	2705	8215	1649	8
+Purwa Magan	2658	8200	3336	13
+Purwa Magra	2725	8111	1759	5
+Purwa Magre	2785	8119	2946	19
+Purwa Maha	2644	8177	1486	8
+Purwa Maha	2709	8201	2708	7
+Purwa Maha	2698	8209	1345	14
+Purwa Maha	2688	8202	1345	13
+Purwa Mahabail	2718	8124	2827	3
+Purwa Mahabal	2661	8127	1451	13
+Purwa Mahab Ali	2685	8143	5	10
+Purwa Mahabali	2691	8221	1345	8
+Purwa Mahabali	2708	8123	2984	8
+Purwa Mahabal Singh	2627	8140	4205	15
+Purwa Mahabal Singh	2741	8132	1759	24
+Purwa Mahabaman	2630	8217	423	11
+Purwa Mahabaman	2649	8215	3336	12
+Purwa Mahabaman	2635	8222	423	18
+Purwa Mahabaman	2639	8226	423	23
+Purwa Maha Bamhan	2605	8175	3832	13
+Purwa Maha Bamhan	2600	8185	3782	8
+Purwa Maha Bamhan	2605	8190	3782	1
+Purwa Mahabir	2657	8127	1451	14
+Purwa Mahabir	2692	8215	1345	6
+Purwa Mahabir	2675	8208	2845	8
+Purwa Mahabir	2664	8201	3336	13
+Purwa Mahabir	2659	8211	3336	2
+Purwa Mahabir	2671	8213	2845	8
+Purwa Mahabir	2661	8231	2692	9
+Purwa Mahabir	2660	8236	2692	4
+Purwa Mahabir	2648	8232	2692	12
+Purwa Mahabir	2638	8242	3899	13
+Purwa Mahabir	2631	8319	1772	10
+Purwa Mahabir Parshad	2684	8222	3712	5
+Purwa Mahabir Singh	2713	8159	2421	6
+Purwa Mahabir Singh	2746	8179	2525	19
+Purwa Mahabir Singh	2702	8215	1649	8
+Purwa Mahabir Singh	2628	8229	2340	15
+Purwa Maha Brahman	2640	8180	1486	2
+Purwa Maha Brahman	2649	8192	1486	18
+Purwa Maha Brahman	2626	8307	1772	5
+Purwa Mahabrahman	2652	8211	3336	9
+Purwa Mahabrahman	2654	8209	3336	7
+Purwa Mahadeo	2685	7972	2514	10
+Purwa Mahadeo	2610	8182	3832	7
+Purwa Mahadeo	2768	8206	3387	13
+Purwa Mahadeo	2715	8221	1649	11
+Purwa Mahadeo	2641	8216	423	19
+Purwa Mahadeo	2631	8322	1772	12
+Purwa Mahadeo	2646	8322	3585	16
+Purwa Mahadeo	2796	8078	1870	1
+Purwa Mahadeo Singh	2639	8176	1486	4
+Purwa Mahadewa	2667	8349	2698	16
+Purwa Maha Ahir	2692	8152	305	6
+Purwa Mahal Tirka	2768	8091	1874	3
+Purwa Mahanda	2684	8145	5	12
+Purwa Mahange	2788	8103	2946	15
+Purwa Mahange	2785	8119	2946	19
+Purwa Mahangi	2692	8203	1345	13
+Purwa Mahangu	2669	8127	1451	16
+Purwa Mahangu	2692	8216	1345	7
+Purwa Mahangu	2610	8139	4205	5
+Purwa Mahant	2777	8134	1404	19
+Purwa Maharaj	2692	8124	1344	4
+Purwa Maharaj Dube	2695	8207	1345	12
+Purwa Maharaj Singh	2774	8123	1404	30
+Purwa Maharaj Singh	2657	8150	1771	30
+Purwa Maharani	2606	8231	2340	14
+Purwa Maharban	2655	8133	1771	20
+Purwa Maharban	2660	8144	5	28
+Purwa Mahawal	2631	8334	2713	4
+Purwa Mahbali	2695	7993	2248	12
+Purwa Mahdi	2667	8143	5	21
+Purwa Mahesh	2669	8225	3712	13
+Purwa Mahesh	2757	8141	3663	19
+Purwa Mahidat Singh	2719	8224	1649	15
+Purwa Mahipat Singh	2741	8132	1759	24
+Purwa Mahip Narayan	2669	8207	3336	12
+Purwa Mahjhauli	2667	8209	3336	9
+Purwa Mahlodh	2629	8108	957	16
+Purwa Mahola	2660	8223	3336	9
+Purwa Maholi	2784	8086	2076	9
+Purwa Maholia	2694	8212	1345	8
+Purwa Mahoria	2733	8207	2098	10
+Purwa Mahpal Singh	2614	8090	3057	15
+Purwa Mahria	2797	8108	2946	3
+Purwa Mahrora	2629	8325	3329	10
+Purwa Mahsin	2688	8281	3502	14
+Purwa Mahta	2656	8227	2692	11
+Purwa Mahtauli	2640	7957	542	7
+Purwa Mahte	2693	7979	2514	12
+Purwa Mahtu	2684	8108	2691	9
+Purwa Mahua	2697	7972	2514	6
+Purwa Mahui	2689	7997	3319	11
+Purwa Mahup Sahai	2617	8204	423	10
+Purwa Mahuwa	2681	8264	3502	8
+Purwa Mahuwar	2700	8287	3584	21
+Purwa Mahwari	2692	8120	1344	1
+Purwa Mahwari	2612	8128	4205	13
+Purwa Maibhai	2685	8251	2612	8
+Purwa Mailahan	2641	8179	1486	4
+Purwa Main	2646	8187	1486	12
+Purwa Maina	2730	8149	2421	17
+Purwa Majhaiya	2653	8205	3336	11
+Purwa Majhar	2601	8196	3782	8
+Purwa Majhau	2797	8105	3831	5
+Purwa Majhaua Kalan	2694	8283	3502	21
+Purwa Majrahta	2611	8128	4205	13
+Purwa Makka	2694	7963	2514	4
+Purwa Makka	2667	7994	786	20
+Purwa Makka	2654	7991	786	6
+Purwa Makka	2779	8121	2946	26
+Purwa Makka	2730	8150	2421	15
+Purwa Makka	2693	8122	1344	2
+Purwa Makka	2693	8118	1344	2
+Purwa Makka	2781	8138	1404	14
+Purwa Makai	2673	7950	3355	8
+Purwa Makhan	2685	7961	2514	11
+Purwa Makhan	2680	7972	2514	16
+Purwa Makhanlal	2716	8132	2827	11
+Purwa Makhao	2661	7976	2382	6
+Purwa Makka Singh	2777	8114	1874	24
+Purwa Makhdum Bakhsh	2641	8247	3899	6
+Purwa Makni	2673	8138	5	13
+Purwa Makra	2633	8322	2713	13
+Purwa Makrand	2672	8146	5	18
+Purwa Makrandpur	2678	8264	3502	8
+Purwa Makund	2670	8202	2845	15
+Purwa Malah	2658	7988	786	11
+Purwa Mallah	2606	8098	3057	5
+Purwa Mallah	2671	8127	5	15
+Purwa Mallah	2666	8135	5	19
+Purwa Mallah	2665	8140	5	21
+Purwa Mallah	2665	8141	5	21
+Purwa Mallah	2664	8148	5	26
+Purwa Mallah	2666	8135	5	19
+Purwa Mallah	2638	8190	1486	11
+Purwa Mallah	2625	8215	423	8
+Purwa Mallah	2616	8235	2340	2
+Purwa Mallah	2616	8235	2340	3
+Purwa Mallah	2606	8239	2340	13
+Purwa Mallah	2605	8240	2340	13
+Purwa Mallah	2604	8240	2340	15
+Purwa Mallah	2600	8244	2340	20
+Purwa Mallah	2713	8313	3807	14
+Purwa Mallah	2707	8318	3807	9
+Purwa Mallah	2631	8331	2713	6
+Purwa Mallah	2630	8335	2713	4
+Purwa Mallah	2650	8348	788	14
+Purwa Mallah	2564	8154	1913	9
+Purwa Malahan	2642	8203	423	19
+Purwa Malahan	2637	8341	2713	6
+Purwa Mallahan	2636	7918	864	1
+Purwa Mallahan	2667	8133	5	18
+Purwa Mallahan	2666	8141	5	20
+Purwa Mallahan	2666	8141	5	21
+Purwa Mallahan	2643	8182	1486	6
+Purwa Mallahan	2639	8197	1486	17
+Purwa Mallahan	2703	8084	2497	8
+Purwa Mallahan	2616	8231	2340	6
+Purwa Mallahan	2633	8337	2713	2
+Purwa Mallahan	2635	8334	2713	1
+Purwa Mallahi	2670	8130	5	15
+Purwa Malak	2611	8213	423	18
+Purwa Malannga Ahjr	2613	8092	3057	13
+Purwa Malang Khan	2718	8169	3088	5
+Purwa Mallani	2670	8129	5	15
+Purwa Malen	2702	8221	1649	4
+Purwa Malhau	2672	8201	2845	15
+Purwa Malhaur	2686	8105	2691	11
+Purwa Mali	2703	8208	1649	15
+Purwa Mali	2655	8229	2692	9
+Purwa Mali	2659	8248	2692	10
+Purwa Malli	2638	8191	1486	11
+Purwa Malik	2637	8181	1486	2
+Purwa Malik Mian	2677	8141	5	11
+Purwa Man	2602	8270	620	4
+Purwa Man	2713	8067	711	17
+Purwa Mana	2695	7992	2248	12
+Purwa Manna	2690	7969	2514	5
+Purwa Manna	2766	8091	1874	5
+Purwa Manager Sahib	2657	8127	1451	14
+Purwa Manak Chand	2793	8106	2946	8
+Purwa Amanatullah	2601	8116	3057	14
+Purwa Manauga	2629	8315	1772	5
+Purwa Manauga	2630	8315	1772	5
+Purwa Manauhar	2634	8321	1772	13
+Purwa Manauti	2795	8106	2946	6
+Purwa Aman Bisain	2662	8148	5	27
+Purwa Manbudh	2644	8194	1486	16
+Purwa Manchaha	2723	8212	2708	20
+Purwa Mandal Das	2799	8102	3831	4
+Purwa Mandhata	2668	7986	2382	18
+Purwa Mandraj	2676	8323	1781	10
+Purwa Manful	2652	8223	3336	12
+Purwa Manga	2780	8121	2946	25
+Purwa Manga	2721	8143	2421	12
+Purwa Manga	2709	8024	1800	10
+Purwa Mangai	2660	8233	2692	6
+Purwa Mangal	2781	8123	2946	25
+Purwa Mangal	2666	8130	1451	16
+Purwa Mangal	2758	8221	3625	16
+Purwa Mangal	2674	8200	2845	15
+Purwa Mangal	2668	8205	3336	12
+Purwa Mangal	2657	8211	3336	4
+Purwa Mangal	2663	8220	3336	8
+Purwa Mangal	2643	8215	3336	19
+Purwa Mangal	2689	8302	1585	13
+Purwa Mangal Singh	2620	8086	3435	10
+Purwa Mangal Singh	2660	8143	5	27
+Purwa Mangal Singh	2753	8143	3663	17
+Purwa Mangatrai	2602	8193	3782	5
+Purwa Mangli Lal	2797	8110	2946	4
+Purwa Manglu	2631	8316	1772	7
+Purwa Mangra	2793	8137	1404	15
+Purwa Mangre	2654	8231	2692	8
+Purwa Mangre Ahir	2686	8184	305	29
+Purwa Mangru	2662	8239	2692	5
+Purwa Mangru	2633	8315	1772	8
+Purwa Mangtan	2783	8204	3387	18
+Purwa Mangu	2789	8105	2946	13
+Purwa Mangu	2784	8119	2946	20
+Purwa Manharan	2714	8114	2827	8
+Purwa Mani	2668	8131	5	16
+Purwa Manir	2643	8199	1486	20
+Purwa Manjha	2673	8149	5	20
+Purwa Manjhai	2684	8105	2691	10
+Purwa Manjar	2692	8214	1345	6
+Purwa Manjhari	2725	8134	2827	16
+Purwa Manjharia	2677	8267	3502	6
+Purwa Manjhauli	2672	8203	2845	13
+Purwa Manjhela	2692	8160	305	4
+Purwa Manohar	2641	8227	2692	21
+Purwa Manphul	2636	8224	423	20
+Purwa Mansa	2646	8195	1486	18
+Purwa Mansa	2646	8198	1486	21
+Purwa Mansa	2647	8199	3336	19
+Purwa Mansa	2704	8208	1649	15
+Purwa Mansa	2656	8203	3336	11
+Purwa Mansa	2652	8203	3336	13
+Purwa Mansa	2639	8202	423	16
+Purwa Mansa	2654	8227	2692	11
+Purwa Mansabdad Khan	2674	8204	2845	12
+Purwa Mansab Khan	2723	8223	1649	19
+Purwa Mansadin	2734	8146	2421	21
+Purwa Mansaji	2642	8182	1486	5
+Purwa Mansha Ram	2668	8149	5	23
+Purwa Mansa Tiwari	2695	8207	1345	12
+Purwa Aman Singh	2663	8144	5	24
+Purwa Aman Singh	2696	8188	2708	20
+Purwa Man Singh	2654	8203	3336	12
+Purwa Man Singh	2723	8143	2421	13
+Purwa Mansukh	2691	7966	2514	3
+Purwa Mansukh	2634	7985	3900	11
+Purwa Mansur	2638	8183	1486	3
+Purwa Mannu	2672	8201	2845	15
+Purwa Mannu	2649	8233	2692	11
+Purwa Manu	2683	7967	2514	12
+Purwa Manu	2667	8221	3336	11
+Purwa Manu	2707	8117	2984	4
+Purwa Mannu Shah	2678	7946	3355	6
+Purwa Mannu Singh	2746	8180	2525	19
+Purwa Manu Singh	2717	8160	2421	6
+Purwa Manu Singh	2755	8126	3294	26
+Purwa Manwa	2640	8236	2890	18
+Purwa Amar	2638	8217	423	17
+Purwa Amar	2631	8323	1772	13
+Purwa Amar Ahir	2773	8137	1404	20
+Purwa Marai	2652	8208	3336	10
+Purwa Marhai	2661	8213	3336	2
+Purwa Marai Chamar	2749	8205	2173	3
+Purwa Marhai Singh	2662	8216	3336	4
+Purwa Marau	2766	8113	3294	23
+Purwa Mardan	2648	8221	3336	15
+Purwa Mardan	2661	8270	363	8
+Purwa Mardan Singh	2726	8205	2098	15
+Purwa Maretwa	2630	8249	2890	3
+Purwa Marghat	2769	8095	1874	6
+Purwa Marjad Singh	2716	8163	3088	8
+Purwa Marjat Singh	2704	8202	2708	13
+Purwa Markaiyan	2661	7982	2382	11
+Purwa Amar Singh	2692	8206	1345	10
+Purwa Amar Singh	2666	8202	3336	14
+Purwa Amar Singh	2687	8252	2612	10
+Purwa Amar Singh	2714	8139	876	6
+Purwa Amarsingh	2651	7989	786	2
+Purwa Masahwa	2683	8266	3502	7
+Purwa Masand	2682	8132	5	1
+Purwa Masjid	2770	8092	1874	2
+Purwa Masurha	2672	8201	2845	15
+Purwa Mat	2679	8165	305	19
+Purwa Matha	2637	8197	423	16
+Purwa Matha	2638	8211	423	14
+Purwa Matha	2657	8227	2692	11
+Purwa Mathta	2647	8185	1486	11
+Purwa Matha Bakhsh	2600	8242	2340	19
+Purwa Matadin	2607	8176	3832	11
+Purwa Matadin	2654	8208	3336	8
+Purwa Matadin	2668	8210	3336	10
+Purwa Matadin	2650	8223	3336	14
+Purwa Matadin	2648	8205	3336	15
+Purwa Matadin	2640	8217	423	19
+Purwa Matadin	2649	8222	3336	15
+Purwa Matadin	2621	8209	423	6
+Purwa Matadin	2653	8227	2692	12
+Purwa Matadin	2650	8231	2692	10
+Purwa Matadin	2662	8241	2692	7
+Purwa Matadin	2661	8249	2692	12
+Purwa Matadin	2604	8287	1061	4
+Purwa Matadin	2647	8303	3731	17
+Purwa Matai	2692	8203	1345	13
+Purwa Matai	2657	8211	3336	4
+Purwa Matai	2624	8204	423	4
+Purwa Mathan	2684	8304	2126	8
+Purwa Matau	2652	8220	3336	11
+Purwa Matau	2630	8318	1772	8
+Purwa Matauli	2678	8168	305	22
+Purwa Mathia	2650	8231	2692	10
+Purwa Mathia	2769	8095	1874	5
+Purwa Matianpur	2626	8097	1602	21
+Purwa Matiha	2651	8214	3336	9
+Purwa Mathra	2605	8185	3782	6
+Purwa Mathra	2611	8184	3832	7
+Purwa Mathra	2655	8205	3336	10
+Purwa Mathra	2662	8211	3336	4
+Purwa Mathra	2600	8322	3709	8
+Purwa Mathradin	2607	8175	3832	11
+Purwa Mathru	2632	8322	1772	12
+Purwa Mathu	2650	8182	1486	14
+Purwa Mathura	2632	8217	423	12
+Purwa Mathura	2632	8314	1772	8
+Purwa Mathura	2665	8347	2698	17
+Purwa Mathura Deor	2698	8279	3502	22
+Purwa Mauhari	2618	8096	3057	14
+Purwa Maulvi	2776	8077	1874	15
+Purwa Mauna	2654	8228	2692	10
+Purwa Maurahwa	2718	8221	1649	15
+Purwa Mauta	2603	8181	3782	9
+Purwa Mayaram	2666	8202	3336	13
+Purwa Mayaram	2673	8221	3712	7
+Purwa Ambar	2640	8049	2241	16
+Purwa Medai	2785	8120	2946	20
+Purwa Medai	2670	8208	2845	11
+Purwa Medai Singh	2672	8206	2845	11
+Purwa Medi	2667	8201	3336	15
+Purwa Medhia	2698	8121	1344	6
+Purwa Megha	2788	8124	2946	20
+Purwa Meharban	2607	8185	3782	6
+Purwa Meharban	2707	8216	1649	7
+Purwa Meharban	2666	8208	3336	9
+Purwa Meharban	2609	8213	423	20
+Purwa Meharban Singh	2618	8097	3057	14
+Purwa Meharban Singh	2672	8206	2845	11
+Purwa Mehi	2609	8132	4205	11
+Purwa Mehndra	2653	8208	3336	10
+Purwa Mehrban	2635	8231	2890	19
+Purwa Mehrban Tiwari	2680	8163	305	17
+Purwa Mehwa Singh	2704	8177	3088	12
+Purwa Merhai	2650	8204	3336	14
+Purwa Meshua	2735	8062	1562	13
+Purwa Amethian	2687	8143	5	11
+Purwa Methu	2695	8201	1345	16
+Purwa Amha	2611	8180	3832	5
+Purwa Mian	2627	8318	1772	6
+Purwa Mian	2612	8130	4205	11
+Purwa Mianj	2641	8186	1486	7
+Purwa Mian Sahib	2612	8130	4205	11
+Purwa Midai Chandel	2697	8213	1345	12
+Purwa Midni	2605	8177	3832	12
+Purwa Miharban	2642	8028	2241	8
+Purwa Milki	2623	8304	1772	8
+Purwa Minda	2700	8004	2248	13
+Purwa Mindhai	2631	8322	1772	12
+Purwa Amir	2653	8210	3336	8
+Purwa Amir	2625	8213	423	6
+Purwa Mir	2630	8201	423	8
+Purwa Mira	2696	8113	1344	7
+Purwa Mirai	2649	8195	1486	20
+Purwa Mirai	2637	8196	1486	16
+Purwa Mirai	2605	8176	3832	12
+Purwa Mirai	2602	8186	3782	6
+Purwa Mirai	2729	8092	552	8
+Purwa Mirhai	2694	7968	2514	1
+Purwa Mirai Khan	2624	8204	423	3
+Purwa Miral	2609	8180	3832	8
+Purwa Mir Badlu	2667	8204	3336	13
+Purwa Mirza Majid Khan	2678	8166	305	20
+Purwa Amir Singh	2743	8128	1759	22
+Purwa Misar	2667	7998	3319	21
+Purwa Misr	2680	8144	5	11
+Purwa Misr	2665	8134	1451	20
+Purwa Misr	2638	8198	423	16
+Purwa Misr	2634	8197	423	14
+Purwa Misr	2634	8199	423	12
+Purwa Misr	2708	8161	3088	10
+Purwa Misr	2689	8186	2708	28
+Purwa Misr	2605	8175	3832	13
+Purwa Misr	2602	8187	3782	5
+Purwa Misr	2612	8195	3782	9
+Purwa Misr	2613	8178	3832	4
+Purwa Misr	2610	8177	3832	7
+Purwa Misr	2605	8187	3782	4
+Purwa Misr	2609	8189	3782	4
+Purwa Misr	2768	8206	3387	13
+Purwa Misr	2712	8219	1649	9
+Purwa Misr	2664	8200	3336	14
+Purwa Misr	2662	8208	3336	6
+Purwa Misr	2659	8213	3336	1
+Purwa Misr	2665	8223	3336	12
+Purwa Misr	2657	8222	3336	9
+Purwa Misr	2629	8204	423	4
+Purwa Misr	2646	8217	3336	15
+Purwa Misr	2623	8201	423	7
+Purwa Misr	2614	8223	2340	14
+Purwa Misr	2630	8232	2890	15
+Purwa Misr	2614	8236	2340	3
+Purwa Misr	2612	8235	2340	5
+Purwa Misr	2678	8254	2612	8
+Purwa Misr	2666	8323	1781	15
+Purwa Misr	2667	8324	1781	15
+Purwa Misr	2632	8305	1772	9
+Purwa Misr	2620	8313	1772	6
+Purwa Misr	2642	8337	2713	9
+Purwa Misr	2692	8151	305	6
+Purwa Misrain	2654	8207	3336	8
+Purwa Misran	2662	8136	1451	22
+Purwa Misran	2705	8201	2708	11
+Purwa Misran	2724	8219	3625	21
+Purwa Misran	2694	8204	1345	13
+Purwa Misran	2662	8225	3336	12
+Purwa Misran	2660	8239	2692	3
+Purwa Misran	2657	8240	2692	2
+Purwa Misran	2653	8239	2692	5
+Purwa Misran	2652	8236	2692	6
+Purwa Misran	2606	8236	2340	12
+Purwa Misran	2603	8236	2340	15
+Purwa Misran	2604	8239	2340	14
+Purwa Misran	2601	8236	2340	18
+Purwa Misran	2601	8238	2340	18
+Purwa Misran	2705	8113	2984	4
+Purwa Misran	2752	8127	3294	27
+Purwa Misrane	2635	8222	423	18
+Purwa Misraulia Kalan	2685	8267	3502	8
+Purwa Misri	2686	8147	305	13
+Purwa Misriram	2748	8205	2173	5
+Purwa Mitai	2661	8136	1451	22
+Purwa Mitai	2651	8201	3336	16
+Purwa Mitai	2671	8213	2845	7
+Purwa Mitar	2663	8125	1451	11
+Purwa Amlian	2662	7982	2382	11
+Purwa Modai	2601	8175	1857	10
+Purwa Modh Rai	2673	8243	2612	7
+Purwa Moga	2641	8175	1486	6
+Purwa Mohan	2786	8114	2946	16
+Purwa Mohan	2667	8134	5	17
+Purwa Mohan	2648	8195	1486	19
+Purwa Mohan	2634	8194	1486	15
+Purwa Mohan	2674	8200	2845	15
+Purwa Mohan	2637	8224	423	21
+Purwa Mohan	2661	8272	363	9
+Purwa Mohan	2676	8322	1781	9
+Purwa Mohan Das	2792	8112	2946	10
+Purwa Mohan Dube	2629	8091	1602	16
+Purwa Mohan Lal	2616	8093	3057	14
+Purwa Mohan Lal	2695	8108	1344	12
+Purwa Mohan Lal	2724	8219	3625	21
+Purwa Mohanlal	2649	8197	3336	20
+Purwa Mohardal	2646	8194	1486	17
+Purwa Mohar Singh	2693	8207	1345	11
+Purwa Mohkam	2688	7985	2514	19
+Purwa Mohkam	2630	8117	957	10
+Purwa Mohkam	2626	8222	423	15
+Purwa Mohsinullah Khan	2606	8279	1061	9
+Purwa Mokhem	2675	7951	3355	6
+Purwa Molai	2674	8204	2845	11
+Purwa Mola Ram	2712	8200	2708	5
+Purwa Moti	2619	8097	3057	16
+Purwa Moti	2673	8144	5	16
+Purwa Moti	2634	8197	423	14
+Purwa Moti	2606	8183	3782	7
+Purwa Moti	2652	8221	3336	11
+Purwa Moti	2650	8223	3336	14
+Purwa Moti	2653	8223	3336	12
+Purwa Moti	2605	8201	3782	11
+Purwa Moti	2652	8228	2692	11
+Purwa Moti	2651	8229	2692	11
+Purwa Moti	2666	8296	2126	17
+Purwa Moti	2634	8311	1772	9
+Purwa Moti Ahir	2675	8325	2698	12
+Purwa Moti Kahar	2692	8118	1344	2
+Purwa Moti Lodh	2797	8112	2946	4
+Purwa Moti Misr	2657	8138	1771	24
+Purwa Moti Misr	2699	8208	1345	16
+Purwa Moti Ram	2666	8296	2126	17
+Purwa Moti Ram	2708	8121	2984	6
+Purwa Motiram	2653	8137	1771	19
+Purwa Motiram	2602	8177	1857	12
+Purwa Motiram	2670	8200	2845	17
+Purwa Moti Singh	2610	8081	3435	15
+Purwa Moti Singh	2668	8139	5	17
+Purwa Amran	2789	8088	2076	8
+Purwa Amri	2779	8108	1874	20
+Purwa Amri	2700	8200	2708	15
+Purwa Amrit Singh	2657	8137	1771	23
+Purwa Amrit Singh	2664	8141	5	23
+Purwa Amrit Singh	2658	8149	1771	31
+Purwa Muafi	2779	8107	1874	19
+Purwa Mubin Khan	2742	8108	3294	12
+Purwa Muchau	2639	8217	423	18
+Purwa Mughlan	2681	8352	1038	2
+Purwa Mughlania	2661	8225	3336	12
+Purwa Mughlia	2649	8199	3336	18
+Purwa Muhammad Ali	2712	8216	1649	10
+Purwa Muhammad Khan	2630	8149	2472	7
+Purwa Muhammadpur	2749	8123	3294	23
+Purwa Muhammad Husain	2654	8149	1771	27
+Purwa Muhammad Husain	2747	8220	3625	5
+Purwa Muhari	2722	8125	2827	6
+Purwa Muhna	2607	8176	3832	11
+Purwa Mukanda	2799	8088	1870	11
+Purwa Mukhtar	2671	8125	1451	15
+Purwa Mulla	2654	7984	786	8
+Purwa Mulak Singh	2784	8206	3387	20
+Purwa Mulli	2635	8209	423	11
+Purwa Muna	2679	8187	2845	28
+Purwa Munna	2687	7993	3319	14
+Purwa Munna	2674	8147	5	17
+Purwa Munna	2704	8207	1649	15
+Purwa Munda	2684	7975	2514	14
+Purwa Mundadiha	2697	8282	3502	23
+Purwa Mundadiha	2697	8283	3502	23
+Purwa Mundphoran	2777	8133	1404	20
+Purwa Muneshar	2641	8229	2692	20
+Purwa Munjhana	2643	8314	1772	19
+Purwa Munshi	2752	8216	3625	11
+Purwa Munshi	2652	8215	3336	8
+Purwa Munnu	2659	8203	3336	11
+Purwa Munnu	2670	8226	3712	12
+Purwa Munnu	2651	8249	3899	10
+Purwa Mura	2704	8213	1649	10
+Purwa Murad	2651	8229	2692	11
+Purwa Murad	2658	8238	2692	1
+Purwa Murai	2799	8085	1870	8
+Purwa Muraili	2653	8208	3336	9
+Purwa Murain	2609	8179	3832	8
+Purwa Murao	2800	8102	3831	3
+Purwa Murao	2796	8105	2946	6
+Purwa Murao	2789	8105	2946	12
+Purwa Murao	2788	8107	2946	14
+Purwa Murao	2788	8111	2946	13
+Purwa Murao	2790	8109	2946	11
+Purwa Murao	2686	8183	305	28
+Purwa Murao	2705	8215	1649	8
+Purwa Murao	2696	8202	1345	16
+Purwa Murao	2690	8203	1345	12
+Purwa Murao	2677	8215	2845	1
+Purwa Murao	2697	8209	1345	13
+Purwa Murao	2657	8220	3336	7
+Purwa Murao	2642	8241	3899	13
+Purwa Murao	2678	8254	2612	7
+Purwa Murao	2684	8258	2612	13
+Purwa Murao	2635	8316	1772	11
+Purwa Murao	2634	8318	1772	11
+Purwa Murao	2626	8321	3329	8
+Purwa Murao	2633	8323	2713	12
+Purwa Muraon	2726	8150	2421	12
+Purwa Muraon	2708	8205	2708	11
+Purwa Muraon	2780	8098	1874	13
+Purwa Murar	2601	8176	1857	11
+Purwa Murar	2634	8227	423	21
+Purwa Muras	2795	8096	3831	12
+Purwa Murat	2711	8213	1649	12
+Purwa Murat Singh	2719	8224	1649	16
+Purwa Murau	2647	8215	3336	14
+Purwa Murau	2650	8222	3336	14
+Purwa Murauli	2639	8221	423	20
+Purwa Murawan	2626	8178	3832	12
+Purwa Murawan	2701	8205	2708	17
+Purwa Murli	2662	7965	2382	11
+Purwa Murli	2693	8105	1344	15
+Purwa Murong	2678	7879	2413	16
+Purwa Musa	2716	8219	1649	13
+Purwa Musa	2669	8224	3712	12
+Purwa Musaha	2686	8259	2612	14
+Purwa Musai	2601	8206	3481	12
+Purwa Musalman	2616	8210	423	11
+Purwa Musalman	2624	8213	423	6
+Purwa Musalman	2624	8216	423	9
+Purwa Musalman	2653	8326	3585	9
+Purwa Muse	2688	8300	2126	14
+Purwa Muselman	2613	8212	423	14
+Purwa Mustafa Bakhsh	2721	8222	1649	18
+Purwa Mutsaddi	2727	8216	3625	18
+Purwa Nadhai	2647	8227	2692	16
+Purwa Nadhi	2620	8239	2340	3
+Purwa Nadi	2685	7979	2514	15
+Purwa Nadi	2604	8193	3782	3
+Purwa Nadipar	2765	8101	1874	12
+Purwa Nadipar	2765	8110	3294	20
+Purwa Nadir	2635	8316	1772	11
+Purwa Naga	2706	8201	2708	10
+Purwa Naga	2629	8220	423	13
+Purwa Nagesar	2632	8187	1486	10
+Purwa Nagesar	2698	8206	1345	15
+Purwa Nagesar	2695	8204	1345	14
+Purwa Nagesar	2658	8202	3336	11
+Purwa Nagesar	2662	8216	3336	3
+Purwa Nagesar	2662	8216	3336	4
+Purwa Nagesar	2675	8221	3712	6
+Purwa Nagesar	2638	8211	423	14
+Purwa Nagesar	2650	8227	2692	13
+Purwa Nagesarbakhsh	2638	8178	1486	1
+Purwa Nagesarbakhsh	2647	8197	1486	20
+Purwa Nagesar Lal	2683	8348	1038	4
+Purwa Nagnath	2697	8202	1345	17
+Purwa Nagu	2697	8323	1585	12
+Purwa Nahli	2656	7977	2382	4
+Purwa Nahnu	2693	8122	1344	2
+Purwa Nahoil	2647	8226	2692	17
+Purwa Nai	2676	8253	2612	7
+Purwa Nain	2656	8128	1451	15
+Purwa Nainan	2643	8194	1486	16
+Purwa Nainanand	2651	8216	3336	10
+Purwa Nainu	2695	7959	2514	9
+Purwa Naipal	2672	8208	2845	9
+Purwa Naipal	2651	8222	3336	13
+Purwa Naipal	2664	8236	2692	8
+Purwa Naipal	2668	8346	2698	13
+Purwa Naipal Singh	2671	8207	2845	11
+Purwa Naiya	2698	8208	1345	14
+Purwa Nazir	2778	8114	1874	24
+Purwa Nazir Ali	2728	8122	1759	11
+Purwa Nazir Ali	2665	8146	5	24
+Purwa Nazir Husain	2642	8188	1486	9
+Purwa Nakhai	2655	8325	3585	9
+Purwa Nakchai	2633	8200	423	11
+Purwa Nakchhed	2640	8178	1486	3
+Purwa Nakchhed	2708	8211	1649	13
+Purwa Nakchhed	2672	8213	2845	6
+Purwa Nakchhed	2645	8207	3336	17
+Purwa Nakchhed	2648	8221	3336	15
+Purwa Nakchhed	2624	8204	423	4
+Purwa Nakchhedwa	2610	8200	3782	11
+Purwa Nakchhet	2659	8216	3336	3
+Purwa Nakchhet	2660	8219	3336	6
+Purwa Nakthari	2699	8282	3584	24
+Purwa Naku	2651	8216	3336	10
+Purwa Nannan	2654	8218	3336	8
+Purwa Anand	2633	8199	423	11
+Purwa Anand	2724	8206	2708	16
+Purwa Anand	2669	8206	3336	12
+Purwa Anand	2646	8215	3336	15
+Purwa Nanda	2698	8118	2984	6
+Purwa Nanda	2632	8187	1486	10
+Purwa Nanda	2682	8187	1345	27
+Purwa Nanda	2657	8210	3336	5
+Purwa Nanda	2660	8226	3336	12
+Purwa Nanda	2681	8255	2612	9
+Purwa Nanda	2627	8332	2713	9
+Purwa Nanda	2786	8079	2076	5
+Purwa Nanda	2725	8132	2827	14
+Purwa Nanda	2718	8145	2421	9
+Purwa Nandan	2648	8200	3336	18
+Purwa Nanda Pande	2657	8139	1771	24
+Purwa Nandapur Khurd	2634	8259	3899	11
+Purwa Nandhar Hasan	2692	8108	1344	12
+Purwa Nande	2697	7963	2514	5
+Purwa Anandi	2694	7998	3319	13
+Purwa Anandi	2667	8206	3336	11
+Purwa Anandi	2664	8206	3336	9
+Purwa Nandi	2645	8192	1486	14
+Purwa Nandial	2647	8196	1486	19
+Purwa Nandku	2607	8193	3782	3
+Purwa Nand Lal	2744	8118	1759	18
+Purwa Nand Lal	2721	8202	2708	11
+Purwa Nandlal	2639	8189	1486	10
+Purwa Nandlal	2665	8203	3336	12
+Purwa Nandlal	2652	8217	3336	9
+Purwa Nandlal	2654	8220	3336	10
+Purwa Nandlal	2646	8226	2692	17
+Purwa Nand Parshad	2671	8274	3502	9
+Purwa Anand Pasi	2777	8214	3387	22
+Purwa Nandram	2662	8228	2692	11
+Purwa Nandram	2663	8235	2692	7
+Purwa Anand Singh	2663	8126	1451	12
+Purwa Nandu	2650	8182	1486	13
+Purwa Nandu	2674	8211	2845	5
+Purwa Nandwaran	2670	8143	5	18
+Purwa Nangu	2658	8229	2692	9
+Purwa Nankai Goria	2756	8205	2173	6
+Purwa Nanku	2689	8127	1344	9
+Purwa Nanku	2640	8196	1486	16
+Purwa Nanku	2612	8176	3832	6
+Purwa Nanku Ahir	2681	8186	1345	28
+Purwa Nankudas	2609	8176	3832	9
+Purwa Anant	2672	8207	2845	10
+Purwa Anant	2635	8214	423	13
+Purwa Anant Singh	2758	8134	3663	25
+Purwa Nanu	2641	8220	423	21
+Purwa Nanuh	2791	8098	3831	14
+Purwa Nanun	2779	8081	2076	12
+Purwa Nao	2601	8231	1115	14
+Purwa Nao	2601	8238	2340	17
+Purwa Naoka	2631	8312	1772	6
+Purwa Anar	2659	8243	2692	6
+Purwa Narain Singh	2614	8096	3057	11
+Purwa Naranjan	2654	8227	2692	11
+Purwa Narhar	2714	8140	876	6
+Purwa Naravan Kahar	2740	8205	2098	7
+Purwa Narayan	2656	7984	786	10
+Purwa Narayan	2730	7994	712	2
+Purwa Narayan	2690	7992	3319	15
+Purwa Narayan	2637	8193	1486	13
+Purwa Narayan	2608	8188	3782	4
+Purwa Narayan	2708	8213	1649	10
+Purwa Narayan	2703	8219	1649	4
+Purwa Narayan	2641	8202	423	17
+Purwa Narayan	2630	8203	423	6
+Purwa Narayan	2702	8324	3807	10
+Purwa Narayan	2635	8314	1772	10
+Purwa Narayan Das	2646	7909	178	16
+Purwa Narayandas	2651	8204	3336	13
+Purwa Narayan Dat	2718	8224	1649	14
+Purwa Narayan Dih	2727	8224	3625	18
+Purwa Narayanmau	2702	8008	2782	12
+Purwa Narayanpur	2579	8403	839	19
+Purwa Nare	2650	8223	3336	15
+Purwa Nares	2633	8327	2713	9
+Purwa Nargan	2638	8195	1486	16
+Purwa Nari	2656	8221	3336	9
+Purwa Nar Singh	2641	8210	423	17
+Purwa Narsingh Narayan	2651	8145	1771	23
+Purwa Narhu	2705	8219	1649	4
+Purwa Nasib	2658	8233	2692	5
+Purwa Nat	2638	8214	423	15
+Purwa Nat	2687	8316	1585	13
+Purwa Nat	2665	8324	3585	15
+Purwa Nat	2646	8300	3731	15
+Purwa Nat	2614	8306	1292	10
+Purwa Nath	2652	8226	2692	14
+Purwa Natha	2671	7963	3355	15
+Purwa Natha	2644	8223	3336	20
+Purwa Nathai	2666	8345	2698	15
+Purwa Nathan	2671	8224	3712	11
+Purwa Natbaba	2647	7994	786	5
+Purwa Nathu	2709	8213	1649	10
+Purwa Nathu	2641	8311	1772	17
+Purwa Natthua	2648	8039	2241	5
+Purwa Natthua	2649	8037	2241	3
+Purwa Natwawala	2687	8302	2126	12
+Purwa Nau	2789	8106	2946	13
+Purwa Nau	2668	8134	5	16
+Purwa Nau	2655	8325	3585	10
+Purwa Nau	2635	8313	1772	10
+Purwa Nau	2627	8311	1772	2
+Purwa Nau	2612	8315	3709	7
+Purwa Nauabad	2606	8227	2340	16
+Purwa Naudihwa	2702	8307	1585	7
+Purwa Naugaji	2656	8209	3336	5
+Purwa Naugan	2620	8300	1772	14
+Purwa Nauha	2683	7981	2514	18
+Purwa Nauhar	2635	8198	423	14
+Purwa Nauhar	2606	8234	2340	12
+Purwa Nauhari	2737	8127	1759	17
+Purwa Nauhri	2660	8220	3336	7
+Purwa Nauhri	2611	8209	423	17
+Purwa Nauka	2703	8302	1585	11
+Purwa Nauka	2626	8318	1772	7
+Purwa Naul	2712	7964	377	9
+Purwa Naun	2652	8228	2692	12
+Purwa Naurang Singh	2616	8082	3435	9
+Purwa Naurang Singh	2619	8093	3057	17
+Purwa Naurang Singh	2617	8098	3057	13
+Purwa Naurupaia	2662	8218	3336	5
+Purwa Nautang Singh	2658	8146	1771	29
+Purwa Nawa	2621	8095	3057	19
+Purwa Nawa	2651	8224	3336	14
+Purwa Nawa	2631	8213	423	8
+Purwa Nawa	2631	8215	423	9
+Purwa Nawa	2681	8336	2698	5
+Purwa Nawab Ali	2677	8108	2691	3
+Purwa Nawabpur	2776	8119	1874	28
+Purwa Nawabsingh	2651	7987	786	4
+Purwa Nawahi	2639	8178	1486	3
+Purwa Nawaz	2685	8115	661	4
+Purwa Nawaz	2637	8219	423	17
+Purwa Nawazi	2604	8181	3782	10
+Purwa Nawal	2683	7974	2514	14
+Purwa Nawan	2712	8105	2984	14
+Purwa Nawan	2701	8107	2984	10
+Purwa Nawati	2680	8108	2691	4
+Purwa Naya	2628	8221	423	14
+Purwa Naya	2631	8231	2890	17
+Purwa Naya	2795	8090	2076	11
+Purwa Nayan	2675	7997	3319	14
+Purwa Anbarbir	2616	8098	3057	12
+Purwa Ancha	2607	8179	3832	10
+Purwa Anchal	2607	8177	3832	10
+Purwa Anda	2619	8238	2340	3
+Purwa Anderi	2660	8146	5	29
+Purwa Andheri Bagh	2763	8100	1874	13
+Purwa Andhia Jot	2677	8260	3502	12
+Purwa Nedai	2715	8182	3088	12
+Purwa Neman	2661	8205	3336	8
+Purwa Nemar Singh	2657	8207	3336	6
+Purwa Neoli	2675	8205	2845	11
+Purwa Neoli	2653	8214	3336	7
+Purwa Neor	2608	8255	620	14
+Purwa Nepal	2647	8196	1486	19
+Purwa Nepal	2767	8222	224	25
+Purwa Nepal	2612	8303	1292	7
+Purwa Nepal Singh	2704	8206	2708	15
+Purwa Neur	2705	8211	1649	12
+Purwa Newal Singh	2641	8193	1486	14
+Purwa Newal Singh	2605	8230	2340	15
+Purwa Angad Singh	2651	8201	3336	15
+Purwa Anganu	2713	8144	876	6
+Purwa Angar	2721	8106	1759	11
+Purwa Angni	2673	8208	2845	8
+Purwa Angnu	2645	8202	3336	20
+Purwa Angnu	2655	8242	2692	4
+Purwa Angnu	2631	8322	1772	12
+Purwa Angra Ghat	2618	8288	1061	11
+Purwa Nibar	2662	8228	2692	12
+Purwa Nibia	2663	8326	3585	12
+Purwa Nibohia	2682	8308	2126	5
+Purwa Nichal Pande	2692	8205	1345	11
+Purwa Nichu Ahir	2729	8206	2098	12
+Purwa Nidha	2646	8195	1486	17
+Purwa Nidha Bhar	2728	8223	3625	17
+Purwa Nidhan	2673	8145	5	17
+Purwa Nidhan	2785	8202	3387	18
+Purwa Nidhan	2647	8215	3336	14
+Purwa Nidhan Singh	2621	8113	957	10
+Purwa Nidhan Singh	2642	8243	3899	10
+Purwa Nidbi Dube	2624	8113	957	11
+Purwa Nidhi	2649	8184	1486	13
+Purwa Nidh Lal	2733	8207	2098	10
+Purwa Nidni	2643	8197	1486	18
+Purwa Nidhu	2647	8200	3336	19
+Purwa Nigha	2746	8125	1759	22
+Purwa Nihal	2623	8099	3057	19
+Purwa Nihal	2668	8212	3336	10
+Purwa Nihali	2664	8200	3336	14
+Purwa Nihali	2656	8219	3336	7
+Purwa Nihal Singh	2657	8138	1771	24
+Purwa Nihal Singh	2638	8212	423	15
+Purwa Nihori	2654	8207	3336	9
+Purwa Nikari	2689	7972	2514	6
+Purwa Nilkanth	2659	7955	1069	8
+Purwa Nimar	2606	8189	3782	1
+Purwa Niranjan	2704	8208	1649	15
+Purwa Nirhau	2649	8303	3731	19
+Purwa Nirbhay	2712	8317	3807	10
+Purwa Nirghin	2700	8322	1585	11
+Purwa Nirhu	2660	8240	2692	3
+Purwa Nisa	2665	8211	3336	7
+Purwa Nisia	2697	8285	3502	24
+Purwa Nisria	2660	8218	3336	5
+Purwa Niwazi	2645	8245	3899	9
+Purwa Niwati	2677	8215	2845	1
+Purwa Niwati	2672	8202	2845	14
+Purwa Ankaripur	2657	8239	2692	1
+Purwa Anmol	2633	8322	1772	13
+Purwa Nohai	2705	8106	2984	11
+Purwa Nohar	2781	8102	1874	16
+Purwa Nohar	2721	8202	2708	11
+Purwa Nohar	2682	8266	3502	7
+Purwa Nohar	2630	8262	2457	12
+Purwa Nohari	2728	8222	3625	17
+Purwa Nohar Singh	2663	8139	5	23
+Purwa Nohri	2639	8199	423	17
+Purwa Nohri	2604	8183	3782	7
+Purwa Nohri	2664	8211	3336	6
+Purwa Nohri	2657	8219	3336	6
+Purwa Nohri Tiwari	2655	8140	1771	23
+Purwa Nohrl	2675	8221	3712	5
+Purwa Nokha	2625	8312	1772	1
+Purwa Nokhe	2649	8183	1486	13
+Purwa Nokhe Rai	2616	8091	3057	16
+Purwa Nonra	2635	8241	2890	10
+Purwan Purwa	2708	8173	3088	7
+Purwa Nuhri	2635	8190	1486	11
+Purwa Nuniyan	2657	7975	2382	2
+Purwa Anup	2708	8213	1649	10
+Purwa Nur Ali	2662	8149	5	28
+Purwa Nuri	2709	8102	2497	12
+Purwa Nur Khan	2710	8204	2708	10
+Purwa Nurwanti	2659	8230	2692	8
+Purwa Odai	2619	8209	423	8
+Purwa Aohli	2649	8198	3336	19
+Purwa Ojha	2785	8120	2946	20
+Purwa Ojha	2605	8182	3782	8
+Purwa Ojha	2608	8186	3782	5
+Purwa Ojha	2637	8208	423	13
+Purwa Ojha	2659	8245	2692	7
+Purwa Ojha	2631	8230	2890	18
+Purwa Aonradiha	2694	8282	3502	20
+Purwa Ori	2617	8094	3057	14
+Purwa Ori	2711	8214	1649	11
+Purwa Ori	2726	8226	148	17
+Purwa Ori	2674	8200	2845	15
+Purwa Ori	2666	8218	3336	9
+Purwa Ori	2633	8202	423	10
+Purwa Ori	2645	8212	3336	16
+Purwa Ori	2662	8244	2692	8
+Purwa Ori	2650	8243	2692	9
+Purwa Ori	2594	8176	1857	6
+Purwa Ori	2692	8153	305	4
+Purwa Ori Rai	2660	8241	2692	4
+Purwa Ori Ral	2668	8247	2612	12
+Purwa Orthi	2645	8207	3336	17
+Purwa Osra	2710	8121	2827	8
+Purwa Osti	2617	8302	1292	13
+Purwa Oudhbihari	2673	8220	2845	7
+Purwa Oudhi	2655	8217	3336	6
+Purwa Pacha	2690	7995	3319	14
+Purwa Phachai	2675	8148	5	17
+Purwa Pachasa	2739	8104	3294	12
+Purwa Pachghara	2798	8103	3831	4
+Purwa Pachham	2680	8109	2691	3
+Purwa Pachchhim	2618	8259	2890	16
+Purwa Pachchhim	2616	8260	620	15
+Purwa Pachchhim	2617	8263	620	14
+Purwa Pachchhim	2664	8287	3502	22
+Purwa Pachchhim	2666	8295	2126	17
+Purwa Pachchhim	2619	8291	1061	13
+Purwa Pachchhim	2620	8291	1061	14
+Purwa Pachchhim	2629	8303	1772	9
+Purwa Pachchhim	2621	8300	1772	13
+Purwa Pachchhim	2622	8305	1772	8
+Purwa Pachchhim	2603	8311	1292	6
+Purwa Pachchhim	2615	8313	3709	10
+Purwa Pachchhim	2694	8162	305	5
+Purwa Pachhim	2645	8241	3899	12
+Purwa Pachiso	2709	8213	1649	11
+Purwa Pachu	2646	8193	1486	16
+Purwa Padarat	2630	8261	2457	13
+Purwa Padarath	2647	8312	3731	23
+Purwa Padaria	2695	8279	3502	20
+Purwa Padaria	2698	8282	3502	23
+Purwa Pagirathi	2619	8213	423	9
+Purwa Pahalwan	2679	8145	5	13
+Purwa Pahalwan	2676	8145	5	15
+Purwa Pahalwan	2671	8223	3712	10
+Purwa Pahalwan	2672	8223	3712	10
+Purwa Pahari	2671	8211	2845	8
+Purwa Pahlad	2665	8138	5	21
+Purwa Pahlad	2651	8209	3336	10
+Purwa Pahlad	2648	8201	3336	18
+Purwa Pahlad	2657	8234	2692	5
+Purwa Pahlade	2703	8221	1649	4
+Purwa Pahli	2708	8201	2708	8
+Purwa Pahli Singh	2673	8209	2845	8
+Purwa Pahlu	2606	8253	620	15
+Purwa Pahlu	2616	8305	1292	12
+Purwa Pahlu	2626	8338	2713	10
+Purwa Pahlwan	2645	8208	3336	17
+Purwa Pahwari	2519	7968	1925	15
+Purwa Paithana	2694	7988	2248	13
+Purwa Pakhanpur	2639	8119	1771	9
+Purwa Pakhanpur	2639	8118	1771	9
+Purwa Pakaria	2698	7971	2514	6
+Purwa Pakarki	2640	8226	2692	22
+Purwa Pakhia	2703	8122	2984	5
+Purwa Pakria	2656	8223	3336	11
+Purwa Pakrihara	2641	8220	3336	21
+Purwa Pakri Jai	2690	8284	3502	18
+Purwa Pakru	2638	8225	423	22
+Purwa Pal	2661	8219	3336	6
+Purwa Pal	2622	8302	1772	10
+Purwa Palhia	2715	8316	3807	13
+Purwa Pali	2653	8205	3336	11
+Purwa Phali	2700	8213	1649	11
+Purwa Phali	2654	8211	3336	7
+Purwa Palia	2674	8212	2845	5
+Purwa Pal Singh	2657	8148	1771	30
+Purwa Pal Singh	2642	8243	3899	10
+Purwa Paltan	2637	8195	1486	15
+Purwa Paltan	2602	8195	3782	6
+Purwa Paltan	2650	8203	3336	14
+Purwa Paltan	2644	8203	3336	20
+Purwa Paltan	2638	8211	423	14
+Purwa Paltan Khan	2601	8228	1115	13
+Purwa Paltan Singh	2723	8223	1649	19
+Purwa Palti	2644	8207	3336	18
+Purwa Paltu	2709	8216	1649	8
+Purwa Paltu	2661	8213	3336	2
+Purwa Paltu	2626	8206	423	1
+Purwa Paltu	2630	8319	1772	8
+Purwa Paltu Ahir	2686	8183	305	28
+Purwa Paltugir	2652	8222	3336	12
+Purwa Pan	2800	8105	3831	2
+Purwa Pana	2784	8117	2946	20
+Purwa Pana	2666	8201	3336	14
+Purwa Pana	2667	8216	3336	9
+Purwa Panna	2529	8147	688	10
+Purwa Panadas	2776	8137	1404	18
+Purwa Panai	2618	8194	3832	13
+Purwa Panai	2661	8208	3336	6
+Purwa Panaiwan	2677	8144	5	12
+Purwa Panan	2703	8099	2497	11
+Purwa Phanan	2634	8311	1772	9
+Purwa Pancham	2662	7999	786	17
+Purwa Pancham	2650	8144	1771	21
+Purwa Pancham	2653	8130	1771	17
+Purwa Pancham	2648	8192	1486	16
+Purwa Pancham	2647	8196	1486	19
+Purwa Pancham	2607	8194	3782	4
+Purwa Pancham	2670	8205	2845	13
+Purwa Pancham	2646	8207	3336	16
+Purwa Pancham	2642	8224	2692	22
+Purwa Pancham Singh	2616	8098	3057	12
+Purwa Pancham Singh	2655	8139	1771	22
+Purwa Pancham Singh	2657	8148	1771	29
+Purwa Panchi	2613	8087	3435	16
+Purwa Panchpiran	2737	8089	552	11
+Purwa Panchu	2667	8129	1451	16
+Purwa Panchu	2653	8200	3336	15
+Purwa Panchu	2642	8225	2692	21
+Purwa Panchu Ram	2729	8225	148	17
+Purwa Pand	2668	8326	2698	15
+Purwa Pandan	2614	8091	3057	14
+Purwa Pandaria	2656	8132	1451	19
+Purwa Pandatain	2637	8214	423	14
+Purwa Pande	2658	8146	1771	29
+Purwa Pande	2655	8149	1771	28
+Purwa Pande	2640	8187	1486	8
+Purwa Pande	2642	8197	1486	18
+Purwa Pande	2640	8192	1486	12
+Purwa Pande	2687	8187	1345	27
+Purwa Pande	2609	8181	3832	7
+Purwa Pande	2603	8178	3782	13
+Purwa Pande	2601	8180	3782	11
+Purwa Pande	2604	8187	3782	4
+Purwa Pande	2601	8187	3782	7
+Purwa Pande	2603	8192	3782	3
+Purwa Pande	2610	8194	3782	6
+Purwa Pande	2610	8197	3782	8
+Purwa Pande	2610	8196	3782	8
+Purwa Pande	2611	8200	3782	11
+Purwa Pande	2612	8198	3782	11
+Purwa Pande	2612	8194	3782	8
+Purwa Pande	2710	8201	2708	7
+Purwa Pande	2702	8212	1649	11
+Purwa Pande	2712	8220	1649	8
+Purwa Pande	2698	8207	1345	14
+Purwa Pande	2696	8203	1345	15
+Purwa Pande	2690	8202	1345	13
+Purwa Pande	2665	8201	3336	14
+Purwa Pande	2659	8207	3336	6
+Purwa Pande	2661	8207	3336	6
+Purwa Pande	2668	8225	3712	14
+Purwa Pande	2647	8206	3336	16
+Purwa Pande	2641	8211	423	17
+Purwa Pande	2646	8219	3336	16
+Purwa Pande	2648	8218	3336	13
+Purwa Pande	2648	8223	3336	16
+Purwa Pande	2646	8221	3336	17
+Purwa Pande	2614	8215	423	15
+Purwa Pande	2614	8215	423	15
+Purwa Pande	2660	8231	2692	8
+Purwa Pande	2656	8232	2692	6
+Purwa Pande	2652	8227	2692	12
+Purwa Pande	2660	8234	2692	5
+Purwa Pande	2658	8242	2692	4
+Purwa Pande	2655	8240	2692	3
+Purwa Pande	2651	8243	2692	8
+Purwa Pande	2652	8245	2692	9
+Purwa Pande	2641	8230	2692	20
+Purwa Pande	2640	8226	2692	22
+Purwa Pande	2631	8227	2340	18
+Purwa Pande	2649	8241	2692	9
+Purwa Pande	2630	8236	2890	12
+Purwa Pande	2648	8248	3899	8
+Purwa Pande	2640	8245	3899	9
+Purwa Pande	2612	8228	2340	10
+Purwa Pande	2620	8237	2340	4
+Purwa Pande	2613	8236	2340	4
+Purwa Pande	2610	8234	2340	8
+Purwa Pande	2603	8236	2340	16
+Purwa Pande	2636	8298	3731	4
+Purwa Pande	2638	8305	3731	11
+Purwa Pande	2632	8303	3731	8
+Purwa Pande	2628	8308	1772	4
+Purwa Pande	2640	8307	3731	14
+Purwa Pande	2647	8307	3731	19
+Purwa Pande	2632	8310	1772	7
+Purwa Pande	2618	8308	1772	9
+Purwa Pande	2608	8315	3709	3
+Purwa Pande	2609	8318	3709	2
+Purwa Pande	2623	8315	1772	4
+Purwa Pande	2605	8315	3709	4
+Purwa Pande	2615	8320	3329	6
+Purwa Pande	2624	8300	3731	12
+Purwa Pande	2623	8319	3329	5
+Purwa Pande	2624	8312	1772	2
+Purwa Pande	2667	8347	2698	14
+Purwa Pande	2669	8345	2698	12
+Purwa Pande	2656	8327	3585	8
+Purwa Pande	2590	8178	1857	9
+Purwa Pande Kamora	2600	8185	3782	8
+Purwa Pande Tara	2652	8209	3336	10
+Purwa Pandit	2795	8113	2946	6
+Purwa Pandit	2785	8117	2946	18
+Purwa Pandit	2782	8124	2946	25
+Purwa Pandit	2669	8130	5	16
+Purwa Pandit	2669	8127	1451	15
+Purwa Pandit	2654	8131	1771	18
+Purwa Pandit	2656	8134	1771	21
+Purwa Pandit	2651	8141	1771	20
+Purwa Pandit	2657	8136	1451	22
+Purwa Pandit	2664	8146	5	25
+Purwa Pandit	2665	8140	5	21
+Purwa Pandit	2673	8142	5	14
+Purwa Pandit	2658	8148	1771	30
+Purwa Pandit	2640	8130	1771	3
+Purwa Pandit	2604	8183	3782	8
+Purwa Pandit	2601	8182	3782	10
+Purwa Pandit	2604	8187	3782	3
+Purwa Pandit	2603	8186	3782	5
+Purwa Pandit	2602	8187	3782	5
+Purwa Pandit	2601	8185	3782	8
+Purwa Pandit	2608	8199	3782	10
+Purwa Pandit	2622	8200	423	8
+Purwa Pandit	2751	8216	3625	9
+Purwa Pandit	2752	8216	3625	10
+Purwa Pandit	2705	8201	2708	11
+Purwa Pandit	2715	8211	2708	15
+Purwa Pandit	2709	8213	1649	11
+Purwa Pandit	2705	8215	1649	8
+Purwa Pandit	2705	8202	2708	12
+Purwa Pandit	2699	8207	1345	15
+Purwa Pandit	2692	8207	1345	10
+Purwa Pandit	2690	8212	1345	4
+Purwa Pandit	2649	8201	3336	17
+Purwa Pandit	2666	8203	3336	13
+Purwa Pandit	2659	8205	3336	8
+Purwa Pandit	2666	8209	3336	9
+Purwa Pandit	2673	8216	2845	6
+Purwa Pandit	2661	8222	3336	9
+Purwa Pandit	2652	8224	3336	14
+Purwa Pandit	2645	8201	3336	20
+Purwa Pandit	2638	8209	423	14
+Purwa Pandit	2635	8216	423	13
+Purwa Pandit	2643	8211	3336	19
+Purwa Pandit	2644	8218	3336	18
+Purwa Pandit	2648	8215	3336	13
+Purwa Pandit	2645	8207	3336	17
+Purwa Pandit	2618	8212	423	10
+Purwa Pandit	2622	8224	2340	14
+Purwa Pandit	2664	8243	2692	9
+Purwa Pandit	2657	8243	2692	5
+Purwa Pandit	2625	8229	2340	13
+Purwa Pandit	2640	8236	3899	18
+Purwa Pandit	2630	8234	2890	13
+Purwa Pandit	2618	8237	2340	2
+Purwa Pandit	2681	8256	2612	10
+Purwa Pandit	2686	8262	3502	12
+Purwa Pandit	2684	8258	2612	13
+Purwa Pandit	2615	8256	2890	16
+Purwa Pandit	2628	8285	3731	11
+Purwa Pandit	2629	8291	3731	6
+Purwa Pandit	2614	8290	1061	7
+Purwa Pandit	2702	8307	1585	6
+Purwa Pandit	2703	8322	3807	10
+Purwa Pandit	2698	8316	1585	5
+Purwa Pandit	2643	8301	3731	13
+Purwa Pandit	2621	8305	1772	8
+Purwa Pandit	2623	8303	1772	9
+Purwa Pandit	2620	8311	1772	7
+Purwa Pandit	2629	8342	3131	8
+Purwa Pandit	2640	8341	2713	9
+Purwa Pandit	2592	8178	1857	7
+Purwa Pandoi	2649	8218	3336	12
+Purwa Pandri	2664	8202	3336	12
+Purwa Paneka	2646	8216	3336	15
+Purwa Panhi Jot	2680	8263	3502	9
+Purwa Pani	2683	7974	2514	14
+Purwa Panni	2693	8108	1344	12
+Purwa Panjab	2664	8236	2692	8
+Purwa Panran	2613	8090	3057	15
+Purwa Panshad	2641	8224	2692	22
+Purwa Panwar	2693	8181	305	24
+Purwa Parag	2792	8110	2946	9
+Purwa Parag	2654	8230	2692	9
+Purwa Parag	2638	8225	423	23
+Purwa Parag	2644	8300	3731	13
+Purwa Parag	2629	8315	1772	4
+Purwa Parag	2632	8321	1772	11
+Purwa Paragausethi	2723	8153	2421	7
+Purwa Parag Dat Mafi	2728	8204	2098	12
+Purwa Paragdin	2661	8226	3336	13
+Purwa Paragi Sao	2754	8127	3294	28
+Purwa Paraho	2631	8334	2713	4
+Purwa Parain	2606	8182	3782	9
+Purwa Parain	2618	8216	423	12
+Purwa Paras Ram	2696	8112	1344	8
+Purwa Parhati	2641	8341	2713	9
+Purwa Paraun	2783	8107	2946	19
+Purwa Paraura	2610	8130	4205	12
+Purwa Parauti	2635	8190	1486	11
+Purwa Parauti	2663	8219	3336	7
+Purwa Parbhu	2704	8221	1649	2
+Purwa Parbhu	2626	8343	3131	8
+Purwa Parbhu Ahir	2726	8150	2421	12
+Purwa Pardaman	2693	7982	2514	15
+Purwa Pharenda	2763	8162	3663	6
+Purwa Pharenda	2678	8256	2612	10
+Purwa Pargaz	2695	8283	3502	21
+Purwa Pargas	2645	8176	1486	9
+Purwa Pargas	2704	8217	1649	6
+Purwa Pargas	2657	8249	2692	11
+Purwa Pargas Singh	2717	8162	2421	8
+Purwa Paria	2711	8116	2984	8
+Purwa Pariharan	2652	7982	786	9
+Purwa Phar Khan	2721	8164	3088	11
+Purwa Parma	2696	8201	1345	17
+Purwa Parma	2672	8214	2845	6
+Purwa Parma Dube	2662	8140	5	25
+Purwa Parmahand	2645	8216	3336	17
+Purwa Parmal	2696	8201	1345	17
+Purwa Parman	2652	8211	3336	9
+Purwa Parmanpur	2704	8201	2708	11
+Purwa Parmatmadin	2717	8202	2708	8
+Purwa Parmeshar	2649	8198	3336	19
+Purwa Parmeshar	2629	8315	1772	4
+Purwa Parmeshardin	2617	8194	3782	13
+Purwa Parmeshar Singh	2630	8313	1772	5
+Purwa Parmeshri Das	2703	8205	2708	15
+Purwa Parmodh	2652	8214	3336	8
+Purwa Parmohad	2651	8209	3336	10
+Purwa Parmu Singh	2660	8211	3336	2
+Purwa Parotan	2642	8234	2692	17
+Purwa Paroti	2667	8200	3336	16
+Purwa Paroti	2653	8220	3336	10
+Purwa Paroti	2647	8226	2692	16
+Purwa Parotilal	2641	8190	1486	11
+Purwa Parsad	2641	8216	423	19
+Purwa Parshad	2657	7963	2382	10
+Purwa Parshad	2661	8147	5	29
+Purwa Parshad	2605	8175	3832	13
+Purwa Parshad	2623	8190	3832	12
+Purwa Parshad	2662	8210	3336	4
+Purwa Parshad	2641	8205	423	17
+Purwa Parshad	2635	8310	1772	10
+Purwa Parshad	2708	8121	2984	6
+Purwa Parshad Ahir	2631	8117	957	10
+Purwa Parshad Chamar	2735	8150	2421	21
+Purwa Parsadi	2646	8226	2692	18
+Purwa Parshadi	2722	8213	2708	20
+Purwa Parshadi	2656	8212	3336	4
+Purwa Parshadi	2652	8219	3336	10
+Purwa Parshadi	2710	8105	2984	13
+Purwa Parshadi	2625	8174	3832	12
+Purwa Parshad Singh	2657	8135	1451	22
+Purwa Parsan	2648	8191	1486	16
+Purwa Parsan	2654	8210	3336	7
+Purwa Parsan	2652	8221	3336	11
+Purwa Parsan	2647	8219	3336	15
+Purwa Parsan	2662	8232	2692	8
+Purwa Parsan	2655	8229	2692	9
+Purwa Parsan	2655	8229	2692	9
+Purwa Parsan	2665	8235	2692	10
+Purwa Parsan	2659	8247	2692	10
+Purwa Parshan	2640	8179	1486	3
+Purwa Parsani Shukal	2623	8113	957	10
+Purwa Parsanlal	2653	8210	3336	8
+Purwa Phar Singh	2605	8181	3782	10
+Purwa Parspur	2712	8138	876	4
+Purwa Parsu	2799	8111	2946	2
+Purwa Partab	2647	8305	3731	19
+Purwa Partab Singh	2647	8177	1486	10
+Purwa Partab Singh	2622	8112	957	11
+Purwa Partab Singh	2717	8208	2708	13
+Purwa Partadi	2646	8194	1486	16
+Purwa Partapi	2632	8234	2890	14
+Purwa Parwan	2703	8122	2984	5
+Purwa Parwani	2639	8249	3899	6
+Purwa Parwant	2671	8145	5	18
+Purwa Parwati Lal	2722	8224	1649	19
+Purwa Parwez Khan	2663	8208	3336	6
+Purwa Pasi	2794	8105	2946	8
+Purwa Pasi	2775	8120	2946	29
+Purwa Pasi	2674	8134	5	11
+Purwa Pasi	2663	8135	1451	21
+Purwa Pasi	2652	8143	1771	22
+Purwa Pasi	2642	8187	1486	8
+Purwa Pasi	2707	8214	1649	9
+Purwa Pasi	2705	8214	1649	8
+Purwa Pasi	2698	8206	1345	15
+Purwa Pasi	2698	8208	1345	14
+Purwa Pasi	2651	8204	3336	14
+Purwa Pasi	2668	8209	3336	10
+Purwa Pasi	2668	8211	3336	10
+Purwa Pasi	2671	8219	2845	8
+Purwa Pasi	2640	8205	423	16
+Purwa Pasi	2601	8251	620	18
+Purwa Pasi	2709	8301	3584	13
+Purwa Pasi	2704	8308	1585	7
+Purwa Pasi	2611	8308	1292	6
+Purwa Pasi	2617	8307	1772	11
+Purwa Pasi	2615	8314	3329	10
+Purwa Pasi	2616	8319	3329	5
+Purwa Pasi	2615	8321	3329	6
+Purwa Pasi	2657	8325	3585	10
+Purwa Pasi	2626	8327	3329	8
+Purwa Pasi	2627	8333	2713	9
+Purwa Pasi	2724	8007	3320	8
+Purwa Pasian	2789	8107	2946	13
+Purwa Pasian	2751	8214	3625	10
+Purwa Pasian	2706	8325	3807	6
+Purwa Pasian	2708	8121	2984	6
+Purwa Passian	2797	8098	3831	8
+Purwa Passian	2770	8089	1874	1
+Purwa Passian	2769	8091	1874	2
+Purwa Pasion	2745	8070	2132	10
+Purwa Pasion	2743	8013	2610	4
+Purwa Pata	2609	8189	3782	4
+Purwa Patai	2641	8208	423	17
+Purwa Patai	2625	8160	2472	5
+Purwa Patak	2649	8189	1486	16
+Purwa Patak	2647	8184	1486	11
+Purwa Patak	2607	8179	3832	9
+Purwa Patak	2606	8178	3832	12
+Purwa Patak	2605	8191	3782	1
+Purwa Patak	2609	8199	3782	9
+Purwa Patak	2655	8203	3336	11
+Purwa Patak	2651	8210	3336	10
+Purwa Patak	2650	8213	3336	10
+Purwa Patak	2652	8213	3336	9
+Purwa Patak	2662	8211	3336	3
+Purwa Patak	2663	8209	3336	6
+Purwa Patak	2667	8213	3336	8
+Purwa Patak	2671	8220	2845	8
+Purwa Patak	2649	8207	3336	14
+Purwa Patak	2646	8201	3336	19
+Purwa Patak	2643	8216	3336	19
+Purwa Patak	2644	8212	3336	17
+Purwa Patak	2648	8219	3336	14
+Purwa Patak	2643	8223	3336	20
+Purwa Patak	2643	8220	3336	19
+Purwa Patak	2616	8207	423	11
+Purwa Patak	2681	8259	3502	12
+Purwa Patak	2622	8317	3329	6
+Purwa Pathak	2653	8227	2692	12
+Purwa Pathak	2615	8294	1061	10
+Purwa Pathak	2603	8295	685	4
+Purwa Pathak	2694	8324	1585	13
+Purwa Pathak	2677	8346	1038	9
+Purwa Pathak	2780	8141	1404	11
+Purwa Pathak	2625	8174	3832	12
+Purwa Patan	2723	8216	1649	21
+Purwa Patan	2671	8213	2845	8
+Purwa Pathan	2797	8109	2946	3
+Purwa Pathan	2661	8146	5	28
+Purwa Pathan	2611	8181	3832	5
+Purwa Pathan	2607	8254	620	14
+Purwa Pattan	2666	7988	2382	18
+Purwa Patan Ahir	2686	8184	305	29
+Purwa Pathanan	2773	8119	1874	28
+Purwa Pathanan	2719	8108	1759	12
+Purwa Patandin	2608	8191	3782	3
+Purwa Patharkut	2654	8209	3336	8
+Purwa Patau	2607	8185	3782	5
+Purwa Pater	2686	8315	1781	12
+Purwa Patti	2695	7973	2514	6
+Purwa Patti	2675	7950	3355	5
+Purwa Patti	2698	7979	2514	13
+Purwa Patti	2692	7981	2514	13
+Purwa Patian	2604	8199	3782	9
+Purwa Patihan	2587	8205	3481	8
+Purwa Patka	2617	8176	3832	4
+Purwa Pathkhan	2668	8149	5	23
+Purwa Patkan	2791	8120	2946	15
+Purwa Patkhan	2663	8126	1451	11
+Purwa Patkhan	2654	8132	1771	18
+Purwa Patkauli	2667	8201	3336	15
+Purwa Patkhauli	2620	8299	1772	15
+Purwa Paturia	2601	8190	3782	5
+Purwa Paturja	2645	8198	1486	20
+Purwa Payag	2632	8243	2890	6
+Purwa Pemdhar	2671	8251	2612	11
+Purwa Pendrahia	2681	8263	3502	9
+Purwa Peni	2714	8098	2497	11
+Purwa Pherai	2632	8225	423	19
+Purwa Perara	2676	8264	3502	8
+Purwa Perara	2686	8342	1038	11
+Purwa Pheru	2601	8300	1292	8
+Purwa Piare	2682	7960	3355	9
+Purwa Piare	2703	8221	1649	3
+Purwa Piasi	2673	8203	2845	13
+Purwa Pichera	2657	8237	2692	1
+Purwa Pikha	2672	7998	3319	16
+Purwa Pinda	2663	8203	3336	11
+Purwa Piparia	2788	8122	2946	18
+Purwa Piparia	2686	8257	2612	13
+Purwa Piprahi	2672	8146	5	18
+Purwa Pipri	2759	8100	3294	10
+Purwa Pipri	2666	8202	3336	13
+Purwa Pipria	2794	8111	2946	6
+Purwa Pipria	2678	8255	2612	8
+Purwa Piprigaon	2715	8182	3088	12
+Purwa Phirai	2670	8207	2845	11
+Purwa Phirai	2641	8242	3899	11
+Purwa Pirai	2643	8189	1486	11
+Purwa Pirbakhsh	2644	8187	1486	10
+Purwa Pirshah	2622	8225	2340	13
+Purwa Pirthi	2606	8180	3782	10
+Purwa Pirthi	2634	8241	2890	9
+Purwa Pirthi	2714	8137	876	7
+Purwa Pirthi Singh	2745	8178	2525	20
+Purwa Pirthi Singh	2781	8211	3387	21
+Purwa Pirthi Singh	2720	8219	1649	17
+Purwa Pita	2608	8182	3832	8
+Purwa Pitam	2651	7999	786	9
+Purwa Pitam	2784	8103	2946	18
+Purwa Pitambar	2523	8316	1523	7
+Purwa Pithan	2641	8115	3699	8
+Purwa Pitana	2740	8124	1759	18
+Purwa Pitaram	2677	7946	3355	6
+Purwa Piurthipal Singh	2622	8093	3435	17
+Purwa Podai	2607	8194	3782	5
+Purwa Pokai	2677	8149	5	17
+Purwa Pokharia	2687	8258	2612	14
+Purwa Posala	2644	8234	2692	15
+Purwa Pothai	2646	8205	3336	17
+Purwa Potidar	2713	8166	3088	4
+Purwa Potni	2639	8227	2692	23
+Purwa Prabhu	2670	8201	2845	16
+Purwa Prabhu Khatak	2747	8209	2173	7
+Purwa Prag	2659	8202	3336	11
+Purwa Prag	2656	8204	3336	10
+Purwa Prag	2654	8205	3336	10
+Purwa Prag	2656	8213	3336	4
+Purwa Prag	2659	8216	3336	3
+Purwa Prag	2657	8219	3336	6
+Purwa Prag	2654	8223	3336	12
+Purwa Prag	2649	8222	3336	15
+Purwa Prag	2643	8215	3336	19
+Purwa Prag Padhan	2726	8150	2421	11
+Purwa Prashad	2684	7991	3319	15
+Purwa Prem	2656	7904	178	11
+Purwa Prem Das	2718	8216	1649	16
+Purwa Pujari	2704	8216	1649	7
+Purwa Pukhra	2779	8085	1874	10
+Purwa Phula	2667	8202	3336	14
+Purwa Phulanga Singh	2688	8223	1345	9
+Purwa Phulwari	2765	8223	224	22
+Purwa Phulwari	2619	8306	1772	10
+Purwa Phulwaria	2652	8214	3336	8
+Purwa Punai	2787	8124	2946	20
+Purwa Puna Pokhar	2603	8292	685	1
+Purwa Phunda	2670	8148	5	21
+Purwa Punwa	2724	8107	1759	8
+Purwa Purab	2607	8311	1292	5
+Purwa Purab	2605	8317	3709	3
+Purwa Purab	2693	8162	305	6
+Purwa Purab	2703	8005	1800	13
+Purwa Purai	2667	8146	5	22
+Purwa Purai	2635	8222	423	18
+Purwa Puraina	2695	8277	3502	19
+Purwa Puraina	2692	8277	3502	16
+Purwa Purain urf Yakubpur	2668	8200	3336	16
+Purwa Puraipran	2633	8216	423	12
+Purwa Pura Janglidin	2720	8144	2421	11
+Purwa Puran	2680	8144	5	12
+Purwa Puran	2659	8201	3336	13
+Purwa Puran Singh	2632	8105	3699	18
+Purwa Purbai	2692	8215	1345	7
+Purwa Purdil	2658	8224	3336	11
+Purwa Purdil Khan	2675	8171	305	26
+Purwa Puri	2679	7980	2514	20
+Purwa Phusa	2663	8202	3336	12
+Purwa Phuslauna	2683	8107	2691	8
+Purwa Puwari	2631	8316	1772	8
+Purwar	2639	8211	423	15
+Purwa Rachha Rath	2714	8212	1649	14
+Purwa Radhe	2646	8199	3336	21
+Purwa Radhe	2692	8203	1345	13
+Purwa Radhe	2629	8314	1772	4
+Purwa Raghoram	2661	8212	3336	1
+Purwa Raghu	2663	8143	5	24
+Purwa Raghu	2668	8206	3336	12
+Purwa Raghu	2673	8214	2845	5
+Purwa Raghu	2624	8317	1772	5
+Purwa Raghubai	2715	8206	2708	11
+Purwa Raghuban Singh	2608	8133	4205	11
+Purwa Raghuban Singh	2608	8134	4205	10
+Purwa Raghubar	2645	8179	1486	8
+Purwa Raghubar	2648	8191	1486	16
+Purwa Raghubar	2638	8198	423	17
+Purwa Raghubar	2708	8204	2708	10
+Purwa Raghubar	2667	8207	3336	11
+Purwa Raghubar	2654	8216	3336	7
+Purwa Raghubar	2660	8215	3336	2
+Purwa Raghubar	2651	8218	3336	10
+Purwa Raghubar	2642	8208	423	18
+Purwa Raghubar	2642	8224	2692	22
+Purwa Raghubar	2647	8237	2692	12
+Purwa Raghubar	2647	8234	2692	12
+Purwa Raghubar	2642	8311	1772	17
+Purwa Raghubar	2631	8317	1772	8
+Purwa Raghubar	2623	8304	1772	9
+Purwa Raghubar	2767	8128	1404	30
+Purwa Raghubar Das	2631	8250	2890	5
+Purwa Raghubardayal	2662	8215	3336	3
+Purwa Raghubar Singh	2656	8149	1771	29
+Purwa Raghubir	2789	8100	2946	15
+Purwa Raghubir	2611	8192	3782	7
+Purwa Raghubir	2674	8212	2845	4
+Purwa Raghubir	2627	8316	1772	4
+Purwa Raghubir	2631	8324	2713	12
+Purwa Raghubir	2634	8324	2713	11
+Purwa Raghubir Singh	2656	8148	1771	29
+Purwa Raghunath	2628	8097	1602	18
+Purwa Raghunath	2701	8195	2708	13
+Purwa Raghunath	2647	8126	1771	10
+Purwa Raghunath	2652	8209	3336	9
+Purwa Raghunath	2651	8215	3336	10
+Purwa Raghunath	2653	8210	3336	7
+Purwa Raghunath	2659	8215	3336	2
+Purwa Raghunath	2663	8215	3336	4
+Purwa Raghunath	2662	8215	3336	4
+Purwa Raghunath	2674	8210	2845	6
+Purwa Raghunath	2641	8220	423	21
+Purwa Raghunath	2654	8230	2692	9
+Purwa Raghunath	2631	8316	1772	7
+Purwa Raghunath	2632	8316	1772	8
+Purwa Raghunath	2631	8316	1772	7
+Purwa Raghunath Barai	2710	8212	1649	12
+Purwa Raghunath Chai	2681	8263	3502	9
+Purwa Raghunath Singh	2615	8085	3435	12
+Purwa Raghunath Singh	2791	8116	2946	12
+Purwa Ragghu Singh	2710	8221	1649	6
+Purwa Rahat	2642	7956	3722	7
+Purwa Rahidhan Singh	2686	8187	1345	27
+Purwa Rahim Ali	2704	8106	2984	11
+Purwa Rahim Bakhsh	2711	8212	1649	13
+Purwa Rahli	2693	8205	1345	12
+Purwa Rahli	2652	8217	3336	9
+Purwa Rahli	2644	8207	3336	18
+Purwa Rahman	2651	7996	786	7
+Purwa Rahmatpur	2653	8143	1771	23
+Purwa Rahsa	2649	8220	3336	14
+Purwa Rahu	2667	8125	1451	12
+Purwa Rai	2694	7966	2514	1
+Purwa Raibhanwa	2746	8205	2173	5
+Purwa Raikwan	2711	8221	1649	7
+Purwa Raikwaran	2731	8206	2098	10
+Purwa Raipur	2771	8137	1404	21
+Purwa Raisingh	2672	7949	3355	9
+Purwa Raja	2697	7989	2248	10
+Purwa Raja	2617	8088	3435	14
+Purwa Raja	2693	8129	1344	10
+Purwa Raja	2651	8133	1771	15
+Purwa Raja	2654	8129	1451	17
+Purwa Raja	2629	8114	957	11
+Purwa Raja	2639	8139	1771	12
+Purwa Raja	2638	8139	1771	12
+Purwa Raja	2777	8214	3387	22
+Purwa Raja	2691	8205	1345	11
+Purwa Raja	2665	8212	3336	6
+Purwa Raja	2670	8208	2845	11
+Purwa Raja	2679	8258	2612	11
+Purwa Raja	2705	8121	2984	5
+Purwa Razza	2680	7971	2514	16
+Purwa Raja Bodh	2674	8215	2845	4
+Purwa Raza Khar	2676	8169	305	25
+Purwa Rajapatti	2647	8211	3336	14
+Purwa Rajapur	2795	8121	2946	13
+Purwa Rajapur	2660	8146	5	28
+Purwa Rajaram	2695	8202	1345	16
+Purwa Rajaram	2650	8203	3336	14
+Purwa Rajaram	2661	8216	3336	3
+Purwa Rajaram	2669	8214	2845	9
+Purwa Raja Sahib	2740	8119	1759	14
+Purwa Raja Sahib	2654	8129	1451	17
+Purwa Raja Sahib	2651	8128	1771	15
+Purwa Raja Sahib	2631	8141	2472	15
+Purwa Raja Sahib	2630	8147	2472	8
+Purwa Rajatam	2723	8215	1649	21
+Purwa Rajauli	2680	8263	3502	8
+Purwa Razawand Singh	2656	8147	1771	28
+Purwa Rajbhaddar	2628	8232	2340	13
+Purwa Rajbali	2632	8324	2713	12
+Purwa Raji	2776	8118	2946	28
+Purwa Razi	2779	8114	2946	24
+Purwa Rajkadas	2651	8204	3336	13
+Purwa Rajkumar	2614	8260	620	13
+Purwa Raj Kunwar	2606	8238	2340	12
+Purwa Raj Kunwar	2606	8248	2340	17
+Purwa Rajnagar	2790	8092	2076	12
+Purwa Rajnagar	2789	8098	3831	16
+Purwa Rajpal	2612	8177	3832	6
+Purwa Rajpal	2604	8233	2340	15
+Purwa Rajpur	2656	7914	1867	10
+Purwa Rajput	2612	8323	1534	7
+Purwa Raju	2629	8318	1772	7
+Purwa Rakhai	2655	8212	3336	5
+Purwa Rakhauna	2670	8325	1781	14
+Purwa Rama	2628	8147	2472	8
+Purwa Rama	2606	8324	3709	5
+Purwa Rammadhan	2642	8188	1486	9
+Purwa Ram Adhin	2708	8189	2708	9
+Purwa Ram Adhin	2645	8174	1486	9
+Purwa Ramadhin	2649	8183	1486	13
+Purwa Ramadhin	2647	8196	1486	19
+Purwa Ramadhin	2612	8179	3832	5
+Purwa Ramadhin	2646	8202	3336	19
+Purwa Ramadhin	2641	8215	423	19
+Purwa Ramadhin	2649	8212	3336	12
+Purwa Ramadhin	2643	8223	3336	20
+Purwa Ram Adhin Lalshah Purwa	2622	8221	423	14
+Purwa Ramai	2607	8195	3782	5
+Purwa Ramai	2668	8205	3336	12
+Purwa Ramanand	2792	8026	1106	23
+Purwa Ramashar	2648	8217	3336	13
+Purwa Ram Asre	2684	8102	1816	9
+Purwa Ramasre	2670	8222	2845	11
+Purwa Ram Autar	2619	8200	423	10
+Purwa Ram Autar	2633	8259	3899	12
+Purwa Ramautar	2638	8179	1486	1
+Purwa Ramautar	2688	8214	1345	2
+Purwa Ramautar	2669	8205	3336	13
+Purwa Ramautar	2652	8215	3336	8
+Purwa Ramautar	2670	8219	2845	9
+Purwa Ramautar	2660	8218	3336	4
+Purwa Ramautar	2652	8221	3336	11
+Purwa Ramautar	2653	8225	3336	13
+Purwa Ramautar	2642	8205	423	18
+Purwa Ramautar	2638	8209	423	14
+Purwa Rambhadar	2636	8200	423	14
+Purwa Rambhadri	2640	8194	1486	15
+Purwa Rambhagat	2723	8213	2708	21
+Purwa Ram Bhajan	2770	8136	1404	23
+Purwa Rambhajan	2657	8241	2692	3
+Purwa Rambhajan	2630	8319	1772	8
+Purwa Ram Bakhsh	2758	8182	2525	16
+Purwa Ram Bakhsh	2676	8145	5	14
+Purwa Ram Bakhsh	2657	8135	1451	22
+Purwa Ram Bakhsh	2656	8149	1771	29
+Purwa Ram Bakhsh	2755	8135	3663	24
+Purwa Ram Baksh	2724	8140	2421	17
+Purwa Rambakhsh	2700	7997	2248	8
+Purwa Rambakhsh	2645	8180	1486	8
+Purwa Rambakhsh	2647	8190	1486	15
+Purwa Rambakhsh	2644	8195	1486	17
+Purwa Rambakhsh	2606	8193	3782	2
+Purwa Rambakhsh	2656	8209	3336	6
+Purwa Rambakhsh	2654	8213	3336	6
+Purwa Rambal	2656	8215	3336	4
+Purwa Ramball	2649	8304	3731	20
+Purwa Ram Bali	2768	8224	224	24
+Purwa Rambharos	2643	8228	2692	18
+Purwa Rambati Singh	2646	8235	2692	13
+Purwa Ram Bilas	2745	8058	1562	5
+Purwa Ramchar	2655	8200	3336	13
+Purwa Ram Charan	2693	8116	1344	4
+Purwa Ram Charan	2705	8174	3088	10
+Purwa Ram Charan	2734	8204	2098	6
+Purwa Ram Charan	2705	8214	1649	9
+Purwa Ram Charan	2652	8228	2692	11
+Purwa Ram Charan	2665	8282	3502	18
+Purwa Ram Charan	2612	8292	1061	6
+Purwa Ramcharan	2607	8177	3832	10
+Purwa Ramcharan	2723	8225	148	20
+Purwa Ramcharan	2694	8205	1345	12
+Purwa Ramcharan	2691	8206	1345	9
+Purwa Ramcharan	2673	8202	2845	14
+Purwa Ramcharan	2660	8203	3336	10
+Purwa Ramcharan	2660	8204	3336	9
+Purwa Ramcharan	2651	8212	3336	10
+Purwa Ramcharan	2668	8209	3336	10
+Purwa Ramcharan	2649	8224	3336	16
+Purwa Ramcharan	2660	8225	3336	12
+Purwa Ramcharan	2647	8231	2692	13
+Purwa Ramcharan	2649	8233	2692	11
+Purwa Ramcharan	2603	8231	1115	16
+Purwa Ramcharan	2686	8262	3502	13
+Purwa Ramcharan Das	2693	8220	1345	9
+Purwa Ramcharen	2605	8180	3782	10
+Purwa Ramchere	2636	8202	423	13
+Purwa Ramchet	2648	8234	2692	11
+Purwa Ram Da	2668	8225	3712	14
+Purwa Ramdhan	2726	8227	148	17
+Purwa Ramdhan	2670	8204	2845	14
+Purwa Ramdhan	2668	8201	3336	15
+Purwa Ramdhan	2644	8219	3336	18
+Purwa Ramdhan	2635	8222	423	18
+Purwa Ramdhan	2607	8288	1061	1
+Purwa Ramdhanak	2641	8219	423	21
+Purwa Ramdhani	2712	8222	1649	8
+Purwa Ramdhani	2710	8218	1649	7
+Purwa Ram Das	2687	8183	305	27
+Purwa Ramdas	2602	8191	3782	4
+Purwa Ramdas	2659	8220	3336	7
+Purwa Ramdas	2631	8202	423	8
+Purwa Ramdas	2645	8217	3336	16
+Purwa Ramdas	2665	8345	3585	15
+Purwa Ramdat	2714	8184	2708	12
+Purwa Ramdat	2641	8180	1486	4
+Purwa Ramdat	2728	8222	3625	17
+Purwa Ramdat	2666	8201	3336	15
+Purwa Ramdat	2655	8207	3336	8
+Purwa Ramdat	2655	8206	3336	9
+Purwa Ramdat	2660	8216	3336	2
+Purwa Ramdat	2667	8210	3336	9
+Purwa Ram Dayal	2736	8205	2098	7
+Purwa Ramdayal	2646	8198	1486	21
+Purwa Ramdayal	2605	8193	3782	3
+Purwa Ramdayal	2618	8176	3832	6
+Purwa Ramdayal	2746	8203	2173	5
+Purwa Ramdayal	2669	8206	3336	13
+Purwa Ramdayal	2668	8216	3336	10
+Purwa Ramdayal	2664	8217	3336	6
+Purwa Ramdayal	2656	8218	3336	6
+Purwa Ramdayal	2651	8223	3336	14
+Purwa Ramdayal	2638	8202	423	14
+Purwa Ramdayal	2645	8218	3336	17
+Purwa Ramdayal	2647	8211	3336	14
+Purwa Ramdayal	2643	8224	2692	21
+Purwa Ramdayal	2635	8220	423	17
+Purwa Ramdayal	2622	8201	423	8
+Purwa Ramdeo	2599	8182	3782	11
+Purwa Ramdih	2662	8244	2692	8
+Purwa Ram Dihal	2618	8276	2457	15
+Purwa Ram Din	2658	8144	1771	28
+Purwa Ramdin	2659	7992	786	11
+Purwa Ramdin	2704	8177	3088	13
+Purwa Ramdin	2721	8188	2708	11
+Purwa Ramdin	2681	8138	5	6
+Purwa Ramdin	2676	8148	5	17
+Purwa Ramdin	2673	8133	5	11
+Purwa Ramdin	2646	8113	3699	2
+Purwa Ramdin	2649	8184	1486	13
+Purwa Ramdin	2646	8190	1486	14
+Purwa Ramdin	2647	8191	1486	16
+Purwa Ramdin	2635	8190	1486	11
+Purwa Ramdin	2627	8177	1486	12
+Purwa Ramdin	2703	8154	305	9
+Purwa Ramdin	2606	8178	3832	11
+Purwa Ramdin	2685	8220	3712	6
+Purwa Ramdin	2669	8201	3336	16
+Purwa Ramdin	2670	8206	2845	12
+Purwa Ramdin	2656	8203	3336	11
+Purwa Ramdin	2658	8205	3336	9
+Purwa Ramdin	2651	8211	3336	10
+Purwa Ramdin	2674	8212	2845	5
+Purwa Ramdin	2632	8230	2890	18
+Purwa Ramdin	2601	8312	1292	8
+Purwa Ramdin	2722	8106	1759	10
+Purwa Ramdin Singh	2662	8218	3336	5
+Purwa Rameshar	2616	8208	423	11
+Purwa Rameshar	2654	8229	2692	10
+Purwa Rameshar	2649	8232	2692	11
+Purwa Ram Fakir	2671	8224	3712	11
+Purwa Ramgarh	2743	8080	2132	11
+Purwa Ramgarhwa	2650	8213	3336	10
+Purwa Ram Gobind	2654	8226	2692	12
+Purwa Ramgobind	2660	8201	3336	12
+Purwa Ramghuham	2640	8194	1486	15
+Purwa Ram Ghulam	2718	8215	1649	16
+Purwa Ramghulam	2634	8192	1486	13
+Purwa Ramghulam	2653	8214	3336	7
+Purwa Ramghulam	2620	8317	3329	6
+Purwa Ramgulela	2652	8218	3336	10
+Purwa Ram Ghutam	2718	8222	1649	15
+Purwa Ram Harakh	2706	8208	2708	15
+Purwa Ram Harakh	2717	8209	2708	14
+Purwa Ramharakh	2625	8197	423	11
+Purwa Ramharakh	2687	8257	2612	13
+Purwa Ramharakh	2630	8303	3731	9
+Purwa Ramhet	2655	8220	3336	8
+Purwa Ramhet	2652	8222	3336	12
+Purwa Ramial	2640	8179	1486	3
+Purwa Ramiochan	2645	8220	3336	17
+Purwa Ramjakhan	2667	8348	2698	15
+Purwa Ramjan	2642	8238	3899	16
+Purwa Ramjan	2681	8259	2612	12
+Purwa Ramjas	2673	8200	2845	15
+Purwa Ramjas	2633	8314	1772	9
+Purwa Ramji	2706	8215	1649	8
+Purwa Ram Jiawan	2670	8225	3712	12
+Purwa Ramjiawan	2702	8208	1649	16
+Purwa Ramjiawan	2651	8222	3336	13
+Purwa Ramjiawan	2645	8212	3336	16
+Purwa Ramjiawan	2652	8230	2692	9
+Purwa Ramjiawan	2644	8226	2692	19
+Purwa Ramjiwan	2645	8219	3336	17
+Purwa Ramjiwan	2630	8340	2713	7
+Purwa Ram Kishan	2798	8105	2946	4
+Purwa Ramkishan	2604	8190	3782	2
+Purwa Ramkishn	2643	8194	1486	16
+Purwa Ramkishun	2666	8350	2698	18
+Purwa Ramkishun	2665	8349	2698	17
+Purwa Ram Kumar	2799	8105	3831	3
+Purwa Ram Kumar	2641	8225	2692	22
+Purwa Ramlakhan	2669	8348	2698	14
+Purwa Ram Lal	2654	8229	2692	10
+Purwa Ram Lal	2617	8293	1061	11
+Purwa Ramlal	2778	8124	1404	27
+Purwa Ramlal	2654	8211	3336	7
+Purwa Ramlal	2673	8213	2845	6
+Purwa Ramlal	2649	8231	2692	12
+Purwa Ramlal	2648	8304	3731	19
+Purwa Ramlal	2650	8312	3585	23
+Purwa Ramlal Ahir	2729	8226	148	16
+Purwa Ram Lal Tiwari	2728	8223	3625	17
+Purwa Ramna	2700	8121	2984	6
+Purwa Ramnand	2642	8191	1486	13
+Purwa Ramnand	2639	8189	1486	10
+Purwa Ramnand	2649	8195	1486	20
+Purwa Ramnand	2652	8211	3336	8
+Purwa Ramnand	2659	8210	3336	3
+Purwa Ramnano	2648	8191	1486	16
+Purwa Ram Narayan	2608	8194	3782	4
+Purwa Ram Narayan	2767	8202	3387	9
+Purwa Ram Narayan	2662	8229	2692	11
+Purwa Ram Narayan	2652	8232	2692	8
+Purwa Ram Narayan	2625	8257	2890	10
+Purwa Ram Nath	2744	8200	2098	7
+Purwa Ram Nath	2734	8223	3625	11
+Purwa Ramnath	2705	8214	1649	9
+Purwa Ramnath	2652	8212	3336	9
+Purwa Ramnath	2652	8213	3336	9
+Purwa Ramnath	2652	8222	3336	12
+Purwa Ramnawad	2652	8201	3336	14
+Purwa Ram Nawaz	2616	8205	423	11
+Purwa Ram Nawaz	2718	8122	2827	1
+Purwa Ramnawaz	2624	8216	423	9
+Purwa Ramni	2656	8203	3336	11
+Purwa Ramnidh	2645	8202	3336	20
+Purwa Ramnigh Chamrauti	2704	8223	1649	1
+Purwa Ramnit	2646	8219	3336	16
+Purwa Rampal	2610	8199	3782	10
+Purwa Ramphal	2649	8182	1486	13
+Purwa Ramphal	2728	8223	3625	17
+Purwa Ramphal	2651	8212	3336	10
+Purwa Ramphal	2649	8204	3336	15
+Purwa Ramphal	2653	8233	2692	7
+Purwa Ramphal	2654	8244	2692	7
+Purwa Ramphal	2637	8248	3899	8
+Purwa Ramphal	2605	8239	2340	14
+Purwa Ramphal	2687	8253	2612	11
+Purwa Ramphal	2682	8253	2612	7
+Purwa Ramphal	2633	8316	1772	9
+Purwa Ramphali	2650	8194	1486	20
+Purwa Rampargas	2715	8178	3088	8
+Purwa Ram Parshad	2687	8147	305	13
+Purwa Ram Parshad	2627	8175	1486	13
+Purwa Ram Parshad	2608	8192	3782	3
+Purwa Ram Parshad	2727	8210	2098	16
+Purwa Ram Parshad	2641	8205	423	17
+Purwa Ram Parshad	2639	8207	423	15
+Purwa Ram Parshad	2677	8265	3502	7
+Purwa Ramparshad	2640	8192	1486	12
+Purwa Ramparshad	2711	8202	2708	7
+Purwa Ramparshad	2703	8209	1649	14
+Purwa Ramparshad	2653	8205	3336	11
+Purwa Ramparshad	2651	8215	3336	9
+Purwa Ramparshad	2667	8221	3336	11
+Purwa Ramparshad	2647	8237	2692	11
+Purwa Ramparshad	2629	8316	1772	6
+Purwa Ramparshad	2629	8317	1772	6
+Purwa Ramparsan Das	2713	8218	1649	9
+Purwa Rampartab	2668	8225	3712	14
+Purwa Ram Partab Singh	2686	8185	1345	28
+Purwa Rampiare	2643	8206	423	19
+Purwa Rampur	2692	7960	2514	7
+Purwa Rampur	2696	8317	1585	6
+Purwa Rampur	2794	8143	1404	11
+Purwa Ramrai	2664	7935	1069	12
+Purwa Ramrang	2726	8220	3625	19
+Purwa Ram Ratan	2725	8133	2827	14
+Purwa Ramrup	2686	8257	2612	13
+Purwa Ramrur	2774	8099	1874	9
+Purwa Ram Sachit	2655	8214	3336	5
+Purwa Ram Sagar	2721	8224	1649	17
+Purwa Ram Sahai	2669	8134	5	15
+Purwa Ram Sahai	2715	8158	2421	4
+Purwa Ram Sahai	2730	8214	3625	15
+Purwa Ram Sahai	2621	8203	423	7
+Purwa Ram Sahai	2770	8133	1404	25
+Purwa Ramsahai	2671	8207	2845	10
+Purwa Ramsahai	2651	8211	3336	9
+Purwa Ramsahai	2654	8224	3336	13
+Purwa Ram Sahal	2727	8185	2098	18
+Purwa Ramsahal	2672	8204	2845	12
+Purwa Ramsahi	2642	8219	3336	21
+Purwa Ramsahj	2647	8227	2692	16
+Purwa Ramsamajh	2641	8222	3336	22
+Purwa Ram Saneh	2753	8190	2525	7
+Purwa Ramsanehi	2696	8205	1345	14
+Purwa Ram Saran	2641	8204	423	17
+Purwa Ramsaran	2720	8153	2421	4
+Purwa Ramsaran	2746	8201	2173	5
+Purwa Ramsaran	2673	8204	2845	12
+Purwa Ramsaran	2657	8210	3336	5
+Purwa Ramsaran	2652	8248	2692	11
+Purwa Ramsaran	2618	8239	2340	3
+Purwa Ramsaran	2646	8307	3731	19
+Purwa Ram Sarup	2690	8215	1345	4
+Purwa Ram Sarup	2652	8227	2692	12
+Purwa Ram Sarup	2651	8229	2692	11
+Purwa Ramsarup	2642	8232	2692	18
+Purwa Ram Sarup Singh	2608	8194	3782	4
+Purwa Ram Sewak	2667	8218	3336	10
+Purwa Ramsiawan	2669	8347	2698	13
+Purwa Ram Singh	2671	8134	5	14
+Purwa Ram Singh	2605	8196	3782	6
+Purwa Ramsubawan	2658	8226	2692	12
+Purwa Ramsuchet	2639	8179	1486	2
+Purwa Ram Sudantrai	2644	8317	1772	20
+Purwa Ramtal	2646	8198	1486	20
+Purwa Ramteria Dih	2738	8157	3663	22
+Purwa Ram Udit	2722	8201	2708	11
+Purwa Ramwa	2645	8180	1486	8
+Purwa Ranna	2678	7970	2514	17
+Purwa Ranasahib	2615	8098	3057	10
+Purwa Rana Singh	2716	8157	2421	3
+Purwa Randa	2742	8116	1759	15
+Purwa Randhir Singh	2673	8203	2845	13
+Purwa Rangoia	2724	8073	552	11
+Purwa Rani	2713	8195	2708	1
+Purwa Rani	2662	8128	1451	13
+Purwa Rani	2639	8128	1771	1
+Purwa Rani	2643	8137	1771	11
+Purwa Rani	2603	8192	3782	3
+Purwa Rani	2774	8202	3387	10
+Purwa Ranibagh	2677	8259	3502	13
+Purwa Rani Sahib	2651	8126	1771	14
+Purwa Rani Sahiba	2640	8134	1771	7
+Purwa Ranjit	2650	7981	786	9
+Purwa Ranjit	2667	8143	5	21
+Purwa Ranjit	2646	8194	1486	17
+Purwa Ranjit	2635	8197	423	15
+Purwa Ranjit	2606	8178	3832	11
+Purwa Ranjit	2708	8201	2708	8
+Purwa Ranjit Khan	2750	8180	2525	17
+Purwa Ranjit Singh	2615	8091	3057	15
+Purwa Ranjit Singh	2793	8106	2946	8
+Purwa Ranjit Singh	2790	8122	2946	16
+Purwa Ranjit Singh	2671	8208	2845	10
+Purwa Ranjit Singh	2755	8136	3663	23
+Purwa Rannu	2631	8274	2457	1
+Purwa Raredin	2655	8247	2692	9
+Purwa Rasiawan	2653	8215	3336	8
+Purwa Rasiawan	2661	8223	3336	10
+Purwa Rasulkhan	2649	8213	3336	12
+Purwa Rasul Singh	2609	8126	957	16
+Purwa Rata	2699	7984	2248	11
+Purwa Rathan	2654	8241	2692	4
+Purwa Ratani Das	2749	8205	2173	3
+Purwa Ratan Khatik	2734	8210	2098	11
+Purwa Ratanpur	2692	7972	2514	5
+Purwa Ratanpur	2697	8279	3502	22
+Purwa Ratan Singh	2774	8111	1874	21
+Purwa Ratan Singh	2730	8148	2421	17
+Purwa Ratasgarh	2677	8266	3502	5
+Purwa Rathauran	2618	8085	3435	11
+Purwa Ratti	2660	7952	1069	5
+Purwa Ratipal Singh	2703	8207	1649	16
+Purwa Ratipal Singh	2654	8218	3336	8
+Purwa Rati Pasi	2628	8110	957	15
+Purwa Ratni	2643	8311	1772	19
+Purwa Ratniha	2627	8234	2340	12
+Purwa Rathunan	2789	8120	2946	16
+Purwa Rathurpur	2742	8065	1562	12
+Purwa Ratwa	2602	8324	3709	8
+Purwa Rauianpur	2675	8253	2612	9
+Purwa Rauzah	2606	8323	3709	5
+Purwa Rawai Singh	2648	8177	1486	11
+Purwa Arawan Singh	2661	8220	3336	7
+Purwa Rawat	2676	7960	3355	10
+Purwa Rawat	2676	7971	2514	20
+Purwa Arre	2654	7986	786	7
+Purwa Rehalwa	2676	8254	2612	9
+Purwa Rehar	2723	8215	1649	21
+Purwa Rehar	2687	8256	2612	12
+Purwa Reoti	2681	8135	5	3
+Purwa Reoti	2646	8195	1486	18
+Purwa Reoti	2720	8082	552	9
+Purwa Rerauwa	2677	8259	2612	12
+Purwa Rewan	2728	8115	1759	4
+Purwa Rewati	2785	8095	1874	16
+Purwa Riharwa	2676	8265	3502	7
+Purwa Rikha	2692	7991	2248	15
+Purwa Rikhai	2651	8245	2692	10
+Purwa Rikhi	2639	8197	1486	17
+Purwa Rikhi	2722	8078	552	9
+Purwa Rimal	2652	8145	1771	23
+Purwa Risah	2613	8098	3057	9
+Purwa Risal	2670	8133	5	15
+Purwa Risal	2604	8188	3782	3
+Purwa Risal	2670	8201	2845	16
+Purwa Risaldar	2656	8140	1771	24
+Purwa Risal Misr	2617	8201	423	12
+Purwa Riseshar	2708	8202	2708	9
+Purwa Risi	2661	8214	3336	2
+Purwa Arjan Singh	2723	8154	2421	8
+Purwa Arjan Singh	2761	8134	3663	26
+Purwa Arjan Singh	2725	8147	2421	12
+Purwa Arjun	2656	7968	2382	6
+Purwa Arjun	2605	8235	2340	13
+Purwa Rochan	2629	8311	1772	4
+Purwa Rod	2601	8178	1857	12
+Purwa Rohani	2660	8213	3336	1
+Purwa Rohianwan	2624	8250	2890	5
+Purwa Rohni	2637	8218	423	16
+Purwa Rohra	2747	8121	3294	21
+Purwa Rohsin Singh	2639	8132	1771	5
+Purwa Roza	2704	8115	2984	1
+Purwa Roshan	2718	8316	3807	14
+Purwa Ruchiram	2654	8210	3336	7
+Purwa Rudh Misr	2659	8142	1771	27
+Purwa Ruj	2646	8199	1486	21
+Purwa Rum	2700	7966	377	6
+Purwa Rup	2670	8134	5	15
+Purwa Rup	2643	8203	423	20
+Purwa Rup	2609	8214	423	19
+Purwa Rupe	2692	7957	2514	10
+Purwa Rupe	2649	7911	864	17
+Purwa Rupi	2660	8242	2692	5
+Purwa Ruro	2664	7978	2382	10
+Purwa Rurua	2791	8048	2711	19
+Purwa Rusa	2629	8149	2472	7
+Purwa Arusi	2663	7943	1069	5
+Purwa Rusohan	2746	8104	3294	6
+Purwa Rustam Singh	2659	8148	5	31
+Purwa Rustam Singh	2773	8139	1404	18
+Purwa Rustum Singh	2635	8190	1486	11
+Purwa Asa	2635	7984	3900	12
+Purwa Asa	2667	7947	1069	8
+Purwa Sabdhan	2650	8225	2692	15
+Purwa Sabdhan	2650	8225	2692	15
+Purwa Sabir Ali	2672	8142	5	15
+Purwa Shabraha	2649	8231	2692	11
+Purwa Shabrati Shah	2674	8200	2845	15
+Purwa Sadh	2617	8087	3435	13
+Purwa Sada	2673	8217	2845	6
+Purwa Sada	2640	8219	423	19
+Purwa Sadhai	2650	8194	1486	20
+Purwa Sadhai	2693	8213	1345	7
+Purwa Sadhai	2655	8208	3336	7
+Purwa Sadhai	2662	8221	3336	8
+Purwa Sadhai	2649	8205	3336	14
+Purwa Sadhai	2627	8215	423	8
+Purwa Sadhai	2629	8220	423	13
+Purwa Sadhai	2665	8236	2692	9
+Purwa Sadhai	2661	8246	2692	9
+Purwa Sadhairam	2655	8213	3336	5
+Purwa Sadal	2609	8198	3782	9
+Purwa Sadan	2606	8179	3832	11
+Purwa Sadanand	2667	8348	2698	16
+Purwa Sadhan Singh	2664	8138	5	22
+Purwa Sadhar	2795	8111	2946	5
+Purwa Sadhar	2637	8225	423	22
+Purwa Saadatbeg	2655	8214	3336	5
+Purwa Sadhau	2608	8195	3782	6
+Purwa Sadawan	2622	8222	423	15
+Purwa Sadi	2637	8197	423	16
+Purwa Sadhirai	2642	8182	1486	5
+Purwa Sadle	2690	7988	2248	18
+Purwa Sadni	2679	8149	5	16
+Purwa Sadho	2669	8218	2845	10
+Purwa Sadhramau	2661	7967	2382	8
+Purwa Sadhu	2798	8107	2946	3
+Purwa Sadhu	2671	8219	2845	8
+Purwa Sadhu Das	2757	8133	3663	26
+Purwa Sadhu Kurmi	2677	8183	2845	32
+Purwa Sadhwa	2610	8187	3782	5
+Purwa Sadwain	2614	8221	2340	16
+Purwa Safal	2634	8206	423	9
+Purwa Sagha	2604	8182	3782	9
+Purwa Sagram	2639	8190	1486	11
+Purwa Sagram Singh	2701	8152	305	8
+Purwa Sagrim	2686	8182	305	27
+Purwa Shah	2625	8214	423	6
+Purwa Sahadat Khan	2710	8200	2708	6
+Purwa Sahai	2665	8210	3336	7
+Purwa Sahai	2671	8212	2845	8
+Purwa Sahai	2645	8206	3336	18
+Purwa Sahai	2629	8205	423	5
+Purwa Sahai	2622	8224	2340	14
+Purwa Sahai	2651	8227	2692	13
+Purwa Sahai	2651	8229	2692	11
+Purwa Sahai	2688	8301	2126	13
+Purwa Sahai	2697	8322	1585	11
+Purwa Sahal	2654	8217	3336	8
+Purwa Sahal	2637	8216	423	15
+Purwa Saharanpur	2661	8274	363	10
+Purwa Sahaspal	2705	8209	1649	14
+Purwa Sahaspur	2742	8052	1562	2
+Purwa Sahbaj Khan	2629	8210	423	5
+Purwa Sahi	2642	8215	3336	19
+Purwa Sahi	2630	8318	1772	7
+Purwa Shahi	2693	8215	1345	8
+Purwa Sahib	2699	8152	305	7
+Purwa Sahibdin	2660	8202	3336	11
+Purwa Sahibu	2705	8213	1649	10
+Purwa Sahibuddin	2662	8235	2692	6
+Purwa Sahin	2651	8227	2692	13
+Purwa Sahin	2652	8227	2692	13
+Purwa Sahjad Sidaganj	2605	8183	3782	8
+Purwa Shahzad Singh	2671	8216	2845	7
+Purwa Shahji	2683	8113	2691	7
+Purwa Sahjram	2659	8214	3336	1
+Purwa Sahol	2660	8211	3336	3
+Purwa Shahpur	2749	8087	3294	12
+Purwa Sahu	2664	8216	3336	6
+Purwa Asai	2695	8203	1345	15
+Purwa Said	2714	8109	2827	13
+Purwa Saidan	2651	8164	1486	22
+Purwa Saidapur	2782	8112	2946	20
+Purwa Shaikh	2711	8308	1585	16
+Purwa Shaikh	2670	8346	2698	12
+Purwa Shaikh Abmadpur	2601	8296	685	5
+Purwa Saimarpur	2680	8255	2612	9
+Purwa Asain	2631	8232	2890	15
+Purwa Sain	2778	8124	1404	27
+Purwa Sain	2634	8228	2890	21
+Purwa Saini	2659	8248	2692	11
+Purwa Sairon	2672	8208	2845	10
+Purwa Saiyid Ahmadali Khan	2673	8117	2691	7
+Purwa Sajni	2618	8305	1772	11
+Purwa Shakaldip	2692	8205	1345	11
+Purwa Shakhan	2716	8142	876	8
+Purwa Sakhia	2671	8211	2845	8
+Purwa Sakolahi	2605	8183	3782	7
+Purwa Sakre	2716	8219	1649	12
+Purwa Sakta	2794	8079	1870	1
+Purwa Sakhu	2605	8185	3782	6
+Purwa Sakhu	2605	8185	3782	5
+Purwa Salagram	2658	8203	3336	10
+Purwa Salagram	2653	8206	3336	10
+Purwa Salagram	2652	8215	3336	9
+Purwa Salahpur	2621	8239	2340	5
+Purwa Salam	2639	8178	1486	2
+Purwa Salamat	2602	8302	1292	5
+Purwa Salar	2657	8237	2692	1
+Purwa Salar Bakhsh	2794	8106	2946	7
+Purwa Asalat Khan	2613	8247	2340	11
+Purwa Salhant Singh	2672	8209	2845	8
+Purwa Salik Misr	2756	8143	3663	17
+Purwa Shama	2684	8148	305	15
+Purwa Samadhan	2660	7956	1069	9
+Purwa Shamai	2671	7965	3355	17
+Purwa Samar	2643	8217	3336	19
+Purwa Sambha	2657	8149	1771	30
+Purwa Sambal	2688	7993	3319	14
+Purwa Sambhar Singh	2622	8098	3057	18
+Purwa Samdhan	2701	8204	2708	17
+Purwa Sami	2607	8187	3782	3
+Purwa Samia Singh	2653	8139	1771	21
+Purwa Samjhawan	2678	8264	3502	7
+Purwa Samjhu	2706	8203	2708	11
+Purwa Sampat	2683	8184	1345	30
+Purwa Sampat	2722	8216	1649	20
+Purwa Sampat	2666	8238	2692	10
+Purwa Samrahna	2800	8111	2946	2
+Purwa Samru	2632	8318	1772	10
+Purwa Shamsher	2610	8209	423	18
+Purwa Shamsher	2605	8232	2340	14
+Purwa Shamsherali	2643	8188	1486	10
+Purwa Shamsherali	2649	8200	3336	17
+Purwa Samtharwa	2727	8221	3625	18
+Purwa Sanam Singh	2646	8193	1486	16
+Purwa Sandasi	2712	8303	3584	12
+Purwa Sandi Dih	2683	8138	5	5
+Purwa Sandhnan	2741	8114	1759	14
+Purwa Sanehi	2706	8204	2708	12
+Purwa Sanehi	2659	8235	2692	3
+Purwa Sangam	2780	8114	2946	22
+Purwa Sangam	2661	8201	3336	12
+Purwa Sangam	2659	8243	2692	6
+Purwa Sangti	2650	8213	3336	11
+Purwa Sankal	2668	8207	3336	11
+Purwa Shankalpa	2774	8138	1404	18
+Purwa Shankar	2671	8145	5	18
+Purwa Shankar	2688	8212	1345	3
+Purwa Shankar	2692	8214	1345	6
+Purwa Shankar	2670	8207	2845	12
+Purwa Shankar	2655	8210	3336	6
+Purwa Shankar	2657	8213	3336	3
+Purwa Shankar	2622	8222	2340	16
+Purwa Shankar	2660	8241	2692	5
+Purwa Shankar	2639	8245	3899	9
+Purwa Shankar	2734	8144	2421	22
+Purwa Shankarbari	2634	8336	2713	1
+Purwa Shankar Dat	2621	8216	423	10
+Purwa Shankar Dat Singh	2717	8208	2708	14
+Purwa Shankar Dayal	2671	8345	2698	10
+Purwa Shankar Singh	2632	8094	1602	14
+Purwa Shankar Singh	2604	8193	3782	4
+Purwa Shankar Singh	2705	8209	1649	14
+Purwa Sanman	2702	8325	3807	9
+Purwa Santahal	2653	8234	2692	6
+Purwa Sant Bakhsh	2661	8130	1451	16
+Purwa Sant Bakhsh	2696	8203	1345	15
+Purwa Santdin	2643	8193	1486	15
+Purwa Santi	2661	8244	2692	8
+Purwa Santoki	2653	8204	3336	11
+Purwa Santu	2683	7991	3319	15
+Purwa Santu	2610	8314	3709	6
+Purwa Sannu Singh	2614	8262	620	12
+Purwa Sanwal Singh	2757	8126	3294	27
+Purwa Sanwan	2618	8203	423	10
+Purwa Sanwan	2657	8226	2692	12
+Purwa Sanwat Band	2727	8219	3625	17
+Purwa Sarabjit	2685	8218	1345	5
+Purwa Sarai	2625	8242	2890	6
+Purwa Sarhai	2656	8226	2692	12
+Purwa Sarai Zargar	2708	8202	2708	9
+Purwa Saraiya	2653	8202	3336	14
+Purwa Saran	2633	8313	1772	8
+Purwa Sarauti	2654	8228	2692	11
+Purwa Sarayan	2712	8123	2827	6
+Purwa Sardaha	2642	8313	1772	18
+Purwa Sardar	2658	7970	2382	4
+Purwa Sardar	2678	8114	2691	4
+Purwa Sardar Singh	2623	8093	3435	18
+Purwa Sarfaraz Khan	2632	8195	423	14
+Purwa Sarfaraz Khan	2728	8222	3625	17
+Purwa Sarfraz	2658	8200	3336	13
+Purwa Sari	2668	8136	5	17
+Purwa Sarju	2778	8108	1874	19
+Purwa Sarju	2714	8223	1649	10
+Purwa Sarju	2698	8207	1345	14
+Purwa Sarju	2664	8205	3336	10
+Purwa Sarju	2651	8204	3336	14
+Purwa Sarju	2667	8211	3336	8
+Purwa Sarju	2645	8207	3336	18
+Purwa Sarju	2633	8215	423	11
+Purwa Sarju	2646	8310	3731	21
+Purwa Sarju	2632	8316	1772	8
+Purwa Sarju	2668	8349	2698	15
+Purwa Sarjudin	2680	8256	2612	9
+Purwa Sarju Parshad	2763	8144	3663	16
+Purwa Sarju Singh	2650	8216	3336	11
+Purwa Sarju Shukul	2625	8170	3832	14
+Purwa Sarkona	2688	8118	661	2
+Purwa Sarnam Singh	2673	8214	2845	5
+Purwa Saroman	2605	8198	3782	8
+Purwa Sarsain	2672	7986	2382	21
+Purwa Sarsanthi	2669	8214	2845	10
+Purwa Sarup Kurmi	2738	8210	3625	10
+Purwa Sarwaran	2603	8183	3782	7
+Purwa Satan	2653	8131	1771	17
+Purwa Satanand	2773	8124	1404	29
+Purwa Sathau	2661	7987	786	13
+Purwa Satgur	2684	8142	5	9
+Purwa Sati	2692	7972	2514	5
+Purwa Sati	2785	8205	3387	20
+Purwa Satian	2709	8121	2984	7
+Purwa Satian	2713	8141	876	5
+Purwa Satidin	2615	8092	3057	15
+Purwa Satnami	2727	8218	3625	18
+Purwa Sattu	2638	8242	2890	12
+Purwa Saun	2653	8217	3336	8
+Purwa Sawaddi	2636	8235	2890	15
+Purwa Shawani Singh	2654	8131	1771	18
+Purwa Scharai	2641	8195	1486	15
+Purwa Shdahi	2675	8136	5	9
+Purwa Shedi Parshad	2637	8196	1486	16
+Purwa Sehunda	2687	8286	3502	17
+Purwa Sheikhan	2793	8113	2946	8
+Purwa Sheikhu	2797	8105	3831	6
+Purwa Sekligar	2759	8185	2525	13
+Purwa Selu	2630	8322	1772	11
+Purwa Semar	2651	8249	3899	10
+Purwa Semra	2682	7966	2514	13
+Purwa Semrahia	2676	8254	2612	8
+Purwa Senchra	2608	8177	3832	10
+Purwa Senkar	2640	8180	1486	2
+Purwa Senkar	2647	8195	1486	19
+Purwa Sentha	2678	8260	3502	11
+Purwa Sheobakhsh	2602	8205	3481	12
+Purwa Sheobalak	2602	8198	3782	9
+Purwa Sheobalak	2619	8208	423	8
+Purwa Sheobaran	2606	8236	2340	12
+Purwa Sheocharan	2649	8182	1486	13
+Purwa Sheodarshan	2642	8195	1486	16
+Purwa Sheodas	2612	8194	3782	8
+Purwa Sheodat	2644	8197	1486	18
+Purwa Sheodat	2640	8192	1486	13
+Purwa Sheodat	2639	8198	423	17
+Purwa Sheodayal	2642	8183	1486	5
+Purwa Sheodayal	2642	8179	1486	4
+Purwa Sheodayal	2649	8187	1486	15
+Purwa Sheodayal	2641	8219	423	21
+Purwa Sheodin	2646	8183	1486	10
+Purwa Sheodin	2644	8187	1486	11
+Purwa Sheodin	2645	8189	1486	12
+Purwa Sheodin	2611	8177	3832	6
+Purwa Sheodin	2604	8181	3782	10
+Purwa Sheodin	2610	8192	3782	6
+Purwa Sheodin Misar	2752	8127	3294	27
+Purwa Sheodin Singh	2619	8089	3435	14
+Purwa Sheoka	2650	8193	1486	19
+Purwa Seokali	2657	8204	3336	9
+Purwa Sheoki	2666	8203	3336	12
+Purwa Sheolal	2621	8209	423	6
+Purwa Sheolal	2614	8219	2340	18
+Purwa Sheolal	2612	8222	2340	16
+Purwa Sheonand Kurmi	2689	8280	3502	14
+Purwa Sheonarayan Singh	2615	8203	423	13
+Purwa Sheopal	2608	8178	3832	9
+Purwa Sheo Parshad	2603	8178	3782	13
+Purwa Sheoparshad	2614	8177	3832	4
+Purwa Sheoraj	2646	8178	1486	10
+Purwa Sheoraj	2647	8193	1486	17
+Purwa Sheoraj	2610	8184	3832	7
+Purwa Sheoraj Singh	2621	8085	3435	9
+Purwa Sheoratan	2646	8184	1486	10
+Purwa Sheoratan	2650	8194	1486	20
+Purwa Sheo Singh	2618	8095	3057	16
+Purwa Sher Ali	2667	8135	5	18
+Purwa Sher Khan	2754	8128	3294	29
+Purwa Shersingh	2650	7979	2382	9
+Purwa Sewa	2602	8180	3782	10
+Purwa Sewa	2665	8236	2692	9
+Purwa Shewa	2646	8188	1486	12
+Purwa Sewak	2637	8200	423	14
+Purwa Sewak	2634	8313	1772	9
+Purwa Sewakrai	2602	8189	3782	5
+Purwa Sewa Ram	2626	8144	2472	11
+Purwa Sewa Singh	2700	8201	2708	15
+Purwa Shiambihari	2652	8215	3336	8
+Purwa Shiamdat	2642	8315	1772	18
+Purwa Shiamsundar	2634	8305	3731	10
+Purwa Shib Daj	2634	8211	423	10
+Purwa Shibdayal	2633	8200	423	11
+Purwa Asi Bigha	2686	8107	2691	11
+Purwa Sidhai	2657	8200	3336	13
+Purwa Sidal	2649	8198	3336	19
+Purwa Sidhi	2652	8202	3336	14
+Purwa Sidhi	2632	8228	2340	19
+Purwa Sidhi Pande	2729	8228	148	14
+Purwa Sidhu	2632	8315	1772	8
+Purwa Sifatnagar	2675	8118	2691	8
+Purwa Sihora	2639	7955	3722	9
+Purwa Sikbaha	2796	8106	2946	5
+Purwa Sikla	2777	8111	1874	21
+Purwa Sildi Misr	2724	8168	3088	12
+Purwa Simar	2655	7981	2382	8
+Purwa Simneth	2651	8243	2692	8
+Purwa Simra	2785	8123	2946	21
+Purwa Simri	2611	8177	3832	7
+Purwa Singahi	2682	8264	3502	9
+Purwa Singahia	2679	8265	3502	7
+Purwa Singhan	2794	8095	3831	13
+Purwa Singharai	2665	8204	3336	11
+Purwa Singhu	2635	8235	2890	15
+Purwa Sipahia	2734	8000	712	7
+Purwa Sipaiya	2736	8143	2421	25
+Purwa Sir	2691	8202	1345	13
+Purwa Sir	2693	8213	1345	8
+Purwa Sirdharlal	2672	8213	2845	6
+Purwa Siri Kishan	2717	8144	2421	10
+Purwa Sirkirah	2793	8096	3831	13
+Purwa Sirtal Singh	2618	8085	3435	11
+Purwa Sirtaram	2641	8194	1486	15
+Purwa Shiruatan Misr	2663	8141	5	24
+Purwa Sisaian	2692	7994	3319	15
+Purwa Sisam	2647	8212	3336	14
+Purwa Sisti	2637	8196	1486	16
+Purwa Siswa	2698	8281	3502	23
+Purwa Siswari	2695	8285	3502	23
+Purwa Sitagam	2647	8213	3336	14
+Purwa Sitai	2607	8193	3782	3
+Purwa Sital	2692	7974	2514	7
+Purwa Sital	2781	8108	1874	21
+Purwa Sital	2644	8194	1486	16
+Purwa Sital	2606	8183	3782	7
+Purwa Sital	2706	8203	2708	11
+Purwa Sital	2669	8205	2845	13
+Purwa Sital	2661	8213	3336	2
+Purwa Sital	2672	8214	2845	6
+Purwa Sital	2660	8217	3336	4
+Purwa Sital	2630	8204	423	6
+Purwa Sital	2648	8213	3336	12
+Purwa Sital	2618	8202	423	9
+Purwa Sital	2670	8226	3712	13
+Purwa Sital	2663	8225	3336	12
+Purwa Sital	2656	8225	3336	13
+Purwa Sital	2639	8230	2890	21
+Purwa Sital	2640	8237	3899	16
+Purwa Sital	2647	8307	3731	19
+Purwa Sital	2751	8088	3294	12
+Purwa Sital Lal	2611	8191	3782	6
+Purwa Sital Bakhsh	2645	8250	3899	4
+Purwa Sitalia	2743	8067	1562	14
+Purwa Sital Pande	2755	8136	3663	24
+Purwa Sital Singh	2646	8207	3336	17
+Purwa Sital Singh	2639	8204	423	15
+Purwa Sita Ram	2621	8097	3057	17
+Purwa Sita Ram	2776	8214	3387	21
+Purwa Sitaram	2797	8110	2946	4
+Purwa Sitaram	2642	8189	1486	10
+Purwa Sitaram	2643	8192	1486	14
+Purwa Sitaram	2705	8153	305	12
+Purwa Sitaram	2620	8122	957	3
+Purwa Sitaram	2606	8175	3832	12
+Purwa Sitaram	2601	8176	1857	11
+Purwa Sitaram	2718	8222	1649	14
+Purwa Sitaram	2671	8208	2845	10
+Purwa Sitaram	2661	8201	3336	13
+Purwa Sitaram	2662	8204	3336	9
+Purwa Sitaram	2660	8200	3336	13
+Purwa Sitaram	2654	8200	3336	14
+Purwa Sitaram	2655	8209	3336	6
+Purwa Sitaram	2655	8213	3336	5
+Purwa Sitaram	2655	8216	3336	5
+Purwa Sitaram	2660	8210	3336	4
+Purwa Sitaram	2640	8210	423	16
+Purwa Sitaram	2645	8217	3336	17
+Purwa Sitaram	2642	8244	3899	10
+Purwa Sithau Matano	2673	7973	2382	19
+Purwa Sitaunki	2681	8146	5	13
+Purwa Sithlabakhsh	2610	8183	3832	6
+Purwa Sitla Bakhsh	2654	8209	3336	7
+Purwa Sitlabakhsh	2605	8181	3782	10
+Purwa Sitlabakhsh	2606	8193	3782	3
+Purwa Sitli	2612	8176	3832	6
+Purwa Sitlu	2606	8176	3832	11
+Purwa Shiu	2707	8220	1649	4
+Purwa Shiu	2659	8216	3336	3
+Purwa Shiu	2660	8217	3336	3
+Purwa Siu	2628	8131	957	10
+Purwa Shiu Bakhsh	2654	8129	1771	18
+Purwa Shiu Bakhsh	2679	8255	2612	8
+Purwa Shiu Bakhsh	2677	8315	1781	3
+Purwa Shiubakhsh	2671	8220	2845	9
+Purwa Shiubansi	2701	8213	1649	10
+Purwa Shiubaran	2650	8310	3731	24
+Purwa Shiubaran	2629	8313	1772	4
+Purwa Shiucharan	2724	8213	2098	20
+Purwa Shiucharan	2670	8207	2845	12
+Purwa Shiucharan	2652	8201	3336	15
+Purwa Shiucharan	2661	8224	3336	11
+Purwa Shiucharan	2644	8219	3336	18
+Purwa Shiucharan	2698	8326	3807	13
+Purwa Shiudal Das	2660	8127	1451	13
+Purwa Shiudarsan	2653	8130	1771	17
+Purwa Shiudarshan Singh	2749	8140	3663	22
+Purwa Shiudas	2662	8216	3336	4
+Purwa Shiudas	2639	8225	423	23
+Purwa Shiudat	2704	8200	2708	12
+Purwa Shiudat	2670	8201	2845	16
+Purwa Shiudat	2654	8211	3336	6
+Purwa Shiudat	2674	8215	2845	4
+Purwa Shiudat	2639	8203	423	16
+Purwa Shiudat	2627	8235	2340	11
+Purwa Shiu Dayal	2696	8206	1345	13
+Purwa Shiudayal	2717	8200	2708	6
+Purwa Shiudayal	2643	8205	3336	20
+Purwa Shiudayal	2642	8212	423	18
+Purwa Shiudayal	2649	8217	3336	13
+Purwa Shiudayal	2634	8227	2890	21
+Purwa Shiudayal Singh	2653	8203	3336	13
+Purwa Shiudayat	2704	8222	1649	2
+Purwa Shiudeo	2661	8206	3336	7
+Purwa Shiu Din	2784	8119	2946	20
+Purwa Shiudin	2793	8113	2946	8
+Purwa Shiudin	2747	8203	2173	4
+Purwa Shiudin	2660	8206	3336	7
+Purwa Shiudin	2651	8202	3336	14
+Purwa Shiudin	2659	8211	3336	3
+Purwa Shiudin	2672	8214	2845	7
+Purwa Shiudin	2658	8225	3336	12
+Purwa Shiudin	2656	8239	2692	2
+Purwa Shiudin	2641	8230	2692	20
+Purwa Shiudin Singh	2653	8130	1771	17
+Purwa Shiudin Singh	2656	8148	1771	29
+Purwa Shiu Dutt	2761	8134	3663	25
+Purwa Shiugopal	2651	8205	3336	13
+Purwa Shiu Ghulam	2659	8204	3336	9
+Purwa Shiu Ghulam	2662	8241	2692	6
+Purwa Shiu Ghulam	2658	8239	2692	1
+Purwa Shiu Ghulam	2623	8284	2457	13
+Purwa Shiughulam	2663	8201	3336	13
+Purwa Shiughulam	2655	8207	3336	9
+Purwa Shiughulam	2652	8209	3336	9
+Purwa Shiughulam	2648	8221	3336	15
+Purwa Shiughulam	2630	8312	1772	4
+Purwa Shiughulam Singh	2654	8130	1451	18
+Purwa Shiu Harakhlal	2641	8237	3899	16
+Purwa Shiuhark	2632	8229	2340	18
+Purwa Shiu Lal	2775	8219	3387	26
+Purwa Shiu Lal	2666	8234	2692	10
+Purwa Shiu Lal	2656	8241	2692	3
+Purwa Shiu Lal	2679	8256	2612	10
+Purwa Shiulal	2694	8202	1345	14
+Purwa Shiulal	2633	8309	1772	9
+Purwa Shiumangal	2634	8325	2713	11
+Purwa Shiunand	2640	8217	423	18
+Purwa Shiunandan	2668	8210	3336	10
+Purwa Shiunandan	2653	8236	2692	5
+Purwa Shiunandan	2662	8242	2692	7
+Purwa Shiunandan	2701	8301	1585	10
+Purwa Shiunandan	2632	8322	1772	12
+Purwa Shiunandan	2633	8327	2713	8
+Purwa Shiunandao	2637	8200	423	14
+Purwa Shiu Narayan	2734	8225	3625	11
+Purwa Shiunarayan	2660	8215	3336	2
+Purwa Shiunarayan	2675	8222	3712	6
+Purwa Shiunath	2663	8220	3336	8
+Purwa Shiunath	2647	8205	3336	16
+Purwa Shiunath	2686	8256	2612	12
+Purwa Shiunath	2629	8322	3329	11
+Purwa Shiupal	2705	8204	2708	12
+Purwa Shiupal	2670	8204	2845	14
+Purwa Shiupal	2644	8221	3336	20
+Purwa Shiupal	2646	8222	3336	18
+Purwa Shiupaltan	2640	8213	423	17
+Purwa Shiuparayan	2640	8202	423	16
+Purwa Shiu Parshad	2754	8205	2173	4
+Purwa Shiu Parshad	2726	8222	3625	19
+Purwa Shiuparshad	2673	8204	2845	12
+Purwa Shiuparshad	2653	8215	3336	7
+Purwa Shiuparshad	2661	8211	3336	3
+Purwa Shiuparshad	2672	8209	2845	9
+Purwa Shiuparshad	2655	8219	3336	8
+Purwa Shiuparshad	2636	8207	423	12
+Purwa Shiuparshad	2628	8317	1772	6
+Purwa Shiupuri	2790	8122	2946	17
+Purwa Shiuraj	2666	8209	3336	9
+Purwa Shiuraj	2674	8213	2845	5
+Purwa Shiuraj	2658	8218	3336	5
+Purwa Shiuraj	2654	8220	3336	9
+Purwa Shiuraj	2656	8222	3336	10
+Purwa Shiuraj	2643	8218	3336	19
+Purwa Shiuraj	2646	8203	3336	18
+Purwa Shiuraj	2648	8221	3336	15
+Purwa Shiuraj	2662	8241	2692	6
+Purwa Shiuraj	2648	8228	2692	14
+Purwa Shiuraji	2642	8219	3336	21
+Purwa Shiuram	2651	8227	2692	13
+Purwa Shiuram Lal	2718	8210	2708	15
+Purwa Shiuratan	2655	8206	3336	9
+Purwa Shiuratan	2629	8203	423	6
+Purwa Shiuratan	2643	8225	2692	20
+Purwa Shiuratan Singh	2759	8143	3663	17
+Purwa Shiusahai	2695	8206	1345	13
+Purwa Shiusahai	2664	8206	3336	9
+Purwa Shiu Sakhsh	2656	8136	1771	21
+Purwa Shiu Sampat	2667	8346	2698	14
+Purwa Shiu Singh	2799	8103	3831	4
+Purwa Shiu Singh	2627	8146	2472	9
+Purwa Shiu Singh	2724	8153	2421	8
+Purwa Siu Singh	2627	8148	2472	7
+Purwa Shiutahal	2629	8311	1772	3
+Purwa Shiv	2636	8216	423	15
+Purwa Siwa	2677	8145	5	14
+Purwa Shivala	2678	8131	5	6
+Purwa Shiwala	2797	8076	1870	3
+Purwa Shiva Singh	2659	8147	1771	30
+Purwa Asni	2665	7999	786	20
+Purwa Asni	2711	8099	2497	10
+Purwa Sobha	2655	8216	3336	6
+Purwa Sobha	2796	8129	2946	20
+Purwa Sobhadas	2656	8215	3336	5
+Purwa Sobansi	2603	8194	3782	5
+Purwa Sohai	2722	8129	2827	10
+Purwa Sohela	2744	8119	1759	18
+Purwa Shohrat Singh	2657	8145	1771	28
+Purwa Shohrat Singh	2657	8149	1771	30
+Purwa Shohrat Singh	2703	8201	2708	12
+Purwa Sombansi	2677	7959	3355	9
+Purwa Sombansi	2606	8178	3832	11
+Purwa Sombar	2711	8215	1649	10
+Purwa Sonar	2705	8223	1649	1
+Purwa Sonaran	2678	8266	3502	5
+Purwa Sonbar	2628	8319	1772	8
+Purwa Sonbar	2632	8322	1772	13
+Purwa Sophal Singh	2758	8144	3663	15
+Purwa Sorahia	2675	8252	2612	7
+Purwa Asra	2779	8119	2946	25
+Purwa Ashraf Ali	2778	8148	1404	10
+Purwa Ashraflal	2657	8223	3336	10
+Purwa Asre Singh	2674	8136	5	10
+Purwa Shri	2632	8221	423	15
+Purwa Sri	2646	8193	1486	16
+Purwa Sri	2633	8319	1772	10
+Purwa Sridat	2656	8217	3336	5
+Purwa Sri Kishan	2671	8211	2845	9
+Purwa Srinagar	2775	8222	3387	29
+Purwa Srinawas	2665	8231	2692	11
+Purwa Srinawas	2662	8228	2692	11
+Purwa Srineth	2626	8228	2340	14
+Purwa Sripal	2631	8322	1772	12
+Purwa Shri Tewari	2649	8244	2692	10
+Purwa Suba	2673	8142	5	15
+Purwa Subba	2703	8220	1649	4
+Purwa Subha	2637	8199	423	15
+Purwa Subha	2645	8221	3336	18
+Purwa Subha	2625	8312	1772	1
+Purwa Subadar	2673	8134	5	12
+Purwa Subadar	2663	8133	1451	18
+Purwa Subadar	2665	8135	5	20
+Purwa Subadar	2651	8136	1771	16
+Purwa Subadar	2658	8137	1451	24
+Purwa Subadar	2625	8143	2472	12
+Purwa Subadar	2676	8211	2845	4
+Purwa Subhan Beg	2615	8099	3057	10
+Purwa Subansa	2609	8271	620	5
+Purwa Subdahan	2647	8184	1486	11
+Purwa Subdan	2638	8194	1486	14
+Purwa Subdan	2660	8240	2692	4
+Purwa Subdan	2656	8239	2692	2
+Purwa Subdhan	2659	8209	3336	4
+Purwa Subedal	2648	8204	3336	16
+Purwa Subedan	2604	8188	3782	3
+Purwa Subedar	2613	8085	3435	14
+Purwa Subedar	2642	8188	1486	10
+Purwa Subedar	2648	8193	1486	18
+Purwa Subedar	2612	8180	3832	4
+Purwa Subedar	2601	8187	3782	6
+Purwa Subedar	2623	8197	423	11
+Purwa Subedar	2606	8193	3782	2
+Purwa Subedar	2606	8178	3832	11
+Purwa Subedar	2667	8208	3336	10
+Purwa Subedar	2674	8208	2845	8
+Purwa Subedar	2661	8202	3336	11
+Purwa Subedar	2661	8207	3336	6
+Purwa Subedar	2657	8204	3336	10
+Purwa Subedar	2654	8215	3336	7
+Purwa Subedar	2660	8211	3336	3
+Purwa Subedar	2660	8213	3336	1
+Purwa Subedar	2663	8215	3336	4
+Purwa Subedar	2673	8215	2845	5
+Purwa Subedar	2661	8217	3336	5
+Purwa Subedar	2659	8225	3336	12
+Purwa Subedar	2648	8202	3336	17
+Purwa Subedar	2633	8211	423	9
+Purwa Subedar	2651	8228	2692	12
+Purwa Subedar	2651	8248	3899	10
+Purwa Subedar	2646	8231	2692	14
+Purwa Subedar	2648	8236	2692	10
+Purwa Subedar	2713	8138	876	6
+Purwa Subkaran	2704	8215	1649	8
+Purwa Sucha	2641	8208	423	17
+Purwa Suchet	2647	8195	1486	18
+Purwa Suchit	2670	8205	2845	13
+Purwa Suchit	2652	8215	3336	9
+Purwa Suchit	2661	8224	3336	11
+Purwa Suchit	2646	8208	3336	16
+Purwa Suchit	2676	8255	2612	9
+Purwa Suchit	2670	8349	2698	14
+Purwa Suchit Pande	2694	8205	1345	12
+Purwa Suchit Singh	2657	8150	1771	30
+Purwa Sudhai	2708	8215	1649	8
+Purwa Sudhan	2617	8305	1772	12
+Purwa Sudin	2648	8222	3336	15
+Purwa Sudhu	2702	8221	1649	3
+Purwa Sufa	2656	8214	3336	4
+Purwa Sufli	2649	8233	2692	11
+Purwa Sugaha	2663	8349	3585	17
+Purwa Sugapankhi	2680	8302	2126	6
+Purwa Sugdhan	2651	8203	3336	14
+Purwa Suhkha	2700	8204	2708	17
+Purwa Suifal Kurmi	2686	8261	3502	13
+Purwa Sukha	2656	7977	2382	3
+Purwa Sukha	2688	7997	3319	10
+Purwa Sukha	2783	8119	2946	21
+Purwa Sukha	2649	8184	1486	13
+Purwa Sukha	2603	8182	3782	8
+Purwa Sukha	2661	8224	3336	10
+Purwa Sukha Behar	2779	8122	2946	27
+Purwa Sukha Ganga Lunia Dih	2729	8222	3625	16
+Purwa Sukai	2783	8201	3387	16
+Purwa Sukai	2723	8212	2708	20
+Purwa Sukhai	2639	8128	1771	1
+Purwa Sukai Ahir	2747	8201	2173	5
+Purwa Sukhaiohain	2639	8213	423	15
+Purwa Sukali	2602	8194	3782	6
+Purwa Sukali	2636	8215	423	14
+Purwa Sukali	2626	8226	2340	15
+Purwa Sukan	2647	8191	1486	15
+Purwa Sukhan	2662	8216	3336	4
+Purwa Sukha Singh	2778	8124	1404	27
+Purwa Sukha Singh	2626	8147	2472	8
+Purwa Sukha Singh	2660	8221	3336	7
+Purwa Sukha Singh	2762	8134	3663	26
+Purwa Sukhdai	2653	8213	3336	7
+Purwa Sukhdan Ahir	2684	8184	1345	30
+Purwa Sukhdeo	2706	8204	2708	11
+Purwa Sukhdeo	2654	8229	2692	10
+Purwa Sukhdeo	2640	8228	2692	22
+Purwa Sukhdeo	2689	8279	3502	13
+Purwa Sukhdin	2608	8233	2340	10
+Purwa Shukla	2690	7992	3319	15
+Purwa Sukhla	2652	8219	3336	10
+Purwa Suklahia	2653	8217	3336	8
+Purwa Sukh Lal	2669	8144	5	19
+Purwa Sukhlal	2645	8190	1486	13
+Purwa Sukhlal	2669	8200	3336	17
+Purwa Sukhlal	2646	8201	3336	19
+Purwa Shuklan	2650	8138	1771	17
+Purwa Shuklan	2651	8139	1771	19
+Purwa Suklan	2775	8101	1874	12
+Purwa Suklan	2685	8148	305	13
+Purwa Sukhman	2681	7960	3355	9
+Purwa Sukhnandan	2666	8201	3336	14
+Purwa Sukhraj	2703	8216	1649	8
+Purwa Sukhraj	2666	8207	3336	9
+Purwa Sukhraj	2670	8214	2845	9
+Purwa Sukhraj Kurmi	2679	8259	2612	12
+Purwa Sukhraj Singh	2628	8306	1772	6
+Purwa Sukhram	2724	8209	2098	18
+Purwa Sukhram	2640	8206	423	16
+Purwa Sukhram	2656	8237	2692	1
+Purwa Sukram	2647	8231	2692	13
+Purwa Sukram	2649	8233	2692	10
+Purwa Sukran Singh	2748	8140	3663	22
+Purwa Sukhu	2641	8203	423	17
+Purwa Sukhu	2634	8315	1772	9
+Purwa Sukku	2633	8192	1486	13
+Purwa Shukul	2656	8129	1451	16
+Purwa Shukul	2652	8139	1771	19
+Purwa Shukul	2664	8137	5	21
+Purwa Shukul	2673	8147	5	17
+Purwa Shukul	2649	8182	1486	12
+Purwa Shukul	2634	8199	423	13
+Purwa Shukul	2611	8185	3832	7
+Purwa Shukul	2608	8177	3832	10
+Purwa Shukul	2603	8186	3782	6
+Purwa Shukul	2601	8193	3782	6
+Purwa Shukul	2602	8189	3782	4
+Purwa Shukul	2607	8198	3782	8
+Purwa Shukul	2625	8199	423	8
+Purwa Shukul	2753	8218	3625	11
+Purwa Shukul	2723	8200	2708	12
+Purwa Shukul	2704	8215	1649	8
+Purwa Shukul	2705	8218	1649	5
+Purwa Shukul	2698	8201	2708	18
+Purwa Shukul	2698	8204	1345	17
+Purwa Shukul	2699	8205	1345	16
+Purwa Shukul	2693	8207	1345	10
+Purwa Shukul	2670	8208	2845	11
+Purwa Shukul	2674	8206	2845	10
+Purwa Shukul	2661	8202	3336	11
+Purwa Shukul	2670	8216	2845	8
+Purwa Shukul	2671	8215	2845	7
+Purwa Shukul	2673	8217	2845	5
+Purwa Shukul	2657	8222	3336	9
+Purwa Shukul	2659	8201	3336	12
+Purwa Shukul	2634	8204	423	10
+Purwa Shukul	2634	8209	423	9
+Purwa Shukul	2640	8212	423	16
+Purwa Shukul	2628	8222	423	15
+Purwa Shukul	2612	8203	3782	14
+Purwa Shukul	2617	8209	423	10
+Purwa Shukul	2613	8221	2340	17
+Purwa Shukul	2619	8222	2340	15
+Purwa Shukul	2658	8240	2692	2
+Purwa Shukul	2652	8248	2692	11
+Purwa Shukul	2644	8235	2692	15
+Purwa Shukul	2640	8242	3899	12
+Purwa Shukul	2610	8236	2340	8
+Purwa Shukul	2624	8250	2890	5
+Purwa Shukul	2650	8280	363	15
+Purwa Shukul	2645	8301	3731	14
+Purwa Shukul	2643	8304	3731	14
+Purwa Shukul	2629	8320	1772	9
+Purwa Shukul	2629	8320	1772	9
+Purwa Shukul	2629	8320	1772	9
+Purwa Shukul	2629	8320	1772	9
+Purwa Shukul	2616	8303	1292	12
+Purwa Shukul	2651	8332	3585	5
+Purwa Sukul	2587	8178	1857	10
+Purwa Sukhwant	2661	7952	1069	6
+Purwa Sultan Begam	2658	8211	3336	3
+Purwa Sultan Singh	2720	8160	2421	7
+Purwa Sumeran	2790	8114	2946	12
+Purwa Sumeri	2710	8214	1649	11
+Purwa Sumeri	2662	8237	2692	6
+Purwa Sumran	2717	8211	2708	16
+Purwa Sunarpur	2678	8262	3502	9
+Purwa Sundar	2655	7977	2382	4
+Purwa Sundardei	2654	8244	2692	7
+Purwa Sundarlal	2642	8185	1486	7
+Purwa Sunhane	2660	8241	2692	5
+Purwa Shunkar	2676	8148	5	18
+Purwa Supai	2641	8224	3336	23
+Purwa Suphal	2671	8206	2845	12
+Purwa Suphal	2658	8241	2692	3
+Purwa Supali	2662	8230	2692	10
+Purwa Suraj Bakhsh	2659	8127	1451	13
+Purwa Suraj Bakhsh	2658	8203	3336	11
+Purwa Suraj Bakhsh Singh	2689	8220	1345	7
+Purwa Surajbali	2767	8201	3387	8
+Purwa Surajbali	2749	8205	2173	3
+Purwa Surajbali	2704	8222	1649	2
+Purwa Surajbali	2715	8224	1649	11
+Purwa Surajbali	2697	8206	1345	14
+Purwa Surajbali	2658	8206	3336	7
+Purwa Surajbali	2658	8239	2692	2
+Purwa Surajbali	2630	8319	1772	9
+Purwa Surat	2618	8307	1772	10
+Purwa Surat	2686	8343	1038	10
+Purwa Surat	2557	8178	3868	16
+Purwa Surat Rai	2658	8227	2692	11
+Purwa Surat Singh	2663	8210	3336	6
+Purwa Surjan Singh	2723	8162	2421	11
+Purwa Surji	2625	8091	3435	15
+Purwa Surji	2795	8114	2946	7
+Purwa Surji	2796	8090	1870	12
+Purwa Surji	2779	8081	1874	13
+Purwa Sursi	2666	8314	1781	11
+Purwa Sutan	2654	7997	786	9
+Purwa Swarath	2627	8315	1772	4
+Purwa Shyam Sendar	2644	8217	3336	18
+Purwa Ata	2662	8202	3336	12
+Purwa Atta	2729	7979	712	16
+Purwa Taddia Ghat	2723	8065	552	19
+Purwa Tahdil	2668	8224	3712	14
+Purwa Tahdil	2640	8208	423	16
+Purwa Tahdil	2642	8247	3899	6
+Purwa Tahil	2633	8328	2713	7
+Purwa Taj	2640	8186	1486	7
+Purwa Takha	2606	8179	3832	11
+Purwa Takha Singh	2657	8129	1451	16
+Purwa Takhat Singh	2696	8215	1345	10
+Purwa Takia	2606	8189	3782	2
+Purwa Takia	2608	8199	3782	9
+Purwa Takia	2645	8309	3731	19
+Purwa Takja	2638	8213	423	15
+Purwa Takrahia	2650	8203	3336	14
+Purwa Thakrain	2612	8142	4205	3
+Purwa Thakrain	2692	8154	305	4
+Purwa Thakur	2798	8108	2946	3
+Purwa Thakur	2779	8111	1874	23
+Purwa Thakur	2745	8124	1759	21
+Purwa Thakur	2684	8119	661	3
+Purwa Thakur	2686	8148	305	13
+Purwa Thakur	2647	8190	1486	15
+Purwa Thakur	2635	8190	1486	10
+Purwa Thakur	2647	8194	1486	18
+Purwa Thakur	2646	8197	1486	20
+Purwa Thakur	2641	8193	1486	13
+Purwa Thakur	2641	8192	1486	13
+Purwa Thakur	2602	8185	3782	7
+Purwa Thakur	2786	8200	3387	19
+Purwa Thakur	2782	8211	3387	22
+Purwa Thakur	2670	8201	2845	16
+Purwa Thakur	2645	8201	3336	20
+Purwa Thakur	2647	8215	3336	14
+Purwa Thakur	2651	8231	2692	10
+Purwa Thakur	2657	8236	2692	2
+Purwa Thakur	2633	8241	2890	9
+Purwa Thakur	2611	8236	2340	6
+Purwa Thakur	2602	8240	2340	16
+Purwa Thakur	2601	8241	2340	18
+Purwa Thakur	2626	8277	2457	6
+Purwa Thakur	2628	8288	3731	9
+Purwa Thakur	2625	8299	3731	10
+Purwa Thakur	2627	8299	3731	9
+Purwa Thakur	2632	8312	1772	7
+Purwa Thakur	2700	8331	3807	12
+Purwa Thakur	2788	8087	2076	7
+Purwa Thakur	2781	8093	1874	12
+Purwa Thakur Ahir	2655	8163	1486	25
+Purwa Thakurai	2602	8322	3709	6
+Purwa Thakurain	2663	8132	1451	18
+Purwa Thakurain	2652	8144	1771	23
+Purwa Thakurain	2640	8176	1486	4
+Purwa Thakurain	2638	8178	1486	1
+Purwa Thakurain	2738	8207	2098	8
+Purwa Thakurain	2700	8217	1649	8
+Purwa Thakurajn	2603	8183	3782	8
+Purwa Thakur Ram	2638	8144	2472	17
+Purwa Thakuran	2780	8096	1874	11
+Purwa Thakur Baktish	2687	8143	5	11
+Purwa Thakur Das	2708	8196	2708	6
+Purwa Thakurdin	2645	8198	1486	20
+Purwa Thakurdin	2612	8176	3832	6
+Purwa Thakurdin	2605	8190	3782	1
+Purwa Thakurdin	2665	8206	3336	9
+Purwa Thakurdin	2646	8217	3336	16
+Purwa Thakurdin	2649	8220	3336	14
+Purwa Thakurdin	2610	8207	423	17
+Purwa Thakurdin	2757	8137	3663	22
+Purwa Thakuri	2731	8104	1759	8
+Purwa Thakur Kurmi	2662	8126	1451	12
+Purwa Thakur Lunia	2728	8223	3625	17
+Purwa Thakur Pande	2672	8148	5	20
+Purwa Thakur Parshad	2672	8201	2845	16
+Purwa Thakur Singh	2638	8138	1771	11
+Purwa Tal	2681	7956	3355	5
+Purwa Talai	2642	8175	1486	7
+Purwa Talak	2635	8197	423	15
+Purwa Talpur	2702	8154	305	9
+Purwa Talukdar	2608	8179	3832	9
+Purwa Thaman	2694	7993	2248	13
+Purwa Tamboli	2785	8118	2946	19
+Purwa Tamboli	2642	8338	2713	9
+Purwa Tamboli	2716	8102	2497	15
+Purwa Tambolin	2785	8109	2946	17
+Purwa Tamolian	2786	8148	1404	2
+Purwa Thana	2671	7982	2382	18
+Purwa Thana	2706	8300	3584	14
+Purwa Thanadar	2714	8184	2708	12
+Purwa Thanadar	2713	8185	2708	10
+Purwa Tanaja	2786	8102	2946	17
+Purwa Tande	2596	8324	3709	13
+Purwa Thanedar	2633	8214	423	10
+Purwa Than Singh	2638	8134	1771	7
+Purwa Than Singh	2638	8141	1771	14
+Purwa Thanwan	2676	8258	2612	12
+Purwa Tapa	2651	8210	3336	10
+Purwa Tapar	2758	8123	3294	25
+Purwa Tapra	2696	8210	1345	11
+Purwa Tapraha	2711	8215	1649	11
+Purwa Tapri	2793	8116	2946	11
+Purwa Thar	2655	8128	1451	16
+Purwa Tara	2686	7952	3355	6
+Purwa Tara	2677	7963	3355	12
+Purwa Tara	2530	8142	688	12
+Purwa Tara	2694	8210	1345	10
+Purwa Tara	2746	8068	2132	10
+Purwa Tarapat	2601	8178	1857	11
+Purwa Tarau	2631	8220	423	14
+Purwa Tarbiat Khan	2679	8166	305	20
+Purwa Tare	2691	8122	1344	3
+Purwa Ataria	2658	8224	3336	11
+Purwa Taria	2787	8123	2946	20
+Purwa Tarsaur	2627	7941	2456	16
+Purwa Taru	2700	8159	305	6
+Purwa Tawakkul Raj	2657	8257	363	9
+Purwa Tawizan	2618	8094	3057	16
+Purwa Tegar	2693	8322	1585	12
+Purwa Thegu	2629	8314	1772	4
+Purwa Tehtan	2627	8227	2340	15
+Purwa Teja	2695	7998	2248	13
+Purwa Teji	2787	8106	2946	14
+Purwa Teji Das	2794	8091	2076	12
+Purwa Theka	2723	8104	1759	10
+Purwa Tell	2781	8115	2946	22
+Purwa Tell	2707	8203	2708	10
+Purwa Telaura	2698	8280	3502	23
+Purwa Teli	2711	8320	3807	7
+Purwa Teli	2635	8318	1772	12
+Purwa Teli	2626	8319	1772	8
+Purwa Teli	2648	8347	3585	15
+Purwa Teli	2768	8090	1874	4
+Purwa Teliadiha	2689	8281	3502	15
+Purwa Telia Jot	2677	8266	3502	6
+Purwa Teola	2756	8090	3294	12
+Purwa Teonait	2607	8199	3782	9
+Purwa Tera	2689	8107	661	13
+Purwa Tera	2686	8107	2691	11
+Purwa Terhi	2709	8301	3584	12
+Purwa Teri	2648	8190	1486	15
+Purwa Tewar	2645	8226	2692	18
+Purwa Tewari	2626	8100	3057	21
+Purwa Tewari	2647	8231	2692	14
+Purwa Tewari	2638	8227	2890	23
+Purwa Tewari	2625	8230	2340	12
+Purwa Tewari	2644	8235	2692	15
+Purwa Tewari	2644	8238	2692	15
+Purwa Tewari	2637	8234	2890	17
+Purwa Tewari	2638	8237	2890	15
+Purwa Tewari	2632	8242	2890	7
+Purwa Tibhua	2640	8210	423	16
+Purwa Tignait	2639	8204	423	15
+Purwa Tigunait	2648	8212	3336	13
+Purwa Tihai	2684	7998	3319	8
+Purwa Tihaitin	2615	8263	620	13
+Purwa Tijja	2699	7964	377	6
+Purwa Tika	2711	8221	1649	7
+Purwa Tika	2645	8210	3336	17
+Purwa Tika	2639	8204	423	15
+Purwa Tika	2669	8246	2612	11
+Purwa Tikai	2659	8225	3336	11
+Purwa Tikai	2631	8221	423	15
+Purwa Tikai	2661	8232	2692	7
+Purwa Tikai	2602	8261	620	8
+Purwa Tikai	2721	8143	2421	13
+Purwa Tikait	2671	8219	2845	8
+Purwa Tikau	2645	8199	3336	21
+Purwa Tikau	2620	8200	423	10
+Purwa Tikaurian	2692	7990	2248	15
+Purwa Tike Misr	2681	8144	5	12
+Purwa Tiki	2698	8107	2984	12
+Purwa Tikra	2745	8113	3294	14
+Purwa Tikra	2626	8149	2472	6
+Purwa Tikulia	2696	7997	2248	12
+Purwa Tilai	2695	8205	1345	13
+Purwa Tilak	2722	8202	2708	12
+Purwa Tilak	2671	8207	2845	11
+Purwa Tilak	2645	8204	3336	19
+Purwa Tilak Ram	2657	8233	2692	5
+Purwa Tila Pathak	2660	8149	5	30
+Purwa Tilha	2647	8307	3731	19
+Purwa Tilok	2663	8312	1781	14
+Purwa Tiloki	2655	8227	2692	11
+Purwa Tilwari	2605	8315	3709	4
+Purwa Tirbedi	2790	8108	2946	11
+Purwa Tirbedin	2674	8148	5	17
+Purwa Tirmohan	2683	8141	5	8
+Purwa Tirhun	2670	8208	2845	11
+Purwa Tisu	2662	8243	2692	8
+Purwa Thitan	2607	8186	3782	4
+Purwa Tiwar	2634	8198	423	14
+Purwa Tiwari	2797	8102	3831	6
+Purwa Tiwari	2787	8116	2946	15
+Purwa Tiwari	2688	8146	305	13
+Purwa Tiwari	2668	8129	1451	16
+Purwa Tiwari	2641	8197	1486	18
+Purwa Tiwari	2635	8198	423	14
+Purwa Tiwari	2640	8178	1486	3
+Purwa Tiwari	2726	8182	3088	19
+Purwa Tiwari	2622	8114	957	9
+Purwa Tiwari	2609	8183	3782	8
+Purwa Tiwari	2609	8189	3782	4
+Purwa Tiwari	2620	8197	423	12
+Purwa Tiwari	2703	8201	2708	12
+Purwa Tiwari	2687	8212	1345	2
+Purwa Tiwari	2654	8205	3336	11
+Purwa Tiwari	2657	8207	3336	7
+Purwa Tiwari	2651	8210	3336	10
+Purwa Tiwari	2659	8210	3336	3
+Purwa Tiwari	2661	8210	3336	3
+Purwa Tiwari	2663	8211	3336	4
+Purwa Tiwari	2666	8213	3336	8
+Purwa Tiwari	2670	8216	2845	8
+Purwa Tiwari	2643	8210	423	19
+Purwa Tiwari	2627	8202	423	6
+Purwa Tiwari	2628	8215	423	8
+Purwa Tiwari	2650	8222	3336	14
+Purwa Tiwari	2649	8223	3336	16
+Purwa Tiwari	2631	8224	423	18
+Purwa Tiwari	2657	8243	2692	5
+Purwa Tiwari	2651	8242	2692	8
+Purwa Tiwari	2652	8245	2692	9
+Purwa Tiwari	2620	8241	2340	5
+Purwa Tiwari	2602	8250	620	19
+Purwa Tiwari	2672	8277	3502	10
+Purwa Tiwari	2648	8296	3731	16
+Purwa Tiwari	2619	8293	1061	14
+Purwa Tiwari	2702	8323	3807	9
+Purwa Tiwari	2581	8166	1857	14
+Purwa Tiwari	2627	8308	1772	3
+Purwa Tiwari	2631	8314	1772	6
+Purwa Tiwari	2630	8316	1772	6
+Purwa Tiwari	2614	8300	1292	11
+Purwa Tiwari	2608	8312	3709	7
+Purwa Tiwari	2678	8346	1038	8
+Purwa Tiwari	2565	8154	1913	8
+Purwa Tiwari	2678	8152	5	20
+Purwa Tiwari Baluwa	2628	8206	423	3
+Purwa Atma Ram	2652	8231	2692	9
+Purwa Todhakia	2655	8222	3336	10
+Purwa Todar	2659	8201	3336	12
+Purwa Todar	2665	8211	3336	6
+Purwa Todi	2644	8220	3336	19
+Purwa Thok	2608	8176	3832	9
+Purwa Thokamal	2639	8211	423	15
+Purwa Tola	2681	8144	5	11
+Purwa Tondar	2556	8186	3868	13
+Purwa Tonde Singh	2625	8113	957	10
+Purwa Tondi	2707	8117	2984	4
+Purwa Tonrhi	2633	8208	423	8
+Purwa Thonun	2650	8195	1486	20
+Purwa Topairam	2644	8221	3336	19
+Purwa Tor	2634	8217	423	13
+Purwa Tori	2614	8096	3057	10
+Purwa Atra Khurd	2625	7946	2456	17
+Purwa Tuaif	2635	8216	423	13
+Purwa Tula	2698	7970	2514	6
+Purwa Tula	2687	7973	2514	9
+Purwa Tula	2789	8111	2946	12
+Purwa Tula	2657	8247	2692	8
+Purwa Tularam	2610	8176	3832	7
+Purwa Tularam	2670	8219	2845	9
+Purwa Tularam	2619	8206	423	8
+Purwa Tulshi	2674	8138	5	11
+Purwa Tulshi	2677	8257	2612	11
+Purwa Tulsi	2662	8214	3336	3
+Purwa Tulsi	2652	8227	2692	12
+Purwa Tulsi	2648	8306	3731	20
+Purwa Tulsi Bam	2666	8227	2692	15
+Purwa Tulshipur	2737	8130	1759	20
+Purwa Tulsi Ram	2717	8201	2708	6
+Purwa Tulsiram	2642	8189	1486	10
+Purwa Tulsiram	2651	8204	3336	13
+Purwa Tulsiram	2649	8222	3336	15
+Purwa Tumandar	2652	8147	1771	24
+Purwa Tunbedar	2652	8218	3336	9
+Purwa Tunian	2621	8093	3435	18
+Purwa Turanta	2632	8313	1772	7
+Purwa Turanti	2667	8149	5	24
+Purwa Turkahia	2631	8220	423	14
+Purwa Tutahwa	2634	8312	1772	9
+Purwa Atwant Singh	2656	8147	1771	28
+Purwa Udai	2677	7956	3355	7
+Purwa Udai	2688	7992	3319	15
+Purwa Udaipur	2791	8117	2946	12
+Purwa Udai Raj	2636	8134	1771	7
+Purwa Audan	2614	8085	3435	13
+Purwa Audan	2660	8215	3336	1
+Purwa Audan	2649	8231	2692	11
+Purwa Udhan	2642	8188	1486	9
+Purwa Audan Singh	2658	8226	2692	12
+Purwa Udhar	2607	8199	3782	9
+Purwa Udha Singh	2607	8185	3782	5
+Purwa Udat Singh	2638	8133	1771	5
+Purwa Uderaj	2667	8203	3336	13
+Purwa Uderam	2603	8199	3782	9
+Purwa Udheram	2645	8190	1486	14
+Purwa Ude Singh	2629	8226	2340	17
+Purwa Udhiare	2625	8217	423	10
+Purwa Udit	2705	8215	1649	8
+Purwa Udit	2705	8216	1649	7
+Purwa Udit	2651	8248	3899	10
+Purwa Udit Lodh	2672	8147	5	19
+Purwa Udit Narayan	2670	8205	2845	13
+Purwa Udit Pande	2694	8203	1345	14
+Purwa Udit Singh	2659	8148	1771	31
+Purwa Udnar Singh	2612	8178	3832	5
+Purwa Udra	2610	8197	3782	8
+Purwa Udwat	2627	8147	2472	8
+Purwa Uga	2700	7996	2248	8
+Purwa Ughai	2637	8224	423	21
+Purwa Auhdi	2659	8209	3336	4
+Purwa Ujagar Singh	2619	8095	3057	16
+Purwa Ujagir Singh	2718	8222	1649	14
+Purwa Ujagir Singh	2717	8222	1649	14
+Purwa Aulad	2657	8210	3336	5
+Purwa Ullaha	2755	8110	3294	12
+Purwa Umanath	2620	8205	423	7
+Purwa Umanda	2659	8224	3336	11
+Purwa Umar Khan	2657	8130	1451	16
+Purwa Umed	2685	7955	3355	7
+Purwa Umed	2679	8144	5	12
+Purwa Umed	2625	8119	957	5
+Purwa Umeda Singh	2657	8148	1771	29
+Purwa Umethan	2653	8144	1771	23
+Purwa Umrai	2635	7985	3900	11
+Purwa Umran Singh	2641	8178	1486	4
+Purwa Umrao	2652	7982	786	9
+Purwa Umrao Singh	2710	8223	1649	5
+Purwa Umrau	2645	8219	3336	17
+Purwa Uncha	2708	8110	2984	8
+Purwa Upadhe	2649	8183	1486	13
+Purwa Upadhia	2608	8183	3782	8
+Purwa Upadhia	2614	8191	3782	10
+Purwa Upadhia	2754	8213	2173	10
+Purwa Upadhia	2657	8211	3336	4
+Purwa Upadhia	2661	8222	3336	9
+Purwa Upadhia	2651	8219	3336	11
+Purwa Upadhia	2667	8203	3336	12
+Purwa Upadhia	2639	8200	423	16
+Purwa Upadhia	2646	8237	2692	12
+Purwa Upadhia	2642	8238	3899	15
+Purwa Upadhia	2635	8243	2890	9
+Purwa Upadhia	2605	8238	2340	13
+Purwa Upadhia	2605	8238	2340	13
+Purwa Upadhia	2602	8237	2340	16
+Purwa Upadhia	2603	8241	2340	16
+Purwa Upadhia	2601	8245	2340	19
+Purwa Upadhia	2633	8305	3731	10
+Purwa Upadhia	2629	8306	1772	6
+Purwa Upadhia	2636	8311	1772	11
+Purwa Upadhia	2613	8312	3709	10
+Purwa Upadhia Jot	2680	8264	3502	7
+Purwa Upadhian	2622	8317	3329	6
+Purwa Upadhiya	2633	8206	423	8
+Purwa Updhana	2600	8260	620	10
+Purwa Urdahwa	2662	8218	3336	6
+Purwa Auri	2687	8144	5	11
+Purwa Auri	2624	8114	957	9
+Purwa Auri Ahir	2746	8177	2525	21
+Purwa Ausan	2645	8198	1486	20
+Purwa Ausan	2648	8206	3336	15
+Purwa Ausani	2663	8300	2126	18
+Purwa Ausan Singh	2631	8142	2472	14
+Purwa Ausan Singh	2604	8179	3782	12
+Purwa Useri	2622	8095	3057	19
+Purwa Usra	2705	8102	2497	12
+Purwa Autar	2643	8197	1486	18
+Purwa Autar	2704	8207	2708	16
+Purwa Autar	2661	8220	3336	7
+Purwa Autar	2626	8217	423	10
+Purwa Autar	2647	8216	3336	14
+Purwa Autar	2644	8302	3731	13
+Purwa Autar	2635	8312	1772	11
+Purwa Autar	2634	8324	2713	11
+Purwa Utar	2601	8196	3782	7
+Purwa Utar	2630	8301	3731	7
+Purwa Utar	2629	8303	1772	9
+Purwa Utar	2628	8305	1772	7
+Purwa Utar	2605	8323	3709	5
+Purwa Utar	2607	8324	1534	5
+Purwa Autari	2636	8221	423	18
+Purwa Autari	2654	8226	2692	13
+Purwa Autar Kurmi	2687	8256	2612	13
+Purwa Utri Ahir	2681	8186	1345	29
+Purwa Wazir	2766	8150	3663	13
+Purwa Wazir	2715	8217	1649	12
+Purwa Wazir Singh	2766	8145	3663	18
+Purwa Wari Das	2800	8103	3831	3
+Purwa Waris Ali	2728	8110	1759	2
+Purwa Awarthi	2655	8207	3336	8
+Purwa Awarthi	2654	8212	3336	7
+Purwa Wasil Khan	2653	8144	1771	24
+Purwa Awasthi	2673	8145	5	16
+Purwa Yadgar Husain	2667	8136	5	18
+Purwa Yarali	2643	8189	1486	10
+Purwa Yar Muhammad	2764	8160	3663	7
+Purwa Yar Muhammad	2764	8159	3663	8
+Purwa Yar Muhammad	2606	8304	1292	2
+Purwa Yasian	2729	8077	552	6
+Purwra Beni Murao	2690	8202	1345	13
+Puryali	2585	8154	1913	15
+Pusaina	2723	7907	1746	4
+Pusaini	2742	7802	779	3
+Pusaiya	2727	8184	2098	19
+Phusar	2917	7738	302	8
+Pusauli	2467	8307	796	2
+Pusauli	2630	8221	423	14
+Pusaura	2746	8006	2610	10
+Phusawali	2789	7835	3159	7
+Pusawali	2825	7855	2660	10
+Pusenta	2692	7806	931	12
+Pusera	2721	8005	3320	5
+Pusgaon	2820	7904	28	2
+Pusgawan	2810	7903	195	10
+Puskar Buzurg	2631	8346	3131	6
+Puskar Khurd Urf Ujra	2631	8346	3131	6
+Puslampur	2673	8127	5	12
+Pusrenv	2449	8279	1268	21
+Pushwara	2907	7913	431	9
+Puth	2671	7899	2850	8
+Puth	2738	7883	748	8
+Puth	2869	7818	2595	10
+Phuta	2491	7848	382	16
+Puta	2710	7818	599	10
+Putha	2929	7775	2088	2
+Putha	2741	7776	1779	3
+Putha	2845	7813	2477	5
+Puttha	2925	7824	2635	6
+Puttha	2936	7841	1312	4
+Phutaha	2571	8236	1808	6
+Phutaharwa	2473	8315	796	10
+Putahi	2622	8140	4205	8
+Putha Husainpur	2870	7774	2613	6
+Phutaiya	2716	8201	2708	7
+Phuta Kuan	2850	7984	3535	6
+Phuta Kunwan	2811	7999	1106	12
+Puthan	2647	7925	864	15
+Puthar	2897	7739	2079	16
+Putara	2592	8004	1900	8
+Putariha	2508	8274	2350	14
+Phuta Shahr	2971	7742			aNanauta
+Phuta Tal	2663	7940	1069	7
+Phutatal	2660	7906	1867	10
+Phuta Thapenda	2694	7807	599	10
+Putehri	2614	8241	2340	5
+Phutera	2514	7969	4520	10
+Phutera	2533	7837	3704	14
+Phutera	2532	7837	3704	13
+Phutera	2508	7840	382	6
+Puthi	2881	7830	2805	7
+Puthi	2901	7795	1155	3
+Puthi	2818	7930	3778	17
+Putthi	2935	7840	1312	4
+Phutia	2526	8328	3218	1
+Phutia	2524	8333	3218	7
+Puthia	2761	7855	2851	12
+Puthia	2752	7848	2455	18
+Puthi Ibrahimpur	2927	7798	1568	4
+Puthi Brahman	2898	7728	3674	7
+Puti Deo Das	2729	8105	1759	7
+Phuti Garhi	2699	7811	599	3
+Phutila	2609	8231	2340	10
+Putti Purwa	2648	7993	786	3
+Puthiyan	2746	7851	1068	16
+Puth Khas	2903	7759	1589	13
+Putnahi Deli	2580	8060	3661	5
+Putnahri	2687	8259	2612	15
+Phutpur	2655	8274	363	8
+Puthpura	2703	7833	2833	2
+Puthpura	2692	7827	931	10
+Puthri	2893	7757	1295	7
+Puthri	2887	7751	1295	2
+Puthri	2776	7732	1416	9
+Puthri	2842	7792	3258	7
+Puthri	2739	7941	1520	9
+Puthri	2826	7815	2925	13
+Puthri	2822	7846	2660	3
+Puthri	2613	8134	4205	7
+Puthri Khurd	2831	7792	2060	9
+Putsar	2661	8308	1781	17
+Putua Khera	2619	8076	3435	4
+Puthwa	2758	8008	1058	13
+Putwa Basanssingh	2483	8231	4207	22
+Puwaina	2752	7820	2455	12
+Puwa Khale	2697	8205	1345	15
+Puwa Nanku	2787	8108	2946	14
+Pyagpur	2649	7941	3722	11
+Pyare Purwa	2713	7993	2248	8
+Pyare Purwa	2712	7991	2248	7
+Pyaripur	2723	7979	2652	14
+Pyarpur	2722	7908	1746	5
+Pyasidera	2586	8052	3661	10
+Pyasi ka Dera	2582	8034	2625	25
+Pyawli Tajpur	2861	7758	3064	7
+pypraych	2683	8353			aPipraich
+Ra	2511	8179	4261	10
+Rabha	2769	8021	1058	8
+Rabha Muradpur	2766	7999	626	5
+Rabaoli ka Pura	2699	7843	1050	13
+Rabiapur	2734	7971	2830	9
+Rabidaspur	2706	7937	2039	11
+Rabka	2609	8265	620	5
+Rabrahia	2661	8124	1451	10
+Rabrahia Purwa	2662	8123	1451	9
+Rabranpur	2542	8248	403	8
+Rabupura	2825	7760			t
+Rachaurha	2750	8208	2173	6
+Rachauti	2898	7830	2973	4
+Racheta	2874	7855	499	15
+Rachha	2544	8083	1257	12
+Rachhaganj	2700	8214	1649	11
+Rachhapar	2676	8350	1038	8
+Rachha Purwa	2673	7975	2382	19
+Rachhauli	2606	8390	3313	7
+Rachhola Sabal	2829	7973	3302	8
+Rachhoti	2888	7786	4450	4
+Rachhpalpur	2599	8296	685	6
+Rachhpal Sonawan	2656	8236	2692	2
+Rachpalipur	2585	8150	1913	15
+Rachpula Purwa	2603	8191	3782	4
+Radha	2707	8231	1649	8
+Radha Balampur	2609	8112	3057	9
+Radhaganj	2629	8083	3435	10
+Radhagarh	2760	7763	51	7
+Radhahagar	2741	8176	2098	23
+Radai	2543	8255	3443	4
+Radhaiya	2670	8271	3502	10
+Radha Krishan Khera	2665	8094	1451	21
+Radhakund	2752	7749			t
+Radhanagar	2732	7923	3377	8
+Radhanagar	2598	8098	3057	11
+Radhanagar	2762	8196	3387	9
+Radhanagar	2714	8183	2708	12
+Radhanagar	2730	8195	2098	9
+Radhanagar	2712	8212	1649	13
+Radhanagar	2709	8232	1649	10
+Radhanagar	2776	8085	1874	7
+Radhannagar	2719	8095	2497	13
+Radhanagri	2767	7734	3522	4
+Radhanagri Khera	2657	8080	975	12
+Radandaznagar	2652	7944	1069	9
+Radhan Purwa	2757	8103	3294	9
+Radhapur	2501	7853	382	10
+Radhapur	2450	7845	1218	4
+Radhapur	2487	7860	382	26
+Radhapur	2592	8211	1115	9
+Radauli	2613	8212	423	15
+Radhauli	2573	8144	1913	7
+Radaur	2970	7729	250	5
+Radawan	2598	8279	620	13
+Radhe ka Nagla	2699	7850	581	16
+Radhe Krishan	2700	8245	1649	23
+Radhenagar	2830	7924	3778	8
+Radhenagar	2742	7874	748	4
+Radhe P	2640	8179	1486	2
+Radhepura	2688	7802	931	15
+Radhe Purwa	2701	8187	2708	16
+Radhe Purwa	2682	8271	3502	3
+Radhe Rai Tola	2635	8416	1744	13
+Radhikanagar	2714	8231	1649	12
+Raddipur	2574	8225	1808	18
+Raddipur	2551	8331	758	9
+Radoi	2743	7792	3639	10
+Radhu Ahir	2744	7956	2836	6
+Radhura	2761	8104	3294	14
+Raebareli	2623	8123			t
+Rae Kora	2708	8171	3088	7
+Raepur	2819	7979	2066	9
+Raepur	2803	7998	1106	13
+Raepur	2802	7964	1567	3
+Raepura	2825	7956	2837	5
+Raepur Kitauli	2606	8116	3057	13
+Raeth	2698	8286	3584	23
+Rafadpur	2901	7814	2973	13
+Rafatnagar	2860	7969	2478	4
+Rafatnagar Saintra	2755	7850	2851	16
+Rafatpur	2916	7869	763	8
+Rafatpur	2836	7881	2504	9
+Rafatpur	2816	7879	762	11
+Rafatpur	2900	7895	362	2
+Rafatpur	2883	7882	1547	5
+Rafatpur	2889	7932	3325	5
+Rafatpura	2890	7845	3815	2
+Rafaatpur Dolai	2783	7892	761	9
+Rafatpur Moru	2817	7870	762	12
+Rafatpur Hulas	2928	7867	586	11
+Rafayatpur	2778	7789	2526	10
+Rafetpur Khata	2917	7866	763	6
+Rafiabad	2812	7924	3262	14
+Rafiabad	2841	7931	2831	6
+Rafiabad	2827	7935	3557	14
+Rafiabad	2833	7932	3557	12
+Rafiabad Kalan	2770	7945	598	18
+Rafia Chak	2708	8266	3584	29
+Rafiapur	2875	7983	1053	14
+Rafiganj Bazar	2633	8280	2457	7
+Rafinagar	2809	7889	3314	5
+Rafipur	2770	7861	1631	6
+Rafipur	2599	8297	685	7
+Rafipur	2558	8322	758	5
+Rafipur	2545	8351	4	6
+Rafipur	2920	7861	638	2
+Rafipur	2847	7861	3664	8
+Rafipur	2600	8270	620	5
+Rafipur	2611	8320	3709	5
+Rafipur Mohan	2968	7826	1439	11
+Rafipur Siya	2797	7805	3872	10
+Ragha	2745	7963	2836	8
+Raghabais Purwa	2713	8171	3088	1
+Raghabir Nagla	2782	7909	2320	13
+Raghabir Singh	2697	8180	3088	21
+Raghah Purwa	2706	8184	2708	13
+Raghai	2728	8189	2098	15
+Ragaida	2602	7949	1258	4
+Raghaipur	2592	8226	1115	6
+Raghaipur	2517	8235	2645	22
+Raghaipur	2605	8185	3782	5
+Raghaipur	2602	8186	3782	6
+Raghaipur	2607	8189	3782	1
+Raghaipur	2611	8198	3782	10
+Raghaipur	2605	8218	1115	14
+Raghanathpur	2844	7902	681	9
+Raghanian	2766	7805	667	5
+Raghanpur	2609	8167	3832	15
+Raghan Singh	2731	7972	2282	10
+Raghapur	2537	8271	3573	13
+Raghapur	2611	8169	3832	12
+Ragha Purwa	2755	8103	3294	7
+Ragha Purwa	2732	8016	2610	9
+Ragharai Singh Purwa	2693	8195	1345	20
+Ragarganj	2662	8252	2692	15
+Ragarganj	2656	8291	363	25
+Ragarganj	2714	8360	1770	3
+Ragarganj	2689	8329	2698	16
+Ragarganj	2687	8378	878	7
+Ragha Singh	2762	8155	3663	7
+Ragaul	2569	8010	1606	2
+Ragauli	2604	7952	1258	9
+Ragauli	2517	7954	1282	16
+Ragauli	2556	8057	298	8
+Ragauli	2526	8099	2195	9
+Raghauli	2562	7926	2780	7
+Raghauli	2537	8119	926	5
+Raghauli	2610	8359	2738	5
+Ragaulia Buzurg	2522	7964	1925	11
+Ragaulia Khurd	2522	7966	1925	12
+Ragbans Singh	2691	8179	305	22
+Ragbans Singh	2692	8180	305	23
+Ragbans Singh	2692	8184	2708	26
+Raghbarpur	2733	8228	148	14
+Raghbirpur	2831	7921	3778	6
+Raghbirpur	2741	8080	552	14
+Raghbirpur	2738	8089	552	12
+Raghbirpur Muzaffarpur	2741	8082	552	14
+Raghbir Purwa	2741	8061	1562	9
+Ragheta	2772	8100	1874	10
+Raghi	2691	8114	1344	6
+Ragia Nadeh	2704	7879	501	10
+Raghipur	2618	8166	2472	14
+Raghna	2601	8182	3782	10
+Ragnunathpur Labedwa	2593	8135	738	15
+Raghogarh	2474	7837	1854	7
+Raghogarhi	2713	8085	2497	7
+Raghojot	2774	8166	3663	19
+Ragol	2535	8032	3608	14
+Raghol Nagla	2721	7955	3154	9
+Ragho Manda	2597	8377	839	15
+Ragho Patti	2639	8200	423	17
+Raghopatti	2595	8359	1609	3
+Raghopu	2700	8006	2782	14
+Raghopur	2562	8103	2040	3
+Raghopur	2501	8318	3236	6
+Raghopur	2547	8357	4	6
+Raghopur	2560	8256	1625	4
+Raghopur	2560	8134	513	6
+Raghopur	2538	8259	3443	3
+Raghopur	2537	8259	3443	3
+Raghopur	2590	8386	839	5
+Raghopur	2749	8212	3625	9
+Raghopur	2707	8245	1649	22
+Raghopur	2642	8215	423	19
+Raghopur	2576	8324	776	12
+Raghopur	2691	8253	2612	15
+Raghopur	2613	8317	3709	8
+Raghopur	2664	8358	2590	20
+Raghopur	2727	8099	1759	12
+Raghopur	2842	7932	2831	6
+Raghopur	2832	7966	3302	15
+Raghopur	2803	7962	1567	4
+Raghorampatti	2549	8259	3443	11
+Raghorampatti	2548	8258	3443	9
+Raghra Purwa	2685	8237	2612	11
+Raghsaia	2680	7981	2514	20
+Ragsaria	2702	8166	305	13
+Raghu	2779	7936	154	13
+Raghu	2605	8231	2340	15
+Raghuadih Buzurg	2657	8331	3585	4
+Raghuadih Khurd	2658	8331	3585	5
+Raghubanspur	2763	8224	224	20
+Raghubanspur	2702	8323	3807	10
+Raghubanspur	2558	8170	3238	19
+Raghubar	2583	8151	1913	13
+Raghubar Gaura	2627	8296	3731	7
+Raghubar Goshain Purwa	2715	8173	3088	4
+Raghubarnagar	2590	8428	3586	6
+Raghubar Nagla	2804	7895	195	7
+Raghubarpur	2648	7938	3722	13
+Raghubarpur	2632	8176	1486	8
+Raghubarpur	2625	8180	3832	11
+Raghubarpur	2656	8209	3336	5
+Raghubarpur	2737	8089	552	12
+Raghubar Purwa	2746	8089	3294	11
+Raghubar Tola	2707	8341	3807	14
+Raghubar Tola	2667	8364	2590	13
+Raghubir Bakhsh Purwa	2635	8118	1771	10
+Raghubir Bakhsh Purwa	2636	8113	3699	12
+Raghubirdas Baba	2719	8164	3088	8
+Raghubirpur	2568	8314	776	16
+Raghubirpur	2762	8155	3663	6
+Raghubir Pura	2704	8189	2708	12
+Raghubir Purwa	2740	8156	3663	20
+Raghubir Purwa	2752	8198	2525	2
+Raghubir Purwa	2720	8178	3088	11
+Raghubir Purwa	2690	8195	1345	20
+Raghubir Purwa	2561	8091	2040	12
+Raghubir Purwa	2770	8017	1058	9
+Raghubir Purwa	2764	8024	1058	4
+Raghubir Singh	2689	8182	305	26
+Raghubir Singh	2670	8272	3502	10
+Raghubir Singh	2769	8142	1404	21
+Raghubir Singh Purwa	2719	8194	2708	7
+Raghubir Singh Purwa	2720	8167	3088	8
+Raghubir Singh Purwa	2610	8143	4205	6
+Raghu Dih	2746	8241	224	8
+Raghu Dih	2723	8244	148	10
+Ragujapur	2932	7840	1312	1
+Raghu Jot	2700	8276	3502	24
+Raghulal Dih	2719	8239	148	15
+Raghu Nandan	2637	8410	1744	17
+Raghunandan Das Purwa	2751	8125	3294	25
+Raghunandanpur	2776	8120	2946	29
+Raghunandanpur	2710	8243	1649	20
+Raghunandanpur	2658	8404	5834	4
+Raghunandan Purwa	2706	8187	2708	11
+Raghunandan Purwa	2724	8170	3088	12
+Raghunandan Purwa	2514	8057	1400	11
+Raghunath	2771	8213	3387	20
+Raghunath	2679	8151	305	18
+Raghunath	2730	8064	1562	18
+Raghunath Chak	2525	8227	2621	16
+Raghunath Dass	2679	8221	3712	1
+Raghunath Dih	2721	8236	148	14
+Raghunath Dih	2721	8242	148	13
+Raghunathganj	2630	8092	1602	15
+Raghunathganj	2608	8094	3057	9
+Raghunathganj	2777	8116	1874	26
+Raghunathganj	2660	8130	1451	16
+Raghunathganj	2656	8126	1451	13
+Raghunathganj	2525	8190	503	20
+Raghunathgarh	2652	8243	2692	8
+Raghunath Tiwari Purwa	2687	8213	1345	2
+Raghunath ka Pura	2541	8225	2621	9
+Raghunath Khera	2670	8080	1558	15
+Raghunath Khera	2669	8104	2691	11
+Raghunath Khera	2655	8100	3699	14
+Raghunath Khera	2650	8105	3699	7
+Raghunath Khera	2645	8106	3699	6
+Raghunath Khera	2646	8047	166	10
+Raghunath Khera	2702	8062	711	12
+Raghu Nathpur	2686	8210	1345	4
+Raghunathpur	2750	7971	3867	6
+Raghunathpur	3011	7748	3251	13
+Raghunathpur	2948	7743	3612	8
+Raghunathpur	2859	7734	4100	1
+Raghunathpur	2896	7750	1295	10
+Raghunathpur	2878	7768	2838	5
+Raghunathpur	2866	7754	3038	3
+Raghunathpur	2870	7772	2613	7
+Raghunathpur	2659	7954	1069	7
+Raghunathpur	2688	7993	3319	14
+Raghunathpur	2563	8110	2040	8
+Raghunathpur	2567	8122	513	10
+Raghunathpur	2535	8304	111	5
+Raghunathpur	2502	8301	3912	2
+Raghunathpur	2517	8314	1523	13
+Raghunathpur	2519	8323	3218	8
+Raghunathpur	2502	8320	3236	4
+Raghunathpur	2549	8355	4	8
+Raghunathpur	2587	8355	1609	8
+Raghunathpur	2460	8321	796	17
+Raghunathpur	2702	7913	2039	13
+Raghunathpur	2581	8099	2138	12
+Raghunathpur	2595	8218	1115	3
+Raghunathpur	2595	8238	1115	19
+Raghunathpur	2561	8263	1625	3
+Raghunathpur	2547	8261	3443	10
+Raghunathpur	2542	8259	3443	4
+Raghunathpur	2536	8273	3573	11
+Raghunathpur	2467	8299	796	8
+Raghunathpur	2638	8079	975	8
+Raghunathpur	2930	7833	2635	5
+Raghunathpur	2755	8121	3294	22
+Raghunathpur	2593	8387	839	9
+Raghunathpur	2588	8394	839	9
+Raghunathpur	2769	8181	3387	13
+Raghunathpur	2763	8178	3387	18
+Raghunathpur	2760	8179	3387	18
+Raghunathpur	2759	8187	2525	12
+Raghunathpur	2589	8117	2138	14
+Raghunathpur	2704	8081	2497	10
+Raghunathpur	2718	8095	2497	12
+Raghunathpur	2890	7854	3815	7
+Raghunathpur	2852	7865	1392	7
+Raghunathpur	2838	7852	3664	11
+Raghunathpur	2604	8111	3057	9
+Raghunathpur	2695	8199	1345	17
+Raghunathpur	2756	8206	2173	6
+Raghunathpur	2823	7884	3301	13
+Raghunathpur	2821	7895	3314	10
+Raghunathpur	2717	8227	1649	14
+Raghunathpur	2702	8282	3584	21
+Raghunathpur	2612	8219	2340	19
+Raghunathpur	2693	8233	1649	17
+Raghunathpur	2666	8234	2692	11
+Raghunathpur	2634	8246	2890	8
+Raghunathpur	2684	8270	3502	6
+Raghunathpur	2692	8275	3502	15
+Raghunathpur	2585	8325	1586	14
+Raghunathpur	2581	8334	776	16
+Raghunathpur	2716	8314	3807	14
+Raghunathpur	2709	8324	3807	4
+Raghunathpur	2719	8342	1770	15
+Raghunathpur	2702	8356	1770	14
+Raghunathpur	2716	8366	1770	10
+Raghunathpur	2691	8324	1585	15
+Raghunathpur	2672	8313	1781	5
+Raghunathpur	2655	8325	3585	10
+Raghunathpur	2610	8302	1292	6
+Raghunathpur	2603	8307	1292	3
+Raghunathpur	2624	8314	1772	3
+Raghunathpur	2604	8325	1534	7
+Raghunathpur	2690	8335	2698	15
+Raghunathpur	2689	8342	1038	13
+Raghunathpur	2692	8337	2698	18
+Raghunathpur	2640	8332	2713	7
+Raghunathpur	2645	8346	788	15
+Raghunathpur	2672	8351	1038	12
+Raghunathpur	2688	8356	1038	7
+Raghunathpur	2691	8372	2230	2
+Raghunathpur	2686	8381	878	5
+Raghunathpur	2598	8198	3481	7
+Raghunathpur	2555	8199	1062	10
+Raghunathpur	2563	8188	1607	8
+Raghunathpur	2719	8052	711	13
+Raghunathpur	2715	8070	552	20
+Raghunathpur	2769	8087	1874	4
+Raghunathpur	2751	8078	2132	3
+Raghunathpur	2746	8094	3294	7
+Raghunathpur	2745	8100	3294	5
+Raghunathpur	2707	8102	2497	12
+Raghunathpur	2852	7812	2110	6
+Raghunathpur	2618	8129	957	7
+Raghunathpur	2684	8424	4709	25
+Raghunathpur	2637	8407	1744	18
+Raghunathpur	2627	8405	1848	11
+Raghunathpur	2850	7966	1343	6
+Raghunathpur	2582	8423	3586	8
+Raghunathpur	2578	8418	3586	12
+Raghunathpur	2750	8055	1562	7
+Raghunathpur	2746	8069	2132	10
+Raghunathpur	2741	8062	1562	9
+Raghunathpur	2736	8057	1562	9
+Raghunathpur	2734	8066	1562	16
+Raghunathpur	2729	8058	3467	14
+Raghunathpur	2688	7941	3355	13
+Raghunathpur	2697	7940	654	11
+Raghunathpur	2684	7935	3355	16
+Raghunathpur	2771	8021	1058	10
+Raghunathpur	2796	8028	1106	21
+Raghunathpur	2794	8039	2711	17
+Raghunathpur	2799	8039	2711	13
+Ragunathpur	2777	7959	2462	8
+Ragunathpur	2708	8096	2497	6
+Ragunathpur	2720	8024	1800	13
+Raghunathpura	2755	7762	1613	8
+Raghunathpura	2468	7849	1854	7
+Raghunathpur Bankat	2632	8105	3699	18
+Raghunathpur Paterwa	2595	8134	738	14
+Raghunath Purwa	2643	7992	3900	6
+Raghunath Purwa	2771	8155	3663	16
+Raghunath Purwa	2705	8181	3088	15
+Raghunath Purwa	2716	8195	2708	3
+Raghunath Purwa	2680	8107	2691	5
+Raghunath Purwa	2699	8190	2708	17
+Raghunath Purwa	2701	8243	1649	21
+Raghunath Purwa	2702	8249	2612	25
+Raghunath Purwa	2703	8249	1649	26
+Raghunath Purwa	2687	8206	1345	8
+Raghunath Purwa	2689	8282	3502	15
+Raghunathput	2640	8244	3899	10
+Raghunath Singh	2763	8154	3663	8
+Raghunath Singh	2711	8220	1649	7
+Raghunthpur	2718	8084	552	11
+Raghupatdera	2567	8427	609	16
+Raghu Patti	2648	8239	2692	10
+Raghupatti	2524	8335	3218	9
+Raghupatti	2658	8356	788	16
+Ragghupur	2652	8324	3585	11
+Raghupur	2687	7902	2850	10
+Raghupur	2746	7912	3874	7
+Raghupur	2557	8105	2040	8
+Raghupur	2533	8245	2645	1
+Raghupur	2536	8213	2621	5
+Raghupur	2665	8121	1451	8
+Raghupur	2681	8147	5	14
+Raghupur	2642	8120	1771	9
+Raghupur	2633	8180	1486	5
+Raghupur	2808	7856	762	19
+Raghupur	2672	8212	2845	7
+Raghupur	2642	8200	423	20
+Raghupur	2625	8224	2340	15
+Raghupur	2688	8234	3712	16
+Raghupur	2646	8249	3899	6
+Raghupur	2619	8233	2340	5
+Raghupur	2663	8279	363	16
+Raghupur	2623	8318	3329	6
+Raghupur	2602	8150	738	5
+Raghupur	2620	8171	3832	10
+Raghupur	2602	8410	543	6
+Ragghu Pura	2689	8339	2698	14
+Raghupura	2795	7827	2459	9
+Raghupura	2696	7801	599	12
+Raghupura	2560	8292	2052	4
+Raghu Purwa	2751	8151	3663	11
+Raghu Purwa	2741	8157	3663	19
+Raghu Purwa	2699	8110	2984	8
+Raghu Rae Purwa	2610	8136	4205	7
+Ragurai Purwa	2602	8142	738	3
+Raghurajganj	2605	8129	4205	15
+Raghuraj Khera	2609	8080	3435	16
+Raghurampur	2537	8237	2645	10
+Raghurampur	2549	8297	3573	17
+Raghurampur	2938	7827	2388	6
+Raghurampur	2737	8180	2098	18
+Raghurampur	2604	8206	3481	15
+Raghurampur	2729	8088	552	4
+Raghurampur	2704	8022	2782	10
+Raghu Singh Purwa	2633	8114	1771	15
+Raghuwa	2771	8145	1404	18
+Raghuwala	2923	7885	324	5
+Raguwapur	2730	8134	2827	19
+Raghwapur	2595	8230	1115	10
+Raghwapur	2808	7986	2066	16
+Raghwapur	2690	8242	2612	12
+Raghwapur	2591	8177	1857	7
+Raghwapur	2583	8199	1007	9
+Raha Boha	2700	8296	1585	15
+Rahaikpur	2639	8213	423	15
+Rahaikpur	2616	8219	423	16
+Rahamullah	2750	8081	2132	7
+Rahan	2691	7908	2850	16
+Rahank	2572	7948	2718	7
+Rahaoli	2631	7926	1798	8
+Rahaoti	2919	7789	1072	6
+Rahari	2558	8282	2052	12
+Raharia	2824	7901	28	5
+Raharia Khurd	2787	8100	2946	17
+Raharia Mau	2717	8055	711	12
+Rahari Tola	2603	8400	543	5
+Raharpur	2738	8022	2610	9
+Raharwa	2740	8219	3625	4
+Raharwa	2669	8227	3712	14
+Rahasu Shamalipatti	2667	8400	5591	14
+Raha Tikar	2603	8159	1149	11
+Rahatpur	2680	7900	2850	3
+Rahatpur	2764	7795	3460	7
+Rahatpur	2714	7872	2743	9
+Rahatpur	2647	7953	3722	2
+Rahatpur	2726	8091	552	8
+Rahatpur	2661	7925	3649	9
+Rahatpur Imolia	2765	7794	3460	6
+Rahatpur Khurd	2964	7829	1439	6
+Rahatwa	2706	8215	1649	8
+Rahauli	2845	7884	3217	5
+Rahaura	2664	8154	5	30
+Rahayakpur	2624	8313	1772	3
+Rahbhanipur	2571	8267	2410	5
+Rahdara	2887	7819	2805	5
+Rahdauli	2644	8321	2713	17
+Rahdawa	2608	8286	1061	1
+Raheli	2733	7795	779	15
+Rahelia	2682	8146	5	13
+Rahen Ki Marhaiyan	2710	7838	2817	6
+Rahera	2765	7747	3522	9
+Raheri	2697	8105	2984	13
+Rahet	2662	8214	3336	3
+Rahgawan	2833	7919	3778	6
+Rahi	2761	7987	626	8
+Rahi	2964	7830	1439	5
+Rahi	2777	8078	1874	14
+Rahi	2761	8082	2132	12
+Rahi	2624	8130	957	7
+Rahichobi	2778	8039	1757	15
+Rahikpur	2625	8241	2890	7
+Rahila	2590	8312	1586	2
+Rahilapali Chak	2605	8405	543	1
+Rahilapali Khargasi	2606	8405	543	1
+Rahilpara	2622	8220	423	13
+Rahilya	2527	7984	1758	4
+Rahimabad	2675	8088	1816	11
+Rahimabad	2912	7867	763	4
+Rahimabad	2673	8168	305	27
+Rahimabad	2543	8175	3868	10
+Rahimabad	2709	8108	2984	10
+Rahimabad	2734	8053	3467	9
+Rahimandaspur	2765	7949	598	14
+Rahimatganj	2557	8186	3868	15
+Rahimganj	2680	8177	305	26
+Rahim Khera	2617	8078	3435	6
+Rahimkot	2812	7826	2925	9
+Rahimnagar	2778	7856	1631	5
+Rahimnagar	2768	8159	3663	12
+Rahimpatti	2540	8215	2621	5
+Rahimpur	3016	7776	3483	14
+Rahimpur	2940	7811	3340	4
+Rahimpur	2732	7774	2842	2
+Rahimpur	2732	7775	2842	1
+Rahimpur	2776	7956	2462	10
+Rahimpur	2685	7985	2514	20
+Rahimpur	2555	8335	758	13
+Rahimpur	2673	8139	5	13
+Rahimpur	2892	7827	3700	3
+Rahimpur	2676	8187	2845	28
+Rahimpur	2677	8195	2845	19
+Rahimpur	2633	8267	2457	7
+Rahimpur	2633	8414	1744	11
+Rahimpur	2830	7945	3557	8
+Rahimpur	2809	7975	2066	7
+Rahimpur	2790	8001	617	10
+Rahimpur	2705	8004	2248	12
+Rahimpura	2877	7883	1547	9
+Rahimpur Alawa	2855	7798	2110	9
+Rahimpur Bhagwan	2851	7784	2669	10
+Rahimpur Bisdhan	2683	7991	3319	16
+Rahimpur Dugwan	2668	8229	2692	15
+Rahimuddinnagar	2800	7909	3262	5
+Rahiniapur	2640	7997	3900	3
+Rahiparas	2777	8039	1757	15
+Rahhipur	2634	8286	3731	9
+Rahipur	2965	7835	1439	4
+Rahiya	2602	7950	1258	6
+Rahka	2740	8099	3294	11
+Rahkara	2948	7786	1478	15
+Rahlamau	2725	8118	1759	8
+Rahmannagar Muafi	2785	7976	2240	5
+Rahman Dadpur	2754	7920	3874	6
+Rahmandapur	2754	7927	2330	6
+Rahmanganj	2683	8134	5	1
+Rahmanganj	2657	8173	1486	23
+Rahmanganj	2842	7991	3535	10
+Rahman Quli	2593	8178	1857	7
+Rahmanpur	2945	7851	1457	7
+Rahmanpur	2831	7800	582	4
+Rahmanpur	2793	7827	2459	8
+Rahmanpur	2596	8092	2828	11
+Rahmanpur	2650	8083	975	7
+Rahmanpur	2943	7833	1457	10
+Rahmanpur	2689	8105	1816	13
+Rahmanpur	2585	8109	2138	9
+Rahmanpur	2579	8132	513	16
+Rahmanpur	2613	8250	2340	13
+Rahmanpur	2545	8195	2379	5
+Rahmanpur	2916	7797	2592	4
+Rahmanpur	2825	7810	1236	10
+Rahmanpur	2806	7817	3732	12
+Rahmanpur	2823	7827	2925	3
+Rahmanpur	2695	8160	305	3
+Rahmanpur	2687	8160	305	9
+Rahmanpur	2832	7930	3778	14
+Rahmanpur	2826	7945	2837	11
+Rahmanpur	2664	7933	1069	14
+Rahmanpur	2714	8015	1800	3
+Rahmanpur Khadar	2893	7817	3700	7
+Rahmanpur Khalsa	2881	7832	2805	9
+Rahmanpur Muafi	2890	7821	3700	4
+Rahmanpur Sani	2590	8093	2828	12
+Rahmanpur Siaoli	2837	7795	3258	10
+Rahman Purwa	2678	8122	661	10
+Rahmapur	2584	8088	2828	12
+Rahmapur	2966	7831	1439	6
+Rahmarigpur	2807	7829	3732	5
+Rahmarwa	2750	8247	224	6
+Rahmat	2674	8423	5834	24
+Rahmat Daulatpur	2599	8104	3057	9
+Rahmatganj	2684	8340	2698	9
+Rahmatganj	2912	7906	3491	6
+Rahmatgarh	2659	8160	1486	31
+Rahmatnagar	2733	8105	1759	8
+Rahmatnagar	2674	8117	2691	6
+Rahmatnagar	2642	8147	2472	19
+Rahmatnagar	2720	8322	3807	12
+Rahmatnagar	2685	8335	2698	9
+Rahmatnagar	2863	7937	588	2
+Rahmatpur	2953	7790	1478	20
+Rahmatpur	2742	7971	2830	10
+Rahmatpur	2557	8112	2040	13
+Rahmatpur	2593	8059	3661	11
+Rahmatpur	2707	8235	1649	12
+Rahmatpur Gadhmai	2785	7811	3872	5
+Rahmatpur Muafi	2784	7859	2190	6
+Rahmatpur Ogna	2851	7810	2110	4
+Rahmat Purwa	2769	8153	3663	14
+Rahmatullahpur	2714	7882	2743	6
+Rahmatullahpur	2860	7963	1343	6
+Rahmdtpur	2679	7976	2514	19
+Rahmu Purwa	2756	8153	3663	7
+Rahna	3034	7760	1172	11
+Rahna	2726	7849	1068	7
+Rahna	2765	7804	2589	7
+Rahna	2717	7839	2817	3
+Rahn Kalan	2719	7811	3919	9
+Rahoranpur Tappa Haveli	2727	7963	2282	1
+Rahpara	2790	7955	1567	19
+Rahpra	2779	7954	2462	13
+Rahpura	2739	7809	779	7
+Rahpura	2780	7954	2462	13
+Rahpur Jat	2727	7781	2842	8
+Rahra	2853	7832	2762	12
+Rahra	2667	8150	5	25
+Rahra	2715	8209	2708	13
+Rahrai	2852	7833	2762	11
+Rahramau	2695	8135	5	13
+Rahsena	2878	7917	2154	5
+Rahson	2684	8397	1238	7
+Rahta	2715	8137	876	8
+Rahtauli	2645	7937	3722	14
+Rahtipur	2612	8227	2340	12
+Rahtoia	2830	7917	3778	3
+Rahtol	2870	7864	499	6
+Rahtura	2751	7980	3867	12
+Rahuagarhi	2795	7768	3651	5
+Rahuar	2612	8313	3709	8
+Rahu Nagli	2916	7838	1274	3
+Rahunian Chhapar	2632	8415	1744	10
+Rahupura	2714	7931	3453	9
+Rahura	2712	8004	3320	6
+Rahusat	2531	8051	3740	7
+Rahwa	2729	8095	552	12
+Rahwan	2631	8111	957	15
+Rai	2956	7773	1478	10
+Rai	2751	7919	3874	3
+Rai	2745	7971	3867	11
+Rai	2619	8232	2340	6
+Raiapur	2609	8180	3832	7
+Rai Askaranpur	2581	8161	1913	14
+Raibha	2718	7780	3933	5
+Raibanbirpur	2570	8223	1808	18
+Raibhanipur	2588	8247	1808	22
+Raibhan ka Purwa	2548	8160	3238	7
+Raibhan Khera	2669	8101	2691	13
+Raibhanpur	2549	8268	1625	15
+Raibhanpur	2634	8240	2890	10
+Raibhanpur	2568	8364	2744	12
+Raibhanwala	2942	7881	2318	7
+Raibari	2469	8299	796	8
+Raibari	2642	8402	5834	18
+Raibattia	2697	8339	3807	18
+Raibi	2599	8189	3782	8
+Raibojha Bhagapurwa	2798	8145	1404	14
+Raichanda	2973	7749	1420	8
+Raichand ka Purwa	2600	8180	3782	12
+Raichandmau	2714	8126	2827	6
+Raichand Patti	2603	8226	1115	14
+Raichand Patti	2627	8335	2713	9
+Raichandpur	2541	8298	111	10
+Raichandpur	2590	8112	2138	15
+Raichandpur	2612	8208	423	16
+Raichandpur	2617	8215	423	12
+Raichandpur	2633	8233	2890	15
+Raichanpur	2628	8220	423	13
+Raid	2754	7906	3874	12
+Raida	2618	8280	1061	14
+Raidaha	2629	8076	3435	7
+Raidhana	2891	7794	2037	5
+Raidandwa	2706	8280	3584	19
+Raidapur	2560	8196	1607	11
+Raidhara	2894	7792	1155	5
+Raidharmau	2719	8137	876	12
+Raidharpar	2706	8310	1585	9
+Raidasi Purwa	2520	8072	3740	17
+Raidaspur	2678	8230	3712	10
+Raidaspur	2725	8149	2421	11
+Raidepur	2613	8180	3832	3
+Rai Dih	2751	8185	2525	12
+Raidpur	2659	7951	1069	4
+Raigain	2773	8017	1058	12
+Raigan	2735	8237	148	6

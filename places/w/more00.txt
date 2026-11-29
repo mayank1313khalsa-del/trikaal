@@ -1,0 +1,3179 @@
+Afghanistan	Kuhsan	3465	6120	Herat	3
+Afghanistan	Tukzar	3595	6642	Sar-e Pol Province	3
+Afghanistan	Zindah Jan	3434	6175	Herat	3
+Afghanistan	Zarghun Shahr	3285	6845	Paktika	3
+Afghanistan	Zarah Sharan	3315	6879	Paktika	3
+Afghanistan	Zaranj	3096	6186	Nimroz	3
+Afghanistan	Yangi Qal'ah	3747	6961	Takhar	3
+Afghanistan	Bazar-e Yakawlang	3474	6697	Bamyan	3
+Afghanistan	Tir Pul	3459	6127	Herat	3
+Afghanistan	Tarinkot	3263	6588	Oruzgan	3
+Afghanistan	Taloqan	3674	6953	Takhar	3
+Afghanistan	Tagaw-Bay	3570	6606	Sar-e Pol Province	3
+Afghanistan	Tagab	3486	6965	Kapisa	3
+Afghanistan	Shindand	3330	6215	Herat	3
+Afghanistan	Shibirghan	3667	6575	Jowzjan	3
+Afghanistan	Shahrak	3411	6431	Ghowr	3
+Afghanistan	Markaz-e Sayyidabad	3400	6871	Maidan Wardak Province	3
+Afghanistan	Sidqabad	3502	6935	Kapisa	3
+Afghanistan	Sar-e Pul	3622	6593	Sar-e Pol Province	3
+Afghanistan	Sangin	3207	6484	Helmand	3
+Afghanistan	Sang-e Charak	3585	6644	Sar-e Pol Province	3
+Afghanistan	Aibak	3626	6802	Samangan	3
+Afghanistan	Rudbar	3015	6260	Nimroz	3
+Afghanistan	Rustaq	3713	6983	Takhar	3
+Afghanistan	Qarqin	3742	6604	Jowzjan	3
+Afghanistan	Qarchi Gak	3704	6679	Balkh	3
+Afghanistan	Qarawul	3722	6878	Kunduz	3
+Afghanistan	Qarah Bagh	3494	6178	Herat	3
+Afghanistan	Qala i Naw	3499	6313	Badghis	3
+Afghanistan	Qal'ah-ye Shahr	3555	6557	Sar-e Pol Province	3
+Afghanistan	Qalat	3211	6691	Zabul	3
+Afghanistan	Parun	3542	7092	Nuristan	3
+Afghanistan	Pul-e Khumri	3594	6872	Baghlan	3
+Afghanistan	Pul-e 'Alam	3400	6902	Logar	3
+Afghanistan	Panjab	3439	6702	Bamyan	3
+Afghanistan	Paghman	3459	6895	Kabul	3
+Afghanistan	Uruzgan	3293	6663	Oruzgan	3
+Afghanistan	Nili	3372	6613	Daykundi	3
+Afghanistan	Nahrin	3606	6913	Baghlan	3
+Afghanistan	Mir Bachah Kot	3475	6912	Kabul	3
+Afghanistan	Mirabad	3044	6184	Nimroz	3
+Afghanistan	Maymana	3592	6478	Faryab	3
+Afghanistan	Mehtar Lam	3467	7021	Laghman	3
+Afghanistan	Mazar-e Sharif	3671	6711	Balkh	3
+Afghanistan	Lashkar Gah	3159	6437	Helmand	3
+Afghanistan	Larkird	3549	6666	Sar-e Pol Province	3
+Afghanistan	Kushk	3330	6195	Herat	3
+Afghanistan	Razay Balochi	3146	6270	Nimroz	3
+Afghanistan	Kunduz	3673	6886	Kunduz	3
+Afghanistan	Khost	3334	6992	Khowst	3
+Afghanistan	Khulm	3670	6770	Balkh	3
+Afghanistan	Khash	3153	6279	Nimroz	3
+Afghanistan	Khan Neshin	3055	6379	Helmand	3
+Afghanistan	Khandud	3695	7232	Badakhshan	3
+Afghanistan	Khanabad	3668	6911	Kunduz	3
+Afghanistan	Karukh	3448	6259	Herat	3
+Afghanistan	Kandahar	3161	6571	Kandahar	3
+Afghanistan	Kabul	3453	6917	Kabul	3
+Afghanistan	Jurm	3686	7083	Badakhshan	3
+Afghanistan	Jalalabad	3443	7045	Nangarhar	3
+Afghanistan	Jabal os Saraj	3512	6924	Parwan	3
+Afghanistan	Herat	3435	6220	Herat	3
+Afghanistan	Ghormach	3573	6378	Badghis	3
+Afghanistan	Ghazni	3355	6842	Ghazni	3
+Afghanistan	Gereshk	3182	6457	Helmand	3
+Afghanistan	Gardez	3360	6923	Paktia	3
+Afghanistan	Fayzabad	3712	7058	Badakhshan	3
+Afghanistan	Farkhar	3657	6986	Takhar	3
+Afghanistan	Farah	3237	6212	Farah	3
+Afghanistan	Istalif	3483	6908	Kabul	3
+Afghanistan	Eslam Qaleh	3467	6107	Herat	3
+Afghanistan	Islam Chumgar	3730	6646	Balkh	3
+Afghanistan	Imam Sahib	3719	6894	Kunduz	3
+Afghanistan	Dasht-e Archi	3713	6917	Kunduz	3
+Afghanistan	Darzab	3598	6538	Jowzjan	3
+Afghanistan	Markaz-e Hukumat-e Darweshan	3113	6419	Helmand	3
+Afghanistan	Hukumati Dahanah-ye Ghori	3591	6849	Baghlan	3
+Afghanistan	Chiras	3542	6598	Sar-e Pol Province	3
+Afghanistan	Chichkah	3707	6930	Kunduz	3
+Afghanistan	Charikar	3501	6917	Parwan	3
+Afghanistan	Chahar Burj	3424	6219	Herat	3
+Afghanistan	Fayroz Koh	3452	6525	Ghowr	3
+Afghanistan	Muhmand Dara	3425	7087	Nangarhar	3
+Afghanistan	Baraki	3394	6892	Logar	3
+Afghanistan	Baraki Barak	3397	6895	Logar	3
+Afghanistan	Bamyan	3482	6783	Bamyan	3
+Afghanistan	Balkh	3676	6690	Balkh	3
+Afghanistan	Baharak	3700	7091	Badakhshan	3
+Afghanistan	Baghlan	3613	6871	Baghlan	3
+Afghanistan	Hukumati Azrah	3417	6965	Logar	3
+Afghanistan	Art Khwajah	3709	6948	Takhar	3
+Afghanistan	Asmar	3503	7136	Kunar	3
+Afghanistan	Ashkasham	3668	7153	Badakhshan	3
+Afghanistan	Asadabad	3487	7115	Kunar	3
+Afghanistan	Arghestan	3156	6649	Kandahar	3
+Afghanistan	Andkhoy	3695	6512	Faryab	3
+Afghanistan	Anar Darah	3276	6165	Farah	3
+Afghanistan	'Alaqahdari Dishu	3043	6330	Helmand	3
+Afghanistan	Bazarak	3531	6952	Panjshir	3
+Afghanistan	Maydanshakhr	3440	6887	Maidan Wardak Province	3
+Afghanistan	Lab-Sar	3603	6684	Balkh	3
+Afghanistan	Markaz-e Woluswali-ye Achin	3413	7071	Nangarhar	3
+Afghanistan	Deri Mila	3369	7006	Paktia	3
+Afghanistan	Sharan	3318	6873	Paktika	3
+Afghanistan	Mazad	3155	6273	Nimroz	3
+Aland Islands	Ytterby	6017	2002	Ålands landsbygd	34
+Aland Islands	Sund	6025	2012	Ålands landsbygd	34
+Aland Islands	Saltvik	6028	2005	Ålands landsbygd	34
+Aland Islands	Lemland	6007	2008	Ålands landsbygd	34
+Aland Islands	Godby	6023	1999	Ålands landsbygd	34
+Aland Islands	Foegloe	6001	2041	Ålands skärgård	34
+Aland Islands	Braendoe	6041	2105	Ålands skärgård	34
+Aland Islands	Bomarsund	6021	2024	Ålands landsbygd	34
+Aland Islands	Tjudoe	6033	1995	Ålands landsbygd	34
+Aland Islands	Mariehamn	6010	1993	Mariehamn	34
+Aland Islands	Jomala	6015	1995	Ålands landsbygd	34
+Aland Islands	Hammarland	6022	1975	Ålands landsbygd	34
+Aland Islands	Finstroem	6027	1993	Ålands landsbygd	34
+Aland Islands	Eckeroe	6021	1961	Ålands landsbygd	34
+Aland Islands	Yomala	6017	1993	Ålands landsbygd	34
+Albania	Xarre	3973	2005	Vlorë County	6
+Albania	Sarande	3988	2000	Vlorë County	6
+Albania	Mesopotam	3991	2009	Vlorë County	6
+Albania	Markat	3973	2020	Vlorë County	6
+Albania	Konispol	3966	2018	Vlorë County	6
+Albania	Finiq	3991	2006	Vlorë County	6
+Albania	Delvine	3995	2010	Vlorë County	6
+Albania	Zhepe	4068	2029	Berat County	6
+Albania	Zgerbonje	4059	2009	Berat County	6
+Albania	Zerqan	4150	2036	Dibër County	6
+Albania	Zall-Rec	4188	2032	Dibër County	6
+Albania	Zall-Dardhe	4181	2034	Dibër County	6
+Albania	Vodice	4068	2001	Berat County	6
+Albania	Vertop	4063	2005	Berat County	6
+Albania	Ujmisht	4191	2035	Kukës County	6
+Albania	Tomor i Madh	4070	2010	Berat County	6
+Albania	Tepelene	4030	2002	Gjirokastër County	6
+Albania	Stravaj	4101	2042	Elbasan County	6
+Albania	Shupenze	4153	2042	Dibër County	6
+Albania	Rajce	4109	2058	Elbasan County	6
+Albania	Roshnik Qender	4073	2004	Berat County	6
+Albania	Reps	4187	2003	Lezhë County	6
+Albania	Qukes-Shkumbin	4109	2045	Elbasan County	6
+Albania	Qereshnik	4076	2001	Berat County	6
+Albania	Qafemal	4209	2009	Shkodër County	6
+Albania	Perrenjas-Fshat	4107	2054	Elbasan County	6
+Albania	Perrenjas	4107	2055	Elbasan County	6
+Albania	Potom	4049	2037	Berat County	6
+Albania	Polican	4061	2010	Berat County	6
+Albania	Pogradec	4090	2065	Korçë County	6
+Albania	Pishaj	4088	2018	Elbasan County	6
+Albania	Gjinkar	4020	2041	Gjirokastër County	6
+Albania	Peshkopi	4168	2043	Dibër County	6
+Albania	Permet	4023	2035	Gjirokastër County	6
+Albania	Mbrakull	4063	2007	Berat County	6
+Albania	Mborje	4060	2080	Korçë County	6
+Albania	Maliq	4071	2070	Korçë County	6
+Albania	Malinat	4061	2003	Berat County	6
+Albania	Librazhd	4118	2032	Elbasan County	6
+Albania	Libohove	4003	2026	Gjirokastër County	6
+Albania	Leskovik	4015	2060	Korçë County	6
+Albania	Kurbnesh	4178	2008	Lezhë County	6
+Albania	Kukes	4208	2042	Kukës County	6
+Albania	Krume	4220	2041	Kukës County	6
+Albania	Kraste	4142	2020	Dibër County	6
+Albania	Korce	4062	2078	Korçë County	6
+Albania	Klos	4151	2009	Dibër County	6
+Albania	Klos	4095	2001	Elbasan County	6
+Albania	Kelcyre	4031	2019	Gjirokastër County	6
+Albania	Kapinove	4064	2012	Berat County	6
+Albania	Hotolisht	4116	2040	Elbasan County	6
+Albania	Gramsh	4087	2018	Elbasan County	6
+Albania	Gjirokaster	4008	2014	Gjirokastër County	6
+Albania	Fushe-Arrez	4206	2002	Shkodër County	6
+Albania	Erseke	4034	2068	Korçë County	6
+Albania	Elbasan	4111	2008	Elbasan County	6
+Albania	Gjerbes	4063	2025	Berat County	6
+Albania	Corovode	4050	2023	Berat County	6
+Albania	Burrel	4161	2001	Dibër County	6
+Albania	Bulqize	4149	2022	Dibër County	6
+Albania	Bujan	4233	2008	Kukës County	6
+Albania	Bilisht	4063	2099	Korçë County	6
+Albania	Arrez	4050	2084	Korçë County	6
+Albania	Arras	4174	2032	Dibër County	6
+Albania	Librazhd-Qender	4120	2034	Elbasan County	6
+Albania	Lumas	4097	2001	Elbasan County	6
+Albania	Bogove	4057	2015	Berat County	6
+Albania	Cepan	4062	2007	Berat County	6
+Albania	Ksamil	3977	2000	Vlorë County	6
+Albania	Zharrez	4071	1965	Fier County	6
+Albania	Zall-Herr	4139	1983	Tirana	6
+Albania	Zall-Bastar	4143	1993	Tirana	6
+Albania	Xhafzotaj	4134	1955	Durrës County	6
+Albania	Vukatane	4203	1955	Shkodër County	6
+Albania	Vrap	4115	1979	Tirana	6
+Albania	Vore	4139	1966	Tirana	6
+Albania	Vlore	4047	1948	Vlorë County	6
+Albania	Vlashuk	4085	1990	Berat County	6
+Albania	Veterrik	4074	1991	Berat County	6
+Albania	Veleshnje	4063	1994	Berat County	6
+Albania	Velagosht	4084	1997	Berat County	6
+Albania	Velabisht	4070	1993	Berat County	6
+Albania	Uznove	4070	1998	Berat County	6
+Albania	Ura Vajgurore	4077	1988	Berat County	6
+Albania	Ullinjas	4074	1997	Berat County	6
+Albania	Ulez	4168	1989	Dibër County	6
+Albania	Tirana	4133	1982	Tirana	6
+Albania	Tapi	4079	1988	Berat County	6
+Albania	Syzes	4082	1982	Berat County	6
+Albania	Sukth	4138	1954	Durrës County	6
+Albania	Starove	4072	1992	Berat County	6
+Albania	Sqepur	4078	1982	Berat County	6
+Albania	Skrevan	4075	1982	Berat County	6
+Albania	Sinje	4065	1987	Berat County	6
+Albania	Shkoder	4207	1951	Shkodër County	6
+Albania	Shijak	4135	1957	Durrës County	6
+Albania	Shengjin	4181	1959	Lezhë County	6
+Albania	Selenice	4053	1964	Vlorë County	6
+Albania	Samatice	4081	1975	Berat County	6
+Albania	Rubik	4177	1979	Lezhë County	6
+Albania	Rrogozhine	4108	1967	Tirana	6
+Albania	Rreshen	4177	1988	Lezhë County	6
+Albania	Rerez	4078	1976	Berat County	6
+Albania	Roskovec	4074	1970	Fier County	6
+Albania	Puke	4204	1990	Shkodër County	6
+Albania	Poshnje	4078	1984	Berat County	6
+Albania	Pobrat	4077	1979	Berat County	6
+Albania	Petrele	4125	1985	Tirana	6
+Albania	Perondi	4078	1992	Berat County	6
+Albania	Peqin	4105	1975	Elbasan County	6
+Albania	Patos Fshat	4064	1965	Fier County	6
+Albania	Patos	4068	1962	Fier County	6
+Albania	Pashalli	4077	1986	Berat County	6
+Albania	Paper	4105	1996	Elbasan County	6
+Albania	Otllak	4074	1994	Berat County	6
+Albania	Orikum	4033	1947	Vlorë County	6
+Albania	Novosele	4062	1947	Vlorë County	6
+Albania	Nikel	4144	1975	Durrës County	6
+Albania	Ngracan	4064	1979	Fier County	6
+Albania	Ndroq	4126	1966	Tirana	6
+Albania	Morave	4076	1990	Berat County	6
+Albania	Milot	4168	1972	Lezhë County	6
+Albania	Memaliaj	4035	1998	Gjirokastër County	6
+Albania	Manze	4143	1959	Durrës County	6
+Albania	Mamurras	4158	1969	Lezhë County	6
+Albania	Magjate	4079	1993	Berat County	6
+Albania	Lushnje	4094	1970	Fier County	6
+Albania	Lezhe	4178	1964	Lezhë County	6
+Albania	Lapardha Nje	4075	1995	Berat County	6
+Albania	Lac	4164	1971	Lezhë County	6
+Albania	Kutalli	4078	1979	Berat County	6
+Albania	Kucove	4080	1992	Berat County	6
+Albania	Kruje	4151	1979	Durrës County	6
+Albania	Krrabe	4122	1997	Tirana	6
+Albania	Kozare	4083	1990	Berat County	6
+Albania	Koplik	4221	1944	Shkodër County	6
+Albania	Konizbalte	4075	1986	Berat County	6
+Albania	Kavaje	4119	1956	Tirana	6
+Albania	Kamez	4138	1976	Tirana	6
+Albania	Hinge	4084	1978	Berat County	6
+Albania	Himare	4010	1974	Vlorë County	6
+Albania	Havaleas	4082	1990	Berat County	6
+Albania	Guri i Bardhe	4077	1985	Berat County	6
+Albania	Clirim	4081	1978	Berat County	6
+Albania	Goraj	4081	1995	Berat County	6
+Albania	Golem	4097	1969	Fier County	6
+Albania	Gjoroven	4066	1993	Berat County	6
+Albania	Gjader, Dajc	4188	1959	Lezhë County	6
+Albania	Germenj i Madh	4099	1957	Fier County	6
+Albania	Gege	4084	1993	Berat County	6
+Albania	Gajde	4085	1982	Berat County	6
+Albania	Fushe-Kruje	4148	1972	Durrës County	6
+Albania	Fier-Cifci	4072	1957	Fier County	6
+Albania	Fier	4073	1956	Fier County	6
+Albania	Dushnik	4073	1995	Berat County	6
+Albania	Durres	4132	1945	Durrës County	6
+Albania	Duhanas	4072	1999	Berat County	6
+Albania	Drobonik	4068	1996	Berat County	6
+Albania	Drize	4084	1995	Berat County	6
+Albania	Drenovice	4079	1977	Berat County	6
+Albania	Donofrose	4074	1979	Berat County	6
+Albania	Divjake	4100	1953	Fier County	6
+Albania	Dhermi	4015	1964	Vlorë County	6
+Albania	Cukalat	4073	1979	Berat County	6
+Albania	Cerrik	4103	1998	Elbasan County	6
+Albania	Brataj	4027	1967	Vlorë County	6
+Albania	Bistrovice	4072	1983	Berat County	6
+Albania	Bilce	4068	1998	Berat County	6
+Albania	Berat	4071	1995	Berat County	6
+Albania	Banaj	4082	1984	Berat County	6
+Albania	Ballsh	4060	1973	Fier County	6
+Albania	Allambres	4070	1980	Berat County	6
+Albania	Aliaj	4226	1943	Shkodër County	6
+Albania	Koder-Vore	4138	1966	Tirana	6
+Albania	Lapardha Dy	4076	1996	Berat County	6
+Albania	Rreth Tapi	4080	1988	Berat County	6
+Albania	Ciflik	4078	1986	Berat County	6
+Albania	Gorican	4082	1998	Berat County	6
+Albania	Bajram Curri	4236	2008	Kukës County	6
+Albania	Lumas	4082	1999	Berat County	6
+Albania	Qender Skrapar	4051	2023	Berat County	6
+Algeria	Boumerdas	3677	348	Boumerdes	133
+Algeria	Zighout Youcef	3653	671	Constantine	133
+Algeria	Ziama Mansouria	3667	548	Jijel	133
+Algeria	Zeribet el Oued	3468	651	Biskra	133
+Algeria	Zeralda	3671	284	Algiers	133
+Algeria	Zemoura	3572	76	Relizane	133
+Algeria	Zaouiet ed Debarh	2970	71	Timimoun	133
+Algeria	Tsabit	2835	-22	Adrar	133
+Algeria	Touggourt	3311	607	Touggourt	133
+Algeria	Tolga	3472	538	Biskra	133
+Algeria	Tlemcen	3488	-132	Tlemcen	133
+Algeria	Tizi Rached	3667	419	Tizi Ouzou	133
+Algeria	Tizi Ouzou	3671	405	Tizi Ouzou	133
+Algeria	Tizi-n-Tleta	3655	406	Tizi Ouzou	133
+Algeria	Tizi Gheniff	3659	377	Tizi Ouzou	133
+Algeria	Tit	2694	149	Adrar	133
+Algeria	Tissemsilt	3561	181	Tissemsilt	133
+Algeria	Tirmitine	3665	398	Tizi Ouzou	133
+Algeria	Tipasa	3659	245	Tipaza	133
+Algeria	Tilouline	2704	-9	Adrar	133
+Algeria	Tindouf	2767	-815	Tindouf	133
+Algeria	Timokten	2702	101	Adrar	133
+Algeria	Timizart	3680	427	Tizi Ouzou	133
+Algeria	Timimoun	2926	24	Timimoun	133
+Algeria	Timgad	3549	647	Batna	133
+Algeria	el hed	3665	477	Béjaïa	133
+Algeria	Tighenif	3542	33	Mascara	133
+Algeria	Tidmaine	2708	-11	Adrar	133
+Algeria	Tiaret	3537	132	Tiaret	133
+Algeria	Theniet el Had	3587	203	Tissemsilt	133
+Algeria	Thenia	3673	356	Boumerdes	133
+Algeria	Tenes	3651	131	Chlef	133
+Algeria	Telerghma	3612	635	Mila	133
+Algeria	Tebessa	3540	812	Tébessa	133
+Algeria	Tebesbest	3312	608	Touggourt	133
+Algeria	Tazoult-Lambese	3548	626	Batna	133
+Algeria	Tarhit Ouled Hellal	3508	633	Batna	133
+Algeria	Tamest	2743	-24	Adrar	133
+Algeria	Tamentit	2776	-26	Adrar	133
+Algeria	Tamanghasset	2278	552	Tamanrasset	133
+Algeria	Tamalous	3684	664	Skikda	133
+Algeria	Taibet	3309	639	Touggourt	133
+Algeria	Tadmait	3674	390	Tizi Ouzou	133
+Algeria	Tadjenanet	3612	599	Mila	133
+Algeria	Sour el Ghozlane	3615	369	Bouira	133
+Algeria	Souma	3652	291	Blida	133
+Algeria	Lardjem	3575	155	Tissemsilt	133
+Algeria	Souk Ahras	3629	795	Souk Ahras	133
+Algeria	Sougueur	3519	150	Tiaret	133
+Algeria	Skikda	3688	691	Skikda	133
+Algeria	Sig	3553	-19	Mascara	133
+Algeria	Sidi Okba	3475	590	Biskra	133
+Algeria	Sidi Moussa	3661	309	Algiers	133
+Algeria	Sidi Merouane	3652	626	Mila	133
+Algeria	Sidi Khaled	3439	499	Ouled Djellal	133
+Algeria	Sidi ech Chahmi	3566	-52	Oran	133
+Algeria	Sidi Ben Adda	3531	-118	Aïn Témouchent	133
+Algeria	Sidi Bel Abbes	3519	-63	Sidi Bel Abbès	133
+Algeria	Sidi Amrane	3350	601	El Mghair	133
+Algeria	Sidi Akkacha	3646	130	Chlef	133
+Algeria	Sidi Aissa	3589	377	M'Sila	133
+Algeria	Sidi Abdelli	3507	-114	Tlemcen	133
+Algeria	Sfizef	3523	-24	Sidi Bel Abbès	133
+Algeria	Setif	3619	541	Sétif	133
+Algeria	Sedrata	3613	753	Souk Ahras	133
+Algeria	Seddouk	3655	469	Béjaïa	133
+Algeria	Aziz	3582	245	Medea	133
+Algeria	Sebdou	3464	-133	Tlemcen	133
+Algeria	Saoula	3670	302	Algiers	133
+Algeria	Sali	2697	-4	Adrar	133
+Algeria	Salah Bey	3585	529	Sétif	133
+Algeria	Saida	3483	15	Saida	133
+Algeria	Rouissat	3192	535	Ouargla	133
+Algeria	Rouiba	3674	328	Algiers	133
+Algeria	Rouached	3646	604	Mila	133
+Algeria	Robbah	3328	691	El Oued	133
+Algeria	Remchi	3506	-143	Tlemcen	133
+Algeria	Relizane	3574	56	Relizane	133
+Algeria	Reguiba	3356	670	El Oued	133
+Algeria	Reghaia	3674	334	Algiers	133
+Algeria	Reggane	2672	17	Adrar	133
+Algeria	Ras el Oued	3594	503	Bordj Bou Arréridj	133
+Algeria	Ras el Aioun	3567	565	Batna	133
+Algeria	Rais Hamidou	3682	301	Algiers	133
+Algeria	Ouzera	3625	285	Medea	133
+Algeria	Oum el Bouaghi	3588	711	Oum el Bouaghi	133
+Algeria	Oumache	3469	568	Biskra	133
+Algeria	Ouled Slama Fouaga	3655	311	Blida	133
+Algeria	Ouled Moussa	3668	337	Boumerdes	133
+Algeria	Ouled Mimoun	3490	-103	Tlemcen	133
+Algeria	Ouled Haddaj	3671	334	Boumerdes	133
+Algeria	Ouled Djellal	3443	506	Ouled Djellal	133
+Algeria	Oulad Said	2942	24	Timimoun	133
+Algeria	Oulad Aissa	2942	-9	Timimoun	133
+Algeria	Ouenza	3595	813	Tébessa	133
+Algeria	Oued Zenati	3632	716	Guelma	133
+Algeria	Oued Sly	3610	120	Chlef	133
+Algeria	Oued Rhiou	3596	92	Relizane	133
+Algeria	Oued Fodda	3619	153	Chlef	133
+Algeria	Oued el Alleug	3656	279	Blida	133
+Algeria	Oued el Abtal	3546	69	Mascara	133
+Algeria	Ouargla	3195	533	Ouargla	133
+Algeria	Oran	3570	-64	Oran	133
+Algeria	N'Gaous	3556	561	Batna	133
+Algeria	Nedroma	3501	-175	Tlemcen	133
+Algeria	Naciria	3675	383	Boumerdes	133
+Algeria	Naama	3327	-32	Naama	133
+Algeria	M'Sila	3571	454	M'Sila	133
+Algeria	Mouzaia	3647	269	Blida	133
+Algeria	Mostaganem	3593	9	Mostaganem	133
+Algeria	Mohammadia	3559	7	Mascara	133
+Algeria	Miliana	3631	222	Aïn Defla	133
+Algeria	Mila	3645	626	Mila	133
+Algeria	Metlili Chaamba	3227	363	Ghardaia	133
+Algeria	Metarfa	2858	-15	Timimoun	133
+Algeria	Messaad	3415	350	Djelfa	133
+Algeria	Meskiana	3563	767	Oum el Bouaghi	133
+Algeria	Mers el Kebir	3573	-71	Oran	133
+Algeria	Merouana	3563	591	Batna	133
+Algeria	Melouza	3598	419	M'Sila	133
+Algeria	Mekla	3668	426	Tizi Ouzou	133
+Algeria	Mehdia daira de meghila	3543	176	Tiaret	133
+Algeria	Megarine	3319	609	Touggourt	133
+Algeria	Meftah	3662	322	Blida	133
+Algeria	Medea	3626	275	Medea	133
+Algeria	Draa Klalouche	3579	598	Batna	133
+Algeria	Mecheria	3354	-28	Naama	133
+Algeria	M'Daourouch	3608	782	Souk Ahras	133
+Algeria	Mazouna	3612	90	Relizane	133
+Algeria	Mascara	3540	14	Mascara	133
+Algeria	Mansourah	3609	445	Bordj Bou Arréridj	133
+Algeria	Mansoura	3486	-134	Tlemcen	133
+Algeria	Makouda	3679	406	Tizi Ouzou	133
+Algeria	Maghnia	3485	-173	Tlemcen	133
+Algeria	L'Arbaa Nait Irathen	3663	420	Tizi Ouzou	133
+Algeria	Larbaa	3656	315	Blida	133
+Algeria	Lakhdaria	3656	359	Bouira	133
+Algeria	Laghouat	3380	287	Laghouat	133
+Algeria	Ksar el Boukhari	3589	275	Medea	133
+Algeria	Ksar Chellala	3521	232	Tiaret	133
+Algeria	Kolea	3664	277	Tipaza	133
+Algeria	Khenchela	3544	714	Khenchela	133
+Algeria	Khemis Miliana	3626	222	Aïn Defla	133
+Algeria	Khemis el Khechna	3665	333	Boumerdes	133
+Algeria	Kerkera	3693	659	Skikda	133
+Algeria	Kais	3549	692	Khenchela	133
+Algeria	Jijel	3682	576	Jijel	133
+Algeria	Djidiouia	3593	83	Relizane	133
+Algeria	In Guezzam	1957	577	In Guezzam	133
+Algeria	Illizi	2648	847	Illizi	133
+Algeria	Ighram	3646	451	Béjaïa	133
+Algeria	Hennaya	3495	-137	Tlemcen	133
+Algeria	Heliopolis	3650	744	Guelma	133
+Algeria	Hassi Messaoud	3168	607	Ouargla	133
+Algeria	Assi Bou Nif	3569	-50	Oran	133
+Algeria	Hassi Bahbah	3507	303	Djelfa	133
+Algeria	Hammam Righa	3638	240	Aïn Defla	133
+Algeria	Hammamet	3545	795	Tébessa	133
+Algeria	Hammam Bou Hadjar	3538	-97	Aïn Témouchent	133
+Algeria	Hamma Bouziane	3641	660	Constantine	133
+Algeria	Hadjout	3651	241	Tipaza	133
+Algeria	Guerara	3279	450	Ghardaia	133
+Algeria	Guemar	3349	680	El Oued	133
+Algeria	Guelma	3646	743	Guelma	133
+Algeria	Grarem	3652	633	Mila	133
+Algeria	Ghazaouet	3510	-186	Tlemcen	133
+Algeria	Ghardaia	3249	367	Ghardaia	133
+Algeria	Gdyel	3578	-43	Oran	133
+Algeria	Frenda	3507	105	Tiaret	133
+Algeria	Freha	3675	432	Tizi Ouzou	133
+Algeria	Feraoun	3656	485	Béjaïa	133
+Algeria	Feidh el Botma	3450	377	Djelfa	133
+Algeria	Fedj M'Zala	3641	594	Mila	133
+Algeria	Fatis	2973	66	Timimoun	133
+Algeria	Es Senia	3565	-62	Oran	133
+Algeria	En Nedjma	3565	-57	Oran	133
+Algeria	El Tarf	3677	831	El Tarf	133
+Algeria	El Oued	3336	686	El Oued	133
+Algeria	El Milia	3675	627	Jijel	133
+Algeria	El Meghaier	3395	592	El Mghair	133
+Algeria	El Malah	3539	-109	Aïn Témouchent	133
+Algeria	El Kseur	3668	486	Béjaïa	133
+Algeria	El Khroub	3626	669	Constantine	133
+Algeria	El Kala	3690	844	El Tarf	133
+Algeria	El Idrissia	3445	253	Djelfa	133
+Algeria	El Hadjira	3261	551	Ouargla	133
+Algeria	El Hadjar	3680	774	Annaba	133
+Algeria	El Menia	3058	288	El Menia	133
+Algeria	El Eulma	3615	569	Sétif	133
+Algeria	El Bayadh	3368	102	El Bayadh	133
+Algeria	El Attaf	3622	167	Aïn Defla	133
+Algeria	Chlef	3617	133	Chlef	133
+Algeria	El Arrouch	3665	684	Skikda	133
+Algeria	El Aouinet	3587	789	Tébessa	133
+Algeria	El Amria	3552	-102	Aïn Témouchent	133
+Algeria	El Affroun	3647	263	Blida	133
+Algeria	El Achir	3606	463	Bordj Bou Arréridj	133
+Algeria	El Abiodh Sidi Cheikh	3289	55	El Bayadh	133
+Algeria	El Abadia	3627	169	Aïn Defla	133
+Algeria	Ech Chettia	3620	126	Chlef	133
+Algeria	Drean	3668	775	El Tarf	133
+Algeria	Draa Esmar	3627	272	Medea	133
+Algeria	Draa el Mizan	3654	383	Tizi Ouzou	133
+Algeria	Draa Ben Khedda	3673	396	Tizi Ouzou	133
+Algeria	Douera	3667	294	Algiers	133
+Algeria	Djelfa	3467	326	Djelfa	133
+Algeria	Djamaa	3353	599	El Mghair	133
+Algeria	Didouche Mourad	3645	664	Constantine	133
+Algeria	Dellys	3692	391	Boumerdes	133
+Algeria	Debila	3352	695	El Oued	133
+Algeria	Dar el Beida	3671	321	Algiers	133
+Algeria	Dar Chioukh	3490	349	Djelfa	133
+Algeria	Constantine	3636	661	Constantine	133
+Algeria	Chorfa	3637	433	Bouira	133
+Algeria	Chiffa	3646	274	Blida	133
+Algeria	Chetouane	3492	-130	Tlemcen	133
+Algeria	Cheria	3527	775	Tébessa	133
+Algeria	Cherchell	3660	219	Tipaza	133
+Algeria	Cheraga	3677	296	Algiers	133
+Algeria	Chemini	3660	462	Béjaïa	133
+Algeria	Chellalat el Adhaouara	3594	342	Medea	133
+Algeria	Chelghoum el Aid	3616	617	Mila	133
+Algeria	Chebli	3658	301	Blida	133
+Algeria	Charouine	2901	-26	Timimoun	133
+Algeria	Charef	3462	280	Djelfa	133
+Algeria	Chabet el Ameur	3664	369	Boumerdes	133
+Algeria	Brezina	3310	126	El Bayadh	133
+Algeria	Bou Tlelis	3557	-90	Oran	133
+Algeria	Bou Saada	3521	417	M'Sila	133
+Algeria	Boumagueur	3551	555	Batna	133
+Algeria	Boumahra Ahmed	3646	751	Guelma	133
+Algeria	Boukadir	3607	113	Chlef	133
+Algeria	Bou Ismail	3664	269	Tipaza	133
+Algeria	Bouira	3637	390	Bouira	133
+Algeria	Bouinan	3653	299	Blida	133
+Algeria	Bou Hanifia el Hamamat	3531	-5	Mascara	133
+Algeria	Bougzoul	3571	285	Medea	133
+Algeria	Bougara	3654	308	Blida	133
+Algeria	Bougaa	3633	509	Sétif	133
+Algeria	Boufarik	3657	291	Blida	133
+Algeria	Boudouaou	3673	341	Boumerdes	133
+Algeria	Boudjima	3680	415	Tizi Ouzou	133
+Algeria	Bou Arfa	3646	281	Blida	133
+Algeria	Bordj Zemoura	3627	486	Bordj Bou Arréridj	133
+Algeria	Bordj Menaiel	3674	372	Boumerdes	133
+Algeria	Bordj Ghdir	3590	490	Bordj Bou Arréridj	133
+Algeria	Bordj el Kiffan	3675	319	Algiers	133
+Algeria	Bordj el Bahri	3679	325	Algiers	133
+Algeria	Bordj Bou Arreridj	3607	476	Bordj Bou Arréridj	133
+Algeria	Boghni	3654	395	Tizi Ouzou	133
+Algeria	Blida	3647	283	Blida	133
+Algeria	Biskra	3485	573	Biskra	133
+Algeria	Birkhadem	3671	305	Algiers	133
+Algeria	Birine	3564	322	Djelfa	133
+Algeria	Bir el Djir	3572	-55	Oran	133
+Algeria	Bir el Ater	3474	806	Tébessa	133
+Algeria	Besbes	3670	785	El Tarf	133
+Algeria	Berrouaghia	3614	291	Medea	133
+Algeria	Berriane	3283	377	Ghardaia	133
+Algeria	Berrahal	3684	745	Annaba	133
+Algeria	Bensekrane	3507	-122	Tlemcen	133
+Algeria	Ben Mehidi	3677	791	El Tarf	133
+Algeria	Beni Tamou	3654	282	Blida	133
+Algeria	Beni Saf	3530	-138	Aïn Témouchent	133
+Algeria	Barbouche	3611	248	Aïn Defla	133
+Algeria	Beni Mester	3487	-142	Tlemcen	133
+Algeria	Beni Mered	3652	286	Blida	133
+Algeria	Beni Douala	3662	408	Tizi Ouzou	133
+Algeria	Beni Amrane	3667	359	Boumerdes	133
+Algeria	Beni Abbes	3013	-217	Beni Abbes	133
+Algeria	Bouda	2800	-42	Adrar	133
+Algeria	Bejaia	3676	508	Béjaïa	133
+Algeria	Bechar	3162	-222	Béchar	133
+Algeria	Batna	3556	617	Batna	133
+Algeria	Barika	3539	537	Batna	133
+Algeria	Barbacha	3657	497	Béjaïa	133
+Algeria	Baraki	3667	310	Algiers	133
+Algeria	Bab Ezzouar	3673	318	Algiers	133
+Algeria	Azzaba	3674	711	Skikda	133
+Algeria	Azazga	3674	437	Tizi Ouzou	133
+Algeria	Arzew	3585	-32	Oran	133
+Algeria	Arris	3526	635	Batna	133
+Algeria	Arhribs	3679	431	Tizi Ouzou	133
+Algeria	Arbatache	3664	337	Boumerdes	133
+Algeria	Aoulef	2697	108	Adrar	133
+Algeria	Aougrout	2870	34	Timimoun	133
+Algeria	Annaba	3690	777	Annaba	133
+Algeria	Ammi Moussa	3587	111	Relizane	133
+Algeria	Amizour	3664	490	Béjaïa	133
+Algeria	Algiers	3673	309	Algiers	133
+Algeria	Akbou	3646	453	Béjaïa	133
+Algeria	Akabli	2671	138	Adrar	133
+Algeria	Ain Touta	3538	590	Batna	133
+Algeria	Ain Temouchent	3530	-114	Aïn Témouchent	133
+Algeria	Ain Taya	3679	329	Algiers	133
+Algeria	Ain Smara	3627	650	Constantine	133
+Algeria	Ain Sefra	3275	-58	Naama	133
+Algeria	Ain Oussera	3545	291	Djelfa	133
+Algeria	Ain Oulmene	3592	530	Sétif	133
+Algeria	Ain M'Lila	3604	657	Oum el Bouaghi	133
+Algeria	'Ain Merane	3616	97	Chlef	133
+Algeria	Ain Lechiakh	3616	241	Aïn Defla	133
+Algeria	Ain Kercha	3592	670	Oum el Bouaghi	133
+Algeria	Ain Fakroun	3597	687	Oum el Bouaghi	133
+Algeria	'Ain el Turk	3574	-77	Oran	133
+Algeria	'Ain el Melh	3484	416	M'Sila	133
+Algeria	'Ain el Hammam	3656	431	Tizi Ouzou	133
+Algeria	Ain el Hadjel	3567	388	M'Sila	133
+Algeria	'Ain el Hadjar	3476	15	Saida	133
+Algeria	Ain el Bya	3580	-30	Oran	133
+Algeria	'Ain el Berd	3536	-51	Sidi Bel Abbès	133
+Algeria	'Ain el Bell	3434	322	Djelfa	133
+Algeria	'Ain Deheb	3484	155	Tiaret	133
+Algeria	Ain Defla	3626	197	Aïn Defla	133
+Algeria	'Ain Boucif	3589	316	Medea	133
+Algeria	Ain Bessem	3629	367	Bouira	133
+Algeria	'Ain Benian	3680	292	Algiers	133
+Algeria	Ain Beida	3580	739	Oum el Bouaghi	133
+Algeria	'Ain Azel	3582	551	Sétif	133
+Algeria	Ain Arnat	3619	531	Sétif	133
+Algeria	'Ain Abid	3623	694	Constantine	133
+Algeria	Ahmed Bel Hadj	3680	761	Annaba	133
+Algeria	Aghlal	3520	-107	Aïn Témouchent	133
+Algeria	Aflou	3411	210	Laghouat	133
+Algeria	Adrar	2787	-29	Adrar	133
+Algeria	Abou el Hassan	3642	120	Chlef	133
+Algeria	Abadla	3102	-272	Béchar	133
+Algeria	Timiaouine	2044	181	Bordj Badji Mokhtar	133
+Algeria	Babor	3649	554	Sétif	133
+Algeria	In Salah	2720	248	In Salah	133
+Algeria	Rouachdia	3571	73	Relizane	133
+Algeria	Smala	3572	75	Relizane	133
+Algeria	Djebilet Rosfa	3486	83	Tiaret	133
+Algeria	Ali Mendjeli	3625	657	Constantine	133
+Algeria	Sidi Senoussi sydy snwsy	3500	-109	Tlemcen	133
+Algeria	Berrahab	3621	710	Guelma	133
+Algeria	District of Taher	3677	590	Jijel	133
+Algeria	Collo	3701	656	Skikda	133
+Algeria	Maatkas	3660	398	Tizi Ouzou	133
+Algeria	Sidi Amar	3682	772	Annaba	133
+Algeria	Ouled Ahmed Timmi	2784	-29	Adrar	133
+Algeria	Zaouia	2670	139	Adrar	133
+Algeria	Kasbate El Djena	2702	105	Adrar	133
+Algeria	Deldoul	2877	5	Timimoun	133
+Algeria	Tinerkouk	2972	71	Timimoun	133
+Algeria	Ksar Kaddour	2959	37	Timimoun	133
+Algeria	Talmine	2933	-50	Timimoun	133
+Algeria	In Zghmir	2710	-11	Adrar	133
+American Samoa	Utulei	-1429	-17068	Eastern District	22
+American Samoa	Afono	-1426	-17065	Eastern District	22
+American Samoa	Alao	-1427	-17056	Eastern District	22
+American Samoa	Aua	-1427	-17067	Eastern District	22
+American Samoa	Aoloau	-1432	-17077	Western District	22
+American Samoa	Vaitogi	-1435	-17074	Western District	22
+American Samoa	Vailoatai	-1435	-17078	Western District	22
+American Samoa	Ta`u	-1423	-16951	Manu'a	22
+American Samoa	Taputimu	-1436	-17077	Western District	22
+American Samoa	Tafuna	-1434	-17072	Western District	22
+American Samoa	Faleniu	-1433	-17074	Western District	22
+American Samoa	Faga'alu	-1430	-17068	Eastern District	22
+American Samoa	Fagatogo	-1428	-17069	Eastern District	22
+American Samoa	Ili'ili	-1435	-17075	Western District	22
+American Samoa	Leloaloa	-1427	-17068	Eastern District	22
+American Samoa	Leone	-1434	-17078	Western District	22
+American Samoa	Malaeloa/Ituau	-1435	-17077	Western District	22
+American Samoa	Malaeloa/Aitulagi	-1434	-17077	Western District	22
+American Samoa	Malaeimi	-1432	-17073	Western District	22
+American Samoa	Mapusaga	-1432	-17076	Western District	22
+American Samoa	Mapusagafou	-1432	-17075	Western District	22
+American Samoa	Mesepa	-1432	-17075	Western District	22
+American Samoa	Nu'uuli	-1432	-17070	Eastern District	22
+American Samoa	Pago Pago	-1428	-17070	Eastern District	22
+American Samoa	Futiga	-1435	-17075	Western District	22
+Andorra	Vila	4253	157	Encamp	0
+Andorra	Soldeu	4258	167	Canillo	0
+Andorra	Sispony	4253	152	La Massana	0
+Andorra	El Tarter	4258	165	Canillo	0
+Andorra	Sant Julia de Loria	4246	149	Sant Julià de Loria	0
+Andorra	Santa Coloma	4249	150	Andorra la Vella	0
+Andorra	Pas de la Casa	4254	173	Encamp	0
+Andorra	Ordino	4256	153	Ordino	0
+Andorra	les Escaldes	4251	153	Escaldes-Engordany	0
+Andorra	Les Bons	4254	159	Encamp	0
+Andorra	la Massana	4254	151	La Massana	0
+Andorra	l'Aldosa	4254	152	La Massana	0
+Andorra	La Cortinada	4257	152	Ordino	0
+Andorra	Erts	4256	150	La Massana	0
+Andorra	Encamp	4253	158	Encamp	0
+Andorra	Canillo	4257	160	Canillo	0
+Andorra	Arinsal	4257	148	La Massana	0
+Andorra	Anyos	4253	153	La Massana	0
+Andorra	Andorra la Vella	4251	152	Andorra la Vella	0
+Andorra	Aixirivall	4246	150	Sant Julià de Loria	0
+Angola	Saurimo	-966	2039	Lunda Sul	8
+Angola	Lucapa	-842	2074	Luanda Norte	8
+Angola	Dundo	-737	2082	Luanda Norte	8
+Angola	Chitato	-730	2073	Luanda Norte	8
+Angola	Cassanguidi	-748	2130	Luanda Norte	8
+Angola	Muconda	-1059	2132	Lunda Sul	8
+Angola	Mavinga	-1579	2036	Cuando Cobango	8
+Angola	Cameia	-1156	2078	Moxico	8
+Angola	Lumbala	-1410	2144	Moxico	8
+Angola	Luau	-1071	2222	Moxico	8
+Angola	Leua	-1166	2045	Moxico	8
+Angola	Jamba	-1750	2267	Cuando Cobango	8
+Angola	Cameia	-1169	2084	Moxico	8
+Angola	Dala	-1103	2020	Lunda Sul	8
+Angola	Cazombo	-1190	2290	Moxico	8
+Angola	Cazage	-1107	2070	Lunda Sul	8
+Angola	Camanongue	-1144	2016	Moxico	8
+Angola	Nzagi	-839	1530	Cuanza Norte	8
+Angola	Uige	-761	1506	Uíge	8
+Angola	Tomboco	-681	1333	Zaire	8
+Angola	Soyo	-613	1237	Zaire	8
+Angola	Songo	-735	1485	Uíge	8
+Angola	Sanza Pombo	-731	1600	Uíge	8
+Angola	Quibaxe	-850	1459	Bengo	8
+Angola	Puri	-769	1565	Uíge	8
+Angola	N'zeto	-723	1287	Zaire	8
+Angola	Negage	-776	1527	Uíge	8
+Angola	N'dalatando	-930	1491	Cuanza Norte	8
+Angola	Mussende	-1051	1602	Kwanza Sul	8
+Angola	Mbanza Kongo	-627	1424	Zaire	8
+Angola	Maquela do Zombo	-606	1511	Uíge	8
+Angola	Malanje	-954	1634	Malanje	8
+Angola	Maianga	-885	1324	Luanda	8
+Angola	Lucala	-927	1525	Cuanza Norte	8
+Angola	Lubalo	-915	1928	Luanda Norte	8
+Angola	Luanda	-884	1323	Luanda	8
+Angola	Kunda dya Baze	-891	1705	Malanje	8
+Angola	Golungo Alto	-913	1477	Cuanza Norte	8
+Angola	Dondo	-968	1443	Cuanza Norte	8
+Angola	Dondo	-905	1532	Cuanza Norte	8
+Angola	Damba	-668	1513	Uíge	8
+Angola	Cuimba	-612	1462	Zaire	8
+Angola	Cuilo	-824	1953	Luanda Norte	8
+Angola	Cuango-Luzamba	-915	1804	Luanda Norte	8
+Angola	Cazombo	-873	1537	Cuanza Norte	8
+Angola	Caxito	-858	1366	Bengo	8
+Angola	Cangandala	-978	1643	Malanje	8
+Angola	Camabatela	-819	1537	Cuanza Norte	8
+Angola	Calandula	-909	1595	Malanje	8
+Angola	Cacuso	-942	1575	Malanje	8
+Angola	Cacongo	-524	1214	Cabinda	8
+Angola	Cabinda	-556	1219	Cabinda	8
+Angola	Buco Zau	-477	1255	Cabinda	8
+Angola	Belize	-465	1277	Cabinda	8
+Angola	Barra do Dande	-847	1337	Bengo	8
+Angola	Banza Damba	-689	1502	Uíge	8
+Angola	Bailundo	-957	1599	Malanje	8
+Angola	Ambriz	-785	1311	Bengo	8
+Angola	Gama	-857	1348	Bengo	8
+Angola	Cazenga	-884	1328	Luanda	8
+Angola	Talatona	-892	1319	Luanda	8
+Angola	Buco	-956	1615	Malanje	8
+Angola	Xangongo	-1674	1497	Cunene	8
+Angola	Alto Hama	-1223	1555	Huambo	8
+Angola	Waku Kungo	-1136	1512	Kwanza Sul	8
+Angola	Virei	-1573	1295	Namibe	8
+Angola	Ucuma	-1296	1506	Huambo	8
+Angola	Ucu Seles	-1141	1431	Kwanza Sul	8
+Angola	Tombua	-1580	1184	Namibe	8
+Angola	Sumbe	-1121	1384	Kwanza Sul	8
+Angola	Quipungo	-1482	1454	Huíla	8
+Angola	Quilenda	-1147	1413	Kwanza Sul	8
+Angola	Quibala	-1073	1498	Kwanza Sul	8
+Angola	Porto Amboim	-1073	1377	Kwanza Sul	8
+Angola	Ondjiva	-1707	1573	Cunene	8
+Angola	Nharea	-1148	1696	Bíe	8
+Angola	Mossamedes	-1520	1215	Namibe	8
+Angola	Mungo	-1183	1624	Huambo	8
+Angola	Menongue	-1466	1769	Cuando Cobango	8
+Angola	Matala	-1473	1503	Huíla	8
+Angola	Luquembo	-1074	1772	Malanje	8
+Angola	Luena	-1178	1992	Moxico	8
+Angola	Lubango	-1492	1349	Huíla	8
+Angola	Longonjo	-1291	1525	Huambo	8
+Angola	Londuimbali	-1224	1532	Huambo	8
+Angola	Lobito	-1236	1354	Benguela	8
+Angola	Cuito	-1238	1693	Bíe	8
+Angola	Catchiungo	-1257	1623	Huambo	8
+Angola	Humbe	-1669	1490	Cunene	8
+Angola	Huambo	-1278	1574	Huambo	8
+Angola	Ganda	-1302	1464	Benguela	8
+Angola	Gabela	-1085	1438	Kwanza Sul	8
+Angola	Ecunna	-1268	1551	Huambo	8
+Angola	Ebo	-1105	1472	Kwanza Sul	8
+Angola	Dombe Grande	-1295	1310	Benguela	8
+Angola	Dala	-1378	1672	Bíe	8
+Angola	Cunhinga	-1223	1678	Bíe	8
+Angola	Cuemba	-1215	1808	Bíe	8
+Angola	Cuchi	-1465	1690	Cuando Cobango	8
+Angola	Cubal	-1304	1425	Benguela	8
+Angola	Conda	-1111	1434	Kwanza Sul	8
+Angola	Chongoroi	-1357	1394	Benguela	8
+Angola	Chitembo	-1355	1663	Bíe	8
+Angola	Chissamba	-1217	1733	Bíe	8
+Angola	Chipindo	-1381	1579	Huíla	8
+Angola	Chinguar	-1256	1634	Bíe	8
+Angola	Chicomba	-1413	1492	Huíla	8
+Angola	Chibia	-1518	1370	Huíla	8
+Angola	Cela	-1142	1512	Kwanza Sul	8
+Angola	Catumbela	-1243	1355	Benguela	8
+Angola	Catabola	-1215	1728	Bíe	8
+Angola	Capunda	-1113	1447	Kwanza Sul	8
+Angola	Camucuio	-1412	1325	Namibe	8
+Angola	Cambundi Catembo	-1008	1755	Malanje	8
+Angola	Camacupa	-1202	1748	Bíe	8
+Angola	Caluquembe	-1387	1443	Huíla	8
+Angola	Calulo	-1000	1490	Kwanza Sul	8
+Angola	Calucinga	-1132	1620	Bíe	8
+Angola	Calandula	-1347	1962	Moxico	8
+Angola	Calai	-1789	1977	Cuando Cobango	8
+Angola	Caimbambo	-1302	1400	Benguela	8
+Angola	Cahama	-1629	1431	Cunene	8
+Angola	Caconda	-1374	1506	Huíla	8
+Angola	Cacolo	-1015	1927	Lunda Sul	8
+Angola	Caala	-1285	1556	Huambo	8
+Angola	Bocoio	-1247	1414	Benguela	8
+Angola	Bibala	-1477	1335	Namibe	8
+Angola	Benguela	-1258	1340	Benguela	8
+Angola	Balombo	-1235	1477	Benguela	8
+Angola	Baia Farta	-1260	1320	Benguela	8
+Angola	Andulo	-1149	1670	Bíe	8
+Angola	Cambundi	-747	1704	Malanje	8
+Angola	Cafunfo	-877	1800	Luanda Norte	8
+Angola	Santa Clara	-1019	1543	Kwanza Sul	8
+Angola	Quissecula	-1139	1509	Kwanza Sul	8
+Angola	Cambundi	-1089	1776	Malanje	8
+Angola	Praia Bebe	-1241	1350	Benguela	8
+Angola	Chela	-1230	1543	Huambo	8
+Angola	Ingombota	-882	1323	Luanda	8
+Angola	Camboio	-1293	1410	Benguela	8
+Angola	Calonamba	-1377	1509	Huíla	8
+Angola	Rangel	-883	1326	Luanda	8
+Angola	Samba	-884	-884	Luanda	9
+Angola	Sambizanga	-879	1328	Luanda	8
+Anguilla	The Valley	1822	-6306	The Valley	5
+Anguilla	East End Village	1823	-6300	East End	5
+Anguilla	Blowing Point Village	1818	-6309	Blowing Point	5
+Anguilla	Sandy Hill	1822	-6301	Sandy Hill	5
+Antigua and Barbuda	Willikies	1709	-6171	Saint Philip Parish	4
+Antigua and Barbuda	Vernons	1709	-6177	Saint Peter Parish	4
+Antigua and Barbuda	Urlings	1703	-6188	Saint Mary Parish	4
+Antigua and Barbuda	Tomlinson	1711	-6181	Saint John Parish	4
+Antigua and Barbuda	Swetes	1705	-6180	Saint Paul Parish	4
+Antigua and Barbuda	Sea View Farm	1709	-6180	Saint George Parish	4
+Antigua and Barbuda	Saint Johnston Village	1712	-6183	Saint John Parish	4
+Antigua and Barbuda	Saint John's	1712	-6184	Saint John Parish	4
+Antigua and Barbuda	Potters Village	1711	-6182	Saint John Parish	4
+Antigua and Barbuda	Piggotts	1712	-6180	Saint George Parish	4
+Antigua and Barbuda	Parham	1710	-6177	Saint Peter Parish	4
+Antigua and Barbuda	Pares	1708	-6175	Saint Peter Parish	4
+Antigua and Barbuda	Old Road	1702	-6184	Saint Mary Parish	4
+Antigua and Barbuda	New Winthorpes	1715	-6181	Saint George Parish	4
+Antigua and Barbuda	Liberta	1704	-6179	Saint Paul Parish	4
+Antigua and Barbuda	Jennings	1708	-6187	Saint Philip Parish	4
+Antigua and Barbuda	Herberts	1709	-6181	Saint John Parish	4
+Antigua and Barbuda	Grays Hill	1711	-6185	Saint John Parish	4
+Antigua and Barbuda	Freetown	1705	-6170	Saint Philip Parish	4
+Antigua and Barbuda	Freemans	1708	-6179	Saint Peter Parish	4
+Antigua and Barbuda	Falmouth	1703	-6178	Saint Paul Parish	4
+Antigua and Barbuda	English Harbour Town	1702	-6177	Saint Paul Parish	4
+Antigua and Barbuda	Crosbies	1717	-6182	Saint John Parish	4
+Antigua and Barbuda	Codrington	1764	-6182	Barbuda	4
+Antigua and Barbuda	Cedar Grove	1716	-6182	Saint John Parish	4
+Antigua and Barbuda	Carlisle	1713	-6180	Saint George Parish	4
+Antigua and Barbuda	Buckleys	1707	-6181	Saint John Parish	4
+Antigua and Barbuda	Bolands	1707	-6187	Saint Mary Parish	4
+Antigua and Barbuda	Bendals	1707	-6184	Saint John Parish	4
+Antigua and Barbuda	Barnes Hill	1714	-6181	Saint George Parish	4
+Antigua and Barbuda	All Saints	1707	-6179	Saint Peter Parish	4
+Antigua and Barbuda	Jolly Harbour	1707	-6189	Saint Mary Parish	4
+Antigua and Barbuda	Saint Clare	1708	-6182	Saint John Parish	4
+Antigua and Barbuda	Sugar Factory	1709	-6182	Saint John Parish	4
+Antigua and Barbuda	Jacks Hill	1711	-6186	Saint John Parish	4
+Antigua and Barbuda	St. Paul Parish	1702	-6177	Saint Paul Parish	4
+Antigua and Barbuda	Barbuda Parish	1762	-6178	Barbuda	4
+Antigua and Barbuda	St. George Parish	1712	-6180	Saint George Parish	4
+Antigua and Barbuda	St. Peter Parish	1708	-6171	Saint Philip Parish	4
+Antigua and Barbuda	St. Mary Parish	1707	-6187	Saint Mary Parish	4
+Antigua and Barbuda	St. Philip Parish	1705	-6173	Saint Philip Parish	4
+Argentina	Zarate	-3410	-5902	Buenos Aires	10
+Argentina	Yatayti Calle	-2903	-5891	Corrientes	11
+Argentina	Yapeyu	-2947	-5682	Corrientes	11
+Argentina	Colonia Wanda	-2597	-5456	Misiones	11
+Argentina	Villa Paranacito	-3371	-5866	Entre Rios	11
+Argentina	Villa Ortuzar	-3458	-5847	Buenos Aires F.D.	10
+Argentina	Villa Ocampo	-2849	-5935	Santa Fe	11
+Argentina	Maria Grande	-3167	-5990	Entre Rios	11
+Argentina	Villa Mantero	-3240	-5875	Entre Rios	11
+Argentina	Villa Lugano	-3468	-5847	Buenos Aires F.D.	10
+Argentina	Villa Hernandarias	-3123	-5998	Entre Rios	11
+Argentina	Villaguay	-3187	-5903	Entre Rios	11
+Argentina	Villa Gesell	-3726	-5697	Buenos Aires	10
+Argentina	Villa Escolar	-2662	-5867	Formosa	11
+Argentina	Villa Elisa	-3216	-5840	Entre Rios	11
+Argentina	Villa de Mayo	-3451	-5868	Buenos Aires	10
+Argentina	Villa del Rosario	-3080	-5791	Entre Rios	11
+Argentina	Veinticinco de Mayo	-2738	-5475	Misiones	11
+Argentina	Urdinarrain	-3269	-5889	Entre Rios	11
+Argentina	Ubajay	-3180	-5832	Entre Rios	11
+Argentina	Tres Capones	-2800	-5561	Misiones	11
+Argentina	Tortuguitas	-3448	-5875	Buenos Aires	10
+Argentina	Tigre	-3443	-5858	Buenos Aires	10
+Argentina	Tapebicua	-2951	-5697	Corrientes	11
+Argentina	Tandil	-3733	-5914	Buenos Aires	10
+Argentina	Tacuarendi	-2841	-5926	Santa Fe	11
+Argentina	Tabossi	-3180	-5994	Entre Rios	11
+Argentina	Sauce de Luna	-3124	-5922	Entre Rios	11
+Argentina	San Vicente	-2662	-5413	Misiones	11
+Argentina	Santo Tome	-2855	-5604	Corrientes	11
+Argentina	Santos Lugares	-3460	-5854	Buenos Aires	10
+Argentina	Santo Pipo	-2714	-5541	Misiones	11
+Argentina	Santa Rosa	-2827	-5812	Corrientes	11
+Argentina	Santa Maria	-2793	-5541	Misiones	11
+Argentina	Santa Lucia	-2899	-5910	Corrientes	11
+Argentina	Santa Elena	-3094	-5979	Entre Rios	11
+Argentina	Santa Anita	-3217	-5879	Entre Rios	11
+Argentina	Santa Ana	-3090	-5793	Entre Rios	11
+Argentina	San Salvador	-3162	-5851	Entre Rios	11
+Argentina	San Pedro	-3368	-5967	Buenos Aires	10
+Argentina	San Pedro	-2662	-5411	Misiones	11
+Argentina	San Miguel	-2800	-5759	Corrientes	11
+Argentina	San Luis del Palmar	-2751	-5856	Corrientes	11
+Argentina	San Lorenzo	-2813	-5877	Corrientes	11
+Argentina	San Justo	-3468	-5856	Buenos Aires	10
+Argentina	Villa San Justo	-3245	-5844	Entre Rios	11
+Argentina	San Jose de Feliciano	-3039	-5875	Entre Rios	11
+Argentina	San Jose	-2777	-5578	Misiones	11
+Argentina	San Javier	-3058	-5993	Santa Fe	11
+Argentina	San Isidro	-3447	-5852	Buenos Aires	10
+Argentina	San Gustavo	-3069	-5940	Entre Rios	11
+Argentina	San Francisco de Laishi	-2624	-5863	Formosa	11
+Argentina	San Cosme	-2737	-5851	Corrientes	11
+Argentina	San Clemente del Tuyu	-3635	-5673	Buenos Aires	10
+Argentina	San Carlos	-2775	-5590	Corrientes	11
+Argentina	San Antonio de Padua	-3466	-5870	Buenos Aires	10
+Argentina	San Antonio	-2606	-5374	Misiones	11
+Argentina	Saladillo	-3564	-5978	Buenos Aires	10
+Argentina	Saladas	-2826	-5862	Corrientes	11
+Argentina	Ruiz de Montoya	-2697	-5505	Misiones	11
+Argentina	Rosario del Tala	-3230	-5914	Entre Rios	11
+Argentina	Riachuelo	-2758	-5874	Corrientes	11
+Argentina	Riacho He-He	-2536	-5828	Formosa	11
+Argentina	Retiro	-3458	-5838	Buenos Aires F.D.	10
+Argentina	Resistencia	-2746	-5899	Chaco	11
+Argentina	Reconquista	-2915	-5965	Santa Fe	11
+Argentina	Ramada Paso	-2736	-5830	Corrientes	11
+Argentina	Quilmes	-3472	-5825	Buenos Aires	10
+Argentina	Puerto Yerua	-3153	-5802	Entre Rios	11
+Argentina	Puerto Vilelas	-2751	-5894	Chaco	11
+Argentina	Puerto Tirol	-2737	-5909	Chaco	11
+Argentina	Puerto Rico	-2681	-5502	Misiones	11
+Argentina	Puerto Piray	-2647	-5471	Misiones	11
+Argentina	Puerto Libertad	-2592	-5458	Misiones	11
+Argentina	Puerto Leoni	-2699	-5517	Misiones	11
+Argentina	Puerto Iguazu	-2560	-5457	Misiones	11
+Argentina	Puerto Ibicuy	-3375	-5918	Entre Rios	11
+Argentina	Puerto Esperanza	-2602	-5461	Misiones	11
+Argentina	Puerto Eldorado	-2641	-5469	Misiones	11
+Argentina	Puerto Bermejo	-2693	-5851	Chaco	11
+Argentina	Pueblo Libertador	-3022	-5939	Corrientes	11
+Argentina	Pronunciamiento	-3234	-5844	Entre Rios	11
+Argentina	Presidencia Roca	-2614	-5960	Chaco	11
+Argentina	Presidencia de la Plaza	-2700	-5984	Chaco	11
+Argentina	Posadas	-2739	-5592	Misiones	11
+Argentina	Pontevedra	-3475	-5870	Buenos Aires	10
+Argentina	Pirane	-2573	-5911	Formosa	11
+Argentina	Pilar	-3446	-5891	Buenos Aires	10
+Argentina	Piedras Blancas	-3119	-5995	Entre Rios	11
+Argentina	Gobernador Lopez	-2767	-5521	Misiones	11
+Argentina	Perugorria	-2934	-5861	Corrientes	11
+Argentina	Pedro R. Fernandez	-2875	-5865	Corrientes	11
+Argentina	Paso de los Libres	-2971	-5709	Corrientes	11
+Argentina	Paso de la Patria	-2732	-5857	Corrientes	11
+Argentina	Panambi	-2772	-5491	Misiones	11
+Argentina	Pampa del Indio	-2605	-5994	Chaco	11
+Argentina	Pampa Almiron	-2670	-5912	Chaco	11
+Argentina	Palo Santo	-2556	-5934	Formosa	11
+Argentina	Palmar Grande	-2794	-5790	Corrientes	11
+Argentina	Open Door	-3449	-5908	Buenos Aires	10
+Argentina	Obera	-2749	-5512	Misiones	11
+Argentina	Nueve de Julio	-2884	-5883	Corrientes	11
+Argentina	Nuestra Senora del Rosario de Caa Cati	-2775	-5762	Corrientes	11
+Argentina	Nogoya	-3239	-5979	Entre Rios	11
+Argentina	Necochea	-3855	-5874	Buenos Aires	10
+Argentina	Muniz	-3456	-5871	Buenos Aires	10
+Argentina	Moron	-3465	-5862	Buenos Aires	10
+Argentina	Monte Caseros	-3025	-5764	Corrientes	11
+Argentina	Montecarlo	-2657	-5476	Misiones	11
+Argentina	Mojon Grande	-2771	-5516	Misiones	11
+Argentina	Mocoreta	-3062	-5797	Corrientes	11
+Argentina	Merlo	-3467	-5873	Buenos Aires	10
+Argentina	Mercedes	-3465	-5943	Buenos Aires	10
+Argentina	Mercedes	-2918	-5808	Corrientes	11
+Argentina	Mburucuya	-2805	-5823	Corrientes	11
+Argentina	Martires	-2742	-5538	Misiones	11
+Argentina	Haedo	-3464	-5859	Buenos Aires	10
+Argentina	Mariano I. Loza	-2938	-5819	Corrientes	11
+Argentina	Margarita Belen	-2726	-5897	Chaco	11
+Argentina	Mar del Plata	-3800	-5756	Buenos Aires	10
+Argentina	Malabrigo	-2935	-5997	Santa Fe	11
+Argentina	Makalle	-2721	-5929	Chaco	11
+Argentina	Macia	-3217	-5940	Entre Rios	11
+Argentina	Lujan	-3457	-5911	Buenos Aires	10
+Argentina	Lucas Gonzalez	-3238	-5953	Entre Rios	11
+Argentina	Los Polvorines	-3450	-5871	Buenos Aires	10
+Argentina	Los Helechos	-2756	-5508	Misiones	11
+Argentina	Los Conquistadores	-3059	-5847	Entre Rios	11
+Argentina	Los Charruas	-3117	-5819	Entre Rios	11
+Argentina	Loreto	-2777	-5728	Corrientes	11
+Argentina	Loreto	-2733	-5552	Misiones	11
+Argentina	Lomas de Zamora	-3476	-5840	Buenos Aires	10
+Argentina	Lomas de Vallejos	-2774	-5792	Corrientes	11
+Argentina	Colonia Libertad	-3004	-5782	Corrientes	11
+Argentina	La Verde	-2713	-5938	Chaco	11
+Argentina	Las Toscas	-2835	-5926	Santa Fe	11
+Argentina	Las Garcitas	-2662	-5980	Chaco	11
+Argentina	Larroque	-3304	-5900	Entre Rios	11
+Argentina	La Plata	-3492	-5795	Buenos Aires	10
+Argentina	La Paz	-3074	-5965	Entre Rios	11
+Argentina	Lapachito	-2716	-5939	Chaco	11
+Argentina	La Leonesa	-2704	-5870	Chaco	11
+Argentina	Laguna Naick-Neck	-2522	-5812	Formosa	11
+Argentina	Laguna Limpia	-2650	-5968	Chaco	11
+Argentina	La Escondida	-2711	-5945	Chaco	11
+Argentina	La Eduvigis	-2684	-5906	Chaco	11
+Argentina	La Cruz	-2918	-5664	Corrientes	11
+Argentina	La Criolla	-3127	-5811	Entre Rios	11
+Argentina	Juan Pujol	-3042	-5786	Corrientes	11
+Argentina	Jardin America	-2704	-5523	Misiones	11
+Argentina	Ituzaingo	-2759	-5669	Corrientes	11
+Argentina	Itati	-2727	-5824	Corrientes	11
+Argentina	Ita Ibate	-2743	-5734	Corrientes	11
+Argentina	Ibarreta	-2521	-5986	Formosa	11
+Argentina	Hurlingham	-3459	-5863	Buenos Aires	10
+Argentina	Herrera	-3243	-5863	Entre Rios	11
+Argentina	Herradura	-2649	-5831	Formosa	11
+Argentina	Herlitzka	-2757	-5826	Corrientes	11
+Argentina	Hasenkamp	-3151	-5984	Entre Rios	11
+Argentina	Guaviravi	-2937	-5683	Corrientes	11
+Argentina	Guarani	-2752	-5516	Misiones	11
+Argentina	Gualeguaychu	-3301	-5852	Entre Rios	11
+Argentina	Gualeguay	-3314	-5931	Entre Rios	11
+Argentina	Goya	-2914	-5926	Corrientes	11
+Argentina	Gobernador Roca	-2719	-5547	Misiones	11
+Argentina	Gobernador Mansilla	-3255	-5936	Entre Rios	11
+Argentina	Gobernador Juan E. Martinez	-2891	-5894	Corrientes	11
+Argentina	Gobernador Virasora	-2805	-5603	Corrientes	11
+Argentina	Gilbert	-3254	-5893	Entre Rios	11
+Argentina	General Vedia	-2693	-5866	Chaco	11
+Argentina	General Pacheco	-3445	-5864	Buenos Aires	10
+Argentina	General Jose de San Martin	-2654	-5934	Chaco	11
+Argentina	General Galarza	-3272	-5940	Entre Rios	11
+Argentina	General Campos	-3152	-5841	Entre Rios	11
+Argentina	General Alvear	-2743	-5517	Misiones	11
+Argentina	Garupa	-2748	-5583	Misiones	11
+Argentina	Garuhape	-2682	-5496	Misiones	11
+Argentina	Garruchos	-2817	-5565	Corrientes	11
+Argentina	Formosa	-2618	-5817	Formosa	11
+Argentina	Fontana	-2742	-5904	Chaco	11
+Argentina	Florentino Ameghino	-2763	-5508	Misiones	11
+Argentina	Felipe Yofre	-2910	-5834	Corrientes	11
+Argentina	Federal	-3096	-5878	Entre Rios	11
+Argentina	Federacion	-3099	-5792	Entre Rios	11
+Argentina	Ezeiza	-3485	-5852	Buenos Aires	10
+Argentina	Esquina	-3001	-5953	Corrientes	11
+Argentina	El Soberbio	-2730	-5420	Misiones	11
+Argentina	El Pingo	-3158	-5989	Entre Rios	11
+Argentina	El Palomar	-3462	-5860	Buenos Aires	10
+Argentina	El Colorado	-2631	-5937	Formosa	11
+Argentina	El Alcazar	-2671	-5481	Misiones	11
+Argentina	Dos de Mayo	-2702	-5468	Misiones	11
+Argentina	Dos Arroyos	-2770	-5525	Misiones	11
+Argentina	Don Torcuato	-3449	-5863	Buenos Aires	10
+Argentina	Villa Dominguez	-3199	-5896	Entre Rios	11
+Argentina	Dolores	-3632	-5768	Buenos Aires	10
+Argentina	Curuzu Cuatia	-2979	-5805	Corrientes	11
+Argentina	Cruz de los Milagros	-2884	-5901	Corrientes	11
+Argentina	Cote Lai	-2753	-5957	Chaco	11
+Argentina	Corrientes	-2747	-5883	Corrientes	11
+Argentina	Conscripto Bernardi	-3105	-5908	Entre Rios	11
+Argentina	Concordia	-3139	-5802	Entre Rios	11
+Argentina	Concepcion del Uruguay	-3248	-5823	Entre Rios	11
+Argentina	Concepcion de la Sierra	-2798	-5552	Misiones	11
+Argentina	Concepcion	-2839	-5789	Corrientes	11
+Argentina	Comandante Fontana	-2534	-5968	Formosa	11
+Argentina	Colonias Unidas	-2670	-5963	Chaco	11
+Argentina	Colonia Elisa	-2693	-5952	Chaco	11
+Argentina	Colonia Elia	-3267	-5833	Entre Rios	11
+Argentina	Colonia Carlos Pellegrini	-2854	-5717	Corrientes	11
+Argentina	Colonia Benitez	-2733	-5895	Chaco	11
+Argentina	Colonia Aurora	-2747	-5452	Misiones	11
+Argentina	Colon	-3222	-5814	Entre Rios	11
+Argentina	Colegiales	-3457	-5845	Buenos Aires F.D.	10
+Argentina	Clorinda	-2529	-5772	Formosa	11
+Argentina	Ciervo Petiso	-2658	-5963	Chaco	11
+Argentina	Chavarria	-2896	-5857	Corrientes	11
+Argentina	Chascomus	-3558	-5801	Buenos Aires	10
+Argentina	Charadai	-2766	-5986	Chaco	11
+Argentina	Chajari	-3075	-5798	Entre Rios	11
+Argentina	Cerro Cora	-2751	-5561	Misiones	11
+Argentina	Cerro Azul	-2763	-5550	Misiones	11
+Argentina	Ceibas	-3350	-5880	Entre Rios	11
+Argentina	Castelar	-3465	-5864	Buenos Aires	10
+Argentina	Caseros	-3247	-5848	Entre Rios	11
+Argentina	Caraguatay	-2661	-5478	Misiones	11
+Argentina	Capitan Solari	-2680	-5956	Chaco	11
+Argentina	Capiovi	-2693	-5506	Misiones	11
+Argentina	Candelaria	-2746	-5574	Misiones	11
+Argentina	Campo Viera	-2733	-5506	Misiones	11
+Argentina	Campo Ramon	-2745	-5502	Misiones	11
+Argentina	Campo Grande	-2721	-5498	Misiones	11
+Argentina	Campana	-3416	-5896	Buenos Aires	10
+Argentina	Estacion Camet	-3789	-5761	Buenos Aires	10
+Argentina	Buenos Aires	-3461	-5838	Buenos Aires F.D.	10
+Argentina	Bovril	-3134	-5945	Entre Rios	11
+Argentina	Bonpland	-2982	-5743	Corrientes	11
+Argentina	Bonpland	-2748	-5548	Misiones	11
+Argentina	Boedo	-3463	-5842	Buenos Aires F.D.	10
+Argentina	Bernardo de Irigoyen	-2626	-5365	Misiones	11
+Argentina	Berazategui	-3477	-5821	Buenos Aires	10
+Argentina	Bella Vista	-3457	-5869	Buenos Aires	10
+Argentina	Belgrano	-3456	-5846	Buenos Aires F.D.	10
+Argentina	Basavilbaso	-3237	-5888	Entre Rios	11
+Argentina	Basail	-2789	-5928	Chaco	11
+Argentina	Barranqueras	-2748	-5894	Chaco	11
+Argentina	Barracas	-3465	-5838	Buenos Aires F.D.	10
+Argentina	Balcarce	-3785	-5826	Buenos Aires	10
+Argentina	Azul	-3678	-5986	Buenos Aires	10
+Argentina	Azara	-2806	-5568	Misiones	11
+Argentina	Ayacucho	-3715	-5849	Buenos Aires	10
+Argentina	Avellaneda	-2912	-5966	Buenos Aires	11
+Argentina	Arroyo del Medio	-2770	-5540	Misiones	11
+Argentina	Aristobulo del Valle	-2710	-5489	Misiones	11
+Argentina	Apostoles	-2791	-5575	Misiones	11
+Argentina	Alvear	-2910	-5655	Corrientes	11
+Argentina	Almafuerte	-2751	-5540	Misiones	11
+Argentina	Aldea San Antonio	-3262	-5871	Entre Rios	11
+Argentina	Alba Posse	-2757	-5468	Misiones	11
+Argentina	Villa Basilio Nievas	-3155	-6873	San Juan	12
+Argentina	Zapala	-3890	-7007	Neuquen	13
+Argentina	Yuto	-2364	-6447	Jujuy	14
+Argentina	Yerba Buena	-2681	-6530	Tucuman	15
+Argentina	Yacimientos Rio Turbio	-5154	-7234	Santa Cruz	16
+Argentina	Winifreda	-3623	-6423	La Pampa	13
+Argentina	Wenceslao Escalante	-3317	-6277	Cordoba	11
+Argentina	Vista Alegre Norte	-3873	-6817	Neuquen	13
+Argentina	Vinchina	-2876	-6821	La Rioja	17
+Argentina	Villa Valeria	-3434	-6492	Cordoba	11
+Argentina	Villa Urquiza	-3165	-6038	Entre Rios	11
+Argentina	Villa Tulumba	-3040	-6412	Cordoba	11
+Argentina	Villa Trinidad	-3022	-6188	Santa Fe	11
+Argentina	Villa Rumipal	-3219	-6448	Cordoba	11
+Argentina	Villa Regina	-3910	-6708	Rio Negro	13
+Argentina	Villa Reduccion	-3320	-6386	Cordoba	11
+Argentina	Villa Paula de Sarmiento	-3149	-6854	San Juan	12
+Argentina	Villa Ojo de Agua	-2950	-6369	Santiago del Estero	11
+Argentina	Villa Nueva	-3243	-6325	Cordoba	11
+Argentina	Villa Mugueta	-3331	-6106	Santa Fe	11
+Argentina	Villa Maria	-3241	-6324	Cordoba	11
+Argentina	Villa de las Rosas	-3195	-6505	Cordoba	11
+Argentina	Villa La Angostura	-4076	-7165	Neuquen	13
+Argentina	Villa Huidobro	-3484	-6459	Cordoba	11
+Argentina	Villa Giardino	-3105	-6450	Cordoba	11
+Argentina	Villa General Mitre	-2914	-6265	Santiago del Estero	11
+Argentina	Villa General Belgrano	-3198	-6456	Cordoba	11
+Argentina	Villa Dolores	-3195	-6519	Cordoba	11
+Argentina	Villa de Soto	-3086	-6498	Cordoba	11
+Argentina	Villa del Totoral	-3082	-6372	Cordoba	11
+Argentina	Villa del Dique	-3218	-6446	Cordoba	11
+Argentina	Villa Cura Brochero	-3171	-6502	Cordoba	11
+Argentina	Villa Constitucion	-3323	-6033	Santa Fe	11
+Argentina	Villa Concepcion del Tio	-3132	-6281	Cordoba	11
+Argentina	Chanar Ladeado	-3333	-6204	Santa Fe	11
+Argentina	Villa Carlos Paz	-3142	-6449	Cordoba	11
+Argentina	Villa Canas	-3400	-6161	Santa Fe	11
+Argentina	Villa Bustos	-2929	-6702	La Rioja	17
+Argentina	Villa Berthet	-2729	-6042	Chaco	11
+Argentina	Villa Atamisqui	-2850	-6382	Santiago del Estero	11
+Argentina	Villa Ascasubi	-3216	-6389	Cordoba	11
+Argentina	Villa Angela	-2758	-6071	Chaco	11
+Argentina	Villa Allende	-3129	-6430	Cordoba	11
+Argentina	Viedma	-4082	-6300	Rio Negro	13
+Argentina	Vicuna Mackenna	-3392	-6439	Cordoba	11
+Argentina	Victorica	-3622	-6544	La Pampa	13
+Argentina	Victoria	-3262	-6015	Entre Rios	11
+Argentina	Viamonte	-3375	-6310	Cordoba	11
+Argentina	Viale	-3187	-6001	Entre Rios	11
+Argentina	Vera	-2946	-6021	Santa Fe	11
+Argentina	Venado Tuerto	-3375	-6197	Santa Fe	11
+Argentina	28 de Noviembre	-5158	-7221	Santa Cruz	16
+Argentina	Veinticinco de Mayo	-3777	-6771	La Pampa	13
+Argentina	Veinticinco de Mayo	-3543	-6017	Buenos Aires	10
+Argentina	Valle Hermoso	-3111	-6448	Cordoba	11
+Argentina	Valcheta	-4068	-6616	Rio Negro	13
+Argentina	Ushuaia	-5481	-6832	Tierra del Fuego	18
+Argentina	Uriburu	-3651	-6386	La Pampa	13
+Argentina	Unquillo	-3124	-6431	Cordoba	11
+Argentina	Union	-3515	-6595	San Luis	19
+Argentina	Ucacha	-3303	-6351	Cordoba	11
+Argentina	Trevelin	-4309	-7146	Chubut	20
+Argentina	Tres Isletas	-2634	-6043	Chaco	11
+Argentina	Tres Arroyos	-3838	-6028	Buenos Aires	10
+Argentina	Tres Algarrobos	-3520	-6277	Buenos Aires	10
+Argentina	Trenel	-3570	-6413	La Pampa	13
+Argentina	Trelew	-4325	-6531	Chubut	20
+Argentina	Trancas	-2623	-6528	Tucuman	15
+Argentina	Totoras	-3258	-6117	Santa Fe	11
+Argentina	Tostado	-2923	-6177	Santa Fe	11
+Argentina	Toledo	-3155	-6401	Cordoba	11
+Argentina	Tio Pujio	-3229	-6335	Cordoba	11
+Argentina	Tintina	-2703	-6271	Santiago del Estero	11
+Argentina	Tinogasta	-2807	-6756	Catamarca	20
+Argentina	Tilisarao	-3273	-6529	San Luis	19
+Argentina	Tilcara	-2358	-6540	Jujuy	14
+Argentina	Ticino	-3269	-6344	Cordoba	11
+Argentina	Termas de Rio Hondo	-2749	-6486	Santiago del Estero	11
+Argentina	Telen	-3626	-6551	La Pampa	13
+Argentina	Tartagal	-2252	-6381	Salta	13
+Argentina	Tapalque	-3636	-6003	Buenos Aires	10
+Argentina	Tancacha	-3224	-6398	Cordoba	11
+Argentina	Tafi Viejo	-2673	-6526	Tucuman	15
+Argentina	Tafi del Valle	-2685	-6571	Tucuman	15
+Argentina	Taco Pozo	-2562	-6327	Chaco	11
+Argentina	Susques	-2340	-6637	Jujuy	14
+Argentina	Suncho Corral	-2793	-6343	Santiago del Estero	11
+Argentina	Sunchales	-3094	-6156	Santa Fe	11
+Argentina	Sumampa	-2938	-6348	Santiago del Estero	11
+Argentina	Simoca	-2726	-6536	Tucuman	15
+Argentina	Sierra Grande	-4161	-6536	Rio Negro	13
+Argentina	Sierra Colorada	-4059	-6776	Rio Negro	13
+Argentina	Serrezuela	-3064	-6539	Cordoba	11
+Argentina	Serrano	-3447	-6354	Cordoba	11
+Argentina	Senillosa	-3901	-6843	Neuquen	13
+Argentina	Segui	-3196	-6013	Entre Rios	11
+Argentina	Sebastian Elcano	-3016	-6359	Cordoba	11
+Argentina	Saturnino Maria Laspiur	-3170	-6248	Cordoba	11
+Argentina	Sastre	-3177	-6183	Santa Fe	11
+Argentina	Sarmiento	-4559	-6907	Chubut	20
+Argentina	Santo Tome	-3166	-6077	Santa Fe	11
+Argentina	Santiago Temple	-3139	-6342	Cordoba	11
+Argentina	Santiago del Estero	-2780	-6426	Santiago del Estero	11
+Argentina	Santa Sylvina	-2783	-6114	Chaco	11
+Argentina	Santa Rosa de Tastil	-2445	-6595	Salta	13
+Argentina	Santa Rosa de Rio Primero	-3115	-6340	Cordoba	11
+Argentina	Santa Rosa del Conlara	-3234	-6521	San Luis	19
+Argentina	Santa Rosa de Calamuchita	-3206	-6454	Cordoba	11
+Argentina	Santa Rosa	-3662	-6429	La Pampa	13
+Argentina	Jovita	-3452	-6394	Cordoba	11
+Argentina	Santa Lucia	-3154	-6850	San Juan	12
+Argentina	Santa Isabel	-3623	-6694	La Pampa	13
+Argentina	Santa Fe	-3165	-6071	Santa Fe	11
+Argentina	Santa Eufemia	-3318	-6328	Cordoba	11
+Argentina	Santa Clara	-2431	-6466	Jujuy	14
+Argentina	San Salvador de Jujuy	-2419	-6529	Jujuy	14
+Argentina	San Ramon de la Nueva Oran	-2314	-6432	Salta	13
+Argentina	San Rafael	-3462	-6833	Mendoza	21
+Argentina	San Pedro de Guasayan	-2795	-6517	Santiago del Estero	11
+Argentina	San Pedro de Jujuy	-2423	-6487	Jujuy	14
+Argentina	San Nicolas de los Arroyos	-3333	-6021	Buenos Aires	10
+Argentina	San Miguel de Tucuman	-2682	-6521	Tucuman	15
+Argentina	San Martin de los Andes	-4016	-7135	Neuquen	13
+Argentina	San Martin	-3308	-6847	Mendoza	21
+Argentina	Villa General San Martin	-3144	-6852	San Juan	12
+Argentina	San Marcos Sierra	-3078	-6464	Cordoba	11
+Argentina	San Luis	-3329	-6632	San Luis	19
+Argentina	San Justo	-3079	-6059	Santa Fe	11
+Argentina	San Juan	-3154	-6853	San Juan	12
+Argentina	San Jose de la Dormida	-3036	-6395	Cordoba	11
+Argentina	San Jose de Jachal	-3024	-6875	San Juan	12
+Argentina	San Jorge	-3190	-6186	Santa Fe	11
+Argentina	San Francisco del Monte de Oro	-3260	-6613	San Luis	19
+Argentina	San Francisco del Chanar	-2979	-6394	Cordoba	11
+Argentina	San Francisco	-3142	-6208	Cordoba	11
+Argentina	Catamarca	-2847	-6579	Catamarca	20
+Argentina	San Cristobal	-3031	-6123	Santa Fe	11
+Argentina	San Carlos Centro	-3173	-6109	Santa Fe	11
+Argentina	San Carlos Minas	-3118	-6510	Cordoba	11
+Argentina	San Bernardo	-2729	-6071	Chaco	11
+Argentina	San Benito	-3178	-6044	Entre Rios	11
+Argentina	San Basilio	-3350	-6431	Cordoba	11
+Argentina	San Antonio Oeste	-4073	-6495	Rio Negro	13
+Argentina	San Antonio de los Cobres	-2422	-6632	Salta	13
+Argentina	San Antonio de Litin	-3221	-6263	Cordoba	11
+Argentina	San Antonio	-2801	-6571	Catamarca	20
+Argentina	Villa San Agustin	-3063	-6747	San Juan	12
+Argentina	San Agustin	-3198	-6437	Cordoba	11
+Argentina	Samuhu	-2752	-6039	Chaco	11
+Argentina	Sampacho	-3338	-6472	Cordoba	11
+Argentina	Salto	-3429	-6025	Buenos Aires	10
+Argentina	Salta	-2481	-6542	Salta	13
+Argentina	Salsipuedes	-3114	-6429	Cordoba	11
+Argentina	Salsacate	-3132	-6509	Cordoba	11
+Argentina	Saldan	-3132	-6431	Cordoba	11
+Argentina	Sachayoj	-2668	-6181	Santiago del Estero	11
+Argentina	Sacanta	-3166	-6305	Cordoba	11
+Argentina	Rufino	-3426	-6271	Santa Fe	11
+Argentina	Rosario	-3295	-6064	Santa Fe	11
+Argentina	Roldan	-3290	-6091	Santa Fe	11
+Argentina	Rio Tercero	-3218	-6411	Cordoba	11
+Argentina	Rio Segundo	-3165	-6391	Cordoba	11
+Argentina	Rio Primero	-3133	-6362	Cordoba	11
+Argentina	Rio Pico	-4418	-7137	Chubut	20
+Argentina	Rio Mayo	-4569	-7026	Chubut	20
+Argentina	Rio Grande	-5379	-6771	Tierra del Fuego	18
+Argentina	Rio Gallegos	-5163	-6925	Santa Cruz	16
+Argentina	Rio Cuarto	-3313	-6435	Cordoba	11
+Argentina	Rio Colorado	-3899	-6410	Rio Negro	13
+Argentina	Rio Ceballos	-3117	-6432	Cordoba	11
+Argentina	Recreo	-3149	-6073	Santa Fe	11
+Argentina	Recreo	-2928	-6506	Catamarca	20
+Argentina	Realico	-3504	-6425	La Pampa	13
+Argentina	Rawson	-4330	-6511	Chubut	20
+Argentina	Rancul	-3507	-6468	La Pampa	13
+Argentina	Rafaela	-3125	-6149	Santa Fe	11
+Argentina	Rada Tilly	-4592	-6755	Chubut	20
+Argentina	Quitilipi	-2687	-6022	Chaco	11
+Argentina	Alfredo Demarchi	-3529	-6141	Buenos Aires	10
+Argentina	Quimili	-2765	-6242	Santiago del Estero	11
+Argentina	Quilino	-3021	-6450	Cordoba	11
+Argentina	Quemu Quemu	-3605	-6357	La Pampa	13
+Argentina	Punta Alta	-3888	-6208	Buenos Aires	10
+Argentina	Puerto Santa Cruz	-5002	-6852	Santa Cruz	16
+Argentina	Puerto San Julian	-4931	-6773	Santa Cruz	16
+Argentina	Puerto Madryn	-4277	-6504	Chubut	20
+Argentina	Puerto Deseado	-4775	-6590	Santa Cruz	16
+Argentina	Puerta de Corral Quemado	-2723	-6693	Catamarca	20
+Argentina	Profesor Salvador Mazza	-2205	-6369	Salta	13
+Argentina	Primero de Mayo	-3227	-6842	Mendoza	21
+Argentina	Presidencia Roque Saenz Pena	-2679	-6044	Chaco	11
+Argentina	Pozo del Tigre	-2490	-6032	Formosa	11
+Argentina	Pozo del Molle	-3202	-6292	Cordoba	11
+Argentina	Portena	-3101	-6206	Cordoba	11
+Argentina	Poman	-2840	-6622	Catamarca	20
+Argentina	Pocito	-3168	-6858	San Juan	12
+Argentina	Plottier	-3897	-6823	Neuquen	13
+Argentina	Plaza Huincul	-3893	-6921	Neuquen	13
+Argentina	Piquillin	-3130	-6376	Cordoba	11
+Argentina	Pilcaniyeu	-4112	-7072	Rio Negro	13
+Argentina	Pilar	-3168	-6388	Cordoba	11
+Argentina	Piedra del Aguila	-4005	-7008	Neuquen	13
+Argentina	Picun Leufu	-3952	-6929	Neuquen	13
+Argentina	Pico Truncado	-4680	-6796	Santa Cruz	16
+Argentina	Perito Moreno	-4659	-7093	Santa Cruz	16
+Argentina	Pergamino	-3389	-6057	Buenos Aires	10
+Argentina	Perez	-3300	-6077	Santa Fe	11
+Argentina	Pehuajo	-3581	-6190	Buenos Aires	10
+Argentina	Pasco	-3275	-6334	Cordoba	11
+Argentina	Pascanas	-3312	-6304	Cordoba	11
+Argentina	Parera	-3515	-6450	La Pampa	13
+Argentina	Parana	-3173	-6053	Entre Rios	11
+Argentina	Pampa de los Guanacos	-2623	-6184	Santiago del Estero	11
+Argentina	Pampa del Infierno	-2650	-6118	Chaco	11
+Argentina	Palpala	-2426	-6521	Jujuy	14
+Argentina	Palma Sola	-2398	-6430	Jujuy	14
+Argentina	Oro Verde	-3182	-6052	Entre Rios	11
+Argentina	Ordonez	-3284	-6287	Cordoba	11
+Argentina	Oncativo	-3191	-6368	Cordoba	11
+Argentina	Oliva	-3204	-6357	Cordoba	11
+Argentina	Olavarria	-3689	-6032	Buenos Aires	10
+Argentina	Obispo Trejo	-3078	-6341	Cordoba	11
+Argentina	Nueve de Julio	-3544	-6088	Buenos Aires	10
+Argentina	Nueve de Julio	-3167	-6839	San Juan	12
+Argentina	Nono	-3180	-6500	Cordoba	11
+Argentina	Noetinger	-3237	-6231	Cordoba	11
+Argentina	Neuquen	-3895	-6806	Neuquen	13
+Argentina	Naschel	-3292	-6538	San Luis	19
+Argentina	Napenay	-2673	-6062	Chaco	11
+Argentina	Mutquin	-2832	-6615	Catamarca	20
+Argentina	Morteros	-3071	-6201	Cordoba	11
+Argentina	Morrison	-3259	-6283	Cordoba	11
+Argentina	Monteros	-2717	-6550	Tucuman	15
+Argentina	Monte Maiz	-3320	-6260	Cordoba	11
+Argentina	Montecristo	-3134	-6395	Cordoba	11
+Argentina	Monte Buey	-3292	-6246	Cordoba	11
+Argentina	Miramar	-3092	-6268	Cordoba	11
+Argentina	Mina Clavero	-3173	-6501	Cordoba	11
+Argentina	Miguel Riglos	-3685	-6369	La Pampa	13
+Argentina	Merlo	-3234	-6501	San Luis	19
+Argentina	Mendoza	-3289	-6885	Mendoza	21
+Argentina	Mendiolaza	-3126	-6431	Cordoba	11
+Argentina	Mattaldi	-3448	-6417	Cordoba	11
+Argentina	Marull	-3099	-6283	Cordoba	11
+Argentina	Mariano Moreno	-3876	-7004	Neuquen	13
+Argentina	Marcos Juarez	-3270	-6211	Cordoba	11
+Argentina	Maquinchao	-4125	-6870	Rio Negro	13
+Argentina	Malvinas Argentinas	-3138	-6406	Cordoba	11
+Argentina	Malagueno	-3147	-6436	Cordoba	11
+Argentina	Mainque	-3906	-6731	Rio Negro	13
+Argentina	Maimara	-2362	-6541	Jujuy	14
+Argentina	Machagai	-2693	-6005	Chaco	11
+Argentina	Macachin	-3714	-6367	La Pampa	13
+Argentina	Lujan	-3237	-6594	San Luis	19
+Argentina	Los Varela	-2793	-6587	Catamarca	20
+Argentina	Los Telares	-2899	-6345	Santiago del Estero	11
+Argentina	Los Surgentes	-3298	-6202	Cordoba	11
+Argentina	Los Menucos	-4084	-6809	Rio Negro	13
+Argentina	Los Juries	-2846	-6211	Santiago del Estero	11
+Argentina	Los Frentones	-2641	-6141	Chaco	11
+Argentina	Los Condores	-3232	-6428	Cordoba	11
+Argentina	Los Cocos	-3093	-6450	Cordoba	11
+Argentina	Los Antiguos	-4655	-7163	Santa Cruz	16
+Argentina	Los Altos	-2805	-6550	Catamarca	20
+Argentina	Lonquimay	-3647	-6362	La Pampa	13
+Argentina	Londres	-2771	-6714	Catamarca	20
+Argentina	Loncopue	-3807	-7061	Neuquen	13
+Argentina	Lincoln	-3487	-6153	Buenos Aires	10
+Argentina	Libertador General San Martin	-2381	-6479	Jujuy	14
+Argentina	Leones	-3266	-6230	Cordoba	11
+Argentina	La Toma	-3305	-6562	San Luis	19
+Argentina	La Tigra	-2711	-6059	Chaco	11
+Argentina	Las Varillas	-3187	-6272	Cordoba	11
+Argentina	Las Varas	-3180	-6262	Cordoba	11
+Argentina	Las Rosas	-3248	-6158	Santa Fe	11
+Argentina	Las Perdices	-3270	-6370	Cordoba	11
+Argentina	Las Parejas	-3268	-6152	Santa Fe	11
+Argentina	Las Ovejas	-3699	-7075	Neuquen	13
+Argentina	Las Lomitas	-2471	-6059	Formosa	11
+Argentina	Las Lajitas	-2473	-6419	Salta	13
+Argentina	Las Lajas	-3852	-7037	Neuquen	13
+Argentina	Las Junturas	-3183	-6345	Cordoba	11
+Argentina	Las Higueras	-3309	-6429	Cordoba	11
+Argentina	Las Heras	-4654	-6893	Santa Cruz	16
+Argentina	Las Brenas	-2709	-6108	Chaco	11
+Argentina	Las Acequias	-3328	-6398	Cordoba	11
+Argentina	La Rioja	-2941	-6686	La Rioja	17
+Argentina	La Quiaca	-2210	-6560	Jujuy	14
+Argentina	Puerta de San Jose	-2755	-6701	Catamarca	20
+Argentina	La Playosa	-3210	-6303	Cordoba	11
+Argentina	La Para	-3089	-6300	Cordoba	11
+Argentina	La Mendieta	-2431	-6497	Jujuy	14
+Argentina	La Maruja	-3567	-6494	La Pampa	13
+Argentina	Lamarque	-3943	-6570	Rio Negro	13
+Argentina	La Humada	-3635	-6801	La Pampa	13
+Argentina	Laguna Yema	-2426	-6124	Formosa	11
+Argentina	Laguna Paiva	-3131	-6066	Santa Fe	11
+Argentina	Laguna Larga	-3178	-6380	Cordoba	11
+Argentina	La Granja	-3101	-6427	Cordoba	11
+Argentina	Lago Puelo	-4207	-7160	Chubut	20
+Argentina	La Francia	-3141	-6263	Cordoba	11
+Argentina	La Falda	-3109	-6448	Cordoba	11
+Argentina	La Cumbre	-3098	-6449	Cordoba	11
+Argentina	La Cocha	-2777	-6559	Tucuman	15
+Argentina	La Clotilde	-2718	-6063	Chaco	11
+Argentina	La Cesira	-3395	-6298	Cordoba	11
+Argentina	La Carlota	-3342	-6330	Cordoba	11
+Argentina	La Calera	-3135	-6434	Cordoba	11
+Argentina	Laboulaye	-3413	-6339	Cordoba	11
+Argentina	Laborde	-3315	-6286	Cordoba	11
+Argentina	Justo Daract	-3386	-6518	San Luis	19
+Argentina	Justiniano Posse	-3288	-6268	Cordoba	11
+Argentina	Junin de los Andes	-3995	-7108	Neuquen	13
+Argentina	Junin	-3459	-6095	Buenos Aires	10
+Argentina	Jose de San Martin	-4405	-7047	Chubut	20
+Argentina	Joaquin V. Gonzalez	-2511	-6413	Salta	13
+Argentina	Jesus Maria	-3098	-6409	Cordoba	11
+Argentina	James Craik	-3216	-6347	Cordoba	11
+Argentina	Jacinto Arauz	-3809	-6343	La Pampa	13
+Argentina	Italo	-3479	-6378	Cordoba	11
+Argentina	Isla Verde	-3324	-6240	Cordoba	11
+Argentina	Intendente Alvear	-3523	-6359	La Pampa	13
+Argentina	Inriville	-3294	-6223	Cordoba	11
+Argentina	La Esperanza	-2422	-6484	Jujuy	14
+Argentina	Ingeniero Luis A. Huergo	-3907	-6724	Rio Negro	13
+Argentina	Ingeniero Luiggi	-3539	-6447	La Pampa	13
+Argentina	Ingeniero Jacobacci	-4133	-6955	Rio Negro	13
+Argentina	Ingeniero Guillermo N. Juarez	-2390	-6186	Formosa	11
+Argentina	Idiazabal	-3281	-6303	Cordoba	11
+Argentina	Icano	-2892	-6533	Catamarca	20
+Argentina	Humahuaca	-2321	-6535	Jujuy	14
+Argentina	Huinca Renanco	-3484	-6437	Cordoba	11
+Argentina	Huillapima	-2873	-6598	Catamarca	20
+Argentina	Huerta Grande	-3108	-6449	Cordoba	11
+Argentina	Huanchillas	-3367	-6364	Cordoba	11
+Argentina	Hualfin	-2723	-6683	Catamarca	20
+Argentina	El Hoyo	-4206	-7152	Chubut	20
+Argentina	Hersilia	-3000	-6184	Santa Fe	11
+Argentina	Hernando	-3243	-6373	Cordoba	11
+Argentina	Hernandez	-3234	-6003	Entre Rios	11
+Argentina	Hermoso Campo	-2761	-6134	Chaco	11
+Argentina	Guatrache	-3767	-6354	La Pampa	13
+Argentina	Guatimozin	-3346	-6244	Cordoba	11
+Argentina	Graneros	-2765	-6544	Tucuman	15
+Argentina	Granadero Baigorria	-3286	-6072	Santa Fe	11
+Argentina	Gobernador Galvez	-3303	-6064	Santa Fe	11
+Argentina	Gobernador Costa	-4405	-7060	Chubut	20
+Argentina	General Villegas	-3503	-6301	Buenos Aires	10
+Argentina	General San Martin	-3798	-6360	La Pampa	13
+Argentina	General Roca	-3903	-6758	Rio Negro	13
+Argentina	General Roca	-3273	-6192	Cordoba	11
+Argentina	General Ramirez	-3218	-6020	Entre Rios	11
+Argentina	General Pinedo	-2733	-6128	Chaco	11
+Argentina	General Pico	-3566	-6376	La Pampa	13
+Argentina	General Manuel J. Campos	-3746	-6359	La Pampa	13
+Argentina	General Levalle	-3401	-6392	Cordoba	11
+Argentina	General Fernandez Oro	-3895	-6792	Rio Negro	13
+Argentina	General Mosconi	-2318	-6231	Formosa	11
+Argentina	General Mosconi	-2260	-6381	Salta	13
+Argentina	General Enrique Godoy	-3908	-6716	Rio Negro	13
+Argentina	General Conesa	-4010	-6446	Rio Negro	13
+Argentina	General Cabrera	-3281	-6387	Cordoba	11
+Argentina	General Baldissera	-3312	-6230	Cordoba	11
+Argentina	General Acha	-3738	-6460	La Pampa	13
+Argentina	Gancedo	-2749	-6168	Chaco	11
+Argentina	Galvez	-3203	-6122	Santa Fe	11
+Argentina	Gaiman	-4329	-6550	Chubut	20
+Argentina	Funes	-3292	-6081	Santa Fe	11
+Argentina	Fray Luis Beltran	-3931	-6576	Rio Negro	13
+Argentina	Fray Luis A. Beltran	-3279	-6073	Santa Fe	11
+Argentina	Fraile Pintado	-2394	-6480	Jujuy	14
+Argentina	Firmat	-3346	-6148	Santa Fe	11
+Argentina	Fiambala	-2767	-6762	Catamarca	20
+Argentina	Famailla	-2705	-6540	Tucuman	15
+Argentina	Etruria	-3294	-6325	Cordoba	11
+Argentina	Estanislao del Campo	-2505	-6009	Formosa	11
+Argentina	Esquel	-4291	-7132	Chubut	20
+Argentina	Esperanza	-3145	-6093	Santa Fe	11
+Argentina	Embarcacion	-2321	-6410	Salta	13
+Argentina	Embalse	-3221	-6440	Cordoba	11
+Argentina	Embajador Martini	-3539	-6428	La Pampa	13
+Argentina	El Trebol	-3220	-6170	Santa Fe	11
+Argentina	El Tio	-3139	-6283	Cordoba	11
+Argentina	El Rodeo	-2821	-6588	Catamarca	20
+Argentina	El Quebrachal	-2528	-6407	Salta	13
+Argentina	El Maiten	-4205	-7117	Chubut	20
+Argentina	El Huecu	-3764	-7058	Neuquen	13
+Argentina	El Hoyo	-2702	-6323	Santiago del Estero	11
+Argentina	El Galpon	-2538	-6465	Salta	13
+Argentina	Elena	-3257	-6439	Cordoba	11
+Argentina	El Carril	-2507	-6549	Salta	13
+Argentina	El Calafate	-5034	-7228	Santa Cruz	16
+Argentina	El Bolson	-4196	-7153	Rio Negro	13
+Argentina	El Aranado	-3174	-6289	Cordoba	11
+Argentina	El Aguilar	-2322	-6568	Jujuy	14
+Argentina	Eduardo Castex	-3592	-6430	La Pampa	13
+Argentina	Dolavon	-4331	-6571	Chubut	20
+Argentina	Doblas	-3715	-6401	La Pampa	13
+Argentina	Diamante	-3207	-6064	Entre Rios	11
+Argentina	Devoto	-3140	-6231	Cordoba	11
+Argentina	Despenaderos	-3181	-6429	Cordoba	11
+Argentina	Del Campillo	-3438	-6450	Cordoba	11
+Argentina	Dean Funes	-3042	-6435	Cordoba	11
+Argentina	Darwin	-3920	-6574	Rio Negro	13
+Argentina	Dalmacio Velez	-3261	-6358	Cordoba	11
+Argentina	Cutral-Co	-3893	-6923	Neuquen	13
+Argentina	Cruz del Eje	-3073	-6480	Cordoba	11
+Argentina	Cruz Alta	-3301	-6181	Cordoba	11
+Argentina	Crespo	-3203	-6031	Entre Rios	11
+Argentina	Costasacate	-3165	-6376	Cordoba	11
+Argentina	Cosquin	-3125	-6447	Cordoba	11
+Argentina	Corzuela	-2695	-6097	Chaco	11
+Argentina	Corralito	-3202	-6419	Cordoba	11
+Argentina	Corral de Bustos	-3328	-6219	Cordoba	11
+Argentina	Coronel Suarez	-3746	-6193	Buenos Aires	10
+Argentina	Coronel Moldes	-3362	-6460	Cordoba	11
+Argentina	Coronel Du Graty	-2768	-6090	Chaco	11
+Argentina	Coronel Dorrego	-3872	-6129	Buenos Aires	10
+Argentina	Coronel Belisle	-3919	-6595	Rio Negro	13
+Argentina	Coronel Baigorria	-3285	-6436	Cordoba	11
+Argentina	Coronda	-3197	-6092	Santa Fe	11
+Argentina	Cordoba	-3141	-6419	Cordoba	11
+Argentina	Contralmirante Cordero	-3876	-6810	Rio Negro	13
+Argentina	Concepcion del Bermejo	-2660	-6095	Chaco	11
+Argentina	Concaran	-3256	-6524	San Luis	19
+Argentina	Comodoro Rivadavia	-4586	-6749	Chubut	20
+Argentina	Comandante Luis Piedrabuena	-4999	-6892	Santa Cruz	16
+Argentina	Comallo	-4103	-7027	Rio Negro	13
+Argentina	Colonia San Bartolome	-3153	-6272	Cordoba	11
+Argentina	La Tordilla	-3124	-6306	Cordoba	11
+Argentina	Colonia La Brava	-3044	-6014	Santa Fe	11
+Argentina	Colonia Dora	-2860	-6295	Santiago del Estero	11
+Argentina	Colonia Baron	-3615	-6386	La Pampa	13
+Argentina	Clodomira	-2758	-6413	Santiago del Estero	11
+Argentina	Cipolletti	-3893	-6799	Rio Negro	13
+Argentina	Cintra	-3231	-6265	Cordoba	11
+Argentina	Cinco Saltos	-3882	-6806	Rio Negro	13
+Argentina	Chos Malal	-3738	-7027	Neuquen	13
+Argentina	Chorotis	-2792	-6140	Chaco	11
+Argentina	Choele Choel	-3929	-6566	Rio Negro	13
+Argentina	Chivilcoy	-3490	-6002	Buenos Aires	10
+Argentina	Chimpay	-3917	-6615	Rio Negro	13
+Argentina	Chimbas	-3149	-6853	San Juan	12
+Argentina	Chilecito	-2916	-6750	La Rioja	17
+Argentina	Chicoana	-2511	-6553	Salta	13
+Argentina	Chichinales	-3911	-6694	Rio Negro	13
+Argentina	Chazon	-3308	-6328	Cordoba	11
+Argentina	Charras	-3302	-6405	Cordoba	11
+Argentina	Charata	-2722	-6119	Chaco	11
+Argentina	Chamical	-3036	-6631	La Rioja	17
+Argentina	Chacabuco	-3464	-6047	Buenos Aires	10
+Argentina	Cervantes	-3905	-6739	Rio Negro	13
+Argentina	Ceres	-2988	-6195	Santa Fe	11
+Argentina	Centenario	-3883	-6813	Neuquen	13
+Argentina	Cavanagh	-3348	-6234	Cordoba	11
+Argentina	Caucete	-3165	-6828	San Juan	12
+Argentina	Catrilo	-3641	-6342	La Pampa	13
+Argentina	Catriel	-3788	-6779	Rio Negro	13
+Argentina	Castro Barros	-3058	-6573	La Rioja	17
+Argentina	Juan Jose Castelli	-2595	-6062	Chaco	11
+Argentina	Casilda	-3304	-6116	Santa Fe	11
+Argentina	Carrilobo	-3187	-6312	Cordoba	11
+Argentina	Carnerillo	-3291	-6402	Cordoba	11
+Argentina	Carmen de Patagones	-4080	-6298	Buenos Aires	10
+Argentina	Carcarana	-3286	-6115	Santa Fe	11
+Argentina	Capitan Bermudez	-3282	-6072	Santa Fe	11
+Argentina	Capilla del Monte	-3086	-6453	Cordoba	11
+Argentina	Capayan	-2877	-6605	Catamarca	20
+Argentina	Candelaria	-3206	-6582	San Luis	19
+Argentina	Canals	-3356	-6289	Cordoba	11
+Argentina	Canadon Seco	-4656	-6761	Santa Cruz	16
+Argentina	Canada de Luque	-3074	-6372	Cordoba	11
+Argentina	Canada de Gomez	-3282	-6140	Santa Fe	11
+Argentina	Campo Quijano	-2491	-6564	Salta	13
+Argentina	Campo Largo	-2680	-6084	Chaco	11
+Argentina	Campo Gallo	-2658	-6285	Santiago del Estero	11
+Argentina	Camilo Aldao	-3313	-6209	Cordoba	11
+Argentina	Camarones	-4480	-6571	Chubut	20
+Argentina	Calingasta	-3133	-6942	San Juan	12
+Argentina	Calilegua	-2377	-6477	Jujuy	14
+Argentina	Caleufu	-3559	-6456	La Pampa	13
+Argentina	Caleta Olivia	-4645	-6752	Santa Cruz	16
+Argentina	Calchaqui	-2989	-6028	Santa Fe	11
+Argentina	Caimancito	-2374	-6459	Jujuy	14
+Argentina	Cafayate	-2607	-6598	Salta	13
+Argentina	Cachi	-2512	-6616	Salta	13
+Argentina	Buta Ranquil	-3705	-6988	Neuquen	13
+Argentina	Villa Burruyacu	-2650	-6474	Tucuman	15
+Argentina	Buena Esperanza	-3476	-6525	San Luis	19
+Argentina	Hipolito Bouchard	-3472	-6351	Cordoba	11
+Argentina	Brinkmann	-3087	-6204	Cordoba	11
+Argentina	Berrotaran	-3245	-6439	Cordoba	11
+Argentina	Bernasconi	-3790	-6374	La Pampa	13
+Argentina	Bernardo Larroude	-3503	-6358	La Pampa	13
+Argentina	Beltran	-2783	-6406	Santiago del Estero	11
+Argentina	Bell Ville	-3263	-6269	Cordoba	11
+Argentina	Bella Vista	-2703	-6530	Tucuman	15
+Argentina	Barrancas	-3682	-6992	Neuquen	13
+Argentina	Balnearia	-3101	-6267	Cordoba	11
+Argentina	Bahia Blanca	-3872	-6227	Buenos Aires	10
+Argentina	Avia Terai	-2669	-6073	Chaco	11
+Argentina	Ataliva Roca	-3703	-6428	La Pampa	13
+Argentina	Arrufo	-3023	-6173	Santa Fe	11
+Argentina	Arroyo Seco	-3315	-6051	Santa Fe	11
+Argentina	Arroyo Cabral	-3249	-6340	Cordoba	11
+Argentina	Arroyito	-3142	-6305	Cordoba	11
+Argentina	Arrecifes	-3406	-6010	Buenos Aires	10
+Argentina	Armstrong	-3278	-6160	Santa Fe	11
+Argentina	Arias	-3364	-6240	Cordoba	11
+Argentina	Arauco	-2858	-6679	La Rioja	17
+Argentina	Arata	-3564	-6436	La Pampa	13
+Argentina	Aranguren	-3224	-6016	Entre Rios	11
+Argentina	Apolinario Saravia	-2443	-6400	Salta	13
+Argentina	Antofagasta de la Sierra	-2606	-6741	Catamarca	20
+Argentina	Anguil	-3653	-6401	La Pampa	13
+Argentina	Anelo	-3835	-6879	Neuquen	13
+Argentina	Andalgala	-2758	-6632	Catamarca	20
+Argentina	Andacollo	-3718	-7067	Neuquen	13
+Argentina	Ancasti	-2881	-6550	Catamarca	20
+Argentina	Anatuya	-2846	-6283	Santiago del Estero	11
+Argentina	Alumine	-3924	-7092	Neuquen	13
+Argentina	Altos de Chipion	-3096	-6234	Cordoba	11
+Argentina	Alto Rio Senguer	-4504	-7082	Chubut	20
+Argentina	Alta Italia	-3533	-6412	La Pampa	13
+Argentina	Alta Gracia	-3165	-6443	Cordoba	11
+Argentina	Alpachiri	-3738	-6377	La Pampa	13
+Argentina	Almafuerte	-3219	-6426	Cordoba	11
+Argentina	Allen	-3898	-6783	Rio Negro	13
+Argentina	Alejo Ledesma	-3361	-6262	Cordoba	11
+Argentina	Alejandro Roca	-3335	-6372	Cordoba	11
+Argentina	Alderetes	-2682	-6514	Tucuman	15
+Argentina	Albardon	-3144	-6853	San Juan	12
+Argentina	Aimogasta	-2856	-6681	La Rioja	17
+Argentina	Aguilares	-2743	-6561	Tucuman	15
+Argentina	Agua de Oro	-3106	-6430	Cordoba	11
+Argentina	Adelia Maria	-3363	-6402	Cordoba	11
+Argentina	Achiras	-3318	-6499	Cordoba	11
+Argentina	Abra Pampa	-2272	-6570	Jujuy	14
+Argentina	El Chalten	-4933	-7289	Santa Cruz	16
+Argentina	Balvanera	-3461	-5840	Buenos Aires F.D.	10
+Argentina	Villa Santa Rita	-3461	-5848	Buenos Aires F.D.	10
+Argentina	Bella Italia	-3128	-6141	Santa Fe	11
+Argentina	La Cumbrecita	-3190	-6477	Cordoba	11
+Argentina	Carilo	-3717	-5689	Buenos Aires	10
+Argentina	Villa Mercedes	-3368	-6546	San Luis	19
+Argentina	La Punta	-3318	-6631	San Luis	19
+Argentina	Villa Berna	-3191	-6473	Cordoba	11
+Argentina	Mar de las Pampas	-3733	-5702	Buenos Aires	10
+Argentina	Cuesta Blanca	-3149	-6457	Cordoba	11
+Argentina	San Miguel	-3454	-5871	Buenos Aires	10
+Argentina	San Carlos de Bariloche	-4115	-7131	Rio Negro	13
+Argentina	Santa Catalina - Dique Lujan	-3438	-5871	Buenos Aires	10
+Argentina	Rio Turbio	-5154	-7234	Santa Cruz	16
+Argentina	Adrogue	-3480	-5838	Buenos Aires	10
+Argentina	Los Laureles	-2937	-5974	Santa Fe	11
+Argentina	Gato Colorado	-2802	-6119	Santa Fe	11
+Argentina	Tolhuin	-5451	-6720	Tierra del Fuego	18
+Argentina	Villa General Guemes	-2476	-5949	Formosa	11
+Argentina	Ingeniero Pablo Nogues	-3448	-5871	Buenos Aires	10
+Argentina	Villa Sarmiento	-3463	-5857	Buenos Aires	10
+Argentina	La Adela	-3898	-6408	La Pampa	13
+Argentina	Arroyo de Los Patos	-3176	-6500	Cordoba	11
+Argentina	Jose C. Paz	-3452	-5877	Buenos Aires	10
+Armenia	Zaritap	3964	4551	Vayots Dzor	7
+Armenia	Zangakatun	3982	4504	Ararat	7
+Armenia	Goravan	3991	4473	Ararat	7
+Armenia	Yeghegnavan	3984	4462	Ararat	7
+Armenia	Yeghegnadzor	3976	4533	Vayots Dzor	7
+Armenia	Vostan	3997	4456	Ararat	7
+Armenia	Vosketap	3988	4465	Ararat	7
+Armenia	Vernashen	3979	4536	Vayots Dzor	7
+Armenia	Verishen	3953	4632	Syunik	7
+Armenia	Vedi	3991	4472	Ararat	7
+Armenia	Vayk	3969	4547	Vayots Dzor	7
+Armenia	Vaghatin	3950	4612	Syunik	7
+Armenia	Tegh	3956	4648	Syunik	7
+Armenia	Vanashen	3990	4469	Ararat	7
+Armenia	Tatev	3939	4624	Syunik	7
+Armenia	Surenavan	3979	4478	Ararat	7
+Armenia	Sisian	3952	4603	Syunik	7
+Armenia	Sisavan	3991	4467	Ararat	7
+Armenia	Shinuhayr	3944	4632	Syunik	7
+Armenia	Lusarat	3987	4459	Ararat	7
+Armenia	Shahumyan	3994	4457	Ararat	7
+Armenia	Shatin	3984	4530	Vayots Dzor	7
+Armenia	Shaki	3956	4600	Syunik	7
+Armenia	Shaghat	3957	4591	Syunik	7
+Armenia	Shaghap	3988	4489	Ararat	7
+Armenia	Rind	3976	4518	Vayots Dzor	7
+Armenia	Noyakert	3983	4467	Ararat	7
+Armenia	Nor Kyank	3990	4463	Ararat	7
+Armenia	Mrgavan	3997	4454	Ararat	7
+Armenia	Meghri	3890	4624	Syunik	7
+Armenia	Malishka	3974	4539	Vayots Dzor	7
+Armenia	Kornidzor	3955	4653	Syunik	7
+Armenia	Pokr Vedi	3990	4460	Ararat	7
+Armenia	Khot	3944	4634	Syunik	7
+Armenia	Khndzorut	3955	4541	Vayots Dzor	7
+Armenia	Khndzoresk	3951	4643	Syunik	7
+Armenia	Khnatsakh	3961	4639	Syunik	7
+Armenia	Khachik	3962	4521	Vayots Dzor	7
+Armenia	Kechut	3980	4567	Vayots Dzor	7
+Armenia	Karahunj	3947	4636	Syunik	7
+Armenia	Karaglukh	3989	4527	Vayots Dzor	7
+Armenia	Kapan	3921	4641	Syunik	7
+Armenia	Kaghtsrashen	3998	4463	Ararat	7
+Armenia	Kajaran	3915	4616	Syunik	7
+Armenia	Jermuk	3984	4567	Vayots Dzor	7
+Armenia	Taperakan	3993	4460	Ararat	7
+Armenia	Goris	3951	4634	Syunik	7
+Armenia	Gndevaz	3976	4562	Vayots Dzor	7
+Armenia	Gladzor	3978	4535	Vayots Dzor	7
+Armenia	Getap	3976	4531	Vayots Dzor	7
+Armenia	Herher	3978	4554	Vayots Dzor	7
+Armenia	Halidzor	3941	4630	Syunik	7
+Armenia	Yelpin	3981	4511	Vayots Dzor	7
+Armenia	Davit Bek	3932	4649	Syunik	7
+Armenia	Dashtakar	3992	4476	Ararat	7
+Armenia	Darbas	3944	4613	Syunik	7
+Armenia	Dalar	3998	4453	Ararat	7
+Armenia	Chiva	3977	4514	Vayots Dzor	7
+Armenia	Berdik	3999	4457	Ararat	7
+Armenia	Burastan	3999	4450	Ararat	7
+Armenia	Akner	3953	4631	Syunik	7
+Armenia	Brnakot	3950	4597	Syunik	7
+Armenia	Berkanush	3998	4452	Ararat	7
+Armenia	Baghramyan	3998	4451	Ararat	7
+Armenia	Azatek	3965	4544	Vayots Dzor	7
+Armenia	Azatavan	3999	4451	Ararat	7
+Armenia	Aygezard	3995	4460	Ararat	7
+Armenia	Aygepat	3996	4459	Ararat	7
+Armenia	Aygavan	3987	4467	Ararat	7
+Armenia	Avshar	3985	4468	Ararat	7
+Armenia	Artsvanik	3926	4647	Syunik	7
+Armenia	Artashat	3995	4455	Ararat	7
+Armenia	Armash	3977	4481	Ararat	7
+Armenia	Areni	3972	4518	Vayots Dzor	7
+Armenia	Ararat	3985	4469	Ararat	7
+Armenia	Ararat village	3983	4470	Ararat	7
+Armenia	Angeghakot	3957	4594	Syunik	7
+Armenia	Akhlatyan	3944	4604	Syunik	7
+Armenia	Aghavnadzor	3978	4523	Vayots Dzor	7
+Armenia	Agarakadzor	3974	4536	Vayots Dzor	7
+Armenia	Agarak	3887	4619	Syunik	7
+Armenia	Harzhis	3943	4622	Syunik	7
+Armenia	Arpi	3974	4527	Vayots Dzor	7
+Armenia	Aralez	3990	4465	Ararat	7
+Armenia	Urtsadzor	3992	4483	Ararat	7
+Armenia	Yeraskh	3974	4483	Ararat	7
+Armenia	Artabuynk	3987	4533	Vayots Dzor	7
+Armenia	Zarinja	4048	4378	Aragatsotn	7
+Armenia	Karmirgyugh	4033	4515	Gegharkunik	7
+Armenia	Horom	4066	4389	Shirak	7
+Armenia	Margara	4003	4418	Armavir	7
+Armenia	Katnarat	4106	4419	Lori	7
+Armenia	Zuygaghbyur	4103	4387	Shirak	7
+Armenia	Zovaber	4057	4479	Gegharkunik	7
+Armenia	Zorak	4009	4439	Ararat	7
+Armenia	Zolakar	4013	4538	Gegharkunik	7
+Armenia	Sotk	4020	4587	Gegharkunik	7
+Armenia	Zar	4026	4473	Kotayk	7
+Armenia	Yervandashat	4012	4367	Armavir	7
+Armenia	Yernjatap	4046	4447	Aragatsotn	7
+Armenia	Yerevan	4018	4451	Yerevan	7
+Armenia	Yerazgavors	4070	4378	Shirak	7
+Armenia	Yeraskhahun	4007	4422	Armavir	7
+Armenia	Yeranos	4020	4519	Gegharkunik	7
+Armenia	Yenokavan	4091	4511	Tavush	7
+Armenia	Yeghegnut	4090	4463	Lori	7
+Armenia	Yeghegnut	4009	4417	Armavir	7
+Armenia	Vagharshapat	4017	4429	Armavir	7
+Armenia	Yeghvard	4032	4448	Kotayk	7
+Armenia	Lchavan	4015	4561	Gegharkunik	7
+Armenia	Voskevaz	4028	4430	Aragatsotn	7
+Armenia	Voskevan	4112	4506	Tavush	7
+Armenia	Voskepar	4106	4506	Tavush	7
+Armenia	Voskehat	4028	4428	Aragatsotn	7
+Armenia	Voskehask	4076	4377	Shirak	7
+Armenia	Voghjaberd	4017	4465	Kotayk	7
+Armenia	Zorakan	4122	4494	Tavush	7
+Armenia	Verin Karmiraghbyur	4088	4544	Tavush	7
+Armenia	Verin Getashen	4013	4525	Gegharkunik	7
+Armenia	Verin Dvin	4002	4459	Ararat	7
+Armenia	Verin Artashat	4000	4459	Ararat	7
+Armenia	Vazashen	4100	4528	Tavush	7
+Armenia	Varser	4056	4491	Gegharkunik	7
+Armenia	Vardenut	4047	4437	Aragatsotn	7
+Armenia	Vardenis	4057	4441	Aragatsotn	7
+Armenia	Vardenis	4018	4573	Gegharkunik	7
+Armenia	Vardenik	4014	4543	Gegharkunik	7
+Armenia	Vardanashen	4005	4419	Armavir	7
+Armenia	Vardakar	4066	4392	Shirak	7
+Armenia	Vahan	4058	4540	Gegharkunik	7
+Armenia	Vahramaberd	4086	4376	Shirak	7
+Armenia	Vaghashen	4014	4533	Gegharkunik	7
+Armenia	Vahagni	4091	4461	Lori	7
+Armenia	Ushi	4035	4438	Aragatsotn	7
+Armenia	Urut	4107	4440	Lori	7
+Armenia	Ujan	4030	4420	Aragatsotn	7
+Armenia	Ttujur	4065	4532	Gegharkunik	7
+Armenia	Tumanyan	4100	4465	Lori	7
+Armenia	Tsovinar	4016	4547	Gegharkunik	7
+Armenia	Tsovazard	4048	4505	Gegharkunik	7
+Armenia	Tsovak	4018	4563	Gegharkunik	7
+Armenia	Tsovagyugh	4063	4496	Gegharkunik	7
+Armenia	Tsoghamarg	4095	4386	Shirak	7
+Armenia	Tsilkar	4072	4421	Aragatsotn	7
+Armenia	Tsamakasar	4047	4376	Aragatsotn	7
+Armenia	Tsakkar	4017	4522	Gegharkunik	7
+Armenia	Tsaghkunk	4058	4488	Gegharkunik	7
+Armenia	Tsaghkunk	4018	4427	Armavir	7
+Armenia	Verin Tsaghkavan	4094	4533	Tavush	7
+Armenia	Tsaghkashen	4050	4435	Aragatsotn	7
+Armenia	Tsaghkahovit	4064	4422	Aragatsotn	7
+Armenia	Tsaghkaber	4080	4410	Lori	7
+Armenia	Tsaghkadzor	4053	4472	Kotayk	7
+Armenia	Tavush	4092	4541	Tavush	7
+Armenia	Teghenik	4043	4458	Kotayk	7
+Armenia	Teghut	4112	4485	Lori	7
+Armenia	Tsovasar	4014	4519	Gegharkunik	7
+Armenia	Tashir	4112	4429	Lori	7
+Armenia	Geghasar	4085	4418	Lori	7
+Armenia	Tandzut	4007	4408	Armavir	7
+Armenia	Talin	4039	4388	Aragatsotn	7
+Armenia	Getahovit	4090	4514	Tavush	7
+Armenia	Sverdlov	4110	4440	Lori	7
+Armenia	Stepanavan	4101	4439	Lori	7
+Armenia	Spitak	4083	4427	Lori	7
+Armenia	Spandaryan	4066	4402	Shirak	7
+Armenia	Nubarashen	4009	4455	Yerevan	7
+Armenia	Alashkert	4011	4405	Armavir	7
+Armenia	Solak	4046	4471	Kotayk	7
+Armenia	Sis	4006	4439	Ararat	7
+Armenia	Shoghakat	4050	4527	Gegharkunik	7
+Armenia	Mushavan	4015	4457	Yerevan	7
+Armenia	Shnogh	4115	4484	Lori	7
+Armenia	Shirakavan	4065	4375	Shirak	7
+Armenia	Shirak	4084	4392	Shirak	7
+Armenia	Shgharshik	4041	4397	Aragatsotn	7
+Armenia	Shenavan	4048	4438	Aragatsotn	7
+Armenia	Shenavan	4006	4393	Armavir	7
+Armenia	Shahumyan	4021	4430	Armavir	7
+Armenia	Shamlugh	4117	4472	Lori	7
+Armenia	Shamiram	4028	4410	Aragatsotn	7
+Armenia	Sevkar	4102	4514	Tavush	7
+Armenia	Sevan	4055	4495	Gegharkunik	7
+Armenia	Sarukhan	4029	4513	Gegharkunik	7
+Armenia	Sarnaghbyur	4052	4391	Shirak	7
+Armenia	Sarigyugh	4104	4514	Tavush	7
+Armenia	Sarchapet	4120	4438	Lori	7
+Armenia	Saratak	4067	4387	Shirak	7
+Armenia	Saramej	4077	4422	Lori	7
+Armenia	Saralanj	4062	4402	Shirak	7
+Armenia	Nor Khachakap	4084	4436	Lori	7
+Armenia	Sarakap	4055	4373	Shirak	7
+Armenia	Sarahart	4087	4421	Lori	7
+Armenia	Sanahin	4109	4467	Lori	7
+Armenia	Geghakert	4019	4424	Armavir	7
+Armenia	Geghashen	4023	4472	Kotayk	7
+Armenia	Ranchpar	4003	4437	Ararat	7
+Armenia	Ptghni	4026	4458	Kotayk	7
+Armenia	Ptghunk	4016	4436	Armavir	7
+Armenia	Pshatavan	4004	4407	Armavir	7
+Armenia	Proshyan	4025	4442	Kotayk	7
+Armenia	Privolnoye	4115	4445	Lori	7
+Armenia	Pokr Masrik	4026	4572	Gegharkunik	7
+Armenia	Pokr Mantash	4064	4405	Shirak	7
+Armenia	Zoravan	4036	4452	Kotayk	7
+Armenia	Ptghavan	4123	4485	Tavush	7
+Armenia	Pemzashen	4059	4394	Shirak	7
+Armenia	Parpi	4032	4431	Aragatsotn	7
+Armenia	Paravakar	4098	4537	Tavush	7
+Armenia	Parakar	4016	4441	Armavir	7
+Armenia	Panik	4066	4397	Shirak	7
+Armenia	Hovuni	4087	4380	Shirak	7
+Armenia	Hovit	4077	4400	Shirak	7
+Armenia	Oshakan	4026	4432	Aragatsotn	7
+Armenia	Orgov	4035	4426	Aragatsotn	7
+Armenia	Hobardzi	4096	4449	Lori	7
+Armenia	Sardarapat	4013	4401	Armavir	7
+Armenia	Ohanavan	4035	4439	Aragatsotn	7
+Armenia	Odzun	4105	4461	Lori	7
+Armenia	Nurnus	4035	4460	Kotayk	7
+Armenia	Noyemberyan	4117	4500	Tavush	7
+Armenia	Nor Kyank	4066	4393	Shirak	7
+Armenia	Nor Kharberd	4009	4448	Ararat	7
+Armenia	Nor Gyugh	4026	4465	Kotayk	7
+Armenia	Nor Geghi	4032	4458	Kotayk	7
+Armenia	Norashen	4119	4433	Lori	7
+Armenia	Norashen	4088	4546	Tavush	7
+Armenia	Norashen	4066	4408	Aragatsotn	7
+Armenia	Norashen	4050	4502	Gegharkunik	7
+Armenia	Norashen	4000	4459	Ararat	7
+Armenia	Nor Armavir	4009	4399	Armavir	7
+Armenia	Noramarg	4002	4443	Ararat	7
+Armenia	Norakert	4026	4570	Gegharkunik	7
+Armenia	Norakert	4020	4435	Armavir	7
+Armenia	Noratus	4038	4518	Gegharkunik	7
+Armenia	Nor Hachn	4030	4458	Kotayk	7
+Armenia	Nigavan	4062	4430	Aragatsotn	7
+Armenia	Dashtadem	4034	4386	Aragatsotn	7
+Armenia	Nerkin Sasnashen	4036	4399	Aragatsotn	7
+Armenia	Nerkin Karmiraghbyur	4094	4544	Tavush	7
+Armenia	Nerkin Getashen	4014	4527	Gegharkunik	7
+Armenia	Nerkin Bazmaberd	4034	4401	Aragatsotn	7
+Armenia	Artsvanist	4015	4551	Gegharkunik	7
+Armenia	Navur	4087	4534	Tavush	7
+Armenia	Nalbandyan	4006	4399	Armavir	7
+Armenia	Shirakamut	4085	4416	Lori	7
+Armenia	Nahapetavan	4061	4402	Shirak	7
+Armenia	Basen	4076	4399	Shirak	7
+Armenia	Kayk	4058	4438	Aragatsotn	7
+Armenia	Mughni	4031	4437	Aragatsotn	7
+Armenia	Hovtamej	4018	4425	Armavir	7
+Armenia	Mrgastan	4020	4428	Armavir	7
+Armenia	Mrgashen	4029	4454	Kotayk	7
+Armenia	Mrgashat	4012	4407	Armavir	7
+Armenia	Mrganush	4003	4456	Ararat	7
+Armenia	Yeghipatrush	4053	4447	Aragatsotn	7
+Armenia	Movses	4091	4549	Tavush	7
+Armenia	Mkhchyan	4002	4449	Ararat	7
+Armenia	Mets Sepasar	4105	4383	Shirak	7
+Armenia	Mets Parni	4083	4411	Lori	7
+Armenia	Mets Masrik	4022	4576	Gegharkunik	7
+Armenia	Mets Mantash	4064	4406	Shirak	7
+Armenia	Mets Ayrum	4117	4483	Lori	7
+Armenia	Metsavan	4120	4423	Lori	7
+Armenia	Metsamor	4007	4429	Armavir	7
+Armenia	Merdzavan	4018	4440	Armavir	7
+Armenia	Melikgyugh	4067	4435	Aragatsotn	7
+Armenia	Meghrashen	4067	4396	Shirak	7
+Armenia	Meghradzor	4061	4464	Kotayk	7
+Armenia	Mayakovski	4024	4463	Kotayk	7
+Armenia	Mastara	4045	4388	Aragatsotn	7
+Armenia	Masis	4007	4444	Ararat	7
+Armenia	Martuni	4066	4525	Gegharkunik	7
+Armenia	Martuni	4014	4530	Gegharkunik	7
+Armenia	Marmarashen	4006	4447	Ararat	7
+Armenia	Marmashen	4083	4378	Shirak	7
+Armenia	Marmarik	4058	4467	Kotayk	7
+Armenia	Margahovit	4073	4468	Lori	7
+Armenia	Maralik	4058	4387	Shirak	7
+Armenia	Mayisyan	4085	4384	Shirak	7
+Armenia	Madina	4008	4526	Gegharkunik	7
+Armenia	Lusaghbyur	4086	4403	Lori	7
+Armenia	Lusaghbyur	4064	4374	Shirak	7
+Armenia	Lusakert	4067	4386	Shirak	7
+Armenia	Lusagyugh	4061	4439	Aragatsotn	7
+Armenia	Lusagyugh	4009	4427	Armavir	7
+Armenia	Lusadzor	4094	4515	Tavush	7
+Armenia	Lukashin	4019	4400	Armavir	7
+Armenia	Lorut	4094	4477	Lori	7
+Armenia	Lichk	4016	4523	Gegharkunik	7
+Armenia	Lernavan	4079	4416	Lori	7
+Armenia	Lernapat	4082	4439	Lori	7
+Armenia	Lernapar	4074	4416	Aragatsotn	7
+Armenia	Lernantsk	4080	4427	Lori	7
+Armenia	Lernanist	4047	4479	Kotayk	7
+Armenia	Lernakert	4056	4394	Shirak	7
+Armenia	Lermontovo	4076	4463	Lori	7
+Armenia	Khoronk	4014	4425	Armavir	7
+Armenia	Lejan	4103	4445	Lori	7
+Armenia	Lchashen	4052	4493	Gegharkunik	7
+Armenia	Lchap	4046	4508	Gegharkunik	7
+Armenia	Lanjik	4051	4386	Shirak	7
+Armenia	Lanjaghbyur	4027	4514	Gegharkunik	7
+Armenia	Debedavan	4128	4481	Tavush	7
+Armenia	Zovk	4021	4469	Kotayk	7
+Armenia	Kurtan	4096	4456	Lori	7
+Armenia	Arjhovit	4083	4434	Lori	7
+Armenia	Kuchak	4052	4439	Aragatsotn	7
+Armenia	Koti	4113	4513	Tavush	7
+Armenia	Kotayk	4028	4466	Kotayk	7
+Armenia	Kosh	4030	4415	Aragatsotn	7
+Armenia	Koghb	4118	4498	Tavush	7
+Armenia	Vanadzor	4081	4450	Lori	7
+Armenia	Amrakits	4099	4444	Lori	7
+Armenia	Hnaberd	4064	4414	Aragatsotn	7
+Armenia	Hnaberd	4001	4457	Ararat	7
+Armenia	Khashtarak	4094	4518	Tavush	7
+Armenia	Khachpar	4013	4441	Ararat	7
+Armenia	Khachaghbyur	4017	4569	Gegharkunik	7
+Armenia	Keti	4087	4385	Shirak	7
+Armenia	Ghazanchi	4107	4384	Shirak	7
+Armenia	Katnaghbyur	4104	4422	Lori	7
+Armenia	Katnaghbyur	4038	4395	Aragatsotn	7
+Armenia	Katnaghbyur	4026	4468	Kotayk	7
+Armenia	Katnajur	4082	4414	Lori	7
+Armenia	Kasakh	4054	4441	Aragatsotn	7
+Armenia	Karnut	4078	4396	Shirak	7
+Armenia	Karmrashen	4043	4395	Aragatsotn	7
+Armenia	Karinj	4097	4469	Lori	7
+Armenia	Karenis	4039	4461	Kotayk	7
+Armenia	Karchaghbyur	4017	4558	Gegharkunik	7
+Armenia	Karbi	4033	4438	Aragatsotn	7
+Armenia	Karashamb	4041	4458	Kotayk	7
+Armenia	Karanlukh	4010	4529	Gegharkunik	7
+Armenia	Karakert	4024	4382	Armavir	7
+Armenia	Karaberd	4054	4383	Shirak	7
+Armenia	Kaputan	4033	4470	Kotayk	7
+Armenia	Kaps	4087	4376	Shirak	7
+Armenia	Kanakeravan	4025	4454	Kotayk	7
+Armenia	Kanachut	4001	4455	Ararat	7
+Armenia	Kamo	4083	4395	Shirak	7
+Armenia	Gavar	4035	4512	Gegharkunik	7
+Armenia	Kaghsi	4047	4474	Kotayk	7
+Armenia	Kakavadzor	4035	4405	Aragatsotn	7
+Armenia	Isahakyan	4062	4373	Shirak	7
+Armenia	Irind	4039	4397	Aragatsotn	7
+Armenia	Mayisyan	4016	4409	Armavir	7
+Armenia	Shahumyan	4077	4455	Lori	7
+Armenia	Ijevan	4088	4515	Tavush	7
+Armenia	Hrazdan	4052	4476	Kotayk	7
+Armenia	Armavir	4016	4404	Armavir	7
+Armenia	Hayanist	4012	4437	Ararat	7
+Armenia	Hatsik	4017	4395	Armavir	7
+Armenia	Haghartsin	4078	4497	Tavush	7
+Armenia	Gyumri	4079	4385	Shirak	7
+Armenia	Gyulagarak	4097	4447	Lori	7
+Armenia	Kamaris	4024	4469	Kotayk	7
+Armenia	Gusanagyugh	4066	4379	Shirak	7
+Armenia	Ghukasavan	4012	4442	Ararat	7
+Armenia	Geghamasar	4031	4568	Gegharkunik	7
+Armenia	Gugark	4080	4454	Lori	7
+Armenia	Tsiatsan	4019	4427	Armavir	7
+Armenia	Gosh	4073	4500	Tavush	7
+Armenia	Goght	4013	4478	Kotayk	7
+Armenia	Gogaran	4089	4420	Lori	7
+Armenia	Ghazaravan	4034	4432	Aragatsotn	7
+Armenia	Getk	4073	4378	Shirak	7
+Armenia	Getazat	4004	4456	Ararat	7
+Armenia	Getashen	4004	4394	Armavir	7
+Armenia	Getap	4065	4399	Shirak	7
+Armenia	Getamej	4027	4458	Kotayk	7
+Armenia	Gargar	4096	4444	Lori	7
+Armenia	Geghanist	4068	4402	Shirak	7
+Armenia	Geghanist	4015	4443	Ararat	7
+Armenia	Geghadzor	4063	4417	Aragatsotn	7
+Armenia	Geghadir	4065	4411	Aragatsotn	7
+Armenia	Geghadir	4015	4465	Kotayk	7
+Armenia	Gegharkunik	4026	4515	Gegharkunik	7
+Armenia	Geghamavan	4056	4489	Gegharkunik	7
+Armenia	Garni	4012	4473	Kotayk	7
+Armenia	Gharibjanyan	4074	4380	Shirak	7
+Armenia	Gagarin	4054	4487	Gegharkunik	7
+Armenia	Fantan	4039	4469	Kotayk	7
+Armenia	Fioletovo	4072	4472	Lori	7
+Armenia	Dzoraghbyur	4020	4463	Kotayk	7
+Armenia	Dzorakap	4057	4388	Shirak	7
+Armenia	Dzoragyugh	4017	4519	Gegharkunik	7
+Armenia	Dzithankov	4051	4382	Shirak	7
+Armenia	Jrvezh	4019	4462	Kotayk	7
+Armenia	Jrashen	4079	4419	Lori	7
+Armenia	Jrashen	4009	4402	Armavir	7
+Armenia	Jrashen	4005	4451	Ararat	7
+Armenia	Jrarat	4074	4403	Shirak	7
+Armenia	Jrarat	4055	4476	Kotayk	7
+Armenia	Jrarat	4007	4427	Armavir	7
+Armenia	Jrapi	4055	4368	Shirak	7
+Armenia	Jrahovit	4005	4448	Ararat	7
+Armenia	Jil	4045	4545	Gegharkunik	7
+Armenia	Janfida	4004	4403	Armavir	7
+Armenia	Jajur	4085	4395	Shirak	7
+Armenia	Dvin	4002	4458	Ararat	7
+Armenia	Dsegh	4096	4465	Lori	7
+Armenia	Drakhtik	4056	4524	Gegharkunik	7
+Armenia	Dprabak	4069	4513	Gegharkunik	7
+Armenia	Dovegh	4118	4503	Tavush	7
+Armenia	Doghs	4022	4427	Armavir	7
+Armenia	Ditak	4005	4452	Ararat	7
+Armenia	Dilijan	4074	4486	Tavush	7
+Armenia	Debet	4092	4465	Lori	7
+Armenia	Ddmashen	4057	4482	Gegharkunik	7
+Armenia	Davtashen	4022	4448	Yerevan	7
+Armenia	Davtashen	4036	4396	Aragatsotn	7
+Armenia	Dasht	4023	4430	Armavir	7
+Armenia	Darpas	4084	4442	Lori	7
+Armenia	Darbnik	4011	4438	Ararat	7
+Armenia	Dalarik	4023	4387	Armavir	7
+Armenia	Choratan	4086	4549	Tavush	7
+Armenia	Chochkan	4118	4483	Lori	7
+Armenia	Chkalovka	4051	4498	Gegharkunik	7
+Armenia	Chinari	4085	4558	Tavush	7
+Armenia	Charentsavan	4040	4464	Kotayk	7
+Armenia	Chambarak	4060	4535	Gegharkunik	7
+Armenia	Bjni	4045	4465	Kotayk	7
+Armenia	Byureghavan	4031	4460	Kotayk	7
+Armenia	Byurakan	4034	4427	Aragatsotn	7
+Armenia	Buzhakan	4046	4452	Kotayk	7
+Armenia	Berkashat	4004	4391	Armavir	7
+Armenia	Berkarat	4068	4417	Aragatsotn	7
+Armenia	Berdavan	4121	4500	Tavush	7
+Armenia	Berd	4088	4539	Tavush	7
+Armenia	Beniamin	4069	4385	Shirak	7
+Armenia	Bazum	4087	4444	Lori	7
+Armenia	Bazmaghbyur	4033	4432	Aragatsotn	7
+Armenia	Bayandur	4069	4377	Shirak	7
+Armenia	Bavra	4112	4381	Shirak	7
+Armenia	Gandzak	4032	4511	Gegharkunik	7
+Armenia	Byuravan	4002	4452	Ararat	7
+Armenia	Bambakashat	4011	4402	Armavir	7
+Armenia	Balahovit	4025	4461	Kotayk	7
+Armenia	Bagravan	4048	4367	Shirak	7
+Armenia	Bagratashen	4124	4482	Tavush	7
+Armenia	Baghanis	4111	4506	Tavush	7
+Armenia	Azatashen	4014	4442	Ararat	7
+Armenia	Azatan	4072	4383	Shirak	7
+Armenia	Haytagh	4018	4423	Armavir	7
+Armenia	Ayrum	4119	4490	Tavush	7
+Armenia	Hayravank	4043	4509	Gegharkunik	7
+Armenia	Hayrenyats	4063	4387	Shirak	7
+Armenia	Haykavan	4080	4375	Shirak	7
+Armenia	Haykavan	4009	4404	Armavir	7
+Armenia	Aygut	4068	4518	Gegharkunik	7
+Armenia	Aygestan	4000	4456	Ararat	7
+Armenia	Aygeshat	4024	4429	Armavir	7
+Armenia	Aygeshat	4008	4406	Armavir	7
+Armenia	Aknalich	4015	4417	Armavir	7
+Armenia	Aygehovit	4098	4525	Tavush	7
+Armenia	Aygedzor	4083	4554	Tavush	7
+Armenia	Aygabats	4070	4391	Shirak	7
+Armenia	Lernamerdz	4026	4426	Armavir	7
+Armenia	Avan	4034	4417	Aragatsotn	7
+Armenia	Avan	4021	4458	Yerevan	7
+Armenia	Hatsik	4084	4387	Shirak	7
+Armenia	Hatsavan	4014	4465	Kotayk	7
+Armenia	Artimet	4015	4427	Armavir	7
+Armenia	Astghadzor	4012	4536	Gegharkunik	7
+Armenia	Ashtarak	4030	4436	Aragatsotn	7
+Armenia	Ashotsk	4104	4386	Shirak	7
+Armenia	Ashnak	4033	4392	Aragatsotn	7
+Armenia	Arzni	4030	4460	Kotayk	7
+Armenia	Arzakan	4045	4461	Kotayk	7
+Armenia	Artik	4062	4397	Shirak	7
+Armenia	Arteni	4030	4377	Aragatsotn	7
+Armenia	Artavaz	4061	4458	Kotayk	7
+Armenia	Hartavan	4048	4440	Aragatsotn	7
+Armenia	Artashavan	4039	4438	Aragatsotn	7
+Armenia	Artashar	4011	4418	Armavir	7
+Armenia	Artanish	4050	4536	Gegharkunik	7
+Armenia	Hartagyugh	4083	4405	Lori	7
+Armenia	Arshaluys	4017	4421	Armavir	7
+Armenia	Arinj	4023	4458	Kotayk	7
+Armenia	Harich	4061	4400	Shirak	7
+Armenia	Argel	4037	4460	Kotayk	7
+Armenia	Argavand	4015	4444	Ararat	7
+Armenia	Argavand	4006	4409	Armavir	7
+Armenia	Arevshat	4065	4404	Shirak	7
+Armenia	Arevshat	4004	4454	Ararat	7
+Armenia	Arevik	4074	4390	Shirak	7
+Armenia	Arevik	4010	4409	Armavir	7
+Armenia	Arevatsag	4097	4461	Lori	7
+Armenia	Arevashogh	4086	4427	Lori	7
+Armenia	Arevashat	4014	4437	Armavir	7
+Armenia	Tatul	4039	4382	Aragatsotn	7
+Armenia	Arjut	4086	4438	Lori	7
+Armenia	Archis	4116	4488	Tavush	7
+Armenia	Arbat	4014	4440	Ararat	7
+Armenia	Arazap	4004	4415	Armavir	7
+Armenia	Arapi	4078	4381	Shirak	7
+Armenia	Aramus	4025	4466	Kotayk	7
+Armenia	Araks	4006	4430	Armavir	7
+Armenia	Arayi	4046	4438	Aragatsotn	7
+Armenia	Aragyugh	4040	4454	Kotayk	7
+Armenia	Aragats	4049	4435	Aragatsotn	7
+Armenia	Aragatsavan	4032	4366	Aragatsotn	7
+Armenia	Aragats	4022	4423	Armavir	7
+Armenia	Aparan	4059	4436	Aragatsotn	7
+Armenia	Apaga	4010	4425	Armavir	7
+Armenia	Anushavan	4065	4398	Shirak	7
+Armenia	Amasia	4008	4397	Armavir	7
+Armenia	Amasia	4096	4378	Shirak	7
+Armenia	Alaverdi	4110	4467	Lori	7
+Armenia	Alapars	4042	4463	Kotayk	7
+Armenia	Akunk	4043	4390	Aragatsotn	7
+Armenia	Akunk	4027	4469	Kotayk	7
+Armenia	Akunk	4016	4573	Gegharkunik	7
+Armenia	Akori	4109	4462	Lori	7
+Armenia	Akner	4108	4469	Lori	7
+Armenia	Akhuryan	4078	4390	Shirak	7
+Armenia	Akhurik	4074	4378	Shirak	7
+Armenia	Varagavan	4096	4535	Tavush	7
+Armenia	Haghtanak	4122	4491	Tavush	7
+Armenia	Akhtala	4115	4478	Lori	7
+Armenia	Haghpat	4110	4471	Lori	7
+Armenia	Aghavnatun	4023	4425	Armavir	7
+Armenia	Aghavnadzor	4058	4470	Kotayk	7
+Armenia	Aghin	4059	4370	Shirak	7
+Armenia	Aghdzk	4031	4426	Aragatsotn	7
+Armenia	Tsaghkalanj	4020	4423	Armavir	7
+Armenia	Gandzakar	4084	4516	Tavush	7
+Armenia	Agarak	4101	4447	Lori	7
+Armenia	Agarakavan	4033	4407	Aragatsotn	7
+Armenia	Agarak	4030	4428	Aragatsotn	7
+Armenia	Vardadzor	4019	4519	Gegharkunik	7
+Armenia	Achajur	4099	4515	Tavush	7
+Armenia	Abovyan	4027	4463	Kotayk	7
+Armenia	Abovyan	4005	4455	Ararat	7
+Armenia	Vardablur	4097	4451	Lori	7
+Armenia	Bardzrashen	4009	4458	Ararat	7
+Armenia	Nshavan	4003	4453	Ararat	7
+Armenia	Norabats	4011	4443	Ararat	7
+Armenia	Azatamut	4099	4521	Tavush	7
+Armenia	Teghut	4078	4494	Tavush	7
+Armenia	Artsvaberd	4084	4547	Tavush	7
+Armenia	Lernagog	4024	4387	Armavir	7
+Armenia	Aruch	4029	4408	Aragatsotn	7
+Armenia	Nor Yerznka	4030	4439	Aragatsotn	7
+Armenia	Aragatsotn	4026	4418	Aragatsotn	7
+Armenia	Sasunik	4025	4434	Aragatsotn	7
+Armenia	Zovuni	4023	4451	Kotayk	7
+Armenia	Kasakh	4024	4445	Kotayk	7
+Armenia	Baghramyan	4020	4385	Armavir	7
+Armenia	Myasnikyan	4018	4392	Armavir	7
+Armenia	Bagaran	4014	4366	Armavir	7
+Armenia	Hushakert	4008	4393	Armavir	7
+Armenia	Lenughi	4013	4396	Armavir	7
+Armenia	Zartonk	4011	4416	Armavir	7
+Armenia	Metsamor	4014	4411	Armavir	7
+Armenia	Gay	4008	4431	Armavir	7
+Armenia	Baghramyan	4019	4437	Armavir	7
+Armenia	Musaler	4016	4438	Armavir	7
+Armenia	Darakert	4011	4441	Ararat	7
+Armenia	Dashtavan	4010	4439	Ararat	7
+Armenia	Nizami	4009	4441	Ararat	7
+Armenia	Ayntap	4010	4446	Ararat	7
+Armenia	Masis	4000	4449	Ararat	7
+Armenia	Geghhovit	4010	4529	Gegharkunik	7
+Armenia	Taronik	4013	4420	Armavir	7
+Armenia	Aratashen	4013	4423	Armavir	7
+Armenia	Aknashen	4009	4429	Armavir	7
+Armenia	Haykashen	4007	4431	Armavir	7
+Armenia	Hovtashat	4010	4434	Ararat	7
+Armenia	Sayat-Nova	4008	4440	Ararat	7
+Armenia	Voskehat	4014	4433	Armavir	7
+Armenia	Griboyedov	4011	4427	Armavir	7
+Armenia	Amberd	4024	4427	Armavir	7
+Armenia	Aygek	4019	4439	Armavir	7
+Armenia	Sipanik	4011	4435	Ararat	7
+Armenia	Nor Yedesia	4022	4413	Aragatsotn	7
+Armenia	Nor Amanos	4023	4407	Aragatsotn	7
+Armenia	Nor Artamet	4030	4456	Kotayk	7
+Armenia	Tairov	4016	4443	Armavir	7
+Armenia	Verin Ptghni	4024	4457	Kotayk	7
+Armenia	Hovtashen	4003	4445	Ararat	7
+Armenia	Dimitrov	4001	4449	Ararat	7
+Armenia	Araksavan	4000	4447	Ararat	7
+Armenia	Mrgavet	4003	4448	Ararat	7
+Armenia	Arevabuyr	4004	4447	Ararat	7
+Armenia	Nor Kyurin	4007	4450	Ararat	7
+Armenia	Getapnya	4014	4443	Ararat	7
+Armenia	Deghdzut	4003	4455	Ararat	7
+Armenia	Lanjazat	4006	4458	Ararat	7
+Armenia	Erebuni	4013	4453	Yerevan	7
+Armenia	Nor Nork	4020	4457	Yerevan	7
+Armenia	Nork-Marash	4017	4454	Yerevan	7
+Armenia	Ajapnyak	4020	4447	Yerevan	7
+Armenia	Lusakunk	4018	4569	Gegharkunik	7
+Armenia	Kanaker-Zeytun	4022	4454	Yerevan	7
+Armenia	Narek	4000	4466	Ararat	7
+Armenia	Vanand	4010	4382	Armavir	7
+Armenia	Noravan	4017	4403	Armavir	7
+Armenia	Khanjyan	4019	4398	Armavir	7
+Armenia	Nor Kesaria	4006	4391	Armavir	7
+Armenia	Malatia-Sebastia	4017	4445	Yerevan	7
+Armenia	Kentron	4018	4451	Yerevan	7
+Armenia	Karin	4025	4433	Aragatsotn	7
+Armenia	Nor Ughi	3993	4464	Ararat	7
+Armenia	Ginevet	3993	4462	Ararat	7
+Armenia	Arayi Hoghamaser	4043	4442		7
+Armenia	Shenik	4021	4377	Armavir	7
+Armenia	Aygevan	4014	4398	Armavir	7
+Armenia	Araks	4010	4396	Armavir	7
+Armenia	Shengavit	4016	4448	Yerevan	7
+Armenia	Hartashen	3948	4638	Syunik	7
+Armenia	Nor Artagers	4007	4401	Armavir	7
+Armenia	Norapat	4014	4403	Armavir	7
+Armenia	Jrarbi	4009	4424	Armavir	7
+Armenia	Paruyr Sevak	3977	4492	Ararat	7
+Armenia	Byurakn	4087	4372	Shirak	7
+Armenia	Lernahovit	4116	4437	Lori	7
+Armenia	Getargel	4024	4459	Kotayk	7
+Armenia	Syunik	3920	4647	Syunik	7
+Armenia	Armavir	4008	4406	Armavir	7
+Armenia	Arabkir	4021	4450	Yerevan	7
+Armenia	Monteavan	4021	4431	Armavir	7
+Armenia	Nor Akhuryan	4076	4393	Shirak	7
+Aruba	Washington	1256	-7004		33
+Aruba	Tanki Leendert	1254	-7002		33
+Aruba	San Nicolas	1244	-6991		33
+Aruba	Santa Cruz	1251	-6998		33
+Aruba	Savaneta	1245	-6994		33
+Aruba	Pos Chiquito	1246	-6996		33
+Aruba	Paradera	1254	-7001		33
+Aruba	Palm Beach	1257	-7004		33
+Aruba	Oranjestad	1252	-7003		33
+Aruba	Noord	1257	-7003		33
+Aruba	Moco	1255	-7001		33
+Aruba	Alto Vista	1257	-7002		33
+Azerbaijan	Sharur City	3955	4498	Nakhchivan	35
+Azerbaijan	Geytepe	3912	4859	Jalilabad	35
+Azerbaijan	Zangilan	3908	4666	Zangilan District	35
+Azerbaijan	Yayci	3894	4573	Nakhchivan	35
+Azerbaijan	Yardimli	3891	4824	Yardimli District	35
+Azerbaijan	Novyy Karanlug	3979	4711	Khojavend	35
+Azerbaijan	Khankendi	3982	4675	Xankǝndi	35
+Azerbaijan	Ahmadbayli	3988	4839	Saatlı	35
+Azerbaijan	Susa	3976	4675	Shusha	35
+Azerbaijan	Salyan	3960	4898	Salyan District	35
+Azerbaijan	Sahbuz	3941	4557	Nakhchivan	35
+Azerbaijan	Sedarak	3971	4488	Nakhchivan	35
+Azerbaijan	Sumbatan-diza	3895	4583	Nakhchivan	35
+Azerbaijan	Saatli	3993	4837	Saatlı	35
+Azerbaijan	Qubadli	3934	4658	Qubadlı	35
+Azerbaijan	Qaracala	3982	4894	Salyan District	35
+Azerbaijan	Orjonikidze	3964	4771	Beyləqan	35
+Azerbaijan	Ordubad	3891	4602	Nakhchivan	35
+Azerbaijan	Neftcala	3938	4925	Neftçala	35
+Azerbaijan	Naxcivan	3921	4541	Nakhchivan	35
+Azerbaijan	Mincivan	3903	4672	Zangilan District	35
+Azerbaijan	Masally	3904	4867	Masally	35
+Azerbaijan	Lerik	3877	4841	Lerik District	35
+Azerbaijan	Lankaran	3875	4885	Lənkəran	35
+Azerbaijan	Lacin	3964	4655	Lachin Rayon	35
+Azerbaijan	Kyalakhan	3865	4834	Lerik District	35
+Azerbaijan	Qirmizi Bazar	3968	4695	Khojavend	35
+Azerbaijan	Kizhaba	3853	4881	Astara	35
+Azerbaijan	Khojaly	3991	4679	Khojaly	35
+Azerbaijan	Xilli	3943	4910	Neftçala	35
+Azerbaijan	Qalaqayin	3998	4848	Sabirabad District	35
+Azerbaijan	Istisu	3995	4596	Kalbajar	35
+Azerbaijan	Imishli	3987	4806	İmişli	35
+Azerbaijan	Horadiz	3945	4733	Fuzuli District	35
+Azerbaijan	Haftoni	3876	4876	Lənkəran	35
+Azerbaijan	Hadrut	3952	4703	Khojavend	35
+Azerbaijan	Fizuli	3960	4715	Fuzuli District	35
+Azerbaijan	Jebrail	3940	4703	Jabrayil	35
+Azerbaijan	Dunyamalilar	3977	4776	Beyləqan	35
+Azerbaijan	Deste	3888	4591	Nakhchivan	35
+Azerbaijan	Culfa	3895	4563	Nakhchivan	35
+Azerbaijan	Jalilabad	3921	4849	Jalilabad	35
+Azerbaijan	Cahri	3935	4542	Nakhchivan	35
+Azerbaijan	Boradigah	3893	4871	Masally	35
+Azerbaijan	Bahramtepe	3974	4795	İmişli	35
+Azerbaijan	Pushkino	3946	4854	Bilasuvar District	35
+Azerbaijan	Beylagan	3978	4762	Beyləqan	35
+Azerbaijan	Severo-Vostotchnyi Bank	3941	4925	Neftçala	35
+Azerbaijan	Astara	3846	4887	Astara	35
+Azerbaijan	Askyaran	3994	4683	Khojaly	35
+Azerbaijan	Ashagy Aylis	3893	4599	Nakhchivan	35
+Azerbaijan	Arafsa	3929	4579	Nakhchivan	35
+Azerbaijan	Sirvan	3994	4893	Shirvan	35
+Azerbaijan	Agdam	3999	4693	Ağdam	35
+Azerbaijan	Sovetabad	3934	4921	Neftçala	35
+Azerbaijan	Avsar	3997	4742	Ağcabǝdi	35
+Azerbaijan	Birinci Asiqli	3982	4768	Beyləqan	35
+Azerbaijan	Yuxari Aran	3973	4766	Beyləqan	35
+Azerbaijan	Oglanqala	3959	4505	Nakhchivan	35
+Azerbaijan	Zyrya	4037	5029	Baki	35
+Azerbaijan	Zardob	4022	4771	Zardab	35
+Azerbaijan	Zaqatala	4163	4664	Zaqatala District	35
+Azerbaijan	Zabrat	4048	4994	Baki	35
+Azerbaijan	Yuxari Salahli	4124	4527	Qazax	35
+Azerbaijan	Yevlakh	4062	4715	Yevlax City	35
+Azerbaijan	Yaniqli	4084	4568	Tovuz District	35
+Azerbaijan	Xudat	4163	4868	Xaçmaz	35
+Azerbaijan	Goygol	4059	4632	Goygol Rayon	35
+Azerbaijan	Xacmaz	4146	4881	Xaçmaz	35
+Azerbaijan	Verkhniy Dashkesan	4049	4607	Daşkǝsǝn	35
+Azerbaijan	Vank	4005	4654	Kalbajar	35
+Azerbaijan	Ujar	4052	4765	Ucar	35
+Azerbaijan	Turkan	4036	5022	Baki	35
+Azerbaijan	Tovuz	4099	4563	Tovuz District	35
+Azerbaijan	Terter	4034	4693	Tartar District	35
+Azerbaijan	Sumqayit	4059	4967	Sumqayit	35
+Azerbaijan	Suraabad	4082	4947	Xızı	35
+Azerbaijan	Shongar	4032	4960	Baki	35
+Azerbaijan	Qaracuxur	4040	4997	Baki	35
+Azerbaijan	Saray	4053	4972	Abşeron	35
+Azerbaijan	Sanqacal	4017	4946	Baki	35
+Azerbaijan	Samur	4164	4843	Qusar District	35
+Azerbaijan	Shamkhor	4083	4602	Şǝmkir	35
+Azerbaijan	Shamakhi	4063	4864	Şamaxı	35
+Azerbaijan	Saloglu	4128	4535	Ağstafa	35
+Azerbaijan	Sheki	4119	4717	Shaki City	35
+Azerbaijan	Samux	4076	4641	Samux	35
+Azerbaijan	Sabuncu	4044	4995	Baki	35
+Azerbaijan	Sabirabad	4001	4848	Sabirabad District	35
+Azerbaijan	Qusar	4143	4843	Qusar District	35
+Azerbaijan	Quba	4136	4851	Quba	35
+Azerbaijan	Qobustan	4008	4941	Baki	35
+Azerbaijan	Haciqabul	4004	4894	Hacıqabul	35
+Azerbaijan	Qazax	4109	4537	Qazax	35
+Azerbaijan	Qax	4142	4692	Qax	35
+Azerbaijan	Qasim Ismayilov	4081	4626	Şǝmkir	35
+Azerbaijan	Qabala	4098	4785	Qabala District	35
+Azerbaijan	Puta	4030	4966	Baki	35
+Azerbaijan	Oguz	4107	4747	Oğuz	35
+Azerbaijan	Novosaratovka	4060	4560	Gadabay District	35
+Azerbaijan	Neft Daslari	4025	5084	Baki	35
+Azerbaijan	Haci Zeynalabdin	4062	4956	Sumqayit	35
+Azerbaijan	Nardaran	4056	5001	Baki	35
+Azerbaijan	Naftalan	4051	4682	Naftalan	35
+Azerbaijan	Mingachevir	4076	4706	Mingacevir City	35
+Azerbaijan	Mastaga	4053	5001	Baki	35
+Azerbaijan	Mardakan	4049	5014	Baki	35
+Azerbaijan	Qobustan	4053	4893	Qobustan	35
+Azerbaijan	Mamrux	4154	4677	Zaqatala District	35
+Azerbaijan	Lokbatan	4033	4973	Baki	35
+Azerbaijan	Lahic	4085	4838	Ismayilli District	35
+Azerbaijan	Qizilhacili	4058	4686	Goranboy District	35
+Azerbaijan	Kyurdarmir	4034	4816	Kurdamir District	35
+Azerbaijan	Qobu	4040	4971	Abşeron	35
+Azerbaijan	Kilyazi	4087	4934	Xızı	35
+Azerbaijan	Xizi	4091	4907	Xızı	35
+Azerbaijan	Khirdalan	4045	4976	Abşeron	35
+Azerbaijan	Khojasan	4041	4977	Baki	35
+Azerbaijan	Korgoz	4030	4962	Baki	35
+Azerbaijan	Qazanbulaq	4062	4665	Goranboy District	35
+Azerbaijan	Qarayeri	4079	4631	Samux	35
+Azerbaijan	Qaramanli	4048	4699	Yevlax	35
+Azerbaijan	Qaraxanli	4104	4566	Tovuz District	35
+Azerbaijan	Qaraci	4144	4884	Xaçmaz	35
+Azerbaijan	Qandax	4148	4654	Zaqatala District	35
+Azerbaijan	Vurgun	4110	4547	Ağstafa	35
+Azerbaijan	Kalbajar	4011	4604	Kalbajar	35
+Azerbaijan	Qala	4044	5017	Baki	35
+Azerbaijan	Qax Ingiloy	4142	4694	Qax	35
+Azerbaijan	Qaxbas	4143	4696	Qax	35
+Azerbaijan	Ismayilli	4078	4815	Ismayilli District	35
+Azerbaijan	Yeni Suraxani	4043	5004	Baki	35
+Azerbaijan	Gyuzdek	4037	4968	Abşeron	35
+Azerbaijan	Gyurgyan	4040	5034	Baki	35
+Azerbaijan	Goeycay	4065	4774	Göyçay	35
+Azerbaijan	Hovsan	4037	5009	Baki	35
+Azerbaijan	Goranboy	4061	4679	Goranboy District	35
+Azerbaijan	Gilgilcay	4114	4909	Siyǝzǝn	35
+Azerbaijan	Ganja	4068	4636	Gǝncǝ	35
+Azerbaijan	Kyadabek	4057	4581	Gadabay District	35
+Azerbaijan	Faldarli	4147	4652	Zaqatala District	35
+Azerbaijan	Corat	4057	4971	Sumqayit	35
+Azerbaijan	Ceyranbatan	4054	4966	Abşeron	35
+Azerbaijan	Dzagam	4090	4589	Şǝmkir	35
+Azerbaijan	Dondar Quscu	4095	4562	Tovuz District	35
+Azerbaijan	Digah	4049	4987	Abşeron	35
+Azerbaijan	Divichibazar	4120	4899	Shabran	35
+Azerbaijan	Yukhary-Dashkesan	4052	4608	Daşkǝsǝn	35
+Azerbaijan	Dolyar	4086	4603	Şǝmkir	35
+Azerbaijan	Cobansignaq	4075	4571	Tovuz District	35
+Azerbaijan	Cinarli	4147	4692	Qax	35
+Azerbaijan	Catax	4073	4556	Tovuz District	35
+Azerbaijan	Buzovna	4052	5011	Baki	35
+Azerbaijan	Bum	4101	4778	Qabala District	35
+Azerbaijan	Binagadi	4047	4983	Baki	35
+Azerbaijan	Biny Selo	4045	5009	Baki	35
+Azerbaijan	Bilajer	4056	5004	Baki	35
+Azerbaijan	Begimli	4025	4782	Zardab	35
+Azerbaijan	Basqal	4076	4839	Ismayilli District	35
+Azerbaijan	Bas Goynuk	4133	4711	Shaki	35
+Azerbaijan	Barda	4038	4713	Barda	35
+Azerbaijan	Belokany	4173	4640	Balakan District	35
+Azerbaijan	Balakhani	4046	4992	Baki	35
+Azerbaijan	Bilajari	4044	4981	Baki	35
+Azerbaijan	Baku	4038	4989	Baki	35
+Azerbaijan	Ariqiran	4054	4561	Gadabay District	35
+Azerbaijan	Ariqdam	4059	4580	Gadabay District	35
+Azerbaijan	Pirallahi	4047	5032	Baki	35
+Azerbaijan	Amirdzhan	4043	4998	Baki	35
+Azerbaijan	Alunitdag	4053	4605	Daşkǝsǝn	35
+Azerbaijan	Altiagac	4086	4894	Xızı	35
+Azerbaijan	Aliabad	4148	4663	Zaqatala District	35
+Azerbaijan	Chaikenary	4149	4867	Xaçmaz	35
+Azerbaijan	Aghsu	4057	4840	Agsu District	35
+Azerbaijan	Aghstafa	4112	4545	Ağstafa	35
+Azerbaijan	Agdas	4065	4747	Ağdaş	35
+Azerbaijan	Martakert	4021	4682	Tartar District	35
+Azerbaijan	Agdzhabedy	4005	4746	Ağcabǝdi	35
+Azerbaijan	Boyuk Qaramurad	4058	4564	Gadabay District	35
+Azerbaijan	Mughan	4010	4882	Hacıqabul	35
+Azerbaijan	Qabaqcol	4175	4627	Balakan District	35
+Azerbaijan	Bakixanov	4042	4997	Baki	35
+Azerbaijan	Qirmizi Samux	4094	4638	Samux	35
+Azerbaijan	Hacihuseynli	4146	4865	Quba	35
+Azerbaijan	Aran	4063	4698	Yevlax	35
+Azerbaijan	Samuxlu	4051	4717	Barda	35
+Azerbaijan	Ramana	4044	4998	Baki	35
+Azerbaijan	Badamdar	4034	4980	Baki	35
+Azerbaijan	28 May	4046	4964	Abşeron	35
+Bahamas	West End	2669	-7898	West Grand Bahama	66
+Bahamas	Spanish Wells	2555	-7676	Spanish Wells	66
+Bahamas	San Andros	2507	-7805	North Andros	66
+Bahamas	Nassau	2506	-7734	New Providence	66
+Bahamas	Marsh Harbour	2654	-7706	Central Abaco	66
+Bahamas	Lucaya	2653	-7867	Freeport	66
+Bahamas	Killarney	2505	-7742	New Providence	66
+Bahamas	High Rock	2663	-7828	East Grand Bahama	66
+Bahamas	George Town	2352	-7579	Exuma	66
+Bahamas	Freeport	2653	-7870	Freeport	66
+Bahamas	Dunmore Town	2550	-7664	Harbour Island	66
+Bahamas	Cooper's Town	2687	-7751	North Abaco	66
+Bahamas	Cockburn Town	2405	-7453	San Salvador	66
+Bahamas	Clarence Town	2310	-7498	Long Island	66
+Bahamas	Arthur's Town	2462	-7567	Cat Island	66
+Bahamas	Andros Town	2471	-7777	North Andros	66
+Bahamas	Alice Town	2573	-7930	Bimini	66
+Bahamas	Treasure Cay	2668	-7729	North Abaco	66
+Bahamas	Freetown	2478	-7628	South Eleuthera	66
+Bahrain	Sitrah	2615	5062	Manama	42
+Bahrain	Sanabis	2623	5055	Manama	42
+Bahrain	Madinat `Isa	2617	5055	Southern Governorate	42
+Bahrain	Jidd Hafs	2622	5055	Manama	42
+Bahrain	Madinat Hamad	2612	5051	Northern	42
+Bahrain	Dar Kulayb	2607	5050	Southern Governorate	42
+Bahrain	Al Muharraq	2626	5061	Muharraq	42
+Bahrain	Manama	2623	5059	Manama	42
+Bahrain	Al Hadd	2625	5065	Muharraq	42
+Bahrain	Ar Rifa'	2613	5056	Southern Governorate	42
+Bangladesh	Thakurgaon	2603	8847	Rangpur Division	38
+Bangladesh	Teknaf	2086	9230	Chittagong	38
+Bangladesh	Tungi	2389	9040	Dhaka Division	38
+Bangladesh	Sylhet	2490	9187	Sylhet Division	38
+Bangladesh	Dohar	2359	9014	Dhaka Division	38
+Bangladesh	Sunamganj	2507	9140	Sylhet Division	38
+Bangladesh	Jamalpur	2492	8995	Mymensingh Division	38
+Bangladesh	Shibganj	2500	8932	Rajshahi Division	38
+Bangladesh	Shibganj	2469	8816	Rajshahi Division	38
+Bangladesh	Satkhira	2271	8907	Khulna Division	38
+Bangladesh	Sirajganj	2446	8971	Rajshahi Division	38
+Bangladesh	Netrakona	2488	9073	Mymensingh Division	38
+Bangladesh	Narsingdi	2392	9072	Dhaka Division	38
+Bangladesh	Sandwip	2251	9145	Chittagong	38
+Bangladesh	Shahzadpur	2418	8960	Rajshahi Division	38
+Bangladesh	Ramganj	2310	9085	Chittagong	38
+Bangladesh	Rajshahi	2437	8860	Rajshahi Division	38
+Bangladesh	Pirojpur	2258	8998	Barisal Division	38
+Bangladesh	Panchagarh	2633	8856	Rangpur Division	38
+Bangladesh	Patiya	2230	9198	Chittagong	38
+Bangladesh	Parbatipur	2566	8893	Rangpur Division	38
+Bangladesh	Narayanganj	2361	9050	Dhaka Division	38
+Bangladesh	Nalchiti	2264	9027	Barisal Division	38
+Bangladesh	Nagarpur	2406	8988	Dhaka Division	38
+Bangladesh	Nageswari	2597	8969	Rangpur Division	38
+Bangladesh	Mymensingh	2476	9041	Mymensingh Division	38
+Bangladesh	Muktagacha	2476	9026	Mymensingh Division	38
+Bangladesh	Mirzapur	2410	9010	Dhaka Division	38
+Bangladesh	Maulavi Bazar	2449	9177	Sylhet Division	38
+Bangladesh	Morrelgonj	2246	8986	Khulna Division	38
+Bangladesh	Mehendiganj	2282	9053	Barisal Division	38
+Bangladesh	Mathba	2229	8996	Barisal Division	38
+Bangladesh	Lalmonirhat	2592	8945	Rangpur Division	38
+Bangladesh	Laksham	2324	9112	Chittagong	38
+Bangladesh	Comilla	2346	9119	Chittagong	38
+Bangladesh	Rangpur	2575	8925	Rangpur Division	38
+Bangladesh	Kushtia	2390	8912	Khulna Division	38
+Bangladesh	Kaliganj	2341	8914	Khulna Division	38
+Bangladesh	Jhingergacha	2311	8909	Khulna Division	38
+Bangladesh	Joypur Hat	2510	8903	Rajshahi Division	38
+Bangladesh	Ishwardi	2413	8907	Rajshahi Division	38
+Bangladesh	Habiganj	2438	9141	Sylhet Division	38
+Bangladesh	Gaurnadi	2297	9022	Barisal Division	38
+Bangladesh	Gafargaon	2443	9056	Mymensingh Division	38
+Bangladesh	Feni	2301	9140	Chittagong	38
+Bangladesh	Raipur	2304	9077	Chittagong	38
+Bangladesh	Sarankhola	2231	8979	Khulna Division	38
+Bangladesh	Ramna Maidan	2373	9040	Dhaka Division	38
+Bangladesh	Dhaka	2371	9041	Dhaka Division	38
+Bangladesh	Chilmari	2556	8967	Rangpur Division	38
+Bangladesh	Chhagalnaiya	2302	9151	Chittagong	38
+Bangladesh	Lalmohan	2234	9074	Barisal Division	38
+Bangladesh	Khagrachhari	2311	9197	Chittagong	38
+Bangladesh	Chhatak	2504	9167	Sylhet Division	38
+Bangladesh	Bhatpara Abhaynagar	2301	8944	Khulna Division	38
+Bangladesh	Bheramara	2402	8899	Khulna Division	38
+Bangladesh	Bhairab Bazar	2405	9098	Dhaka Division	38
+Bangladesh	Bandarban	2220	9222	Chittagong	38
+Bangladesh	Kalia	2304	8963	Khulna Division	38
+Bangladesh	Baniachang	2452	9136	Sylhet Division	38
+Bangladesh	Bajitpur	2422	9095	Dhaka Division	38
+Bangladesh	Bagerhat	2266	8979	Khulna Division	38
+Bangladesh	Badarganj	2567	8905	Rangpur Division	38
+Bangladesh	Narail	2316	8950	Khulna Division	38
+Bangladesh	West Hetalia	2234	9030	Khulna Division	38
+Bangladesh	Tungipara	2290	8990	Dhaka Division	38
+Bangladesh	Sonargaon	2365	9062	Dhaka Division	38
+Bangladesh	Singarbil	2391	9122	Chittagong	38
+Bangladesh	Shahbazpur Town	2405	9117	Chittagong	38
+Bangladesh	Sarishabari	2475	8983	Mymensingh Division	38
+Bangladesh	Samonta Bazar	2325	8878	Khulna Division	38
+Bangladesh	Sakhipur	2432	9017	Dhaka Division	38
+Bangladesh	Raojan	2254	9192	Chittagong	38
+Bangladesh	Phultala	2272	8951	Khulna Division	38
+Bangladesh	Phuljhuri	2220	9007	Barisal Division	38
+Bangladesh	Palang	2322	9035	Dhaka Division	38
+Bangladesh	Par Naogaon	2480	8895	Rajshahi Division	38
+Bangladesh	Nawab Char	2371	9037	Dhaka Division	38
+Bangladesh	Narayanpur	2365	9116	Chittagong	38
+Bangladesh	Nalua	2249	9041	Khulna Division	38
+Bangladesh	Nagar Naluakot	2416	9077	Dhaka Division	38
+Bangladesh	Nabinagar	2389	9097	Chittagong	38
+Bangladesh	Ramnagar	2378	9018	Dhaka Division	38
+Bangladesh	Mohammadpur	2490	8853	Rajshahi Division	38
+Bangladesh	Matuail	2371	9046	Dhaka Division	38
+Bangladesh	Maijdi	2287	9110	Chittagong	38
+Bangladesh	Lakshmipur	2294	9083	Chittagong	38
+Bangladesh	Kesabpur	2291	8922	Khulna Division	38
+Bangladesh	Kafrul	2379	9037	Dhaka Division	38
+Bangladesh	Gazipur	2400	9042	Dhaka Division	38
+Bangladesh	Jahedpur	2483	9165	Sylhet Division	38
+Bangladesh	Hatalia	2247	8999	Barisal Division	38
+Bangladesh	Hajiganj	2325	9086	Chittagong	38
+Bangladesh	Gopalganj	2322	9006	Dhaka Division	38
+Bangladesh	Faridpur	2361	8984	Dhaka Division	38
+Bangladesh	Dukuria	2371	9037	Dhaka Division	38
+Bangladesh	Dohazari	2216	9207	Chittagong	38
+Bangladesh	Dinajpur	2563	8864	Rangpur Division	38
+Bangladesh	Uttar Char Fasson	2223	9071	Khulna Division	38
+Bangladesh	Chattogram	2234	9183	Chittagong	38
+Bangladesh	Char Bhadrasan	2331	9023	Dhaka Division	38
+Bangladesh	Charamaddi	2264	9043	Barisal Division	38
+Bangladesh	Chandpur	2323	9065	Chittagong	38
+Bangladesh	Burirchar	2214	9021	Barisal Division	38
+Bangladesh	Bhatara	2380	9045	Dhaka Division	38
+Bangladesh	Bera	2408	8963	Rajshahi Division	38
+Bangladesh	Nachnapara	2217	8997	Khulna Division	38
+Bangladesh	Burhanuddin	2250	9072	Barisal Division	38
+Bangladesh	Ayla Patakata	2222	9021	Barisal Division	38
+Bangladesh	Ashuganj City	2404	9101	Chittagong	38
+Bangladesh	Satkania	2208	9205	Chittagong	38
+Bangladesh	Cox's Bazar	2144	9201	Chittagong	38
+Bangladesh	Khulna	2281	8956	Khulna Division	38
+Bangladesh	Bhola	2269	9064	Barisal Division	38
+Bangladesh	Barishal	2270	9037	Barisal Division	38
+Bangladesh	Rangamati	2264	9219	Chittagong	38
+Bangladesh	Jessore	2317	8921	Khulna Division	38
+Bangladesh	Brahmanbaria	2397	9111	Chittagong	38
+Bangladesh	Pabna	2401	8924	Rajshahi Division	38
+Bangladesh	Tangail	2425	8992	Dhaka Division	38
+Bangladesh	Bogra	2485	8937	Rajshahi Division	38
+Bangladesh	Pirgaaj	2586	8836	Rangpur Division	38
+Bangladesh	Nawabganj	2459	8827	Rajshahi Division	38
+Bangladesh	Madaripur	2317	9021	Dhaka Division	38
+Bangladesh	Sherpur	2502	9002	Mymensingh Division	38
+Bangladesh	Kishorganj	2444	9078	Dhaka Division	38
+Bangladesh	Manikganj	2386	9001	Dhaka Division	38
+Bangladesh	Savar	2385	9025	Dhaka Division	38
+Bangladesh	Hathazari	2251	9181	Chittagong	38
+Bangladesh	Manikchari	2284	9184	Chittagong	38
+Bangladesh	Bhandaria	2249	9006	Barisal Division	38
+Bangladesh	Bibir Hat	2268	9179	Chittagong	38
+Bangladesh	Saidpur	2578	8889	Rangpur Division	38
+Bangladesh	Taluker Char Doani	2214	8994	Khulna Division	38
+Bangladesh	Natona	2205	9003	Barisal Division	38
+Bangladesh	East Hetalia	2234	9031	Khulna Division	38
+Bangladesh	Paharpur	2503	8898	Rajshahi Division	38
+Bangladesh	Puthia	2437	8883	Rajshahi Division	38
+Bangladesh	Natore	2441	8899	Rajshahi Division	38
+Bangladesh	Ujalpur	2381	8862	Khulna Division	38
+Bangladesh	Nowlamary	2367	8899	Khulna Division	38
+Bangladesh	Srimangal	2431	9173	Sylhet Division	38
+Bangladesh	Patuakhali	2237	9035	Barisal Division	38
+Bangladesh	Dhanmondi	2374	9038	Dhaka Division	38
+Bangladesh	Pallabi	2382	9037	Dhaka Division	38
+Bangladesh	Azimpur	2373	9039	Dhaka Division	38
+Bangladesh	Paotana Hat	2566	8950	Rangpur Division	38
+Bangladesh	Karnaphuli	2269	9223	Chittagong	38
+Bangladesh	Bhanga	2339	8998	Dhaka Division	38
+Bangladesh	Mahasthangarh	2496	8934	Rajshahi Division	38
+Bangladesh	Green Model Town	2373	9045	Dhaka Division	38
+Bangladesh	Paltan	2374	9041	Dhaka Division	38
+Bangladesh	Mirpur Model Thana	2381	9036	Dhaka Division	38
+Bangladesh	Singair	2379	9016	Dhaka Division	38
+Bangladesh	Khanbaniara	2378	9018	Dhaka Division	38
+Bangladesh	Sayani	2379	9017	Dhaka Division	38
+Bangladesh	Motijheel	2373	9042	Dhaka Division	38
+Barbados	White Hill	1321	-5958	Saint Andrew	37
+Barbados	Crane	1310	-5945	Saint Philip	37
+Barbados	Speightstown	1325	-5964	Saint Peter	37
+Barbados	Six Cross Roads	1312	-5948	Christ Church	37
+Barbados	Oistins	1307	-5955	Christ Church	37
+Barbados	Holetown	1319	-5964	Saint James	37
+Barbados	Hastings	1308	-5960	Christ Church	37
+Barbados	Greenland	1326	-5958	Saint Andrew	37
+Barbados	Crab Hill	1332	-5964	Saint Lucy	37
+Barbados	Bridgetown	1311	-5962	Saint Michael	37
+Barbados	Blackmans	1319	-5955	Saint Joseph	37
+Barbados	Bathsheba	1321	-5953	Saint Joseph	37
+Belarus	Indura	5346	2388	Grodnenskaya	71
+Belarus	Skidel'	5359	2425	Grodnenskaya	71
+Belarus	Znamenka	5188	2366	Brest	71
+Belarus	Horad Zhodzina	5410	2833	Minsk	71
+Belarus	Zhlobin	5289	3002	Homyel’ Voblasc’	71
+Belarus	Zytkavicy	5222	2786	Homyel’ Voblasc’	71
+Belarus	Zhirovichi	5301	2534	Grodnenskaya	71
+Belarus	Zhaludok	5360	2498	Grodnenskaya	71
+Belarus	Zhdanovichy	5394	2742	Minsk	71
+Belarus	Zhabinka	5220	2401	Brest	71
+Belarus	Zyembin	5436	2822	Minsk	71
+Belarus	Zel'va	5315	2481	Grodnenskaya	71
+Belarus	Zyalyony Bor	5401	2848	Minsk	71
+Belarus	Zaslawye	5401	2727	Minsk	71
+Belarus	Zamostochye	5382	2787	Minsk	71
+Belarus	Zalyessye	5442	2655	Grodnenskaya	71
+Belarus	Zabalotstsye	5401	2803	Minsk	71
+Belarus	Yel'sk	5181	2915	Homyel’ Voblasc’	71
+Belarus	Yalizava	5340	2900	Mogilev	71
+Belarus	Yazno	5543	2816	Vitebsk	71
+Belarus	Vysokaye	5237	2337	Brest	71
+Belarus	Vselyub	5372	2580	Grodnenskaya	71
+Belarus	Voronovo	5415	2531	Grodnenskaya	71
+Belarus	Valyevachy	5375	2816	Minsk	71
+Belarus	Vitebsk	5519	3020	Vitebsk	71
+Belarus	Vishow	5398	2999	Mogilev	71
+Belarus	Vishnyeva	5471	2652	Grodnenskaya	71
+Belarus	Vileyka	5449	2691	Minsk	71
+Belarus	Vidzy	5539	2663	Vitebsk	71
+Belarus	Veyno	5383	3038	Mogilev	71
+Belarus	Vyetka	5255	3118	Homyel’ Voblasc’	71
+Belarus	Verkhnedvinsk	5578	2794	Vitebsk	71
+Belarus	Volkovysk	5316	2445	Grodnenskaya	71
+Belarus	Vasilyevichy	5225	2983	Homyel’ Voblasc’	71
+Belarus	Volozhin	5409	2653	Minsk	71
+Belarus	Valer'yanovo	5397	2767	Minsk	71
+Belarus	Uzda	5346	2721	Minsk	71
+Belarus	Ushachi	5518	2862	Vitebsk	71
+Belarus	Urechcha	5295	2789	Minsk	71
+Belarus	Turau	5207	2774	Homyel’ Voblasc’	71
+Belarus	Turets	5353	2631	Grodnenskaya	71
+Belarus	Traby	5416	2591	Grodnenskaya	71
+Belarus	Tolochin	5441	2969	Vitebsk	71
+Belarus	Tsimkavichy	5307	2699	Minsk	71
+Belarus	Tsyelyakhany	5252	2584	Brest	71
+Belarus	Tatarka	5325	2882	Mogilev	71
+Belarus	Tarasovo	5393	2738	Minsk	71
+Belarus	Syalyets	5259	2487	Brest	71
+Belarus	Svislach	5303	2410	Grodnenskaya	71
+Belarus	Svir	5485	2640	Minsk	71
+Belarus	Svetlogorsk	5263	2974	Homyel’ Voblasc’	71
+Belarus	Surazh	5541	3072	Vitebsk	71
+Belarus	Stowbtsy	5348	2674	Minsk	71
+Belarus	Stalovichy	5321	2604	Brest	71
+Belarus	Stolin	5189	2685	Brest	71
+Belarus	Staryye Dorogi	5304	2827	Minsk	71
+Belarus	Budslaw	5480	2741	Minsk	71
+Belarus	Starobin	5273	2746	Minsk	71
+Belarus	Stan'kava	5363	2723	Minsk	71
+Belarus	Sasnovy Bor	5252	2960	Homyel’ Voblasc’	71
+Belarus	Sopotskin	5383	2366	Grodnenskaya	71
+Belarus	Soly	5451	2619	Grodnenskaya	71
+Belarus	Snow	5322	2640	Minsk	71
+Belarus	Smarhon	5448	2640	Grodnenskaya	71
+Belarus	Smolyany	5460	3006	Vitebsk	71
+Belarus	Smaliavicy	5402	2809	Minsk	71
+Belarus	Smilavicy	5375	2801	Minsk	71
+Belarus	Slutsk	5302	2754	Minsk	71
+Belarus	Slonim	5309	2532	Grodnenskaya	71
+Belarus	Slabada	5401	2789	Minsk	71
+Belarus	Slawharad	5344	3100	Mogilev	71
+Belarus	Skoki	5216	2363	Brest	71
+Belarus	Shumilino	5530	2961	Vitebsk	71
+Belarus	Shklov	5421	3029	Mogilev	71
+Belarus	Shchuchyn	5360	2475	Grodnenskaya	71
+Belarus	Shchorsy	5363	2619	Grodnenskaya	71
+Belarus	Sack	5343	2770	Minsk	71
+Belarus	Sharkovshchina	5537	2747	Vitebsk	71
+Belarus	Senno	5481	2970	Vitebsk	71
+Belarus	Syenitsa	5383	2753	Minsk	71
+Belarus	Syomkava	5401	2744	Minsk	71
+Belarus	Sarachy	5279	2802	Minsk	71
+Belarus	Samakhvalavichy	5374	2750	Minsk	71
+Belarus	Soligorsk	5279	2754	Minsk	71
+Belarus	Ruzhany	5286	2489	Brest	71
+Belarus	Rudzyensk	5360	2786	Minsk	71
+Belarus	Rudawka	5324	2665	Minsk	71
+Belarus	Rossony	5591	2881	Vitebsk	71
+Belarus	Ross'	5328	2441	Grodnenskaya	71
+Belarus	Rahachow	5309	3005	Homyel’ Voblasc’	71
+Belarus	Rechytsa	5236	3039	Homyel’ Voblasc’	71
+Belarus	Rakaw	5397	2706	Minsk	71
+Belarus	Radaskovicy	5416	2724	Minsk	71
+Belarus	Puchavicy	5353	2825	Minsk	71
+Belarus	Pruzhany	5255	2445	Brest	71
+Belarus	Prawdzinski	5352	2783	Minsk	71
+Belarus	Paplavy	5381	2887	Minsk	71
+Belarus	Polotsk	5549	2879	Vitebsk	71
+Belarus	Pahost	5385	2915	Minsk	71
+Belarus	Plyeshchanitsy	5442	2783	Minsk	71
+Belarus	Pinsk	5212	2607	Brest	71
+Belarus	Pyatryshki	5407	2722	Minsk	71
+Belarus	Petrikov	5213	2850	Homyel’ Voblasc’	71
+Belarus	Pastavy	5512	2683	Vitebsk	71
+Belarus	Parychy	5280	2942	Homyel’ Voblasc’	71
+Belarus	Azyory	5372	2418	Grodnenskaya	71
+Belarus	Azyartso	5384	2739	Minsk	71
+Belarus	Asvieja	5601	2811	Vitebsk	71
+Belarus	Ostryna	5373	2453	Grodnenskaya	71
+Belarus	Ostrovy	5373	2839	Minsk	71
+Belarus	Astraviec	5461	2596	Grodnenskaya	71
+Belarus	Astrashytski Haradok	5407	2770	Minsk	71
+Belarus	Asnyezhytsy	5219	2613	Brest	71
+Belarus	Osipovichi	5331	2863	Mogilev	71
+Belarus	Orsha	5451	3040	Vitebsk	71
+Belarus	Opsa	5554	2683	Vitebsk	71
+Belarus	Aktsyabrski	5265	2888	Homyel’ Voblasc’	71
+Belarus	Novy Svyerzhan'	5345	2673	Minsk	71
+Belarus	Kadino	5388	3052	Mogilev	71
+Belarus	Novosel'ye	5392	2720	Minsk	71
+Belarus	Novoye Pashkovo	5396	3025	Mogilev	71
+Belarus	Novolukoml'	5466	2915	Vitebsk	71
+Belarus	Novaya Huta	5210	3098	Homyel’ Voblasc’	71
+Belarus	Nasilava	5430	2678	Minsk	71
+Belarus	Nesvizh	5322	2668	Minsk	71
+Belarus	Nyakhachava	5264	2520	Brest	71
+Belarus	Nyehorelaye	5361	2707	Minsk	71
+Belarus	Novopolotsk	5553	2859	Vitebsk	71
+Belarus	Novogrudok	5359	2582	Grodnenskaya	71
+Belarus	Narovlya	5180	2950	Homyel’ Voblasc’	71
+Belarus	Narach	5491	2671	Minsk	71
+Belarus	Narach	5457	2673	Minsk	71
+Belarus	Myshkavichy	5322	2951	Mogilev	71
+Belarus	Myadzyel	5488	2694	Minsk	71
+Belarus	Mscislau	5402	3172	Mogilev	71
+Belarus	Mstibovo	5311	2426	Grodnenskaya	71
+Belarus	Motal'	5231	2561	Brest	71
+Belarus	Mastok	5398	3046	Mogilev	71
+Belarus	Mosar	5523	2746	Vitebsk	71
+Belarus	Mir	5345	2647	Grodnenskaya	71
+Belarus	Miory	5562	2763	Vitebsk	71
+Belarus	Minsk	5390	2757	Minsk City	71
+Belarus	Mikashevichy	5222	2748	Brest	71
+Belarus	Myazhysyatki	5378	3018	Mogilev	71
+Belarus	Myezhava	5463	3031	Vitebsk	71
+Belarus	Mazyr	5204	2922	Homyel’ Voblasc’	71
+Belarus	Mosty	5341	2454	Grodnenskaya	71
+Belarus	Mar'ina Gorka	5351	2815	Minsk	71
+Belarus	Maloye Mozheykovo	5372	2499		71
+Belarus	Malorita	5179	2407	Brest	71
+Belarus	Maladziecna	5432	2685	Minsk	71
+Belarus	Mahilyow	5391	3034	Mogilev	71
+Belarus	Machulishchy	5378	2759	Minsk	71
+Belarus	Lyubcha	5375	2606	Grodnenskaya	71
+Belarus	Lyuban'	5280	2800	Minsk	71
+Belarus	Lyntupy	5505	2631	Vitebsk	71
+Belarus	Lyepyel'	5488	2870	Vitebsk	71
+Belarus	Lyakhovichi	5304	2626	Brest	71
+Belarus	Luninyets	5225	2680	Brest	71
+Belarus	Luhavaya Slabada	5378	2784	Minsk	71
+Belarus	Loyev	5194	3079	Homyel’ Voblasc’	71
+Belarus	Lotva	5410	3026	Mogilev	71
+Belarus	Loshnitsa	5428	2876	Minsk	71
+Belarus	Logoysk	5421	2785	Minsk	71
+Belarus	Lipniski	5401	2561	Grodnenskaya	71
+Belarus	Liozno	5502	3080	Vitebsk	71
+Belarus	Lida	5388	2530	Grodnenskaya	71
+Belarus	Lenin	5234	2749	Homyel’ Voblasc’	71
+Belarus	Lahishyn	5234	2599	Brest	71
+Belarus	Krychaw	5372	3171	Mogilev	71
+Belarus	Krupki	5432	2914	Minsk	71
+Belarus	Krugloye	5425	2980	Mogilev	71
+Belarus	Kryvichy	5471	2729	Minsk	71
+Belarus	Kreva	5431	2629	Grodnenskaya	71
+Belarus	Krasnyy Bereg	5333	3019	Mogilev	71
+Belarus	Krasnaye	5424	2708	Minsk	71
+Belarus	Krasnosel'skiy	5326	2442	Grodnenskaya	71
+Belarus	Krasnapollye	5334	3140	Mogilev	71
+Belarus	Chyrvonaya Slabada	5285	2717	Minsk	71
+Belarus	Kazhan-Haradok	5221	2701	Brest	71
+Belarus	Kastsyukowka	5254	3092	Homyel’ Voblasc’	71
+Belarus	Kostyukovichi	5335	3205	Mogilev	71
+Belarus	Kosava	5276	2516	Brest	71
+Belarus	Korolev Stan	5399	2780	Minsk	71
+Belarus	Karanyowka	5235	3111	Homyel’ Voblasc’	71
+Belarus	Korelichi	5356	2614	Grodnenskaya	71
+Belarus	Kopys'	5432	3029	Vitebsk	71
+Belarus	Kopyl'	5315	2709	Minsk	71
+Belarus	Konstantinovo	5466	2927	Vitebsk	71
+Belarus	Komsyenichy	5415	2988	Mogilev	71
+Belarus	Kalodzishchy	5394	2778	Minsk	71
+Belarus	Kokhanovo	5446	3000	Vitebsk	71
+Belarus	Kobryn	5221	2436	Brest	71
+Belarus	Knyazhytsy	5397	3015	Mogilev	71
+Belarus	Klimovichi	5360	3196	Mogilev	71
+Belarus	Klicau	5349	2934	Mogilev	71
+Belarus	Kletsk	5306	2663	Minsk	71
+Belarus	Kirovsk	5327	2947	Mogilev	71
+Belarus	Khoyniki	5191	2998	Homyel’ Voblasc’	71
+Belarus	Kholopenichi	5452	2896	Minsk	71
+Belarus	Khodosy	5393	3148	Mogilev	71
+Belarus	Khal'ch	5256	3114	Homyel’ Voblasc’	71
+Belarus	Kamyanyuki	5256	2381	Brest	71
+Belarus	Kamyennyya Lavy	5409	3030	Mogilev	71
+Belarus	Kamenets	5240	2381	Brest	71
+Belarus	Kalinkovichi	5213	2933	Homyel’ Voblasc’	71
+Belarus	Iwye	5393	2578	Grodnenskaya	71
+Belarus	Ivyanyets	5389	2674	Minsk	71
+Belarus	Ivatsevichi	5271	2534	Brest	71
+Belarus	Ivanovo	5215	2553	Brest	71
+Belarus	Ilja	5442	2730	Minsk	71
+Belarus	Hrodna	5368	2383	Grodnenskaya	71
+Belarus	Horki	5429	3099	Mogilev	71
+Belarus	Homyel'	5243	3098	Homyel’ Voblasc’	71
+Belarus	Hlybokaye	5514	2769	Vitebsk	71
+Belarus	Hantsavichy	5276	2643	Brest	71
+Belarus	Hotsk	5252	2714	Minsk	71
+Belarus	Gorodok	5546	2998	Vitebsk	71
+Belarus	Gorodishche	5419	3062	Mogilev	71
+Belarus	Haradzishcha	5332	2601	Brest	71
+Belarus	Haradzyeya	5331	2654	Minsk	71
+Belarus	Harbavichy	5382	3070	Mogilev	71
+Belarus	Hal'shany	5426	2601	Grodnenskaya	71
+Belarus	Halowchyn	5406	2992	Mogilev	71
+Belarus	Gnezno	5312	2434	Grodnenskaya	71
+Belarus	Glusk	5290	2868	Mogilev	71
+Belarus	Hlusha	5309	2886	Mogilev	71
+Belarus	Hierviaty	5469	2614		71
+Belarus	Hyeranyony	5412	2558	Grodnenskaya	71
+Belarus	Hatava	5378	2764	Minsk	71
+Belarus	Dzyarzhynsk	5368	2713	Minsk	71
+Belarus	Dyatlovo	5346	2541	Grodnenskaya	71
+Belarus	Dukora	5368	2794	Minsk	71
+Belarus	Dubrowna	5457	3069	Vitebsk	71
+Belarus	Drybin	5412	3109	Mogilev	71
+Belarus	Druja	5579	2745	Vitebsk	71
+Belarus	Drogichin	5219	2516	Brest	71
+Belarus	Dowsk	5316	3046	Homyel’ Voblasc’	71
+Belarus	Damachava	5174	2360	Brest	71
+Belarus	Dokshytsy	5489	2777	Vitebsk	71
+Belarus	Dobrush	5241	3131	Homyel’ Voblasc’	71
+Belarus	Dzisna	5557	2821	Vitebsk	71
+Belarus	Davyd-Haradok	5206	2722	Brest	71
+Belarus	Dashkawka	5374	3026	Mogilev	71
+Belarus	Cervien	5371	2843	Minsk	71
+Belarus	Charnawchytsy	5222	2374	Brest	71
+Belarus	Cherikov	5357	3138	Mogilev	71
+Belarus	Chachersk	5292	3092	Homyel’ Voblasc’	71
+Belarus	Chausy	5381	3097	Mogilev	71
+Belarus	Chashniki	5485	2917	Vitebsk	71
+Belarus	Bykhov	5352	3023	Mogilev	71
+Belarus	Byaroza	5253	2498	Brest	71
+Belarus	Buynichy	5385	3027	Mogilev	71
+Belarus	Buda-Kashalyova	5272	3057	Homyel’ Voblasc’	71
+Belarus	Brest	5211	2372	Brest	71
+Belarus	Braslav	5564	2706	Vitebsk	71
+Belarus	Bragin	5179	3027	Homyel’ Voblasc’	71
+Belarus	Turets-Bayary	5438	2666	Minsk	71
+Belarus	Baruny	5432	2614	Grodnenskaya	71
+Belarus	Vyaliki Trastsyanets	5385	2771	Minsk	71
+Belarus	Bol'shoye Stiklevo	5387	2770	Minsk	71
+Belarus	Vyalikaya Mashchanitsa	5395	2963	Mogilev	71
+Belarus	Vyalikaya Byerastavitsa	5320	2402	Grodnenskaya	71
+Belarus	Bobr	5434	2927	Minsk	71
+Belarus	Blon'	5353	2817	Minsk	71
+Belarus	Beshenkovichi	5504	2946	Vitebsk	71
+Belarus	Byarozawka	5372	2550	Grodnenskaya	71
+Belarus	Bierazino	5384	2899	Minsk	71
+Belarus	Belynichi	5400	2971	Mogilev	71
+Belarus	Byelaazyorsk	5247	2518	Brest	71
+Belarus	Byelagruda	5380	2517	Grodnenskaya	71
+Belarus	Byahoml'	5473	2806	Vitebsk	71
+Belarus	Barysaw	5423	2850	Minsk	71
+Belarus	Baranovichi	5313	2601	Brest	71
+Belarus	Baran'	5448	3031	Vitebsk	71
+Belarus	Bobruysk	5315	2921	Mogilev	71
+Belarus	Oshmyany	5442	2594	Grodnenskaya	71
+Belarus	Antopal'	5220	2479	Brest	71
+Belarus	Bolbasovo	5442	3029	Vitebsk	71
+Belarus	Ryasno, Rjasno, Rasna	5371	3062	Mogilev	71
+Belarus	Novoselki	5381	3038	Mogilev	71
+Belarus	Ramanavichy	5387	3056	Mogilev	71
+Belarus	Palykavichy Pyershyya	5399	3036	Mogilev	71
+Belarus	Fanipol	5375	2733	Minsk	71
+Belarus	Murovanka	5370	2501	Grodnenskaya	71
+Belarus	Natal'yewsk	5373	2843	Minsk	71
+Belarus	Gorodishche	5398	2784	Minsk	71
+Belarus	Yukhnovka	5398	2786	Minsk	71
+Belarus	Khatsyezhyna	5391	2731	Minsk	71
+Belarus	Schomyslitsa	5382	2745	Minsk	71
+Belarus	Yubilyeyny	5382	2752	Minsk	71
+Belarus	Charkasy	5377	2733	Minsk	71
+Belarus	Atolina	5378	2743	Minsk	71
+Belarus	Pryvol'ny	5380	2780	Minsk	71
+Belarus	Enyerhyetykaw	5359	2705	Minsk	71
+Belarus	Svislach	5364	2792	Minsk	71
+Belarus	Druzhny	5362	2790	Minsk	71
+Belarus	Chyrvona Zorka	5301	2668	Minsk	71
+Belarus	Vishnyavyets	5335	2669	Minsk	71
+Belarus	Peramoga	5240	3107	Homyel’ Voblasc’	71
+Belarus	Borovlyany	5400	2768	Minsk	71
+Belarus	Chyst'	5427	2711	Minsk	71
+Belarus	Lyeskawka	5400	2771	Minsk	71
+Belarus	Lyasny	5401	2770	Minsk	71
+Belarus	Bal'shavik	5400	2757	Minsk	71
+Belarus	Usiazh	5408	2801	Minsk	71
+Belarus	Nikolaevka-2	5395	3038	Mogilev	71
+Belarus	Oktjabr'skij	5404	2820	Minsk	71
+Belarus	Michanovichi	5374	2769	Minsk	71
+Belarus	Poselok Voskhod	5378	3035	Mogilev	71
+Belarus	Pryluki	5379	2745	Minsk	71
+Belarus	Korobchicy	5361	2375	Grodnenskaya	71
+Belarus	Sonechny	5397	2762	Minsk	71
+Belize	Yo Creek	1809	-8865	Orange Walk District	72
+Belize	Xaibe	1839	-8843	Corozal District	72
+Belize	Unitedville	1721	-8893	Cayo District	72
+Belize	Trinidad	1802	-8869	Orange Walk District	72
+Belize	Trial Farm	1810	-8857	Orange Walk District	72
+Belize	Teakettle Village	1723	-8885	Cayo District	72
+Belize	Spanish Lookout	1726	-8901	Cayo District	72
+Belize	Silk Grass	1688	-8833	Southern District	72
+Belize	Shipyard	1789	-8865	Orange Walk District	72
+Belize	Seine Bight Village	1657	-8836	Southern District	72
+Belize	Sarteneja	1835	-8815	Corozal District	72
+Belize	Sarawina	1697	-8827	Southern District	72
+Belize	San Victor	1826	-8858	Corozal District	72
+Belize	Santa Familia	1719	-8907	Cayo District	72
+Belize	Santa Elena	1716	-8905	Cayo District	72
+Belize	Santa Cruz	1623	-8908	Toledo District	72
+Belize	Santa Clara	1829	-8851	Corozal District	72
+Belize	San Pedro	1834	-8849	Corozal District	72
+Belize	San Pedro	1792	-8797	Belize District	72
+Belize	San Pedro	1627	-8895	Toledo District	72
+Belize	San Pablo	1821	-8857	Orange Walk District	72
+Belize	San Narciso	1830	-8852	Corozal District	72
+Belize	San Miguel	1629	-8893	Toledo District	72
+Belize	San Lazaro	1804	-8866	Orange Walk District	72
+Belize	San Jose Soccoths	1708	-8913	Cayo District	72
+Belize	San Jose Palmar	1806	-8856	Orange Walk District	72
+Belize	San Jose	1820	-8857	Orange Walk District	72
+Belize	San Jose	1627	-8909	Toledo District	72
+Belize	San Joaquin	1835	-8844	Corozal District	72
+Belize	San Ignacio	1716	-8907	Cayo District	72
+Belize	San Fernando	1832	-8835	Corozal District	72
+Belize	San Felipe	1787	-8877	Orange Walk District	72
+Belize	San Felipe	1613	-8890	Toledo District	72
+Belize	San Estevan	1815	-8851	Orange Walk District	72
+Belize	Sand Hill	1764	-8837	Belize District	72
+Belize	San Antonio	1840	-8840	Corozal District	72
+Belize	San Antonio	1708	-8902	Cayo District	72
+Belize	San Antonio	1624	-8902	Toledo District	72
+Belize	San Andres	1839	-8841	Corozal District	72
+Belize	Roaring Creek	1726	-8880	Cayo District	72
+Belize	Red Bank Village	1662	-8856	Southern District	72
+Belize	Ranchito	1838	-8841	Corozal District	72
+Belize	Punta Gorda	1610	-8881	Toledo District	72
+Belize	Pueblo Viejo	1621	-8914	Toledo District	72
+Belize	Progresso	1823	-8841	Corozal District	72
+Belize	Pomona	1700	-8837	Southern District	72
+Belize	Placencia	1651	-8837	Southern District	72
+Belize	Patchchacan	1840	-8847	Corozal District	72
+Belize	Paraiso	1841	-8839	Corozal District	72
+Belize	Orange Walk	1808	-8856	Orange Walk District	72
+Belize	Ontario Village	1722	-8889	Cayo District	72
+Belize	Maya Mopan	1666	-8853	Southern District	72
+Belize	Maskall	1788	-8831	Belize District	72
+Belize	Louisville	1832	-8851	Corozal District	72
+Belize	Lord's Bank	1754	-8833	Belize District	72
+Belize	Little Belize	1820	-8841	Corozal District	72
+Belize	Libertad	1831	-8845	Corozal District	72
+Belize	Ladyville	1755	-8829	Belize District	72
+Belize	Jalacte	1616	-8915	Toledo District	72
+Belize	Independence and Mango Creek	1653	-8842	Southern District	72
+Belize	Hopkins	1686	-8828	Southern District	72
+Belize	Hattieville	1745	-8839	Belize District	72
+Belize	Guinea Grass	1797	-8860	Orange Walk District	72
+Belize	Georgeville	1719	-8897	Cayo District	72
+Belize	Georgetown	1665	-8851	Southern District	72
+Belize	Franks Eddy	1726	-8864	Cayo District	72
+Belize	Forest Home	1614	-8883	Toledo District	72
+Belize	Esperanza	1717	-8904	Cayo District	72
+Belize	Duck Run	1722	-8902	Cayo District	72
+Belize	Douglas	1824	-8860	Orange Walk District	72
+Belize	Double Head Cabbage	1754	-8856	Belize District	72
+Belize	Dolores	1599	-8921	Toledo District	72
+Belize	Dangriga	1697	-8823	Southern District	72
+Belize	Crooked Tree	1778	-8854	Belize District	72
+Belize	Cristo Rey	1835	-8850	Corozal District	72
+Belize	Cristo Rey	1713	-8906	Cayo District	72
+Belize	Cowpen	1657	-8853	Southern District	72
+Belize	Cotton Tree	1727	-8871	Cayo District	72
+Belize	Corozal	1839	-8839	Corozal District	72
+Belize	Consejo	1846	-8830	Corozal District	72
+Belize	Concepcion	1832	-8847	Corozal District	72
+Belize	Chunox	1830	-8836	Corozal District	72
+Belize	Chan Pine Ridge	1804	-8858	Orange Walk District	72
+Belize	Chan Chen	1843	-8842	Corozal District	72
+Belize	Caye Caulker	1774	-8803	Belize District	72
+Belize	Carmelita	1801	-8854	Orange Walk District	72
+Belize	Camelote	1724	-8883	Cayo District	72
+Belize	Callac Creek	1713	-8914	Cayo District	72
+Belize	Caledonia	1823	-8848	Corozal District	72
+Belize	Calcutta	1836	-8844	Corozal District	72
+Belize	Burrell Boom	1757	-8841	Belize District	72
+Belize	Bullet Tree Falls	1717	-8911	Cayo District	72
+Belize	Buena Vista	1824	-8853	Corozal District	72
+Belize	Blue Creek Village	1789	-8889	Orange Walk District	72
+Belize	Biscayne	1772	-8846	Belize District	72
+Belize	Big Fall	1626	-8889	Toledo District	72
+Belize	Benque Viejo el Carmen	1708	-8914	Cayo District	72
+Belize	Belmopan	1725	-8876	Cayo District	72
+Belize	Belize City	1750	-8820	Belize District	72
+Belize	August Pine Ridge	1797	-8872	Orange Walk District	72
+Belize	El Arenal	1702	-8915	Cayo District	73
+Belize	Valley of Peace	1733	-8883	Cayo District	72
+Belize	Santa Rosa Village	1667	-8845	Southern District	72
+Belize	San Roman Village	1665	-8847	Southern District	72
+Belize	Indian Creek Village	1632	-8883	Toledo District	72
+Belize	Trio Village	1652	-8864	Toledo District	72
+Belize	San Juan	1656	-8852	Southern District	72
+Belize	San Margos	1622	-8890	Toledo District	72
+Belize	Seven Miles El Progresso	1710	-8895	Cayo District	72
+Belize	St. Margaret	1709	-8861	Cayo District	72
+Belize	Blackman Eddy	1722	-8892	Cayo District	72
+Belize	Armenia	1716	-8875	Cayo District	72
+Belize	Neuland	1805	-8825	Corozal District	72
+Belize	Indian Creek	1775	-8872	Orange Walk District	72
+Belize	Santa Martha	1797	-8838	Orange Walk District	72
+Belize	Gardenia	1767	-8842	Belize District	72
+Belize	Mahogany Heights	1734	-8857	Belize District	72
+Belize	Western Paradise	1747	-8830	Belize District	72
+Belize	Billy White	1721	-8905	Cayo District	72
+Belize	Buena Vista	1725	-8894	Cayo District	72
+Belize	Duck Run 2	1724	-8903	Cayo District	72
+Belize	Duck Run 3	1726	-8904	Cayo District	72
+Belize	Los Tambos	1732	-8901	Cayo District	72
+Belize	Lower Barton Creek	1716	-8891	Cayo District	72
+Belize	St. Matthew's	1727	-8864	Cayo District	72
+Belize	Hope Creek	1700	-8831	Southern District	72
+Belize	Maya Center	1680	-8838	Southern District	72
+Belize	Santa Cruz	1670	-8843	Southern District	72
+Belize	Steadfast	1700	-8842	Southern District	72
+Belize	Valley Community	1700	-8845	Cayo District	72
+Belize	Bella Vista	1651	-8853	Toledo District	72
+Belize	Bladen	1647	-8862	Toledo District	72
+Belize	Eldridgeville	1614	-8884	Toledo District	72
+Belize	Hicattee	1628	-8888	Toledo District	72
+Belize	New Road Area	1611	-8881	Toledo District	72
+Belize	San Isidro	1651	-8854	Toledo District	72
+Belize	San Pablo	1661	-8858	Toledo District	72
+Belize	Silver Creek	1628	-8889	Toledo District	72

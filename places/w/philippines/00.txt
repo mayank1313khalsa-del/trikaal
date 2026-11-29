@@ -1,0 +1,4250 @@
+Abaca	1113	12272	Western Visayas	275
+Abaca	992	12451	Central Visayas	275
+Abaga	794	12377	Northern Mindanao	275
+Abangay	1097	12265	Western Visayas	275
+Abiera	1157	12209	Western Visayas	275
+Abilay	1073	12250	Western Visayas	275
+Abis	972	12294	Central Visayas	275
+Aborlan	943	11855	Mimaropa	275
+Abra de Ilog	1344	12073	Mimaropa	275
+Abucay	1473	12053	Central Luzon	275
+Abucay	1298	12365	Bicol Region	275
+Abucayan	993	12391	Central Visayas	275
+Abulug	1845	12145	Cagayan Valley	275
+Abut	1735	12160	Cagayan Valley	275
+Abuyog	1295	12405	Bicol Region	275
+Abuyog	1075	12501	Eastern Visayas	275
+Abuyon	1362	12252	Calabarzon	275
+Acao	1653	12038	Ilocos	275
+Acli	1512	12064	Central Luzon	275
+Accusilian	1775	12146	Cagayan Valley	275
+Adams	1847	12090	Ilocos	275
+Adela	1244	12097	Mimaropa	275
+Adlaon	1030	12390	Central Visayas	275
+Adlay	941	12590	Caraga	275
+Adtugan	781	12485	Northern Mindanao	275
+Afusing Centro	1785	12163	Cagayan Valley	275
+Aga	1410	12080	Calabarzon	275
+Ag-ambulong	1137	12251	Western Visayas	275
+Aganan	1078	12253	Western Visayas	275
+Agay	905	12559	Caraga	275
+Agbannawag	1738	12155	Cordillera	275
+Agbannawag	1568	12108	Central Luzon	275
+Agcogon	1206	12196	Mimaropa	275
+Agdangan	1388	12191	Calabarzon	275
+Aglalana	1118	12266	Western Visayas	275
+Aglayan	806	12513	Northern Mindanao	275
+Aglipay	1649	12164	Cagayan Valley	275
+Agno	1612	11980	Ilocos	275
+Agoo	1608	12010	Ilocos	275
+Agos	1334	12340	Bicol Region	275
+Agpangi	1058	12342	Western Visayas	275
+Agsungot	1043	12391	Central Visayas	275
+Aguada	1282	12383	Bicol Region	275
+Aggugaddah	1770	12180	Cagayan Valley	275
+Aguilar	1589	12024	Ilocos	275
+Aguining	1009	12459	Central Visayas	275
+Aguisan	1016	12286	Western Visayas	275
+Agupit	1342	12332	Bicol Region	275
+Agusan	849	12474	Northern Mindanao	275
+Agutaya	1115	12094	Mimaropa	275
+Azagra	948	12314	Central Visayas	275
+Ajuy	1117	12302	Western Visayas	275
+Akle	1505	12107	Central Luzon	275
+Aquino	1182	12211	Western Visayas	275
+Alabat	1410	12201	Calabarzon	275
+Alabel	610	12529	Soccsksargen	275
+Alabug	1773	12147	Cagayan Valley	275
+Alac	1599	12081	Ilocos	275
+Allacapan	1823	12156	Cagayan Valley	275
+Alacaygan	1084	12306	Western Visayas	275
+Alad	1262	12225	Mimaropa	275
+Alae	842	12481	Northern Mindanao	275
+Alamada	733	12457	Soccsksargen	275
+Alaminos	1616	11998	Ilocos	275
+Alaminos	1406	12125	Calabarzon	275
+Alannay	1806	12159	Cagayan Valley	275
+Alangalang	1121	12485	Eastern Visayas	275
+Allangigan Primero	1717	12049	Ilocos	275
+Alangilan	928	12288	Central Visayas	275
+Alangilanan	964	12311	Central Visayas	275
+Alanib	803	12499	Northern Mindanao	275
+Alaska	1638	12034	Ilocos	275
+Alayao	1428	12255	Bicol Region	275
+Al-Barka	649	12218	Autonomous Region in Muslim Mindanao	275
+Albuera	1092	12469	Eastern Visayas	275
+Alburquerque	961	12396	Central Visayas	275
+Alcala	1790	12166	Cagayan Valley	275
+Alcala	1585	12052	Ilocos	275
+Alcantara	1226	12205	Mimaropa	275
+Alcantara	998	12341	Central Visayas	275
+Alcoy	971	12351	Central Visayas	275
+Alegria	1240	12433	Eastern Visayas	275
+Alegria	1064	12308	Western Visayas	275
+Alegria	973	12334	Central Visayas	275
+Alegria	947	12558	Caraga	275
+Alegria	851	12601	Caraga	275
+Alejal	738	12566	Davao Region	275
+Alemanguan	1061	11933	Mimaropa	275
+Allen	1250	12428	Eastern Visayas	275
+Alfonso	1414	12085	Calabarzon	275
+Alfonso Castaneda	1580	12131	Cagayan Valley	275
+Algeciras	1142	12082	Mimaropa	275
+Aliaga	1550	12084	Central Luzon	275
+Aliang	1428	12088	Calabarzon	275
+Alibago	1712	12187	Cagayan Valley	275
+Alibug	1223	12123	Mimaropa	275
+Alibunan	1115	12246	Western Visayas	275
+Alicante	1090	12302	Western Visayas	275
+Alicia	1678	12170	Cagayan Valley	275
+Alicia	989	12444	Central Visayas	275
+Alicia	751	12293	Zamboanga Peninsula	275
+Alijis	1046	12283	Western Visayas	275
+Alim	956	12249	Western Visayas	275
+Alimodian	1082	12243	Western Visayas	275
+Alimono	1119	12271	Western Visayas	275
+Alitagtag	1386	12100	Calabarzon	275
+Almaguer North	1635	12109	Cagayan Valley	275
+Almendras	1528	12070	Central Luzon	275
+Almeria	1162	12438	Eastern Visayas	275
+Aloguinsan	1022	12355	Central Visayas	275
+Aloleng	1613	11978	Ilocos	275
+Alpaco	1024	12368	Central Visayas	275
+Altavas	1154	12249	Western Visayas	275
+Alua	1531	12089	Central Luzon	275
+Alubijid	857	12447	Northern Mindanao	275
+Alubijid	896	12543	Caraga	275
+Alugan	1222	12548	Eastern Visayas	275
+Alupay	1385	12131	Calabarzon	275
+Amacalan	1558	12061	Central Luzon	275
+Amadeo	1417	12092	Calabarzon	275
+Amaga	853	12607	Caraga	275
+Amagbagan	1609	12052	Ilocos	275
+Amas	706	12498	Soccsksargen	275
+Ambasing	1707	12090	Cordillera	275
+Ambuclao	1648	12075	Cordillera	275
+Ambulong	1409	12106	Calabarzon	275
+Ambulong	1158	12250	Western Visayas	275
+Amdos	988	12310	Central Visayas	275
+Amio	936	12294	Central Visayas	275
+Amlimay	1669	12084	Cordillera	275
+Ampatuan	687	12447	Autonomous Region in Muslim Mindanao	275
+Ampusungan	1678	12072	Cordillera	275
+Amucao	1546	12069	Central Luzon	275
+Amulung	1784	12172	Cagayan Valley	275
+Amungan	1537	11996	Central Luzon	275
+Anahawan	1034	12488	Eastern Visayas	275
+Anakan	885	12515	Northern Mindanao	275
+Anambongan	1587	12039	Ilocos	275
+Anao	1514	12069	Central Luzon	275
+Anda	1629	11995	Ilocos	275
+Andalan	596	12139	Autonomous Region in Muslim Mindanao	275
+Andili	746	12597	Davao Region	275
+Andop	786	12575	Davao Region	275
+Andres Bonifacio	1092	12325	Western Visayas	275
+Angad	1758	12063	Cordillera	275
+Angadanan	1676	12175	Cagayan Valley	275
+Angat	1493	12103	Central Luzon	275
+Angatel	1581	12034	Ilocos	275
+Angeles City	1515	12058	Central Luzon	275
+Angono	1453	12115	Calabarzon	275
+Anibongan	739	12572	Davao Region	275
+Ani-e	861	12487	Northern Mindanao	275
+Anilao	1271	12151	Mimaropa	275
+Aanislag	1307	12370	Bicol Region	275
+Anito	1245	12529	Eastern Visayas	275
+Anonang	1100	12403	Central Visayas	275
+Anopog	1025	12325	Central Visayas	275
+Anoring	1125	12303	Western Visayas	275
+Antagan Segunda	1728	12187	Cagayan Valley	275
+Anticala	900	12565	Caraga	275
+Antipolo	1562	12119	Central Luzon	275
+Antipolo	1463	12112	Calabarzon	275
+Antipolo	1353	12316	Bicol Region	275
+Antipolo	1339	12352	Bicol Region	275
+Antipolo	1117	12395	Central Visayas	275
+Antipolo	1036	12296	Western Visayas	275
+Anulid	1583	12049	Ilocos	275
+Anuling	1412	12089	Calabarzon	275
+Anuling	604	12101	Autonomous Region in Muslim Mindanao	275
+Anuling	1321	12368	Bicol Region	275
+Apad	1382	12277	Bicol Region	275
+Apalit	1495	12077	Central Luzon	275
+Aparri	1836	12164	Cagayan Valley	275
+Apas	1034	12390	Central Visayas	275
+Apitong	1324	12121	Mimaropa	275
+Aplaya	1432	12111	Calabarzon	275
+Aplaya	861	12477	Northern Mindanao	275
+Apoya	922	12291	Central Visayas	275
+Apud	1314	12329	Bicol Region	275
+Apurawan	960	11835	Mimaropa	275
+Araceli	1055	11999	Mimaropa	275
+Araal	1042	12304	Western Visayas	275
+Aramawayan	934	11816	Mimaropa	275
+Aramayuan	917	11819	Mimaropa	275
+Aranas Sur	1156	12239	Western Visayas	275
+Aranda	1024	12295	Western Visayas	275
+Aras-asan	889	12631	Caraga	275
+Arayat	1515	12077	Central Luzon	275
+Arcangel	1154	12235	Western Visayas	275
+Arenas	1517	12069	Central Luzon	275
+Argao	988	12360	Central Visayas	275
+Aringay	1639	12035	Ilocos	275
+Aritao	1630	12103	Cagayan Valley	275
+Armenia	1225	12374	Bicol Region	275
+Arminia	1544	12056	Central Luzon	275
+Aroroy	1251	12340	Bicol Region	275
+Arteche	1226	12540	Eastern Visayas	275
+Asia	955	12252	Western Visayas	275
+Asingan	1601	12067	Ilocos	275
+Astorga	691	12546	Davao Region	275
+Asturga	1125	12280	Western Visayas	275
+Asturias	1057	12372	Central Visayas	275
+Atabayan	1068	12242	Western Visayas	275
+Atimonan	1400	12192	Calabarzon	275
+Atipuluhan	1051	12296	Western Visayas	275
+Atok	1658	12070	Cordillera	275
+Atop-atop	1123	12376	Central Visayas	275
+Atulayan	1766	12169	Cagayan Valley	275
+Aumbay	710	12578	Northern Mindanao	275
+Aurelliana	1088	12198	Western Visayas	275
+Aurora	1335	12252	Calabarzon	275
+Aurora	1699	12164	Cagayan Valley	275
+Aurora	1323	12112	Mimaropa	275
+Aurora	859	12584	Caraga	275
+Aurora	795	12358	Zamboanga Peninsula	275
+Awallan	1792	12191	Cagayan Valley	275
+Awang	715	12422	Autonomous Region in Muslim Mindanao	275
+Avila	1069	12271	Western Visayas	275
+Aya	1389	12111	Calabarzon	275
+Ayala Alabang	1441	12102	National Capital Region	275
+Ayugan	1355	12332	Bicol Region	275
+Ayusan Uno	1396	12131	Calabarzon	275
+Babag	773	12607	Davao Region	275
+Babatngon	1142	12484	Eastern Visayas	275
+Babo-Pangulo	1508	12052	Central Luzon	275
+Babug	1237	12104	Mimaropa	275
+Bacabac	1572	12043	Central Luzon	275
+Bacacay	1329	12379	Bicol Region	275
+Bacag	1593	12058	Ilocos	275
+Bacalan	1155	12208	Western Visayas	275
+Bacarra	1825	12061	Ilocos	275
+Bachauan	1121	12396	Central Visayas	275
+Bacayawan	777	12423	Autonomous Region in Muslim Mindanao	275
+Baclaran	1453	12099	Calabarzon	275
+Bacnar	1589	12034	Ilocos	275
+Bacnor East	1703	12170	Cagayan Valley	275
+Bacnotan	1672	12035	Ilocos	275
+Baco	1336	12110	Mimaropa	275
+Bacolod	1223	12351	Bicol Region	275
+Bacolod	893	12629	Caraga	275
+Bacolod	812	12392	Northern Mindanao	275
+Bacolod City	1067	12295	Western Visayas	275
+Bacon	1304	12404	Bicol Region	275
+Bacong	974	12457	Central Visayas	275
+Bacong	925	12330	Central Visayas	275
+Bacoor	1446	12094	Calabarzon	275
+Bacsay	1562	12034	Central Luzon	275
+Bactad Proper	1598	12061	Ilocos	275
+Bacuag	961	12564	Caraga	275
+Baculin	745	12658	Davao Region	275
+Baculongan	1680	12083	Cordillera	275
+Bacundao Weste	1592	12048	Ilocos	275
+Bacungan	991	11870	Mimaropa	275
+Bacuyangan	964	12247	Western Visayas	275
+Badak	685	12472	Autonomous Region in Muslim Mindanao	275
+Badian	1303	12331	Bicol Region	275
+Badian	986	12340	Central Visayas	275
+Badlan	1114	12252	Western Visayas	275
+Badoc	1793	12048	Ilocos	275
+Baggabag B	1651	12119	Cagayan Valley	275
+Bagac	1460	12039	Central Luzon	275
+Bagacay	1378	12330	Bicol Region	275
+Bagacay	1298	12414	Bicol Region	275
+Bagacay	1015	12426	Central Visayas	275
+Bagacay	987	12392	Central Visayas	275
+Bagahanlad	1258	12367	Bicol Region	275
+Bagakay	815	12382	Northern Mindanao	275
+Bagalangit	1371	12088	Calabarzon	275
+Bagan	693	12442	Autonomous Region in Muslim Mindanao	275
+Baganga	757	12656	Davao Region	275
+Bagay	1120	12404	Central Visayas	275
+Bago City	1053	12283	Western Visayas	275
+Bagombong	1434	12138	Calabarzon	275
+Bagong Barrio	1489	12094	Central Luzon	275
+Bagong Barrio	1467	12099	National Capital Region	275
+Bagong Bayan II-A	1407	12132	Calabarzon	275
+Bagong Pagasa	1466	12103	National Capital Region	275
+Bagong Sikat	1237	12106	Mimaropa	275
+Bagong-Sikat	1548	12131	Central Luzon	275
+Bagong Silang	1478	12104	National Capital Region	275
+Bagong Silangan	1471	12111	National Capital Region	275
+Bagong Tanza	1698	12161	Cagayan Valley	275
+Bagontapay	686	12491	Soccsksargen	275
+Bagroy	1020	12294	Western Visayas	275
+Bagtic	969	12301	Central Visayas	275
+Bagu	1842	12136	Cagayan Valley	275
+Baguer	726	12450	Soccsksargen	275
+Baguinge	1678	12111	Cordillera	275
+Baguio	1642	12059	Cordillera	275
+Bagulin	1661	12044	Ilocos	275
+Bagumbayan	1819	12166	Cagayan Valley	275
+Bagumbayan	1772	12145	Cagayan Valley	275
+Bagumbayan	1345	12367	Bicol Region	275
+Bagumbayan	1347	12339	Bicol Region	275
+Bagumbayan	1045	12283	Western Visayas	275
+Bagupaye	1356	12239	Calabarzon	275
+Bahay	1354	12304	Bicol Region	275
+Bahay Pare	1503	12088	Central Luzon	275
+Bah-Bah	861	12591	Caraga	275
+Baheli	1001	11877	Mimaropa	275
+Baikingon	847	12455	Northern Mindanao	275
+Bail	1629	12040	Ilocos	275
+Bailan	1146	12283	Western Visayas	275
+Bairan	1020	12373	Central Visayas	275
+Bais	959	12312	Central Visayas	275
+Baka	728	12426	Autonomous Region in Muslim Mindanao	275
+Baquero Norte	1572	12055	Central Luzon	275
+Bakulong	1554	12064	Central Luzon	275
+Bakung	489	11979	Autonomous Region in Muslim Mindanao	275
+Balabac	798	11705	Mimaropa	275
+Balabag	1197	12192	Western Visayas	275
+Balabag	1076	12249	Western Visayas	275
+Balabagan	753	12411	Autonomous Region in Muslim Mindanao	275
+Balading	1339	12371	Bicol Region	275
+Balagon	801	12324	Zamboanga Peninsula	275
+Balagtas	1113	12452	Eastern Visayas	275
+Balagtas	1482	12087	Central Luzon	275
+Balagtasin	1390	12109	Calabarzon	275
+Balagui	1148	12453	Eastern Visayas	275
+Balagunan	749	12552	Davao Region	275
+Balamban	1050	12372	Central Visayas	275
+Balanacan	1353	12187	Mimaropa	275
+Balanga	1468	12054	Central Luzon	275
+Balangbalang	906	12562	Caraga	275
+Balangiga	1111	12539	Eastern Visayas	275
+Balangkayan	1147	12551	Eastern Visayas	275
+Balangonan	557	12535	Davao Region	275
+Balaoan	1682	12040	Ilocos	275
+Balaoang	1566	12051	Central Luzon	275
+Balaogan	1343	12328	Bicol Region	275
+Balas	669	12214	Autonomous Region in Muslim Mindanao	275
+Balas	1505	12059	Central Luzon	275
+Balasan	1147	12309	Western Visayas	275
+Balasing	1485	12101	Central Luzon	275
+Balatan	1332	12323	Bicol Region	275
+Balatero	1350	12092	Mimaropa	275
+Balayan	1394	12073	Calabarzon	275
+Balayang	1555	12069	Central Luzon	275
+Balayong	947	12306	Central Visayas	275
+Balbalan	1744	12120	Cordillera	275
+Balele	1407	12109	Calabarzon	275
+Baleno	1247	12350	Bicol Region	275
+Ballesteros	1841	12152	Cagayan Valley	275
+Balete	1402	12110	Calabarzon	275
+Balete	1302	12403	Bicol Region	275
+Balibagan Oeste	1080	12252	Western Visayas	275
+Balibago	1516	12060	Central Luzon	275
+Balibago	1393	12063	Calabarzon	275
+Balibago	1361	12130	Calabarzon	275
+Baligang	1315	12364	Bicol Region	275
+Balila	800	12501	Northern Mindanao	275
+Balili	790	12373	Northern Mindanao	275
+Balilihan	976	12397	Central Visayas	275
+Balimbing	508	11997	Autonomous Region in Muslim Mindanao	275
+Balinad	1329	12355	Bicol Region	275
+Balingasag	874	12478	Northern Mindanao	275
+Balingasay	1636	11986	Ilocos	275
+Balingcanaway	1548	12069	Central Luzon	275
+Balingueo	1596	12041	Ilocos	275
+Balinsacayao	1068	12496	Eastern Visayas	275
+Balite	1490	12079	Central Luzon	275
+Balite	1564	12064	Central Luzon	275
+Balite Segundo	1418	12097	Calabarzon	275
+Balitoc	1386	12064	Calabarzon	275
+Baliton	574	12524	Soccsksargen	275
+Baliuag	1495	12090	Central Luzon	275
+Baliuag Nuevo	1352	12320	Bicol Region	275
+Baliwagan	872	12479	Northern Mindanao	275
+Baliwagan	1040	12289	Western Visayas	275
+Baloc	1564	12089	Central Luzon	275
+Balocawehay	1072	12497	Eastern Visayas	275
+Balogo	1599	12028	Ilocos	275
+Balogo	1350	12306	Bicol Region	275
+Balogo	1329	12355	Bicol Region	275
+Balogo	1089	12471	Eastern Visayas	275
+Balogo	1011	12317	Central Visayas	275
+Balogo	728	12446	Soccsksargen	275
+Bal-os	944	12263	Central Visayas	275
+Baloy	1581	12077	Central Luzon	275
+Balsic	1486	12048	Central Luzon	275
+Balucawi	1220	12384	Bicol Region	275
+Balucuc	1495	12081	Central Luzon	275
+Balud	1204	12319	Bicol Region	275
+Balud	1162	12543	Eastern Visayas	275
+Balud	1015	12370	Central Visayas	275
+Balugo	1258	12144	Mimaropa	275
+Balut	1468	12055	Central Luzon	275
+Balutakay	672	12535	Davao Region	275
+Balutu	1530	12069	Central Luzon	275
+Baluyot	1580	12046	Ilocos	275
+Bamban	1567	12033	Central Luzon	275
+Bamban	1527	12057	Central Luzon	275
+Bambang	1639	12111	Cagayan Valley	275
+Banaba	1422	12085	Calabarzon	275
+Banaba	1390	12121	Calabarzon	275
+Banag	1338	12370	Bicol Region	275
+Banalo	1365	12118	Calabarzon	275
+Banaue	1691	12106	Cordillera	275
+Banawa	715	12487	Soccsksargen	275
+Banawang	1461	12039	Central Luzon	275
+Banaybanay	1393	12112	Calabarzon	275
+Bancal	1156	12316	Western Visayas	275
+Bancasi	897	12547	Caraga	275
+Banco Filipino Homes	1443	12102	National Capital Region	275
+Banga	1164	12233	Western Visayas	275
+Banga	1050	12283	Western Visayas	275
+Banga	642	12478	Soccsksargen	275
+Banga	642	12478	Soccsksargen	275
+Bangad	1750	12178	Cagayan Valley	275
+Bangad	1550	12103	Central Luzon	275
+Bangad	1216	12340	Bicol Region	275
+Bangahan	780	12473	Northern Mindanao	275
+Banganan	1631	12105	Cagayan Valley	275
+Bangan-Oda	1611	11983	Ilocos	275
+Bangao	1682	12084	Cordillera	275
+Bangar	1689	12042	Ilocos	275
+Bangkal	607	12107	Autonomous Region in Muslim Mindanao	275
+Bangkirohan	1306	12375	Bicol Region	275
+Bangonay	931	12555	Caraga	275
+Bangued	1761	12064	Cordillera	275
+Bangui	1854	12077	Ilocos	275
+Banhigan	986	12339	Central Visayas	275
+Bani	1558	11993	Central Luzon	275
+Banilad	1407	12073	Calabarzon	275
+Banilad	928	12329	Central Visayas	275
+Banisilan	749	12472	Soccsksargen	275
+Bankaw	502	12001	Autonomous Region in Muslim Mindanao	275
+Banquero	1702	12178	Cagayan Valley	275
+Banocboc	1430	12258	Bicol Region	275
+Banog Sur	1617	11990	Ilocos	275
+Banos	1265	12091	Mimaropa	275
+Bansalan	679	12521	Davao Region	275
+Bansud	1286	12146	Mimaropa	275
+Bantacan	760	12613	Davao Region	275
+Bantay	1758	12039	Ilocos	275
+Bantay	1744	12076	Cordillera	275
+Bantayan	1252	12483	Eastern Visayas	275
+Bantayan	1117	12372	Central Visayas	275
+Bantiqui	1092	12442	Eastern Visayas	275
+Bantilan	1476	12167	Calabarzon	275
+Bantog	1601	12069	Ilocos	275
+Bantogon	653	12403	Soccsksargen	275
+Bantuanon	802	12507	Northern Mindanao	275
+Banugao	1475	12162	Calabarzon	275
+Baao	1345	12337	Bicol Region	275
+Bao	1364	12283	Bicol Region	275
+Baon	680	12609	Davao Region	275
+Barra	1207	12364	Bicol Region	275
+Barra	851	12460	Northern Mindanao	275
+Baracatan	697	12542	Davao Region	275
+Barahan	1301	12076	Mimaropa	275
+Barangobong	1588	12055	Ilocos	275
+Baras	1452	12127	Calabarzon	275
+Baras	1118	12502	Eastern Visayas	275
+Barayong	1310	12372	Bicol Region	275
+Barcelona	1377	12305	Bicol Region	275
+Barcelona	1287	12414	Bicol Region	275
+Barcelona	853	12346	Zamboanga Peninsula	275
+Barcelona	816	12643	Caraga	275
+Barili	1012	12351	Central Visayas	275
+Barira	749	12430	Autonomous Region in Muslim Mindanao	275
+Bariw	1313	12373	Bicol Region	275
+Barlig	1704	12110	Cordillera	275
+Baro	1600	12067	Ilocos	275
+Barobo	854	12612	Caraga	275
+Barong	1806	12073	Ilocos	275
+Barong Barong	885	11789	Mimaropa	275
+Barongis	726	12456	Soccsksargen	275
+Barotac Nuevo	1089	12270	Western Visayas	275
+Barotac Viejo	1104	12285	Western Visayas	275
+Baroy	803	12378	Northern Mindanao	275
+Barucboc Norte	1726	12161	Cagayan Valley	275
+Barugo	1132	12474	Eastern Visayas	275
+Barurao	690	12460	Autonomous Region in Muslim Mindanao	275
+Basa	807	12606	Caraga	275
+Basag	893	12562	Caraga	275
+Basak	804	12486	Northern Mindanao	275
+Basak	673	12415	Soccsksargen	275
+Basak	1023	12331	Central Visayas	275
+Basay	941	12264	Central Visayas	275
+Bascaron	1310	12370	Bicol Region	275
+Basco	2045	12197	Cagayan Valley	275
+Basdiot	995	12338	Central Visayas	275
+Basey	1128	12507	Eastern Visayas	275
+Basiad	1416	12234	Bicol Region	275
+Basiao	1155	12264	Western Visayas	275
+Basiawan	653	12549	Davao Region	275
+Basicao Coastal	1305	12340	Bicol Region	275
+Basing	1599	12027	Ilocos	275
+Basista	1585	12040	Ilocos	275
+Basud	1406	12296	Bicol Region	275
+Basud	1299	12395	Bicol Region	275
+Basud	1137	12436	Eastern Visayas	275
+Batac City	1806	12056	Ilocos	275
+Bataquil	1616	12053	Ilocos	275
+Batal	1669	12160	Cagayan Valley	275
+Batan	1159	12250	Western Visayas	275
+Batana	1325	12356	Bicol Region	275
+Batangas	1376	12106	Calabarzon	275
+Batarasa	867	11763	Mimaropa	275
+Batas	1420	12082	Calabarzon	275
+Batasan	1277	12078	Mimaropa	275
+Batasan	703	12505	Soccsksargen	275
+Batasan Bata	1514	12094	Central Luzon	275
+Bateria	1114	12403	Central Visayas	275
+Batiano	755	12649	Davao Region	275
+Batitang	1540	12080	Central Luzon	275
+Bato	1361	12430	Bicol Region	275
+Bato	1335	12337	Bicol Region	275
+Bato	1081	12337	Western Visayas	275
+Bato	1082	11947	Mimaropa	275
+Bato	1033	12479	Eastern Visayas	275
+Bato	860	12364	Northern Mindanao	275
+Bato	704	12547	Davao Region	275
+Batobalane	1423	12275	Bicol Region	275
+Bato-Bato	603	12095	Autonomous Region in Muslim Mindanao	275
+Batobato	683	12608	Davao Region	275
+Batu	775	12283	Zamboanga Peninsula	275
+Batuan	1240	12376	Bicol Region	275
+Batuan	978	12415	Central Visayas	275
+Battung	1772	12146	Cagayan Valley	275
+Batutitik	622	12525	Soccsksargen	275
+Bau	741	12465	Soccsksargen	275
+Bauan	1772	12168	Cagayan Valley	275
+Bauan	1379	12101	Calabarzon	275
+Bauang	1653	12033	Ilocos	275
+Baud	1121	12370	Central Visayas	275
+Baugo	1032	12392	Central Visayas	275
+Baunu-Timbangan	601	12099	Autonomous Region in Muslim Mindanao	275
+Bautista	1578	12050	Ilocos	275
+Bautista	1399	12128	Calabarzon	275
+Bawison	594	12087	Autonomous Region in Muslim Mindanao	275
+Baay	1812	12058	Ilocos	275
+Bay	1418	12129	Calabarzon	275
+Bayabas	1645	12052	Cordillera	275
+Bayambang	1581	12046	Ilocos	275
+Bayanan	1336	12117	Central Luzon	275
+Bay-ang	1103	12294	Western Visayas	275
+Bayang	779	12419	Autonomous Region in Muslim Mindanao	275
+Bayanga	752	12425	Autonomous Region in Muslim Mindanao	275
+Bayaoas	1583	12026	Ilocos	275
+Bayas	1143	12318	Western Visayas	275
+Bayasong	665	12487	Soccsksargen	275
+Bayawan	936	12280	Central Visayas	275
+Baybay	1341	12371	Bicol Region	275
+Baybay	1068	12480	Eastern Visayas	275
+Baybayin	1382	12127	Calabarzon	275
+Baylo	786	12606	Davao Region	275
+Bayog	787	12307	Zamboanga Peninsula	275
+Bayombong	1648	12115	Cagayan Valley	275
+Bayugan	876	12577	Caraga	275
+Bayuin	1304	12139	Mimaropa	275
+Beberon	1354	12314	Bicol Region	275
+Becerril	965	12343	Central Visayas	275
+Beddeng	1498	12008	Central Luzon	275
+Begang	669	12202	Autonomous Region in Muslim Mindanao	275
+Bel Air	1456	12103	National Capital Region	275
+Belance	1618	12125	Cagayan Valley	275
+Belison	1084	12196	Western Visayas	275
+Benito Soliven	1698	12196	Cagayan Valley	275
+Besao	1710	12086	Cordillera	275
+Betwagan	1708	12097	Cordillera	275
+Biabas	980	12447	Central Visayas	275
+Bialong	698	12489	Soccsksargen	275
+Biao	1011	12298	Western Visayas	275
+Biao	716	12552	Davao Region	275
+Biasong	1052	12374	Central Visayas	275
+Biay	1574	11991	Central Luzon	275
+Bibiclat	1552	12086	Central Luzon	275
+Bical Norte	1581	12044	Ilocos	275
+Bicos	1566	12104	Central Luzon	275
+Bien Unido	1014	12438	Central Visayas	275
+Biga	1390	12065	Calabarzon	275
+Biga	1426	12097	Calabarzon	275
+Biga	1331	12116	Central Luzon	275
+Biga	836	12426	Northern Mindanao	275
+Bigaa	1320	12376	Bicol Region	275
+Bigaan	832	12628	Caraga	275
+Bignay Uno	1386	12149	Calabarzon	275
+Biking	959	12384	Central Visayas	275
+Bilad	1574	12043	Central Luzon	275
+Bilao	1149	12256	Western Visayas	275
+Bilaran	1404	12071	Calabarzon	275
+Biliran	1147	12447	Eastern Visayas	275
+Bil-Loca	1809	12057	Ilocos	275
+Bilog-Bilog	1411	12109	Calabarzon	275
+Bilwang	1088	12447	Eastern Visayas	275
+Binabalian	1642	11993	Ilocos	275
+Binabaan	1102	12252	Western Visayas	275
+Binahaan	1399	12175	Calabarzon	275
+Binalan	1833	12155	Cagayan Valley	275
+Binalbagan	1019	12286	Western Visayas	275
+Binalonan	1605	12059	Ilocos	275
+Binan	1434	12108	Calabarzon	275
+Binangonan	1446	12119	Calabarzon	275
+Binantocan	1141	12286	Western Visayas	275
+Binanwanaan	1370	12330	Bicol Region	275
+Binay	1350	12260	Calabarzon	275
+Bincongan	737	12575	Davao Region	275
+Binday	1613	12045	Ilocos	275
+Bingawan	1123	12257	Western Visayas	275
+Binguang	1746	12180	Cagayan Valley	275
+Binidayan	781	12417	Autonomous Region in Muslim Mindanao	275
+Binitayan	1329	12376	Bicol Region	275
+Binitinan	871	12478	Northern Mindanao	275
+Binlod	992	12361	Central Visayas	275
+Binmaley	1603	12027	Ilocos	275
+Binodegahan	1306	12346	Bicol Region	275
+Binon-an	1139	12314	Western Visayas	275
+Binondo	1460	12097	National Capital Region	275
+Binonga	1077	12298	Western Visayas	275
+Bintacay	1350	12188	Mimaropa	275
+Bintawan	1658	12119	Cagayan Valley	275
+Binuang	596	12106	Autonomous Region in Muslim Mindanao	275
+Binuangan	892	12479	Northern Mindanao	275
+Binuatan	761	12334	Zamboanga Peninsula	275
+Binubusan	1397	12064	Calabarzon	275
+Binucayan	825	12572	Caraga	275
+Binulasan	1473	12170	Calabarzon	275
+Biri	1268	12436	Eastern Visayas	275
+Bislig	1107	12503	Eastern Visayas	275
+Bislig	822	12632	Caraga	275
+Bitadtun	1150	12209	Western Visayas	275
+Bitag Grande	1790	12185	Cagayan Valley	275
+Bitangan	1425	12088	Calabarzon	275
+Bitanjuan	1060	12477	Eastern Visayas	275
+Bitaogan	677	12608	Davao Region	275
+Bitin	1412	12122	Calabarzon	275
+Biton	1123	12400	Central Visayas	275
+Bitoon	1008	12346	Central Visayas	275
+Bitungol	1488	12103	Central Luzon	275
+Biwang	661	12454	Soccsksargen	275
+Blingkong	659	12489	Soccsksargen	275
+Blinsung	702	12418	Autonomous Region in Muslim Mindanao	275
+Boac	1345	12184	Mimaropa	275
+Bobon	1252	12456	Eastern Visayas	275
+Bobon	687	12633	Davao Region	275
+Bobonan	1613	12053	Ilocos	275
+Bobon Second	1566	12038	Central Luzon	275
+Bocana	1001	12272	Western Visayas	275
+Bocaue	1480	12093	Central Luzon	275
+Bocos	1693	12106	Cordillera	275
+Bood	975	12383	Central Visayas	275
+Bodega	1492	12048	Central Luzon	275
+Bogo	1105	12401	Central Visayas	275
+Bogo	986	12356	Central Visayas	275
+Bogtong	1576	12033	Ilocos	275
+Bolanon	1092	12347	Western Visayas	275
+Bolaoit	1593	12043	Ilocos	275
+Bolboc	1402	12076	Calabarzon	275
+Bolila	637	12557	Davao Region	275
+Bolilao	1088	12273	Western Visayas	275
+Bolingit	1596	12035	Ilocos	275
+Bolisong	969	12315	Central Visayas	275
+Bolitoc	1574	11988	Central Luzon	275
+Boljoon	963	12348	Central Visayas	275
+Bolo	1599	12016	Ilocos	275
+Bolo	1379	12098	Calabarzon	275
+Bolo	1375	12297	Bicol Region	275
+Bolo	1154	12276	Western Visayas	275
+Bolo Bolo	856	12453	Northern Mindanao	275
+Bolong	1082	12252	Western Visayas	275
+Bolong	710	12224	Zamboanga Peninsula	275
+Bombon	1369	12321	Bicol Region	275
+Bonawon	913	12292	Central Visayas	275
+Bonbon	1022	12356	Central Visayas	275
+Bonbon	911	12473	Northern Mindanao	275
+Bone South	1624	12100	Cagayan Valley	275
+Bonga	1328	12376	Bicol Region	275
+Bonga	1322	12355	Bicol Region	275
+Bongabon	1563	12114	Central Luzon	275
+Bongalon	1600	12016	Ilocos	275
+Bongao	503	11977	Autonomous Region in Muslim Mindanao	275
+Bongued	712	12440	Autonomous Region in Muslim Mindanao	275
+Bontoc	1709	12098	Cordillera	275
+Borbon	1084	12403	Central Visayas	275
+Borbon	848	12589	Caraga	275
+Boroon	818	12418	Northern Mindanao	275
+Borongan	1161	12543	Eastern Visayas	275
+Bosdak	1340	12250	Calabarzon	275
+Boston	787	12636	Davao Region	275
+Boot	1405	12108	Calabarzon	275
+Botao	1592	12042	Ilocos	275
+Botigues	1110	12367	Central Visayas	275
+Botolan	1529	12002	Central Luzon	275
+Boton	1293	12405	Bicol Region	275
+Brgy. Bachaw Norte, Kalibo	1172	12238	Western Visayas	275
+Brgy. Bubog, Numancia	1171	12235	Western Visayas	275
+Brgy. Bulwang, Numancia	1172	12236	Western Visayas	275
+Brgy. Mabilo, New Washington	1168	12241	Western Visayas	275
+Brgy. Nalook, kalibo	1169	12237	Western Visayas	275
+Brgy. New Buswang, Kalibo	1171	12238	Western Visayas	275
+Brgy. Tinigao, Kalibo	1170	12237	Western Visayas	275
+Brookes Point	877	11784	Mimaropa	275
+Buadtasan	600	12461	Soccsksargen	275
+Buagsong	1025	12394	Central Visayas	275
+Bual	718	12451	Soccsksargen	275
+Bual	680	12491	Soccsksargen	275
+Bualan	775	12427	Autonomous Region in Muslim Mindanao	275
+Bualan	745	12427	Autonomous Region in Muslim Mindanao	275
+Buan	516	12004	Autonomous Region in Muslim Mindanao	275
+Buan	555	12088	Autonomous Region in Muslim Mindanao	275
+Buang	1331	12364	Bicol Region	275
+Buanoy	1047	12370	Central Visayas	275
+Buansa	603	12096	Autonomous Region in Muslim Mindanao	275
+Buawan	832	12430	Soccsksargen	275
+Buayan	612	12523	Soccsksargen	275
+Buayan	726	12453	Soccsksargen	275
+Buclad	753	12575	Davao Region	275
+Bucloc	1744	12086	Cordillera	275
+Buco	1408	12099	Calabarzon	275
+Budta	720	12444	Autonomous Region in Muslim Mindanao	275
+Bued	1616	12000	Ilocos	275
+Bued	1584	12065	Ilocos	275
+Buenavista	1387	12330	Bicol Region	275
+Buenavista	1326	12194	Mimaropa	275
+Buenavista	1218	12379	Bicol Region	275
+Buenavista	1080	12355	Western Visayas	275
+Buenavista	1070	12263	Western Visayas	275
+Buenavista	1061	12310	Western Visayas	275
+Buenavista	1054	12345	Western Visayas	275
+Buenavista	1018	12360	Central Visayas	275
+Buenavista	1014	12324	Central Visayas	275
+Buenavista	984	12422	Central Visayas	275
+Buenavista	912	12616	Caraga	275
+Buenavista	898	12541	Caraga	275
+Buenavista	724	12226	Zamboanga Peninsula	275
+Buenlag	1583	12051	Ilocos	275
+Buenlag	1563	12058	Central Luzon	275
+Buensuseso	1519	12067	Central Luzon	275
+Buug	773	12306	Zamboanga Peninsula	275
+Buga	1330	12336	Bicol Region	275
+Buga	1072	12227	Western Visayas	275
+Bugallon	1595	12022	Ilocos	275
+Bugaan	1404	12094	Calabarzon	275
+Bugang	1074	12339	Western Visayas	275
+Bugas	990	12340	Central Visayas	275
+Bugasan	744	12426	Autonomous Region in Muslim Mindanao	275
+Bugasong	1104	12206	Western Visayas	275
+Bugcaon	805	12511	Northern Mindanao	275
+Bugko	1254	12479	Eastern Visayas	275
+Bugho	1079	12494	Eastern Visayas	275
+Bugo	851	12476	Northern Mindanao	275
+Bugsoc	978	12427	Central Visayas	275
+Buguey	1829	12183	Cagayan Valley	275
+Buguias	1672	12083	Cordillera	275
+Buhangin	649	12555	Davao Region	275
+Buhatan	1298	12405	Bicol Region	275
+Buhi	1343	12352	Bicol Region	275
+Bukal	1391	12153	Calabarzon	275
+Bukal	1384	12109	Calabarzon	275
+Bukal Sur	1394	12139	Calabarzon	275
+Bukay Pait	656	12477	Soccsksargen	275
+Bukid	557	12541	Davao Region	275
+Bula	1347	12328	Bicol Region	275
+Bula	1145	12257	Western Visayas	275
+Bulacan	1479	12088	Central Luzon	275
+Bulacan	657	12542	Davao Region	275
+Bulacnin	1399	12114	Calabarzon	275
+Bulad	1025	12300	Western Visayas	275
+Bulalacao	1233	12134	Mimaropa	275
+Bulalacao	1684	12081	Cordillera	275
+Bulalacao	1174	12017	Mimaropa	275
+Bulan	1267	12388	Bicol Region	275
+Bulaon	1508	12066	Central Luzon	275
+Bularit	1557	12062	Central Luzon	275
+Bulasa	993	12362	Central Visayas	275
+Bulata	986	12240	Western Visayas	275
+Bulatukan	690	12516	Soccsksargen	275
+Bulawin	1542	11996	Central Luzon	275
+Bulihan	1488	12090	Central Luzon	275
+Bulihan	1416	12064	Calabarzon	275
+Bulihan	1381	12125	Calabarzon	275
+Bulihan	1428	12100	Calabarzon	275
+Buliok	702	12470	Soccsksargen	275
+Buliran	1555	12096	Central Luzon	275
+Buliran Segundo	1527	12087	Central Luzon	275
+Bulit	712	12479	Soccsksargen	275
+Buliwao	1648	12123	Cagayan Valley	275
+Bulo	1241	12357	Bicol Region	275
+Bulod	968	12315	Central Visayas	275
+Bulog	1596	12040	Ilocos	275
+Bulu	1733	12177	Cagayan Valley	275
+Bulualto	1522	12095	Central Luzon	275
+Buluan	672	12480	Autonomous Region in Muslim Mindanao	275
+Buluang	1331	12334	Bicol Region	275
+Buluang	1223	11988	Mimaropa	275
+Buluangan	1039	12334	Western Visayas	275
+Bulusan	1275	12412	Bicol Region	275
+Bunawan	817	12599	Caraga	275
+Bundoc	1549	12072	Central Luzon	275
+Bunga	1148	12459	Eastern Visayas	275
+Bunga	1077	12478	Eastern Visayas	275
+Bungabon	722	12587	Davao Region	275
+Bungad	1465	12102	National Capital Region	275
+Bungahan	1394	12066	Calabarzon	275
+Bungoy	1400	12137	Calabarzon	275
+Bungsuan	1124	12270	Western Visayas	275
+Bunguiao	710	12220	Zamboanga Peninsula	275
+Bunog	914	11778	Mimaropa	275
+Bunol	1567	12083	Central Luzon	275
+Burabod	1327	12342	Bicol Region	275
+Buracan	1360	12350	Bicol Region	275
+Burauen	1098	12489	Eastern Visayas	275
+Buray	1072	12246	Western Visayas	275
+Burdeos	1484	12197	Calabarzon	275
+Burgos	1709	12170	Cagayan Valley	275
+Burgos	1682	12173	Cagayan Valley	275
+Burgos	1607	12105	Central Luzon	275
+Burgos	1573	12057	Central Luzon	275
+Burgos	1549	12040	Central Luzon	275
+Burgos	927	12619	Caraga	275
+Burias	1145	12255	Western Visayas	275
+Burias	572	12525	Soccsksargen	275
+Burirao	920	11810	Mimaropa	275
+Busay	1054	12289	Western Visayas	275
+Busdi	828	12525	Northern Mindanao	275
+Busilak	1648	12112	Cagayan Valley	275
+Busing	1315	12297	Bicol Region	275
+Busok	651	12460	Soccsksargen	275
+Bustos	1496	12092	Central Luzon	275
+Butag	1263	12393	Bicol Region	275
+Butazon	1131	12446	Eastern Visayas	275
+Butig	772	12430	Autonomous Region in Muslim Mindanao	275
+Butigui	1712	12143	Cordillera	275
+Butuan	895	12554	Caraga	275
+Butubut Norte	1680	12043	Ilocos	275
+Butulan	561	12543	Davao Region	275
+Buyabod	1347	12205	Mimaropa	275
+Buyo	1368	12347	Bicol Region	275
+Buyo	1311	12387	Bicol Region	275
+Buyuan	1067	12236	Western Visayas	275
+Caba	1643	12034	Ilocos	275
+Cabacao	1334	12066	Mimaropa	275
+Cabacungan	1093	12498	Eastern Visayas	275
+Cabacungan	1032	12313	Western Visayas	275
+Cabadbaran	912	12554	Caraga	275
+Cabadiangan	1015	12294	Western Visayas	275
+Cabadiangan	975	12247	Western Visayas	275
+Cabagan	1743	12177	Cagayan Valley	275
+Cabalaoangan	1598	12078	Ilocos	275
+Cabalawan	1074	12395	Central Visayas	275
+Cabalitian	1609	12079	Ilocos	275
+Cabaluay	700	12218	Zamboanga Peninsula	275
+Cabanatuan City	1549	12097	Central Luzon	275
+Cabanbanan	1424	12143	Calabarzon	275
+Cabanbanan	1009	12296	Western Visayas	275
+Cabangahan	908	12295	Central Visayas	275
+Cabangahan	802	12514	Northern Mindanao	275
+Cabangan	1516	12006	Central Luzon	275
+Cabanglasan	812	12533	Northern Mindanao	275
+Cabano	1059	12270	Western Visayas	275
+Cabannungan Second	1712	12185	Cagayan Valley	275
+Cabaritan East	1842	12149	Cagayan Valley	275
+Cabarroguis	1651	12152	Cagayan Valley	275
+Cabasakan	1009	12421	Central Visayas	275
+Cabatang	1397	12137	Calabarzon	275
+Cabatuan	1252	12522	Eastern Visayas	275
+Cabatuan	1088	12249	Western Visayas	275
+Cabay	1387	12138	Calabarzon	275
+Cabay	1145	12549	Eastern Visayas	275
+Cabayangan	741	12573	Davao Region	275
+Cabayaoasan	1566	12055	Central Luzon	275
+Cabcab	1363	12405	Bicol Region	275
+Cabcaben	1445	12059	Central Luzon	275
+Caabiangan	1609	11992	Ilocos	275
+Cabiao	1525	12085	Central Luzon	275
+Cabiguan	1291	12373	Bicol Region	275
+Cabilao	1154	12314	Western Visayas	275
+Cabilauan	1089	12266	Western Visayas	275
+Cabinuangan	768	12603	Davao Region	275
+Cabiraoan	1832	12209	Cagayan Valley	275
+Cabitan	1229	12334	Bicol Region	275
+Cabittaogan	1758	12036	Ilocos	275
+Cabodiongan	1266	12505	Eastern Visayas	275
+Cabog	1532	12137	Central Luzon	275
+Cabognon	1318	12368	Bicol Region	275
+Cabra	1389	12005	Mimaropa	275
+Cabucgayan	1147	12458	Eastern Visayas	275
+Cabugao	1779	12046	Ilocos	275
+Cabugao	1360	12428	Bicol Region	275
+Cabugao	1081	12254	Western Visayas	275
+Cabul-an	1016	12404	Central Visayas	275
+Cabulay	1675	12150	Cagayan Valley	275
+Cabungan	1634	11999	Ilocos	275
+Caburan	592	12564	Davao Region	275
+Cabusao	1372	12312	Bicol Region	275
+Cabuyao	1427	12113	Calabarzon	275
+Cadagmayan Norte	1082	12250	Western Visayas	275
+Cadiz	1095	12329	Western Visayas	275
+Caditaan	1281	12385	Bicol Region	275
+Cadlan	1360	12326	Bicol Region	275
+Cafe	1534	12071	Central Luzon	275
+Cagamotan	1236	12528	Eastern Visayas	275
+Cagayancillo	958	12121	Mimaropa	275
+Cagayan de Oro	848	12465	Northern Mindanao	275
+Cagbang	1070	12250	Western Visayas	275
+Cagdianao	992	12567	Caraga	275
+Cagmanaba	1306	12330	Bicol Region	275
+Cagsiay	1422	12175	Calabarzon	275
+Caibiran	1157	12458	Eastern Visayas	275
+Caigangan	1326	12193	Mimaropa	275
+Cainta	1458	12112	Calabarzon	275
+Cajimos	1259	12228	Mimaropa	275
+Calaba	1762	12062	Cordillera	275
+Calaba	1530	12087	Central Luzon	275
+Calabaca	1430	12243	Bicol Region	275
+Calabanga	1371	12321	Bicol Region	275
+Calabasa	725	12223	Zamboanga Peninsula	275
+Calabugao	846	12516	Northern Mindanao	275
+Calaca	1393	12081	Calabarzon	275
+Calachuchi	1222	12353	Bicol Region	275
+Callaguip	1807	12049	Ilocos	275
+Calamagui East	1749	12177	Cagayan Valley	275
+Calamba	1421	12117	Calabarzon	275
+Calamba	1018	12328	Central Visayas	275
+Calamba	910	12559	Caraga	275
+Calamba	856	12364	Northern Mindanao	275
+Calampisauan	1061	12348	Western Visayas	275
+Calamundingan	1293	12147	Mimaropa	275
+Calancuasan Norte	1580	12064	Central Luzon	275
+Calangain	1490	12056	Central Luzon	275
+Calantac	1791	12172	Cagayan Valley	275
+Calantas	1502	12052	Central Luzon	275
+Calantas	1397	12077	Calabarzon	275
+Calaoagan	1804	12172	Cagayan Valley	275
+Calapan	1341	12118	Mimaropa	275
+Calape	1027	12297	Western Visayas	275
+Calape	1194	12502	Eastern Visayas	275
+Calape	1118	12403	Central Visayas	275
+Calape	989	12387	Central Visayas	275
+Calasgasan	1408	12293	Bicol Region	275
+Calasiao	1601	12036	Ilocos	275
+Calatagan	1383	12063	Calabarzon	275
+Calatagan	1359	12421	Bicol Region	275
+Calatrava	1262	12207	Mimaropa	275
+Calatrava	1059	12348	Western Visayas	275
+Calatugas	917	11822	Mimaropa	275
+Calauag	1396	12229	Calabarzon	275
+Calauag	1067	11957	Mimaropa	275
+Calauan	1415	12132	Calabarzon	275
+Calaya	1049	12263	Western Visayas	275
+Calayaan	1557	12051	Central Luzon	275
+Calbayog City	1207	12460	Eastern Visayas	275
+Calbiga	1162	12502	Eastern Visayas	275
+Calepaan	1602	12062	Ilocos	275
+Calero	1037	12400	Central Visayas	275
+Calibungan	1560	12072	Central Luzon	275
+Calibutbut	1511	12060	Central Luzon	275
+Calidngan	1010	12363	Central Visayas	275
+Calizo	1158	12239	Western Visayas	275
+Calilayan	1385	12193	Calabarzon	275
+Calinaoan Malasin	1735	12174	Cagayan Valley	275
+Calingcuan	1533	12058	Central Luzon	275
+Calinog	1112	12257	Western Visayas	275
+Calintaan	1257	12093	Mimaropa	275
+Calituban	1024	12429	Central Visayas	275
+Caloc-an	905	12553	Caraga	275
+Caloocan	1465	12097	National Capital Region	275
+Calog Norte	1836	12139	Cagayan Valley	275
+Calolbon	1360	12410	Bicol Region	275
+Calomboyan	1595	12030	Ilocos	275
+Calongbuyan	1716	12043	Ilocos	275
+Calsib	1585	12026	Ilocos	275
+Calubcub Dos	1374	12142	Calabarzon	275
+Calumboyan	1079	12403	Central Visayas	275
+Calumpang	1517	12102	Central Luzon	275
+Calumpang	1462	12109	National Capital Region	275
+Calumpang	1420	12140	Calabarzon	275
+Calumpang	1399	12155	Calabarzon	275
+Calumpang	1384	12098	Calabarzon	275
+Calumpit	1492	12077	Central Luzon	275
+Camachile	1464	12058	Central Luzon	275
+Cama Juan	1539	12077	Central Luzon	275
+Camaley	1600	12030	Ilocos	275
+Camaligan	1362	12317	Bicol Region	275
+Camalobalo	1027	12295	Western Visayas	275
+Camambugan	1006	12444	Central Visayas	275
+Camandag	1033	12307	Western Visayas	275
+Camangcamang	1018	12299	Western Visayas	275
+Cambanay	1054	12399	Central Visayas	275
+Cambanugoy	754	12576	Davao Region	275
+Chambrey	1098	12317	Western Visayas	275
+Cambuga	1362	12245	Calabarzon	275
+Camias	1517	12097	Central Luzon	275
+Camiling	1569	12041	Central Luzon	275
+Caminauit	1233	12108	Mimaropa	275
+Camindangan	992	12263	Western Visayas	275
+Camingawan	990	12286	Western Visayas	275
+Camohaguin	1391	12217	Calabarzon	275
+Camp Flora	1335	12266	Calabarzon	275
+Campoyo	966	12315	Central Visayas	275
+Campusong	1082	12403	Central Visayas	275
+Camudmud	718	12569	Davao Region	275
+Canaman	1365	12317	Bicol Region	275
+Canan Norte	1591	12048	Ilocos	275
+Canaoalan	1603	12030	Ilocos	275
+Can-asujan	1013	12366	Central Visayas	275
+Canauay	907	12305	Central Visayas	275
+Can-Avid	1200	12545	Eastern Visayas	275
+Canayan	820	12514	Northern Mindanao	275
+Candaba	1510	12083	Central Luzon	275
+Candabong	973	12454	Central Visayas	275
+Candating	1515	12082	Central Luzon	275
+Candelaria	1393	12142	Calabarzon	275
+Candelaria	1129	12252	Western Visayas	275
+Candijay	982	12450	Central Visayas	275
+Candiis	897	12518	Northern Mindanao	275
+Candon	1719	12045	Ilocos	275
+Candoni	982	12260	Western Visayas	275
+Canhandugan	1114	12478	Eastern Visayas	275
+Canhaway	975	12447	Central Visayas	275
+Caningay	983	12264	Western Visayas	275
+Canjulao	966	12435	Central Visayas	275
+Canlaon	1039	12322	Central Visayas	275
+Canmaya Diot	994	12409	Central Visayas	275
+Canomoy	1216	12327	Bicol Region	275
+Canroma	1036	12288	Western Visayas	275
+Cansilayan	1056	12302	Western Visayas	275
+Cansolungon	1015	12300	Western Visayas	275
+Cansuje	992	12350	Central Visayas	275
+Cantao-an	1024	12375	Central Visayas	275
+Cantapoy	949	12544	Caraga	275
+Cantel	1262	12151	Mimaropa	275
+Cantilan	933	12598	Caraga	275
+Cantoria	1684	12040	Ilocos	275
+Canturay	979	12245	Western Visayas	275
+Canubing No 2	1335	12113	Mimaropa	275
+Caoayan	1756	12040	Ilocos	275
+Capaga	1144	12275	Western Visayas	275
+Capalayan	974	12554	Caraga	275
+Capalonga	1433	12249	Bicol Region	275
+Capandanan	1596	12070	Ilocos	275
+Capas	1533	12059	Central Luzon	275
+Capissayan Sur	1805	12182	Cagayan Valley	275
+Capitan Ramon	1076	12311	Western Visayas	275
+Capoocan	1129	12464	Eastern Visayas	275
+Capucnasan	1360	12322	Bicol Region	275
+Capul	1242	12418	Eastern Visayas	275
+Capulaan	1590	12054	Ilocos	275
+Capuluan	1382	12252	Calabarzon	275
+Capuy	1298	12393	Bicol Region	275
+Carabalan	1010	12295	Western Visayas	275
+Caracal	813	12284	Zamboanga Peninsula	275
+Caraga	733	12657	Davao Region	275
+Caramay	1018	11924	Mimaropa	275
+Caramoan	1377	12386	Bicol Region	275
+Caramoran	1398	12413	Bicol Region	275
+Caramutan	1592	12061	Ilocos	275
+Caranan	1352	12302	Bicol Region	275
+Carranglan	1596	12106	Central Luzon	275
+Carrascal	937	12595	Caraga	275
+Carasi	1820	12087	Ilocos	275
+Caraycaray	1156	12442	Eastern Visayas	275
+Caraycayon	1362	12348	Bicol Region	275
+Carcar	1011	12364	Central Visayas	275
+Cardona	1557	12059	Central Luzon	275
+Cardona	1449	12123	Calabarzon	275
+Caridad	1083	12475	Eastern Visayas	275
+Caridad	1050	12290	Western Visayas	275
+Carriedo	1603	12075	Ilocos	275
+Carriedo	1293	12410	Bicol Region	275
+Carig	1766	12174	Cagayan Valley	275
+Carigara	1130	12468	Eastern Visayas	275
+Carles	1157	12313	Western Visayas	275
+Carmelo	1102	12282	Western Visayas	275
+Carmelo	1071	12379	Central Visayas	275
+Carmen	1589	12060	Ilocos	275
+Carmen	1545	12083	Central Luzon	275
+Carmen	1262	12212	Mimaropa	275
+Carmen	982	12420	Central Visayas	275
+Carmen	923	12602	Caraga	275
+Carmen	899	12529	Caraga	275
+Carmen	736	12571	Davao Region	275
+Carmen	720	12479	Soccsksargen	275
+Carmen Grande	1038	12292	Western Visayas	275
+Carmona	1431	12106	Calabarzon	275
+Caronoan West	1626	12045	Ilocos	275
+Carot	1634	11998	Ilocos	275
+Carpenter Hill	644	12488	Soccsksargen	275
+Cartagena	982	12240	Western Visayas	275
+Caruray	1031	11901	Mimaropa	275
+Carusucan	1597	12064	Ilocos	275
+Casala-an	912	12305	Central Visayas	275
+Casambalangan	1838	12213	Cagayan Valley	275
+Cassanayan	1152	12305	Western Visayas	275
+Casay	982	12355	Central Visayas	275
+Casay	1326	12252	Calabarzon	275
+Casian	1104	11971	Mimaropa	275
+Casiguran	1287	12401	Bicol Region	275
+Casisang	814	12512	Northern Mindanao	275
+Castanas	1387	12155	Calabarzon	275
+Castilla	1295	12388	Bicol Region	275
+Castillejos	1493	12020	Central Luzon	275
+Castillo	1373	12312	Bicol Region	275
+Casuguran	1472	12237	Calabarzon	275
+Catabangan	1388	12266	Bicol Region	275
+Catablan	1598	12050	Ilocos	275
+Cataingan	1200	12399	Bicol Region	275
+Catanauan	1359	12232	Calabarzon	275
+Catarman	1250	12464	Eastern Visayas	275
+Catarman	960	12386	Central Visayas	275
+Catarman	913	12468	Northern Mindanao	275
+Catayauan	1816	12165	Cagayan Valley	275
+Catbalogan	1178	12489	Eastern Visayas	275
+Cateel	779	12645	Davao Region	275
+Caterman	1722	12042	Ilocos	275
+Caticlan	1193	12196	Western Visayas	275
+Caticugan	910	12300	Central Visayas	275
+Catmon	1154	12443	Eastern Visayas	275
+Catmon	1072	12400	Central Visayas	275
+Catmondaan	1069	12401	Central Visayas	275
+Cato	1584	11992	Ilocos	275
+Catubig	1241	12505	Eastern Visayas	275
+Catuday	1629	11981	Ilocos	275
+Catungan	1077	12201	Western Visayas	275
+Catungawan Sur	978	12447	Central Visayas	275
+Cauayan	1515	12067	Central Luzon	275
+Cauayan	997	12262	Western Visayas	275
+Causip	1352	12328	Bicol Region	275
+Causwagan	845	12584	Caraga	275
+Cawayan	980	12353	Central Visayas	275
+Cawayan	1337	12251	Calabarzon	275
+Cawayan	1266	12155	Mimaropa	275
+Cawayan	1162	12246	Western Visayas	275
+Cawayan Bugtong	1563	12078	Central Luzon	275
+Cavinti	1424	12151	Calabarzon	275
+Cavite	1568	12077	Central Luzon	275
+Cavite City	1448	12090	Calabarzon	275
+Cayang	1107	12398	Central Visayas	275
+Cayanga	1612	12040	Ilocos	275
+Cayanguan	1169	12229	Western Visayas	275
+Cayhagan	968	12243	Western Visayas	275
+Cayungnan	1613	11984	Ilocos	275
+Cebuano	639	12497	Soccsksargen	275
+Cebu City	1032	12389	Central Visayas	275
+Centro1, Santa. Rosa 1, Baco, Oriental Mindoro	1337	12106	Mimaropa	275
+Cervantes	1699	12074	Ilocos	275
+Cervantes	1237	12466	Eastern Visayas	275
+Cervantes	1087	12352	Western Visayas	275
+Cigaras	1423	12143	Calabarzon	275
+City of Isabela	670	12197	Autonomous Region in Muslim Mindanao	275
+Clarin	996	12403	Central Visayas	275
+Clarin	820	12386	Northern Mindanao	275
+Claver	957	12573	Caraga	275
+Claveria	1861	12108	Cagayan Valley	275
+Claveria	1290	12325	Bicol Region	275
+Claveria	861	12489	Northern Mindanao	275
+Codcod	1046	12325	Western Visayas	275
+Cogan	1059	12402	Central Visayas	275
+Cogon	1004	12345	Central Visayas	275
+Cogon	715	12572	Davao Region	275
+Cogon	1146	12280	Western Visayas	275
+Cogon	1071	12383	Central Visayas	275
+Cogon	1027	12376	Central Visayas	275
+Cogon Cruz	1051	12397	Central Visayas	275
+Cogtong	984	12453	Central Visayas	275
+Colipapa	947	12256	Western Visayas	275
+Colongulo	634	12472	Soccsksargen	275
+Colonia	1066	12379	Central Visayas	275
+Colonia	664	12216	Autonomous Region in Muslim Mindanao	275
+Columbio	670	12494	Soccsksargen	275
+Comagascas	914	12556	Caraga	275
+Comillas	1540	12070	Central Luzon	275
+Comillas Norte	1696	12075	Ilocos	275
+Commonwealth	1470	12108	National Capital Region	275
+Compostela	1046	12401	Central Visayas	275
+Compostela	767	12609	Davao Region	275
+Communal	1325	12114	Central Luzon	275
+Concepcion	1544	12080	Central Luzon	275
+Concepcion	1533	12066	Central Luzon	275
+Concepcion	1522	12083	Central Luzon	275
+Concepcion	1240	12209	Mimaropa	275
+Concepcion	1122	12311	Western Visayas	275
+Concepcion	1069	12306	Western Visayas	275
+Concepcion	1041	12478	Eastern Visayas	275
+Concepcion	775	12571	Davao Region	275
+Concepcion Ibaba	1392	12146	Calabarzon	275
+Concordia	1051	12255	Western Visayas	275
+Conduaga	886	11749	Mimaropa	275
+Conel	620	12519	Soccsksargen	275
+Conner	1780	12133	Cordillera	275
+Consolacion	1133	12263	Western Visayas	275
+Consolacion	1038	12396	Central Visayas	275
+Constancia	1060	12264	Western Visayas	275
+Consuegra	1130	12451	Eastern Visayas	275
+Consuelo	1063	12430	Central Visayas	275
+Consuelo	1000	12276	Western Visayas	275
+Consuelo	890	12519	Northern Mindanao	275
+Conversion	1590	12113	Central Luzon	275
+Cordon	1667	12147	Cagayan Valley	275
+Cordova	1073	12240	Western Visayas	275
+Cordova	1024	12394	Central Visayas	275
+Corocotan	740	12577	Davao Region	275
+Coron	1200	12020	Mimaropa	275
+Coronon	688	12545	Davao Region	275
+Corrooy	1680	12045	Ilocos	275
+Cortez	1153	12240	Western Visayas	275
+Cortes	928	12619	Caraga	275
+Cosina	811	12462	Northern Mindanao	275
+Cotabato	722	12425	Autonomous Region in Muslim Mindanao	275
+Cotmon	1312	12366	Bicol Region	275
+Cuambog	731	12585	Davao Region	275
+Cuartero	1134	12267	Western Visayas	275
+Cuenca	1390	12105	Calabarzon	275
+Cuevas	802	12609	Caraga	275
+Culaba	1166	12454	Eastern Visayas	275
+Culacling	1378	12288	Bicol Region	275
+Cullalabo del Sur	1710	12170	Cagayan Valley	275
+Culaman	596	12566	Davao Region	275
+Culasi	1143	12206	Western Visayas	275
+Culasi	1108	12298	Western Visayas	275
+Culasian	1131	12461	Eastern Visayas	275
+Culianan	698	12215	Zamboanga Peninsula	275
+Culianin	1492	12090	Central Luzon	275
+Culion	1189	12002	Mimaropa	275
+Culit	895	12536	Caraga	275
+Culubasa	1514	12065	Central Luzon	275
+Cumadcad	1298	12379	Bicol Region	275
+Curuan	721	12223	Zamboanga Peninsula	275
+Curry	1360	12330	Bicol Region	275
+Cut-cut Primero	1548	12059	Central Luzon	275
+Cuyapo	1578	12066	Central Luzon	275
+Cuyo	1085	12101	Mimaropa	275
+Dacudao	722	12547	Davao Region	275
+Dado	705	12446	Autonomous Region in Muslim Mindanao	275
+Dadus	706	12432	Autonomous Region in Muslim Mindanao	275
+Daet	1411	12296	Bicol Region	275
+Dagami	1106	12490	Eastern Visayas	275
+Dagatan	1400	12138	Calabarzon	275
+Dagatan	1374	12120	Calabarzon	275
+Dagohoy	990	12428	Central Visayas	275
+Daguioman	1745	12092	Cordillera	275
+Daguit	1419	12273	Bicol Region	275
+Daguma	660	12457	Soccsksargen	275
+Dagumba-an	815	12459	Northern Mindanao	275
+Dagup	1664	12045	Ilocos	275
+Dagupan	1770	12150	Cagayan Valley	275
+Dagupan	1604	12033	Ilocos	275
+Dahay	639	12471	Soccsksargen	275
+Dalaguete	976	12353	Central Visayas	275
+Dalangin	785	12258	Zamboanga Peninsula	275
+Dalaoig	1795	12171	Cagayan Valley	275
+Daliao	586	12495	Soccsksargen	275
+Dalican	697	12440	Autonomous Region in Muslim Mindanao	275
+Daliciasao	999	12276	Western Visayas	275
+Dalipey	1680	12072	Cordillera	275
+Dalipuga	832	12425	Northern Mindanao	275
+Dalirig	838	12490	Northern Mindanao	275
+Dalorong	759	12513	Northern Mindanao	275
+Dalumangcob	722	12430	Autonomous Region in Muslim Mindanao	275
+Dalupaon	1355	12295	Bicol Region	275
+Dalupirip	1633	12072	Cordillera	275
+Dalwangan	820	12504	Northern Mindanao	275
+Damabalas	702	12451	Autonomous Region in Muslim Mindanao	275
+Damatulan	704	12448	Autonomous Region in Muslim Mindanao	275
+Damawato	670	12478	Soccsksargen	275
+Damayan	1149	12255	Western Visayas	275
+Damilag	835	12481	Northern Mindanao	275
+Damolog	1077	12401	Central Visayas	275
+Damortis	1624	12041	Ilocos	275
+Dampol	1490	12082	Central Luzon	275
+Damulog	748	12494	Northern Mindanao	275
+Danao	1052	12403	Central Visayas	275
+Danao	963	12420	Central Visayas	275
+Danao	955	12376	Central Visayas	275
+Daanbantayan	1125	12401	Central Visayas	275
+Dancagan	761	12500	Northern Mindanao	275
+Dancalan	998	12274	Western Visayas	275
+Dangcalan	1292	12358	Bicol Region	275
+Danlugan	789	12337	Zamboanga Peninsula	275
+Dansuli	664	12458	Soccsksargen	275
+Da-an Sur	1126	12242	Western Visayas	275
+Dao	1210	12544	Eastern Visayas	275
+Dao	1139	12269	Western Visayas	275
+Dapa	976	12605	Caraga	275
+Dapawan	1241	12203	Mimaropa	275
+Dapdap	1222	12377	Bicol Region	275
+Dapdap	1206	12549	Eastern Visayas	275
+Dapdapan	1149	12263	Western Visayas	275
+Dapitan	1026	12395	Central Visayas	275
+Dapitan	866	12342	Zamboanga Peninsula	275
+Daraga	1315	12371	Bicol Region	275
+Daragutan	1700	12203	Cagayan Valley	275
+Daraitan	1460	12143	Calabarzon	275
+Daram	1163	12479	Eastern Visayas	275
+Darapidap	1720	12042	Ilocos	275
+Dasmarinas	1433	12094	Calabarzon	275
+Dasol	1599	11988	Ilocos	275
+Dassun	1775	12171	Cagayan Valley	275
+Datagon	945	12309	Central Visayas	275
+Datu Paglas	677	12485	Autonomous Region in Muslim Mindanao	275
+Datu Piang	703	12450	Autonomous Region in Muslim Mindanao	275
+Dauin	919	12327	Central Visayas	275
+Dauis	963	12387	Central Visayas	275
+Dawa-Dawa	747	12284	Zamboanga Peninsula	275
+Davan	691	12615	Davao Region	275
+Davao	707	12561	Davao Region	275
+Davila	1847	12058	Ilocos	275
+Dayap	1418	12133	Calabarzon	275
+Dayapan	1394	12092	Calabarzon	275
+Daykitin	1327	12191	Mimaropa	275
+De la Paz	1106	12278	Western Visayas	275
+De la Paz	970	12386	Central Visayas	275
+Del Carmen	1501	12053	Central Luzon	275
+Del Carmen, Surigao del Norte	987	12597	Caraga	275
+Del Gallego	1392	12260	Bicol Region	275
+Del Monte	1464	12102	Calabarzon	275
+Del Monte	773	12301	Zamboanga Peninsula	275
+Del Pilar	1504	12070	Central Luzon	275
+Del Pilar	915	12558	Caraga	275
+Del Pilar	756	12583	Davao Region	275
+Del Pilar	1570	12109	Central Luzon	275
+Del Remedio	1409	12131	Calabarzon	275
+Del Rosario	1331	12331	Bicol Region	275
+Diadi	1673	12136	Cagayan Valley	275
+Diaz	1585	12083	Ilocos	275
+Diamantina	1692	12163	Cagayan Valley	275
+Dian-ay	1083	12355	Western Visayas	275
+Dibuluan	1652	12176	Cagayan Valley	275
+Dicabisagan	1708	12242	Cagayan Valley	275
+Dicamay	1676	12200	Cagayan Valley	275
+Dicayong	822	12303	Zamboanga Peninsula	275
+Digal	675	12480	Autonomous Region in Muslim Mindanao	275
+Digdig	1595	12098	Central Luzon	275
+Digkilaan	825	12432	Soccsksargen	275
+Digos	675	12536	Davao Region	275
+Dilan	1609	12052	Ilocos	275
+Diliman Primero	1502	12095	Central Luzon	275
+Dimaluna	812	12380	Northern Mindanao	275
+Dimasalang	1219	12386	Bicol Region	275
+Dimataling	753	12337	Zamboanga Peninsula	275
+Dimayon	807	12415	Northern Mindanao	275
+Dinagat	996	12559	Caraga	275
+Dinahican	1472	12172	Calabarzon	275
+Dinaig	717	12421	Autonomous Region in Muslim Mindanao	275
+Dinalupihan	1488	12045	Central Luzon	275
+Dingalan	1539	12139	Central Luzon	275
+Dinganen	733	12438	Autonomous Region in Muslim Mindanao	275
+Dingle	1100	12267	Western Visayas	275
+Dingras	1810	12070	Ilocos	275
+Diplahan	772	12302	Zamboanga Peninsula	275
+Dipolo	778	12312	Zamboanga Peninsula	275
+Dipolog	857	12333	Zamboanga Peninsula	275
+Disod	826	12302	Zamboanga Peninsula	275
+Divisoria	1752	12177	Cagayan Valley	275
+Dobdoban	1257	12211	Mimaropa	275
+Dodan	1764	12179	Cagayan Valley	275
+Doljo	959	12373	Central Visayas	275
+Dolo	681	12519	Davao Region	275
+Dologon	784	12504	Northern Mindanao	275
+Dolores	1509	12053	Central Luzon	275
+Dolores	1765	12071	Cordillera	275
+Dolores	1402	12141	Calabarzon	275
+Dolores	1204	12548	Eastern Visayas	275
+Dolores	1106	12461	Eastern Visayas	275
+Domalanoan	1600	12021	Ilocos	275
+Domampot	1600	12065	Ilocos	275
+Dona Remedios Trinidad	1500	12108	Central Luzon	275
+Don Carlos	768	12500	Northern Mindanao	275
+Doong	1108	12364	Central Visayas	275
+Don Pedro	1589	12043	Ilocos	275
+Donsol	1291	12359	Bicol Region	275
+Dorongan Punta	1581	12032	Ilocos	275
+Dorsalanam	831	12459	Northern Mindanao	275
+Doos	1047	12473	Eastern Visayas	275
+Dos Hermanas	1074	12304	Western Visayas	275
+Doyong	1597	12035	Ilocos	275
+Dualing	715	12457	Soccsksargen	275
+Duenas	1107	12262	Western Visayas	275
+Dugcal	1362	12316	Bicol Region	275
+Dugongan	1410	12291	Bicol Region	275
+Dukay	667	12456	Soccsksargen	275
+Dulag	1095	12503	Eastern Visayas	275
+Dulangan	1347	12098	Mimaropa	275
+Dulangan	1331	12111	Mimaropa	275
+Dulangan	1146	12296	Western Visayas	275
+Dulao	1054	12294	Western Visayas	275
+Dulian	712	12218	Zamboanga Peninsula	275
+Dulig	1600	12017	Ilocos	275
+Dumabato	1632	12170	Cagayan Valley	275
+Dumaguete	931	12331	Central Visayas	275
+Dumaguil	662	12465	Soccsksargen	275
+Dumalag	1131	12262	Western Visayas	275
+Dumalaguing	835	12506	Northern Mindanao	275
+Dumalinao	782	12337	Zamboanga Peninsula	275
+Dumangas	1082	12271	Western Visayas	275
+Dumanjog	1006	12344	Central Visayas	275
+Dumarais	1543	12069	Central Luzon	275
+Dumarao	1127	12269	Western Visayas	275
+Dumingag	817	12335	Zamboanga Peninsula	275
+Dumlan	743	12588	Davao Region	275
+Dumpay	1588	12039	Ilocos	275
+Dungon	1172	12232	Western Visayas	275
+Dunguan	695	12486	Soccsksargen	275
+Dupax Del Norte	1631	12111	Cagayan Valley	275
+Dupax del Sur	1628	12109	Cagayan Valley	275
+Duran	1126	12259	Western Visayas	275
+East Migpulao	763	12336	Zamboanga Peninsula	275
+East Valencia	1067	12271	Western Visayas	275
+Ebcor Town	744	12440	Autonomous Region in Muslim Mindanao	275
+Echague	1671	12168	Cagayan Valley	275
+Eden	1704	12160	Cagayan Valley	275
+Egana	1075	12201	Western Visayas	275
+Eguia	1591	11989	Ilocos	275
+El Nido	1119	11940	Mimaropa	275
+El Pardo	966	12349	Central Visayas	275
+El Salvador	856	12452	Northern Mindanao	275
+Enrique B. Magalona	1088	12298	Western Visayas	275
+Enrique Villanueva	928	12365	Central Visayas	275
+Enrile	1756	12170	Cagayan Valley	275
+Entablado	1529	12086	Central Luzon	275
+Eraan	906	11770	Mimaropa	275
+Erenas	1242	12432	Eastern Visayas	275
+Ermita	1090	12272	Western Visayas	275
+Escalante	1084	12350	Western Visayas	275
+Esmeralda	1587	12072	Ilocos	275
+Espana	1238	12250	Mimaropa	275
+Esperanza	1174	12404	Bicol Region	275
+Esperanza	1070	12441	Central Visayas	275
+Esperanza	1070	12431	Central Visayas	275
+Esperanza	868	12565	Caraga	275
+Esperanza	818	12401	Northern Mindanao	275
+Esperanza	749	12573	Davao Region	275
+Esperanza	672	12452	Soccsksargen	275
+Esperanza	650	12467	Soccsksargen	275
+Esperanza East	1702	12168	Cagayan Valley	275
+Espiritu	1798	12066	Ilocos	275
+Estaca	969	12427	Central Visayas	275
+Estacion	1570	12061	Central Luzon	275
+Estancia	1336	12368	Bicol Region	275
+Estancia	1146	12315	Western Visayas	275
+Estefania	1780	12172	Cagayan Valley	275
+Estipona	1559	12064	Central Luzon	275
+Estrella	1575	12103	Central Luzon	275
+Estrella	1333	12131	Mimaropa	275
+Eustaquio Lopez	1082	12304	Western Visayas	275
+Evangelista	1333	12110	Mimaropa	275
+Fabrica	1349	12329	Bicol Region	275
+Famy	1444	12145	Calabarzon	275
+Feliciano	1158	12236	Western Visayas	275
+Flora	1822	12142	Cordillera	275
+Fuerte	1753	12037	Ilocos	275
+Furao	1703	12180	Cagayan Valley	275
+Gabaldon	1545	12134	Central Luzon	275
+Gabao	1299	12402	Bicol Region	275
+Gabao	1273	12398	Bicol Region	275
+Gabas	1073	12480	Eastern Visayas	275
+Gabawan	1243	12201	Mimaropa	275
+Gabi	1026	12396	Central Visayas	275
+Gabi	1160	12334	Western Visayas	275
+Gabi	762	12609	Davao Region	275
+Gabuyan	761	12567	Davao Region	275
+Gadu	1763	12161	Cagayan Valley	275
+Gadung	680	12402	Autonomous Region in Muslim Mindanao	275
+Gainza	1362	12314	Bicol Region	275
+Gammad	1771	12174	Cagayan Valley	275
+Gamay	1239	12530	Eastern Visayas	275
+Gambalidio	1362	12289	Bicol Region	275
+Gambang	1675	12078	Cordillera	275
+Gamu	1705	12184	Cagayan Valley	275
+Gamut	900	12617	Caraga	275
+Gamut	853	12624	Caraga	275
+Ganapi	1720	12187	Cagayan Valley	275
+Ganassi	783	12410	Autonomous Region in Muslim Mindanao	275
+Gandara	1201	12481	Eastern Visayas	275
+Gang	725	12427	Autonomous Region in Muslim Mindanao	275
+Gansing	672	12465	Soccsksargen	275
+Ganyangan	768	12291	Zamboanga Peninsula	275
+Gappal	1684	12182	Cagayan Valley	275
+Gapan	1531	12095	Central Luzon	275
+Garcia Hernandez	961	12429	Central Visayas	275
+Garchitorena	1388	12369	Bicol Region	275
+Gasan	1332	12185	Mimaropa	275
+Gattaran	1806	12164	Cagayan Valley	275
+Gatbo	1358	12338	Bicol Region	275
+Gayaman	1601	12031	Ilocos	275
+General Emilio Aguinaldo	1418	12080	Calabarzon	275
+General MacArthur	1125	12554	Eastern Visayas	275
+General Mamerto Natividad	1560	12105	Central Luzon	275
+General Nakar	1476	12164	Calabarzon	275
+General Salipada K. Pendatun	683	12472	Autonomous Region in Muslim Mindanao	275
+General Santos	611	12517	Soccsksargen	275
+General Tinio	1535	12105	Central Luzon	275
+General Trias	1439	12088	Calabarzon	275
+General Luna	1573	12118	Central Luzon	275
+General Luna	1369	12217	Calabarzon	275
+Gerona	1561	12060	Central Luzon	275
+Getulio	1075	12267	Western Visayas	275
+Giawang	979	12451	Central Visayas	275
+Gibato	1123	12281	Western Visayas	275
+Gibgos	1386	12377	Bicol Region	275
+Gibong	1186	12204	Western Visayas	275
+Gigaquit	959	12570	Caraga	275
+Gigmoto	1378	12439	Bicol Region	275
+Gimampang	847	12430	Northern Mindanao	275
+Ginabuyan	1124	12440	Eastern Visayas	275
+Ginatilan	957	12331	Central Visayas	275
+Gines-Patay	1094	12249	Western Visayas	275
+Gingoog	883	12510	Northern Mindanao	275
+Giporlos	1112	12545	Eastern Visayas	275
+Gitagum	860	12441	Northern Mindanao	275
+Glad	715	12452	Soccsksargen	275
+Glamang	616	12508	Soccsksargen	275
+Glan	582	12520	Soccsksargen	275
+Glan Peidu	586	12522	Soccsksargen	275
+Gloria	1298	12147	Mimaropa	275
+Goa	1370	12349	Bicol Region	275
+Gocoton	716	12469	Soccsksargen	275
+Goma	679	12532	Davao Region	275
+Gonzaga	1826	12199	Cagayan Valley	275
+Granada	1163	12335	Western Visayas	275
+Guadalupe	1100	12401	Central Visayas	275
+Guadalupe	1045	12337	Western Visayas	275
+Guadalupe	1012	12361	Central Visayas	275
+Guadalupe	972	12340	Central Visayas	275
+Guadalupe	858	12571	Caraga	275
+Guagua	1497	12063	Central Luzon	275
+Guba	1031	12327	Central Visayas	275
+Gubaan	797	12356	Zamboanga Peninsula	275
+Gubat	1292	12412	Bicol Region	275
+Gueset	1595	12063	Central Luzon	275
+Guibodangan	1012	12349	Central Visayas	275
+Guiddam	1833	12147	Cagayan Valley	275
+Guiguinto	1483	12088	Central Luzon	275
+Guihing Proper	668	12535	Davao Region	275
+Guihulngan	1012	12327	Central Visayas	275
+Guijalo	1374	12387	Bicol Region	275
+Guiling	1584	12062	Ilocos	275
+Guiljungan	998	12267	Western Visayas	275
+Guimba	1566	12077	Central Luzon	275
+Guimbal	1066	12232	Western Visayas	275
+Guinabsan	890	12542	Caraga	275
+Guinacotan	1416	12287	Bicol Region	275
+Guinayangan, Fourth District of Quezon	1390	12245	Calabarzon	275
+Guindapunan	1130	12471	Eastern Visayas	275
+Guindarohan	1026	12377	Central Visayas	275
+Guindulman	976	12449	Central Visayas	275
+Guiniculalay	766	12339	Zamboanga Peninsula	275
+Guinisiliban	910	12478	Northern Mindanao	275
+Guinlo	1080	11944	Mimaropa	275
+Guinoaliuan	1166	12239	Western Visayas	275
+Guinsadan	1696	12087	Cordillera	275
+Guinsang-an	646	12468	Soccsksargen	275
+Guinticgan	1156	12312	Western Visayas	275
+Guintubhan	1021	12296	Western Visayas	275
+Guiong	642	12203	Autonomous Region in Muslim Mindanao	275
+Guipos	772	12332	Zamboanga Peninsula	275
+Guirang	1135	12512	Eastern Visayas	275
+Guiset East	1607	12068	Ilocos	275
+Guisguis	1579	11998	Central Luzon	275
+Guisguis	1387	12152	Calabarzon	275
+Guisijan	1109	12205	Western Visayas	275
+Guiuan	1103	12572	Eastern Visayas	275
+Guiwanon	1120	12371	Central Visayas	275
+Gulod	1388	12063	Calabarzon	275
+Gulod	1434	12122	Calabarzon	275
+Gumaca	1392	12210	Calabarzon	275
+Gumalang	721	12540	Davao Region	275
+Gumaus	1431	12272	Bicol Region	275
+Gumian	1471	12162	Calabarzon	275
+Gupitan	778	12564	Davao Region	275
+Guruyan	1274	12394	Bicol Region	275
+Gutad	1493	12049	Central Luzon	275
+Guyam Malaki	1415	12086	Calabarzon	275
+Guyong	1484	12098	Central Luzon	275
+Hacienda	1594	12018	Ilocos	275
+Hacienda Refugio	1052	12344	Western Visayas	275
+Hacienda Santa Rosa	1057	12310	Western Visayas	275
+Hagdan	1133	12390	Central Visayas	275
+Hagnaya	1109	12394	Central Visayas	275
+Hagonoy	1483	12073	Central Luzon	275
+Hagonoy	668	12533	Davao Region	275
+Haguimit	1040	12302	Western Visayas	275
+Halapitan	792	12533	Northern Mindanao	275
+Halayhay	1437	12081	Calabarzon	275
+Halayhayin	1419	12141	Calabarzon	275
+Haligue	1367	12112	Calabarzon	275
+Halog West	1637	12041	Ilocos	275
+Hamoraon	1223	12355	Bicol Region	275
+Hamtic	1070	12198	Western Visayas	275
+Hapao	1688	12102	Cordillera	275
+Harrison	1345	12043	Mimaropa	275
+Herrera	1327	12358	Bicol Region	275
+Hermosa	1483	12051	Central Luzon	275
+Hernani	1133	12562	Eastern Visayas	275
+Hibaiyo	1027	12332	Central Visayas	275
+Hiju, Maco	739	12583	Davao Region	275
+Hilantagaan	1119	12381	Central Visayas	275
+Hilongos	1037	12475	Eastern Visayas	275
+Hilotongan	1114	12364	Central Visayas	275
+Himamaylan	1010	12287	Western Visayas	275
+Himaao	1354	12330	Bicol Region	275
+Himaya	1045	12283	Western Visayas	275
+Himensulan	1060	12428	Central Visayas	275
+Hinapalanan	864	12487	Northern Mindanao	275
+Hinatuan	837	12633	Caraga	275
+Hindang	1043	12473	Eastern Visayas	275
+Hingatungan	1058	12519	Eastern Visayas	275
+Hinigaran	1027	12285	Western Visayas	275
+Hinlayagan Ilaud	1003	12433	Central Visayas	275
+Hinundayan	1035	12525	Eastern Visayas	275
+Hipadpad	1229	12524	Eastern Visayas	275
+Hipasngo	1066	12481	Eastern Visayas	275
+Hipona	1142	12288	Western Visayas	275
+Hobo	1351	12318	Bicol Region	275
+Hondagua	1395	12224	Calabarzon	275
+Hukay	1385	12070	Calabarzon	275
+Hungduan	1684	12101	Cordillera	275
+Iba	1545	12041	Central Luzon	275
+Iba	1533	11998	Central Luzon	275
+Ibabang Tayuman	1340	12252	Calabarzon	275
+Ibajay	1182	12216	Western Visayas	275
+Ibaan	1382	12113	Calabarzon	275
+Ibarra	1012	12488	Eastern Visayas	275
+Ibung	1661	12119	Cagayan Valley	275
+Ichon	1009	12490	Eastern Visayas	275
+Idio	1162	12210	Western Visayas	275
+Idtig	680	12477	Autonomous Region in Muslim Mindanao	275
+Igang	1092	12264	Western Visayas	275
+Igbon	1121	12317	Western Visayas	275
+Igcocolo	1069	12232	Western Visayas	275
+Igmaya-an	1055	12322	Western Visayas	275
+Ignit	670	12529	Davao Region	275
+Igpit	851	12459	Northern Mindanao	275
+Iguig	1775	12174	Cagayan Valley	275
+Ilagan	1715	12189	Cagayan Valley	275
+Ilangay	691	12605	Davao Region	275
+Ilaya	582	12523	Soccsksargen	275
+Ilaya	855	12343	Zamboanga Peninsula	275
+Iligan	823	12424	Northern Mindanao	275
+Iligan City	825	12440	Soccsksargen	275
+Ilihan	1363	12107	Calabarzon	275
+Ilihan	1091	12397	Central Visayas	275
+Ilioilio	1596	11977	Ilocos	275
+Ilog	1003	12277	Western Visayas	275
+Iloilo	1070	12256	Western Visayas	275
+Imbang	1080	12302	Western Visayas	275
+Imbatug	805	12528	Northern Mindanao	275
+Imelda	1403	12288	Bicol Region	275
+Imelda	765	12295	Northern Mindanao	275
+Impalutao	826	12503	Northern Mindanao	275
+Impasugong	831	12500	Northern Mindanao	275
+Imus	1443	12094	Calabarzon	275
+Inabanga	1003	12407	Central Visayas	275
+Inabaan Sur	1626	12048	Ilocos	275
+Inagauan	955	11865	Mimaropa	275
+Inangatan	1125	12440	Eastern Visayas	275
+Inapatan	1340	12332	Bicol Region	275
+Inawayan	696	12547	Davao Region	275
+Inayagan	1023	12377	Central Visayas	275
+Inayauan	990	12243	Western Visayas	275
+Indang	1420	12088	Calabarzon	275
+Indulang	809	12458	Northern Mindanao	275
+Ineangan	1632	12109	Cagayan Valley	275
+Infanta	1583	11991	Ilocos	275
+Infanta	1474	12165	Calabarzon	275
+Inicbulan	1382	12098	Calabarzon	275
+Initao	850	12430	Northern Mindanao	275
+Inobulan	889	12479	Northern Mindanao	275
+Inopacan	1050	12474	Eastern Visayas	275
+Intampilan	1148	12274	Western Visayas	275
+Ipil	1351	12198	Mimaropa	275
+Ipil	1097	12464	Eastern Visayas	275
+Ipil	979	12544	Caraga	275
+Ipil	778	12259	Zamboanga Peninsula	275
+Ipilan	884	11790	Mimaropa	275
+Iraga	1770	12165	Cagayan Valley	275
+Irahuan	981	11869	Mimaropa	275
+Iraray	899	11805	Mimaropa	275
+Irasan	853	12321	Zamboanga Peninsula	275
+Iraya	1325	12352	Bicol Region	275
+Iriga City	1343	12341	Bicol Region	275
+Irirum	1262	12093	Mimaropa	275
+Irosin	1270	12403	Bicol Region	275
+Isabang	1396	12157	Calabarzon	275
+Isabel	1093	12443	Eastern Visayas	275
+Isabela	1020	12299	Western Visayas	275
+Isla	1590	12030	Ilocos	275
+Isugod	934	11812	Mimaropa	275
+Isulan	663	12460	Soccsksargen	275
+Itbayat	2079	12184	Cagayan Valley	275
+Itogon	1636	12068	Cordillera	275
+Ivana	2037	12191	Cagayan Valley	275
+Ivisan	1152	12269	Western Visayas	275
+Jabonga	934	12552	Caraga	275
+Jaclupan	1030	12382	Central Visayas	275
+Jaen	1533	12092	Central Luzon	275
+Jaena	1142	12240	Western Visayas	275
+Jagna	965	12437	Central Visayas	275
+Jaguimitan	1114	12272	Western Visayas	275
+Jagupit	924	12556	Caraga	275
+Jalajala	1435	12132	Calabarzon	275
+Jalaud	1089	12275	Western Visayas	275
+Jalaud	1084	12264	Western Visayas	275
+Jamabalod	1088	12262	Western Visayas	275
+Zamboanga	691	12207	Zamboanga Peninsula	275
+Zamboanguita	910	12320	Central Visayas	275
+Jamindan	1140	12250	Western Visayas	275
+Jampang	991	12360	Central Visayas	275
+Janagdong	1390	12151	Calabarzon	275
+Jandayan Norte	1017	12418	Central Visayas	275
+Janiuay	1095	12251	Western Visayas	275
+Janopol	1409	12109	Calabarzon	275
+Jantianon	944	12317	Central Visayas	275
+Japitan	1077	12354	Western Visayas	275
+Japitan	1013	12350	Central Visayas	275
+Zarraga	1082	12261	Western Visayas	275
+Zaragoza	1639	11994	Ilocos	275
+Zaragoza	1545	12080	Central Luzon	275
+Jarigue	1187	12144	Western Visayas	275
+Jaro	1118	12478	Eastern Visayas	275
+Jasaan	865	12476	Northern Mindanao	275
+Javalera	1426	12092	Calabarzon	275
+Javier	849	12608	Caraga	275
+Jayubo	1105	12238	Western Visayas	275
+Jetafe	1015	12415	Central Visayas	275
+Jiabong	1176	12495	Eastern Visayas	275
+Jibao-an	1078	12250	Western Visayas	275
+Jimalalud	998	12320	Central Visayas	275
+Jimenez	834	12384	Northern Mindanao	275
+Jolo	605	12100	Autonomous Region in Muslim Mindanao	275
+Jones	1656	12170	Cagayan Valley	275
+Jordan	1066	12260	Western Visayas	275
+Joroan	1349	12362	Bicol Region	275
+Josefina	820	12353	Zamboanga Peninsula	275
+Jose Panganiban	1429	12269	Bicol Region	275
+Jose Rizal	888	11750	Mimaropa	275
+Jovellar	1307	12360	Bicol Region	275
+Jovellar	706	12646	Davao Region	275
+Juban	1285	12399	Bicol Region	275
+Jubasan	1248	12429	Eastern Visayas	275
+Jugno	947	12320	Central Visayas	275
+Julita	1097	12496	Eastern Visayas	275
+Zumarraga	1164	12484	Eastern Visayas	275
+Kabac	1124	12370	Central Visayas	275
+Kabacan	711	12483	Soccsksargen	275
+Kabalantian	837	12433	Northern Mindanao	275
+Kabalen	632	12501	Soccsksargen	275
+Kabankalan	998	12281	Western Visayas	275
+Kabasalan	707	12465	Zamboanga Peninsula	275
+Kabilauan	1086	12257	Western Visayas	275
+Kablalan	578	12520	Soccsksargen	275
+Kabugao	1802	12118	Cordillera	275
+Kabulohan	804	12528	Northern Mindanao	275
+Kabulusan	1436	12140	Calabarzon	275
+Kabungahan	1052	12398	Central Visayas	275
+Kabuynan	1108	12502	Eastern Visayas	275
+Kadingilan	760	12491	Northern Mindanao	275
+Kagay	601	12091	Autonomous Region in Muslim Mindanao	275
+Kajatian	603	12099	Autonomous Region in Muslim Mindanao	275
+Kalaisan	701	12504	Soccsksargen	275
+Kalamangog	673	12407	Soccsksargen	275
+Kalamansig	655	12405	Soccsksargen	275
+Kalandagan	668	12472	Soccsksargen	275
+Kalang	592	12136	Autonomous Region in Muslim Mindanao	275
+Kalanganan	808	12425	Northern Mindanao	275
+Kalawit	807	12252	Zamboanga Peninsula	275
+Kalayaan	1435	12157	Calabarzon	275
+Kalbay	572	12550	Davao Region	275
+Kalbugan	696	12466	Soccsksargen	275
+Kalian	612	12570	Davao Region	275
+Kalian	759	12323	Zamboanga Peninsula	275
+Kalibo (poblacion)	1171	12236	Western Visayas	275
+Kaligutan	770	12581	Davao Region	275
+Kalilangan	775	12475	Northern Mindanao	275
+Kaliling	998	12248	Western Visayas	275
+Kaliliog	1390	12329	Bicol Region	275
+Kalugmanan	828	12486	Northern Mindanao	275
+Kamanga	586	12506	Soccsksargen	275
+Kambing	595	12131	Autonomous Region in Muslim Mindanao	275
+Kampokpok	1130	12440	Eastern Visayas	275
+Kananya	1119	12456	Eastern Visayas	275
+Kandabong	969	12307	Central Visayas	275
+Kanlagay	588	12129	Autonomous Region in Muslim Mindanao	275
+Kanluran	1442	12085	Calabarzon	275
+Kansipati	600	12123	Autonomous Region in Muslim Mindanao	275
+Kaongkod	1125	12376	Central Visayas	275
+Kapatagan	790	12377	Northern Mindanao	275
+Kapatalan	1447	12149	Calabarzon	275
+Kapatan	590	12524	Soccsksargen	275
+Kapaya	654	12456	Soccsksargen	275
+Kapingkong	668	12463	Soccsksargen	275
+Karligan	1498	12204	Calabarzon	275
+Karungdong	588	12126	Autonomous Region in Muslim Mindanao	275
+Katangawan	617	12522	Soccsksargen	275
+Katico	676	12473	Soccsksargen	275
+Katidtuan	719	12432	Autonomous Region in Muslim Mindanao	275
+Katipunan	851	12328	Zamboanga Peninsula	275
+Katipunan	758	12283	Zamboanga Peninsula	275
+Katipunan	732	12562	Davao Region	275
+Katubao	589	12483	Soccsksargen	275
+Katuli	743	12422	Autonomous Region in Muslim Mindanao	275
+Kauit	1119	12395	Central Visayas	275
+Kauran	679	12447	Autonomous Region in Muslim Mindanao	275
+Kauswagan	879	12478	Northern Mindanao	275
+Kauswagan	852	12575	Caraga	275
+Kauswagan	819	12408	Northern Mindanao	275
+Kauswagan	787	12340	Zamboanga Peninsula	275
+Kawayan	754	12287	Zamboanga Peninsula	275
+Kawit	1444	12090	Calabarzon	275
+Kawit	819	12407	Northern Mindanao	275
+Kaytitinga	1411	12083	Calabarzon	275
+Kiamba	599	12462	Soccsksargen	275
+Kibangay	805	12489	Northern Mindanao	275
+Kibawe	757	12499	Northern Mindanao	275
+Kiblawan	661	12524	Davao Region	275
+Kibonsod	901	12521	Northern Mindanao	275
+Kibungan	1670	12066	Cordillera	275
+Kibureau	770	12523	Northern Mindanao	275
+Kidapawan	701	12509	Soccsksargen	275
+Kilim	1071	12480	Eastern Visayas	275
+Kiloloran	1464	12161	Calabarzon	275
+Kimanuit	776	12472	Northern Mindanao	275
+Kimaya	856	12484	Northern Mindanao	275
+Kinabhangan	897	12536	Caraga	275
+Kinablangan	769	12655	Davao Region	275
+Kinalaglagan	1400	12110	Calabarzon	275
+Kinalansan	1370	12355	Bicol Region	275
+Kinamayan	750	12567	Davao Region	275
+Kinangan	630	12558	Davao Region	275
+Kinatakutan	1396	12247	Calabarzon	275
+Kipalbig	641	12493	Soccsksargen	275
+Kipit	805	12253	Zamboanga Peninsula	275
+Kisante	692	12516	Soccsksargen	275
+Kisolon	833	12498	Northern Mindanao	275
+Kitango	695	12444	Autonomous Region in Muslim Mindanao	275
+Kitaotao	764	12501	Northern Mindanao	275
+Kitapak	695	12443	Autonomous Region in Muslim Mindanao	275
+Kitcharao	946	12557	Caraga	275
+Kitobo	757	12510	Northern Mindanao	275
+Kiupo	584	12532	Soccsksargen	275
+Klinan	619	12514	Soccsksargen	275
+Kling	594	12472	Soccsksargen	275
+Kolambugan	811	12390	Northern Mindanao	275
+Kolape	507	11990	Autonomous Region in Muslim Mindanao	275
+Kolumbug	652	12461	Soccsksargen	275
+Koronadal	650	12485	Soccsksargen	275
+Koronadal	625	12499	Soccsksargen	275
+Kotkot	1042	12400	Central Visayas	275
+Kuanos	1028	12378	Central Visayas	275
+Kudanding	659	12463	Soccsksargen	275
+Quezon	1731	12161	Cagayan Valley	275
+Quezon	1650	12127	Cagayan Valley	275
+Quezon	1555	12081	Central Luzon	275
+Quezon	1401	12218	Calabarzon	275
+Quezon	1260	12395	Bicol Region	275
+Quezon	1044	12326	Western Visayas	275
+Quezon	924	11803	Mimaropa	275
+Quezon	773	12510	Northern Mindanao	275
+Quezon City	1465	12105	National Capital Region	275
+Quiapo	1460	12098	National Capital Region	275
+Quibal	1772	12181	Cagayan Valley	275
+Quiling	1807	12054	Ilocos	275
+Quilo-quilo	1386	12122	Calabarzon	275
+Quinabigan	1299	12148	Mimaropa	275
+Quinagaringan	1112	12259	Western Visayas	275
+Quinapundan	1116	12552	Eastern Visayas	275
+Quinarayan	1744	12047	Ilocos	275
+Quinipot	718	12222	Zamboanga Peninsula	275
+Quintong	1596	12032	Ilocos	275
+Quipot	1396	12132	Calabarzon	275
+Quipot	1128	12300	Western Visayas	275
+Quipot	1378	12140	Calabarzon	275
+Quisao	1443	12133	Calabarzon	275
+Quitang	1355	12305	Bicol Region	275
+Kulaman	646	12409	Soccsksargen	275
+Kulase	591	12096	Autonomous Region in Muslim Mindanao	275
+Kulay-Kulay	595	12123	Autonomous Region in Muslim Mindanao	275
+Kulempang	752	12439	Autonomous Region in Muslim Mindanao	275
+Kumalarang	775	12314	Zamboanga Peninsula	275
+Kumalisquis	1051	12320	Western Visayas	275
+Kungtad	556	12085	Autonomous Region in Muslim Mindanao	275
+Labangan	787	12351	Zamboanga Peninsula	275
+Labasan	1278	12147	Mimaropa	275
+Labayug	1615	12057	Ilocos	275
+Labney	1610	12047	Ilocos	275
+Labnig	1338	12368	Bicol Region	275
+Labo	1415	12283	Bicol Region	275
+Labog	906	11805	Mimaropa	275
+Labrador	1603	12014	Ilocos	275
+Labuan	710	12190	Zamboanga Peninsula	275
+Labungan	710	12424	Autonomous Region in Muslim Mindanao	275
+Labu-o	711	12505	Soccsksargen	275
+Lacag	1316	12368	Bicol Region	275
+La Carlota	1042	12292	Western Visayas	275
+Lacaron	1142	12274	Western Visayas	275
+Lacaron	645	12558	Davao Region	275
+La Castellana	1032	12302	Western Visayas	275
+Lacdayan	1360	12253	Calabarzon	275
+Lacson	721	12544	Davao Region	275
+La Curva	1240	12105	Mimaropa	275
+La Dicha	768	12300	Zamboanga Peninsula	275
+La Fortuna	828	12500	Northern Mindanao	275
+Lagasit	1599	12079	Ilocos	275
+Lagawe	1680	12112	Cordillera	275
+Lagindingan	857	12444	Northern Mindanao	275
+Lagonglong	881	12479	Northern Mindanao	275
+Lagonoy	1373	12352	Bicol Region	275
+La Granja	1041	12299	Western Visayas	275
+Laguilayan	667	12452	Soccsksargen	275
+Laguitas	809	12513	Northern Mindanao	275
+Laguit Centro	1595	12019	Ilocos	275
+La Hacienda	988	12439	Central Visayas	275
+Lais	633	12565	Davao Region	275
+Laiya	1368	12140	Calabarzon	275
+Lazi	913	12364	Central Visayas	275
+Lajong	1283	12397	Bicol Region	275
+Lake Sebu	622	12471	Soccsksargen	275
+Lala	797	12375	Soccsksargen	275
+Lalab	1157	12243	Western Visayas	275
+Lalagsan	1028	12301	Western Visayas	275
+Lalawigan	1159	12547	Eastern Visayas	275
+Lallayug	1771	12144	Cagayan Valley	275
+La Libertad	1003	12323	Central Visayas	275
+La Libertad	748	12565	Davao Region	275
+Lalig	1398	12133	Calabarzon	275
+Lamak	1040	12474	Eastern Visayas	275
+Lamba	635	12482	Soccsksargen	275
+Lambakin	1537	12086	Central Luzon	275
+Lambakin	1475	12087	Central Luzon	275
+Lambayong	652	12504	Soccsksargen	275
+Lambontong	631	12481	Soccsksargen	275
+Lambunao	1106	12248	Western Visayas	275
+Lamian	631	12485	Soccsksargen	275
+Laminusa	555	12091	Autonomous Region in Muslim Mindanao	275
+Lamisahan	707	12216	Zamboanga Peninsula	275
+Lamitan	609	12570	Davao Region	275
+Lamitan City	665	12213	Autonomous Region in Muslim Mindanao	275
+Lampari	631	12488	Soccsksargen	275
+Lampitak	643	12505	Soccsksargen	275
+Lamut	1665	12122	Cordillera	275
+Lanna	1770	12170	Cagayan Valley	275
+Lanao	1126	12402	Central Visayas	275
+Lanas	1205	12192	Mimaropa	275
+Lanas	1027	12373	Central Visayas	275
+Lanat	1579	12060	Central Luzon	275
+Landang Laum	697	12225	Zamboanga Peninsula	275
+Llanera	1566	12102	Central Luzon	275
+Langatian	852	12323	Zamboanga Peninsula	275
+Langcangan	848	12376	Northern Mindanao	275
+Langiden	1758	12056	Cordillera	275
+Langob	1058	12373	Central Visayas	275
+Langpas	598	12095	Autonomous Region in Muslim Mindanao	275
+Langtad	1019	12373	Central Visayas	275
+Langtad	989	12360	Central Visayas	275
+Langub	1080	12353	Western Visayas	275
+Languyan	526	12008	Autonomous Region in Muslim Mindanao	275
+Lanigay	1332	12350	Bicol Region	275
+Lanipao	796	12378	Northern Mindanao	275
+Lanot	1152	12276	Western Visayas	275
+Lantangan	1220	12327	Bicol Region	275
+Lantangan	1159	12333	Western Visayas	275
+Lantangan	1139	12289	Western Visayas	275
+Lantapan	800	12503	Northern Mindanao	275
+Lanuza	923	12606	Caraga	275
+Lao	1102	12456	Eastern Visayas	275
+Laoag	1820	12060	Ilocos	275
+Laoang	1257	12501	Eastern Visayas	275
+La Paz	1767	12069	Cordillera	275
+La Paz	1691	12167	Cagayan Valley	275
+La Paz	1544	12073	Central Luzon	275
+La Paz	1089	12496	Eastern Visayas	275
+La Paz	1041	12252	Western Visayas	275
+La Paz	898	12626	Caraga	275
+La Paz	827	12580	Caraga	275
+La Paz	732	12573	Davao Region	275
+Lapaz	1099	12398	Central Visayas	275
+Laparay	740	12282	Zamboanga Peninsula	275
+Lapase	819	12386	Northern Mindanao	275
+Lapi	1772	12190	Cagayan Valley	275
+Lapinig	1232	12530	Eastern Visayas	275
+Lapinigan	842	12598	Caraga	275
+Lapining	792	12369	Northern Mindanao	275
+Lapolapo	1383	12114	Calabarzon	275
+Lapuan	614	12570	Davao Region	275
+Lapuz	649	12463	Soccsksargen	275
+Lapu-Lapu City	1031	12395	Central Visayas	275
+Lapuyan	764	12319	Zamboanga Peninsula	275
+Larap	1430	12265	Bicol Region	275
+Larap	476	11941	Autonomous Region in Muslim Mindanao	275
+Larion Alto	1763	12176	Cagayan Valley	275
+La Roxas	786	12489	Northern Mindanao	275
+Lasam	1807	12160	Cagayan Valley	275
+Lasang	727	12566	Davao Region	275
+Las Navas	1234	12503	Eastern Visayas	275
+Las Pinas	1445	12098	National Capital Region	275
+La Trinidad	1645	12059	Cordillera	275
+Latung	550	12088	Autonomous Region in Muslim Mindanao	275
+Laug	1505	12075	Central Luzon	275
+La Union	909	12554	Caraga	275
+La Union	670	12609	Davao Region	275
+Laur	1559	12118	Central Luzon	275
+Laurel	1406	12092	Calabarzon	275
+Lawang Kupang	1535	12086	Central Luzon	275
+Lavezares	1253	12433	Eastern Visayas	275
+Lawigan	1049	12204	Western Visayas	275
+Laya	1747	12147	Cordillera	275
+Laylay	1344	12182	Mimaropa	275
+Layog	708	12473	Autonomous Region in Muslim Mindanao	275
+Leganes	1079	12259	Western Visayas	275
+Legaspi	1314	12374	Bicol Region	275
+Legrada	763	12330	Zamboanga Peninsula	275
+Lemery	1123	12293	Western Visayas	275
+Lennec	1568	12073	Central Luzon	275
+Leon	1078	12239	Western Visayas	275
+Leones East	1636	12039	Ilocos	275
+Leon Postigo	816	12293	Zamboanga Peninsula	275
+Lepa	1588	12045	Ilocos	275
+Lepanto	968	12340	Central Visayas	275
+Leuteboro	1306	12137	Mimaropa	275
+Leyte	1137	12448	Eastern Visayas	275
+Lian	1403	12065	Calabarzon	275
+Lianga	863	12609	Caraga	275
+Libacao	1148	12230	Western Visayas	275
+Libacao	1018	12291	Western Visayas	275
+Libas	1588	12032	Ilocos	275
+Libas	1324	12196	Mimaropa	275
+Libas	1094	12454	Eastern Visayas	275
+Libas	988	12598	Caraga	275
+Libas	652	12478	Soccsksargen	275
+Libato	1382	12133	Calabarzon	275
+Libertad	1245	12201	Mimaropa	275
+Libertad	1177	12192	Western Visayas	275
+Libertad	1104	12457	Eastern Visayas	275
+Libertad	1104	12277	Western Visayas	275
+Libertad	1103	12402	Central Visayas	275
+Libertad	1092	12445	Eastern Visayas	275
+Libertad	1083	12357	Western Visayas	275
+Libertad	894	12550	Caraga	275
+Libertad	856	12435	Northern Mindanao	275
+Libertad	828	12384	Northern Mindanao	275
+Libertad	825	12423		275
+Libertad	811	12603	Caraga	275
+Liberty	1087	12500	Eastern Visayas	275
+Liberty	652	12463	Soccsksargen	275
+Liberty	646	12498	Soccsksargen	275
+Libog	1323	12378	Bicol Region	275
+Libon	1330	12344	Bicol Region	275
+Libona	834	12474	Northern Mindanao	275
+Liboran	835	12465	Northern Mindanao	275
+Liboro	1382	12273	Bicol Region	275
+Libuganon	735	12578	Davao Region	275
+Libungan	724	12452	Soccsksargen	275
+Licab	1554	12076	Central Luzon	275
+Liciada	1491	12093	Central Luzon	275
+Ligao	1322	12352	Bicol Region	275
+Ligaya	1551	12129	Central Luzon	275
+Ligaya	1266	12089	Mimaropa	275
+Ligayan	465	11947	Autonomous Region in Muslim Mindanao	275
+Lilio	1413	12144	Calabarzon	275
+Liliongan	736	12479	Soccsksargen	275
+Liloan	1104	12455	Eastern Visayas	275
+Liloan	1040	12400	Central Visayas	275
+Liloan	1016	12512	Eastern Visayas	275
+Liloy	811	12266	Zamboanga Peninsula	275
+Limanancong	1099	11936	Mimaropa	275
+Limao	708	12567	Davao Region	275
+Limaong	736	12237	Zamboanga Peninsula	275
+Limay	1456	12060	Central Luzon	275
+Limbalod	713	12480	Soccsksargen	275
+Limbaan	764	12582	Northern Mindanao	275
+Limbo	725	12424	Autonomous Region in Muslim Mindanao	275
+Limbuhan	1188	12405	Bicol Region	275
+Lim-oo	1115	12463	Eastern Visayas	275
+Limon	1230	12202	Mimaropa	275
+Limon	1129	12457	Eastern Visayas	275
+Limot	704	12627	Davao Region	275
+Limpapa	712	12191	Zamboanga Peninsula	275
+Limulan	659	12406	Soccsksargen	275
+Linabo	805	12516	Northern Mindanao	275
+Linabuan	1165	12236	Western Visayas	275
+Linabuan Sur	1165	12234	Western Visayas	275
+Linamon	819	12416	Northern Mindanao	275
+Linan	643	12498	Soccsksargen	275
+Linao	717	12497	Soccsksargen	275
+Linao	702	12599	Davao Region	275
+Linaon	995	12245	Western Visayas	275
+Linay	852	12313	Zamboanga Peninsula	275
+Lingasan	850	12340	Zamboanga Peninsula	275
+Lingating	833	12463	Northern Mindanao	275
+Lingayen	1602	12023	Ilocos	275
+Lingig	804	12641	Caraga	275
+Lingion	819	12461	Northern Mindanao	275
+Linmansangan	1583	12030	Ilocos	275
+Linoan	763	12597	Davao Region	275
+Lintangan	722	12195	Zamboanga Peninsula	275
+Liozon	1540	11993	Central Luzon	275
+Lipa City	1394	12116	Calabarzon	275
+Lipahan	1384	12140	Calabarzon	275
+Lipay	1546	11992	Central Luzon	275
+Lipayran	1106	12363	Central Visayas	275
+Litayan	734	12403	Autonomous Region in Muslim Mindanao	275
+Little Baguio	789	12528	Northern Mindanao	275
+Liwan	1752	12163	Cordillera	275
+Loacan	1655	12067	Cordillera	275
+Lobo	1365	12121	Calabarzon	275
+Loboc	964	12403	Central Visayas	275
+Lobong	1608	12047	Ilocos	275
+Looc	884	12479	Northern Mindanao	275
+Looc	1416	12063	Calabarzon	275
+Looc	1372	12025	Mimaropa	275
+Looc	1226	12199	Mimaropa	275
+Looc	1148	12455	Eastern Visayas	275
+Locmayan	1047	12252	Western Visayas	275
+Logon	1133	12411	Central Visayas	275
+Lookan	504	12010	Autonomous Region in Muslim Mindanao	275
+Loqueb Este	1594	12045	Ilocos	275
+Loma de Gato	1479	12100	Central Luzon	275
+Lombocan	901	12551	Caraga	275
+Lombog	978	12442	Central Visayas	275
+Lomboy	1549	12072	Central Luzon	275
+Loon	980	12379	Central Visayas	275
+Longos	1611	12040	Ilocos	275
+Lono	1151	12273	Western Visayas	275
+Lonoy	1151	12255	Western Visayas	275
+Lope de Vega	1230	12462	Eastern Visayas	275
+Lopez	1388	12226	Calabarzon	275
+Lopez Jaena	1085	12341	Western Visayas	275
+Lopez Jaena	855	12376	Northern Mindanao	275
+Lopez Jaena	648	12470	Soccsksargen	275
+Lloren	1633	12043	Ilocos	275
+Llorente	1141	12555	Eastern Visayas	275
+Loreto	1036	12557	Caraga	275
+Loreto	819	12585	Caraga	275
+Los Angeles	901	12561	Caraga	275
+Los Arcos	863	12599	Caraga	275
+Los Banos	1417	12124	Calabarzon	275
+Lourdes	1502	12085	Central Luzon	275
+Lourdes	1497	12068	Central Luzon	275
+Lourdes	1339	12337	Bicol Region	275
+Lourdes	852	12443	Northern Mindanao	275
+Loyola	833	12633	Caraga	275
+Lubang	1386	12012	Mimaropa	275
+Lubao	1494	12060	Central Luzon	275
+Lubigan	1374	12294	Bicol Region	275
+Lubuagan	1735	12117	Cordillera	275
+Lucap	1619	12000	Ilocos	275
+Lucapon	1570	11993	Central Luzon	275
+Lucban	1411	12156	Calabarzon	275
+Lucban	1834	12143	Cagayan Valley	275
+Lucena	1088	12260	Western Visayas	275
+Lucena	1393	12162	Calabarzon	275
+Lucero	1641	11991	Ilocos	275
+Lucero	1145	12246	Western Visayas	275
+Lucsuhin	1388	12064	Calabarzon	275
+Lugait	834	12426	Northern Mindanao	275
+Lugo	1082	12399	Central Visayas	275
+Lugui	1411	12279	Bicol Region	275
+Lugus	570	12082	Autonomous Region in Muslim Mindanao	275
+Luisiana	1418	12151	Calabarzon	275
+Luzon	652	12609	Davao Region	275
+Lu-uk	597	12131	Autonomous Region in Muslim Mindanao	275
+Lukatan	701	12642	Davao Region	275
+Luuk Datan	481	11985	Autonomous Region in Muslim Mindanao	275
+Luklukan	1433	12271	Bicol Region	275
+Luksuhin	1410	12088	Calabarzon	275
+Lumazal	589	12485	Soccsksargen	275
+Lumangbayan	1342	12103	Mimaropa	275
+Lumangbayan	1305	12150	Mimaropa	275
+Lumatil	587	12489	Soccsksargen	275
+Lumbac	773	12425	Autonomous Region in Muslim Mindanao	275
+Lumbang	1430	12146	Calabarzon	275
+Lumbangan	1405	12067	Calabarzon	275
+Lumbayan	695	12214	Zamboanga Peninsula	275
+Lumbayao	802	12517	Northern Mindanao	275
+Lumbia	840	12459	Northern Mindanao	275
+Lumbog	756	12320	Zamboanga Peninsula	275
+Lumil	1418	12101	Calabarzon	275
+Lumuyon	592	12479	Soccsksargen	275
+Luna	1697	12173	Cagayan Valley	275
+Luna	1097	12324	Western Visayas	275
+Luna	974	12550	Caraga	275
+Luna	758	12567	Davao Region	275
+Luna	1255	12373	Bicol Region	275
+Lunao	885	12506	Northern Mindanao	275
+Lunas	1064	12375	Central Visayas	275
+Lunec	1595	12049	Ilocos	275
+Lunen	636	12490	Soccsksargen	275
+Lungaog	753	12569	Davao Region	275
+Lungog	1746	12048	Ilocos	275
+Lun Pequeno	604	12528	Soccsksargen	275
+Luntal	1403	12072	Calabarzon	275
+Lupao	1588	12090	Central Luzon	275
+Lupi	1353	12315	Bicol Region	275
+Lupi Viejo	1379	12291	Bicol Region	275
+Lupo	1151	12248	Western Visayas	275
+Lupon	690	12601	Davao Region	275
+Lurugan	802	12497	Northern Mindanao	275
+Lusacan	1396	12134	Calabarzon	275
+Lusong	1687	12044	Ilocos	275
+Lutayan	662	12488	Soccsksargen	275
+Lut-od	1026	12363	Central Visayas	275
+Mababanaba	1550	12046	Central Luzon	275
+Mabahin	919	12617	Caraga	275
+Mabalacat City	1522	12057	Central Luzon	275
+Mabasa	1632	12113	Cagayan Valley	275
+Mabay	606	12447	Soccsksargen	275
+Mabayo	1473	12028	Central Luzon	275
+Mabilang	1568	12049	Central Luzon	275
+Mabilao	1615	12042	Ilocos	275
+Mabilbila Sur	1751	12044	Ilocos	275
+Mabilog	1539	12067	Central Luzon	275
+Mabinay	973	12290	Central Visayas	275
+Mabini	1710	12173	Cagayan Valley	275
+Mabini	1607	11994	Ilocos	275
+Mabini	1560	12098	Central Luzon	275
+Mabini	1375	12094	Calabarzon	275
+Mabini	1142	12517	Eastern Visayas	275
+Mabini	1080	12348	Western Visayas	275
+Mabini	986	12452	Central Visayas	275
+Mabini	651	12491	Soccsksargen	275
+Mabitac	1443	12143	Calabarzon	275
+Mabiton	1283	12326	Bicol Region	275
+Mabua	980	12544	Caraga	275
+Mabuhay	742	12284	Zamboanga Peninsula	275
+Mabuhay	733	12555	Davao Region	275
+Mabunga	1386	12207	Calabarzon	275
+Mabusag	1793	12050	Ilocos	275
+Mabuttal East	1838	12151	Cagayan Valley	275
+Macabuboni	1619	11978	Ilocos	275
+Macabugos	1324	12331	Bicol Region	275
+Macalamcam A	1386	12133	Calabarzon	275
+Macalaya	1289	12377	Bicol Region	275
+Macalelon	1375	12214	Calabarzon	275
+Macalong	1601	12066	Ilocos	275
+Macalva Norte	1635	12039	Ilocos	275
+Macapsing	1568	12113	Central Luzon	275
+Macarse	1542	12077	Central Luzon	275
+MacArthur	1083	12500	Eastern Visayas	275
+Macaas	1070	12401	Central Visayas	275
+Macatbong	1550	12108	Central Luzon	275
+Macayug	1609	12043	Ilocos	275
+Maco	736	12586	Davao Region	275
+Macrohon	1008	12494	Eastern Visayas	275
+Madalag	1090	12298	Western Visayas	275
+Maddarulug Norte	1761	12168	Cagayan Valley	275
+Maddela	1634	12168	Cagayan Valley	275
+Madrid	926	12596	Caraga	275
+Madridejos	1130	12373	Central Visayas	275
+Madridejos	979	12335	Central Visayas	275
+Maduao	729	12563	Davao Region	275
+Madulao	1357	12234	Calabarzon	275
+Magalalag	1758	12173	Cagayan Valley	275
+Magallanes	1602	12074	Ilocos	275
+Magallanes	1419	12076	Calabarzon	275
+Magallanes	1283	12384	Bicol Region	275
+Magallanes	902	12552	Caraga	275
+Magalang	1522	12066	Central Luzon	275
+Magallon Cadre	1029	12309	Western Visayas	275
+Maganoy	686	12444	Autonomous Region in Muslim Mindanao	275
+Magapit	1814	12167	Cagayan Valley	275
+Magapit, Aguiguican	1811	12168	Cagayan Valley	275
+Magarao	1366	12319	Bicol Region	275
+Magatos	756	12573	Davao Region	275
+Magay	1047	12401	Central Visayas	275
+Magbay	1241	12109	Mimaropa	275
+Magdalena	1695	12167	Cagayan Valley	275
+Magdalena	1420	12143	Calabarzon	275
+Magdalena	1042	12198	Western Visayas	275
+Magdiwang	1248	12251	Mimaropa	275
+Magdug	655	12610	Davao Region	275
+Maglamin	805	12526	Northern Mindanao	275
+Magliman	1504	12066	Central Luzon	275
+Magnaga	717	12589	Davao Region	275
+Maagnas	1372	12367	Bicol Region	275
+Magpet	710	12512	Soccsksargen	275
+Magsalangi	1218	12357	Bicol Region	275
+Magsaysay	939	11851	Mimaropa	275
+Magsaysay	1233	12115	Mimaropa	275
+Magsaysay	740	12564	Davao Region	275
+Magsaysay	677	12518	Davao Region	275
+Magsaysay	1434	12103	Calabarzon	275
+Magsingal	1768	12042	Ilocos	275
+Magtaking	1599	12018	Ilocos	275
+Magtangol	1576	12092	Central Luzon	275
+Magugpo Poblacion	745	12580	Davao Region	275
+Maguilling	1777	12150	Cagayan Valley	275
+Maguinao	1502	12093	Central Luzon	275
+Maguling	610	12440	Soccsksargen	275
+Maguyam	1426	12100	Calabarzon	275
+Mahaba	1327	12355	Bicol Region	275
+Mahabang Parang	1398	12108	Calabarzon	275
+Mahala	592	12113	Autonomous Region in Muslim Mindanao	275
+Mahanob	757	12651	Davao Region	275
+Mahatao	2042	12195	Cagayan Valley	275
+Mahayag	993	12432	Central Visayas	275
+Mahayag	812	12345	Zamboanga Peninsula	275
+Mahayag	722	12562	Davao Region	275
+Mahinog	916	12479	Northern Mindanao	275
+Maibu	657	12479	Soccsksargen	275
+Maigo	816	12396	Northern Mindanao	275
+Mailag	797	12514	Northern Mindanao	275
+Maimbung	593	12102	Autonomous Region in Muslim Mindanao	275
+Maindang	659	12485	Soccsksargen	275
+Mainit	954	12552	Caraga	275
+Mainit	943	12336	Central Visayas	275
+Mainit	884	11782	Mimaropa	275
+Mainit Norte	1417	12198	Calabarzon	275
+Maitum	604	12450	Soccsksargen	275
+Majayjay	1415	12147	Calabarzon	275
+Makati City	1455	12103	National Capital Region	275
+Makato	1171	12229	Western Visayas	275
+Makilala	695	12510	Soccsksargen	275
+Makir	703	12430	Autonomous Region in Muslim Mindanao	275
+Makiwalo	1251	12471	Eastern Visayas	275
+Maxingal	1821	12167	Cagayan Valley	275
+Maquiapo	1499	12056	Central Luzon	275
+Maquiling	1078	12339	Western Visayas	275
+Malabag	1416	12097	Calabarzon	275
+Malabago	1598	12036	Ilocos	275
+Malabanan	1400	12113	Calabarzon	275
+Malabanban Norte	1395	12143	Calabarzon	275
+Malabang	759	12407	Autonomous Region in Muslim Mindanao	275
+Malabog	1317	12369	Bicol Region	275
+Malabon	1564	11994	Central Luzon	275
+Malabon	1467	12094	National Capital Region	275
+Malabor	1127	12205	Western Visayas	275
+Malabugas	937	12277	Central Visayas	275
+Malabuyoc	965	12333	Central Visayas	275
+Malacampa	1564	12041	Central Luzon	275
+Malaga	1224	12438	Eastern Visayas	275
+Malagos	718	12542	Davao Region	275
+Malaiba	1033	12332	Central Visayas	275
+Malainen Luma	1427	12079	Calabarzon	275
+Malajog	1211	12448	Eastern Visayas	275
+Malalag	660	12540	Davao Region	275
+Malamig	1295	12137	Mimaropa	275
+Malamote	707	12494	Soccsksargen	275
+Malanay	1601	12041	Ilocos	275
+Malandag	631	12525	Soccsksargen	275
+Malanday	1472	12096	Central Luzon	275
+Malanday	1471	12113	Calabarzon	275
+Malangabang	1124	12321	Western Visayas	275
+Malangas	763	12303	Zamboanga Peninsula	275
+Malapag	713	12482	Soccsksargen	275
+Malapatan	597	12529	Soccsksargen	275
+Malaruhatan	1403	12068	Calabarzon	275
+Malasila	694	12513	Soccsksargen	275
+Malasin	1680	12178	Cagayan Valley	275
+Malasin	1630	12111	Cagayan Valley	275
+Malasugui	1414	12285	Bicol Region	275
+Malatap	1419	12251	Bicol Region	275
+Malawa	1596	12028	Ilocos	275
+Malawag	1338	12328	Bicol Region	275
+Malaya	1440	12134	Calabarzon	275
+Malayal	721	12194	Zamboanga Peninsula	275
+Malaybalay	816	12513	Northern Mindanao	275
+Malayo-an	1110	12301	Western Visayas	275
+Malbang	586	12505	Soccsksargen	275
+Malbug	1206	12365	Bicol Region	275
+Malbug	973	12334	Central Visayas	275
+Malhiao	988	12341	Central Visayas	275
+Malibago	1328	12202	Mimaropa	275
+Malibong East	1585	12033	Ilocos	275
+Malicboy	1398	12179	Calabarzon	275
+Malidong	1301	12346	Bicol Region	275
+Maliig	1385	12015	Mimaropa	275
+Maligaya	1567	12089	Central Luzon	275
+Malilinao	1111	12450	Eastern Visayas	275
+Malilipot	1332	12374	Bicol Region	275
+Malim	745	12343	Zamboanga Peninsula	275
+Malinao	756	12471	Soccsksargen	275
+Malinao	666	12529	Davao Region	275
+Malinao Ilaya	1400	12184	Calabarzon	275
+Malinaw	882	12519	Northern Mindanao	275
+Malingao	716	12448	Soccsksargen	275
+Malingin	1105	12398	Central Visayas	275
+Malino	1513	12067	Central Luzon	275
+Malinta	1231	12356	Bicol Region	275
+Malisbeng	612	12435	Soccsksargen	275
+Malita	642	12561	Davao Region	275
+Malitbog	1275	12147	Mimaropa	275
+Malitbog	1016	12500	Eastern Visayas	275
+Malitbog	853	12488	Northern Mindanao	275
+Malitubog	732	12464	Soccsksargen	275
+Malocloc	1151	12268	Western Visayas	275
+Maloco	1178	12215	Western Visayas	275
+Maloh	906	12299	Central Visayas	275
+Malolos	1484	12081	Central Luzon	275
+Maloma	1511	12006	Central Luzon	275
+Maltana	642	12494	Soccsksargen	275
+Maluanluan	1310	12142	Mimaropa	275
+Maluid	1555	12065	Central Luzon	275
+Maluko	838	12495	Northern Mindanao	275
+Malungun	628	12528	Soccsksargen	275
+Maluno Sur	1700	12196	Cagayan Valley	275
+Malusac	1486	12062	Central Luzon	275
+Malusay	1014	12327	Central Visayas	275
+Maluso	654	12188	Autonomous Region in Muslim Mindanao	275
+Malvar	1404	12116	Calabarzon	275
+Malway	913	12322	Central Visayas	275
+Mamala	1402	12152	Calabarzon	275
+Mamali	677	12465	Soccsksargen	275
+Mamatid	1423	12116	Calabarzon	275
+Mambagatan	1011	12289	Western Visayas	275
+Mambago	711	12569	Davao Region	275
+Mambajao	925	12472	Northern Mindanao	275
+Mambatangan	843	12483	Northern Mindanao	275
+Mambayaan	878	12478	Northern Mindanao	275
+Mambog	1531	12003	Central Luzon	275
+Mambulo	1372	12305	Bicol Region	275
+Mamburao	1322	12060	Mimaropa	275
+Mambusao	1143	12260	Western Visayas	275
+Mamonit	1559	12040	Central Luzon	275
+Mampurog	1405	12288	Bicol Region	275
+Mamungan	812	12422	Northern Mindanao	275
+Maan	593	12474	Soccsksargen	275
+Manacsac	1560	12079	Central Luzon	275
+Managa	675	12527	Davao Region	275
+Managok	803	12519	Northern Mindanao	275
+Manalad	1001	12278	Western Visayas	275
+Manaloal	737	12566	Davao Region	275
+Manalongon	922	12289	Central Visayas	275
+Manamrag	1374	12411	Bicol Region	275
+Mananum	883	12495	Northern Mindanao	275
+Manaoag	1604	12049	Ilocos	275
+Manapa	898	12544	Caraga	275
+Manapla	1096	12312	Western Visayas	275
+Manaring	1717	12190	Cagayan Valley	275
+Maanas	889	12503	Northern Mindanao	275
+Manat	756	12602	Davao Region	275
+Manat	753	12602	Davao Region	275
+Manatal	1488	12092	Central Luzon	275
+Manaul	1245	12141	Mimaropa	275
+Manaulanan	705	12462	Soccsksargen	275
+Manay	734	12558	Davao Region	275
+Manay	722	12654	Davao Region	275
+Mancilang	1128	12375	Central Visayas	275
+Mandaluyong	1458	12104	National Capital Region	275
+Mandaluyong City	1458	12104	National Capital Region	275
+Mandangoa	877	12479	Northern Mindanao	275
+Mandaon	1223	12328	Bicol Region	275
+Mandaue City	1032	12392	Central Visayas	275
+Mandih	821	12301	Zamboanga Peninsula	275
+Mandili	1518	12088	Central Luzon	275
+Manga	1770	12186	Cagayan Valley	275
+Manga	1327	12346	Bicol Region	275
+Manga	629	12531	Soccsksargen	275
+Mangga	1525	12091	Central Luzon	275
+Manggahan	1429	12090	Calabarzon	275
+Mangaldan	1607	12040	Ilocos	275
+Mangarine	1235	12110	Mimaropa	275
+Mangas	1412	12087	Calabarzon	275
+Mangatarem	1579	12029	Ilocos	275
+Mangero	1327	12268	Calabarzon	275
+Mangili	600	12568	Davao Region	275
+Mangoso	1142	12264	Western Visayas	275
+Mangusu	733	12228	Zamboanga Peninsula	275
+Manibaug Pasig	1510	12056	Central Luzon	275
+Manicahan	702	12220	Zamboanga Peninsula	275
+Manika	1139	12228	Western Visayas	275
+Manikling	688	12606	Davao Region	275
+Manila	1460	12098	National Capital Region	275
+Maninihon	937	12284	Central Visayas	275
+Manito	1312	12387	Bicol Region	275
+Manjoy	1135	12267	Western Visayas	275
+Mankayan	1686	12078	Cordillera	275
+Manquiring	1373	12327	Bicol Region	275
+Manlucahoc	974	12250	Western Visayas	275
+Mano	1104	12394	Central Visayas	275
+Manoc-Manoc	1194	12194	Western Visayas	275
+Manogpi	1331	12120	Central Luzon	275
+Manolo Fortich	837	12486	Northern Mindanao	275
+Mansalay	1252	12144	Mimaropa	275
+Mansilingan	1063	12298	Western Visayas	275
+Mantalongon	1013	12358	Central Visayas	275
+Mantalongon	981	12346	Central Visayas	275
+Mantampay	817	12422	Northern Mindanao	275
+Mantang	1187	12543	Eastern Visayas	275
+Manticao	840	12429	Northern Mindanao	275
+Mantiquil	917	12305	Central Visayas	275
+Manuangan	728	12440	Soccsksargen	275
+Manubul	547	12080	Autonomous Region in Muslim Mindanao	275
+Manuel Roxas	644	12467	Soccsksargen	275
+Manukan	853	12310	Zamboanga Peninsula	275
+Manuk Mangkaw	480	11985	Autonomous Region in Muslim Mindanao	275
+Manup	1153	12250	Western Visayas	275
+Maao	1049	12299	Western Visayas	275
+Maonon	1304	12337	Bicol Region	275
+Maoyon	1001	11890	Mimaropa	275
+Mapalacsiao	1543	12065	Central Luzon	275
+Mapalad	1545	12108	Central Luzon	275
+Mapanas	1248	12526	Eastern Visayas	275
+Mapandan	1602	12045	Ilocos	275
+Mapaniqui	1511	12092	Central Luzon	275
+Mapili	1111	12274	Western Visayas	275
+Mapolopolo	1588	12037	Ilocos	275
+Mapulo	1373	12118	Calabarzon	275
+Mapulot	1403	12254	Calabarzon	275
+Mapun	697	11851	Mimaropa	275
+Maputi	845	12429	Northern Mindanao	275
+Maragondon	1427	12074	Calabarzon	275
+Maramag	776	12501	Northern Mindanao	275
+Maranding	792	12377	Northern Mindanao	275
+Marantao	795	12423	Autonomous Region in Muslim Mindanao	275
+Marao	1391	12182	Calabarzon	275
+Marawa	1542	12084	Central Luzon	275
+Marawi City	800	12428	Autonomous Region in Muslim Mindanao	275
+Maravilla	1090	12389	Central Visayas	275
+Marawis	1025	12289	Western Visayas	275
+Marbel	712	12491	Soccsksargen	275
+Margen	1102	12453	Eastern Visayas	275
+Margos	793	12366	Zamboanga Peninsula	275
+Margosatubig	758	12317	Zamboanga Peninsula	275
+Maria Cristina	817	12420	Northern Mindanao	275
+Mariana	1462	12104	Calabarzon	275
+Mariano	883	12512	Northern Mindanao	275
+Maria Aurora	1580	12147	Central Luzon	275
+Maribojoc	974	12384	Central Visayas	275
+Maribong	1110	12253	Western Visayas	275
+Maricaban	1115	12377	Central Visayas	275
+Maricalom	970	12242	Western Visayas	275
+Marihatag	881	12630	Caraga	275
+Marikina City	1465	12111	National Capital Region	275
+Marilao	1476	12095	Central Luzon	275
+Marinaut	799	12430	Autonomous Region in Muslim Mindanao	275
+Marintoc	1229	12372	Bicol Region	275
+Mariveles	1443	12049	Central Luzon	275
+Marogong	767	12415	Autonomous Region in Muslim Mindanao	275
+Marsada	593	12111	Autonomous Region in Muslim Mindanao	275
+Marupit	1363	12317	Bicol Region	275
+Masaba	1053	12397	Central Visayas	275
+Masaguisi	1275	12145	Mimaropa	275
+Masaling	998	12254	Western Visayas	275
+Masalipit	1515	12104	Central Luzon	275
+Masalukot Uno	1396	12142	Calabarzon	275
+Masantol	1490	12071	Central Luzon	275
+Masapang	1420	12134	Calabarzon	275
+Masaraway	1323	12361	Bicol Region	275
+Masarayao	1109	12462	Eastern Visayas	275
+Masaya	1415	12128	Calabarzon	275
+Masaya Sur	1650	12175	Cagayan Valley	275
+Masbate	1237	12362	Bicol Region	275
+Masiga	1336	12183	Mimaropa	275
+Maasim	1500	12103	Central Luzon	275
+Maasim	586	12501	Soccsksargen	275
+Maasin	1089	12243	Western Visayas	275
+Maasin	1013	12484	Eastern Visayas	275
+Masinloc	1554	11995	Central Luzon	275
+Masipi West	1738	12184	Cagayan Valley	275
+Maslog	1310	12377	Bicol Region	275
+Maslog	1215	12523	Eastern Visayas	275
+Masoli	1336	12339	Bicol Region	275
+Masonogan	1137	12268	Western Visayas	275
+Matabao	896	12540	Caraga	275
+Matacon	1333	12344	Bicol Region	275
+Matagbak	1413	12083	Calabarzon	275
+Matala	1383	12115	Calabarzon	275
+Matalam	709	12490	Soccsksargen	275
+Matalom	1028	12479	Eastern Visayas	275
+Matanao	668	12526	Davao Region	275
+Matangad	858	12437	Northern Mindanao	275
+Mataas Na Lupa	1423	12088	Calabarzon	275
+Mataya	747	12437	Autonomous Region in Muslim Mindanao	275
+Matayumtayum	1552	12071	Central Luzon	275
+Mataywanac	1403	12073	Calabarzon	275
+Mat-i	840	12435	Northern Mindanao	275
+Mati	974	12547	Caraga	275
+Mati	696	12622	Davao Region	275
+Matti	677	12531	Davao Region	275
+Matiao	708	12594	Davao Region	275
+Maticmatic	1599	12045	Ilocos	275
+Matingain	1391	12088	Calabarzon	275
+Matiompong	670	12457	Soccsksargen	275
+Matlang	1089	12446	Eastern Visayas	275
+Matnog	1407	12293	Bicol Region	275
+Matnog	1259	12409	Bicol Region	275
+Maturanoc	1566	12079	Central Luzon	275
+Mauban	1419	12173	Calabarzon	275
+Mauboh	599	12109	Autonomous Region in Muslim Mindanao	275
+Maugat West	1386	12128	Calabarzon	275
+Mauhao	1229	12130	Mimaropa	275
+Maulawin	1427	12143	Calabarzon	275
+Mauraro	1315	12360	Bicol Region	275
+Maya	1127	12406	Central Visayas	275
+Mayabon	910	12317	Central Visayas	275
+Mayana	976	12435	Central Visayas	275
+Mayantoc	1562	12038	Central Luzon	275
+Mayapusi	962	12302	Central Visayas	275
+Maydolong	1150	12550	Eastern Visayas	275
+Maygatasan	871	12572	Caraga	275
+Mayngaran	1235	12360	Bicol Region	275
+Mayo	700	12633	Davao Region	275
+Maayon	1139	12279	Western Visayas	275
+Maayong Tubig	917	12325	Central Visayas	275
+Mayorga	1090	12500	Eastern Visayas	275
+Maypangdan	1165	12545	Eastern Visayas	275
+McKinley	1008	12326	Central Visayas	275
+Medellin	1113	12396	Central Visayas	275
+Medina	891	12502	Northern Mindanao	275
+Mexico	1506	12072	Central Luzon	275
+Mendez-Nunez	1413	12091	Calabarzon	275
+Mercedes	1411	12301	Bicol Region	275
+Mercedes	1067	12440	Central Visayas	275
+Mercedes	696	12215	Zamboanga Peninsula	275
+Merida	1091	12454	Eastern Visayas	275
+Meycauayan	1474	12096	Central Luzon	275
+Miaga	1224	12382	Bicol Region	275
+Miagao	1064	12224	Western Visayas	275
+Mianay	1147	12270	Western Visayas	275
+Miaray	757	12504	Northern Mindanao	275
+Midsalip	800	12327	Zamboanga Peninsula	275
+Midsayap	719	12453	Soccsksargen	275
+Milagros	1222	12351	Bicol Region	275
+Milaor	1360	12318	Bicol Region	275
+Mileb	690	12458	Autonomous Region in Muslim Mindanao	275
+Miliroc	1334	12370	Bicol Region	275
+Mina	1093	12257	Western Visayas	275
+Minalabac	1357	12318	Bicol Region	275
+Minalin	1497	12068	Central Luzon	275
+Minallo	1699	12185	Cagayan Valley	275
+Minanga Norte	1745	12179	Cagayan Valley	275
+Minanga Norte	1776	12173	Cagayan Valley	275
+Minante Segundo	1690	12176	Cagayan Valley	275
+Minapan	682	12486	Soccsksargen	275
+Minapasoc	1070	12335	Western Visayas	275
+Mindupok	609	12442	Soccsksargen	275
+Minglanilla	1024	12380	Central Visayas	275
+Minien East	1598	12048	Ilocos	275
+Minlagas	888	12504	Northern Mindanao	275
+Minolos	1010	12347	Central Visayas	275
+Minuri	1653	12186	Cagayan Valley	275
+Minuyan	1051	12310	Western Visayas	275
+Miranda	1030	12288	Western Visayas	275
+Moalboal	994	12340	Central Visayas	275
+Mobo	1234	12366	Bicol Region	275
+Moog	860	12447	Northern Mindanao	275
+Mogpog	1347	12186	Mimaropa	275
+Mozzozzin Sur	1746	12175	Cagayan Valley	275
+Mozon	1385	12099	Calabarzon	275
+Molave	808	12349	Zamboanga Peninsula	275
+Molugan	854	12456	Northern Mindanao	275
+Monamon	1688	12088	Cordillera	275
+Monbon	1273	12402	Bicol Region	275
+Monching	772	12287	Zamboanga Peninsula	275
+Mondragon	1252	12475	Eastern Visayas	275
+Monkayo	782	12605	Davao Region	275
+Monpon	1091	12264	Western Visayas	275
+Monreal	1264	12366	Bicol Region	275
+Montaneza	968	12333	Central Visayas	275
+Montecillo	1389	12148	Calabarzon	275
+Montevista	769	12599	Davao Region	275
+Montilla	1020	12293	Western Visayas	275
+Morales	1155	12238	Western Visayas	275
+Moriones	1546	12047	Central Luzon	275
+Morobuan	1063	12255	Western Visayas	275
+Morong	1468	12027	Central Luzon	275
+Morong	1452	12124	Calabarzon	275
+Motiong	1178	12500	Eastern Visayas	275
+Motrico	1541	12068	Central Luzon	275
+Muladbucad	1324	12361	Bicol Region	275
+Mulanay	1352	12240	Calabarzon	275
+Mulauin	1387	12102	Calabarzon	275
+Munai	798	12406	Northern Mindanao	275
+Mungo	1772	12147	Cagayan Valley	275
+Munoz	1572	12090	Central Luzon	275
+Munoz East	1716	12161	Cagayan Valley	275
+Murcia	1540	12061	Central Luzon	275
+Murcia	1061	12304	Western Visayas	275
+Muricay	783	12348	Zamboanga Peninsula	275
+Muti	728	12228	Zamboanga Peninsula	275
+Nabannagan West	1807	12154	Cagayan Valley	275
+Nabangig	1210	12395	Bicol Region	275
+Nabua	1341	12337	Bicol Region	275
+Nabulao	966	12246	Western Visayas	275
+Nabunturan	761	12597	Davao Region	275
+Naga	1362	12318	Bicol Region	275
+Naga	1021	12376	Central Visayas	275
+Naga	777	12275	Zamboanga Peninsula	275
+Naghalin	1115	12457	Eastern Visayas	275
+Naagas	1344	12368	Bicol Region	275
+Nagbacalan	1812	12052	Ilocos	275
+Nagbalaye	925	12288	Central Visayas	275
+Nagbukel	1745	12052	Ilocos	275
+Nagcarlan	1414	12142	Calabarzon	275
+Nagiba	1333	12127	Mimaropa	275
+Nagpandayan	1560	12077	Central Luzon	275
+Nagrumbuan	1690	12171	Cagayan Valley	275
+Nagsaing	1598	12034	Ilocos	275
+Nagtipunan	1622	12160	Cagayan Valley	275
+Naguelguel	1601	12026	Ilocos	275
+Naguilayan	1600	12029	Ilocos	275
+Naguilian	1702	12184	Cagayan Valley	275
+Nahawan	997	12405	Central Visayas	275
+Naic	1432	12077	Calabarzon	275
+Naili	1177	12218	Western Visayas	275
+Nailong	1105	12404	Central Visayas	275
+Naisud	1181	12219	Western Visayas	275
+Nalsian Norte	1584	12045	Ilocos	275
+Nalundan	975	12307	Central Visayas	275
+Nalus	601	12459	Soccsksargen	275
+Nama	1614	12054	Ilocos	275
+Namayan	1458	12102	National Capital Region	275
+Nambalan	1560	12046	Central Luzon	275
+Namboongan	1630	12038	Ilocos	275
+Nampicuan	1573	12062	Central Luzon	275
+Namuac	1861	12117	Cagayan Valley	275
+Nancalobasaan	1593	12084	Ilocos	275
+Nancamarinan	1568	12054	Central Luzon	275
+Nangalisan	1643	12048	Cordillera	275
+Nangan	647	12612	Davao Region	275
+Nangka	1086	12304	Western Visayas	275
+Nangka	1055	12397	Central Visayas	275
+Nangka	1053	12372	Central Visayas	275
+Nangka	817	12418	Northern Mindanao	275
+Nangka	940	12282	Central Visayas	275
+Nanyo	733	12564	Davao Region	275
+Napalitan	878	12480	Northern Mindanao	275
+Napnapan	1071	12239	Western Visayas	275
+Napoles	1050	12290	Western Visayas	275
+Napuro	1203	12471	Eastern Visayas	275
+Narra	927	11840	Mimaropa	275
+Naro	1190	12367	Bicol Region	275
+Narvacan	1742	12048	Ilocos	275
+Nasipit	897	12529	Caraga	275
+Nasugbu	1407	12063	Calabarzon	275
+Natalungan	753	12502	Northern Mindanao	275
+Nattapian	1768	12170	Cagayan Valley	275
+Natividad	1604	12080	Ilocos	275
+Nato	1361	12354	Bicol Region	275
+Nato	1015	12286	Western Visayas	275
+Natubleng	1670	12078	Cordillera	275
+Naujan	1332	12130	Mimaropa	275
+Naval	1156	12440	Eastern Visayas	275
+Naawan	843	12429	Northern Mindanao	275
+Navatat	1585	12039	Ilocos	275
+Navotas	1467	12095	National Capital Region	275
+Navotas	1442	12123	Calabarzon	275
+Nena	1177	12542	Eastern Visayas	275
+Nenita	1249	12480	Eastern Visayas	275
+New Agutaya	1056	11931	Mimaropa	275
+New Washington	1165	12243	Western Visayas	275
+New Baclayon	658	12537	Davao Region	275
+New Batu Batu	507	11988	Autonomous Region in Muslim Mindanao	275
+New Bohol	752	12584	Davao Region	275
+New Cebu	710	12503	Soccsksargen	275
+New Corella	759	12582	Davao Region	275
+New Iloilo	655	12479	Soccsksargen	275
+New Visayas	752	12562	Davao Region	275
+New Lagao	670	12464	Soccsksargen	275
+New Leyte	750	12575	Davao Region	275
+New Panay	674	12456	Soccsksargen	275
+New Pandanon	1056	12315	Western Visayas	275
+New Sibonga	756	12593	Davao Region	275
+NIA Valencia	791	12509	Northern Mindanao	275
+Nibaliw Central	1613	12040	Ilocos	275
+Nieves	1533	12095	Central Luzon	275
+Nilombot	1603	12044	Ilocos	275
+Ninoy	1586	12025	Ilocos	275
+Niugan	1495	12097	Central Luzon	275
+Niugan	1466	12096	National Capital Region	275
+Noling	666	12410	Soccsksargen	275
+Norala	652	12466	Soccsksargen	275
+Norzagaray	1491	12105	Central Luzon	275
+Novallas	951	12312	Central Visayas	275
+Novaliches Proper	1472	12105	National Capital Region	275
+Noveleta	1443	12088	Calabarzon	275
+Nueva Fuerza	985	12417	Central Visayas	275
+Nueva Valencia	1051	12253	Western Visayas	275
+Nueva Vida Sur	978	12417	Central Visayas	275
+Nugas	970	12344	Central Visayas	275
+Nuing	563	12544	Davao Region	275
+Nunguan	713	12469	Soccsksargen	275
+Nunungan	782	12396	Northern Mindanao	275
+Nuyo	742	12441	Autonomous Region in Muslim Mindanao	275
+Oaqui	1686	12041	Ilocos	275
+Oas	1326	12350	Bicol Region	275
+Obando	1471	12094	Central Luzon	275
+Obong	974	12351	Central Visayas	275
+Ocampo	1356	12338	Bicol Region	275
+Ocana	1007	12362	Central Visayas	275
+Ochanado	1161	12248	Western Visayas	275
+Ocoy	1117	12379	Central Visayas	275
+Odala	1348	12082	Mimaropa	275
+Odicon	1353	12306	Bicol Region	275
+Odiong	1259	12150	Mimaropa	275
+Odiong	1154	12247	Western Visayas	275
+Odiong	1029	12305	Western Visayas	275
+Odiongan	1240	12199	Mimaropa	275
+Odiongan	885	12517	Northern Mindanao	275
+Ogod	1290	12362	Bicol Region	275
+Ogtongon	1077	12352	Western Visayas	275
+Ozamiz City	815	12384	Northern Mindanao	275
+Okiot	957	12317	Central Visayas	275
+Olea	1586	12049	Ilocos	275
+Olingan	854	12332	Zamboanga Peninsula	275
+Olongapo	1483	12028	Central Luzon	275
+Olutanga	731	12285	Zamboanga Peninsula	275
+Ondoy	1182	12213	Western Visayas	275
+Opol	852	12457	Northern Mindanao	275
+Oracon	1048	12258	Western Visayas	275
+Orani	1480	12054	Central Luzon	275
+Oras	1214	12544	Eastern Visayas	275
+Orion	1462	12058	Central Luzon	275
+Ormoc	1101	12461	Eastern Visayas	275
+Oroquieta	849	12380	Northern Mindanao	275
+Orong	994	12283	Western Visayas	275
+Osiao	1309	12398	Bicol Region	275
+Osias	760	12482	Soccsksargen	275
+Oslob	952	12343	Central Visayas	275
+Osmena	1273	12333	Bicol Region	275
+Osmena	1052	11993	Mimaropa	275
+Oton	1069	12247	Western Visayas	275
+Owak	1055	12370	Central Visayas	275
+Paclolo	1238	12117	Mimaropa	275
+Paco	1459	12099	National Capital Region	275
+Pacol	1045	12282	Western Visayas	275
+Paco Roman	1566	12109	Central Luzon	275
+Padada	664	12534	Davao Region	275
+Padang	1322	12377	Bicol Region	275
+Padapada	1555	12052	Central Luzon	275
+Paddaya	1832	12174	Cagayan Valley	275
+Paddaya	1831	12177	Cagayan Valley	275
+Padong	1805	12075	Ilocos	275
+Padre Burgos	1392	12181	Calabarzon	275
+Padre Garcia	1388	12121	Calabarzon	275
+Padre Zamora	1007	12325	Central Visayas	275
+Paete	1436	12148	Calabarzon	275
+Pagadian	783	12344	Zamboanga Peninsula	275
+Paagahan	1444	12140	Calabarzon	275
+Pagalungan	714	12438	Autonomous Region in Muslim Mindanao	275
+Pagalungan	706	12470	Autonomous Region in Muslim Mindanao	275
+Pagalungan	627	12501	Soccsksargen	275
+Pagangan	711	12460	Soccsksargen	275
+Pag-asa	758	12568	Davao Region	275
+Pagatin	697	12448	Autonomous Region in Muslim Mindanao	275
+Pagbilao	1397	12170	Calabarzon	275
+Pagsabangan	748	12575	Davao Region	275
+Pagsanahan Norte	1792	12045	Ilocos	275
+Pagsangahan	1322	12254	Calabarzon	275
+Pagsanghan	1197	12472	Eastern Visayas	275
+Pagsanjan	1427	12146	Calabarzon	275
+Pagudpud	1856	12079	Ilocos	275
+Paiisa	1393	12135	Calabarzon	275
+Paitan	666	12487	Autonomous Region in Muslim Mindanao	275
+Paitan Este	1609	12003	Ilocos	275
+Paitan Norte	1583	12074	Central Luzon	275
+Pajo	1124	12401	Central Visayas	275
+Pakiad	1071	12252	Western Visayas	275
+Pakil	1438	12148	Calabarzon	275
+Palacpalac	1613	12053	Ilocos	275
+Palagao Norte	1804	12172	Cagayan Valley	275
+Palahanan Uno	1383	12136	Calabarzon	275
+Palali	1431	12249	Bicol Region	275
+Palampas	1053	12342	Western Visayas	275
+Palanas	1215	12392	Bicol Region	275
+Palangue	1428	12081	Calabarzon	275
+Palanit	1232	12434	Eastern Visayas	275
+Palapag	1255	12511	Eastern Visayas	275
+Palaroo	1141	12448	Eastern Visayas	275
+Palauig	1544	11990	Central Luzon	275
+Palayan City	1554	12108	Central Luzon	275
+Paldit	1617	12053	Ilocos	275
+Palestina	1361	12325	Bicol Region	275
+Palguyod	1612	12052	Ilocos	275
+Palhi	1065	12481	Eastern Visayas	275
+Palian	637	12491	Soccsksargen	275
+Palimbang	621	12419	Soccsksargen	275
+Palkan	630	12503	Soccsksargen	275
+Palma Gil	764	12563	Davao Region	275
+Palo	1116	12499	Eastern Visayas	275
+Palomoc	792	12258	Zamboanga Peninsula	275
+Palompon	1105	12438	Eastern Visayas	275
+Palsong	1342	12330	Bicol Region	275
+Paluan	1342	12046	Mimaropa	275
+Palusapis	1568	12086	Central Luzon	275
+Pamantingan	671	12438	Soccsksargen	275
+Pamatawan	1493	12021	Central Luzon	275
+Pamayanang University of Philippines Employment Housing Cooperative Subdivision	1435	12098	Calabarzon	275
+Pambisan	1301	12141	Mimaropa	275
+Pambuhan	1397	12308	Bicol Region	275
+Pambujan	1256	12493	Eastern Visayas	275
+Pamplona	1847	12134	Cagayan Valley	275
+Pamplona	1359	12308	Bicol Region	275
+Pamplona	947	12312	Central Visayas	275
+Panabingan	1538	12076	Central Luzon	275
+Panabo	731	12568	Davao Region	275
+Panabuan	596	12096	Autonomous Region in Muslim Mindanao	275
+Panacan	925	11841	Mimaropa	275
+Panadtaban	690	12464	Autonomous Region in Muslim Mindanao	275
+Panalanoy	1125	12501	Eastern Visayas	275
+Panalingaan	878	11742	Mimaropa	275
+Panalipan	1065	12402	Central Visayas	275
+Panalo-on	792	12375	Northern Mindanao	275
+Pan-an	822	12384	Northern Mindanao	275
+Panan	1521	12003	Central Luzon	275
+Panay	1156	12279	Western Visayas	275
+Panay	650	12464	Soccsksargen	275
+Panayacan	1176	12222	Western Visayas	275
+Panaytayon	995	12398	Central Visayas	275
+Pance	1569	12062	Central Luzon	275
+Pancol	1087	11942	Mimaropa	275
+Pandacaqui	1517	12065	Central Luzon	275
+Pandakan	599	12117	Autonomous Region in Muslim Mindanao	275
+Pandan	1405	12417	Bicol Region	275
+Pandan	1374	12308	Bicol Region	275
+Pandan	924	12472	Northern Mindanao	275
+Pandan	1174	12210	Western Visayas	275
+Pandan Niog	623	12056	Autonomous Region in Muslim Mindanao	275
+Pandasan	728	12585	Davao Region	275
+Pandi	1486	12096	Central Luzon	275
+Pando	1539	12068	Central Luzon	275
+Pang	595	12129	Autonomous Region in Muslim Mindanao	275
+Pangabuan	806	12370	Northern Mindanao	275
+Pangal Sur	1660	12167	Cagayan Valley	275
+Panganiban	1601	12078	Ilocos	275
+Panganiban	1390	12430	Bicol Region	275
+Pangao	1392	12113	Calabarzon	275
+Pangapisan	1622	11996	Ilocos	275
+Pangascasan	1612	12009	Ilocos	275
+Pangdan	1174	12492	Eastern Visayas	275
+Pangdan	1023	12374	Central Visayas	275
+Pangian	646	12555	Davao Region	275
+Pangil	1440	12147	Calabarzon	275
+Pangil	1420	12091	Calabarzon	275
+Panglao	958	12375	Central Visayas	275
+Pangobilian	880	11786	Mimaropa	275
+Pangpang	1594	12031	Ilocos	275
+Pangpang	1257	12507	Eastern Visayas	275
+Panguiranan	1207	12332	Bicol Region	275
+Pangulayan	1304	12145	Mimaropa	275
+Pangyan	570	12528	Soccsksargen	275
+Panikian	933	12593	Caraga	275
+Panikian	701	12602	Davao Region	275
+Panikihan	1391	12213	Calabarzon	275
+Panique	1248	12201	Mimaropa	275
+Paniqui	1567	12058	Central Luzon	275
+Paniqui	1245	12338	Bicol Region	275
+Panitan	1147	12277	Western Visayas	275
+Panitian	910	11809	Mimaropa	275
+Panlaitan	1212	11985	Mimaropa	275
+Panlinlang	1518	12070	Central Luzon	275
+Panognawan	1116	12400	Central Visayas	275
+Pansol	1389	12124	Calabarzon	275
+Pansoy	1318	12260	Calabarzon	275
+Pantabangan	1581	12114	Central Luzon	275
+Pantao	1319	12333	Bicol Region	275
+Pantay Na Matanda	1412	12112	Calabarzon	275
+Pantijan No 2	1423	12080	Calabarzon	275
+Pantubig	1497	12095	Central Luzon	275
+Panubigan	743	12335	Zamboanga Peninsula	275
+Panukulan	1493	12182	Calabarzon	275
+Paoay	1806	12052	Ilocos	275
+Paombong	1483	12079	Central Luzon	275
+Papaya	1532	12084	Central Luzon	275
+Parabcan	1371	12374	Bicol Region	275
+Paracale	1428	12279	Bicol Region	275
+Paracelis	1727	12147	Cordillera	275
+Paradahan	1432	12086	Calabarzon	275
+Paraiso	1088	12336	Western Visayas	275
+Paraiso	648	12481	Soccsksargen	275
+Paranaque City	1448	12102	National Capital Region	275
+Parang	1463	12045	Central Luzon	275
+Parang	928	12594	Caraga	275
+Parang	737	12427	Autonomous Region in Muslim Mindanao	275
+Parang	591	12091	Autonomous Region in Muslim Mindanao	275
+Parangan	508	11994	Autonomous Region in Muslim Mindanao	275
+Parian Dakula	556	12077	Autonomous Region in Muslim Mindanao	275
+Paringao	1657	12032	Ilocos	275
+Parioc Segundo	1718	12047	Ilocos	275
+Parion	1147	12270	Western Visayas	275
+Parista	1585	12093	Central Luzon	275
+Pasacao	1351	12304	Bicol Region	275
+Pasay	1454	12100	National Capital Region	275
+Pasay	1011	12490	Eastern Visayas	275
+Passi	1111	12264	Western Visayas	275
+Pasian	793	12607	Davao Region	275
+Pasibi West	1586	12038	Ilocos	275
+Pasig City	1459	12106	National Capital Region	275
+Pasil	1738	12113	Cordillera	275
+Pasil	1084	12261	Western Visayas	275
+Pasong Kawayan Primero	1434	12088	Calabarzon	275
+Pastrana	1114	12489	Eastern Visayas	275
+Pasuquin	1833	12062	Ilocos	275
+Pata	1772	12150	Cagayan Valley	275
+Patabog	1344	12246	Calabarzon	275
+Paatan	712	12492	Soccsksargen	275
+Patao	1122	12369	Central Visayas	275
+Pattao	1825	12181	Cagayan Valley	275
+Patawag	811	12262	Zamboanga Peninsula	275
+Patayac	1596	12042	Ilocos	275
+Pateros	1454	12107	National Capital Region	275
+Patique	1024	12290	Western Visayas	275
+Patin-ay	855	12594	Caraga	275
+Patindeguen	722	12450	Soccsksargen	275
+Patnanungan	1478	12218	Calabarzon	275
+Patnongon	1091	12199	Western Visayas	275
+Pato-o	1243	12207	Mimaropa	275
+Patonan	1057	12347	Western Visayas	275
+Patong	1234	12529	Eastern Visayas	275
+Patpata Segundo	1718	12043	Ilocos	275
+Patria	1174	12202	Western Visayas	275
+Patrocinio	861	12485	Northern Mindanao	275
+Patuto	1412	12097	Calabarzon	275
+Pau	1503	12072	Central Luzon	275
+Paulba	1318	12346	Bicol Region	275
+Paulba	1371	12325	Bicol Region	275
+Pawa	1318	12373	Bicol Region	275
+Pawa	1313	12389	Bicol Region	275
+Pawa	1156	12282	Western Visayas	275
+Pawak	802	12426	Autonomous Region in Muslim Mindanao	275
+Pavia	1078	12255	Western Visayas	275
+Pawican	1207	12397	Bicol Region	275
+Pawili	1352	12328	Bicol Region	275
+Pawing	1118	12500	Eastern Visayas	275
+Payabon	976	12314	Central Visayas	275
+Payao	1018	12292	Western Visayas	275
+Payao	759	12280	Zamboanga Peninsula	275
+Payapa	1400	12089	Calabarzon	275
+Payocpoc Sur	1649	12033	Ilocos	275
+Paypay	1122	12398	Central Visayas	275
+Payuhan	594	12090	Autonomous Region in Muslim Mindanao	275
+Pedtad	716	12481	Soccsksargen	275
+Pena	1209	12394	Bicol Region	275
+Penablanca	1763	12178	Cagayan Valley	275
+Penaranda	1535	12100	Central Luzon	275
+Perez	1419	12193	Calabarzon	275
+Perrelos	1012	12367	Central Visayas	275
+Piape I	1073	12197	Western Visayas	275
+Pias	1535	12107	Central Luzon	275
+Pias	1502	12056	Central Luzon	275
+Piat	1779	12148	Cagayan Valley	275
+Piddig	1817	12072	Ilocos	275
+Pidigan	1757	12059	Cordillera	275
+Pidsandawan	693	12459	Autonomous Region in Muslim Mindanao	275
+Pigcawayan	728	12443	Soccsksargen	275
+Pikit	705	12467	Soccsksargen	275
+Pila	1423	12136	Calabarzon	275
+Pilar	1466	12057	Central Luzon	275
+Pilar	1292	12367	Bicol Region	275
+Pilar	1149	12300	Western Visayas	275
+Pilar	986	12610	Caraga	275
+Pilar	983	12433	Central Visayas	275
+Pili	1307	12152	Mimaropa	275
+Pili	1298	12386	Bicol Region	275
+Pili	1112	12301	Western Visayas	275
+Pilig	1734	12177	Cagayan Valley	275
+Pililla	1449	12131	Calabarzon	275
+Pimbalayan	687	12467	Soccsksargen	275
+Pina	1064	12264	Western Visayas	275
+Pina	1219	12440	Eastern Visayas	275
+Pinagsabangan	1327	12127	Mimaropa	275
+Pinagsibaan	1383	12132	Calabarzon	275
+Pinahan	1563	12106	Central Luzon	275
+Pinamalayan	1305	12146	Mimaropa	275
+Pinambaran	1520	12098	Central Luzon	275
+Pinamopoan	1131	12457	Eastern Visayas	275
+Pinamungahan	1027	12358	Central Visayas	275
+Pinaring	723	12431	Autonomous Region in Muslim Mindanao	275
+Pinayagan Norte	993	12395	Central Visayas	275
+Pindangan Centro	1586	12055	Ilocos	275
+Pines	845	12381	Northern Mindanao	275
+Pinili	1795	12053	Ilocos	275
+Pinit	1357	12341	Bicol Region	275
+Pinokawan	1034	12329	Central Visayas	275
+Pinoma	1687	12171	Cagayan Valley	275
+Pinugay	1460	12126	Calabarzon	275
+Pio	1505	12052	Central Luzon	275
+Pio Duran	1303	12344	Bicol Region	275
+Pitogo	1012	12455	Central Visayas	275
+Pitogo	589	12131	Autonomous Region in Muslim Mindanao	275
+Pitogo	1378	12209	Calabarzon	275
+Pitogo	1251	12109	Mimaropa	275
+Pitogo	745	12331	Zamboanga Peninsula	275
+Placer	1187	12392	Bicol Region	275
+Placer	966	12560	Caraga	275
+Plaridel	1566	12102	Central Luzon	275
+Plaridel	1489	12086	Central Luzon	275
+Plaridel	1396	12202	Calabarzon	275
+Plaridel	1090	12349	Western Visayas	275
+Plaridel	1057	12476	Eastern Visayas	275
+Plaridel	938	11850	Mimaropa	275
+Plaridel	862	12371	Northern Mindanao	275
+Platagata	1130	12316	Western Visayas	275
+Poblacion, San Felipe	1506	12007	Central Luzon	275
+Poctol	1382	12144	Calabarzon	275
+Pogonsili	1582	12026	Ilocos	275
+Polahongon	1053	12497	Eastern Visayas	275
+Polanco	853	12336	Zamboanga Peninsula	275
+Polange	1240	12463	Eastern Visayas	275
+Polangui	1329	12349	Bicol Region	275
+Polillo	1472	12195	Calabarzon	275
+Polo	1620	11995	Ilocos	275
+Polo	1158	12231	Western Visayas	275
+Polo	948	12318	Central Visayas	275
+Polo	626	12511	Soccsksargen	275
+Polloc	735	12422	Autonomous Region in Muslim Mindanao	275
+Polomolok	622	12506	Soccsksargen	275
+Polong	1598	12020	Ilocos	275
+Polong Norte	1590	12042	Ilocos	275
+Polonoling	628	12497	Soccsksargen	275
+Polopina	1121	12317	Western Visayas	275
+Pondaguitan	636	12618	Davao Region	275
+Pongol	828	12475	Northern Mindanao	275
+Ponong	1108	12263	Western Visayas	275
+Ponot	845	12302	Zamboanga Peninsula	275
+Ponso	1329	12352	Bicol Region	275
+Pontevedra	1148	12283	Western Visayas	275
+Pontevedra	1037	12287	Western Visayas	275
+Pontian	828	12490	Northern Mindanao	275
+Porac	1507	12054	Central Luzon	275
+Porais	1576	12104	Central Luzon	275
+Poro	1063	12441	Central Visayas	275
+Port Area	1459	12097	National Capital Region	275
+Port Barton	1048	11925	Mimaropa	275
+Potot	1220	12343	Bicol Region	275
+Pototan	1094	12264	Western Visayas	275
+Prado Siongco	1488	12051	Central Luzon	275
+President Quirino	670	12474	Soccsksargen	275
+President Roxas	1143	12293	Western Visayas	275
+President Roxas	715	12506	Soccsksargen	275
+Prinza	1420	12114	Calabarzon	275
+Prinza	1400	12065	Calabarzon	275
+Progreso	1391	12209	Calabarzon	275
+Project 6	1466	12104	National Capital Region	275
+Prosperidad	1052	12331	Western Visayas	275
+Prosperidad	858	12590	Caraga	275
+Pualas	802	12385	Northern Mindanao	275
+Pudoc	1692	12042	Ilocos	275
+Pudoc North	1761	12037	Ilocos	275
+Puelay	1589	12057	Ilocos	275
+Puerto Bello	1097	12454	Eastern Visayas	275
+Puerto Galera	1350	12095	Mimaropa	275
+Puerto Princesa	974	11874	Mimaropa	275
+Pugo	1632	12047	Ilocos	275
+Pulangbato	1375	12139	Calabarzon	275
+Pulilan	1490	12085	Central Luzon	275
+Pulo	1525	12093	Central Luzon	275
+Pulo	1496	12101	Central Luzon	275
+Pulo	1471	12163	Calabarzon	275
+Pulong Sampalok	1496	12106	Central Luzon	275
+Pulong Santa Cruz	1427	12108	Calabarzon	275
+Pulong Gubat	1486	12091	Central Luzon	275
+Puloypuloy	664	12410	Soccsksargen	275
+Pulungmasle	1500	12056	Central Luzon	275
+Pulung Santol	1505	12056	Central Luzon	275
+Pulupandan	1052	12280	Western Visayas	275
+Punang	902	11805	Mimaropa	275
+Punao	1057	12341	Western Visayas	275
+Punay	596	12120	Autonomous Region in Muslim Mindanao	275
+Puncan	1591	12099	Central Luzon	275
+Pung-Pang	650	12546	Davao Region	275
+Punolu	705	12458	Soccsksargen	275
+Punta	1429	12131	Calabarzon	275
+Punta	1224	12201	Mimaropa	275
+Punta	899	12534	Caraga	275
+Punta Silum	838	12427	Northern Mindanao	275
+Pura	1562	12065	Central Luzon	275
+Purac	1525	12002	Central Luzon	275
+Puricay	669	12407	Soccsksargen	275
+Puro	1248	12338	Bicol Region	275
+Puro Pinget	1768	12036	Ilocos	275
+Putat	1079	12385	Central Visayas	275
+Putiao	1302	12371	Bicol Region	275
+Puting Kahoy	1422	12103	Calabarzon	275
+Putingkahoy	1383	12133	Calabarzon	275
+Putlod	1537	12087	Central Luzon	275
+Putol	1399	12073	Calabarzon	275
+Ragandang	666	12412	Soccsksargen	275
+Ragan Norte	1732	12177	Cagayan Valley	275
+Ragay	1382	12279	Bicol Region	275
+Rajal Norte	1544	12086	Central Luzon	275
+Ramon	1678	12154	Cagayan Valley	275
+Ramon Magsaysay	800	12351	Zamboanga Peninsula	275
+Ramos	1567	12064	Central Luzon	275
+Ramos West	1670	12161	Cagayan Valley	275
+Ranao	1621	11982	Ilocos	275
+Rancheria Payau	785	12316	Zamboanga Peninsula	275
+Ransang	896	11758	Mimaropa	275
+Rapu-Rapu	1319	12413	Bicol Region	275
+Real	1581	12035	Ilocos	275
+Real	1466	12160	Calabarzon	275
+Rebe	791	12382	Northern Mindanao	275
+Recodo	1195	12374	Bicol Region	275
+Recodo	695	12196	Zamboanga Peninsula	275
+Reina Mercedes	1699	12183	Cagayan Valley	275
+Rizal	1672	12156	Cagayan Valley	275
+Rizal	1571	12111	Central Luzon	275
+Rizal	1411	12139	Calabarzon	275
+Rizal	1395	12228	Calabarzon	275
+Rizal	1388	12116	Calabarzon	275
+Rizal	1298	12391	Bicol Region	275
+Rizal	1289	12413	Bicol Region	275
+Rizal	1145	12286	Western Visayas	275
+Rizal	1118	12458	Eastern Visayas	275
+Rizal	1088	12342	Western Visayas	275
+Rizal	1068	12263	Western Visayas	275
+Rizal	978	12546	Caraga	275
+Rizal	893	12540	Caraga	275
+Rimpeso	702	12410	Autonomous Region in Muslim Mindanao	275
+Rimus	1688	12040	Ilocos	275
+Rio Tuba	851	11743	Mimaropa	275
+Rissing	1688	12043	Ilocos	275
+Robonkon	775	12342	Zamboanga Peninsula	275
+Rodriguez	1476	12120	Calabarzon	275
+Rogongon	823	12433	Soccsksargen	275
+Roxas	1712	12162	Cagayan Valley	275
+Roxas	1258	12152	Mimaropa	275
+Roxas	1032	11935	Mimaropa	275
+Roxas City	1159	12275	Western Visayas	275
+Romblon	1258	12227	Mimaropa	275
+Rominimbang	750	12430	Autonomous Region in Muslim Mindanao	275
+Rosales	1589	12063	Ilocos	275
+Rosario	1386	12227	Calabarzon	275
+Rosario	1363	12122	Calabarzon	275
+Rosario	1158	12230	Western Visayas	275
+Rotonda	649	12489	Soccsksargen	275
+Saaban	1313	12137	Mimaropa	275
+Sabang	1207	12454	Eastern Visayas	275
+Sabang	1470	12025	Central Luzon	275
+Sabang	1431	12080	Calabarzon	275
+Sabang	1406	12071	Calabarzon	275
+Sabang	1372	12358	Bicol Region	275
+Sabang	1351	12097	Mimaropa	275
+Sabang	1273	12393	Bicol Region	275
+Sabang Indan	1422	12292	Bicol Region	275
+Sablan	1649	12050	Cordillera	275
+Sablayan	1283	12077	Mimaropa	275
+Sablig	1627	11999	Ilocos	275
+Sabtang	2034	12187	Cagayan Valley	275
+Sadsadan	1693	12087	Cordillera	275
+Sadsalan	683	12461	Soccsksargen	275
+Sagacad	769	12334	Zamboanga Peninsula	275
+Sagada	1708	12090	Cordillera	275
+Sagana	1557	12115	Central Luzon	275
+Sagana	1272	12149	Mimaropa	275
+Sagang	1036	12307	Western Visayas	275
+Sagasa	1047	12289	Western Visayas	275
+Sagasa	677	12457	Autonomous Region in Muslim Mindanao	275
+Sagay	1094	12342	Western Visayas	275
+Sagay	911	12472	Northern Mindanao	275
+Sagbayan	991	12409	Central Visayas	275
+Sagnay	1360	12352	Bicol Region	275
+Sagpon	1315	12373	Bicol Region	275
+Sagrada	1353	12345	Bicol Region	275
+Sagrada Familia	1327	12340	Bicol Region	275
+Saguday	1654	12156	Cagayan Valley	275
+Sagud-Bahley	1612	12039	Ilocos	275
+Saguing	698	12508	Soccsksargen	275
+Sagunto	1620	12051	Ilocos	275
+Sagurong	1378	12296	Bicol Region	275
+Salaza	1545	11996	Central Luzon	275
+Salamanca	1075	12353	Western Visayas	275
+Salapungan	1513	12093	Central Luzon	275
+Salawagan	771	12512	Northern Mindanao	275
+Salay	886	12479	Northern Mindanao	275
+Salcedo	1586	12060	Central Luzon	275
+Salcedo	1281	12147	Mimaropa	275
+Salcedo	1115	12566	Eastern Visayas	275
+Salimbalan	827	12472	Northern Mindanao	275
+Salimbao	722	12425	Soccsksargen	275
+Salinas	1637	12102	Cagayan Valley	275
+Salingogan	1343	12319	Bicol Region	275
+Salinungan Proper	1687	12161	Cagayan Valley	275
+Salogon	1366	12352	Bicol Region	275
+Salug	811	12278	Zamboanga Peninsula	275
+Salunayan	715	12450	Soccsksargen	275
+Salvacion	1360	12347	Bicol Region	275
+Salvacion	1346	12338	Bicol Region	275
+Salvacion	1307	12362	Bicol Region	275
+Salvacion	1262	12504	Eastern Visayas	275
+Salvacion	1213	11993	Mimaropa	275
+Salvacion	1068	12262	Western Visayas	275
+Salvacion	1044	12253	Western Visayas	275
+Salvacion	871	12621	Caraga	275
+Salvacion	868	12570	Caraga	275
+Salvacion	800	12612	Caraga	275
+Salvacion I	1584	12092	Central Luzon	275
+Salvador	790	12384	Soccsksargen	275
+Samal	1477	12054	Central Luzon	275
+Samal	707	12571	Davao Region	275
+Sambayanihan People's Village	1446	12100	National Capital Region	275
+Samboan	953	12331	Central Visayas	275
+Sambuluan	688	12470	Autonomous Region in Muslim Mindanao	275
+Samon	1593	12065	Ilocos	275
+Sampagar	751	12496	Northern Mindanao	275
+Sampaloc	1454	12136	Calabarzon	275
+Sampaloc	1582	12087	Central Luzon	275
+Sampaloc	1416	12164	Calabarzon	275
+Sampaloc	1409	12097	Calabarzon	275
+Sampao	759	12566	Davao Region	275
+Sampao	688	12460	Soccsksargen	275
+Sampiro	1378	12138	Calabarzon	275
+San Agustin	1499	12061	Central Luzon	275
+San Agustin	1493	12015	Central Luzon	275
+San Agustin	1357	12326	Bicol Region	275
+San Agustin	1333	12342	Bicol Region	275
+San Agustin	1328	12130	Mimaropa	275
+San Agustin	1257	12213	Mimaropa	275
+San Agustin	1242	12099	Mimaropa	275
+San Agustin	963	12378	Central Visayas	275
+San Aquilino	1260	12149	Mimaropa	275
+San Alejandro	1556	12085	Central Luzon	275
+San Alfonso	778	12642	Davao Region	275
+San Andres	1572	12078	Central Luzon	275
+San Andres	1405	12122	Calabarzon	275
+San Andres	1400	12115	Calabarzon	275
+San Andres	1332	12268	Calabarzon	275
+San Andres	1326	12378	Bicol Region	275
+San Anton	1535	12092	Central Luzon	275
+San Antonio	1727	12179	Cagayan Valley	275
+San Antonio	1635	12111	Cagayan Valley	275
+San Antonio	1531	12086	Central Luzon	275
+San Antonio	1529	12067	Central Luzon	275
+San Antonio	1515	12069	Central Luzon	275
+San Antonio	1497	12061	Central Luzon	275
+San Antonio	1495	12009	Central Luzon	275
+San Antonio	1420	12150	Calabarzon	275
+San Antonio	1390	12129	Calabarzon	275
+San Antonio	1337	12342	Bicol Region	275
+San Antonio	1128	12501	Eastern Visayas	275
+San Antonio	1080	12245	Western Visayas	275
+San Antonio	712	12574	Davao Region	275
+San Narciso	1501	12008	Central Luzon	275
+San Narciso	1357	12257	Calabarzon	275
+San Basilio	1503	12058	Central Luzon	275
+San Benito	1485	12043	Central Luzon	275
+San Benito	996	12601	Caraga	275
+San Bernardo	1740	12175	Cagayan Valley	275
+San Carlos	1554	12089	Central Luzon	275
+San Carlos	1504	12076	Central Luzon	275
+San Carlos	1384	12124	Calabarzon	275
+San Carlos	796	12508	Northern Mindanao	275
+San Casimiro	1555	12078	Central Luzon	275
+Sanchez-Mira	1856	12123	Cagayan Valley	275
+San Celestio	1393	12123	Calabarzon	275
+San Clemente	1571	12036	Central Luzon	275
+San Cristobal	1555	12077	Central Luzon	275
+Sandayong Sur	1050	12400	Central Visayas	275
+Sandiat Centro	1707	12164	Cagayan Valley	275
+San Diego	1419	12149	Calabarzon	275
+San Diego	1404	12063	Calabarzon	275
+San Dionisio	1127	12310	Western Visayas	275
+Sandolot	910	12302	Central Visayas	275
+San Eduardo	1217	12545	Eastern Visayas	275
+San Enrique	1107	12266	Western Visayas	275
+San Enrique	1042	12285	Western Visayas	275
+San Eugenio	1636	12036	Ilocos	275
+San Fabian	1560	12091	Central Luzon	275
+San Felipe	1583	12060	Central Luzon	275
+San Felipe	1402	12293	Bicol Region	275
+San Felipe Old	1550	12091	Central Luzon	275
+San Fernando	1662	12032	Ilocos	275
+San Fernando	1639	12113	Cagayan Valley	275
+San Fernando	1503	12068	Central Luzon	275
+San Fernando	1357	12315	Bicol Region	275
+San Fernando	1248	12376	Bicol Region	275
+San Fernando	1146	12325	Western Visayas	275
+San Fernando	1071	12307	Western Visayas	275
+San Fernando	1016	12371	Central Visayas	275
+San Francisco	1563	12044	Central Luzon	275
+San Francisco	1536	12084	Central Luzon	275
+San Francisco	1496	12055	Central Luzon	275
+San Francisco	1390	12125	Calabarzon	275
+San Francisco	1379	12229	Calabarzon	275
+San Francisco	1332	12375	Bicol Region	275
+San Francisco	1304	12378	Bicol Region	275
+San Francisco	1272	12391	Bicol Region	275
+San Francisco	1132	12205	Western Visayas	275
+San Francisco	1065	12438	Central Visayas	275
+San Francisco	1016	12431	Central Visayas	275
+San Francisco	1006	12516	Eastern Visayas	275
+San Francisco	953	12549	Caraga	275
+San Francisco	854	12595	Caraga	275
+San Gabriel	1668	12040	Ilocos	275
+San Gabriel	1357	12310	Bicol Region	275
+San Gabriel First	1577	12046	Ilocos	275
+Sangali	707	12220	Zamboanga Peninsula	275
+Sanghan	909	12557	Caraga	275
+Sanga-Sanga	507	11979	Autonomous Region in Muslim Mindanao	275
+Sangat	1014	12369	Central Visayas	275
+Sangay	644	12404	Soccsksargen	275
+San Gregorio	1403	12126	Calabarzon	275
+San Guillermo	1673	12181	Cagayan Valley	275
+San Nicolas	1817	12060	Ilocos	275
+San Nicolas	1558	12068	Central Luzon	275
+San Nicolas	1504	12079	Central Luzon	275
+San Nicolas	1495	12008	Central Luzon	275
+San Nicolas	1393	12095	Calabarzon	275
+San Nicolas	1132	12252	Western Visayas	275
+San Nicolas	1068	12250	Western Visayas	275
+San Ignacio	712	12649	Davao Region	275
+San Ildefonso	1508	12094	Central Luzon	275
+San Isidro	1524	12064	Central Luzon	275
+San Isidro	1502	12082	Central Luzon	275
+San Isidro	1421	12140	Calabarzon	275
+San Isidro	1403	12111	Calabarzon	275
+San Isidro	1377	12123	Calabarzon	275
+San Isidro	1363	12224	Calabarzon	275
+San Isidro	1297	12386	Bicol Region	275
+San Isidro	1141	12435	Eastern Visayas	275
+San Isidro	1096	12443	Eastern Visayas	275
+San Isidro	1055	12373	Central Visayas	275
+San Isidro	992	12388	Central Visayas	275
+San Isidro	977	12425	Central Visayas	275
+San Isidro	826	12459	Northern Mindanao	275
+San Isidro	1544	12073	Central Luzon	275
+San Jacinto	1607	12044	Ilocos	275
+San Jacinto	1554	12067	Central Luzon	275
+San Jacinto	1257	12373	Bicol Region	275
+San Joaquin	1405	12122	Calabarzon	275
+San Joaquin	1217	12443	Eastern Visayas	275
+San Joaquin	1059	12214	Western Visayas	275
+San Jose	1789	12187	Cagayan Valley	275
+San Jose	1715	12160	Cagayan Valley	275
+San Jose	1503	12078	Central Luzon	275
+San Jose	1385	12095	Calabarzon	275
+San Jose	1335	12355	Bicol Region	275
+San Jose	1325	12337	Bicol Region	275
+San Jose	1235	12107	Mimaropa	275
+San Jose	1099	12504	Eastern Visayas	275
+San Jose	1077	12253	Western Visayas	275
+San Jose	1018	12557	Caraga	275
+San Jose	980	11876	Mimaropa	275
+San Jose	774	12507	Northern Mindanao	275
+San Jose de Buan	1205	12503	Eastern Visayas	275
+San Jose del Monte	1481	12105	Central Luzon	275
+San Juan	1774	12046	Ilocos	275
+San Juan	1741	12175	Cagayan Valley	275
+San Juan	1529	12006	Central Luzon	275
+San Juan	1502	12068	Central Luzon	275
+San Juan	1460	12103	National Capital Region	275
+San Juan	1406	12123	Calabarzon	275
+San Juan	1352	12258	Calabarzon	275
+San Juan	1100	12454	Eastern Visayas	275
+San Juan	1039	12287	Western Visayas	275
+San Julian	1175	12546	Eastern Visayas	275
+Sankanan	832	12486	Northern Mindanao	275
+San Leonardo	1536	12096	Central Luzon	275
+Sanlibo	1592	12055	Ilocos	275
+San Lorenzo	1813	12063	Ilocos	275
+San Lorenzo	1549	11996	Central Luzon	275
+San Lucas	1371	12320	Bicol Region	275
+San Luis	1696	12183	Cagayan Valley	275
+San Luis	1504	12079	Central Luzon	275
+San Luis	848	12574	Caraga	275
+San Luis	848	12500	Northern Mindanao	275
+San Luis	744	12655	Davao Region	275
+San Manuel	1702	12164	Cagayan Valley	275
+San Manuel	1549	12067	Central Luzon	275
+San Marcelino	1497	12016	Central Luzon	275
+San Mariano	1698	12201	Cagayan Valley	275
+San Mariano	1532	12088	Central Luzon	275
+San Mariano	1264	12144	Mimaropa	275
+San Mariano	750	12600	Davao Region	275
+San Martin	856	12477	Northern Mindanao	275
+San Mateo	1714	12175	Cagayan Valley	275
+San Mateo	1688	12159	Cagayan Valley	275
+San Mateo	1520	12079	Central Luzon	275
+San Mateo	1470	12112	Calabarzon	275
+San Miguel	1544	12060	Central Luzon	275
+San Miguel	1514	12098	Central Luzon	275
+San Miguel	1420	12137	Calabarzon	275
+San Miguel	1387	12120	Calabarzon	275
+San Miguel	1342	12341	Bicol Region	275
+San Miguel	1127	12483	Eastern Visayas	275
+San Miguel	1121	12254	Western Visayas	275
+San Miguel	1078	12247	Western Visayas	275
+San Miguel	1060	12259	Western Visayas	275
+San Miguel	1054	12308	Western Visayas	275
+San Miguel	1042	12302	Western Visayas	275
+San Miguel	999	12434	Central Visayas	275
+San Miguel	989	12433	Central Visayas	275
+San Miguel	922	12329	Central Visayas	275
+San Miguel	897	12594	Caraga	275
+San Miguel	803	12475	Northern Mindanao	275
+San Miguel	765	12327	Zamboanga Peninsula	275
+San Miguel	748	12568	Davao Region	275
+San Miguel	649	12470	Soccsksargen	275
+San Miguel	1149	11987	Mimaropa	275
+San Pablo	1407	12133	Calabarzon	275
+San Pablo	1091	12314	Western Visayas	275
+San Pablo	766	12346	Zamboanga Peninsula	275
+San Pascual	1381	12102	Calabarzon	275
+San Pascual	1313	12298	Bicol Region	275
+San Pascual	995	12443	Central Visayas	275
+San Pascual	1550	12067	Central Luzon	275
+San Patricio	1510	12073	Central Luzon	275
+San Pedro	1720	12188	Cagayan Valley	275
+San Pedro	1436	12105	Calabarzon	275
+San Pedro	1246	12101	Mimaropa	275
+San Pedro	1202	12400	Bicol Region	275
+San Pedro	1096	12482	Eastern Visayas	275
+San Pedro	1080	12195	Western Visayas	275
+San Pedro	734	12652	Davao Region	275
+San Pedro Apartado	1584	12057	Ilocos	275
+San Pedro One	1405	12115	Calabarzon	275
+San Policarpio	1207	12457	Eastern Visayas	275
+San Policarpo	1218	12551	Eastern Visayas	275
+San Rafael	1490	12069	Central Luzon	275
+San Rafael	1413	12141	Calabarzon	275
+San Rafael	1322	12360	Bicol Region	275
+San Rafael	1309	12296	Bicol Region	275
+San Rafael	1289	12368	Bicol Region	275
+San Rafael	1118	12283	Western Visayas	275
+San Rafael	776	12646	Davao Region	275
+San Ramon	1741	12071	Cordillera	275
+San Ramon	1372	12354	Bicol Region	275
+San Ramon	1362	12304	Bicol Region	275
+San Remigio	1108	12394	Central Visayas	275
+San Remigio	692	12578	Davao Region	275
+San Ricardo	1560	12097	Central Luzon	275
+San Roque	1315	12375	Bicol Region	275
+San Roque	1526	12065	Central Luzon	275
+San Roque	1501	12094	Central Luzon	275
+San Roque	1328	12374	Bicol Region	275
+San Roque	1274	12408	Bicol Region	275
+San Roque	1105	12502	Eastern Visayas	275
+San Roque	1060	12374	Central Visayas	275
+San Roque	1009	12432	Central Visayas	275
+San Roque Dau First	1498	12058	Central Luzon	275
+San Salvador	1100	12284	Western Visayas	275
+San Sebastian	1762	12036	Ilocos	275
+San Sebastian	1373	12359	Bicol Region	275
+San Sebastian	1171	12502	Eastern Visayas	275
+San Simon	1500	12078	Central Luzon	275
+Santa	1749	12043	Ilocos	275
+Santa Barbara	1600	12040	Ilocos	275
+Santa Barbara	1538	12080	Central Luzon	275
+Santa Barbara	1082	12253	Western Visayas	275
+Santa Brigida	1257	12149	Mimaropa	275
+Santa Catalina	1412	12134	Calabarzon	275
+Santa Catalina	933	12286	Central Visayas	275
+Santa Catalina Norte	1387	12136	Calabarzon	275
+Santa Catalina Sur	1387	12143	Calabarzon	275
+Santa Cecilia	1411	12220	Calabarzon	275
+Santa Clara	1375	12106	Calabarzon	275
+Santa Clara	668	12206	Autonomous Region in Muslim Mindanao	275
+Santa Cruz	1460	12098	National Capital Region	275
+Santa Cruz	1852	12131	Cagayan Valley	275
+Santa Cruz	1709	12045	Ilocos	275
+Santa Cruz	1577	11991	Central Luzon	275
+Santa Cruz	1531	12085	Central Luzon	275
+Santa Cruz	1491	12057	Central Luzon	275
+Santa Cruz	1428	12142	Calabarzon	275
+Santa Cruz	1412	12128	Calabarzon	275
+Santa Cruz	1386	12119	Calabarzon	275
+Santa Cruz	1348	12203	Mimaropa	275
+Santa Cruz	1307	12072	Mimaropa	275
+Santa Cruz	1288	12406	Bicol Region	275
+Santa Cruz	1065	12434	Central Visayas	275
+Santa Cruz	1063	12308	Western Visayas	275
+Santa Cruz	1001	12341	Central Visayas	275
+Santa Cruz	954	12311	Central Visayas	275
+Santa Elena	1417	12238	Bicol Region	275
+Santa Fe	1501	12021	Central Luzon	275
+Santa Fe	1216	12199	Mimaropa	275
+Santa Fe	1119	12492	Eastern Visayas	275
+Santa Fe	1115	12381	Central Visayas	275
+Santa Fe	1024	12477	Eastern Visayas	275
+Santa Fe	834	12478	Northern Mindanao	275
+Santa Filomena	975	12334	Central Visayas	275
+Santa Ignacia	1562	12044	Central Luzon	275
+Santa Ines West	1556	12046	Central Luzon	275
+Santa Josefa	799	12603	Caraga	275
+Santa Juliana	1533	12043	Central Luzon	275
+Santa Justina	1340	12347	Bicol Region	275
+Santa Lucia	1712	12045	Ilocos	275
+Santa Lucia	1548	12077	Central Luzon	275
+Santa Lucia	1537	12049	Central Luzon	275
+Santa Lucia	1521	12101	Central Luzon	275
+Santa Lucia	1403	12143	Calabarzon	275
+Santa Magdalena	1265	12411	Bicol Region	275
+Santa Margarita	1204	12466	Eastern Visayas	275
+Santa Maria	1814	12166	Cagayan Valley	275
+Santa Maria	1747	12175	Cagayan Valley	275
+Santa Maria	1737	12048	Ilocos	275
+Santa Maria	1695	12044	Ilocos	275
+Santa Maria	1564	12043	Central Luzon	275
+Santa Maria	1552	12079	Central Luzon	275
+Santa Maria	1509	12077	Central Luzon	275
+Santa Maria	1447	12143	Calabarzon	275
+Santa Maria	1258	12146	Mimaropa	275
+Santa Maria	803	12616	Caraga	275
+Santa Maria	799	12644	Caraga	275
+Santa Maria	655	12547	Davao Region	275
+Santa Monica	1536	12072	Central Luzon	275
+Santa Monica	1074	12245	Western Visayas	275
+Santa Monica	1002	12604	Caraga	275
+Santa Ana	1847	12215	Cagayan Valley	275
+Santa Ana	1510	12077	Central Luzon	275
+Santa Ana	919	12556	Caraga	275
+Santa Ana	852	12478	Northern Mindanao	275
+Santander Poblacion	943	12334	Central Visayas	275
+Santa Angel	1131	12264	Western Visayas	275
+Santa Nino	1069	12379	Central Visayas	275
+Santa Paz	1027	12478	Eastern Visayas	275
+Santa Praxedes	1857	12100	Cagayan Valley	275
+Santa Rita	1562	12087	Central Luzon	275
+Santa Rita	1500	12061	Central Luzon	275
+Santa Rita	1145	12494	Eastern Visayas	275
+Santa Rita Aplaya	1377	12103	Calabarzon	275
+Santa Rosa	1542	12094	Central Luzon	275
+Santa Rosa	1537	12062	Central Luzon	275
+Santa Rosa	1443	12088	Calabarzon	275
+Santa Rosa	1431	12111	Calabarzon	275
+Santa Rosa	1356	12238	Calabarzon	275
+Santa Rosa Sur	1426	12272	Bicol Region	275
+Santa Teresa	1225	12111	Mimaropa	275
+Santa Teresa	1059	12256	Western Visayas	275
+Santa Teresa First	1493	12056	Central Luzon	275
+Santa Teresita	1825	12191	Cagayan Valley	275
+Santa Teresita	1387	12098	Calabarzon	275
+Santa Teresita	1348	12342	Bicol Region	275
+San Teodoro	1344	12102	Mimaropa	275
+Santiago	1669	12155	Cagayan Valley	275
+Santiago	1490	12051	Central Luzon	275
+Santiago	1402	12128	Calabarzon	275
+Santiago	1106	12291	Western Visayas	275
+Santiago	1059	12431	Central Visayas	275
+Santiago	729	12657	Davao Region	275
+Santisimo Rosario	1400	12131	Calabarzon	275
+Santo Cristo	1534	12059	Central Luzon	275
+Santo Cristo	1530	12089	Central Luzon	275
+Santo Domingo	1716	12175	Cagayan Valley	275
+Santo Domingo	1507	12076	Central Luzon	275
+Santo Domingo	1499	12074	Central Luzon	275
+Santo Domingo	1497	12056	Central Luzon	275
+Santo Domingo	1413	12289	Bicol Region	275
+Santo Domingo	1370	12317	Bicol Region	275
+Santo Domingo	1342	12345	Bicol Region	275
+Santol	1516	12057	Central Luzon	275
+Santol	1017	12299	Western Visayas	275
+Santo Nino	1789	12157	Cagayan Valley	275
+Santo Nino	1533	12063	Central Luzon	275
+Santo Nino	1385	12113	Calabarzon	275
+Santo Nino	1370	12109	Calabarzon	275
+Santo Nino	1310	12397	Bicol Region	275
+Santo Nino	1193	12445	Eastern Visayas	275
+Santo Nino	1106	12456	Eastern Visayas	275
+Santo Nino	762	12563	Davao Region	275
+Santo Nino	733	12571	Davao Region	275
+Santo Nino	644	12470	Soccsksargen	275
+Santo Nino	1524	12071	Central Luzon	275
+Santor	1410	12111	Calabarzon	275
+Santo Rosario	1564	12086	Central Luzon	275
+Santo Rosario	1543	12089	Central Luzon	275
+Santo Tomas	1740	12176	Cagayan Valley	275
+Santo Tomas	1575	12096	Central Luzon	275
+Santo Tomas	1418	12150	Calabarzon	275
+Santo Tomas	1411	12114	Calabarzon	275
+Santo Tomas	819	12580	Caraga	275
+San Vicente	1529	12065	Central Luzon	275
+San Vicente	1521	12082	Central Luzon	275
+San Vicente	1495	12075	Central Luzon	275
+San Vicente	1411	12287	Bicol Region	275
+San Vicente	1390	12220	Calabarzon	275
+San Vicente	1370	12320	Bicol Region	275
+San Vicente	1357	12305	Bicol Region	275
+San Vicente	1345	12337	Bicol Region	275
+San Vicente	1341	12342	Bicol Region	275
+San Vicente	1326	12343	Bicol Region	275
+San Vicente	1298	12382	Bicol Region	275
+San Vicente	1227	12410	Eastern Visayas	275
+San Vicente	1112	12457	Eastern Visayas	275
+San Vicente	1053	11925	Mimaropa	275
+San Vicente	765	12503	Northern Mindanao	275
+San Vicente	645	12478	Soccsksargen	275
+San Vicente	1851	12215	Cagayan Valley	275
+San Vincente	1341	12118	Central Luzon	275
+Sapa	515	12032	Autonomous Region in Muslim Mindanao	275
+Sapad	785	12383	Soccsksargen	275
+Sapadun	748	12425	Autonomous Region in Muslim Mindanao	275
+Sapang	1570	12052	Central Luzon	275
+Sapang Buho	1559	12112	Central Luzon	275
+Sapang Dalaga	854	12356	Northern Mindanao	275
+Sapian	1149	12260	Western Visayas	275
+Sapol	1336	12119	Central Luzon	275
+Sapu Padidu	592	12527	Soccsksargen	275
+Sara	1126	12301	Western Visayas	275
+Saraza	874	11778	Mimaropa	275
+Sarangani	540	12546	Davao Region	275
+Sarrat	1816	12065	Ilocos	275
+Sariaya	1396	12153	Calabarzon	275
+Sasmuan	1494	12062	Central Luzon	275
+Satan	686	12441	Autonomous Region in Muslim Mindanao	275
+Saavedra	999	12337	Central Visayas	275
+Saysain	1456	12039	Central Luzon	275
+Sebaste	1159	12209	Western Visayas	275
+Sebaste	1050	12266	Western Visayas	275
+Semirara	1207	12140	Western Visayas	275
+Semut	666	12222	Autonomous Region in Muslim Mindanao	275
+Seres	848	12326	Zamboanga Peninsula	275
+Sergio Osmena Sr	817	12350	Zamboanga Peninsula	275
+Siari	832	12299	Zamboanga Peninsula	275
+Siasi	555	12081	Autonomous Region in Muslim Mindanao	275
+Siaton	906	12303	Central Visayas	275
+Siay	770	12286	Zamboanga Peninsula	275
+Siayan	827	12310	Zamboanga Peninsula	275
+Sibagat	882	12570	Caraga	275
+Sibaguan	1156	12271	Western Visayas	275
+Sibalom	1079	12202	Western Visayas	275
+Sibonga	1002	12362	Central Visayas	275
+Sibucao	1042	12289	Western Visayas	275
+Sibuco	729	12207	Zamboanga Peninsula	275
+Sibul	1580	12100	Central Luzon	275
+Sibul	1517	12106	Central Luzon	275
+Sibulan	1475	12193	Calabarzon	275
+Sibulan	936	12328	Central Visayas	275
+Sibulan	693	12546	Davao Region	275
+Sibulao	732	12224	Zamboanga Peninsula	275
+Sibutao	859	12349	Zamboanga Peninsula	275
+Siclong	1558	12122	Central Luzon	275
+Sico Uno	1383	12137	Calabarzon	275
+Siempre Viva	1723	12163	Cagayan Valley	275
+Sierra Bullones	981	12429	Central Visayas	275
+Sigaboy	665	12607	Davao Region	275
+Sigay	1708	12060	Ilocos	275
+Sigma	1142	12267	Western Visayas	275
+Siguinon	1094	12468	Eastern Visayas	275
+Siquijor	921	12352	Central Visayas	275
+Silab	944	12318	Central Visayas	275
+Silae	816	12528	Northern Mindanao	275
+Silago	1053	12516	Eastern Visayas	275
+Silang	1422	12097	Calabarzon	275
+Silanga	1182	12484	Eastern Visayas	275
+Sillawit	1687	12176	Cagayan Valley	275
+Sillon	1120	12377	Central Visayas	275
+Silongin	1330	12252	Calabarzon	275
+Silway 7	618	12512	Soccsksargen	275
+Silvino Lobos	1230	12483	Eastern Visayas	275
+Simala	997	12362	Central Visayas	275
+Simanu Sur	1749	12183	Cagayan Valley	275
+Simbahan	630	12058	Autonomous Region in Muslim Mindanao	275
+Simimbaan	1712	12158	Cagayan Valley	275
+Simod	748	12534	Davao Region	275
+Simuay	728	12431	Autonomous Region in Muslim Mindanao	275
+Simunul	490	11985	Autonomous Region in Muslim Mindanao	275
+Sinacaban	829	12384	Northern Mindanao	275
+Sinait	1787	12046	Ilocos	275
+Sinait	1554	12059	Central Luzon	275
+Sinala	1381	12097	Calabarzon	275
+Sinamar	1690	12157	Cagayan Valley	275
+Sinawilan	675	12525	Davao Region	275
+Sinayawan	671	12531	Davao Region	275
+Sindangan	824	12300	Zamboanga Peninsula	275
+Sindon	1706	12202	Cagayan Valley	275
+Sinilian First	1569	12046	Central Luzon	275
+Sinisian	1392	12084	Calabarzon	275
+Sinolon	624	12481	Soccsksargen	275
+Sinonoc	831	12385	Northern Mindanao	275
+Sinubong	703	12193	Zamboanga Peninsula	275
+Sinubong	807	12593	Caraga	275
+Sinuknipan	1389	12264	Bicol Region	275
+Siocon	771	12214	Zamboanga Peninsula	275
+Sionogan	601	12095	Autonomous Region in Muslim Mindanao	275
+Sipalay	975	12240	Western Visayas	275
+Sipocot	1377	12298	Bicol Region	275
+Siraway	759	12214	Zamboanga Peninsula	275
+Sirib	713	12541	Davao Region	275
+Sison	1617	12052	Ilocos	275
+Sison	966	12553	Caraga	275
+Sitangkai	466	11940	Autonomous Region in Muslim Mindanao	275
+Socorro	1307	12140	Mimaropa	275
+Socorro	962	12597	Caraga	275
+Sogod	1383	12332	Bicol Region	275
+Sogod	1238	12266	Mimaropa	275
+Sogod	1075	12399	Central Visayas	275
+Sogod	1038	12498	Eastern Visayas	275
+Solana	1765	12169	Cagayan Valley	275
+Solana	862	12477	Northern Mindanao	275
+Solano	1652	12118	Cagayan Valley	275
+Soledad	1543	12098	Central Luzon	275
+Solo	1375	12090	Calabarzon	275
+Solsona	1809	12077	Ilocos	275
+Songculan	963	12383	Central Visayas	275
+Sonquil	1599	12039	Ilocos	275
+Sorsogon	1297	12399	Bicol Region	275
+South Upi	683	12415	Autonomous Region in Muslim Mindanao	275
+Soyung	1670	12167	Cagayan Valley	275
+Sual	1607	12009	Ilocos	275
+Suay	1005	12284	Western Visayas	275
+Suba	1083	12101	Mimaropa	275
+Subic	1488	12023	Central Luzon	275
+Subic	1395	12094	Calabarzon	275
+Subusub	1623	12050	Ilocos	275
+Sugal	566	12546	Davao Region	275
+Sugbongkogon	896	12479	Northern Mindanao	275
+Sugcad	1337	12370	Bicol Region	275
+Sugod	1299	12408	Bicol Region	275
+Suz-on	766	12564	Davao Region	275
+Suklayin	1576	12155	Central Luzon	275
+Sula	1546	12040	Central Luzon	275
+Sulangan	1114	12372	Central Visayas	275
+Sulangan	1094	12583	Eastern Visayas	275
+Sulangan	1083	12269	Western Visayas	275
+Sulat	1181	12545	Eastern Visayas	275
+Sulit	624	12502	Soccsksargen	275
+Sulop	660	12534	Davao Region	275
+Sultan Naga Dimaporo	780	12371	Northern Mindanao	275
+Sultan Kudarat	723	12426	Autonomous Region in Muslim Mindanao	275
+Sultan sa Barongis	680	12464	Autonomous Region in Muslim Mindanao	275
+Sulucan	1479	12093	Central Luzon	275
+Sumabnit	1603	12058	Ilocos	275
+Sumag	1060	12292	Western Visayas	275
+Sumagui	1280	12147	Mimaropa	275
+Sumalig	800	12366	Zamboanga Peninsula	275
+Sumilao	829	12495	Northern Mindanao	275
+Sumisip	642	12197	Autonomous Region in Muslim Mindanao	275
+Sumpong	816	12512	Northern Mindanao	275
+Sungai	845	12440	Northern Mindanao	275
+Surallah	638	12475	Soccsksargen	275
+Surigao	979	12550	Caraga	275
+Surup	639	12615	Davao Region	275
+Suso	1736	12046	Ilocos	275
+Suyan	606	12539	Soccsksargen	275
+Suyo	1698	12053	Ilocos	275
+Tabacao	1565	12094	Central Luzon	275
+Tabaco	1336	12373	Bicol Region	275
+Tabalong	962	12381	Central Visayas	275
+Tabaan	1630	12052	Cordillera	275
+Tabango	1131	12437	Eastern Visayas	275
+Tabiauan	603	12189	Autonomous Region in Muslim Mindanao	275
+Tabid	811	12378	Northern Mindanao	275
+Tabina	747	12341	Zamboanga Peninsula	275
+Tabinay	1349	12096	Mimaropa	275
+Tabing	1140	12435	Eastern Visayas	275
+Tabio	1685	12080	Cordillera	275
+Tablac	1722	12045	Ilocos	275
+Tablas	663	12217	Autonomous Region in Muslim Mindanao	275
+Taboc	888	12480	Northern Mindanao	275
+Tabon	1527	12091	Central Luzon	275
+Tabon	1030	12333	Central Visayas	275
+Tabon	980	12346	Central Visayas	275
+Tabon	924	11799	Mimaropa	275
+Tabonoc	1035	12480	Eastern Visayas	275
+Tabonok	1085	12388	Central Visayas	275
+Tabontabon	1104	12496	Eastern Visayas	275
+Tabu	989	12271	Western Visayas	275
+Tabuan	952	12285	Central Visayas	275
+Tabuating	1539	12094	Central Luzon	275
+Tabuc Pontevedra	1148	12282	Western Visayas	275
+Tabuelan	1082	12387	Central Visayas	275
+Tabug	1803	12055	Ilocos	275
+Tabuk	1747	12147	Cordillera	275
+Tabuk	1741	12128	Cordillera	275
+Tabunok	1078	12402	Central Visayas	275
+Tacadang	1673	12064	Cordillera	275
+Tacligan	1340	12106	Mimaropa	275
+Tacloban	1124	12500	Eastern Visayas	275
+Taclobo	1231	12259	Mimaropa	275
+Tacub	819	12411	Northern Mindanao	275
+Tacurong	669	12468	Soccsksargen	275
+Tadian	1700	12082	Cordillera	275
+Taft	1190	12542	Eastern Visayas	275
+Tagakpan	711	12543	Davao Region	275
+Taganak	607	11831	Autonomous Region in Muslim Mindanao	275
+Tagana-an	970	12559	Caraga	275
+Tagas	1317	12372	Bicol Region	275
+Tagasilay	730	12226	Zamboanga Peninsula	275
+Tagaytay	1410	12093	Calabarzon	275
+Tagbacan Ibaba	1360	12237	Calabarzon	275
+Tagbak	1384	12009	Mimaropa	275
+Tagbilaran City	966	12385	Central Visayas	275
+Tagbina	845	12617	Caraga	275
+Tagbita	871	11735	Mimaropa	275
+Tagbubungang Diot	1113	12440	Eastern Visayas	275
+Tagburos	983	11873	Mimaropa	275
+Tagcatong	900	12526	Caraga	275
+Tagdanua	720	12588	Davao Region	275
+Tagkawayan Sabang	1399	12253	Calabarzon	275
+Tagnanan	728	12584	Davao Region	275
+Tago	902	12623	Caraga	275
+Tagoloan	854	12475	Northern Mindanao	275
+Tagoytoy	1342	12368	Bicol Region	275
+Tagudin	1694	12044	Ilocos	275
+Tagudin	1608	11995	Ilocos	275
+Taguig	1452	12108	National Capital Region	275
+Taguing	1795	12176	Cagayan Valley	275
+Taguisa	670	12404	Soccsksargen	275
+Taguitic	794	12363	Zamboanga Peninsula	275
+Tagum Norte	1007	12439	Central Visayas	275
+Tagusao	919	11781	Mimaropa	275
+Tairan Camp	664	12184	Autonomous Region in Muslim Mindanao	275
+Tajao	1031	12358	Central Visayas	275
+Takub	686	12542	Davao Region	275
+Taal	1388	12092	Calabarzon	275
+Tala	1327	12259	Calabarzon	275
+Talabaan	694	12217	Zamboanga Peninsula	275
+Talaban	1013	12287	Western Visayas	275
+Talacogon	846	12578	Caraga	275
+Talaga	1538	12059	Central Luzon	275
+Talaga	1374	12094	Calabarzon	275
+Talagutong	626	12567	Davao Region	275
+Talahiban I	1381	12138	Calabarzon	275
+Talahib Payap	1366	12114	Calabarzon	275
+Talaibon	1384	12114	Calabarzon	275
+Talakag	823	12460	Northern Mindanao	275
+Talalora	1153	12484	Eastern Visayas	275
+Talang	1502	12084	Central Luzon	275
+Talangnan	963	12333	Central Visayas	275
+Talavera	1559	12092	Central Luzon	275
+Talibon	1015	12432	Central Visayas	275
+Taligaman	890	12566	Caraga	275
+Tal I Mun Doc	1521	12068	Central Luzon	275
+Talipan	1393	12168	Calabarzon	275
+Talipapa	1469	12103	National Capital Region	275
+Talipaw	591	12109	Autonomous Region in Muslim Mindanao	275
+Talisay	1413	12292	Bicol Region	275
+Talisay	1409	12102	Calabarzon	275
+Talisay	1397	12121	Calabarzon	275
+Talisay	1391	12062	Calabarzon	275
+Talisay	1318	12262	Calabarzon	275
+Talisay	1125	12405	Central Visayas	275
+Talisay	1074	12297	Western Visayas	275
+Talisay	1024	12385	Central Visayas	275
+Talisay	982	12562	Caraga	275
+Talisay	672	12610	Davao Region	275
+Talisayan	1095	12470	Eastern Visayas	275
+Talisayan	900	12488	Northern Mindanao	275
+Talisayan	699	12193	Zamboanga Peninsula	275
+Talitay	703	12470	Autonomous Region in Muslim Mindanao	275
+Taloc	1057	12290	Western Visayas	275
+Talokgangan	1101	12284	Western Visayas	275
+Talomo	753	12572	Davao Region	275
+Talon	1156	12268	Western Visayas	275
+Talospatang	1592	12044	Ilocos	275
+Taloy	1633	12050	Cordillera	275
+Taloy	1592	12040	Ilocos	275
+Taltal	1559	11995	Central Luzon	275
+Talubatib	1418	12279	Bicol Region	275
+Talugtug	1578	12081	Central Luzon	275
+Taluksangay	695	12218	Zamboanga Peninsula	275
+Talusan	743	12281	Zamboanga Peninsula	275
+Taluya	581	12517	Soccsksargen	275
+Tamayo	1588	12028	Ilocos	275
+Tamayong	713	12538	Davao Region	275
+Tambac	1167	12241	Western Visayas	275
+Tambak	673	12462	Soccsksargen	275
+Tambalan	991	12309	Central Visayas	275
+Tambalisa	1127	12316	Western Visayas	275
+Tambilil	596	12467	Soccsksargen	275
+Tambo	1355	12304	Bicol Region	275
+Tambo	1326	12329	Bicol Region	275
+Tambo	990	12306	Central Visayas	275
+Tambo	716	12570	Davao Region	275
+Tambong	1296	12148	Mimaropa	275
+Tambongon	1097	12392	Central Visayas	275
+Tambulig	807	12353	Zamboanga Peninsula	275
+Tamisan	684	12630	Davao Region	275
+Tamiso	963	12309	Central Visayas	275
+Tamlang	1083	12345	Western Visayas	275
+Tamnag	657	12488	Soccsksargen	275
+Tamontaka	718	12423	Soccsksargen	275
+Tamorong	1733	12043	Ilocos	275
+Tampakan	649	12508	Soccsksargen	275
+Tampakan	492	11979	Autonomous Region in Muslim Mindanao	275
+Tamparan	788	12433	Autonomous Region in Muslim Mindanao	275
+Tampayan	1249	12253	Mimaropa	275
+Tampilisan	802	12268	Zamboanga Peninsula	275
+Tampocon	985	12313	Central Visayas	275
+Tamugan	723	12538	Davao Region	275
+Tanauan	1409	12115	Calabarzon	275
+Tanauan	1111	12502	Eastern Visayas	275
+Tanay	1450	12128	Calabarzon	275
+Tandag	908	12620	Caraga	275
+Tandayag	945	12323	Central Visayas	275
+Tandoc	1596	12033	Ilocos	275
+Tangal	1385	12010	Mimaropa	275
+Tangke	1025	12387	Central Visayas	275
+Tangnan	961	12377	Central Visayas	275
+Tango	588	12522	Soccsksargen	275
+Tangob	1389	12125	Calabarzon	275
+Tangub	806	12375	Northern Mindanao	275
+Tanza	1468	12094	National Capital Region	275
+Tanza	1158	12278	Western Visayas	275
+Tanza	1083	12301	Western Visayas	275
+Tanjay	952	12316	Central Visayas	275
+Tanlad	660	12544	Davao Region	275
+Tanolong	1580	12041	Ilocos	275
+Tantangan	662	12475	Soccsksargen	275
+Tapas	1126	12254	Western Visayas	275
+Tapayan	729	12427	Autonomous Region in Muslim Mindanao	275
+Tapel	1829	12203	Cagayan Valley	275
+Tapia	775	12601	Davao Region	275
+Tapikan	685	12432	Autonomous Region in Muslim Mindanao	275
+Tapilon	1128	12403	Central Visayas	275
+Tapon	1006	12345	Central Visayas	275
+Tapon	977	12353	Central Visayas	275
+Tara	1382	12298	Bicol Region	275
+Tarragona	705	12645	Davao Region	275
+Tarangnan	1190	12475	Eastern Visayas	275
+Tariji	1552	12061	Central Luzon	275
+Tariric	1357	12322	Bicol Region	275
+Tarlac City	1548	12060	Central Luzon	275
+Tarong	1153	12313	Western Visayas	275
+Tartaro	1517	12102	Central Luzon	275
+Tarusan	865	11751	Mimaropa	275
+Taungoh	471	11949	Autonomous Region in Muslim Mindanao	275
+Tawagan	784	12347	Zamboanga Peninsula	275
+Tawala	955	12377	Central Visayas	275
+Tawan tawan	717	12537	Davao Region	275
+Taviran	712	12432	Autonomous Region in Muslim Mindanao	275
+Tayabas	1403	12159	Calabarzon	275
+Tayabas Ibaba	1362	12228	Calabarzon	275
+Tayabo	1583	12103	Central Luzon	275
+Tayaman	1323	12057	Mimaropa	275
+Taypano	837	12456	Northern Mindanao	275
+Taysan	1387	12110	Calabarzon	275
+Taytay	1456	12113	Calabarzon	275
+Taytay	1413	12140	Calabarzon	275
+Taytay	1082	11950	Mimaropa	275
+Taytay	854	12454	Northern Mindanao	275
+Taytay	1014	12416	Central Visayas	275
+Taytayan	1088	12398	Central Visayas	275
+Taytayan	773	12650	Davao Region	275
+Tayud	1038	12401	Central Visayas	275
+Tayug	1603	12074	Ilocos	275
+Tayum	1762	12065	Cordillera	275
+Taywanak Ilaya	1416	12085	Calabarzon	275
+Tebag East	1598	12047	Ilocos	275
+Telabastagan	1512	12061	Central Luzon	275
+Telafas	663	12497	Soccsksargen	275
+Telbang	1617	12006	Ilocos	275
+Teresa	1456	12122	Calabarzon	275
+Teresita	641	12471	Soccsksargen	275
+Ternate	1429	12072	Calabarzon	275
+Tiaong	1396	12132	Calabarzon	275
+Tibagon	723	12586	Davao Region	275
+Tibanbang	663	12611	Davao Region	275
+Tibiao	1129	12204	Western Visayas	275
+Tibigan	995	12396	Central Visayas	275
+Tiblawan	648	12611	Davao Region	275
+Ticala-an	804	12462	Northern Mindanao	275
+Tidman	830	12634	Caraga	275
+Tiep	1624	11986	Ilocos	275
+Tigao	921	12618	Caraga	275
+Tigaon	1363	12350	Bicol Region	275
+Tigbao	1255	12334	Bicol Region	275
+Tigbao	743	12233	Zamboanga Peninsula	275
+Tigbauan	1067	12238	Western Visayas	275
+Tigbaw	1215	12359	Bicol Region	275
+Tigbinan	1419	12247	Bicol Region	275
+Tiglauigan	1095	12336	Western Visayas	275
+Tignapalan	826	12457	Northern Mindanao	275
+Tignoan	1457	12162	Calabarzon	275
+Tigpalay	749	12234	Zamboanga Peninsula	275
+Tigtabon	690	12217	Zamboanga Peninsula	275
+Tiguha	770	12321	Zamboanga Peninsula	275
+Tigui	1327	12204	Mimaropa	275
+Tiguib	980	12314	Central Visayas	275
+Tiguion	1333	12186	Mimaropa	275
+Tiguisan	1284	12146	Mimaropa	275
+Tigum	1078	12257	Western Visayas	275
+Tikiw	1531	12086	Central Luzon	275
+Tilik	1381	12020	Mimaropa	275
+Tiling	997	12265	Western Visayas	275
+Timonan	821	12307	Zamboanga Peninsula	275
+Timpas	1148	12273	Western Visayas	275
+Tinagacan	620	12523	Soccsksargen	275
+Tinago	1318	12365	Bicol Region	275
+Tinalmud	1359	12288	Bicol Region	275
+Tinambac	1382	12333	Bicol Region	275
+Tinambacan	1209	12450	Eastern Visayas	275
+Tinampo	1323	12351	Bicol Region	275
+Tinaan	1127	12375	Central Visayas	275
+Tinang	1538	12065	Central Luzon	275
+Tinaogan	978	12315	Central Visayas	275
+Tinawagan	1365	12348	Bicol Region	275
+Tindog	1112	12401	Central Visayas	275
+Tingloy	1366	12087	Calabarzon	275
+Tiniguiban	1136	11950	Mimaropa	275
+Tinogboc	1201	12141	Western Visayas	275
+Tinongan	1022	12304	Western Visayas	275
+Tinoto	589	12507	Soccsksargen	275
+Tinubuan	1119	12401	Central Visayas	275
+Tinutulan	710	12465	Soccsksargen	275
+Tipaz	1383	12143	Calabarzon	275
+Tiparak	803	12353	Zamboanga Peninsula	275
+Tipolo	1002	12451	Central Visayas	275
+Tipo-Tipo	658	12218	Autonomous Region in Muslim Mindanao	275
+Tiring	1085	12251	Western Visayas	275
+Titay	781	12253	Zamboanga Peninsula	275
+Tiwi	1346	12368	Bicol Region	275
+Tiwi	1093	12273	Western Visayas	275
+Tobias Fornier	1052	12195	Western Visayas	275
+Toboso	1071	12352	Western Visayas	275
+Toboy	1603	12064	Ilocos	275
+Tobuan	1606	12011	Ilocos	275
+Tococ East	1582	12043	Ilocos	275
+Tocok	1575	12030	Ilocos	275
+Toledo	1038	12364	Central Visayas	275
+Tolosa	703	12216	Zamboanga Peninsula	275
+Tomado	719	12461	Soccsksargen	275
+Tomas Oppus	1025	12498	Eastern Visayas	275
+Tombod	1593	12057	Ilocos	275
+Tombongon	708	12595	Davao Region	275
+Tomingad	1244	12202	Mimaropa	275
+Tominhao	1124	12404	Central Visayas	275
+Tondod	1572	12097	Central Luzon	275
+Tondol	1631	12001	Ilocos	275
+Toong	1407	12076	Calabarzon	275
+Tongouson	502	12013	Autonomous Region in Muslim Mindanao	275
+Topdac	1656	12071	Cordillera	275
+Torrijos	1332	12208	Mimaropa	275
+Toritori	1624	12000	Ilocos	275
+Tortosa	1093	12309	Western Visayas	275
+Totolan	963	12385	Central Visayas	275
+Tran	672	12406	Soccsksargen	275
+Tranca	1412	12106	Calabarzon	275
+Trapiche	1068	12243	Western Visayas	275
+Trento	805	12606	Caraga	275
+Trinidad	1008	12434	Central Visayas	275
+Tuao	1774	12146	Cagayan Valley	275
+Tuao	1659	12126	Cagayan Valley	275
+Tubajon	1033	12556	Caraga	275
+Tubalan	650	12557	Davao Region	275
+Tuban	1281	12083	Mimaropa	275
+Tuban	682	12539	Davao Region	275
+Tubao	833	12385	Northern Mindanao	275
+Tubay	917	12552	Caraga	275
+Tubigagmanoc	1063	12375	Central Visayas	275
+Tubigan	853	12431	Northern Mindanao	275
+Tublay	1654	12061	Cordillera	275
+Tubli	1393	12415	Bicol Region	275
+Tubod	1000	12357	Central Visayas	275
+Tubod	806	12379	Northern Mindanao	275
+Tubod	737	12564	Davao Region	275
+Tubod-dugoan	1004	12350	Central Visayas	275
+Tuburan	1324	12355	Bicol Region	275
+Tuburan	664	12227	Autonomous Region in Muslim Mindanao	275
+Tucdao	1170	12447	Eastern Visayas	275
+Tucuran	785	12357	Zamboanga Peninsula	275
+Tudela	825	12384	Northern Mindanao	275
+Tuding	1641	12064	Cordillera	275
+Tuganay	737	12572	Davao Region	275
+Tugas	1161	12238	Western Visayas	275
+Tugaya	788	12417	Autonomous Region in Muslim Mindanao	275
+Tugbong	1102	12460	Eastern Visayas	275
+Tugdan	1231	12209	Mimaropa	275
+Tugos	1427	12275	Bicol Region	275
+Tuguegarao	1762	12172	Cagayan Valley	275
+Tuhian	1362	12222	Calabarzon	275
+Tuka	652	12459	Soccsksargen	275
+Tulay	1427	12077	Calabarzon	275
+Tulay na Lupa	1409	12279	Bicol Region	275
+Tuli	723	12542	Davao Region	275
+Tulunan	683	12488	Soccsksargen	275
+Tumalaytay	1228	12323	Bicol Region	275
+Tumalim	1408	12072	Calabarzon	275
+Tumarbong	1038	11946	Mimaropa	275
+Tumauini	1728	12181	Cagayan Valley	275
+Tumbagaan	537	12031	Autonomous Region in Muslim Mindanao	275
+Tumcon Ilawod	1092	12267	Western Visayas	275
+Tunasan	1438	12105	Calabarzon	275
+Tunga	1125	12475	Eastern Visayas	275
+Tungao	878	12557	Caraga	275
+Tungawan	751	12237	Zamboanga Peninsula	275
+Tunggol	584	12115	Autonomous Region in Muslim Mindanao	275
+Tungol	708	12475	Autonomous Region in Muslim Mindanao	275
+Tuod	834	12435	Northern Mindanao	275
+Tupang	1790	12164	Cagayan Valley	275
+Tupi	633	12495	Soccsksargen	275
+Tupsan	920	12478	Northern Mindanao	275
+Tutay	1025	12358	Central Visayas	275
+Tutubigan	1184	12506	Eastern Visayas	275
+Tuy	1402	12073	Calabarzon	275
+Tuyan	600	12528	Soccsksargen	275
+Tuyum	998	12256	Western Visayas	275
+Uacon	1568	11994	Central Luzon	275
+Ualog	1057	12339	Western Visayas	275
+Ubay	1006	12447	Central Visayas	275
+Uddiawan	1656	12115	Cagayan Valley	275
+Ugac Sur	1761	12172	Cagayan Valley	275
+Ugad	1731	12180	Cagayan Valley	275
+Ula	713	12549	Davao Region	275
+Uling	1028	12371	Central Visayas	275
+Umabay	1231	12368	Bicol Region	275
+Umaganhan	1133	12438	Eastern Visayas	275
+Umanday Centro	1594	12022	Ilocos	275
+Umingan	1590	12080	Ilocos	275
+Umiray	1522	12141	Central Luzon	275
+Ungca	1075	12255	Western Visayas	275
+Ungus-Ungus	505	11984	Autonomous Region in Muslim Mindanao	275
+Unidad	854	12623	Caraga	275
+Unidos	1191	12200	Western Visayas	275
+Unidos	859	12367	Northern Mindanao	275
+Union	1176	12190	Western Visayas	275
+Union	1067	12433	Central Visayas	275
+Union	1005	12452	Central Visayas	275
+Union	976	12611	Caraga	275
+Unisan	1384	12198	Calabarzon	275
+Unzad	1592	12054	Ilocos	275
+Upper Bicutan	1450	12105	National Capital Region	275
+Upper Klinan	623	12512	Soccsksargen	275
+Upper San Mateo	717	12458	Soccsksargen	275
+Upi	1708	12183	Cagayan Valley	275
+Upi	703	12417	Autonomous Region in Muslim Mindanao	275
+Upig	1503	12099	Central Luzon	275
+Urbiztondo	1582	12033	Ilocos	275
+Urdaneta	1598	12057	Ilocos	275
+Usab	1233	12358	Bicol Region	275
+Uson	1223	12378	Bicol Region	275
+Utabi	1264	12391	Bicol Region	275
+Uyaan	786	12404	Autonomous Region in Muslim Mindanao	275
+Uyong	1605	12012	Ilocos	275
+Uyugan	2035	12194	Cagayan Valley	275
+Valderrama	1141	12208	Western Visayas	275
+Valle Hermoso	979	12424	Central Visayas	275
+Vallehermoso	1033	12333	Central Visayas	275
+Valencia	1111	12457	Eastern Visayas	275
+Valencia	1014	12361	Central Visayas	275
+Valencia	977	12337	Central Visayas	275
+Valencia	961	12421	Central Visayas	275
+Valenzuela	1470	12097	National Capital Region	275
+Wangan	716	12545	Davao Region	275
+Wao	768	12467	Autonomous Region in Muslim Mindanao	275
+Vargas	1559	12049	Central Luzon	275
+Wawa	1430	12146	Calabarzon	275
+Wawa	1374	12105	Calabarzon	275
+Wawa	1346	12074	Mimaropa	275
+Wawaylan Calocan	799	12430	Autonomous Region in Muslim Mindanao	275
+Veruela	807	12596	Caraga	275
+Victoria	1423	12133	Calabarzon	275
+Victoria	1318	12128	Mimaropa	275
+Victoria	1245	12431	Eastern Visayas	275
+Victorias	1090	12307	Western Visayas	275
+Viejo Daan Banua	1090	12306	Western Visayas	275
+Viga	1252	12505	Eastern Visayas	275
+Viga	1387	12431	Bicol Region	275
+Vigan	1757	12039	Ilocos	275
+Vigo	1383	12018	Mimaropa	275
+Vizal San Pablo	1506	12090	Central Luzon	275
+Vizal Santo Nino	1503	12091	Central Luzon	275
+Villaba	1121	12439	Eastern Visayas	275
+Villa Aglipay	1547	12045	Central Luzon	275
+Villahermosa	1305	12371	Bicol Region	275
+Villa Isla	1577	12087	Central Luzon	275
+Villamor	670	12452	Soccsksargen	275
+Villanueva	1580	12055	Ilocos	275
+Villanueva	859	12478	Northern Mindanao	275
+Villareal	1157	12493	Eastern Visayas	275
+Villarosa	1555	12075	Cordillera	275
+Villasis	1590	12059	Ilocos	275
+Wines	719	12539	Davao Region	275
+Vinzons	1417	12291	Bicol Region	275
+Vintar	1823	12065	Ilocos	275
+Virac	1358	12424	Bicol Region	275
+Viriato	1229	12435	Eastern Visayas	275
+Vista Alegre	1000	12277	Western Visayas	275
+Vitali	737	12229	Zamboanga Peninsula	275
+Vito	1090	12352	Western Visayas	275
+Wright	1177	12502	Eastern Visayas	275
+Yapak	1195	12193	Western Visayas	275
+Yeban Norte	1702	12194	Cagayan Valley	275
+Yook	1323	12196	Mimaropa	275
+Yubo	1039	12307	Western Visayas	275
+Yumbing	924	12466	Northern Mindanao	275
+Yuni	1341	12248	Calabarzon	275

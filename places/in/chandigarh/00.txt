@@ -1,0 +1,52 @@
+Atawa	3073	7675	3213	4
+Atawa Choa	3074	7677	3213	2
+Badheri	3073	7673	4661	4
+Bahlana	3068	7680	5840	1
+Bahlolpur	3076	7670	4661	3
+Bajwara	3073	7676	3213	2
+Behlana	3068	7680			t
+Bijwari Bakhta	3074	7675	3213	4
+Burail	3071	7676	3213	4
+Burail	3069	7677	5840	3
+Buterla	3073	7674	4661	4
+Chandigarh	3074	7679			t
+Candigarchas	3074	7679			aChandigarh
+Chandigarkh	3074	7679			aChandigarh
+Czandigarh	3074	7679			aChandigarh
+Dadu Majra	3076	7673	4661	5
+Dhanas	3077	7676	6364	4
+Dhanauran	3078	7674	4465	2
+Daria	3070	7682			aDariya
+Dariya	3070	7682			t
+Fatehgarh	3072	7677	3213	3
+Gurudwara	3073	7679	3213	1
+Hala Majra	3069	7680	5840	1
+Jhampur	3077	7671	4661	4
+Kaimbwala	3076	7683	5839	2
+Kanji Maira	3076	7676	6364	3
+Kansil	3077	7681	5839	1
+Kanthara	3070	7679	4079	3
+Khoda Jassu	3078	7677	6364	2
+Khuda Alisher	3077	7681			t
+Kujheri	3072	7674	474	4
+Kursan	3069	7679	5840	2
+Madanpur	3072	7672	4661	3
+Mahla Majra	3076	7680	6364	2
+Malak	3079	7675	4465	2
+Mariwala Town	3072	7683	1656	1
+Mastgarh	3079	7675	4465	2
+Mauli Jagran	3069	7683			t
+Moloia	3075	7672	4661	4
+Palsaura	3073	7673	4661	3
+Purnapani	1987	8263	2354	32
+Raipur	3075	7670	4661	2
+Raj Bhavan Haryana	3074	7681	3213	2
+Raj Bhavan Punjab	3074	7681	3213	2
+Sadoriaja Goth	2423	6919	4250	73
+Shahzadpur	3076	7678	6364	2
+Shahpur	3074	7675	3213	4
+Shahpur Cholian	3074	7675	3213	4
+Saini Majra	3075	7676	3213	4
+Sangariwala	3079	7676	4465	2
+Sarangpur	3078	7676	4465	3
+Togan	3077	7673	4465	3

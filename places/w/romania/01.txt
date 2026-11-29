@@ -1,0 +1,1830 @@
+Rogojeni	4598	2809	Galați County	288
+Rogojesti	4794	2616	Botoșani County	288
+Rogova	4447	2281	Mehedinți County	288
+Roit	4698	2171	Bihor County	288
+Rozavlea	4773	2422	Maramureş	288
+Rojiste	4407	2394	Dolj	288
+Roznov	4683	2652	Neamț County	288
+Roma	4783	2660	Botoșani County	288
+Roman	4692	2693	Neamț County	288
+Romanesti	4778	2608	Suceava	288
+Romanesti	4778	2312	Satu Mare County	288
+Romanesti	4580	2232	Timiș County	288
+Romanesti	4487	2607	Prahova	288
+Romanesti	4457	2562	Dâmbovița County	288
+Romanesti	4773	2724	Botoșani County	288
+Romanesti	4501	2326	Gorj County	288
+Romanesti	4491	2393	Vâlcea County	288
+Romani	4678	2668	Neamț County	288
+Romani	4497	2421	Vâlcea County	288
+Romanu	4528	2773	Brăila County	288
+Romos	4583	2328	Hunedoara County	288
+Romosel	4581	2331	Hunedoara County	288
+Romuli	4753	2443	Bistrița-Năsăud County	288
+Rona de Jos	4792	2402	Maramureş	288
+Rona de Sus	4790	2405	Maramureş	288
+Roscani	4753	2655	Suceava	288
+Roscani	4746	2740	Iași County	288
+Roscani	4591	2802	Galați County	288
+Roseti	4421	2745	Călărași County	288
+Rosia	4680	2240	Bihor County	288
+Rosia	4582	2432	Sibiu County	288
+Rosia	4500	2382	Vâlcea County	288
+Rosia de Amaradia	4505	2375	Gorj County	288
+Rosia de Secas	4605	2388	Alba County	288
+Rosia Jiu	4489	2316	Gorj County	288
+Rosia Montana	4631	2313	Alba County	288
+Rosiesti	4643	2788	Vaslui County	288
+Rosiile	4487	2393	Vâlcea County	288
+Rosioara	4501	2388	Vâlcea County	288
+Rosiori	4776	2672	Botoșani County	288
+Rosiori	4771	2324	Satu Mare County	288
+Rosiori	4726	2195	Bihor County	288
+Rosiori	4672	2708	Bacău County	288
+Rosiori	4651	2409	Mureș County	288
+Rosiori	4480	2738	Brăila County	288
+Rosiori	4461	2653	Ialomița County	288
+Rosiori	4426	2293	Mehedinți County	288
+Rosiorii de Vede	4412	2498	Teleorman County	288
+Rosioru	4521	2708	Buzău County	288
+Rosiuta	4486	2298	Gorj County	288
+Rosu	4735	2531	Suceava	288
+Rosu	4699	2796	Iași County	288
+Rosu	4445	2601	Ilfov	288
+Rotari	4506	2630	Prahova	288
+Rotbav	4584	2556	Brașov County	288
+Rotunda	4749	2652	Suceava	288
+Rotunda	4702	2696	Neamț County	288
+Rotunda	4529	2466	Arges	288
+Rotunda	4398	2432	Olt	288
+Rovinari	4492	2318	Gorj County	288
+Rovine	4470	2709	Ialomița County	288
+Rovine	4436	2372	Dolj	288
+Rubla	4535	2708	Buzău County	288
+Rucar	4540	2517	Arges	288
+Rucareni	4599	2665	Vrancea	288
+Ruda	4503	2433	Vâlcea County	288
+Rudeni	4523	2455	Arges	288
+Rudeni	4512	2501	Arges	288
+Rudeni	4447	2597	Ilfov	288
+Rudina	4488	2280	Mehedinți County	288
+Rudna	4550	2101	Timiș County	288
+Ruganesti	4630	2507	Harghita County	288
+Rugasesti	4723	2387	Cluj County	288
+Ruget	4502	2377	Gorj County	288
+Rugetu	4514	2387	Vâlcea County	288
+Rugi	4514	2329	Gorj County	288
+Ruginesti	4607	2712	Vrancea	288
+Ruginoasa	4725	2685	Iași County	288
+Ruginoasa	4699	2671	Neamț County	288
+Ruja	4601	2465	Sibiu County	288
+Runc	4689	2544	Harghita County	288
+Runcu	4518	2538	Dâmbovița County	288
+Runcu	4517	2445	Vâlcea County	288
+Runcu	4512	2313	Gorj County	288
+Runcu Mare	4456	2427	Olt	288
+Runcurel	4486	2302	Gorj County	288
+Runcu Salvei	4734	2433	Bistrița-Năsăud County	288
+Rupea	4603	2522	Brașov County	288
+Rus	4761	2367	Maramureş	288
+Rus	4728	2360	Sălaj County	288
+Rusanesti	4393	2460	Olt	288
+Rusca	4664	2806	Vaslui County	288
+Rusca	4515	2234	Caraș-Severin County	288
+Rusca Montana	4557	2246	Caraș-Severin County	288
+Rusciori	4581	2403	Sibiu County	288
+Ruschita	4563	2241	Caraș-Severin County	288
+Ruscova	4779	2429	Maramureş	288
+Ruseni	4680	2654	Neamț County	288
+Rusetu	4495	2722	Buzău County	288
+Rusi	4596	2417	Sibiu County	288
+Rusii Munti	4692	2485	Mureș County	288
+Rustior	4699	2467	Bistrița-Năsăud County	288
+Rusu Bargaului	4720	2464	Bistrița-Năsăud County	288
+Sabangia	4498	2888	Tulcea County	288
+Sabaoani	4701	2687	Neamț County	288
+Sabareni	4450	2589	Giurgiu County	288
+Sabasa	4720	2582	Neamț County	288
+Sabed	4666	2445	Mureș County	288
+Sabiesti	4468	2576	Dâmbovița County	288
+Sabisa	4773	2333	Maramureş	288
+Sabolciu	4707	2215	Bihor County	288
+Sacadat	4662	2506	Mureș County	288
+Sacadat	4703	2215	Bihor County	288
+Sacadate	4576	2439	Sibiu County	288
+Sacalaz	4576	2111	Timiș County	288
+Sacalasau	4720	2229	Bihor County	288
+Sacalaseni	4758	2356	Maramureş	288
+Sacalusesti	4717	2634	Neamț County	288
+Sacaseni	4748	2268	Satu Mare County	288
+Sacel	4763	2443	Maramureş	288
+Sacel	4630	2493	Harghita County	288
+Sacel	4578	2394	Sibiu County	288
+Sacel	4556	2292	Hunedoara County	288
+Sacele	4562	2571	Brașov County	288
+Sacele	4448	2865	Constanța County	288
+Sacelu	4510	2353	Gorj County	288
+Saceni	4423	2507	Teleorman County	288
+Sacosu Mare	4559	2173	Timiș County	288
+Sacosu Turcesc	4565	2143	Timiș County	288
+Sacu	4557	2212	Caraș-Severin County	288
+Sacueni	4735	2210	Bihor County	288
+Sacueni	4491	2557	Dâmbovița County	288
+Sacuieu	4682	2289	Cluj County	288
+Sacuta	4732	2629	Suceava	288
+Sadina	4441	2553	Giurgiu County	288
+Sadova	4753	2550	Suceava	288
+Sadova	4390	2395	Dolj	288
+Sadoveni	4799	2713	Botoșani County	288
+Sadu	4567	2418	Sibiu County	288
+Saelele	4386	2473	Teleorman County	288
+Saes	4616	2477	Mureș County	288
+Saftica	4462	2607	Ilfov	288
+Sag	4708	2278	Sălaj County	288
+Sag	4565	2118	Timiș County	288
+Sageata	4510	2698	Buzău County	288
+Sagna	4698	2702	Neamț County	288
+Sagu	4605	2128	Arad County	288
+Sahateni	4503	2652	Buzău County	288
+Sai	4768	2312	Satu Mare County	288
+Salacea	4747	2232	Bihor County	288
+Salageni	4768	2639	Suceava	288
+Salajeni	4732	2291	Sălaj County	288
+Salard	4722	2205	Bihor County	288
+Salasu de Sus	4552	2295	Hunedoara County	288
+Salatig	4737	2313	Sălaj County	288
+Salatrucel	4525	2438	Vâlcea County	288
+Salatrucu	4533	2452	Arges	288
+Salcea	4765	2637	Suceava	288
+Salceni	4606	2757	Vaslui County	288
+Salcia	4570	2744	Galați County	288
+Salcia	4518	2633	Prahova	288
+Salcia	4448	2345	Dolj	288
+Salcia	4414	2293	Mehedinți County	288
+Salcia	4395	2492	Teleorman County	288
+Salcia Noua	4546	2734	Vrancea	288
+Salcia Tudor	4537	2752	Brăila County	288
+Salciile	4482	2648	Prahova	288
+Salcioara	4477	2888	Tulcea County	288
+Salcioara	4531	2718	Buzău County	288
+Salcioara	4472	2558	Dâmbovița County	288
+Salcioara	4453	2688	Ialomița County	288
+Salciua de Jos	4640	2342	Alba County	288
+Salciua de Sus	4640	2342	Alba County	288
+Salcud	4641	2417	Mureș County	288
+Salcuta	4464	2558	Dâmbovița County	288
+Salcuta	4425	2343	Dolj	288
+Salcuta	4416	2370	Dolj	288
+Saldabagiu de Barcau	4730	2246	Bihor County	288
+Saldabagiu de Munte	4709	2198	Bihor County	288
+Saldabagiu Mic	4674	2215	Bihor County	288
+Saligny	4428	2809	Constanța County	288
+Salisca	4722	2382	Cluj County	288
+Saliste	4580	2389	Sibiu County	288
+Salistea	4591	2340	Alba County	288
+Salistea-Deal	4590	2340	Alba County	288
+Salistea de Sus	4765	2435	Maramureş	288
+Salonta	4680	2165	Bihor County	288
+Salsig	4753	2330	Maramureş	288
+Salva	4730	2435	Bistrița-Năsăud County	288
+Samara	4483	2471	Arges	288
+Samarinesti	4475	2305	Gorj County	288
+Sambata de Jos	4581	2482	Brașov County	288
+Sambata de Sus	4576	2482	Brașov County	288
+Sambata Noua	4484	2840	Tulcea County	288
+Sambateni	4614	2153	Arad County	288
+Samboleni	4681	2411	Cluj County	288
+Sambotin	4513	2333	Gorj County	288
+Samsud	4735	2295	Sălaj County	288
+Samurcasi	4458	2592	Dâmbovița County	288
+Sanandrei	4585	2117	Timiș County	288
+Sanatoriul Agigea	4409	2864	Constanța County	288
+Sanbotin	4518	2438	Vâlcea County	288
+Sancel	4620	2395	Alba County	288
+Sancrai	4637	2532	Harghita County	288
+Sancrai	4629	2375	Alba County	288
+Sancraieni	4631	2584	Harghita County	288
+Sancraiu	4683	2298	Cluj County	288
+Sancraiu de Mures	4655	2453	Mureș County	288
+Sandominic	4658	2578	Harghita County	288
+Sanduleni	4645	2673	Bacău County	288
+Sandulesti	4658	2372	Cluj County	288
+Sandulita	4442	2663	Călărași County	288
+Sangeorge	4540	2132	Timiș County	288
+Sangeorgiu de Mures	4657	2459	Mureș County	288
+Sangeorgiu de Padure	4643	2484	Mureș County	288
+Sangeorz-Bai	4737	2467	Bistrița-Năsăud County	288
+Sangeorzu Nou	4697	2437	Bistrița-Năsăud County	288
+Sanger	4656	2414	Mureș County	288
+Sangeru	4513	2635	Prahova	288
+Sannicoara	4679	2373	Cluj County	288
+Sannicolau de Munte	4730	2214	Bihor County	288
+Sannicolau Mare	4608	2063	Timiș County	288
+Sannicolau Roman	4696	2171	Bihor County	288
+Saniob	4726	2213	Bihor County	288
+Sanislau	4763	2233	Satu Mare County	288
+Sanzieni	4605	2613	Covasna County	288
+Sanmarghita	4716	2399	Cluj County	288
+Sanmartin	4701	2197	Bihor County	288
+Sanmartin	4690	2357	Cluj County	288
+Sanmartin	4642	2135	Arad County	288
+Sanmartin	4627	2593	Harghita County	288
+Sanmartinu Sarbesc	4561	2096	Timiș County	288
+Sanmihaiu Almasului	4703	2327	Sălaj County	288
+Sanmihaiu de Campie	4689	2434	Bistrița-Năsăud County	288
+Sanmihaiu German	4571	2103	Timiș County	288
+Sanmihaiu Roman	4570	2109	Timiș County	288
+Sanovita	4580	2173	Timiș County	288
+Sanpaul	4688	2342	Cluj County	288
+Sanpaul	4645	2435	Mureș County	288
+Sanpaul	4626	2127	Arad County	288
+Sanpetru	4571	2564	Brașov County	288
+Sanpetru de Campie	4672	2426	Mureș County	288
+Sanpetru German	4611	2105	Arad County	288
+Sanpetru Mare	4605	2082	Timiș County	288
+Sanpetru Mic	4603	2104	Timiș County	288
+Sansimion	4625	2588	Harghita County	288
+Sant	4745	2490	Bistrița-Năsăud County	288
+Santa Mare	4761	2735	Botoșani County	288
+Santamaria-Orlea	4559	2297	Hunedoara County	288
+Santana	4635	2150	Arad County	288
+Santandrei	4707	2185	Bihor County	288
+Santandrei	4585	2297	Hunedoara County	288
+Santau	4752	2252	Satu Mare County	288
+Santimbru	4628	2585	Harghita County	288
+Santimbru	4613	2365	Alba County	288
+Santimreu	4725	2205	Bihor County	288
+Santioana	4697	2401	Cluj County	288
+Santioana	4628	2455	Mureș County	288
+Santion	4710	2184	Bihor County	288
+Santionlunca	4582	2588	Covasna County	288
+Santu Floresti	4473	2622	Ilfov	288
+Santuhalm	4586	2295	Hunedoara County	288
+Sapanta	4796	2370	Maramureş	288
+Sapoca	4525	2675	Buzău County	288
+Sapunari	4450	2684	Călărași County	288
+Sarafinesti	4762	2661	Botoșani County	288
+Saraiu	4472	2815	Constanța County	288
+Saramas	4571	2604	Covasna County	288
+Sarand	4700	2212	Bihor County	288
+Sarasau	4796	2383	Maramureş	288
+Sarata	4707	2444	Bistrița-Năsăud County	288
+Sarata	4657	2655	Bacău County	288
+Sarata	4650	2687	Bacău County	288
+Sarata	4377	2403	Dolj	288
+Sarata-Monteoru	4515	2664	Buzău County	288
+Sarateni	4656	2501	Mureș County	288
+Sarateni	4463	2693	Ialomița County	288
+Sarauad	4748	2263	Satu Mare County	288
+Saravale	4607	2074	Timiș County	288
+Sarbatoarea	4430	2365	Dolj	288
+Sarbeni	4447	2538	Teleorman County	288
+Sarbesti	4512	2378	Gorj County	288
+Sarbi	4794	2692	Botoșani County	288
+Sarbi	4776	2394	Maramureş	288
+Sarbi	4759	2334	Maramureş	288
+Sarbi	4719	2212	Bihor County	288
+Sarbi	4623	2734	Bacău County	288
+Sarbi	4596	2271	Hunedoara County	288
+Sarbi	4587	2707	Vrancea	288
+Sarca	4723	2718	Iași County	288
+Sard	4613	2354	Alba County	288
+Sardanesti	4477	2336	Gorj County	288
+Sardu	4686	2339	Cluj County	288
+Sarichioi	4495	2885	Tulcea County	288
+Sarighiol de Deal	4470	2851	Tulcea County	288
+Sarile	4553	2675	Buzău County	288
+Sarinasuf	4501	2906	Tulcea County	288
+Sarisoru Mare	4727	2533	Suceava	288
+Sarmas	4688	2545	Harghita County	288
+Sarmasag	4735	2283	Sălaj County	288
+Sarmasel	4676	2418	Mureș County	288
+Sarmasel-Gara	4679	2421	Mureș County	288
+Sarmasu	4675	2417	Mureș County	288
+Sarmizegetusa	4552	2278	Hunedoara County	288
+Saros pe Tarnave	4620	2455	Sibiu County	288
+Saru Dornei	4728	2535	Suceava	288
+Sarulesti	4550	2675	Buzău County	288
+Sarulesti	4442	2665	Călărași County	288
+Sarulesti-Gara	4444	2666	Călărași County	288
+Sasar	4764	2350	Maramureş	288
+Sasarm	4721	2422	Bistrița-Năsăud County	288
+Sasca Mare	4743	2614	Suceava	288
+Sasca Mica	4744	2618	Suceava	288
+Sasca Montana	4489	2171	Caraș-Severin County	288
+Sasca Romana	4489	2172	Caraș-Severin County	288
+Saschiz	4618	2497	Mureș County	288
+Sascioara	4480	2387	Vâlcea County	288
+Sasciori	4587	2358	Alba County	288
+Sascut	4620	2710	Bacău County	288
+Sascut-Sat	4619	2707	Bacău County	288
+Satchinez	4594	2104	Timiș County	288
+Sateni	4497	2542	Dâmbovița County	288
+Satmarel	4773	2280	Satu Mare County	288
+Satnoeni	4423	2755	Călărași County	288
+Sat-Sugatag	4780	2391	Maramureş	288
+Satuc	4528	2667	Buzău County	288
+Satuc	4519	2716	Brăila County	288
+Satulung	4757	2343	Maramureş	288
+Satu Mare	4783	2602	Suceava	288
+Satu Mare	4780	2286	Satu Mare County	288
+Satu Mare	4634	2538	Harghita County	288
+Satu Mare	4607	2096	Arad County	288
+Satu Nou	4589	2710	Vrancea	288
+Satu Nou	4732	2710	Iași County	288
+Satu Nou	4711	2463	Bistrița-Năsăud County	288
+Satu Nou	4696	2781	Iași County	288
+Satu Nou	4670	2775	Vaslui County	288
+Satu Nou	4662	2170	Arad County	288
+Satu Nou	4646	2451	Mureș County	288
+Satu Nou	4636	2815	Vaslui County	288
+Satu Nou	4624	2665	Bacău County	288
+Satu Nou	4496	2868	Tulcea County	288
+Satu Nou	4460	2548	Dâmbovița County	288
+Satu Nou	4448	2489	Arges	288
+Satu Nou	4427	2823	Constanța County	288
+Satu Nou	4422	2489	Teleorman County	288
+Satu Nou	4669	2730	Bacău County	288
+Satu Nou Calopar	4417	2377	Dolj	288
+Satu Nou de Jos	4762	2357	Maramureş	288
+Sauca	4747	2248	Satu Mare County	288
+Sauca	4665	2761	Vaslui County	288
+Saucani	4673	2227	Bihor County	288
+Saucenita	4789	2640	Botoșani County	288
+Saucesti	4662	2694	Bacău County	288
+Saulesti	4480	2348	Gorj County	288
+Saulia	4663	2422	Mureș County	288
+Savadisla	4668	2345	Cluj County	288
+Savarsin	4602	2223	Arad County	288
+Saveni	4795	2687	Botoșani County	288
+Saveni	4740	2725	Iași County	288
+Saveni	4460	2765	Ialomița County	288
+Savinesti	4685	2647	Neamț County	288
+Sboghitesti	4533	2481	Arges	288
+Scaesti	4447	2358	Dolj	288
+Scanteia	4692	2757	Iași County	288
+Scanteia	4473	2747	Ialomița County	288
+Scanteiesti	4568	2798	Galați County	288
+Scapau	4446	2272	Mehedinți County	288
+Scarisoara	4647	2285	Alba County	288
+Scarisoara	4628	2713	Bacău County	288
+Scarisoara	4522	2639	Buzău County	288
+Scarisoara	4400	2457	Olt	288
+Scarlatesti	4495	2739	Brăila County	288
+Scaueni	4526	2444	Vâlcea County	288
+Scheia	4765	2623	Suceava	288
+Scheia	4712	2688	Iași County	288
+Scheia	4693	2752	Iași County	288
+Scheiu de Jos	4493	2520	Dâmbovița County	288
+Scheiu de Sus	4496	2519	Dâmbovița County	288
+Schela	4550	2784	Galați County	288
+Schela	4504	2585	Prahova	288
+Schela	4503	2548	Dâmbovița County	288
+Schineni	4664	2695	Bacău County	288
+Schineni	4620	2795	Vaslui County	288
+Schineni	4619	2710	Bacău County	288
+Schinteiesti	4470	2267	Mehedinți County	288
+Schit-Oraseni	4764	2669	Botoșani County	288
+Schitu	4435	2457	Olt	288
+Schitu	4414	2584	Giurgiu County	288
+Schitu	4394	2863	Constanța County	288
+Schitu-Duca	4703	2777	Iași County	288
+Schitu Frumoasa	4664	2649	Bacău County	288
+Schitu-Golesti	4520	2500	Arges	288
+Schitu Poienari	4399	2548	Teleorman County	288
+Schitu Scoicesti	4482	2515	Arges	288
+Schiulesti	4528	2595	Prahova	288
+Scoarta	4502	2345	Gorj County	288
+Scobinti	4740	2691	Iași County	288
+Scoposeni	4693	2810	Iași County	288
+Scoreiu	4576	2453	Sibiu County	288
+Scornicesti	4457	2455	Olt	288
+Scortaru Nou	4532	2760	Brăila County	288
+Scortaru Vechi	4522	2775	Brăila County	288
+Scorteni	4655	2665	Bacău County	288
+Scorteni	4510	2585	Prahova	288
+Scortoasa	4536	2666	Buzău County	288
+Scrioastea	4415	2495	Teleorman County	288
+Sculia	4544	2143	Timiș County	288
+Scundu	4483	2420	Vâlcea County	288
+Scurta	4626	2702	Bacău County	288
+Scurtesti	4524	2590	Prahova	288
+Scurtesti	4514	2690	Buzău County	288
+Scurtu Mare	4435	2527	Teleorman County	288
+Scutelnici	4485	2692	Buzău County	288
+Seaca	4417	2475	Olt	288
+Seaca	4375	2507	Teleorman County	288
+Seaca de Camp	4393	2322	Dolj	288
+Seaca de Padure	4437	2331	Dolj	288
+Sebes	4596	2357	Alba County	288
+Sebes	4573	2503	Brașov County	288
+Sebesel	4589	2357	Alba County	288
+Sebesu de Jos	4565	2434	Sibiu County	288
+Sebesu de Sus	4565	2436	Sibiu County	288
+Sebis	4701	2472	Bistrița-Năsăud County	288
+Sebis	4637	2212	Arad County	288
+Secara	4384	2509	Teleorman County	288
+Secaria	4528	2568	Prahova	288
+Secas	4623	2230	Arad County	288
+Seceani	4598	2132	Timiș County	288
+Seciu	4503	2606	Prahova	288
+Seciurile	4502	2373	Gorj County	288
+Sector 1	4449	2605	Bucharest	288
+Sector 2	4445	2613	Bucharest	288
+Sector 3	4442	2617	Bucharest	288
+Sector 4	4438	2612	Bucharest	288
+Sector 5	4439	2607	Bucharest	288
+Sector 6	4444	2602	Bucharest	288
+Secu	4527	2198	Caraș-Severin County	288
+Secu	4447	2330	Dolj	288
+Secui	4419	2386	Dolj	288
+Secuieni	4665	2710	Bacău County	288
+Secuieni	4685	2683	Neamț County	288
+Secuieni	4626	2497	Harghita County	288
+Secusigiu	4608	2098	Arad County	288
+Segarcea	4410	2375	Dolj	288
+Segarcea-Deal	4383	2484	Teleorman County	288
+Segarcea Vale	4382	2480	Teleorman County	288
+Seica Mare	4602	2415	Sibiu County	288
+Seica Mica	4605	2413	Sibiu County	288
+Seimeni	4438	2807	Constanța County	288
+Seimenii Mici	4437	2807	Constanța County	288
+Seini	4775	2328	Maramureş	288
+Seitin	4610	2085	Arad County	288
+Selaru	4448	2530	Dâmbovița County	288
+Seleus	4624	2469	Mureș County	288
+Seleus	4638	2172	Arad County	288
+Selimbar	4577	2420	Sibiu County	288
+Selistea	4647	2203	Arad County	288
+Selistea	4498	2265	Mehedinți County	288
+Semlac	4612	2093	Arad County	288
+Sendreni	4754	2687	Botoșani County	288
+Sendreni	4541	2793	Galați County	288
+Sendresti	4638	2743	Bacău County	288
+Sendriceni	4795	2633	Botoșani County	288
+Senereus	4633	2465	Mureș County	288
+Sepreus	4657	2173	Arad County	288
+Ser	4738	2296	Satu Mare County	288
+Serani	4704	2268	Bihor County	288
+Serbanesti	4781	2632	Suceava	288
+Serbanesti	4527	2437	Vâlcea County	288
+Serbanesti	4468	2499	Arges	288
+Serbanesti	4459	2424	Vâlcea County	288
+Serbanesti	4433	2470	Olt	288
+Serbanestii de Sus	4434	2468	Olt	288
+Serbauti	4783	2614	Suceava	288
+Serbesti	4688	2785	Iași County	288
+Serbesti	4592	2697	Vrancea	288
+Serbestii Vechi	4542	2788	Galați County	288
+Serboeni	4464	2489	Arges	288
+Serbotesti	4681	2778	Vaslui County	288
+Sercaia	4583	2513	Brașov County	288
+Sercaita	4575	2512	Brașov County	288
+Serdanu	4463	2563	Dâmbovița County	288
+Serel	4548	2305	Hunedoara County	288
+Serghis	4698	2224	Bihor County	288
+Sesuri	4610	2293	Hunedoara County	288
+Seulia de Mures	4642	2425	Mureș County	288
+Seusa	4606	2363	Alba County	288
+Severinesti	4469	2295	Mehedinți County	288
+Sfanta Elena	4468	2171	Caraș-Severin County	288
+Sfantu Gheorghe	4587	2578	Covasna County	288
+Sfantu Gheorghe	4490	2959	Tulcea County	288
+Sfantu Gheorghe	4465	2683	Ialomița County	288
+Sfarcea	4449	2355	Dolj	288
+Sfintesti	4418	2510	Teleorman County	288
+Sibiciu de Jos	4532	2638	Buzău County	288
+Sibiciu de Sus	4534	2636	Buzău County	288
+Sibisel	4575	2325	Hunedoara County	288
+Sibiu	4580	2415	Sibiu County	288
+Sibot	4595	2333	Alba County	288
+Sic	4693	2388	Cluj County	288
+Sichevita	4474	2185	Caraș-Severin County	288
+Siclau	4649	2137	Arad County	288
+Sicula	4643	2175	Arad County	288
+Siculeni	4642	2575	Harghita County	288
+Sieu	4772	2422	Maramureş	288
+Sieu	4702	2460	Bistrița-Năsăud County	288
+Sieu-Magherus	4708	2438	Bistrița-Năsăud County	288
+Sieu-Odorhei	4715	2429	Bistrița-Năsăud County	288
+Sieut	4698	2465	Bistrița-Năsăud County	288
+Sighetu Marmatiei	4793	2389	Maramureş	288
+Sighetu Silvaniei	4735	2288	Sălaj County	288
+Sighisoara	4622	2479	Mureș County	288
+Sigmir	4713	2443	Bistrița-Năsăud County	288
+Sihlea	4550	2712	Vrancea	288
+Silagiu	4561	2161	Timiș County	288
+Silea Nirajului	4660	2492	Mureș County	288
+Silindia	4635	2192	Arad County	288
+Silindru	4744	2205	Bihor County	288
+Silistea	4752	2648	Suceava	288
+Silistea	4678	2669	Neamț County	288
+Silistea	4643	2756	Vaslui County	288
+Silistea	4531	2783	Brăila County	288
+Silistea	4519	2539	Dâmbovița County	288
+Silistea	4480	2545	Dâmbovița County	288
+Silistea	4474	2504	Arges	288
+Silistea	4440	2817	Constanța County	288
+Silistea	4438	2535	Teleorman County	288
+Silistea	4437	2676	Călărași County	288
+Silistea	4400	2547	Teleorman County	288
+Silistea Crucii	4404	2348	Dolj	288
+Silistea Gumesti	4438	2500	Teleorman County	288
+Silistea Noua	4745	2664	Suceava	288
+Silistea Snagovului	4474	2618	Ilfov	288
+Silistraru	4517	2778	Brăila County	288
+Silivasu de Campie	4678	2430	Bistrița-Năsăud County	288
+Simand	4643	2145	Arad County	288
+Simeria	4585	2302	Hunedoara County	288
+Simian	4748	2210	Bihor County	288
+Simian	4461	2271	Mehedinți County	288
+Simila	4626	2770	Vaslui County	288
+Siminicea	4770	2640	Suceava	288
+Siminoc	4417	2835	Constanța County	288
+Simionesti	4697	2687	Neamț County	288
+Simisna	4723	2362	Sălaj County	288
+Simleu Silvaniei	4723	2280	Sălaj County	288
+Simnicu de Jos	4436	2382	Dolj	288
+Simnicu de Sus	4438	2380	Dolj	288
+Simon	4548	2536	Brașov County	288
+Simonesti	4633	2510	Harghita County	288
+Sinaia	4535	2555	Prahova	288
+Sincai	4665	2438	Mureș County	288
+Sinca Noua	4569	2524	Brașov County	288
+Sinca Veche	4577	2517	Brașov County	288
+Sindresti	4761	2370	Maramureş	288
+Sindrilari	4579	2688	Vrancea	288
+Sindrilita	4451	2632	Ilfov	288
+Sinersig	4567	2172	Timiș County	288
+Sinesti	4712	2718	Iași County	288
+Sinesti	4495	2385	Vâlcea County	288
+Sinesti	4457	2638	Ialomița County	288
+Sinesti	4447	2467	Olt	288
+Singureni	4423	2594	Giurgiu County	288
+Sintea Mare	4652	2160	Arad County	288
+Sintereag	4718	2430	Bistrița-Năsăud County	288
+Sintesti	4587	2225	Timiș County	288
+Sintesti	4430	2612	Ilfov	288
+Sinteu	4715	2248	Bihor County	288
+Sipet	4551	2140	Timiș County	288
+Sipote	4747	2722	Iași County	288
+Sipotele	4404	2796	Constanța County	288
+Sipotu	4504	2602	Prahova	288
+Sipotu	4470	2352	Gorj County	288
+Siret	4795	2607	Suceava	288
+Siretel	4740	2673	Iași County	288
+Siretu	4667	2693	Bacău County	288
+Siria	4627	2163	Arad County	288
+Sirineasa	4493	2420	Vâlcea County	288
+Sirna	4480	2595	Prahova	288
+Sirnea	4547	2526	Brașov County	288
+Siscani	4615	2717	Vrancea	288
+Sisesti	4764	2371	Maramureş	288
+Sisterea	4716	2207	Bihor County	288
+Sita Buzaului	4565	2607	Covasna County	288
+Sitani	4681	2230	Bihor County	288
+Sitaru	4467	2633	Ilfov	288
+Sititelec	4688	2190	Bihor County	288
+Sitoaia	4442	2372	Dolj	288
+Sivita	4561	2806	Galați County	288
+Slanic	4525	2593	Prahova	288
+Slanic	4523	2489	Arges	288
+Slanic-Moldova	4622	2647	Bacău County	288
+Slasoma	4442	2305	Mehedinți County	288
+Slatina	4745	2602	Suceava	288
+Slatina	4536	2480	Arges	288
+Slatina	4443	2437	Olt	288
+Slatina-Timis	4525	2228	Caraș-Severin County	288
+Slatinita	4720	2453	Bistrița-Năsăud County	288
+Slatioara	4776	2409	Maramureş	288
+Slatioara	4746	2566	Suceava	288
+Slatioara	4738	2612	Suceava	288
+Slatioara	4512	2392	Vâlcea County	288
+Slatioara	4440	2432	Olt	288
+Slatioarele	4479	2652	Ialomița County	288
+Slava Cercheza	4490	2855	Tulcea County	288
+Slava Rusa	4485	2861	Tulcea County	288
+Slaveni	4409	2453	Olt	288
+Slavesti	4434	2520	Teleorman County	288
+Slavuta	4470	2368	Gorj County	288
+Slimnic	4592	2417	Sibiu County	288
+Slimnic	4551	2705	Vrancea	288
+Slivilesti	4478	2313	Gorj County	288
+Slivna	4608	2794	Galați County	288
+Slobozia	4779	2632	Suceava	288
+Slobozia	4748	2689	Iași County	288
+Slobozia	4740	2674	Iași County	288
+Slobozia	4706	2741	Iași County	288
+Slobozia	4706	2711	Neamț County	288
+Slobozia	4702	2762	Iași County	288
+Slobozia	4685	2653	Neamț County	288
+Slobozia	4647	2731	Bacău County	288
+Slobozia	4628	2679	Bacău County	288
+Slobozia	4611	2712	Bacău County	288
+Slobozia	4527	2518	Arges	288
+Slobozia	4503	2323	Gorj County	288
+Slobozia	4453	2524	Arges	288
+Slobozia	4443	2513	Arges	288
+Slobozia	4385	2590	Giurgiu County	288
+Slobozia	4456	2736	Ialomița County	288
+Slobozia Blaneasa	4594	2748	Galați County	288
+Slobozia Botesti	4552	2742	Vrancea	288
+Slobozia Bradului	4550	2705	Vrancea	288
+Slobozia-Campineanca	4570	2713	Vrancea	288
+Slobozia-Ciorasti	4562	2720	Vrancea	288
+Slobozia Conachi	4558	2778	Galați County	288
+Slobozia Corni	4599	2748	Galați County	288
+Slobozia-Mandra	4392	2470	Teleorman County	288
+Slobozia Moara	4460	2572	Dâmbovița County	288
+Slobozia Noua	4654	2730	Bacău County	288
+Slobozia Sucevei	4776	2605	Suceava	288
+Slon	4536	2604	Prahova	288
+Smadovita	4448	2320	Mehedinți County	288
+Smardan	4808	2647	Botoșani County	288
+Smardan	4548	2793	Galați County	288
+Smardan	4488	2683	Buzău County	288
+Smardan	4402	2467	Teleorman County	288
+Smardan	4393	2297	Dolj	288
+Smardan	4529	2800	Tulcea County	288
+Smardioasa	4385	2543	Teleorman County	288
+Smeeni	4498	2685	Buzău County	288
+Smeura	4483	2484	Arges	288
+Smig	4623	2445	Sibiu County	288
+Smirna	4472	2735	Ialomița County	288
+Smulti	4593	2775	Galați County	288
+Snagov	4470	2618	Ilfov	288
+Soard	4626	2493	Mureș County	288
+Soars	4593	2493	Brașov County	288
+Soca	4537	2116	Timiș County	288
+Socea	4674	2656	Neamț County	288
+Soceni	4537	2195	Caraș-Severin County	288
+Socetu	4420	2485	Teleorman County	288
+Soci	4719	2664	Iași County	288
+Soci	4717	2579	Neamț County	288
+Soci	4641	2713	Bacău County	288
+Socodor	4652	2143	Arad County	288
+Socol	4486	2137	Caraș-Severin County	288
+Socond	4757	2295	Satu Mare County	288
+Soconzel	4752	2300	Satu Mare County	288
+Socrujeni	4778	2691	Botoșani County	288
+Sodomeni	4722	2669	Iași County	288
+Sofronea	4627	2130	Arad County	288
+Sohatu	4432	2650	Călărași County	288
+Sohodol	4506	2288	Gorj County	288
+Sohodol	4636	2303	Alba County	288
+Sohodol	4553	2540	Brașov County	288
+Sohodor	4641	2706	Bacău County	288
+Soimari	4518	2620	Prahova	288
+Soimeni	4639	2586	Harghita County	288
+Soimesti	4505	2630	Prahova	288
+Soimi	4668	2212	Bihor County	288
+Soimos	4611	2172	Arad County	288
+Soimu	4383	2544	Teleorman County	288
+Soimus	4592	2290	Hunedoara County	288
+Soimusu Mic	4634	2496	Harghita County	288
+Solca	4770	2585	Suceava	288
+Solca	4676	2716	Neamț County	288
+Soldanesti	4745	2632	Suceava	288
+Soldanesti	4774	2693	Botoșani County	288
+Soldanu	4422	2652	Călărași County	288
+Solesti	4677	2778	Vaslui County	288
+Solomon	4717	2342	Sălaj County	288
+Solonet	4769	2603	Suceava	288
+Solonetu Nou	4766	2585	Suceava	288
+Solont	4655	2652	Bacău County	288
+Solovastru	4677	2477	Mureș County	288
+Somanesti	4496	2311	Gorj County	288
+Somcuta Mare	4752	2347	Maramureş	288
+Somcutu Mic	4716	2376	Cluj County	288
+Somes Guruslau	4731	2330	Sălaj County	288
+Somes-Odorhei	4732	2327	Sălaj County	288
+Somesu Cald	4673	2333	Cluj County	288
+Somes-Uileac	4746	2323	Maramureş	288
+Somosches	4657	2185	Arad County	288
+Somova	4518	2867	Tulcea County	288
+Somusca	4640	2691	Bacău County	288
+Sona	4622	2402	Alba County	288
+Soporu de Campie	4670	2401	Cluj County	288
+Sopotu Nou	4481	2186	Caraș-Severin County	288
+Sopotu Vechi	4486	2200	Caraș-Severin County	288
+Sopteriu	4680	2435	Bistrița-Năsăud County	288
+Soreni	4405	2413	Dolj	288
+Sorostin	4603	2406	Sibiu County	288
+Sosdea	4546	2152	Caraș-Severin County	288
+Sotrile	4522	2572	Prahova	288
+Sovarna	4485	2279	Mehedinți County	288
+Sovata	4658	2507	Mureș County	288
+Spantov	4412	2678	Călărași County	288
+Sparleni	4470	2414	Vâlcea County	288
+Spatarei	4389	2514	Teleorman County	288
+Spataru	4509	2678	Buzău County	288
+Sperieteni	4477	2545	Dâmbovița County	288
+Spermezeu	4730	2415	Bistrița-Năsăud County	288
+Spineni	4749	2732	Iași County	288
+Spinesti	4589	2671	Vrancea	288
+Spinu	4539	2440	Vâlcea County	288
+Spinus	4720	2220	Bihor County	288
+Spiru Haret	4487	2774	Brăila County	288
+Sprancenata	4408	2463	Olt	288
+Spring	4597	2378	Alba County	288
+Spulber	4575	2676	Vrancea	288
+Stalpeni	4505	2497	Arges	288
+Stalpu	4508	2672	Buzău County	288
+Stamate	4761	2652	Suceava	288
+Stamora Germana	4528	2125	Timiș County	288
+Stana	4751	2296	Satu Mare County	288
+Stanca	4782	2721	Botoșani County	288
+Stanca	4782	2627	Suceava	288
+Stanca	4723	2613	Neamț County	288
+Stancea	4414	2681	Călărași County	288
+Stanceni	4698	2523	Mureș County	288
+Stancesti	4775	2660	Botoșani County	288
+Stancesti	4513	2692	Buzău County	288
+Stancesti	4486	2592	Prahova	288
+Stancuta	4490	2783	Brăila County	288
+Stanesti	4653	2653	Bacău County	288
+Stanesti	4523	2484	Arges	288
+Stanesti	4512	2325	Gorj County	288
+Stanesti	4392	2583	Giurgiu County	288
+Stanesti-Lunca	4457	2421	Vâlcea County	288
+Stanija	4617	2298	Hunedoara County	288
+Stanilesti	4662	2817	Vaslui County	288
+Stanisesti	4643	2730	Bacău County	288
+Stanita	4702	2710	Neamț County	288
+Starchiojd	4532	2618	Prahova	288
+Starciu	4709	2292	Sălaj County	288
+Stauceni	4772	2675	Botoșani County	288
+Stavaru	4386	2426	Olt	288
+Stefan cel Mare	4698	2651	Neamț County	288
+Stefan cel Mare	4672	2763	Vaslui County	288
+Stefan cel Mare	4443	2765	Călărași County	288
+Stefan cel Mare	4449	2524	Arges	288
+Stefan cel Mare	4430	2808	Constanța County	288
+Stefan cel Mare	4381	2422	Olt	288
+Stefanesti	4779	2720	Botoșani County	288
+Stefanesti	4498	2357	Gorj County	288
+Stefanesti	4487	2495	Arges	288
+Stefanesti	4462	2425	Vâlcea County	288
+Stefanesti	4451	2674	Călărași County	288
+Stefanestii de Jos	4453	2620	Ilfov	288
+Stefanesti-Sat	4780	2720	Botoșani County	288
+Stefan Voda	4432	2732	Călărași County	288
+Stefan Voda	4632	2651	Bacău County	288
+Stefesti	4523	2590	Prahova	288
+Stei	4653	2245	Bihor County	288
+Steierdorf	4506	2185	Caraș-Severin County	288
+Stejari	4477	2368	Gorj County	288
+Stejaru	4716	2582	Neamț County	288
+Stejaru	4692	2618	Neamț County	288
+Stejaru	4685	2705	Neamț County	288
+Stejaru	4484	2596	Prahova	288
+Stejaru	4477	2855	Tulcea County	288
+Stejaru	4425	2593	Giurgiu County	288
+Stejaru	4418	2488	Teleorman County	288
+Stelnica	4442	2788	Ialomița County	288
+Sterpoaia	4479	2344	Gorj County	288
+Sticlaria	4740	2684	Iași County	288
+Stignita	4449	2300	Mehedinți County	288
+Stinapari	4485	2174	Caraș-Severin County	288
+Stioborani	4675	2786	Vaslui County	288
+Stirbat	4756	2649	Suceava	288
+Stiubei	4538	2714	Buzău County	288
+Stiubieni	4797	2678	Botoșani County	288
+Stiuca	4557	2198	Timiș County	288
+Stoborasti	4434	2479	Olt	288
+Stoenesti	4525	2517	Arges	288
+Stoenesti	4512	2417	Vâlcea County	288
+Stoenesti	4492	2586	Prahova	288
+Stoenesti	4449	2571	Giurgiu County	288
+Stoenesti	4414	2590	Giurgiu County	288
+Stoenesti	4412	2450	Olt	288
+Stoicanesti	4418	2463	Olt	288
+Stoicani	4570	2808	Galați County	288
+Stoiculesti	4459	2412	Vâlcea County	288
+Stoilesti	4490	2438	Vâlcea County	288
+Stoina	4468	2363	Gorj County	288
+Stoisesti	4634	2785	Vaslui County	288
+Stolniceni	4504	2431	Vâlcea County	288
+Stolniceni-Prajescu	4720	2675	Iași County	288
+Stolnici	4457	2478	Arges	288
+Storesti	4755	2687	Botoșani County	288
+Stornesti	4712	2718	Iași County	288
+Storobaneasa	4388	2545	Teleorman County	288
+Straja	4792	2555	Suceava	288
+Straja	4690	2617	Neamț County	288
+Straja	4644	2636	Bacău County	288
+Strambeni	4447	2497	Arges	288
+Stramtu	4478	2311	Gorj County	288
+Stramtura	4778	2413	Maramureş	288
+Stramtura	4758	2568	Suceava	288
+Straoane	4593	2705	Vrancea	288
+Strateni	4794	2630	Botoșani County	288
+Strehaia	4462	2320	Mehedinți County	288
+Streisangeorgiu	4573	2302	Hunedoara County	288
+Strezeni	4515	2648	Buzău County	288
+Strejesti	4453	2427	Olt	288
+Strejestii de Sus	4454	2423	Olt	288
+Strejnicu	4492	2595	Prahova	288
+Streminoasa	4468	2418	Vâlcea County	288
+Stremt	4622	2363	Alba County	288
+Stroesti	4513	2479	Arges	288
+Stroesti	4508	2390	Vâlcea County	288
+Stroiesti	4761	2697	Botoșani County	288
+Stroiesti	4762	2613	Suceava	288
+Strugari	4653	2672	Bacău County	288
+Strunga	4717	2698	Iași County	288
+Stubeie Tisa	4507	2552	Dâmbovița County	288
+Stubeiu	4522	2602	Prahova	288
+Studina	4397	2442	Olt	288
+Studinita	4398	2443	Olt	288
+Stulpicani	4747	2577	Suceava	288
+Stuparei	4502	2428	Vâlcea County	288
+Stupina	4456	2818	Constanța County	288
+Suatu	4677	2397	Cluj County	288
+Sub Cetate	4644	2539	Harghita County	288
+Subcetate	4685	2545	Harghita County	288
+Subcetate	4560	2300	Hunedoara County	288
+Subpiatra	4703	2231	Bihor County	288
+Suceagu	4678	2347	Cluj County	288
+Suceava	4763	2625	Suceava	288
+Suceveni	4601	2802	Galați County	288
+Sucevita	4778	2572	Suceava	288
+Suciu de Jos	4745	2398	Maramureş	288
+Suciu de Sus	4743	2403	Maramureş	288
+Suditi	4527	2687	Buzău County	288
+Suditi	4502	2681	Buzău County	288
+Suditi	4458	2760	Ialomița County	288
+Suduleni	4505	2528	Dâmbovița County	288
+Sugag	4577	2363	Alba County	288
+Suhaia	4373	2525	Teleorman County	288
+Suharau	4813	2642	Botoșani County	288
+Suhulet	4690	2726	Iași County	288
+Suhurlui	4573	2783	Galați County	288
+Suici	4525	2453	Arges	288
+Suiug	4732	2243	Bihor County	288
+Suletea	4628	2790	Vaslui County	288
+Sulina	4516	2965	Tulcea County	288
+Sulita	4765	2692	Botoșani County	288
+Sulta	4647	2624	Bacău County	288
+Sultana	4426	2685	Călărași County	288
+Sumal	4728	2257	Sălaj County	288
+Sumugiu	4689	2197	Bihor County	288
+Suncuis	4667	2227	Bihor County	288
+Suncuius	4693	2253	Bihor County	288
+Supitca	4761	2678	Botoșani County	288
+Suplac	4638	2452	Mureș County	288
+Suplacu de Barcau	4726	2253	Bihor County	288
+Suplacu de Tinca	4671	2211	Bihor County	288
+Suplai	4744	2426	Bistrița-Năsăud County	288
+Supuru de Jos	4747	2280	Satu Mare County	288
+Suraia	4568	2740	Vrancea	288
+Sura Mare	4585	2417	Sibiu County	288
+Sura Mica	4583	2407	Sibiu County	288
+Surani	4520	2617	Prahova	288
+Surcea	4588	2608	Covasna County	288
+Surdesti	4519	2563	Prahova	288
+Surdesti	4760	2377	Maramureş	288
+Surdila-Gaiseanca	4507	2733	Brăila County	288
+Surdila-Greci	4507	2727	Brăila County	288
+Surduc	4725	2335	Sălaj County	288
+Surduc	4698	2220	Bihor County	288
+Surducu Mare	4527	2159	Caraș-Severin County	288
+Surdulesti	4439	2496	Arges	288
+Susag	4661	2192	Arad County	288
+Susani	4458	2410	Vâlcea County	288
+Susca	4478	2153	Caraș-Severin County	288
+Suseni	4681	2473	Mureș County	288
+Suseni	4667	2555	Harghita County	288
+Suseni	4490	2514	Arges	288
+Suseni	4472	2495	Arges	288
+Suseni	4445	2570	Giurgiu County	288
+Susenii Bargaului	4722	2471	Bistrița-Năsăud County	288
+Suseni Socetu	4476	2580	Dâmbovița County	288
+Suslanesti	4524	2512	Arges	288
+Sustiu	4650	2246	Bihor County	288
+Suta Seaca	4483	2541	Dâmbovița County	288
+Sutesti	4467	2421	Vâlcea County	288
+Sutesti	4522	2743	Brăila County	288
+Svinita	4450	2211	Mehedinți County	288
+Tabara	4757	2741	Iași County	288
+Tabarasti	4508	2692	Buzău County	288
+Tacau	4493	2795	Brăila County	288
+Tacuta	4692	2768	Vaslui County	288
+Taga	4695	2405	Cluj County	288
+Tagadau	4651	2200	Arad County	288
+Tagu	4682	2423	Bistrița-Năsăud County	288
+Tazlau	4672	2647	Neamț County	288
+Talagiu	4628	2247	Arad County	288
+Talea	4523	2556	Prahova	288
+Talisoara	4611	2559	Covasna County	288
+Talmacel	4565	2424	Sibiu County	288
+Talmaciu	4567	2426	Sibiu County	288
+Talpa	4790	2624	Botoșani County	288
+Talpa-Bascoveni	4427	2532	Teleorman County	288
+Talpa-Ograzile	4429	2529	Teleorman County	288
+Talpasesti	4503	2316	Gorj County	288
+Talpa-Trivalea	4428	2528	Teleorman County	288
+Talpigi	4601	2747	Galați County	288
+Talpos	4669	2180	Bihor County	288
+Tamadau Mare	4447	2657	Călărași County	288
+Tamaia	4759	2337	Maramureş	288
+Tamaoani	4568	2807	Galați County	288
+Tamasda	4664	2156	Bihor County	288
+Tamaseni	4802	2314	Satu Mare County	288
+Tamaseni	4698	2693	Neamț County	288
+Tamasesti	4500	2319	Gorj County	288
+Tamaseu	4722	2193	Bihor County	288
+Tamasfalau	4588	2612	Covasna County	288
+Tamasi	4648	2698	Bacău County	288
+Tamasi	4458	2601	Ilfov	288
+Tamna	4457	2302	Mehedinți County	288
+Tampa	4583	2301	Hunedoara County	288
+Tanacu	4668	2782	Vaslui County	288
+Tanasoaia	4610	2737	Vrancea	288
+Tandarei	4464	2766	Ialomița County	288
+Tanganu	4441	2631	Ilfov	288
+Tansa	4730	2708	Iași County	288
+Tansa	4692	2723	Iași County	288
+Tantareni	4460	2348	Gorj County	288
+Tantava	4442	2582	Giurgiu County	288
+Tapu	4607	2409	Sibiu County	288
+Taratel	4612	2282	Hunedoara County	288
+Tarhausi	4659	2609	Bacău County	288
+Tarcaia	4663	2237	Bihor County	288
+Tarcau	4687	2613	Neamț County	288
+Tarcea	4745	2218	Bihor County	288
+Tarculesti	4507	2625	Prahova	288
+Targoviste	4493	2546	Dâmbovița County	288
+Targsoru Vechi	4487	2592	Prahova	288
+Targu Bujor	4587	2790	Galați County	288
+Targu Carbunesti	4495	2352	Gorj County	288
+Targu Frumos	4720	2700	Iași County	288
+Targu Jiu	4505	2328	Gorj County	288
+Targu Mures	4654	2456	Mureș County	288
+Targu Neamt	4720	2637	Neamț County	288
+Targu Ocna	4628	2661	Bacău County	288
+Targu Secuiesc	4600	2613	Covasna County	288
+Targusor	4738	2217	Bihor County	288
+Targusor	4445	2842	Constanța County	288
+Targu Trotus	4627	2667	Bacău County	288
+Tariceni	4480	2597	Prahova	288
+Tariverde	4456	2860	Constanța County	288
+Tarzii	4657	2786	Vaslui County	288
+Tarzia	4731	2636	Neamț County	288
+Tarlele Filiu	4505	2750	Brăila County	288
+Tarlesti	4525	2622	Prahova	288
+Tarlungeni	4563	2575	Brașov County	288
+Tarna Mare	4747	2633	Suceava	288
+Tarna Mare	4809	2319	Satu Mare County	288
+Tarnava	4614	2429	Sibiu County	288
+Tarnava	4414	2556	Teleorman County	288
+Tarnaveni	4633	2430	Mureș County	288
+Tarnita	4652	2725	Bacău County	288
+Tarnova	4632	2180	Arad County	288
+Tarnova	4534	2201	Caraș-Severin County	288
+Tarpiu	4719	2441	Bistrița-Năsăud County	288
+Tarsoltel	4795	2335	Satu Mare County	288
+Tartaria	4593	2341	Alba County	288
+Tartasesti	4458	2581	Dâmbovița County	288
+Tasad	4694	2213	Bihor County	288
+Tasca	4690	2602	Neamț County	288
+Tasnad	4748	2258	Satu Mare County	288
+Tatarai	4474	2593	Prahova	288
+Tatarani	4669	2796	Vaslui County	288
+Tatarani	4500	2527	Dâmbovița County	288
+Tatarani	4490	2604	Prahova	288
+Tataranu	4552	2732	Vrancea	288
+Tataraseni	4806	2668	Botoșani County	288
+Tatarastii de Jos	4438	2518	Teleorman County	288
+Tatarastii de Sus	4441	2512	Teleorman County	288
+Tatarca	4560	2805	Galați County	288
+Tataresti	4768	2301	Satu Mare County	288
+Tatarlaua	4620	2417	Alba County	288
+Tataru	4550	2747	Vrancea	288
+Tataru	4510	2633	Prahova	288
+Tataru	4484	2743	Brăila County	288
+Tataru	4388	2836	Constanța County	288
+Tatarusi	4735	2660	Iași County	288
+Tatomiresti	4452	2360	Dolj	288
+Tatulesti	4463	2463	Olt	288
+Tau	4607	2384	Alba County	288
+Tauni	4615	2413	Alba County	288
+Taure	4721	2432	Bistrița-Năsăud County	288
+Taureni	4658	2408	Mureș County	288
+Taureni	4627	2526	Harghita County	288
+Taut	4672	2184	Bihor County	288
+Taut	4628	2192	Arad County	288
+Tautesti	4723	2746	Iași County	288
+Tauteu	4727	2233	Bihor County	288
+Tauti	4610	2347	Alba County	288
+Tautii de Sus	4766	2366	Maramureş	288
+Tautii-Magheraus	4765	2348	Maramureş	288
+Teaca	4692	2452	Bistrița-Năsăud County	288
+Teasc	4416	2386	Dolj	288
+Tebea	4616	2272	Hunedoara County	288
+Techirghiol	4405	2860	Constanța County	288
+Tecucelu Sec	4598	2733	Galați County	288
+Tecuci	4585	2743	Galați County	288
+Tecuci	4434	2486	Teleorman County	288
+Teghes	4438	2587	Ilfov	288
+Teis	4435	2413	Olt	288
+Teis	4496	2540	Dâmbovița County	288
+Teisani	4523	2598	Prahova	288
+Teiu	4467	2510	Arges	288
+Teius	4620	2368	Alba County	288
+Teiusu	4509	2424	Vâlcea County	288
+Telcisor	4746	2445	Bistrița-Năsăud County	288
+Telciu	4743	2440	Bistrița-Năsăud County	288
+Telec	4688	2588	Neamț County	288
+Telechia	4586	2605	Covasna County	288
+Telechiu	4706	2227	Bihor County	288
+Telega	4513	2578	Prahova	288
+Teleormanu	4396	2546	Teleorman County	288
+Telesti	4500	2308	Gorj County	288
+Telesti	4489	2523	Dâmbovița County	288
+Telita	4515	2857	Tulcea County	288
+Teliu	4570	2586	Brașov County	288
+Teliucu Inferior	4572	2288	Hunedoara County	288
+Telna	4616	2350	Alba County	288
+Temelia	4629	2688	Bacău County	288
+Temeresti	4587	2222	Timiș County	288
+Tencanau	4423	2349	Dolj	288
+Tepesti	4479	2392	Vâlcea County	288
+Tepes Voda	4517	2762	Brăila County	288
+Tepes Voda	4445	2824	Constanța County	288
+Tepoaia	4631	2736	Bacău County	288
+Tepu	4597	2737	Galați County	288
+Terca	4552	2654	Buzău County	288
+Terchesti	4558	2705	Vrancea	288
+Terebesti	4768	2272	Satu Mare County	288
+Teregova	4515	2228	Caraș-Severin County	288
+Teremia Mare	4594	2052	Timiș County	288
+Teremia Mica	4596	2050	Timiș County	288
+Terova	4531	2192	Caraș-Severin County	288
+Terpezita	4429	2351	Dolj	288
+Tescani	4651	2666	Bacău County	288
+Tesila	4530	2572	Prahova	288
+Teslui	4452	2437	Olt	288
+Tetcani	4703	2684	Neamț County	288
+Tetchea	4705	2232	Bihor County	288
+Tetcoiu	4468	2544	Dâmbovița County	288
+Tetila	4512	2339	Gorj County	288
+Tetoiu	4475	2392	Vâlcea County	288
+Tia Mare	4387	2463	Olt	288
+Tibana	4698	2733	Iași County	288
+Tibanesti	4692	2733	Iași County	288
+Tibeni	4782	2602	Suceava	288
+Tibucani	4710	2653	Neamț County	288
+Ticau	4745	2331	Maramureş	288
+Tichilesti	4512	2790	Brăila County	288
+Tichiris	4590	2688	Vrancea	288
+Ticleni	4488	2340	Gorj County	288
+Ticusu Nou	4592	2518	Brașov County	288
+Ticusu Vechi	4593	2510	Brașov County	288
+Ticvaniu Mare	4514	2164	Caraș-Severin County	288
+Tifesti	4585	2710	Vrancea	288
+Tiganasi	4733	2747	Iași County	288
+Tiganesti	4590	2744	Galați County	288
+Tiganesti	4390	2537	Teleorman County	288
+Tigmandru	4636	2472	Mureș County	288
+Tigveni	4513	2458	Arges	288
+Tigveni	4474	2515	Arges	288
+Tiha Bargaului	4723	2477	Bistrița-Năsăud County	288
+Tihau	4723	2333	Sălaj County	288
+Tileagd	4707	2220	Bihor County	288
+Tilecus	4702	2222	Bihor County	288
+Tilisca	4580	2385	Sibiu County	288
+Timisesti	4723	2655	Neamț County	288
+Timisoara	4575	2123	Timiș County	288
+Timisu de Jos	4558	2562	Brașov County	288
+Tinaud	4705	2243	Bihor County	288
+Tinca	4678	2193	Bihor County	288
+Tinosu	4482	2602	Prahova	288
+Tintea	4503	2590	Prahova	288
+Tintesti	4507	2687	Buzău County	288
+Tipar	4648	2163	Arad County	288
+Tiparesti	4509	2596	Prahova	288
+Tiream	4762	2247	Satu Mare County	288
+Tirimia	4645	2449	Mureș County	288
+Tirol	4533	2160	Caraș-Severin County	288
+Tisa	4795	2396	Maramureş	288
+Tisa	4513	2633	Prahova	288
+Tisa-Silvestri	4665	2714	Bacău County	288
+Tisau	4517	2652	Buzău County	288
+Tisauti	4762	2631	Suceava	288
+Tismana	4505	2297	Gorj County	288
+Titcov	4500	2813	Brăila County	288
+Titesti	4542	2439	Vâlcea County	288
+Titesti	4502	2500	Arges	288
+Titu	4465	2553	Dâmbovița County	288
+Tiu	4445	2338	Dolj	288
+Tiur	4616	2389	Alba County	288
+Toaca	4680	2496	Mureș County	288
+Toc	4601	2232	Arad County	288
+Toceni	4396	2395	Dolj	288
+Tocileni	4771	2679	Botoșani County	288
+Toculesti	4503	2540	Dâmbovița County	288
+Todireni	4762	2712	Botoșani County	288
+Todiresti	4770	2603	Suceava	288
+Todiresti	4732	2683	Iași County	288
+Todiresti	4685	2737	Vaslui County	288
+Toflea	4606	2733	Galați County	288
+Tohanu Nou	4555	2539	Brașov County	288
+Tolici	4712	2645	Neamț County	288
+Tomesti	4712	2768	Iași County	288
+Tomesti	4656	2578	Harghita County	288
+Tomesti	4636	2758	Vaslui County	288
+Tomesti	4622	2265	Hunedoara County	288
+Tomesti	4578	2230	Timiș County	288
+Tomnatic	4599	2066	Timiș County	288
+Tomsani	4512	2405	Vâlcea County	288
+Tomsani	4495	2628	Prahova	288
+Tomsani	4464	2550	Dâmbovița County	288
+Tomulesti	4398	2564	Giurgiu County	288
+Tonciu	4678	2455	Mureș County	288
+Topa de Cris	4700	2253	Bihor County	288
+Topa de Sus	4686	2225	Bihor County	288
+Topalu	4454	2805	Constanța County	288
+Topana	4482	2452	Olt	288
+Topesti	4591	2675	Vrancea	288
+Topile	4726	2667	Iași County	288
+Toplet	4480	2239	Caraș-Severin County	288
+Topliceni	4542	2700	Buzău County	288
+Toplita	4692	2535	Harghita County	288
+Toplita	4568	2278	Hunedoara County	288
+Toplita	4509	2473	Arges	288
+Topolita	4717	2638	Neamț County	288
+Topolog	4488	2837	Tulcea County	288
+Topolovatu Mare	4577	2162	Timiș County	288
+Topoloveni	4482	2508	Arges	288
+Toporasti	4669	2741	Vaslui County	288
+Toporu	4401	2565	Giurgiu County	288
+Topraisar	4402	2845	Constanța County	288
+Torcesti	4570	2749	Galați County	288
+Tormac	4552	2149	Timiș County	288
+Toropalesti	4549	2692	Buzău County	288
+Tortoman	4435	2822	Constanța County	288
+Totea	4485	2361	Gorj County	288
+Totesti	4557	2288	Hunedoara County	288
+Totoesti	4725	2729	Iași County	288
+Totoi	4611	2366	Alba County	288
+Traian	4699	2690	Neamț County	288
+Traian	4683	2658	Neamț County	288
+Traian	4663	2703	Bacău County	288
+Traian	4518	2773	Brăila County	288
+Traian	4503	2824	Tulcea County	288
+Traian	4476	2734	Ialomița County	288
+Traian	4446	2286	Mehedinți County	288
+Traian	4402	2445	Olt	288
+Traian	4377	2500	Teleorman County	288
+Traian Vuia	4580	2207	Timiș County	288
+Traisteni	4534	2573	Prahova	288
+Trei Sate	4648	2490	Mureș County	288
+Treznea	4710	2312	Sălaj County	288
+Trenu	4519	2627	Prahova	288
+Trestia	4756	2379	Maramureş	288
+Trestiana	4620	2765	Vaslui County	288
+Trestieni	4450	2576	Giurgiu County	288
+Trestioara	4514	2595	Prahova	288
+Trestioara	4478	2318	Gorj County	288
+Tria	4723	2227	Bihor County	288
+Trifesti	4745	2752	Iași County	288
+Trifesti	4692	2682	Neamț County	288
+Trip	4792	2338	Satu Mare County	288
+Tritenii de Jos	4658	2400	Cluj County	288
+Tritenii de Sus	4661	2400	Cluj County	288
+Trivalea-Mosteni	4427	2523	Teleorman County	288
+Troian	4508	2435	Vâlcea County	288
+Troianul	4400	2500	Teleorman County	288
+Troita	4648	2477	Mureș County	288
+Tronari	4522	2644	Buzău County	288
+Trusesti	4777	2702	Botoșani County	288
+Tudora	4752	2663	Botoșani County	288
+Tudor Vladimirescu	4799	2700	Botoșani County	288
+Tudor Vladimirescu	4769	2717	Botoșani County	288
+Tudor Vladimirescu	4713	2679	Iași County	288
+Tudor Vladimirescu	4557	2765	Galați County	288
+Tudor Vladimirescu	4522	2780	Brăila County	288
+Tudor Vladimirescu	4444	2746	Călărași County	288
+Tudor Vladimirescu	4395	2491	Teleorman County	288
+Tudor Vladimirescu	4382	2450	Olt	288
+Tufeni	4506	2584	Prahova	288
+Tufeni	4437	2478	Olt	288
+Tufesti	4505	2782	Brăila County	288
+Tuglui	4418	2382	Dolj	288
+Tuzla	4400	2863	Constanța County	288
+Tulca	4678	2178	Bihor County	288
+Tulcea	4518	2881	Tulcea County	288
+Tulghes	4695	2577	Harghita County	288
+Tulghies	4750	2337	Maramureş	288
+Tulnici	4592	2667	Vrancea	288
+Tulucesti	4557	2803	Galați County	288
+Tunari	4455	2615	Ilfov	288
+Tunarii Noi	4393	2314	Dolj	288
+Tunelu-Teliu	4570	2585	Brașov County	288
+Tungujei	4693	2737	Iași County	288
+Tupilati	4707	2663	Neamț County	288
+Tur	4788	2339	Satu Mare County	288
+Turburea	4472	2352	Gorj County	288
+Turceni	4468	2337	Gorj County	288
+Turcesti	4504	2387	Vâlcea County	288
+Turcinesti	4509	2330	Gorj County	288
+Turcoaia	4511	2819	Tulcea County	288
+Turda	4657	2378	Cluj County	288
+Turda	4498	2862	Tulcea County	288
+Turdas	4585	2312	Hunedoara County	288
+Turea	4685	2335	Cluj County	288
+Tureac	4723	2481	Bistrița-Năsăud County	288
+Tureni	4663	2370	Cluj County	288
+Turia	4603	2605	Covasna County	288
+Turia	4445	2448	Olt	288
+Turluianu	4645	2665	Bacău County	288
+Turnu	4626	2113	Arad County	288
+Turnu Magurele	4375	2487	Teleorman County	288
+Turnu Rosu	4563	2430	Sibiu County	288
+Turnu Ruieni	4539	2234	Caraș-Severin County	288
+Turt	4798	2322	Satu Mare County	288
+Turulung	4793	2308	Satu Mare County	288
+Tusa	4704	2278	Sălaj County	288
+Tusinu	4673	2423	Mureș County	288
+Tusnad	4620	2590	Harghita County	288
+Tusnadu Nou	4619	2589	Harghita County	288
+Tuta	4626	2669	Bacău County	288
+Tutana	4504	2465	Arges	288
+Tutcani	4616	2795	Vaslui County	288
+Tutora	4713	2778	Iași County	288
+Tutova	4612	2755	Vaslui County	288
+Ucea de Jos	4578	2467	Brașov County	288
+Ucea de Sus	4575	2468	Brașov County	288
+Ucuris	4664	2196	Bihor County	288
+Uda	4734	2657	Iași County	288
+Uda	4492	2457	Arges	288
+Uda-Clocociov	4389	2471	Teleorman County	288
+Uda-Paciurea	4388	2472	Teleorman County	288
+Udeni	4446	2543	Teleorman County	288
+Udeni-Zavoi	4483	2500	Arges	288
+Udesti	4757	2642	Suceava	288
+Udupu	4440	2514	Teleorman County	288
+Uiasca	4488	2482	Arges	288
+Uihei	4591	2086	Timiș County	288
+Uila	4693	2462	Mureș County	288
+Uileacu de Beius	4669	2222	Bihor County	288
+Uileacu de Cris	4708	2221	Bihor County	288
+Uileacu de Munte	4712	2200	Bihor County	288
+Uileacu Simleului	4728	2275	Sălaj County	288
+Uioara de Jos	4637	2384	Alba County	288
+Uivar	4566	2091	Timiș County	288
+Uzunu	4415	2597	Giurgiu County	288
+Ulies	4673	2433	Mureș County	288
+Uliesti	4458	2542	Dâmbovița County	288
+Uliuc	4568	2136	Timiș County	288
+Ulma	4788	2530	Suceava	288
+Ulmeni	4747	2330	Maramureş	288
+Ulmeni	4507	2665	Buzău County	288
+Ulmeni	4415	2672	Călărași County	288
+Ulmeni	4390	2510	Teleorman County	288
+Ulmi	4728	2707	Iași County	288
+Ulmi	4490	2550	Dâmbovița County	288
+Ulmi	4449	2578	Giurgiu County	288
+Ulmi	4436	2438	Olt	288
+Ulmu	4495	2732	Brăila County	288
+Ulmu	4427	2692	Călărași County	288
+Umbraresti	4585	2792	Galați County	288
+Umbraresti	4572	2747	Galați County	288
+Umbraresti-Deal	4570	2747	Galați County	288
+Uncesti	4753	2632	Suceava	288
+Ungheni	4720	2778	Iași County	288
+Ungheni	4726	2646	Neamț County	288
+Ungheni	4648	2447	Mureș County	288
+Ungheni	4450	2497	Arges	288
+Ungra	4598	2527	Brașov County	288
+Unguras	4712	2405	Cluj County	288
+Ungureni	4652	2695	Bacău County	288
+Ungureni	4755	2395	Maramureş	288
+Ungureni	4652	2711	Bacău County	288
+Ungureni	4591	2747	Galați County	288
+Ungureni	4503	2639	Prahova	288
+Ungureni	4494	2581	Prahova	288
+Ungureni	4487	2539	Dâmbovița County	288
+Ungureni	4478	2590	Dâmbovița County	288
+Ungureni	4458	2550	Dâmbovița County	288
+Ungureni	4788	2680	Botoșani County	288
+Ungureni-Jianu	4788	2678	Botoșani County	288
+Unguriu	4528	2663	Buzău County	288
+Unimat	4751	2275	Satu Mare County	288
+Unirea	4716	2453	Bistrița-Năsăud County	288
+Unirea	4640	2381	Alba County	288
+Unirea	4574	2711	Vrancea	288
+Unirea	4511	2779	Brăila County	288
+Unirea	4427	2763	Călărași County	288
+Unirea	4415	2318	Dolj	288
+Unteni	4780	2678	Botoșani County	288
+Untesti	4640	2773	Vaslui County	288
+Urca	4655	2396	Cluj County	288
+Urdari	4480	2330	Gorj County	288
+Urdinita	4439	2343	Dolj	288
+Urecheni	4717	2652	Neamț County	288
+Urechesti	4613	2708	Bacău County	288
+Urechesti	4560	2707	Vrancea	288
+Urechesti	4526	2462	Arges	288
+Urechesti	4496	2327	Gorj County	288
+Uricani	4715	2749	Iași County	288
+Uricani	4534	2315	Hunedoara County	288
+Urisiu de Sus	4671	2491	Mureș County	288
+Urisor	4717	2388	Cluj County	288
+Uriu	4720	2405	Bistrița-Năsăud County	288
+Urzica	4386	2429	Olt	288
+Urzica Mare	4402	2360	Dolj	288
+Urziceanca	4463	2584	Dâmbovița County	288
+Urziceni	4773	2240	Satu Mare County	288
+Urziceni	4472	2663	Ialomița County	288
+Urzicuta	4402	2355	Dolj	288
+Urlati	4498	2623	Prahova	288
+Urleasca	4514	2765	Brăila County	288
+Urlesti	4589	2779	Galați County	288
+Urleta	4509	2579	Prahova	288
+Urlucea	4487	2503	Arges	288
+Urlueni	4448	2478	Arges	288
+Urluiu	4395	2505	Teleorman County	288
+Urmenis	4677	2437	Bistrița-Năsăud County	288
+Ursa	4379	2464	Olt	288
+Urseiu	4513	2556	Dâmbovița County	288
+Urseni	4569	2131	Timiș County	288
+Ursi	4499	2409	Vâlcea County	288
+Ursita	4702	2741	Iași County	288
+Ursoaia	4481	2321	Gorj County	288
+Ursoaia	4443	2470	Olt	288
+Urvind	4707	2228	Bihor County	288
+Urvis de Beius	4669	2216	Bihor County	288
+Usurei	4463	2409	Vâlcea County	288
+Ususau	4607	2181	Arad County	288
+Utvin	4571	2113	Timiș County	288
+Vacarea	4511	2505	Arges	288
+Vacarea	4497	2330	Gorj County	288
+Vacareasca	4485	2673	Buzău County	288
+Vacareni	4532	2820	Tulcea County	288
+Vacaresti	4647	2580	Harghita County	288
+Vacaresti	4485	2548	Dâmbovița County	288
+Vacaresti	4413	2502	Teleorman County	288
+Vaculesti	4788	2642	Botoșani County	288
+Vad	4720	2375	Cluj County	288
+Vad	4703	2655	Neamț County	288
+Vad	4579	2515	Brașov County	288
+Vadastra	4387	2437	Olt	288
+Vadastrita	4385	2433	Olt	288
+Vadeni	4607	2809	Galați County	288
+Vadeni	4537	2793	Brăila County	288
+Vadu	4445	2874	Constanța County	288
+Vadu Crisului	4698	2252	Bihor County	288
+Vadu Izei	4793	2388	Maramureş	288
+Vadu Izei	4789	2393	Maramureş	288
+Vadu Lat	4434	2568	Giurgiu County	288
+Vadu Moldovei	4738	2637	Suceava	288
+Vadu Motilor	4640	2297	Alba County	288
+Vadu Negrilesei	4738	2584	Suceava	288
+Vadu Parului	4493	2621	Prahova	288
+Vadu Pasii	4517	2690	Buzău County	288
+Vadurele	4693	2625	Neamț County	288
+Vadurele	4673	2657	Neamț County	288
+Vaduri	4693	2626	Neamț County	288
+Vadu Rosca	4564	2746	Vrancea	288
+Vadu Sapat	4504	2639	Prahova	288
+Vadu Soresti	4532	2688	Buzău County	288
+Vadu Stanchii	4453	2549	Dâmbovița County	288
+Vagiulesti	4472	2308	Gorj County	288
+Vaida	4725	2199	Bihor County	288
+Vaida-Camaras	4683	2395	Cluj County	288
+Vaidei	4587	2330	Hunedoara County	288
+Vaideeni	4517	2393	Vâlcea County	288
+Valani de Pomezeu	4679	2233	Bihor County	288
+Valcani	4600	2040	Timiș County	288
+Valcau de Jos	4713	2274	Sălaj County	288
+Valcau de Sus	4711	2273	Sălaj County	288
+Valcele	4630	2660	Bacău County	288
+Valcele	4669	2365	Cluj County	288
+Valcele	4631	2713	Bacău County	288
+Valcele	4585	2568	Covasna County	288
+Valcele	4509	2663	Buzău County	288
+Valcele	4428	2454	Olt	288
+Valcelele	4534	2735	Buzău County	288
+Valcelele	4494	2638	Prahova	288
+Valcelele	4439	2715	Călărași County	288
+Valcelele de Sus	4428	2456	Olt	288
+Valchid	4617	2458	Sibiu County	288
+Vale	4695	2538	Harghita County	288
+Valea	4656	2480	Mureș County	288
+Valea	4511	2526	Dâmbovița County	288
+Valea	4472	2320	Gorj County	288
+Valea Badenilor	4526	2519	Arges	288
+Valea Bolvasnita	4495	2239	Caraș-Severin County	288
+Valea Borcutului	4737	2465	Bistrița-Năsăud County	288
+Valea Borului	4531	2604	Prahova	288
+Valea Bourei	4743	2651	Suceava	288
+Valea Bradului	4615	2283	Hunedoara County	288
+Valea Brazilor	4505	2468	Arges	288
+Valea Bujorului	4408	2583	Giurgiu County	288
+Valea Calugareasca	4497	2615	Prahova	288
+Valea Canepii	4508	2780	Brăila County	288
+Valea Caselor	4535	2517	Arges	288
+Valea Caselor	4480	2525	Dâmbovița County	288
+Valea Catinei	4529	2624	Buzău County	288
+Valea Cheii	4516	2425	Vâlcea County	288
+Valea Cetatuia	4522	2520	Arges	288
+Valea Chioarului	4743	2348	Maramureş	288
+Valea Ciorii	4472	2757	Ialomița County	288
+Valea Ciresului	4417	2556	Teleorman County	288
+Valea Corbului	4491	2503	Arges	288
+Valea Cotesti	4563	2708	Vrancea	288
+Valea Crisului	4695	2264	Bihor County	288
+Valea Crisului	4592	2577	Covasna County	288
+Valea Cucului	4507	2623	Prahova	288
+Valea Cufundoasa	4794	2394	Maramureş	288
+Valea Dacilor	4419	2832	Constanța County	288
+Valea Danului	4518	2465	Arges	288
+Valea de Brazi	4532	2308	Hunedoara County	288
+Valea de Jos	4657	2249	Bihor County	288
+Valea Desului	4486	2357	Gorj County	288
+Valea Dragului	4421	2630	Giurgiu County	288
+Valea Dulce	4511	2621	Prahova	288
+Valea Fantanilor	4450	2348	Dolj	288
+Valea Glodului	4751	2645	Suceava	288
+Valea Grecului	4672	2810	Vaslui County	288
+Valea Iasului	4518	2472	Arges	288
+Valea Ierii	4665	2335	Cluj County	288
+Valea Izvoarelor	4644	2438	Mureș County	288
+Valea Larga	4662	2408	Mureș County	288
+Valea Larga	4496	2620	Prahova	288
+Valea Leurzii	4516	2549	Dâmbovița County	288
+Valea lui Alb	4471	2431	Olt	288
+Valea lui Darie	4645	2794	Vaslui County	288
+Valea lui Enache	4508	2464	Arges	288
+Valea lui Mihai	4752	2215	Bihor County	288
+Valea lui Ion	4670	2662	Bacău County	288
+Valea lui Patru	4447	2352	Dolj	288
+Valea Lunga Gorgota	4506	2556	Dâmbovița County	288
+Valea Lunga Alba Romania	4613	2405	Alba County	288
+Valea Lunga Ogrea	4506	2559	Dâmbovița County	288
+Valea Lungului	4435	2367	Dolj	288
+Valea Lupsii	4638	2323	Alba County	288
+Valea Lupului	4718	2750	Iași County	288
+Valea Lupului	4535	2635	Buzău County	288
+Valea Macrisului	4474	2683	Ialomița County	288
+Valea Manastirii	4503	2501	Arges	288
+Valea Mare	4683	2733	Vaslui County	288
+Valea Mare	4681	2746	Vaslui County	288
+Valea Mare	4576	2601	Covasna County	288
+Valea Mare	4511	2308	Gorj County	288
+Valea Mare	4506	2561	Dâmbovița County	288
+Valea Mare	4494	2424	Vâlcea County	288
+Valea Mare	4478	2523	Dâmbovița County	288
+Valea Mare	4467	2400	Vâlcea County	288
+Valea Mare	4447	2443	Olt	288
+Valea Mare-Bratia	4507	2495	Arges	288
+Valea Mare de Cris	4699	2257	Bihor County	288
+Valea Mare-Podgoria	4489	2491	Arges	288
+Valea Mare Pravat	4529	2509	Arges	288
+Valea Marului	4584	2769	Galați County	288
+Valea Merilor	4447	2466	Olt	288
+Valea Mica	4639	2694	Bacău County	288
+Valea Mica	4608	2328	Alba County	288
+Valea Moldovei	4747	2603	Suceava	288
+Valea Nandrii	4502	2488	Arges	288
+Valea Anei	4531	2620	Prahova	288
+Valea Nicovani	4496	2619	Prahova	288
+Valea Anilor	4436	2292	Mehedinți County	288
+Valea Nucarilor	4503	2893	Tulcea County	288
+Valea Nucului	4526	2673	Buzău County	288
+Valea Oilor	4724	2710	Iași County	288
+Valeapai	4549	2172	Caraș-Severin County	288
+Valea Parului	4536	2678	Buzău County	288
+Valea Parului	4392	2547	Teleorman County	288
+Valea Pechii	4519	2501	Arges	288
+Valea Pietrei	4501	2622	Prahova	288
+Valea Plopilor	4424	2582	Giurgiu County	288
+Valea Plopului	4530	2617	Prahova	288
+Valea Pojarului	4493	2373	Gorj County	288
+Valea Popii	4509	2502	Arges	288
+Valea Popii	4496	2613	Prahova	288
+Valea Popii	4487	2509	Arges	288
+Valea Popii	4416	2655	Călărași County	288
+Valea Ramnicului	4536	2704	Buzău County	288
+Valea Raului	4494	2432	Vâlcea County	288
+Valea Rece	4662	2596	Harghita County	288
+Valea Argovei	4435	2678	Călărași County	288
+Valea Arini	4713	2629	Neamț County	288
+Valea Arinilor	4650	2651	Bacău County	288
+Valea Rosie	4418	2663	Călărași County	288
+Valea Salciilor	4520	2661	Buzău County	288
+Valea Sarii	4588	2680	Vrancea	288
+Valea Satului	4695	2755	Iași County	288
+Valea Seaca	4808	2316	Satu Mare County	288
+Valea Seaca	4729	2667	Iași County	288
+Valea Seaca	4714	2630	Neamț County	288
+Valea Seaca	4646	2688	Bacău County	288
+Valea Seaca	4624	2705	Bacău County	288
+Valea Seaca	4608	2612	Covasna County	288
+Valea Silistii	4519	2491	Arges	288
+Valea Sosii	4646	2655	Bacău County	288
+Valea Stalpului	4521	2602	Prahova	288
+Valea Stanciului	4398	2387	Dolj	288
+Valea Stanii	4499	2496	Arges	288
+Valea Stanii	4425	2662	Călărași County	288
+Valea Stejarului	4787	2399	Maramureş	288
+Valea Stramba	4669	2560	Harghita County	288
+Valea Tarsei	4518	2563	Prahova	288
+Valea Teilor	4511	2849	Tulcea County	288
+Valea Timisului	4535	2227	Caraș-Severin County	288
+Valea Ugra	4653	2598	Harghita County	288
+Valea Ursului	4682	2708	Neamț County	288
+Valea Ursului	4489	2477	Arges	288
+Valea Ursului	4459	2306	Mehedinți County	288
+Valea Viei	4531	2635	Buzău County	288
+Valea Viei	4474	2333	Gorj County	288
+Valea Viilor	4608	2428	Sibiu County	288
+Valea Vintului	4602	2346	Alba County	288
+Valea Vinului	4772	2318	Satu Mare County	288
+Valea Viseului	4791	2416	Maramureş	288
+Valea Voievozilor	4494	2549	Dâmbovița County	288
+Valeni	4690	2639	Neamț County	288
+Valeni	4779	2402	Maramureş	288
+Valeni	4723	2345	Sălaj County	288
+Valeni	4703	2669	Neamț County	288
+Valeni	4675	2776	Vaslui County	288
+Valeni	4647	2708	Bacău County	288
+Valeni	4607	2716	Vrancea	288
+Valeni	4526	2454	Arges	288
+Valeni	4474	2339	Gorj County	288
+Valeni	4430	2431	Olt	288
+Valeni	4423	2478	Olt	288
+Valeni	4659	2806	Vaslui County	288
+Valeni-Dambovita	4517	2518	Dâmbovița County	288
+Valenii de Munte	4518	2603	Prahova	288
+Valenii de Mures	4689	2480	Mureș County	288
+Valenii Lapusului	4741	2379	Maramureş	288
+Valeni-Podgoria	4486	2499	Arges	288
+Valenii Somcutei	4747	2345	Maramureş	288
+Valisoara	4604	2282	Hunedoara County	288
+Valisoara	4532	2229	Caraș-Severin County	288
+Valiug	4523	2203	Caraș-Severin County	288
+Valu lui Traian	4417	2847	Constanța County	288
+Vama	4783	2340	Satu Mare County	288
+Vama	4757	2568	Suceava	288
+Vama Buzaului	4560	2599	Brașov County	288
+Vames	4553	2771	Galați County	288
+Vanatori	4775	2687	Botoșani County	288
+Vanatori	4736	2676	Iași County	288
+Vanatori	4723	2753	Iași County	288
+Vanatori	4695	2286	Cluj County	288
+Vanatori	4662	2167	Arad County	288
+Vanatori	4623	2493	Mureș County	288
+Vanatori	4573	2725	Vrancea	288
+Vanatori	4553	2802	Galați County	288
+Vanatori	4424	2293	Mehedinți County	288
+Vanatori	4375	2515	Teleorman County	288
+Vanatorii Mari	4449	2555	Giurgiu County	288
+Vanatorii Mici	4449	2556	Giurgiu County	288
+Vanatori-Neamt	4720	2632	Neamț County	288
+Vanjulet	4444	2279	Mehedinți County	288
+Vanju-Mare	4443	2287	Mehedinți County	288
+Var	4724	2330	Sălaj County	288
+Varadia	4508	2155	Caraș-Severin County	288
+Varadia de Mures	4602	2215	Arad County	288
+Varaseni	4677	2221	Bihor County	288
+Varasti	4424	2625	Giurgiu County	288
+Varasti	4421	2697	Călărași County	288
+Varatec	4764	2640	Suceava	288
+Varatec	4714	2628	Neamț County	288
+Varbila	4505	2620	Prahova	288
+Varbilau	4518	2595	Prahova	288
+Varciorog	4697	2230	Bihor County	288
+Varciorova	4533	2235	Caraș-Severin County	288
+Varfu Campului	4785	2633	Botoșani County	288
+Varfuri	4510	2552	Dâmbovița County	288
+Varfurile	4632	2252	Arad County	288
+Vargata	4657	2480	Mureș County	288
+Varghis	4613	2553	Covasna County	288
+Varias	4602	2095	Timiș County	288
+Varlaam	4551	2644	Buzău County	288
+Varlaam	4424	2609	Giurgiu County	288
+Varlezi	4590	2785	Galați County	288
+Varnita	4597	2696	Vrancea	288
+Varnita	4481	2595	Prahova	288
+Varsag	4652	2535	Harghita County	288
+Varsand	4662	2134	Arad County	288
+Varsatura	4579	2704	Vrancea	288
+Vart	4495	2313	Gorj County	288
+Varteju	4436	2599	Ilfov	288
+Vartoapele de Jos	4418	2520	Teleorman County	288
+Vartoapele de Sus	4419	2520	Teleorman County	288
+Vartop	4421	2335	Dolj	288
+Varviz	4722	2244	Bihor County	288
+Varvor	4423	2362	Dolj	288
+Vasad	4752	2226	Bihor County	288
+Vascau	4647	2247	Bihor County	288
+Vascauti	4797	2602	Suceava	288
+Vasilati	4429	2645	Călărași County	288
+Vasile Alecsandri	4545	2780	Galați County	288
+Vasile Alecsandri	4480	2851	Tulcea County	288
+Vaslui	4663	2773	Vaslui County	288
+Vata de Jos	4618	2260	Hunedoara County	288
+Vatava	4697	2477	Mureș County	288
+Vatra Dornei	4735	2537	Suceava	288
+Vatra Moldovitei	4765	2557	Suceava	288
+Vechea	4689	2349	Cluj County	288
+Vedea	4478	2462	Arges	288
+Vedea	4409	2506	Teleorman County	288
+Vedea	4378	2578	Giurgiu County	288
+Veza	4617	2392	Alba County	288
+Vezendiu	4757	2243	Satu Mare County	288
+Vela	4428	2342	Dolj	288
+Veleni	4438	2331	Dolj	288
+Velesti	4460	2379	Dolj	288
+Velt	4624	2428	Sibiu County	288
+Venetia de Jos	4588	2521	Brașov County	288
+Verbicioara	4428	2319	Dolj	288
+Verbita	4430	2317	Dolj	288
+Verdea	4601	2689	Vrancea	288
+Verdea	4469	2423	Vâlcea County	288
+Verendin	4508	2224	Caraș-Severin County	288
+Veresti	4760	2643	Suceava	288
+Verguleasa	4465	2432	Olt	288
+Vermes	4700	2432	Bistrița-Năsăud County	288
+Vermes	4552	2166	Caraș-Severin County	288
+Vermesti	4642	2648	Bacău County	288
+Vernesti	4522	2673	Buzău County	288
+Vernesti	4520	2461	Arges	288
+Verseni	4711	2664	Iași County	288
+Versesti	4645	2670	Bacău County	288
+Veseus	4627	2414	Alba County	288
+Vestem	4572	2424	Sibiu County	288
+Vetca	4635	2478	Mureș County	288
+Vetel	4590	2282	Hunedoara County	288
+Vetelu	4497	2398	Vâlcea County	288
+Vetis	4780	2277	Satu Mare County	288
+Vetrisoaia	4643	2821	Vaslui County	288
+Viasu	4435	2283	Mehedinți County	288
+Vicoleni	4788	2685	Botoșani County	288
+Vicovu de Jos	4790	2573	Suceava	288
+Vicovu de Sus	4793	2568	Suceava	288
+Victoria	4761	2717	Botoșani County	288
+Victoria	4728	2758	Iași County	288
+Victoria	4573	2470	Brașov County	288
+Victoria	4482	2762	Brăila County	288
+Victor Vlad Delamarina	4564	2189	Timiș County	288
+Videle	4428	2552	Teleorman County	288
+Vidra	4592	2690	Vrancea	288
+Vidra	4426	2617	Ilfov	288
+Vidrasau	4648	2442	Mureș County	288
+Viersani	4488	2353	Gorj County	288
+Vieru	4389	2581	Giurgiu County	288
+Viforata	4496	2546	Dâmbovița County	288
+Viforoasa	4643	2481	Mureș County	288
+Vizantea-Manastireasca	4598	2678	Vrancea	288
+Vizantea Razaseasca	4597	2681	Vrancea	288
+Viziru	4502	2770	Brăila County	288
+Vizuresti	4464	2581	Dâmbovița County	288
+Viile	4581	2795	Galați County	288
+Viile	4416	2776	Constanța County	288
+Viile Apei	4778	2329	Maramureş	288
+Viile Satu Mare	4767	2295	Satu Mare County	288
+Viile Tecii	4693	2448	Bistrița-Năsăud County	288
+Vima Mica	4740	2372	Maramureş	288
+Vinderei	4615	2780	Vaslui County	288
+Vinerea	4589	2335	Alba County	288
+Vinetesti	4663	2790	Vaslui County	288
+Vinga	4602	2120	Arad County	288
+Vingard	4601	2375	Alba County	288
+Vintere	4677	2215	Bihor County	288
+Vintila Voda	4547	2672	Buzău County	288
+Vintileanca	4498	2658	Buzău County	288
+Vintileasca	4561	2671	Vrancea	288
+Vintu de Jos	4599	2349	Alba County	288
+Viperesti	4523	2647	Buzău County	288
+Viroaga	4387	2809	Constanța County	288
+Visag	4555	2181	Timiș County	288
+Visani	4515	2728	Brăila County	288
+Viscri	4606	2509	Brașov County	288
+Visea	4686	2387	Cluj County	288
+Viseu de Jos	4773	2437	Maramureş	288
+Viseu de Mijloc	4772	2441	Maramureş	288
+Viseu de Sus	4771	2443	Maramureş	288
+Visina	4476	2884	Tulcea County	288
+Visina	4458	2533	Dâmbovița County	288
+Visina	4387	2445	Olt	288
+Visina Noua	4387	2442	Olt	288
+Visinelu	4674	2410	Mureș County	288
+Visinesti	4510	2555	Dâmbovița County	288
+Visinii	4430	2719	Călărași County	288
+Viisoara	4423	2411	Dolj	288
+Viisoara	4710	2445	Bistrița-Năsăud County	288
+Viisoara	4664	2779	Vaslui County	288
+Viisoara	4817	2673	Botoșani County	288
+Viisoara	4738	2245	Bihor County	288
+Viisoara	4693	2623	Neamț County	288
+Viisoara	4655	2392	Cluj County	288
+Viisoara	4638	2788	Vaslui County	288
+Viisoara	4628	2666	Bacău County	288
+Viisoara	4628	2460	Mureș County	288
+Viisoara	4623	2688	Bacău County	288
+Viisoara	4605	2710	Vrancea	288
+Viisoara	4592	2682	Vrancea	288
+Viisoara	4488	2543	Dâmbovița County	288
+Viisoara	4485	2496	Arges	288
+Viisoara	4408	2819	Constanța County	288
+Viisoara	4378	2517	Teleorman County	288
+Viisoara Mica	4815	2679	Botoșani County	288
+Vistea	4680	2340	Cluj County	288
+Vistea de Jos	4580	2472	Brașov County	288
+Vistea de Sus	4575	2474	Brașov County	288
+Visterna	4486	2877	Tulcea County	288
+Vistieru	4522	2570	Prahova	288
+Visuia	4684	2430	Bistrița-Năsăud County	288
+Vitanesti	4588	2704	Vrancea	288
+Vitanesti	4453	2470	Olt	288
+Vitanesti	4400	2542	Teleorman County	288
+Vitanestii de Sub Magura	4587	2703	Vrancea	288
+Vitioara de Sus	4518	2607	Prahova	288
+Vitomiresti	4487	2440	Olt	288
+Vladaia	4435	2303	Mehedinți County	288
+Vladeni	4793	2661	Botoșani County	288
+Vladeni	4772	2652	Botoșani County	288
+Vladeni	4742	2733	Iași County	288
+Vladeni	4577	2537	Brașov County	288
+Vladeni	4488	2577	Dâmbovița County	288
+Vladeni	4462	2788	Ialomița County	288
+Vladeni-Deal	4752	2687	Botoșani County	288
+Vladesti	4515	2492	Arges	288
+Vladesti	4585	2808	Galați County	288
+Vladesti	4512	2430	Vâlcea County	288
+Vladila	4400	2440	Olt	288
+Vladimir	4483	2357	Gorj County	288
+Vladimirescu	4617	2140	Arad County	288
+Vladnic	4645	2714	Bacău County	288
+Vlad Tepes	4435	2708	Călărași County	288
+Vlad Tepes	4413	2613	Giurgiu County	288
+Vladuceni	4514	2425	Vâlcea County	288
+Vladuleni	4489	2324	Gorj County	288
+Vladuleni	4426	2433	Olt	288
+Vlaha	4670	2346	Cluj County	288
+Vlahii	4420	2787	Constanța County	288
+Vlahita	4634	2553	Harghita County	288
+Vlasca	4440	2785	Ialomița County	288
+Vlasceni	4459	2560	Dâmbovița County	288
+Vlasin	4410	2586	Giurgiu County	288
+Vlasinesti	4793	2688	Botoșani County	288
+Voetin	4544	2715	Vrancea	288
+Voicesti	4460	2428	Vâlcea County	288
+Voievoda	4384	2514	Teleorman County	288
+Voievodeasa	4780	2575	Suceava	288
+Voila	4582	2484	Brașov County	288
+Voineasa	4542	2395	Vâlcea County	288
+Voineasa	4428	2413	Olt	288
+Voinesita	4542	2397	Vâlcea County	288
+Voinesti	4707	2742	Iași County	288
+Voinesti	4657	2742	Vaslui County	288
+Voinesti	4530	2507	Arges	288
+Voinesti	4507	2525	Dâmbovița County	288
+Voislova	4553	2246	Caraș-Severin County	288
+Voiteg	4547	2124	Timiș County	288
+Voitinel	4788	2576	Suceava	288
+Voivodeni	4670	2463	Mureș County	288
+Voivodeni	4578	2486	Brașov County	288
+Voivozi	4747	2204	Bihor County	288
+Voivozi	4722	2239	Bihor County	288
+Volovat	4782	2590	Suceava	288
+Voluntari	4449	2617	Ilfov	288
+Vorniceni	4798	2667	Botoșani County	288
+Vorona	4758	2663	Botoșani County	288
+Vorona Mare	4756	2662	Botoșani County	288
+Vorona Teodoru	4755	2660	Botoșani County	288
+Voroveni	4503	2506	Arges	288
+Vorovesti	4714	2746	Iași County	288
+Vorta	4602	2268	Hunedoara County	288
+Voslabeni	4665	2563	Harghita County	288
+Vrancioaia	4585	2673	Vrancea	288
+Vranesti	4485	2501	Arges	288
+Vrani	4504	2149	Caraș-Severin County	288
+Vraniut	4500	2155	Caraș-Severin County	288
+Vrata	4419	2285	Mehedinți County	288
+Vulcan	4563	2542	Brașov County	288
+Vulcan	4538	2327	Hunedoara County	288
+Vulcana Bai	4508	2538	Dâmbovița County	288
+Vulcana de Sus	4510	2536	Dâmbovița County	288
+Vulcana-Pandele	4502	2539	Dâmbovița County	288
+Vulcaneasa	4577	2691	Vrancea	288
+Vulpasesti	4697	2706	Neamț County	288
+Vulpeni	4447	2392	Olt	288
+Vulpesti	4460	2494	Arges	288
+Vultureni	4697	2357	Cluj County	288
+Vultureni	4637	2728	Bacău County	288
+Vultureni	4494	2736	Brăila County	288
+Vulturesti	4752	2645	Suceava	288
+Vulturesti	4682	2753	Vaslui County	288
+Vulturesti	4507	2508	Arges	288
+Vulturesti	4473	2432	Olt	288
+Vulturi	4725	2754	Iași County	288
+Vulturu	4562	2742	Vrancea	288
+Vulturu	4465	2827	Constanța County	288
+Vurpar	4600	2347	Alba County	288
+Vurpar	4590	2435	Sibiu County	288
+Vutcani	4647	2797	Vaslui County	288

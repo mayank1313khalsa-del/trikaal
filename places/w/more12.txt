@@ -1,0 +1,1545 @@
+Uganda	Yumbe	347	3125	Northern Region	351
+Uganda	Wobulenzi	73	3251	Central Region	351
+Uganda	Wanseko	218	3138	Western Region	351
+Uganda	Wakiso	40	3246	Central Region	351
+Uganda	Tororo	69	3418	Eastern Region	351
+Uganda	Soroti	171	3361	Eastern Region	351
+Uganda	Sironko	123	3425	Eastern Region	351
+Uganda	Sembabule	-8	3146	Central Region	351
+Uganda	Rutoma	-57	3038	Western Region	351
+Uganda	Rukungiri	-84	2994	Western Region	351
+Uganda	Rubirizi	-30	3013	Western Region	351
+Uganda	Rubanda	-119	2985	Western Region	351
+Uganda	Rubaare	-108	3020	Western Region	351
+Uganda	Pallisa	114	3371	Eastern Region	351
+Uganda	Pakwach	246	3150	Northern Region	351
+Uganda	Paidha	242	3099	Northern Region	351
+Uganda	Pader Palwo	280	3314	Northern Region	351
+Uganda	Nyahuka	68	2999	Western Region	351
+Uganda	Nyachera	-90	3042	Western Region	351
+Uganda	Ntungamo	-88	2965	Western Region	351
+Uganda	Ntungamo	-88	3026	Western Region	351
+Uganda	Nkoma	30	3062	Western Region	351
+Uganda	Njeru	44	3318	Central Region	351
+Uganda	Ngora	143	3378	Eastern Region	351
+Uganda	Nebbi	248	3109	Northern Region	351
+Uganda	Namutumba	84	3369	Eastern Region	351
+Uganda	Namayumba	53	3225	Central Region	351
+Uganda	Namasuba	69	3242	Central Region	351
+Uganda	Nakasongola	131	3246	Central Region	351
+Uganda	Nakaloke	115	3415	Eastern Region	351
+Uganda	Nagongera	76	3403	Eastern Region	351
+Uganda	Mukono	35	3276	Central Region	351
+Uganda	Muhororo	94	3076	Western Region	351
+Uganda	Mubende	56	3139	Central Region	351
+Uganda	Mpondwe	4	2972	Western Region	351
+Uganda	Mpigi	22	3231	Central Region	351
+Uganda	Moyo	366	3172	Northern Region	351
+Uganda	Moroto	253	3467	Northern Region	351
+Uganda	Mityana	42	3202	Central Region	351
+Uganda	Mbarara	-60	3065	Western Region	351
+Uganda	Mbale	108	3418	Eastern Region	351
+Uganda	Mayuge	46	3348	Eastern Region	351
+Uganda	Masindi Port	170	3209	Western Region	351
+Uganda	Masindi	167	3172	Western Region	351
+Uganda	Masaka	-33	3173	Central Region	351
+Uganda	Magamaga	52	3335	Eastern Region	351
+Uganda	Mabare	-97	3045	Western Region	351
+Uganda	Lyantonde	-40	3116	Central Region	351
+Uganda	Lwengo	-42	3141	Central Region	351
+Uganda	Lwakyomba	112	3140	Western Region	351
+Uganda	Luwero	85	3247	Central Region	351
+Uganda	Lukaya	-11	3185	Central Region	351
+Uganda	Lugazi	37	3294	Central Region	351
+Uganda	Lira	225	3290	Northern Region	351
+Uganda	Kyotera	-62	3152	Central Region	351
+Uganda	Kyenjojo	63	3062	Western Region	351
+Uganda	Kyegegwa	50	3104	Western Region	351
+Uganda	Kyazanga	-38	3135	Central Region	351
+Uganda	Kyarusozi	78	3053	Western Region	351
+Uganda	Kyamahungu	-45	3011	Western Region	351
+Uganda	Kumi	146	3394	Eastern Region	351
+Uganda	Kotido	298	3413	Northern Region	351
+Uganda	Koboko	341	3096	Northern Region	351
+Uganda	Kiziba	51	3235	Central Region	351
+Uganda	Kitgum	328	3289	Northern Region	351
+Uganda	Kisoro	-129	2968	Western Region	351
+Uganda	Kiruhura	-20	3084	Western Region	351
+Uganda	Kireka	35	3265	Central Region	351
+Uganda	Kira	40	3263	Central Region	351
+Uganda	Kinoni	-70	3049	Western Region	351
+Uganda	Kilembe	20	3001	Western Region	351
+Uganda	Kikube	136	3122	Western Region	351
+Uganda	Kihihi	-75	2970	Western Region	351
+Uganda	Kigumba	181	3201	Western Region	351
+Uganda	Kigorobya	162	3131	Western Region	351
+Uganda	Kiboga	92	3177	Central Region	351
+Uganda	Kibiito	48	3019	Western Region	351
+Uganda	Kibale	80	3107	Western Region	351
+Uganda	Kebisoni	-92	3004	Western Region	351
+Uganda	Kazo	-7	3079	Western Region	351
+Uganda	Kayunga	70	3289	Central Region	351
+Uganda	Katoke	76	3068	Western Region	351
+Uganda	Katabi	8	3247	Central Region	351
+Uganda	Kasozi	2	3050	Western Region	351
+Uganda	Kasese	18	3008	Western Region	351
+Uganda	Kasanje	15	3240	Central Region	351
+Uganda	Kasangati	44	3260	Central Region	351
+Uganda	Kasanda	56	3180	Central Region	351
+Uganda	Kasambya	43	3123	Central Region	351
+Uganda	Kasaali	-62	3155	Central Region	351
+Uganda	Kapchorwa	140	3445	Eastern Region	351
+Uganda	Kanungu	-96	2979	Western Region	351
+Uganda	Kamwenge	19	3045	Western Region	351
+Uganda	Kamuli	95	3312	Eastern Region	351
+Uganda	Kampala	32	3258	Central Region	351
+Uganda	Kalisizo	-54	3162	Central Region	351
+Uganda	Kaliro	89	3350	Eastern Region	351
+Uganda	Kakumiro	78	3132	Western Region	351
+Uganda	Kakiri	42	3239	Central Region	351
+Uganda	Kakira	51	3329	Eastern Region	351
+Uganda	Kajansi	22	3253	Central Region	351
+Uganda	Kagadi	94	3081	Western Region	351
+Uganda	Kabale	-125	2999	Western Region	351
+Uganda	Jinja	44	3320	Eastern Region	351
+Uganda	Iryango	-97	3060	Western Region	351
+Uganda	Iganga	61	3347	Eastern Region	351
+Uganda	Ibanda	-13	3050	Western Region	351
+Uganda	Hoima	143	3135	Western Region	351
+Uganda	Hima	35	3016	Western Region	351
+Uganda	Gulu	277	3230	Northern Region	351
+Uganda	Gombe	20	3209	Central Region	351
+Uganda	Fort Portal	66	3027	Western Region	351
+Uganda	Entebbe	6	3248	Central Region	351
+Uganda	Dokolo	190	3318	Northern Region	351
+Uganda	Byakabanda	-74	3141	Central Region	351
+Uganda	Bwizibwera	-59	3063	Western Region	351
+Uganda	Bweyogerere	36	3266	Central Region	351
+Uganda	Buyende	115	3316	Eastern Region	351
+Uganda	Buwenge	65	3317	Eastern Region	351
+Uganda	Butemba	116	3161	Central Region	351
+Uganda	Butaleja	91	3395	Eastern Region	351
+Uganda	Busolwe	85	3393	Eastern Region	351
+Uganda	Busia	47	3409	Eastern Region	351
+Uganda	Busesa	63	3360	Eastern Region	351
+Uganda	Busembatia	78	3362	Eastern Region	351
+Uganda	Bundibugyo	71	3006	Western Region	351
+Uganda	Bunamwaya	25	3256	Central Region	351
+Uganda	Buliisa	212	3141	Western Region	351
+Uganda	Bukuya	68	3182	Central Region	351
+Uganda	Bukomero	70	3203	Central Region	351
+Uganda	Buikwe	34	3301	Central Region	351
+Uganda	Buhimba	135	3131	Western Region	351
+Uganda	Buhesi	58	3021	Western Region	351
+Uganda	Bugiri	57	3374	Eastern Region	351
+Uganda	Bugembe	48	3324	Eastern Region	351
+Uganda	Budaka	100	3393	Eastern Region	351
+Uganda	Budadiri	115	3433	Eastern Region	351
+Uganda	Bombo	57	3252	Central Region	351
+Uganda	Arua	302	3091	Northern Region	351
+Uganda	Apac	198	3254	Northern Region	351
+Uganda	Anaka	260	3195	Northern Region	351
+Uganda	Amudat	195	3495	Northern Region	351
+Uganda	Adjumani	338	3179	Northern Region	351
+Uganda	Abim	270	3368	Northern Region	351
+Uganda	Ishaka	-54	3014	Western Region	351
+Uganda	Pader	305	3322	Northern Region	351
+Uganda	Isingiro	-87	3083	Western Region	351
+Uganda	Manafwa	95	3427	Eastern Region	351
+Uganda	Opit	261	3248	Northern Region	351
+Uganda	Buyale	193	3212	Western Region	351
+Uganda	Lweeza	21	3259	Central Region	351
+Uganda	Nakivale Refugee Camp	-74	3100	Western Region	351
+Uganda	Kisinga	8	2987	Western Region	351
+Uganda	Malaba	64	3426	Eastern Region	351
+Uganda	Rwiimi	38	3023	Western Region	351
+Uganda	Kyengera	30	3250	Central Region	351
+Uganda	Nansana	36	3253	Central Region	351
+Uganda	Namavundu	36	3382	Eastern Region	351
+Uganda	Muhorro	92	3075	Western Region	351
+Uganda	Butunduzi	55	3085	Western Region	351
+Uganda	Kiryandongo Refugee Camp	194	3217	Western Region	351
+Uganda	Kyaka II Refugee Camp	37	3111	Western Region	351
+Uganda	Kyangwali Refugee Camp	119	3078	Western Region	351
+Uganda	Nyamunuka	-83	3009	Western Region	351
+Uganda	Pader	288	3309	Northern Region	351
+Uganda	Rwamwanja Refugee Camp	35	3065	Western Region	351
+United Arab Emirates	Warisan	2517	5541	Dubai	1
+United Arab Emirates	Umm Suqaym	2515	5521	Dubai	1
+United Arab Emirates	Umm Al Quwain City	2556	5556	Umm Al Quwain	1
+United Arab Emirates	Tarif Kalba	2507	5633	Fujairah	1
+United Arab Emirates	Ar Rashidiyah	2522	5539	Dubai	1
+United Arab Emirates	Ras Al Khaimah	2579	5594	Ras Al Khaimah	1
+United Arab Emirates	Muzayri'	2314	5379	Abu Dhabi	1
+United Arab Emirates	Murbah	2528	5636	Sharjah	1
+United Arab Emirates	Masfut	2481	5611	Ajman	1
+United Arab Emirates	Zayed City	2365	5371	Abu Dhabi	1
+United Arab Emirates	Khawr Fakkan	2533	5634	Sharjah	1
+United Arab Emirates	Kalba	2505	5635	Sharjah	1
+United Arab Emirates	Jumayra	2521	5525	Dubai	1
+United Arab Emirates	Al Jazirah al Hamra'	2571	5581	Ras Al Khaimah	1
+United Arab Emirates	Dubai	2508	5531	Dubai	1
+United Arab Emirates	Dibba Al-Fujairah	2559	5626	Fujairah	1
+United Arab Emirates	Dibba Al-Hisn	2562	5627	Fujairah	1
+United Arab Emirates	Dayrah	2527	5530	Dubai	1
+United Arab Emirates	Sharjah	2533	5541	Sharjah	1
+United Arab Emirates	Ash Sha'm	2603	5608	Ras Al Khaimah	1
+United Arab Emirates	Ar Ruways	2411	5273	Abu Dhabi	1
+United Arab Emirates	Al Manamah	2533	5602	Ajman	1
+United Arab Emirates	Al Hamriyah	2548	5553	Sharjah	1
+United Arab Emirates	Hatta	2480	5613	Dubai	1
+United Arab Emirates	Fujairah	2512	5634	Fujairah	1
+United Arab Emirates	Al Ain City	2419	5576	Abu Dhabi	1
+United Arab Emirates	Ajman	2540	5548	Ajman	1
+United Arab Emirates	Adh Dhayd	2529	5588	Sharjah	1
+United Arab Emirates	Abu Dhabi	2445	5440	Abu Dhabi	1
+United Arab Emirates	Abu Hayl	2528	5533	Dubai	1
+United Arab Emirates	As Satwah	2522	5527	Dubai	1
+United Arab Emirates	Margham	2490	5563	Dubai	1
+United Arab Emirates	Abu Musa	2587	5502		2
+United Arab Emirates	Nadd al Humr	2520	5538	Dubai	1
+United Arab Emirates	Al Lusayli	2493	5548	Dubai	1
+United Arab Emirates	Suwayhan	2446	5534	Abu Dhabi	1
+United Arab Emirates	Al Hamidiyah	2540	5553	Ajman	1
+United Arab Emirates	Al Waheda	2529	5534	Dubai	1
+United Arab Emirates	Al Twar First	2527	5536	Dubai	1
+United Arab Emirates	AL Twar Second	2526	5538	Dubai	1
+United Arab Emirates	Al Qusais Second	2527	5539	Dubai	1
+United Arab Emirates	Al Karama	2524	5530	Dubai	1
+United Arab Emirates	Al Hudaiba	2524	5528	Dubai	1
+United Arab Emirates	Al Wasl	2520	5526	Dubai	1
+United Arab Emirates	Knowledge Village	2510	5516	Dubai	1
+United Arab Emirates	The Palm Jumeirah	2512	5514	Dubai	1
+United Arab Emirates	Za'abeel	2523	5530	Dubai	1
+United Arab Emirates	Oud Metha	2524	5531	Dubai	1
+United Arab Emirates	Bur Dubai	2526	5530	Dubai	1
+United Arab Emirates	Khalifah A City	2443	5460	Abu Dhabi	1
+United Arab Emirates	Shakhbout City	2437	5464	Abu Dhabi	1
+United Arab Emirates	Mirdif	2522	5541	Dubai	1
+United Arab Emirates	Hawr al 'Anz	2528	5534	Dubai	1
+United Arab Emirates	Mankhul	2525	5529	Dubai	1
+United Arab Emirates	Bur Sa'id	2526	5533	Dubai	1
+United Arab Emirates	Nayf	2527	5530	Dubai	1
+United Arab Emirates	Al Murar al Qadim	2528	5531	Dubai	1
+United Arab Emirates	Ar Riqqah	2527	5531	Dubai	1
+United Arab Emirates	Al Warqaa	2519	5542	Dubai	1
+United Arab Emirates	International City	2516	5541	Dubai	1
+United Arab Emirates	Dubai Marina	2509	5515	Dubai	1
+United Arab Emirates	Dubai Sports City	2504	5522	Dubai	1
+United Arab Emirates	Dubai Internet City	2510	5516	Dubai	1
+United Arab Emirates	Al Sufouh	2512	5518	Dubai	1
+United Arab Emirates	Al Safa	2517	5523	Dubai	1
+United Arab Emirates	Ar Rumaylah	2540	5543	Ajman	1
+United Arab Emirates	Mushayrif	2541	5547	Ajman	1
+United Arab Emirates	Al Jurf	2542	5551	Ajman	1
+United Arab Emirates	Al Majaz	2532	5539	Sharjah	1
+United Arab Emirates	As Satwah Sharq	2524	5529	Dubai	1
+United Arab Emirates	Dubai Festival City	2522	5536	Dubai	1
+United Arab Emirates	Dubai International Financial Centre	2521	5528	Dubai	1
+United Arab Emirates	Downtown Dubai	2519	5528	Dubai	1
+United Arab Emirates	Dubai Investments Park	2501	5516	Dubai	1
+United Arab Emirates	Jebel Ali	2500	5511	Dubai	1
+United Arab Emirates	Bani Yas City	2431	5463	Abu Dhabi	1
+United Arab Emirates	Musaffah	2436	5448	Abu Dhabi	1
+United Arab Emirates	Al Shamkhah City	2439	5471	Abu Dhabi	1
+United Arab Emirates	Reef Al Fujairah City	2514	5625	Fujairah	1
+United Arab Emirates	Al Wiqan	2375	5533	Abu Dhabi	1
+United Arab Emirates	Al'Arad	2385	5553	Abu Dhabi	1
+United Arab Emirates	Al Araad	2386	5552	Abu Dhabi	1
+United Arab Emirates	Al Faqaa	2471	5567	Abu Dhabi	1
+United Arab Emirates	Sha'biyyat Al Hiyar	2458	5575	Abu Dhabi	1
+United Arab Emirates	Sha'biyyat Milehah	2514	5588	Sharjah	1
+United Arab Emirates	Umm Al Sheif	2513	5521	Dubai	1
+United Arab Emirates	Al Bada'a	2522	5527	Dubai	1
+United Arab Emirates	Al Muteena	2527	5532	Dubai	1
+United Arab Emirates	Al Mizhar First	2525	5544	Dubai	1
+United Arab Emirates	Al Mizhar Second	2524	5546	Dubai	1
+United Arab Emirates	Dubai Silicon Oasis	2512	5539	Dubai	1
+United Arab Emirates	Dubai Motor City	2505	5524	Dubai	1
+United Arab Emirates	DAMAC Hills	2503	5525	Dubai	1
+United Arab Emirates	Al Furjan	2503	5515	Dubai	1
+United Arab Emirates	Business Bay	2519	5527	Dubai	1
+United Arab Emirates	Al Qusais 1	2528	5537	Dubai	1
+United Arab Emirates	Al Twar 3	2525	5539	Dubai	1
+United Arab Emirates	Al Khabaisi	2527	5533	Dubai	1
+United Arab Emirates	Al Khawaneej 1	2525	5549	Dubai	1
+United Arab Emirates	Halwan	2535	5542	Sharjah	1
+United Arab Emirates	Al Sajaah	2532	5563	Sharjah	1
+United Arab Emirates	Lahbab	2504	5559	Dubai	1
+United Arab Emirates	Al Madam	2497	5578	Sharjah	1
+United Arab Emirates	Al Raafah	2555	5569	Umm Al Quwain	1
+United Arab Emirates	Mohammed Bin Zayed City	2435	5455	Abu Dhabi	1
+United Arab Emirates	Masdar City	2443	5462	Abu Dhabi	1
+Uruguay	Zapican	-3352	-5494	Lavalleja	379
+Uruguay	Young	-3270	-5763	Río Negro Department	379
+Uruguay	Villa Sara	-3325	-5442	Treinta y Tres Department	379
+Uruguay	Villa del Carmen	-3324	-5601	Durazno Department	379
+Uruguay	Vichadero	-3178	-5469	Rivera Department	379
+Uruguay	Vergara	-3294	-5394	Treinta y Tres Department	379
+Uruguay	Velazquez	-3404	-5428	Rocha Department	379
+Uruguay	25 de Mayo	-3419	-5634	Florida	379
+Uruguay	25 de Agosto	-3441	-5640	Florida	379
+Uruguay	Colonia Valdense	-3434	-5726	Colonia	379
+Uruguay	Tupambae	-3283	-5477	Cerro Largo	379
+Uruguay	Trinidad	-3352	-5690	Flores Department	379
+Uruguay	Treinta y Tres	-3323	-5439	Treinta y Tres Department	379
+Uruguay	Tranqueras	-3120	-5575	Rivera Department	379
+Uruguay	Tomas Gomensoro	-3043	-5744	Artigas	379
+Uruguay	Toledo	-3474	-5609	Canelones	379
+Uruguay	Tarariras	-3427	-5762	Colonia	379
+Uruguay	Tambores	-3188	-5624	Tacuarembó Department	379
+Uruguay	Tala	-3434	-5576	Canelones	379
+Uruguay	Tacuarembo	-3172	-5598	Tacuarembó Department	379
+Uruguay	Villa Soriano	-3340	-5832	Soriano	379
+Uruguay	Solis de Mataojo	-3460	-5547	Lavalleja	379
+Uruguay	Soca	-3468	-5570	Canelones	379
+Uruguay	Pueblo Sequeira	-3099	-5687	Artigas	379
+Uruguay	Sauce	-3465	-5606	Canelones	379
+Uruguay	Sarandi Grande	-3373	-5633	Florida	379
+Uruguay	Sarandi del Yi	-3335	-5563	Durazno Department	379
+Uruguay	Santiago Vazquez	-3479	-5635	Montevideo Department	379
+Uruguay	Santa Teresa	-3443	-5772	Colonia	379
+Uruguay	Santa Rosa	-3450	-5604	Canelones	379
+Uruguay	Santa Lucia	-3445	-5639	Canelones	379
+Uruguay	Santa Clara de Olimar	-3292	-5494	Treinta y Tres Department	379
+Uruguay	Santa Catalina	-3379	-5749	Soriano	379
+Uruguay	Santa Bernardina	-3335	-5652	Durazno Department	379
+Uruguay	San Ramon	-3429	-5596	Canelones	379
+Uruguay	San Jose de Mayo	-3434	-5671	San José Department	379
+Uruguay	San Javier	-3267	-5813	Río Negro Department	379
+Uruguay	San Jacinto	-3454	-5587	Canelones	379
+Uruguay	San Gregorio de Polanco	-3262	-5583	Tacuarembó Department	379
+Uruguay	San Felix	-3235	-5810	Paysandú Department	379
+Uruguay	San Carlos	-3479	-5492	Maldonado	379
+Uruguay	San Bautista	-3444	-5596	Canelones	379
+Uruguay	San Antonio	-3445	-5608	Canelones	379
+Uruguay	Salto	-3139	-5796	Salto Department	379
+Uruguay	Salinas	-3478	-5584	Canelones	379
+Uruguay	Rosario	-3432	-5735	Colonia	379
+Uruguay	Rodriguez	-3438	-5654	San José Department	379
+Uruguay	Rocha	-3448	-5433	Rocha Department	379
+Uruguay	Rivera	-3091	-5555	Rivera Department	379
+Uruguay	Rio Branco	-3260	-5339	Cerro Largo	379
+Uruguay	Raigon	-3434	-5666	San José Department	379
+Uruguay	Rafael Perazza	-3452	-5680	San José Department	379
+Uruguay	Quebracho	-3194	-5790	Paysandú Department	379
+Uruguay	Punta del Este	-3495	-5493	Maldonado	379
+Uruguay	Pueblo Centenario	-3287	-5647	Durazno Department	379
+Uruguay	Progreso	-3467	-5622	Canelones	379
+Uruguay	Porvenir	-3239	-5797	Paysandú Department	379
+Uruguay	Estacion Porvenir	-3237	-5785	Paysandú Department	379
+Uruguay	Piriapolis	-3486	-5527	Maldonado	379
+Uruguay	Piedras Coloradas	-3237	-5761	Paysandú Department	379
+Uruguay	Paysandu	-3232	-5808	Paysandú Department	379
+Uruguay	Paso de los Toros	-3282	-5652	Tacuarembó Department	379
+Uruguay	Paso de Carrasco	-3486	-5605	Canelones	379
+Uruguay	Pando	-3472	-5596	Canelones	379
+Uruguay	Pan de Azucar	-3478	-5524	Maldonado	379
+Uruguay	Palmitas	-3351	-5780	Soriano	379
+Uruguay	Ombues de Lavalle	-3394	-5781	Colonia	379
+Uruguay	Nuevo Berlin	-3298	-5806	Río Negro Department	379
+Uruguay	Nueva Palmira	-3387	-5841	Colonia	379
+Uruguay	Nueva Helvecia	-3430	-5723	Colonia	379
+Uruguay	Montevideo	-3490	-5619	Montevideo Department	379
+Uruguay	Montes	-3449	-5556	Canelones	379
+Uruguay	Minas de Corrales	-3157	-5547	Rivera Department	379
+Uruguay	Minas	-3438	-5524	Lavalleja	379
+Uruguay	Migues	-3449	-5563	Canelones	379
+Uruguay	Miguelete	-3401	-5765	Colonia	379
+Uruguay	Merinos	-3238	-5690	Paysandú Department	379
+Uruguay	Mercedes	-3325	-5803	Soriano	379
+Uruguay	Melo	-3237	-5416	Cerro Largo	379
+Uruguay	Mariscala	-3404	-5478	Lavalleja	379
+Uruguay	Maldonado	-3490	-5495	Maldonado	379
+Uruguay	Los Cerrillos	-3460	-5636	Canelones	379
+Uruguay	Libertad	-3463	-5662	San José Department	379
+Uruguay	Las Toscas	-3473	-5572	Canelones	379
+Uruguay	Las Piedras	-3473	-5622	Canelones	379
+Uruguay	Las Piedras	-3026	-5758	Artigas	379
+Uruguay	Lascano	-3367	-5421	Rocha Department	379
+Uruguay	La Paz	-3476	-5623	Canelones	379
+Uruguay	La Paloma	-3466	-5416	Rocha Department	379
+Uruguay	La Paloma	-3273	-5558	Durazno Department	379
+Uruguay	La Floresta	-3476	-5568	Canelones	379
+Uruguay	La Coronilla	-3356	-5386	Rocha Department	379
+Uruguay	Juan L. Lacaze	-3442	-5745	Colonia	379
+Uruguay	Jose Pedro Varela	-3345	-5454	Lavalleja	379
+Uruguay	Jose Enrique Rodo	-3370	-5753	Soriano	379
+Uruguay	Jose Batlle y Ordonez	-3347	-5512	Lavalleja	379
+Uruguay	Joaquin Suarez	-3474	-5603	Canelones	379
+Uruguay	Juanico	-3459	-5625	Canelones	379
+Uruguay	Ituzaingo	-3442	-5642	San José Department	379
+Uruguay	Isidoro Noblia	-3196	-5412	Cerro Largo	379
+Uruguay	Guichon	-3236	-5720	Paysandú Department	379
+Uruguay	General Enrique Martinez	-3320	-5381	Rocha Department	379
+Uruguay	Fray Bentos	-3312	-5831	Río Negro Department	379
+Uruguay	Fraile Muerto	-3252	-5453	Cerro Largo	379
+Uruguay	Florida	-3410	-5621	Florida	379
+Uruguay	Florencio Sanchez	-3388	-5737	Colonia	379
+Uruguay	Empalme Olmos	-3470	-5589	Canelones	379
+Uruguay	Ecilda Paullier	-3436	-5705	San José Department	379
+Uruguay	Durazno	-3338	-5652	Durazno Department	379
+Uruguay	Dolores	-3353	-5822	Soriano	379
+Uruguay	Dieciocho de Julio	-3368	-5355	Rocha Department	379
+Uruguay	Delta del Tigre	-3476	-5636	San José Department	379
+Uruguay	Curtina	-3215	-5612	Tacuarembó Department	379
+Uruguay	Villa Constitucion	-3107	-5785	Salto Department	379
+Uruguay	Colonia Lavalleja	-3109	-5702	Salto Department	379
+Uruguay	Colonia del Sacramento	-3446	-5784	Colonia	379
+Uruguay	Chui	-3370	-5346	Rocha Department	379
+Uruguay	Chapicuy	-3166	-5789	Paysandú Department	379
+Uruguay	Alejandro Gallinal	-3386	-5554	Florida	379
+Uruguay	Cebollati	-3327	-5379	Rocha Department	379
+Uruguay	Casupa	-3410	-5565	Florida	379
+Uruguay	Castillos	-3420	-5386	Rocha Department	379
+Uruguay	Carmelo	-3400	-5828	Colonia	379
+Uruguay	Carlos Reyles	-3306	-5648	Durazno Department	379
+Uruguay	Cardona	-3387	-5737	Soriano	379
+Uruguay	Cardal	-3429	-5639	Florida	379
+Uruguay	Capurro	-3444	-5646	San José Department	379
+Uruguay	Canelones	-3452	-5628	Canelones	379
+Uruguay	Blanquillo	-3277	-5563	Durazno Department	379
+Uruguay	Bella Union	-3026	-5760	Artigas	379
+Uruguay	Belen	-3079	-5778	Salto Department	379
+Uruguay	Barra del Chuy	-3375	-5338	Rocha Department	379
+Uruguay	Baltasar Brum	-3072	-5733	Artigas	379
+Uruguay	Atlantida	-3477	-5576	Canelones	379
+Uruguay	Artigas	-3040	-5647	Artigas	379
+Uruguay	Algorta	-3242	-5739	Río Negro Department	379
+Uruguay	Albisu	-3138	-5781	Salto Department	379
+Uruguay	Aigua	-3420	-5476	Maldonado	379
+Uruguay	Aguas Corrientes	-3452	-5639	Canelones	379
+Uruguay	Agraciada	-3381	-5827	Soriano	379
+Uruguay	Acegua	-3187	-5416	Cerro Largo	379
+Uruguay	Puntas de Valdez	-3459	-5670	San José Department	379
+Uruguay	Abayuba	-3476	-5621	Montevideo Department	379
+Uruguay	Colonia Nicolich	-3482	-5602	Canelones	379
+Uruguay	Barra de Carrasco	-3488	-5603	Canelones	379
+Uruguay	Pajas Blancas	-3480	-5633	Montevideo Department	379
+Uruguay	Costa Azul	-3463	-5415	Rocha Department	379
+Uruguay	Ingeniero Agronomo Alfredo Mones Quintela	-3037	-5766	Artigas	379
+Uruguay	Cuareim	-3023	-5757	Artigas	379
+Uruguay	Barros Blancos	-3475	-5600	Canelones	379
+Uruguay	Paso Bonilla	-3181	-5598	Tacuarembó Department	379
+Uruguay	Puimayen	-3377	-5341	Lavalleja	379
+Uruguay	Marindia	-3477	-5582	Canelones	379
+Uruguay	Gallinal	-3188	-5748	Paysandú Department	379
+Uzbekistan	Shumanay	4264	5891	Karakalpakstan	380
+Uzbekistan	Nukus	4246	5961	Karakalpakstan	380
+Uzbekistan	Muynoq	4377	5902	Karakalpakstan	380
+Uzbekistan	Qunghirot	4304	5884	Karakalpakstan	380
+Uzbekistan	Xo'jayli Shahri	4241	5945	Karakalpakstan	380
+Uzbekistan	Kegeyli Shahar	4278	5961	Karakalpakstan	380
+Uzbekistan	Karakalpakiya	4475	5608	Karakalpakstan	380
+Uzbekistan	Oltinko`l	4307	5890	Karakalpakstan	380
+Uzbekistan	Zomin Shaharchasi	3996	6840	Jizzakh Region	381
+Uzbekistan	Nishon Tumani	3869	6568	Qashqadaryo	380
+Uzbekistan	Urgut Shahri	3942	6726	Samarqand Region	380
+Uzbekistan	Tirmiz	3722	6728	Surxondaryo Region	380
+Uzbekistan	Sho'rchi	3800	6779	Surxondaryo Region	380
+Uzbekistan	Shahrisabz	3906	6683	Qashqadaryo	380
+Uzbekistan	Shohimardon	3998	7181	Fergana	381
+Uzbekistan	Samarkand	3965	6696	Samarqand Region	380
+Uzbekistan	Romitan Shahri	3993	6438	Bukhara	380
+Uzbekistan	Qarshi	3886	6579	Qashqadaryo	380
+Uzbekistan	Po'loti	3903	6573	Qashqadaryo	380
+Uzbekistan	Payariq Shahri	3999	6685	Samarqand Region	380
+Uzbekistan	Muborak	3926	6515	Qashqadaryo	380
+Uzbekistan	Kitob	3912	6689	Qashqadaryo	380
+Uzbekistan	Kattaqo'rg'on Shahri	3991	6627	Samarqand Region	380
+Uzbekistan	Koson	3904	6558	Qashqadaryo	380
+Uzbekistan	Qorovulbozor	3950	6479	Bukhara	380
+Uzbekistan	Karakul'	3953	6383	Bukhara	380
+Uzbekistan	Kogon Shahri	3973	6455	Bukhara	380
+Uzbekistan	Ishtixon Shahri	3997	6649	Samarqand Region	380
+Uzbekistan	G'uzor	3862	6625	Qashqadaryo	380
+Uzbekistan	Galaosiyo Shahri	3986	6445	Bukhara	380
+Uzbekistan	Juma Shahri	3972	6666	Samarqand Region	380
+Uzbekistan	Jomboy Shahri	3970	6709	Samarqand Region	380
+Uzbekistan	Denov	3827	6790	Surxondaryo Region	380
+Uzbekistan	Dahbed	3976	6692	Samarqand Region	380
+Uzbekistan	Chiroqchi	3903	6657	Qashqadaryo	380
+Uzbekistan	Chelak	3992	6686	Samarqand Region	380
+Uzbekistan	Charxin	3969	6683	Samarqand Region	380
+Uzbekistan	Bulung'ur Shahri	3976	6727	Samarqand Region	380
+Uzbekistan	Bukhara	3977	6443	Bukhara	380
+Uzbekistan	Beshkent	3882	6565	Qashqadaryo	380
+Uzbekistan	Boysun	3821	6721	Surxondaryo Region	380
+Uzbekistan	Olot Shahri	3942	6380	Bukhara	380
+Uzbekistan	Oqtosh	3992	6593	Samarqand Region	380
+Uzbekistan	Zafar	4098	6890	Tashkent Region	381
+Uzbekistan	Yunusobod	4137	6928	Tashkent	381
+Uzbekistan	G'oliblar Qishlog'i	4050	6788	Jizzakh Region	381
+Uzbekistan	Yaypan	4038	7082	Fergana	381
+Uzbekistan	Yangiyul	4111	6905	Tashkent Region	381
+Uzbekistan	Yangiyer	4028	6882	Sirdaryo Region	381
+Uzbekistan	Yangirabot	4003	6596	Navoiy Region	380
+Uzbekistan	Yangiqo`rg`on	4119	7172	Namangan	381
+Uzbekistan	Yangiobod	4112	7009	Tashkent Region	381
+Uzbekistan	Vobkent Shahri	4000	6450	Bukhara	380
+Uzbekistan	Uychi	4103	7185	Namangan	381
+Uzbekistan	Urtaowul	4119	6915	Tashkent Region	381
+Uzbekistan	Urganch	4155	6063	Xorazm Region	380
+Uzbekistan	Dashtobod	4013	6849	Jizzakh Region	381
+Uzbekistan	Uchqurghon Shahri	4111	7208	Namangan	381
+Uzbekistan	Uchkuduk	4105	6278	Bukhara	380
+Uzbekistan	Tuytepa	4103	6936	Tashkent Region	381
+Uzbekistan	To'rqao'rg'on	4100	7151	Namangan	381
+Uzbekistan	Toshloq	4048	7177	Fergana	381
+Uzbekistan	Tashkent	4126	6922	Tashkent	381
+Uzbekistan	Toshbuloq	4092	7158	Namangan	381
+Uzbekistan	Suqoq	4125	6980	Tashkent Region	381
+Uzbekistan	Sirdaryo	4084	6866	Sirdaryo Region	381
+Uzbekistan	Shovot	4166	6029	Xorazm Region	380
+Uzbekistan	Sho'rsuv	4028	7080	Fergana	381
+Uzbekistan	Shahrixon	4071	7206	Andijan Region	381
+Uzbekistan	Shofirkon Shahri	4012	6450	Bukhara	380
+Uzbekistan	Salor	4138	6935	Tashkent Region	381
+Uzbekistan	Rishton	4036	7128	Fergana	381
+Uzbekistan	Qo'shko'pir	4153	6035	Xorazm Region	380
+Uzbekistan	Qo'qon	4053	7094	Fergana	381
+Uzbekistan	Piskent	4090	6935	Tashkent Region	381
+Uzbekistan	Poytug'	4090	7224	Andijan Region	381
+Uzbekistan	Payshamba Shahri	4001	6623	Samarqand Region	380
+Uzbekistan	Parkent	4129	6968	Tashkent Region	381
+Uzbekistan	Pop	4087	7111	Namangan	381
+Uzbekistan	Paxtakor Shahri	4031	6796	Jizzakh Region	381
+Uzbekistan	Paxtaobod	4093	7250	Andijan Region	381
+Uzbekistan	Olmaliq	4084	6960	Tashkent Region	381
+Uzbekistan	Ohangaron	4091	6964	Tashkent Region	381
+Uzbekistan	Nurota	4056	6569	Navoiy Region	380
+Uzbekistan	Novyy Turtkul'	4155	6102	Karakalpakstan	380
+Uzbekistan	Navoiy	4008	6538	Navoiy Region	380
+Uzbekistan	Navbahor	4048	7077	Fergana	381
+Uzbekistan	Namangan	4100	7167	Namangan	381
+Uzbekistan	Marhamat	4050	7233	Andijan Region	381
+Uzbekistan	Marhamat	4048	7231	Andijan Region	381
+Uzbekistan	Marg'ilon	4047	7172	Fergana	381
+Uzbekistan	Manghit	4212	6006	Karakalpakstan	380
+Uzbekistan	Asaka	4064	7224	Andijan Region	381
+Uzbekistan	Qiziltepa	4003	6485	Navoiy Region	380
+Uzbekistan	Quvasoy	4030	7198	Fergana	381
+Uzbekistan	Qo`rg`ontepa	4073	7276	Andijan Region	381
+Uzbekistan	Yangi Marg`ilon	4043	7172	Fergana	381
+Uzbekistan	Kirguli	4044	7177	Fergana	381
+Uzbekistan	Qibray	4139	6946	Tashkent Region	381
+Uzbekistan	Xonobod	4080	7297	Andijan Region	381
+Uzbekistan	Xo'jaobod	4067	7256	Andijan Region	381
+Uzbekistan	Xiva	4139	6036	Xorazm Region	380
+Uzbekistan	Hazratishoh	4139	7179	Namangan	381
+Uzbekistan	Hamza	4043	7151	Fergana	381
+Uzbekistan	Haqqulobod	4092	7212	Namangan	381
+Uzbekistan	Kosonsoy	4125	7155	Namangan	381
+Uzbekistan	Jizzax	4013	6783	Jizzakh Region	381
+Uzbekistan	Izboskan	4104	7234	Andijan Region	381
+Uzbekistan	Iskandar	4155	6970	Tashkent Region	381
+Uzbekistan	Qorasuv	4073	7289	Andijan Region	381
+Uzbekistan	Hazorasp	4132	6107	Xorazm Region	380
+Uzbekistan	Gurlan	4184	6039	Xorazm Region	380
+Uzbekistan	Guliston	4050	6878	Sirdaryo Region	381
+Uzbekistan	G'ijduvon Shahri	4010	6468	Bukhara	380
+Uzbekistan	Gazli	4013	6346	Bukhara	380
+Uzbekistan	G'ozg'on	4059	6549	Navoiy Region	380
+Uzbekistan	G'azalkent	4156	6977	Tashkent Region	381
+Uzbekistan	G'allaorol Shahri	4003	6759	Jizzakh Region	381
+Uzbekistan	Gagarin Shahri	4066	6817	Jizzakh Region	381
+Uzbekistan	Fergana	4038	7178	Fergana	381
+Uzbekistan	Eski Forish	4055	6690	Jizzakh Region	381
+Uzbekistan	Jalolquduq	4069	7261	Andijan Region	381
+Uzbekistan	Do'stlik Shahri	4053	6803	Jizzakh Region	381
+Uzbekistan	Druzhba	4122	6131	Xorazm Region	380
+Uzbekistan	Dardoq	4082	7283	Andijan Region	381
+Uzbekistan	Chust	4100	7124	Namangan	381
+Uzbekistan	Chirchiq	4147	6958	Tashkent Region	381
+Uzbekistan	Chinoz	4094	6876	Tashkent Region	381
+Uzbekistan	Chinobod	4088	7197	Andijan Region	381
+Uzbekistan	Kyzyldzhar	4157	7002	Tashkent Region	381
+Uzbekistan	Chilanzar	4128	6918	Tashkent	381
+Uzbekistan	Sergeli	4120	6922	Tashkent	381
+Uzbekistan	Chortoq	4107	7182	Namangan	381
+Uzbekistan	Burchmulla	4162	7008	Tashkent Region	381
+Uzbekistan	Bo`ka	4081	6919	Tashkent Region	381
+Uzbekistan	Beshariq	4044	7061	Fergana	381
+Uzbekistan	Beruniy	4169	6075	Karakalpakstan	380
+Uzbekistan	Bektemir	4121	6933	Tashkent	381
+Uzbekistan	Bekobod	4022	6927	Tashkent Region	381
+Uzbekistan	Angren	4102	7014	Tashkent Region	381
+Uzbekistan	Andijon	4078	7235	Andijan Region	381
+Uzbekistan	Oltiariq	4039	7147	Fergana	381
+Uzbekistan	Oqqo'rg'on	4088	6905	Tashkent Region	381
+Uzbekistan	Oyim	4082	7274	Andijan Region	381
+Uzbekistan	Quva	4052	7207	Fergana	381
+Uzbekistan	Qizilcha	4071	6614	Navoiy Region	380
+Uzbekistan	Sultonobod	4076	7298	Andijan Region	381
+Uzbekistan	Eskiarab	4037	7142	Fergana	381
+Uzbekistan	Tinchlik	4048	7155	Fergana	381
+Vanuatu	Sola	-1388	16755	Torba	389
+Vanuatu	Port-Vila	-1774	16831	Shefa	389
+Vanuatu	Port-Olry	-1504	16707	Sanma	389
+Vanuatu	Pango	-1778	16828	Shefa	389
+Vanuatu	Norsup	-1607	16740	Malampa	389
+Vanuatu	Luganville	-1552	16716	Sanma	389
+Vanuatu	Lakatoro	-1610	16742	Malampa	389
+Vanuatu	Isangel	-1954	16928	Tafea	389
+Vanuatu	Hog Harbour	-1513	16710	Sanma	389
+Vatican	Vatican City	4190	1245		382
+Venezuela	La Guardia	1100	-6402	Nueva Esparta	384
+Venezuela	La Asuncion	1103	-6386	Nueva Esparta	384
+Venezuela	Aragueita	991	-6519	Anzoátegui	384
+Venezuela	Anaco	943	-6446	Anzoátegui	384
+Venezuela	Alto Barinas	859	-7023	Barinas	384
+Venezuela	Zea	838	-7178	Mérida	384
+Venezuela	Zaraza	935	-6532	Guárico	384
+Venezuela	Yumare	1060	-6867	Yaracuy	384
+Venezuela	Yaritagua	1008	-6912	Yaracuy	384
+Venezuela	Yaguaraparo	1057	-6283	Sucre	384
+Venezuela	Villa de Cura	1004	-6749	Aragua	384
+Venezuela	Villa Bruzual	933	-6912	Portuguesa	384
+Venezuela	Valle de La Pascua	922	-6601	Guárico	384
+Venezuela	Valle de Guanape	991	-6567	Anzoátegui	384
+Venezuela	Valera	932	-7060	Trujillo	384
+Venezuela	Valencia	1016	-6800	Carabobo	384
+Venezuela	Urica	971	-6401	Anzoátegui	384
+Venezuela	Urena	792	-7244	Táchira	384
+Venezuela	Urachiche	1016	-6901	Yaracuy	384
+Venezuela	Upata	802	-6241	Bolívar	384
+Venezuela	Turmero	1023	-6747	Aragua	384
+Venezuela	Tumeremo	730	-6150	Bolívar	384
+Venezuela	Tucupita	906	-6205	Delta Amacuro	384
+Venezuela	Tucupido	927	-6577	Guárico	384
+Venezuela	Tucani	897	-7127	Mérida	384
+Venezuela	Tucacas	1079	-6833	Falcón	384
+Venezuela	Trujillo	937	-7044	Trujillo	384
+Venezuela	Tovar	833	-7175	Mérida	384
+Venezuela	Tocuyo de La Costa	1104	-6837	Falcón	384
+Venezuela	Tinaquillo	992	-6830	Cojedes	384
+Venezuela	Tinaco	970	-6843	Cojedes	384
+Venezuela	Timotes	898	-7074	Mérida	384
+Venezuela	Tia Juana	1026	-7136	Zulia	384
+Venezuela	Temblador	901	-6264	Monagas	384
+Venezuela	Tariba	782	-7222	Táchira	384
+Venezuela	Tabay	863	-7108	Mérida	384
+Venezuela	Soledad	816	-6357	Anzoátegui	384
+Venezuela	Socopo	823	-7082	Barinas	384
+Venezuela	San Timoteo	979	-7107	Zulia	384
+Venezuela	Santa Teresa del Tuy	1023	-6666	Miranda	384
+Venezuela	Santa Rita	1054	-7151	Zulia	384
+Venezuela	Santa Elena de Uairen	460	-6111	Bolívar	384
+Venezuela	Santa Cruz de Mora	840	-7164	Mérida	384
+Venezuela	Santa Cruz de Mara	1079	-7169	Zulia	384
+Venezuela	Santa Barbara	781	-7118	Barinas	384
+Venezuela	Santa Ana	1107	-6392	Nueva Esparta	384
+Venezuela	Santa Ana	764	-7228	Táchira	384
+Venezuela	San Simon	835	-7185	Táchira	384
+Venezuela	San Rafael de Onoto	968	-6897	Portuguesa	384
+Venezuela	San Rafael	1096	-7173	Zulia	384
+Venezuela	San Pedro de Coche	1078	-6400	Nueva Esparta	384
+Venezuela	San Mateo	1021	-6742	Aragua	384
+Venezuela	San Mateo	974	-6455	Anzoátegui	384
+Venezuela	San Lorenzo	1022	-6392	Sucre	384
+Venezuela	San Juan de los Morros	991	-6735	Guárico	384
+Venezuela	Colon	803	-7226	Táchira	384
+Venezuela	San Juan Bautista	1101	-6394	Nueva Esparta	384
+Venezuela	San Jose de Barlovento	1030	-6599	Miranda	384
+Venezuela	San Jose de Guanipa	889	-6417	Anzoátegui	384
+Venezuela	San Joaquin	1026	-6779	Carabobo	384
+Venezuela	San Fernando de Atabapo	405	-6770	Amazonas	384
+Venezuela	San Felipe	1034	-6874	Yaracuy	384
+Venezuela	San Cristobal	777	-7224	Táchira	384
+Venezuela	San Carlos del Zulia	900	-7193	Zulia	384
+Venezuela	San Carlos	966	-6859	Cojedes	384
+Venezuela	Sanare	975	-6965	Lara	384
+Venezuela	San Antonio del Tachira	781	-7244	Táchira	384
+Venezuela	San Antonio de Los Altos	1039	-6695	Miranda	384
+Venezuela	San Antonio	1012	-6373	Monagas	384
+Venezuela	Sabaneta	875	-6993	Barinas	384
+Venezuela	Sabana de Parra	1012	-6904	Yaracuy	384
+Venezuela	Sabana de Mendoza	943	-7077	Trujillo	384
+Venezuela	Rubio	770	-7236	Táchira	384
+Venezuela	La Villa del Rosario	1033	-7231	Zulia	384
+Venezuela	Rio Chico	1032	-6598	Miranda	384
+Venezuela	Quibor	993	-6962	Lara	384
+Venezuela	Punto Fijo	1169	-7020	Falcón	384
+Venezuela	Punta Gorda	1033	-7141	Zulia	384
+Venezuela	Punta de Piedras	1090	-6410	Nueva Esparta	384
+Venezuela	Punta de Mata	969	-6361	Monagas	384
+Venezuela	Punta Cardon	1166	-7022	Falcón	384
+Venezuela	Puerto Piritu	1006	-6504	Anzoátegui	384
+Venezuela	Puerto La Cruz	1021	-6463	Anzoátegui	384
+Venezuela	Puerto Cumarebo	1149	-6935	Falcón	384
+Venezuela	Puerto Cabello	1047	-6801	Carabobo	384
+Venezuela	Puerto Ayacucho	566	-6758	Amazonas	384
+Venezuela	Pueblo Nuevo	1195	-6992	Falcón	384
+Venezuela	Pueblo Nuevo El Chivo	896	-7161	Zulia	384
+Venezuela	Porlamar	1096	-6387	Nueva Esparta	384
+Venezuela	Piritu	937	-6921	Portuguesa	384
+Venezuela	Petare	1048	-6681	Miranda	384
+Venezuela	Pariaguan	884	-6471	Anzoátegui	384
+Venezuela	Pampatar	1100	-6379	Nueva Esparta	384
+Venezuela	Pampanito	941	-7050	Trujillo	384
+Venezuela	Pampan	945	-7048	Trujillo	384
+Venezuela	Palo Negro	1017	-6754	Aragua	384
+Venezuela	Palmira	784	-7223	Táchira	384
+Venezuela	Ospino	930	-6945	Portuguesa	384
+Venezuela	Ocumare del Tuy	1012	-6678	Miranda	384
+Venezuela	Obispos	861	-7010	Barinas	384
+Venezuela	Nueva Bolivia	914	-7109	Mérida	384
+Venezuela	Nirgua	1015	-6856	Yaracuy	384
+Venezuela	Mucuchies	875	-7092	Mérida	384
+Venezuela	Motatan	939	-7059	Trujillo	384
+Venezuela	Moron	1049	-6820	Carabobo	384
+Venezuela	Montalban	1021	-6833	Carabobo	384
+Venezuela	Miranda	1015	-6839	Carabobo	384
+Venezuela	Michelena	796	-7224	Táchira	384
+Venezuela	Merida	858	-7117	Mérida	384
+Venezuela	Mene Grande	985	-7093	Zulia	384
+Venezuela	Mene de Mauroa	1068	-7104	Falcón	384
+Venezuela	Mariara	1030	-6772	Carabobo	384
+Venezuela	Maracay	1025	-6759	Aragua	384
+Venezuela	Maracaibo	1064	-7161	Zulia	384
+Venezuela	Mamporal	1037	-6613	Miranda	384
+Venezuela	Maiquetia	1059	-6696	Vargas	384
+Venezuela	Machiques	1006	-7255	Zulia	384
+Venezuela	Los Teques	1035	-6704	Miranda	384
+Venezuela	Los Rastrojos	1003	-6924	Lara	384
+Venezuela	Los Dos Caminos	1049	-6683	Miranda	384
+Venezuela	Lobatera	793	-7225	Táchira	384
+Venezuela	Libertad	833	-6963	Barinas	384
+Venezuela	La Victoria	1023	-6733	Aragua	384
+Venezuela	La Vela de Coro	1146	-6957	Falcón	384
+Venezuela	Las Vegas	954	-6863	Cojedes	384
+Venezuela	Las Tejerias	1025	-6717	Aragua	384
+Venezuela	La Paragua	683	-6333	Bolívar	384
+Venezuela	Lander	1018	-6670	Miranda	384
+Venezuela	Lagunillas	1013	-7126	Zulia	384
+Venezuela	Lagunillas	850	-7139	Mérida	384
+Venezuela	La Guaira	1060	-6693	Vargas	384
+Venezuela	La Concepcion	1062	-7184	Zulia	384
+Venezuela	Concepcion	1041	-7169	Zulia	384
+Venezuela	La Azulita	871	-7144	Mérida	384
+Venezuela	Kanavayen	563	-6180	Bolívar	384
+Venezuela	Judibana	1176	-7018	Falcón	384
+Venezuela	Juan Griego	1108	-6397	Nueva Esparta	384
+Venezuela	Higuerote	1048	-6610	Miranda	384
+Venezuela	Gueiria	1058	-6230	Sucre	384
+Venezuela	Gueiguee	1008	-6778	Carabobo	384
+Venezuela	Guatire	1047	-6654	Miranda	384
+Venezuela	Guasipati	748	-6190	Bolívar	384
+Venezuela	Guarenas	1047	-6662	Miranda	384
+Venezuela	Guanarito	870	-6921	Portuguesa	384
+Venezuela	Guanare	904	-6973	Portuguesa	384
+Venezuela	Guama	1027	-6882	Yaracuy	384
+Venezuela	Guacara	1023	-6788	Carabobo	384
+Venezuela	Escuque	930	-7067	Trujillo	384
+Venezuela	Encontrados	906	-7223	Zulia	384
+Venezuela	El Vigia	861	-7166	Mérida	384
+Venezuela	El Tocuyo	979	-6979	Lara	384
+Venezuela	El Tigre	889	-6425	Anzoátegui	384
+Venezuela	El Sombrero	939	-6706	Guárico	384
+Venezuela	Los Roques	1195	-6668	Dependencias Federales	384
+Venezuela	El Pao	964	-6813	Cojedes	384
+Venezuela	Elorza	706	-6950	Apure	384
+Venezuela	Lecherias	1019	-6469	Anzoátegui	384
+Venezuela	El Limon	1031	-6763	Aragua	384
+Venezuela	El Hatillo	1042	-6683	Miranda	384
+Venezuela	El Dorado	672	-6164	Bolívar	384
+Venezuela	El Dividive	948	-7073	Trujillo	384
+Venezuela	El Baul	896	-6830	Cojedes	384
+Venezuela	Ejido	855	-7124	Mérida	384
+Venezuela	Duaca	1029	-6916	Lara	384
+Venezuela	Dabajuro	1102	-7068	Falcón	384
+Venezuela	Cumanacoa	1025	-6392	Sucre	384
+Venezuela	Cumana	1046	-6418	Sucre	384
+Venezuela	Cua	1016	-6688	Miranda	384
+Venezuela	Coro	1141	-6968	Falcón	384
+Venezuela	Coloncito	833	-7209	Táchira	384
+Venezuela	Cocorote	1032	-6878	Yaracuy	384
+Venezuela	Clarines	994	-6517	Anzoátegui	384
+Venezuela	Ciudad Piar	745	-6332	Bolívar	384
+Venezuela	Ciudad Ojeda	1020	-7131	Zulia	384
+Venezuela	Ciudad Guayana	835	-6264	Bolívar	384
+Venezuela	Ciudad Bolivia	835	-7057	Barinas	384
+Venezuela	Ciudad Bolivar	812	-6355	Bolívar	384
+Venezuela	Chivacoa	1016	-6889	Yaracuy	384
+Venezuela	Chiquinquira	1044	-7165	Zulia	384
+Venezuela	Chichiriviche	1093	-6827	Falcón	384
+Venezuela	Charallave	1024	-6686	Miranda	384
+Venezuela	Chaguaramas	934	-6625	Guárico	384
+Venezuela	Chacao	1050	-6685	Miranda	384
+Venezuela	Tacarigua	1009	-6792	Carabobo	384
+Venezuela	Caucagueito	1049	-6674	Miranda	384
+Venezuela	Caucagua	1028	-6638	Miranda	384
+Venezuela	Catia La Mar	1061	-6703	Vargas	384
+Venezuela	Casigua El Cubo	875	-7252	Zulia	384
+Venezuela	Casanay	1050	-6342	Sucre	384
+Venezuela	Carupano	1067	-6325	Sucre	384
+Venezuela	Carrizal	1035	-6699	Miranda	384
+Venezuela	Carora	1017	-7008	Lara	384
+Venezuela	Caripito	1011	-6310	Monagas	384
+Venezuela	Cariaco	1050	-6355	Sucre	384
+Venezuela	Caracas	1049	-6688	Distrito Federal	384
+Venezuela	Caraballeda	1061	-6685	Vargas	384
+Venezuela	Cantaura	931	-6436	Anzoátegui	384
+Venezuela	Camaguan	811	-6761	Guárico	384
+Venezuela	Calabozo	892	-6743	Guárico	384
+Venezuela	Caja Seca	914	-7107	Zulia	384
+Venezuela	Caicara	982	-6361	Monagas	384
+Venezuela	Caicara del Orinoco	764	-6617	Bolívar	384
+Venezuela	Cagua	1019	-6746	Aragua	384
+Venezuela	Cabudare	1003	-6926	Lara	384
+Venezuela	Cabimas	1040	-7145	Zulia	384
+Venezuela	Boraure	1025	-6877	Yaracuy	384
+Venezuela	Boconoito	885	-6998	Portuguesa	384
+Venezuela	Bocono	925	-7025	Trujillo	384
+Venezuela	Boca de Uchire	1013	-6542	Anzoátegui	384
+Venezuela	Boca de Aroa	1068	-6830	Falcón	384
+Venezuela	Bobures	924	-7118	Zulia	384
+Venezuela	Biruaca	784	-6752	Apure	384
+Venezuela	Bejuma	1017	-6826	Carabobo	384
+Venezuela	Baruta	1043	-6688	Miranda	384
+Venezuela	Barrancas	877	-7011	Barinas	384
+Venezuela	Barrancas	870	-6220	Monagas	384
+Venezuela	Barquisimeto	1006	-6936	Lara	384
+Venezuela	Barinitas	876	-7041	Barinas	384
+Venezuela	Barinas	862	-7023	Barinas	384
+Venezuela	Barcelona	1014	-6469	Anzoátegui	384
+Venezuela	Bailadores	825	-7183	Mérida	384
+Venezuela	Aroa	1044	-6889	Yaracuy	384
+Venezuela	Aricagua	1024	-6390	Sucre	384
+Venezuela	Arenas	1028	-6394	Sucre	384
+Venezuela	Araya	1058	-6426	Sucre	384
+Venezuela	Araure	958	-6924	Portuguesa	384
+Venezuela	Aragua de Barcelona	946	-6483	Anzoátegui	384
+Venezuela	Altagracia de Orituco	986	-6638	Guárico	384
+Venezuela	Los Puertos de Altagracia	1071	-7152	Zulia	384
+Venezuela	Achaguas	778	-6822	Apure	384
+Venezuela	Acarigua	955	-6920	Portuguesa	384
+Venezuela	San Josecito	766	-7222	Táchira	384
+Venezuela	Maturin	975	-6318	Monagas	384
+Venezuela	La Aguada	1128	-6746	Falcón	385
+Venezuela	La Fria	822	-7225	Táchira	384
+Venezuela	La Grita	813	-7198	Táchira	384
+Venezuela	Capacho Nuevo	782	-7231	Táchira	384
+Venezuela	El Cafetal	1047	-6683	Miranda	384
+Venezuela	La Dolorita	1049	-6679	Miranda	384
+Venezuela	Guasdualito	724	-7073	Apure	384
+Venezuela	San Fernando de Apure	789	-6747	Apure	384
+Venezuela	Santa Cruz de los Taques	1182	-7026	Falcón	384
+Vietnam	Yen Vinh	1867	10567	Nghệ An Province	113
+Vietnam	Khanh Vinh Yen	1846	10571	Hà Tĩnh Province	113
+Vietnam	Yen Vien	2108	10592	Hanoi	113
+Vietnam	Yen Thuong	1888	10528	Nghệ An Province	113
+Vietnam	Yen Phu	2103	10583	Hanoi	113
+Vietnam	Thi Tran Yen Binh	2173	10496	Lao Cai	113
+Vietnam	Yen Bai	2172	10491	Lao Cai	113
+Vietnam	Xuyen Moc	1057	10742	Ho Chi Minh City (HCMC)	388
+Vietnam	Xuan Son	1762	10632	Quang Tri	113
+Vietnam	Xuan Mai	2090	10558	Hanoi	113
+Vietnam	Xuan Loc	1093	10723	Dong Nai	388
+Vietnam	Xuan Lac	1900	10528	Nghệ An Province	113
+Vietnam	Nguyen Du	2102	10585	Hanoi	113
+Vietnam	Trai Khoai	2113	10534	Hanoi	113
+Vietnam	Ong Do	882	10501	Ca Mau	388
+Vietnam	Xom My Xuan	1062	10707	Ho Chi Minh City (HCMC)	388
+Vietnam	Xom Cai Nuoc	980	10510	An Giang	388
+Vietnam	Cai GJoi Vam	886	10481	Ca Mau	388
+Vietnam	Xom Ben Cui	1127	10635	Tay Ninh	388
+Vietnam	Trang Bom	1095	10701	Dong Nai	388
+Vietnam	Xa Long Hai	1039	10724	Ho Chi Minh City (HCMC)	388
+Vietnam	Xa Binh Gia	1065	10727	Ho Chi Minh City (HCMC)	388
+Vietnam	Xa An Ngai	1048	10723	Ho Chi Minh City (HCMC)	388
+Vietnam	Vung Tau	1035	10708	Ho Chi Minh City (HCMC)	388
+Vietnam	Vu Ban	2046	10544	Phu Tho	113
+Vietnam	Vi Thanh	978	10547	Can Tho City	388
+Vietnam	Vinh Yen	2131	10560	Phu Tho	113
+Vietnam	Vinh Tuy	2100	10588	Hanoi	113
+Vietnam	Tu Trung	2120	10553	Phu Tho	113
+Vietnam	Vinh Long	1025	10597	Vinh Long	388
+Vietnam	Vinh Chau	932	10598	Can Tho City	388
+Vietnam	Vinh	1867	10569	Nghệ An Province	113
+Vietnam	Viet Yen	2127	10613	Bac Ninh	113
+Vietnam	Viet Tri	2132	10540	Phu Tho	113
+Vietnam	Thanh Pho Uong Bi	2103	10677	Quảng Ninh	113
+Vietnam	Tuy Hoa	1310	10932	Dak Lak	388
+Vietnam	Tuyen Quang	2182	10521	Tuyen Quang	113
+Vietnam	Tu Bong	1277	10930	Khanh Hoa	388
+Vietnam	Tuan Giao	2158	10342	Điện Biên Province	113
+Vietnam	Truong Son	1838	10573	Hà Tĩnh Province	113
+Vietnam	Trung Phung	2100	10583	Hanoi	113
+Vietnam	Hong Linh	1853	10571	Hà Tĩnh Province	113
+Vietnam	Thi Tran Trung Khanh	2284	10652	Cao Bằng Province	113
+Vietnam	Tra Vinh	995	10634	Vinh Long	388
+Vietnam	Trang Bang	1103	10636	Tay Ninh	388
+Vietnam	Long Bien	2103	10590	Hanoi	113
+Vietnam	Thi Tran Tram Tau	2147	10438	Lao Cai	113
+Vietnam	Tra My	1534	10822	Da Nang City	388
+Vietnam	Tram Chim	1067	10556	Dong Thap	388
+Vietnam	Thi Tran Tinh Tuc	2265	10588	Cao Bằng Province	113
+Vietnam	Tinh Bien	1060	10494	An Giang	388
+Vietnam	Thi Tran Tien Yen	2133	10741	Quảng Ninh	113
+Vietnam	Thuy Phuong	2108	10578	Hanoi	113
+Vietnam	Thuong Nga	1845	10567	Hà Tĩnh Province	113
+Vietnam	Vuong Loc	1848	10573	Hà Tĩnh Province	113
+Vietnam	Thuong Cat	2109	10573	Hanoi	113
+Vietnam	Thu GJuc	1085	10677	Ho Chi Minh City (HCMC)	388
+Vietnam	Thu Dau Mot	1098	10665	Ho Chi Minh City (HCMC)	388
+Vietnam	Thuan Thanh	2105	10608	Bac Ninh	113
+Vietnam	Thot Not	1027	10553	Can Tho City	388
+Vietnam	Tho Tang	2126	10549	Phu Tho	113
+Vietnam	Thoi Lai	1007	10556	Can Tho City	388
+Vietnam	Thoi Binh	936	10510	Ca Mau	388
+Vietnam	Thon La Vang Chinh	1672	10723	Quang Tri	388
+Vietnam	Thi Tran That Khe	2226	10647	Lạng Sơn Province	113
+Vietnam	Than Uyen	2196	10388	Lai Châu Province	113
+Vietnam	Ho Chi Minh City	1082	10663	Ho Chi Minh City (HCMC)	388
+Vietnam	Thanh Liet	2097	10582	Hanoi	113
+Vietnam	Thanh Hoa	1980	10577	Thanh Hóa Province	113
+Vietnam	Thai Nguyen	2159	10585	Thai Nguyen	113
+Vietnam	Thai Binh	2045	10634	Hưng Yên Province	113
+Vietnam	Thach Ha	1837	10586	Hà Tĩnh Province	113
+Vietnam	Tay Ninh	1131	10610	Tay Ninh	388
+Vietnam	Tay Ho	2107	10581	Hanoi	113
+Vietnam	Tay GJang	2120	10542	Hanoi	113
+Vietnam	Ta Van	2228	10387	Lao Cai	113
+Vietnam	GJai Tan	1583	10805	Da Nang City	388
+Vietnam	Tan Hiep	1595	10850		388
+Vietnam	Tan Chau	1080	10524	An Giang	388
+Vietnam	Tan Binh	1080	10666	Ho Chi Minh City (HCMC)	388
+Vietnam	Tan An	1054	10641	Tay Ninh	388
+Vietnam	Tam Ky	1557	10847	Da Nang City	388
+Vietnam	Tam Giang	880	10518	Ca Mau	388
+Vietnam	Tam GJao	2139	10561	Phu Tho	113
+Vietnam	Son Tay	2114	10551	Hanoi	113
+Vietnam	Son La	2133	10392	Sơn La Province	113
+Vietnam	Song Cau	1346	10922	Dak Lak	388
+Vietnam	Soc Trang	960	10597	Can Tho City	388
+Vietnam	Thi Tran Sin Ho	2237	10323	Lai Châu Province	113
+Vietnam	Si Ma Cai	2270	10428	Lao Cai	113
+Vietnam	Sa Phin	2327	10525	Tuyen Quang	113
+Vietnam	Sa Pa	2234	10384	Lao Cai	113
+Vietnam	Sang Uy	2270	10655	Cao Bằng Province	113
+Vietnam	Sam Son	1973	10590	Thanh Hóa Province	113
+Vietnam	Sa Dec	1029	10576	Dong Thap	388
+Vietnam	Rach Goc	861	10501	Ca Mau	388
+Vietnam	Rach Gia	1001	10508	An Giang	388
+Vietnam	Quynh Loi	2098	10587	Hanoi	113
+Vietnam	Qui Nhon	1378	10922	Gia Lai	388
+Vietnam	Ba GJon	1775	10642	Quang Tri	113
+Vietnam	Quan Hau	1740	10664	Quang Tri	113
+Vietnam	Quang Ngai	1512	10879	Quang Ngai	388
+Vietnam	Pleiku	1398	10800	Gia Lai	388
+Vietnam	Phu Tuc	1320	10869	Gia Lai	388
+Vietnam	Phu Tho	2140	10522	Phu Tho	113
+Vietnam	Duong GJong	1022	10396	An Giang	388
+Vietnam	Phuong Linh	2147	10510	Phu Tho	113
+Vietnam	GJai GJong	1587	10802	Da Nang City	388
+Vietnam	Phuoc Hoa	1210	10712	Dong Nai	388
+Vietnam	Phuoc An	1271	10830	Dak Lak	388
+Vietnam	Phu Ninh	2108	10595	Hanoi	113
+Vietnam	Phung Nghia	2095	10572	Hanoi	113
+Vietnam	Phu My	1063	10707	Ho Chi Minh City (HCMC)	388
+Vietnam	Phu Ly	2055	10591	Ninh Binh	113
+Vietnam	Phu Khuong	1128	10613	Tay Ninh	388
+Vietnam	Phu GJo	2102	10577	Hanoi	113
+Vietnam	Phuc Yen	2124	10570	Phu Tho	113
+Vietnam	Phuc Trach	1813	10577	Hà Tĩnh Province	113
+Vietnam	Phuc Son	1897	10505	Nghệ An Province	113
+Vietnam	GJai Cuong	1585	10808	Da Nang City	388
+Vietnam	Phong Thanh	932	10535	Ca Mau	388
+Vietnam	Phong GJien	1658	10736	Thừa Thiên Huế Province	388
+Vietnam	Phong GJien	1000	10567	Can Tho City	388
+Vietnam	Thi Tran Pho Lu	2232	10419	Lao Cai	113
+Vietnam	Pho Chau	1851	10542	Hà Tĩnh Province	113
+Vietnam	Thi Tran Pho Bang	2325	10518	Tuyen Quang	113
+Vietnam	Thi Tran Ba Che	2127	10728	Quảng Ninh	113
+Vietnam	Phan Thiet	1093	10810	Lam Dong	388
+Vietnam	Phan Rang-Thap Cham	1156	10899	Khanh Hoa	388
+Vietnam	O Mon	1011	10562	Can Tho City	388
+Vietnam	Thi Tran Nuoc Hai	2274	10615	Cao Bằng Province	113
+Vietnam	GJai Quang	1587	10805	Da Nang City	388
+Vietnam	Nong Ha	2195	10580	Thai Nguyen	113
+Vietnam	Ninh Hoa	1249	10912	Khanh Hoa	388
+Vietnam	Ninh Binh	2026	10598	Ninh Binh	113
+Vietnam	Nha Trang	1225	10919	Khanh Hoa	388
+Vietnam	Nha Nam	2145	10610	Bac Ninh	113
+Vietnam	Nha Be	1070	10674	Ho Chi Minh City (HCMC)	388
+Vietnam	Ngoc Hoi	2092	10585	Hanoi	113
+Vietnam	Nghi Xuan	1866	10575	Hà Tĩnh Province	113
+Vietnam	Nghi Son	1933	10582	Thanh Hóa Province	113
+Vietnam	Quan Hanh	1878	10565	Nghệ An Province	113
+Vietnam	Nghia Lo	2160	10452	Lao Cai	113
+Vietnam	Nghia GJo	2105	10580	Hanoi	113
+Vietnam	Nghia GJan	1930	10543	Nghệ An Province	113
+Vietnam	Van Tung	2243	10600	Thai Nguyen	113
+Vietnam	Thi Tran Ngai Giao	1065	10725	Ho Chi Minh City (HCMC)	388
+Vietnam	Thi Tran Na Sam	2206	10662	Lạng Sơn Province	113
+Vietnam	Nam Vi	2222	10252	Điện Biên Province	113
+Vietnam	Nam GJinh	2043	10618	Ninh Binh	113
+Vietnam	Nam Can	876	10499	Ca Mau	388
+Vietnam	Thi Tran Na Duong	2170	10696	Lạng Sơn Province	113
+Vietnam	My Tho	1036	10636	Dong Thap	388
+Vietnam	My Lai	1519	10889	Quang Ngai	388
+Vietnam	My Khe	1515	10890	Quang Ngai	388
+Vietnam	My Hao	2092	10608	Hưng Yên Province	113
+Vietnam	Muong Nhe	2219	10246	Điện Biên Province	113
+Vietnam	Muong Lay	2200	10313	Điện Biên Province	113
+Vietnam	Mong Cai	2152	10797	Quảng Ninh	113
+Vietnam	Thi Tran Meo Vac	2316	10541	Tuyen Quang	113
+Vietnam	Thi Tran Mao Khe	2106	10659	Quảng Ninh	113
+Vietnam	Mai Dich	2103	10578	Hanoi	113
+Vietnam	Luong Bang	2165	10503	Phu Tho	113
+Vietnam	Lung Cu	2336	10532	Tuyen Quang	113
+Vietnam	Long Xuyen	1039	10544	An Giang	388
+Vietnam	Long Thanh	1079	10695	Dong Nai	388
+Vietnam	Long My	968	10557	Can Tho City	388
+Vietnam	Loc Ninh	1184	10659	Dong Nai	388
+Vietnam	Loc Binh	2176	10692	Lạng Sơn Province	113
+Vietnam	Lieu Giai	2103	10582	Hanoi	113
+Vietnam	Lao Chai	2231	10387	Lao Cai	113
+Vietnam	Lao Cai	2249	10397	Lao Cai	113
+Vietnam	Lao Bao	1661	10660	Quang Tri	388
+Vietnam	Lang Son	2185	10676	Lạng Sơn Province	113
+Vietnam	Thi Tran Phuoc Buu	1053	10740	Ho Chi Minh City (HCMC)	388
+Vietnam	Phu Loc	1844	10567	Hà Tĩnh Province	113
+Vietnam	Thi Tran Lam Son	1990	10541	Thanh Hóa Province	113
+Vietnam	La Gi	1066	10777	Lam Dong	388
+Vietnam	Lien Son	1241	10818	Dak Lak	388
+Vietnam	Ky Anh	1806	10630	Hà Tĩnh Province	113
+Vietnam	Kon Tum	1435	10801	Quang Ngai	388
+Vietnam	Kien An	2081	10663	Hai Phong	113
+Vietnam	Khe Sanh	1663	10674	Quang Tri	388
+Vietnam	Thi Tran Khanh Yen	2209	10425	Lao Cai	113
+Vietnam	Kep	2140	10627	Bac Ninh	113
+Vietnam	Ich Hau	1845	10585	Hà Tĩnh Province	113
+Vietnam	Huyen Tung	2095	10655	Hai Phong	113
+Vietnam	Huong Tra	1653	10748	Thừa Thiên Huế Province	388
+Vietnam	Huong Thuy	1642	10764	Thừa Thiên Huế Province	388
+Vietnam	Huong Khe	1818	10570	Hà Tĩnh Province	113
+Vietnam	Hung Yen	2065	10605	Hưng Yên Province	113
+Vietnam	Hung My	890	10498	Ca Mau	388
+Vietnam	Hue	1646	10760	Thừa Thiên Huế Province	388
+Vietnam	Ho Xa	1707	10701	Quang Tri	388
+Vietnam	Binh Long	1165	10661	Dong Nai	388
+Vietnam	Hong Ngu	1080	10535	Dong Thap	388
+Vietnam	Ha Long	2095	10707	Quảng Ninh	113
+Vietnam	Hoi An	1588	10834	Da Nang City	388
+Vietnam	Hoa Binh	2082	10534	Phu Tho	113
+Vietnam	Ha Tinh	1834	10591	Hà Tĩnh Province	113
+Vietnam	Ha Tien	1038	10449	An Giang	388
+Vietnam	Hanoi	2102	10584	Hanoi	113
+Vietnam	Ham Ninh	1018	10405	An Giang	388
+Vietnam	Haiphong	2086	10668	Hai Phong	113
+Vietnam	Hai Duong	2094	10633	Hai Phong	113
+Vietnam	Hai Chau	1592	10813	Da Nang City	388
+Vietnam	Ha Hieu	2243	10585	Thai Nguyen	113
+Vietnam	Ha Giang	2282	10498	Tuyen Quang	113
+Vietnam	Ha GJong	2097	10578	Hanoi	113
+Vietnam	Go Vap	1082	10668	Ho Chi Minh City (HCMC)	388
+Vietnam	Go Cong	1037	10667	Dong Thap	388
+Vietnam	Gio Linh	1692	10708	Quang Tri	388
+Vietnam	Gia Rai	923	10546	Ca Mau	388
+Vietnam	Giao Liem	1685	10715	Quang Tri	388
+Vietnam	Gia Nghia	1200	10769	Lam Dong	388
+Vietnam	GJuc Trong	1174	10837	Lam Dong	388
+Vietnam	GJuc Tho	1854	10558	Hà Tĩnh Province	113
+Vietnam	GJuc Pho	1481	10896	Quang Ngai	388
+Vietnam	GJo Son	2071	10679	Hai Phong	113
+Vietnam	GJong Xoai	1153	10688	Dong Nai	388
+Vietnam	Thi Tran GJong Van	2328	10536	Tuyen Quang	113
+Vietnam	Thi Tran GJong Trieu	2108	10651	Quảng Ninh	113
+Vietnam	GJong Hoi	1747	10662	Quang Tri	113
+Vietnam	Dong Ha	1682	10710	Quang Tri	388
+Vietnam	Thi Tran GJong GJang	2195	10670	Lạng Sơn Province	113
+Vietnam	Thi Tran GJinh Ca	2175	10608	Thai Nguyen	113
+Vietnam	Dien Thanh	1898	10560	Nghệ An Province	113
+Vietnam	Dien Bien Phu	2139	10302	Điện Biên Province	113
+Vietnam	GJien Ban	1589	10825	Da Nang City	388
+Vietnam	Dich Vong	2103	10580	Hanoi	113
+Vietnam	Di An	1091	10677	Ho Chi Minh City (HCMC)	388
+Vietnam	Thi Tran GJat GJo	1049	10727	Ho Chi Minh City (HCMC)	388
+Vietnam	GJan Phuong	2109	10566	Hanoi	113
+Vietnam	Da Nang	1607	10822	Da Nang City	388
+Vietnam	Thi Tran GJam Ha	2135	10760	Quảng Ninh	113
+Vietnam	Da Lat	1195	10844	Lam Dong	388
+Vietnam	Thi Tran GJai Tu	2163	10564	Thai Nguyen	113
+Vietnam	Dai Mo	2098	10577	Hanoi	113
+Vietnam	GJai Loc	1588	10812	Da Nang City	388
+Vietnam	Cua Lo	1882	10572	Nghệ An Province	113
+Vietnam	Cu Chi	1097	10649	Ho Chi Minh City (HCMC)	388
+Vietnam	Co To	1035	10502	An Giang	388
+Vietnam	Co GJo	1009	10543	Can Tho City	388
+Vietnam	Con Son	869	10661	Ho Chi Minh City (HCMC)	388
+Vietnam	Co Loa	2112	10587	Hanoi	113
+Vietnam	Co GJo	2128	10536	Hanoi	113
+Vietnam	Chu	2137	10657	Bac Ninh	113
+Vietnam	Cho Ra	2245	10570	Thai Nguyen	113
+Vietnam	Chon Thanh	1143	10664	Dong Nai	388
+Vietnam	Cho Lon	1075	10665	Ho Chi Minh City (HCMC)	388
+Vietnam	Chi Linh	2107	10632	Hai Phong	113
+Vietnam	Chau Phong	1072	10513	An Giang	388
+Vietnam	Chau GJoc	1070	10512	An Giang	388
+Vietnam	Cat Ba	2073	10705	Hai Phong	113
+Vietnam	Cao Lanh	1046	10563	Dong Thap	388
+Vietnam	Cao Bang	2267	10626	Cao Bằng Province	113
+Vietnam	Can Tho	1004	10579	Can Tho City	388
+Vietnam	Can Gio	1041	10695	Ho Chi Minh City (HCMC)	388
+Vietnam	Can GJuoc	1051	10660	Tay Ninh	388
+Vietnam	Can Giuoc	1061	10667	Tay Ninh	388
+Vietnam	Cam Xuyen	1825	10600	Hà Tĩnh Province	113
+Vietnam	Cam Ranh	1192	10916	Khanh Hoa	388
+Vietnam	Cam Pha Mines	2102	10730	Quảng Ninh	113
+Vietnam	Cam Pha	2101	10727	Quảng Ninh	113
+Vietnam	Cam Lo	1681	10699	Quang Tri	388
+Vietnam	Ca Mau	918	10515	Ca Mau	388
+Vietnam	Cai Rang	1000	10575	Can Tho City	388
+Vietnam	Cai Lay	1040	10612	Dong Thap	388
+Vietnam	Buon Tur	1250	10802	Dak Lak	388
+Vietnam	Buon Trap	1248	10803	Dak Lak	388
+Vietnam	Buon Ma Thuot	1267	10804	Dak Lak	388
+Vietnam	Buon Ho	1295	10830	Dak Lak	388
+Vietnam	Ea Na	1254	10799	Dak Lak	388
+Vietnam	Bui Xa	1839	10583	Hà Tĩnh Province	113
+Vietnam	Binh Thuy	1007	10574	Can Tho City	388
+Vietnam	Bim Son	2008	10586	Thanh Hóa Province	113
+Vietnam	Bien Hoa	1094	10682	Dong Nai	388
+Vietnam	Bich Chu	2121	10548	Phu Tho	113
+Vietnam	Ben Tre	1024	10638	Vinh Long	388
+Vietnam	Ben Thuy	1865	10570	Nghệ An Province	113
+Vietnam	Ben Cat	1115	10660	Ho Chi Minh City (HCMC)	388
+Vietnam	Ba Vi	2108	10538	Hanoi	113
+Vietnam	Thi Tran Pho Rang	2223	10448	Lao Cai	113
+Vietnam	Bao Loc	1155	10781	Lam Dong	388
+Vietnam	Na Tau	2151	10312	Điện Biên Province	113
+Vietnam	It Ong	2152	10403	Sơn La Province	113
+Vietnam	Thi Tran Thuan Chau	2144	10369	Sơn La Province	113
+Vietnam	Ba Na	1598	10798	Da Nang City	388
+Vietnam	Bac Quang	2248	10487	Tuyen Quang	113
+Vietnam	Bac Ninh	2119	10608	Bac Ninh	113
+Vietnam	Bac Lung	2127	10638	Bac Ninh	113
+Vietnam	Bac Lieu	929	10573	Ca Mau	388
+Vietnam	Bach Mai	2098	10583	Hanoi	113
+Vietnam	Bac Giang	2127	10619	Bac Ninh	113
+Vietnam	Bac Kan	2215	10583	Thai Nguyen	113
+Vietnam	Ap Xuan Son	1065	10735	Ho Chi Minh City (HCMC)	388
+Vietnam	Ap Tan Ngai	1023	10628	Vinh Long	388
+Vietnam	Ap Tan My	1062	10552	Dong Thap	388
+Vietnam	Ap Phuoc Tinh	1040	10718	Ho Chi Minh City (HCMC)	388
+Vietnam	Ong Yen	948	10535	Ca Mau	388
+Vietnam	Lai Vung	1026	10559	Dong Thap	388
+Vietnam	Ap Long Tho	1013	10603	Vinh Long	388
+Vietnam	Ap Ho Phong	923	10542	Ca Mau	388
+Vietnam	Ap Hoa Thanh	1103	10817	Lam Dong	388
+Vietnam	Ap Binh Chau	1055	10755	Ho Chi Minh City (HCMC)	388
+Vietnam	Ap Binh Chanh	1055	10526	An Giang	388
+Vietnam	Ba Chuc	1049	10491	An Giang	388
+Vietnam	An Trach	907	10540	Ca Mau	388
+Vietnam	An Thoi	1002	10401	An Giang	388
+Vietnam	An Nhon	1389	10911	Gia Lai	388
+Vietnam	An Khe	1395	10865	Gia Lai	388
+Vietnam	An Hai	1607	10823	Da Nang City	388
+Vietnam	An Ha	1558	10848	Da Nang City	388
+Vietnam	An Ba	1498	10885	Quang Ngai	388
+Vietnam	A Luoi	1627	10723	Thừa Thiên Huế Province	388
+Vietnam	Binh Thanh	1081	10671	Ho Chi Minh City (HCMC)	388
+Vietnam	Thi Tran Ba Hang	2142	10587	Thai Nguyen	113
+Vietnam	Ba Dinh	2104	10583	Hanoi	113
+Vietnam	Mui Ne	1093	10828	Lam Dong	388
+Vietnam	Tan Uyen	1108	10679	Ho Chi Minh City (HCMC)	388
+Vietnam	Xuan Trung	2106	10528	Phu Tho	113
+Vietnam	Phong Chau	2124	10543	Hanoi	113
+Vietnam	Pu Hong	2107	10324	Điện Biên Province	113
+Vietnam	Nui Sap	1026	10527	An Giang	388
+Vietnam	Tan Ninh	1033	10644	Dong Thap	388
+Vietnam	Lim	2114	10602	Bac Ninh	113
+Vietnam	Cung Kiem	2119	10616	Bac Ninh	113
+Vietnam	Suoi Nghe	1059	10722	Ho Chi Minh City (HCMC)	388
+Vietnam	Muong Cha	2176	10310	Điện Biên Province	113
+Vietnam	Lai Chau	2240	10346	Lai Châu Province	113
+Vietnam	Thi Tran Viet Quang	2242	10481	Tuyen Quang	113
+Vietnam	Thi Tran Xuan Hoa	2290	10608	Cao Bằng Province	113
+Vietnam	Thi Tran Cao Loc	2187	10677	Lạng Sơn Province	113
+Vietnam	Nong Truong Tran Phu	2148	10473	Lao Cai	113
+Vietnam	Phu Quoc	1022	10397	An Giang	388
+Vietnam	Binh Minh	1007	10582	Vinh Long	388
+Vietnam	Hang Tram	2039	10562	Phu Tho	113
+Vietnam	Goi	2033	10608	Ninh Binh	113
+Vietnam	Con GJao	870	10665	Ho Chi Minh City (HCMC)	388
+Vietnam	Thanh Pho Ba Ria	1050	10717	Ho Chi Minh City (HCMC)	388
+Vietnam	Co To	2097	10777	Quảng Ninh	113
+Vietnam	Vinh Tuong	2122	10551	Phu Tho	113
+Vietnam	Luong Bang	2074	10606	Hưng Yên Province	113
+Vietnam	Lien Quan	2106	10558	Hanoi	113
+Vietnam	Soc Son	2126	10585	Hanoi	113
+Vietnam	Cau Dien	2104	10577	Hanoi	113
+Vietnam	Trau Quy	2102	10594	Hanoi	113
+Vietnam	Cau Giay	2103	10580	Hanoi	113
+Vietnam	Thanh Xuan	2099	10580	Hanoi	113
+Vietnam	GJong GJa	2101	10582	Hanoi	113
+Vietnam	Hoan Kiem	2103	10585	Hanoi	113
+Vietnam	Hai Ba Trung	2101	10585	Hanoi	113
+Vietnam	Tay Mo	2100	10575	Hanoi	113
+Vietnam	Thai Hoa	1892	10497	Nghệ An Province	113
+Vietnam	Vu Quang	1838	10551	Hà Tĩnh Province	113
+Vietnam	Nghen	1845	10578	Hà Tĩnh Province	113
+Vietnam	Krong Klang	1669	10689	Quang Tri	388
+Vietnam	Huong Nguyen	1624	10744	Thừa Thiên Huế Province	388
+Vietnam	A Roang Hai	1611	10740	Thừa Thiên Huế Province	388
+Vietnam	Lang Co	1624	10808	Thừa Thiên Huế Province	388
+Vietnam	Thanh Khe	1607	10819	Da Nang City	388
+Vietnam	Cam Le	1602	10820	Da Nang City	388
+Vietnam	Son Tra	1606	10823	Da Nang City	388
+Vietnam	Hoa Cuong	1604	10818	Da Nang City	388
+Vietnam	Nui Thanh	1543	10866	Da Nang City	388
+Vietnam	Ly Son	1537	10912	Quang Ngai	388
+Vietnam	A Yun Pa	1340	10844	Gia Lai	388
+Vietnam	Ea Sup	1307	10789	Dak Lak	388
+Vietnam	Ea Drang	1320	10821	Dak Lak	388
+Vietnam	Quang Phu	1282	10808	Dak Lak	388
+Vietnam	GJinh Van	1179	10824	Lam Dong	388
+Vietnam	Phu Quy	1052	10893	Lam Dong	388
+Vietnam	Long Khanh	1093	10725	Dong Nai	388
+Vietnam	Hoa Thanh	1129	10613	Tay Ninh	388
+Vietnam	Duong Minh Chau	1138	10623	Tay Ninh	388
+Vietnam	Sa Rai	1087	10547	Dong Thap	388
+Vietnam	Duyen Hai	963	10649	Vinh Long	388
+Vietnam	Vinh Thanh	1022	10540	Can Tho City	388
+Vietnam	Nga Bay	981	10582	Can Tho City	388
+Vietnam	Ap Mot	984	10554	Can Tho City	388
+Vietnam	U Minh	941	10497	Ca Mau	388
+Vietnam	Tran Van Thoi	908	10498	Ca Mau	388
+Vietnam	Quan Bon	1077	10671	Ho Chi Minh City (HCMC)	388
+Vietnam	Quan Sau	1075	10665	Ho Chi Minh City (HCMC)	388
+Vietnam	Quan Nam	1076	10667	Ho Chi Minh City (HCMC)	388
+Vietnam	Quan Muoi Mot	1076	10664	Ho Chi Minh City (HCMC)	388
+Vietnam	Quan Muoi	1077	10667	Ho Chi Minh City (HCMC)	388
+Vietnam	Quan Ba	1077	10669	Ho Chi Minh City (HCMC)	388
+Vietnam	Gia Lam	2102	10594	Hanoi	113
+Vietnam	Ganh Hao	903	10542	Ca Mau	388
+Vietnam	Xom Muoi Lam	1922	10566	Nghệ An Province	113
+Vietnam	Cua Nam	2102	10585	Hanoi	113
+Vietnam	Thuan Thien	1847	10579	Hà Tĩnh Province	113
+Vietnam	Hoa Hop	1831	10591	Hà Tĩnh Province	113
+Vietnam	Cat Cat	2233	10382	Lao Cai	113
+Vietnam	Kien Hai	997	10485	An Giang	388
+Vietnam	Hoang Sa	1667	11273	Da Nang City	111
+Vietnam	Tra Que Vegetable Village	1590	10834	Da Nang City	388
+Vietnam	Quan GJuc Thinh	1031	10574		388
+Vietnam	Huyen Lam Ha	1182	10821	Lam Dong	388
+Vietnam	Phu Quoc	1029	10401	An Giang	388
+Vietnam	thi xa Quang Tri	1675	10718	Quang Tri	388
+Vietnam	Quang Minh	2119	10577	Hanoi	113
+Vietnam	Thuan An	1092	10671	Ho Chi Minh City (HCMC)	388
+Vietnam	GJai Nghia	1588	10809	Da Nang City	388
+Vietnam	O Cho Dua	2102	10582	Hanoi	113
+Vietnam	Lang Thuong	2102	10580	Hanoi	113
+Vietnam	Oc Eo	1024	10516	An Giang	388
+Vietnam	Bac Tu Liem	2107	10575	Hanoi	113
+Vietnam	GJuong Lam	2115	10547	Hanoi	113
+Vietnam	Vinhomes Ocean Park	2099	10595	Hanoi	113
+Vietnam	Ecopark	2096	10593	Hưng Yên Province	113
+Vietnam	Vinhomes Smart City	2100	10574	Hanoi	113
+Vietnam	Vinhomes Times City	2099	10587	Hanoi	113
+Vietnam	Vinhomes Royal City	2100	10582	Hanoi	113
+Vietnam	Long Coc	2112	10506	Phu Tho	113
+Vietnam	Lay Nua	2202	10312	Điện Biên Province	113
+Vietnam	Kim Song Truong	1846	10569	Hà Tĩnh Province	113
+Vietnam	A Ngo	1626	10724	Thừa Thiên Huế Province	388
+Vietnam	GJong Son	1611	10732	Thừa Thiên Huế Province	388
+Vietnam	Hong Bac	1628	10718	Thừa Thiên Huế Province	388
+Vietnam	Hong Ha	1630	10731	Thừa Thiên Huế Province	388
+Vietnam	Hong Kim	1634	10724	Thừa Thiên Huế Province	388
+Vietnam	Hong Thai	1618	10721	Thừa Thiên Huế Province	388
+Vietnam	Hong Thuong	1619	10726	Thừa Thiên Huế Province	388
+Vietnam	Hong Van	1636	10712	Thừa Thiên Huế Province	388
+Vietnam	Phu Vinh	1623	10730	Thừa Thiên Huế Province	388
+Vietnam	Lam GJot	1608	10736	Thừa Thiên Huế Province	388
+Vietnam	Quang Nham	1623	10718	Thừa Thiên Huế Province	388
+Vietnam	Son Thuy	1625	10727	Thừa Thiên Huế Province	388
+Vietnam	Trung Son	1632	10716	Thừa Thiên Huế Province	388
+Vietnam	Tho Chau	930	10348		388
+Vietnam	Si Pa Phin	2180	10296	Điện Biên Province	113
+Vietnam	Phong Lang	2146	10367	Sơn La Province	113
+Vietnam	Thanh pho Song Cong	2148	10584	Thai Nguyen	113
+Vietnam	Na Lay	2204	10315	Điện Biên Province	113
+Vietnam	GJong Loc	1838	10572	Hà Tĩnh Province	113
+Vietnam	Nga Nam	957	10560	Can Tho City	388
+Vietnam	Bach Long Vi	2013	10773	Hai Phong	113
+Vietnam	Yen Hoa	2102	10579	Hanoi	113
+Vietnam	Van Thanh	1267	10940	Khanh Hoa	388
+Vietnam	Linh GJam	2096	10583	Hanoi	113
+Vietnam	Bo GJe	2106	10587	Hanoi	113
+Vietnam	Hoang Mai	1927	10572	Nghệ An Province	113
+Vietnam	Yen Loc	1846	10571	Hà Tĩnh Province	113
+Vietnam	Thanh Loc	1848	10571	Hà Tĩnh Province	113
+Vietnam	Vinh Loc	1845	10572	Hà Tĩnh Province	113
+Vietnam	Gia Hanh	1842	10569	Hà Tĩnh Province	113
+Vietnam	Khanh Loc	1844	10574	Hà Tĩnh Province	113
+Vietnam	Kim Loc	1849	10568	Hà Tĩnh Province	113
+Vietnam	My Loc	1837	10575	Hà Tĩnh Province	113
+Vietnam	Quang Loc	1840	10577	Hà Tĩnh Province	113
+Vietnam	Song Loc	1848	10568	Hà Tĩnh Province	113
+Vietnam	Son Loc	1837	10578	Hà Tĩnh Province	113
+Vietnam	Thien Loc	1850	10577	Hà Tĩnh Province	113
+Vietnam	Thuong Loc	1839	10570	Hà Tĩnh Province	113
+Vietnam	Tien Loc	1843	10580	Hà Tĩnh Province	113
+Vietnam	Trung Loc	1842	10573	Hà Tĩnh Province	113
+Vietnam	Truong Loc	1847	10569	Hà Tĩnh Province	113
+Vietnam	Tung Loc	1846	10581	Hà Tĩnh Province	113
+Vietnam	Xuan Loc	1842	10576	Hà Tĩnh Province	113
+Vietnam	Pho Yen	2142	10589	Thai Nguyen	113
+Vietnam	Yen Son	1846	10571	Hà Tĩnh Province	113
+Vietnam	Thanh Nguyen	2041	10593	Ninh Binh	113
+Vietnam	Na Meo	2029	10465	Thanh Hóa Province	113
+Wallis and Futuna	Utufua	-1334	-17619	Uvea	390
+Wallis and Futuna	Mata-Utu	-1328	-17617	Uvea	390
+Wallis and Futuna	Liku	-1327	-17617	Uvea	390
+Wallis and Futuna	Halalo	-1335	-17621	Uvea	390
+Wallis and Futuna	Falaleu	-1329	-17618	Uvea	390
+Wallis and Futuna	Alele	-1325	-17618	Uvea	390
+Western Sahara	Zug	2157	-1410		138
+Western Sahara	Tifariti	2616	-1056		138
+Western Sahara	Tichla	2158	-1497		138
+Western Sahara	El Marsa	2710	-1342		138
+Western Sahara	Lemsid	2654	-1384		138
+Western Sahara	La Gueera	2083	-1709		138
+Western Sahara	Hasi Gueleita	2500	-1234		138
+Western Sahara	El Aargub	2361	-1587		138
+Western Sahara	Laayoune	2714	-1319		138
+Western Sahara	Dchira	2703	-1305		138
+Western Sahara	Uad Damran	2746	-1299		138
+Western Sahara	Boujdour	2613	-1449		138
+Western Sahara	Bu Craa	2635	-1278		138
+Western Sahara	Bir Ganduz	2160	-1645		138
+Western Sahara	Bir Anzarane	2389	-1454		138
+Western Sahara	Dakhla	2368	-1596		138
+Western Sahara	Mijek	2345	-1283		138
+Western Sahara	Foum el Oued	2717	-1340		138
+Western Sahara	Daoura	2746	-1299		138
+Western Sahara	Bir Lehlou	2635	-958		138
+Western Sahara	Amgala	2629	-1114		138
+Western Sahara	Agti el Ghazi	2642	-1418		138
+Western Sahara	Haouza	2710	-1101		138
+Western Sahara	Farsia	2725	-946		138
+Western Sahara	Meharrize	2615	-1107		138
+Western Sahara	Oum Dreyga	2410	-1330		138
+Western Sahara	Jraifia	2491	-1482		138
+Yemen	Zinjibar	1313	4538	Abyan Governorate	392
+Yemen	Zabid	1420	4332	Al Hudaydah	392
+Yemen	Yarim	1430	4438	Ibb Governorate	392
+Yemen	Taiz	1358	4402	Ta‘izz	392
+Yemen	Shibam	1593	4863	Muhafazat Hadramaout	392
+Yemen	Sayyan	1517	4432	Sanaa Governorate	392
+Yemen	Sanaa	1535	4421	Amanat Alasimah	392
+Yemen	Salabah	1432	4672	Shabwah	392
+Yemen	Sahar	1532	4431	Sanaa Governorate	392
+Yemen	Sa'dah	1694	4376	Şa‘dah	392
+Yemen	Qalansiyah	1269	5349	Soqatra	392
+Yemen	Ma'rib	1546	4533	Ma’rib	392
+Yemen	Lahij	1306	4488	Laḩij	392
+Yemen	Kilmia	1219	5223	Muhafazat Hadramaout	392
+Yemen	Jawf al Maqbabah	1384	4583	Abyan Governorate	392
+Yemen	Ibb	1397	4418	Ibb Governorate	392
+Yemen	Hajjah	1569	4361	Ḩajjah	392
+Yemen	Hadibu	1265	5402	Soqatra	392
+Yemen	Ghayl Ba Wazir	1478	4937	Muhafazat Hadramaout	392
+Yemen	Dhi as Sufal	1383	4411	Ibb Governorate	392
+Yemen	Dhamar	1454	4441	Dhamār	392
+Yemen	Bayt al Faqih	1452	4332	Al Hudaydah	392
+Yemen	Bajil	1506	4329	Al Hudaydah	392
+Yemen	Ataq	1454	4683	Shabwah	392
+Yemen	'Amran	1566	4394	Omran	392
+Yemen	Mocha	1332	4325	Ta‘izz	392
+Yemen	Mukalla	1454	4912	Muhafazat Hadramaout	392
+Yemen	Al Mahwit	1547	4354	Al Mahwit Governorate	392
+Yemen	Al Madu	1386	4482	Aḑ Ḑāli‘	392
+Yemen	Al Hudaydah	1480	4295	Al Hudaydah	392
+Yemen	Al Hazm	1616	4478	Al Jawf	392
+Yemen	Al Ghayzah	1621	5218	Al Mahrah Governorate	392
+Yemen	Al Bayda	1399	4557	Al Bayda	392
+Yemen	Ad Dali`	1370	4473	Aḑ Ḑāli‘	392
+Yemen	Aden	1278	4504	Aden	392
+Yemen	Qaryat Al kudshi al Ra'inah	1369	4387	Ta‘izz	392
+Yemen	Al Hamdi	1595	4878	Muhafazat Hadramaout	392
+Yemen	Al 'Ummal	1595	4880	Muhafazat Hadramaout	392
+Yemen	Ath Thawrah	1595	4879	Muhafazat Hadramaout	392
+Yemen	At Tahaluf	1594	4879	Muhafazat Hadramaout	392
+Yemen	Bahashawan	1594	4879	Muhafazat Hadramaout	392
+Yemen	Suhayl Shibam	1591	4864	Muhafazat Hadramaout	392
+Yemen	Khimar	1432	4674	Shabwah	392
+Yemen	AL-khasha Lower	1435	4673	Shabwah	392
+Yemen	AL-khasha upper	1434	4671	Shabwah	392
+Yemen	Al-Medy Village, qryt almdy	1440	4379	Dhamār	392
+Yemen	Village of ALAMRAH	1374	4373	Ta‘izz	392
+Yemen	Jadder Cemetery	1547	4418	Amanat Alasimah	392
+Yemen	Ahl Mohammed bin Ahmed	1328	4539	Abyan Governorate	392
+Yemen	Al Qabyal	1324	4441	Laḩij	392
+Yemen	Najd Al Tha'ub	1322	4441	Laḩij	392
+Yemen	Al Madakisha	1324	4441	Laḩij	392
+Yemen	CPF	1559	4914	Muhafazat Hadramaout	392
+Zambia	Nchelenge	-935	2873	Luapula Province	394
+Zambia	Nakonde	-934	3274	Muchinga	394
+Zambia	Mununga	-905	2904	Luapula Province	394
+Zambia	Mpulungu	-876	3111	Northern Province	394
+Zambia	Mporokoso	-937	3013	Northern Province	394
+Zambia	Mbala	-884	3137	Northern Province	394
+Zambia	Kawambwa	-979	2908	Luapula Province	394
+Zambia	Kaputa	-847	2966	Northern Province	394
+Zambia	Chiengi	-866	2916	Luapula Province	394
+Zambia	Zambezi	-1354	2310	North-Western	394
+Zambia	Solwezi	-1217	2639	North-Western	394
+Zambia	Sinda	-1421	3176	Eastern Province	394
+Zambia	Sinazongwe	-1726	2746	Southern Province	394
+Zambia	Siavonga	-1654	2871	Southern Province	394
+Zambia	Sesheke	-1748	2430	Western Province	394
+Zambia	Serenje	-1323	3024	Central Province	394
+Zambia	Senanga	-1612	2327	Western Province	394
+Zambia	Samfya	-1136	2956	Luapula Province	394
+Zambia	Petauke	-1424	3132	Eastern Province	394
+Zambia	Nyimba	-1456	3081	Eastern Province	394
+Zambia	Ndola	-1296	2864	Copperbelt	394
+Zambia	Namwala	-1575	2644	Southern Province	394
+Zambia	Nakambala	-1583	2778	Southern Province	394
+Zambia	Mwinilunga	-1174	2443	North-Western	394
+Zambia	Mwense	-1038	2870	Luapula Province	394
+Zambia	Mungwi	-1017	3137	Northern Province	394
+Zambia	Mumbwa	-1498	2706	Central Province	394
+Zambia	Mufumbwe	-1368	2480	North-Western	394
+Zambia	Mufulira	-1255	2824	Copperbelt	394
+Zambia	Mpongwe	-1351	2816	Copperbelt	394
+Zambia	Mpika	-1183	3145	Muchinga	394
+Zambia	Monze	-1627	2748	Southern Province	394
+Zambia	Mongu	-1525	2313	Western Province	394
+Zambia	Mkushi	-1362	2939	Central Province	394
+Zambia	Mazabuka	-1586	2775	Southern Province	394
+Zambia	Manyinga	-1342	2434	North-Western	394
+Zambia	Mansa	-1120	2889	Luapula Province	394
+Zambia	Maamba	-1737	2715	Southern Province	394
+Zambia	Luwingu	-1026	2993	Northern Province	394
+Zambia	Lusaka	-1541	2829	Lusaka Province	394
+Zambia	Lundazi	-1229	3318	Eastern Province	394
+Zambia	Lukulu	-1437	2324	Western Province	394
+Zambia	Lubwe	-1112	2965	Luapula Province	394
+Zambia	Lubombo	-1587	2788	Southern Province	394
+Zambia	Luanshya	-1314	2842	Copperbelt	394
+Zambia	Luangwa	-1562	3042	Lusaka Province	255
+Zambia	Livingstone	-1784	2585	Southern Province	394
+Zambia	Limulunga	-1510	2314	Western Province	394
+Zambia	Kitwe	-1280	2821	Copperbelt	394
+Zambia	Kazungula	-1779	2527	Southern Province	394
+Zambia	Katete	-1405	3208	Eastern Province	394
+Zambia	Kataba	-1188	2978	Copperbelt	394
+Zambia	Kasempa	-1346	2583	North-Western	394
+Zambia	Kasama	-1021	3118	Northern Province	394
+Zambia	Kapiri Mposhi	-1397	2867	Central Province	394
+Zambia	Kaoma	-1478	2480	Western Province	394
+Zambia	Kansanshi	-1210	2643	North-Western	394
+Zambia	Kalulushi	-1284	2809	Copperbelt	394
+Zambia	Kalomo	-1703	2648	Southern Province	394
+Zambia	Kalengwa	-1347	2500	North-Western	394
+Zambia	Kalabo	-1499	2268	Western Province	394
+Zambia	Kafue	-1577	2818	Lusaka Province	394
+Zambia	Kabwe	-1445	2845	Central Province	394
+Zambia	Kabompo	-1359	2420	North-Western	394
+Zambia	Isoka	-1016	3263	Muchinga	394
+Zambia	Ibenga	-1337	2843	Copperbelt	394
+Zambia	Gwembe	-1650	2761	Southern Province	394
+Zambia	Chongwe	-1533	2868	Lusaka Province	394
+Zambia	Choma	-1681	2699	Southern Province	394
+Zambia	Chisasa	-1211	2550	North-Western	394
+Zambia	Chirundu	-1604	2884	Southern Province	394
+Zambia	Chipata	-1363	3265	Eastern Province	394
+Zambia	Chinsali	-1054	3208	Muchinga	394
+Zambia	Chingola	-1253	2788	Copperbelt	394
+Zambia	Chililabombwe	-1236	2782	Copperbelt	394
+Zambia	Chibombo	-1466	2807	Central Province	394
+Zambia	Chavuma	-1307	2268	North-Western	394
+Zambia	Chambishi	-1263	2805	Copperbelt	394
+Zambia	Chama	-1121	3315	Muchinga	394
+Zambia	Chadiza	-1407	3244	Eastern Province	394
+Zambia	Itezhi-Tezhi	-1574	2604	Southern Province	394
+Zambia	Chilanga Township	-1557	2827	Lusaka Province	394
+Zambia	Nampundwe	-1551	2792	Central Province	394
+Zambia	Chalimbana	-1539	2870	Lusaka Province	394
+Zambia	Chilongolo	-1549	2816	Lusaka Province	394
+Zambia	Chilubi	-1111	2995	Northern Province	394
+Zambia	Chinkuli	-1530	2842	Lusaka Province	394
+Zambia	Chisankane	-1548	2835	Lusaka Province	394
+Zambia	Chunga	-1532	2827	Lusaka Province	394
+Zambia	Lusaka West	-1532	2811	Lusaka Province	394
+Zambia	Madido	-1535	2837	Lusaka Province	394
+Zambia	Manyama	-1231	2585	North-Western	394
+Zambia	Mapalo	-1294	2867	Copperbelt	394
+Zambia	Mufumbwe	-1314	2501	North-Western	394
+Zambia	Mwansabombwe	-982	2876	Luapula Province	394
+Zambia	Namalombwe	-1539	2819	Lusaka Province	394
+Zambia	Ntandabale	-1539	2842	Lusaka Province	394
+Zambia	Palabana	-1545	2853	Lusaka Province	394
+Zimbabwe	Zvishavane	-2033	3007	Masvingo Province	395
+Zimbabwe	Victoria Falls	-1793	2583	Matabeleland North	395
+Zimbabwe	Shurugwi	-1967	3001	Midlands Province	395
+Zimbabwe	Shangani	-1978	2937	Midlands Province	395
+Zimbabwe	Shamva	-1731	3158	Mashonaland Central	395
+Zimbabwe	Ruwa	-1789	3124	Mashonaland East Province	395
+Zimbabwe	Rusape	-1853	3213	Manicaland	395
+Zimbabwe	Redcliff	-1903	2978	Midlands Province	395
+Zimbabwe	Raffingora	-1703	3043	Mashonaland West	395
+Zimbabwe	Plumtree	-2048	2782	Matabeleland South Province	395
+Zimbabwe	Penhalonga	-1889	3270	Manicaland	395
+Zimbabwe	Odzi	-1896	3241	Manicaland	395
+Zimbabwe	Nyazura	-1871	3217	Manicaland	395
+Zimbabwe	Nyanga	-1822	3275	Manicaland	395
+Zimbabwe	Norton	-1788	3070	Mashonaland West	395
+Zimbabwe	Mvurwi	-1703	3085	Mashonaland Central	395
+Zimbabwe	Mvuma	-1928	3053	Midlands Province	395
+Zimbabwe	Mutoko	-1740	3223	Mashonaland East Province	395
+Zimbabwe	Mutare	-1897	3267	Manicaland	395
+Zimbabwe	Murewa	-1764	3178	Mashonaland East Province	395
+Zimbabwe	Mount Hampden	-1774	3094	Mashonaland East Province	395
+Zimbabwe	Mount Darwin	-1677	3158	Mashonaland Central	395
+Zimbabwe	Mhangura	-1689	3017	Mashonaland West	395
+Zimbabwe	Mazowe	-1750	3097	Mashonaland Central	395
+Zimbabwe	Masvingo	-2006	3083	Masvingo Province	395
+Zimbabwe	Mashava	-2004	3048	Masvingo Province	395
+Zimbabwe	Marondera	-1819	3155	Mashonaland East Province	395
+Zimbabwe	Madziwa	-1692	3153	Mashonaland Central	395
+Zimbabwe	Macheke	-1814	3185	Mashonaland East Province	395
+Zimbabwe	Lupane	-1893	2781	Matabeleland North	395
+Zimbabwe	Lalapanzi	-1933	3018	Midlands Province	395
+Zimbabwe	Kwekwe	-1893	2981	Midlands Province	395
+Zimbabwe	Karoi	-1681	2969	Mashonaland West	395
+Zimbabwe	Kariba	-1652	2880	Mashonaland West	395
+Zimbabwe	Kamativi Mine	-1832	2706	Matabeleland North	395
+Zimbabwe	Kadoma	-1833	2992	Mashonaland West	395
+Zimbabwe	Inyati	-1968	2885	Matabeleland North	395
+Zimbabwe	Insiza	-1978	2920	Matabeleland South Province	395
+Zimbabwe	Hwange	-1836	2650	Matabeleland North	395
+Zimbabwe	Headlands	-1828	3205	Manicaland	395
+Zimbabwe	Harare	-1783	3105	Harare	395
+Zimbabwe	Gweru	-1945	2982	Midlands Province	395
+Zimbabwe	Gwanda	-2094	2901	Matabeleland South Province	395
+Zimbabwe	Gokwe	-1820	2893	Midlands Province	395
+Zimbabwe	Glendale	-1736	3107	Mashonaland Central	395
+Zimbabwe	Filabusi	-2053	2929	Matabeleland South Province	395
+Zimbabwe	Esigodini	-2029	2892	Matabeleland South Province	395
+Zimbabwe	Dorowa Mining Lease	-1907	3175	Manicaland	395
+Zimbabwe	Dete	-1862	2687	Matabeleland North	395
+Zimbabwe	Concession	-1738	3095	Mashonaland Central	395
+Zimbabwe	Chivhu	-1902	3089	Mashonaland East Province	395
+Zimbabwe	Chirundu	-1603	2885	Mashonaland West	394
+Zimbabwe	Chiredzi	-2105	3167	Masvingo Province	395
+Zimbabwe	Chipinge	-2019	3262	Manicaland	395
+Zimbabwe	Chinhoyi	-1737	3020	Mashonaland West	395
+Zimbabwe	Chimanimani	-1980	3287	Manicaland	395
+Zimbabwe	Chegutu	-1813	3014	Mashonaland West	395
+Zimbabwe	Chakari	-1806	2989	Mashonaland West	395
+Zimbabwe	Centenary	-1672	3111	Mashonaland Central	395
+Zimbabwe	Bulawayo	-2015	2858	Bulawayo	395
+Zimbabwe	Binga	-1762	2734	Matabeleland North	395
+Zimbabwe	Bindura	-1730	3133	Mashonaland Central	395
+Zimbabwe	Beitbridge	-2222	3000	Matabeleland South Province	395
+Zimbabwe	Beatrice	-1825	3085	Mashonaland East Province	395
+Zimbabwe	Banket	-1738	3040	Mashonaland West	395
+Zimbabwe	Epworth	-1789	3115	Harare	395
+Zimbabwe	Chitungwiza	-1801	3108	Harare	395
+Zimbabwe	Harare Western Suburbs	-1784	3088	Mashonaland West	395
+Zimbabwe	Mhangura Mine	-1689	3016	Mashonaland West	395

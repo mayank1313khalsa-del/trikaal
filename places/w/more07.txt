@@ -1,0 +1,2947 @@
+Monaco	Monte-Carlo	4374	743	Municipality of Monaco	221
+Monaco	Monaco	4374	742	Municipality of Monaco	221
+Monaco	La Condamine	4373	742	Municipality of Monaco	221
+Monaco	Fontvieille	4373	742	Municipality of Monaco	221
+Monaco	Saint-Roman	4375	743	Municipality of Monaco	221
+Monaco	Moneghetti	4374	742	Municipality of Monaco	221
+Monaco	Monaco-Ville	4373	742	Municipality of Monaco	221
+Monaco	Jardin Exotique	4373	741	Municipality of Monaco	221
+Monaco	La Rousse	4375	743	Municipality of Monaco	221
+Monaco	Larvotto	4374	743	Municipality of Monaco	221
+Mongolia	Uliastay	4774	9684	Dzabkhan	231
+Mongolia	Ulaangom	4998	9207	Uvs Province	232
+Mongolia	Tosontsengel	4876	9828	Dzabkhan	231
+Mongolia	OElgii	4897	8996	Bayan-Ölgii Province	232
+Mongolia	Jargalant	4693	9109	Bayan-Ölgii Province	232
+Mongolia	Khovd	4801	9164	Hovd	232
+Mongolia	Buerenhayrhan	4609	9155	Hovd	232
+Mongolia	Altai	4637	9626	Govi-Altai Province	231
+Mongolia	Ulaanhudag	4733	10450	Central Aimak	231
+Mongolia	Ulan Bator	4791	10688	Ulaanbaatar	231
+Mongolia	Turt	5151	10066	Khövsgöl Province	231
+Mongolia	Tsetserleg	4748	10145	Arkhangai Province	231
+Mongolia	Tsengel	4948	10089	Khövsgöl Province	231
+Mongolia	Dashinchilling	4785	10405	Bulgan	231
+Mongolia	Suehbaatar	5023	10621	Selenge Province	231
+Mongolia	Soert	4932	10438	Bulgan	231
+Mongolia	Sharingol	4924	10643	Selenge Province	231
+Mongolia	Sharga	4904	10209	Bulgan	231
+Mongolia	Undurkhaan	4732	11066	Hentiy	231
+Mongolia	Nalayh	4777	10728	Ulaanbaatar	231
+Mongolia	Moeroen	4963	10016	Khövsgöl Province	231
+Mongolia	Mandalgovi	4576	10627	Middle Govĭ	231
+Mongolia	Hutag	4940	10269	Bulgan	231
+Mongolia	Bogd	4467	10217	Övörhangay	231
+Mongolia	Hongor	4580	11120	East Gobi Aymag	231
+Mongolia	Orhon	4983	10614	Darhan Uul	231
+Mongolia	Ergel	4315	10913	East Gobi Aymag	231
+Mongolia	Erdenet	4903	10408	Orhon	231
+Mongolia	Dzuunmod	4771	10695	Central Aimak	231
+Mongolia	Dzuunharaa	4885	10646	Selenge Province	231
+Mongolia	Darhan	4949	10592	Darhan Uul	231
+Mongolia	Dalandzadgad	4357	10442	Ömnögovĭ	231
+Mongolia	Choyr	4636	10836	Govĭ-Sumber	231
+Mongolia	Choyr	4613	10865	Govĭ-Sumber	231
+Mongolia	Choibalsan	4807	11453	East Aimak	231
+Mongolia	Saynshand	4488	11012	East Gobi Aymag	231
+Mongolia	Bulgan	4881	10353	Bulgan	231
+Mongolia	Berh	4778	11117	Hentiy	231
+Mongolia	Bayanhongor	4619	10072	Bayankhongor	231
+Mongolia	Baruun-Urt	4668	11328	Sühbaatar	231
+Mongolia	Arvayheer	4626	10278	Övörhangay	231
+Mongolia	Argalant	4794	10590	Central Aimak	231
+Mongolia	Altanbulag	5032	10650	Selenge Province	231
+Mongolia	Bor-OEndoer	4627	10944	Hentiy	231
+Mongolia	Jargalant	4906	10440	Orhon	231
+Mongolia	Hongor	4923	10590	Darhan Uul	231
+Mongolia	Zuunmod	4771	10695	Central Aimak	231
+Mongolia	Kharkhorin	4719	10281	Övörhangay	231
+Mongolia	Zamiin Uud	4372	11191	East Gobi Aymag	231
+Montenegro	Rozaje	4283	2017	Rožaje Municipality	223
+Montenegro	Zagrad	4275	1909	Opština Nikšić	223
+Montenegro	Zabljak	4315	1912	Opština Žabljak	223
+Montenegro	Vranj	4233	1930	Tuzi Municipality	223
+Montenegro	Ulcinj	4193	1922	Ulcinj	223
+Montenegro	Tuzi	4237	1933	Tuzi Municipality	223
+Montenegro	Tivat	4244	1869	Tivat	223
+Montenegro	Sutomore	4214	1905	Bar	223
+Montenegro	Sula	4338	1907	Pljevlja	223
+Montenegro	Stijena	4252	1926	Podgorica	223
+Montenegro	Stari Bar	4210	1914	Bar	223
+Montenegro	Spuz	4252	1920	Danilovgrad	223
+Montenegro	Savnik	4296	1910	Opština Šavnik	223
+Montenegro	Risan	4252	1870	Kotor	223
+Montenegro	Prnjavor	4260	1995	Opština Plav	223
+Montenegro	Prcanj	4246	1874	Kotor	223
+Montenegro	Podgorica	4244	1926	Podgorica	223
+Montenegro	Pluzine	4315	1884	Opština Plužine	223
+Montenegro	Pljevlja	4336	1936	Pljevlja	223
+Montenegro	Plav	4260	1994	Opština Plav	223
+Montenegro	Petrovac na Moru	4221	1894	Budva	223
+Montenegro	Perast	4249	1870	Kotor	223
+Montenegro	Njegusi	4243	1881	Cetinje	223
+Montenegro	Niksic	4277	1894	Opština Nikšić	223
+Montenegro	Muo	4243	1876	Kotor	223
+Montenegro	Mrcevac	4242	1872	Tivat	223
+Montenegro	Mojkovac	4296	1958	Mojkovac	223
+Montenegro	Mojanovici	4234	1922	Podgorica	223
+Montenegro	Milocani	4283	1890	Opština Nikšić	223
+Montenegro	Mataguzi	4232	1927	Podgorica	223
+Montenegro	Lipci	4250	1866		223
+Montenegro	Kuta	4274	1912	Opština Nikšić	223
+Montenegro	Kotor	4242	1877	Kotor	223
+Montenegro	Kolasin	4282	1952	Opština Kolašin	223
+Montenegro	Berane	4284	1987	Berane	223
+Montenegro	Igalo	4246	1851	Herceg Novi	223
+Montenegro	Herceg Novi	4245	1854	Herceg Novi	223
+Montenegro	Gusinje	4256	1983	Gusinje Municipality	223
+Montenegro	Grbe	4250	1920	Danilovgrad	223
+Montenegro	Goricani	4233	1921	Podgorica	223
+Montenegro	Golubovci	4234	1923	Zeta	223
+Montenegro	Ducice	4272	1912	Opština Nikšić	223
+Montenegro	Donji Kokoti	4240	1920	Podgorica	223
+Montenegro	Donja Lastva	4244	1869	Tivat	223
+Montenegro	Dobrota	4245	1877	Kotor	223
+Montenegro	Dobra Voda	4205	1914	Bar	223
+Montenegro	Dinosa	4242	1934	Podgorica	223
+Montenegro	Denovici	4244	1860	Herceg Novi	223
+Montenegro	Danilovgrad	4255	1915	Danilovgrad	223
+Montenegro	Curilac	4253	1912	Danilovgrad	223
+Montenegro	Cetinje	4239	1891	Cetinje	223
+Montenegro	Budva	4229	1884	Budva	223
+Montenegro	Botun	4238	1920	Podgorica	223
+Montenegro	Bijelo Polje	4304	1975	Bijelo Polje	223
+Montenegro	Bijelo Polje	4230	1920	Podgorica	223
+Montenegro	Bijela	4245	1866	Herceg Novi	223
+Montenegro	Becici	4228	1887		223
+Montenegro	Barice	4309	1948	Bijelo Polje	223
+Montenegro	Bar	4209	1910	Bar	223
+Montenegro	Baosici	4244	1863	Herceg Novi	223
+Montenegro	Andrijevica	4273	1979	Andrijevica	223
+Montenegro	Skaljari	4242	1877	Kotor	223
+Montenegro	Susanj	4212	1909	Bar	223
+Montserrat	Brades	1679	-6221	Saint Peter	236
+Montserrat	Lookout	1679	-6218	Saint Peter	236
+Morocco	Smara	2674	-1167	Laayoune-Sakia El Hamra	138
+Morocco	Aousserd	2255	-1433	Dakhla-Oued Ed-Dahab	138
+Morocco	Zoumi	3480	-534	Tanger-Tetouan-Al Hoceima	220
+Morocco	Boubker	3447	-173	Oriental	220
+Morocco	Zayda	3282	-496	Drâa-Tafilalet	220
+Morocco	Talmest	3181	-934	Marrakesh-Safi	220
+Morocco	Setti Fatma	3123	-768	Marrakesh-Safi	220
+Morocco	Zawyat ech Cheikh	3264	-592	Beni Mellal-Khenifra	220
+Morocco	Za Bougrine	3386	-449	Fes-Meknes	220
+Morocco	Zaouia Ait Ishak	3276	-573	Beni Mellal-Khenifra	220
+Morocco	Zaio	3494	-273	Oriental	220
+Morocco	Zagora	3033	-584	Drâa-Tafilalet	220
+Morocco	Zag	2802	-929	Guelmim-Oued Noun	220
+Morocco	Youssoufia	3225	-853	Marrakesh-Safi	220
+Morocco	Tounfit	3247	-525	Drâa-Tafilalet	220
+Morocco	Touissite	3448	-177	Oriental	220
+Morocco	Tnine Sidi Lyamani	3537	-597	Tanger-Tetouan-Al Hoceima	220
+Morocco	Tmourghout	3391	-403	Fes-Meknes	220
+Morocco	Tlet Sidi Bouguedra	3226	-898	Marrakesh-Safi	220
+Morocco	Tlet Ighoud	3186	-888	Marrakesh-Safi	220
+Morocco	Tiztoutine	3497	-315	Oriental	220
+Morocco	Tiznit	2970	-973	Souss-Massa	220
+Morocco	Tizi Ouzli	3476	-380	Fes-Meknes	220
+Morocco	Tit Mellil	3356	-749	Casablanca-Settat	220
+Morocco	Tissa	3429	-466	Fes-Meknes	220
+Morocco	Tirhassaline	3278	-565	Beni Mellal-Khenifra	220
+Morocco	Tirhanimine	3524	-395	Tanger-Tetouan-Al Hoceima	220
+Morocco	Tinghir	3151	-553	Drâa-Tafilalet	220
+Morocco	Tinajdad	3151	-503	Drâa-Tafilalet	220
+Morocco	Timahdit	3324	-506	Fes-Meknes	220
+Morocco	Tiflet	3389	-631	Rabat-Salé-Kénitra	220
+Morocco	Tetouan	3558	-537	Tanger-Tetouan-Al Hoceima	220
+Morocco	Tendrara	3305	-200	Oriental	220
+Morocco	Temara	3393	-691	Rabat-Salé-Kénitra	220
+Morocco	Tiddas	3357	-627	Rabat-Salé-Kénitra	220
+Morocco	Taznakht	3058	-720	Drâa-Tafilalet	220
+Morocco	Taza	3421	-401	Fes-Meknes	220
+Morocco	Tata	2974	-797	Souss-Massa	220
+Morocco	Tassila	2997	-964	Souss-Massa	220
+Morocco	Taroudant	3047	-888	Souss-Massa	220
+Morocco	Tarhjicht	2906	-943	Guelmim-Oued Noun	220
+Morocco	Targuist	3494	-432	Tanger-Tetouan-Al Hoceima	220
+Morocco	Tarfaya	2794	-1293	Laayoune-Sakia El Hamra	220
+Morocco	Taourirt	3441	-290	Oriental	220
+Morocco	Taounate	3454	-464	Fes-Meknes	220
+Morocco	Tan-Tan	2844	-1110	Guelmim-Oued Noun	220
+Morocco	Tangier	3577	-580	Tanger-Tetouan-Al Hoceima	220
+Morocco	Tameslouht	3149	-810	Marrakesh-Safi	220
+Morocco	Tamallalt	3182	-751	Marrakesh-Safi	220
+Morocco	Tamassint	3507	-396	Tanger-Tetouan-Al Hoceima	220
+Morocco	Tamanar	3100	-968	Marrakesh-Safi	220
+Morocco	Talsint	3254	-344	Oriental	220
+Morocco	Taliouine	3053	-791	Souss-Massa	220
+Morocco	Talat-n-Ya'qoub	3099	-819	Marrakesh-Safi	220
+Morocco	Taineste	3455	-414	Fes-Meknes	220
+Morocco	Tahannout	3135	-795	Marrakesh-Safi	220
+Morocco	Dhar Souk	3465	-428	Fes-Meknes	220
+Morocco	Tahla	3405	-442	Fes-Meknes	220
+Morocco	Tafraout	2972	-897	Souss-Massa	220
+Morocco	Tafersit	3501	-354	Oriental	220
+Morocco	Tabount	3090	-692	Drâa-Tafilalet	220
+Morocco	Souq Larb'a al Gharb	3469	-600	Rabat-Salé-Kénitra	220
+Morocco	Souq at Tlata des Loulad	3299	-712	Casablanca-Settat	220
+Morocco	Tafetachte	3158	-926	Marrakesh-Safi	220
+Morocco	Souq Sebt Oulad Nemma	3230	-670	Beni Mellal-Khenifra	220
+Morocco	Jem'at Oulad 'Abbou	3311	-793	Casablanca-Settat	220
+Morocco	Souk et Tnine Jorf el Mellah	3449	-551	Rabat-Salé-Kénitra	220
+Morocco	Souq Al Had Bradya	3245	-654	Beni Mellal-Khenifra	220
+Morocco	Foum Jam'a	3196	-698	Beni Mellal-Khenifra	220
+Morocco	Skoura	3352	-454	Fes-Meknes	220
+Morocco	Skoura	3106	-655	Drâa-Tafilalet	220
+Morocco	Skhour Rehamna	3248	-792	Marrakesh-Safi	220
+Morocco	Sidi Zouine	3167	-835	Marrakesh-Safi	220
+Morocco	Sidi Yahya Zaer	3383	-691	Rabat-Salé-Kénitra	220
+Morocco	Sidi Yahia El Gharb	3430	-630	Rabat-Salé-Kénitra	220
+Morocco	Sidi Smai'il	3282	-851	Casablanca-Settat	220
+Morocco	Sidi Slimane	3426	-593	Rabat-Salé-Kénitra	220
+Morocco	Sidi Rahhal	3165	-747	Marrakesh-Safi	220
+Morocco	Sidi Rahal	3348	-794	Casablanca-Settat	220
+Morocco	Sidi Kacem	3422	-571	Rabat-Salé-Kénitra	220
+Morocco	Sidi Lmokhtar	3158	-902	Marrakesh-Safi	220
+Morocco	Sidi Jaber	3239	-642	Beni Mellal-Khenifra	220
+Morocco	Sidi Ifni	2938	-1017	Souss-Massa	220
+Morocco	Bouknadel	3412	-674	Rabat-Salé-Kénitra	220
+Morocco	Sidi Bou Othmane	3190	-794	Marrakesh-Safi	220
+Morocco	Sidi Bou Lanouar	3286	-688	Beni Mellal-Khenifra	220
+Morocco	Sidi Bibi	3024	-953	Souss-Massa	220
+Morocco	Sidi Bennour	3265	-843	Casablanca-Settat	220
+Morocco	Sidi Allal Tazi	3452	-632	Rabat-Salé-Kénitra	220
+Morocco	Sidi Allal El Bahraoui	3401	-653	Rabat-Salé-Kénitra	220
+Morocco	Gueznaia	3570	-589	Tanger-Tetouan-Al Hoceima	220
+Morocco	Settat	3300	-762	Casablanca-Settat	220
+Morocco	Selouane	3507	-294	Oriental	220
+Morocco	Zeghanghane	3516	-300	Oriental	220
+Morocco	Sefrou	3383	-483	Fes-Meknes	220
+Morocco	Sebt Gzoula	3211	-908	Marrakesh-Safi	220
+Morocco	Sebt Bni Garfett	3526	-583	Tanger-Tetouan-Al Hoceima	220
+Morocco	Sale	3405	-680	Rabat-Salé-Kénitra	220
+Morocco	Saidia	3508	-223	Oriental	220
+Morocco	Ac-cahrij	3180	-715	Marrakesh-Safi	220
+Morocco	Safi	3230	-924	Marrakesh-Safi	220
+Morocco	Recani	3128	-427	Drâa-Tafilalet	220
+Morocco	Rich	3226	-450	Drâa-Tafilalet	220
+Morocco	Ras Kebdana	3514	-242	Oriental	220
+Morocco	Ras el Ma	3397	-510	Fes-Meknes	220
+Morocco	Rabat	3401	-683	Rabat-Salé-Kénitra	220
+Morocco	Outat Oulad Al Haj	3334	-370	Fes-Meknes	220
+Morocco	Ounagha	3153	-955	Marrakesh-Safi	220
+Morocco	Oulmes	3343	-600	Rabat-Salé-Kénitra	220
+Morocco	Oulad Yaich	3243	-632	Beni Mellal-Khenifra	220
+Morocco	Oulad Teima	3039	-921	Souss-Massa	220
+Morocco	Oulad Tayeb	3395	-500	Fes-Meknes	220
+Morocco	Oulad Said	3297	-781	Casablanca-Settat	220
+Morocco	Oulad Embarek	3227	-645	Beni Mellal-Khenifra	220
+Morocco	Oulad Barhil	3064	-847	Souss-Massa	220
+Morocco	Oulad Ayad	3220	-680	Beni Mellal-Khenifra	220
+Morocco	Oukaimedene	3121	-786	Marrakesh-Safi	220
+Morocco	Oujda	3468	-191	Oriental	220
+Morocco	Oued Zem	3286	-657	Beni Mellal-Khenifra	220
+Morocco	Oued Laou	3545	-510	Tanger-Tetouan-Al Hoceima	220
+Morocco	Oued el Himer	3445	-190	Oriental	220
+Morocco	Oued Amlil	3420	-428	Fes-Meknes	220
+Morocco	Ouezzane	3480	-558	Tanger-Tetouan-Al Hoceima	220
+Morocco	Ouarzazate	3092	-689	Drâa-Tafilalet	220
+Morocco	Ait Ouaoumana	3271	-581	Beni Mellal-Khenifra	220
+Morocco	Oualidia	3273	-903	Casablanca-Settat	220
+Morocco	Zawyat an Nwacer	3338	-762	Casablanca-Settat	220
+Morocco	Naima	3460	-222	Oriental	220
+Morocco	Nador	3517	-293	Oriental	220
+Morocco	Moulay Yacoub	3409	-518	Fes-Meknes	220
+Morocco	Moulay Driss Zerhoun	3406	-552	Fes-Meknes	220
+Morocco	Moulay Brahim	3129	-797	Marrakesh-Safi	220
+Morocco	Moulay Bousselham	3488	-629	Rabat-Salé-Kénitra	220
+Morocco	Moulay Bou 'azza	3323	-620	Beni Mellal-Khenifra	220
+Morocco	Moulay Abdallah	3320	-859	Casablanca-Settat	220
+Morocco	Al Aaroui	3501	-301	Oriental	220
+Morocco	Mokrisset	3493	-535	Tanger-Tetouan-Al Hoceima	220
+Morocco	Mohammedia	3369	-738	Casablanca-Settat	220
+Morocco	Missour	3305	-399	Fes-Meknes	220
+Morocco	Mirleft	2958	-1003	Guelmim-Oued Noun	220
+Morocco	Midelt	3269	-475	Beni Mellal-Khenifra	220
+Morocco	Midar	3494	-353	Oriental	220
+Morocco	Messeied	2802	-1081	Guelmim-Oued Noun	220
+Morocco	Marzouga	3110	-401	Drâa-Tafilalet	220
+Morocco	Melqa el Ouidane	3456	-302	Oriental	220
+Morocco	Meknes	3389	-555	Fes-Meknes	220
+Morocco	Mehdya	3426	-667	Rabat-Salé-Kénitra	220
+Morocco	Mediouna	3345	-752	Casablanca-Settat	220
+Morocco	Mechraa Bel Ksiri	3457	-596	Rabat-Salé-Kénitra	220
+Morocco	Mdiq	3568	-533	Tanger-Tetouan-Al Hoceima	220
+Morocco	Matmata	3410	-455	Fes-Meknes	220
+Morocco	Martil	3562	-528	Tanger-Tetouan-Al Hoceima	220
+Morocco	Marrakesh	3163	-800	Marrakesh-Safi	220
+Morocco	Madagh	3501	-234	Oriental	220
+Morocco	Ifrane	3170	-635	Beni Mellal-Khenifra	220
+Morocco	Larache	3519	-616	Tanger-Tetouan-Al Hoceima	220
+Morocco	Lake Lalla Takerkoust	3136	-813	Marrakesh-Safi	220
+Morocco	Lalla Mimouna	3485	-607	Rabat-Salé-Kénitra	220
+Morocco	Ksar El Kebir	3500	-590	Tanger-Tetouan-Al Hoceima	220
+Morocco	Khouribga	3288	-691	Beni Mellal-Khenifra	220
+Morocco	Khenifra	3293	-566	Beni Mellal-Khenifra	220
+Morocco	Khenichet-sur Ouerrha	3444	-568	Rabat-Salé-Kénitra	220
+Morocco	Khemis Sahel	3525	-608	Tanger-Tetouan-Al Hoceima	220
+Morocco	Kerrouchen	3280	-532	Beni Mellal-Khenifra	220
+Morocco	Kenitra	3426	-658	Rabat-Salé-Kénitra	220
+Morocco	Dar Kebdani	3512	-333	Oriental	220
+Morocco	Kasba Tadla	3260	-627	Beni Mellal-Khenifra	220
+Morocco	Kariat Arkmane	3511	-275	Oriental	220
+Morocco	Karia Ba Mohamed	3437	-521	Fes-Meknes	220
+Morocco	Jorf	3149	-441	Drâa-Tafilalet	220
+Morocco	Jerada	3431	-216	Oriental	220
+Morocco	Jamaat Shaim	3235	-884	Marrakesh-Safi	220
+Morocco	Mrirt	3316	-557	Beni Mellal-Khenifra	220
+Morocco	Itzer	3288	-505	Beni Mellal-Khenifra	220
+Morocco	Ighram	3009	-846	Souss-Massa	220
+Morocco	Inezgane	3036	-954	Souss-Massa	220
+Morocco	Imouzzer Kandar	3373	-501	Fes-Meknes	220
+Morocco	Imouzzer des Marmoucha	3347	-430	Fes-Meknes	220
+Morocco	Imi-n-Tanout	3117	-885	Marrakesh-Safi	220
+Morocco	Ifrane	3353	-511	Fes-Meknes	220
+Morocco	Haj Kaddour	3383	-543	Fes-Meknes	220
+Morocco	Had Kourt	3462	-574	Rabat-Salé-Kénitra	220
+Morocco	Oulad Frej	3296	-823	Casablanca-Settat	220
+Morocco	Had Abdallah Rhiat	3152	-784	Marrakesh-Safi	220
+Morocco	Guisser	3277	-750	Casablanca-Settat	220
+Morocco	Guercif	3423	-335	Fes-Meknes	220
+Morocco	Guelmim	2899	-1006	Guelmim-Oued Noun	220
+Morocco	Gourrama	3234	-407	Drâa-Tafilalet	220
+Morocco	Goulmima	3169	-495	Drâa-Tafilalet	220
+Morocco	Ghafsai	3463	-491	Fes-Meknes	220
+Morocco	Foum Zguid	3009	-687	Souss-Massa	220
+Morocco	Fnidek	3585	-536	Tanger-Tetouan-Al Hoceima	220
+Morocco	Al Fqih Ben Calah	3250	-669	Beni Mellal-Khenifra	220
+Morocco	Figuig	3211	-123	Oriental	220
+Morocco	New Fes	3405	-501	Fes-Meknes	220
+Morocco	Fes al Bali	3407	-495	Fes-Meknes	220
+Morocco	Fes	3403	-500	Fes-Meknes	220
+Morocco	Ezzhiliga	3330	-653	Rabat-Salé-Kénitra	220
+Morocco	Bni Hadifa	3502	-414	Tanger-Tetouan-Al Hoceima	220
+Morocco	Tlet El Hanchane	3152	-944	Marrakesh-Safi	220
+Morocco	Essekhinat	3403	-486	Fes-Meknes	220
+Morocco	Essaouira	3151	-977	Marrakesh-Safi	220
+Morocco	Arfoud	3144	-423	Drâa-Tafilalet	220
+Morocco	El Menzel	3384	-454	Fes-Meknes	220
+Morocco	El Ksiba	3257	-602	Beni Mellal-Khenifra	220
+Morocco	Zemamra	3262	-870	Casablanca-Settat	220
+Morocco	El Kelaa des Srarhna	3205	-741	Marrakesh-Safi	220
+Morocco	Kelaat Mgouna	3125	-613	Drâa-Tafilalet	220
+Morocco	Al Qbab	3274	-552	Beni Mellal-Khenifra	220
+Morocco	El Jadida	3326	-851	Casablanca-Settat	220
+Morocco	Jebha	3521	-467	Tanger-Tetouan-Al Hoceima	220
+Morocco	El Harhoura	3394	-693	Rabat-Salé-Kénitra	220
+Morocco	El Hajeb	3369	-537	Fes-Meknes	220
+Morocco	Had Hrara	3244	-913	Marrakesh-Safi	220
+Morocco	El Gara	3328	-723	Casablanca-Settat	220
+Morocco	Al Brouj	3250	-719	Casablanca-Settat	220
+Morocco	Arbaa Laaounate	3274	-820	Casablanca-Settat	220
+Morocco	Laouamra	3507	-609	Tanger-Tetouan-Al Hoceima	220
+Morocco	El Akarta	3267	-910	Marrakesh-Safi	220
+Morocco	El Aioun	3458	-251	Oriental	220
+Morocco	Imzouren	3515	-385	Tanger-Tetouan-Al Hoceima	220
+Morocco	Driouch	3498	-338	Oriental	220
+Morocco	Douar Toulal	3388	-560	Fes-Meknes	220
+Morocco	Douar el Caid el Gueddari	3442	-609	Rabat-Salé-Kénitra	220
+Morocco	Ad Darwa	3337	-754	Casablanca-Settat	220
+Morocco	Demnate	3173	-701	Beni Mellal-Khenifra	220
+Morocco	Debdou	3398	-304	Oriental	220
+Morocco	Dar Ould Zidouh	3231	-690	Beni Mellal-Khenifra	220
+Morocco	Dar Bouazza	3352	-782	Casablanca-Settat	220
+Morocco	Dar Chaoui	3554	-572	Tanger-Tetouan-Al Hoceima	220
+Morocco	Ben Qarrich	3551	-542	Tanger-Tetouan-Al Hoceima	220
+Morocco	Chichaoua	3154	-876	Marrakesh-Safi	220
+Morocco	Echemmaia Est	3208	-862	Marrakesh-Safi	220
+Morocco	Chefchaouen	3517	-526	Tanger-Tetouan-Al Hoceima	220
+Morocco	Casablanca	3359	-761	Casablanca-Settat	220
+Morocco	Bzou	3209	-705	Beni Mellal-Khenifra	220
+Morocco	Brikcha	3497	-557	Tanger-Tetouan-Al Hoceima	220
+Morocco	Bouznika	3379	-716	Casablanca-Settat	220
+Morocco	Bouskoura	3345	-765	Casablanca-Settat	220
+Morocco	Boureit	3500	-489	Tanger-Tetouan-Al Hoceima	220
+Morocco	Boumia	3272	-510	Beni Mellal-Khenifra	220
+Morocco	Boumalne Dades	3138	-599	Drâa-Tafilalet	220
+Morocco	Boulemane	3336	-473	Fes-Meknes	220
+Morocco	Bou Izakarn	2918	-971	Guelmim-Oued Noun	220
+Morocco	Bou Fekrane	3376	-549	Fes-Meknes	220
+Morocco	Boudenib	3195	-361	Drâa-Tafilalet	220
+Morocco	Bouarfa	3253	-196	Oriental	220
+Morocco	Bou'nane	3204	-305	Oriental	220
+Morocco	Bir Jdid	3337	-799	Casablanca-Settat	220
+Morocco	Bhalil	3385	-487	Fes-Meknes	220
+Morocco	Berkane	3492	-232	Oriental	220
+Morocco	Ben Taieb	3504	-345	Oriental	220
+Morocco	Benslimane	3362	-712	Casablanca-Settat	220
+Morocco	Ben Jerrar	3026	-950	Souss-Massa	220
+Morocco	Bni Tajjit	3229	-347	Oriental	220
+Morocco	Beni Mellal	3234	-635	Beni Mellal-Khenifra	220
+Morocco	Beni Enzar	3526	-293	Oriental	220
+Morocco	Bni Drar	3486	-199	Oriental	220
+Morocco	Ben Guerir	3224	-795	Marrakesh-Safi	220
+Morocco	Ben Ahmed	3307	-724	Casablanca-Settat	220
+Morocco	Berrechid	3327	-759	Casablanca-Settat	220
+Morocco	Bab Taza	3506	-520	Tanger-Tetouan-Al Hoceima	220
+Morocco	Azrou	3343	-522	Fes-Meknes	220
+Morocco	Azilal	3196	-657	Beni Mellal-Khenifra	220
+Morocco	Azemmour	3329	-834	Casablanca-Settat	220
+Morocco	Assa	2861	-943	Guelmim-Oued Noun	220
+Morocco	Asni	3125	-798	Marrakesh-Safi	220
+Morocco	Asilah	3547	-603	Tanger-Tetouan-Al Hoceima	220
+Morocco	Ar Rommani	3353	-660	Rabat-Salé-Kénitra	220
+Morocco	Aghbalou N Sardane	3268	-530	Drâa-Tafilalet	220
+Morocco	Aghbala	3248	-564	Beni Mellal-Khenifra	220
+Morocco	Arbaoua	3490	-595	Rabat-Salé-Kénitra	220
+Morocco	Aourir	3049	-964	Souss-Massa	220
+Morocco	Aoulouz	3067	-818	Souss-Massa	220
+Morocco	Aoufous	3168	-417	Drâa-Tafilalet	220
+Morocco	Amizmiz	3122	-823	Marrakesh-Safi	220
+Morocco	Alnif	3111	-517	Drâa-Tafilalet	220
+Morocco	Almis du Guigou	3339	-483	Fes-Meknes	220
+Morocco	Al M'aziz	3367	-632	Rabat-Salé-Kénitra	220
+Morocco	El Mansouria	3375	-730	Casablanca-Settat	220
+Morocco	Beni Yakhlef	3368	-734	Casablanca-Settat	220
+Morocco	Khemisset	3382	-607	Rabat-Salé-Kénitra	220
+Morocco	Al Hoceima	3525	-394	Tanger-Tetouan-Al Hoceima	220
+Morocco	Aknoul	3465	-387	Fes-Meknes	220
+Morocco	Akka	2939	-825	Souss-Massa	220
+Morocco	Ajdir	3520	-391	Tanger-Tetouan-Al Hoceima	220
+Morocco	Ajdir	3474	-398	Fes-Meknes	220
+Morocco	Ait Yazza	3050	-880	Souss-Massa	220
+Morocco	Ait Ourir	3157	-766	Marrakesh-Safi	220
+Morocco	Ain Taoujdat	3394	-521	Fes-Meknes	220
+Morocco	Ain Erreggada	3493	-223	Oriental	220
+Morocco	Ain Leuh	3329	-534	Fes-Meknes	220
+Morocco	Ain Harrouda	3364	-745	Casablanca-Settat	220
+Morocco	Ain Jemaa	3403	-579	Fes-Meknes	220
+Morocco	Ain Dourij	3461	-529	Tanger-Tetouan-Al Hoceima	220
+Morocco	Ain Cheggag	3389	-504	Fes-Meknes	220
+Morocco	Ain Beni Mathar	3401	-203	Oriental	220
+Morocco	Ain El Aouda	3380	-679	Rabat-Salé-Kénitra	220
+Morocco	Ain Aicha	3446	-469	Fes-Meknes	220
+Morocco	Ahfir	3495	-210	Oriental	220
+Morocco	Aguelmous	3316	-585	Beni Mellal-Khenifra	220
+Morocco	Agourai	3363	-558	Fes-Meknes	220
+Morocco	Agdz	3069	-645	Drâa-Tafilalet	220
+Morocco	Agadir	3042	-960	Souss-Massa	220
+Morocco	Afourer	3221	-654	Beni Mellal-Khenifra	220
+Morocco	Skhirate	3385	-703	Rabat-Salé-Kénitra	220
+Morocco	Had Beni Chiker	3528	-301	Oriental	220
+Morocco	Aklim	3492	-243	Oriental	220
+Morocco	Mhamid	2982	-572	Drâa-Tafilalet	220
+Morocco	Taghazout	3054	-971	Souss-Massa	220
+Morocco	Smimou	3121	-971	Marrakesh-Safi	220
+Morocco	Jebel Tiskaouine	3103	-512	Drâa-Tafilalet	220
+Morocco	Zerarda	3397	-438	Fes-Meknes	220
+Morocco	Ribat Al Khayr	3382	-441	Fes-Meknes	220
+Morocco	Boujniba	3290	-677	Beni Mellal-Khenifra	220
+Morocco	Errachidia	3193	-443	Drâa-Tafilalet	220
+Morocco	Tamesna	3382	-692	Rabat-Salé-Kénitra	220
+Morocco	Touarga	3401	-683	Rabat-Salé-Kénitra	220
+Morocco	Tamansourt	3176	-811	Marrakesh-Safi	220
+Morocco	Dakhla	3041	-955	Souss-Massa	220
+Morocco	Aghmat	3142	-780	Marrakesh-Safi	220
+Morocco	Sidi Bouzid	3323	-855	Casablanca-Settat	220
+Morocco	Douar Sidi Bouafif	3517	-387	Tanger-Tetouan-Al Hoceima	220
+Morocco	Mosquee	3481	-241	Oriental	220
+Morocco	Mnoud	3506	-383	Tanger-Tetouan-Al Hoceima	220
+Morocco	Akhfennir	2809	-1205	Laayoune-Sakia El Hamra	220
+Morocco	Gueltat Zemmour	2514	-1237	Laayoune-Sakia El Hamra	138
+Morocco	Dchira El Jihadia	3037	-955	Souss-Massa	220
+Morocco	Ait Melloul	3034	-950	Souss-Massa	220
+Morocco	Tine Biougra	3021	-938	Souss-Massa	220
+Morocco	Lqoliaa	3030	-947	Souss-Massa	220
+Morocco	Oadar Temsia	3037	-941	Souss-Massa	220
+Morocco	My Drarga	3038	-947	Souss-Massa	220
+Morocco	Sidi Ahmed	3221	-849	Marrakesh-Safi	220
+Morocco	Sebt El Maarif	3250	-857	Casablanca-Settat	220
+Morocco	Sidi Taibi	3419	-668	Rabat-Salé-Kénitra	220
+Morocco	Bellaa	3005	-956	Souss-Massa	220
+Morocco	Loudaya	3163	-825	Marrakesh-Safi	220
+Morocco	Sale Al Jadida	3400	-674	Rabat-Salé-Kénitra	220
+Morocco	Had Oulad Zbair	3429	-432	Fes-Meknes	220
+Morocco	Cap Negro II	3566	-529	Tanger-Tetouan-Al Hoceima	220
+Morocco	Bni Bouayach	3511	-384	Tanger-Tetouan-Al Hoceima	220
+Morocco	Souq Khmis Ait Yadine	3397	-602	Rabat-Salé-Kénitra	220
+Morocco	Sebt Jahjouh	3372	-567	Fes-Meknes	220
+Morocco	Ain Karma	3401	-562	Fes-Meknes	220
+Morocco	Bouderbala	3382	-528	Fes-Meknes	220
+Morocco	Lemhaya	3398	-525	Fes-Meknes	220
+Morocco	Sabaa Aiyoun	3390	-537	Fes-Meknes	220
+Morocco	Imlili	2266	-1561	Dakhla-Oued Ed-Dahab	138
+Morocco	Korouna	3512	-364	Oriental	220
+Morocco	Souk El Arba Des Ait Baha	3007	-915	Souss-Massa	220
+Morocco	Mahroun	3504	-523	Tanger-Tetouan-Al Hoceima	220
+Morocco	Oulad El Rhadabne	3318	-861	Casablanca-Settat	220
+Morocco	Tighza	3319	-562	Beni Mellal-Khenifra	220
+Morocco	Sidi 'Addi	3340	-533	Fes-Meknes	220
+Morocco	Souq al Had	3329	-549	Fes-Meknes	220
+Morocco	Ait Lous	3111	-934	Marrakesh-Safi	220
+Morocco	Ait Khallouf	3126	-927	Marrakesh-Safi	220
+Morocco	Had Bouhssoussen	3315	-608	Beni Mellal-Khenifra	220
+Morocco	Kahf Nssar	3291	-596	Beni Mellal-Khenifra	220
+Morocco	Ighram Laalam	3252	-615	Beni Mellal-Khenifra	220
+Morocco	Ouaouizeght	3216	-635	Beni Mellal-Khenifra	220
+Morocco	Hattane	3284	-680	Beni Mellal-Khenifra	220
+Morocco	Bejaad	3277	-639	Beni Mellal-Khenifra	220
+Morocco	Moulay Ali Cherif	3128	-427	Drâa-Tafilalet	220
+Morocco	N'zalat	3412	-543	Fes-Meknes	220
+Morocco	Kantina	3373	-558	Fes-Meknes	220
+Morocco	Al Machouar - Stinia	3389	-556	Fes-Meknes	220
+Morocco	Zoualet	3394	-547	Fes-Meknes	220
+Morocco	Ouislane	3391	-549	Fes-Meknes	220
+Morocco	Oulad Amrane	3239	-852	Casablanca-Settat	220
+Morocco	Mechouar de Casablanca	3358	-761	Casablanca-Settat	220
+Morocco	Ras El Ain	3298	-740	Casablanca-Settat	220
+Morocco	Sidi Ali Ben Hamdouche	3329	-833	Casablanca-Settat	220
+Morocco	Oulad M'Rah	3291	-726	Casablanca-Settat	220
+Morocco	Had Soualem	3342	-785	Casablanca-Settat	220
+Morocco	Lahraouyine	3354	-753	Casablanca-Settat	220
+Morocco	Lakhsas	2937	-975	Guelmim-Oued Noun	220
+Morocco	El Ouatia	2850	-1133	Guelmim-Oued Noun	220
+Morocco	M'Nabha	3187	-818	Marrakesh-Safi	220
+Morocco	Mechouar-Kasba	3160	-799	Marrakesh-Safi	220
+Morocco	Laattaouia	3184	-731	Marrakesh-Safi	220
+Morocco	Kassita	3489	-373	Oriental	220
+Morocco	Bouizazarene Ihaddadene	3516	-297	Oriental	220
+Morocco	Sidi Slimane Echcharaa	3491	-235	Oriental	220
+Morocco	Zirara	3424	-574	Rabat-Salé-Kénitra	220
+Morocco	Mers El Kheir	3386	-693	Rabat-Salé-Kénitra	220
+Morocco	Ain Attig	3389	-697	Rabat-Salé-Kénitra	220
+Morocco	Souk El Arbaa	3468	-600	Rabat-Salé-Kénitra	220
+Morocco	Fam El Hisn	2902	-889	Souss-Massa	220
+Morocco	El Guerdane	3038	-902	Souss-Massa	220
+Morocco	Karia	3547	-580	Tanger-Tetouan-Al Hoceima	220
+Morocco	Issaguen	3492	-457	Tanger-Tetouan-Al Hoceima	220
+Morocco	Idmine	3061	-935	Souss-Massa	220
+Morocco	Tah	2767	-1296		220
+Mozambique	Xai-Xai	-2505	3364	Gaza Province	255
+Mozambique	Gorongosa	-1868	3407	Sofala	255
+Mozambique	Vilankulo	-2200	3532	Inhambane Province	255
+Mozambique	Moatize	-1612	3373	Tete	255
+Mozambique	Nhamatanda	-1927	3421	Sofala	255
+Mozambique	Marracuene	-2574	3268	Maputo Province	255
+Mozambique	Caia	-1782	3534	Sofala	255
+Mozambique	Mocuba	-1684	3699	Zambezia Province	255
+Mozambique	Ibo	-1234	4059	Cabo Delgado Province	255
+Mozambique	Dondo	-1961	3474	Sofala	255
+Mozambique	Chinde	-1858	3646	Zambezia Province	255
+Mozambique	Mocimboa da Praia	-1135	4035	Cabo Delgado Province	255
+Mozambique	Macia	-2503	3310	Gaza Province	255
+Mozambique	Maganja	-1731	3751	Zambezia Province	255
+Mozambique	Ulongue	-1472	3436	Tete	255
+Mozambique	Tete	-1616	3359	Tete	255
+Mozambique	Songo	-1560	3276	Tete	255
+Mozambique	Ressano Garcia	-2544	3200	Maputo Province	255
+Mozambique	Quissico	-2472	3474	Inhambane Province	255
+Mozambique	Quelimane	-1788	3689	Zambezia Province	255
+Mozambique	Bilene	-2527	3324	Gaza Province	255
+Mozambique	Pemba	-1297	4052	Cabo Delgado Province	255
+Mozambique	Pebane	-1726	3814	Zambezia Province	255
+Mozambique	Nova Mambone	-2099	3502	Inhambane Province	255
+Mozambique	Nampula	-1512	3927	Nampula	255
+Mozambique	Namialo	-1492	3998	Nampula	255
+Mozambique	Nametil	-1572	3934	Nampula	255
+Mozambique	Namacurra	-1749	3703	Zambezia Province	255
+Mozambique	Namaacha	-2598	3202	Maputo Province	255
+Mozambique	Nacala	-1456	4069	Nampula	255
+Mozambique	Murrupula	-1546	3868	Nampula	255
+Mozambique	Mueda	-1166	3955	Cabo Delgado Province	255
+Mozambique	Mossuril	-1497	4066	Nampula	255
+Mozambique	Morrumbene	-2366	3534	Inhambane Province	255
+Mozambique	Morrumbala	-1733	3558	Zambezia Province	255
+Mozambique	Montepuez	-1313	3900	Cabo Delgado Province	255
+Mozambique	Monapo	-1492	4030	Nampula	255
+Mozambique	Mocimboa	-1132	4035	Cabo Delgado Province	255
+Mozambique	Mozambique	-1503	4073	Nampula	255
+Mozambique	Moamba	-2560	3225	Maputo Province	255
+Mozambique	Milange	-1610	3577	Zambezia Province	255
+Mozambique	Micolene	-1673	3923	Nampula	255
+Mozambique	Maxixe	-2386	3535	Inhambane Province	255
+Mozambique	Matola	-2596	3246	Maputo Province	255
+Mozambique	Massinga	-2333	3538	Inhambane Province	255
+Mozambique	Marrupa	-1319	3750	Niassa Province	255
+Mozambique	Marromeu	-1829	3595	Sofala	255
+Mozambique	Maputo	-2597	3258	Maputo City	255
+Mozambique	Manjacaze	-2472	3386	Gaza Province	255
+Mozambique	Manica	-1893	3288	Manica	255
+Mozambique	Manhica	-2540	3281	Maputo Province	255
+Mozambique	Mandimba	-1435	3565	Niassa Province	255
+Mozambique	Magude	-2502	3265	Maputo Province	255
+Mozambique	Macomia	-1225	4012	Cabo Delgado Province	255
+Mozambique	Luabo	-1839	3611	Zambezia Province	255
+Mozambique	Lichinga	-1331	3524	Niassa Province	255
+Mozambique	Inhassoro	-2153	3520	Inhambane Province	255
+Mozambique	Inharrime	-2448	3503	Inhambane Province	255
+Mozambique	Inhaminga	-1842	3502	Sofala	255
+Mozambique	Inhambane	-2386	3538	Inhambane Province	255
+Mozambique	Homoine	-2388	3515	Inhambane Province	255
+Mozambique	Gurue	-1547	3698	Zambezia Province	255
+Mozambique	Gondola	-1909	3365	Manica	255
+Mozambique	Nhamayabue	-1742	3507	Tete	255
+Mozambique	Cuamba	-1480	3654	Niassa Province	255
+Mozambique	Chokwe	-2453	3298	Gaza Province	255
+Mozambique	Chiure	-1338	3978	Cabo Delgado Province	255
+Mozambique	Chimoio	-1912	3348	Manica	255
+Mozambique	Vila Eduardo Mondlane	-2208	3168	Gaza Province	255
+Mozambique	Chibuto	-2469	3353	Gaza Province	255
+Mozambique	Catandica	-1806	3317	Manica	255
+Mozambique	Boane	-2604	3233	Maputo Province	255
+Mozambique	Bela Vista	-2634	3267	Maputo Province	255
+Mozambique	Beira	-1984	3484	Sofala	255
+Mozambique	Metangula	-1270	3482	Niassa Province	255
+Mozambique	Angoche	-1623	3991	Nampula	255
+Mozambique	Alto Molocue	-1564	3769	Zambezia Province	255
+Mozambique	Mutuali	-1487	3700	Nampula	255
+Mozambique	Meconta	-1499	3985	Nampula	255
+Mozambique	Iapala	-1502	3804	Nampula	255
+Mozambique	Machipanda	-1899	3274	Manica	255
+Mozambique	Ponta d'Ouro	-2685	3289	Maputo Province	255
+Mozambique	Namapa-erati	-1371	3983	Nampula	255
+Mozambique	Buzi	-1986	3447	Sofala	255
+Mozambique	Canicado	-2442	3294	Gaza Province	255
+Mozambique	Insaca	-1520	3587	Niassa Province	255
+Mozambique	Malema	-1495	3742	Nampula	255
+Mozambique	Messica	-1899	3308	Manica	255
+Mozambique	Ribaue	-1494	3832	Nampula	255
+Mozambique	Sanga	-1291	3505	Niassa Province	255
+Mozambique	Xilembene	-2469	3326	Gaza Province	255
+Mozambique	Xinavane	-2516	3280	Maputo Province	255
+Myanmar	Zwe Bar Kone Tan	1653	9636	Yangon	230
+Myanmar	Zigon	1834	9562	Bago Region	230
+Myanmar	Zi Byu Gon	1674	9592	Yangon	230
+Myanmar	Za Yat Kwin	1715	9631	Yangon	230
+Myanmar	Zalun	1748	9556	Ayeyarwady	230
+Myanmar	Ywar Thit Gyi	1662	9642	Yangon	230
+Myanmar	Ywar Ma West	1690	9609	Yangon	230
+Myanmar	Ywar Tan Shey	1664	9608	Yangon	230
+Myanmar	Yoe Gwa	1696	9596	Yangon	230
+Myanmar	Ye-u	2277	9543	Sagaing Region	230
+Myanmar	Yesagyo	2163	9525	Magway	230
+Myanmar	Yenangyaung	2047	9487	Magway	230
+Myanmar	Ye Mun	1714	9628	Yangon	230
+Myanmar	Yae Kyaw	1678	9601	Yangon	230
+Myanmar	Yae Kyaw	1670	9634	Yangon	230
+Myanmar	Ye Chaung Wa	1671	9614	Yangon	230
+Myanmar	Yae Twin Kone	1712	9591	Yangon	230
+Myanmar	Yedashe	1916	9635	Bago Region	230
+Myanmar	Ye	1525	9786	Mon	230
+Myanmar	Yawnghwe	2066	9693	Shan State	230
+Myanmar	Nyaungdon	1704	9564	Ayeyarwady	230
+Myanmar	Yana	2562	9544	Sagaing Region	230
+Myanmar	Yamethin	2043	9614	Mandalay Region	230
+Myanmar	Wundwin	2109	9603	Mandalay Region	230
+Myanmar	Wet Kaik	1637	9623	Yangon	230
+Myanmar	Wea Gyi	1664	9646	Yangon	230
+Myanmar	Webula	2302	9392	Chin State	230
+Myanmar	Waw	1748	9668	Bago Region	230
+Myanmar	Pangkham	2218	9917	Shan State	230
+Myanmar	War Net Kone	1713	9627	Yangon	230
+Myanmar	Wakema	1660	9518	Ayeyarwady	230
+Myanmar	War Ba Lauk Thauk	1652	9617	Yangon	230
+Myanmar	U Yin	1661	9642	Yangon	230
+Myanmar	Twen Te Wa	1667	9586	Yangon	230
+Myanmar	Twante	1671	9593	Yangon	230
+Myanmar	Htu Gyi	1670	9610	Yangon	230
+Myanmar	Taungoo	1894	9643	Bago Region	230
+Myanmar	To	1287	9866	Tanintharyi Region	230
+Myanmar	Thongwa	1676	9652	Yangon	230
+Myanmar	Thon Gwa	1642	9599	Yangon	230
+Myanmar	Thin Gan Kyun Gyi	1696	9616	Yangon	230
+Myanmar	Thea Kone Tan	1646	9620	Yangon	230
+Myanmar	Tha Yet Taw	1651	9626	Yangon	230
+Myanmar	Tha Yet Pin Chaung	1691	9634	Yangon	230
+Myanmar	Thayetmyo	1932	9518	Magway	230
+Myanmar	Tha Wun Taw	1676	9594	Yangon	230
+Myanmar	Taung Kone	1646	9631	Yangon	230
+Myanmar	Thaton	1692	9737	Mon	230
+Myanmar	Tharyarwady	1765	9579	Bago Region	230
+Myanmar	Thanhlyin	1678	9625	Yangon	230
+Myanmar	Thanbyuzayat	1597	9773	Mon	230
+Myanmar	Thanatpin	1729	9658	Bago Region	230
+Myanmar	Tha Min Chan	1649	9624	Yangon	230
+Myanmar	Tha Khut Pin	1661	9623	Yangon	230
+Myanmar	Tha Byu San	1652	9599	Yangon	230
+Myanmar	Tha Pyay Kone	1673	9614	Yangon	230
+Myanmar	Tha Bawt Chaung	1708	9593	Yangon	230
+Myanmar	Tanintharyi	1209	9901	Tanintharyi Region	230
+Myanmar	Taw Pyar	1649	9622	Yangon	230
+Myanmar	Taw Lan	1645	9624	Yangon	230
+Myanmar	Taw Kha Lu	1649	9628	Yangon	230
+Myanmar	Taw Pyar	1222	9845	Tanintharyi Region	230
+Myanmar	Dawei	1408	9819	Tanintharyi Region	230
+Myanmar	Taungup	1886	9424	Rakhine	230
+Myanmar	Taunggyi	2079	9704	Shan State	230
+Myanmar	Taungdwingyi	2001	9555	Magway	230
+Myanmar	Taukkyan	1704	9614	Yangon	230
+Myanmar	Tatkon	2468	9507	Sagaing Region	230
+Myanmar	Htan Ta Pin	1649	9621	Yangon	230
+Myanmar	Tangyan	2249	9839	Shan State	230
+Myanmar	Tamu	2422	9431	Sagaing Region	230
+Myanmar	Ta Hlaing Hmi	1713	9580	Yangon	230
+Myanmar	Kone Ta La Paung	1701	9615	Yangon	230
+Myanmar	Taikkyi	1731	9596	Yangon	230
+Myanmar	Taik Gyi	1645	9591	Yangon	230
+Myanmar	Ta Ge Hle	1675	9599	Yangon	230
+Myanmar	Ta Dar U	2142	9588	Mandalay Region	230
+Myanmar	Tachilek	2045	9988	Shan State	230
+Myanmar	Thanlyin	1677	9625	Yangon	230
+Myanmar	Sittwe	2015	9290	Rakhine	230
+Myanmar	Sitpin	1695	9623	Yangon	230
+Myanmar	Sinpon	1695	9620	Yangon	230
+Myanmar	Si In	2425	9729	Kachin State	230
+Myanmar	Shwe Lin Ban	1690	9607	Yangon	230
+Myanmar	Shwegyin	1792	9688	Bago Region	230
+Myanmar	Shwegu	2423	9679	Kachin State	230
+Myanmar	Shwebo	2257	9570	Sagaing Region	230
+Myanmar	Shan Te Gyi Upper	1704	9630	Yangon	230
+Myanmar	Sha Bwa	1661	9594	Yangon	230
+Myanmar	Seinnan	2594	9561	Sagaing Region	230
+Myanmar	Seik Gyi	1640	9602	Yangon	230
+Myanmar	Seikgyi	1676	9612	Yangon	230
+Myanmar	San Kauk	1653	9600	Yangon	230
+Myanmar	San Kin Gyi	1706	9587	Yangon	230
+Myanmar	Sane	1922	9373	Rakhine	230
+Myanmar	Saing Di Kone	1712	9635	Yangon	230
+Myanmar	Sagaing	2188	9598	Sagaing Region	230
+Myanmar	Sar Ta Lin	1706	9631	Yangon	230
+Myanmar	Sar Taing Hmut	1654	9625	Yangon	230
+Myanmar	Sar Hpyu Su	1685	9595	Yangon	230
+Myanmar	Sar Bu Taung	1721	9623	Yangon	230
+Myanmar	Yangon	1681	9616	Yangon	230
+Myanmar	Pyu	1848	9644	Bago Region	230
+Myanmar	Pyinmana	1974	9621	Nay Pyi Taw	230
+Myanmar	Pyay	1882	9522	Bago Region	230
+Myanmar	Pyawbwe	2059	9605	Mandalay Region	230
+Myanmar	Pyawbwe Gyi	1668	9614	Yangon	230
+Myanmar	Byauk Yoe	1678	9605	Yangon	230
+Myanmar	Pya Tha Taik	1664	9592	Yangon	230
+Myanmar	Pyapon	1629	9568	Ayeyarwady	230
+Myanmar	Putao	2735	9740	Kachin State	230
+Myanmar	Boe Yin Ka Lay	1704	9626	Yangon	230
+Myanmar	Hpoe Nat Pay	1706	9583	Yangon	230
+Myanmar	Pokthinnyo	1732	9614	Yangon	230
+Myanmar	Pok Pa	1647	9589	Yangon	230
+Myanmar	Pi La Khat	1664	9638	Yangon	230
+Myanmar	Pi La Khat	1646	9626	Yangon	230
+Myanmar	Pekon	1987	9701	Shan State	230
+Myanmar	Pein Hne Kone	1664	9603	Yangon	230
+Myanmar	Peik Swei	1673	9607	Yangon	230
+Myanmar	Bago	1734	9648	Bago Region	230
+Myanmar	Pazundaung	1680	9617	Yangon	230
+Myanmar	Payo	2600	9540	Sagaing Region	230
+Myanmar	Hpa Yar Gyi Su	1674	9606	Yangon	230
+Myanmar	Hpa Yar Gyi	1666	9602	Yangon	230
+Myanmar	Paungde	1849	9551	Bago Region	230
+Myanmar	Paung	1662	9746	Mon	230
+Myanmar	Pauk Taw	1669	9601	Yangon	230
+Myanmar	Papun	1806	9744	Kayin State	230
+Myanmar	Panglong	2410	9831	Shan State	230
+Myanmar	Pu Law Kone	1301	9868	Tanintharyi Region	230
+Myanmar	Pakokku	2133	9508	Magway	230
+Myanmar	Par Da Gyi	1666	9632	Yangon	230
+Myanmar	Pachaung	2604	9556	Sagaing Region	230
+Myanmar	Hpa-An	1689	9763	Kayin State	230
+Myanmar	Ohn Hne Kone	1711	9626	Yangon	230
+Myanmar	Nyaung-U	2120	9491	Mandalay Region	230
+Myanmar	Nyaung Ta Chan	1711	9627	Yangon	230
+Myanmar	Nyaungshwe	2066	9693	Mandalay Region	230
+Myanmar	Nyaunglebin	1795	9672	Bago Region	230
+Myanmar	Nyaung Chaung	1663	9622	Yangon	230
+Myanmar	Nyaung Gon	1654	9590	Yangon	230
+Myanmar	Nyaung Pin Thar	1649	9612	Yangon	230
+Myanmar	Nyaung Pin	1692	9633	Yangon	230
+Myanmar	Nwe Khway	1702	9615	Yangon	230
+Myanmar	Ngapali	1844	9432	Rakhine	230
+Myanmar	Ne Byaw	1703	9587	Yangon	230
+Myanmar	Nattalin	1843	9555	Bago Region	230
+Myanmar	Nat Sin Kone	1660	9605	Yangon	230
+Myanmar	Nanyun	2698	9617	Sagaing Region	230
+Myanmar	Nan Ti	1724	9619	Yangon	230
+Myanmar	Nangtaw	2177	9888	Shan State	230
+Myanmar	Nansang	2089	9772	Shan State	230
+Myanmar	Namhkam	2383	9768	Shan State	230
+Myanmar	Mrauk U	2059	9319	Rakhine	230
+Myanmar	Myitkyina	2538	9740	Kachin State	230
+Myanmar	Myingyan	2146	9539	Mandalay Region	230
+Myanmar	Myawaddy	1669	9851	Kayin State	230
+Myanmar	Myaungmya	1660	9492	Ayeyarwady	230
+Myanmar	Myanaung	1829	9532	Ayeyarwady	230
+Myanmar	Mya Kaing	1659	9653	Yangon	230
+Myanmar	Mu-se	2400	9790	Shan State	230
+Myanmar	Mudon	1626	9772	Mon	230
+Myanmar	Mawlamyinegyunn	1638	9526	Ayeyarwady	230
+Myanmar	Mawlamyine	1649	9763	Mon	230
+Myanmar	Monywa	2211	9514	Sagaing Region	230
+Myanmar	Moeng Yang	2185	9968	Shan State	230
+Myanmar	Moeng Pawk	2201	9931	Shan State	230
+Myanmar	Mohnyin	2478	9637	Kachin State	230
+Myanmar	Mogok	2292	9651	Mandalay Region	230
+Myanmar	Mogaung	2531	9694	Kachin State	230
+Myanmar	Minsin	2553	9538	Sagaing Region	230
+Myanmar	Min Kone	1735	9621	Yangon	230
+Myanmar	Min Ga Lun	1658	9646	Yangon	230
+Myanmar	Mingaladon	1692	9610	Yangon	230
+Myanmar	Minbu	2018	9488	Magway	230
+Myanmar	Mikenaungea	1596	9843	Kayin State	230
+Myanmar	Mee Pya	1654	9632	Yangon	230
+Myanmar	Myeik	1244	9860	Tanintharyi Region	230
+Myanmar	Meiktila	2088	9586	Mandalay Region	230
+Myanmar	Me Taw	1172	9863	Tanintharyi Region	230
+Myanmar	Pyin Oo Lwin	2204	9646	Mandalay Region	230
+Myanmar	Ma Yan	1646	9600	Yangon	230
+Myanmar	Ma Wun	1685	9598	Yangon	230
+Myanmar	Mawlaik	2364	9440	Sagaing Region	230
+Myanmar	Ma Au	1696	9636	Yangon	230
+Myanmar	Maubin	1673	9565	Ayeyarwady	230
+Myanmar	Martaban	1653	9762	Mon	230
+Myanmar	Man Kawngleng	2202	9879	Shan State	230
+Myanmar	Man Ga leik	1648	9596	Yangon	230
+Myanmar	Mandalay	2197	9608	Mandalay Region	230
+Myanmar	Manaung	1885	9373	Rakhine	230
+Myanmar	Makmang	2194	9888	Shan State	230
+Myanmar	Mahlwagon	1680	9618	Yangon	230
+Myanmar	Magway	2015	9493	Magway	230
+Myanmar	Madaya	2221	9610	Mandalay Region	230
+Myanmar	Loikaw	1968	9721	Kayah State	230
+Myanmar	Linhpa	2581	9553	Sagaing Region	230
+Myanmar	Lewe	1964	9611	Nay Pyi Taw	230
+Myanmar	Let Pan	1706	9625	Yangon	230
+Myanmar	Letpandan	1779	9575	Bago Region	230
+Myanmar	Let Khoke Kone	1634	9616	Yangon	230
+Myanmar	Lawksawk	2125	9687	Shan State	230
+Myanmar	Lashio	2294	9775	Shan State	230
+Myanmar	Lakang	2466	9719	Kachin State	230
+Myanmar	Labutta	1615	9476	Ayeyarwady	230
+Myanmar	Kyun Kone	1708	9626	Yangon	230
+Myanmar	Kyun Ka Lay	1709	9620	Yangon	230
+Myanmar	Kyonpyaw	1730	9520	Ayeyarwady	230
+Myanmar	Kyon Kan	1667	9645	Yangon	230
+Myanmar	Kyi	2170	9537	Mandalay Region	230
+Myanmar	Kyi Tan	1676	9602	Yangon	230
+Myanmar	Kyeintali	1801	9449	Rakhine	230
+Myanmar	Kye	1280	9872	Tanintharyi Region	230
+Myanmar	Kyaw	2193	9436	Magway	230
+Myanmar	Kyauktaw	2084	9298	Rakhine	230
+Myanmar	Kyauktan	2428	9589	Sagaing Region	230
+Myanmar	Kyauktan	1664	9633	Yangon	230
+Myanmar	Kyauktaga	1749	9698	Mon	230
+Myanmar	Kyaukse	2161	9614	Mandalay Region	230
+Myanmar	Kyaukpyu	1943	9355	Rakhine	230
+Myanmar	Kyaukpadaung	2084	9513	Mandalay Region	230
+Myanmar	Kyaukme	2254	9703	Shan State	230
+Myanmar	Kya Man	1720	9580	Yangon	230
+Myanmar	Kyar Inn West	1717	9614	Yangon	230
+Myanmar	Kyaikto	1731	9701	Mon	230
+Myanmar	Kyaiklat	1645	9572	Ayeyarwady	230
+Myanmar	Kyaikkami	1608	9756	Mon	230
+Myanmar	Kya Khat Kone Gyi	1639	9618	Yangon	230
+Myanmar	Kyar Kan	1668	9635	Yangon	230
+Myanmar	Kungyangon	1644	9602	Yangon	230
+Myanmar	Kutkai	2346	9794	Shan State	230
+Myanmar	Kwa Hnee	1655	9638	Yangon	230
+Myanmar	Kon Wet Chaung	1669	9592	Yangon	230
+Myanmar	Koe Taung	1660	9614	Yangon	230
+Myanmar	Keng Tung	2163	9993	Shan State	230
+Myanmar	Kyimyindine	1681	9612	Yangon	230
+Myanmar	Ka Zi Ta Dar U	1390	9827	Tanintharyi Region	230
+Myanmar	Kayan	1691	9656	Yangon	230
+Myanmar	Kha Yaik Kha Ni	1654	9620	Yangon	230
+Myanmar	Kawthoung	998	9855	Tanintharyi Region	230
+Myanmar	Kawkareik	1656	9824	Kayin State	230
+Myanmar	Kawt Dun	1644	9617	Yangon	230
+Myanmar	Kaunghein	2568	9542	Sagaing Region	230
+Myanmar	Kauktaung-ashe	2573	9545	Sagaing Region	230
+Myanmar	Kauktaung-anauk	2571	9544	Sagaing Region	230
+Myanmar	Khat Hti Ya Ywar Thit	1688	9585	Yangon	230
+Myanmar	Katha	2418	9634	Sagaing Region	230
+Myanmar	Kasin	1689	9608	Yangon	230
+Myanmar	Ka Pin Gyi	1661	9583	Yangon	230
+Myanmar	Ka Nyin Kone	1634	9613	Yangon	230
+Myanmar	Kan Pyaung	1668	9641	Yangon	230
+Myanmar	Kanbe	1671	9600	Yangon	230
+Myanmar	Kanbalu	2320	9552	Sagaing Region	230
+Myanmar	Kant Ma Lar	1641	9621	Yangon	230
+Myanmar	Kanaungto	1676	9610	Yangon	230
+Myanmar	Kha Naung Ywar Ma	1670	9618	Yangon	230
+Myanmar	Ka Mar Ka Loke	1655	9641	Yangon	230
+Myanmar	Ka Lok	1667	9592	Yangon	230
+Myanmar	Kalewa	2320	9430	Sagaing Region	230
+Myanmar	Kalemyo	2319	9406	Sagaing Region	230
+Myanmar	Kalaw	2063	9656	Shan State	230
+Myanmar	Kha Lauk Chaik	1684	9606	Yangon	230
+Myanmar	Inn Taing	1712	9632	Yangon	230
+Myanmar	Insein	1689	9610	Yangon	230
+Myanmar	In Gyin Thay Taw	2104	9545	Mandalay Region	230
+Myanmar	Ingyinbin	2370	9649	Shan State	230
+Myanmar	Ingyi	2380	9653	Sagaing Region	230
+Myanmar	Ingongyi	2304	9443	Sagaing Region	230
+Myanmar	Ingaung	2070	9677	Shan State	230
+Myanmar	Ingabu	1781	9527	Ayeyarwady	230
+Myanmar	Indein	2046	9684	Shan State	230
+Myanmar	Inbawhkon	2045	9690	Shan State	230
+Myanmar	Hsupwo	2184	9883	Shan State	230
+Myanmar	Hsenwi	2330	9797	Shan State	230
+Myanmar	Hpakan	2561	9631	Kachin State	230
+Myanmar	Hopin	2499	9653	Kachin State	230
+Myanmar	Hopang	2343	9875	Shan State	230
+Myanmar	Homalin	2487	9491	Sagaing Region	230
+Myanmar	Hnget Gyi Daung	1640	9619	Yangon	230
+Myanmar	Hmaw Daw	1648	9589	Yangon	230
+Myanmar	Hmaw Bi	1664	9762	Mon	230
+Myanmar	Hle Seik	1724	9588	Yangon	230
+Myanmar	Hlegu	1710	9622	Yangon	230
+Myanmar	Hlaw Kar	1700	9607	Yangon	230
+Myanmar	Kha Yan Gyi	1682	9600	Yangon	230
+Myanmar	Hinthada	1765	9546	Ayeyarwady	230
+Myanmar	Heho	2072	9682	Shan State	230
+Myanmar	Hakha	2264	9361	Chin State	230
+Myanmar	Haing Ku	1728	9619	Yangon	230
+Myanmar	Gwa	1759	9458	Rakhine	230
+Myanmar	Falam	2291	9368	Chin State	230
+Myanmar	Don Wun	1714	9727	Mon	230
+Myanmar	Day Da Naw	1647	9605	Yangon	230
+Myanmar	Da Yei Lu	1644	9619	Yangon	230
+Myanmar	Dawbon	1652	9560	Ayeyarwady	230
+Myanmar	Daunt Gyi	1700	9588	Yangon	230
+Myanmar	Darling	2211	9320	Chin State	230
+Myanmar	Daik-u	1780	9667	Bago Region	230
+Myanmar	Chaung Wa	1659	9628	Yangon	230
+Myanmar	Chauk	2090	9482	Magway	230
+Myanmar	Buthidaung Town	2088	9253	Rakhine	230
+Myanmar	Botataung	1677	9617	Yangon	230
+Myanmar	Bokpyin	1127	9876	Tanintharyi Region	230
+Myanmar	Bogale	1629	9540	Ayeyarwady	230
+Myanmar	Boet Din	1647	9615	Yangon	230
+Myanmar	Bhamo	2425	9723	Kachin State	230
+Myanmar	Baw Lel	1716	9579	Yangon	230
+Myanmar	Baw Ga Lut	1659	9630	Yangon	230
+Myanmar	Bawhan	1987	9683	Shan State	230
+Myanmar	Pathein	1678	9473	Ayeyarwady	230
+Myanmar	Aungban	2066	9663	Shan State	230
+Myanmar	Ann	1980	9405	Rakhine	230
+Myanmar	Ah Twin Pa Dan	1687	9603	Yangon	230
+Myanmar	Ah Se	1660	9646	Yangon	230
+Myanmar	Ah Hpyauk	1662	9605	Yangon	230
+Myanmar	Amarapura	2191	9605	Mandalay Region	230
+Myanmar	Myaydo	1937	9522	Magway	230
+Myanmar	Ale Gyaung	1659	9587	Yangon	230
+Myanmar	Ahlone	1679	9613	Yangon	230
+Myanmar	A Dun	1671	9585	Yangon	230
+Myanmar	Kyaung Kone	1700	9608	Yangon	230
+Myanmar	Pyin Ma Pin	1700	9613	Yangon	230
+Myanmar	Da La Ban	1694	9636	Yangon	230
+Myanmar	Zee Kone	1695	9610	Yangon	230
+Myanmar	Ah Lel	1692	9606	Yangon	230
+Myanmar	Kalagyisu	1688	9603	Yangon	230
+Myanmar	Kha Yan Wa	1684	9600	Yangon	230
+Myanmar	Shan Chaung	1686	9609	Yangon	230
+Myanmar	Oke Kan	1685	9607	Yangon	230
+Myanmar	Nyaung	1683	9609	Yangon	230
+Myanmar	Ta Dar Chaung	1674	9617	Yangon	230
+Myanmar	Ta Man Gyi Ta Khun Taing	1680	9602	Yangon	230
+Myanmar	Let Pan Gwa	1676	9607	Yangon	230
+Myanmar	Gyaung Waing Gyi	1679	9609	Yangon	230
+Myanmar	Kan	1679	9604	Yangon	230
+Myanmar	San	1670	9601	Yangon	230
+Myanmar	Kyaik Tha Le	1667	9601	Yangon	230
+Myanmar	Za Yat Kone	1665	9602	Yangon	230
+Myanmar	Tha Yaw Tan	1665	9609	Yangon	230
+Myanmar	Shwe Pyauk	1666	9631	Yangon	230
+Myanmar	Nyaung Waing	1667	9632	Yangon	230
+Myanmar	Sit Ta Pin	1659	9654	Yangon	230
+Myanmar	Boe Ba	1658	9652	Yangon	230
+Myanmar	Kyan Pin	1662	9639	Yangon	230
+Myanmar	Ywar Thit Ka Lay	1660	9641	Yangon	230
+Myanmar	Kayin Chaung	1657	9641	Yangon	230
+Myanmar	Tha Nat Pin Chin	1660	9630	Yangon	230
+Myanmar	Kyon Da Yei	1657	9621	Yangon	230
+Myanmar	Kywe Lu Aing	1663	9612	Yangon	230
+Myanmar	Yae Hpyu Twin	1662	9609	Yangon	230
+Myanmar	Ma Gyi Kan	1656	9606	Yangon	230
+Myanmar	Taung Chaung	1655	9604	Yangon	230
+Myanmar	Sa Bagan	1649	9606	Yangon	230
+Myanmar	Let Khaik	1652	9607	Yangon	230
+Myanmar	Lar Wa Di	1651	9607	Yangon	230
+Myanmar	In Ga Lone	1648	9606	Yangon	230
+Myanmar	Ka Mar Ka Nee	1656	9618	Yangon	230
+Myanmar	Ma Wun	1654	9614	Yangon	230
+Myanmar	Pyar Hmut	1649	9616	Yangon	230
+Myanmar	Kyu Taw Chaung	1655	9623	Yangon	230
+Myanmar	Tar Taik	1650	9624	Yangon	230
+Myanmar	Pa Kauk	1646	9625	Yangon	230
+Myanmar	Yae Tein	1648	9609	Yangon	230
+Myanmar	Nyaung Ngu	1647	9604	Yangon	230
+Myanmar	Gway Tauk Aing	1729	9619	Yangon	230
+Myanmar	Ngazutaung	1721	9621	Yangon	230
+Myanmar	Sa Khan Gyi	1712	9622	Yangon	230
+Myanmar	Zee Pin Wea	1708	9622	Yangon	230
+Myanmar	Kyauk Ku Din	1717	9622	Yangon	230
+Myanmar	Kalein	1700	9601	Yangon	230
+Myanmar	Ye Su	1706	9613	Yangon	230
+Myanmar	San Chaung	1710	9610	Yangon	230
+Myanmar	Tha Nat Pyin	1708	9632	Yangon	230
+Myanmar	Thakutpin	1702	9635	Yangon	230
+Myanmar	Moke Soe Nyaung Pin	1706	9625	Yangon	230
+Myanmar	Okpo	1697	9609	Yangon	230
+Myanmar	Shwenatha	1699	9616	Yangon	230
+Myanmar	Pawgan	1691	9610	Yangon	230
+Myanmar	Kan Nar West	1688	9609	Yangon	230
+Myanmar	Pauktaw	1688	9609	Yangon	230
+Myanmar	Peinnegon	1688	9610	Yangon	230
+Myanmar	Kyo Kone West	1687	9611	Yangon	230
+Myanmar	Sinngu	1691	9610	Yangon	230
+Myanmar	Ananbin	1691	9613	Yangon	230
+Myanmar	Ah Lat Chaung	1680	9611	Yangon	230
+Myanmar	Wazu	1679	9619	Yangon	230
+Myanmar	Setsan	1681	9611	Yangon	230
+Myanmar	Ah Pyin Pa Dan	1686	9603	Yangon	230
+Myanmar	Set Ka Lay	1681	9611	Yangon	230
+Myanmar	Myenigon	1681	9614	Yangon	230
+Myanmar	Pyawbwe Lay	1675	9609	Yangon	230
+Myanmar	Htaw Lower	1672	9612	Yangon	230
+Myanmar	Ye Chaung	1671	9615	Yangon	230
+Myanmar	Nyaung Ngoke To	1673	9614	Yangon	230
+Myanmar	Htan Pin Chaung	1652	9603	Yangon	230
+Myanmar	Kan Thone Kan	1658	9614	Yangon	230
+Myanmar	Nyaung Pin	1663	9615	Yangon	230
+Myanmar	Yae Kyaw Su	1668	9604	Yangon	230
+Myanmar	Tone Tin Gan South	1666	9619	Yangon	230
+Myanmar	Shwe Hlay Chaung Pa	1667	9615	Yangon	230
+Myanmar	Moeng Yawng	2118	10036	Shan State	230
+Myanmar	Moeng La	2167	10001	Shan State	230
+Myanmar	Taungtalok	1697	9626	Yangon	230
+Myanmar	Pan Taw	1663	9635	Yangon	230
+Myanmar	Nay Pyi Taw	1974	9613	Nay Pyi Taw	230
+Myanmar	Hlaingthaya	1685	9607	Yangon	230
+Myanmar	Htantabin	1713	9592	Yangon	230
+Myanmar	Danai	2636	9672	Kachin State	230
+Myanmar	Tedim	2338	9365	Chin State	230
+Myanmar	Tagondaing	1607	9791	Kayin State	230
+Myanmar	Tamoowoug	1603	9791	Kayin State	230
+Myanmar	Dellok	1604	9792	Kayin State	230
+Myanmar	Pulei	1606	9788	Kayin State	230
+Myanmar	Klonhtoug	1595	9843	Kayin State	230
+Myanmar	Payathonzu	1532	9839	Kayin State	230
+Myanmar	Kyain Seikgyi	1582	9825	Kayin State	230
+Myanmar	No (1) Ward	1847	9436	Rakhine	230
+Myanmar	Hledan	1683	9613	Yangon	230
+Myanmar	Cangva	2227	9384	Chin State	230
+Myanmar	Hta Min Ma Sar	1312	9864	Tanintharyi Region	230
+Myanmar	Thar Yar Kone	2186	9606	Mandalay Region	230
+Myanmar	Thaung Gyi	1664	9637	Yangon	230
+Myanmar	Na Ywe Chaung	1657	9651	Yangon	230
+Myanmar	Wa Gauk Taw	1643	9595	Yangon	230
+Myanmar	Taw Ku Ah Shey	1644	9612	Yangon	230
+Myanmar	Taw Ku Ah Nauk	1643	9611	Yangon	230
+Myanmar	Taw Kha Yan Lay	1642	9592	Yangon	230
+Myanmar	Taw Kha Yan Ah Shey	1641	9605	Yangon	230
+Myanmar	Taw Kha Yan Ah Nauk	1641	9604	Yangon	230
+Myanmar	Hsu Ka Lat	1645	9596	Yangon	230
+Myanmar	Mei Ya Kone	1643	9621	Yangon	230
+Myanmar	Min Ga Lun Kya Khat Kone Lay	1636	9613	Yangon	230
+Myanmar	Hti Pha	1651	9595	Yangon	230
+Myanmar	Wa Thin Kha	1650	9590	Yangon	230
+Myanmar	Ta Lok Taw	1658	9592	Yangon	230
+Myanmar	Ta Gu Pon	1657	9597	Yangon	230
+Myanmar	Pyin Ka Do	1658	9591	Yangon	230
+Myanmar	Nat Yae Twin	1661	9597	Yangon	230
+Myanmar	Myauk Chaung	1655	9604	Yangon	230
+Myanmar	Ma Se Zeik	1653	9592	Yangon	230
+Myanmar	Kyon La Ta	1643	9588	Yangon	230
+Myanmar	Kyaik Htaw South	1651	9586	Yangon	230
+Myanmar	Kyaik Htaw North	1652	9586	Yangon	230
+Myanmar	Kha Laung Ywa Ma	1660	9590	Yangon	230
+Myanmar	Kan Yin Ngu	1662	9593	Yangon	230
+Myanmar	Hnget Aw San	1656	9597	Yangon	230
+Myanmar	Auk Kyaung	1651	9585	Yangon	230
+Myanmar	Ma Ngay Su	1693	9590	Yangon	230
+Myanmar	Yae Paw Thaung	1723	9585	Yangon	230
+Myanmar	Than Pu Yar Khon	1694	9596	Yangon	230
+Myanmar	Pet Inn Ka Lay	1698	9593	Yangon	230
+Myanmar	Ne Tha Mein	1704	9582	Yangon	230
+Myanmar	Me Pa Li	1721	9582	Yangon	230
+Myanmar	Htein Hnit Pin	1697	9599	Yangon	230
+Myanmar	Chaung Nyi Ah Ko	1701	9596	Yangon	230
+Myanmar	Ah Twin Yae Kyaw	1660	9589	Yangon	230
+Myanmar	War Yon Sun	1708	9634	Yangon	230
+Myanmar	Sit Pin North	1696	9623	Yangon	230
+Myanmar	Ma Yan Chaung	1741	9621	Yangon	230
+Myanmar	Ma Lit West	1699	9624	Yangon	230
+Myanmar	Ka Li Htaw West	1714	9622	Yangon	230
+Myanmar	Ka Li Htaw East	1715	9622	Yangon	230
+Myanmar	Hpe Kha Me	1708	9639	Yangon	230
+Myanmar	Hpaung Gyi West	1733	9617	Yangon	230
+Myanmar	Hpaung Gyi East	1733	9618	Yangon	230
+Myanmar	Dar Pein South	1703	9637	Yangon	230
+Myanmar	Dar Pein North	1704	9637	Yangon	230
+Myanmar	Bar Lar Upper	1699	9618	Yangon	230
+Myanmar	Ah Waing West	1701	9625	Yangon	230
+Myanmar	Ah Lan Ga Po	1712	9634	Yangon	230
+Myanmar	Rakhine Chaung North	1666	9618	Yangon	230
+Myanmar	Kha Naung	1671	9619	Yangon	230
+Myanmar	Da Noke San Pya	1662	9622	Yangon	230
+Myanmar	Yangon Pauk	1671	9605	Yangon	230
+Myanmar	Yae Twin Kone	1682	9596	Yangon	230
+Myanmar	Tet Thit	1687	9598	Yangon	230
+Myanmar	Ta Mar Ta Kaw Ah Htet	1682	9605	Yangon	230
+Myanmar	Ta Loke Htaw	1671	9596	Yangon	230
+Myanmar	Ta Gun Daing	1674	9588	Yangon	230
+Myanmar	Shwe Hle Gyaung	1666	9586	Yangon	230
+Myanmar	Kywe Da Yut	1689	9593	Yangon	230
+Myanmar	Kyun Ka Lay	1678	9608	Yangon	230
+Myanmar	Kyun Bet	1665	9585	Yangon	230
+Myanmar	Kyi Seik	1686	9599	Yangon	230
+Myanmar	Kyaung Su	1656	9586	Yangon	230
+Myanmar	Ah Ka La	1689	9587	Yangon	230
+Myanmar	Htein Ta Pin	1686	9596	Yangon	230
+Myanmar	Kan Beit	1672	9599	Yangon	230
+Myanmar	Ka Tha Paung	1691	9589	Yangon	230
+Myanmar	Ka Li Htaw	1678	9599	Yangon	230
+Myanmar	Ka Don	1662	9592	Yangon	230
+Myanmar	Htaw Tho	1670	9598	Yangon	230
+Myanmar	Hpa Yar Ngoke To South	1671	9603	Yangon	230
+Myanmar	Hpa Yar Ngoke To North	1672	9603	Yangon	230
+Myanmar	Hnget Pyaw San	1665	9595	Yangon	230
+Myanmar	Ga Yet La Mi	1663	9585	Yangon	230
+Myanmar	Ah Shey Ah Yoe Taung	1663	9597	Yangon	230
+Myanmar	Tha Yet Kone	2483	9636	Kachin State	230
+Myanmar	Laukkai	2370	9876	Shan State	230
+Myanmar	Pan Set	2305	9471	Sagaing Region	230
+Myanmar	Aung Myay	2596	9572	Sagaing Region	230
+Myanmar	Sin Thay	2602	9566	Sagaing Region	230
+Myanmar	Zee Hpyu Kone	2599	9570	Sagaing Region	230
+Myanmar	Saung Lin	2592	9545	Sagaing Region	230
+Myanmar	Kha Maung	2599	9551	Sagaing Region	230
+Myanmar	Kin Taw	2603	9582	Sagaing Region	230
+Myanmar	Hman Pin	2602	9576	Sagaing Region	230
+Myanmar	Nant Hpar	2607	9580	Sagaing Region	230
+Myanmar	Pa Du Mone	2601	9586	Sagaing Region	230
+Myanmar	Hpaung Saing	2605	9579	Sagaing Region	230
+Myanmar	Taik Tee	2627	9607	Sagaing Region	230
+Myanmar	Paw Maing	2600	9565	Sagaing Region	230
+Myanmar	Pi Naung Sut	2711	9641	Sagaing Region	230
+Myanmar	Kye Tha Yauk(Sun Par)	2711	9637	Sagaing Region	230
+Myanmar	Pa-San Pya	1705	9613	Yangon	230
+Myanmar	Du-San Pya	1704	9614	Yangon	230
+Myanmar	Baw Lone Kwin	1705	9613	Yangon	230
+Myanmar	Aye Ka Rit	1705	9614	Yangon	230
+Myanmar	Bago Lan	1704	9614	Yangon	230
+Myanmar	Ti Law Kar Yon	1704	9613	Yangon	230
+Myanmar	Pauk Kone	1695	9615	Yangon	230
+Myanmar	Chit Tee Kone	1693	9616	Yangon	230
+Myanmar	Htauk Kyant Toe Cheit	1703	9614	Yangon	230
+Myanmar	Kyan Khin Su	1690	9614	Yangon	230
+Myanmar	San Gyi Wa	1694	9614	Yangon	230
+Myanmar	Tat Ma Daw San Pya	1695	9613	Yangon	230
+Myanmar	Min Ga Lar Don Zay	1692	9612	Yangon	230
+Myanmar	Pyan Lel Nay Yar Cha Htar Ye	1697	9613	Yangon	230
+Myanmar	Pyi Taw Thar	1694	9613	Yangon	230
+Myanmar	Taw Taik	1696	9612	Yangon	230
+Myanmar	Kan Nar Middle	1688	9610	Yangon	230
+Myanmar	Kwet Thit	1689	9610	Yangon	230
+Myanmar	Zay Kone West	1689	9610	Yangon	230
+Myanmar	Zay Kone East	1688	9611	Yangon	230
+Myanmar	Myo Thit Ga	1687	9610	Yangon	230
+Myanmar	Myo Thit Ka	1687	9610	Yangon	230
+Myanmar	Kyo Kone East	1689	9611	Yangon	230
+Myanmar	Saw Bwar Gyi Kone	1689	9613	Yangon	230
+Myanmar	Nant Thar Kone	1689	9611	Yangon	230
+Myanmar	Taung Thu Kone	1690	9611	Yangon	230
+Myanmar	Ywar Ma East	1690	9610	Yangon	230
+Myanmar	Ywar Ma Middle	1690	9610	Yangon	230
+Myanmar	Aung San	1692	9610	Yangon	230
+Myanmar	Da Nyin Kone	1693	9609	Yangon	230
+Myanmar	Pa Thi	1668	9587	Yangon	230
+Myanmar	Tu Chaung Gyi	1682	9587	Yangon	230
+Myanmar	Mar La Kar Rubber Chan	1682	9608	Yangon	230
+Myanmar	Yangon Rubber Chan	1668	9594	Yangon	230
+Myanmar	Rakhine Chaung South	1666	9618	Yangon	230
+Myanmar	Boe Hpyu Chaung	1663	9617	Yangon	230
+Myanmar	Kha Naung Upper	1670	9617	Yangon	230
+Myanmar	Than Man Chaung	1667	9614	Yangon	230
+Myanmar	Pay Kone	1642	9600	Yangon	230
+Myanmar	Tha Meit	1646	9587	Yangon	230
+Myanmar	Aye Kyant	2197	9890	Shan State	230
+Myanmar	Hnget Yawng	2200	9878	Shan State	230
+Myanmar	Man Wein	2194	9898	Shan State	230
+Myanmar	Yawng Au	2165	9892	Shan State	230
+Myanmar	Wein Nawng	2184	9859	Shan State	230
+Myanmar	Min Yan Aung	2182	9864	Shan State	230
+Myanmar	Ward 1	1691	9619	Yangon	230
+Myanmar	Ward 2	1689	9621	Yangon	230
+Myanmar	Ward 3	1690	9620	Yangon	230
+Myanmar	Ward 4	1690	9620	Yangon	230
+Myanmar	Ward 5	1689	9620	Yangon	230
+Myanmar	Shwe Kokko	1682	9853	Kayin State	230
+Myanmar	La Mu Tan Gyi	1703	9596	Yangon	230
+Myanmar	Dimawso	1955	9716	Kayah State	230
+Myanmar	Sangyoung	1681	9613	Yangon	230
+Myanmar	Mingala Tangnyunt	1679	9617	Yangon	230
+Namibia	Tsumkwe	-1959	2050	Otjozondjupa Region	256
+Namibia	Ndiyona	-1804	2070	Kavango East	256
+Namibia	Linyanti	-1807	2402	Zambezi Region	256
+Namibia	Katima Mulilo	-1750	2428	Zambezi Region	256
+Namibia	Bukalo	-1772	2453	Zambezi Region	256
+Namibia	Bagani	-1811	2162	Zambezi Region	256
+Namibia	Witvlei	-2241	1849	Omaheke Region	256
+Namibia	Windhoek	-2256	1708	Khomas Region	256
+Namibia	Warmbad	-2845	1874	Karas Region	256
+Namibia	Usakos	-2200	1559	Erongo Region	256
+Namibia	Uis	-2122	1487	Erongo Region	256
+Namibia	Tsumeb	-1925	1771	Oshikoto Region	256
+Namibia	Tsintsabis	-1877	1796	Oshikoto Region	256
+Namibia	Tses	-2588	1812	Karas Region	256
+Namibia	Tsandi	-1774	1489	Omusati Region	256
+Namibia	Swakopmund	-2268	1453	Erongo Region	256
+Namibia	Stampriet	-2434	1840	Hardap Region	256
+Namibia	Sesfontein	-1912	1362	Kunene Region	256
+Namibia	Schlip	-2405	1713	Hardap Region	256
+Namibia	Rundu	-1792	1977	Kavango East	256
+Namibia	Ruacana	-1743	1442	Kunene Region	256
+Namibia	Rehoboth	-2332	1709	Hardap Region	256
+Namibia	Outjo	-2011	1615	Kunene Region	256
+Namibia	Otjiwarongo	-2046	1665	Otjozondjupa Region	256
+Namibia	Otjinene	-2114	1878	Omaheke Region	256
+Namibia	Otjimbingwe	-2236	1613	Erongo Region	256
+Namibia	Otavi	-1964	1734	Otjozondjupa Region	256
+Namibia	Oshivelo	-1862	1717	Oshikoto Region	256
+Namibia	Oshikuku	-1764	1548	Omusati Region	256
+Namibia	Oshikango	-1740	1589	Ohangwena Region	256
+Namibia	Oshakati	-1779	1570	Oshana Region	256
+Namibia	Oranjemund	-2855	1643	Karas Region	256
+Namibia	Opuwo	-1806	1384	Kunene Region	256
+Namibia	Oniipa	-1792	1603	Oshikoto Region	256
+Namibia	Ongwediva	-1777	1577	Oshana Region	256
+Namibia	Ongenga	-1744	1567	Ohangwena Region	256
+Namibia	Ongandjera	-1788	1507	Omusati Region	256
+Namibia	Ondangwa	-1791	1598	Oshana Region	256
+Namibia	Omuthiya	-1836	1658	Oshikoto Region	256
+Namibia	Omungwelume	-1751	1563	Ohangwena Region	256
+Namibia	Omitara	-2229	1801	Omaheke Region	256
+Namibia	Omawewozonyanda	-2160	1942	Omaheke Region	256
+Namibia	Omaruru	-2142	1595	Erongo Region	256
+Namibia	Ekongo	-1757	1722	Ohangwena Region	256
+Namibia	Okondjatu	-2098	1822	Otjozondjupa Region	256
+Namibia	Okombahe	-2136	1538	Erongo Region	256
+Namibia	Okalongo	-1744	1533	Omusati Region	256
+Namibia	Okakarara	-2059	1746	Otjozondjupa Region	256
+Namibia	Okahao	-1789	1507	Omusati Region	256
+Namibia	Okahandja	-2198	1690	Otjozondjupa Region	256
+Namibia	Ogongo	-1768	1530	Omusati Region	256
+Namibia	Noordoewer	-2872	1762	Karas Region	256
+Namibia	Nkurenkuru	-1764	1862	Kavango West	256
+Namibia	Mariental	-2463	1796	Hardap Region	256
+Namibia	Maltahoehe	-2484	1699	Hardap Region	256
+Namibia	Luderitz	-2665	1515	Karas Region	256
+Namibia	Leonardville	-2350	1879	Omaheke Region	256
+Namibia	Koes	-2593	1913	Karas Region	256
+Namibia	Khorixas	-2038	1496	Kunene Region	256
+Namibia	Keetmanshoop	-2658	1813	Karas Region	256
+Namibia	Katutura	-2252	1706	Khomas Region	256
+Namibia	Karibib	-2194	1586	Erongo Region	256
+Namibia	Karasburg	-2802	1875	Karas Region	256
+Namibia	Kamanjab	-1963	1485	Kunene Region	256
+Namibia	Kalkrand	-2407	1759	Hardap Region	256
+Namibia	Kalkfeld	-2089	1619	Otjozondjupa Region	256
+Namibia	Hoachanas	-2392	1805	Hardap Region	256
+Namibia	Henties Bay	-2212	1428	Erongo Region	256
+Namibia	Gruenau	-2773	1838	Karas Region	256
+Namibia	Grootfontein	-1957	1810	Otjozondjupa Region	256
+Namibia	Groot Aub	-2294	1720	Khomas Region	256
+Namibia	Gochas	-2486	1880	Hardap Region	256
+Namibia	Gobabis	-2245	1897	Omaheke Region	256
+Namibia	Gibeon	-2512	1777	Hardap Region	256
+Namibia	Fransfontein	-2021	1501	Kunene Region	256
+Namibia	Eenhana	-1749	1633	Ohangwena Region	256
+Namibia	Bethanie	-2650	1716	Karas Region	256
+Namibia	Berseba	-2600	1777	Karas Region	256
+Namibia	Aus	-2667	1626	Karas Region	256
+Namibia	Aroab	-2680	1965	Karas Region	256
+Namibia	Ariamsvlei	-2812	1984	Karas Region	256
+Namibia	Aranos	-2414	1912	Hardap Region	256
+Namibia	Arandis	-2242	1497	Erongo Region	256
+Namibia	Walvis Bay	-2296	1451	Erongo Region	256
+Namibia	Outapi	-1750	1498	Omusati Region	256
+Namibia	Rosh Pinah	-2797	1676	Karas Region	256
+Namibia	Okanguati	-1744	1327	Kunene Region	256
+Namibia	Divundu	-1810	2155	Kavango East	256
+Namibia	Aussenkehr	-2836	1741	Karas Region	256
+Namibia	Helao Nafidi	-1739	1589	Ohangwena Region	256
+Namibia	Ondangwa East	-1793	1602	Oshikoto Region	256
+Namibia	Osire	-2107	1737	Otjozondjupa Region	256
+Namibia	Otjituuo	-1964	1859	Otjozondjupa Region	256
+Nauru	Yangor	-54	16691	Aiwo District	265
+Nauru	Ronave	-50	16694	Anetan District	265
+Nauru	Baiti	-51	16693	Baiti District	265
+Nauru	Arubo	-50	16693	Ewa District	265
+Nauru	Yaren	-55	16693	Yaren District	265
+Nauru	Arijejen	-53	16691	Aiwo District	265
+Nauru	Arenibek	-53	16692	Buada District	265
+Nauru	Boe	-54	16691	Boe District	265
+Nauru	Menen	-55	16695	Meneng District	265
+Nauru	Denigomodu	-53	16691	Denigomodu District	265
+Nepal	Walin	2798	8376	Gandaki Pradesh	264
+Nepal	Tulsipur	2813	8230	Lumbini Province	264
+Nepal	Tikapur	2853	8112	Sudurpashchim Pradesh	264
+Nepal	Tansen	2787	8355	Lumbini Province	264
+Nepal	Siraha	2665	8621	Madhesh	264
+Nepal	Simikot	2997	8182	Karnali Pradesh	264
+Nepal	Rajbiraj	2654	8675	Madhesh	264
+Nepal	Pokhara	2827	8397	Gandaki Pradesh	264
+Nepal	Patan	2768	8531	Bagmati Province	264
+Nepal	Panauti	2758	8551	Bagmati Province	264
+Nepal	Namche Bazaar	2781	8671	Koshi	264
+Nepal	Nagarkot	2772	8552	Bagmati Province	264
+Nepal	Mustang	2918	8396	Gandaki Pradesh	264
+Nepal	Malangawa	2686	8556	Madhesh	264
+Nepal	Bhimdatta	2896	8018	Sudurpashchim Pradesh	264
+Nepal	Lobuche	2795	8681	Koshi	264
+Nepal	Lahan	2672	8648	Madhesh	264
+Nepal	Kusma	2822	8368	Gandaki Pradesh	264
+Nepal	Kodari	2796	8595	Bagmati Province	264
+Nepal	Kirtipur	2768	8528	Bagmati Province	264
+Nepal	Kharpu	3005	8216	Karnali Pradesh	264
+Nepal	Khadbari	2738	8721	Koshi	264
+Nepal	Kathmandu	2770	8532	Bagmati Province	264
+Nepal	Jumla	2927	8218	Karnali Pradesh	264
+Nepal	Janakpur	2673	8593	Madhesh	264
+Nepal	Jaleshwar	2665	8580	Madhesh	264
+Nepal	Itahari	2666	8727	Koshi	264
+Nepal	Ilam	2691	8793	Koshi	264
+Nepal	Hetauda	2743	8503	Bagmati Province	264
+Nepal	Gulariya	2821	8135	Lumbini Province	264
+Nepal	Gaur	2676	8528	Madhesh	264
+Nepal	Dhulikhel	2762	8554	Bagmati Province	264
+Nepal	Dharan	2681	8728	Koshi	264
+Nepal	Dhankuta	2698	8733	Koshi	264
+Nepal	Dhangadhi	2870	8059	Sudurpashchim Pradesh	264
+Nepal	Darchula	2983	8055	Sudurpashchim Pradesh	264
+Nepal	Dailekh	2884	8171	Karnali Pradesh	264
+Nepal	Amargadhi	2930	8058	Sudurpashchim Pradesh	264
+Nepal	Chhibro	2993	8184	Karnali Pradesh	264
+Nepal	Chautara	2778	8571	Bagmati Province	264
+Nepal	Charikot	2767	8605	Bagmati Province	264
+Nepal	Butwal	2770	8345	Lumbini Province	264
+Nepal	Birganj	2702	8488	Madhesh	264
+Nepal	Biratnagar	2646	8727	Koshi	264
+Nepal	Bhojpur	2804	8230	Lumbini Province	264
+Nepal	Bhojpur	2717	8705	Koshi	264
+Nepal	Bharatpur	2768	8444	Bagmati Province	264
+Nepal	Siddharthanagar	2750	8345	Lumbini Province	264
+Nepal	Bhadrapur	2654	8809	Koshi	264
+Nepal	Banepa	2763	8552	Bagmati Province	264
+Nepal	Baglun	2827	8360	Gandaki Pradesh	264
+Nepal	Besisahar	2823	8438	Karnali Pradesh	264
+Nepal	Birendranagar	2860	8162	Karnali Pradesh	264
+Nepal	Dipayal	2926	8094	Sudurpashchim Pradesh	264
+Nepal	Nepalgunj	2805	8162	Lumbini Province	264
+Nepal	Chitre	2843	8369	Gandaki Pradesh	264
+Nepal	Panauti	2758	8552	Bagmati Province	264
+Nepal	Inaruwa	2661	8715	Koshi	264
+Nepal	kankrabari Dovan	2763	8546	Bagmati Province	264
+Nepal	Triyuga	2679	8670	Koshi	264
+Nepal	Madhyapur Thimi	2768	8539	Bagmati Province	264
+Nepal	Chapali Bhadrakali	2778	8537	Bagmati Province	264
+Nepal	Bhattarai Danda	2788	8393	Gandaki Pradesh	264
+Nepal	Dihi	2788	8393	Gandaki Pradesh	264
+Nepal	Sundar Basti	2788	8393	Gandaki Pradesh	264
+Nepal	Chhetrapa1	2768	8612	Bagmati Province	264
+New Caledonia	Yate-Barrage	-2215	16688	South Province	257
+New Caledonia	We	-2092	16726	Loyalty Islands	257
+New Caledonia	Wala	-1971	16365	North Province	257
+New Caledonia	Voh	-2097	16470	North Province	257
+New Caledonia	Vao	-2267	16750	South Province	257
+New Caledonia	Vallee du Tir	-2226	16645	South Province	257
+New Caledonia	Touho	-2079	16525	North Province	257
+New Caledonia	Thio	-2162	16622	South Province	257
+New Caledonia	Tadine	-2155	16788	Loyalty Islands	257
+New Caledonia	Sarramea	-2165	16585	South Province	257
+New Caledonia	Poya	-2135	16515	North Province	257
+New Caledonia	Poum	-2023	16402	North Province	257
+New Caledonia	Pouembout	-2113	16490	North Province	257
+New Caledonia	Pouebo	-2040	16457	North Province	257
+New Caledonia	Ponerihouen	-2108	16540	North Province	257
+New Caledonia	Poindimie	-2094	16533	North Province	257
+New Caledonia	Paita	-2213	16636	South Province	257
+New Caledonia	Ouegoa	-2035	16443	North Province	257
+New Caledonia	Nouville	-2226	16640	South Province	257
+New Caledonia	Noumea	-2227	16645	South Province	257
+New Caledonia	Normandie	-2222	16648	South Province	257
+New Caledonia	Mont-Dore	-2226	16657	South Province	257
+New Caledonia	Moindou	-2170	16568	South Province	257
+New Caledonia	La Roche	-2148	16803	Loyalty Islands	257
+New Caledonia	La Foa	-2171	16583	South Province	257
+New Caledonia	Koumac	-2057	16428	North Province	257
+New Caledonia	Kone	-2106	16487	North Province	257
+New Caledonia	Kaala-Gomen	-2067	16440	North Province	257
+New Caledonia	Houailou	-2128	16562	North Province	257
+New Caledonia	Hienghene	-2068	16493	North Province	257
+New Caledonia	Ouvea	-2065	16654	Loyalty Islands	257
+New Caledonia	Dumbea	-2216	16646	South Province	257
+New Caledonia	Canala	-2153	16595	North Province	257
+New Caledonia	Bourail	-2157	16550	South Province	257
+New Caledonia	Bouloupari	-2186	16605	South Province	257
+New Caledonia	Faubourg Blanchot	-2228	16645	South Province	257
+New Caledonia	Receiving	-2229	16644	South Province	257
+New Caledonia	Baie Des Citrons	-2229	16644		257
+New Caledonia	Anse-Vata	-2230	16644	South Province	257
+New Caledonia	N'Gea	-2229	16645	South Province	257
+New Caledonia	Artillerie	-2228	16644	South Province	257
+New Caledonia	Tindu	-2223	16642	South Province	257
+New Caledonia	Logicoop	-2224	16643	South Province	257
+New Caledonia	Montravel	-2225	16645	South Province	257
+New Caledonia	Portes de Fer	-2226	16646	South Province	257
+New Caledonia	Kamere	-2223	16643	South Province	257
+New Caledonia	Riviere-Salee	-2223	16646	South Province	257
+New Caledonia	Ouemo	-2227	16648	South Province	257
+New Caledonia	Magenta	-2227	16647	South Province	257
+New Caledonia	Val Plaisance	-2230	16645	South Province	257
+New Caledonia	Trianon	-2229	16645	South Province	257
+New Caledonia	Orphelinat	-2228	16644	South Province	257
+New Caledonia	Quartier Latin	-2228	16645	South Province	257
+New Caledonia	Vallee du Genie	-2227	16644	South Province	257
+New Caledonia	Tina	-2223	16650	South Province	257
+New Caledonia	Quatrieme Kilometre	-2225	16646	South Province	257
+New Caledonia	Sixieme Kilometre	-2225	16647	South Province	257
+New Caledonia	Septieme Kilometre	-2223	16648	South Province	257
+New Caledonia	Vallee des Colons	-2228	16646	South Province	257
+New Caledonia	Haut-Magenta	-2226	16646	South Province	257
+New Caledonia	Aerodrome	-2225	16647	South Province	257
+New Caledonia	Zone industriel Ducos	-2224	16645	South Province	257
+New Caledonia	Ducos	-2224	16642	South Province	257
+New Zealand	Arthur's Pass	-4295	17157	Canterbury	267
+New Zealand	Yaldhurst	-4352	17252	Canterbury	267
+New Zealand	Wyndham	-4633	16885	Southland	267
+New Zealand	Woodend	-4332	17267	Canterbury	267
+New Zealand	Wingatui	-4588	17038	Otago	267
+New Zealand	Wigram	-4355	17255	Canterbury	267
+New Zealand	Whitianga	-3683	17570	Waikato Region	267
+New Zealand	Whitford	-3693	17497	Auckland	267
+New Zealand	Whangarei Heads	-3582	17450	Northland	267
+New Zealand	Whangaparaoa	-3663	17477	Auckland	267
+New Zealand	Whangamata	-3720	17587	Waikato Region	267
+New Zealand	Whakatu	-3960	17688	Hawke's Bay Region	267
+New Zealand	Whakarongo	-4033	17567	Manawatu-Wanganui	267
+New Zealand	Weston	-4508	17092	Otago	267
+New Zealand	West Melton	-4352	17237	Canterbury	267
+New Zealand	West Eyreton	-4335	17238	Canterbury	267
+New Zealand	Wellsford	-3628	17452	Auckland	267
+New Zealand	Wellington	-4129	17478	Wellington Region	267
+New Zealand	Waverley	-3977	17463	Taranaki Region	267
+New Zealand	Washdyke	-4435	17123	Canterbury	267
+New Zealand	Warkworth	-3640	17467	Auckland	267
+New Zealand	Whanganui	-3993	17505	Manawatu-Wanganui	267
+New Zealand	Wallaceville	-4113	17505	Wellington Region	267
+New Zealand	Wallacetown	-4633	16828	Southland	267
+New Zealand	Wakefield	-4140	17305	Tasman District	267
+New Zealand	Waiuku	-3725	17473	Auckland	267
+New Zealand	Waitoa	-3762	17563	Waikato Region	267
+New Zealand	Waitati	-4575	17057	Otago	267
+New Zealand	Waitangi	-3527	17408	Northland	267
+New Zealand	Waitakere	-3685	17454	Auckland	267
+New Zealand	Wairau Valley	-4157	17353	Marlborough	267
+New Zealand	Wairakei	-3863	17610	Waikato Region	267
+New Zealand	Waipu	-3598	17445	Northland	267
+New Zealand	Waiouru	-3948	17567	Manawatu-Wanganui	267
+New Zealand	Wainuiomata	-4127	17495	Wellington Region	267
+New Zealand	Wainui	-3869	17807	Gisborne	267
+New Zealand	Waimauku	-3675	17450	Auckland	267
+New Zealand	Waimate North	-3532	17388	Northland	267
+New Zealand	Waimana	-3815	17708	Bay of Plenty	267
+New Zealand	Waikuku Beach	-4328	17272	Canterbury	267
+New Zealand	Waikowhai	-4345	16988	West Coast	267
+New Zealand	Waikiwi	-4638	16833	Southland	267
+New Zealand	Waikawa	-4127	17405	Marlborough	267
+New Zealand	Waikanae	-4088	17507	Wellington Region	267
+New Zealand	Waihi Beach	-3740	17593	Bay of Plenty	267
+New Zealand	Waiatarua	-3693	17458	Auckland	267
+New Zealand	Waharoa	-3777	17577	Waikato Region	267
+New Zealand	Turangi	-3899	17581	Waikato Region	267
+New Zealand	Tuatapere	-4613	16768	Southland	267
+New Zealand	Tuakau	-3727	17494	Waikato Region	267
+New Zealand	Tuahiwi	-4333	17265	Canterbury	267
+New Zealand	Tolaga Bay	-3837	17830	Gisborne	267
+New Zealand	Tokoroa	-3823	17587	Waikato Region	267
+New Zealand	Tokomaru	-4047	17551	Manawatu-Wanganui	267
+New Zealand	Tokomaru	-3813	17830	Gisborne	267
+New Zealand	Titahi Bay	-4110	17483	Wellington Region	267
+New Zealand	Tirau	-3798	17575	Waikato Region	267
+New Zealand	Tinwald	-4392	17172	Canterbury	267
+New Zealand	Tiniroto	-3877	17757	Gisborne	267
+New Zealand	Timaru	-4440	17125	Canterbury	267
+New Zealand	Te Poi	-3788	17583	Waikato Region	267
+New Zealand	Templeton	-4355	17247	Canterbury	267
+New Zealand	Te Kauwhata	-3740	17515	Waikato Region	267
+New Zealand	Te Karaka	-3847	17787	Gisborne	267
+New Zealand	Te Horo	-4080	17510	Wellington Region	267
+New Zealand	Te Awanga	-3963	17698	Hawke's Bay Region	267
+New Zealand	Te Anau	-4542	16772	Southland	267
+New Zealand	Tawa	-4117	17483	Wellington Region	267
+New Zealand	Taupo	-3868	17608	Waikato Region	267
+New Zealand	Taupiri	-3762	17518	Waikato Region	267
+New Zealand	Tangiteroria	-3582	17405	Northland	267
+New Zealand	Taneatua	-3807	17702	Bay of Plenty	267
+New Zealand	Takapau	-4003	17635	Hawke's Bay Region	267
+New Zealand	Takaka	-4085	17280	Tasman District	267
+New Zealand	Tairua	-3702	17585	Waikato Region	267
+New Zealand	Taipa	-3500	17347	Northland	267
+New Zealand	Tahunanui	-4129	17325	Nelson Region	267
+New Zealand	Sydenham	-4355	17264	Canterbury	267
+New Zealand	Swannanoa	-4338	17247	Canterbury	267
+New Zealand	Stoke	-4132	17323	Nelson Region	267
+New Zealand	Springston	-4365	17242	Canterbury	267
+New Zealand	Spreydon	-4356	17262	Canterbury	267
+New Zealand	Southbrook	-4333	17260	Canterbury	267
+New Zealand	Southbridge	-4382	17225	Canterbury	267
+New Zealand	Silverstream	-4115	17500	Wellington Region	267
+New Zealand	Silverdale	-3662	17468	Auckland	267
+New Zealand	Sefton	-4325	17267	Canterbury	267
+New Zealand	Seddon	-4167	17408	Marlborough	267
+New Zealand	Seatoun	-4132	17483	Wellington Region	267
+New Zealand	Sanson	-4022	17542	Manawatu-Wanganui	267
+New Zealand	Saint Clair	-4592	17048	Otago	267
+New Zealand	Russell	-3526	17412	Northland	267
+New Zealand	Ruawai	-3613	17403	Northland	267
+New Zealand	Ruatoria	-3788	17833	Gisborne	267
+New Zealand	Roslyn	-4587	17048	Otago	267
+New Zealand	Rongotea	-4029	17543	Manawatu-Wanganui	267
+New Zealand	Rolleston	-4358	17238	Canterbury	267
+New Zealand	Riwaka	-4108	17300	Tasman District	267
+New Zealand	Riverhead	-3675	17460	Auckland	267
+New Zealand	Richmond	-4133	17318	Tasman District	267
+New Zealand	Reporoa	-3844	17634	Bay of Plenty	267
+New Zealand	Renwick	-4150	17383	Marlborough	267
+New Zealand	Reefton	-4212	17187	West Coast	267
+New Zealand	Redcliffs	-4356	17274	Canterbury	267
+New Zealand	Rawene	-3540	17350	Northland	267
+New Zealand	Ravensbourne	-4587	17055	Otago	267
+New Zealand	Raupunga	-3903	17722	Hawke's Bay Region	267
+New Zealand	Raumati Beach	-4092	17498	Wellington Region	267
+New Zealand	Ratapiko	-3920	17432	Taranaki Region	267
+New Zealand	Rapaura	-4147	17390	Marlborough	267
+New Zealand	Rangiriri	-3743	17513	Waikato Region	267
+New Zealand	Ranfurly	-4513	17010	Otago	267
+New Zealand	Ramarama	-3715	17495	Auckland	267
+New Zealand	Rakaia	-4375	17202	Canterbury	267
+New Zealand	Rahotu	-3933	17380	Taranaki Region	267
+New Zealand	Raglan	-3780	17488	Waikato Region	267
+New Zealand	Puniho	-3920	17383	Taranaki Region	267
+New Zealand	Pukerua Bay	-4103	17490	Wellington Region	267
+New Zealand	Pukekohe East	-3720	17495	Auckland	267
+New Zealand	Prebbleton	-4358	17252	Canterbury	267
+New Zealand	Port Waikato	-3739	17473	Waikato Region	267
+New Zealand	Portobello	-4585	17065	Otago	267
+New Zealand	Motueka	-4113	17302	Tasman District	267
+New Zealand	Porirua	-4113	17485	Wellington Region	267
+New Zealand	Ponsonby	-3685	17473	Auckland	267
+New Zealand	Pokeno	-3725	17502	Waikato Region	267
+New Zealand	Point Chevalier	-3686	17470	Auckland	267
+New Zealand	Plimmerton	-4108	17487	Wellington Region	267
+New Zealand	Pleasant Point	-4427	17113	Canterbury	267
+New Zealand	Pirongia	-3800	17520	Waikato Region	267
+New Zealand	Piopio	-3847	17502	Waikato Region	267
+New Zealand	Piha	-3695	17447	Auckland	267
+New Zealand	Penrose	-3692	17482	Auckland	267
+New Zealand	Wanaka	-4470	16915	Otago	267
+New Zealand	Pauatahanui	-4110	17492	Wellington Region	267
+New Zealand	Pauanui	-3702	17587	Waikato Region	267
+New Zealand	Patumahoe	-3718	17483	Auckland	267
+New Zealand	Parnell	-3687	17478	Auckland	267
+New Zealand	Paremoremo	-3677	17467	Auckland	267
+New Zealand	Paremata	-4112	17487	Wellington Region	267
+New Zealand	Paraparaumu	-4092	17502	Wellington Region	267
+New Zealand	Parakai	-3665	17443	Auckland	267
+New Zealand	Papatowai	-4656	16947	Otago	267
+New Zealand	Papanui	-4350	17262	Canterbury	267
+New Zealand	Palmerston North	-4036	17561	Manawatu-Wanganui	267
+New Zealand	Paihia	-3528	17409	Northland	267
+New Zealand	Paengaroa	-3782	17642	Bay of Plenty	267
+New Zealand	Paekakariki	-4099	17495	Wellington Region	267
+New Zealand	Oxford	-4330	17218	Canterbury	267
+New Zealand	Outram	-4587	17023	Otago	267
+New Zealand	Otumoetai	-3767	17614	Bay of Plenty	267
+New Zealand	Otorohanga	-3818	17520	Waikato Region	267
+New Zealand	Otautau	-4615	16800	Southland	267
+New Zealand	Otatara	-4643	16830	Southland	267
+New Zealand	Otane	-3988	17663	Hawke's Bay Region	267
+New Zealand	Otaki Beach	-4075	17512	Wellington Region	267
+New Zealand	Oropi	-3784	17616	Bay of Plenty	267
+New Zealand	Orewa	-3658	17468	Auckland	267
+New Zealand	Oratia	-3692	17462	Auckland	267
+New Zealand	Opua	-3532	17412	Northland	267
+New Zealand	Opaheke	-3708	17497	Auckland	267
+New Zealand	Onerahi	-3577	17437	Northland	267
+New Zealand	Onekawa	-3951	17689	Hawke's Bay Region	267
+New Zealand	Omokoroa	-3765	17603	Bay of Plenty	267
+New Zealand	Okato	-3920	17388	Taranaki Region	267
+New Zealand	Ohope Beach	-3798	17708	Bay of Plenty	267
+New Zealand	Ohinemutu	-3815	17628	Bay of Plenty	267
+New Zealand	Ohariu	-4120	17477	Wellington Region	267
+New Zealand	Ohaeawai	-3535	17388	Northland	267
+New Zealand	Oakura	-3912	17395	Taranaki Region	267
+New Zealand	North Shore	-3680	17475	Auckland	267
+New Zealand	Northland	-4128	17476	Wellington Region	267
+New Zealand	North East Valley	-4585	17053	Otago	267
+New Zealand	Normanby	-3953	17428	Taranaki Region	267
+New Zealand	Ngunguru	-3562	17450	Northland	267
+New Zealand	Ngongotaha	-3808	17620	Bay of Plenty	267
+New Zealand	Ngatea	-3728	17550	Waikato Region	267
+New Zealand	Ngaio	-4125	17477	Wellington Region	267
+New Zealand	Newton	-3686	17475	Auckland	267
+New Zealand	New Plymouth	-3907	17408	Taranaki Region	267
+New Zealand	New Brighton	-4352	17273	Canterbury	267
+New Zealand	Nelson	-4127	17328	Nelson Region	267
+New Zealand	National Park	-3918	17540	Manawatu-Wanganui	267
+New Zealand	Napier	-3949	17691	Hawke's Bay Region	267
+New Zealand	Murupara	-3847	17670	Bay of Plenty	267
+New Zealand	Muriwai Beach	-3684	17443	Auckland	267
+New Zealand	Murchison	-4180	17233	Tasman District	267
+New Zealand	Moturoa	-3906	17404	Taranaki Region	267
+New Zealand	Mornington	-4588	17047	Otago	267
+New Zealand	Moerewa	-3538	17403	Northland	267
+New Zealand	Moawhango	-3958	17586	Manawatu-Wanganui	267
+New Zealand	Methven	-4363	17165	Canterbury	267
+New Zealand	Maungaturoto	-3610	17437	Northland	267
+New Zealand	Maungatapere	-3575	17420	Northland	267
+New Zealand	Matata	-3788	17675	Bay of Plenty	267
+New Zealand	Maramarua	-3725	17523	Waikato Region	267
+New Zealand	Maraetai	-3688	17505	Auckland	267
+New Zealand	Mapua	-4125	17310	Tasman District	267
+New Zealand	Manukau City	-3699	17488	Auckland	267
+New Zealand	Mangorei	-3915	17408	Taranaki Region	267
+New Zealand	Mangere	-3697	17480	Auckland	267
+New Zealand	Mangawhai	-3612	17457	Northland	267
+New Zealand	Mangatainoka	-4042	17586	Manawatu-Wanganui	267
+New Zealand	Manakau	-4072	17522	Manawatu-Wanganui	267
+New Zealand	Manaia	-3955	17413	Taranaki Region	267
+New Zealand	Mamaku	-3810	17608	Bay of Plenty	267
+New Zealand	Maketu	-3777	17645	Bay of Plenty	267
+New Zealand	Macandrew Bay	-4587	17060	Otago	267
+New Zealand	Lower Hutt	-4122	17492	Wellington Region	267
+New Zealand	Loburn	-4325	17253	Canterbury	267
+New Zealand	Lincoln	-4365	17248	Canterbury	267
+New Zealand	Leithfield	-4320	17273	Canterbury	267
+New Zealand	Leigh	-3628	17482	Auckland	267
+New Zealand	Leeston	-4377	17230	Canterbury	267
+New Zealand	Ladbrooks	-4362	17253	Canterbury	267
+New Zealand	Kumeu	-3677	17457	Auckland	267
+New Zealand	Kopuaranga	-4083	17567	Wellington Region	267
+New Zealand	Kirwee	-4350	17222	Canterbury	267
+New Zealand	Kilbirnie	-4132	17480	Wellington Region	267
+New Zealand	Kihikihi	-3803	17535	Waikato Region	267
+New Zealand	Khandallah	-4124	17479	Wellington Region	267
+New Zealand	Kerikeri	-3523	17395	Northland	267
+New Zealand	Kerepehi	-3730	17553	Waikato Region	267
+New Zealand	Kelvin Grove	-4033	17565	Manawatu-Wanganui	267
+New Zealand	Kelburn	-4128	17477	Wellington Region	267
+New Zealand	Kawhia	-3807	17482	Waikato Region	267
+New Zealand	Kawerau	-3810	17670	Bay of Plenty	267
+New Zealand	Kawakawa	-3538	17407	Northland	267
+New Zealand	Kaukapakapa	-3662	17450	Auckland	267
+New Zealand	Katikati	-3755	17592	Bay of Plenty	267
+New Zealand	Karori	-4128	17474	Wellington Region	267
+New Zealand	Kaiwaka	-3617	17445	Northland	267
+New Zealand	Kaikoura	-4242	17368	Canterbury	267
+New Zealand	Kaharoa	-3800	17623	Bay of Plenty	267
+New Zealand	Kaeo	-3510	17378	Northland	267
+New Zealand	Judgeford	-4112	17493	Wellington Region	267
+New Zealand	Johnsonville	-4122	17480	Wellington Region	267
+New Zealand	Jerusalem	-3955	17507	Manawatu-Wanganui	267
+New Zealand	Invercargill	-4640	16835	Southland	267
+New Zealand	Huia	-3700	17457	Auckland	267
+New Zealand	Howick	-3689	17493	Auckland	267
+New Zealand	Hornby	-4355	17253	Canterbury	267
+New Zealand	Hope	-4137	17315	Tasman District	267
+New Zealand	Homai	-3702	17488	Auckland	267
+New Zealand	Himatangi	-4039	17532	Manawatu-Wanganui	267
+New Zealand	Hikurangi	-3560	17430	Northland	267
+New Zealand	Hicks Bay	-3760	17830	Gisborne	267
+New Zealand	Heretaunga	-4115	17503	Wellington Region	267
+New Zealand	Heathcote Valley	-4358	17271	Canterbury	267
+New Zealand	Havelock North	-3967	17688	Hawke's Bay Region	267
+New Zealand	Havelock	-4128	17377	Marlborough	267
+New Zealand	Haumoana	-3960	17695	Hawke's Bay Region	267
+New Zealand	Hastings	-3964	17685	Hawke's Bay Region	267
+New Zealand	Haruru	-3528	17405	Northland	267
+New Zealand	Harewood	-4348	17258	Canterbury	267
+New Zealand	Hanmer Springs	-4252	17282	Canterbury	267
+New Zealand	Hamurana	-3803	17627	Bay of Plenty	267
+New Zealand	Hamilton	-3778	17528	Waikato Region	267
+New Zealand	Halswell	-4358	17257	Canterbury	267
+New Zealand	Halfway Bush	-4585	17047	Otago	267
+New Zealand	Halcombe	-4014	17549	Manawatu-Wanganui	267
+New Zealand	Hakataramea	-4473	17048	Canterbury	267
+New Zealand	Greerton	-3773	17613	Bay of Plenty	267
+New Zealand	Gleniti	-4438	17120	Canterbury	267
+New Zealand	Gladstone	-4108	17565	Wellington Region	267
+New Zealand	Frankton Junction	-3780	17527	Waikato Region	267
+New Zealand	Frankton	-4502	16873	Otago	267
+New Zealand	Foxton Beach	-4046	17523	Manawatu-Wanganui	267
+New Zealand	Fitzroy	-3905	17410	Taranaki Region	267
+New Zealand	Fendalton	-4352	17260	Canterbury	267
+New Zealand	Favona	-3693	17480	Auckland	267
+New Zealand	Fairlie	-4410	17083	Canterbury	267
+New Zealand	Fairfield	-4590	17040	Otago	267
+New Zealand	Edgecumbe	-3798	17683	Bay of Plenty	267
+New Zealand	Edendale	-4632	16878	Southland	267
+New Zealand	East Taieri	-4590	17033	Otago	267
+New Zealand	Ealing	-4405	17142	Canterbury	267
+New Zealand	Dunedin	-4587	17050	Otago	267
+New Zealand	Drury	-3710	17495	Auckland	267
+New Zealand	Dobson	-4245	17135	West Coast	267
+New Zealand	Dargaville	-3593	17388	Northland	267
+New Zealand	Darfield	-4348	17212	Canterbury	267
+New Zealand	Dairy Flat	-3667	17465	Auckland	267
+New Zealand	Coromandel	-3676	17550	Waikato Region	267
+New Zealand	Colville	-3663	17547	Waikato Region	267
+New Zealand	Clyde	-4519	16932	Otago	267
+New Zealand	Clive	-3958	17692	Hawke's Bay Region	267
+New Zealand	Clevedon	-3700	17505	Auckland	267
+New Zealand	Claudelands	-3778	17528	Waikato Region	267
+New Zealand	Clarkville	-4342	17262	Canterbury	267
+New Zealand	Christchurch	-4353	17263	Canterbury	267
+New Zealand	Castlepoint	-4090	17622	Wellington Region	267
+New Zealand	Cardrona	-4488	16900	Otago	267
+New Zealand	Campbells Bay	-3675	17476	Auckland	267
+New Zealand	Burwood	-4350	17270	Canterbury	267
+New Zealand	Burnham	-4362	17232	Canterbury	267
+New Zealand	Bunnythorpe	-4028	17563	Manawatu-Wanganui	267
+New Zealand	Bulls	-4017	17538	Manawatu-Wanganui	267
+New Zealand	Brooklyn	-4131	17476	Wellington Region	267
+New Zealand	Brightwater	-4138	17312	Tasman District	267
+New Zealand	Brighton	-4595	17033	Otago	267
+New Zealand	Bombay	-3717	17498	Auckland	267
+New Zealand	Bethlehem	-3769	17611	Bay of Plenty	267
+New Zealand	Bell Block	-3903	17415	Taranaki Region	267
+New Zealand	Belfast	-4345	17263	Canterbury	267
+New Zealand	Beachlands	-3688	17500	Auckland	267
+New Zealand	Bay View	-3942	17687	Hawke's Bay Region	267
+New Zealand	Awarua Plains	-4648	16838	Southland	267
+New Zealand	Awakeri	-3800	17690	Bay of Plenty	267
+New Zealand	Avondale	-3688	17470	Auckland	267
+New Zealand	Auckland	-3685	17476	Auckland	267
+New Zealand	Athenree	-3747	17592	Bay of Plenty	267
+New Zealand	Atawhai	-4123	17332	Nelson Region	267
+New Zealand	Ashhurst	-4029	17575	Manawatu-Wanganui	267
+New Zealand	Arthurs Point	-4498	16867	Otago	267
+New Zealand	Aokautere	-4037	17567	Manawatu-Wanganui	267
+New Zealand	Amberley	-4316	17273	Canterbury	267
+New Zealand	Albany	-3672	17470	Auckland	267
+New Zealand	Ahipara	-3517	17316	Northland	267
+New Zealand	Ahaura	-4235	17154	West Coast	267
+New Zealand	Addington	-4355	17262	Canterbury	267
+New Zealand	Opunake	-3946	17386	Taranaki Region	267
+New Zealand	Eltham	-3943	17430	Taranaki Region	267
+New Zealand	Hawera	-3959	17428	Taranaki Region	267
+New Zealand	Patea	-3976	17448	Taranaki Region	267
+New Zealand	Foxton	-4047	17529	Manawatu-Wanganui	267
+New Zealand	Levin	-4063	17528	Manawatu-Wanganui	267
+New Zealand	Otaki	-4076	17515	Wellington Region	267
+New Zealand	Eastbourne	-4130	17490	Wellington Region	267
+New Zealand	Wairoa	-3903	17737	Hawke's Bay Region	267
+New Zealand	Gisborne	-3865	17800	Gisborne	267
+New Zealand	Waipawa	-4141	17552	Wellington Region	267
+New Zealand	Masterton	-4096	17566	Wellington Region	267
+New Zealand	Hokitika	-4272	17097	West Coast	267
+New Zealand	Greymouth	-4247	17120	West Coast	267
+New Zealand	Westport	-4175	17160	West Coast	267
+New Zealand	Bluff	-4660	16833	Southland	267
+New Zealand	Riverton	-4635	16802	Southland	267
+New Zealand	Winton	-4615	16833	Southland	267
+New Zealand	Clifton	-4356	17275	Canterbury	267
+New Zealand	Mission Bay	-3685	17483	Auckland	267
+New Zealand	Belmont	-3681	17479	Auckland	267
+New Zealand	Takapuna	-3679	17478	Auckland	267
+New Zealand	Tauranga	-3769	17617	Bay of Plenty	267
+New Zealand	Mount Maunganui	-3764	17619	Bay of Plenty	267
+New Zealand	Waitara	-3900	17424	Taranaki Region	267
+New Zealand	Port Chalmers	-4582	17062	Otago	267
+New Zealand	Mosgiel	-4588	17035	Otago	267
+New Zealand	Milton	-4612	16997	Otago	267
+New Zealand	Kaitangata	-4628	16985	Otago	267
+New Zealand	Balclutha	-4623	16975	Otago	267
+New Zealand	Paeroa	-3737	17567	Waikato Region	267
+New Zealand	Waihi	-3738	17583	Waikato Region	267
+New Zealand	Papakura	-3706	17494	Auckland	267
+New Zealand	Whakatane	-3796	17699	Bay of Plenty	267
+New Zealand	Opotiki	-3801	17729	Bay of Plenty	267
+New Zealand	Thames	-3714	17554	Waikato Region	267
+New Zealand	Gore	-4610	16894	Southland	267
+New Zealand	Queenstown	-4503	16866	Otago	267
+New Zealand	Grasmere	-4638	16833	Southland	267
+New Zealand	Gladstone	-4639	16835	Southland	267
+New Zealand	Avenal	-4640	16834	Southland	267
+New Zealand	Georgetown	-4642	16836	Southland	267
+New Zealand	Newfield	-4642	16838	Southland	267
+New Zealand	Windsor	-4640	16836	Southland	267
+New Zealand	Rosedale	-4639	16836	Southland	267
+New Zealand	Hawthorndale	-4640	16838	Southland	267
+New Zealand	Richmond	-4641	16836	Southland	267
+New Zealand	Glengarry	-4640	16837	Southland	267
+New Zealand	Kingswell	-4644	16836	Southland	267
+New Zealand	Clifton	-4645	16836	Southland	267
+New Zealand	Strathern	-4643	16836	Southland	267
+New Zealand	Heidelberg	-4643	16837	Southland	267
+New Zealand	Kew	-4643	16835	Southland	267
+New Zealand	Arrowtown	-4494	16881	Otago	267
+New Zealand	East Gore	-4609	16895	Southland	267
+New Zealand	Mataura	-4618	16885	Southland	267
+New Zealand	Lake Hawea	-4461	16926	Otago	267
+New Zealand	Cromwell	-4504	16920	Otago	267
+New Zealand	Alexandra	-4525	16937	Otago	267
+New Zealand	Roxburgh	-4554	16931	Otago	267
+New Zealand	Twizel	-4426	17010	Canterbury	267
+New Zealand	Waikouaiti	-4559	17065	Otago	267
+New Zealand	Balaclava	-4589	17046	Otago	267
+New Zealand	Maryhill	-4588	17048	Otago	267
+New Zealand	Kenmure	-4588	17046	Otago	267
+New Zealand	South Dunedin	-4589	17049	Otago	267
+New Zealand	Shiel Hill	-4589	17053	Otago	267
+New Zealand	Andersons Bay	-4590	17053	Otago	267
+New Zealand	Musselburgh	-4590	17051	Otago	267
+New Zealand	Tainui	-4590	17052	Otago	267
+New Zealand	Caversham	-4589	17047	Otago	267
+New Zealand	Corstorphine	-4590	17046	Otago	267
+New Zealand	Saint Kilda	-4590	17050	Otago	267
+New Zealand	Concord	-4590	17045	Otago	267
+New Zealand	Green Island	-4589	17043	Otago	267
+New Zealand	Brockville	-4586	17045	Otago	267
+New Zealand	Maori Hill	-4586	17049	Otago	267
+New Zealand	Pine Hill	-4584	17052	Otago	267
+New Zealand	Opoho	-4585	17052	Otago	267
+New Zealand	Waverley	-4588	17054	Otago	267
+New Zealand	Sawyers Bay	-4582	17060	Otago	267
+New Zealand	Blaketown	-4245	17120	West Coast	267
+New Zealand	Runanga	-4240	17125	West Coast	267
+New Zealand	Karoro	-4247	17119	West Coast	267
+New Zealand	Geraldine	-4409	17124	Canterbury	267
+New Zealand	Kensington	-4441	17125	Canterbury	267
+New Zealand	Parkside	-4440	17125	Canterbury	267
+New Zealand	Watlington	-4440	17123	Canterbury	267
+New Zealand	West End	-4439	17122	Canterbury	267
+New Zealand	Seaview	-4440	17124	Canterbury	267
+New Zealand	Waimataitai	-4438	17124	Canterbury	267
+New Zealand	Marchwiel	-4438	17123	Canterbury	267
+New Zealand	Glenwood	-4438	17119	Canterbury	267
+New Zealand	Waimate	-4473	17105	Canterbury	267
+New Zealand	Oamaru	-4510	17097	Otago	267
+New Zealand	Palmerston	-4548	17072	Otago	267
+New Zealand	Ashburton	-4390	17173	Canterbury	267
+New Zealand	Allenton	-4389	17174	Canterbury	267
+New Zealand	Temuka	-4423	17128	Canterbury	267
+New Zealand	Hampstead	-4391	17175	Canterbury	267
+New Zealand	Netherby	-4390	17176	Canterbury	267
+New Zealand	Sockburn	-4353	17256	Canterbury	267
+New Zealand	Hei Hei	-4353	17252	Canterbury	267
+New Zealand	Islington	-4354	17250	Canterbury	267
+New Zealand	Russley	-4352	17253	Canterbury	267
+New Zealand	Avonhead	-4351	17255	Canterbury	267
+New Zealand	Burnside	-4350	17256	Canterbury	267
+New Zealand	Upper Riccarton	-4353	17257	Canterbury	267
+New Zealand	Ilam	-4352	17257	Canterbury	267
+New Zealand	Riccarton	-4353	17259	Canterbury	267
+New Zealand	Bryndwr	-4350	17259	Canterbury	267
+New Zealand	Bishopdale	-4348	17258	Canterbury	267
+New Zealand	Merivale	-4351	17261	Canterbury	267
+New Zealand	Casebrook	-4348	17259	Canterbury	267
+New Zealand	Redwood	-4347	17261	Canterbury	267
+New Zealand	Mairehau	-4350	17264	Canterbury	267
+New Zealand	Richmond	-4351	17265	Canterbury	267
+New Zealand	Shirley	-4350	17265	Canterbury	267
+New Zealand	Dallington	-4351	17267	Canterbury	267
+New Zealand	Avonside	-4352	17266	Canterbury	267
+New Zealand	Wainoni	-4351	17268	Canterbury	267
+New Zealand	Avondale	-4350	17269	Canterbury	267
+New Zealand	Aranui	-4351	17270	Canterbury	267
+New Zealand	New Brighton North	-4349	17272	Canterbury	267
+New Zealand	South New Brighton	-4352	17273	Canterbury	267
+New Zealand	Waimairi Beach	-4348	17272	Canterbury	267
+New Zealand	Parklands	-4348	17269	Canterbury	267
+New Zealand	Bexley	-4351	17271	Canterbury	267
+New Zealand	Rangiora	-4330	17258	Canterbury	267
+New Zealand	Kaiapoi	-4338	17264	Canterbury	267
+New Zealand	Westmorland	-4358	17260	Canterbury	267
+New Zealand	Mount Pleasant	-4356	17272	Canterbury	267
+New Zealand	Opawa	-4355	17266	Canterbury	267
+New Zealand	Diamond Harbour	-4363	17273	Canterbury	267
+New Zealand	Hillsborough	-4356	17267	Canterbury	267
+New Zealand	Waltham	-4355	17265	Canterbury	267
+New Zealand	Saint Martins	-4356	17265	Canterbury	267
+New Zealand	Somerfield	-4356	17263	Canterbury	267
+New Zealand	Huntsbury	-4357	17265	Canterbury	267
+New Zealand	Beckenham	-4356	17264	Canterbury	267
+New Zealand	Cashmere	-4357	17263	Canterbury	267
+New Zealand	Hoon Hay	-4356	17261	Canterbury	267
+New Zealand	Southshore	-4355	17275	Canterbury	267
+New Zealand	Lyttelton	-4360	17272	Canterbury	267
+New Zealand	Sumner	-4357	17276	Canterbury	267
+New Zealand	Akaroa	-4380	17297	Canterbury	267
+New Zealand	Scarborough	-4357	17277	Canterbury	267
+New Zealand	Welbourn	-3907	17409	Taranaki Region	267
+New Zealand	Frankleigh Park	-3908	17406	Taranaki Region	267
+New Zealand	Hurdon	-3908	17404	Taranaki Region	267
+New Zealand	Westown	-3907	17406	Taranaki Region	267
+New Zealand	Spotswood	-3907	17403	Taranaki Region	267
+New Zealand	Lynmouth	-3906	17405	Taranaki Region	267
+New Zealand	Vogeltown	-3908	17408	Taranaki Region	267
+New Zealand	Merrilands	-3907	17410	Taranaki Region	267
+New Zealand	Inglewood	-3916	17418	Taranaki Region	267
+New Zealand	Stratford	-3934	17428	Taranaki Region	267
+New Zealand	Marton	-4007	17538	Manawatu-Wanganui	267
+New Zealand	Camborne	-4109	17487	Wellington Region	267
+New Zealand	Birchville	-4109	17509	Wellington Region	267
+New Zealand	Raetihi	-3943	17528	Manawatu-Wanganui	267
+New Zealand	Ohakune	-3941	17540	Manawatu-Wanganui	267
+New Zealand	Aotea	-3963	17531	Wellington Region	267
+New Zealand	Awapuni	-4038	17558	Manawatu-Wanganui	267
+New Zealand	Cloverlea	-4035	17559	Manawatu-Wanganui	267
+New Zealand	Shannon	-4055	17542	Manawatu-Wanganui	267
+New Zealand	Greytown	-4108	17546	Wellington Region	267
+New Zealand	Carterton	-4102	17553	Wellington Region	267
+New Zealand	Martinborough	-4121	17543	Wellington Region	267
+New Zealand	Featherston	-4111	17532	Wellington Region	267
+New Zealand	Taihape	-3968	17580	Manawatu-Wanganui	267
+New Zealand	Pahiatua	-4045	17584	Manawatu-Wanganui	267
+New Zealand	Woodville	-4034	17587	Manawatu-Wanganui	267
+New Zealand	Hokowhitu	-4036	17563	Manawatu-Wanganui	267
+New Zealand	West End	-4037	17560	Manawatu-Wanganui	267
+New Zealand	Terrace End	-4035	17563	Manawatu-Wanganui	267
+New Zealand	Milson	-4033	17561	Manawatu-Wanganui	267
+New Zealand	Roslyn	-4034	17563	Manawatu-Wanganui	267
+New Zealand	Takaro	-4036	17559	Manawatu-Wanganui	267
+New Zealand	Kaikohe	-3540	17380	Northland	267
+New Zealand	Otangarei	-3569	17431	Northland	267
+New Zealand	Tikipunga	-3569	17432	Northland	267
+New Zealand	Whangarei	-3573	17432	Northland	267
+New Zealand	Raumanga	-3574	17431	Northland	267
+New Zealand	Morningside	-3573	17432	Northland	267
+New Zealand	Ruakaka	-3591	17445	Northland	267
+New Zealand	Helensville	-3668	17445	Auckland	267
+New Zealand	Takanini	-3704	17493	Auckland	267
+New Zealand	Red Hill	-3706	17497	Auckland	267
+New Zealand	Browns Bay	-3672	17474	Auckland	267
+New Zealand	Rothesay Bay	-3673	17474	Auckland	267
+New Zealand	Murrays Bay	-3673	17475	Auckland	267
+New Zealand	Forrest Hill	-3676	17475	Auckland	267
+New Zealand	Greenhithe	-3677	17469	Auckland	267
+New Zealand	Milford	-3677	17477	Auckland	267
+New Zealand	Mangere East	-3697	17482	Auckland	267
+New Zealand	Sunnyvale	-3689	17463	Auckland	267
+New Zealand	Wattle Downs	-3704	17489	Auckland	267
+New Zealand	Konini	-3693	17464	Auckland	267
+New Zealand	Papatoetoe	-3697	17484	Auckland	267
+New Zealand	Otahuhu	-3694	17484	Auckland	267
+New Zealand	Manurewa East	-3702	17491	Auckland	267
+New Zealand	Wiri	-3700	17486	Auckland	267
+New Zealand	Manurewa	-3702	17488	Auckland	267
+New Zealand	Glendowie	-3686	17487	Auckland	267
+New Zealand	Otara	-3695	17487	Auckland	267
+New Zealand	Pakuranga Heights	-3691	17488	Auckland	267
+New Zealand	Botany Downs	-3691	17492	Auckland	267
+New Zealand	Shelly Park	-3691	17495	Auckland	267
+New Zealand	Cockle Bay	-3690	17494	Auckland	267
+New Zealand	Mellons Bay	-3688	17493	Auckland	267
+New Zealand	Pakuranga	-3688	17492	Auckland	267
+New Zealand	Highland Park	-3690	17490	Auckland	267
+New Zealand	Farm Cove	-3689	17488	Auckland	267
+New Zealand	Half Moon Bay	-3688	17489	Auckland	267
+New Zealand	Eastern Beach	-3687	17490	Auckland	267
+New Zealand	Bucklands Beach	-3686	17490	Auckland	267
+New Zealand	Beach Haven	-3679	17468	Auckland	267
+New Zealand	Birkdale	-3680	17470	Auckland	267
+New Zealand	Chatswood	-3682	17471	Auckland	267
+New Zealand	Birkenhead	-3681	17472	Auckland	267
+New Zealand	Hillcrest	-3679	17473	Auckland	267
+New Zealand	Hauraki	-3680	17478	Auckland	267
+New Zealand	Narrow Neck	-3682	17480	Auckland	267
+New Zealand	Saint Marys Bay	-3684	17474	Auckland	267
+New Zealand	Freemans Bay	-3685	17474	Auckland	267
+New Zealand	Waterview	-3688	17469	Auckland	267
+New Zealand	Blockhouse Bay	-3692	17470	Auckland	267
+New Zealand	New Lynn	-3691	17469	Auckland	267
+New Zealand	Green Bay	-3693	17467	Auckland	267
+New Zealand	Lynfield	-3693	17472	Auckland	267
+New Zealand	Hillsborough	-3692	17475	Auckland	267
+New Zealand	Te Papapa	-3692	17480	Auckland	267
+New Zealand	Onehunga	-3692	17478	Auckland	267
+New Zealand	Royal Oak	-3691	17477	Auckland	267
+New Zealand	Oranga	-3691	17479	Auckland	267
+New Zealand	Panmure	-3688	17487	Auckland	267
+New Zealand	Tamaki	-3689	17486	Auckland	267
+New Zealand	Ellerslie	-3690	17481	Auckland	267
+New Zealand	Epsom	-3689	17477	Auckland	267
+New Zealand	Balmoral	-3689	17474	Auckland	267
+New Zealand	Mount Eden	-3688	17476	Auckland	267
+New Zealand	Three Kings	-3690	17475	Auckland	267
+New Zealand	Sandringham	-3689	17473	Auckland	267
+New Zealand	New Windsor	-3690	17470	Auckland	267
+New Zealand	Owairaka	-3689	17471	Auckland	267
+New Zealand	Westmere	-3686	17472	Auckland	267
+New Zealand	Grey Lynn	-3686	17474	Auckland	267
+New Zealand	Morningside	-3687	17473	Auckland	267
+New Zealand	Kingsland	-3687	17473	Auckland	267
+New Zealand	Eden Terrace	-3687	17476	Auckland	267
+New Zealand	Waima	-3694	17463	Auckland	267
+New Zealand	Titirangi	-3694	17466	Auckland	267
+New Zealand	Kohimarama	-3686	17484	Auckland	267
+New Zealand	Kelston	-3690	17466	Auckland	267
+New Zealand	Glen Innes	-3687	17486	Auckland	267
+New Zealand	Saint Johns	-3687	17484	Auckland	267
+New Zealand	Meadowbank	-3687	17482	Auckland	267
+New Zealand	Remuera	-3688	17480	Auckland	267
+New Zealand	McLaren Park	-3689	17461	Auckland	267
+New Zealand	West Harbour	-3682	17461	Auckland	267
+New Zealand	Massey East	-3683	17462	Auckland	267
+New Zealand	Te Atatu Peninsula	-3684	17465	Auckland	267
+New Zealand	Te Atatu South	-3686	17465	Auckland	267
+New Zealand	Lincoln	-3686	17462	Auckland	267
+New Zealand	Henderson	-3688	17462	Auckland	267
+New Zealand	Western Heights	-3688	17461	Auckland	267
+New Zealand	Woodlands Park	-3695	17462	Auckland	267
+New Zealand	Massey	-3684	17461	Auckland	267
+New Zealand	Glendene	-3689	17464	Auckland	267
+New Zealand	Newmarket	-3687	17478	Auckland	267
+New Zealand	Grafton	-3686	17477	Auckland	267
+New Zealand	Oneroa	-3678	17501	Auckland	267
+New Zealand	Ostend	-3680	17504	Auckland	267
+New Zealand	Te Kuiti	-3834	17517	Waikato Region	267
+New Zealand	Taumarunui	-3888	17526	Manawatu-Wanganui	267
+New Zealand	Te Aroha	-3753	17571	Waikato Region	267
+New Zealand	Morrinsville	-3765	17552	Waikato Region	267
+New Zealand	Matamata	-3781	17576	Waikato Region	267
+New Zealand	Putaruru	-3805	17578	Waikato Region	267
+New Zealand	Acacia Bay	-3870	17603	Waikato Region	267
+New Zealand	Wharewaka	-3873	17607	Waikato Region	267
+New Zealand	Mangapapa	-3864	17801	Gisborne	267
+New Zealand	Te Hapara	-3865	17799	Gisborne	267
+New Zealand	Whataupoko	-3865	17802	Gisborne	267
+New Zealand	Tamarau	-3868	17805	Gisborne	267
+New Zealand	Awapuni	-3866	17799	Gisborne	267
+New Zealand	Kaiti	-3867	17803	Gisborne	267
+New Zealand	Cambridge	-3788	17544	Waikato Region	267
+New Zealand	Te Awamutu	-3801	17533	Waikato Region	267
+New Zealand	Solway	-4096	17561	Wellington Region	267
+New Zealand	Rotorua	-3814	17625	Bay of Plenty	267
+New Zealand	Utuhina	-3814	17623	Bay of Plenty	267
+New Zealand	Monaco	-4130	17321	Nelson Region	267
+New Zealand	Enner Glynn	-4131	17325	Nelson Region	267
+New Zealand	Bishopdale	-4129	17326	Nelson Region	267
+New Zealand	Moana	-4128	17325	Nelson Region	267
+New Zealand	Nelson South	-4129	17327	Nelson Region	267
+New Zealand	Washington Valley	-4127	17327	Nelson Region	267
+New Zealand	Marybank	-4123	17332	Nelson Region	267
+New Zealand	Picton	-4129	17401	Marlborough	267
+New Zealand	Blenheim	-4152	17395	Marlborough	267
+New Zealand	Springlands	-4151	17394	Marlborough	267
+New Zealand	Mayfield	-4150	17395	Marlborough	267
+New Zealand	Redwoodtown	-4153	17395	Marlborough	267
+New Zealand	Witherlea	-4153	17395	Marlborough	267
+New Zealand	Mangawhai Heads	-3609	17457	Northland	267
+New Zealand	Snells Beach	-3641	17472	Auckland	267
+New Zealand	Island Bay	-4134	17477	Wellington Region	267
+New Zealand	Houghton Bay	-4134	17479	Wellington Region	267
+New Zealand	Strathmore Park	-4133	17482	Wellington Region	267
+New Zealand	Lyall Bay	-4133	17479	Wellington Region	267
+New Zealand	Melrose	-4132	17479	Wellington Region	267
+New Zealand	Newtown	-4131	17478	Wellington Region	267
+New Zealand	Owhiro Bay	-4134	17475	Wellington Region	267
+New Zealand	Mornington	-4132	17477	Wellington Region	267
+New Zealand	Mount Cook	-4130	17477	Wellington Region	267
+New Zealand	Hataitai	-4130	17479	Wellington Region	267
+New Zealand	Maupuia	-4130	17482	Wellington Region	267
+New Zealand	Mount Victoria	-4130	17479	Wellington Region	267
+New Zealand	Roseneath	-4129	17480	Wellington Region	267
+New Zealand	Homedale	-4127	17495	Wellington Region	267
+New Zealand	Days Bay	-4128	17491	Wellington Region	267
+New Zealand	Glendale	-4125	17495	Wellington Region	267
+New Zealand	Parkway	-4125	17492	Wellington Region	267
+New Zealand	Arakura	-4123	17495	Wellington Region	267
+New Zealand	Moera	-4123	17490	Wellington Region	267
+New Zealand	Waiwhetu	-4122	17491	Wellington Region	267
+New Zealand	Woburn	-4122	17490	Wellington Region	267
+New Zealand	Petone	-4123	17487	Wellington Region	267
+New Zealand	Waterloo	-4122	17493	Wellington Region	267
+New Zealand	Epuni	-4120	17493	Wellington Region	267
+New Zealand	Naenae	-4120	17494	Wellington Region	267
+New Zealand	Stokes Valley	-4118	17498	Wellington Region	267
+New Zealand	Avalon	-4120	17492	Wellington Region	267
+New Zealand	Taita	-4118	17495	Wellington Region	267
+New Zealand	Kelson	-4118	17493	Wellington Region	267
+New Zealand	Pinehaven	-4116	17500	Wellington Region	267
+New Zealand	Brown Owl	-4110	17509	Wellington Region	267
+New Zealand	Maoribank	-4111	17509	Wellington Region	267
+New Zealand	Totara Park	-4111	17507	Wellington Region	267
+New Zealand	Upper Hutt	-4114	17505	Wellington Region	267
+New Zealand	Heretaunga	-4114	17502	Wellington Region	267
+New Zealand	Belmont	-4119	17491	Wellington Region	267
+New Zealand	Normandale	-4120	17488	Wellington Region	267
+New Zealand	Maungaraki	-4121	17487	Wellington Region	267
+New Zealand	Waitangirua	-4112	17488	Wellington Region	267
+New Zealand	Whitby	-4111	17489	Wellington Region	267
+New Zealand	Ascot Park	-4112	17487	Wellington Region	267
+New Zealand	Papakowhai	-4111	17487	Wellington Region	267
+New Zealand	Cannons Creek	-4114	17487	Wellington Region	267
+New Zealand	Grenada North	-4119	17484	Wellington Region	267
+New Zealand	Grenada Village	-4121	17482	Wellington Region	267
+New Zealand	Paparangi	-4122	17482	Wellington Region	267
+New Zealand	Newlands	-4122	17482	Wellington Region	267
+New Zealand	Churton Park	-4121	17481	Wellington Region	267
+New Zealand	Boulcott	-4120	17491	Wellington Region	267
+New Zealand	Onepoto	-4111	17484	Wellington Region	267
+New Zealand	Crofton Downs	-4126	17476	Wellington Region	267
+New Zealand	Wilton	-4127	17476	Wellington Region	267
+New Zealand	Te Puke	-3778	17633	Bay of Plenty	267
+New Zealand	Gate Pa	-3772	17614	Bay of Plenty	267
+New Zealand	Judea	-3770	17614	Bay of Plenty	267
+New Zealand	Dannevirke	-4021	17610	Manawatu-Wanganui	267
+New Zealand	Akina	-3965	17684	Hawke's Bay Region	267
+New Zealand	Mahora	-3962	17684	Hawke's Bay Region	267
+New Zealand	Maraenui	-3951	17690	Hawke's Bay Region	267
+New Zealand	Taradale	-3953	17685	Hawke's Bay Region	267
+New Zealand	Raureka	-3964	17682	Hawke's Bay Region	267
+New Zealand	Flaxmere	-3962	17678	Hawke's Bay Region	267
+New Zealand	Wairoa	-3904	17742	Hawke's Bay Region	267
+New Zealand	Ngaruawahia	-3767	17516	Waikato Region	267
+New Zealand	Temple View	-3782	17523	Waikato Region	267
+New Zealand	Sunnyhills	-3690	17488	Auckland	267
+New Zealand	Wakari	-4585	17048	Otago	267
+New Zealand	Hamilton East	-3779	17529	Waikato Region	267
+New Zealand	Hamilton West	-3779	17527	Waikato Region	267
+New Zealand	Huntly	-3756	17516	Waikato Region	267
+New Zealand	Fitzherbert	-4038	17563	Manawatu-Wanganui	267
+New Zealand	Alicetown	-4121	17489	Wellington Region	267
+New Zealand	Riverstone Terraces	-4111	17504	Wellington Region	267
+New Zealand	Pegasus	-4331	17269	Canterbury	267
+New Zealand	Cable Bay	-3499	17349	Northland	267
+New Zealand	Rosebank	-3687	17467	Auckland	267
+New Zealand	Unsworth Heights	-3675	17472	Auckland	267
+New Zealand	Schnapper Rock	-3675	17469	Auckland	267
+New Zealand	Oteha Valley	-3672	17472	Auckland	267
+New Zealand	Te Puru	-3705	17552	Waikato Region	267
+New Zealand	Governors Bay	-4362	17265	Canterbury	267
+New Zealand	Te Aro	-4129	17478	Wellington Region	267
+New Zealand	Karaka Bays	-4131	17483	Wellington Region	267
+New Zealand	Vogeltown	-4131	17477	Wellington Region	267
+New Zealand	Woodridge	-4122	17483	Wellington Region	267
+New Zealand	Aro Valley	-4129	17476	Wellington Region	267
+New Zealand	Oriental Bay	-4129	17479	Wellington Region	267
+New Zealand	Wellington Central	-4129	17478	Wellington Region	267
+New Zealand	Gloriavale Christian Church	-4261	17170	West Coast	267
+New Zealand	Aidanfield	-4357	17257	Canterbury	267
+New Zealand	Kennedys Bush	-4360	17258	Canterbury	267
+New Zealand	Northwood	-4346	17261	Canterbury	267
+New Zealand	Northcote	-4349	17261	Canterbury	267
+New Zealand	Strowan	-4351	17261	Canterbury	267
+New Zealand	Clarks Beach	-3714	17471	Auckland	267
+New Zealand	Jack's Point	-4507	16875	Otago	267
+New Zealand	Queenwood	-3775	17527	Waikato Region	267
+New Zealand	Windsor Park	-3674	17474	Auckland	267
+New Zealand	Wairau Valley	-3677	17474	Auckland	267
+New Zealand	Rosedale	-3675	17471	Auckland	267
+Nicaragua	Yalaguina	1348	-8649	Madriz Department	261
+Nicaragua	Wiwili	1363	-8583	Nueva Segovia Department	261
+Nicaragua	Waspan	1474	-8397	North Caribbean Coast	261
+Nicaragua	Waslala	1334	-8537	North Caribbean Coast	261
+Nicaragua	Villa Sandino	1205	-8499	Chontales Department	261
+Nicaragua	Valle San Francisco	1252	-8629	Managua Department	261
+Nicaragua	LLano de La Cruz	1312	-8601	Jinotega Department	261
+Nicaragua	Totogalpa	1356	-8649	Madriz Department	261
+Nicaragua	Tola	1144	-8594	Rivas Department	261
+Nicaragua	Tisma	1208	-8602	Masaya Department	261
+Nicaragua	Tipitapa	1220	-8610	Managua Department	261
+Nicaragua	Ticuantepe	1202	-8620	Managua Department	261
+Nicaragua	Teustepe	1242	-8580	Boaco Department	261
+Nicaragua	Terrabona	1273	-8596	Matagalpa Department	261
+Nicaragua	Telpaneca	1353	-8629	Madriz Department	261
+Nicaragua	Telica	1252	-8686	León Department	261
+Nicaragua	Somoto	1348	-8658	Madriz Department	261
+Nicaragua	Somotillo	1304	-8691	Chinandega Department	261
+Nicaragua	Siuna	1373	-8478	North Caribbean Coast	261
+Nicaragua	Santo Tomas del Norte	1319	-8692	Chinandega Department	261
+Nicaragua	Santo Tomas	1207	-8509	Chontales Department	261
+Nicaragua	Santo Domingo	1226	-8508	Chontales Department	261
+Nicaragua	Santa Rosa del Penon	1280	-8637	León Department	261
+Nicaragua	Santa Maria	1375	-8671	Nueva Segovia Department	261
+Nicaragua	Santa Lucia	1253	-8571	Boaco Department	261
+Nicaragua	San Sebastian de Yali	1331	-8619	Jinotega Department	261
+Nicaragua	San Ramon	1292	-8584	Matagalpa Department	261
+Nicaragua	San Rafael del Sur	1185	-8644	Managua Department	261
+Nicaragua	San Rafael del Norte	1321	-8611	Jinotega Department	261
+Nicaragua	San Miguelito	1140	-8490	Río San Juan Department	261
+Nicaragua	San Marcos	1191	-8620	Carazo Department	261
+Nicaragua	San Lucas	1341	-8661	Madriz Department	261
+Nicaragua	San Lorenzo	1238	-8567	Boaco Department	261
+Nicaragua	San Juan de Rio Coco	1354	-8616	Madriz Department	261
+Nicaragua	San Juan de Oriente	1191	-8607	Masaya Department	261
+Nicaragua	San Juan del Sur	1125	-8587	Rivas Department	261
+Nicaragua	Grey Town	1095	-8373	Río San Juan Department	261
+Nicaragua	San Juan de Limay	1318	-8661	Estelí Department	261
+Nicaragua	San Jose de los Remates	1260	-8576	Boaco Department	261
+Nicaragua	San Jose de Cusmapa	1329	-8666	Madriz Department	261
+Nicaragua	San Jose de Bocay	1354	-8554	Jinotega Department	261
+Nicaragua	San Jorge	1146	-8580	Rivas Department	261
+Nicaragua	San Fernando	1368	-8631	Nueva Segovia Department	261
+Nicaragua	San Dionisio	1276	-8585	Matagalpa Department	261
+Nicaragua	San Carlos	1113	-8478	Río San Juan Department	261
+Nicaragua	Rivas	1144	-8583	Rivas Department	261
+Nicaragua	Rio Blanco	1293	-8522	Matagalpa Department	261
+Nicaragua	Rama	1216	-8422	South Caribbean Coast	261
+Nicaragua	Quilali	1357	-8603	Nueva Segovia Department	261
+Nicaragua	Quezalguaque	1251	-8690	León Department	261
+Nicaragua	Puerto Sandino	1220	-8676	León Department	261
+Nicaragua	Puerto Morazan	1285	-8717	Chinandega Department	261
+Nicaragua	Puerto Cabezas	1404	-8339	North Caribbean Coast	261
+Nicaragua	Pueblo Nuevo	1338	-8648	Estelí Department	261
+Nicaragua	Potosi	1149	-8586	Rivas Department	261
+Nicaragua	Posoltega	1254	-8698	Chinandega Department	261
+Nicaragua	Poneloya	1238	-8704	León Department	261
+Nicaragua	Palacaguina	1346	-8641	Madriz Department	261
+Nicaragua	Ocotal	1363	-8647	Nueva Segovia Department	261
+Nicaragua	El Tortuguero	1282	-8420	South Caribbean Coast	261
+Nicaragua	Nueva Guinea	1169	-8446	South Caribbean Coast	261
+Nicaragua	Niquinohomo	1191	-8609	Masaya Department	261
+Nicaragua	Nindiri	1200	-8612	Masaya Department	261
+Nicaragua	Nandasmo	1192	-8612	Masaya Department	261
+Nicaragua	Nandaime	1176	-8605	Granada Department	261
+Nicaragua	Nagarote	1227	-8656	León Department	261
+Nicaragua	Muy Muy	1276	-8563	Matagalpa Department	261
+Nicaragua	Murra	1376	-8602	Nueva Segovia Department	261
+Nicaragua	Muelle de los Bueyes	1207	-8454	South Caribbean Coast	261
+Nicaragua	Mozonte	1366	-8644	Nueva Segovia Department	261
+Nicaragua	Moyogalpa	1154	-8570	Rivas Department	261
+Nicaragua	Morrito	1162	-8508	Río San Juan Department	261
+Nicaragua	Matiguas	1284	-8546	Matagalpa Department	261
+Nicaragua	Mateare	1224	-8643	Managua Department	261
+Nicaragua	Matagalpa	1293	-8592	Matagalpa Department	261
+Nicaragua	Masaya	1197	-8610	Masaya Department	261
+Nicaragua	Masatepe	1191	-8614	Masaya Department	261
+Nicaragua	Masachapa	1179	-8651	Managua Department	261
+Nicaragua	Managua	1213	-8625	Managua Department	261
+Nicaragua	Nuevo Renacer	1248	-8648	León Department	261
+Nicaragua	Leon	1244	-8688	León Department	261
+Nicaragua	Las Sabanas	1334	-8662	Madriz Department	261
+Nicaragua	Larreynaga	1268	-8657	León Department	261
+Nicaragua	La Paz de Carazo	1182	-8613	Carazo Department	261
+Nicaragua	La Paz Centro	1234	-8668	León Department	261
+Nicaragua	La Libertad	1222	-8517	Chontales Department	261
+Nicaragua	Pearl City	1234	-8367	South Caribbean Coast	261
+Nicaragua	La Cruz de Rio Grande	1311	-8419	South Caribbean Coast	261
+Nicaragua	La Conquista	1173	-8619	Carazo Department	261
+Nicaragua	La Concordia	1320	-8617	Jinotega Department	261
+Nicaragua	La Concepcion	1194	-8619	Masaya Department	261
+Nicaragua	Krukira	1417	-8331	North Caribbean Coast	261
+Nicaragua	Juigalpa	1211	-8537	Chontales Department	261
+Nicaragua	Jiquilillo	1275	-8745	Chinandega Department	261
+Nicaragua	Jinotepe	1185	-8620	Carazo Department	261
+Nicaragua	Jinotega	1309	-8600	Jinotega Department	261
+Nicaragua	Jalapa	1392	-8612	Nueva Segovia Department	261
+Nicaragua	Granada	1193	-8595	Granada Department	261
+Nicaragua	Esteli	1309	-8636	Estelí Department	261
+Nicaragua	El Viejo	1266	-8717	Chinandega Department	261
+Nicaragua	El Sauce	1289	-8654	León Department	261
+Nicaragua	El Rosario	1178	-8637	Carazo Department	261
+Nicaragua	El Realejo	1254	-8717	Chinandega Department	261
+Nicaragua	El Jicaral	1273	-8638	León Department	261
+Nicaragua	El Crucero	1199	-8631	Managua Department	261
+Nicaragua	El Castillo de La Concepcion	1102	-8440	Río San Juan Department	261
+Nicaragua	Los Copeles	1221	-8531	Chontales Department	261
+Nicaragua	El Almendro	1168	-8470	Río San Juan Department	261
+Nicaragua	Dolores	1186	-8622	Carazo Department	261
+Nicaragua	Diriomo	1188	-8605	Granada Department	261
+Nicaragua	Diriamba	1186	-8624	Carazo Department	261
+Nicaragua	Diria	1188	-8606	Granada Department	261
+Nicaragua	San Francisco de Cuapa	1227	-8538	Chontales Department	261
+Nicaragua	South End	1217	-8304	South Caribbean Coast	261
+Nicaragua	Corinto	1248	-8717	Chinandega Department	261
+Nicaragua	Condega	1337	-8640	Estelí Department	261
+Nicaragua	Comalapa	1228	-8551	Chontales Department	261
+Nicaragua	Ciudad Dario	1273	-8612	Matagalpa Department	261
+Nicaragua	Ciudad Antigua	1364	-8631	Nueva Segovia Department	261
+Nicaragua	Cinco Pinos	1323	-8687	Chinandega Department	261
+Nicaragua	Chinandega	1263	-8713	Chinandega Department	261
+Nicaragua	Chichigalpa	1257	-8703	Chinandega Department	261
+Nicaragua	Catarina	1191	-8607	Masaya Department	261
+Nicaragua	Villa El Carmen	1198	-8651	Managua Department	261
+Nicaragua	Cardenas	1120	-8551	Rivas Department	261
+Nicaragua	Camoapa	1238	-8551	Boaco Department	261
+Nicaragua	Buenos Aires	1147	-8582	Rivas Department	261
+Nicaragua	Bonanza	1403	-8459	North Caribbean Coast	261
+Nicaragua	Bocana de Paiwas	1279	-8512	South Caribbean Coast	261
+Nicaragua	Boaco	1247	-8566	Boaco Department	261
+Nicaragua	Bluefields	1201	-8376	South Caribbean Coast	261
+Nicaragua	Belen	1150	-8589	Rivas Department	261
+Nicaragua	Altagracia	1157	-8558	Rivas Department	261
+Nicaragua	Acoyapa	1197	-8517	Chontales Department	261
+Nicaragua	Achuapa	1305	-8659	León Department	261
+Nicaragua	Ciudad Sandino	1216	-8634	Managua Department	261
+Nicaragua	Las Praderas	1335	-8594	Jinotega Department	261
+Niger	Birnin Gaoure	1308	291	Dosso Region	258
+Niger	Birni N Konni	1380	525	Tahoua Region	258
+Niger	Zinder	1381	899	Zinder Region	258
+Niger	Youri Kourtere	1333	225	Tillabéri Region	258
+Niger	Torodi	1312	180	Tillabéri Region	258
+Niger	Tillia	1612	479	Tahoua Region	258
+Niger	Tillaberi	1421	145	Tillabéri Region	258
+Niger	Tibiri	1356	705	Maradi Region	258
+Niger	Tibiri	1311	400	Dosso Region	258
+Niger	Tessaoua	1376	799	Maradi Region	258
+Niger	Tera	1401	75	Tillabéri Region	258
+Niger	Tchin Tabaraden	1590	580	Tahoua Region	258
+Niger	Tassara	1680	564	Tahoua Region	258
+Niger	Tasker	1512	1070	Zinder Region	258
+Niger	Tanout	1497	889	Zinder Region	258
+Niger	Takieta	1368	853	Zinder Region	258
+Niger	Tahoua	1489	527	Tahoua Region	258
+Niger	Say	1310	237	Tillabéri Region	258
+Niger	Ouallam	1432	209	Tillabéri Region	258
+Niger	Niamey	1351	211	Niamey	258
+Niger	Nguigmi	1425	1311	Diffa	258
+Niger	Ngourti	1533	1320	Diffa	258
+Niger	Mirriah	1371	915	Zinder Region	258
+Niger	Mehana	1439	113	Tillabéri Region	258
+Niger	Mayahi	1396	767	Maradi Region	258
+Niger	Matamey	1342	847	Zinder Region	258
+Niger	Maradi	1350	710	Maradi Region	258
+Niger	Malbaza	1393	552	Tahoua Region	258
+Niger	Maine Soroa	1321	1202	Diffa	258
+Niger	Magaria	1300	891	Zinder Region	258
+Niger	Madarounfa	1331	716	Maradi Region	258
+Niger	Madaoua	1407	596	Tahoua Region	258
+Niger	Loga	1361	324	Dosso Region	258
+Niger	Kollo	1330	234	Tillabéri Region	258
+Niger	Keita	1476	577	Tahoua Region	258
+Niger	I-n-Gall	1679	693	Agadez	258
+Niger	Illela	1446	524	Tahoua Region	258
+Niger	Iferouane	1906	842	Agadez	258
+Niger	Guidan Roumdji	1366	670	Maradi Region	258
+Niger	Goure	1398	1027	Zinder Region	258
+Niger	Goudoumaria	1371	1119	Diffa	258
+Niger	Gotheye	1386	157	Tillabéri Region	258
+Niger	Gazaoua	1353	791	Maradi Region	258
+Niger	Gaya	1188	345	Dosso Region	258
+Niger	Filingue	1435	332	Tillabéri Region	258
+Niger	Falmey	1260	285	Dosso Region	258
+Niger	Fachi	1810	1159	Agadez	258
+Niger	Dungas	1306	934	Zinder Region	258
+Niger	Dosso	1305	319	Dosso Region	258
+Niger	Dogondoutchi	1364	403	Dosso Region	258
+Niger	Dioundiou	1262	354	Dosso Region	258
+Niger	Diffa	1332	1261	Diffa	258
+Niger	Dakoro	1451	676	Maradi Region	258
+Niger	Bouza	1442	604	Tahoua Region	258
+Niger	Bosso	1370	1331	Diffa	258
+Niger	Bilma	1869	1292	Agadez	258
+Niger	Belbeji	1468	798	Zinder Region	258
+Niger	Bankilare	1458	73	Tillabéri Region	258
+Niger	Bani Bangou	1504	270	Tillabéri Region	258
+Niger	Baleyara	1378	295	Tillabéri Region	258
+Niger	Bagaroua	1464	435	Tahoua Region	258
+Niger	Ayorou	1473	92	Tillabéri Region	258
+Niger	Arlit	1874	739	Agadez	258
+Niger	Alaghsas	1702	802	Agadez	258
+Niger	Aguie	1351	778	Maradi Region	258
+Niger	Agadez	1697	799	Agadez	258
+Niger	Aderbissinat	1563	789	Agadez	258
+Niger	Abalak	1545	628	Tahoua Region	258
+Niger	Abala	1494	343	Tillabéri Region	258
+Niger	Damagaram Taker	1414	948	Zinder Region	258
+Niger	I-n-Ouagar	1493	598	Tahoua Region	258
+Niger	Tchirozerine	1722	776	Agadez	258
+Niger	Bermo	1471	662	Maradi Region	258
+Nigeria	Zuru	1144	523	Kebbi	260
+Nigeria	Zungeru	981	615	Niger State	260
+Nigeria	Zaria	1111	772	Kaduna State	260
+Nigeria	Zango	1305	849	Katsina State	260
+Nigeria	Zalanga	1061	1018	Bauchi	260
+Nigeria	Zaki Biam	751	961	Benue State	260
+Nigeria	Zadawa	1145	1037	Bauchi	260
+Nigeria	Yuli	970	1027	Bauchi	260
+Nigeria	Yola	921	1248	Adamawa	260
+Nigeria	Yenagoa	493	627	Bayelsa State	260
+Nigeria	Yelwa	883	963	Plateau State	260
+Nigeria	Yashikira	977	340	Kwara State	260
+Nigeria	Yandev	736	904	Benue State	260
+Nigeria	Yanda Bayo	1151	1075	Bauchi	260
+Nigeria	Yamrat	1011	983	Bauchi	260
+Nigeria	Yajiwa	1139	1272	Borno State	260
+Nigeria	Wuyo	1039	1170	Borno State	260
+Nigeria	Wurno	1329	542	Sokoto	260
+Nigeria	Wukari	787	978	Taraba State	260
+Nigeria	Wudil	1181	884	Kano State	260
+Nigeria	Wawa	990	441	Niger State	260
+Nigeria	Wasagu	1138	580	Kebbi	260
+Nigeria	Warri	552	575	Delta	260
+Nigeria	Wamba	894	860	Nasarawa State	260
+Nigeria	Wagini	1269	720	Katsina State	260
+Nigeria	Vom	973	879	Plateau State	260
+Nigeria	Uyo	505	793	Akwa Ibom State	260
+Nigeria	Uruobo-Okija	590	684	Anambra	260
+Nigeria	Uromi	670	633	Edo State	260
+Nigeria	Umunede	627	631	Delta	260
+Nigeria	Umuahia	552	749	Abia State	260
+Nigeria	Ukata	1083	582	Niger State	260
+Nigeria	Ughelli	549	600	Delta	260
+Nigeria	Ugep	581	808	Cross River State	260
+Nigeria	Uga	594	708	Anambra	260
+Nigeria	Udi	632	742	Enugu State	260
+Nigeria	Ubiaja	666	638	Edo State	260
+Nigeria	Uba	1046	1322	Borno State	260
+Nigeria	Toungo	812	1205	Adamawa	260
+Nigeria	Tokombere	1122	1349	Borno State	260
+Nigeria	Tegina	1007	619	Niger State	260
+Nigeria	Tambuwal	1241	465	Sokoto	260
+Nigeria	Talata Mafara	1257	606	Zamfara State	260
+Nigeria	Takum	727	998	Benue State	260
+Nigeria	Takai	1158	911	Kano State	260
+Nigeria	Suya	947	318	Kwara State	260
+Nigeria	Surulere	650	336	Lagos	260
+Nigeria	Suleja	918	718	Niger State	260
+Nigeria	Sokoto	1306	524	Sokoto	260
+Nigeria	Soba	1098	806	Kaduna State	260
+Nigeria	Siluko	654	516	Edo State	260
+Nigeria	Shomolu	654	337	Lagos	260
+Nigeria	Shinkafi	1307	651	Zamfara State	260
+Nigeria	Shani	1022	1206	Borno State	260
+Nigeria	Shanga	1121	458	Kebbi	260
+Nigeria	Saki	867	339	Oyo State	260
+Nigeria	Shagamu	685	365	Ogun State	260
+Nigeria	Shaffa	1051	1233	Borno State	260
+Nigeria	Sauri	1173	678	Zamfara State	260
+Nigeria	Sapele	589	568	Delta	260
+Nigeria	Samamiya	1135	964	Jigawa State	260
+Nigeria	Sade	1136	1067	Bauchi	260
+Nigeria	Runka	1245	731	Katsina State	260
+Nigeria	Ruma	1286	723	Katsina State	260
+Nigeria	Riti	791	962	Taraba State	260
+Nigeria	Ringim	1215	916	Jigawa State	260
+Nigeria	Rijau	1110	526	Niger State	260
+Nigeria	Rano	1156	858	Kano State	260
+Nigeria	Saminaka	1041	869	Kaduna State	260
+Nigeria	Rabah	1312	551	Sokoto	260
+Nigeria	Potiskum	1171	1108	Yobe State	260
+Nigeria	Port Harcourt	478	701	Rivers State	260
+Nigeria	Pindiga	998	1095	Gombe State	260
+Nigeria	Patigi	873	576	Kwara State	260
+Nigeria	Patani	523	619	Delta	260
+Nigeria	Panyam	941	921	Plateau State	260
+Nigeria	Pankshin	933	944	Plateau State	260
+Nigeria	Ozubulu	596	685	Anambra	260
+Nigeria	Oyo	785	393	Oyo State	260
+Nigeria	Oyan	805	477	Osun State	260
+Nigeria	Owode	695	351	Ogun State	260
+Nigeria	Owo	720	559	Ondo State	260
+Nigeria	Owerri	548	703	Imo State	260
+Nigeria	Otukpa	710	766	Benue State	260
+Nigeria	Otan Ayegbaju	795	479	Osun State	260
+Nigeria	Osogbo	777	456	Osun State	260
+Nigeria	Oshodi	656	334	Lagos	260
+Nigeria	Orodo	562	703	Imo State	260
+Nigeria	Orlu	580	704	Imo State	260
+Nigeria	Orita-Eruwa	756	344	Oyo State	260
+Nigeria	Orerokpe	564	589	Delta	260
+Nigeria	Ore	675	488	Ondo State	260
+Nigeria	Opi	678	743	Enugu State	260
+Nigeria	Onitsha	615	679	Anambra	260
+Nigeria	Ondo	709	484	Ondo State	260
+Nigeria	Omuo-Ekiti	776	572	Ekiti State	260
+Nigeria	Omu-Aran	813	510	Kwara State	260
+Nigeria	Omoku	534	666	Rivers State	260
+Nigeria	Olupona	760	419	Osun State	260
+Nigeria	Okuta	922	320	Kwara State	260
+Nigeria	Okrika	474	708	Rivers State	260
+Nigeria	Okigwe	583	735	Imo State	260
+Nigeria	Okene	755	624	Kogi State	260
+Nigeria	Oke Mesi	782	492	Osun State	260
+Nigeria	Oke Ila	795	498	Ekiti State	260
+Nigeria	Okeho	803	335	Oyo State	260
+Nigeria	Ohafia-Ifigh	561	781	Abia State	260
+Nigeria	Ogwashi-Uku	618	652	Delta	260
+Nigeria	Oguta	571	681	Imo State	260
+Nigeria	Ogurugu	679	695	Kogi State	260
+Nigeria	Ogoja	666	880	Cross River State	260
+Nigeria	Ogbomoso	813	424	Oyo State	260
+Nigeria	Ogaminana	759	622	Kogi State	260
+Nigeria	Offa	815	472	Kwara State	260
+Nigeria	Ode	779	571	Ondo State	260
+Nigeria	Ochobo	718	798	Benue State	260
+Nigeria	Obudu	667	916	Cross River State	260
+Nigeria	Obubra	608	833	Cross River State	260
+Nigeria	Obonoma	471	679	Rivers State	260
+Nigeria	Obolo-Eke (1)	688	763	Enugu State	260
+Nigeria	Obiaruku	585	615	Delta	260
+Nigeria	Numan	946	1203	Adamawa	260
+Nigeria	Nsukka	686	740	Enugu State	260
+Nigeria	Nnewi	602	692	Anambra	260
+Nigeria	Nkwerre	576	710	Imo State	260
+Nigeria	Nkpor	615	683	Anambra	260
+Nigeria	Nguru	1288	1046	Yobe State	260
+Nigeria	Ngurore	929	1224	Adamawa	260
+Nigeria	Ngala	1234	1419	Borno State	260
+Nigeria	New Shagunnu	1034	447	Niger State	260
+Nigeria	Nasarawa	854	771	Nasarawa State	260
+Nigeria	Nafada	1110	1133	Gombe State	260
+Nigeria	Mutum Biyu	864	1077	Taraba State	260
+Nigeria	Mushin	653	335	Lagos	260
+Nigeria	Musawa	1213	767	Katsina State	260
+Nigeria	Mubi	1027	1327	Adamawa	260
+Nigeria	Moriki	1287	649	Zamfara State	260
+Nigeria	Monguno	1267	1361	Borno State	260
+Nigeria	Mokwa	929	505	Niger State	260
+Nigeria	Modakeke	738	426	Osun State	260
+Nigeria	Misau	1131	1047	Bauchi	260
+Nigeria	Miringa	1073	1215	Borno State	260
+Nigeria	Minna	962	655	Niger State	260
+Nigeria	Imeko	745	284	Ogun State	260
+Nigeria	Mberubu	617	763	Enugu State	260
+Nigeria	Mayo-Belwa	905	1206	Adamawa	260
+Nigeria	Machina	1314	1005	Yobe State	260
+Nigeria	Mashi	1298	795	Katsina State	260
+Nigeria	Maru	1233	640	Zamfara State	260
+Nigeria	Marte	1237	1383	Borno State	260
+Nigeria	Mando	1072	657	Kaduna State	260
+Nigeria	Malumfashi	1179	762	Katsina State	260
+Nigeria	Mallammaduri	1256	996	Jigawa State	260
+Nigeria	Makurdi	773	852	Benue State	260
+Nigeria	Makoko	650	339	Lagos	260
+Nigeria	Maiyama	1208	437	Kebbi	260
+Nigeria	Maiduguri	1185	1316	Borno State	260
+Nigeria	Mahuta	1155	498	Kebbi	260
+Nigeria	Magumeri	1211	1283	Borno State	260
+Nigeria	Madara	1178	1045	Bauchi	260
+Nigeria	Madala	910	721	FCT	260
+Nigeria	Madagali	1089	1363	Adamawa	260
+Nigeria	Lokoja	780	674	Kogi State	260
+Nigeria	Lere	1039	857	Kaduna State	260
+Nigeria	Lere	971	934	Bauchi	260
+Nigeria	Lekki	641	409	Lagos	260
+Nigeria	Lau	921	1128	Taraba State	260
+Nigeria	Lapai	904	657	Niger State	260
+Nigeria	Langtang	914	979	Plateau State	260
+Nigeria	Lame	1044	924	Bauchi	260
+Nigeria	Lalupon	747	407	Oyo State	260
+Nigeria	Lagos	645	339	Lagos	260
+Nigeria	Lafiagi	885	542	Kwara State	260
+Nigeria	Lafia	849	852	Nasarawa State	260
+Nigeria	Kwolla	890	929	Plateau State	260
+Nigeria	Kwatarkwashi	1214	682	Zamfara State	260
+Nigeria	Kwali	888	702	FCT	260
+Nigeria	Kwale	571	643	Delta	260
+Nigeria	Kuta	987	671	Niger State	260
+Nigeria	Kusheriki	1054	644	Niger State	260
+Nigeria	Kura	1177	843	Kano State	260
+Nigeria	Kumo	1005	1121	Gombe State	260
+Nigeria	Kumagunnam	1315	1063	Yobe State	260
+Nigeria	Kukawa	1292	1357	Borno State	260
+Nigeria	Kuje	888	723	FCT	260
+Nigeria	Kujama	1046	764	Kaduna State	260
+Nigeria	Koton-Karfe	809	680	Kogi State	260
+Nigeria	Kontagora	1040	547	Niger State	260
+Nigeria	Konkwesso	1085	410	Niger State	260
+Nigeria	Konduga	1165	1342	Borno State	260
+Nigeria	Kiyawa	1178	961	Jigawa State	260
+Nigeria	Kisi	908	385	Oyo State	260
+Nigeria	Kibiya	1153	866	Kano State	260
+Nigeria	Kende	1152	426	Kebbi	260
+Nigeria	Kafin Hausa	1224	991	Jigawa State	260
+Nigeria	Keffi	885	787	Nasarawa State	260
+Nigeria	Kazaure	1265	841	Jigawa State	260
+Nigeria	Kaura Namoda	1259	659	Zamfara State	260
+Nigeria	Katsina-Ala	717	928	Benue State	260
+Nigeria	Katsina	1299	760	Katsina State	260
+Nigeria	Katagum	1229	1035	Bauchi	260
+Nigeria	Kari	1125	1056	Bauchi	260
+Nigeria	Kano	1200	852	Kano State	260
+Nigeria	Kankara	1193	741	Katsina State	260
+Nigeria	Kamba	1185	365	Kebbi	260
+Nigeria	Kaltungo	982	1131	Gombe State	260
+Nigeria	Kajuru	1032	768	Kaduna State	260
+Nigeria	Kangiwa	1255	382	Kebbi	260
+Nigeria	Kaiama	961	394	Kwara State	260
+Nigeria	Kagoro	961	839	Kaduna State	260
+Nigeria	Kafarati	1038	1110	Gombe State	260
+Nigeria	Kafanchan	958	829	Kaduna State	260
+Nigeria	Kaduna	1053	744	Kaduna State	260
+Nigeria	Kachia	987	795	Kaduna State	260
+Nigeria	Kabba	783	608	Kogi State	260
+Nigeria	Jos	993	889	Plateau State	260
+Nigeria	Jimeta	928	1246	Adamawa	260
+Nigeria	Jikamshi	1217	777	Katsina State	260
+Nigeria	Jibia	1309	723	Katsina State	260
+Nigeria	Jega	1222	438	Kebbi	260
+Nigeria	Jebba	912	482	Kwara State	260
+Nigeria	Jalingo	889	1136	Taraba State	260
+Nigeria	Lajere	1198	1144	Yobe State	260
+Nigeria	Iwo	764	418	Osun State	260
+Nigeria	Itu	520	798	Akwa Ibom State	260
+Nigeria	Isieke	638	804	Ebonyi State	260
+Nigeria	Iseyin	797	360	Oyo State	260
+Nigeria	Ise-Ekiti	746	542	Ekiti State	260
+Nigeria	Isara	699	368	Ogun State	260
+Nigeria	Isanlu-Itedoijowa	827	584	Kogi State	260
+Nigeria	Irewe	642	314	Lagos	260
+Nigeria	Ipoti	787	508	Ekiti State	260
+Nigeria	Iperu	691	367	Ogun State	260
+Nigeria	Inisa	785	433	Osun State	260
+Nigeria	Imota	666	367	Lagos	260
+Nigeria	Ilorin	850	454	Kwara State	260
+Nigeria	Ilobu	784	449	Osun State	260
+Nigeria	Illushi	667	663	Edo State	260
+Nigeria	Illela	1373	530	Sokoto	260
+Nigeria	Ilesa	763	474	Osun State	260
+Nigeria	Ilaro	689	301	Ogun State	260
+Nigeria	Ilare	735	511	Ondo State	260
+Nigeria	Ila Orangun	802	490	Osun State	260
+Nigeria	Ikot Ekpene	518	771	Akwa Ibom State	260
+Nigeria	Ikom	597	871	Cross River State	260
+Nigeria	Ikirun	791	467	Osun State	260
+Nigeria	Ikire	737	419	Osun State	260
+Nigeria	Ikere-Ekiti	750	523	Ekiti State	260
+Nigeria	Ikem	678	771	Enugu State	260
+Nigeria	Ikeja	660	334	Lagos	260
+Nigeria	Ikare	753	575	Ondo State	260
+Nigeria	Ikang	479	853	Cross River State	260
+Nigeria	Ijero-Ekiti	782	507	Ekiti State	260
+Nigeria	Ijebu Ode	682	392	Ogun State	260
+Nigeria	Ijebu-Jesa	768	482	Osun State	260
+Nigeria	Ijebu-Igbo	697	400	Ogun State	260
+Nigeria	Ijebu-Ife	678	403	Ogun State	260
+Nigeria	Iho	558	710	Imo State	260
+Nigeria	Ihiala	585	686	Anambra	260
+Nigeria	Igede-Ekiti	767	513	Ekiti State	260
+Nigeria	Igbo-Ukwu	602	702	Anambra	260
+Nigeria	Igbor	745	861	Benue State	260
+Nigeria	Igbo-Ora	743	329	Oyo State	260
+Nigeria	Igboho	884	376	Oyo State	260
+Nigeria	Igbeti	875	413	Oyo State	260
+Nigeria	Igbara-Odo	750	506	Ekiti State	260
+Nigeria	Igarra	729	610	Edo State	260
+Nigeria	Igangan	768	318	Oyo State	260
+Nigeria	Igabi	1081	771	Kaduna State	260
+Nigeria	Ifon	693	577	Ondo State	260
+Nigeria	Ifo	681	320	Ogun State	260
+Nigeria	Ile-Ife	748	456	Osun State	260
+Nigeria	Ifaki	779	525	Ekiti State	260
+Nigeria	Idiroko	663	275	Ogun State	260
+Nigeria	Idanre	711	512	Ondo State	260
+Nigeria	Idah	711	674	Kogi State	260
+Nigeria	Icheu	771	677	Kogi State	260
+Nigeria	Ibi	818	974	Taraba State	260
+Nigeria	Ibeto	1049	515	Niger State	260
+Nigeria	Ibadan	738	391	Oyo State	260
+Nigeria	Hunkuyi	1127	765	Kaduna State	260
+Nigeria	Holma	990	1305	Adamawa	260
+Nigeria	Hinna	1030	1150	Gombe State	260
+Nigeria	Hadejia	1245	1004	Jigawa State	260
+Nigeria	Gwoza	1108	1370	Borno State	260
+Nigeria	Gwio Kura	1267	1107	Yobe State	260
+Nigeria	Gwasoro	949	351	Kwara State	260
+Nigeria	Gwarzo	1192	793	Kano State	260
+Nigeria	Gwaram	1128	988	Jigawa State	260
+Nigeria	Gwaram	1023	1029	Bauchi	260
+Nigeria	Gwandu	1250	464	Kebbi	260
+Nigeria	Gwadabawa	1336	524	Sokoto	260
+Nigeria	Gusau	1217	666	Zamfara State	260
+Nigeria	Gummi	1214	512	Zamfara State	260
+Nigeria	Gumel	1263	939	Jigawa State	260
+Nigeria	Gulma	1264	436	Kebbi	260
+Nigeria	Gujba	1150	1193	Yobe State	260
+Nigeria	Goronyo	1344	567	Sokoto	260
+Nigeria	Gorgoram	1264	1070	Yobe State	260
+Nigeria	Gora	1191	767	Katsina State	260
+Nigeria	Goniri	1148	1231	Yobe State	260
+Nigeria	Gombi	1017	1274	Adamawa	260
+Nigeria	Gombe	1029	1117	Gombe State	260
+Nigeria	Gembu	673	1126	Taraba State	260
+Nigeria	Geidam	1289	1193	Yobe State	260
+Nigeria	Gbongan	748	435	Osun State	260
+Nigeria	Gboko	732	900	Benue State	260
+Nigeria	Gaya	1186	900	Kano State	260
+Nigeria	Gassol	854	1045	Taraba State	260
+Nigeria	Gashua	1287	1104	Yobe State	260
+Nigeria	Garko	1018	1116	Gombe State	260
+Nigeria	Ganye	843	1205	Adamawa	260
+Nigeria	Gandi	1296	574	Sokoto	260
+Nigeria	Gamboru	1237	1421	Borno State	260
+Nigeria	Gamawa	1213	1054	Bauchi	260
+Nigeria	Gakem	677	899	Cross River State	260
+Nigeria	Gagarawa	1241	953	Jigawa State	260
+Nigeria	Gabarin	1111	1044	Bauchi	260
+Nigeria	Funtua	1152	731	Katsina State	260
+Nigeria	Fiditi	771	392	Oyo State	260
+Nigeria	Ezza-Ohu	644	808	Ebonyi State	260
+Nigeria	Etinan	484	785	Akwa Ibom State	260
+Nigeria	Ete	709	745	Enugu State	260
+Nigeria	Esuk Oron	480	825	Akwa Ibom State	260
+Nigeria	Eruwa	754	342	Oyo State	260
+Nigeria	Epe	658	398	Lagos	260
+Nigeria	Enugu-Ukwu	617	701	Anambra	260
+Nigeria	Enugu-Ezike	698	746	Enugu State	260
+Nigeria	Enugu	644	750	Enugu State	260
+Nigeria	Emure-Ekiti	744	546	Ekiti State	260
+Nigeria	Elele	510	681	Rivers State	260
+Nigeria	Ekpoma	674	614	Edo State	260
+Nigeria	Eket	464	792	Akwa Ibom State	260
+Nigeria	Ejirin	661	390	Lagos	260
+Nigeria	Ejigbo	790	431	Osun State	260
+Nigeria	Eha Amufu	666	776	Enugu State	260
+Nigeria	Egbe	822	551	Kogi State	260
+Nigeria	Efon-Alaaye	766	492	Ekiti State	260
+Nigeria	Effium	663	806	Ebonyi State	260
+Nigeria	Ede	774	444	Osun State	260
+Nigeria	Ebute Ikorodu	660	349	Lagos	260
+Nigeria	Dutsin-Ma	1245	750	Katsina State	260
+Nigeria	Dutsen Wai	1085	820	Kaduna State	260
+Nigeria	Dutse	1176	934	Jigawa State	260
+Nigeria	Duku	1124	491	Niger State	260
+Nigeria	Dukku	1082	1077	Gombe State	260
+Nigeria	Doma	839	836	Nasarawa State	260
+Nigeria	Disina	1148	992	Bauchi	260
+Nigeria	Dindima	1023	1015	Bauchi	260
+Nigeria	Dikwa	1204	1392	Borno State	260
+Nigeria	Dengi	937	996	Plateau State	260
+Nigeria	Dekina	769	704	Kogi State	260
+Nigeria	Deba	1021	1139	Gombe State	260
+Nigeria	Daura	1303	832	Katsina State	260
+Nigeria	Daura	1155	1141	Yobe State	260
+Nigeria	Darazo	1100	1041	Bauchi	260
+Nigeria	Dapchi	1250	1150	Yobe State	260
+Nigeria	Dan Sadau	1130	650	Zamfara State	260
+Nigeria	Dankama	1330	779	Katsina State	260
+Nigeria	Dankalwa	1174	1219	Yobe State	260
+Nigeria	Danja	1138	756	Katsina State	260
+Nigeria	Dan Gora	1153	815	Kano State	260
+Nigeria	Dange	1285	535	Sokoto	260
+Nigeria	Damboa	1116	1276	Borno State	260
+Nigeria	Dambatta	1244	852	Kano State	260
+Nigeria	Damaturu	1175	1196	Yobe State	260
+Nigeria	Damasak	1311	1251	Borno State	260
+Nigeria	Dakingari	1165	406	Kebbi	260
+Nigeria	Dadiya	962	1144	Gombe State	260
+Nigeria	Dabai	1148	521	Kebbi	260
+Nigeria	Tsafe	1196	692	Zamfara State	260
+Nigeria	Calabar	496	833	Cross River State	260
+Nigeria	Burutu	535	551	Delta	260
+Nigeria	Burumburum	1139	872	Kaduna State	260
+Nigeria	Bununu	988	968	Bauchi	260
+Nigeria	Dass	1000	952	Bauchi	260
+Nigeria	Bukuru	979	886	Plateau State	260
+Nigeria	Buguma	474	686	Rivers State	260
+Nigeria	Buga	848	733	Nasarawa State	260
+Nigeria	Twon-Brass	431	624	Bayelsa State	260
+Nigeria	Bornu Yassu	1228	1257	Borno State	260
+Nigeria	Bori	468	737	Rivers State	260
+Nigeria	Ugbokpo	765	788	Benue State	260
+Nigeria	Bonny	445	717	Rivers State	260
+Nigeria	Bomadi	516	592	Delta	260
+Nigeria	Bokkos	930	899	Plateau State	260
+Nigeria	Bokani	943	520	Niger State	260
+Nigeria	Boju	736	789	Benue State	260
+Nigeria	Boi	956	950	Bauchi	260
+Nigeria	Bode Saadu	894	478	Kwara State	260
+Nigeria	Biu	1061	1219	Borno State	260
+Nigeria	Birniwa	1279	1024	Jigawa State	260
+Nigeria	Birnin Kudu	1145	948	Jigawa State	260
+Nigeria	Birnin Kebbi	1245	420	Kebbi	260
+Nigeria	Sofo-Birnin-Gwari	1102	678	Kaduna State	260
+Nigeria	Bin Yauri	1078	481	Kebbi	260
+Nigeria	Binji	1322	491	Sokoto	260
+Nigeria	Biliri	987	1123	Gombe State	260
+Nigeria	Bida	908	601	Niger State	260
+Nigeria	Benisheikh	1181	1249	Borno State	260
+Nigeria	Benin City	634	563	Edo State	260
+Nigeria	Bende	556	763	Abia State	260
+Nigeria	Bena	1128	593	Kebbi	260
+Nigeria	Beli	786	1097	Taraba State	260
+Nigeria	Bebeji	1167	826	Kano State	260
+Nigeria	Bauchi	1031	984	Bauchi	260
+Nigeria	Batsari	1276	725	Katsina State	260
+Nigeria	Baro	862	642	Niger State	260
+Nigeria	Bara	1037	1073	Gombe State	260
+Nigeria	Bama	1152	1369	Borno State	260
+Nigeria	Bakori	1156	742	Katsina State	260
+Nigeria	Baissa	723	1062	Taraba State	260
+Nigeria	Bagudo	1140	423	Kebbi	260
+Nigeria	Bugana	800	758	Kogi State	260
+Nigeria	Badeggi	906	614	Niger State	260
+Nigeria	Badagry	642	288	Lagos	260
+Nigeria	Babura	1277	902	Jigawa State	260
+Nigeria	Babana	1043	381	Niger State	260
+Nigeria	Azare	1167	1019	Bauchi	260
+Nigeria	Awka	621	707	Anambra	260
+Nigeria	Awgu	607	748	Enugu State	260
+Nigeria	Auna	1019	472	Niger State	260
+Nigeria	Auchi	707	626	Edo State	260
+Nigeria	Atani	601	675	Anambra	260
+Nigeria	Asaba	620	673	Delta	260
+Nigeria	Arochukwu	539	791	Abia State	260
+Nigeria	Argungu	1274	453	Kebbi	260
+Nigeria	Aramoko-Ekiti	770	504	Ekiti State	260
+Nigeria	Apomu	735	418	Osun State	260
+Nigeria	Ankpa	740	763	Kogi State	260
+Nigeria	Anka	1211	593	Zamfara State	260
+Nigeria	Anchau	1096	839	Kaduna State	260
+Nigeria	Amper	936	970	Plateau State	260
+Nigeria	Amassoma	497	611	Bayelsa State	260
+Nigeria	Amaigbo	579	784	Abia State	260
+Nigeria	Amagunze	633	765	Enugu State	260
+Nigeria	Aliayabiagba	645	333	Lagos	260
+Nigeria	Aliade	730	848	Benue State	260
+Nigeria	Alapa	862	438	Oyo State	260
+Nigeria	Akwanga	891	841	Nasarawa State	260
+Nigeria	Akure	725	519	Ondo State	260
+Nigeria	Aku	671	732	Enugu State	260
+Nigeria	Akko	1029	1097	Gombe State	260
+Nigeria	Ake-Eze	592	768	Enugu State	260
+Nigeria	Akankpa	513	819	Cross River State	260
+Nigeria	Ajasse Ipo	823	482	Kwara State	260
+Nigeria	Ajaokuta	756	665	Kogi State	260
+Nigeria	Ahoada	508	665	Rivers State	260
+Nigeria	Agulu	610	706	Anambra	260
+Nigeria	Ago-Are	850	342	Oyo State	260
+Nigeria	Agenebode	711	669	Edo State	260
+Nigeria	Agbor	625	619	Delta	260
+Nigeria	Agbabu	659	483	Ondo State	260
+Nigeria	Agaie	901	632	Niger State	260
+Nigeria	Afikpo	589	794	Ebonyi State	260
+Nigeria	Adoru	698	716	Kogi State	260
+Nigeria	Ado-Odo	660	294	Ogun State	260
+Nigeria	Ado-Ekiti	762	522	Ekiti State	260
+Nigeria	Adani	674	701	Enugu State	260
+Nigeria	Abuja	906	750	FCT	260
+Nigeria	Abraka	579	610	Delta	260
+Nigeria	Abocho	757	699	Kogi State	260
+Nigeria	Abeokuta	716	335	Ogun State	260
+Nigeria	Abakaliki	632	811	Ebonyi State	260
+Nigeria	Abak	498	779	Akwa Ibom State	260
+Nigeria	Aba	511	737	Abia State	260
+Nigeria	Obalende	645	342	Lagos	260
+Nigeria	Ajegunle	645	333	Lagos	260
+Nigeria	Aiyetoro	646	334	Lagos	260
+Nigeria	Alimosho	661	330	Lagos	260
+Nigeria	Akowonjo	661	331	Lagos	260
+Nigeria	Degema Hulk	476	675	Rivers State	260
+Nigeria	Banki	1166	1402	Borno State	260
+Nigeria	Chakwama	1156	966	Jigawa State	260
+Niue	Alofi	-1905	-16992		266
+Norfolk Island	Kingston	-2905	16797		259
+North Korea	Ryonggang-up	3886	12542	Nampo	200
+North Korea	Yongbyon	3981	12580	P'yŏngan-bukto	200
+North Korea	Yonan-up	3791	12616	South Hwanghae	200
+North Korea	Yomju	3989	12460	P'yŏngan-bukto	200
+North Korea	Wonsan	3915	12744	Kangwŏn-do	200
+North Korea	Unch'on-up	3857	12543	South Hwanghae	200
+North Korea	Ullyul	3851	12519	South Hwanghae	200
+North Korea	T'ongch'on-up	3895	12789	Kangwŏn-do	200
+North Korea	Tokch'on	3975	12626	South Pyongan	200
+North Korea	T'aet'an-up	3809	12530	South Hwanghae	200
+North Korea	Sungho 1-tong	3899	12598	Pyongyang	200
+North Korea	Sunch'on	3943	12593	South Pyongan	200
+North Korea	Sunan	3920	12569	Pyongyang	200
+North Korea	Songnim-ni	3876	12564	North Hwanghae	200
+North Korea	Songhwa	3836	12514	South Hwanghae	200
+North Korea	Sinwon-up	3824	12576	South Hwanghae	200
+North Korea	Sil-li	3949	12547	South Pyongan	200
+North Korea	Sinmak	3842	12623	North Hwanghae	200
+North Korea	Sindo	3981	12423	P'yŏngan-bukto	200
+North Korea	Sinch'on-up	3835	12548	South Hwanghae	200
+North Korea	Sinanju	3960	12561	South Pyongan	200
+North Korea	Sariwon-si	3851	12576	North Hwanghae	200
+North Korea	Sangsong-ni	3917	12689	South Pyongan	200
+North Korea	Samho-rodongjagu	3995	12787	South Hamgyong	200
+North Korea	Samch'on	3836	12533	South Hwanghae	200
+North Korea	Pyongyang	3903	12575	Pyongyang	200
+North Korea	P'yongsong	3925	12587	South Pyongan	200
+North Korea	Pongch'on-up	3812	12620	South Hwanghae	200
+North Korea	Pyoksong-up	3805	12556	South Hwanghae	200
+North Korea	Panghyon-dong	3989	12524	P'yŏngan-bukto	200
+North Korea	Paech'on-up	3799	12630	South Hwanghae	200
+North Korea	Ongjin	3793	12536	South Hwanghae	200
+North Korea	Namp'o	3874	12541	Nampo	200
+North Korea	Man'gyongdae-ri	3899	12566	Pyongyang	200
+North Korea	Kwaksan	3969	12508	P'yŏngan-bukto	200
+North Korea	Kwail-up	3845	12502	South Hwanghae	200
+North Korea	Kusong-si	3998	12525	P'yŏngan-bukto	200
+North Korea	Kujang-up	3987	12603	P'yŏngan-bukto	200
+North Korea	Kowon-up	3944	12724	South Hamgyong	200
+North Korea	Kosan	3886	12742	Kangwŏn-do	200
+North Korea	Koksan-up	3878	12667	North Hwanghae	200
+North Korea	Kangson	3894	12558	South Pyongan	200
+North Korea	Kangnyong	3791	12551	South Hwanghae	200
+North Korea	Kangdong-up	3914	12610	Pyongyang	200
+North Korea	Kaesong	3797	12655	Kaesong	200
+North Korea	Kaech'on	3970	12589	South Pyongan	200
+North Korea	Hwangju-up	3867	12578	North Hwanghae	200
+North Korea	Twimoraet'o	3900	12569	Pyongyang	200
+North Korea	Hungnam	3984	12763	South Hamgyong	200
+North Korea	Hukkyo-ri	3880	12579	North Hwanghae	200
+North Korea	Hoeyang	3871	12760	Kangwŏn-do	200
+North Korea	Hamhung	3992	12754	South Hamgyong	200
+North Korea	Haeju	3804	12571	South Hwanghae	200
+North Korea	Chunghwa	3886	12580	Pyongyang	200
+North Korea	Chongju	3969	12521	P'yŏngan-bukto	200
+North Korea	Ch'ongdan-up	3797	12594	South Hwanghae	200
+North Korea	Changyon	3825	12510	South Hwanghae	200
+North Korea	Chaeryong-up	3840	12562	South Hwanghae	200
+North Korea	Chaeryong-ni	3874	12523	South Pyongan	200
+North Korea	Ayang-ni	3825	12579	South Hwanghae	200
+North Korea	Anju	3962	12566	South Pyongan	200
+North Korea	Anbyon-up	3904	12752	Kangwŏn-do	200
+North Korea	Anak	3851	12549	North Hwanghae	200
+North Korea	Ch'osal-li	3940	12551	South Pyongan	200
+North Korea	Sinsang-ni	3965	12741	South Hamgyong	200
+North Korea	Paek'ak	3946	12561	South Pyongan	200
+North Korea	Yuktae-dong	4002	12816	South Hamgyong	200
+North Korea	Yonsa-up	4191	12901	North Hamgyong	200
+North Korea	Ungsang-nodongjagu	4236	13046	Rason	200
+North Korea	Undok	4252	13033	North Hamgyong	200
+North Korea	Uiju	4020	12453	P'yŏngan-bukto	200
+North Korea	Sungam-nodongjagu	4167	12967	North Hamgyong	200
+North Korea	Songwon	4038	12588	Chagang	200
+North Korea	Sonbong	4235	13038	Rason	200
+North Korea	Sinuiju	4010	12440	P'yŏngan-bukto	200
+North Korea	Sinp'o	4004	12819	South Hamgyong	200
+North Korea	Sijung	4108	12638	Chagang	200
+North Korea	Satan	4248	13014	North Hamgyong	200
+North Korea	Samjiyon-up	4180	12832	Yanggang-do	200
+North Korea	Sakchu-up	4039	12505	P'yŏngan-bukto	200
+North Korea	Puryong-up	4206	12970	North Hamgyong	200
+North Korea	Pukchil-lodongjagu	4020	12575	P'yŏngan-bukto	200
+North Korea	Yonggwang-up	4002	12745	South Hamgyong	200
+North Korea	Orang	4145	12966	North Hamgyong	200
+North Korea	Onsong	4296	12999	North Hamgyong	200
+North Korea	Ranam	4171	12968	North Hamgyong	200
+North Korea	Namyang-nodongjagu	4295	12986	North Hamgyong	200
+North Korea	Namyang	4295	12986	North Hamgyong	200
+North Korea	Rajin	4226	13028	Rason	200
+North Korea	Songwon-up	4037	12631	Chagang	200
+North Korea	Hwasong	4126	12949	North Hamgyong	200
+North Korea	Myongch'on	4107	12943	North Hamgyong	200
+North Korea	Musan-up	4223	12921	North Hamgyong	200
+North Korea	Manp'o	4115	12629	Chagang	200
+North Korea	Songnae-ri	4281	13015	North Hamgyong	200
+North Korea	Kyongsong	4159	12961	North Hamgyong	200
+North Korea	Kop'ung	4060	12595	Chagang	200
+North Korea	Kilju	4096	12933	North Hamgyong	200
+North Korea	Kapsan-up	4109	12829	Yanggang-do	200
+North Korea	Kanggye	4097	12659	Chagang	200
+North Korea	Iwon-up	4032	12866	South Hamgyong	200
+North Korea	Hyesan-dong	4140	12819	Yanggang-do	200
+North Korea	Hyesan	4140	12818	Yanggang-do	200
+North Korea	Hwadae	4084	12950	North Hamgyong	200
+North Korea	Hongwon	4003	12796	South Hamgyong	200
+North Korea	Hoeryong	4244	12975	North Hamgyong	200
+North Korea	Hoemul-li	4143	12967	North Hamgyong	200
+North Korea	Hau-ri	4120	12947	North Hamgyong	200
+North Korea	Chunggang	4178	12687	Chagang	200
+North Korea	Chongjin	4180	12978	North Hamgyong	200
+North Korea	Chasong	4146	12664	Chagang	200
+North Korea	Changam-ch'on	4061	12878	South Hamgyong	200
+North Korea	Aoji-ri	4252	13040	North Hamgyong	200
+North Korea	Sungjibaegam	4124	12880	Yanggang-do	200
+North Korea	Komusan Il-tong	4211	12970	North Hamgyong	200
+North Korea	Myonggan-dong	4114	12949	North Hamgyong	200
+North Korea	Yoch'im-dong	4036	12666	Chagang	200
+North Korea	Unggi	4234	13041	Rason	200

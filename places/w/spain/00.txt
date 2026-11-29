@@ -1,0 +1,4094 @@
+Abades	4092	-427	Castille and León	140
+Abadin	4337	-748	Galicia	140
+A Bana	4296	-876	Galicia	140
+Abanilla	3821	-104	Murcia	140
+Abaran	3821	-140	Murcia	140
+Abarzuza	4273	-202	Navarre	140
+Abegondo	4322	-828	Galicia	140
+Abengibre	3922	-153	Castille-La Mancha	140
+Abenojar	3888	-436	Castille-La Mancha	140
+Abertura	3924	-581	Extremadura	140
+Abla	3714	-278	Andalusia	140
+Abrantes	4038	-373	Madrid	140
+Abrera	4152	190	Catalonia	140
+Abrucena	3713	-280	Andalusia	140
+Acacias	4040	-371	Madrid	140
+Acebo	4020	-672	Extremadura	140
+Acedera	3908	-557	Extremadura	140
+Acehuche	3980	-663	Extremadura	140
+Aceituna	4015	-633	Extremadura	140
+Aceuchal	3865	-649	Extremadura	140
+A Coruna	4337	-840	Galicia	140
+Adamuz	3803	-452	Andalusia	140
+Adeje	2812	-1673	Canary Islands	141
+Adelfas	4040	-367	Madrid	140
+Ademuz	4006	-129	Valencia	140
+Adzaneta	4022	-17	Valencia	140
+Ador	3892	-22	Valencia	140
+Adra	3675	-302	Andalusia	140
+Adsubia	3885	-15	Valencia	140
+Aeropuerto	4048	-356	Madrid	140
+A Estrada	4269	-849	Galicia	140
+Agaete	2810	-1570	Canary Islands	141
+Ager	4200	77	Catalonia	140
+Agoncillo	4245	-229	La Rioja	140
+Agost	3844	-64	Valencia	140
+Agramunt	4179	110	Catalonia	140
+Agreda	4186	-192	Castille and León	140
+Agres	3878	-52	Valencia	140
+Aguadulce	3725	-499	Andalusia	140
+Aguadulce	3681	-257	Andalusia	140
+Aguaron	4134	-127	Aragon	140
+Aguaviva	4082	-20	Aragon	140
+Aguilafuente	4123	-411	Castille and León	140
+Aguilar	3751	-466	Andalusia	140
+Aguilar de Campoo	4279	-426	Castille and León	140
+Aguilar del Rio Alhama	4196	-199	La Rioja	140
+Aguilas	3741	-158	Murcia	140
+Aguimes	2791	-1545	Canary Islands	141
+Agullana	4239	285	Catalonia	140
+Agullent	3882	-55	Valencia	140
+Agulo	2819	-1720	Canary Islands	141
+Agurain / Salvatierra	4285	-239	Basque Country	140
+Ahigal	4019	-619	Extremadura	140
+Ahillones	3827	-585	Extremadura	140
+Aibar	4259	-136	Navarre	140
+Aielo de Malferit	3888	-58	Valencia	140
+Aiguafreda	4177	225	Catalonia	140
+Aiguamurcia	4133	137	Catalonia	140
+Aiguaviva	4194	276	Catalonia	140
+Aiguees	3850	-35	Valencia	140
+Aizarnazabal	4326	-224	Basque Country	140
+Ainzon	4182	-152	Aragon	140
+Ainsa	4242	14	Aragon	140
+Aitona	4148	47	Catalonia	140
+Azagra	4230	-190	Navarre	140
+Ajalvir	4053	-348	Madrid	140
+Azkoitia	4318	-231	Basque Country	140
+Aznalcazar	3730	-625	Andalusia	140
+Aznalcollar	3752	-627	Andalusia	140
+Ajofrin	3971	-398	Castille-La Mancha	140
+Azpeitia	4318	-227	Basque Country	140
+Azuaga	3827	-568	Extremadura	140
+Azuara	4126	-87	Aragon	140
+Azuqueca de Henares	4057	-327	Castille-La Mancha	140
+Axpe-San Bartolome	4338	-270	Basque Country	140
+Alaejos	4131	-522	Castille and León	140
+Alagon	4177	-112	Aragon	140
+Alaior	3993	414	Balearic Islands	140
+Alajero	2806	-1724	Canary Islands	141
+Alaquas	3946	-46	Valencia	140
+Alameda	3721	-466	Andalusia	140
+Alameda de Osuna	4045	-359	Madrid	140
+Alamedilla	3758	-324	Andalusia	140
+Alange	3878	-625	Extremadura	140
+Alaraz	4075	-529	Castille and León	140
+Alar del Rey	4266	-431	Castille and León	140
+Allariz	4219	-780	Galicia	140
+Alaro	3970	279	Balearic Islands	140
+Alas i Cerc	4235	152	Catalonia	140
+Alatoz	3909	-136	Castille-La Mancha	140
+Albacete	3899	-186	Castille-La Mancha	140
+Alba de Tormes	4083	-551	Castille and León	140
+Albaida	3884	-52	Valencia	140
+Albaida del Aljarafe	3742	-617	Andalusia	140
+Albal	3940	-42	Valencia	140
+Albala	3926	-619	Extremadura	140
+Albaladejo	3862	-281	Castille-La Mancha	140
+Albalat de la Ribera	3920	-38	Valencia	140
+Albalat dels Sorells	3954	-35	Valencia	140
+Albalat dels Tarongers	3970	-33	Valencia	140
+Albalate de Cinca	4173	15	Aragon	140
+Albalate de Zorita	4031	-284	Castille-La Mancha	140
+Albalate del Arzobispo	4112	-51	Aragon	140
+Albanchez	3728	-218	Andalusia	140
+Albarracin	4041	-144	Aragon	140
+Albarreal de Tajo	3990	-423	Castille-La Mancha	140
+Albares	4031	-301	Castille-La Mancha	140
+Albatana	3857	-152	Castille-La Mancha	140
+Albatera	3818	-87	Valencia	140
+Albelda	4187	46	Aragon	140
+Albelda de Iregua	4236	-247	La Rioja	140
+Alberche del Caudillo	3991	-493	Castille-La Mancha	140
+Alberic	3912	-52	Valencia	140
+Alberite	4241	-244	La Rioja	140
+Albesa	4175	66	Catalonia	140
+Albocasser	4035	3	Valencia	140
+Albox	3739	-215	Andalusia	140
+Alboloduy	3703	-262	Andalusia	140
+Albolote	3723	-366	Andalusia	140
+Albondon	3683	-321	Andalusia	140
+Albons	4210	308	Catalonia	140
+Alborache	3938	-77	Valencia	140
+Alboraya	3950	-35	Valencia	140
+Alborea	3928	-138	Castille-La Mancha	140
+Albudeite	3803	-139	Murcia	140
+Albuixech	3955	-32	Valencia	140
+Albunol	3679	-320	Andalusia	140
+Albunuelas	3693	-363	Andalusia	140
+Alburquerque	3922	-700	Extremadura	140
+Alcabon	4000	-437	Castille-La Mancha	140
+Alcadozo	3865	-198	Castille-La Mancha	140
+Alcazar de San Juan	3939	-321	Castille-La Mancha	140
+Alcazaren	4137	-467	Castille and León	140
+Alcala de Guadaira	3734	-584	Andalusia	140
+Alcala de Henares	4048	-336	Madrid	140
+Alcala de Xivert	4030	23	Valencia	140
+Alcala de la Selva	4037	-72	Aragon	140
+Alcala del Jucar	3919	-143	Castille-La Mancha	140
+Alcala de los Gazules	3646	-572	Andalusia	140
+Alcala del Rio	3752	-598	Andalusia	140
+Alcala del Valle	3690	-517	Andalusia	140
+Alcala la Real	3746	-392	Andalusia	140
+Alcalali	3875	-4	Valencia	140
+Alcanadre	4240	-212	La Rioja	140
+Alcanar	4054	48	Catalonia	140
+Alcanices	4170	-635	Castille and León	140
+Alcaniz	4105	-13	Aragon	140
+Alcantara	3972	-688	Extremadura	140
+Alcantarilla	3797	-122	Murcia	140
+Alcantera de Xuquer	3907	-55	Valencia	140
+Alcaracejos	3838	-497	Andalusia	140
+Alcaraz	3867	-249	Castille-La Mancha	140
+Alcarras	4157	52	Catalonia	140
+Alcasser	3937	-44	Valencia	140
+Alcaucin	3690	-411	Andalusia	140
+Alcaudete	3759	-408	Andalusia	140
+Alcoba	3926	-448	Castille-La Mancha	140
+Alcobendas	4055	-364	Madrid	140
+Alcoceber	4025	28	Valencia	140
+Alcolea	3697	-296	Andalusia	140
+Alcolea de Calatrava	3899	-412	Castille-La Mancha	140
+Alcolea de Cinca	4172	12	Aragon	140
+Alcolea del Rio	3762	-567	Andalusia	140
+Alcolea de Tajo	3981	-515	Castille-La Mancha	140
+Alcoletge	4165	69	Catalonia	140
+Alconchel	3852	-707	Extremadura	140
+Alconera	3840	-647	Extremadura	140
+Alcontar	3734	-260	Andalusia	140
+Alcorcon	4035	-382	Madrid	140
+Alcorisa	4089	-38	Aragon	140
+Alcover	4126	117	Catalonia	140
+Alcoy	3871	-47	Valencia	140
+Alcubillas	3875	-313	Castille-La Mancha	140
+Alcublas	3980	-70	Valencia	140
+Alcudia	3985	312	Balearic Islands	140
+Alcuescar	3918	-623	Extremadura	140
+Aldaia	3947	-46	Valencia	140
+Aldeacentenera	3953	-563	Extremadura	140
+Aldeadavila de la Ribera	4122	-662	Castille and León	140
+Aldea del Cano	3929	-632	Extremadura	140
+Aldea del Fresno	4032	-420	Madrid	140
+Aldea del Rey	3874	-384	Castille-La Mancha	140
+Aldeaquemada	3841	-337	Andalusia	140
+Aldealengua	4098	-555	Castille and León	140
+Aldeamayor de San Martin	4151	-464	Castille and León	140
+Aldeanueva de Barbarroya	3976	-502	Castille-La Mancha	140
+Aldeanueva de Ebro	4223	-189	La Rioja	140
+Aldeanueva de la Vera	4013	-570	Extremadura	140
+Aldeanueva del Camino	4026	-593	Extremadura	140
+Aldeanueva de San Bartolome	3964	-511	Castille-La Mancha	140
+Aldearrubia	4101	-550	Castille and León	140
+Aldeatejada	4092	-569	Castille and León	140
+Aldeire	3716	-307	Andalusia	140
+Aldover	4088	50	Catalonia	140
+Aledo	3779	-157	Murcia	140
+Alella	4149	229	Catalonia	140
+Alfacar	3724	-357	Andalusia	140
+Alfafar	3942	-38	Valencia	140
+Alfajarin	4161	-70	Aragon	140
+Alfambra	4055	-103	Aragon	140
+Alfamen	4144	-124	Aragon	140
+Alfara del Patriarca	3955	-38	Valencia	140
+Alfarras	4182	58	Catalonia	140
+Alfarrasi	3890	-50	Valencia	140
+Alfarnate	3699	-426	Andalusia	140
+Alfaro	4218	-175	La Rioja	140
+Alfarp	3928	-55	Valencia	140
+Alfondeguilla	3983	-27	Valencia	140
+Alforja	4121	98	Catalonia	140
+Algaida	3956	290	Balearic Islands	140
+Algamitas	3702	-515	Andalusia	140
+Algar	3765	-87	Murcia	140
+Algar	3666	-566	Andalusia	140
+Algarinejo	3733	-416	Andalusia	140
+Algarrobo	3677	-404	Andalusia	140
+Algatocin	3657	-528	Andalusia	140
+Algeciras	3613	-545	Andalusia	140
+Algemesi	3919	-44	Valencia	140
+Algete	4060	-350	Madrid	140
+Algimia de Alfara	3975	-37	Valencia	140
+Alginet	3927	-47	Valencia	140
+Algodonales	3688	-541	Andalusia	140
+Algorfa	3809	-80	Valencia	140
+Algorta	4335	-301	Basque Country	140
+Alguaire	4174	58	Catalonia	140
+Alguazas	3805	-125	Murcia	140
+Alguena	3834	-100	Valencia	140
+Alhabia	3699	-259	Andalusia	140
+Alhama de Almeria	3696	-257	Andalusia	140
+Alhama de Aragon	4130	-189	Aragon	140
+Alhama de Granada	3701	-399	Andalusia	140
+Alhama de Murcia	3785	-143	Murcia	140
+Alhambra	3890	-305	Castille-La Mancha	140
+Alhaurin de la Torre	3666	-456	Andalusia	140
+Alhaurin el Grande	3664	-469	Andalusia	140
+Alhendin	3711	-365	Andalusia	140
+Alia	3945	-522	Extremadura	140
+Aliaguilla	3974	-133	Castille-La Mancha	140
+Alicante	3835	-48	Valencia	140
+Alicun de Ortega	3761	-314	Andalusia	140
+Alija de los Melones	4214	-583	Castille and León	140
+Aliseda	3942	-669	Extremadura	140
+Aljaraque	3727	-702	Andalusia	140
+Alzira	3915	-43	Valencia	140
+Alquerias del Nino Perdido	3989	-13	Valencia	140
+Alquife	3718	-312	Andalusia	140
+Almachar	3681	-422	Andalusia	140
+Almacelles	4173	44	Catalonia	140
+Almagro	3889	-371	Castille-La Mancha	140
+Almagro	4043	-369	Madrid	140
+Almazan	4149	-253	Castille and León	140
+Almanza	4266	-504	Castille and León	140
+Almansa	3887	-110	Castille-La Mancha	140
+Almaraz	3981	-568	Extremadura	140
+Almargen	3700	-502	Andalusia	140
+Almarza	4195	-247	Castille and León	140
+Almassora	3995	-6	Valencia	140
+Almedina	3862	-295	Castille-La Mancha	140
+Almedinilla	3744	-409	Andalusia	140
+Almeida	4127	-607	Castille and León	140
+Almenar	4180	57	Catalonia	140
+Almenara	3975	-22	Valencia	140
+Almenara	4047	-369	Madrid	140
+Almendral	3861	-682	Extremadura	140
+Almendralejo	3868	-641	Extremadura	140
+Almendrales	4038	-370	Madrid	140
+Almendricos	3747	-177	Murcia	140
+Almensilla	3731	-611	Andalusia	140
+Almeria	3684	-246	Andalusia	140
+Almodovar del Campo	3871	-418	Castille-La Mancha	140
+Almodovar del Pinar	3972	-188	Castille-La Mancha	140
+Almodovar del Rio	3781	-502	Andalusia	140
+Almogia	3683	-454	Andalusia	140
+Almoharin	3918	-604	Extremadura	140
+Almoines	3894	-18	Valencia	140
+Almozara	4166	-90	Aragon	140
+Almonacid de Zorita	4033	-285	Castille-La Mancha	140
+Almonacid de la Sierra	4140	-132	Aragon	140
+Almonacid del Marquesado	3982	-277	Castille-La Mancha	140
+Almonacid de Toledo	3975	-385	Castille-La Mancha	140
+Almonte	3726	-652	Andalusia	140
+Almoradi	3811	-79	Valencia	140
+Almorox	4023	-439	Castille-La Mancha	140
+Almoster	4120	111	Catalonia	140
+Almudevar	4204	-58	Aragon	140
+Almunecar	3673	-369	Andalusia	140
+Almuniente	4195	-41	Aragon	140
+Almuradiel	3851	-350	Castille-La Mancha	140
+Almussafes	3928	-42	Valencia	140
+Allo	4257	-202	Navarre	140
+Alloza	4097	-53	Aragon	140
+Alozaina	3673	-486	Andalusia	140
+Alora	3682	-471	Andalusia	140
+Alosno	3755	-711	Andalusia	140
+Alovera	4059	-325	Castille-La Mancha	140
+Alpartir	4142	-138	Aragon	140
+Alpedrete	4066	-403	Madrid	140
+Alpera	3896	-123	Castille-La Mancha	140
+Alpicat	4167	56	Catalonia	140
+Alpuente	3987	-102	Valencia	140
+Altafulla	4114	137	Catalonia	140
+Altea	3860	-5	Valencia	140
+Altsasu	4290	-217	Navarre	140
+Altura	3985	-52	Valencia	140
+Aluche	4039	-376	Madrid	140
+Ambia	4221	-774	Galicia	140
+Amieva	4324	-507	Asturias	140
+Amoeiro	4242	-795	Galicia	140
+Amorebieta	4322	-273	Basque Country	140
+Amposta	4071	58	Catalonia	140
+Amposta	4043	-362	Madrid	140
+Ampudia	4192	-478	Castille and León	140
+Ampuero	4334	-342	Cantabria	140
+Amurrio	4305	-300	Basque Country	140
+Anna	3902	-65	Valencia	140
+Anchuelo	4047	-327	Madrid	140
+Andoain	4322	-203	Basque Country	140
+Andorra	4098	-45	Aragon	140
+Andosilla	4238	-167	Navarre	140
+Andratx	3958	242	Balearic Islands	140
+Andujar	3804	-405	Andalusia	140
+Angles	4196	264	Catalonia	140
+Anglesola	4166	108	Catalonia	140
+Anguiano	4226	-276	La Rioja	140
+Aninon	4144	-170	Aragon	140
+Anora	3842	-490	Andalusia	140
+Anover de Tajo	3999	-377	Castille-La Mancha	140
+Anso	4276	-83	Aragon	140
+Antas	3725	-192	Andalusia	140
+Antequera	3702	-456	Andalusia	140
+Antella	3908	-59	Valencia	140
+Antigua	2842	-1401	Canary Islands	141
+Aoiz	4279	-137	Navarre	140
+A Pobra do Brollon	4256	-739	Galicia	140
+A Pobra do Caraminal	4260	-894	Galicia	140
+Apostol Santiago	4048	-366	Madrid	140
+Aracena	3789	-656	Andalusia	140
+Arafo	2834	-1642	Canary Islands	141
+A Ramallosa	4211	-882	Galicia	140
+Aranda de Duero	4167	-369	Castille and León	140
+Aranga	4323	-802	Galicia	140
+Aranjuez	4003	-360	Madrid	140
+Arapiles	4089	-564	Castille and León	140
+Arapiles	4043	-371	Madrid	140
+Arrasate / Mondragon	4306	-249	Basque Country	140
+Aravaca	4046	-378	Madrid	140
+Araya	4289	-231	Basque Country	140
+Arbeca	4154	92	Catalonia	140
+Arbizu	4292	-204	Navarre	140
+Arbo	4212	-832	Galicia	140
+Arboleas	3735	-207	Andalusia	140
+Arce	4341	-394	Cantabria	140
+Archena	3812	-130	Murcia	140
+Arcicollar	4006	-412	Castille-La Mancha	140
+Archidona	3710	-439	Andalusia	140
+Arcos	4042	-362	Madrid	140
+Arcos de Jalon	4122	-227	Castille and León	140
+Arcos de la Frontera	3675	-581	Andalusia	140
+Ardales	3688	-485	Andalusia	140
+Ardon	4244	-556	Castille and León	140
+Arrecife	2896	-1355	Canary Islands	141
+Arredondo	4327	-360	Cantabria	140
+Arenas	3682	-404	Andalusia	140
+Arenas de Iguna	4318	-405	Cantabria	140
+Arenas del Rey	3696	-389	Andalusia	140
+Arenas de San Juan	3922	-350	Castille-La Mancha	140
+Arenas de San Pedro	4021	-509	Castille and León	140
+Arenys de Mar	4158	255	Catalonia	140
+Arenys de Munt	4161	254	Catalonia	140
+Ares	4343	-824	Galicia	140
+Aretxabaleta	4303	-250	Basque Country	140
+Arevalo	4106	-472	Castille and León	140
+Argamasilla de Alba	3913	-309	Castille-La Mancha	140
+Argamasilla de Calatrava	3873	-408	Castille-La Mancha	140
+Arganda	4030	-344	Madrid	140
+Arganza	4264	-669	Castille and León	140
+Arganzuela	4040	-370	Madrid	140
+Argentona	4155	240	Catalonia	140
+Argonos	4346	-349	Cantabria	140
+Arguedas	4218	-160	Navarre	140
+Argueelles	4043	-372	Madrid	140
+Ariany	3965	311	Balearic Islands	140
+Arriate	3680	-514	Andalusia	140
+Arrigorriaga	4321	-289	Basque Country	140
+Ariza	4131	-205	Aragon	140
+Arino	4103	-59	Aragon	140
+Arjona	3793	-405	Andalusia	140
+Arjonilla	3797	-411	Andalusia	140
+Arzua	4293	-815	Galicia	140
+Arquillos	3818	-343	Andalusia	140
+Armilla	3714	-363	Andalusia	140
+Arnedo	4223	-210	La Rioja	140
+Arnes	4091	26	Catalonia	140
+Arroba	3915	-454	Castille-La Mancha	140
+Aroche	3794	-696	Andalusia	140
+Arona	2810	-1668	Canary Islands	141
+Arroniz	4259	-209	Navarre	140
+Arroyo de la Encomienda	4161	-480	Castille and León	140
+Arroyo de la Luz	3949	-658	Extremadura	140
+Arroyo de la Miel	3660	-454	Andalusia	140
+Arroyo del Ojanco	3832	-289	Andalusia	140
+Arroyo de San Servan	3885	-645	Extremadura	140
+Arroyomolinos	4027	-392	Madrid	140
+Arroyomolinos de la Vera	4005	-585	Extremadura	140
+Arroyomolinos de Montanchez	3919	-616	Extremadura	140
+Arta	3969	335	Balearic Islands	140
+Artajona	4259	-177	Navarre	140
+Artana	3989	-26	Valencia	140
+Arteixo	4330	-851	Galicia	140
+Artenara	2802	-1565	Canary Islands	141
+Artes	4180	195	Catalonia	140
+Artesa de Segre	4189	105	Catalonia	140
+A Rua	4240	-710	Galicia	140
+Arrubal	4243	-225	La Rioja	140
+Arucas	2812	-1552	Canary Islands	141
+Asco	4118	57	Catalonia	140
+Aspe	3835	-77	Valencia	140
+As Pontes de Garcia Rodriguez	4345	-785	Galicia	140
+Asteasu	4319	-210	Basque Country	140
+Astigarraga	4328	-195	Basque Country	140
+Astorga	4246	-606	Castille and León	140
+Astudillo	4219	-429	Castille and León	140
+Ataquines	4118	-480	Castille and León	140
+Atalaya	4046	-366	Madrid	140
+Atamaria	3760	-81	Murcia	140
+Atarrabia	4283	-161	Navarre	140
+Atarfe	3722	-369	Andalusia	140
+Ataun	4301	-218	Basque Country	140
+Ateca	4133	-179	Aragon	140
+Atzeneta d'Albaida	3883	-50	Valencia	140
+Atocha	4040	-369	Madrid	140
+Ausejo	4234	-217	La Rioja	140
+Autol	4222	-201	La Rioja	140
+Avila	4066	-470	Castille and León	140
+Aviles	4355	-592	Asturias	140
+Avinyo	4186	197	Catalonia	140
+Avion	4238	-825	Galicia	140
+Ayamonte	3721	-741	Andalusia	140
+Ayegui	4266	-204	Navarre	140
+Ayerbe	4227	-69	Aragon	140
+Ayllon	4142	-338	Castille and León	140
+Ayna	3855	-208	Castille-La Mancha	140
+Ayora	3906	-106	Valencia	140
+Babilafuente	4098	-543	Castille and León	140
+Badajoz	3888	-697	Extremadura	140
+Badalona	4145	225	Catalonia	140
+Badaran	4237	-281	La Rioja	140
+Badolatosa	3731	-467	Andalusia	140
+Baeza	3799	-347	Andalusia	140
+Baena	3762	-432	Andalusia	140
+Baga	4225	186	Catalonia	140
+Bailen	3810	-378	Andalusia	140
+Baiona	4212	-885	Galicia	140
+Baza	3749	-277	Andalusia	140
+Balaguer	4179	81	Catalonia	140
+Balazote	3888	-215	Castille-La Mancha	140
+Ballesteros	3928	-397	Castille-La Mancha	140
+Balmaseda	4320	-320	Basque Country	140
+Balmori	4342	-483	Asturias	140
+Ballobar	4162	19	Aragon	140
+Balsareny	4186	187	Catalonia	140
+Baltanas	4194	-425	Castille and León	140
+Baltar	4195	-772	Galicia	140
+Bande	4203	-797	Galicia	140
+Banos de la Encina	3817	-377	Andalusia	140
+Banos de Molgas	4224	-767	Galicia	140
+Banos de Montemayor	4032	-586	Extremadura	140
+Banos de Rio Tobia	4234	-276	La Rioja	140
+Banyalbufar	3969	251	Balearic Islands	140
+Banyoles	4212	277	Catalonia	140
+Barraco	4048	-464	Castille and León	140
+Barrado	4008	-588	Extremadura	140
+Barajas de Madrid	4047	-358	Madrid	140
+Barajas de Melo	4012	-292	Castille-La Mancha	140
+Barakaldo	4330	-299	Basque Country	140
+Barrax	3905	-220	Castille-La Mancha	140
+Baralla	4289	-725	Galicia	140
+Baranain	4281	-168	Navarre	140
+Barasoain	4260	-165	Navarre	140
+Barbastro	4204	13	Aragon	140
+Barbate	3619	-592	Andalusia	140
+Barbens	4168	102	Catalonia	140
+Barbera del Valles	4152	212	Catalonia	140
+Barcarrota	3851	-685	Extremadura	140
+Barcelona	4139	216	Catalonia	140
+Barcena de Cicero	4342	-351	Cantabria	140
+Barcena de Pie de Concha	4313	-406	Cantabria	140
+Bareyo	4347	-360	Cantabria	140
+Bargas	3994	-402	Castille-La Mancha	140
+Barri de les Corts	4139	213	Catalonia	140
+Barri de Sant Andreu	4144	219	Catalonia	140
+Barri Gotic	4138	218	Catalonia	140
+Barrio de la Concepcion	3760	-100	Murcia	140
+Barrio de la Iglesia	4338	-425	Cantabria	140
+Barrio de Peral	3763	-99	Murcia	140
+Barzana	4316	-597	Asturias	140
+Barx	3902	-30	Valencia	140
+Barxeta	3902	-42	Valencia	140
+Barlovento	2883	-1780	Canary Islands	141
+Barro	4343	-483	Asturias	140
+Baro de Viver	4145	220	Catalonia	140
+Barros	4332	-571	Asturias	140
+Barruecopardo	4107	-666	Castille and León	140
+Barruelo de Santullan	4291	-429	Castille and León	140
+Barruera	4250	80	Catalonia	140
+Basauri	4324	-289	Basque Country	140
+Bascara	4216	291	Catalonia	140
+Batea	4109	31	Catalonia	140
+Batres	4021	-392	Madrid	140
+Beade	4233	-813	Galicia	140
+Beas	3743	-679	Andalusia	140
+Beasain	4305	-220	Basque Country	140
+Beas de Granada	3722	-348	Andalusia	140
+Beas de Segura	3825	-289	Andalusia	140
+Becerrea	4286	-716	Galicia	140
+Becerril de Campos	4211	-464	Castille and León	140
+Becerril de la Sierra	4072	-399	Madrid	140
+Bedar	3719	-198	Andalusia	140
+Begijar	3798	-353	Andalusia	140
+Begonte	4315	-769	Galicia	140
+Begues	4133	193	Catalonia	140
+Begur	4195	322	Catalonia	140
+Bejar	4039	-576	Castille and León	140
+Belalcazar	3858	-517	Andalusia	140
+Bellas Vistas	4045	-371	Madrid	140
+Bellcaire d'Urgell	4175	92	Catalonia	140
+Belchite	4131	-75	Aragon	140
+Belgida	3885	-47	Valencia	140
+Belianes	4156	102	Catalonia	140
+Belmez	3827	-520	Andalusia	140
+Belmez de la Moraleda	3772	-338	Andalusia	140
+Belmonte	3956	-270	Castille-La Mancha	140
+Belmonte	4328	-622	Asturias	140
+Belmonte de Tajo	4013	-334	Madrid	140
+Belorado	4242	-319	Castille and León	140
+Bellpuig	4163	101	Catalonia	140
+Bellreguard	3895	-17	Valencia	140
+Bellver de Cerdanya	4237	178	Catalonia	140
+Belver de Cinca	4169	18	Aragon	140
+Bellvis	4167	82	Catalonia	140
+Belvis de la Jara	3976	-495	Castille-La Mancha	140
+Belvis de Monroy	3982	-561	Extremadura	140
+Bembibre	4262	-642	Castille and León	140
+Benacazon	3735	-620	Andalusia	140
+Benaguasil	3960	-58	Valencia	140
+Benahadux	3692	-246	Andalusia	140
+Benahavis	3652	-505	Andalusia	140
+Benalmadena	3660	-457	Andalusia	140
+Benalua de Guadix	3735	-316	Andalusia	140
+Benalua de las Villas	3743	-368	Andalusia	140
+Benalup-Casas Viejas	3634	-581	Andalusia	140
+Benamargosa	3683	-419	Andalusia	140
+Benamaurel	3761	-270	Andalusia	140
+Benameji	3727	-454	Andalusia	140
+Benamocarra	3679	-416	Andalusia	140
+Benaocaz	3670	-542	Andalusia	140
+Benaojan	3672	-525	Andalusia	140
+Benarraba	3655	-528	Andalusia	140
+Benassal	4038	-14	Valencia	140
+Benasque	4261	52	Aragon	140
+Benatae	3819	-314	Andalusia	140
+Benavarri / Benabarre	4211	48	Aragon	140
+Benavente	4200	-568	Castille and León	140
+Benavides	4250	-589	Castille and León	140
+Benavites	3973	-25	Valencia	140
+Beneixama	3870	-77	Valencia	140
+Beneixida	3907	-55	Valencia	140
+Benejuzar	3808	-84	Valencia	140
+Benetusser	3942	-40	Valencia	140
+Benferri	3814	-96	Valencia	140
+Beniarbeig	3882	0	Valencia	140
+Beniarres	3882	-38	Valencia	140
+Beniarjo	3893	-19	Valencia	140
+Benicarlo	4042	43	Valencia	140
+Benicassim	4005	7	Valencia	140
+Benichembla	3875	-11	Valencia	140
+Benicolet	3892	-35	Valencia	140
+Benicull de Xuquer	3918	-38	Valencia	140
+Benidoleig	3879	-3	Valencia	140
+Benidorm	3854	-13	Valencia	140
+Beniel	3805	-100	Murcia	140
+Benifaio	3928	-43	Valencia	140
+Benifairo de les Valls	3973	-27	Valencia	140
+Benifallet	4097	52	Catalonia	140
+Beniganim	3895	-43	Valencia	140
+Benijofar	3808	-74	Valencia	140
+Benilloba	3870	-39	Valencia	140
+Benimodo	3921	-53	Valencia	140
+Benimuslem	3913	-49	Valencia	140
+Beniparrell	3938	-42	Valencia	140
+Benirredra	3896	-20	Valencia	140
+Benissa	3871	5	Valencia	140
+Benisano	3962	-57	Valencia	140
+Benitachell	3873	14	Valencia	140
+Benzu	3592	-537	Ceuta	142
+Benquerencia de la Serena	3870	-550	Extremadura	140
+Benlloch	4021	3	Valencia	140
+Benuza	4240	-671	Castille and León	140
+Bera	4328	-169	Navarre	140
+Berango	4336	-300	Basque Country	140
+Berbinzana	4253	-183	Navarre	140
+Bercianos del Paramo	4238	-571	Castille and León	140
+Berchules	3698	-319	Andalusia	140
+Berga	4210	185	Catalonia	140
+Bergara	4312	-242	Basque Country	140
+Bergondo	4332	-823	Galicia	140
+Beriain	4273	-164	Navarre	140
+Berriatua	4332	-247	Basque Country	140
+Berriz	4317	-257	Basque Country	140
+Berriobeiti	4286	-169	Navarre	140
+Berriozar	4283	-167	Navarre	140
+Berja	3685	-295	Andalusia	140
+Berzocana	3944	-546	Extremadura	140
+Berlanga	3828	-582	Extremadura	140
+Berlanga de Duero	4147	-286	Castille and León	140
+Bermeo	4342	-272	Basque Country	140
+Bermillo de Sayago	4137	-611	Castille and León	140
+Bernardos	4113	-435	Castille and León	140
+Bernedo	4263	-250	Basque Country	140
+Berrobi	4315	-203	Basque Country	140
+Berrosteguieta	4281	-271	Basque Country	140
+Berruguete	4046	-370	Madrid	140
+Besalu	4220	270	Catalonia	140
+Bescano	4197	274	Catalonia	140
+Beseit / Beceite	4083	18	Aragon	140
+Betancuria	2842	-1406	Canary Islands	141
+Betanzos	4328	-821	Galicia	140
+Betera	3959	-46	Valencia	140
+Betxi	3993	-20	Valencia	140
+Biar	3863	-76	Valencia	140
+Bicorp	3913	-79	Valencia	140
+Bienservida	3852	-261	Castille-La Mancha	140
+Bienvenida	3830	-620	Extremadura	140
+Bigastro	3806	-90	Valencia	140
+Bigues i Riells	4168	223	Catalonia	140
+Bilbao	4326	-293	Basque Country	140
+Bimenes	4332	-555	Asturias	140
+Binaced	4183	20	Aragon	140
+Binefar	4185	29	Aragon	140
+Binissalem	3969	284	Balearic Islands	140
+Biota	4226	-119	Aragon	140
+Blazquez	3840	-543	Andalusia	140
+Blanca	3818	-137	Murcia	140
+Blancos	4200	-775	Galicia	140
+Blanes	4167	279	Catalonia	140
+Blimea	4327	-559	Asturias	140
+Boo	4343	-395	Cantabria	140
+Boadilla del Monte	4040	-388	Madrid	140
+Boal	4343	-682	Asturias	140
+Boalo	4072	-392	Madrid	140
+Boboras	4243	-814	Galicia	140
+Boca de Huergano	4297	-492	Castille and León	140
+Bocairent	3877	-62	Valencia	140
+Boceguillas	4134	-364	Castille and León	140
+Bodonal de la Sierra	3815	-656	Extremadura	140
+Boecillo	4154	-470	Castille and León	140
+Bogarra	3858	-221	Castille-La Mancha	140
+Bohonal de Ibor	3978	-548	Extremadura	140
+Boimorto	4300	-813	Galicia	140
+Boiro	4265	-888	Galicia	140
+Boquineni	4185	-125	Aragon	140
+Bolanos de Calatrava	3891	-366	Castille-La Mancha	140
+Bolbaite	3906	-67	Valencia	140
+Boltana	4245	7	Aragon	140
+Bollullos de la Mitacion	3734	-614	Andalusia	140
+Bollullos par del Condado	3734	-654	Andalusia	140
+Bonar	4287	-532	Castille and León	140
+Bonares	3732	-668	Andalusia	140
+Bonete	3887	-135	Castille-La Mancha	140
+Borrassa	4222	293	Catalonia	140
+Bordils	4204	291	Catalonia	140
+Borge	3681	-424	Andalusia	140
+Borriol	4004	-7	Valencia	140
+Borja	4183	-153	Aragon	140
+Bormujos	3737	-607	Andalusia	140
+Bornos	3682	-574	Andalusia	140
+Borox	4007	-374	Castille-La Mancha	140
+Bot	4101	38	Catalonia	140
+Botarell	4114	99	Catalonia	140
+Brafim	4127	133	Catalonia	140
+Brazatortas	3866	-429	Castille-La Mancha	140
+Brea de Aragon	4152	-160	Aragon	140
+Breda	4175	256	Catalonia	140
+Brena Baja	2863	-1779	Canary Islands	141
+Brena Alta	2865	-1778	Canary Islands	141
+Brenes	3755	-587	Andalusia	140
+Brihuega	4076	-287	Castille-La Mancha	140
+Briones	4254	-279	La Rioja	140
+Briviesca	4255	-332	Castille and León	140
+Brozas	3961	-678	Extremadura	140
+Broto	4260	-12	Aragon	140
+Brunete	4041	-400	Madrid	140
+Buenache de Alarcon	3965	-217	Castille-La Mancha	140
+Buenaventura	4018	-485	Castille-La Mancha	140
+Buenavista	4037	-375	Madrid	140
+Buenavista del Norte	2837	-1686	Canary Islands	141
+Bueu	4232	-878	Galicia	140
+Bugarra	3962	-77	Valencia	140
+Buger	3976	298	Balearic Islands	140
+Buitrago del Lozoya	4099	-363	Madrid	140
+Bujalance	3790	-438	Andalusia	140
+Bujaraloz	4150	-15	Aragon	140
+Bullas	3805	-167	Murcia	140
+Bunol	3942	-78	Valencia	140
+Bunuel	4198	-145	Navarre	140
+Bunyola	3970	270	Balearic Islands	140
+Burela de Cabo	4366	-737	Galicia	140
+Burganes de Valverde	4192	-578	Castille and León	140
+Burgohondo	4041	-479	Castille and León	140
+Burgos	4234	-370	Castille and León	140
+Burguillos	3758	-597	Andalusia	140
+Burguillos del Cerro	3838	-659	Extremadura	140
+Burguillos de Toledo	3980	-399	Castille-La Mancha	140
+Burriana	3989	-8	Valencia	140
+Burjassot	3951	-41	Valencia	140
+Burlata	4283	-162	Navarre	140
+Burujon	3990	-430	Castille-La Mancha	140
+Busot	3848	-42	Valencia	140
+Bustarviejo	4086	-371	Madrid	140
+Bustillo del Paramo	4244	-579	Castille and León	140
+Butarque	4034	-368	Madrid	140
+Cabanas de Ebro	4180	-120	Aragon	140
+Cabanas de la Sagra	4001	-395	Castille-La Mancha	140
+Cabanas del Castillo	3955	-551	Extremadura	140
+Cabanes	4016	4	Valencia	140
+Cabanillas de la Sierra	4082	-362	Madrid	140
+Cabanillas del Campo	4063	-323	Castille-La Mancha	140
+Cabeza del Buey	3872	-522	Extremadura	140
+Cabeza la Vaca	3808	-642	Extremadura	140
+Cabezamesada	3982	-310	Castille-La Mancha	140
+Cabezarrubias del Puerto	3862	-418	Castille-La Mancha	140
+Cabezas Rubias	3773	-709	Andalusia	140
+Cabezon	4173	-465	Castille and León	140
+Cabezon de la Sal	4331	-424	Cantabria	140
+Cabezuela	4124	-393	Castille and León	140
+Cabezuela del Valle	4019	-581	Extremadura	140
+Cabra	3747	-444	Andalusia	140
+Cabra del Santo Cristo	3770	-329	Andalusia	140
+Cabrejas del Pinar	4180	-285	Castille and León	140
+Cabrera de Mar	4152	240	Catalonia	140
+Cabrerizos	4098	-561	Castille and León	140
+Cabreros del Rio	4240	-554	Castille and León	140
+Cabrillanes	4295	-615	Castille and León	140
+Cabrils	4153	237	Catalonia	140
+Cacabelos	4260	-672	Castille and León	140
+Caceres	3948	-637	Extremadura	140
+Cadaques	4229	328	Catalonia	140
+Cadalso	4024	-654	Extremadura	140
+Cadiar	3695	-318	Andalusia	140
+Cadiz	3653	-629	Andalusia	140
+Cadreita	4222	-168	Navarre	140
+Cadrete	4156	-96	Aragon	140
+Cazalla	3765	-167	Murcia	140
+Cazalegas	4001	-468	Castille-La Mancha	140
+Cazalilla	3798	-388	Andalusia	140
+Cajar	3713	-357	Andalusia	140
+Cazorla	3791	-300	Andalusia	140
+Calaceite	4102	19	Aragon	140
+Cala de Portinatx	3911	152	Balearic Islands	140
+Cala d'Or	3938	323	Balearic Islands	140
+Calaf	4173	151	Catalonia	140
+Calafell	4120	157	Catalonia	140
+Calahorra	4231	-197	La Rioja	140
+Cala Millor	3960	339	Balearic Islands	140
+Calamocha	4092	-130	Aragon	140
+Calamonte	3889	-639	Extremadura	140
+Calanas	3766	-688	Andalusia	140
+Calanda	4094	-23	Aragon	140
+Cala Rajada	3971	346	Balearic Islands	140
+Cala Reona	3762	-72	Murcia	140
+Calasparra	3823	-170	Murcia	140
+Calatayud	4135	-164	Aragon	140
+Calatorao	4152	-135	Aragon	140
+Caldas de Reis	4260	-864	Galicia	140
+Calders	4179	199	Catalonia	140
+Caldes de Montbui	4163	217	Catalonia	140
+Calella	4161	265	Catalonia	140
+Calella de Palafrugell	4189	319	Catalonia	140
+Calera de Leon	3810	-633	Extremadura	140
+Calera y Chozas	3988	-498	Castille-La Mancha	140
+Caleta de Sebo	2923	-1350	Canary Islands	141
+Calicasas	3727	-361	Andalusia	140
+Calig	4046	36	Valencia	140
+Calzada de Valdunciel	4109	-570	Castille and León	140
+Calzadilla de Los Barros	3830	-632	Extremadura	140
+Calonge	3940	320	Balearic Islands	140
+Calonge	4186	308	Catalonia	140
+Callosa de Segura	3812	-88	Valencia	140
+Calp	3864	4	Valencia	140
+Calvarrasa de Abajo	4095	-555	Castille and León	140
+Calvarrasa de Arriba	4091	-559	Castille and León	140
+Calvia	3957	251	Balearic Islands	140
+Calvos	4195	-790	Galicia	140
+Camarasa	4187	88	Catalonia	140
+Camarena	4009	-412	Castille-La Mancha	140
+Camarenilla	4002	-408	Castille-La Mancha	140
+Camargo	4341	-388	Cantabria	140
+Camarinas	4313	-918	Galicia	140
+Camarzana de Tera	4199	-603	Castille and León	140
+Camarma de Esteruelas	4055	-337	Madrid	140
+Chamartin	4046	-368	Madrid	140
+Camas	3740	-603	Andalusia	140
+Cambados	4251	-881	Galicia	140
+Chamberi	4043	-370	Madrid	140
+Cambil	3768	-357	Andalusia	140
+Cambre	4329	-835	Galicia	140
+Cambrils	4107	106	Catalonia	140
+Caminomorisco	4033	-629	Extremadura	140
+Caminreal	4084	-132	Aragon	140
+Camos	4209	276	Catalonia	140
+Campamento	4039	-380	Madrid	140
+Campanario	3886	-562	Extremadura	140
+Campanet	3977	297	Balearic Islands	140
+Campaspero	4149	-420	Castille and León	140
+Camp de Mar	3954	242	Balearic Islands	140
+Campdevanol	4222	217	Catalonia	140
+Campillo de Altobuey	3960	-180	Castille-La Mancha	140
+Campillo de Arenas	3756	-364	Andalusia	140
+Campillo de Llerena	3850	-583	Extremadura	140
+Campillos	3705	-486	Andalusia	140
+Campina	3822	-298	Andalusia	140
+Campoamor R-5	3793	-78	Valencia	140
+Campo de Caso	4318	-534	Asturias	140
+Campo de Criptana	3940	-312	Castille-La Mancha	140
+Camponaraya	4258	-667	Castille and León	140
+Campo Real	4033	-338	Madrid	140
+Camporrobles	3965	-140	Valencia	140
+Campos	3943	302	Balearic Islands	140
+Campos del Rio	3804	-135	Murcia	140
+Campotejar	3748	-362	Andalusia	140
+Camprodon	4231	237	Catalonia	140
+Camunas	3943	-346	Castille-La Mancha	140
+Canada Rosal	3760	-521	Andalusia	140
+Canals	3896	-58	Valencia	140
+Canamares	4045	-224	Castille-La Mancha	140
+Canamero	3938	-539	Extremadura	140
+Canaveral	3979	-639	Extremadura	140
+Can Baro	4142	216	Catalonia	140
+Candas	4359	-577	Asturias	140
+Candelaria	2835	-1637	Canary Islands	141
+Candelario	4037	-574	Castille and León	140
+Candeleda	4016	-524	Castille and León	140
+Chane	4134	-443	Castille and León	140
+Canena	3805	-348	Andalusia	140
+Canet de Mar	4159	258	Catalonia	140
+Canet d'En Berenguer	3968	-22	Valencia	140
+Canete	4005	-165	Castille-La Mancha	140
+Canete de las Torres	3787	-432	Andalusia	140
+Canete la Real	3695	-502	Andalusia	140
+Canet lo Roig	4055	24	Valencia	140
+Canfranc	4272	-53	Aragon	140
+Cangas del Narcea	4318	-655	Asturias	140
+Cangas de Onis	4335	-513	Asturias	140
+Cangas do Morrazo	4226	-878	Galicia	140
+Canicosa de la Sierra	4194	-304	Castille and León	140
+Canizal	4117	-537	Castille and León	140
+Canizares	4052	-219	Castille-La Mancha	140
+Canillas	4046	-364	Madrid	140
+Canillas de Aceituno	3687	-408	Andalusia	140
+Canillas de Albaida	3685	-399	Andalusia	140
+Canillejas	4045	-361	Madrid	140
+Caniles	3744	-272	Andalusia	140
+Canjayar	3701	-274	Andalusia	140
+Canovelles	4162	228	Catalonia	140
+Canoves i Samalus	4168	235	Catalonia	140
+Can Pastilla	3954	272	Balearic Islands	140
+Can Peguera	4143	217	Catalonia	140
+Can Picafort	3977	315	Balearic Islands	140
+Chantada	4261	-777	Galicia	140
+Cantalapiedra	4113	-518	Castille and León	140
+Cantalejo	4126	-393	Castille and León	140
+Cantalpino	4105	-533	Castille and León	140
+Cantavieja	4053	-41	Aragon	140
+Cantillana	3761	-582	Andalusia	140
+Cantimpalos	4107	-416	Castille and León	140
+Cantoria	3735	-219	Andalusia	140
+Canyelles	4145	216	Catalonia	140
+Caparroso	4234	-165	Navarre	140
+Capdepera	3970	344	Balearic Islands	140
+Capellades	4153	169	Catalonia	140
+Capileira	3696	-336	Andalusia	140
+Chapineria	4038	-421	Madrid	140
+Carabana	4025	-324	Madrid	140
+Carabanchel	4039	-372	Madrid	140
+Carracedelo	4256	-673	Castille and León	140
+Carral	4323	-836	Galicia	140
+Carandia	4334	-398	Cantabria	140
+Carranque	4017	-390	Castille-La Mancha	140
+Carrascal de Barregas	4098	-576	Castille and León	140
+Carratraca	3685	-482	Andalusia	140
+Caravaca	3811	-186	Murcia	140
+Carbajales de Alba	4165	-600	Castille and León	140
+Carbajosa de la Sagrada	4093	-565	Castille and León	140
+Carballeda de Avia	4232	-816	Galicia	140
+Carballo	4321	-869	Galicia	140
+Carboneras	3700	-190	Andalusia	140
+Carboneras de Guadazaon	3988	-180	Castille-La Mancha	140
+Carbonero el Mayor	4112	-426	Castille and León	140
+Carboneros	3823	-363	Andalusia	140
+Carcaboso	4005	-621	Extremadura	140
+Carcabuey	3744	-427	Andalusia	140
+Carcaixent	3912	-45	Valencia	140
+Carcar	4239	-198	Navarre	140
+Carcastillo	4238	-144	Navarre	140
+Carcelen	3910	-131	Castille-La Mancha	140
+Carcer	3907	-57	Valencia	140
+Cardedeu	4164	236	Catalonia	140
+Cardena	3827	-432	Andalusia	140
+Cardenadijo	4230	-367	Castille and León	140
+Cardenajimeno	4233	-362	Castille and León	140
+Cardenete	3977	-168	Castille-La Mancha	140
+Cardenosa	4074	-475	Castille and León	140
+Cardona	4191	168	Catalonia	140
+Carrena	4332	-485	Asturias	140
+Carrizal	2791	-1541	Canary Islands	141
+Carrizo de la Ribera	4258	-583	Castille and León	140
+Carrizosa	3884	-299	Castille-La Mancha	140
+Carinena	4134	-122	Aragon	140
+Carino	4374	-787	Galicia	140
+Carrion de Calatrava	3902	-382	Castille-La Mancha	140
+Carrion de los Cespedes	3737	-633	Andalusia	140
+Carrion de los Condes	4234	-460	Castille and León	140
+Carlet	3923	-52	Valencia	140
+Carme	4153	162	Catalonia	140
+Carmena	3996	-440	Castille-La Mancha	140
+Carmenes	4040	-374	Madrid	140
+Carmona	3747	-565	Andalusia	140
+Carmonita	3915	-634	Extremadura	140
+Carnota	4282	-909	Galicia	140
+Carrocera	4280	-574	Castille and León	140
+Cartagena	3760	-98	Murcia	140
+Cartama	3671	-463	Andalusia	140
+Cartaya	3728	-715	Andalusia	140
+Cartelle	4225	-807	Galicia	140
+Cartes	4333	-407	Cantabria	140
+Carucedo	4249	-677	Castille and León	140
+Casabermeja	3689	-443	Andalusia	140
+Casa de Campo	4042	-375	Madrid	140
+Cassa de la Selva	4189	288	Catalonia	140
+Casalarreina	4255	-291	La Rioja	140
+Casarabonela	3679	-484	Andalusia	140
+Casar de Caceres	3956	-642	Extremadura	140
+Casar de Palomero	4029	-626	Extremadura	140
+Casares	3645	-529	Andalusia	140
+Casares de las Hurdes	4043	-628	Extremadura	140
+Casariche	3729	-476	Andalusia	140
+Casarrubios del Monte	4019	-404	Castille-La Mancha	140
+Casarrubuelos	4017	-383	Madrid	140
+Casas de Benitez	3937	-213	Castille-La Mancha	140
+Casas de Don Pedro	3911	-533	Extremadura	140
+Casas de Fernando Alonso	3935	-232	Castille-La Mancha	140
+Casas de Haro	3933	-227	Castille-La Mancha	140
+Casas de Juan Nunez	3910	-156	Castille-La Mancha	140
+Casas del Castanar	4011	-591	Extremadura	140
+Casas del Monte	4020	-596	Extremadura	140
+Casas de los Pinos	3933	-237	Castille-La Mancha	140
+Casas de Millan	3982	-633	Extremadura	140
+Casas de Ves	3925	-133	Castille-La Mancha	140
+Casas Ibanez	3928	-147	Castille-La Mancha	140
+Casasimarro	3937	-203	Castille-La Mancha	140
+Casatejada	3989	-568	Extremadura	140
+Casavieja	4028	-477	Castille and León	140
+Casco Historico de Barajas	4047	-358	Madrid	140
+Casco Historico de Vallecas	4035	-362	Madrid	140
+Casco Historico de Vicalvaro	4039	-357	Madrid	140
+Caseda	4252	-137	Navarre	140
+Casillas	4033	-457	Castille and León	140
+Casinos	3970	-70	Valencia	140
+Caspe	4123	-4	Aragon	140
+Castalla	3860	-67	Valencia	140
+Castanar de Ibor	3963	-542	Extremadura	140
+Castandiello	4328	-589	Asturias	140
+Castejon	4217	-169	Navarre	140
+Castejon de Monegros	4162	-24	Aragon	140
+Castejon de Sos	4251	49	Aragon	140
+Castellana	4043	-368	Madrid	140
+Castellanos de Villiquera	4105	-569	Castille and León	140
+Castellar de la Frontera	3632	-545	Andalusia	140
+Castellar del Valles	4162	208	Catalonia	140
+Castellar de Santiago	3854	-328	Castille-La Mancha	140
+Castellar de Santisteban	3825	-313	Andalusia	140
+Castellbisbal	4148	198	Catalonia	140
+Castellcir	4176	216	Catalonia	140
+Castelldans	4150	77	Catalonia	140
+Castelldefels	4128	197	Catalonia	140
+Castell de Ferro	3673	-336	Andalusia	140
+Castellet	4126	163	Catalonia	140
+Castellfollit de la Roca	4222	255	Catalonia	140
+Castellnou de Seana	4165	97	Catalonia	140
+Castellnovo	3987	-45	Valencia	140
+Castello de la Plana	3999	-5	Valencia	140
+Castello d'Empuries	4226	307	Catalonia	140
+Castello de Rugat	3888	-37	Valencia	140
+Castellote	4080	-32	Aragon	140
+Castell-Platja d'Aro	4182	307	Catalonia	140
+Castellsera	4175	100	Catalonia	140
+Castelseras	4098	-15	Aragon	140
+Castellvi de Rosanes	4145	190	Catalonia	140
+Castilla	4047	-368	Madrid	140
+Castilblanco	3928	-509	Extremadura	140
+Castilblanco de los Arroyos	3768	-599	Andalusia	140
+Castilleja de Guzman	3741	-606	Andalusia	140
+Castilleja de la Cuesta	3739	-605	Andalusia	140
+Castilleja del Campo	3739	-633	Andalusia	140
+Castillejar	3772	-264	Andalusia	140
+Castillejos	4046	-369	Madrid	140
+Castillo de Bayuela	4010	-469	Castille-La Mancha	140
+Castillo de Locubin	3753	-394	Andalusia	140
+Castrejon de la Pena	4281	-460	Castille and León	140
+Castrelo de Mino	4228	-811	Galicia	140
+Castril	3780	-278	Andalusia	140
+Castrillo de la Vega	4165	-378	Castille and León	140
+Castrillo del Val	4231	-359	Castille and León	140
+Castro	4277	-758	Galicia	140
+Castrocalbon	4220	-598	Castille and León	140
+Castro Caldelas	4237	-743	Galicia	140
+Castrocontrigo	4218	-619	Castille and León	140
+Castro del Rio	3769	-448	Andalusia	140
+Castro de Rei	4321	-740	Galicia	140
+Castrogeriz	4229	-414	Castille and León	140
+Castrogonzalo	4199	-560	Castille and León	140
+Castronuno	4139	-526	Castille and León	140
+Castropodame	4258	-647	Castille and León	140
+Castro-Urdiales	4338	-322	Cantabria	140
+Castroverde	4303	-732	Galicia	140
+Castuera	3873	-554	Extremadura	140
+Catadau	3927	-57	Valencia	140
+Catarroja	3940	-40	Valencia	140
+Cati	4047	2	Valencia	140
+Catoira	4267	-872	Galicia	140
+Catral	3816	-80	Valencia	140
+Chauchina	3720	-377	Andalusia	140
+Caudete	3871	-99	Castille-La Mancha	140
+Caudete de las Fuentes	3956	-128	Valencia	140
+Caudiel	3995	-57	Valencia	140
+Cee	4295	-919	Galicia	140
+Cea	4247	-799	Galicia	140
+Cea	4246	-501	Castille and León	140
+Cebolla	3995	-457	Castille-La Mancha	140
+Cebreros	4046	-446	Castille and León	140
+Cebrones del Rio	4226	-583	Castille and León	140
+Ceclavin	3982	-677	Extremadura	140
+Cedeira	4366	-806	Galicia	140
+Cedillo	3965	-750	Extremadura	140
+Cedillo del Condado	4011	-392	Castille-La Mancha	140
+Cedrillas	4044	-85	Aragon	140
+Cehegin	3809	-180	Murcia	140
+Cella	4045	-129	Aragon	140
+Chella	3904	-66	Valencia	140
+Celanova	4215	-796	Galicia	140
+Cheles	3851	-728	Extremadura	140
+Celorio	4343	-481	Asturias	140
+Celra	4203	288	Catalonia	140
+Chelva	3975	-100	Valencia	140
+Cenes de la Vega	3716	-354	Andalusia	140
+Cenicero	4248	-264	La Rioja	140
+Cenizate	3930	-165	Castille-La Mancha	140
+Cenlle	4234	-809	Galicia	140
+Centelles	4180	222	Catalonia	140
+Centro	2813	-1543	Canary Islands	141
+Chera	3960	-97	Valencia	140
+Cerceda	4070	-393	Madrid	140
+Cercedilla	4074	-406	Madrid	140
+Cerdanyola del Valles	4149	214	Catalonia	140
+Cerdido	4362	-800	Galicia	140
+Cerredo	4295	-649	Asturias	140
+Chert/Xert	4052	16	Valencia	140
+Cervello	4140	196	Catalonia	140
+Cervera	4167	127	Catalonia	140
+Cervera del Maestre	4045	28	Valencia	140
+Cervera del Rio Alhama	4201	-196	La Rioja	140
+Cervera de Pisuerga	4287	-450	Castille and León	140
+Cervia de Ter	4207	291	Catalonia	140
+Cervo	4367	-741	Galicia	140
+Cespedosa	4054	-558	Castille and León	140
+Cheste	3948	-68	Valencia	140
+Cesuras	4317	-820	Galicia	140
+Cetina	4129	-196	Aragon	140
+Ceuta	3589	-532	Ceuta	142
+Ceuti	3808	-127	Murcia	140
+Cevico de la Torre	4185	-441	Castille and León	140
+Chiclana de la Frontera	3642	-614	Andalusia	140
+Chiclana de Segura	3831	-304	Andalusia	140
+Cieza	3824	-142	Murcia	140
+Ciempozuelos	4016	-362	Madrid	140
+Cifuentes	4079	-262	Castille-La Mancha	140
+Cigales	4176	-470	Castille and León	140
+Cijuela	3720	-381	Andalusia	140
+Chilches	3978	-19	Valencia	140
+Cilleros	4011	-679	Extremadura	140
+Chiloeches	4057	-316	Castille-La Mancha	140
+Chilluevar	3800	-303	Andalusia	140
+Cimanes de la Vega	4212	-560	Castille and León	140
+Cimanes del Tejar	4262	-581	Castille and León	140
+Chimeneas	3713	-382	Andalusia	140
+Chinchilla de Monte Aragon	3892	-172	Castille-La Mancha	140
+Chinchon	4014	-342	Madrid	140
+Cinctorres	4058	-22	Valencia	140
+Cintruenigo	4208	-180	Navarre	140
+Chipiona	3674	-644	Andalusia	140
+Chirivel	3760	-227	Andalusia	140
+Cisneros	4222	-486	Castille and León	140
+Cisterniga	4161	-469	Castille and León	140
+Cistierna	4280	-513	Castille and León	140
+Ciudad Jardin	4045	-367	Madrid	140
+Ciudad Lineal	4045	-365	Madrid	140
+Ciudad Real	3899	-393	Castille-La Mancha	140
+Ciudad Rodrigo	4060	-653	Castille and León	140
+Ciudad Universitaria	4046	-374	Madrid	140
+Ciutadella	4000	384	Balearic Islands	140
+Ciutat Meridiana	4146	217	Catalonia	140
+Ciutat Vella	4138	217	Catalonia	140
+Chiva	3947	-72	Valencia	140
+Coana	4351	-676	Asturias	140
+Cobatillas	3806	-108	Murcia	140
+Cobeja	4002	-386	Castille-La Mancha	140
+Cobena	4057	-350	Madrid	140
+Cobisa	3980	-403	Castille-La Mancha	140
+Cobreros	4207	-670	Castille and León	140
+Coca	4122	-452	Castille and León	140
+Cocentaina	3874	-44	Valencia	140
+Cofrentes	3923	-106	Valencia	140
+Cogeces del Monte	4151	-432	Castille and León	140
+Cogollos de Guadix	3723	-316	Andalusia	140
+Cogolludo	4095	-309	Castille-La Mancha	140
+Coin	3666	-476	Andalusia	140
+Coiros	4325	-817	Galicia	140
+Cozar	3866	-307	Castille-La Mancha	140
+Chozas de Abajo	4251	-569	Castille and León	140
+Chozas de Canales	4010	-404	Castille-La Mancha	140
+Cox	3814	-89	Valencia	140
+Collado Mediano	4069	-402	Madrid	140
+Collado-Villalba	4064	-400	Madrid	140
+Collbato	4157	183	Catalonia	140
+Coll de Nargo	4217	132	Catalonia	140
+Coll d'en Rabassa	3955	269	Balearic Islands	140
+Colera	4240	315	Catalonia	140
+Coles	4240	-784	Galicia	140
+Colina	4046	-366	Madrid	140
+Colindres	4340	-345	Cantabria	140
+Colmenar	3691	-434	Andalusia	140
+Colmenar del Arroyo	4042	-420	Madrid	140
+Colmenar de Oreja	4011	-339	Madrid	140
+Colmenarejo	4056	-402	Madrid	140
+Colmenar Viejo	4066	-377	Madrid	140
+Colomera	3737	-371	Andalusia	140
+Colonia de Sant Jordi	3932	299	Balearic Islands	140
+Colunga	4349	-527	Asturias	140
+Comares	3685	-425	Andalusia	140
+Coma-ruga	4118	153	Catalonia	140
+Combarro	4243	-871	Galicia	140
+Comillas	4339	-429	Cantabria	140
+Comillas	4039	-371	Madrid	140
+Competa	3683	-397	Andalusia	140
+Concepcion	4044	-365	Madrid	140
+Congosto	4262	-652	Castille and León	140
+Conil de la Frontera	3628	-609	Andalusia	140
+Consell	3967	281	Balearic Islands	140
+Constanti	4115	121	Catalonia	140
+Constantina	3787	-562	Andalusia	140
+Consuegra	3946	-361	Castille-La Mancha	140
+Chopera	4039	-370	Madrid	140
+Corral de Almaguer	3976	-316	Castille-La Mancha	140
+Corral de Calatrava	3886	-408	Castille-La Mancha	140
+Corralejo	2873	-1387	Canary Islands	141
+Corralejos	4046	-361	Madrid	140
+Corrales	4136	-572	Castille and León	140
+Corbera	3915	-35	Valencia	140
+Corbera de Llobregat	4142	192	Catalonia	140
+Corbins	4168	70	Catalonia	140
+Corcubion	4294	-919	Galicia	140
+Cordoba	3789	-477	Andalusia	140
+Cordobilla de Lacara	3915	-644	Extremadura	140
+Corella	4212	-179	Navarre	140
+Coreses	4155	-562	Castille and León	140
+Corgo	4294	-743	Galicia	140
+Coria	3998	-654	Extremadura	140
+Coria del Rio	3729	-605	Andalusia	140
+Coripe	3697	-544	Andalusia	140
+Coristanco	4320	-875	Galicia	140
+Cornago	4206	-209	La Rioja	140
+Cornella de Llobregat	4135	208	Catalonia	140
+Cornudella de Montsant	4127	91	Catalonia	140
+Corpa	4042	-326	Madrid	140
+Corte de Peleas	3873	-667	Extremadura	140
+Cortes de Baza	3766	-277	Andalusia	140
+Cortes de la Frontera	3662	-534	Andalusia	140
+Cortes de Pallas	3925	-93	Valencia	140
+Corullon	4258	-682	Castille and León	140
+Corvera de Asturias	4354	-589	Asturias	140
+Coslada	4042	-356	Madrid	140
+Costacabana	3684	-238	Andalusia	140
+Costa Calma	2816	-1423	Canary Islands	141
+Costa Teguise	2900	-1350	Canary Islands	141
+Costillares	4048	-367	Madrid	140
+Costitx	3966	295	Balearic Islands	140
+Covaleda	4193	-288	Castille and León	140
+Covarrubias	4206	-352	Castille and León	140
+Covelo	4223	-836	Galicia	140
+Creixell	4117	144	Catalonia	140
+Cremenes	4290	-514	Castille and León	140
+Crespos	4087	-497	Castille and León	140
+Cretas	4093	21	Aragon	140
+Crevillente	3825	-81	Valencia	140
+Cristina	3884	-610	Extremadura	140
+Cruce de Arinaga	2788	-1543	Canary Islands	141
+Cruilles	4195	302	Catalonia	140
+Cuacos	4011	-572	Extremadura	140
+Cuadros	4271	-564	Castille and León	140
+Cualedro	4199	-759	Galicia	140
+Cuarte de Huerva	4159	-93	Aragon	140
+Cuatro Caminos	4045	-370	Madrid	140
+Cuatro Vientos	4037	-377	Madrid	140
+Cubas	4019	-384	Madrid	140
+Cubelles	4121	167	Catalonia	140
+Cubillas de Rueda	4266	-518	Castille and León	140
+Cubillos del Sil	4263	-656	Castille and León	140
+Chucena	3736	-639	Andalusia	140
+Cudillero	4356	-615	Asturias	140
+Cuellar	4140	-431	Castille and León	140
+Cuenca	4007	-213	Castille-La Mancha	140
+Cuerva	3966	-421	Castille-La Mancha	140
+Cuevas Bajas	3724	-449	Andalusia	140
+Cuevas del Almanzora	3730	-188	Andalusia	140
+Cuevas del Becerro	3688	-504	Andalusia	140
+Cuevas del Campo	3761	-293	Andalusia	140
+Cuevas del Valle	4029	-501	Castille and León	140
+Cuevas de San Marcos	3727	-441	Andalusia	140
+Cuevas de Vinroma	4031	12	Valencia	140
+Culla	4034	-17	Valencia	140
+Cullar-Vega	3715	-367	Andalusia	140
+Cullera	3917	-25	Valencia	140
+Culleredo	4329	-839	Galicia	140
+Chulilla	3965	-88	Valencia	140
+Cunit	4120	164	Catalonia	140
+Cuntis	4263	-856	Galicia	140
+Churriana de la Vega	3714	-365	Andalusia	140
+Cutar	3683	-423	Andalusia	140
+Daganzo de Arriba	4054	-345	Madrid	140
+Daimiel	3907	-361	Castille-La Mancha	140
+Daimus	3897	-15	Valencia	140
+Dalias	3682	-287	Andalusia	140
+Darrical	3692	-303	Andalusia	140
+Darnius	4237	283	Catalonia	140
+Darro	3735	-329	Andalusia	140
+Daroca	4111	-141	Aragon	140
+Daya Nueva	3811	-76	Valencia	140
+Deba	4330	-235	Basque Country	140
+Degana	4294	-657	Asturias	140
+Dehesas de Guadix	3759	-310	Andalusia	140
+Deia	3975	265	Balearic Islands	140
+Deifontes	3733	-360	Andalusia	140
+Deleitosa	3964	-565	Extremadura	140
+Delicias	4165	-91	Aragon	140
+Delicias	4040	-369	Madrid	140
+Deltebre	4072	71	Catalonia	140
+Denia	3884	11	Valencia	140
+Derio	4331	-288	Basque Country	140
+Destriana	4233	-610	Castille and León	140
+Diagonal Mar	4141	222	Catalonia	140
+Dicastillo	4260	-203	Navarre	140
+Diezma	3732	-333	Andalusia	140
+Dilar	3707	-360	Andalusia	140
+Dozon	4258	-802	Galicia	140
+Dolar	3718	-299	Andalusia	140
+Dolores	3814	-77	Valencia	140
+Domeno	3966	-67	Valencia	140
+Domingo Perez	3998	-451	Castille-La Mancha	140
+Don Alvaro	3885	-627	Extremadura	140
+Dona Mencia	3755	-436	Andalusia	140
+Don Benito	3896	-586	Extremadura	140
+Doneztebe-Santesteban	4313	-167	Navarre	140
+Doninos de Salamanca	4096	-574	Castille and León	140
+Dosbarrios	3988	-348	Castille-La Mancha	140
+Dos Hermanas	3728	-592	Andalusia	140
+Dosrius	4158	242	Catalonia	140
+Dos Torres	3845	-490	Andalusia	140
+Dreta de l'Eixample	4140	217	Catalonia	140
+Duenas	4188	-455	Castille and León	140
+Dumbria	4301	-911	Galicia	140
+Durango	4317	-263	Basque Country	140
+Durcal	3699	-357	Andalusia	140
+Duruelo de la Sierra	4195	-293	Castille and León	140
+Ea	4338	-259	Basque Country	140
+Echarri-Aranaz	4291	-206	Navarre	140
+Ecija	3754	-508	Andalusia	140
+Echo	4274	-75	Aragon	140
+Eibar	4318	-247	Basque Country	140
+Eixample	4139	216	Catalonia	140
+Ezcaray	4233	-301	La Rioja	140
+Ejea de los Caballeros	4213	-114	Aragon	140
+El Alamo	4023	-399	Madrid	140
+El Almendro	3751	-727	Andalusia	140
+El Altet	3827	-54	Valencia	140
+El Arahal	3726	-555	Andalusia	140
+El Astillero	4340	-382	Cantabria	140
+el Baix Guinardo	4141	217	Catalonia	140
+El Ballestero	3884	-246	Castille-La Mancha	140
+El Barco de Avila	4036	-552	Castille and León	140
+El Berrueco	4089	-356	Madrid	140
+el Besos i el Maresme	4141	222	Catalonia	140
+El Bonillo	3895	-254	Castille-La Mancha	140
+el Bon Pastor	4144	220	Catalonia	140
+El Bosque	3676	-551	Andalusia	140
+El Burgo de Ebro	4157	-74	Aragon	140
+El Burgo de Osma	4159	-307	Castille and León	140
+El Burgo Ranero	4242	-522	Castille and León	140
+El Cabo de Gata	3678	-224	Andalusia	140
+el Camp de l'Arpa del Clot	4141	218	Catalonia	140
+el Camp d'en Grassot i Gracia Nova	4141	217	Catalonia	140
+el Campell / Alcampell	4191	43	Aragon	140
+El Campello	3843	-40	Valencia	140
+El Carmel	4142	216	Catalonia	140
+El Carpio	3794	-450	Andalusia	140
+El Carpio de Tajo	3989	-445	Castille-La Mancha	140
+El Casar	3853	-593	Extremadura	140
+El Casar de Escalona	4005	-453	Castille-La Mancha	140
+El Castillo de las Guardas	3769	-632	Andalusia	140
+Elche	3826	-70	Valencia	140
+Elche de la Sierra	3845	-205	Castille-La Mancha	140
+El Cerro	4032	-592	Castille and León	140
+El Cerro de Andevalo	3774	-694	Andalusia	140
+Elciego	4252	-262	Basque Country	140
+el Clot	4141	219	Catalonia	140
+el Coll	4142	215	Catalonia	140
+el Congres i els Indians	4142	218	Catalonia	140
+El Coronil	3708	-563	Andalusia	140
+El Cotillo	2868	-1401	Canary Islands	141
+El Cubo de Don Sancho	4089	-631	Castille and León	140
+El Cuervo	3685	-604	Andalusia	140
+Elda	3848	-79	Valencia	140
+El Ejido	3678	-281	Andalusia	140
+Elexalde	4341	-294	Basque Country	140
+Eller	4242	179	Catalonia	140
+El Escorial	4058	-413	Madrid	140
+El Franco	4356	-687	Asturias	140
+El Frasno	4141	-150	Aragon	140
+El Garrobo	3763	-617	Andalusia	140
+El Gastor	3685	-532	Andalusia	140
+Elgoibar	4322	-241	Basque Country	140
+El Golfo	2898	-1383	Canary Islands	141
+El Goloso	4055	-370	Madrid	140
+El Grado	4215	22	Aragon	140
+El Granado	3752	-742	Andalusia	140
+El Grao	3997	1	Valencia	140
+el Guinardo	4142	217	Catalonia	140
+El Herradon	4056	-456	Castille and León	140
+El Herrumblar	3940	-162	Castille-La Mancha	140
+El Hoyo de Pinares	4050	-442	Castille and León	140
+Elizondo	4315	-152	Navarre	140
+Eljas	4022	-685	Extremadura	140
+El Masnou	4148	232	Catalonia	140
+El Medano	2805	-1654	Canary Islands	141
+El Molar	4073	-358	Madrid	140
+Elorrio	4313	-254	Basque Country	140
+Elorz	4273	-156	Navarre	140
+el Parc i la Llacuna del Poblenou	4140	219	Catalonia	140
+El Pardo	4051	-377	Madrid	140
+El Paso	2865	-1788	Canary Islands	141
+El Pedernoso	3949	-275	Castille-La Mancha	140
+El Peral	3950	-190	Castille-La Mancha	140
+El Perdigon	4141	-575	Castille and León	140
+El Perello	3928	-28	Valencia	140
+El Perello	4087	71	Catalonia	140
+El Picazo	3945	-208	Castille-La Mancha	140
+El Pla de Santa Maria	4136	129	Catalonia	140
+El Plan	3765	-102	Murcia	140
+El Plantio	4047	-382	Madrid	140
+el Poblenou	4140	220	Catalonia	140
+el Pont de Suert	4241	74	Catalonia	140
+el Port de la Selva	4234	320	Catalonia	140
+El Prat de Llobregat	4133	209	Catalonia	140
+El Provencio	3938	-257	Castille-La Mancha	140
+El Puente del Arzobispo	3980	-517	Castille-La Mancha	140
+El Puerto de Santa Maria	3659	-623	Andalusia	140
+el Putxet i el Farro	4141	214	Catalonia	140
+el Raval	4138	217	Catalonia	140
+El Real de San Vicente	4014	-469	Castille-La Mancha	140
+El Robledo	3922	-428	Castille-La Mancha	140
+El Rompido	3722	-712	Andalusia	140
+El Ronquillo	3773	-618	Andalusia	140
+El Rubio	3736	-499	Andalusia	140
+El Saucejo	3707	-510	Andalusia	140
+els Pallaresos	4117	127	Catalonia	140
+els Poblets	3885	2	Valencia	140
+El Tiemblo	4042	-450	Castille and León	140
+El Toboso	3951	-300	Castille-La Mancha	140
+el Torrico / Altorricon	4180	41	Aragon	140
+El Torno	4014	-594	Extremadura	140
+El Toro	3948	248	Balearic Islands	140
+el Turo de la Peira	4143	217	Catalonia	140
+El Varadero	3673	-352	Andalusia	140
+El Vellon	4076	-358	Madrid	140
+El Vendrell	4122	153	Catalonia	140
+El Villar de Arnedo	4232	-210	La Rioja	140
+El Viso	3848	-495	Andalusia	140
+El Viso	4045	-368	Madrid	140
+El Viso del Alcor	3739	-572	Andalusia	140
+El Viso de San Juan	4014	-392	Castille-La Mancha	140
+Embajadores	4041	-370	Madrid	140
+Empuriabrava	4225	312	Catalonia	140
+Encinas de Abajo	4093	-547	Castille and León	140
+Encinas Reales	3727	-449	Andalusia	140
+Encinedo	4227	-659	Castille and León	140
+Enguera	3898	-69	Valencia	140
+Entrena	4239	-253	La Rioja	140
+Entrevias	4038	-367	Madrid	140
+Entrimo	4193	-812	Galicia	140
+Entrin Bajo	3872	-671	Extremadura	140
+Epila	4160	-128	Aragon	140
+Erandio	4330	-297	Basque Country	140
+Erandio Goikoa - La Campa, Erandio	4331	-295	Basque Country	140
+Errenteria	4331	-190	Basque Country	140
+Ermitagana	4281	-166	Navarre	140
+Ermua	4319	-250	Basque Country	140
+Erroibar	4295	-145	Navarre	140
+Escacena del Campo	3741	-639	Andalusia	140
+Escalante	4344	-351	Cantabria	140
+Escalona	4017	-440	Castille-La Mancha	140
+Escalona del Prado	4117	-412	Castille and León	140
+Escalonilla	3993	-435	Castille-La Mancha	140
+Escanuela	3788	-403	Andalusia	140
+Es Castell	3988	429	Balearic Islands	140
+Escatron	4129	-32	Aragon	140
+Es Cubells	3888	127	Balearic Islands	140
+Escucha	4079	-81	Aragon	140
+Escuzar	3706	-376	Andalusia	140
+Escurial	3917	-588	Extremadura	140
+Esgos	4233	-770	Galicia	140
+Eskoriatza	4302	-253	Basque Country	140
+Esquivias	4010	-377	Castille-La Mancha	140
+Eslida	3988	-30	Valencia	140
+Es Molinar	3956	268	Balearic Islands	140
+Esparragal	3803	-108	Murcia	140
+Esparragalejo	3894	-644	Extremadura	140
+Esparragosa de Lares	3898	-527	Extremadura	140
+Esparragosa de la Serena	3865	-561	Extremadura	140
+Esparreguera	4154	187	Catalonia	140
+Espartinas	3738	-613	Andalusia	140
+Espejo	3768	-455	Andalusia	140
+Espeluy	3803	-386	Andalusia	140
+Espera	3687	-581	Andalusia	140
+Espiel	3820	-502	Andalusia	140
+Espinosa de Henares	4090	-307	Castille-La Mancha	140
+Espinosa de los Monteros	4308	-355	Castille and León	140
+Espinoso del Rey	3965	-478	Castille-La Mancha	140
+Esplugues de Llobregat	4138	209	Catalonia	140
+Esplus	4180	28	Aragon	140
+Esporles	3967	258	Balearic Islands	140
+Es Pujols	3872	146	Balearic Islands	140
+Establiments	3962	263	Balearic Islands	140
+Estacion de Cartama	3673	-462	Andalusia	140
+Estadilla	4206	24	Aragon	140
+Estella-Lizarra	4267	-203	Navarre	140
+Estepa	3729	-488	Andalusia	140
+Estepar	4228	-390	Castille and León	140
+Estepona	3643	-515	Andalusia	140
+Estivella	3972	-35	Valencia	140
+Estrella	4041	-367	Madrid	140
+Estremera	4018	-310	Madrid	140
+Etxalar	4323	-164	Navarre	140
+Fabara	4118	17	Aragon	140
+Fabero	4277	-663	Castille and León	140
+Falces	4239	-179	Navarre	140
+Falset	4115	82	Catalonia	140
+Fariza	4142	-627	Castille and León	140
+Fasnia	2824	-1644	Canary Islands	141
+Faura	3972	-25	Valencia	140
+Favara	3912	-28	Valencia	140
+Felanitx	3947	315	Balearic Islands	140
+Felix	3687	-266	Andalusia	140
+Fene	4345	-815	Galicia	140
+Ferez	3835	-200	Castille-La Mancha	140
+Ferreras de Abajo	4190	-608	Castille and León	140
+Ferreras de Arriba	4190	-619	Castille and León	140
+Ferreries	3998	401	Balearic Islands	140
+Ferreruela	4177	-607	Castille and León	140
+Feria	3851	-656	Extremadura	140
+Fermoselle	4132	-640	Castille and León	140
+Fernan-Nunez	3767	-473	Andalusia	140
+Ferrol	4348	-823	Galicia	140
+Figaro	4172	227	Catalonia	140
+Figueras	4354	-703	Asturias	140
+Figueres	4227	296	Catalonia	140
+Figueroles	4012	-23	Valencia	140
+Figueruelas	4177	-117	Aragon	140
+Finana	3717	-284	Andalusia	140
+Fines	3736	-226	Andalusia	140
+Finestrat	3857	-21	Valencia	140
+Firgas	2811	-1556	Canary Islands	141
+Fisterra	4290	-926	Galicia	140
+Fitero	4206	-186	Navarre	140
+Flix	4123	55	Catalonia	140
+Foios	3953	-35	Valencia	140
+Foz	4357	-725	Galicia	140
+Folgoso de la Ribera	4265	-632	Castille and León	140
+Fondarella	4163	87	Catalonia	140
+Fondon	3698	-286	Andalusia	140
+Fonelas	3741	-317	Andalusia	140
+Fonfria	4163	-614	Castille and León	140
+Fonz	4201	26	Aragon	140
+Fonollosa	4176	167	Catalonia	140
+Fonsagrada	4312	-707	Galicia	140
+Fontanar	4072	-317	Castille-La Mancha	140
+Fontanars dels Alforins	3878	-79	Valencia	140
+Fontarron	4040	-365	Madrid	140
+Fontellas	4203	-158	Navarre	140
+Fontiveros	4093	-496	Castille and León	140
+Forcall	4065	-20	Valencia	140
+Formentera de Segura	3809	-75	Valencia	140
+Fornalutx	3978	274	Balearic Islands	140
+Fornelos de Montes	4234	-845	Galicia	140
+Fornells de la Selva	4193	281	Catalonia	140
+Fortaleny	3918	-30	Valencia	140
+Fortia	4224	304	Catalonia	140
+Fort Pienc	4139	218	Catalonia	140
+Fortuna	3818	-113	Murcia	140
+Forua	4333	-268	Basque Country	140
+Fraga	4152	35	Aragon	140
+Frailes	3749	-384	Andalusia	140
+Franza	4345	-822	Galicia	140
+Fregenal de la Sierra	3817	-665	Extremadura	140
+Freila	3753	-291	Andalusia	140
+Fresnedillas	4049	-417	Madrid	140
+Fresno de la Vega	4235	-554	Castille and León	140
+Fresno de Torote	4059	-341	Madrid	140
+Fresno El Viejo	4120	-514	Castille and León	140
+Frigiliana	3679	-389	Andalusia	140
+Friol	4303	-780	Galicia	140
+Fromista	4227	-441	Castille and León	140
+Frontera	2775	-1800	Canary Islands	141
+Fuencaliente	3919	-403	Castille-La Mancha	140
+Fuencaliente de la Palma	2849	-1785	Canary Islands	141
+Fuencarral	4050	-368	Madrid	140
+Fuencarral-El Pardo	4050	-373	Madrid	140
+Fuendejalon	4176	-147	Aragon	140
+Fuengirola	3654	-462	Andalusia	140
+Fuenlabrada	4028	-379	Madrid	140
+Fuenlabrada de los Montes	3913	-494	Extremadura	140
+Fuenmayor	4247	-256	La Rioja	140
+Fuensaldana	4171	-477	Castille and León	140
+Fuensalida	4005	-421	Castille-La Mancha	140
+Fuensanta de Martos	3765	-391	Andalusia	140
+Fuente-Alamo	3869	-143	Castille-La Mancha	140
+Fuente-Alamo de Murcia	3772	-117	Murcia	140
+Fuentealbilla	3927	-155	Castille-La Mancha	140
+Fuente de Cantos	3825	-630	Extremadura	140
+Fuente del Arco	3815	-590	Extremadura	140
+Fuente del Berro	4042	-366	Madrid	140
+Fuente del Maestre	3853	-645	Extremadura	140
+Fuente de Pedro Naharro	3992	-301	Castille-La Mancha	140
+Fuente de Piedra	3714	-473	Andalusia	140
+Fuenteguinaldo	4043	-668	Castille and León	140
+Fuentelapena	4125	-538	Castille and León	140
+Fuente el Fresno	3923	-377	Castille-La Mancha	140
+Fuente el Saz	4063	-351	Madrid	140
+Fuente Obejuna	3827	-542	Andalusia	140
+Fuente Palmera	3770	-510	Andalusia	140
+Fuentepelayo	4122	-418	Castille and León	140
+Fuenterrabia	4337	-180	Basque Country	140
+Fuenterrobles	3958	-135	Valencia	140
+Fuentes	3997	-202	Castille-La Mancha	140
+Fuentesauco	4123	-550	Castille and León	140
+Fuentes Claras	4086	-132	Aragon	140
+Fuentes de Andalucia	3746	-535	Andalusia	140
+Fuentes de Ebro	4151	-63	Aragon	140
+Fuentes de Leon	3807	-654	Extremadura	140
+Fuentes de Nava	4208	-478	Castille and León	140
+Fuentes de Onoro	4059	-681	Castille and León	140
+Fuentes de Ropel	4200	-555	Castille and León	140
+Fuentespina	4163	-368	Castille and León	140
+Fuente-Tojar	3751	-415	Andalusia	140
+Fuente Vaqueros	3722	-378	Andalusia	140
+Fuentiduena de Tajo	4012	-316	Madrid	140
+Fuerte del Rey	3787	-388	Andalusia	140
+Funes	4232	-180	Navarre	140
+Fustinana	4202	-149	Navarre	140
+Gador	3695	-249	Andalusia	140
+Gaztambide	4043	-371	Madrid	140
+Galapagar	4058	-400	Madrid	140
+Galapagos	4069	-334	Castille-La Mancha	140
+Galar	4276	-170	Navarre	140
+Galdakao	4323	-284	Basque Country	140
+Galdames Beitia	4325	-310	Basque Country	140
+Galdar	2815	-1565	Canary Islands	141
+Gallegos del Rio	4173	-617	Castille and León	140
+Galende	4210	-666	Castille and León	140
+Galera	3774	-255	Andalusia	140
+Galindo y Perahuy	4094	-587	Castille and León	140
+Galinduste	4066	-554	Castille and León	140
+Galisteo	3998	-627	Extremadura	140
+Gallur	4187	-132	Aragon	140
+Galvez	3970	-427	Castille-La Mancha	140
+Gamonal	3996	-496	Castille-La Mancha	140
+Gamonal	4236	-367	Castille and León	140
+Gandesa	4105	44	Catalonia	140
+Gandia	3897	-18	Valencia	140
+Garachico	2878	-1776	Canary Islands	141
+Garachico	2837	-1676	Canary Islands	141
+Garrafe de Torio	4273	-552	Castille and León	140
+Garafia	2882	-1793	Canary Islands	141
+Garray	4182	-245	Castille and León	140
+Garbayuela	3905	-500	Extremadura	140
+Garciaz	3941	-563	Extremadura	140
+Garcihernandez	4086	-544	Castille and León	140
+Garganta la Olla	4011	-578	Extremadura	140
+Garriguella	4234	307	Catalonia	140
+Garlitos	3888	-505	Extremadura	140
+Garrovillas	3971	-655	Extremadura	140
+Garrucha	3718	-182	Andalusia	140
+Gasteiz / Vitoria	4285	-267	Basque Country	140
+Gata	4024	-660	Extremadura	140
+Gata de Gorgos	3877	9	Valencia	140
+Gatika	4336	-287	Basque Country	140
+Gaucin	3652	-532	Andalusia	140
+Gava	4131	200	Catalonia	140
+Gavarda	3908	-55	Valencia	140
+Gavilanes	4028	-485	Castille and León	140
+Geldo	3983	-47	Valencia	140
+Gelida	4143	187	Catalonia	140
+Gelsa	4141	-46	Aragon	140
+Gelves	3733	-603	Andalusia	140
+Genalguacil	3655	-524	Andalusia	140
+Genave	3843	-273	Andalusia	140
+Genoves	3899	-47	Valencia	140
+Gerena	3753	-615	Andalusia	140
+Gergal	3712	-254	Andalusia	140
+Gerindote	3997	-430	Castille-La Mancha	140
+Gernika-Lumo	4332	-268	Basque Country	140
+Gestalgar	3960	-83	Valencia	140
+Getafe	4031	-373	Madrid	140
+Getaria	4330	-220	Basque Country	140
+Getxo	4336	-301	Basque Country	140
+Gibraleon	3738	-697	Andalusia	140
+Gijon	4354	-566	Asturias	140
+Gilena	3725	-491	Andalusia	140
+Gilet	3968	-33	Valencia	140
+Gines	3739	-608	Andalusia	140
+Ginestar	4104	63	Catalonia	140
+Girona	4198	282	Catalonia	140
+Gironella	4203	188	Catalonia	140
+Godall	4066	47	Catalonia	140
+Godella	3953	-42	Valencia	140
+Godelleta	3942	-68	Valencia	140
+Goizueta	4317	-186	Navarre	140
+Gojar	3710	-361	Andalusia	140
+Golmayo	4177	-252	Castille and León	140
+Golmes	4163	93	Catalonia	140
+Gomecello	4104	-554	Castille and León	140
+Gomezserracin	4129	-433	Castille and León	140
+Gondomar	4211	-875	Galicia	140
+Gor	3737	-297	Andalusia	140
+Gorafe	3748	-304	Andalusia	140
+Gordoncillo	4214	-540	Castille and León	140
+Goya	4043	-367	Madrid	140
+Gracia	4140	216	Catalonia	140
+Gradefes	4262	-523	Castille and León	140
+Grado	4339	-607	Asturias	140
+Grazalema	3676	-537	Andalusia	140
+Granada	3719	-361	Andalusia	140
+Granadilla de Abona	2812	-1658	Canary Islands	141
+Granatula de Calatrava	3880	-374	Castille-La Mancha	140
+Grandas de Salime	4322	-688	Asturias	140
+Granen	4194	-37	Aragon	140
+Granja de Rocamora	3815	-89	Valencia	140
+Granja de Torrehermosa	3832	-558	Extremadura	140
+Granollers	4161	229	Catalonia	140
+Grao de Murviedro	3964	-24	Valencia	140
+Graus	4219	34	Aragon	140
+Grijota	4205	-458	Castille and León	140
+Grinon	4021	-385	Madrid	140
+Guadahortuna	3756	-340	Andalusia	140
+Guadalajara	4063	-316	Castille-La Mancha	140
+Guadalcazar	3776	-494	Andalusia	140
+Guadalix de la Sierra	4078	-369	Madrid	140
+Guadalupe	3945	-533	Extremadura	140
+Guadamur	3981	-415	Castille-La Mancha	140
+Guadarrama	4067	-409	Madrid	140
+Guadassuar	3919	-48	Valencia	140
+Guadix	3730	-314	Andalusia	140
+Guazamara	3735	-178	Andalusia	140
+Gualba de Dalt	4173	250	Catalonia	140
+Gualchos	3674	-339	Andalusia	140
+Guardamar del Segura	3809	-66	Valencia	140
+Guardo	4279	-485	Castille and León	140
+Guarena	3886	-610	Extremadura	140
+Guaro	3666	-483	Andalusia	140
+Guarroman	3818	-369	Andalusia	140
+Guatiza	2907	-1348	Canary Islands	141
+Gueejar-Sierra	3716	-344	Andalusia	140
+Gueenes	4321	-309	Basque Country	140
+Guevejar	3726	-360	Andalusia	140
+Guia	2814	-1563	Canary Islands	141
+Guia de Isora	2821	-1678	Canary Islands	141
+Guijo de Galisteo	4009	-641	Extremadura	140
+Guijo de Granadilla	4019	-616	Extremadura	140
+Guijuelo	4056	-567	Castille and León	140
+Guillena	3754	-606	Andalusia	140
+Guimar	2831	-1641	Canary Islands	141
+Guindalera	4044	-367	Madrid	140
+Guisando	4022	-514	Castille and León	140
+Guissona	4178	130	Catalonia	140
+Guitiriz	4318	-790	Galicia	140
+Gumiel de Izan	4177	-369	Castille and León	140
+Gurb	4195	224	Catalonia	140
+Gurrea de Gallego	4202	-76	Aragon	140
+Hazas de Cesto	4340	-359	Cantabria	140
+Haria	2915	-1350	Canary Islands	141
+Haro	4258	-285	La Rioja	140
+Helechosa	3931	-491	Extremadura	140
+Hellin	3851	-170	Castille-La Mancha	140
+Hellin	4043	-362	Madrid	140
+Herencia	3937	-336	Castille-La Mancha	140
+Herrera	3736	-485	Andalusia	140
+Herrera del Duque	3917	-505	Extremadura	140
+Herrera de los Navarros	4121	-108	Aragon	140
+Herrera de Pisuerga	4259	-433	Castille and León	140
+Herreruela de Oropesa	3989	-524	Castille-La Mancha	140
+Herriko Plaza	4313	-278	Basque Country	140
+Hermigua	2817	-1719	Canary Islands	141
+Hernani	4327	-198	Basque Country	140
+Hernan-Perez	4021	-646	Extremadura	140
+Hervas	4027	-587	Extremadura	140
+Higuera de Arjona	3797	-399	Andalusia	140
+Higuera de Calatrava	3780	-416	Andalusia	140
+Higuera de la Serena	3865	-574	Extremadura	140
+Higuera de Vargas	3845	-698	Extremadura	140
+Higuera la Real	3814	-669	Extremadura	140
+Higueruela	3896	-144	Castille-La Mancha	140
+Higueruelas	3978	-85	Valencia	140
+Hijar	4117	-45	Aragon	140
+Hinojos	3729	-638	Andalusia	140
+Hinojosa de Duero	4099	-680	Castille and León	140
+Hinojosa del Duque	3850	-515	Andalusia	140
+Hinojosa del Valle	3848	-618	Extremadura	140
+Hinojosas de Calatrava	3861	-414	Castille-La Mancha	140
+Hispanoamerica	4046	-368	Madrid	140
+Holguera	3990	-635	Extremadura	140
+Hondon de las Nieves	3831	-85	Valencia	140
+Hondon de los Frailes	3827	-93	Valencia	140
+Honrubia	3961	-228	Castille-La Mancha	140
+Hontoria del Pinar	4185	-316	Castille and León	140
+Horcajo	4041	-363	Madrid	140
+Horcajo de las Torres	4106	-509	Castille and León	140
+Horcajo de Santiago	3984	-300	Castille-La Mancha	140
+Horche	4056	-306	Castille-La Mancha	140
+Hornachos	3855	-607	Extremadura	140
+Hornachuelos	3783	-523	Andalusia	140
+Hornos	3789	-319	Andalusia	140
+Horta	4144	216	Catalonia	140
+Horta-Guinardo	4142	217	Catalonia	140
+Hortaleza	4047	-364	Madrid	140
+Hospital de Orbigo	4246	-589	Castille and León	140
+Hostafrancs	4138	214	Catalonia	140
+Hostalric	4175	263	Catalonia	140
+Hoya-Gonzalo	3896	-156	Castille-La Mancha	140
+Hoyo de Manzanares	4062	-391	Madrid	140
+Hoyos	4017	-672	Extremadura	140
+Huarte	4283	-159	Navarre	140
+Huecas	4001	-420	Castille-La Mancha	140
+Huecija	3697	-261	Andalusia	140
+Huelma	3765	-346	Andalusia	140
+Huelva	3727	-694	Andalusia	140
+Hueneja	3718	-295	Andalusia	140
+Huercal de Almeria	3689	-244	Andalusia	140
+Huercal-Overa	3739	-194	Andalusia	140
+Huercanos	4243	-270	La Rioja	140
+Huerta del Rey	4184	-335	Castille and León	140
+Huerta de Valdecarabanos	3986	-361	Castille-La Mancha	140
+Huesa	3776	-308	Andalusia	140
+Huesca	4214	-41	Aragon	140
+Huescar	3781	-254	Andalusia	140
+Huete	4015	-269	Castille-La Mancha	140
+Huetor Santillan	3722	-352	Andalusia	140
+Huetor-Tajar	3720	-405	Andalusia	140
+Huetor Vega	3715	-357	Andalusia	140
+Humanes	4083	-315	Castille-La Mancha	140
+Humanes de Madrid	4025	-383	Madrid	140
+Humilladero	3711	-470	Andalusia	140
+Ibahernando	3933	-592	Extremadura	140
+Ibarrangelu	4339	-263	Basque Country	140
+Ibdes	4122	-183	Aragon	140
+Ibeas de Juarros	4233	-354	Castille and León	140
+Ibi	3863	-57	Valencia	140
+Ibiza	3891	143	Balearic Islands	140
+Ibiza	4042	-367	Madrid	140
+Ibros	3802	-350	Andalusia	140
+Icod de los Vinos	2837	-1671	Canary Islands	141
+Idiazabal	4301	-223	Basque Country	140
+Igea	4207	-201	La Rioja	140
+Igualada	4158	162	Catalonia	140
+Igualeja	3663	-512	Andalusia	140
+Iguena	4273	-628	Castille and León	140
+Iza	4284	-173	Navarre	140
+Iznajar	3726	-431	Andalusia	140
+Iznalloz	3739	-353	Andalusia	140
+Iznate	3678	-418	Andalusia	140
+Iznatoraf	3816	-303	Andalusia	140
+Illa de Arousa	4256	-887	Galicia	140
+Illana	4018	-291	Castille-La Mancha	140
+Illano	4333	-687	Asturias	140
+Illas	4350	-597	Asturias	140
+Illescas	4012	-385	Castille-La Mancha	140
+Illora	3729	-388	Andalusia	140
+Illueca	4154	-163	Aragon	140
+Imperial	4041	-372	Madrid	140
+Inca	3972	291	Balearic Islands	140
+Infantes	3874	-301	Castille-La Mancha	140
+Infiesto	4335	-536	Asturias	140
+Ingenio	2792	-1543	Canary Islands	141
+Iniesta	3943	-175	Castille-La Mancha	140
+Instincion	3699	-266	Andalusia	140
+Ipazter	4337	-253	Basque Country	140
+Irun	4334	-179	Basque Country	140
+Irura	4317	-207	Basque Country	140
+Irurita	4313	-155	Navarre	140
+Iscar	4136	-453	Castille and León	140
+Isla Cristina	3720	-732	Andalusia	140
+Islantilla	3721	-724	Andalusia	140
+Istan	3658	-495	Andalusia	140
+Itrabo	3680	-364	Andalusia	140
+Iturrama	4281	-166	Navarre	140
+Jabalquinto	3802	-373	Andalusia	140
+Jabugo	3792	-673	Andalusia	140
+Jaca	4257	-55	Aragon	140
+Jacarilla	3806	-87	Valencia	140
+Jadraque	4092	-292	Castille-La Mancha	140
+Jaen	3777	-379	Andalusia	140
+Zafarraya	3698	-414	Andalusia	140
+Zafra	3843	-642	Extremadura	140
+Zagra	3726	-417	Andalusia	140
+Zahara	3684	-539	Andalusia	140
+Zahara de los Atunes	3614	-585	Andalusia	140
+Zahinos	3833	-696	Extremadura	140
+Zaidin	4160	26	Aragon	140
+Zalla	4323	-313	Basque Country	140
+Zalamea de la Serena	3865	-566	Extremadura	140
+Zalamea la Real	3768	-666	Andalusia	140
+Jalance	3920	-107	Valencia	140
+Jalon	3874	-1	Valencia	140
+Jamilena	3775	-391	Andalusia	140
+Zamora	4151	-574	Castille and León	140
+Zamudio	4329	-287	Basque Country	140
+Jarafuel	3914	-107	Valencia	140
+Zaragoza	4166	-88	Aragon	140
+Jaraicejo	3967	-581	Extremadura	140
+Jaraiz de la Vera	4006	-575	Extremadura	140
+Jarandilla de la Vera	4013	-566	Extremadura	140
+Zaratamo	4322	-287	Basque Country	140
+Zaratan	4166	-478	Castille and León	140
+Zarautz	4328	-217	Basque Country	140
+Zarza de Alange	3882	-622	Extremadura	140
+Zarza de Granadilla	4024	-605	Extremadura	140
+Zarza de Montanchez	3926	-603	Extremadura	140
+Zarza la Mayor	3988	-686	Extremadura	140
+Zarzalejo	4055	-418	Madrid	140
+Zarzuela del Monte	4081	-434	Castille and León	140
+Zarzuela del Pinar	4126	-418	Castille and León	140
+Jarque	4156	-168	Aragon	140
+Javea	3878	17	Valencia	140
+Jayena	3695	-382	Andalusia	140
+Zeanuri	4310	-275	Basque Country	140
+Jerez de la Frontera	3669	-614	Andalusia	140
+Jerez del Marquesado	3718	-316	Andalusia	140
+Jerez de los Caballeros	3832	-677	Extremadura	140
+Jerica	3992	-57	Valencia	140
+Jeronimos	4041	-369	Madrid	140
+Jerte	4022	-575	Extremadura	140
+Zierbena	4335	-308	Basque Country	140
+Zizur Mayor	4279	-169	Navarre	140
+Jimena	3784	-348	Andalusia	140
+Jimena de la Frontera	3644	-545	Andalusia	140
+Jodar	3784	-335	Andalusia	140
+Zofio	4038	-372	Madrid	140
+Jorba	4160	155	Catalonia	140
+Zorita	3929	-570	Extremadura	140
+Jorquera	3917	-152	Castille-La Mancha	140
+Zotes del Paramo	4227	-574	Castille and León	140
+Zubia	3712	-358	Andalusia	140
+Jubrique	3656	-522	Andalusia	140
+Zudaire	4277	-213	Navarre	140
+Zuera	4187	-79	Aragon	140
+Zuheros	3754	-432	Andalusia	140
+Zujar	3754	-284	Andalusia	140
+Zumaia	4329	-225	Basque Country	140
+Zumarraga	4309	-231	Basque Country	140
+Jumilla	3848	-132	Murcia	140
+Juneda	4155	82	Catalonia	140
+Zurgena	3734	-204	Andalusia	140
+Zurita	4334	-400	Cantabria	140
+Justicia	4042	-370	Madrid	140
+Xativa	3899	-52	Valencia	140
+Xeraco	3903	-22	Valencia	140
+Xeresa	3902	-22	Valencia	140
+Xixona	3854	-50	Valencia	140
+Xinzo de Limia	4206	-772	Galicia	140
+Xirivella	3947	-43	Valencia	140
+Quart de les Valls	3973	-27	Valencia	140
+Quart de Poblet	3948	-44	Valencia	140
+Quart d'Onyar	4194	284	Catalonia	140
+Quartell	3974	-26	Valencia	140
+Quatretonda	3895	-40	Valencia	140
+Quel	4223	-205	La Rioja	140
+Quentar	3719	-347	Andalusia	140
+Quer	4061	-328	Castille-La Mancha	140
+Quero	3951	-325	Castille-La Mancha	140
+Quesa	3912	-74	Valencia	140
+Quesada	3784	-307	Andalusia	140
+Quijorna	4043	-406	Madrid	140
+Quintana	4044	-365	Madrid	140
+Quintana de la Serena	3875	-567	Extremadura	140
+Quintana del Castillo	4266	-605	Castille and León	140
+Quintana del Marco	4221	-585	Castille and León	140
+Quintanar de la Orden	3959	-304	Castille-La Mancha	140
+Quintanar de la Sierra	4198	-304	Castille and León	140
+Quintanar del Rey	3933	-193	Castille-La Mancha	140
+Quintana Redonda	4164	-261	Castille and León	140
+Quintana y Congosto	4226	-604	Castille and León	140
+Quintanilla de Onesimo	4162	-436	Castille and León	140
+Quintanilla-Vivar	4242	-369	Castille and León	140
+Quintela de Leirado	4214	-810	Galicia	140
+Quinto	4142	-50	Aragon	140
+Quiroga	4248	-727	Galicia	140
+Quiruelas de Vidriales	4202	-583	Castille and León	140
+Quismondo	4011	-432	Castille-La Mancha	140
+La Baneza	4230	-590	Castille and León	140
+la Barceloneta	4138	219	Catalonia	140
+Labastida	4259	-280	Basque Country	140
+la Bisbal d'Emporda	4195	305	Catalonia	140
+La Bonanova	4141	213	Catalonia	140
+La Bordeta	4137	214	Catalonia	140
+La Boveda de Toro	4134	-541	Castille and León	140
+La Cabrera	4086	-361	Madrid	140
+La Calzada de Calatrava	3870	-378	Castille-La Mancha	140
+La Calzada de Oropesa	3990	-528	Castille-La Mancha	140
+La Campana	3757	-543	Andalusia	140
+La Canonja	4112	118	Catalonia	140
+la Canya	4221	250	Catalonia	140
+Lachar	3720	-383	Andalusia	140
+La Carlota	3767	-493	Andalusia	140
+La Carolina	3828	-362	Andalusia	140
+la Clota	4143	215	Catalonia	140
+La Codosera	3921	-717	Extremadura	140
+La Coronada	3892	-567	Extremadura	140
+La Cuesta	4108	-396	Castille and León	140
+La Cumbre	3940	-598	Extremadura	140
+Lada	4330	-571	Asturias	140
+Llado	4225	281	Catalonia	140
+La Adrada	4030	-464	Castille and León	140
+La Ercina	4281	-522	Castille and León	140
+La Estrella	2801	-1665	Canary Islands	141
+La Felguera	4331	-569	Asturias	140
+La Font de la Figuera	3880	-88	Valencia	140
+la Font de la Guatlla	4137	214	Catalonia	140
+la Font d'en Fargues	4142	217	Catalonia	140
+La Fuente de San Esteban	4080	-626	Castille and León	140
+La Fuliola	4171	102	Catalonia	140
+La Galera	4068	46	Catalonia	140
+La Gangosa Vistasol	3681	-262	Andalusia	140
+La Garganta	4033	-582	Extremadura	140
+la Garriga	4168	228	Catalonia	140
+La Garrovilla	3892	-648	Extremadura	140
+Lagartera	3991	-520	Castille-La Mancha	140
+La Gineta	3911	-200	Castille-La Mancha	140
+Llagostera	4183	289	Catalonia	140
+La Granada	4138	172	Catalonia	140
+la Granadella	4135	67	Catalonia	140
+La Guancha	2837	-1665	Canary Islands	141
+La Guardia	3979	-348	Castille-La Mancha	140
+Laguardia	4255	-259	Basque Country	140
+La Guardia de Jaen	3774	-369	Andalusia	140
+la Guineueta	4144	217	Catalonia	140
+Laguna Dalga	4233	-575	Castille and León	140
+Laguna de Duero	4158	-472	Castille and León	140
+Laguna de Negrillos	4224	-566	Castille and León	140
+Lagunilla	4032	-597	Castille and León	140
+Lagunilla del Jubera	4233	-232	La Rioja	140
+La Haba	3892	-580	Extremadura	140
+La Herradura	3673	-374	Andalusia	140
+La Horcajada	4044	-547	Castille and León	140
+La Iglesuela del Cid	4048	-32	Aragon	140
+La Iruela	3792	-300	Andalusia	140
+Laza	4206	-746	Galicia	140
+La Zaida	4133	-43	Aragon	140
+Laxe	4322	-901	Galicia	140
+La Llacuna	4147	153	Catalonia	140
+La Llagosta	4151	219	Catalonia	140
+La Laguna	2849	-1632	Canary Islands	141
+La Alameda de la Sagra	4001	-379	Castille-La Mancha	140
+La Lantejuela	3735	-522	Andalusia	140
+La Lastrilla	4097	-410	Castille and León	140
+La Latina	4041	-371	Madrid	140
+La Alberca	4049	-611	Castille and León	140
+La Alberca de Zancara	3951	-249	Castille-La Mancha	140
+La Albuera	3872	-682	Extremadura	140
+l'Alcora	4007	-20	Valencia	140
+L'Alcudia	3920	-51	Valencia	140
+L'Alcudia de Crespins	3897	-58	Valencia	140
+l'Alfas del Pi	3858	-10	Valencia	140
+La Algaba	3746	-601	Andalusia	140
+Lalin	4266	-811	Galicia	140
+La Linea de la Concepcion	3617	-535	Andalusia	140
+L'Alqueria de la Comtessa	3893	-15	Valencia	140
+La Almarcha	3969	-238	Castille-La Mancha	140
+La Almolda	4155	-21	Aragon	140
+La Almunia de Dona Godina	4148	-137	Aragon	140
+La Llosa	3977	-20	Valencia	140
+La Luisiana	3753	-525	Andalusia	140
+Lama	4240	-843	Galicia	140
+La Manga del Mar Menor	3764	-72	Murcia	140
+la Marina del Prat Vermell	4134	214	Catalonia	140
+la Marina de Port	4136	214	Catalonia	140
+Llamas de la Ribera	4264	-583	Castille and León	140
+La Mata	3994	-444	Castille-La Mancha	140
+La Matanza de Acentejo	2845	-1645	Canary Islands	141
+la Maternitat i Sant Ramon	4138	212	Catalonia	140
+L'Ametlla del Valles	4167	227	Catalonia	140
+La Mojonera	3729	-244	Andalusia	140
+La Morera	3855	-665	Extremadura	140
+L'Ampolla	4081	71	Catalonia	140
+La Muela	4158	-112	Aragon	140
+Lanaja	4177	-33	Aragon	140
+La Nava de Ricomalillo	3965	-499	Castille-La Mancha	140
+La Nava de Santiago	3906	-651	Extremadura	140
+Llanca	4236	315	Catalonia	140
+Lancara	4286	-734	Galicia	140
+Lanciego	4256	-251	Basque Country	140
+Landa	4338	-296	Basque Country	140
+Landete	3990	-137	Castille-La Mancha	140
+Llanera	4344	-585	Asturias	140
+Llanera de Ranes	3900	-58	Valencia	140
+Llanes	4342	-475	Asturias	140
+Langa	4101	-486	Castille and León	140
+Langa de Duero	4161	-340	Castille and León	140
+Lanzahita	4020	-494	Castille and León	140
+Lanjaron	3692	-348	Andalusia	140
+Llanos del Caudillo	3912	-335	Castille-La Mancha	140
+la Nova Esquerra de l'Eixample	4138	215	Catalonia	140
+l'Antiga Esquerra de l'Eixample	4139	216	Catalonia	140
+La Antigua	4218	-569	Castille and León	140
+La Antilla	3721	-721	Andalusia	140
+la Nucia	3861	-13	Valencia	140
+La Oliva	2861	-1393	Canary Islands	141
+La Orotava	2839	-1652	Canary Islands	141
+La Paz	4048	-370	Madrid	140
+La Palma del Condado	3739	-655	Andalusia	140
+La Parra	3852	-662	Extremadura	140
+La Parrilla	4154	-453	Castille and León	140
+La Pedraja de Portillo	4147	-465	Castille and León	140
+La Pesga	4033	-618	Extremadura	140
+La Pineda	4108	118	Catalonia	140
+La Plaza	4316	-610	Asturias	140
+La Pobla de Claramunt	4155	168	Catalonia	140
+La Pobla de Farnals	3957	-28	Valencia	140
+la Pobla de Mafumet	4118	122	Catalonia	140
+La Pobla de Vallbona	3960	-55	Valencia	140
+La Pobla Llarga	3908	-47	Valencia	140
+La Pola de Gordon	4286	-567	Castille and León	140
+La Poveda	4030	-347	Madrid	140
+la Prosperitat	4144	218	Catalonia	140
+La Puebla de Almoradiel	3960	-312	Castille-La Mancha	140
+La Puebla de Cazalla	3722	-531	Andalusia	140
+La Puebla de Hijar	4122	-44	Aragon	140
+Lapuebla de Labarca	4249	-257	Basque Country	140
+La Puebla de los Infantes	3778	-539	Andalusia	140
+La Puebla del Rio	3727	-606	Andalusia	140
+La Puebla de Montalban	3986	-436	Castille-La Mancha	140
+La Puebla de Valverde	4022	-93	Aragon	140
+La Pueblanueva	3991	-468	Castille-La Mancha	140
+La Puerta de Segura	3835	-274	Andalusia	140
+Laracha	4325	-859	Galicia	140
+Larraga	4256	-185	Navarre	140
+La Rambla	3761	-474	Andalusia	140
+Llardecans	4137	55	Catalonia	140
+Lardero	4243	-246	La Rioja	140
+Laredo	4341	-342	Cantabria	140
+La Restinga	2764	-1798	Canary Islands	141
+La Riba	4132	117	Catalonia	140
+La Rinconada	3749	-598	Andalusia	140
+l'Armentera	4217	307	Catalonia	140
+La Robla	4280	-563	Castille and León	140
+La Roca de la Sierra	3911	-669	Extremadura	140
+La Roca del Valles	4158	233	Catalonia	140
+La Roda	3921	-216	Castille-La Mancha	140
+La Roda de Andalucia	3720	-478	Andalusia	140
+La Romana	3837	-90	Valencia	140
+La Sagrera	4142	219	Catalonia	140
+Las Aguilas	4038	-377	Madrid	140
+la Salut	4141	215	Catalonia	140
+La Santa	2911	-1367	Canary Islands	141
+Lasarte	4327	-202	Basque Country	140
+La Savina	3873	142	Balearic Islands	140
+Las Cabezas de San Juan	3698	-594	Andalusia	140
+Las Caldas	4333	-592	Asturias	140
+Las Cortes	4042	-370	Madrid	140
+La Seca	4141	-491	Castille and León	140
+La Secuita	4120	128	Catalonia	140
+La Selva del Camp	4121	114	Catalonia	140
+Las Herencias	3987	-492	Castille-La Mancha	140
+La Seu d'Urgell	4236	146	Catalonia	140
+Las Gabias	3714	-367	Andalusia	140
+Las Labores	3927	-352	Castille-La Mancha	140
+Las Matas	4056	-389	Madrid	140
+Las Mesas	3939	-277	Castille-La Mancha	140
+Las Navas del Marques	4060	-433	Castille and León	140
+La Solana	3894	-324	Castille-La Mancha	140
+Las Palmas de Gran Canaria	2810	-1542	Canary Islands	141
+Las Pedroneras	3945	-267	Castille-La Mancha	140
+Las Rozas de Madrid	4049	-387	Madrid	140
+Las Rosas	2802	-1665	Canary Islands	141
+Las Tablas	4051	-367	Madrid	140
+Las Torres de Cotillas	3803	-124	Murcia	140
+Las Tres Torres	4140	213	Catalonia	140
+Las Ventas de Retamosa	4016	-411	Castille-La Mancha	140
+la Teixonera	4142	215	Catalonia	140
+Latina	4039	-375	Madrid	140
+La Torrecilla	3762	-173	Murcia	140
+La Torre de les Macanes	3861	-42	Valencia	140
+La Torre de Esteban Hambran	4017	-422	Castille-La Mancha	140
+la Trinitat Nova	4145	218	Catalonia	140
+la Trinitat Vella	4145	219	Catalonia	140
+Laujar de Andarax	3700	-289	Andalusia	140
+La Union	3762	-88	Murcia	140
+Llauri	3915	-33	Valencia	140
+la Vall d'Hebron	4143	215	Catalonia	140
+Lavapies	4041	-370	Madrid	140
+la Verneda i la Pau	4142	220	Catalonia	140
+La Victoria	3768	-485	Andalusia	140
+La Victoria de Acentejo	2843	-1646	Canary Islands	141
+la Vila de Gracia	4140	216	Catalonia	140
+la Vila Olimpica del Poblenou	4139	220	Catalonia	140
+Lebrija	3692	-608	Andalusia	140
+Lecera	4120	-71	Aragon	140
+Lecinena	4180	-61	Aragon	140
+Ledana	3937	-170	Castille-La Mancha	140
+Ledesma	4109	-600	Castille and León	140
+Ledrada	4047	-572	Castille and León	140
+Llefia	4144	222	Catalonia	140
+Legazpi	4039	-369	Madrid	140
+Leganes	4033	-376	Madrid	140
+Legorreta	4308	-215	Basque Country	140
+Lleida	4162	62	Catalonia	140
+Leioa	4333	-299	Basque Country	140
+Lezama	4303	-297	Basque Country	140
+Lezo	4332	-190	Basque Country	140
+Lezuza	3895	-235	Castille-La Mancha	140
+Lekeitio	4336	-250	Basque Country	140
+L'Eliana	3957	-53	Valencia	140
+L'Enova	3905	-48	Valencia	140
+L'Entregu/El Entrego	4329	-564	Asturias	140
+Leon	4260	-557	Castille and León	140
+Lepe	3725	-720	Andalusia	140
+Llera	3845	-605	Extremadura	140
+Llerena	3823	-602	Extremadura	140
+Lerin	4248	-197	Navarre	140
+Lerma	4203	-376	Castille and León	140
+Llers	4230	291	Catalonia	140
+Les	4281	71	Catalonia	140
+Lesaka	4325	-170	Navarre	140
+les Borges del Camp	4117	102	Catalonia	140
+l'Escala	4213	313	Catalonia	140
+Les Cases d'Alcanar	4055	53	Catalonia	140
+Les Corts	4139	213	Catalonia	140
+L'Esquirol	4203	237	Catalonia	140
+les Planes d'Hostoles	4206	254	Catalonia	140
+les Preses	4215	246	Catalonia	140
+les Roquetes	4145	218	Catalonia	140
+l'Estartit	4205	320	Catalonia	140
+Letur	3837	-210	Castille-La Mancha	140
+L'Hospitalet de Llobregat	4136	210	Catalonia	140
+Librilla	3789	-136	Murcia	140
+Llica d'Amunt	4162	223	Catalonia	140
+Liencres	4346	-393	Cantabria	140
+Lietor	3854	-195	Castille-La Mancha	140
+Lillo	3972	-331	Castille-La Mancha	140
+Limpias	4336	-342	Cantabria	140
+Linares	3810	-364	Andalusia	140
+Linares de Riofrio	4058	-592	Castille and León	140
+Linyola	4170	92	Catalonia	140
+Lliria	3963	-60	Valencia	140
+Lista	4043	-368	Madrid	140
+Llivia	4246	198	Catalonia	140
+Lobios	4241	-753	Galicia	140
+Lobon	3885	-662	Extremadura	140
+Llocnou d'En Fenollet	3901	-47	Valencia	140
+Llocnou de Sant Jeroni	3892	-28	Valencia	140
+Llodio	4314	-296	Basque Country	140
+Lodosa	4242	-208	Navarre	140
+Loeches	4038	-341	Madrid	140
+Logrono	4247	-245	La Rioja	140
+Logrosan	3934	-549	Extremadura	140
+Loja	3717	-415	Andalusia	140
+Lozoya	4095	-379	Madrid	140
+L'Olleria	3892	-55	Valencia	140
+Llombai	3928	-57	Valencia	140
+Lominchar	4009	-397	Castille-La Mancha	140
+Lomo de Arico	2817	-1648	Canary Islands	141
+Longares	4140	-117	Aragon	140
+Lo Pagan	3782	-79	Murcia	140
+Lopera	3795	-421	Andalusia	140
+Loporzano	4216	-32	Aragon	140
+Lora del Rio	3766	-553	Andalusia	140
+Lora de Estepa	3727	-483	Andalusia	140
+Loranca de Tajuna	4044	-311	Castille-La Mancha	140
+Lorca	3767	-170	Murcia	140
+Lloret de Mar	4170	285	Catalonia	140
+Lloret de Vistalegre	3962	297	Balearic Islands	140
+Loriguilla	3949	-57	Valencia	140
+Lorqui	3808	-125	Murcia	140
+Llosa de Ranes	3902	-54	Valencia	140
+Los Alcazares	3774	-85	Murcia	140
+Los Angeles	4036	-370	Madrid	140
+Los Angeles de San Rafael	4078	-421	Castille and León	140
+Los Santos	4054	-580	Castille and León	140
+Los Santos de la Humosa	4050	-325	Madrid	140
+Los Santos de Maimona	3845	-638	Extremadura	140
+Los Arcos	4257	-219	Navarre	140
+Losar de la Vera	4012	-560	Extremadura	140
+Los Barreros	3763	-100	Murcia	140
+Los Barrios	3618	-549	Andalusia	140
+Los Corrales	3710	-498	Andalusia	140
+Los Corrales de Buelna	4326	-407	Cantabria	140
+Los Dolores	3764	-100	Murcia	140
+Lloseta	3972	287	Balearic Islands	140
+Los Gabatos	3763	-100	Murcia	140
+Los Gigantes	2824	-1684	Canary Islands	141
+Los Silos	2837	-1682	Canary Islands	141
+Los Hinojosos	3960	-283	Castille-La Mancha	140
+Los Llanos de Aridane	2866	-1792	Canary Islands	141
+Los Martinez	3782	-108	Murcia	140
+Los Molares	3716	-572	Andalusia	140
+Los Molinos	4072	-407	Madrid	140
+Los Montesinos	3803	-75	Valencia	140
+Los Navalmorales	3973	-464	Castille-La Mancha	140
+Los Navalucillos	3967	-464	Castille-La Mancha	140
+Los Palacios y Villafranca	3716	-592	Andalusia	140
+Los Realejos	2838	-1658	Canary Islands	141
+Los Rosales	4036	-369	Madrid	140
+Los Hueros	4044	-335	Madrid	140
+Los Villares	3769	-382	Andalusia	140
+Los Yebenes	3958	-387	Castille-La Mancha	140
+Lousame	4276	-885	Galicia	140
+Luanco	4362	-579	Asturias	140
+Llubi	3970	301	Balearic Islands	140
+Lubrin	3722	-207	Andalusia	140
+Lucainena de las Torres	3704	-220	Andalusia	140
+Lucar	3740	-242	Andalusia	140
+Lucena	3741	-449	Andalusia	140
+Lucena del Cid	4013	-28	Valencia	140
+Lucena del Puerto	3730	-673	Andalusia	140
+Luceni	4183	-124	Aragon	140
+Lucero	4040	-375	Madrid	140
+Llucmajor	3949	289	Balearic Islands	140
+Lugo	4301	-756	Galicia	140
+Lugones	4340	-581	Asturias	140
+Luintra	4241	-773	Galicia	140
+Lujar	3679	-340	Andalusia	140
+Luzmela	4330	-421	Cantabria	140
+Luque	3756	-428	Andalusia	140
+Lumbier	4265	-131	Navarre	140
+Lumbrales	4094	-672	Castille and León	140
+Lumpiaque	4163	-130	Aragon	140
+Luna	4217	-93	Aragon	140
+Lupion	3800	-355	Andalusia	140
+Llutxent	3893	-35	Valencia	140
+Luyego	4237	-623	Castille and León	140
+Machacon	4093	-552	Castille and León	140
+Macael	3733	-230	Andalusia	140
+Macastre	3938	-78	Valencia	140
+Maceda	4227	-765	Galicia	140
+Macher	2895	-1369	Canary Islands	141
+Macotera	4083	-529	Castille and León	140
+Madrid	4042	-370	Madrid	140
+Madridanos	4148	-560	Castille and León	140
+Madrid Centro	4042	-370	Madrid	140
+Madridejos	3947	-353	Castille-La Mancha	140
+Madrigal de las Altas Torres	4109	-500	Castille and León	140
+Madrigal de la Vera	4015	-537	Extremadura	140
+Madrigalejo	3914	-563	Extremadura	140
+Madrigueras	3923	-180	Castille-La Mancha	140
+Madronera	3943	-576	Extremadura	140
+Maella	4112	14	Aragon	140
+Maello	4081	-451	Castille and León	140
+Magacela	3890	-573	Extremadura	140
+Magaz	4198	-443	Castille and León	140
+Magallon	4183	-146	Aragon	140
+Magaluf	3951	254	Balearic Islands	140
+Magan	3996	-393	Castille-La Mancha	140
+Maguilla	3837	-583	Extremadura	140
+Mahora	3922	-173	Castille-La Mancha	140
+Mairena del Alcor	3737	-575	Andalusia	140
+Mairena del Aljarafe	3734	-606	Andalusia	140
+Majadahonda	4047	-387	Madrid	140
+Majadas	3994	-575	Extremadura	140
+Mazagon	3714	-683	Andalusia	140
+Mazaleon	4105	10	Aragon	140
+Mazarambroz	3969	-402	Castille-La Mancha	140
+Mazaricos	4294	-897	Galicia	140
+Mazarron	3760	-131	Murcia	140
+Mazo	2861	-1778	Canary Islands	141
+Maqueda	4007	-437	Castille-La Mancha	140
+Mala	2910	-1347	Canary Islands	141
+Malaga	3672	-442	Andalusia	140
+Malagon	3917	-385	Castille-La Mancha	140
+Mallen	4190	-142	Aragon	140
+Malgrat de Mar	4165	274	Catalonia	140
+Malpartida de Caceres	3945	-651	Extremadura	140
+Malpartida de la Serena	3867	-564	Extremadura	140
+Malpartida de Plasencia	3998	-605	Extremadura	140
+Malpica	3990	-455	Castille-La Mancha	140
+Malpica	4332	-881	Galicia	140
+Maluenda	4129	-162	Aragon	140
+Manacor	3957	321	Balearic Islands	140
+Mancha Real	3779	-361	Andalusia	140
+Manchita	3881	-602	Extremadura	140
+Mancor de la Vall	3975	287	Balearic Islands	140
+Manganeses de la Lampreana	4175	-571	Castille and León	140
+Manganeses de la Polvorosa	4204	-575	Castille and León	140
+Manilva	3638	-525	Andalusia	140
+Manises	3949	-46	Valencia	140
+Manzanares	3900	-337	Castille-La Mancha	140
+Manzanares el Real	4073	-386	Madrid	140
+Manzaneda	4231	-723	Galicia	140
+Manzaneque	3964	-379	Castille-La Mancha	140
+Manzanilla	3739	-643	Andalusia	140
+Manlleu	4200	228	Catalonia	140
+Manresa	4173	182	Catalonia	140
+Mansilla de las Mulas	4250	-542	Castille and León	140
+Manuel	3905	-49	Valencia	140
+Mao	3989	427	Balearic Islands	140
+Maracena	3721	-363	Andalusia	140
+Marratxi	3962	273	Balearic Islands	140
+Marbella	3652	-489	Andalusia	140
+Marchamalo	4067	-320	Castille-La Mancha	140
+Marchena	3733	-542	Andalusia	140
+Marcilla	4233	-174	Navarre	140
+Maria	3771	-216	Andalusia	140
+Maria de Huerva	4154	-100	Aragon	140
+Maria de la Salut	3966	307	Balearic Islands	140
+Marin	4239	-870	Galicia	140
+Marinaleda	3737	-496	Andalusia	140
+Marines	3974	-53	Valencia	140
+Marmolejo	3805	-417	Andalusia	140
+Marroquina	4041	-364	Madrid	140
+Martin de la Jara	3711	-496	Andalusia	140
+Martin de Yeltes	4078	-629	Castille and León	140
+Martorell	4147	193	Catalonia	140
+Martos	3772	-397	Andalusia	140
+Marugan	4090	-438	Castille and León	140
+Masalaves	3914	-52	Valencia	140
+Massamagrell	3957	-33	Valencia	140
+Mas de Barberans	4073	37	Catalonia	140
+Mas de las Matas	4083	-24	Aragon	140
+Masdenverge	4072	53	Catalonia	140
+Maside	4241	-803	Galicia	140
+Masquefa	4150	181	Catalonia	140
+Maspalomas	2776	-1559	Canary Islands	141
+Maspujols	4118	105	Catalonia	140
+Matadepera	4160	203	Catalonia	140
+Matallana de Torio	4287	-552	Castille and León	140
+Matalascanas	3700	-655	Andalusia	140
+Matapozuelos	4141	-479	Castille and León	140
+Mataporquera	4287	-416	Cantabria	140
+Mataro	4154	244	Catalonia	140
+Matilla de los Canos del Rio	4083	-594	Castille and León	140
+Mayorga	4217	-526	Castille and León	140
+Meano	4245	-878	Galicia	140
+Meco	4055	-333	Madrid	140
+Medellin	3896	-596	Extremadura	140
+Media Legua	4041	-366	Madrid	140
+Mediana	4147	-71	Aragon	140
+Medinaceli	4117	-243	Castille and León	140
+Medina de las Torres	3833	-640	Extremadura	140
+Medina del Campo	4131	-491	Castille and León	140
+Medina de Pomar	4293	-349	Castille and León	140
+Medina de Rioseco	4188	-504	Castille and León	140
+Medina Sidonia	3646	-593	Andalusia	140
+Mediona	4148	161	Catalonia	140
+Meira	4321	-729	Galicia	140
+Meis	4250	-875	Galicia	140
+Mejorada	4001	-489	Castille-La Mancha	140
+Mejorada del Campo	4039	-348	Madrid	140
+Mequinensa / Mequinenza	4137	30	Aragon	140
+Melgar de Fernamental	4240	-424	Castille and León	140
+Melgar de Tera	4197	-601	Castille and León	140
+Meliana	3953	-33	Valencia	140
+Melida	4236	-155	Navarre	140
+Melilla	3529	-294	Melilla	142
+Melon	4226	-821	Galicia	140
+Membrilla	3897	-334	Castille-La Mancha	140
+Membrio	3953	-705	Extremadura	140
+Menarguens	4173	75	Catalonia	140
+Menasalbas	3964	-428	Castille-La Mancha	140
+Mendaro	4325	-239	Basque Country	140
+Mendavia	4244	-220	Navarre	140
+Mendigorria	4263	-183	Navarre	140
+Mengibar	3797	-381	Andalusia	140
+Mentrida	4024	-419	Castille-La Mancha	140
+Mercadal	3999	409	Balearic Islands	140
+Merida	3892	-634	Extremadura	140
+Mesia	4310	-827	Galicia	140
+Mestanza	3858	-407	Castille-La Mancha	140
+Miajadas	3915	-591	Extremadura	140
+Micereces de Tera	4199	-587	Castille and León	140
+Miengo	4343	-400	Cantabria	140
+Mieres	4325	-577	Asturias	140
+Miguel Esteban	3952	-308	Castille-La Mancha	140
+Miguelturra	3896	-389	Castille-La Mancha	140
+Mijares	4030	-484	Castille and León	140
+Mijas	3660	-464	Andalusia	140
+Milagro	4224	-177	Navarre	140
+Millares	3925	-77	Valencia	140
+Minaya	3927	-232	Castille-La Mancha	140
+Minglanilla	3953	-160	Castille-La Mancha	140
+Mino	4335	-820	Galicia	140
+Mira	3972	-143	Castille-La Mancha	140
+Mirabel	3986	-623	Extremadura	140
+Miraflores de la Sierra	4082	-376	Madrid	140
+Miralcamp	4161	88	Catalonia	140
+Miramar	3895	-14	Valencia	140
+Miranda de Arga	4248	-183	Navarre	140
+Miranda de Ebro	4269	-295	Castille and León	140
+Miranda del Castanar	4048	-600	Castille and León	140
+Mirandilla	3900	-629	Extremadura	140
+Mirasierra	4050	-372	Madrid	140
+Miravet	4104	60	Catalonia	140
+Mislata	3948	-42	Valencia	140
+Moana	4228	-874	Galicia	140
+Mocejon	3994	-392	Castille-La Mancha	140
+Moclin	3734	-379	Andalusia	140
+Moclinejo	3677	-426	Andalusia	140
+Moeche	4355	-802	Galicia	140
+Mogan	2788	-1573	Canary Islands	141
+Mogente	3888	-75	Valencia	140
+Moguer	3728	-684	Andalusia	140
+Mohedas de la Jara	3960	-514	Castille-La Mancha	140
+Moia	4181	210	Catalonia	140
+Mojacar	3714	-185	Andalusia	140
+Mojados	4143	-466	Castille and León	140
+Mozoncillo	4115	-419	Castille and León	140
+Molledo	4315	-404	Cantabria	140
+Mollerussa	4163	90	Catalonia	140
+Mollet del Valles	4154	221	Catalonia	140
+Mollina	3713	-466	Andalusia	140
+Molina de Aragon	4084	-189	Castille-La Mancha	140
+Molina de Segura	3805	-121	Murcia	140
+Molinaseca	4254	-652	Castille and León	140
+Molinicos	3847	-224	Castille-La Mancha	140
+Molins de Rei	4142	202	Catalonia	140
+Molvizar	3679	-361	Andalusia	140
+Mombeltran	4026	-502	Castille and León	140
+Monachil	3713	-354	Andalusia	140
+Moncada	3955	-40	Valencia	140
+Moncloa-Aravaca	4044	-373	Madrid	140
+Moncofa	3981	-15	Valencia	140
+Monda	3663	-483	Andalusia	140
+Mondariz	4223	-846	Galicia	140
+Mondariz-Balneario	4223	-847	Galicia	140
+Mondejar	4032	-311	Castille-La Mancha	140
+Mondonedo	4343	-736	Galicia	140
+Mondonedo	4340	-740	Galicia	140
+Monegrillo	4164	-42	Aragon	140
+Monesterio	3808	-627	Extremadura	140
+Monfarracinos	4155	-571	Castille and León	140
+Monfero	4333	-802	Galicia	140
+Monforte del Cid	3838	-73	Valencia	140
+Monforte de Lemos	4252	-751	Galicia	140
+Monistrol de Calders	4176	202	Catalonia	140
+Monistrol de Montserrat	4162	185	Catalonia	140
+Monzon	4191	19	Aragon	140
+Monzon de Campos	4212	-449	Castille and León	140
+Monovar	3844	-84	Valencia	140
+Monreal del Campo	4079	-136	Aragon	140
+Monroy	3964	-621	Extremadura	140
+Monserrat	3937	-60	Valencia	140
+Montaberner	3889	-50	Valencia	140
+Montagut	4223	260	Catalonia	140
+Montalban	4083	-80	Aragon	140
+Montalban de Cordoba	3758	-475	Andalusia	140
+Montalbo	3988	-267	Castille-La Mancha	140
+Montamarta	4165	-580	Castille and León	140
+Montanchez	3923	-615	Extremadura	140
+Montbau	4144	214	Catalonia	140
+Montblanc	4138	116	Catalonia	140
+Montcada i Reixac	4148	218	Catalonia	140
+Montealegre del Castillo	3879	-133	Castille-La Mancha	140
+Montecanal	4163	-94	Aragon	140
+Montederramo	4228	-750	Galicia	140
+Montefrio	3732	-401	Andalusia	140
+Montehermoso	4009	-635	Extremadura	140
+Montejaque	3674	-525	Andalusia	140
+Montejicar	3757	-351	Andalusia	140
+Montellano	3700	-557	Andalusia	140
+Montemayor	3765	-470	Andalusia	140
+Montemayor de Pililla	4151	-446	Castille and León	140
+Montemolin	3815	-620	Extremadura	140
+Monterroso	4279	-783	Galicia	140
+Monterrubio de Armuna	4103	-564	Castille and León	140
+Monterrubio de la Serena	3859	-545	Extremadura	140
+Montesa	3895	-65	Valencia	140
+Montgai	4180	97	Catalonia	140
+Montgat	4147	228	Catalonia	140
+Montichelvo	3889	-34	Valencia	140
+Montiel	3870	-286	Castille-La Mancha	140
+Montijo	3891	-662	Extremadura	140
+Montizon	3834	-310	Andalusia	140
+Montilla	3759	-464	Andalusia	140
+Montillana	3750	-367	Andalusia	140
+Montmelo	4155	224	Catalonia	140
+Montornes del Valles	4154	227	Catalonia	140
+Montoro	3802	-438	Andalusia	140
+Mont-roig del Camp	4109	96	Catalonia	140
+Montroy	3933	-62	Valencia	140
+Montuiri	3957	298	Balearic Islands	140
+Monturque	3747	-458	Andalusia	140
+Mora	3968	-377	Castille-La Mancha	140
+Mora d'Ebre	4108	63	Catalonia	140
+Mora de Rubielos	4025	-75	Aragon	140
+Moraira	3869	13	Valencia	140
+Moral de Calatrava	3883	-358	Castille-La Mancha	140
+Moral de la Frontera	3723	-739	Andalusia	140
+Moraleda de Zafayona	3717	-397	Andalusia	140
+Moraleja	4007	-666	Extremadura	140
+Moraleja del Vino	4146	-566	Castille and León	140
+Moraleja de Enmedio	4026	-386	Madrid	140
+Morales del Vino	4145	-573	Castille and León	140
+Morales de Toro	4154	-531	Castille and León	140
+Moralzarzal	4068	-397	Madrid	140
+Morana	4255	-858	Galicia	140
+Morata de Jalon	4147	-148	Aragon	140
+Morata de Tajuna	4023	-343	Madrid	140
+Moratalla	3819	-189	Murcia	140
+Moratalaz	4041	-365	Madrid	140
+Morella	4062	-10	Valencia	140
+Moron de la Frontera	3712	-545	Andalusia	140
+Moros	4140	-183	Aragon	140
+Mos	4316	-754	Galicia	140
+Moscardo	4039	-371	Madrid	140
+Mosqueruela	4036	-45	Aragon	140
+Mostoles	4032	-386	Madrid	140
+Mota del Cuervo	3950	-287	Castille-La Mancha	140
+Motilla del Palancar	3957	-188	Castille-La Mancha	140
+Motilleja	3918	-178	Castille-La Mancha	140
+Motril	3675	-352	Andalusia	140
+Moya	2811	-1558	Canary Islands	141
+Mucientes	4174	-476	Castille and León	140
+Muel	4147	-109	Aragon	140
+Muelas del Pan	4152	-597	Castille and León	140
+Mugardos	4346	-826	Galicia	140
+Mugia	4310	-922	Galicia	140
+Mula	3804	-149	Murcia	140
+Munana	4059	-501	Castille and León	140
+Mundaka	4341	-270	Basque Country	140
+Munera	3904	-248	Castille-La Mancha	140
+Mungia	4335	-285	Basque Country	140
+Muniesa	4103	-81	Aragon	140
+Muras	4347	-772	Galicia	140
+Murchante	4203	-166	Navarre	140
+Murcia	3799	-113	Murcia	140
+Murguia	4296	-282	Basque Country	140
+Murias de Paredes	4285	-619	Castille and León	140
+Murillo de Rio Leza	4240	-232	La Rioja	140
+Murillo el Cuende	4240	-163	Navarre	140
+Murillo el Fruto	4239	-146	Navarre	140
+Murla	3876	-8	Valencia	140
+Muro	3974	306	Balearic Islands	140
+Muro del Alcoy	3878	-44	Valencia	140
+Muros	4278	-906	Galicia	140
+Muros de Nalon	4354	-610	Asturias	140
+Murtas	3689	-311	Andalusia	140
+Museros	3957	-35	Valencia	140
+Mutxamel	3842	-45	Valencia	140
+Mutriku	4331	-239	Basque Country	140
+Nazaret	2904	-1356	Canary Islands	141
+Najera	4242	-273	La Rioja	140
+Naquera	3965	-42	Valencia	140
+Nalda	4233	-249	La Rioja	140
+Nambroca	3980	-394	Castille-La Mancha	140
+Naron	4350	-819	Galicia	140
+Natahoyo	4354	-568	Asturias	140
+Navacerrada	4073	-402	Madrid	140
+Navaconcejo	4018	-583	Extremadura	140
+Nava de Arevalo	4098	-478	Castille and León	140
+Nava de la Asuncion	4116	-449	Castille and León	140
+Nava del Rey	4133	-508	Castille and León	140
+Navahermosa	3964	-447	Castille-La Mancha	140
+Navajas	3988	-50	Valencia	140
+Navalafuente	4082	-367	Madrid	140
+Navalagamella	4047	-412	Madrid	140
+Navalcan	4007	-508	Castille-La Mancha	140
+Navalcarnero	4029	-401	Madrid	140
+Navaleno	4184	-300	Castille and León	140
+Navalquejigo	4061	-405	Madrid	140
+Navalmanzano	4122	-426	Castille and León	140
+Navalmoral de la Mata	3989	-554	Extremadura	140
+Navalperal de Pinares	4059	-441	Castille and León	140
+Navaluenga	4041	-471	Castille and León	140
+Navalvillar de Pela	3909	-547	Extremadura	140
+Navamorcuende	4016	-479	Castille-La Mancha	140
+Navarcles	4175	190	Catalonia	140
+Navarres	3910	-69	Valencia	140
+Navas	4190	188	Catalonia	140
+Navas	4142	219	Catalonia	140
+Navas de Jorquera	3928	-172	Castille-La Mancha	140
+Navas del Madrono	3962	-665	Extremadura	140
+Navas del Rey	4039	-425	Madrid	140
+Navas de Oro	4120	-444	Castille and León	140
+Navas de San Juan	3818	-332	Andalusia	140
+Navasfrias	4030	-682	Castille and León	140
+Navata	4222	286	Catalonia	140
+Navezuelas	3951	-544	Extremadura	140
+Navia	4354	-672	Asturias	140
+Navia de Suarna	4297	-700	Galicia	140
+Negreira	4290	-874	Galicia	140
+Nerja	3675	-387	Andalusia	140
+Nerpio	3815	-230	Castille-La Mancha	140
+Nerva	3770	-655	Andalusia	140
+Niebla	3736	-668	Andalusia	140
+Nigran	4214	-881	Galicia	140
+Niguelas	3698	-354	Andalusia	140
+Nijar	3697	-221	Andalusia	140
+Nino Jesus	4041	-367	Madrid	140
+Nivar	3726	-358	Andalusia	140
+Noalejo	3753	-366	Andalusia	140
+Noblejas	3998	-344	Castille-La Mancha	140
+Noez	3974	-418	Castille-La Mancha	140
+Nogales	3859	-675	Extremadura	140
+Nogueira de Ramuin	4242	-775	Galicia	140
+Noja	4349	-352	Cantabria	140
+Nombela	4016	-450	Castille-La Mancha	140
+Nonaspe	4121	25	Aragon	140
+Norena	4339	-571	Asturias	140
+Nou Barris	4144	218	Catalonia	140
+Novallas	4195	-170	Aragon	140
+Novelda	3838	-77	Valencia	140
+Novele	3898	-55	Valencia	140
+Novillas	4193	-139	Aragon	140
+Nuez de Ebro	4159	-67	Aragon	140
+Nueva-Carteya	3759	-447	Andalusia	140
+Nueva Espana	4046	-368	Madrid	140
+Nueva Jarilla	3676	-603	Andalusia	140
+Nuevo Baztan	4037	-324	Madrid	140
+Nules	3985	-16	Valencia	140
+Numancia	4040	-366	Madrid	140
+Numancia de la Sagra	4007	-385	Castille-La Mancha	140
+Nunomoral	4041	-625	Extremadura	140
+Obanos	4268	-178	Navarre	140
+O Barco de Valdeorras	4242	-699	Galicia	140
+Obejo	3813	-480	Andalusia	140
+Ochagavia	4291	-109	Navarre	140
+Ocana	3996	-350	Castille-La Mancha	140
+O Carballino	4243	-808	Galicia	140
+Odena	4160	165	Catalonia	140
+Oencia	4255	-697	Castille and León	140
+Ogijares	3712	-361	Andalusia	140
+O Grove	4249	-887	Galicia	140
+Ohanes	3704	-275	Andalusia	140
+Oimbra	4189	-747	Galicia	140
+O Incio	4263	-735	Galicia	140
+Oion / Oyon	4251	-244	Basque Country	140
+Ojen	3656	-486	Andalusia	140
+Ojos	3815	-134	Murcia	140
+Ojos Negros	4074	-150	Aragon	140
+Olaberria	4303	-220	Basque Country	140
+Olazagutia	4288	-220	Navarre	140
+Oleiros	4333	-832	Galicia	140
+Oleiros	4260	-900	Galicia	140
+Olesa de Bonesvalls	4135	185	Catalonia	140
+Olesa de Montserrat	4154	189	Catalonia	140
+Oliana	4207	131	Catalonia	140
+Olias del Rey	3994	-399	Castille-La Mancha	140
+Olite	4248	-165	Navarre	140
+Olius	4201	156	Catalonia	140
+Oliva	3892	-12	Valencia	140
+Oliva de la Frontera	3828	-692	Extremadura	140
+Oliva de Merida	3879	-612	Extremadura	140
+Olivares	3742	-616	Andalusia	140
+Olivares de Jucar	3976	-236	Castille-La Mancha	140
+Olivella	4132	182	Catalonia	140
+Olivenza	3868	-710	Extremadura	140
+Oliver-Valdefierro	4164	-93	Aragon	140
+Olmedo	4129	-469	Castille and León	140
+Olocau	3970	-53	Valencia	140
+Olombrada	4141	-416	Castille and León	140
+Olloniego	4330	-582	Asturias	140
+Olost	4199	209	Catalonia	140
+Olot	4218	249	Catalonia	140
+Oltza	4285	-177	Navarre	140
+Olula del Rio	3735	-230	Andalusia	140
+Olvega	4178	-198	Castille and León	140
+Olvera	3693	-527	Andalusia	140
+Ona	4273	-341	Castille and León	140
+Onate	4303	-241	Basque Country	140
+Onda	3996	-26	Valencia	140
+Ondara	3883	2	Valencia	140
+Ondarroa	4332	-242	Basque Country	140
+Onil	3863	-67	Valencia	140
+Onis	4334	-497	Asturias	140
+Onzonilla	4252	-558	Castille and León	140
+Ontigola	4000	-357	Castille-La Mancha	140
+Ontinar de Salz	4194	-76	Aragon	140
+Ontinena	4168	9	Aragon	140
+Ontinyent	3882	-61	Valencia	140
+Ontur	3862	-150	Castille-La Mancha	140
+Opanel	4039	-372	Madrid	140
+O Paramo	4295	-730	Galicia	140
+Orba	3878	-6	Valencia	140
+Orcasitas	4037	-371	Madrid	140
+Orcasur	4037	-370	Madrid	140
+Orce	3772	-248	Andalusia	140
+Orcera	3832	-266	Andalusia	140
+Orcheta	3856	-26	Valencia	140
+Ordes	4308	-841	Galicia	140
+Orellana la Vieja	3901	-553	Extremadura	140
+Orgaz	3965	-388	Castille-La Mancha	140
+Orgiva	3690	-342	Andalusia	140
+Oria	3749	-229	Andalusia	140
+Oria	4326	-202	Basque Country	140
+Orihuela	3808	-94	Valencia	140
+Orihuela del Tremedal	4055	-165	Aragon	140
+Orio	4328	-213	Basque Country	140
+Orista	4193	207	Catalonia	140
+Orkoien	4282	-170	Navarre	140
+Oropesa	3992	-517	Castille-La Mancha	140
+Oropesa del Mar	4009	14	Valencia	140
+Ororbia	4282	-175	Navarre	140
+O Rosal	4194	-884	Galicia	140
+Oroso	4298	-843	Galicia	140
+Ortuella	4331	-306	Basque Country	140
+Orusco	4028	-321	Madrid	140
+Osa de la Vega	3966	-276	Castille-La Mancha	140
+Ossa de Montiel	3896	-275	Castille-La Mancha	140
+Os de Balaguer	4187	72	Catalonia	140
+Osso de Cinca	4167	19	Aragon	140
+Osuna	3724	-510	Andalusia	140
+Otero de Herreros	4082	-421	Castille and León	140
+Otivar	3682	-368	Andalusia	140
+Otos	3885	-44	Valencia	140
+Otura	3709	-363	Andalusia	140
+Ourense	4234	-786	Galicia	140
+Ourol	4287	-761	Galicia	140
+Outeiro	4314	-729	Galicia	140
+Outeiro de Rei	4310	-761	Galicia	140
+Outes	4285	-893	Galicia	140
+Oviedo	4336	-584	Asturias	140
+Pacifico	4040	-368	Madrid	140
+Padrenda	4213	-815	Galicia	140
+Padron	4274	-866	Galicia	140
+Padul	3702	-363	Andalusia	140
+Paiporta	3943	-42	Valencia	140
+Pajara	2835	-1411	Canary Islands	141
+Palacio	4042	-371	Madrid	140
+Palacios de la Sierra	4196	-313	Castille and León	140
+Palacios del Sil	4288	-643	Castille and León	140
+Palafrugell	4192	316	Catalonia	140
+Palazuelos de Eresma	4093	-406	Castille and León	140
+Palamos	4185	313	Catalonia	140
+Palleja	4142	200	Catalonia	140
+Palencia	4201	-452	Castille and León	140
+Palenciana	3725	-458	Andalusia	140
+Palma	3957	265	Balearic Islands	140
+Palma de Gandia	3893	-22	Valencia	140
+Palma del Rio	3770	-528	Andalusia	140
+Palmanova	3952	254	Balearic Islands	140
+Palmeira	4258	-895	Galicia	140
+Palmera	3894	-15	Valencia	140
+Palomar	3885	-50	Valencia	140
+Palomares del Campo	3995	-260	Castille-La Mancha	140
+Palomares del Rio	3732	-606	Andalusia	140
+Palomas	3869	-613	Extremadura	140
+Palomas	4045	-362	Madrid	140
+Palomeque	4012	-396	Castille-La Mancha	140
+Palomeras Bajas	4038	-366	Madrid	140
+Palomeras Sureste	4039	-364	Madrid	140
+Palomero	4025	-628	Extremadura	140
+Palos de la Frontera	3723	-689	Andalusia	140
+Palos de Moguer	4040	-369	Madrid	140
+Pals	4197	315	Catalonia	140
+Pamplona	4282	-164	Navarre	140
+Paniza	4128	-121	Aragon	140
+Panticosa	4272	-28	Aragon	140
+Pantoja	4004	-383	Castille-La Mancha	140
+Panton	4252	-760	Galicia	140
+Paracuellos de Jarama	4050	-353	Madrid	140
+Paracuellos de Jiloca	4131	-164	Aragon	140
+Paradas	3729	-550	Andalusia	140
+Paradela	4277	-757	Galicia	140
+Paradinas de San Juan	4098	-515	Castille and León	140
+Paramo del Sil	4282	-649	Castille and León	140
+Parcent	3875	-6	Valencia	140
+Paredes de Nava	4215	-469	Castille and León	140
+Parres	4335	-515	Asturias	140
+Parets del Valles	4157	223	Catalonia	140
+Parla	4024	-377	Madrid	140
+Partaloa	3741	-223	Andalusia	140
+Pasaia	4333	-193	Basque Country	140
+Pastoriza	4333	-847	Galicia	140
+Pastrana	4042	-292	Castille-La Mancha	140
+Paterna	3950	-44	Valencia	140
+Paterna del Campo	3742	-640	Andalusia	140
+Paterna de Rivera	3652	-587	Andalusia	140
+Pauels	4092	40	Catalonia	140
+Pavones	4040	-363	Madrid	140
+Paymogo	3774	-734	Andalusia	140
+Peal de Becerro	3791	-312	Andalusia	140
+Pedrajas de San Esteban	4134	-458	Castille and León	140
+Pedralba	3960	-72	Valencia	140
+Pedralbes	4139	211	Catalonia	140
+Pedreguer	3879	3	Valencia	140
+Pedrezuela	4074	-360	Madrid	140
+Pedrera	3723	-489	Andalusia	140
+Pedro Abad	3797	-446	Andalusia	140
+Pedro Bernardo	4024	-491	Castille and León	140
+Pedroche	3843	-476	Andalusia	140
+Pedrola	4179	-121	Aragon	140
+Pedro Martinez	3750	-323	Andalusia	140
+Pedro Munoz	3940	-295	Castille-La Mancha	140
+Pegalajar	3774	-365	Andalusia	140
+Pego	3884	-12	Valencia	140
+Peguera	3954	245	Balearic Islands	140
+Pelabravo	4094	-558	Castille and León	140
+Pelayos de la Presa	4036	-433	Madrid	140
+Peligros	3723	-363	Andalusia	140
+Penafiel	4160	-411	Castille and León	140
+Penaflor	3771	-535	Andalusia	140
+Penagos	4335	-381	Cantabria	140
+Pena Grande	4047	-372	Madrid	140
+Penalba	4150	-4	Aragon	140
+Penalsordo	3882	-511	Extremadura	140
+Penaranda de Bracamonte	4090	-520	Castille and León	140
+Penaranda de Duero	4169	-348	Castille and León	140
+Penarroya de Tastavins	4076	4	Aragon	140
+Penarroya-Pueblonuevo	3830	-527	Andalusia	140
+Penas de San Pedro	3873	-200	Castille-La Mancha	140
+Peniscola	4036	41	Valencia	140
+Perafort	4119	126	Catalonia	140
+Peraleda de la Mata	3985	-546	Extremadura	140
+Perales del Puerto	4016	-668	Extremadura	140
+Perales de Tajuna	4023	-335	Madrid	140
+Peralta	4234	-180	Navarre	140
+Peralta de Alcofea	4193	-7	Aragon	140
+Perdiguera	4175	-63	Aragon	140
+Pereiro de Aguiar	4235	-780	Galicia	140
+Pereruela	4142	-588	Castille and León	140
+Periana	3693	-419	Andalusia	140
+Pesquera de Duero	4164	-416	Castille and León	140
+Petin	4238	-713	Galicia	140
+Petra	3961	311	Balearic Islands	140
+Petres	3968	-30	Valencia	140
+Petrola	3883	-156	Castille-La Mancha	140
+Picanya	3943	-43	Valencia	140
+Picassent	3936	-46	Valencia	140
+Picon	3905	-406	Castille-La Mancha	140
+Piedrabuena	3904	-418	Castille-La Mancha	140
+Piedralaves	4032	-470	Castille and León	140
+Piedras Blancas	4356	-598	Asturias	140
+Piera	4152	175	Catalonia	140
+Pizarra	3677	-471	Andalusia	140
+Piquin	4316	-720	Galicia	140
+Pilar	4048	-371	Madrid	140
+Pilar de la Horadada	3787	-79	Valencia	140
+Pilas	3730	-630	Andalusia	140
+Piles	3894	-13	Valencia	140
+Pina de Ebro	4149	-53	Aragon	140
+Pinar	3744	-344	Andalusia	140
+Pinar de Chamartin	4048	-367	Madrid	140
+Pinar del Rey	4047	-365	Madrid	140
+Pineda de Mar	4163	269	Catalonia	140
+Pinofranqueado	4030	-633	Extremadura	140
+Pinos Genil	3716	-350	Andalusia	140
+Pinoso	3840	-104	Valencia	140
+Pinos Puente	3725	-375	Andalusia	140
+Pinseque	4174	-110	Aragon	140
+Pinto	4024	-370	Madrid	140
+Pioz	4046	-317	Castille-La Mancha	140
+Piornal	4012	-585	Extremadura	140
+Piovera	4046	-364	Madrid	140
+Pitillas	4242	-162	Navarre	140
+Planes	3879	-34	Valencia	140
+Plasencia	4003	-609	Extremadura	140
+Plasenzuela	3938	-605	Extremadura	140
+Platja d'Alcudia	3983	312	Balearic Islands	140
+Playa Blanca	2886	-1383	Canary Islands	141
+Playa de las Americas	2806	-1673	Canary Islands	141
+Playa del Ingles	2776	-1558	Canary Islands	141
+Playa de San Juan	2818	-1682	Canary Islands	141
+Playa de Santiago	2803	-1720	Canary Islands	141
+Pliego	3799	-150	Murcia	140
+Pobladura de Pelayo Garcia	4231	-569	Castille and León	140
+Poble Sec	4137	216	Catalonia	140
+Poblete	3894	-398	Castille-La Mancha	140
+Pobra de Trives	4234	-725	Galicia	140
+Poio	4245	-869	Galicia	140
+Pozal de Gallinas	4132	-484	Castille and León	140
+Pozo Alcon	3770	-293	Andalusia	140
+Pozoblanco	3838	-485	Andalusia	140
+Pozo-Canada	3880	-174	Castille-La Mancha	140
+Pozo de Guadalajara	4050	-318	Castille-La Mancha	140
+Pozohondo	3872	-191	Castille-La Mancha	140
+Pozo Lorente	3908	-151	Castille-La Mancha	140
+Pozuelo	3881	-210	Castille-La Mancha	140
+Pozuelo de Alarcon	4043	-381	Madrid	140
+Pozuelo de Calatrava	3858	-383	Castille-La Mancha	140
+Pozuelo de Zarzon	4015	-641	Extremadura	140
+Pozuelo del Paramo	4217	-577	Castille and León	140
+Pola de Allande	4327	-662	Asturias	140
+Pola de Laviana	4325	-556	Asturias	140
+Pola de Lena	4316	-583	Asturias	140
+Pola de Siero	4339	-566	Asturias	140
+Pola de Somiedo	4309	-626	Asturias	140
+Polan	3979	-417	Castille-La Mancha	140
+Polanco	4339	-402	Cantabria	140
+Pollenca	3988	302	Balearic Islands	140
+Polinya	4155	215	Catalonia	140
+Polinya de Xuquer	3920	-37	Valencia	140
+Polop	3862	-13	Valencia	140
+Polopos	3679	-330	Andalusia	140
+Pollos	4144	-512	Castille and León	140
+Pomar de Valdivia	4277	-417	Castille and León	140
+Ponferrada	4255	-660	Castille and León	140
+Ponteareas	4217	-850	Galicia	140
+Pontevedra	4243	-864	Galicia	140
+Ponts	4192	119	Catalonia	140
+Porcuna	3787	-419	Andalusia	140
+Porrera	4119	86	Catalonia	140
+Porreres	3951	302	Balearic Islands	140
+Porrino	4216	-862	Galicia	140
+Porzuna	3915	-415	Castille-La Mancha	140
+Porta	4143	218	Catalonia	140
+Portazgo	4039	-365	Madrid	140
+Portas	4259	-866	Galicia	140
+Portbou	4243	316	Catalonia	140
+Port d'Alcudia	3984	313	Balearic Islands	140
+Port de Pollenca	3991	308	Balearic Islands	140
+Port de Soller	3980	270	Balearic Islands	140
+Portillo	4148	-459	Castille and León	140
+Portillo de Toledo	4006	-423	Castille-La Mancha	140
+Portocolom	3942	326	Balearic Islands	140
+Porto Cristo	3954	333	Balearic Islands	140
+Porto do Son	4272	-901	Galicia	140
+Portonovo	4239	-883	Galicia	140
+Portosin	4276	-895	Galicia	140
+Portugalete	4332	-302	Basque Country	140
+Posada	4342	-486	Asturias	140
+Posada de Valdeon	4315	-492	Castille and León	140
+Posadas	3780	-511	Andalusia	140
+Potes	4315	-462	Cantabria	140
+Potries	3892	-20	Valencia	140
+Povedilla	3870	-260	Castille-La Mancha	140
+Poyales del Hoyo	4017	-517	Castille and León	140
+Pradejon	4233	-207	La Rioja	140
+Pradena	4114	-369	Castille and León	140
+Pradilla de Ebro	4186	-126	Aragon	140
+Prado del Rey	3679	-556	Andalusia	140
+Pradolongo	4038	-371	Madrid	140
+Pradoluengo	4232	-320	Castille and León	140
+Pratdip	4105	87	Catalonia	140
+Preixens	4180	105	Catalonia	140
+Premia de Dalt	4150	235	Catalonia	140
+Premia de Mar	4149	237	Catalonia	140
+Priaranza del Bierzo	4251	-667	Castille and León	140
+Priego	4045	-231	Castille-La Mancha	140
+Priego de Cordoba	3744	-420	Andalusia	140
+Primer Ensanche	4281	-165	Navarre	140
+Principe	3588	-535	Ceuta	142
+Proaza	4325	-602	Asturias	140
+Prosperidad	4044	-367	Madrid	140
+Provenals del Poblenou	4141	220	Catalonia	140
+Pruna	3697	-522	Andalusia	140
+Pucol	3962	-30	Valencia	140
+Puebla de Alcocer	3899	-526	Extremadura	140
+Puebla de Alfinden	4163	-75	Aragon	140
+Puebla de Don Rodrigo	3909	-462	Castille-La Mancha	140
+Puebla de Guzman	3761	-725	Andalusia	140
+Puebla de la Calzada	3889	-663	Extremadura	140
+Puebla de la Reina	3866	-610	Extremadura	140
+Puebla de Lillo	4301	-527	Castille and León	140
+Puebla del Maestre	3808	-608	Extremadura	140
+Puebla del Principe	3857	-293	Castille-La Mancha	140
+Puebla del Prior	3857	-620	Extremadura	140
+Puebla de Obando	3918	-663	Extremadura	140
+Puebla de Sanabria	4205	-663	Castille and León	140
+Puebla de Sancho Perez	3840	-640	Extremadura	140
+Puebla Tornesa	4010	0	Valencia	140
+Pueblo Nuevo	4043	-364	Madrid	140
+Puente de Domingo Florez	4241	-682	Castille and León	140
+Puente de Genave	3836	-280	Andalusia	140
+Puente de Vallecas	4039	-366	Madrid	140
+Puente-Genil	3739	-477	Andalusia	140
+Puente la Reina	4267	-181	Navarre	140
+Puente Nuevo	4335	-719	Galicia	140
+Puente Viesgo	4330	-397	Cantabria	140
+Puerta Bonita	4038	-374	Madrid	140
+Puerta del Angel	4041	-373	Madrid	140
+Puerto de la Cruz	2842	-1655	Canary Islands	141
+Puerto del Carmen	2892	-1367	Canary Islands	141
+Puerto del Rosario	2850	-1386	Canary Islands	141
+Puerto de Santiago	2824	-1684	Canary Islands	141
+Puertollano	3869	-411	Castille-La Mancha	140
+Puerto Lapice	3932	-348	Castille-La Mancha	140
+Puerto Lumbreras	3756	-181	Murcia	140
+Puerto Naos	2859	-1791	Canary Islands	141
+Puerto Real	3653	-619	Andalusia	140
+Puerto Rico	2779	-1571	Canary Islands	141
+Puerto Serrano	3692	-554	Andalusia	140
+Puig	3959	-30	Valencia	140
+Puigcerda	4243	193	Catalonia	140
+Puigpelat	4128	130	Catalonia	140
+Puigpunyent	3963	253	Balearic Islands	140
+Pulgar	3969	-415	Castille-La Mancha	140
+Pulianas	3722	-361	Andalusia	140
+Pulpi	3741	-174	Andalusia	140
+Punta de Mujeres	2915	-1345	Canary Islands	141
+Puntagorda	2877	-1798	Canary Islands	141
+Puntallana	2873	-1773	Canary Islands	141
+Punta Umbria	3718	-697	Andalusia	140
+Purchena	3735	-236	Andalusia	140
+Purullena	3732	-319	Andalusia	140
+Rabade	4312	-762	Galicia	140
+Rabanales	4174	-628	Castille and León	140
+Rafal	3810	-85	Valencia	140
+Rafelcofer	3893	-17	Valencia	140
+Rafelguaraf	3905	-46	Valencia	140
+Rafol de Almunia	3882	-5	Valencia	140
+Rairiz de Veiga	4208	-784	Galicia	140
+Ramales de la Victoria	4326	-347	Cantabria	140
+Ranon	4355	-606	Asturias	140
+Rascafria	4090	-388	Madrid	140
+Rasines	4331	-343	Cantabria	140
+Rasquera	4100	60	Catalonia	140
+Real de Gandia	3895	-19	Valencia	140
+Real de Montroi	3933	-60	Valencia	140
+Realejo Alto	2838	-1659	Canary Islands	141
+Recas	4005	-399	Castille-La Mancha	140
+Recoletos	4042	-369	Madrid	140
+Redondela	4228	-861	Galicia	140
+Redovan	3812	-91	Valencia	140
+Reinosa	4300	-414	Cantabria	140
+Rejas	4045	-357	Madrid	140
+Requena	3949	-110	Valencia	140
+Relleu	3859	-31	Valencia	140
+Remolinos	4184	-118	Aragon	140
+Rena	3905	-581	Extremadura	140
+Renedo	4335	-395	Cantabria	140
+Reocin	4334	-409	Cantabria	140
+Retamar	3683	-232	Andalusia	140
+Retiro	4041	-368	Madrid	140
+Retuerta de Bullaque	3946	-441	Castille-La Mancha	140
+Reus	4116	111	Catalonia	140
+Riaza	4128	-348	Castille and León	140
+Rianxo	4265	-882	Galicia	140
+Riano	4298	-500	Castille and León	140
+Rianu	4333	-572	Asturias	140
+Ribadavia	4229	-814	Galicia	140
+Ribadeo	4354	-704	Galicia	140
+Ribadesella	4346	-506	Asturias	140
+Ribadumia	4252	-875	Galicia	140
+Ribaforada	4200	-151	Navarre	140
+Ribafrecha	4236	-239	La Rioja	140
+Ribarroja del Turia	3955	-57	Valencia	140
+Ribeira	4274	-844	Galicia	140
+Ribera del Fresno	3855	-624	Extremadura	140
+Ribesalbes	4002	-27	Valencia	140
+Ribes de Freser	4230	217	Catalonia	140
+Ricla	4151	-140	Aragon	140
+Ricote	3815	-137	Murcia	140
+Riego de la Vega	4239	-598	Castille and León	140
+Rielves	3996	-419	Castille-La Mancha	140
+Rincon de la Victoria	3672	-428	Andalusia	140
+Rincon de Soto	4223	-185	La Rioja	140
+Riofrio de Aliste	4182	-618	Castille and León	140
+Riogordo	3692	-429	Andalusia	140
+Rioja	3695	-246	Andalusia	140
+Riola	3920	-33	Valencia	140
+Riolobos	3992	-630	Extremadura	140
+Riopar	3850	-245	Castille-La Mancha	140
+Rios	4197	-728	Galicia	140
+Rios Rosas	4044	-370	Madrid	140
+Riotorto	4334	-726	Galicia	140
+Ripoll	4220	219	Catalonia	140
+Ripollet	4150	216	Catalonia	140
+Riudecols	4117	98	Catalonia	140
+Riudellots de la Selva	4189	280	Catalonia	140
+Riudoms	4113	105	Catalonia	140
+Rivas-Vaciamadrid	4033	-351	Madrid	140
+Roa	4170	-393	Castille and León	140
+Robleda	4038	-661	Castille and León	140
+Robledo de Chavela	4050	-424	Madrid	140
+Robres	4187	-46	Aragon	140
+Rocafort	3953	-40	Valencia	140
+Roda de Bara	4119	146	Catalonia	140
+Rodeiro	4265	-796	Galicia	140
+Rojales	3809	-73	Valencia	140
+Roquetas de Mar	3676	-261	Andalusia	140
+Rollan	4096	-592	Castille and León	140
+Romeral	3971	-343	Castille-La Mancha	140
+Ronda	3674	-517	Andalusia	140
+Roperuelos del Paramo	4224	-578	Castille and León	140
+Rosal de la Frontera	3797	-722	Andalusia	140
+Rosalejo	3944	-491	Extremadura	140
+Rosas	4043	-359	Madrid	140
+Rosell	4062	22	Valencia	140
+Rossello	4169	60	Catalonia	140
+Roses	4226	318	Catalonia	140
+Rota	3662	-636	Andalusia	140
+Rotgla y Corbera	3900	-56	Valencia	140
+Rotova	3893	-26	Valencia	140
+Rubi	4149	203	Catalonia	140
+Rubielos de Mora	4019	-65	Aragon	140
+Rubite	3681	-335	Andalusia	140
+Rueda	4141	-496	Castille and León	140
+Ruente	4326	-427	Cantabria	140
+Ruesga	4286	-453	Castille and León	140
+Ruidera	3898	-288	Castille-La Mancha	140
+Rus	3805	-346	Andalusia	140
+Rute	3733	-437	Andalusia	140
+Sabadell	4154	211	Catalonia	140
+Sabero	4284	-515	Castille and León	140
+Sabinanigo	4252	-37	Aragon	140
+Sabiote	3807	-331	Andalusia	140
+Sacedon	4048	-273	Castille-La Mancha	140
+Saceruela	3894	-461	Castille-La Mancha	140
+Sacramenia	4149	-396	Castille and León	140
+Sada	4336	-826	Galicia	140
+Sadaba	4228	-127	Aragon	140
+Saelices	3992	-281	Castille-La Mancha	140
+S'Agaro	4179	305	Catalonia	140
+Sagrada Familia	4140	217	Catalonia	140
+Sagunto	3968	-27	Valencia	140
+Sahagun	4237	-503	Castille and León	140
+Sax	3854	-82	Valencia	140
+Salamanca	4097	-566	Castille and León	140
+Salamanca	4043	-368	Madrid	140
+Salar	3715	-407	Andalusia	140
+Salas	4341	-626	Asturias	140
+Salas de los Infantes	4202	-329	Castille and León	140
+Saldana	4252	-474	Castille and León	140
+Sallent	4183	190	Catalonia	140
+Sallent de Gallego	4277	-33	Aragon	140
+Salinas	3852	-91	Valencia	140
+Salobre	3859	-255	Castille-La Mancha	140
+Salobrena	3674	-359	Andalusia	140
+Salorino	3948	-701	Extremadura	140
+Salou	4108	114	Catalonia	140
+Salsadella	4042	18	Valencia	140
+Salt	4197	279	Catalonia	140
+Salteras	3742	-611	Andalusia	140
+Salvador	4045	-363	Madrid	140
+Salvaleon	3851	-679	Extremadura	140
+Salvatierra de los Barros	3849	-668	Extremadura	140
+Salvatierra de Mino	4208	-850	Galicia	140
+Sama	4330	-568	Asturias	140
+Samboal	4126	-442	Castille and León	140
+Samos	4273	-733	Galicia	140
+Samper de Calanda	4119	-39	Aragon	140
+San Adrian	4233	-194	Navarre	140
+San Agustin del Guadalix	4068	-362	Madrid	140
+San Amaro	4237	-807	Galicia	140
+San Andres del Rabanedo	4261	-562	Castille and León	140
+San Antolin	4304	-687	Asturias	140
+San Antonio Abad	3762	-100	Murcia	140
+San Asensio	4250	-275	La Rioja	140
+San Bartolome	2900	-1361	Canary Islands	141
+San Bartolome de la Torre	3745	-711	Andalusia	140
+San Bartolome de Pinares	4054	-454	Castille and León	140
+San Bartolome de Tirajana	2792	-1557	Canary Islands	141
+San Blas-Canillejas	4044	-362	Madrid	140
+San Carlos del Valle	3884	-324	Castille-La Mancha	140
+Sanchidrian	4089	-458	Castille and León	140
+San Claudio	4335	-592	Asturias	140
+San Clemente	3940	-243	Castille-La Mancha	140
+Sanchonuno	4132	-431	Castille and León	140
+San Cristobal	4034	-369	Madrid	140
+San Cristobal de la Cuesta	4103	-562	Castille and León	140
+San Cristobal de la Polantera	4239	-591	Castille and León	140
+San Cristobal de Entrevinas	4205	-563	Castille and León	140
+San Cristobal de Segovia	4095	-408	Castille and León	140
+Sancti Spiritus	4071	-640	Castille and León	140
+San Diego	4039	-367	Madrid	140
+San Emiliano	4297	-600	Castille and León	140
+San Enrique de Guadiaro	3630	-529	Andalusia	140
+San Esteban de Gormaz	4157	-320	Castille and León	140
+San Esteban de Litera (Sant Esteve de Llitera)	4191	33	Aragon	140
+San Esteban del Valle	4028	-498	Castille and León	140
+San Esteban de Pravia	4355	-609	Asturias	140
+Sanet y Negrals	3882	-3	Valencia	140
+San Felices de los Gallegos	4085	-671	Castille and León	140
+San Fermin	4037	-369	Madrid	140
+San Fernando	3648	-620	Andalusia	140
+San Fernando de Henares	4042	-353	Madrid	140
+San Gines de la Jara	3764	-82	Murcia	140
+Sangonera la Verde	3793	-121	Murcia	140
+Sangueesa/Zangoza	4257	-128	Navarre	140
+San Nicolas	2799	-1578	Canary Islands	141
+San Ildefonso	4090	-401	Castille and León	140
+San Isidro	2808	-1656	Canary Islands	141
+San Isidro	4040	-373	Madrid	140
+San Javier	3781	-84	Murcia	140
+Sanzoles	4143	-557	Castille and León	140
+San Jose	3676	-211	Andalusia	140
+San Juan Bautista	4045	-366	Madrid	140
+San Juan de Aznalfarache	3736	-604	Andalusia	140
+San Juan de la Nava	4048	-468	Castille and León	140
+San Juan de la Rambla	2839	-1665	Canary Islands	141
+San Juan de la Arena	4356	-607	Asturias	140
+San Juan del Puerto	3732	-684	Andalusia	140
+San Juan de Moro	4006	-14	Valencia	140
+San Justo de la Vega	4246	-602	Castille and León	140
+Sanxenxo	4240	-881	Galicia	140
+San Leonardo de Yague	4183	-307	Castille and León	140
+San Lorenzo de la Parrilla	3985	-236	Castille-La Mancha	140
+San Lorenzo de El Escorial	4059	-415	Madrid	140
+Sanlucar de Barrameda	3678	-635	Andalusia	140
+Sanlucar la Mayor	3739	-620	Andalusia	140
+San Martin de la Vega	4021	-357	Madrid	140
+San Martin de Elines	4283	-387	Cantabria	140
+San Martin de Montalban	3970	-439	Castille-La Mancha	140
+San Martin de Pusa	3978	-463	Castille-La Mancha	140
+San Martin de Trevejo	4021	-680	Extremadura	140
+San Martin de Valdeiglesias	4036	-440	Madrid	140
+San Mateo de Gallego	4183	-77	Aragon	140
+San Miguel De Abona	2810	-1662	Canary Islands	141
+San Miguel del Arroyo	4144	-446	Castille and León	140
+San Miguel de Meruelo	4346	-359	Cantabria	140
+San Miguel de Salinas	3798	-79	Valencia	140
+San Pascual	4044	-365	Madrid	140
+San Pedro	3882	-218	Castille-La Mancha	140
+San Pedro Alcantara	3649	-499	Andalusia	140
+San Pedro de Ceque	4204	-607	Castille and León	140
+San Pedro de Latarce	4174	-533	Castille and León	140
+San Pedro del Pinatar	3784	-79	Murcia	140
+San Pedro del Romeral	4312	-382	Cantabria	140
+San Pedro de Merida	3895	-619	Extremadura	140
+San Pedro de Muinos	4195	-798	Galicia	140
+San Pedro Manrique	4203	-223	Castille and León	140
+San Roque	3621	-538	Andalusia	140
+San Roque	4320	-875	Galicia	140
+San Roman	4287	-706	Galicia	140
+San Sebastian	4331	-197	Basque Country	140
+San Sebastian de la Gomera	2809	-1711	Canary Islands	141
+San Sebastian de los Ballesteros	3765	-482	Andalusia	140
+San Sebastian de los Reyes	4056	-363	Madrid	140
+San Silvestre de Guzman	3739	-735	Andalusia	140
+Santa Barbara	4072	49	Catalonia	140
+Santa Brigida	2803	-1550	Canary Islands	141
+Santacara	4238	-155	Navarre	140
+Santa Coloma de Cervello	4137	201	Catalonia	140
+Santa Coloma de Farners	4187	267	Catalonia	140
+Santa Coloma de Gramenet	4145	221	Catalonia	140
+Santa Colomba de Curueno	4275	-541	Castille and León	140
+Santa Colomba de Somoza	4244	-624	Castille and León	140
+Santa Comba	4303	-881	Galicia	140
+Santa Cristina d'Aro	4182	300	Catalonia	140
+Santa Cristina de la Polvorosa	4200	-571	Castille and León	140
+Santa Cruz	3802	-106	Murcia	140
+Santa Cruz de Bezana	4344	-390	Cantabria	140
+Santa Cruz de la Zarza	3998	-319	Castille-La Mancha	140
+Santa Cruz de la Palma	2868	-1776	Canary Islands	141
+Santa Cruz de los Canamos	3864	-287	Castille-La Mancha	140
+Santa Cruz del Retamar	4012	-424	Castille-La Mancha	140
+Santa Cruz de Mudela	3864	-347	Castille-La Mancha	140
+Santa Cruz de Tenerife	2847	-1625	Canary Islands	141
+Sant Adria de Besos	4143	222	Catalonia	140
+Santaella	3756	-484	Andalusia	140
+Santa Elena	3834	-354	Andalusia	140
+Santa Elena de Jamuz	4226	-589	Castille and León	140
+Santa Eufemia	3860	-490	Andalusia	140
+Santa Eugenia	3962	284	Balearic Islands	140
+Santa Eugenia	4038	-361	Madrid	140
+Santa Eugenia de Berga	4190	228	Catalonia	140
+Santa Eulalia	4342	-541	Asturias	140
+Santa Eulalia	4057	-131	Aragon	140
+Santa Eulalia de Oscos	4326	-702	Asturias	140
+Santa Eulalia de Riuprimer	4191	219	Catalonia	140
+Santa Eulalia de Roncana	4165	223	Catalonia	140
+Santa Eularia des Riu	3898	153	Balearic Islands	140
+Santafe	3719	-372	Andalusia	140
+Sant Agusti	3955	260	Balearic Islands	140
+Santa Lucia	2791	-1554	Canary Islands	141
+Santa Magdalena de Pulpis	4036	30	Valencia	140
+Santa Amalia	3901	-601	Extremadura	140
+Santa Margalida	3970	310	Balearic Islands	140
+Santa Maria de Cayon	4331	-384	Cantabria	140
+Santa Maria de la Isla	4236	-593	Castille and León	140
+Santa Maria de la Alameda	4059	-426	Madrid	140
+Santa Maria del Berrocal	4051	-540	Castille and León	140
+Santa Maria del Cami	3965	277	Balearic Islands	140
+Santa Maria del Campo	4213	-397	Castille and León	140
+Santa Maria del Campo Rus	3956	-242	Castille-La Mancha	140
+Santa Maria de los Llanos	3948	-287	Castille-La Mancha	140
+Santa Maria del Paramo	4236	-575	Castille and León	140
+Santa Maria de Palautordera	4169	245	Catalonia	140
+Santa Maria d'Olo	4187	203	Catalonia	140
+Santa Maria la Real de Nieva	4107	-441	Castille and León	140
+Santa Marina del Rey	4251	-586	Castille and León	140
+Santa Marta	3861	-663	Extremadura	140
+Santa Marta de Ortigueira	4368	-785	Galicia	140
+Santa Marta de Tormes	4095	-563	Castille and León	140
+Santander	4347	-380	Cantabria	140
+Sant Andreu	4144	219	Catalonia	140
+Sant Andreu de la Barca	4145	197	Catalonia	140
+Sant Andreu de Llavaneres	4157	248	Catalonia	140
+Sant Antoni	4138	216	Catalonia	140
+Sant Antoni de Portmany	3898	130	Balearic Islands	140
+Santanyi	3935	313	Balearic Islands	140
+Santa Olalla	4002	-443	Castille-La Mancha	140
+Santa Oliva	4125	155	Catalonia	140
+Santa Pau	4214	257	Catalonia	140
+Santa Perpetua de Mogoda	4153	218	Catalonia	140
+Santa Pola	3819	-57	Valencia	140
+Santa Ponsa	3951	248	Balearic Islands	140
+Santas Martas	4243	-537	Castille and León	140
+Santa Susanna	4163	272	Catalonia	140
+Santa Uxia de Ribeira	4255	-899	Galicia	140
+Santa Ursula	2843	-1649	Canary Islands	141
+Sant Boi de Llobregat	4134	204	Catalonia	140
+Sant Carles de la Rapita	4062	60	Catalonia	140
+Sant Carles de Peralta	3903	157	Balearic Islands	140
+Sant Celoni	4169	249	Catalonia	140
+Sant Cristofol de les Fonts	4217	250	Catalonia	140
+Sant Cugat del Valles	4147	209	Catalonia	140
+Santervas de la Vega	4251	-480	Castille and León	140
+Sant Esteve d'en Bas	4212	246	Catalonia	140
+Sant Feliu de Guixols	4178	303	Catalonia	140
+Sant Feliu de Llobregat	4138	205	Catalonia	140
+Sant Francesc de Formentera	3871	143	Balearic Islands	140
+Sant Genis dels Agudells	4143	213	Catalonia	140
+Sant Gervasi - Galvany	4140	214	Catalonia	140
+Santiago de Calatrava	3775	-417	Andalusia	140
+Santiago de Compostela	4288	-855	Galicia	140
+Santiago de la Ribera	3780	-81	Murcia	140
+Santiago del Teide	2829	-1682	Canary Islands	141
+Santibanez-Zarzaguda	4248	-378	Castille and León	140
+Santibanez de Bejar	4049	-561	Castille and León	140
+Santibanez de la Pena	4281	-473	Castille and León	140
+Santibanez de Tera	4199	-592	Castille and León	140
+Santibanez de Vidriales	4207	-602	Castille and León	140
+Santibanez el Bajo	4018	-622	Extremadura	140
+Santillana	4339	-411	Cantabria	140
+Santiponce	3744	-604	Andalusia	140
+Santisteban del Puerto	3825	-321	Andalusia	140
+Santiurde de Toranzo	4324	-394	Cantabria	140
+Santiuste de San Juan Bautista	4116	-457	Castille and León	140
+Sant Jaume de Llierca	4222	262	Catalonia	140
+Sant Joan d'Alacant	3840	-44	Valencia	140
+Sant Joan de Labritja	3908	151	Balearic Islands	140
+Sant Joan de les Abadesses	4223	229	Catalonia	140
+Sant Joan de Mediona	4148	161	Catalonia	140
+Sant Joan Despi	4137	206	Catalonia	140
+Sant Joan de Vilatorrada	4175	180	Catalonia	140
+Sant Joan les Fonts	4221	251	Catalonia	140
+Sant Jordi	3956	278	Balearic Islands	140
+Sant Jordi	4051	33	Valencia	140
+Sant Josep de sa Talaia	3892	129	Balearic Islands	140
+Sant Julia de Cerdanyola	4222	189	Catalonia	140
+Sant Just Desvern	4138	207	Catalonia	140
+Sant Quirze del Valles	4153	208	Catalonia	140
+Sant Lluis	3985	426	Balearic Islands	140
+Sant Marti	4142	220	Catalonia	140
+Sant Marti de Centelles	4177	221	Catalonia	140
+Sant Marti de Provencals	4142	220	Catalonia	140
+Sant Marti Sarroca	4139	161	Catalonia	140
+Sant Maurici de la Quar	4208	197	Catalonia	140
+Santo Domingo de la Calzada	4244	-295	La Rioja	140
+Santomera	3806	-105	Murcia	140
+Santona	4344	-346	Cantabria	140
+Santorcaz	4047	-323	Madrid	140
+Santo Tome	3803	-310	Andalusia	140
+Santovenia de Pisuerga	4169	-469	Castille and León	140
+Sant Pau de Seguries	4226	237	Catalonia	140
+Sant Pere de Ribes	4126	177	Catalonia	140
+Sant Pere de Riudebitlles	4145	170	Catalonia	140
+Sant Pere Molanta	4135	174	Catalonia	140
+Sant Pere, Santa Caterina i La Ribera	4138	218	Catalonia	140
+Sant Pol de Mar	4160	262	Catalonia	140
+Sant Privat d'en Bas	4215	241	Catalonia	140
+Sant Rafel del Maestrat	4060	35	Valencia	140
+Sants	4137	214	Catalonia	140
+Sant Sadurni d'Anoia	4143	179	Catalonia	140
+Sant Salvador de Guardiola	4168	177	Catalonia	140
+Sants - Badal	4137	213	Catalonia	140
+Sants-Montjuic	4137	215	Catalonia	140
+Santurtzi	4333	-303	Basque Country	140
+Santutxu	4325	-292	Basque Country	140
+Sant Vicenc de Castellet	4167	187	Catalonia	140
+Sant Vicenc dels Horts	4139	201	Catalonia	140
+Sant Vicenc de Montalt	4158	251	Catalonia	140
+San Vicent del Raspeig	3840	-53	Valencia	140
+San Vicente de la Barquera	4339	-440	Cantabria	140
+San Vicente de la Cabeza	4181	-625	Castille and León	140
+San Vicente de la Sonsierra	4256	-276	La Rioja	140
+San Vitero	4178	-635	Castille and León	140
+sa Pobla	3977	302	Balearic Islands	140
+Sa Rapita	3937	294	Balearic Islands	140
+Sardon de Duero	4161	-443	Castille and León	140
+Sarreaus	4209	-760	Galicia	140
+s'Arenal	3950	275	Balearic Islands	140
+Sarria	4278	-741	Galicia	140
+Sarria	4140	212	Catalonia	140
+Sarria de Ter	4202	283	Catalonia	140
+Sarria-Sant Gervasi	4140	214	Catalonia	140
+Sariego	4340	-553	Asturias	140
+Sariegos	4265	-563	Castille and León	140
+Sarriguren	4281	-160	Navarre	140
+Sarinena	4179	-16	Aragon	140
+Sarrion	4014	-82	Aragon	140
+Saro	4326	-384	Cantabria	140
+Sartaguda	4238	-206	Navarre	140
+Sasamon	4242	-404	Castille and León	140
+Sastago	4132	-35	Aragon	140
+Saucedilla	3985	-568	Extremadura	140
+Sauzal	2847	-1642	Canary Islands	141
+Saus	4213	298	Catalonia	140
+Sayalonga	3680	-401	Andalusia	140
+Sedano	4272	-375	Castille and León	140
+Sedavi	3943	-38	Valencia	140
+Segorbe	3985	-48	Valencia	140
+Segovia	4095	-412	Castille and León	140
+Segundo Ensanche	4281	-164	Navarre	140
+Segura	4301	-225	Basque Country	140
+Segura de la Sierra	3830	-265	Andalusia	140
+Segura de Leon	3812	-652	Extremadura	140
+Segurilla	4002	-486	Castille-La Mancha	140
+Sella	3861	-27	Valencia	140
+Selaya	4321	-381	Cantabria	140
+Selva	3976	290	Balearic Islands	140
+Sena	4172	-4	Aragon	140
+Sencelles	3965	290	Balearic Islands	140
+Senija	3873	4	Valencia	140
+Sentmenat	4161	214	Catalonia	140
+Senyera	3907	-50	Valencia	140
+Sepulveda	4130	-374	Castille and León	140
+Serra	3968	-43	Valencia	140
+Serrada	4146	-486	Castille and León	140
+Serradilla	3983	-614	Extremadura	140
+Serranillos del Valle	4020	-388	Madrid	140
+Seron	3734	-251	Andalusia	140
+Seros	4147	42	Catalonia	140
+Ses Salines	3934	305	Balearic Islands	140
+Sesena	4010	-370	Castille-La Mancha	140
+Sesma	4248	-208	Navarre	140
+Sestao	4331	-301	Basque Country	140
+Setenil de las Bodegas	3686	-518	Andalusia	140
+Seva	4184	228	Catalonia	140
+Sevilla	3738	-597	Andalusia	140
+Sevilla La Nueva	4035	-403	Madrid	140
+Sevilleja de la Jara	3957	-496	Castille-La Mancha	140
+Sierra de Fuentes	3944	-627	Extremadura	140
+Sierra de Yeguas	3712	-487	Andalusia	140
+Sierra-Engarceran	4027	-2	Valencia	140
+Sietamo	4212	-28	Aragon	140
+Siete Aguas	3947	-92	Valencia	140
+Siete Iglesias de Trabancos	4135	-518	Castille and León	140
+Siguenza	4107	-264	Castille-La Mancha	140
+Silla	3936	-41	Valencia	140
+Silleda	4270	-825	Galicia	140
+Sils	4181	275	Catalonia	140
+Simancas	4159	-483	Castille and León	140
+Simancas	4044	-363	Madrid	140
+Simat de la Valldigna	3903	-32	Valencia	140
+Sinarcas	3973	-123	Valencia	140
+Sineu	3964	301	Balearic Islands	140
+Siruela	3898	-505	Extremadura	140
+Sisante	3941	-220	Castille-La Mancha	140
+Sitges	4124	181	Catalonia	140
+Soo	2910	-1362	Canary Islands	141
+Sober	4246	-759	Galicia	140
+Sobradelo	4258	-878	Galicia	140
+Sobradiel	4174	-104	Aragon	140
+Sobrado	4304	-803	Galicia	140
+Socovos	3833	-198	Castille-La Mancha	140
+Socuellamos	3929	-279	Castille-La Mancha	140
+Sol	4042	-370	Madrid	140
+Sollana	3928	-38	Valencia	140
+Solana de los Barros	3873	-654	Extremadura	140
+Soller	3977	272	Balearic Islands	140
+Solorzano	4338	-359	Cantabria	140
+Solosancho	4055	-490	Castille and León	140
+Solsona	4199	152	Catalonia	140
+Somozas	4353	-793	Galicia	140
+Somontin	3739	-239	Andalusia	140
+Son Anglada	3960	262	Balearic Islands	140
+Soneja	3982	-42	Valencia	140
+Son Espanyol	3963	264	Balearic Islands	140
+Son Ferrer	3950	250	Balearic Islands	140
+Son Ferriol	3957	272	Balearic Islands	140
+Son Rapinya	3959	262	Balearic Islands	140
+Son Roca	3960	261	Balearic Islands	140
+Son Sardina	3962	266	Balearic Islands	140
+Sonseca	3968	-397	Castille-La Mancha	140
+Son Servera	3962	336	Balearic Islands	140
+Sopela	4338	-298	Basque Country	140
+Sopuerta	4326	-316	Basque Country	140
+Sorbas	3710	-212	Andalusia	140
+Soria	4176	-247	Castille and León	140
+Sorihuela del Guadalimar	3824	-305	Andalusia	140
+Sort	4241	113	Catalonia	140
+Sorvilan	3680	-327	Andalusia	140
+Sos del Rey Catolico	4250	-122	Aragon	140
+Soses	4153	48	Catalonia	140
+Sot de Ferrer	3980	-40	Valencia	140
+Sotillo de la Adrada	4029	-458	Castille and León	140
+Sotillo de la Ribera	4178	-383	Castille and León	140
+Soto de la Vega	4233	-588	Castille and León	140
+Soto del Barco	4353	-607	Asturias	140
+Soto del Real	4075	-378	Madrid	140
+Soto de Vinuelas	4061	-369	Madrid	140
+Sotoserrano	4043	-603	Castille and León	140
+Soto y Amio	4277	-589	Castille and León	140
+Sotresgudo	4258	-418	Castille and León	140
+Suances	4343	-404	Cantabria	140
+Subirats	4140	183	Catalonia	140
+Sudanell	4156	57	Catalonia	140
+Sueca	3920	-31	Valencia	140
+Sumacarcer	3910	-63	Valencia	140
+Suria	4183	175	Catalonia	140
+Tabara	4182	-596	Castille and León	140
+Tabernas	3705	-239	Andalusia	140
+Taboada	4270	-782	Galicia	140
+Taboadela	4224	-783	Galicia	140
+Tacoronte	2848	-1641	Canary Islands	141
+Tafalla	4253	-167	Navarre	140
+Tazacorte	2864	-1793	Canary Islands	141
+Talamanca de Jarama	4074	-351	Madrid	140
+Talarrubias	3904	-523	Extremadura	140
+Talavan	3972	-628	Extremadura	140
+Talavera de la Reina	3996	-483	Castille-La Mancha	140
+Talavera La Real	3888	-677	Extremadura	140
+Talayuela	3999	-561	Extremadura	140
+Tales	3995	-31	Valencia	140
+Taliga	3853	-702	Extremadura	140
+Tamames	4066	-611	Castille and León	140
+Tamarit de Llitera / Tamarite de Litera	4187	42	Aragon	140
+Tanque	2836	-1678	Canary Islands	141
+Tapia de Casariego	4357	-694	Asturias	140
+Taradell	4187	229	Catalonia	140
+Tarragona	4112	125	Catalonia	140
+Tarazona	4190	-173	Aragon	140
+Tarazona de la Mancha	3925	-192	Castille-La Mancha	140
+Taramundi	4336	-711	Asturias	140
+Tarancon	4001	-301	Castille-La Mancha	140
+Tarbena	3869	-10	Valencia	140
+Tardajos	4235	-382	Castille and León	140
+Tardelcuende	4159	-264	Castille and León	140
+Tardienta	4198	-54	Aragon	140
+Tarrega	4165	114	Catalonia	140
+Tariego	4190	-448	Castille and León	140
+Tarifa	3601	-561	Andalusia	140
+Tauste	4192	-125	Aragon	140
+Tavernes Blanques	3950	-37	Valencia	140
+Tavernes de la Valldigna	3907	-27	Valencia	140
+Teba	3698	-492	Andalusia	140
+Tegueste	2852	-1634	Canary Islands	141
+Teguise	2906	-1356	Canary Islands	141
+Teia	4150	232	Catalonia	140
+Tejeda	2800	-1562	Canary Islands	141
+Tejeda de Tietar	4002	-587	Extremadura	140
+Telde	2799	-1542	Canary Islands	141
+Tembleque	3970	-350	Castille-La Mancha	140
+Teo	4280	-855	Galicia	140
+Terradillos	4084	-554	Castille and León	140
+Terrassa	4157	202	Catalonia	140
+Terrer	4133	-171	Aragon	140
+Teresa de Cofrentes	3911	-105	Valencia	140
+Terrinches	3861	-284	Castille-La Mancha	140
+Termens	4172	77	Catalonia	140
+Teror	2806	-1555	Canary Islands	141
+Teruel	4035	-111	Aragon	140
+Tetuan de las Victorias	4046	-370	Madrid	140
+Teulada	3873	10	Valencia	140
+Tiana	4148	227	Catalonia	140
+Tias	2896	-1365	Canary Islands	141
+Tibi	3853	-58	Valencia	140
+Tielmes	4025	-331	Madrid	140
+Tijarafe	2870	-1795	Canary Islands	141
+Tijola	3735	-243	Andalusia	140
+Timon	4048	-360	Madrid	140
+Tinajo	2906	-1368	Canary Islands	141
+Tineo	4334	-641	Asturias	140
+Tinosillos	4093	-473	Castille and León	140
+Tirig	4042	8	Valencia	140
+Titaguas	3987	-108	Valencia	140
+Titulcia	4014	-357	Madrid	140
+Tivenys	4091	51	Catalonia	140
+Tobarra	3859	-169	Castille-La Mancha	140
+Tocina	3761	-573	Andalusia	140
+Toen	4232	-795	Galicia	140
+Toledo	3986	-402	Castille-La Mancha	140
+Tolox	3669	-491	Andalusia	140
+Toloriu	4236	163	Catalonia	140
+Tolosa	4313	-208	Basque Country	140
+Tomares	3737	-605	Andalusia	140
+Tomelloso	3916	-302	Castille-La Mancha	140
+Tomino	4199	-876	Galicia	140
+Tona	4185	223	Catalonia	140
+Topas	4116	-563	Castille and León	140
+Tora de Riubregos	4182	140	Catalonia	140
+Torralba de Calatrava	3902	-375	Castille-La Mancha	140
+Toral de los Guzmanes	4224	-557	Castille and León	140
+Tordera	4170	272	Catalonia	140
+Tordesillas	4150	-500	Castille and León	140
+Tordillos	4085	-535	Castille and León	140
+Torre Alhaquime	3692	-523	Andalusia	140
+Torre Baro	4145	217	Catalonia	140
+Torreblanca	4022	20	Valencia	140
+Torreblascopedro	3800	-364	Andalusia	140
+Torrecaballeros	4099	-402	Castille and León	140
+Torrecampo	3847	-467	Andalusia	140
+Torre-Cardela	3750	-336	Andalusia	140
+Torrecilla de los Angeles	4025	-642	Extremadura	140
+Torrecilla en Cameros	4226	-263	La Rioja	140
+Torrecillas de la Tiesa	3957	-574	Extremadura	140
+Torre de Don Miguel	4022	-658	Extremadura	140
+Torre de Juan Abad	3858	-306	Castille-La Mancha	140
+Torre de la Horadada	3787	-76	Valencia	140
+Torre del Bierzo	4261	-637	Castille and León	140
+Torre del Campo	3777	-390	Andalusia	140
+Torre del Mar	3674	-409	Andalusia	140
+Torredembarra	4115	140	Catalonia	140
+Torre de Miguel Sesmero	3862	-680	Extremadura	140
+Torre de Santa Maria	3925	-612	Extremadura	140
+Torredonjimeno	3777	-396	Andalusia	140
+Torrefarrera	4167	61	Catalonia	140
+Torregassa	4129	152	Catalonia	140
+Torrejoncillo	3990	-647	Extremadura	140
+Torrejoncillo del Rey	4001	-257	Castille-La Mancha	140
+Torrejon de Ardoz	4046	-347	Madrid	140
+Torrejon de la Calzada	4020	-380	Madrid	140
+Torrejon del Rey	4064	-333	Castille-La Mancha	140
+Torrejon de Velasco	4019	-378	Madrid	140
+Torrejon el Rubio	3977	-601	Extremadura	140
+Torrequemada	3937	-622	Extremadura	140
+Torrelaguna	4083	-354	Madrid	140
+Torrelavega	4335	-405	Cantabria	140
+Torrelles de Llobregat	4135	198	Catalonia	140
+Torello	4205	227	Catalonia	140
+Torrelobaton	4165	-503	Castille and León	140
+Torrelodones	4058	-393	Madrid	140
+Torremayor	3890	-654	Extremadura	140
+Torremegia	3879	-638	Extremadura	140
+Torremenga	4005	-577	Extremadura	140
+Torremocha	3935	-617	Extremadura	140
+Torremocha de Jarama	4084	-350	Madrid	140
+Torremolinos	3662	-450	Andalusia	140
+Toreno	4270	-651	Castille and León	140
+Torrent	3944	-47	Valencia	140
+Torrent de Cinca / Torrente de Cinca	4147	34	Aragon	140
+Torrenueva	3864	-336	Castille-La Mancha	140
+Torrenueva	3670	-349	Andalusia	140
+Torreorgaz	3938	-625	Extremadura	140
+Torre-Pacheco	3774	-95	Murcia	140
+Torreperogil	3804	-329	Andalusia	140
+Torres	3779	-351	Andalusia	140
+Torresandino	4183	-391	Castille and León	140
+Torres de Albanchez	3842	-268	Andalusia	140
+Torres de Berrellen	4176	-107	Aragon	140
+Torres de la Alameda	4040	-336	Madrid	140
+Torres del Carrizal	4162	-567	Castille and León	140
+Torres de Segre	4153	51	Catalonia	140
+Torrevieja	3798	-68	Valencia	140
+Torrico	3983	-523	Castille-La Mancha	140
+Torija	4074	-303	Castille-La Mancha	140
+Torrijo del Campo	4083	-134	Aragon	140
+Torrijos	3998	-428	Castille-La Mancha	140
+Torquemada	4203	-432	Castille and León	140
+Tornabous	4170	105	Catalonia	140
+Tornavacas	4025	-569	Extremadura	140
+Toro	4152	-540	Castille and León	140
+Torroella de Montgri	4204	313	Catalonia	140
+Torrox	3676	-395	Andalusia	140
+Tortella	4223	263	Catalonia	140
+Tortoles del Esgueva	4182	-402	Castille and León	140
+Tortosa	4081	52	Catalonia	140
+Tossa de Mar	4172	293	Catalonia	140
+Totalan	3677	-430	Andalusia	140
+Totana	3777	-150	Murcia	140
+Touro	4287	-831	Galicia	140
+Tous	3914	-59	Valencia	140
+Trabada	4344	-720	Galicia	140
+Trafalgar	4043	-370	Madrid	140
+Traiguera	4053	29	Valencia	140
+Trazo	4302	-853	Galicia	140
+Trasmiras	4203	-762	Galicia	140
+Traspinedo	4158	-448	Castille and León	140
+Trebujena	3687	-618	Andalusia	140
+Tremp	4217	89	Catalonia	140
+Tres Cantos	4060	-371	Madrid	140
+Trespaderne	4280	-339	Castille and León	140
+Trevelez	3700	-327	Andalusia	140
+Triacastela	4276	-724	Galicia	140
+Trigueros	3739	-683	Andalusia	140
+Trijueque	4077	-299	Castille-La Mancha	140
+Trillo	4070	-259	Castille-La Mancha	140
+Truchas	4226	-644	Castille and León	140
+Trujillanos	3895	-626	Extremadura	140
+Trujillo	3946	-588	Extremadura	140
+Tudela	4206	-160	Navarre	140
+Tudela de Duero	4158	-458	Castille and León	140
+Tuejar	3977	-103	Valencia	140
+Tui	4205	-864	Galicia	140
+Tuineje	2832	-1405	Canary Islands	141
+Turcia	4253	-588	Castille and León	140
+Turre	3715	-189	Andalusia	140
+Turegano	4116	-401	Castille and León	140
+Turis	3938	-70	Valencia	140
+Turleque	3960	-361	Castille-La Mancha	140
+Ubeda	3801	-337	Andalusia	140
+Ubrique	3668	-545	Andalusia	140
+Uceda	4084	-346	Castille-La Mancha	140
+Uga	2895	-1374	Canary Islands	141
+Ugena	4016	-388	Castille-La Mancha	140
+Ugijar	3696	-306	Andalusia	140
+Ulla	4205	311	Catalonia	140
+Ullastrell	4153	196	Catalonia	140
+Ulldecona	4060	45	Catalonia	140
+Ulea	3814	-133	Murcia	140
+Uleila del Campo	3718	-220	Andalusia	140
+Umbrete	3737	-616	Andalusia	140
+Uncastillo	4236	-113	Aragon	140
+Universidad	4043	-371	Madrid	140
+Urda	3941	-371	Castille-La Mancha	140
+Urdiain	4289	-214	Navarre	140
+Urdiales del Paramo	4237	-577	Castille and León	140
+Urduna	4299	-301	Basque Country	140
+Urrestieta	4323	-316	Basque Country	140
+Urnieta	4325	-199	Basque Country	140
+Urunuela	4244	-271	La Rioja	140
+Usagre	3835	-617	Extremadura	140
+Usera	4039	-370	Madrid	140
+Useras	4016	-17	Valencia	140
+Usurbil	4327	-205	Basque Country	140
+Utebo	4171	-100	Aragon	140
+Utiel	3957	-120	Valencia	140
+Utrera	3719	-578	Andalusia	140
+Utrillas	4081	-85	Aragon	140
+Vallada	3890	-69	Valencia	140
+Valladolid	4166	-472	Castille and León	140
+Valladolises	3778	-112	Murcia	140
+Vallbona	4146	218	Catalonia	140
+Vallcarca	4141	214	Catalonia	140
+Valdaracete	4021	-319	Madrid	140
+Valdeacederas	4047	-370	Madrid	140
+Valdealgorfa	4099	-3	Aragon	140
+Valdeavero	4063	-333	Madrid	140
+Valdeaveruelo	4063	-331	Castille-La Mancha	140
+Valdebernardo	4040	-362	Madrid	140
+Valdecaballeros	3924	-519	Extremadura	140
+Valdefresno	4259	-549	Castille and León	140
+Valdefuentes	3927	-612	Extremadura	140
+Valdefuentes	4049	-364	Madrid	140
+Valdeganga	3914	-168	Castille-La Mancha	140
+Valdezarza	4047	-372	Madrid	140
+Valdezorras	3743	-593	Andalusia	140
+Valdelacalzada	3889	-670	Extremadura	140
+Valdelacasa de Tajo	3973	-528	Extremadura	140
+Valdelosa	4117	-578	Castille and León	140
+Valdemaqueda	4051	-430	Madrid	140
+Valdemanco	4087	-366	Madrid	140
+Valdemarin	4047	-378	Madrid	140
+Valdemorillo	4050	-407	Madrid	140
+Valdemoro	4019	-368	Madrid	140
+Valldemossa	3971	262	Balearic Islands	140
+Valdeobispo	4008	-625	Extremadura	140
+Valdeolmos	4064	-345	Madrid	140
+Valdepenas	3876	-338	Castille-La Mancha	140
+Valdepenas de Jaen	3759	-381	Andalusia	140
+Valdepolo	4258	-523	Castille and León	140
+Valderas	4208	-544	Castille and León	140
+Valderrey	4239	-602	Castille and León	140
+Valderrobres	4087	15	Aragon	140
+Valderrueda	4282	-495	Castille and León	140
+Valdes	3676	-424	Andalusia	140
+Valdesalor	3938	-635	Extremadura	140
+Val de San Lorenzo	4242	-612	Castille and León	140
+Valdestillas	4148	-477	Castille and León	140
+Valdetorres	3892	-607	Extremadura	140
+Valdetorres de Jarama	4069	-351	Madrid	140
+Valdeverdeja	3980	-525	Castille-La Mancha	140
+Valdevimbre	4242	-562	Castille and León	140
+Valdilecha	4030	-330	Madrid	140
+Valdovino	4360	-813	Galicia	140
+Vallecas	4038	-362	Madrid	140
+Valle de la Serena	3871	-580	Extremadura	140
+Valle de Santa Ana	3837	-679	Extremadura	140
+Vallehermosa	2818	-1727	Canary Islands	141
+Vallehermoso	4044	-371	Madrid	140
+Vallelado	4140	-443	Castille and León	140
+Valencia	3947	-38	Valencia	140
+Valencia de Alcantara	3941	-724	Extremadura	140
+Valencia de Don Juan	4229	-552	Castille and León	140
+Valencia de las Torres	3841	-600	Extremadura	140
+Valencia del Mombuey	3824	-712	Extremadura	140
+Valencia del Ventoso	3827	-647	Extremadura	140
+Valencina de la Concepcion	3742	-607	Andalusia	140
+Valenzuela	3778	-422	Andalusia	140
+Valenzuela de Calatrava	3885	-377	Castille-La Mancha	140
+Valleseco	2804	-1558	Canary Islands	141
+Vallfogona de Balaguer	4175	81	Catalonia	140
+Valga	4270	-864	Galicia	140
+Vallgorguina	4165	251	Catalonia	140
+Vallirana	4139	193	Catalonia	140
+Valmojado	4020	-409	Castille-La Mancha	140
+Vallmoll	4124	125	Catalonia	140
+Vall-Llobrega	4188	313	Catalonia	140
+Valor	3700	-308	Andalusia	140
+Valoria la Buena	4180	-453	Castille and León	140
+Valls	4129	125	Catalonia	140
+Valsequillo de Gran Canaria	2799	-1550	Canary Islands	141
+Valtierra	4220	-163	Navarre	140
+Valverde	2781	-1792	Canary Islands	141
+Valverde	4050	-368	Madrid	140
+Valverde de Jucar	3972	-222	Castille-La Mancha	140
+Valverde de la Vera	4012	-550	Extremadura	140
+Valverde de la Virgen	4257	-568	Castille and León	140
+Valverde del Camino	3758	-675	Andalusia	140
+Valverde de Leganes	3867	-698	Extremadura	140
+Valverde de Llerena	3822	-582	Extremadura	140
+Valverde del Fresno	4022	-688	Extremadura	140
+Valverde del Majano	4096	-423	Castille and León	140
+Valverde de Merida	3891	-622	Extremadura	140
+Vallvidrera, el Tibidabo i les Planes	4142	209	Catalonia	140
+Vara de Rey	3943	-229	Castille-La Mancha	140
+Vecindario	2785	-1544	Canary Islands	141
+Vedra	4278	-848	Galicia	140
+Vega de Infanzones	4248	-553	Castille and León	140
+Vegadeo	4347	-705	Asturias	140
+Vega de Pas	4316	-378	Cantabria	140
+Vega de San Mateo	2801	-1553	Canary Islands	141
+Vega de Espinareda	4273	-665	Castille and León	140
+Vega de Valcarce	4266	-694	Castille and León	140
+Vezdemarban	4165	-537	Castille and León	140
+Vejer de la Frontera	3625	-597	Andalusia	140
+Velada	3998	-498	Castille-La Mancha	140
+Velez-Blanco	3769	-210	Andalusia	140
+Velez de Benaudalla	3683	-352	Andalusia	140
+Velez-Malaga	3678	-410	Andalusia	140
+Velez Rubio	3765	-208	Andalusia	140
+Velilla del Rio Carrion	4283	-485	Castille and León	140
+Velilla de San Antonio	4037	-348	Madrid	140
+Venta de Banos	4192	-449	Castille and León	140
+Venta del Moro	3948	-135	Valencia	140
+Ventallo	4215	303	Catalonia	140
+Venta Nueva	3719	-404	Andalusia	140
+Ventas	4042	-365	Madrid	140
+Ventas con Pena Aguilera	3961	-423	Castille-La Mancha	140
+Ventas de Huelma	3707	-382	Andalusia	140
+Venturada	4080	-362	Madrid	140
+Vera	3724	-186	Andalusia	140
+Verdu	4161	114	Catalonia	140
+Verdun	4144	218	Catalonia	140
+Verea	4211	-800	Galicia	140
+Vergel	3885	1	Valencia	140
+Verges	4206	305	Catalonia	140
+Verin	4194	-744	Galicia	140
+Viana de Cega	4153	-475	Castille and León	140
+Viator	3689	-243	Andalusia	140
+Vic	4193	225	Catalonia	140
+Vicalvaro	4040	-360	Madrid	140
+Vicar	3683	-264	Andalusia	140
+Vielha	4270	80	Catalonia	140
+Vigo	4223	-872	Galicia	140
+Viznar	3723	-355	Andalusia	140
+Vilabella	4125	133	Catalonia	140
+Vilabertran	4228	298	Catalonia	140
+Villablanca	3730	-734	Andalusia	140
+Vilablareix	4196	277	Catalonia	140
+Villablino	4294	-632	Castille and León	140
+Villabona	4319	-205	Basque Country	140
+Villabragima	4182	-512	Castille and León	140
+Villabuena del Puente	4138	-541	Castille and León	140
+Villacanas	3962	-334	Castille-La Mancha	140
+Villacarriedo	4323	-381	Cantabria	140
+Villacarrillo	3812	-308	Andalusia	140
+Villacastin	4078	-441	Castille and León	140
+Villaconejos	4010	-348	Madrid	140
+Villada	4225	-497	Castille and León	140
+Villadangos del Paramo	4252	-577	Castille and León	140
+Villadecanes	4258	-676	Castille and León	140
+Viladecans	4131	201	Catalonia	140
+Villa de Don Fadrique	3962	-322	Castille-La Mancha	140
+Villa del Campo	4014	-643	Extremadura	140
+Villa del Prado	4028	-431	Madrid	140
+Villa del Rio	3798	-429	Andalusia	140
+Vilademuls	4214	289	Catalonia	140
+Villa de Vallecas	4037	-360	Madrid	140
+Villadiego	4252	-401	Castille and León	140
+Viladrau	4185	239	Catalonia	140
+Villaescusa	4296	-417	Cantabria	140
+Villaescusa de Haro	3960	-267	Castille-La Mancha	140
+Villafafila	4185	-562	Castille and León	140
+Villafames	4012	-5	Valencia	140
+Vilafant	4225	294	Catalonia	140
+Vilaflor	2816	-1664	Canary Islands	141
+Villafranca	4228	-175	Navarre	140
+Vilafranca de Bonany	3957	309	Balearic Islands	140
+Villafranca de Ebro	4157	-65	Aragon	140
+Villafranca de Cordoba	3796	-455	Andalusia	140
+Villafranca del Bierzo	4261	-681	Castille and León	140
+Villafranca del Cid	4043	-26	Valencia	140
+Villafranca de los Barros	3856	-634	Extremadura	140
+Villafranca de los Caballeros	3943	-336	Castille-La Mancha	140
+Vilafranca del Penedes	4135	170	Catalonia	140
+Villafrechos	4189	-522	Castille and León	140
+Villafufre	4327	-389	Cantabria	140
+Vilagarcia de Arousa	4260	-876	Galicia	140
+Villagarcia del Llano	3932	-183	Castille-La Mancha	140
+Villagarcia de la Torre	3830	-608	Extremadura	140
+Villagaton	4263	-616	Castille and León	140
+Villagonzalo	3886	-620	Extremadura	140
+Villagonzalo-Pedernales	4230	-374	Castille and León	140
+Villagordo del Jucar	3930	-207	Castille-La Mancha	140
+Villaharta	3813	-490	Andalusia	140
+Villahermosa	3875	-287	Castille-La Mancha	140
+Vilaion	4345	-671	Asturias	140
+Villazala	4236	-586	Castille and León	140
+Villazanzo de Valderaduey	4254	-496	Castille and León	140
+Villajoyosa	3851	-23	Valencia	140
+Vilajuiga	4233	309	Catalonia	140
+Vilaxoan	4258	-879	Galicia	140
+Villaquejida	4214	-560	Castille and León	140
+Villaquilambre	4265	-556	Castille and León	140
+Vilalba	4330	-768	Galicia	140
+Villalba de Duero	4168	-374	Castille and León	140
+Villalba del Alcor	3740	-647	Andalusia	140
+Villalba de la Sierra	4023	-209	Castille-La Mancha	140
+Villalba de los Alcores	4186	-486	Castille and León	140
+Villalba de los Barros	3861	-651	Extremadura	140
+Villalba del Rey	4035	-264	Castille-La Mancha	140
+Villalbilla	4043	-330	Madrid	140
+Villalbilla de Burgos	4235	-378	Castille and León	140
+Villalcampo	4152	-605	Castille and León	140
+Vilaller	4248	72	Catalonia	140
+Villalobon	4203	-450	Castille and León	140
+Villalon de Campos	4210	-503	Castille and León	140
+Villalonga	3889	-21	Valencia	140
+Villalpando	4187	-541	Castille and León	140
+Villalpardo	3947	-163	Castille-La Mancha	140
+Villaluenga de la Vega	4252	-476	Castille and León	140
+Vilamalla	4222	297	Catalonia	140
+Villamalea	3937	-158	Castille-La Mancha	140
+Villamanan	4232	-558	Castille and León	140
+Villamanin	4294	-566	Castille and León	140
+Villamanrique	3855	-300	Castille-La Mancha	140
+Villamanrique de la Condesa	3724	-631	Andalusia	140
+Villamanrique de Tajo	4007	-324	Madrid	140
+Villamanta	4030	-411	Madrid	140
+Villamantilla	4034	-413	Madrid	140
+Vilamarin	4246	-789	Galicia	140
+Vilamarxant	3957	-62	Valencia	140
+Villamartin	3686	-564	Andalusia	140
+Vilamartin de Valdeorras	4241	-706	Galicia	140
+Villamayor	4100	-570	Castille and León	140
+Villamayor de Calatrava	3879	-414	Castille-La Mancha	140
+Villamayor de Gallego	4169	-77	Aragon	140
+Villamayor de Santiago	3973	-292	Castille-La Mancha	140
+Villamediana de Iregua	4243	-242	La Rioja	140
+Villamejil	4256	-603	Castille and León	140
+Villamiel	4019	-678	Extremadura	140
+Villamiel de Toledo	3996	-413	Castille-La Mancha	140
+Villaminaya	3971	-387	Castille-La Mancha	140
+Villamontan de la Valduerna	4231	-600	Castille and León	140
+Villamor de los Escuderos	4125	-557	Castille and León	140
+Villamuelas	3982	-373	Castille-La Mancha	140
+Villamuriel de Cerrato	4195	-452	Castille and León	140
+Vilanova de Arousa	4256	-883	Galicia	140
+Vilanova de Bellpuig	4161	96	Catalonia	140
+Vilanova del Cami	4157	164	Catalonia	140
+Vilanova de Segria	4172	62	Catalonia	140
+Vilanova i la Geltru	4122	173	Catalonia	140
+Villanubla	4170	-484	Castille and León	140
+Villanueva de Alcardete	3967	-301	Castille-La Mancha	140
+Villanueva de Algaidas	3718	-445	Andalusia	140
+Villanueva de Bogas	3972	-366	Castille-La Mancha	140
+Villanueva de Castellon	3908	-51	Valencia	140
+Villanueva de Cordoba	3832	-463	Andalusia	140
+Villanueva de Duero	4152	-487	Castille and León	140
+Villanueva de Gallego	4177	-82	Aragon	140
+Villanueva de la Canada	4045	-400	Madrid	140
+Villanueva de la Fuente	3869	-270	Castille-La Mancha	140
+Villanueva de la Jara	3943	-193	Castille-La Mancha	140
+Villanueva de la Reina	3800	-392	Andalusia	140
+Villanueva del Ariscal	3740	-614	Andalusia	140
+Villanueva del Arzobispo	3817	-301	Andalusia	140
+Villanueva de la Serena	3898	-580	Extremadura	140
+Villanueva de la Sierra	4020	-641	Extremadura	140
+Villanueva de las Manzanas	4247	-548	Castille and León	140
+Villanueva de las Torres	3756	-309	Andalusia	140
+Villanueva de la Torre	4058	-330	Castille-La Mancha	140
+Villanueva de la Vera	4013	-546	Extremadura	140
+Villanueva del Campo	4198	-541	Castille and León	140
+Villanueva del Duque	3838	-500	Andalusia	140
+Villanueva del Fresno	3838	-717	Extremadura	140
+Villanueva del Huerva	4135	-104	Aragon	140
+Villanueva de los Castillejos	3750	-729	Andalusia	140
+Villanueva del Pardillo	4049	-396	Madrid	140
+Villanueva del Rio y Minas	3766	-571	Andalusia	140
+Villanueva del Rosario	3700	-437	Andalusia	140
+Villanueva del Trabuco	3703	-434	Andalusia	140
+Villanueva de Perales	4035	-410	Madrid	140
+Villanueva de San Juan	3705	-518	Andalusia	140
+Villanueva de Sigena	4172	-1	Aragon	140
+Villanueva de Tapia	3718	-433	Andalusia	140
+Villanueva de Valdegovia	4285	-310	Basque Country	140
+Villanueva de Villaescusa	4337	-386	Cantabria	140
+Villaobispo de Otero	4250	-606	Castille and León	140
+Villapalacios	3858	-263	Castille-La Mancha	140
+Villapedre	4355	-665	Asturias	140
+Vilapicina i la Torre Llobeta	4143	217	Catalonia	140
+Vilaplana	4123	103	Catalonia	140
+Villaralbo	4149	-568	Castille and León	140
+Villaralto	3845	-498	Andalusia	140
+Villarramiel	4204	-491	Castille and León	140
+Villarrasa	3739	-661	Andalusia	140
+Villardeciervos	4194	-629	Castille and León	140
+Villar del Arzobispo	3973	-82	Valencia	140
+Villar del Buey	4133	-619	Castille and León	140
+Villar del Olmo	4033	-323	Madrid	140
+Villar del Pedroso	3971	-520	Extremadura	140
+Villar del Rey	3913	-685	Extremadura	140
+Villar de Olalla	4001	-220	Castille-La Mancha	140
+Villar de Rena	3908	-581	Extremadura	140
+Villardompardo	3784	-400	Andalusia	140
+Vila-real	3994	-10	Valencia	140
+Villarejo de Fuentes	3979	-270	Castille-La Mancha	140
+Villarejo de Orbigo	4245	-590	Castille and León	140
+Villarejo de Salvanes	4017	-327	Madrid	140
+Villarejo-Periesteban	3987	-244	Castille-La Mancha	140
+Villares de la Reina	4101	-565	Castille and León	140
+Villares del Saz	3984	-250	Castille-La Mancha	140
+Villares de Orbigo	4247	-591	Castille and León	140
+Villargordo del Cabriel	3953	-143	Valencia	140
+Villarrin de Campos	4180	-564	Castille and León	140
+Villarino de los Aires	4127	-647	Castille and León	140
+Villarquemado	4052	-126	Aragon	140
+Villarrobledo	3927	-260	Castille-La Mancha	140
+Villarroya de la Sierra	4146	-178	Aragon	140
+Villarta	3945	-165	Castille-La Mancha	140
+Villarta de San Juan	3924	-342	Castille-La Mancha	140
+Villarrubia	3785	-490	Andalusia	140
+Villarrubia de los Ojos	3922	-361	Castille-La Mancha	140
+Villarrubia de Santiago	3999	-337	Castille-La Mancha	140
+Villasabariego	4253	-541	Castille and León	140
+Villasana de Mena	4310	-328	Castille and León	140
+Vilasantar	4307	-812	Galicia	140
+Vilassar de Mar	4151	239	Catalonia	140
+Vila-seca	4111	115	Catalonia	140
+Vilaseca	4206	226	Catalonia	140
+Villaseca de la Sagra	3996	-388	Castille-La Mancha	140
+Villasequilla de Yepes	3988	-373	Castille-La Mancha	140
+Villastar	4028	-115	Aragon	140
+Villatobas	3990	-332	Castille-La Mancha	140
+Villatuerta	4266	-199	Navarre	140
+Villaturiel	4252	-549	Castille and León	140
+Villaumbrales	4209	-461	Castille and León	140
+Villaverde	4035	-370	Madrid	140
+Villaverde de Iscar	4131	-453	Castille and León	140
+Villaverde del Rio	3759	-587	Andalusia	140
+Villaverde de Medina	4131	-503	Castille and León	140
+Villaviciosa	4348	-544	Asturias	140
+Villaviciosa de Cordoba	3808	-502	Andalusia	140
+Villaviciosa de Odon	4036	-390	Madrid	140
+Villavieja	3985	-18	Valencia	140
+Villavieja de Yeltes	4088	-647	Castille and León	140
+Vilches	3821	-351	Andalusia	140
+Villena	3864	-87	Valencia	140
+Villoria	4099	-537	Castille and León	140
+Villoruela	4101	-539	Castille and León	140
+Vilvestre	4111	-673	Castille and León	140
+Vilviestre del Pinar	4195	-308	Castille and León	140
+Vimbodi	4140	105	Catalonia	140
+Vinaixa	4143	98	Catalonia	140
+Vinalesa	3953	-37	Valencia	140
+Vinaros	4047	48	Valencia	140
+Vinateros	4041	-364	Madrid	140
+Vinuela	3686	-414	Andalusia	140
+Vinuesa	4191	-276	Castille and León	140
+Viono	4336	-397	Cantabria	140
+Viso del Marques	3852	-356	Castille-La Mancha	140
+Vista Alegre	4038	-375	Madrid	140
+Vitigudino	4101	-643	Castille and León	140
+Viveiro	4366	-759	Galicia	140
+Viver	3992	-60	Valencia	140
+Yaiza	2896	-1377	Canary Islands	141
+Yatova	3938	-80	Valencia	140
+Yebra	4036	-297	Castille-La Mancha	140
+Yecla	3861	-111	Murcia	140
+Yeles	4012	-380	Castille-La Mancha	140
+Yepes	3990	-363	Castille-La Mancha	140
+Yerri	4270	-194	Navarre	140
+Yeste	3837	-232	Castille-La Mancha	140
+Yuncler	4004	-390	Castille-La Mancha	140
+Yuncos	4009	-387	Castille-La Mancha	140
+Yunquera	3673	-492	Andalusia	140
+Yunquera de Henares	4075	-316	Castille-La Mancha	140

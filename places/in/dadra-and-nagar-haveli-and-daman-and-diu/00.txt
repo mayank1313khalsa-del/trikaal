@@ -1,0 +1,81 @@
+Amal	2027	7298	535	2
+Ambabari	2017	7315	900	13
+Amboli	2014	7303	900	8
+Amli	2028	7302			t
+Barur	3384	7420	6499	10
+Bedpa	2010	7320	2406	21
+Bildari	2017	7320	900	18
+Bimpor	2045	7288			aBhimpur
+Bhimpore	2045	7288			aBhimpur
+Bhimpur	2045	7288			t
+Bunxivara	2072	7090	2904	9
+Calicaxigao	2038	7287			aKhali Kachigam
+Chikhli	2018	7302	900	4
+cilvaca	2027	7300			aSilvassa
+Dabhel	2041	7288			t
+Dadara	2033	7297			aDadra
+Dadhel	2041	7288			aDabhel
+Dadra	2033	7297			t
+Dagasi	2072	7091	2904	8
+Daman	2041	7283			t
+Damanas	2041	7283			aDaman
+Damanum	2041	7283			aDaman
+Damao	2041	7283			aDaman
+Dangrawari	2072	7093	2904	5
+Diu	2071	7098			t
+Diva	2071	7098			aDiu
+Dholar	2038	7283	3054	3
+Dolara	2008	7304	900	16
+Dunetha	2043	7285			t
+Fudam	2071	7096	2904	2
+Galonda	2029	7305	3824	3
+Ghantwar	2093	7076	2027	16
+Gogola	2073	7099	2904	1
+Kachigam	2038	7287			aKhali Kachigam
+Kadaiya	2046	7285			t
+Khadoli	2015	7303	900	7
+Khali Kachigam	2038	7287			t
+Kantan	3383	7421	6499	11
+Karad	2022	7304	900	1
+Kharadpada	2025	7296	1374	3
+Karchond	2015	7316	900	15
+Kherarbari	2013	7313	900	14
+Kherdi	2011	7303	900	12
+Kothar	2017	7312	900	11
+Kotda	2071	7086	2904	12
+Luari	2019	7297	900	7
+Magarvara	2039	7285	2127	2
+Malala	2071	7095	2904	3
+Mandavni	2011	7315	900	17
+Marwad	2044	7283			t
+Marvor	2044	7283			aMarwad
+Mashat	2025	7301			t
+Massate	2025	7301			aMashat
+Mindi	3402	7420	4060	6
+Naroli	2027	7294			t
+Norali	2027	7294			aNaroli
+Noroli	2027	7294			aNaroli
+Ntiou	2071	7098			aDiu
+Pariali	2038	7284	2127	3
+Pati	2018	7305	900	4
+Racoli	2022	7303			aRakholi
+Rakholi	2022	7303			t
+Randha Moti	2031	7314	3824	13
+Randha Nana	2030	7315	3824	14
+Rudana	2010	7309	900	14
+Saili	2024	7303	1618	2
+Samarvarni	2026	7301			t
+Sarkharia	2074	7076	2027	8
+Selvasa	2027	7300			aSilvassa
+Sigsar	2081	7061	2027	9
+silabas'sa	2027	7300			aSilvassa
+Sili	2030	7304	3824	4
+Silvassa	2027	7300			t
+Sindavni	2009	7316	900	19
+Sulhani	3088	7487	371	7
+Tanki Complex	3381	7416	0	8
+Umbarkoi	2025	7306	900	4
+Vansda	2012	7316	900	17
+Vasona	2021	7304	900	1
+Velugam	2014	7298	900	10
+Vostrau Dyu	2071	7098			aDiu

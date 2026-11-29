@@ -1,0 +1,138 @@
+Abdullapur	2434	9230	2957	14
+Agartala	2384	9128			t
+Agratala	2384	9128			aAgartala
+Ajarthala	2384	9128			aAgartala
+Amarpur	2353	9166			t
+Ambasa	2394	9185			t
+Ampi Bazar	2362	9161	3847	12
+Anandanagar	2381	9131			t
+Ankartala	2384	9128			aAgartala
+Bagafa	2333	9158	5661	3
+Bahadurpara	2395	9208	5663	11
+Bampurbari	2356	9163	3847	5
+Bamutia	2396	9129	6487	7
+Bankimnagar	2382	9143			t
+Barjala	2362	9136			t
+Belonia	2325	9145			t
+Beloniya	2325	9145			aBelonia
+Belphabari	2413	9169	2068	11
+Bisalgarh	2368	9128			t
+Bishramganj	2361	9134	3538	2
+Brajamahanbari	2403	9150	2068	11
+Briddhanagar	2384	9135			t
+Chandigarh	2350	9134			t
+Chandrasadhubari	2381	9151	6491	8
+caprum	2300	9172			aSabroom
+Charipara	2381	9125			t
+Chawmanu	2385	9199	5663	16
+Chebti	2402	9163	2068	7
+Damchara	2424	9230	5665	15
+Dhanyacharanbari	2389	9196	3838	11
+Dharmanagar	2435	9213			aDharmaragar
+Dharmanagar	2437	9217			t
+Dharmaragar	2435	9213			t
+Dewanpasa	2435	9213			aDharmaragar
+Dudhpur	2410	9201	4999	7
+Dukli	2380	9130			t
+Dulumabari	2349	9171	3847	6
+Dhwajnagar	2354	9149			aRadhakishorepur
+Fatikrai	2418	9202			t
+Fatikroy	2418	9202			aFatikrai
+Fulkumari	2352	9150			t
+Gabaichara	2421	9233	5665	19
+Gakulnagar	2371	9126			t
+Gakulpur	2354	9149			aRadhakishorepur
+Gandhigram	2389	9128			t
+Gorakapa Kachehri	2315	9180	781	18
+Gunamanipara	2371	9195	3838	26
+Hadraibari	2385	9160	5662	3
+Halhahli	2410	9182	2280	10
+Harirambari	2401	9185	3838	9
+Hirapur	2352	9153	6488	3
+Hriphaw	2420	9242	2013	26
+IXH	2433	9200			aKailashahar
+IXQ	2420	9183			aKamalpur
+IXN	2408	9160			aKhowai
+Jambura	2406	9162	2068	3
+Jampai	2370	9146	6491	13
+Jampuijala	2372	9145	6491	12
+Jirania	2381	9144	6491	1
+Kailashahar	2433	9200			t
+Kakraban	2349	9140	6484	7
+Khalyabari	2416	9227	5664	16
+Kalyanpur	2392	9160	5662	9
+ka ma er pu er	2420	9183			aKamalpur
+kamalapura	2420	9183			aKamalpur
+Kamal Krishnabari	2334	9179	6483	8
+Kamalpur	2420	9183			t
+Kanchanpur	2404	9220			t
+Karbook	2334	9176	6483	6
+Kathalia	2335	9132	463	15
+Khopaiyapara	2401	9202	5663	4
+Khowai	2408	9160			t
+Kumarghat	2416	9203			t
+Lalchara	2407	9160	2068	1
+Laogang Bazar	2328	9154	5661	5
+Lebachhara	2340	9173			t
+Lungthung	2322	9157	5661	11
+Madhuban	2378	9129			t
+Madhupur	2372	9121			aManoharpur
+Mainoraipara	2402	9210	5664	11
+Mairuhabari	2334	9160	5661	5
+Maklibari	2407	9140	6495	12
+Manoharpur	2372	9121			t
+Manpui	2405	9228	5664	8
+Manu	2400	9199			t
+Manu Bazar	2307	9166	781	11
+Matarbari	2351	9150			t
+Melaghar	2350	9133	6484	1
+Methraipara	2375	9179	5662	20
+Mogiyabari	2355	9185	3847	20
+Mohanpur	2396	9137	6495	1
+Mukhachariduar	2346	9185	6483	14
+Muktasinghpara	2396	9216	5664	9
+Murhari	2418	9182	2280	2
+Nagraibari	2360	9161	3847	9
+Nakraihapara	2400	9210	5664	11
+Nallaiyanur	1185	7783	5311	2
+Nalkata	2406	9200	5663	6
+Narsingarh	2391	9125			t
+Navanchanarabari	2316	9171	781	17
+Nutan Bazar	2343	9175	6483	4
+Palangphabari	2330	9175	6483	11
+Panisagar	2425	9215			t
+Phuldungsei	2382	9226	5664	25
+Rabiraipara	2370	9205	3838	33
+Radhakishorenagar	2387	9134			t
+Radhakishorepur	2354	9149			t
+Radha Kishorpur	2354	9149			aRadhakishorepur
+Radhakishorpur	2423	9228	5665	14
+Rhadakishorpur	2424	9229	5665	14
+Rajnagar	2430	9219	5665	6
+Ranir Bazar	2383	9137			t
+Rengdil	2405	9238	1708	17
+Rupaichhari	2310	9170	781	11
+Rushyabari	2345	9193	6483	21
+Sabedabari	2366	9184	3847	24
+Sabroom	2300	9172			t
+Sabrum	2300	9172			aSabroom
+sa bu luo ao mu	2300	9172			aSabroom
+Sakhan	2380	9216	5664	26
+Santinagar	2398	9162	2068	11
+Santirbazar	2331	9156			t
+Serhmun	2423	9242	2013	26
+Serhmun	2386	9215	5664	20
+Sibnagar	2365	9124	3303	5
+Silachari	2323	9177	6483	19
+Sirdukbari	2377	9159	5662	9
+Sonamura	2348	9127			t
+Takarjala	2371	9142	3538	12
+Takirambari	2423	9195	2822	8
+Thakurbari	2440	9223	2957	7
+Taranagar	2397	9137			t
+Teliamura	2384	9163			t
+Tukkalh	2393	9237	1708	12
+Udaipur	2353	9148			t
+Udajpur	2353	9148			aUdaipur
+Uttar Champamura	2383	9134			t
+Vanghmun	2399	9228	5664	10

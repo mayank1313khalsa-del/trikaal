@@ -1,0 +1,3193 @@
+Peru	Zorritos	-368	-8068	Tumbes	269
+Peru	Yurimaguas	-590	-7612	Loreto	269
+Peru	Yupan	-861	-7797	Ancash	269
+Peru	Yungay	-914	-7774	Ancash	269
+Peru	Yungar	-938	-7759	Ancash	269
+Peru	Yumbatos	-632	-7630	San Martín Department	269
+Peru	Yauyucan	-668	-7882	Cajamarca Department	269
+Peru	Yauya	-899	-7729	Ancash	269
+Peru	Yanas	-971	-7675	Huánuco Department	269
+Peru	Yanama	-902	-7747	Ancash	269
+Peru	Yambrasbamba	-574	-7792	Amazonas	269
+Peru	Yamango	-518	-7975	Piura	269
+Peru	Vista Alegre	-736	-7855	Cajamarca Department	269
+Peru	Viru	-842	-7875	La Libertad	269
+Peru	Viduque	-525	-8066	Piura	269
+Peru	Vicos	-933	-7755	Ancash	269
+Peru	Vice	-542	-8078	Piura	269
+Peru	Vaqueria	-371	-8045	Tumbes	269
+Peru	Usquil	-782	-7842	La Libertad	269
+Peru	Urpay	-780	-7808	La Libertad	269
+Peru	Uco	-919	-7693	Ancash	269
+Peru	Uchiza	-846	-7646	San Martín Department	269
+Peru	Tunal	-521	-7968	Piura	269
+Peru	Tumbes	-356	-8044	Tumbes	269
+Peru	Tucume	-651	-7986	Lambayeque	269
+Peru	Trujillo	-812	-7903	La Libertad	269
+Peru	Tournavista	-893	-7471	Huánuco Department	269
+Peru	Tolon	-730	-7930	Cajamarca Department	269
+Peru	Tocache	-819	-7652	San Martín Department	269
+Peru	Tiruntan	-794	-7484	Loreto	269
+Peru	Tingo Maria	-930	-7600	Huánuco Department	269
+Peru	Tingo de Saposoa	-709	-7664	San Martín Department	269
+Peru	Tinco	-927	-7768	Ancash	269
+Peru	Tanguche	-875	-7852	La Libertad	269
+Peru	Tamboya	-517	-7978	Piura	269
+Peru	Tambo Grande	-493	-8034	Piura	269
+Peru	Tamarindo	-731	-7944	La Libertad	269
+Peru	Talara	-458	-8127	Piura	269
+Peru	Talanquera	-517	-8007	Piura	269
+Peru	Talandracas	-511	-8006	Piura	269
+Peru	Tacarpo	-540	-7940	Piura	269
+Peru	Tablazo Norte	-538	-8076	Piura	269
+Peru	Tabalosos	-635	-7668	San Martín Department	269
+Peru	Suyo	-451	-8000	Piura	269
+Peru	Surpampa	-443	-7993	Piura	269
+Peru	Sunchubamba	-748	-7840	Cajamarca Department	269
+Peru	Sullana	-490	-8069	Piura	269
+Peru	Sucre	-896	-7784	Ancash	269
+Peru	Sorochuco	-691	-7826	Cajamarca Department	269
+Peru	Soritor	-614	-7710	San Martín Department	269
+Peru	Sondor	-532	-7941	Piura	269
+Peru	Soledad	-566	-7657	Loreto	269
+Peru	Solecape	-659	-7993	Lambayeque	269
+Peru	Sitabamba	-802	-7773	La Libertad	269
+Peru	Siracat	-741	-7858	Cajamarca Department	269
+Peru	Singo	-528	-7948	Piura	269
+Peru	Simbal	-798	-7881	La Libertad	269
+Peru	Sillapata	-976	-7677	Huánuco Department	269
+Peru	Shunqui	-973	-7678	Huánuco Department	269
+Peru	Shirac	-735	-7805	Cajamarca Department	269
+Peru	Shilla	-923	-7763	Ancash	269
+Peru	Sechura	-556	-8082	Piura	269
+Peru	Sayapullo	-760	-7847	La Libertad	269
+Peru	Sausal	-508	-8021	Piura	269
+Peru	Sartimbamba	-770	-7774	La Libertad	269
+Peru	Sarin	-791	-7790	La Libertad	269
+Peru	Saquena	-467	-7352	Loreto	269
+Peru	Saposoa	-693	-7677	San Martín Department	269
+Peru	Sapillica	-478	-7998	Piura	269
+Peru	Santo Domingo	-810	-7891	La Libertad	269
+Peru	Santiago de Chuco	-814	-7817	La Libertad	269
+Peru	Santiago de Cao	-796	-7924	La Libertad	269
+Peru	Santa Rosa	-676	-7983	Lambayeque	269
+Peru	Santa Paula	-496	-8053	Piura	269
+Peru	Santa Elena	-603	-7409	Loreto	269
+Peru	Santa Elena	-532	-8078	Piura	269
+Peru	Santa Cruz De Succhabamba	-663	-7895	Cajamarca Department	269
+Peru	Santa Clemencia	-900	-7854	Ancash	269
+Peru	San Regis	-451	-7390	Loreto	269
+Peru	San Rafael	-499	-8060	Piura	269
+Peru	San Pedro de Lloc	-743	-7950	La Libertad	269
+Peru	San Pedro de Chonta	-866	-7688	Huánuco Department	269
+Peru	San Pedro	-509	-8003	Piura	269
+Peru	San Pablo	-681	-7657	San Martín Department	269
+Peru	San Lucas ( Pueblo Nuevo de Colan)	-491	-8106	Piura	269
+Peru	San Juan de la Virgen	-363	-8043	Tumbes	269
+Peru	San Juan	-729	-7850	Cajamarca Department	269
+Peru	San Juan	-378	-7328	Loreto	269
+Peru	Sisa	-661	-7669	San Martín Department	269
+Peru	San Jose de Saramuro	-472	-7492	Loreto	269
+Peru	San Jose	-674	-7983	Lambayeque	269
+Peru	San Joaquin de Omaguas	-427	-7341	Loreto	269
+Peru	San Ignacio	-515	-7900	Cajamarca Department	269
+Peru	San Cristobal	-541	-7959	Piura	269
+Peru	Sancor	-499	-8016	Piura	269
+Peru	San Benito	-742	-7893	Cajamarca Department	269
+Peru	Sana	-692	-7958	Lambayeque	269
+Peru	Samne	-799	-7868	La Libertad	269
+Peru	Saman	-614	-7504	Loreto	269
+Peru	Salpo	-801	-7861	La Libertad	269
+Peru	Sallique	-566	-7932	Cajamarca Department	269
+Peru	Salitral	-486	-8068	Piura	269
+Peru	Salinera Colan	-503	-8107	Piura	269
+Peru	Salaverry	-822	-7898	La Libertad	269
+Peru	Salamanca	-782	-7927	La Libertad	269
+Peru	Salala	-511	-7947	Piura	269
+Peru	Rondos	-998	-7669	Huánuco Department	269
+Peru	Rondobamba	-902	-7698	Huánuco Department	269
+Peru	Rioja	-606	-7717	San Martín Department	269
+Peru	Riecito	-472	-8051	Piura	269
+Peru	Reque	-687	-7982	Lambayeque	269
+Peru	Ranrahirca	-917	-7772	Ancash	269
+Peru	Ramon Castilla	-426	-6996	Loreto	269
+Peru	Quiruvilca	-797	-7820	La Libertad	269
+Peru	Quillupampa	-819	-7805	La Libertad	269
+Peru	Quillo	-933	-7804	Ancash	269
+Peru	Quilcate	-682	-7872	Cajamarca Department	269
+Peru	Quiches	-840	-7749	Ancash	269
+Peru	Querocotillo	-627	-7904	Cajamarca Department	269
+Peru	Querecotillo	-484	-8065	Piura	269
+Peru	Quemazon	-652	-7997	Lambayeque	269
+Peru	Punta Arena	-497	-8054	Piura	269
+Peru	Pundin	-522	-7950	Piura	269
+Peru	Puerto Santa	-899	-7865	Ancash	269
+Peru	Puerto Enrique	-592	-7484	Loreto	269
+Peru	Puerto America	-473	-7706	Loreto	269
+Peru	Puente de Los Serranos	-478	-8061	Piura	269
+Peru	Pueblo Nuevo	-719	-7952	La Libertad	269
+Peru	Pueblo Nuevo	-572	-7988	Lambayeque	269
+Peru	Pueblo Nuevo	-524	-7999	Piura	269
+Peru	Pucallpa	-838	-7455	Ucayali	269
+Peru	Hacienda Pucala	-678	-7960	Lambayeque	269
+Peru	Potrerillo	-470	-8010	Piura	269
+Peru	Poroto	-801	-7877	La Libertad	269
+Peru	Pomabamba	-883	-7747	Ancash	269
+Peru	Piura La Vieja	-515	-8007	Piura	269
+Peru	Piura	-518	-8066	Piura	269
+Peru	Pira	-958	-7771	Ancash	269
+Peru	Pimentel	-684	-7993	Lambayeque	269
+Peru	Picsi	-672	-7977	Lambayeque	269
+Peru	Picota	-692	-7633	San Martín Department	269
+Peru	Pias	-787	-7755	La Libertad	269
+Peru	Penachi	-617	-7948	Lambayeque	269
+Peru	Pedregal Chico	-530	-8070	Piura	269
+Peru	Pedregal	-524	-7999	Piura	269
+Peru	Pay Pay	-725	-7923	Cajamarca Department	269
+Peru	Paucas	-915	-7690	Ancash	269
+Peru	Patapo	-673	-7964	Lambayeque	269
+Peru	Parrapos	-778	-7877	La Libertad	269
+Peru	Parobamba	-870	-7743	Ancash	269
+Peru	Pariahuanca	-936	-7758	Ancash	269
+Peru	Paranshique	-783	-7802	La Libertad	269
+Peru	Pantoja	-96	-7518	Loreto	269
+Peru	Pampa Elera Baja	-470	-8015	Piura	269
+Peru	Palo Blanco	-540	-7981	Piura	269
+Peru	Palo Blanco	-505	-8009	Piura	269
+Peru	Paita	-509	-8111	Piura	269
+Peru	Paijan	-773	-7930	La Libertad	269
+Peru	Pacopampa	-634	-7902	Cajamarca Department	269
+Peru	Pachin Bajo	-789	-7863	La Libertad	269
+Peru	Pacherrez	-678	-7953	Lambayeque	269
+Peru	Pacayhua	-999	-7653	Huánuco Department	269
+Peru	Pacasmayo	-740	-7957	La Libertad	269
+Peru	Pacanga	-717	-7950	La Libertad	269
+Peru	Oyotun	-684	-7930	Lambayeque	269
+Peru	Otuzco	-790	-7858	La Libertad	269
+Peru	Otuto	-752	-7807	Cajamarca Department	269
+Peru	Onza de Oro	-549	-8075	Piura	269
+Peru	Omia	-647	-7740	Amazonas	269
+Peru	Olmos	-598	-7975	Lambayeque	269
+Peru	Oidor	-372	-8046	Tumbes	269
+Peru	Ocoto Bajo	-493	-8041	Piura	269
+Peru	Ocoto Alto	-495	-8039	Piura	269
+Peru	Nuevo Andoas	-281	-7645	Loreto	269
+Peru	Niepos	-693	-7913	Cajamarca Department	269
+Peru	Nauta	-451	-7358	Loreto	269
+Peru	Moyobamba	-603	-7697	San Martín Department	269
+Peru	Motupe	-615	-7971	Lambayeque	269
+Peru	Morropon	-519	-7997	Piura	269
+Peru	Morrope	-654	-8001	Lambayeque	269
+Peru	Montevideo	-662	-7782	Amazonas	269
+Peru	Monte Bello	-617	-7517	Loreto	269
+Peru	Monsefu	-687	-7987	Lambayeque	269
+Peru	Mochumi	-654	-7986	Lambayeque	269
+Peru	Moche	-817	-7901	La Libertad	269
+Peru	Mocan	-766	-7924	La Libertad	269
+Peru	Mitupampa	-533	-7948	Piura	269
+Peru	Mirgas	-908	-7709	Ancash	269
+Peru	Miraflores	-517	-8061	Piura	269
+Peru	Menocucho	-802	-7884	La Libertad	269
+Peru	Mayas	-827	-7766	Ancash	269
+Peru	Matara	-725	-7826	Cajamarca Department	269
+Peru	La Matanza	-521	-8009	Piura	269
+Peru	Masanca	-738	-7948	La Libertad	269
+Peru	Mariscal La Mar	-727	-7941	La Libertad	269
+Peru	Mariscal Castilla	-730	-7941	La Libertad	269
+Peru	Marcavelica	-488	-8071	Piura	269
+Peru	Maravillas	-654	-7989	Lambayeque	269
+Peru	Mancora	-411	-8105	Piura	269
+Peru	Malingas	-495	-8025	Piura	269
+Peru	Magdalena	-637	-7790	Amazonas	269
+Peru	Mache	-803	-7854	La Libertad	269
+Peru	Macacara	-492	-8086	Piura	269
+Peru	Macabi Alto	-772	-7937	La Libertad	269
+Peru	Lucma	-764	-7855	La Libertad	269
+Peru	Longar	-639	-7755	Amazonas	269
+Peru	Llata	-942	-7678	Huánuco Department	269
+Peru	Llapo	-851	-7804	Ancash	269
+Peru	Llapa	-698	-7881	Cajamarca Department	269
+Peru	Llama	-651	-7912	Cajamarca Department	269
+Peru	Llacanora	-719	-7843	Cajamarca Department	269
+Peru	Lives	-708	-7904	Cajamarca Department	269
+Peru	La Vina	-637	-7976	Lambayeque	269
+Peru	La Vina	-505	-8016	Piura	269
+Peru	La Union	-983	-7680	Huánuco Department	269
+Peru	La Union	-540	-8074	Piura	269
+Peru	La Traposa	-642	-7957	Lambayeque	269
+Peru	Las Lomas	-465	-8025	Piura	269
+Peru	Laredo	-809	-7896	La Libertad	269
+Peru	La Raya	-652	-7984	Lambayeque	269
+Peru	La Portada de la Sierra	-734	-7938	La Libertad	269
+Peru	La Pena	-367	-8045	Tumbes	269
+Peru	La Peca	-561	-7844	Amazonas	269
+Peru	La Pareja	-531	-7974	Piura	269
+Peru	La Pampa	-866	-7790	Ancash	269
+Peru	La Noria	-480	-8075	Piura	269
+Peru	Lambayeque	-670	-7991	Lambayeque	269
+Peru	Lamas	-642	-7653	San Martín Department	269
+Peru	La Legua - San Jacinto	-524	-8066	Piura	269
+Peru	Huangala	-484	-8060	Piura	269
+Peru	La Huaca	-491	-8096	Piura	269
+Peru	La Horca	-478	-8059	Piura	269
+Peru	Lagunas	-523	-7568	Loreto	269
+Peru	La Grama	-746	-7813	Cajamarca Department	269
+Peru	La Colpa	-783	-7806	La Libertad	269
+Peru	La Colorada	-649	-8000	Lambayeque	269
+Peru	Juzgara	-529	-7947	Piura	269
+Peru	Juanjui	-718	-7673	San Martín Department	269
+Peru	Jepelacio	-612	-7695	San Martín Department	269
+Peru	Jayanca	-639	-7982	Lambayeque	269
+Peru	Jambur	-461	-7994	Piura	269
+Peru	Jaen	-571	-7881	Cajamarca Department	269
+Peru	Jacocha	-519	-7953	Piura	269
+Peru	Iquitos	-375	-7325	Loreto	269
+Peru	Insculas	-576	-7986	Lambayeque	269
+Peru	Incahuasi	-624	-7932	Lambayeque	269
+Peru	Ichocan	-737	-7813	Cajamarca Department	269
+Peru	Huicungo	-732	-7678	San Martín Department	269
+Peru	Huayllapampa	-722	-7853	Cajamarca Department	269
+Peru	Huaylillas	-819	-7734	La Libertad	269
+Peru	Huaylas	-887	-7789	Ancash	269
+Peru	Huasimal	-515	-8017	Piura	269
+Peru	Huari	-935	-7717	Ancash	269
+Peru	Huaraz	-953	-7753	Ancash	269
+Peru	Huarapa	-977	-7621	Huánuco Department	269
+Peru	Huanuco	-993	-7624	Huánuco Department	269
+Peru	Huantar	-945	-7718	Ancash	269
+Peru	Huandoval	-833	-7797	Ancash	269
+Peru	Huanchuy	-936	-7815	Ancash	269
+Peru	Huancas	-617	-7786	Amazonas	269
+Peru	Huancacarpa Alto	-513	-7952	Piura	269
+Peru	Huancabamba	-524	-7945	Piura	269
+Peru	Huamachuco	-780	-7807	La Libertad	269
+Peru	Huachis	-941	-7710	Ancash	269
+Peru	Huaca Rajada	-680	-7960	Lambayeque	269
+Peru	Huacapampa	-693	-7813	Cajamarca Department	269
+Peru	Huacachi	-932	-7694	Ancash	269
+Peru	Honoria	-877	-7471	Huánuco Department	269
+Peru	Guadalupe	-725	-7948	La Libertad	269
+Peru	Garbanzal	-361	-8044	Tumbes	269
+Peru	Francisco de Orellana	-341	-7277	Loreto	269
+Peru	La Florida	-687	-7912	Cajamarca Department	269
+Peru	Florida ( Pomacochas)	-583	-7797	Amazonas	269
+Peru	Ferrenafe	-664	-7979	Lambayeque	269
+Peru	Farias	-781	-7922	La Libertad	269
+Peru	Eten	-691	-7986	Lambayeque	269
+Peru	San Antonio del Estrecho	-245	-7267	Loreto	269
+Peru	Espindola	-464	-7949	Piura	269
+Peru	La Esmeralda	-501	-8107	Piura	269
+Peru	El Verde	-644	-7974	Lambayeque	269
+Peru	El Papayo	-500	-8032	Piura	269
+Peru	El Nuro	-422	-8117	Piura	269
+Peru	El Alto	-427	-8122	Piura	269
+Peru	Dos Palos	-658	-8003	Lambayeque	269
+Peru	Dos de Mayo	-718	-7706	San Martín Department	269
+Peru	Cuyuchugo	-783	-7839	La Libertad	269
+Peru	Cumbibira	-529	-8073	Piura	269
+Peru	Cultambo	-733	-7943	La Libertad	269
+Peru	Culqui	-463	-8000	Piura	269
+Peru	Cospan	-743	-7854	Cajamarca Department	269
+Peru	Coronado	-547	-8073	Piura	269
+Peru	Contamana	-733	-7502	Loreto	269
+Peru	Compin	-770	-7863	La Libertad	269
+Peru	Coletas	-485	-8000	Piura	269
+Peru	Colaya	-608	-7951	Lambayeque	269
+Peru	Colasay	-598	-7907	Cajamarca Department	269
+Peru	Coishco	-902	-7862	Ancash	269
+Peru	Codo del Pozuzo	-967	-7546	Huánuco Department	269
+Peru	Chusis	-552	-8081	Piura	269
+Peru	Chuquis	-968	-7671	Huánuco Department	269
+Peru	Chuquibamba	-693	-7785	Amazonas	269
+Peru	Chumpon	-772	-7932	La Libertad	269
+Peru	Chulucanas	-509	-8016	Piura	269
+Peru	Chuco	-732	-7809	Cajamarca Department	269
+Peru	Chota	-655	-7865	Cajamarca Department	269
+Peru	Chongoyape	-664	-7939	Lambayeque	269
+Peru	Chocope	-779	-7922	La Libertad	269
+Peru	Chipe	-481	-7830	Amazonas	269
+Peru	Chingas	-912	-7699	Ancash	269
+Peru	Chimbote	-908	-7859	Ancash	269
+Peru	Chimban	-625	-7848	Cajamarca Department	269
+Peru	Chiclayo	-677	-7985	Lambayeque	269
+Peru	Chicama	-784	-7915	La Libertad	269
+Peru	Chepen	-722	-7942	La Libertad	269
+Peru	Chavin de Pariarca	-942	-7677	Huánuco Department	269
+Peru	Chazuta	-657	-7614	San Martín Department	269
+Peru	Chalan	-665	-7823	Cajamarca Department	269
+Peru	Chalaco	-541	-8076	Piura	269
+Peru	Chafan Grande	-732	-7938	La Libertad	269
+Peru	Chachapoyas	-623	-7787	Amazonas	269
+Peru	Cerrillo	-713	-7849	Cajamarca Department	269
+Peru	Cerezal	-506	-8063	Piura	269
+Peru	Celendin	-687	-7815	Cajamarca Department	269
+Peru	Cauday	-757	-7807	Cajamarca Department	269
+Peru	Catache	-667	-7903	Cajamarca Department	269
+Peru	Catacaos	-527	-8068	Piura	269
+Peru	Cascas	-748	-7882	La Libertad	269
+Peru	Casa Blanqueada	-374	-8045	Tumbes	269
+Peru	Carhuaz	-928	-7764	Ancash	269
+Peru	Caraz	-905	-7781	Ancash	269
+Peru	Caracucho	-648	-7995	Lambayeque	269
+Peru	Capachique	-787	-7831	La Libertad	269
+Peru	Canchaque	-538	-7961	Piura	269
+Peru	Callejones	-503	-8028	Piura	269
+Peru	Callayuc	-618	-7891	Cajamarca Department	269
+Peru	Callancas	-777	-7848	La Libertad	269
+Peru	Calconga	-701	-7816	Cajamarca Department	269
+Peru	Cajaruro	-574	-7843	Amazonas	269
+Peru	Cajamarca	-716	-7850	Cajamarca Department	269
+Peru	Cajabamba	-762	-7805	Cajamarca Department	269
+Peru	Cachinche	-652	-7981	Lambayeque	269
+Peru	Cachaquito	-443	-7997	Piura	269
+Peru	Buenos Aires	-527	-7997	Piura	269
+Peru	Buena Vista	-848	-7863	La Libertad	269
+Peru	Borja	-447	-7754	Loreto	269
+Peru	Bernal	-545	-8075	Piura	269
+Peru	Bellavista	-706	-7659	San Martín Department	269
+Peru	Bellavista	-567	-7868	Cajamarca Department	269
+Peru	Barraza	-811	-7897	La Libertad	269
+Peru	Barranca	-483	-7668	Loreto	269
+Peru	Bambamarca	-744	-7769	La Libertad	269
+Peru	Bambamarca	-668	-7853	Cajamarca Department	269
+Peru	Balcones de Talandracas	-509	-8008	Piura	269
+Peru	Bagua Grande	-576	-7844	Amazonas	269
+Peru	Ayabaca	-464	-7971	Piura	269
+Peru	Aucayo	-386	-7315	Loreto	269
+Peru	Asuncion	-732	-7852	Cajamarca Department	269
+Peru	Ascope	-771	-7911	La Libertad	269
+Peru	Aricapampa	-781	-7772	La Libertad	269
+Peru	Arahuante	-531	-7572	Loreto	269
+Peru	Anta	-936	-7760	Ancash	269
+Peru	Amashca	-924	-7765	Ancash	269
+Peru	Alto San Ildefonso	-714	-7958	La Libertad	269
+Peru	Alto de la Cruz	-535	-8077	Piura	269
+Peru	Alto Perillo	-708	-7514	Loreto	269
+Peru	Algamarca	-761	-7825	Cajamarca Department	269
+Peru	Alamor	-448	-8040	Piura	269
+Peru	Aija	-978	-7761	Ancash	269
+Peru	Aguaytia	-904	-7551	Ucayali	269
+Peru	Aguas Verdes	-348	-8024	Tumbes	269
+Peru	Agallpampa	-799	-7855	La Libertad	269
+Peru	Acopampa	-929	-7763	Ancash	269
+Peru	Campo Verde	-848	-7481	Ucayali	269
+Peru	Polvora	-791	-7667	San Martín Department	269
+Peru	Sion	-767	-7679	San Martín Department	269
+Peru	Roaboya	-776	-7493	Loreto	269
+Peru	Alfonso Ugarte	-782	-7483	Loreto	269
+Peru	Zapotal	-540	-7870	Cajamarca Department	269
+Peru	Junin Pablo	-885	-7420	Ucayali	269
+Peru	Caimito	-885	-7431	Ucayali	269
+Peru	Shumba Alto	-557	-7881	Cajamarca Department	269
+Peru	Charupa	-501	-7586	Loreto	269
+Peru	Bolivar	-698	-7918	Cajamarca Department	269
+Peru	Santa Rosa	-622	-7908	Cajamarca Department	269
+Peru	Macuaco	-680	-7924	Lambayeque	269
+Peru	Paric	-628	-7913	Cajamarca Department	269
+Peru	Inguer	-625	-7907	Cajamarca Department	269
+Peru	Lishinas	-604	-7914	Cajamarca Department	269
+Peru	Huasicaj	-622	-7929	Lambayeque	269
+Peru	Vaqueria	-776	-7797	La Libertad	269
+Peru	Pallar Alto	-776	-7791	La Libertad	269
+Peru	Pallar Bajo	-776	-7790	La Libertad	269
+Peru	Querobal	-784	-7793	La Libertad	269
+Peru	Congona	-684	-7822	Cajamarca Department	269
+Peru	Huangashanga	-686	-7829	Cajamarca Department	269
+Peru	San Pedrillo	-490	-8029	Piura	269
+Peru	Fatima	-507	-8011	Piura	269
+Peru	Belen	-503	-8016	Piura	269
+Peru	Coyona	-530	-7962	Piura	269
+Peru	La Floresta	-557	-7881	Cajamarca Department	269
+Peru	San Pedro	-560	-7857	Amazonas	269
+Peru	Las Pirias	-563	-7885	Cajamarca Department	269
+Peru	Linderos	-569	-7880	Cajamarca Department	269
+Peru	Siempre Viva	-575	-7867	Amazonas	269
+Peru	Nuevo Horizonte	-584	-7853	Amazonas	269
+Peru	Jorobamba	-585	-7861	Amazonas	269
+Peru	Zapatero	-653	-7649	San Martín Department	269
+Peru	Bello Horizonte	-653	-7630	San Martín Department	269
+Peru	Las Palmas	-653	-7634	San Martín Department	269
+Peru	Las Flores de Mamonaquihua	-666	-7647	San Martín Department	269
+Peru	Mamonaquihua	-666	-7644	San Martín Department	269
+Peru	Buenos Aires	-679	-7633	San Martín Department	269
+Peru	Huanta	-349	-7205	Loreto	269
+Peru	Collud	-679	-7977	Lambayeque	269
+Peru	Fala	-667	-7979	Lambayeque	269
+Peru	La Otra Banda	-694	-7958	Lambayeque	269
+Peru	La Pared	-656	-7981	Lambayeque	269
+Peru	Las Canteras	-672	-7960	Lambayeque	269
+Peru	Mariategui	-671	-7986	Lambayeque	269
+Peru	Nuevo Reque	-688	-7982	Lambayeque	269
+Peru	Valle Nuevo	-658	-7992	Lambayeque	269
+Peru	Villa El Milagro	-690	-7984	Lambayeque	269
+Peru	Las Monicas	-493	-8028	Piura	269
+Peru	Pampa Elera Alta	-471	-8012	Piura	269
+Peru	Pueblo Libre	-494	-8026	Piura	269
+Peru	Puerta Pulache	-474	-8016	Piura	269
+Peru	Sinchi Roca	-488	-8044	Piura	269
+Peru	Naranjitos	-582	-7828	Amazonas	269
+Peru	Chosgon	-593	-7801	Amazonas	269
+Peru	El Hornito	-742	-7955	La Libertad	269
+Peru	La Breita	-426	-8089	Piura	269
+Peru	Papayal	-408	-8074	Tumbes	269
+Peru	Huaypira	-464	-8054	Piura	269
+Peru	El Tambo	-489	-8100	Piura	269
+Peru	Miraflores	-484	-8069	Piura	269
+Peru	La Quebrada	-496	-8058	Piura	269
+Peru	Progreso Bajo	-496	-8052	Piura	269
+Peru	Tutumberos	-534	-7845	Amazonas	269
+Peru	Nueva Esperanza	-364	-8061	Tumbes	269
+Peru	Zarumilla	-350	-8027	Tumbes	269
+Peru	Cruz Blanca	-367	-8042	Tumbes	269
+Peru	Cabuyal	-372	-8044	Tumbes	269
+Peru	Monte Hermoso	-647	-7996	Lambayeque	269
+Peru	Santa Isabel	-648	-7996	Lambayeque	269
+Peru	Tranca Sasape	-649	-7994	Lambayeque	269
+Peru	Cruz Blanca	-650	-7987	Lambayeque	269
+Peru	Sapame	-648	-7983	Lambayeque	269
+Peru	Pativilca	-646	-7967	Lambayeque	269
+Peru	Zungaro Cocha	-383	-7336	Loreto	269
+Peru	Gallito	-383	-7315	Loreto	269
+Peru	Belen	-376	-7325	Loreto	269
+Peru	Manacamiri	-372	-7328	Loreto	269
+Peru	Puerto Alegria	-412	-7005	Loreto	269
+Peru	Annape	-652	-8000	Lambayeque	269
+Peru	Yura	-1625	-7168	Arequipa	269
+Peru	Yunguyo	-1625	-6908	Puno	269
+Peru	Yauri	-1479	-7141	Cuzco Department	269
+Peru	Yauli	-1171	-7547	Junin	269
+Peru	Rosario de Yauca	-1414	-7557	Ica	269
+Peru	Yangas	-1170	-7685	Lima region	269
+Peru	Yanaquihua	-1578	-7288	Arequipa	269
+Peru	Yanaoca	-1422	-7143	Cuzco Department	269
+Peru	Yanahuanca	-1052	-7650	Pasco	269
+Peru	Yanacancha	-1220	-7539	Junin	269
+Peru	Yanacancha	-1024	-7665	Huánuco Department	269
+Peru	Yanaca	-1423	-7316	Apurímac Department	269
+Peru	Yacango	-1709	-7086	Moquegua Department	269
+Peru	Vizcachane	-1581	-7120	Arequipa	269
+Peru	Vitis	-1222	-7581	Lima region	269
+Peru	Vischongo	-1359	-7400	Ayacucho	269
+Peru	Vinto Bajo	-1069	-7770	Lima region	269
+Peru	Vinchos	-1324	-7435	Ayacucho	269
+Peru	Vinchos	-1044	-7628	Pasco	269
+Peru	Vilque Chico	-1521	-6969	Puno	269
+Peru	Vilque	-1577	-7026	Puno	269
+Peru	Tupac Amaru	-1371	-7615	Ica	269
+Peru	Villa Rica	-1074	-7527	Pasco	269
+Peru	Vilcacoto	-1202	-7518	Junin	269
+Peru	Vilcabamba	-1408	-7263	Apurímac Department	269
+Peru	Vilcabamba	-1136	-7563	Junin	269
+Peru	Vilavila	-1519	-7066	Puno	269
+Peru	Vegueta	-1102	-7764	Lima region	269
+Peru	Urubamba	-1330	-7212	Cuzco Department	269
+Peru	Urcos	-1369	-7162	Cuzco Department	269
+Peru	Upaca	-1067	-7774	Lima region	269
+Peru	Umachiri	-1485	-7075	Puno	269
+Peru	Tuti	-1553	-7155	Arequipa	269
+Peru	Turpo	-1379	-7347	Apurímac Department	269
+Peru	Turpay	-1423	-7262	Apurímac Department	269
+Peru	Tungasuca	-1416	-7148	Cuzco Department	269
+Peru	Tulin	-1464	-7507	Ica	269
+Peru	Tucsipampa	-1300	-7479	Huancavelica	269
+Peru	Trapiche	-1172	-7696	Lima region	269
+Peru	Totoroma	-1676	-6936	Puno	269
+Peru	Totorales	-1741	-7037	Tacna	269
+Peru	Totorabamba	-1354	-7366	Apurímac Department	269
+Peru	Toraya	-1405	-7329	Apurímac Department	269
+Peru	Torata	-1708	-7084	Moquegua Department	269
+Peru	Tongos	-1228	-7498	Huancavelica	269
+Peru	Tirapata	-1495	-7040	Puno	269
+Peru	Tinyahuarco	-1077	-7628	Pasco	269
+Peru	Tintay	-1408	-7386	Ayacucho	269
+Peru	Tintay	-1396	-7319	Apurímac Department	269
+Peru	Tinta	-1414	-7141	Cuzco Department	269
+Peru	Ticllos	-1025	-7719	Ancash	269
+Peru	Ticaraya	-1631	-6921	Puno	269
+Peru	Ticaco	-1745	-7005	Tacna	269
+Peru	Tarma	-1142	-7569	Junin	269
+Peru	Tarata	-1747	-7003	Tacna	269
+Peru	Taquile	-1577	-6968	Puno	269
+Peru	Tambopata	-1267	-6936	Madre de Dios	269
+Peru	Tambo	-1480	-7392	Ayacucho	269
+Peru	Talavera	-1365	-7343	Apurímac Department	269
+Peru	Tacna	-1801	-7025	Tacna	269
+Peru	Santiago de Surco	-1214	-7701	Lima region	269
+Peru	Surco	-1188	-7644	Lima region	269
+Peru	Supe	-1080	-7771	Lima region	269
+Peru	Suitucancha	-1179	-7594	Junin	269
+Peru	Subtanjalla	-1402	-7576	Ica	269
+Peru	Sondondo	-1430	-7394	Ayacucho	269
+Peru	Socos	-1321	-7429	Ayacucho	269
+Peru	Sobraya	-1799	-7020	Tacna	269
+Peru	Sihuayro	-1626	-6938	Puno	269
+Peru	Sicuani	-1427	-7123	Cuzco Department	269
+Peru	Sicaya	-1202	-7528	Junin	269
+Peru	Sibayo	-1549	-7146	Arequipa	269
+Peru	Shelby	-1081	-7622	Pasco	269
+Peru	Sayan	-1113	-7719	Lima region	269
+Peru	Satipo	-1125	-7464	Junin	269
+Peru	San Vicente de Canete	-1308	-7639	Lima region	269
+Peru	Santo Tomas de Pata	-1311	-7442	Huancavelica	269
+Peru	Santiago de Tuna	-1198	-7653	Lima region	269
+Peru	Santiago de Lucanamarca	-1384	-7437	Ayacucho	269
+Peru	Santiago de Chocorvos	-1383	-7526	Huancavelica	269
+Peru	Santiago	-1418	-7571	Ica	269
+Peru	Santa Rita de Siguas	-1650	-7209	Arequipa	269
+Peru	Santa Maria de Chicmo	-1366	-7349	Apurímac Department	269
+Peru	Santa Maria	-1201	-7689	Lima region	269
+Peru	Santa Lucia	-1570	-7061	Puno	269
+Peru	Santa Dominguita	-1427	-7567	Ica	269
+Peru	Santa Cruz	-1383	-7614	Ica	269
+Peru	Santa Barbara	-1307	-7645	Lima region	269
+Peru	Santa Ana	-1287	-7272	Cuzco Department	269
+Peru	San Ramon	-1112	-7536	Junin	269
+Peru	San Pedro de Chuparo	-1352	-7368	Apurímac Department	269
+Peru	San Pedro de Cajas	-1125	-7586	Junin	269
+Peru	San Pedro	-1477	-7410	Ayacucho	269
+Peru	San Pablo	-1420	-7132	Cuzco Department	269
+Peru	San Miguel de Cauri	-1014	-7662	Huánuco Department	269
+Peru	San Miguel	-1301	-7398	Ayacucho	269
+Peru	San Luis de Shuaro	-1089	-7529	Junin	269
+Peru	San Luis	-1208	-7699	Lima region	269
+Peru	San Juan de Iris	-1168	-7652	Lima region	269
+Peru	San Juan de Chito	-1364	-7393	Ayacucho	269
+Peru	San Juan Bautista	-1401	-7574	Ica	269
+Peru	San Juan	-1537	-7516	Ica	269
+Peru	San Juan	-1466	-7420	Ayacucho	269
+Peru	San Jose de Tomate	-1434	-7478	Ayacucho	269
+Peru	San Jose de Huarcaya	-1383	-7439	Ayacucho	269
+Peru	San Jeronimo	-1365	-7336	Apurímac Department	269
+Peru	San Jeronimo De Tunan	-1196	-7528	Junin	269
+Peru	San Jacinto	-1659	-7271	Arequipa	269
+Peru	San Isidro	-1210	-7704	Lima region	269
+Peru	San Genaro	-1319	-7514	Huancavelica	269
+Peru	Sandia	-1432	-6947	Puno	269
+Peru	San Damian	-1202	-7639	Lima region	269
+Peru	San Cristobal	-1674	-7071	Moquegua Department	269
+Peru	San Cristobal	-1173	-7606	Junin	269
+Peru	Sancos	-1506	-7395	Ayacucho	269
+Peru	San Clemente	-1367	-7615	Ica	269
+Peru	San Bartolome	-1191	-7653	Lima region	269
+Peru	San Bartolo	-1238	-7678	Lima region	269
+Peru	Sanayca	-1420	-7335	Apurímac Department	269
+Peru	San Agustin	-1199	-7524	Junin	269
+Peru	Sama Grande	-1779	-7050	Tacna	269
+Peru	Sacuaya	-1676	-7071	Moquegua Department	269
+Peru	Sacsamarca	-1394	-7431	Ayacucho	269
+Peru	Rio Seco	-1091	-7529	Junin	269
+Peru	Rio Grande	-1452	-7520	Ica	269
+Peru	Ricardo Palma	-1192	-7666	Lima region	269
+Peru	Quinota	-1431	-7214	Cuzco Department	269
+Peru	Quinistaquillas	-1675	-7088	Moquegua Department	269
+Peru	Quinches	-1231	-7614	Lima region	269
+Peru	Quilmana	-1295	-7638	Lima region	269
+Peru	Quilcata	-1525	-7345	Ayacucho	269
+Peru	Quilahuani	-1732	-7026	Tacna	269
+Peru	Queropalca	-1018	-7680	Huánuco Department	269
+Peru	Querco	-1398	-7498	Huancavelica	269
+Peru	Quequena	-1656	-7145	Arequipa	269
+Peru	Putina	-1548	-6943	Puno	269
+Peru	Pusi	-1544	-6993	Puno	269
+Peru	Puquio	-1470	-7413	Ayacucho	269
+Peru	Puquina	-1662	-7118	Moquegua Department	269
+Peru	Punta de Bombon	-1717	-7179	Arequipa	269
+Peru	Puno	-1584	-7002	Puno	269
+Peru	Puno	-1415	-7571	Ica	269
+Peru	Pumachuco	-1333	-7374	Apurímac Department	269
+Peru	Pullo	-1521	-7383	Ayacucho	269
+Peru	Pujocucho	-1715	-7036	Tacna	269
+Peru	Puyca	-1506	-7269	Arequipa	269
+Peru	Supe Puerto	-1080	-7774	Lima region	269
+Peru	Puerto Ocopa	-1114	-7431	Junin	269
+Peru	Puerto Maldonado	-1259	-6920	Madre de Dios	269
+Peru	Puerto Huarmey	-1010	-7817	Ancash	269
+Peru	Pucara	-1598	-7146	Arequipa	269
+Peru	Poroy	-1350	-7204	Cuzco Department	269
+Peru	Pomacocha	-1408	-7359	Apurímac Department	269
+Peru	Pomachaca	-1138	-7569	Junin	269
+Peru	Plateria	-1595	-6983	Puno	269
+Peru	Pisco	-1371	-7621	Ica	269
+Peru	Pisac	-1342	-7185	Cuzco Department	269
+Peru	Pinchollo	-1562	-7184	Arequipa	269
+Peru	Pilpichaca	-1333	-7498	Huancavelica	269
+Peru	Pillpinto	-1395	-7176	Cuzco Department	269
+Peru	Pilcuyo	-1611	-6955	Puno	269
+Peru	Pilcomayo	-1205	-7525	Junin	269
+Peru	Piedra Blanca	-1797	-7018	Tacna	269
+Peru	Pichari	-1250	-7382	Cuzco Department	269
+Peru	Perene	-1095	-7523	Junin	269
+Peru	Paucarcolla	-1574	-7006	Puno	269
+Peru	Paucarbamba	-1255	-7453	Huancavelica	269
+Peru	Paucar	-1037	-7645	Pasco	269
+Peru	Pativilca	-1070	-7778	Lima region	269
+Peru	Parquin	-1097	-7672	Lima region	269
+Peru	Pariamarca	-1149	-7663	Lima region	269
+Peru	Parco	-1180	-7554	Junin	269
+Peru	Paras	-1355	-7463	Ayacucho	269
+Peru	Paramonga	-1067	-7783	Lima region	269
+Peru	Paracas	-1387	-7627	Ica	269
+Peru	Pangoa	-1212	-7300	Cuzco Department	269
+Peru	Pancan	-1175	-7549	Junin	269
+Peru	Pampas	-1240	-7487	Huancavelica	269
+Peru	Pampamarca	-1443	-7321	Apurímac Department	269
+Peru	Pampamarca	-1415	-7146	Cuzco Department	269
+Peru	Pampa de Tate	-1415	-7569	Ica	269
+Peru	Pampachiri	-1419	-7354	Apurímac Department	269
+Peru	Palpa	-1453	-7519	Ica	269
+Peru	Palo	-1313	-7630	Lima region	269
+Peru	Palca	-1524	-7060	Puno	269
+Peru	Pacocha	-1765	-7134	Moquegua Department	269
+Peru	Pacllon	-1023	-7707	Ancash	269
+Peru	Pachascucho	-1176	-7553	Junin	269
+Peru	Pachaconas	-1422	-7302	Apurímac Department	269
+Peru	Paccha	-1185	-7551	Junin	269
+Peru	Paccaritambo	-1376	-7196	Cuzco Department	269
+Peru	Pacaran	-1287	-7605	Lima region	269
+Peru	Pacapausa	-1495	-7337	Ayacucho	269
+Peru	Paca	-1171	-7552	Junin	269
+Peru	Oyon	-1067	-7677	Lima region	269
+Peru	Oyolo	-1518	-7319	Ayacucho	269
+Peru	Oxapampa	-1058	-7540	Pasco	269
+Peru	Otoca	-1449	-7469	Ayacucho	269
+Peru	Oropesa	-1359	-7176	Cuzco Department	269
+Peru	Orcotuna	-1197	-7531	Junin	269
+Peru	Orcopampa	-1527	-7234	Arequipa	269
+Peru	Ondores	-1108	-7615	Junin	269
+Peru	Ollantaytambo	-1326	-7226	Cuzco Department	269
+Peru	Ocuviri	-1511	-7091	Puno	269
+Peru	Ocros	-1339	-7392	Ayacucho	269
+Peru	Ocros	-1040	-7740	Ancash	269
+Peru	Ocobamba	-1348	-7356	Apurímac Department	269
+Peru	Ocana	-1440	-7482	Ayacucho	269
+Peru	Nunoa	-1448	-7064	Puno	269
+Peru	Nuevo Imperial	-1308	-7632	Lima region	269
+Peru	Asentamiento Humano Nicolas de Pierola	-1194	-7671	Lima region	269
+Peru	Nazca	-1483	-7494	Ica	269
+Peru	Moya	-1242	-7515	Huancavelica	269
+Peru	Mosca	-1034	-7629	Huánuco Department	269
+Peru	Morococha	-1159	-7606	Junin	269
+Peru	Morcolla	-1411	-7387	Ayacucho	269
+Peru	Moquegua	-1720	-7094	Moquegua Department	269
+Peru	Mollendo	-1702	-7201	Arequipa	269
+Peru	Mollebamba	-1443	-7291	Apurímac Department	269
+Peru	Molinos	-1174	-7545	Junin	269
+Peru	Mito	-1194	-7534	Junin	269
+Peru	Mirave	-1748	-7055	Tacna	269
+Peru	Miraflores	-1211	-7703	Lima region	269
+Peru	Mejia	-1710	-7191	Arequipa	269
+Peru	Mazo Cruz	-1674	-6972	Puno	269
+Peru	Mazamari	-1133	-7453	Junin	269
+Peru	Mayocc	-1281	-7439	Huancavelica	269
+Peru	Mavila	-1193	-6912	Madre de Dios	269
+Peru	Matucana	-1185	-7640	Lima region	269
+Peru	Mariscal Caceres	-1253	-7493	Huancavelica	269
+Peru	Mariposa	-1141	-7475	Junin	269
+Peru	Minas de Marcona	-1521	-7511	Ica	269
+Peru	Marcas	-1289	-7440	Huancavelica	269
+Peru	Marca	-1009	-7747	Ancash	269
+Peru	Maranura	-1296	-7266	Cuzco Department	269
+Peru	Marangani	-1436	-7117	Cuzco Department	269
+Peru	Mamara	-1423	-7259	Apurímac Department	269
+Peru	Mallay	-1072	-7687	Lima region	269
+Peru	Mala	-1266	-7663	Lima region	269
+Peru	Madrigal	-1561	-7181	Arequipa	269
+Peru	Macusani	-1408	-7043	Puno	269
+Peru	Machupicchu	-1316	-7252	Cuzco Department	269
+Peru	Maca	-1564	-7177	Arequipa	269
+Peru	Los Aquijes	-1410	-7569	Ica	269
+Peru	Longar	-1401	-7575	Ica	269
+Peru	Locumba	-1761	-7076	Tacna	269
+Peru	Lluta	-1601	-7201	Arequipa	269
+Peru	Llusco	-1434	-7211	Cuzco Department	269
+Peru	Llocllapampa	-1182	-7562	Junin	269
+Peru	Llique	-1453	-7214	Cuzco Department	269
+Peru	Llipa	-1038	-7721	Ancash	269
+Peru	Llacllin	-1007	-7762	Ancash	269
+Peru	Livitaca	-1431	-7169	Cuzco Department	269
+Peru	Lima	-1204	-7703	Lima Province	269
+Peru	Layo	-1449	-7116	Cuzco Department	269
+Peru	Las Yaras	-1786	-7056	Tacna	269
+Peru	Las Salinas	-1254	-7672	Lima region	269
+Peru	Lares	-1310	-7204	Cuzco Department	269
+Peru	Laraos	-1235	-7579	Lima region	269
+Peru	Laramarca	-1395	-7504	Huancavelica	269
+Peru	La Quinua	-1062	-7618	Pasco	269
+Peru	La Planchada	-1640	-7322	Arequipa	269
+Peru	La Oroya	-1152	-7590	Junin	269
+Peru	Langui	-1443	-7127	Cuzco Department	269
+Peru	Langa	-1213	-7642	Lima region	269
+Peru	Lampa	-1535	-7037	Puno	269
+Peru	Lambrama	-1387	-7277	Apurímac Department	269
+Peru	La Huaca	-1153	-7720	Lima region	269
+Peru	Lachaqui	-1155	-7663	Lima region	269
+Peru	Kishuara	-1369	-7312	Apurímac Department	269
+Peru	Junin	-1116	-7599	Junin	269
+Peru	Juliaca	-1550	-7013	Puno	269
+Peru	Juli	-1622	-6945	Puno	269
+Peru	Julcan	-1176	-7544	Junin	269
+Peru	Julcamarca	-1301	-7444	Huancavelica	269
+Peru	Villa Poeta Jose Galvez Barrenechea	-1221	-7691	Lima region	269
+Peru	Jecuan	-1147	-7727	Lima region	269
+Peru	Jauja	-1178	-7550	Junin	269
+Peru	Jatun Orcochiri	-1575	-7135	Arequipa	269
+Peru	Izcuchaca	-1250	-7500	Huancavelica	269
+Peru	Ite	-1786	-7097	Tacna	269
+Peru	Ispacas	-1576	-7292	Arequipa	269
+Peru	Islay (Matarani)	-1700	-7210	Arequipa	269
+Peru	Iscos	-1210	-7529	Junin	269
+Peru	Ingenio	-1189	-7527	Junin	269
+Peru	Independencia	-1199	-7705	Lima region	269
+Peru	Incuyo	-1525	-7357	Ayacucho	269
+Peru	Inapari	-1095	-6958	Madre de Dios	269
+Peru	Imperial	-1306	-7635	Lima region	269
+Peru	Ilo	-1763	-7134	Moquegua Department	269
+Peru	Ilave	-1608	-6967	Puno	269
+Peru	Ilabaya	-1742	-7051	Tacna	269
+Peru	Ichupampa	-1565	-7169	Arequipa	269
+Peru	Ica	-1408	-7573	Ica	269
+Peru	Iberia	-1141	-6949	Madre de Dios	269
+Peru	Humay	-1372	-7589	Ica	269
+Peru	Umamarca	-1405	-7357	Apurímac Department	269
+Peru	San Juan de Huirpacancha	-1396	-7524	Huancavelica	269
+Peru	Huayucachi	-1214	-7522	Junin	269
+Peru	Huaytara	-1360	-7535	Huancavelica	269
+Peru	San Agustin de Huayopampa	-1135	-7682	Lima region	269
+Peru	Huaynacotas	-1513	-7281	Arequipa	269
+Peru	Huayllapampa	-1006	-7754	Ancash	269
+Peru	Huayllahuara	-1241	-7518	Huancavelica	269
+Peru	Huayana	-1405	-7361	Apurímac Department	269
+Peru	Huaura	-1107	-7760	Lima region	269
+Peru	Huata	-1562	-6997	Puno	269
+Peru	Huasta	-1012	-7715	Ancash	269
+Peru	Huasicancha	-1233	-7528	Junin	269
+Peru	Huasahuasi	-1127	-7565	Junin	269
+Peru	Huarmey	-1007	-7815	Ancash	269
+Peru	Huaribamba	-1228	-7494	Huancavelica	269
+Peru	Huaran	-1331	-7203	Cuzco Department	269
+Peru	Huaral	-1150	-7721	Lima region	269
+Peru	Huaquirca	-1434	-7289	Apurímac Department	269
+Peru	Huanuara	-1731	-7032	Tacna	269
+Peru	Huantan	-1246	-7581	Lima region	269
+Peru	Huanta	-1293	-7425	Ayacucho	269
+Peru	Huanipaca	-1349	-7293	Apurímac Department	269
+Peru	Huancayo	-1207	-7521	Junin	269
+Peru	Huancaya	-1220	-7580	Lima region	269
+Peru	Huancavelica	-1279	-7497	Huancavelica	269
+Peru	Huancaraylla	-1372	-7410	Ayacucho	269
+Peru	Huancane	-1582	-7089	Puno	269
+Peru	Huanca Huanca	-1292	-7461	Huancavelica	269
+Peru	Huanca	-1603	-7188	Arequipa	269
+Peru	Huambo	-1573	-7211	Arequipa	269
+Peru	Huambo	-1368	-7419	Ayacucho	269
+Peru	Huamantanga	-1150	-7675	Lima region	269
+Peru	Huamanquiquia	-1373	-7427	Ayacucho	269
+Peru	Huamanguilla	-1407	-7569	Ica	269
+Peru	Hualmay	-1110	-7761	Lima region	269
+Peru	Huachos	-1322	-7553	Huancavelica	269
+Peru	Huachocolpa	-1303	-7495	Huancavelica	269
+Peru	Huacho	-1112	-7761	Lima region	269
+Peru	Herbay Bajo	-1313	-7640	Lima region	269
+Peru	Quichas	-1058	-7677	Lima region	269
+Peru	Compania	-1307	-7425	Ayacucho	269
+Peru	Gorgorillo	-1034	-7713	Ancash	269
+Peru	San Miguel de Enenas	-1075	-7522	Pasco	269
+Peru	Progreso	-1407	-7248	Apurímac Department	269
+Peru	El Carmen	-1397	-7573	Ica	269
+Peru	El Cardo	-1660	-7273	Arequipa	269
+Peru	Desaguadero	-1657	-6904	Puno	269
+Peru	Cusco	-1353	-7197	Cuzco Department	269
+Peru	Cullhuas	-1222	-7517	Junin	269
+Peru	Cuchumbaya	-1675	-7069	Moquegua Department	269
+Peru	Cotaruse	-1442	-7321	Apurímac Department	269
+Peru	Cosos	-1606	-7249	Arequipa	269
+Peru	Corpanqui	-1029	-7720	Ancash	269
+Peru	Coracora	-1503	-7378	Ayacucho	269
+Peru	Conima	-1546	-6944	Puno	269
+Peru	Congas	-1034	-7744	Ancash	269
+Peru	Congalla	-1296	-7449	Huancavelica	269
+Peru	Concepcion	-1192	-7531	Junin	269
+Peru	Concacha	-1355	-7280	Apurímac Department	269
+Peru	Combapata	-1410	-7143	Cuzco Department	269
+Peru	Comas	-1172	-7508	Junin	269
+Peru	Colquepata	-1336	-7167	Cuzco Department	269
+Peru	Collazos	-1400	-7577	Ica	269
+Peru	Colcabamba	-1401	-7325	Apurímac Department	269
+Peru	Colca	-1371	-7403	Ayacucho	269
+Peru	Cochas	-1003	-7650	Huánuco Department	269
+Peru	Cocharcas	-1361	-7374	Apurímac Department	269
+Peru	Cocachacra	-1709	-7176	Arequipa	269
+Peru	Cocachacra	-1191	-7654	Lima region	269
+Peru	Circamarca	-1373	-7412	Ayacucho	269
+Peru	Chupaca	-1207	-7528	Junin	269
+Peru	Chungui	-1322	-7362	Ayacucho	269
+Peru	San Pedro de Chunan	-1173	-7549	Junin	269
+Peru	Chullune	-1582	-6999	Puno	269
+Peru	Chosica	-1194	-7671	Lima region	269
+Peru	Chongos Alto	-1231	-7529	Junin	269
+Peru	Chojata	-1639	-7073	Moquegua Department	269
+Peru	Chivay	-1564	-7160	Arequipa	269
+Peru	Chiquintirca	-1306	-7371	Ayacucho	269
+Peru	Chipispaya	-1750	-7022	Tacna	269
+Peru	Chingora	-1538	-7017	Puno	269
+Peru	Chinchaypujio	-1363	-7223	Cuzco Department	269
+Peru	Chincha Alta	-1341	-7613	Ica	269
+Peru	Chimbo	-1628	-6920	Puno	269
+Peru	Chilca	-1252	-7674	Lima region	269
+Peru	Chijichaya	-1617	-6969	Puno	269
+Peru	Chiara	-1387	-7367	Apurímac Department	269
+Peru	Checca	-1447	-7139	Cuzco Department	269
+Peru	Checcapucara	-1418	-7169	Cuzco Department	269
+Peru	Checacupe	-1403	-7145	Cuzco Department	269
+Peru	Chavin	-1308	-7591	Ica	269
+Peru	Chaupimarca	-1041	-7646	Pasco	269
+Peru	Charcani Chico	-1631	-7150	Arequipa	269
+Peru	Chancay	-1157	-7727	Lima region	269
+Peru	Chambara	-1203	-7537	Junin	269
+Peru	Chamaca	-1430	-7185	Cuzco Department	269
+Peru	Challabamba	-1321	-7165	Cuzco Department	269
+Peru	Chalhuanca	-1572	-7132	Arequipa	269
+Peru	San Juan de Chacna	-1392	-7318	Apurímac Department	269
+Peru	Chachas	-1550	-7227	Arequipa	269
+Peru	Chaccrampa	-1396	-7361	Apurímac Department	269
+Peru	Cerro de Pasco	-1067	-7625	Pasco	269
+Peru	Ccapi	-1385	-7208	Cuzco Department	269
+Peru	Cayna	-1027	-7639	Huánuco Department	269
+Peru	Cayara	-1380	-7399	Ayacucho	269
+Peru	Ccatca	-1361	-7156	Cuzco Department	269
+Peru	Carumas	-1681	-7069	Moquegua Department	269
+Peru	Caritamaya	-1601	-6976	Puno	269
+Peru	Carhuanca	-1374	-7379	Ayacucho	269
+Peru	Carhuamayo	-1092	-7603	Junin	269
+Peru	Santa Barbara de Carhuacayan	-1120	-7629	Junin	269
+Peru	Carhuacallanga	-1235	-7520	Junin	269
+Peru	Carapo	-1384	-7432	Ayacucho	269
+Peru	Carampa	-1365	-7424	Ayacucho	269
+Peru	Caral	-1089	-7750	Lima region	269
+Peru	Caraybamba	-1438	-7316	Apurímac Department	269
+Peru	Caracoto	-1557	-7010	Puno	269
+Peru	Capacmarca	-1401	-7200	Cuzco Department	269
+Peru	Capachica	-1564	-6983	Puno	269
+Peru	Canis	-1034	-7717	Ancash	269
+Peru	Candarave	-1727	-7025	Tacna	269
+Peru	Canchayllo	-1180	-7572	Junin	269
+Peru	Cancha Cancha	-1361	-7431	Ayacucho	269
+Peru	Cambrune	-1682	-7068	Moquegua Department	269
+Peru	Camana	-1662	-7271	Arequipa	269
+Peru	Callao	-1205	-7713	Callao	269
+Peru	Callanmarca	-1287	-7462	Huancavelica	269
+Peru	Caleta Vidal	-1086	-7770	Lima region	269
+Peru	Caleta de Carquin	-1109	-7763	Lima region	269
+Peru	Calderones	-1416	-7570	Ica	269
+Peru	Caldera	-1109	-7746	Lima region	269
+Peru	Calca	-1333	-7195	Cuzco Department	269
+Peru	Calango	-1253	-7654	Lima region	269
+Peru	Calana	-1794	-7019	Tacna	269
+Peru	Cajacay	-1016	-7744	Ancash	269
+Peru	Cairani	-1729	-7036	Tacna	269
+Peru	Cachora	-1351	-7281	Apurímac Department	269
+Peru	Cabanilla	-1562	-7035	Puno	269
+Peru	Cabana	-1565	-7032	Puno	269
+Peru	Buena Vista	-1155	-7725	Lima region	269
+Peru	Boza	-1158	-7720	Lima region	269
+Peru	Belen	-1381	-7376	Ayacucho	269
+Peru	Barranco	-1214	-7702	Lima region	269
+Peru	Barranca	-1075	-7777	Lima region	269
+Peru	Azangaro	-1491	-7020	Puno	269
+Peru	Ayna	-1265	-7392	Ayacucho	269
+Peru	Ayaviri	-1489	-7059	Puno	269
+Peru	Ayamarca	-1400	-7505	Huancavelica	269
+Peru	Ayahuasi	-1515	-7274	Arequipa	269
+Peru	Ayacucho	-1316	-7422	Ayacucho	269
+Peru	Atuncolla	-1569	-7014	Puno	269
+Peru	Atacocha	-1057	-7621	Pasco	269
+Peru	Asia	-1278	-7656	Lima region	269
+Peru	Arirahua	-1566	-7294	Arequipa	269
+Peru	Arequipa	-1640	-7154	Arequipa	269
+Peru	Arapa	-1514	-7011	Puno	269
+Peru	Aquia	-1007	-7714	Ancash	269
+Peru	Apongo	-1401	-7393	Ayacucho	269
+Peru	Antaparco	-1308	-7441	Huancavelica	269
+Peru	Anta	-1347	-7215	Cuzco Department	269
+Peru	Anta	-1281	-7464	Huancavelica	269
+Peru	Andajes	-1079	-7691	Lima region	269
+Peru	Andahuaylas	-1366	-7339	Apurímac Department	269
+Peru	Andabamba	-1270	-7462	Huancavelica	269
+Peru	Ancobamba	-1404	-7310	Apurímac Department	269
+Peru	Ambo	-1013	-7620	Huánuco Department	269
+Peru	Ambato	-1275	-7482	Huancavelica	269
+Peru	Alerta	-1166	-6924	Madre de Dios	269
+Peru	Alegria	-1212	-6912	Madre de Dios	269
+Peru	Ayrihuanca	-1412	-7261	Apurímac Department	269
+Peru	Acostambo	-1237	-7505	Huancavelica	269
+Peru	Acos	-1395	-7174	Cuzco Department	269
+Peru	Acos	-1127	-7682	Lima region	269
+Peru	Acolla	-1173	-7555	Junin	269
+Peru	Acocro	-1322	-7404	Ayacucho	269
+Peru	Acpitan	-1384	-7242	Apurímac Department	269
+Peru	Accomarca	-1380	-7390	Ayacucho	269
+Peru	Acari	-1542	-7461	Arequipa	269
+Peru	Abancay	-1363	-7288	Apurímac Department	269
+Peru	Antapallpa	-1413	-7172	Cuzco Department	269
+Peru	Tarucuyo	-1489	-7155	Cuzco Department	269
+Peru	Mosoc Llacta	-1412	-7147	Cuzco Department	269
+Peru	Huayllati	-1393	-7248	Apurímac Department	269
+Peru	Sabaino	-1431	-7295	Apurímac Department	269
+Peru	Anchayaque	-1462	-7207	Cuzco Department	269
+Peru	Santo Tomas	-1445	-7208	Cuzco Department	269
+Peru	Jacobo Hunter	-1644	-7155	Arequipa	269
+Peru	Huarancante	-1577	-7146	Arequipa	269
+Peru	Ccolo	-1551	-7149	Arequipa	269
+Peru	Huarichancara	-1564	-7106	Arequipa	269
+Peru	Llongasora	-1564	-7130	Arequipa	269
+Peru	Jayune	-1556	-7130	Arequipa	269
+Peru	Chuquitira	-1729	-7004	Tacna	269
+Peru	Callanca	-1418	-7114	Cuzco Department	269
+Peru	Cullcuyre	-1409	-7133	Cuzco Department	269
+Peru	Cahuanuyo	-1434	-7146	Cuzco Department	269
+Peru	Ccaquiracunca	-1428	-7145	Cuzco Department	269
+Peru	Chignayhua	-1425	-7144	Cuzco Department	269
+Peru	Ccuntuma	-1413	-7141	Cuzco Department	269
+Peru	Chiara	-1409	-7140	Cuzco Department	269
+Peru	Lima Pampa	-1409	-7134	Cuzco Department	269
+Peru	Jayobamba	-1409	-7134	Cuzco Department	269
+Peru	Queromarca	-1418	-7138	Cuzco Department	269
+Peru	Qquea	-1418	-7136	Cuzco Department	269
+Peru	Conchopata	-1447	-7120	Cuzco Department	269
+Peru	Cayco	-1434	-7116	Cuzco Department	269
+Peru	Mosoc Cancha	-1429	-7109	Cuzco Department	269
+Peru	Huayna Alcalde	-1427	-7110	Cuzco Department	269
+Peru	Salamanca	-1550	-7283	Arequipa	269
+Peru	San Antonio	-1428	-7565	Ica	269
+Peru	Huarango Mocho	-1419	-7570	Ica	269
+Peru	San Pedro de Larcay	-1417	-7357	Ayacucho	269
+Peru	Santa Ana de Huaycahuacho	-1423	-7396	Ayacucho	269
+Peru	San Juan de La Libertad	-1125	-7569	Junin	269
+Peru	Patay	-1131	-7557	Junin	269
+Peru	Moyobamba	-1438	-7389	Ayacucho	269
+Peru	Andabamba	-1001	-7624	Huánuco Department	269
+Peru	Tiambra	-1124	-7569	Junin	269
+Peru	Chicchicay	-1272	-7595	Lima region	269
+Peru	Ochonga	-1132	-7576	Junin	269
+Peru	Sacsamarca	-1141	-7572	Junin	269
+Peru	Calca	-1130	-7571	Junin	269
+Peru	Muruhuay	-1135	-7565	Junin	269
+Peru	Huaracayo	-1135	-7563	Junin	269
+Peru	Huaylla	-1015	-7619	Huánuco Department	269
+Peru	Quio	-1022	-7637	Huánuco Department	269
+Peru	Angasmarca	-1024	-7623	Huánuco Department	269
+Peru	Carhuacatac	-1145	-7569	Junin	269
+Peru	Chacos	-1036	-7617	Huánuco Department	269
+Peru	Chinchan	-1047	-7615	Pasco	269
+Peru	Yarusyacan	-1049	-7620	Pasco	269
+Peru	Huayo	-1049	-7637	Pasco	269
+Peru	Yanacocha	-1047	-7650	Pasco	269
+Peru	Oventeni	-1075	-7422	Ucayali	269
+Peru	Maldonadillo	-1074	-7372	Ucayali	269
+Peru	Huaccana	-1339	-7369	Apurímac Department	269
+Peru	Sallacconi	-1414	-6999	Puno	269
+Peru	Cacachaqui	-1183	-7638	Lima region	269
+Peru	San Jose de Andaychagua	-1175	-7601	Junin	269
+Peru	El Sol	-1104	-7759	Lima region	269
+Peru	Huacoy	-1186	-7701	Lima region	269
+Peru	Nueva Vida	-555	-7669	Loreto	269
+Peru	Poyentimari	-1233	-7289	Cuzco Department	269
+Peru	San Isidro	-386	-7135	Loreto	269
+Peru	Monte Israel	-388	-7144	Loreto	269
+Peru	San Antonio	-381	-7157	Loreto	269
+Peru	Sapuena	-477	-7362	Loreto	269
+Peru	Paratushiali	-1129	-7470	Junin	269
+Peru	Bellavista	-1127	-7466	Junin	269
+Peru	Huantashiri	-1121	-7452	Junin	269
+Peru	Villa Capiri	-1113	-7467	Junin	269
+Peru	Rio Chari Alto	-1109	-7465	Junin	269
+Peru	Union Capiri	-1109	-7470	Junin	269
+Peru	Yavirironi	-1108	-7472	Junin	269
+Peru	Maucallacta	-1356	-7349	Apurímac Department	269
+Peru	Manchaybamba	-1359	-7333	Apurímac Department	269
+Peru	Ccarancalla	-1365	-7340	Apurímac Department	269
+Peru	Buena Vista	-1369	-7348	Apurímac Department	269
+Peru	Socospata	-1378	-7346	Apurímac Department	269
+Peru	Cupisa	-1368	-7328	Apurímac Department	269
+Peru	Choccecancha	-1368	-7326	Apurímac Department	269
+Peru	Pulluri	-1355	-7328	Apurímac Department	269
+Peru	Pichiupata	-1368	-7308	Apurímac Department	269
+Peru	Huancas	-1348	-7337	Apurímac Department	269
+Peru	Nueva Luz	-1147	-7303	Cuzco Department	269
+Peru	Chapaya	-519	-7943	Piura	269
+Peru	Ulpamache	-532	-7951	Piura	269
+Peru	San Jose	-629	-7848	Cajamarca Department	269
+Peru	Quispe	-621	-7829	Amazonas	269
+Peru	Chalamarca	-650	-7848	Cajamarca Department	269
+Peru	Collonce	-628	-7821	Amazonas	269
+Peru	Trita	-615	-7801	Amazonas	269
+Peru	Dos de Mayo	-672	-7780	Amazonas	269
+Peru	San Vicente de Paul	-700	-7792	La Libertad	269
+Peru	Pariacolca	-932	-7799	Ancash	269
+Peru	Huacho	-931	-7795	Ancash	269
+Peru	Llacta	-903	-7783	Ancash	269
+Peru	Ichic Huaylas	-904	-7781	Ancash	269
+Peru	Cullashpampa	-901	-7781	Ancash	269
+Peru	Acobamba	-914	-7774	Ancash	269
+Peru	Tumpa	-917	-7767	Ancash	269
+Peru	Mishqui	-926	-7766	Ancash	269
+Peru	Toma	-927	-7767	Ancash	269
+Peru	Maya	-929	-7768	Ancash	269
+Peru	Chavin	-943	-7753	Ancash	269
+Peru	Copa Chico	-928	-7757	Ancash	269
+Peru	Hualcan	-926	-7761	Ancash	269
+Peru	Mariscal Benavides	-639	-7750	Amazonas	269
+Peru	Huambo	-643	-7754	Amazonas	269
+Peru	La Soledad	-803	-7747	La Libertad	269
+Peru	Parcoy	-804	-7748	La Libertad	269
+Peru	Urpay	-835	-7739	La Libertad	269
+Peru	Condor Cerro	-841	-7749	Ancash	269
+Peru	Challas	-844	-7732	La Libertad	269
+Peru	Alto Peru	-630	-7710	San Martín Department	269
+Peru	Alto Mayo	-570	-7747	San Martín Department	269
+Peru	Angaiza	-582	-7739	San Martín Department	269
+Peru	Vista Alegre	-583	-7739	San Martín Department	269
+Peru	Nueva Santa Cruz	-587	-7742	San Martín Department	269
+Peru	San Carlos	-587	-7743	San Martín Department	269
+Peru	Miraflores	-591	-7737	San Martín Department	269
+Peru	Segunda Jerusalen - Azunguillo	-599	-7728	San Martín Department	269
+Peru	Ucrania	-595	-7728	San Martín Department	269
+Peru	Hatumplaya	-585	-7724	San Martín Department	269
+Peru	Buenos Aires	-592	-7708	San Martín Department	269
+Peru	Los Angeles	-594	-7701	San Martín Department	269
+Peru	La Florida	-595	-7734	San Martín Department	269
+Peru	Puerto Alegria	-432	-7721	Loreto	269
+Peru	Pampaconga	-1344	-7239	Cuzco Department	269
+Peru	Tambo Real	-1348	-7224	Cuzco Department	269
+Peru	Pongobamba	-1342	-7204	Cuzco Department	269
+Peru	Arin	-1331	-7201	Cuzco Department	269
+Peru	Choquecancha	-1303	-7203	Cuzco Department	269
+Peru	Atahualpa	-485	-7748	Loreto	269
+Peru	Santa Maria de Ojeal	-360	-7317	Loreto	269
+Peru	Varillal	-388	-7334	Loreto	269
+Peru	Betania	-1105	-7375	Junin	269
+Peru	San Antonio de Cheni	-1127	-7369	Junin	269
+Peru	Samito	-386	-7358	Loreto	269
+Peru	San Martin de Pangoa	-1143	-7449	Junin	269
+Peru	Raura	-1045	-7675	Huánuco Department	269
+Peru	Alto Peru	-895	-7858	Ancash	269
+Peru	Esperanza Baja	-1144	-7722	Lima region	269
+Peru	Huabal	-561	-7890	Cajamarca Department	269
+Peru	San Lorenzo	-554	-7882	Cajamarca Department	269
+Peru	Miricharo	-1101	-7501	Junin	269
+Peru	San Juan de Cacazu	-1066	-7512	Pasco	269
+Peru	Yuyapichis	-963	-7497	Huánuco Department	269
+Peru	Santa Lucia	-912	-7602	Huánuco Department	269
+Peru	Cayumba	-948	-7595	Huánuco Department	269
+Peru	Los Medanos	-1649	-7182	Arequipa	269
+Peru	El Triunfo ( El Cruce)	-1649	-7185	Arequipa	269
+Peru	La Pampa	-1649	-7152	Arequipa	269
+Peru	Oxahuay	-456	-7978	Piura	269
+Peru	Pampamarca	-971	-7670	Huánuco Department	269
+Peru	Huancayoc	-950	-7700	Ancash	269
+Peru	Pampas del Carmen	-958	-7680	Huánuco Department	269
+Peru	Cruz Pampa	-971	-7677	Huánuco Department	269
+Peru	Cochabamba	-980	-7682	Huánuco Department	269
+Peru	San Cristobal de Jacas Chico	-989	-7650	Huánuco Department	269
+Peru	Santa Rosa Alta	-1310	-7639	Lima region	269
+Peru	Santa Cruz	-1308	-7644	Lima region	269
+Peru	Cerro Libre	-1309	-7632	Lima region	269
+Peru	Las Huacas	-1349	-7611	Ica	269
+Peru	San Francisco	-1348	-7608	Ica	269
+Peru	Arena Baja	-1315	-7638	Lima region	269
+Peru	Casa Blanca	-1303	-7646	Lima region	269
+Peru	Huanchan	-994	-7649	Huánuco Department	269
+Peru	Ancomarca	-999	-7606	Huánuco Department	269
+Peru	Cucho	-990	-7602	Huánuco Department	269
+Peru	Utao	-976	-7621	Huánuco Department	269
+Peru	Vilcabamba	-978	-7618	Huánuco Department	269
+Peru	Cochabamba	-979	-7616	Huánuco Department	269
+Peru	Pachachupan	-979	-7610	Huánuco Department	269
+Peru	Huiyan	-985	-7600	Huánuco Department	269
+Peru	Cayran	-998	-7628	Huánuco Department	269
+Peru	Maco	-1149	-7555	Junin	269
+Peru	Yuracmayo	-1147	-7553	Junin	269
+Peru	Ricran	-1154	-7552	Junin	269
+Peru	Ullusca	-1182	-7551	Junin	269
+Peru	Santa Rosa de Sacco	-1155	-7594	Junin	269
+Peru	Pucayacu	-875	-7612	Huánuco Department	269
+Peru	Santa Cruz	-855	-7628	San Martín Department	269
+Peru	La Morada	-879	-7625	Huánuco Department	269
+Peru	Huertas	-1176	-7547	Junin	269
+Peru	Palo Seco	-1191	-7533	Junin	269
+Peru	Paccha	-1200	-7521	Junin	269
+Peru	Vicso	-1197	-7535	Junin	269
+Peru	Aramachay	-1192	-7541	Junin	269
+Peru	Casacancha	-1191	-7526	Junin	269
+Peru	Alayo	-1189	-7530	Junin	269
+Peru	Masma	-1179	-7543	Junin	269
+Peru	Yanamuclo	-1187	-7538	Junin	269
+Peru	Andas	-1163	-7511	Junin	269
+Peru	La Nueva Esperanza	-1183	-7533	Junin	269
+Peru	Curimarca	-1158	-7533	Junin	269
+Peru	Acopalca	-1199	-7510	Junin	269
+Peru	Huanchar	-1187	-7532	Junin	269
+Peru	Rapayan	-921	-7676	Ancash	269
+Peru	Quipran	-950	-7677	Huánuco Department	269
+Peru	Urpish	-928	-7673	Huánuco Department	269
+Peru	Cochabamba	-909	-7684	Huánuco Department	269
+Peru	Yanas	-916	-7680	Ancash	269
+Peru	Viscas	-914	-7684	Ancash	269
+Peru	Leoncio Prado	-698	-7626	San Martín Department	269
+Peru	Ledoy	-713	-7665	San Martín Department	269
+Peru	Pajarillo	-718	-7669	San Martín Department	269
+Peru	Costa Rica	-727	-7667	San Martín Department	269
+Peru	Dos Unidos	-718	-7651	San Martín Department	269
+Peru	Barranquita	-672	-7660	San Martín Department	269
+Peru	La Rinconada	-1463	-6945	Puno	269
+Peru	Pedro Ruiz Gallo	-595	-7798	Amazonas	269
+Peru	Vicas	-1171	-7660	Lima region	269
+Peru	Acco	-1293	-7403	Ayacucho	269
+Peru	Corcona	-1191	-7658	Lima region	269
+Peru	Chaca	-1278	-7421	Ayacucho	269
+Peru	San Jose de Secce	-1277	-7425	Ayacucho	269
+Peru	La Merced	-1279	-7436	Huancavelica	269
+Peru	San Pedro de Coris	-1258	-7441	Huancavelica	269
+Peru	Santa Rosa	-1269	-7374	Ayacucho	269
+Peru	Tororumi	-1278	-7459	Huancavelica	269
+Peru	Puca Cruz	-1275	-7463	Huancavelica	269
+Peru	Huayanay	-1279	-7468	Huancavelica	269
+Peru	Casacancha	-1279	-7463	Huancavelica	269
+Peru	Chupaca	-1252	-7483	Huancavelica	269
+Peru	Pucuto	-1259	-7490	Huancavelica	269
+Peru	Pampachacra	-1280	-7492	Huancavelica	269
+Peru	Anta	-1227	-7496	Huancavelica	269
+Peru	Ayacancha	-1229	-7491	Huancavelica	269
+Peru	Ahuaycha	-1241	-7489	Huancavelica	269
+Peru	Vinas	-1242	-7486	Huancavelica	269
+Peru	Panti	-1204	-7477	Junin	269
+Peru	Quishuar	-1224	-7478	Huancavelica	269
+Peru	Quichuas	-1247	-7477	Huancavelica	269
+Peru	Tauribamba	-1204	-7458	Huancavelica	269
+Peru	Monterrico	-1282	-7359	Cuzco Department	269
+Peru	Samaniato	-1266	-7370	Cuzco Department	269
+Peru	Kimbiri	-1262	-7379	Ayacucho	269
+Peru	Rosario	-1262	-7385	Ayacucho	269
+Peru	Santa Rosa	-1234	-7397	Ayacucho	269
+Peru	Mantaro	-1232	-7394	Cuzco Department	269
+Peru	Puerto Amargura	-1241	-7391	Ayacucho	269
+Peru	La Victoria	-714	-7674	San Martín Department	269
+Peru	Urb. Santo Domingo	-1188	-7703	Lima region	269
+Peru	Pona Alta	-590	-7836	Amazonas	269
+Peru	Picoy	-1133	-7569	Junin	269
+Peru	Nauta	-666	-7673	San Martín Department	269
+Peru	Santa Cruz	-661	-7673	San Martín Department	269
+Peru	Huaja	-660	-7674	San Martín Department	269
+Peru	Nuevo Celedin	-659	-7654	San Martín Department	269
+Peru	Dos Palmas	-1372	-7596	Ica	269
+Peru	Mariscal Castilla	-690	-7626	San Martín Department	269
+Peru	Shimbillo	-683	-7634	San Martín Department	269
+Peru	Canelos	-706	-7511	Loreto	269
+Peru	La Joya	-1262	-6923	Madre de Dios	269
+Peru	Iguara	-1437	-6950	Puno	269
+Peru	Pampa Yanamayo	-1400	-6928	Puno	269
+Peru	Esquena	-1393	-6995	Puno	269
+Peru	Paucartambo	-1077	-7581	Pasco	269
+Peru	Santa Anita - Los Ficus	-1205	-7697	Lima region	269
+Peru	San Martin	-519	-8067	Piura	269
+Peru	San Francisco De Borja	-1209	-7700	Lima region	269
+Peru	Ciudad Satelite	-1643	-7153	Arequipa	269
+Peru	Chilca	-1209	-7521	Junin	269
+Peru	San Fernando	-840	-7454	Ucayali	269
+Peru	Jesus Maria	-1207	-7704	Lima region	269
+Peru	Wanchaq	-1352	-7197	Cuzco Department	269
+Peru	Centenario	-952	-7753	Ancash	269
+Peru	Cono Norte	-1632	-7158	Arequipa	269
+Peru	Carmen De La Legua Reynoso	-1205	-7710	Callao	269
+Peru	La Banda	-649	-7634	San Martín Department	269
+Peru	Yanacancha	-1067	-7626	Pasco	269
+Peru	El Pedregal	-1636	-7219	Arequipa	269
+Peru	Santa Rosa	-1092	-7488	Junin	269
+Peru	San Antonio	-1722	-7093	Moquegua Department	269
+Peru	Cono Norte	-1630	-7162	Arequipa	269
+Peru	Las Nazarenas	-1315	-7422	Ayacucho	269
+Peru	Pilcomayo	-905	-7781	Ancash	269
+Peru	La Rinconada Ana Maria (La Rinconada)	-1463	-6945	Puno	269
+Peru	La Pradera	-678	-7989	Lambayeque	269
+Peru	Miramar	-818	-7899	La Libertad	269
+Peru	Ascencion	-1278	-7498	Huancavelica	269
+Peru	Puente Viru	-843	-7878	La Libertad	269
+Peru	Victor Raul	-840	-7882	La Libertad	269
+Peru	Horacio Zeballos Gamez	-1649	-7151	Arequipa	269
+Peru	Huanchaquito Alto	-809	-7910	La Libertad	269
+Peru	Ciudad De Dios	-730	-7948	La Libertad	269
+Peru	Selva Alegre	-1637	-7153	Arequipa	269
+Peru	Santiago	-1353	-7198	Cuzco Department	269
+Peru	Tabaloslos	-639	-7663	San Martín Department	269
+Peru	Fonavi	-1403	-7574	Ica	269
+Peru	San Jose De Sisa	-661	-7669	San Martín Department	269
+Peru	Paragsha- San Andres - Jose Carlos Mariategui	-1067	-7627	Pasco	269
+Peru	Nuevo  Sullana	-492	-8073	Piura	269
+Peru	Alto Salaverry	-819	-7899	La Libertad	269
+Peru	Huepetuhe	-1299	-7053	Madre de Dios	269
+Peru	Paliannunas	-1204	-7519	Junin	269
+Peru	Huamancaca Chico	-1208	-7525	Junin	269
+Peru	Mazuko	-1310	-7037	Madre de Dios	269
+Peru	San Alejandro	-883	-7521	Ucayali	269
+Peru	Cerro Verde	-1645	-7162	Arequipa	269
+Peru	Limoncarro	-730	-7942	La Libertad	269
+Peru	Brena	-1206	-7705	Lima region	269
+Peru	San Roque de Cumbaza	-639	-7644	San Martín Department	269
+Peru	Puerto Rosario de Laberinto	-1272	-6959	Madre de Dios	269
+Peru	Soplin Vargas	-37	-7468	Loreto	269
+Peru	San Jose	-834	-7460	Ucayali	269
+Peru	San Juan	-832	-7460	Ucayali	269
+Peru	San Francisco	-828	-7464	Ucayali	269
+Peru	Pinto Recodo	-638	-7660	San Martín Department	269
+Peru	Papaplaya	-621	-7578	San Martín Department	269
+Peru	Canchabamba	-888	-7712	Huánuco Department	269
+Peru	Castillo Grande	-928	-7601	Huánuco Department	269
+Peru	San Pablo de Pillao	-979	-7600	Huánuco Department	269
+Peru	Ticlacayan	-1053	-7616	Pasco	269
+Portugal	Zibreira	3948	-861	Santarém	281
+Portugal	Zambujeira do Mar	3753	-878	Beja	281
+Portugal	Vimeiro	3918	-932	Lisbon	281
+Portugal	Vila Vicosa	3878	-742	Évora	281
+Portugal	Vila Verde	3915	-912	Lisbon	281
+Portugal	Vila Velha de Rodao	3966	-768	Castelo Branco	281
+Portugal	Vila Real de Santo Antonio	3720	-742	Faro	281
+Portugal	Vila Nova de Milfontes	3772	-878	Beja	281
+Portugal	Vila Nova da Barquinha	3946	-844	Santarém	281
+Portugal	Vila Franca de Xira	3896	-899	Lisbon	281
+Portugal	Vila do Bispo	3708	-891	Faro	281
+Portugal	Vila de Rei	3968	-815	Castelo Branco	281
+Portugal	Vila Cha de Ourique	3917	-877	Santarém	281
+Portugal	Vieira de Leiria	3987	-893	Leiria	281
+Portugal	Vidigueira	3821	-780	Beja	281
+Portugal	Vidais	3937	-905	Leiria	281
+Portugal	Vialonga	3887	-908	Lisbon	281
+Portugal	Vestiaria	3955	-900	Leiria	281
+Portugal	Ventosa	3913	-908	Lisbon	281
+Portugal	Vendas Novas	3868	-846	Évora	281
+Portugal	Venda do Pinheiro	3892	-923	Lisbon	281
+Portugal	Vale do Paraiso	3912	-889	Lisbon	281
+Portugal	Vale de Santarem	3919	-873	Santarém	281
+Portugal	Vale de Figueira	3931	-863	Santarém	281
+Portugal	Vale da Amoreira	3907	-770	Portalegre	281
+Portugal	Valado de Frades	3958	-902	Leiria	281
+Portugal	Unhos	3882	-912	Lisbon	281
+Portugal	Ulmeiro	3967	-866	Leiria	281
+Portugal	Turquel	3946	-898	Leiria	281
+Portugal	Tunes	3717	-826	Faro	281
+Portugal	Trigaches	3809	-797	Beja	281
+Portugal	Tramagal	3945	-825	Santarém	281
+Portugal	Trafaria	3867	-923	Setúbal	281
+Portugal	Torres Vedras	3909	-926	Lisbon	281
+Portugal	Torres Novas	3948	-854	Santarém	281
+Portugal	Tomar	3960	-841	Santarém	281
+Portugal	Terrugem	3871	-929	Lisbon	281
+Portugal	Telheiro	3971	-891	Leiria	281
+Portugal	Tavira	3713	-765	Faro	281
+Portugal	Soutocico	3970	-874	Leiria	281
+Portugal	Souto da Carpalhosa	3985	-884	Leiria	281
+Portugal	Sobreda	3865	-919	Setúbal	281
+Portugal	Sobralinho	3892	-903	Lisbon	281
+Portugal	Sobral de Monte Agraco	3902	-915	Lisbon	281
+Portugal	Sintra	3880	-938	Lisbon	281
+Portugal	Sines	3796	-887	Setúbal	281
+Portugal	Silves	3719	-844	Faro	281
+Portugal	Silveira	3911	-936	Lisbon	281
+Portugal	Sesimbra	3844	-910	Setúbal	281
+Portugal	Setubal	3852	-889	Setúbal	281
+Portugal	Sete Rios	3874	-916	Lisbon	281
+Portugal	Sismaria	3988	-887	Leiria	281
+Portugal	Serta	3980	-810	Castelo Branco	281
+Portugal	Serra do Bouro	3945	-918	Leiria	281
+Portugal	Serra de El-Rei	3933	-927	Leiria	281
+Portugal	Serpa	3795	-760	Beja	281
+Portugal	Senhora da Luz	3709	-873	Faro	281
+Portugal	Seixal	3864	-910	Setúbal	281
+Portugal	Seixal	3282	-1711	Madeira	282
+Portugal	Sarilhos Pequenos	3868	-898	Setúbal	281
+Portugal	Sardoal	3953	-816	Santarém	281
+Portugal	Sao Vicente do Paul	3935	-862	Santarém	281
+Portugal	Sao Vicente	3280	-1704	Madeira	282
+Portugal	Sao Teotonio	3751	-871	Beja	281
+Portugal	Sao Roque	3267	-1692	Madeira	282
+Portugal	Sao Pedro da Cadeira	3907	-937	Lisbon	281
+Portugal	Sao Miguel de Rio Torto	3943	-822	Santarém	281
+Portugal	Sao Matias	3811	-786	Beja	281
+Portugal	Sao Martinho do Porto	3951	-913	Leiria	281
+Portugal	Sao Martinho	3264	-1694	Madeira	282
+Portugal	Sao Marcos da Serra	3736	-838	Faro	281
+Portugal	Sao Luis	3772	-866	Beja	281
+Portugal	Sao Juliao do Tojal	3886	-913	Lisbon	281
+Portugal	Sao Jorge	3964	-885	Leiria	281
+Portugal	Sao Jorge	3282	-1690	Madeira	282
+Portugal	Sao Joao dos Montes	3894	-902	Lisbon	281
+Portugal	Sao Joao da Talha	3882	-910	Lisbon	281
+Portugal	Sao Joao das Lampas	3887	-940	Lisbon	281
+Portugal	Sao Goncalo	3266	-1687	Madeira	282
+Portugal	Sao Domingos de Rana	3870	-934	Lisbon	281
+Portugal	Sao Brissos	3807	-795	Beja	281
+Portugal	Sao Bras de Alportel	3715	-789	Faro	281
+Portugal	Sao Bartolomeu de Messines	3726	-829	Faro	281
+Portugal	Sao Bartolomeu	3928	-928	Lisbon	281
+Portugal	Santo da Serra	3272	-1682	Madeira	282
+Portugal	Santo Antonio da Charneca	3863	-903	Setúbal	281
+Portugal	Santo Antonio	3266	-1693	Madeira	282
+Portugal	Santo Antao do Tojal	3885	-914	Lisbon	281
+Portugal	Santo Andre	3906	-824	Portalegre	281
+Portugal	Santo Andre	3806	-878	Setúbal	281
+Portugal	Santiago do Cacem	3802	-869	Setúbal	281
+Portugal	Santa Vitoria	3797	-803	Beja	281
+Portugal	Santarem	3923	-869	Santarém	281
+Portugal	Santana	3280	-1688	Madeira	282
+Portugal	Santa Maria Maior	3265	-1689	Madeira	282
+Portugal	Santa Margarida da Coutada	3945	-832	Santarém	281
+Portugal	Santa Luzia	3710	-766	Faro	281
+Portugal	Santa Luzia	3265	-1690	Madeira	282
+Portugal	Santa Iria da Azoia	3884	-910	Lisbon	281
+Portugal	Santa Cruz	3269	-1679	Madeira	282
+Portugal	Santa Clara de Louredo	3797	-787	Beja	281
+Portugal	Santa Catarina da Serra	3968	-869	Leiria	281
+Portugal	Santa Barbara de Nexe	3711	-797	Faro	281
+Portugal	Samouco	3872	-900	Setúbal	281
+Portugal	Samora Correia	3894	-887	Santarém	281
+Portugal	Salvaterra de Magos	3903	-879	Santarém	281
+Portugal	Salvada	3794	-777	Beja	281
+Portugal	Salir de Matos	3943	-909	Leiria	281
+Portugal	Sagres	3701	-894	Faro	281
+Portugal	Sacavem	3879	-911	Lisbon	281
+Portugal	Rosairinho	3868	-901	Setúbal	281
+Portugal	Rio Maior	3934	-894	Santarém	281
+Portugal	Rio de Mouro	3877	-933	Lisbon	281
+Portugal	Ribeira Brava	3267	-1706	Madeira	282
+Portugal	Riachos	3944	-851	Santarém	281
+Portugal	Reixida	3968	-878	Leiria	281
+Portugal	Reguengos de Monsaraz	3843	-753	Évora	281
+Portugal	Reguengo do Fetal	3964	-876	Leiria	281
+Portugal	Redondo	3865	-755	Évora	281
+Portugal	Ramada	3880	-919	Lisbon	281
+Portugal	Quinta do Anjo	3857	-894	Setúbal	281
+Portugal	Quinta de Santo Antonio	3865	-924	Setúbal	281
+Portugal	Queluz	3876	-925	Lisbon	281
+Portugal	Quelfes	3706	-782	Faro	281
+Portugal	Queijas	3872	-926	Lisbon	281
+Portugal	Quarteira	3707	-810	Faro	281
+Portugal	Proenca-a-Nova	3975	-792	Castelo Branco	281
+Portugal	Prazeres	3275	-1720	Madeira	282
+Portugal	Praia do Ribatejo	3947	-835	Santarém	281
+Portugal	Pragal	3867	-917	Setúbal	281
+Portugal	Povoa de Santo Adriao	3880	-917	Lisbon	281
+Portugal	Povoa de Santa Iria	3886	-906	Lisbon	281
+Portugal	Porto Salvo	3872	-930	Lisbon	281
+Portugal	Porto Moniz	3287	-1717	Madeira	282
+Portugal	Porto de Mos	3960	-882	Leiria	281
+Portugal	Porto de Mos	3709	-868	Faro	281
+Portugal	Porto da Cruz	3277	-1683	Madeira	282
+Portugal	Porto Covo	3785	-879	Setúbal	281
+Portugal	Porto Carro	3964	-889	Leiria	281
+Portugal	Portimao	3714	-854	Faro	281
+Portugal	Portalegre	3929	-743	Portalegre	281
+Portugal	Porches	3713	-840	Faro	281
+Portugal	Pontinha	3877	-920	Lisbon	281
+Portugal	Pontevel	3915	-884	Santarém	281
+Portugal	Ponte de Sor	3925	-801	Portalegre	281
+Portugal	Ponta do Sol	3268	-1710	Madeira	282
+Portugal	Ponta do Pargo	3281	-1725	Madeira	282
+Portugal	Pombal	3992	-863	Leiria	281
+Portugal	Poceirao	3883	-879	Santarém	281
+Portugal	Pinheiro Grande	3939	-843	Santarém	281
+Portugal	Pinhal Novo	3863	-891	Setúbal	281
+Portugal	Piedade	3867	-916	Setúbal	281
+Portugal	Pero Pinheiro	3886	-932	Lisbon	281
+Portugal	Pereiro da Palhacana	3904	-911	Lisbon	281
+Portugal	Pera	3712	-834	Faro	281
+Portugal	Peniche	3936	-938	Leiria	281
+Portugal	Penedo Gordo	3798	-792	Beja	281
+Portugal	Pego	3946	-815	Santarém	281
+Portugal	Pedrogao Grande	3992	-815	Leiria	281
+Portugal	Pedrogao	3952	-859	Santarém	281
+Portugal	Paul do Mar	3276	-1723	Madeira	282
+Portugal	Pataias	3967	-900	Leiria	281
+Portugal	Parede	3869	-935	Lisbon	281
+Portugal	Parchal	3714	-852	Faro	281
+Portugal	Palmela	3857	-890	Setúbal	281
+Portugal	Paialvo	3956	-847	Santarém	281
+Portugal	Paderne	3718	-820	Faro	281
+Portugal	Paco de Arcos	3870	-929	Lisbon	281
+Portugal	Ourem	3964	-859	Santarém	281
+Portugal	Ota	3911	-899	Lisbon	281
+Portugal	Olival Basto	3879	-917	Lisbon	281
+Portugal	Olival	3877	-925	Lisbon	281
+Portugal	Olivais	3877	-911	Lisbon	281
+Portugal	Olhos de Agua	3709	-819	Faro	281
+Portugal	Olho Marinho	3933	-923	Leiria	281
+Portugal	Olhao	3703	-784	Faro	281
+Portugal	Olhalvo	3910	-907	Lisbon	281
+Portugal	Oleiros	3992	-791	Castelo Branco	281
+Portugal	Ulgueira	3879	-948	Lisbon	281
+Portugal	Oeiras	3869	-931	Lisbon	281
+Portugal	Odivelas	3879	-918	Lisbon	281
+Portugal	Odemira	3760	-864	Beja	281
+Portugal	Obidos	3936	-916	Leiria	281
+Portugal	Nossa Senhora do Monte	3267	-1690	Madeira	282
+Portugal	Nisa	3951	-765	Portalegre	281
+Portugal	Neves	3802	-781	Beja	281
+Portugal	Nazare	3960	-907	Leiria	281
+Portugal	Nadrupe	3924	-928	Lisbon	281
+Portugal	Nadadouro	3942	-919	Leiria	281
+Portugal	Moura	3814	-745	Beja	281
+Portugal	Moscavide e Portela	3878	-910	Lisbon	281
+Portugal	Montijo	3871	-897	Setúbal	281
+Portugal	Monte Redondo	3990	-883	Leiria	281
+Portugal	Monte Real	3985	-886	Leiria	281
+Portugal	Montemor-o-Novo	3865	-821	Évora	281
+Portugal	Monte Gordo	3718	-745	Faro	281
+Portugal	Monte Estoril	3871	-941	Lisbon	281
+Portugal	Montargil	3908	-817	Portalegre	281
+Portugal	Montalvo	3948	-830	Santarém	281
+Portugal	Montalvinho	3948	-831	Santarém	281
+Portugal	Monsanto	3946	-871	Santarém	281
+Portugal	Monforte	3905	-744	Portalegre	281
+Portugal	Monchique	3732	-856	Faro	281
+Portugal	Moncarapacho	3708	-779	Faro	281
+Portugal	Mombeja	3802	-804	Beja	281
+Portugal	Moleanos	3950	-878	Leiria	281
+Portugal	Moita dos Ferreiros	3925	-922	Lisbon	281
+Portugal	Moita	3865	-899	Setúbal	281
+Portugal	Moinhos	3985	-891	Leiria	281
+Portugal	Moinhos	3975	-884	Leiria	281
+Portugal	Mira	3954	-872	Leiria	281
+Portugal	Minde	3952	-869	Santarém	281
+Portugal	Minas de Sao Domingos	3767	-750	Beja	281
+Portugal	Milharado	3895	-920	Lisbon	281
+Portugal	Milagres	3979	-879	Leiria	281
+Portugal	Mexilhoeira Grande	3716	-861	Faro	281
+Portugal	Mertola	3764	-766	Beja	281
+Portugal	Mem Martins	3879	-934	Lisbon	281
+Portugal	Meia Via	3947	-850	Santarém	281
+Portugal	Meca	3908	-903	Lisbon	281
+Portugal	Mata	3981	-877	Leiria	281
+Portugal	Massama	3875	-928	Lisbon	281
+Portugal	Marvila	3874	-910	Lisbon	281
+Portugal	Marvao	3939	-738	Portalegre	281
+Portugal	Martinchel	3954	-831	Santarém	281
+Portugal	Marmelete	3731	-867	Faro	281
+Portugal	Marinhais	3905	-870	Santarém	281
+Portugal	Marinha Grande	3975	-893	Leiria	281
+Portugal	Manta Rota	3717	-752	Faro	281
+Portugal	Malveira	3893	-926	Lisbon	281
+Portugal	Mafra	3894	-933	Lisbon	281
+Portugal	Madalena do Mar	3270	-1714	Madeira	282
+Portugal	Madalena	3957	-845	Santarém	281
+Portugal	Machico	3272	-1677	Madeira	282
+Portugal	Maceirinha	3967	-890	Leiria	281
+Portugal	Maceira	3969	-889	Leiria	281
+Portugal	Luz	3709	-770	Faro	281
+Portugal	Lumiar	3877	-916	Lisbon	281
+Portugal	Lugar de Baixo	3268	-1709	Madeira	282
+Portugal	Lourinha	3924	-931	Lisbon	281
+Portugal	Lourical	4000	-874	Leiria	281
+Portugal	Loures	3883	-917	Lisbon	281
+Portugal	Loureira	3966	-869	Leiria	281
+Portugal	Loule	3714	-802	Faro	281
+Portugal	Lisbon	3873	-915	Lisbon	281
+Portugal	Linho	3877	-938	Lisbon	281
+Portugal	Linda-a-Velha	3871	-924	Lisbon	281
+Portugal	Leiria	3974	-881	Leiria	281
+Portugal	Lavradio	3867	-905	Setúbal	281
+Portugal	Laranjeiro	3707	-781	Faro	281
+Portugal	Laranjeiro	3866	-915	Setúbal	281
+Portugal	Lamarosa	3952	-847	Santarém	281
+Portugal	Lagos	3710	-867	Faro	281
+Portugal	Lagoa do Furadouro	3962	-855	Santarém	281
+Portugal	Lagoa	3714	-845	Faro	281
+Portugal	Juncal	3960	-890	Leiria	281
+Portugal	Jardoeira	3967	-883	Leiria	281
+Portugal	Guia	3713	-830	Faro	281
+Portugal	Grandola	3818	-857	Setúbal	281
+Portugal	Golpilheira	3969	-882	Leiria	281
+Portugal	Golega	3940	-849	Santarém	281
+Portugal	Gaviao	3946	-793	Portalegre	281
+Portugal	Gaeiras	3937	-913	Leiria	281
+Portugal	Gafete	3941	-768	Portalegre	281
+Portugal	Fuzeta	3705	-775	Faro	281
+Portugal	Funchal	3267	-1693	Madeira	282
+Portugal	Fronteira	3906	-765	Portalegre	281
+Portugal	Foz do Arelho	3944	-921	Leiria	281
+Portugal	Fontes	3961	-823	Santarém	281
+Portugal	Fontanelas	3885	-944	Lisbon	281
+Portugal	Fontainhas	3966	-851	Santarém	281
+Portugal	Figueiro dos Vinhos	3990	-828	Leiria	281
+Portugal	Figueira do Guincho	3875	-947	Lisbon	281
+Portugal	Ferrel	3936	-932	Leiria	281
+Portugal	Ferreiras	3713	-824	Faro	281
+Portugal	Ferreira do Alentejo	3806	-811	Beja	281
+Portugal	Ferragudo	3712	-852	Faro	281
+Portugal	Fazendas de Almeirim	3918	-857	Santarém	281
+Portugal	Fatima	3962	-865	Santarém	281
+Portugal	Faro do Alentejo	3815	-794	Beja	281
+Portugal	Faro	3702	-793	Faro	281
+Portugal	Faniqueira	3968	-883	Leiria	281
+Portugal	Fanhoes	3888	-915	Lisbon	281
+Portugal	Famoes	3879	-921	Lisbon	281
+Portugal	Famalicao	3971	-877	Leiria	281
+Portugal	Famalicao	3954	-908	Leiria	281
+Portugal	Falagueira	3876	-923	Lisbon	281
+Portugal	Faja da Ovelha	3277	-1723	Madeira	282
+Portugal	Faial	3278	-1685	Madeira	282
+Portugal	Evora Monte	3876	-772	Évora	281
+Portugal	Evora	3952	-897	Leiria	281
+Portugal	Evora	3857	-790	Évora	281
+Portugal	Estremoz	3884	-759	Évora	281
+Portugal	Estreito de Camara de Lobos	3266	-1700	Madeira	282
+Portugal	Estreito da Calheta	3274	-1719	Madeira	282
+Portugal	Estoril	3871	-940	Lisbon	281
+Portugal	Estombar	3715	-849	Faro	281
+Portugal	Estoi	3710	-789	Faro	281
+Portugal	Ermidas	3800	-838	Setúbal	281
+Portugal	Ericeira	3896	-942	Lisbon	281
+Portugal	Entroncamento	3947	-847	Santarém	281
+Portugal	Elvas	3888	-716	Portalegre	281
+Portugal	Damaia	3875	-921	Lisbon	281
+Portugal	Curral das Freiras	3272	-1697	Madeira	282
+Portugal	Cuba	3817	-789	Beja	281
+Portugal	Cruz da Legua	3960	-888	Leiria	281
+Portugal	Cova da Moura	3906	-935	Lisbon	281
+Portugal	Costa de Caparica	3864	-924	Setúbal	281
+Portugal	Corujeira de Dentro	3267	-1692	Madeira	282
+Portugal	Coruche	3896	-853	Santarém	281
+Portugal	Cortes	3970	-879	Leiria	281
+Portugal	Corroios	3864	-915	Setúbal	281
+Portugal	Corredoura	3960	-883	Leiria	281
+Portugal	Constancia	3948	-834	Santarém	281
+Portugal	Conceicao	3715	-760	Faro	281
+Portugal	Comporta	3838	-879	Setúbal	281
+Portugal	Comenda	3940	-778	Portalegre	281
+Portugal	Colmeias	3980	-871	Leiria	281
+Portugal	Colares	3880	-945	Lisbon	281
+Portugal	Coimbrao	3990	-888	Leiria	281
+Portugal	Cobre	3871	-944	Lisbon	281
+Portugal	Chelas	3874	-912	Lisbon	281
+Portugal	Charneca	3878	-914	Lisbon	281
+Portugal	Charneca de Caparica	3862	-919	Setúbal	281
+Portugal	Chainca	3967	-871	Leiria	281
+Portugal	Cercal	3780	-867	Setúbal	281
+Portugal	Cela	3954	-903	Leiria	281
+Portugal	Caxias	3870	-928	Lisbon	281
+Portugal	Cavalinhos	3971	-888	Leiria	281
+Portugal	Castro Verde	3770	-809	Beja	281
+Portugal	Castro Marim	3722	-744	Faro	281
+Portugal	Castelo de Vide	3942	-746	Portalegre	281
+Portugal	Castelo Branco	3982	-749	Castelo Branco	281
+Portugal	Castanheira do Ribatejo	3899	-897	Lisbon	281
+Portugal	Castanheira de Pera	4001	-821	Leiria	281
+Portugal	Cascais	3870	-942	Lisbon	281
+Portugal	Carvoeiro	3962	-792	Santarém	281
+Portugal	Carvoeiro	3710	-847	Faro	281
+Portugal	Carvoeira	3972	-854	Santarém	281
+Portugal	Carvide	3986	-889	Leiria	281
+Portugal	Cartaxo	3916	-879	Santarém	281
+Portugal	Carreira	3987	-885	Leiria	281
+Portugal	Carregado	3902	-898	Lisbon	281
+Portugal	Carnide	3877	-918	Lisbon	281
+Portugal	Carnaxide	3873	-925	Lisbon	281
+Portugal	Carcavelos	3869	-932	Lisbon	281
+Portugal	Caranguejeira	3975	-871	Leiria	281
+Portugal	Caparica	3866	-920	Setúbal	281
+Portugal	Cano	3896	-776	Portalegre	281
+Portugal	Canico	3265	-1684	Madeira	282
+Portugal	Canical	3274	-1674	Madeira	282
+Portugal	Canhas	3269	-1711	Madeira	282
+Portugal	Canecas	3881	-923	Lisbon	281
+Portugal	Campo Maior	3902	-706	Portalegre	281
+Portugal	Campolide	3873	-916	Lisbon	281
+Portugal	Campo Grande	3875	-917	Lisbon	281
+Portugal	Campelos	3920	-924	Lisbon	281
+Portugal	Campanario	3267	-1704	Madeira	282
+Portugal	Camarate	3880	-913	Lisbon	281
+Portugal	Camara de Lobos	3265	-1698	Madeira	282
+Portugal	Camacha	3309	-1634	Madeira	282
+Portugal	Camacha	3268	-1684	Madeira	282
+Portugal	Calvaria de Cima	3964	-886	Leiria	281
+Portugal	Calheta	3273	-1718	Madeira	282
+Portugal	Caldelas	3973	-870	Leiria	281
+Portugal	Caldas da Rainha	3940	-914	Leiria	281
+Portugal	Cadaval	3924	-910	Lisbon	281
+Portugal	Cadafais	3900	-900	Lisbon	281
+Portugal	Cacilhas	3869	-915	Setúbal	281
+Portugal	Cacem	3877	-930	Lisbon	281
+Portugal	Cabo Ruivo	3876	-910	Lisbon	281
+Portugal	Cabeca Gorda	3792	-779	Beja	281
+Portugal	Cabanas de Torres	3916	-907	Lisbon	281
+Portugal	Buraca	3873	-920	Lisbon	281
+Portugal	Bucelas	3890	-912	Lisbon	281
+Portugal	Brancas de Cima	3965	-882	Leiria	281
+Portugal	Borba	3881	-745	Évora	281
+Portugal	Bombarral	3927	-916	Leiria	281
+Portugal	Boliqueime	3714	-816	Faro	281
+Portugal	Bobadela	3881	-910	Lisbon	281
+Portugal	Boavista dos Pinheiros	3758	-866	Beja	281
+Portugal	Boa Vista	3978	-875	Leiria	281
+Portugal	Boaventura	3282	-1697	Madeira	282
+Portugal	Beringel	3806	-798	Beja	281
+Portugal	Bensafrim	3716	-874	Faro	281
+Portugal	Benedita	3942	-897	Leiria	281
+Portugal	Benavente	3898	-881	Santarém	281
+Portugal	Bemfica	3914	-869	Santarém	281
+Portugal	Benfica	3875	-920	Lisbon	281
+Portugal	Belem	3870	-919	Lisbon	281
+Portugal	Belas	3878	-926	Lisbon	281
+Portugal	Beja	3801	-786	Beja	281
+Portugal	Beato Antonio	3873	-910	Lisbon	281
+Portugal	Batalha	3966	-882	Leiria	281
+Portugal	Barreiros	3979	-885	Leiria	281
+Portugal	Barreiro	3866	-907	Setúbal	281
+Portugal	Barcarena	3873	-928	Lisbon	281
+Portugal	Barao de Sao Joao	3714	-878	Faro	281
+Portugal	Bairro do Alto da Boavista	3874	-921	Lisbon	281
+Portugal	Bairro da Madre de Deus	3874	-912	Lisbon	281
+Portugal	Bairro	3958	-859	Santarém	281
+Portugal	Azueira	3901	-929	Lisbon	281
+Portugal	Azoia	3971	-883	Leiria	281
+Portugal	Azoia	3878	-948	Lisbon	281
+Portugal	Azinhaga	3935	-853	Santarém	281
+Portugal	Azinhaga	3905	-935	Lisbon	281
+Portugal	Azenhas do Mar	3884	-946	Lisbon	281
+Portugal	Azambuja	3907	-887	Lisbon	281
+Portugal	Avis	3905	-789	Portalegre	281
+Portugal	Avelar	3992	-836	Leiria	281
+Portugal	Aveiras de Cima	3914	-890	Lisbon	281
+Portugal	Atouguia da Baleia	3934	-933	Leiria	281
+Portugal	Atalaia	3946	-787	Portalegre	281
+Portugal	Arruda dos Vinhos	3898	-908	Lisbon	281
+Portugal	Arronches	3912	-729	Portalegre	281
+Portugal	Arrimal	3949	-888	Leiria	281
+Portugal	Arrentela	3862	-910	Setúbal	281
+Portugal	Arranho	3895	-913	Lisbon	281
+Portugal	Armacao de Pera	3710	-836	Faro	281
+Portugal	Areeiro	3874	-914	Lisbon	281
+Portugal	Arco da Calheta	3272	-1715	Madeira	282
+Portugal	Apelacao	3881	-913	Lisbon	281
+Portugal	Ansiao	3991	-844	Leiria	281
+Portugal	Amora	3863	-912	Setúbal	281
+Portugal	Amor	3980	-886	Leiria	281
+Portugal	Amiaes de Baixo	3944	-873	Santarém	281
+Portugal	Amadora	3875	-923	Lisbon	281
+Portugal	Alvorninha	3938	-904	Leiria	281
+Portugal	Alvor	3713	-859	Faro	281
+Portugal	Alvito	3826	-799	Beja	281
+Portugal	Alvide	3871	-942	Lisbon	281
+Portugal	Altura	3718	-750	Faro	281
+Portugal	Alter do Chao	3920	-766	Portalegre	281
+Portugal	Alqueidao da Serra	3962	-878	Leiria	281
+Portugal	Alpiarca	3926	-858	Santarém	281
+Portugal	Almograve	3766	-879	Beja	281
+Portugal	Almodovar	3751	-806	Beja	281
+Portugal	Almeirim	3921	-863	Santarém	281
+Portugal	Almargem	3884	-927	Lisbon	281
+Portugal	Almancil	3709	-803	Faro	281
+Portugal	Almada	3868	-916	Setúbal	281
+Portugal	Aljustrel	3788	-817	Beja	281
+Portugal	Aljubarrota	3957	-893	Leiria	281
+Portugal	Aljezur	3732	-880	Faro	281
+Portugal	Alhos Vedros	3865	-902	Setúbal	281
+Portugal	Alhandra	3893	-901	Lisbon	281
+Portugal	Algueirao	3880	-934	Lisbon	281
+Portugal	Alguber	3928	-902	Lisbon	281
+Portugal	Algoz	3716	-830	Faro	281
+Portugal	Alges	3870	-923	Lisbon	281
+Portugal	Alfornelos	3876	-921	Lisbon	281
+Portugal	Alferrarede	3948	-817	Santarém	281
+Portugal	Alfeizerao	3950	-910	Leiria	281
+Portugal	Alfama	3871	-913	Lisbon	281
+Portugal	Alenquer	3905	-901	Lisbon	281
+Portugal	Aldeia Nova	3793	-741	Beja	281
+Portugal	Aldeia de Paio Pires	3862	-908	Setúbal	281
+Portugal	Alcoitao	3873	-939	Lisbon	281
+Portugal	Alcoentre	3921	-896	Lisbon	281
+Portugal	Alcochete	3876	-896	Setúbal	281
+Portugal	Alcobaca	3955	-898	Leiria	281
+Portugal	Alcantarilha	3713	-835	Faro	281
+Portugal	Alcantara	3870	-917	Lisbon	281
+Portugal	Alcanhoes	3930	-866	Santarém	281
+Portugal	Alcanena	3946	-867	Santarém	281
+Portugal	Alcanede	3942	-882	Santarém	281
+Portugal	Alcains	3992	-746	Castelo Branco	281
+Portugal	Alcacer do Sal	3837	-851	Setúbal	281
+Portugal	Alcabideche	3873	-941	Lisbon	281
+Portugal	Alburitel	3965	-852	Santarém	281
+Portugal	Albufeira	3709	-825	Faro	281
+Portugal	Ajuda	3870	-921	Lisbon	281
+Portugal	Agua de Pena	3270	-1678	Madeira	282
+Portugal	A dos Francos	3932	-905	Leiria	281
+Portugal	A dos Cunhados	3915	-930	Lisbon	281
+Portugal	Abrigada	3914	-902	Lisbon	281
+Portugal	Abrantes	3947	-820	Santarém	281
+Portugal	Vizela	4138	-825	Porto	281
+Portugal	Viseu	4066	-791	Viseu	281
+Portugal	Vinhais	4184	-701	Bragança	281
+Portugal	Vilela	4123	-760	Vila Real	281
+Portugal	Vila Verde	4165	-844	Braga	281
+Portugal	Vila Seca	4150	-869	Braga	281
+Portugal	Vilarinho	4136	-833	Porto	281
+Portugal	Vila Real	4130	-774	Vila Real	281
+Portugal	Vilar do Paraiso	4109	-862	Porto	281
+Portugal	Vilar de Figos	4148	-865	Braga	281
+Portugal	Vilar de Andorinho	4111	-859	Porto	281
+Portugal	Vilar	4063	-863	Aveiro	281
+Portugal	Vila Praia de Ancora	4181	-885	Viana do Castelo	281
+Portugal	Vila Nova da Telha	4126	-867	Porto	281
+Portugal	Vila Nova de Paiva	4085	-773	Viseu	281
+Portugal	Vila Nova de Gaia	4112	-861	Porto	281
+Portugal	Vila Nova de Foz Coa	4108	-714	Guarda	281
+Portugal	Vila Nova de Famalicao	4141	-852	Braga	281
+Portugal	Vila Nova de Ceira	4018	-815	Coimbra	281
+Portugal	Vila Nova da Telha	4107	-864	Porto	281
+Portugal	Vila Mea	4125	-818	Porto	281
+Portugal	Vila Frescainha	4154	-864	Braga	281
+Portugal	Vila do Conde	4135	-875	Porto	281
+Portugal	Vila da Lixa	4132	-815	Porto	281
+Portugal	Vila Cova	4155	-872	Braga	281
+Portugal	Vila Cova	4132	-816	Porto	281
+Portugal	Vila Cha	4087	-847	Aveiro	281
+Portugal	Vilaca	4152	-848	Braga	281
+Portugal	Vieira do Minho	4163	-814	Braga	281
+Portugal	Vide	4030	-778	Guarda	281
+Portugal	Vidago	4164	-757	Vila Real	281
+Portugal	Viana do Castelo	4169	-883	Viana do Castelo	281
+Portugal	Vermoim	4124	-861	Porto	281
+Portugal	Varzea	4152	-858	Braga	281
+Portugal	Valpacos	4161	-731	Vila Real	281
+Portugal	Valongo	4119	-850	Porto	281
+Portugal	Valongo	4062	-845	Aveiro	281
+Portugal	Vales do Rio	4020	-755	Castelo Branco	281
+Portugal	Valega	4084	-858	Aveiro	281
+Portugal	Vale de Cambra	4085	-839	Aveiro	281
+Portugal	Valbom	4113	-856	Porto	281
+Portugal	Valadares	4115	-798	Porto	281
+Portugal	Valadares	4109	-863	Porto	281
+Portugal	Vairao	4133	-867	Porto	281
+Portugal	Vagos	4056	-868	Aveiro	281
+Portugal	Urgeses	4143	-830	Braga	281
+Portugal	Unhais-o-Velho	4013	-781	Coimbra	281
+Portugal	Trofa	4134	-856	Porto	281
+Portugal	Trevoes	4108	-744	Viseu	281
+Portugal	Treixedo	4043	-809	Viseu	281
+Portugal	Travanca	4032	-819	Coimbra	281
+Portugal	Torre de Moncorvo	4117	-705	Bragança	281
+Portugal	Tondela	4052	-808	Viseu	281
+Portugal	Tocha	4031	-875	Coimbra	281
+Portugal	Teloes	4131	-811	Porto	281
+Portugal	Teixoso	4031	-746	Castelo Branco	281
+Portugal	Tebosa	4148	-848	Braga	281
+Portugal	Tavarede	4017	-885	Coimbra	281
+Portugal	Tarouca	4102	-778	Viseu	281
+Portugal	Tadim	4151	-849	Braga	281
+Portugal	Tabuaco	4112	-757	Viseu	281
+Portugal	Tabua	4036	-803	Coimbra	281
+Portugal	Souto	4098	-862	Aveiro	281
+Portugal	Soure	4006	-863	Coimbra	281
+Portugal	Sol Posto	4063	-862	Aveiro	281
+Portugal	Sobreposta	4155	-834	Braga	281
+Portugal	Sobreira	4152	-780	Vila Real	281
+Portugal	Sobrado	4121	-845	Porto	281
+Portugal	Silvalde	4099	-863	Aveiro	281
+Portugal	Silva Escura	4126	-858	Porto	281
+Portugal	Serzedo	4141	-823	Braga	281
+Portugal	Serzedo	4105	-862	Porto	281
+Portugal	Serzedelo	4140	-837	Braga	281
+Portugal	Seroa	4127	-843	Porto	281
+Portugal	Sernancelhe	4090	-749	Viseu	281
+Portugal	Sermonde	4105	-858	Porto	281
+Portugal	Sequeira	4055	-723	Guarda	281
+Portugal	Senhora do Porto	4117	-863	Porto	281
+Portugal	Senhora da Hora	4119	-865	Porto	281
+Portugal	Sendim	4139	-643	Bragança	281
+Portugal	Semelhe	4155	-846	Braga	281
+Portugal	Selho	4142	-835	Braga	281
+Portugal	Seixezelo	4103	-855	Porto	281
+Portugal	Seia	4042	-771	Guarda	281
+Portugal	Satao	4074	-773	Viseu	281
+Portugal	Sao Tiago de Custoias	4120	-863	Porto	281
+Portugal	Sao Roque	4087	-847	Aveiro	281
+Portugal	Coronado	4129	-856	Porto	281
+Portugal	Sao Romao	4040	-771	Guarda	281
+Portugal	Sao Pedro do Sul	4076	-807	Viseu	281
+Portugal	Sao Pedro de Alva	4030	-817	Coimbra	281
+Portugal	Sao Pedro da Cova	4114	-850	Porto	281
+Portugal	Sao Paulo de Frades	4025	-839	Coimbra	281
+Portugal	Sao Miguel do Couto	4133	-846	Porto	281
+Portugal	Sao Martinho do Bispo	4021	-846	Coimbra	281
+Portugal	Sao Mamede de Infesta	4119	-861	Porto	281
+Portugal	Sao Joao de Ver	4096	-855	Aveiro	281
+Portugal	Sao Joao de Areias	4039	-807	Viseu	281
+Portugal	Sao Joao da Pesqueira	4115	-740	Viseu	281
+Portugal	Sao Joao da Madeira	4090	-849	Aveiro	281
+Portugal	Sao Joao	4087	-861	Aveiro	281
+Portugal	Sao Jacinto	4066	-873	Aveiro	281
+Portugal	Sao Felix da Marinha	4104	-862	Porto	281
+Portugal	Santo Tirso	4134	-848	Porto	281
+Portugal	Santo Ovidio	4111	-860	Porto	281
+Portugal	Santo Izidoro	4121	-814	Porto	281
+Portugal	Santo Antonio dos Olivais	4022	-841	Coimbra	281
+Portugal	Santa Ovaia	4031	-789	Coimbra	281
+Portugal	Santa Maria de Avioso	4127	-861	Porto	281
+Portugal	Santa Cruz do Bispo	4121	-867	Porto	281
+Portugal	Santa Cruz	4176	-747	Vila Real	281
+Portugal	Santa Comba Dao	4040	-813	Viseu	281
+Portugal	Santa Clara	4020	-844	Coimbra	281
+Portugal	Sangalhos	4049	-847	Aveiro	281
+Portugal	Sanfins	4093	-853	Aveiro	281
+Portugal	Sandim	4104	-851	Porto	281
+Portugal	Sande	4170	-839	Braga	281
+Portugal	Samil	4178	-676	Bragança	281
+Portugal	Salreu	4074	-856	Aveiro	281
+Portugal	Sabrosa	4127	-758	Vila Real	281
+Portugal	Rubiais	4190	-863	Viana do Castelo	281
+Portugal	Rua	4095	-758	Viseu	281
+Portugal	Ronfe	4144	-838	Braga	281
+Portugal	Rio Tinto	4118	-856	Porto	281
+Portugal	Rio Meao	4096	-858	Aveiro	281
+Portugal	Rio Mau	4140	-868	Porto	281
+Portugal	Rio Mau	4106	-837	Porto	281
+Portugal	Rio de Loba	4067	-788	Viseu	281
+Portugal	Ribeirao	4136	-857	Braga	281
+Portugal	Ribeira de Pena	4152	-780	Vila Real	281
+Portugal	Ribeira de Frades	4021	-848	Coimbra	281
+Portugal	Riba de Ave	4140	-839	Braga	281
+Portugal	Resende	4111	-797	Viseu	281
+Portugal	Rendufe	4163	-841	Braga	281
+Portugal	Refojos de Basto	4151	-800	Braga	281
+Portugal	Recarei	4115	-841	Porto	281
+Portugal	Rebordosa	4122	-841	Porto	281
+Portugal	Rebordoes	4136	-842	Porto	281
+Portugal	Real	4156	-844	Braga	281
+Portugal	Ramalde do Meio	4118	-864	Porto	281
+Portugal	Sardao	4112	-859	Porto	281
+Portugal	Quinta do Gato	4063	-862	Aveiro	281
+Portugal	Prado	4160	-846	Braga	281
+Portugal	Povoa de Varzim	4138	-876	Porto	281
+Portugal	Povoa de Lanhoso	4158	-827	Braga	281
+Portugal	Porto	4115	-861	Porto	281
+Portugal	Ponte de Lima	4177	-858	Viana do Castelo	281
+Portugal	Ponte da Barca	4180	-842	Viana do Castelo	281
+Portugal	Ponte	4147	-833	Braga	281
+Portugal	Poiares	4021	-826	Coimbra	281
+Portugal	Pinheiro Manso	4116	-865	Porto	281
+Portugal	Pinhao	4119	-755	Vila Real	281
+Portugal	Peso da Regua	4116	-779	Vila Real	281
+Portugal	Perozinho	4107	-859	Porto	281
+Portugal	Perelhal	4153	-869	Braga	281
+Portugal	Pereiro	4117	-865	Porto	281
+Portugal	Perafita	4118	-825	Porto	281
+Portugal	Penedono	4099	-739	Viseu	281
+Portugal	Penafiel	4121	-828	Porto	281
+Portugal	Penacova	4027	-828	Coimbra	281
+Portugal	Pedroucos	4119	-859	Porto	281
+Portugal	Pedroso	4141	-875	Porto	281
+Portugal	Pedras Rubras	4124	-867	Porto	281
+Portugal	Paredes	4120	-833	Porto	281
+Portugal	Pardilho	4080	-863	Aveiro	281
+Portugal	Paranhos	4117	-860	Porto	281
+Portugal	Paradela	4146	-868	Braga	281
+Portugal	Parada de Gonta	4058	-799	Viseu	281
+Portugal	Sao Jorge da Beira	4017	-776	Castelo Branco	281
+Portugal	Pampilhosa	4034	-843	Aveiro	281
+Portugal	Pampilhosa da Serra	4005	-795	Coimbra	281
+Portugal	Palmeira	4159	-843	Braga	281
+Portugal	Palhaca	4053	-860	Aveiro	281
+Portugal	Pacos de Ferreira	4128	-838	Porto	281
+Portugal	Pacos de Brandao	4098	-858	Aveiro	281
+Portugal	Pacos	4116	-867	Porto	281
+Portugal	Ovar	4086	-863	Aveiro	281
+Portugal	Oliveirinha	4061	-859	Aveiro	281
+Portugal	Oliveira do Mondego	4032	-822	Coimbra	281
+Portugal	Oliveira do Hospital	4036	-786	Coimbra	281
+Portugal	Oliveira do Douro	4112	-858	Porto	281
+Portugal	Oliveira do Bairro	4051	-849	Aveiro	281
+Portugal	Oliveira de Azemeis	4084	-848	Aveiro	281
+Portugal	Oliveira	4148	-847	Braga	281
+Portugal	Olival	4105	-854	Porto	281
+Portugal	Oia	4054	-854	Aveiro	281
+Portugal	Nogueira da Regedoura	4101	-859	Aveiro	281
+Portugal	Nogueira	4124	-859	Porto	281
+Portugal	Noeda	4115	-858	Porto	281
+Portugal	Nine	4146	-855	Braga	281
+Portugal	Nevogilde	4117	-868	Porto	281
+Portugal	Nelas	4053	-785	Viseu	281
+Portugal	Neiral	4115	-858	Porto	281
+Portugal	Negrelos	4135	-840	Porto	281
+Portugal	Negreiros	4144	-861	Braga	281
+Portugal	Nariz	4054	-859	Aveiro	281
+Portugal	Murtosa	4074	-864	Aveiro	281
+Portugal	Mozelos	4187	-840	Viana do Castelo	281
+Portugal	Mosteiro	4090	-853	Aveiro	281
+Portugal	Moreira de Conegos	4139	-834	Braga	281
+Portugal	Moreira	4125	-865	Porto	281
+Portugal	Moreira	4106	-839	Porto	281
+Portugal	Montemor-o-Velho	4017	-869	Coimbra	281
+Portugal	Monsanto	4004	-711	Castelo Branco	281
+Portugal	Mondim de Basto	4141	-795	Vila Real	281
+Portugal	Mondim da Beira	4102	-775	Viseu	281
+Portugal	Moncao	4208	-848	Viana do Castelo	281
+Portugal	Moimenta da Beira	4098	-762	Viseu	281
+Portugal	Mogadouro	4134	-671	Bragança	281
+Portugal	Mire de Tibaes	4156	-848	Braga	281
+Portugal	Mirandela	4149	-719	Bragança	281
+Portugal	Miranda do Douro	4150	-627	Bragança	281
+Portugal	Miranda do Corvo	4009	-833	Coimbra	281
+Portugal	Miramar	4107	-865	Porto	281
+Portugal	Mira	4043	-874	Coimbra	281
+Portugal	Mindelo	4132	-872	Porto	281
+Portugal	Milheiros de Poiares	4092	-847	Aveiro	281
+Portugal	Milheiros	4121	-859	Porto	281
+Portugal	Mesquitela	4059	-775	Viseu	281
+Portugal	Mesao Frio	4116	-789	Vila Real	281
+Portugal	Merelim	4159	-847	Braga	281
+Portugal	Melres	4107	-840	Porto	281
+Portugal	Meinedo	4125	-826	Porto	281
+Portugal	Meda	4097	-726	Guarda	281
+Portugal	Mealhada	4038	-845	Aveiro	281
+Portugal	Meadela	4171	-880	Viana do Castelo	281
+Portugal	Matosinhos	4118	-869	Porto	281
+Portugal	Massarelos	4115	-863	Porto	281
+Portugal	Mariz	4153	-867	Braga	281
+Portugal	Marinhas	4156	-878	Braga	281
+Portugal	Margaride	4136	-820	Porto	281
+Portugal	Marco de Canavezes	4118	-815	Porto	281
+Portugal	Marco da Oliveirinha	4061	-862	Aveiro	281
+Portugal	Manteigas	4040	-754	Guarda	281
+Portugal	Mangualde	4060	-776	Viseu	281
+Portugal	Maia	4124	-862	Porto	281
+Portugal	Madalena	4122	-833	Porto	281
+Portugal	Madalena	4110	-865	Porto	281
+Portugal	Macieira de Rates	4144	-863	Braga	281
+Portugal	Macieira de Cambra	4086	-837	Aveiro	281
+Portugal	Macieira da Maia	4134	-867	Porto	281
+Portugal	Macedo de Cavaleiros	4154	-696	Bragança	281
+Portugal	Lustosa	4134	-832	Porto	281
+Portugal	Luso	4038	-838	Aveiro	281
+Portugal	Lousada	4128	-828	Porto	281
+Portugal	Lousa	4012	-825	Coimbra	281
+Portugal	Lourosa	4098	-855	Aveiro	281
+Portugal	Lorvao	4026	-832	Coimbra	281
+Portugal	Loriga	4033	-769	Guarda	281
+Portugal	Lordelo do Ouro	4115	-865	Porto	281
+Portugal	Lordelo	4137	-838	Braga	281
+Portugal	Lordelo	4123	-840	Porto	281
+Portugal	Lobao	4099	-849	Aveiro	281
+Portugal	Lever	4107	-848	Porto	281
+Portugal	Leca do Bailio	4121	-863	Porto	281
+Portugal	Leca da Palmeira	4119	-870	Porto	281
+Portugal	Lavra	4126	-872	Porto	281
+Portugal	Lavos	4009	-883	Coimbra	281
+Portugal	Lapa do Lobo	4048	-792	Viseu	281
+Portugal	Lamelas	4129	-847	Porto	281
+Portugal	Lamego	4110	-781	Viseu	281
+Portugal	Lamas	4150	-843	Braga	281
+Portugal	Lamas	4115	-857	Porto	281
+Portugal	Lamas	4099	-857	Aveiro	281
+Portugal	Lalim	4104	-782	Viseu	281
+Portugal	Lagoaca	4119	-673	Bragança	281
+Portugal	Lago	4162	-841	Braga	281
+Portugal	Jovim	4111	-852	Porto	281
+Portugal	Joane	4144	-841	Braga	281
+Portugal	Ilhavo	4060	-867	Aveiro	281
+Portugal	Gulpilhares	4108	-863	Porto	281
+Portugal	Guisande	4148	-845	Braga	281
+Portugal	Gueifaes	4122	-860	Porto	281
+Portugal	Guimaraes	4144	-830	Braga	281
+Portugal	Guifoes	4120	-867	Porto	281
+Portugal	Gueral	4146	-863	Braga	281
+Portugal	Guarda	4054	-727	Guarda	281
+Portugal	Gualtar	4157	-839	Braga	281
+Portugal	Grijo	4103	-858	Porto	281
+Portugal	Granja	4115	-857	Porto	281
+Portugal	Gondomar	4114	-853	Porto	281
+Portugal	Gondizalves	4154	-846	Braga	281
+Portugal	Gois	4016	-811	Coimbra	281
+Portugal	Godim	4117	-780	Vila Real	281
+Portugal	Godim	4115	-859	Porto	281
+Portugal	Goaes	4166	-831	Braga	281
+Portugal	Gemunde	4127	-865	Porto	281
+Portugal	Gandra	4152	-876	Braga	281
+Portugal	Gandra	4120	-843	Porto	281
+Portugal	Galegos	4156	-857	Braga	281
+Portugal	Gafanha	4064	-871	Aveiro	281
+Portugal	Gafanha da Encarnacao	4062	-873	Aveiro	281
+Portugal	Fundao	4014	-750	Castelo Branco	281
+Portugal	Frossos	4157	-845	Braga	281
+Portugal	Friumes	4027	-822	Coimbra	281
+Portugal	Freixo de Numao	4107	-722	Guarda	281
+Portugal	Freixo de Espada a Cinta	4109	-681	Bragança	281
+Portugal	Freamunde	4129	-834	Porto	281
+Portugal	Frazao	4126	-840	Porto	281
+Portugal	Francos	4117	-864	Porto	281
+Portugal	Fradelos	4137	-860	Braga	281
+Portugal	Foz do Sousa	4110	-850	Porto	281
+Portugal	Foz do Douro	4115	-867	Porto	281
+Portugal	Fornelos	4152	-868	Braga	281
+Portugal	Fontelo	4112	-773	Viseu	281
+Portugal	Figueiro	4130	-817	Porto	281
+Portugal	Figueira da Foz	4015	-886	Coimbra	281
+Portugal	Fiaes	4099	-853	Aveiro	281
+Portugal	Ferreiros	4163	-836	Braga	281
+Portugal	Ferreiros	4135	-855	Braga	281
+Portugal	Ferreira	4127	-834	Porto	281
+Portugal	Felgueiras	4137	-819	Porto	281
+Portugal	Feira	4093	-854	Aveiro	281
+Portugal	Favaios	4127	-750	Vila Real	281
+Portugal	Faria	4148	-867	Braga	281
+Portugal	Apulia e Fao	4151	-877	Braga	281
+Portugal	Fanzeres	4117	-853	Porto	281
+Portugal	Famalicao	4044	-738	Guarda	281
+Portugal	Falcao	4116	-858	Porto	281
+Portugal	Fafe	4145	-817	Braga	281
+Portugal	Estela	4145	-875	Porto	281
+Portugal	Esposende	4154	-878	Braga	281
+Portugal	Esporoes	4151	-842	Braga	281
+Portugal	Espinho	4155	-836	Braga	281
+Portugal	Espinho	4101	-864	Aveiro	281
+Portugal	Espargo	4092	-857	Aveiro	281
+Portugal	Esmoriz	4096	-863	Aveiro	281
+Portugal	Esgueira	4065	-863	Aveiro	281
+Portugal	Ervedosa do Douro	4117	-747	Viseu	281
+Portugal	Ermesinde	4122	-855	Porto	281
+Portugal	Eixo	4063	-857	Aveiro	281
+Portugal	Eirol	4061	-854	Aveiro	281
+Portugal	Eiras	4025	-842	Coimbra	281
+Portugal	Darque	4168	-877	Viana do Castelo	281
+Portugal	Custoias	4111	-732	Guarda	281
+Portugal	Cunha	4149	-851	Braga	281
+Portugal	Cucujaes	4087	-851	Aveiro	281
+Portugal	Cruz	4117	-858	Porto	281
+Portugal	Cristelo	4148	-870	Braga	281
+Portugal	Crestuma	4107	-850	Porto	281
+Portugal	Covilha	4028	-751	Castelo Branco	281
+Portugal	Corujeira	4116	-858	Porto	281
+Portugal	Cortegaca	4095	-862	Aveiro	281
+Portugal	Contumil	4117	-858	Porto	281
+Portugal	Condeixa-a-Nova	4011	-850	Coimbra	281
+Portugal	Coimbra	4021	-842	Coimbra	281
+Portugal	Chaves	4174	-747	Vila Real	281
+Portugal	Chavao	4145	-860	Braga	281
+Portugal	Castro Daire	4090	-793	Viseu	281
+Portugal	Castelo Viegas	4016	-841	Coimbra	281
+Portugal	Casteloes de Cepeda	4120	-834	Porto	281
+Portugal	Carvalhosa	4130	-836	Porto	281
+Portugal	Carregal do Sal	4043	-800	Viseu	281
+Portugal	Carrazeda de Anciaes	4124	-731	Bragança	281
+Portugal	Carapinheira	4021	-865	Coimbra	281
+Portugal	Cantanhede	4035	-859	Coimbra	281
+Portugal	Canidelo	4112	-865	Porto	281
+Portugal	Canelas	4108	-860	Porto	281
+Portugal	Candoso	4143	-832	Braga	281
+Portugal	Canas de Senhorim	4050	-790	Viseu	281
+Portugal	Campo de Besteiros	4056	-813	Viseu	281
+Portugal	Campo	4119	-846	Porto	281
+Portugal	Campo	4071	-791	Viseu	281
+Portugal	Campinas	4117	-865	Porto	281
+Portugal	Campanha	4116	-857	Porto	281
+Portugal	Calendario	4140	-853	Braga	281
+Portugal	Caldelas	4167	-838	Braga	281
+Portugal	Caldas de Vizela	4138	-831	Braga	281
+Portugal	Taipas	4148	-835	Braga	281
+Portugal	Cacia	4068	-860	Aveiro	281
+Portugal	Cabeceiras de Basto	4151	-799	Braga	281
+Portugal	Cabanas de Viriato	4048	-797	Viseu	281
+Portugal	Buarcos	4017	-888	Coimbra	281
+Portugal	Brito	4146	-836	Braga	281
+Portugal	Britiande	4106	-779	Viseu	281
+Portugal	Branca	4077	-848	Aveiro	281
+Portugal	Braganca	4181	-676	Bragança	281
+Portugal	Braga	4155	-842	Braga	281
+Portugal	Bougado	4134	-855	Porto	281
+Portugal	Boticas	4169	-767	Vila Real	281
+Portugal	Bonjoia	4115	-858	Porto	281
+Portugal	Bomfim	4115	-859	Porto	281
+Portugal	Belver	4125	-728	Bragança	281
+Portugal	Belazaima do Chao	4053	-837	Aveiro	281
+Portugal	Bela Vista	4116	-859	Porto	281
+Portugal	Beiriz de Baixo	4140	-872	Porto	281
+Portugal	Beduido	4076	-856	Aveiro	281
+Portugal	Barrosas	4136	-830	Porto	281
+Portugal	Barroca Grande	4015	-775	Castelo Branco	281
+Portugal	Barro	4062	-862	Aveiro	281
+Portugal	Barqueiros	4149	-873	Braga	281
+Portugal	Barco	4017	-761	Castelo Branco	281
+Portugal	Barcelos	4153	-862	Braga	281
+Portugal	Baltar	4119	-839	Porto	281
+Portugal	Balazar	4140	-862	Porto	281
+Portugal	Bairro Silva Braga	4117	-863	Porto	281
+Portugal	Bairro Novo	4154	-841	Braga	281
+Portugal	Bairro do Loreto	4023	-845	Coimbra	281
+Portugal	Baiao	4116	-803	Porto	281
+Portugal	Baguim do Monte	4119	-854	Porto	281
+Portugal	Azevedo	4115	-857	Porto	281
+Portugal	Azenha	4108	-862	Porto	281
+Portugal	Avo	4029	-790	Coimbra	281
+Portugal	Avintes	4111	-855	Porto	281
+Portugal	Aves	4137	-841	Porto	281
+Portugal	Aver-o-Mar	4141	-878	Porto	281
+Portugal	Aveleda	4152	-847	Braga	281
+Portugal	Aveiro	4065	-865	Aveiro	281
+Portugal	Avanca	4081	-857	Aveiro	281
+Portugal	Assafarge	4016	-843	Coimbra	281
+Portugal	Arvore	4134	-872	Porto	281
+Portugal	Arrifana	4092	-850	Aveiro	281
+Portugal	Arouca	4093	-824	Aveiro	281
+Portugal	Aroes	4146	-821	Braga	281
+Portugal	Argoncilhe	4103	-854	Aveiro	281
+Portugal	Argivai	4138	-873	Porto	281
+Portugal	Arganil	4022	-805	Coimbra	281
+Portugal	Areosa	4172	-886	Viana do Castelo	281
+Portugal	Areosa	4118	-859	Porto	281
+Portugal	Arcozelo	4106	-863	Porto	281
+Portugal	Arcos de Valdevez	4185	-842	Viana do Castelo	281
+Portugal	Arcos	4152	-842	Braga	281
+Portugal	Arcos	4140	-867	Porto	281
+Portugal	Arcos	4045	-844	Aveiro	281
+Portugal	Arazede	4029	-865	Coimbra	281
+Portugal	Aradas	4062	-864	Aveiro	281
+Portugal	Apulia	4149	-876	Braga	281
+Portugal	Antanhol	4017	-846	Coimbra	281
+Portugal	Anta	4127	-863	Porto	281
+Portugal	Angeiras	4127	-871	Porto	281
+Portugal	Anca	4027	-852	Coimbra	281
+Portugal	Amorim	4141	-875	Porto	281
+Portugal	Ameal	4117	-860	Porto	281
+Portugal	Amarante	4127	-808	Porto	281
+Portugal	Alvito	4150	-800	Braga	281
+Portugal	Alto da Maia	4121	-857	Porto	281
+Portugal	Alpendurada	4109	-825	Porto	281
+Portugal	Alijo	4128	-747	Vila Real	281
+Portugal	Alhadas	4019	-879	Coimbra	281
+Portugal	Alfena	4124	-852	Porto	281
+Portugal	Alfarelos	4015	-865	Coimbra	281
+Portugal	Aldoar	4117	-867	Porto	281
+Portugal	Aldeia de Joanes	4014	-752	Castelo Branco	281
+Portugal	Albergaria-a-Velha	4069	-848	Aveiro	281
+Portugal	Aguiar da Beira	4082	-754	Guarda	281
+Portugal	Agueda	4058	-844	Aveiro	281
+Portugal	Agucadoura	4143	-878	Porto	281
+Portugal	Aguas Santas	4121	-858	Porto	281
+Portugal	Agua Longa	4125	-849	Porto	281
+Portugal	Aguada de Cima	4052	-843	Aveiro	281
+Portugal	Afurada de Baixo	4114	-865	Porto	281
+Portugal	Adaufe	4159	-840	Braga	281
+Portugal	Abraveses	4068	-792	Viseu	281
+Portugal	Aboim da Nobrega	4175	-839	Braga	281
+Portugal	Vila Franca do Campo	3772	-2543	Azores	283
+Portugal	Velas	3868	-2821	Azores	283
+Portugal	Urzelina	3865	-2813	Azores	283
+Portugal	Sete Cidades	3786	-2579	Azores	283
+Portugal	Nordeste	3783	-2515	Azores	283
+Portugal	Sao Vicente	3782	-2567	Azores	283
+Portugal	Sao Sebastiao	3867	-2709	Azores	283
+Portugal	Sao Roque do Pico	3852	-2831	Azores	283
+Portugal	Sao Roque	3775	-2564	Azores	283
+Portugal	Sao Mateus	3866	-2727	Azores	283
+Portugal	Sao Bartolomeu	3867	-2729	Azores	283
+Portugal	Santo Antao	3855	-2780	Azores	283
+Portugal	Santa Cruz das Flores	3946	-3113	Azores	283
+Portugal	Santa Cruz da Graciosa	3909	-2801	Azores	283
+Portugal	Santa Barbara	3870	-2734	Azores	283
+Portugal	Rosto de Cao	3774	-2564	Azores	283
+Portugal	Rosais	3872	-2825	Azores	283
+Portugal	Ribeirinha	3866	-2718	Azores	283
+Portugal	Ribeira Seca	3860	-2798	Azores	283
+Portugal	Ribeira Seca	3782	-2553	Azores	283
+Portugal	Ribeira Seca	3772	-2542	Azores	283
+Portugal	Ribeira Quente	3774	-2530	Azores	283
+Portugal	Ribeira Grande	3852	-2870	Azores	283
+Portugal	Ribeira Grande	3782	-2552	Azores	283
+Portugal	Ribeira das Tainhas	3772	-2541	Azores	283
+Portugal	Relva	3775	-2572	Azores	283
+Portugal	Rabo de Peixe	3781	-2558	Azores	283
+Portugal	Praia da Vitoria	3873	-2707	Azores	283
+Portugal	Praia	3905	-2797	Azores	283
+Portugal	Povoacao	3775	-2525	Azores	283
+Portugal	Porto Martins	3868	-2706	Azores	283
+Portugal	Porto Judeu	3865	-2712	Azores	283
+Portugal	Ponta Garca	3772	-2537	Azores	283
+Portugal	Mosteiros	3789	-2582	Azores	283
+Portugal	Achadinha	3785	-2528	Azores	283
+Portugal	Maia	3783	-2539	Azores	283
+Portugal	Madalena	3854	-2853	Azores	283
+Portugal	Lajes	3876	-2710	Azores	283
+Portugal	Lajes	3840	-2825	Azores	283
+Portugal	Lajes das Flores	3938	-3118	Azores	283
+Portugal	Lagoa	3774	-2557	Azores	283
+Portugal	Horta	3854	-2863	Azores	283
+Portugal	Furnas	3778	-2531	Azores	283
+Portugal	Fonte Bastardo	3869	-2708	Azores	283
+Portugal	Feteira	3865	-2715	Azores	283
+Portugal	Fenais da Luz	3782	-2564	Azores	283
+Portugal	Fenais da Ajuda	3785	-2532	Azores	283
+Portugal	Faja de Baixo	3775	-2565	Azores	283
+Portugal	Cedros	3864	-2869	Azores	283
+Portugal	Castelo Branco	3852	-2871	Azores	283
+Portugal	Calheta	3860	-2802	Azores	283
+Portugal	Cais do Pico	3853	-2832	Azores	283
+Portugal	Cabouco	3777	-2557	Azores	283
+Portugal	Cabo da Praia	3871	-2706	Azores	283
+Portugal	Biscoitos	3878	-2725	Azores	283
+Portugal	Bandeiras	3854	-2846	Azores	283
+Portugal	Arrifes	3777	-2570	Azores	283
+Portugal	Angustias	3853	-2863	Azores	283
+Portugal	Angra do Heroismo	3865	-2722	Azores	283
+Portugal	Almagreira	3697	-2511	Azores	283
+Portugal	Agua de Pau	3772	-2551	Azores	283
+Portugal	Vilamoura	3709	-812	Faro	281
+Portugal	Vila Nova De Cacela	3717	-753	Faro	281
+Portugal	Quinta Do Conde	3857	-904	Setúbal	281
+Portugal	Campo Pequeno	3874	-914	Lisbon	281
+Portugal	Prior Velho	3879	-912	Lisbon	281
+Portugal	Valenza	4202	-863	Viana do Castelo	281
+Portugal	Bairro Alto	3871	-914	Lisbon	281
+Portugal	Alfragide	3873	-922	Lisbon	281
+Portugal	Alvalade	3875	-914	Lisbon	281
+Portugal	Graca	3872	-913	Lisbon	281
+Portugal	Odeceixe	3743	-877	Faro	281
+Portugal	Ponta Delgada	3774	-2567	Azores	283
+Portugal	Anjos	3873	-914	Lisbon	281
+Portugal	Prazeres	3871	-917	Lisbon	281
+Portugal	Santa Maria de Belem	3870	-920	Lisbon	281
+Portugal	Santos-o-Velho	3871	-916	Lisbon	281
+Portugal	Sao Jorge de Arroios	3873	-914	Lisbon	281
+Portugal	Sao Mamede	3871	-914	Lisbon	281
+Portugal	Sao Paulo	3871	-914	Lisbon	281
+Portugal	Sao Sebastiao da Pedreira	3873	-915	Lisbon	281
+Portugal	Intendente	3872	-914	Lisbon	281
+Portugal	Costa da Caparica	3864	-923	Setúbal	281
+Portugal	Salir do Porto	3950	-916	Leiria	281
+Portugal	Cabanas de Tavira	3714	-760	Faro	281
+Portugal	Santo Isidoro	3900	-940	Lisbon	281
+Portugal	Azeitao	3852	-901	Setúbal	281
+Portugal	Baixa	3871	-914	Lisbon	281
+Portugal	Parque das Nacoes	3877	-910	Lisbon	281
+Portugal	Moitas Venda	3949	-866	Santarém	281
+Portugal	Cidade Universitaria	3875	-916	Lisbon	281
+Portugal	Campo De Ourique	3872	-917	Lisbon	281
+Portugal	Principe Real	3872	-915	Lisbon	281
+Portugal	Restelo	3870	-921	Lisbon	281
+Puerto Rico	Aceitunas	1844	-6706	Moca	279
+Puerto Rico	Adjuntas	1816	-6672	Adjuntas	279
+Puerto Rico	Aguada	1838	-6719	Aguada	279
+Puerto Rico	Aguadilla	1843	-6715	Aguadilla	279
+Puerto Rico	Aguas Buenas	1826	-6610	Aguas Buenas	279
+Puerto Rico	Aguas Claras	1825	-6565	Ceiba	279
+Puerto Rico	Aguilita	1802	-6653	Juana Díaz	279
+Puerto Rico	Aibonito	1814	-6627	Aibonito	279
+Puerto Rico	Anasco	1828	-6714	Añasco	279
+Puerto Rico	Animas	1845	-6663	Arecibo	279
+Puerto Rico	Anton Ruiz	1819	-6581	Humacao	279
+Puerto Rico	Arecibo	1847	-6672	Arecibo	279
+Puerto Rico	Arroyo	1797	-6606	Arroyo	279
+Puerto Rico	Bairoa	1826	-6604	Caguas	279
+Puerto Rico	Bajadero	1843	-6668	Arecibo	279
+Puerto Rico	Bajandas	1816	-6578	Humacao	279
+Puerto Rico	Barahona	1835	-6645	Morovis	279
+Puerto Rico	Barceloneta	1845	-6654	Barceloneta	279
+Puerto Rico	Barranquitas	1819	-6631	Barranquitas	279
+Puerto Rico	Bartolo	1836	-6584	Río Grande	279
+Puerto Rico	Bayamon	1840	-6616	Bayamón	279
+Puerto Rico	Bayamon	1818	-6611	Cidra	279
+Puerto Rico	Benitez	1827	-6588	Canóvanas	279
+Puerto Rico	Betances	1803	-6713	Cabo Rojo	279
+Puerto Rico	Boqueron	1803	-6717	Cabo Rojo	279
+Puerto Rico	Boqueron	1821	-6585	Las Piedras	279
+Puerto Rico	Brenas	1847	-6634	Vega Alta	279
+Puerto Rico	Buena Vista	1800	-6605	Arroyo	279
+Puerto Rico	Bufalo	1842	-6657	Barceloneta	279
+Puerto Rico	Caban	1844	-6714	Aguadilla	279
+Puerto Rico	Cabo Rojo	1809	-6715	Cabo Rojo	279
+Puerto Rico	Cacao	1844	-6694	Quebradillas	279
+Puerto Rico	Caguas	1823	-6605	Caguas	279
+Puerto Rico	Campanilla	1842	-6624	Toa Baja	279
+Puerto Rico	Campo Rico	1834	-6590	Canóvanas	279
+Puerto Rico	Camuy	1848	-6684	Camuy	279
+Puerto Rico	Candelaria	1840	-6621	Toa Baja	279
+Puerto Rico	Candelaria Arenas	1842	-6622	Toa Baja	279
+Puerto Rico	Candelero Arriba	1810	-6584	Humacao	279
+Puerto Rico	Canovanas	1838	-6590	Canóvanas	279
+Puerto Rico	Capitanejo	1801	-6653	Juana Díaz	279
+Puerto Rico	Carolina	1838	-6596	Carolina	279
+Puerto Rico	Carrizales	1848	-6679	Hatillo	279
+Puerto Rico	Catano	1844	-6612	Cataño	279
+Puerto Rico	Cayey	1811	-6617	Cayey	279
+Puerto Rico	Cayuco	1829	-6674	Utuado	279
+Puerto Rico	Ceiba	1826	-6565	Ceiba	279
+Puerto Rico	Ceiba	1845	-6635	Vega Alta	279
+Puerto Rico	Celada	1827	-6597	Gurabo	279
+Puerto Rico	Central Aguirre	1795	-6622	Salinas	279
+Puerto Rico	Ciales	1834	-6647	Ciales	279
+Puerto Rico	Cidra	1818	-6616	Cidra	279
+Puerto Rico	Coamo	1808	-6636	Coamo	279
+Puerto Rico	Coco	1801	-6626	Salinas	279
+Puerto Rico	Comerio	1822	-6623	Comerío	279
+Puerto Rico	Comunas	1809	-6584	Yabucoa	279
+Puerto Rico	Coqui	1797	-6623	Salinas	279
+Puerto Rico	Corazon	1799	-6608	Guayama	279
+Puerto Rico	Corcovado	1846	-6678	Hatillo	279
+Puerto Rico	Corozal	1834	-6632	Corozal	279
+Puerto Rico	Coto Laurel	1805	-6655	Ponce	279
+Puerto Rico	Coto Norte	1843	-6644	Vega Baja	279
+Puerto Rico	Culebra	1830	-6530	Culebra	279
+Puerto Rico	Daguao	1823	-6568	Naguabo	279
+Puerto Rico	Dorado	1846	-6627	Dorado	279
+Puerto Rico	Duque	1824	-6574	Naguabo	279
+Puerto Rico	El Mango	1823	-6588	Juncos	279
+Puerto Rico	El Negro	1804	-6585	Yabucoa	279
+Puerto Rico	El Ojo	1800	-6639	Santa Isabel	279
+Puerto Rico	Eleanor Roosevelt	1842	-6606	San Juan	279
+Puerto Rico	Emajagua	1800	-6588	Maunabo	279
+Puerto Rico	Esperanza	1810	-6547	Vieques	279
+Puerto Rico	Espino	1828	-6712	Añasco	279
+Puerto Rico	Estancias de Florida	1837	-6657	Florida	279
+Puerto Rico	Fajardo	1833	-6565	Fajardo	279
+Puerto Rico	Florida	1836	-6656	Florida	279
+Puerto Rico	Franquez	1834	-6643	Morovis	279
+Puerto Rico	Fuig	1799	-6692	Guánica	279
+Puerto Rico	G. L. Garcia	1813	-6610	Cayey	279
+Puerto Rico	Galateo	1836	-6626	Toa Alta	279
+Puerto Rico	Garrochales	1845	-6657	Barceloneta	279
+Puerto Rico	Guanica	1797	-6691	Guánica	279
+Puerto Rico	Guayabal	1808	-6650	Juana Díaz	279
+Puerto Rico	Guayama	1798	-6611	Guayama	279
+Puerto Rico	Guayanilla	1802	-6679	Guayanilla	279
+Puerto Rico	Guaynabo	1836	-6611	Guaynabo	279
+Puerto Rico	Gurabo	1825	-6597	Gurabo	279
+Puerto Rico	H. Rivera Colon	1835	-6627	Toa Alta	279
+Puerto Rico	Hatillo	1849	-6683	Hatillo	279
+Puerto Rico	Hato Arriba	1836	-6703	San Sebastián	279
+Puerto Rico	Hato Candal	1837	-6579	Río Grande	279
+Puerto Rico	Hormigueros	1814	-6713	Hormigueros	279
+Puerto Rico	Imbery	1844	-6655	Barceloneta	279
+Puerto Rico	Indios	1799	-6682	Guayanilla	279
+Puerto Rico	Ingenio	1844	-6623	Toa Baja	279
+Puerto Rico	Humacao	1815	-6583	Humacao	279
+Puerto Rico	Isabel Segunda	1815	-6544	Vieques	279
+Puerto Rico	Isabela	1850	-6702	Isabela	279
+Puerto Rico	Jagual	1816	-6600	San Lorenzo	279
+Puerto Rico	Jauca	1797	-6637	Santa Isabel	279
+Puerto Rico	Jayuya	1822	-6659	Jayuya	279
+Puerto Rico	Jobos	1796	-6617	Guayama	279
+Puerto Rico	Juana Diaz	1805	-6651	Juana Díaz	279
+Puerto Rico	Juncal	1831	-6692	San Sebastián	279
+Puerto Rico	Juncos	1823	-6592	Juncos	279
+Puerto Rico	La Alianza	1840	-6660	Arecibo	279
+Puerto Rico	La Dolores	1838	-6586	Río Grande	279
+Puerto Rico	La Fermina	1818	-6585	Las Piedras	279
+Puerto Rico	La Luisa	1845	-6651	Manatí	279
+Puerto Rico	La Parguera	1797	-6705	Lajas	279
+Puerto Rico	La Playa	1829	-6719	Añasco	279
+Puerto Rico	La Plena	1805	-6620	Salinas	279
+Puerto Rico	Lajas	1805	-6706	Lajas	279
+Puerto Rico	Lamboglia	1798	-6599	Patillas	279
+Puerto Rico	Lares	1829	-6688	Lares	279
+Puerto Rico	Las Marias	1829	-6715	Añasco	279
+Puerto Rico	Las Marias	1825	-6699	Las Marías	279
+Puerto Rico	Las Ochenta	1798	-6632	Salinas	279
+Puerto Rico	Las Ollas	1801	-6642	Santa Isabel	279
+Puerto Rico	Las Piedras	1818	-6587	Las Piedras	279
+Puerto Rico	Levittown	1845	-6618	Toa Baja	279
+Puerto Rico	Liborio Negron Torres	1804	-6694	Sabana Grande	279
+Puerto Rico	Lluveras	1804	-6690	Sabana Grande	279
+Puerto Rico	Loiza	1843	-6588	Loíza	279
+Puerto Rico	Lomas	1827	-6591	Canóvanas	279
+Puerto Rico	Los Llanos	1806	-6641	Coamo	279
+Puerto Rico	Luis Llorens Torres	1806	-6653	Juana Díaz	279
+Puerto Rico	Luis M. Cintron	1830	-6564	Fajardo	279
+Puerto Rico	Luquillo	1837	-6572	Luquillo	279
+Puerto Rico	Luyando	1836	-6716	Aguada	279
+Puerto Rico	Magas Arriba	1802	-6677	Guayanilla	279
+Puerto Rico	Manati	1843	-6649	Manatí	279
+Puerto Rico	Maria Antonia	1798	-6689	Guánica	279
+Puerto Rico	Mariano Colon	1802	-6633	Coamo	279
+Puerto Rico	Maricao	1818	-6698	Maricao	279
+Puerto Rico	Martorell	1808	-6590	Yabucoa	279
+Puerto Rico	Marueno	1806	-6666	Ponce	279
+Puerto Rico	Maunabo	1801	-6590	Maunabo	279
+Puerto Rico	Miranda	1839	-6638	Vega Baja	279
+Puerto Rico	Moca	1839	-6711	Moca	279
+Puerto Rico	Monserrate	1844	-6636	Vega Baja	279
+Puerto Rico	Monte Grande	1809	-6711	Cabo Rojo	279
+Puerto Rico	Mora	1846	-6703	Isabela	279
+Puerto Rico	Morovis	1833	-6641	Morovis	279
+Puerto Rico	Mucarabones	1839	-6622	Toa Alta	279
+Puerto Rico	Mayagueez	1820	-6714	Mayagüez	279
+Puerto Rico	Naguabo	1821	-6573	Naguabo	279
+Puerto Rico	Naranjito	1830	-6624	Naranjito	279
+Puerto Rico	Olimpo	1800	-6611	Guayama	279
+Puerto Rico	Orocovis	1823	-6639	Orocovis	279
+Puerto Rico	Pajaros	1837	-6622	Toa Alta	279
+Puerto Rico	Pajonal	1838	-6656	Florida	279
+Puerto Rico	Palmarejo	1807	-6633	Coamo	279
+Puerto Rico	Palmarejo	1804	-6708	Lajas	279
+Puerto Rico	Palmas	1799	-6603	Arroyo	279
+Puerto Rico	Palmer	1837	-6577	Río Grande	279
+Puerto Rico	Palo Seco	1801	-6594	Maunabo	279
+Puerto Rico	Palomas	1823	-6626	Comerío	279
+Puerto Rico	Palomas	1801	-6687	Yauco	279
+Puerto Rico	Parcelas La Milagrosa	1817	-6619	Cidra	279
+Puerto Rico	Parcelas Nuevas	1814	-6617	Cidra	279
+Puerto Rico	Parcelas Penuelas	1800	-6634	Santa Isabel	279
+Puerto Rico	Pastos	1812	-6626	Aibonito	279
+Puerto Rico	Patillas	1801	-6602	Patillas	279
+Puerto Rico	Pena Pobre	1822	-6582	Naguabo	279
+Puerto Rico	Penuelas	1806	-6672	Peñuelas	279
+Puerto Rico	Piedra Gorda	1843	-6689	Camuy	279
+Puerto Rico	Playa Fortuna	1838	-6575	Luquillo	279
+Puerto Rico	Playita	1796	-6629	Salinas	279
+Puerto Rico	Playita	1804	-6591	Yabucoa	279
+Puerto Rico	Playita Cortada	1798	-6644	Santa Isabel	279
+Puerto Rico	Pole Ojea	1797	-6719	Cabo Rojo	279
+Puerto Rico	Ponce	1801	-6662	Ponce	279
+Puerto Rico	Potala Pastillo	1799	-6650	Juana Díaz	279
+Puerto Rico	Pueblito del Rio	1823	-6586	Las Piedras	279
+Puerto Rico	Puerto Real	1807	-6719	Cabo Rojo	279
+Puerto Rico	Punta Santiago	1817	-6575	Humacao	279
+Puerto Rico	Quebrada	1836	-6683	Camuy	279
+Puerto Rico	Quebradillas	1847	-6694	Quebradillas	279
+Puerto Rico	Rafael Capo	1841	-6678	Hatillo	279
+Puerto Rico	Rafael Gonzalez	1843	-6679	Hatillo	279
+Puerto Rico	Rafael Hernandez	1847	-6708	Aguadilla	279
+Puerto Rico	Ramos	1834	-6571	Luquillo	279
+Puerto Rico	Rincon	1834	-6725	Rincón	279
+Puerto Rico	Rio Blanco	1822	-6579	Naguabo	279
+Puerto Rico	Rio Canas Abajo	1804	-6647	Juana Díaz	279
+Puerto Rico	Rio Grande	1838	-6583	Río Grande	279
+Puerto Rico	Rio Lajas	1839	-6627	Dorado	279
+Puerto Rico	Rosa Sanchez	1806	-6591	Yabucoa	279
+Puerto Rico	Sabana	1846	-6636	Vega Baja	279
+Puerto Rico	Sabana Eneas	1809	-6708	San Germán	279
+Puerto Rico	Sabana Grande	1808	-6696	Sabana Grande	279
+Puerto Rico	Sabana Hoyos	1843	-6661	Arecibo	279
+Puerto Rico	Sabana Seca	1843	-6618	Toa Baja	279
+Puerto Rico	Salinas	1798	-6630	Salinas	279
+Puerto Rico	San Antonio	1849	-6710	Aguadilla	279
+Puerto Rico	San Antonio	1845	-6630	Dorado	279
+Puerto Rico	San Antonio	1844	-6693	Quebradillas	279
+Puerto Rico	San German	1808	-6704	San Germán	279
+Puerto Rico	San Isidro	1839	-6589	Canóvanas	279
+Puerto Rico	San Jose	1840	-6626	Toa Baja	279
+Puerto Rico	San Juan	1847	-6611	San Juan	279
+Puerto Rico	San Lorenzo	1819	-6596	San Lorenzo	279
+Puerto Rico	San Sebastian	1834	-6699	San Sebastián	279
+Puerto Rico	Santa Barbara	1839	-6592	Canóvanas	279
+Puerto Rico	Santa Clara	1821	-6613	Aguas Buenas	279
+Puerto Rico	Santa Isabel	1797	-6640	Santa Isabel	279
+Puerto Rico	Santo Domingo	1806	-6675	Peñuelas	279
+Puerto Rico	Stella	1832	-6725	Rincón	279
+Puerto Rico	Suarez	1843	-6585	Loíza	279
+Puerto Rico	Sumidero	1822	-6613	Aguas Buenas	279
+Puerto Rico	Tallaboa	1799	-6672	Peñuelas	279
+Puerto Rico	Tallaboa Alta	1805	-6670	Peñuelas	279
+Puerto Rico	Tiburones	1843	-6658	Barceloneta	279
+Puerto Rico	Tierras Nuevas Poniente	1846	-6649	Manatí	279
+Puerto Rico	Toa Alta	1839	-6625	Toa Alta	279
+Puerto Rico	Toa Baja	1844	-6626	Toa Baja	279
+Puerto Rico	Trujillo Alto	1835	-6601	Trujillo Alto	279
+Puerto Rico	Utuado	1827	-6670	Utuado	279
+Puerto Rico	Vazquez	1807	-6624	Salinas	279
+Puerto Rico	Vega Alta	1841	-6633	Vega Alta	279
+Puerto Rico	Vega Baja	1844	-6639	Vega Baja	279
+Puerto Rico	Vieques	1842	-6583	Loíza	279
+Puerto Rico	Villalba	1813	-6649	Villalba	279
+Puerto Rico	Yabucoa	1805	-6588	Yabucoa	279
+Puerto Rico	Yauco	1803	-6685	Yauco	279
+Puerto Rico	Yaurel	1803	-6606	Arroyo	279
+Qatar	Al 'Unayzah	2534	5151	Baladiyat ad Dawhah	286
+Qatar	Umm Salal Muhammad	2542	5141	Umm Salal	286
+Qatar	Musay`id	2499	5155	Al Wakrah	286
+Qatar	Umm Ghuwaylinah	2559	5115	Al-Shahaniya	286
+Qatar	Umm Bab	2521	5081	Baladiyat ar Rayyan	286
+Qatar	Nu'ayjah	2525	5153	Baladiyat ad Dawhah	286
+Qatar	Mu'aydhir Rawdat Rashid	2526	5140	Baladiyat ar Rayyan	286
+Qatar	Madinat Khalifah	2532	5148	Baladiyat ad Dawhah	286
+Qatar	Madinat ash Shamal	2613	5120	Madinat ash Shamal	286
+Qatar	Dukhan	2542	5078	Al-Shahaniya	286
+Qatar	Az Za'ayin	2558	5148	Al Daayen	286
+Qatar	Ash Shihaniyah	2537	5122	Al-Shahaniya	286
+Qatar	Ar Ruways	2614	5121	Madinat ash Shamal	286
+Qatar	Ar Rayyan	2529	5142	Baladiyat ar Rayyan	286
+Qatar	Al Wukayr	2515	5154	Al Wakrah	286
+Qatar	Al Wakrah	2517	5160	Al Wakrah	286
+Qatar	Al Khawr	2568	5151	Al Khor	286
+Qatar	Al Jumayliyah	2561	5109	Al-Shahaniya	286
+Qatar	Al Ghuwayriyah	2583	5125	Al Khor	286
+Qatar	Doha	2529	5153	Baladiyat ad Dawhah	286
+Qatar	Abu Samrah	2474	5083	Baladiyat ar Rayyan	286
+Qatar	Fuwayrit	2603	5137	Madinat ash Shamal	286
+Qatar	Al Markhiyah	2532	5150	Baladiyat ad Dawhah	286
+Qatar	As Sultah al Jadidah	2526	5151	Baladiyat ad Dawhah	286
+Qatar	Ad Dawhah al Jadidah	2528	5153	Baladiyat ad Dawhah	286
+Qatar	Al Mansurah	2527	5153	Baladiyat ad Dawhah	286
+Qatar	An Najmah	2527	5154	Baladiyat ad Dawhah	286
+Qatar	Al Hilal al Gharbiyah	2526	5153	Baladiyat ad Dawhah	286
+Qatar	Al Hilal ash Sharqiyah	2526	5155	Baladiyat ad Dawhah	286
+Qatar	Al Hitmi	2528	5155	Baladiyat ad Dawhah	286
+Qatar	Al Ghanim	2528	5154	Baladiyat ad Dawhah	286
+Qatar	As Sadd	2529	5150	Baladiyat ad Dawhah	286
+Qatar	Umm Lakhba	2534	5147	Baladiyat ad Dawhah	286
+Qatar	Fariq al Hitmi	2529	5153	Baladiyat ad Dawhah	286
+Qatar	At Tarfah	2537	5149	Baladiyat ad Dawhah	286
+Qatar	Farij Kulayb	2531	5149	Baladiyat ad Dawhah	286
+Qatar	Al Matar al 'Atiq	2525	5156	Baladiyat ad Dawhah	286
+Qatar	Ath Thumamah Sab'ah wa Arba'un	2524	5156	Baladiyat ad Dawhah	286
+Qatar	Ath Thumamah Sittah wa Arba'un	2523	5154	Baladiyat ad Dawhah	286
+Qatar	Ath Thumamah Khamsun	2522	5155	Baladiyat ad Dawhah	286
+Qatar	Farij al Amir	2529	5147	Baladiyat ar Rayyan	286
+Qatar	Lusail	2542	5151	Al Daayen	286
+Republic of the Congo	Zanaga	-285	1383	Lékoumou	100
+Republic of the Congo	Tchikapika	-126	1618	Cuvette	100
+Republic of the Congo	Souanke	206	1413	Sangha	100
+Republic of the Congo	Sibiti	-368	1335	Lékoumou	100
+Republic of the Congo	Sembe	165	1458	Sangha	100
+Republic of the Congo	Pointe-Noire	-478	1186	Pointe-Noire	100
+Republic of the Congo	Owando	-48	1590	Cuvette	100
+Republic of the Congo	Ouesso	161	1605	Sangha	100
+Republic of the Congo	Olombo	-127	1590	Plateaux	100
+Republic of the Congo	Ntokou-Raymondville	0	1639	Cuvette	100
+Republic of the Congo	Ngo	-249	1576	Plateaux	100
+Republic of the Congo	Ngabe	-321	1617	Pool	100
+Republic of the Congo	Mvouti	-425	1249	Kouilou	100
+Republic of the Congo	Mossendjo	-295	1270	Niari	100
+Republic of the Congo	Mossaka	-122	1680	Cuvette	100
+Republic of the Congo	Mokeko	156	1594	Sangha	100
+Republic of the Congo	Mouyondzi	-399	1393	Bouenza	100
+Republic of the Congo	Mbinda	-211	1287	Niari	100
+Republic of the Congo	Makoua	1	1563	Cuvette	100
+Republic of the Congo	Makabana	-346	1261	Niari	100
+Republic of the Congo	Madingou	-415	1355	Bouenza	100
+Republic of the Congo	Mabombo	-398	1358	Bouenza	100
+Republic of the Congo	Loutete	-430	1385	Bouenza	100
+Republic of the Congo	Loukolela	-104	1711	Cuvette	100
+Republic of the Congo	Loudima	-412	1307	Bouenza	100
+Republic of the Congo	Dolisie	-420	1267	Niari	100
+Republic of the Congo	Loandjili	-476	1186	Pointe-Noire	100
+Republic of the Congo	Lekana	-233	1460	Plateaux	100
+Republic of the Congo	Bouansa	-422	1376	Bouenza	100
+Republic of the Congo	Komono	-328	1323	Lékoumou	100
+Republic of the Congo	Kinkala	-436	1476	Pool	100
+Republic of the Congo	Kindamba	-373	1452	Pool	100
+Republic of the Congo	Kibangou	-417	1207	Kouilou	100
+Republic of the Congo	Kelle	-7	1450	Cuvette-Ouest	100
+Republic of the Congo	Kayes	-420	1329	Bouenza	100
+Republic of the Congo	Impfondo	162	1806	Likouala	100
+Republic of the Congo	Hinda	-461	1204	Kouilou	100
+Republic of the Congo	Gamboma	-188	1586	Plateaux	100
+Republic of the Congo	Ewo	-87	1482	Cuvette-Ouest	100
+Republic of the Congo	Etoumbi	3	1491	Cuvette	100
+Republic of the Congo	Epena	135	1745	Likouala	100
+Republic of the Congo	Enyelle	281	1801	Likouala	100
+Republic of the Congo	Dongou	205	1805	Likouala	100
+Republic of the Congo	Djambala	-254	1475	Plateaux	100
+Republic of the Congo	Divenie	-268	1209	Niari	100
+Republic of the Congo	Brazzaville	-427	1528	Brazzaville	100
+Republic of the Congo	Boundji	-103	1536	Cuvette	100
+Republic of the Congo	Boukiero	-420	1528	Brazzaville	100
+Republic of the Congo	Boko	-42	1575	Cuvette	100
+Republic of the Congo	Betou	306	1852	Likouala	100
+Republic of the Congo	Baratier	-415	1490	Pool	100
+Republic of the Congo	Abala	-336	1548	Pool	100
+Republic of the Congo	Mindouli	310	1851	Likouala	100
+Republic of the Congo	Pokola	140	1632	Sangha	100
+Republic of the Congo	Kimongo	-447	1294	Niari	100
+Republic of the Congo	Nzassi	-498	1204	Kouilou	100
+Republic of the Congo	Oyo	-116	1597	Cuvette	100
+Republic of the Congo	Nkayi	-418	1329	Bouenza	100
+Reunion	Les Trois-Bassins	-2110	5530	Reunion	287
+Reunion	Salazie	-2103	5554	Reunion	287
+Reunion	Saint-Pierre	-2134	5548	Reunion	287
+Reunion	Saint-Philippe	-2136	5577	Reunion	287
+Reunion	Saint-Paul	-2101	5527	Reunion	287
+Reunion	Saint-Louis	-2129	5541	Reunion	287
+Reunion	Saint-Leu	-2117	5529	Reunion	287
+Reunion	Saint-Joseph	-2138	5562	Reunion	287
+Reunion	Sainte-Suzanne	-2091	5561	Reunion	287
+Reunion	Sainte-Rose	-2113	5580	Reunion	287
+Reunion	Sainte-Marie	-2090	5555	Reunion	287
+Reunion	Saint-Denis	-2088	5545	Reunion	287
+Reunion	Saint-Benoit	-2104	5572	Reunion	287
+Reunion	Saint-Andre	-2096	5565	Reunion	287
+Reunion	Petite-Ile	-2135	5556	Reunion	287
+Reunion	Le Tampon	-2128	5552	Reunion	287
+Reunion	Les Avirons	-2124	5534	Reunion	287
+Reunion	Le Port	-2094	5529	Reunion	287
+Reunion	La Possession	-2093	5533	Reunion	287
+Reunion	La Plaine-des-Palmistes	-2113	5563	Reunion	287
+Reunion	La Mare	-2090	5553	Reunion	287
+Reunion	L'Etang-Sale	-2125	5538	Reunion	287
+Reunion	Entre-Deux	-2123	5547	Reunion	287
+Reunion	Cilaos	-2114	5547	Reunion	287
+Reunion	Bras-Panon	-2100	5568	Reunion	287
+Reunion	Piton Saint-Leu	-2122	5532	Reunion	287
+Rwanda	Rwamagana	-195	3043	Eastern Province	316
+Rwanda	Musanze	-150	2963	Northern Province	316
+Rwanda	Ruhango	-222	2979	Southern Province	316
+Rwanda	Nyagatare	-130	3032	Eastern Province	316
+Rwanda	Muhanga	-202	2971	Southern Province	316
+Rwanda	Mugina	-211	2994	Southern Province	316
+Rwanda	Nzega	-248	2956	Southern Province	316
+Rwanda	Mabanza	-205	2941	Western Province	316
+Rwanda	Kinigi	-144	2959	Northern Province	316
+Rwanda	Kirimbi	-226	2920	Western Province	316
+Rwanda	Kigali	-195	3006	Kigali	316
+Rwanda	Kibuye	-206	2935	Western Province	316
+Rwanda	Kibungo	-216	3054	Eastern Province	316
+Rwanda	Gitarama	-207	2976	Southern Province	316
+Rwanda	Gikongoro	-246	2957	Southern Province	316
+Rwanda	Gahini	-184	3048	Eastern Province	316
+Rwanda	Cyangugu	-248	2891	Western Province	316
+Rwanda	Shyorongi	-185	2996	Northern Province	316
+Rwanda	Shangi	-240	2901	Western Province	316
+Rwanda	Ngororero	-186	2963	Western Province	316
+Rwanda	Ndera	-195	3017	Kigali	316
+Rwanda	Kirambo	-232	2914	Western Province	316
+Rwanda	Karengera	-252	2903	Western Province	316
+Rwanda	Gisenyi	-170	2926	Western Province	316
+Rwanda	Bushekeri	-242	2909	Western Province	316
+Rwanda	Byumba	-158	3007	Northern Province	316
+Rwanda	Butare	-260	2974	Southern Province	316
+Rwanda	Busogo	-156	2954	Northern Province	316
+Rwanda	Bugarama	-269	2901	Western Province	316
+Rwanda	Rangiro	-240	2916	Western Province	316
+Rwanda	Gitesi	-211	2940	Western Province	316
+Rwanda	Kora	-161	2944	Western Province	316
+Rwanda	Mukamira	-161	2950	Western Province	316
+Rwanda	Mukingo	-154	2956	Northern Province	316
+Rwanda	Ruhuha	-230	3005	Eastern Province	316
+Rwanda	Kayonza	-195	3052	Eastern Province	316
+Rwanda	Macuba	-229	2919	Western Province	316
+Rwanda	Karambi	-232	2924	Western Province	316
+Rwanda	Kagano	-234	2909	Western Province	316
+Rwanda	Nyabitekeli	-235	2903	Western Province	316
+Rwanda	Cyato	-239	2919	Western Province	316
+Rwanda	Bushenge	-244	2898	Western Province	316
+Rwanda	Nyanza	-235	2975	Southern Province	316
+Rwanda	Nyamata	-220	3014	Eastern Province	316
+Rwanda	Gihombo	-222	2923	Western Province	316
+Rwanda	Mahembe	-224	2929	Western Province	316
+Rwanda	Eglise Catholique, Centrale GIKO	-194	2981	Southern Province	316
+Rwanda	Bugaragara	-129	3041	Eastern Province	316
+Rwanda	Kamuhanda / Ruyenzi	-197	2998	Southern Province	316
+Rwanda	Umutara	-130	3032	Eastern Province	316
+Saint Barthelemy	Gustavia	1790	-6285		45
+Saint Helena	Georgetown	-793	-1441	Ascension	324
+Saint Helena	Edinburgh of the Seven Seas	-3707	-1231	Tristan da Cunha	324
+Saint Helena	Longwood	-1595	-569	Saint Helena	324
+Saint Helena	Jamestown	-1592	-572	Saint Helena	324
+Saint Helena	Half Tree Hollow	-1594	-572	Saint Helena	324
+Saint Helena	St. Paul's	-1594	-572	Saint Helena	324
+Saint Kitts and Nevis	Trinity	1730	-6278	Trinity Palmetto Point	199
+Saint Kitts and Nevis	Sandy Point Town	1736	-6285	Saint Anne Sandy Point	199
+Saint Kitts and Nevis	Saint Paul's	1741	-6284	Saint Paul Capesterre	199
+Saint Kitts and Nevis	Sadlers	1740	-6279	Saint John Capesterre	199
+Saint Kitts and Nevis	Old Road Town	1732	-6280	Middle Island	199
+Saint Kitts and Nevis	Nicola Town	1738	-6275	Christ Church Nichola Town	199
+Saint Kitts and Nevis	Monkey Hill	1732	-6273	Saint Peter Basseterre	199
+Saint Kitts and Nevis	Middle Island	1733	-6281	Middle Island	199
+Saint Kitts and Nevis	Market Shop	1713	-6257	Saint George Gingerland	199
+Saint Kitts and Nevis	Mansion	1738	-6276	Christ Church Nichola Town	199
+Saint Kitts and Nevis	Fig Tree	1713	-6260	Saint John Figtree	199
+Saint Kitts and Nevis	Dieppe Bay Town	1741	-6281	Saint John Capesterre	199
+Saint Kitts and Nevis	Charlestown	1713	-6262	Saint Paul Charlestown	199
+Saint Kitts and Nevis	Cayon	1735	-6273	Saint Mary Cayon	199
+Saint Kitts and Nevis	Boyd's	1730	-6277	Trinity Palmetto Point	199
+Saint Kitts and Nevis	Basseterre	1730	-6272	Saint George Basseterre	199
+Saint Lucia	Vieux Fort	1372	-6095	Vieux-Fort	213
+Saint Lucia	Soufriere	1386	-6106	Soufrière	213
+Saint Lucia	Praslin	1388	-6090	Micoud	213
+Saint Lucia	Morne Doudon	1401	-6097	Castries	213
+Saint Lucia	Mon Repos	1386	-6090	Micoud	213
+Saint Lucia	Monchy	1405	-6093	Gros-Islet	213
+Saint Lucia	Micoud	1382	-6090	Micoud	213
+Saint Lucia	La Resource	1374	-6096	Vieux-Fort	213
+Saint Lucia	La Pointe	1385	-6090	Micoud	213
+Saint Lucia	Laborie	1375	-6098	Laborie	213
+Saint Lucia	L'Abbayee	1393	-6097	Castries	213
+Saint Lucia	Gros Islet	1407	-6095	Gros-Islet	213
+Saint Lucia	Forestiere	1396	-6096	Castries	213
+Saint Lucia	Dennery	1391	-6089	Dennery	213
+Saint Lucia	Corinthe	1405	-6096	Gros-Islet	213
+Saint Lucia	Ciceron	1399	-6101	Castries	213
+Saint Lucia	Choiseul	1377	-6105	Choiseul	213
+Saint Lucia	Castries	1400	-6101	Castries	213
+Saint Lucia	Cap Estate	1410	-6094	Gros-Islet	213
+Saint Lucia	Cantonement	1375	-6098	Vieux-Fort	213
+Saint Lucia	Canaries	1390	-6106	Anse-la-Raye	213
+Saint Lucia	Cabiche	1400	-6095	Castries	213
+Saint Lucia	Bisee	1402	-6097	Castries	213
+Saint Lucia	Bexon	1395	-6098	Castries	213
+Saint Lucia	Balata	1401	-6096	Castries	213
+Saint Lucia	Augier	1376	-6098	Vieux-Fort	213
+Saint Lucia	Anse La Raye	1395	-6104	Anse-la-Raye	213
+Saint Lucia	Anse Ger	1380	-6092	Micoud	213
+Saint Lucia	Bocage	1399	-6097	Castries	213
+Saint Lucia	Beausejour	1408	-6094	Gros-Islet	213
+Saint Lucia	Grande Riviere	1403	-6095	Gros-Islet	213
+Saint Lucia	La Clery	1402	-6098	Castries	213
+Saint Lucia	Entrepot	1400	-6098	Castries	213
+Saint Lucia	Bagatelle	1400	-6098	Castries	213
+Saint Lucia	Pavee	1400	-6099	Castries	213
+Saint Lucia	Pierrot	1377	-6094	Vieux-Fort	213
+Saint Lucia	Ti Rocher	1382	-6093	Micoud	213
+Saint Lucia	Au Leon	1395	-6091	Dennery	213
+Saint Martin	Saint-James	1806	-6309		224
+Saint Martin	Colombier	1807	-6306		224
+Saint Martin	Quartier d'Orleans	1807	-6304		224
+Saint Martin	Marigot	1807	-6308		224
+Saint Martin	Grand-Case	1810	-6305		224
+Saint Martin	Sandy Ground	1806	-6310		224
+Saint Martin	Concordia	1806	-6308		224
+Saint Martin	Agrement	1808	-6308		224
+Saint Martin	Oyster Pond	1806	-6302		224
+Saint Pierre and Miquelon	Saint-Pierre	4678	-5618	Saint-Pierre	278
+Saint Pierre and Miquelon	Miquelon	4710	-5638	Miquelon-Langlade	278
+Saint Vincent and the Grenadines	Vermont	1320	-6122	Saint Andrew Parish	383
+Saint Vincent and the Grenadines	Rosehall	1327	-6124	Saint David Parish	383
+Saint Vincent and the Grenadines	Questelles	1318	-6125	Saint Andrew Parish	383
+Saint Vincent and the Grenadines	Port Elizabeth	1301	-6124	Grenadines Parish	383
+Saint Vincent and the Grenadines	Peruvian Vale	1318	-6114	Charlotte Parish	383
+Saint Vincent and the Grenadines	New Montrose	1316	-6123	Saint Andrew Parish	383
+Saint Vincent and the Grenadines	Kingstown	1316	-6123	Saint George Parish	383
+Saint Vincent and the Grenadines	Greiggs	1321	-6116	Charlotte Parish	383
+Saint Vincent and the Grenadines	Georgetown	1328	-6112	Charlotte Parish	383
+Saint Vincent and the Grenadines	Dovers	1289	-6119	Grenadines Parish	383
+Saint Vincent and the Grenadines	Chateaubelair	1329	-6124	Saint David Parish	383
+Saint Vincent and the Grenadines	Byera Village	1326	-6112	Charlotte Parish	383
+Saint Vincent and the Grenadines	Biabou	1319	-6114	Charlotte Parish	383
+Saint Vincent and the Grenadines	Barrouallie	1324	-6127	Saint Patrick Parish	383
+Saint Vincent and the Grenadines	Edinboro	1316	-6124	Saint Andrew Parish	383
+Saint Vincent and the Grenadines	Redemption	1316	-6123	Saint Andrew Parish	383
+Saint Vincent and the Grenadines	Calliaqua	1313	-6119	Saint George Parish	383
+Saint Vincent and the Grenadines	Petit Bordel	1329	-6124	Saint David Parish	383
+Saint Vincent and the Grenadines	Sion Hill	1315	-6122	Saint George Parish	383
+Saint Vincent and the Grenadines	Old Montrose	1317	-6123	Saint George Parish	383
+Saint Vincent and the Grenadines	Gomea	1317	-6120	Saint George Parish	383
+Saint Vincent and the Grenadines	Diamond	1314	-6117	Saint George Parish	383
+Saint Vincent and the Grenadines	Friendly Village	1323	-6113	Charlotte Parish	383
+Saint Vincent and the Grenadines	Bottle and Glass	1324	-6127	Saint Patrick Parish	383
+Samoa	Toamua	-1381	-17181		391
+Samoa	Vaovai	-1404	-17168		391
+Samoa	Vaiusu	-1383	-17179	Tuamasaga	391
+Samoa	Vaisala	-1351	-17268	Vaisigano	391
+Samoa	Vaimoso	-1384	-17178	Tuamasaga	391
+Samoa	Vailima	-1386	-17176	Tuamasaga	391
+Samoa	Vaigaga	-1382	-17179		391
+Samoa	Vailoa	-1376	-17231	Palauli	391
+Samoa	Tufulele	-1380	-17192		391
+Samoa	Tuana'i	-1380	-17186	Tuamasaga	391
+Samoa	Tanugamanono	-1385	-17176	Tuamasaga	391
+Samoa	Taga	-1379	-17251	Palauli	391
+Samoa	Solosolo	-1388	-17164	Atua	391
+Samoa	Siutu	-1372	-17260		391
+Samoa	Siusega	-1384	-17181	Tuamasaga	391
+Samoa	Si'umu	-1401	-17178	Tuamasaga	391
+Samoa	Sili	-1376	-17238	Palauli	391
+Samoa	Satitoa	-1403	-17143	Atua	391
+Samoa	Sataua	-1352	-17269	Vaisigano	391
+Samoa	Satapuala	-1384	-17198	A'ana	391
+Samoa	Sasina	-1347	-17245	Gaga'ifomauga	391
+Samoa	Sapulu	-1380	-17192		391
+Samoa	Sapapali'i	-1369	-17219	Fa'asaleleaga	391
+Samoa	Samusu	-1400	-17143		391
+Samoa	Samatau	-1390	-17206	A'ana	391
+Samoa	Samalaeulu	-1350	-17230	Gaga'emauga	391
+Samoa	Salepou`a`e	-1380	-17189		391
+Samoa	Saleilua	-1403	-17170		391
+Samoa	Sale'aula	-1345	-17234	Satupa'itea	391
+Samoa	Sale'a'aumua	-1401	-17143		391
+Samoa	Salani	-1400	-17157	Atua	391
+Samoa	Saipipi	-1363	-17220	Fa'asaleleaga	391
+Samoa	Sagone	-1369	-17262	Satupa'itea	391
+Samoa	Safotu	-1345	-17240	Gaga'ifomauga	391
+Samoa	Sa'asa'ai	-1364	-17219	Fa'asaleleaga	391
+Samoa	Patamea	-1352	-17231	Gaga'emauga	391
+Samoa	Pata	-1391	-17202		391
+Samoa	Nofoali`i	-1382	-17196	A'ana	391
+Samoa	Mulifanua	-1383	-17204	Aiga-i-le-Tai	391
+Samoa	Matavai	-1403	-17165	Gaga'ifomauga	391
+Samoa	Matautu	-1404	-17168	Atua	391
+Samoa	Malie	-1380	-17185	Tuamasaga	391
+Samoa	Lufilufi	-1387	-17160	Atua	391
+Samoa	Lotofaga	-1404	-17157	Atua	391
+Samoa	Lotofaga	-1398	-17186	Atua	391
+Samoa	Levi	-1391	-17201		391
+Samoa	Leulumoega	-1382	-17196	A'ana	391
+Samoa	Letogo	-1385	-17172	Tuamasaga	391
+Samoa	Lepea	-1384	-17179	Tuamasaga	391
+Samoa	Lano	-1362	-17220		391
+Samoa	Lalomanu	-1404	-17144	Atua	391
+Samoa	Gataivai	-1377	-17239	Palauli	391
+Samoa	Fusi	-1389	-17162		391
+Samoa	Fasito`outa	-1381	-17194	A'ana	391
+Samoa	Falevao	-1392	-17159		391
+Samoa	Faleula	-1379	-17183		391
+Samoa	Faleapuna	-1388	-17159	Atua	391
+Samoa	Falefa	-1389	-17159	Atua	391
+Samoa	Faleatiu	-1383	-17198	A'ana	391
+Samoa	Auala	-1352	-17265	Vaisigano	391
+Samoa	Apia	-1383	-17177	Tuamasaga	391
+Samoa	Afega	-1380	-17185	Tuamasaga	391
+Samoa	Asau	-1352	-17264	Vaisigano	391
+Samoa	Le'auva'a	-1380	-17185		391
+San Marino	Serravalle	4397	1248	Serravalle	329
+San Marino	San Marino	4394	1245	San Marino	329
+San Marino	Poggio di Chiesanuova	4390	1242	Chiesanuova	329
+San Marino	Monte Giardino	4391	1248	Montegiardino	329
+San Marino	Fiorentino	4391	1246	Fiorentino	329
+San Marino	Falciano	4398	1250	Serravalle	329
+San Marino	Faetano	4393	1250	Faetano	329
+San Marino	Domagnano	4395	1247	Domagnano	329
+San Marino	Dogana	4398	1249	Serravalle	329
+San Marino	Borgo Maggiore	4394	1245	Borgo Maggiore	329
+San Marino	Acquaviva	4395	1242	Acquaviva	329
+San Marino	Fiorina	4396	1248	Serravalle	329
+San Marino	Murata	4392	1245	San Marino	329
+San Marino	Cailungo	4395	1245	Borgo Maggiore	329
+San Marino	Valdragone	4394	1246	Borgo Maggiore	329
+Sao Tome and Principe	Sao Tome	34	673	São Tomé Island	331
+Sao Tome and Principe	Santo Antonio	164	742	Príncipe	331
+Sao Tome and Principe	Santo Amaro	37	669	São Tomé Island	331
+Sao Tome and Principe	Rosema	35	657	São Tomé Island	331
+Sao Tome and Principe	Agostinho Neto	37	664	São Tomé Island	331
+Sao Tome and Principe	Ribeira Afonso	20	670	São Tomé Island	331
+Sao Tome and Principe	Porto Alegre	3	653	São Tomé Island	331
+Sao Tome and Principe	Ponta Figo	35	654	São Tomé Island	331
+Sao Tome and Principe	Neves	36	655	São Tomé Island	331
+Sao Tome and Principe	Monte Cafe	30	664	São Tomé Island	331
+Sao Tome and Principe	Lemos	30	670	São Tomé Island	331
+Sao Tome and Principe	Dona Eugenia	14	661	São Tomé Island	331
+Sao Tome and Principe	Diogo Vaz	32	650	São Tomé Island	331
+Sao Tome and Principe	Bombom	31	673	Príncipe	331
+Sao Tome and Principe	Boa Entrada	35	666	São Tomé Island	331
+Sao Tome and Principe	Bela Vista	36	669	São Tomé Island	331
+Sao Tome and Principe	Agua Ize	22	673	São Tomé Island	331
+Sao Tome and Principe	Folha Fede	28	668	São Tomé Island	331
+Sao Tome and Principe	Almeirim	32	672	São Tomé Island	331
+Sao Tome and Principe	Sao Marcal	32	673	São Tomé Island	331
+Sao Tome and Principe	Agua Porca	33	671	São Tomé Island	331
+Sao Tome and Principe	Riboque	34	672	São Tomé Island	331
+Sao Tome and Principe	Micolo	40	669	São Tomé Island	331
+Sao Tome and Principe	Riboque Santana	25	674	São Tomé Island	331
+Sao Tome and Principe	Almas	30	674	São Tomé Island	331
+Sao Tome and Principe	Batepa	30	666	São Tomé Island	331
+Sao Tome and Principe	Belem	30	667	São Tomé Island	331
+Sao Tome and Principe	Capela	31	668	São Tomé Island	331
+Sao Tome and Principe	Changra	35	669	São Tomé Island	331
+Sao Tome and Principe	Cova Barro	31	674	São Tomé Island	331
+Sao Tome and Principe	Desejada	36	667	São Tomé Island	331
+Sao Tome and Principe	Diogo Simao	31	669	São Tomé Island	331
+Sao Tome and Principe	Maianco	35	667	São Tomé Island	331
+Sao Tome and Principe	Malanza	5	654	São Tomé Island	331
+Sao Tome and Principe	Margarida Manuel	30	672	São Tomé Island	331
+Sao Tome and Principe	Micondo	17	668	São Tomé Island	331
+Sao Tome and Principe	Monta Alegre	30	672	São Tomé Island	331
+Sao Tome and Principe	Obo Izaquente	32	669	São Tomé Island	331
+Sao Tome and Principe	Obolongo	29	669	São Tomé Island	331
+Sao Tome and Principe	Ototo	32	666	São Tomé Island	331
+Sao Tome and Principe	Pantufo	32	674	São Tomé Island	331
+Sao Tome and Principe	Pete-Pete	30	674	São Tomé Island	331
+Sao Tome and Principe	Praia Morro Peixe	41	664	São Tomé Island	331
+Sao Tome and Principe	Ribeira Peixe	9	662	São Tomé Island	331
+Sao Tome and Principe	Torres Dias	31	670	São Tomé Island	331
+Sao Tome and Principe	Melhorada	31	671	São Tomé Island	331
+Sao Tome and Principe	Piedade	30	666	São Tomé Island	331
+Saudi Arabia	Yanbu	2409	3806	Medina Region	317
+Saudi Arabia	'Uqlat as Suqur	2583	4220	Al-Qassim Region	317
+Saudi Arabia	Umluj	2502	3727	Tabuk Region	317
+Saudi Arabia	Umm as Sahik	2665	4992	Eastern Province	317
+Saudi Arabia	Turaif	3167	3866	Northern Borders Region	317
+Saudi Arabia	Turayf	3167	3866	Northern Borders Region	317
+Saudi Arabia	Turabah	2121	4163	Mecca Region	317
+Saudi Arabia	At Tubi	2656	4999	Eastern Province	317
+Saudi Arabia	Tayma'	2762	3854	Tabuk Region	317
+Saudi Arabia	Tarut	2657	5004	Eastern Province	317
+Saudi Arabia	Tanumah	2710	4413	Al-Qassim Region	317
+Saudi Arabia	Tabuk	2840	3657	Tabuk Region	317
+Saudi Arabia	Tubarjal	3050	3822	Al Jawf Region	317
+Saudi Arabia	Tabalah	1995	4240	'Asir Region	317
+Saudi Arabia	Unaizah	2610	4400	Al-Qassim Region	317
+Saudi Arabia	Sultanah	2449	3959	Medina Region	317
+Saudi Arabia	Shaqra	2524	4525	Riyadh Region	317
+Saudi Arabia	Sayhat	2648	5005	Eastern Province	317
+Saudi Arabia	Samitah	1660	4294	Jazan Region	317
+Saudi Arabia	Sakakah	2997	4021	Al Jawf Region	317
+Saudi Arabia	Safwa	2665	4996	Eastern Province	317
+Saudi Arabia	Sabya	1715	4263	Jazan Region	317
+Saudi Arabia	Rumah	2556	4716	Riyadh Region	317
+Saudi Arabia	Ras Tanura	2671	5007	Eastern Province	317
+Saudi Arabia	Rahimah	2671	5006	Eastern Province	317
+Saudi Arabia	Rabigh	2280	3903	Mecca Region	317
+Saudi Arabia	Qibah	2740	4433	Al-Qassim Region	317
+Saudi Arabia	Qal`at Bishah	2000	4261	'Asir Region	317
+Saudi Arabia	Najran	1749	4413	Najran Region	317
+Saudi Arabia	Mulayjah	2727	4842	Eastern Province	317
+Saudi Arabia	Misliyah	1746	4256	Jazan Region	317
+Saudi Arabia	Marat	2507	4546	Riyadh Region	317
+Saudi Arabia	Makkah	2143	3983	Mecca Region	317
+Saudi Arabia	Mahd adh Dhahab	2350	4088	Medina Region	317
+Saudi Arabia	Layla	2229	4672	Riyadh Region	317
+Saudi Arabia	Khulays	2216	3932	Mecca Region	317
+Saudi Arabia	Khamis Mushait	1830	4273	'Asir Region	317
+Saudi Arabia	Julayjilah	2550	4960	Eastern Province	317
+Saudi Arabia	Jizan	1689	4255	Jazan Region	317
+Saudi Arabia	Jeddah	2149	3919	Mecca Region	317
+Saudi Arabia	'Irqah	2468	4661	Riyadh Region	317
+Saudi Arabia	Haql	2929	3495	Al Jawf Region	317
+Saudi Arabia	Ha'il	2752	4169	Ha'il Region	317
+Saudi Arabia	Hafar Al-Batin	2843	4597	Eastern Province	317
+Saudi Arabia	Fayfa'	1728	4314	Jazan Region	317
+Saudi Arabia	Farasan	1670	4212	Jazan Region	317
+Saudi Arabia	Dukhnah	2536	4362	Al-Qassim Region	317
+Saudi Arabia	Duba	2735	3569	Tabuk Region	317
+Saudi Arabia	Buraydah	2633	4397	Al-Qassim Region	317
+Saudi Arabia	Abqaiq	2593	4967	Eastern Province	317
+Saudi Arabia	Baq'a'	2791	4239	Ha'il Region	317
+Saudi Arabia	Badr Hunayn	2378	3879	Medina Region	317
+Saudi Arabia	Az Zulfi	2630	4482	Riyadh Region	317
+Saudi Arabia	Dhahran	2629	5011	Eastern Province	317
+Saudi Arabia	Ayn Ibn Fuhayd	2677	4421	Al-Qassim Region	317
+Saudi Arabia	At Taraf	2536	4973	Eastern Province	317
+Saudi Arabia	Ta'if	2127	4042	Mecca Region	317
+Saudi Arabia	Thuqbah	2626	5020	Eastern Province	317
+Saudi Arabia	As Sulayyil	2046	4558	Riyadh Region	317
+Saudi Arabia	Sajir	2518	4460	Riyadh Region	317
+Saudi Arabia	As Saffaniyah	2797	4873	Eastern Province	317
+Saudi Arabia	Riyadh	2469	4672	Riyadh Region	317
+Saudi Arabia	Ar Rayn	2354	4552	Riyadh Region	317
+Saudi Arabia	Ar Rass	2587	4350	Al-Qassim Region	317
+Saudi Arabia	Arar	3098	4104	Northern Borders Region	317
+Saudi Arabia	An Nimas	1915	4212	'Asir Region	317
+Saudi Arabia	Qurayyat	3133	3734	Al Jawf Region	317
+Saudi Arabia	'Inak	2652	5003	Eastern Province	317
+Saudi Arabia	Al Wajh	2623	3646	Tabuk Region	317
+Saudi Arabia	'Uyun al Jiwa'	2650	4363	Al-Qassim Region	317
+Saudi Arabia	Al 'Uyaynah	2491	4638	Riyadh Region	317
+Saudi Arabia	Al-`Ula	2661	3792	Medina Region	317
+Saudi Arabia	Udhailiyah	2514	4930	Eastern Province	317
+Saudi Arabia	Al Qurayn	2548	4960	Eastern Province	317
+Saudi Arabia	Qaisumah	2831	4613	Eastern Province	317
+Saudi Arabia	Al Qatif	2657	5001	Eastern Province	317
+Saudi Arabia	Al Qarah	2542	4967	Eastern Province	317
+Saudi Arabia	Al Mutayrifi	2548	4956	Eastern Province	317
+Saudi Arabia	Al Munayzilah	2538	4967	Eastern Province	317
+Saudi Arabia	Al Mubarraz	2541	4959	Eastern Province	317
+Saudi Arabia	Al Mindak	2016	4128	Al Bahah Region	317
+Saudi Arabia	Al Mithnab	2586	4422	Al-Qassim Region	317
+Saudi Arabia	Al Markaz	2540	4973	Eastern Province	317
+Saudi Arabia	Madinah	2447	3961	Medina Region	317
+Saudi Arabia	Al Lith	2015	4027	Mecca Region	317
+Saudi Arabia	Al Khurmah	2191	4203	Mecca Region	317
+Saudi Arabia	Khobar	2628	5021	Eastern Province	317
+Saudi Arabia	Al Kharj	2416	4733	Riyadh Region	317
+Saudi Arabia	Al Khafji	2844	4849	Eastern Province	317
+Saudi Arabia	Al Khabra'	2607	4362	Al-Qassim Region	317
+Saudi Arabia	Al Jumum	2162	3970	Mecca Region	317
+Saudi Arabia	Al Jubaylah	2491	4645	Riyadh Region	317
+Saudi Arabia	Al Jubayl	2702	4962	Eastern Province	317
+Saudi Arabia	Al Jubayl	2540	4965	Eastern Province	317
+Saudi Arabia	Al Jaradiyah	1658	4291	Jazan Region	317
+Saudi Arabia	Al Jafr	2538	4972	Eastern Province	317
+Saudi Arabia	Al Hulwah	2344	4679	Riyadh Region	317
+Saudi Arabia	Al Hufuf	2536	4959	Eastern Province	317
+Saudi Arabia	Al Hayathim	2417	4724	Riyadh Region	317
+Saudi Arabia	Al Bukayriyah	2614	4366	Al-Qassim Region	317
+Saudi Arabia	Al Battaliyah	2543	4963	Eastern Province	317
+Saudi Arabia	Al Bahah	2001	4147	Al Bahah Region	317
+Saudi Arabia	Al 'Awwamiyah	2659	4998	Eastern Province	317
+Saudi Arabia	Al Artawiyah	2650	4535	Riyadh Region	317
+Saudi Arabia	Al 'Aqiq	2065	4142	Al Bahah Region	317
+Saudi Arabia	Al Awjam	2656	4994	Eastern Province	317
+Saudi Arabia	Afif	2391	4292	Riyadh Region	317
+Saudi Arabia	Adh Dhibiyah	2603	4316	Al-Qassim Region	317
+Saudi Arabia	Ad Dir'iyah	2475	4654	Riyadh Region	317
+Saudi Arabia	Ad Dilam	2399	4716	Riyadh Region	317
+Saudi Arabia	Ad Dawadimi	2451	4439	Riyadh Region	317
+Saudi Arabia	Ad Darb	1772	4225	Jazan Region	317
+Saudi Arabia	Dammam	2643	5010	Eastern Province	317
+Saudi Arabia	Abu `Arish	1697	4283	Jazan Region	317
+Saudi Arabia	Abha	1822	4251	'Asir Region	317
+Saudi Arabia	Suwayr	3012	4039	Al Jawf Region	317
+Saudi Arabia	Turubah	2826	4292	Ha'il Region	317
+Saudi Arabia	Wed Alnkil	2543	4283	Al-Qassim Region	317
+Saudi Arabia	Tumayr	2570	4587	Riyadh Region	317
+Saudi Arabia	Al Fuwayliq	2644	4325	Al-Qassim Region	317
+Saudi Arabia	Al Bada'i' al Wusta	2599	4374	Al-Qassim Region	317
+Saudi Arabia	Al Majaridah	1913	4192	'Asir Region	317
+Saudi Arabia	Ain AlBaraha	2476	4377	Riyadh Region	317
+Saudi Arabia	Qahbat Al 'Ithi	1892	4196	'Asir Region	317
+Saudi Arabia	Thuwal	2228	3911	Mecca Region	317
+Saudi Arabia	Al Muwayh	2243	4176	Mecca Region	317
+Saudi Arabia	Al Hada	2136	4028	Mecca Region	317
+Saudi Arabia	Ash Shafa	2107	4032	Mecca Region	317
+Saudi Arabia	Mizhirah	1683	4273	Jazan Region	317
+Saudi Arabia	shokhaib	2449	4627	Riyadh Region	317
+Saudi Arabia	Shaybah	2259	5410	Eastern Province	317
+Saudi Arabia	Alrmtheiah	2474	4296	Al-Qassim Region	317
+Saudi Arabia	Sabt Alalayah	1958	4196	'Asir Region	317
+Saudi Arabia	Al Mulayda'	2632	4379	Al-Qassim Region	317
+Saudi Arabia	Riyad al Khabra'	2607	4355	Al-Qassim Region	317
+Saudi Arabia	Al bathnah	2440	3848	Medina Region	317
+Saudi Arabia	Bariq	1893	4193	'Asir Region	317
+Saudi Arabia	Al Ju'aymah	2675	4990	Eastern Province	317
+Saudi Arabia	Sarat 'Abidah	1809	4313	'Asir Region	317
+Saudi Arabia	Ranyah	2125	4285	'Asir Region	317
+Saudi Arabia	Ash Shamli	2686	4033	Ha'il Region	317
+Saudi Arabia	Hawtah Bani Tamim	2350	4688	Riyadh Region	317
+Senegal	Ziguinchor	1257	-1627	Ziguinchor	163
+Senegal	Velingara	1315	-1412	Kolda	163
+Senegal	Touba	1486	-1588	Diourbel Region	163
+Senegal	Tivaouane	1495	-1682	Thies	163
+Senegal	Tionk Essil	1279	-1652	Ziguinchor	163
+Senegal	Tilogne Tokossel	1597	-1360	Matam	163
+Senegal	Tiebo	1463	-1623	Diourbel Region	163
+Senegal	Thiadiaye	1442	-1670	Thies	163
+Senegal	Thilogne	1592	-1366	Matam	163
+Senegal	Thies Nones	1478	-1697	Thies	163
+Senegal	Thies	1479	-1693	Thies	163
+Senegal	Tanaf	1265	-1543	Sédhiou	163
+Senegal	Tambacounda	1377	-1367	Tambacounda	163
+Senegal	Soum	1408	-1648	Fatick	163
+Senegal	Soubalo Mbouba	1620	-1401	Saint-Louis	163
+Senegal	Somone	1449	-1708	Thies	163
+Senegal	Sokone	1388	-1637	Fatick	163
+Senegal	Sintiou Bamambe	1537	-1313	Matam	163
+Senegal	Syllacounda	1307	-1530	Sédhiou	163
+Senegal	Sendou	1467	-1720	Dakar	163
+Senegal	Sibassor	1419	-1616	Kaolack	163
+Senegal	Seme	1519	-1294	Matam	163
+Senegal	Selikenie	1270	-1473	Kolda	163
+Senegal	Sedhiou	1271	-1556	Sédhiou	163
+Senegal	Sebikhotane	1475	-1714	Dakar	163
+Senegal	Sare Yoba Diega	1277	-1511	Kolda	163
+Senegal	Saraya	1283	-1175	Kedougou	163
+Senegal	Sangalkam	1478	-1723	Dakar	163
+Senegal	Samine Escale	1249	-1563	Sédhiou	163
+Senegal	Salemata	1263	-1282	Kedougou	163
+Senegal	Saint-Louis	1602	-1649	Saint-Louis	163
+Senegal	Rufisque	1472	-1727	Dakar	163
+Senegal	Rosso	1642	-1580	Saint-Louis	163
+Senegal	Ross-Betio	1627	-1614	Saint-Louis	163
+Senegal	Richard-Toll	1646	-1570	Saint-Louis	163
+Senegal	Ranerou	1530	-1397	Matam	163
+Senegal	Pout	1477	-1706	Thies	163
+Senegal	PoukhamUn	1436	-1641	Fatick	163
+Senegal	Poponguine	1456	-1711	Thies	163
+Senegal	Polel Diaoube	1527	-1300	Saint-Louis	163
+Senegal	Pikine	1476	-1739	Dakar	163
+Senegal	Pete	1611	-1395	Saint-Louis	163
+Senegal	Pata	1343	-1495	Kolda	163
+Senegal	Passi	1398	-1627	Fatick	163
+Senegal	Pal	1591	-1626	Saint-Louis	163
+Senegal	Oussouye	1248	-1655	Ziguinchor	163
+Senegal	Ouro Sogui	1561	-1332	Matam	163
+Senegal	Waounde	1526	-1287	Matam	163
+Senegal	Oualalde	1651	-1420	Saint-Louis	163
+Senegal	Odobere	1556	-1310	Matam	163
+Senegal	Nioro du Rip	1375	-1580	Kaolack	163
+Senegal	Niakoul Rab	1478	-1727	Dakar	163
+Senegal	Nguidjlone	1594	-1335	Matam	163
+Senegal	Nguekhokh	1451	-1700	Thies	163
+Senegal	Ngaparou	1446	-1706	Thies	163
+Senegal	Nganda	1383	-1542	Kaffrine	163
+Senegal	Ndofane	1392	-1593	Kaolack	163
+Senegal	Ndioum	1651	-1465	Saint-Louis	163
+Senegal	Ndibene Dahra	1533	-1548	Louga	163
+Senegal	Ndiagne	1541	-1607	Louga	163
+Senegal	KeurMedoune	1476	-1590	Diourbel Region	163
+Senegal	Mekhe	1511	-1662	Thies	163
+Senegal	Medina-Yorofoula	1330	-1472	Kolda	163
+Senegal	Medina Gounas	1314	-1376	Kolda	163
+Senegal	Mbour	1442	-1696	Thies	163
+Senegal	Mbouba	1619	-1402	Saint-Louis	163
+Senegal	MbosNdiamb	1447	-1607	Fatick	163
+Senegal	Mbos	1436	-1575	Kaolack	163
+Senegal	Mboro	1514	-1689	Thies	163
+Senegal	Mbeuleukhe	1565	-1535	Louga	163
+Senegal	Mbake	1479	-1591	Diourbel Region	163
+Senegal	Matam	1566	-1326	Matam	163
+Senegal	Marsassoum	1283	-1598	Kolda	163
+Senegal	MalemHodar	1409	-1529	Kaffrine	163
+Senegal	Malem Niani	1393	-1430	Tambacounda	163
+Senegal	Louga	1562	-1622	Louga	163
+Senegal	Linguere	1540	-1512	Louga	163
+Senegal	Kounkane	1293	-1408	Kolda	163
+Senegal	Koungneul Sosse	1397	-1482	Kaffrine	163
+Senegal	Koungheul	1398	-1480	Kaffrine	163
+Senegal	Koumpentoum	1398	-1457	Tambacounda	163
+Senegal	Kotiari	1390	-1345	Tambacounda	163
+Senegal	Kolda	1289	-1494	Kolda	163
+Senegal	Kidira	1446	-1222	Tambacounda	163
+Senegal	Khombole	1476	-1669	Thies	163
+Senegal	Keur Madiabel	1385	-1607	Kaolack	163
+Senegal	Keur Babakar Toumbou	1411	-1672	Fatick	163
+Senegal	Kedougou	1256	-1218	Kedougou	163
+Senegal	Kebemer	1536	-1643	Louga	163
+Senegal	Kbombole	1477	-1670	Thies	163
+Senegal	Kayar	1492	-1712	Thies	163
+Senegal	Karang	1361	-1643	Fatick	163
+Senegal	Kaolack	1415	-1607	Kaolack	163
+Senegal	Kanel	1549	-1318	Matam	163
+Senegal	Kahone	1416	-1604	Kaolack	163
+Senegal	Kaffrine	1411	-1555	Kaffrine	163
+Senegal	Joal	1417	-1685	Thies	163
+Senegal	Haire Lao	1640	-1432	Saint-Louis	163
+Senegal	Guinguineo	1427	-1595	Kaolack	163
+Senegal	Gueoul	1548	-1635	Louga	163
+Senegal	Guede	1654	-1480	Saint-Louis	163
+Senegal	Goudomp	1258	-1587	Sédhiou	163
+Senegal	Goudiry	1418	-1272	Tambacounda	163
+Senegal	Gossas Village	1448	-1611	Fatick	163
+Senegal	Golere	1626	-1410	Saint-Louis	163
+Senegal	Gandiaye	1424	-1627	Kaolack	163
+Senegal	Galoya Toucouleur	1607	-1386	Saint-Louis	163
+Senegal	Gae	1657	-1545	Saint-Louis	163
+Senegal	Foundiougne	1412	-1647	Fatick	163
+Senegal	Fatick	1433	-1641	Fatick	163
+Senegal	Fas	1435	-1603	Kaolack	163
+Senegal	Dougnane	1496	-1687	Thies	163
+Senegal	Diourbel	1465	-1624	Diourbel Region	163
+Senegal	Diouloulou	1305	-1660	Ziguinchor	163
+Senegal	Diofior	1419	-1666	Fatick	163
+Senegal	Demet	1656	-1428	Saint-Louis	163
+Senegal	Diawara	1502	-1254	Matam	163
+Senegal	Diattakounda	1257	-1568	Sédhiou	163
+Senegal	Diaoube	1292	-1417	Kolda	163
+Senegal	Diana Malari	1285	-1525	Sédhiou	163
+Senegal	Ndiamakouta	1332	-1563	Sédhiou	163
+Senegal	Diakhao	1446	-1629	Fatick	163
+Senegal	Dembankane	1509	-1270	Matam	163
+Senegal	Dara	1535	-1548	Louga	163
+Senegal	Dakar	1469	-1744	Dakar	163
+Senegal	Dagana	1648	-1560	Saint-Louis	163
+Senegal	Dabo	1288	-1448	Kolda	163
+Senegal	Bounkiling	1305	-1570	Sédhiou	163
+Senegal	Bode	1644	-1435	Saint-Louis	163
+Senegal	Birkelane	1413	-1574	Kaffrine	163
+Senegal	Bignona	1281	-1623	Ziguinchor	163
+Senegal	Bargny Guedj	1469	-1723	Dakar	163
+Senegal	Bargny	1470	-1723	Dakar	163
+Senegal	Bakel	1490	-1246	Tambacounda	163
+Senegal	Amady Ounare	1535	-1302	Matam	163
+Senegal	Adeane	1263	-1602	Ziguinchor	163
+Senegal	Sali	1444	-1702	Thies	163
+Senegal	Bargny Ngoude	1469	-1724	Dakar	163
+Senegal	Diamniadio	1472	-1718	Dakar	163
+Senegal	Le Plateau	1466	-1744	Dakar	163
+Senegal	Guediawaye	1477	-1740	Dakar	163
+Senegal	Warang	1437	-1694	Thies	163
+Senegal	Podor	1665	-1496	Saint-Louis	163
+Senegal	Baboucar Toumbou	1411	-1672	Fatick	163
+Senegal	Samba Diallo	1414	-1670	Fatick	163
+Senegal	Cap Skirring	1235	-1672	Ziguinchor	163
+Senegal	Bambey	1470	-1646	Diourbel Region	163
+Senegal	Mermoz Boabab	1471	-1748	Dakar	163
+Senegal	Ndiandane	1659	-1499	Saint-Louis	163
+Senegal	N'diareme limamoulaye	1478	-1738	Dakar	163
+Senegal	Rufisque est	1472	-1727	Dakar	163
+Senegal	Demette	1657	-1428	Saint-Louis	163
+Senegal	Madina Wandifa	1306	-1564	Sédhiou	163
+Senegal	Jaxaay Parcelle Niakoul Rap	1477	-1728	Dakar	163
+Senegal	Syllacounda	1307	-1530	Sédhiou	163

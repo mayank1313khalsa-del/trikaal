@@ -1,0 +1,3715 @@
+Abramow	5146	2232	Lublin	277
+Adamow	5174	2226	Lublin	277
+Adamow	5102	2115	Świętokrzyskie	277
+Adamowice	5013	1833	Silesia	277
+Adamowizna	5208	2062	Mazovia	277
+Adamowka	5026	2270	Subcarpathia	277
+Albigowa	5001	2222	Subcarpathia	277
+Aleksandrow	5047	2289	Lublin	277
+Aleksandrowice	5008	1976	Lesser Poland	277
+Aleksandrow Kujawski	5288	1869	Kujawsko-Pomorskie	277
+Aleksandrow Lodzki	5182	1930	Łódź Voivodeship	277
+Alwernia	5006	1954	Lesser Poland	277
+Andrespol	5173	1964	Łódź Voivodeship	277
+Andrzejewo	5283	2220	Mazovia	277
+Andrzejow	5174	1961	Łódź Voivodeship	277
+Andrychow	4985	1934	Lesser Poland	277
+Aniolki	5436	1863	Pomerania	277
+Annopol	5089	2186	Lublin	277
+Augustow	5384	2298	Podlasie	277
+Augustowka	5199	2150	Mazovia	277
+Babiak	5235	1867	Greater Poland	277
+Babica	4993	2187	Subcarpathia	277
+Babice	5035	2290	Lublin	277
+Babice	4982	2248	Subcarpathia	277
+Babice	5014	1830	Silesia	277
+Babice	5007	1945	Lesser Poland	277
+Babice	5006	1920	Lesser Poland	277
+Babimost	5216	1583	Lubusz	277
+Baborow	5016	1799	Opole Voivodeship	277
+Baboszewo	5268	2026	Mazovia	277
+Baczkow	5003	2044	Lesser Poland	277
+Baczyn	4979	1972	Lesser Poland	277
+Baczyna	5276	1512	Lubusz	277
+Backowice	5079	2123	Świętokrzyskie	277
+Bachowice	4996	1949	Lesser Poland	277
+Badkowo	5270	1879	Kujawsko-Pomorskie	277
+Bazanowice	4974	1870	Silesia	277
+Bakalarzewo	5409	2265	Podlasie	277
+Bakow	4989	1871	Silesia	277
+Balice	5009	1979	Lesser Poland	277
+Baligrod	4933	2229	Subcarpathia	277
+Balin	5017	1938	Lesser Poland	277
+Baltow	5149	2202	Lublin	277
+Baltow	5102	2154	Świętokrzyskie	277
+Bandrow Narodowy	4939	2271	Subcarpathia	277
+Banie	5310	1466	West Pomerania	277
+Banie Mazurskie	5425	2204	Warmia-Masuria	277
+Banino	5439	1841	Pomerania	277
+Baniocha	5202	2114	Mazovia	277
+Baranow	5156	2214	Lublin	277
+Baranow	5126	1800	Greater Poland	277
+Baranowka	5014	2010	Lesser Poland	277
+Baranowo	5383	2145	Warmia-Masuria	277
+Baranowo	5318	2130	Mazovia	277
+Baranowo	5244	1679	Greater Poland	277
+Baranow Sandomierski	5050	2154	Subcarpathia	277
+Barciany	5422	2135	Warmia-Masuria	277
+Barcin	5287	1795	Kujawsko-Pomorskie	277
+Barcino	5428	1696	Pomerania	277
+Barczewo	5383	2069	Warmia-Masuria	277
+Bardo	5051	1674	Lower Silesia	277
+Barglow Koscielny	5377	2282	Podlasie	277
+Barlinek	5299	1522	West Pomerania	277
+Bartniczka	5325	1960	Kujawsko-Pomorskie	277
+Bartoszyce	5425	2081	Warmia-Masuria	277
+Barwald Gorny	4986	1962	Lesser Poland	277
+Barwald Dolny	4987	1957	Lesser Poland	277
+Barwald Sredni	4987	1959	Lesser Poland	277
+Barwice	5374	1636	West Pomerania	277
+Batorz	5085	2249	Lublin	277
+Beblo	5018	1979	Lesser Poland	277
+Beczarka	4988	1987	Lesser Poland	277
+Beczyn	4994	1966	Lesser Poland	277
+Bedzin	5033	1913	Silesia	277
+Bedzino	5421	1599	West Pomerania	277
+Bedkow	5159	1975	Łódź Voivodeship	277
+Bedlno	5221	1958	Łódź Voivodeship	277
+Bejsce	5024	2060	Świętokrzyskie	277
+Belchatow	5137	1936	Łódź Voivodeship	277
+Belzec	5038	2344	Lublin	277
+Belzyce	5117	2228	Lublin	277
+Belk	5013	1872	Silesia	277
+Belsznica	4998	1836	Silesia	277
+Bemowo	5225	2091	Mazovia	277
+Besko	4959	2195	Subcarpathia	277
+Bestwina	4990	1906	Silesia	277
+Bestwinka	4993	1907	Silesia	277
+Biala	5039	1766	Opole Voivodeship	277
+Biala	5261	1965	Mazovia	277
+Bialaczow	5130	2030	Łódź Voivodeship	277
+Biala Dolna	5086	1906	Silesia	277
+Biala Piska	5361	2206	Warmia-Masuria	277
+Biala Podlaska	5203	2312	Lublin	277
+Biala Rawska	5181	2047	Łódź Voivodeship	277
+Biale Blota	5310	1792	Kujawsko-Pomorskie	277
+Bialka	4987	2204	Subcarpathia	277
+Bialka	4969	1967	Lesser Poland	277
+Bialka Tatrzanska	4939	2011	Lesser Poland	277
+Bialobrzegi	5244	2105	Mazovia	277
+Bialobrzegi	5165	2095	Mazovia	277
+Bialobrzegi	5010	2232	Subcarpathia	277
+Bialogard	5401	1599	West Pomerania	277
+Bialoleka	5232	2097	Mazovia	277
+Bialopole	5099	2373	Lublin	277
+Bialosliwie	5310	1713	Greater Poland	277
+Bialowieza	5270	2387	Podlasie	277
+Bialy Bor	5390	1684	West Pomerania	277
+Bialy Dunajec	4937	2001	Lesser Poland	277
+Bialystok	5313	2316	Podlasie	277
+Biecz	4974	2126	Lesser Poland	277
+Biezun	5296	1989	Mazovia	277
+Bielany	5229	2094	Mazovia	277
+Bielany Wroclawskie	5104	1697	Lower Silesia	277
+Bielawa	5211	2113	Mazovia	277
+Bielawa	5069	1662	Lower Silesia	277
+Bielawy	5208	1966	Łódź Voivodeship	277
+Bielawy	5177	1594	Lubusz	277
+Bielice	5320	1473	West Pomerania	277
+Bielin	5283	1445	West Pomerania	277
+Bieliny	5085	2094	Świętokrzyskie	277
+Bieliny	5044	2230	Subcarpathia	277
+Bielsk	5267	1980	Mazovia	277
+Bielsko-Biala	4982	1905	Silesia	277
+Bielsk Podlaski	5277	2319	Podlasie	277
+Bienczyce	5009	2003	Lesser Poland	277
+Bieniewice	5218	2056	Mazovia	277
+Bienkowice	5105	1709	Lower Silesia	277
+Bienkowka	4978	1977	Lesser Poland	277
+Bierawa	5028	1824	Opole Voivodeship	277
+Bierdzany	5082	1816	Opole Voivodeship	277
+Bierzwnik	5304	1566	West Pomerania	277
+Bierkowice	5047	1660	Lower Silesia	277
+Biertowice	4987	1979	Lesser Poland	277
+Bierun	5009	1909	Silesia	277
+Bierun Nowy	5007	1918	Silesia	277
+Bierutow	5112	1755	Lower Silesia	277
+Biesiekierz	5413	1604	West Pomerania	277
+Bilgoraj	5054	2272	Lublin	277
+Binarowa	4976	2123	Lesser Poland	277
+Bircza	4969	2248	Subcarpathia	277
+Biszcza	5040	2265	Lublin	277
+Bisztynek	5409	2090	Warmia-Masuria	277
+Biskupice	4996	2012	Lesser Poland	277
+Biskupice Radlowskie	5012	2086	Lesser Poland	277
+Biskupiec	5386	2096	Warmia-Masuria	277
+Biskupiec	5350	1935	Warmia-Masuria	277
+Biskupin	5110	1710	Lower Silesia	277
+Biskupin-Sepolno-Dabie-Bartoszowice	5111	1709	Lower Silesia	277
+Blachownia	5078	1896	Silesia	277
+Bladnice	4978	1878	Silesia	277
+Blazowa	4989	2210	Subcarpathia	277
+Blaszki	5165	1843	Łódź Voivodeship	277
+Bledzew	5252	1541	Lubusz	277
+Bledow	5178	2070	Mazovia	277
+Blizne	4975	2197	Subcarpathia	277
+Blizyce	5063	1956	Silesia	277
+Blizyn	5111	2076	Świętokrzyskie	277
+Blonie	5220	2062	Mazovia	277
+Blonie	5021	2148	Subcarpathia	277
+Blonie	4995	2090	Lesser Poland	277
+Blonie	5208	1914	Łódź Voivodeship	277
+Bobolice	5396	1659	West Pomerania	277
+Bobolice	5062	1686	Lower Silesia	277
+Bobowa	4971	2095	Lesser Poland	277
+Bobowo	5388	1856	Pomerania	277
+Bobrowice	5195	1509	Lubusz	277
+Bobrowniki	5206	2002	Łódź Voivodeship	277
+Bobrowniki	5155	2193	Lublin	277
+Bobrowniki	5278	1896	Kujawsko-Pomorskie	277
+Bobrowniki	5187	1573	Lubusz	277
+Bobrowniki	5038	1899	Silesia	277
+Bobrowniki	5453	1734	Pomerania	277
+Boczow	5232	1495	Lubusz	277
+Bocki	5265	2304	Podlasie	277
+Bochnia	4997	2043	Lesser Poland	277
+Bodzanow	5250	2003	Mazovia	277
+Bodzentyn	5094	2096	Świętokrzyskie	277
+Bogatynia	5091	1496	Lower Silesia	277
+Bogdaniec	5269	1507	Lubusz	277
+Bogoria	5065	2126	Świętokrzyskie	277
+Boguchwala	4998	2195	Subcarpathia	277
+Bogumilowice	5001	2087	Lesser Poland	277
+Bogunice	5014	1837	Silesia	277
+Boguszow-Gorce	5076	1620	Lower Silesia	277
+Boguslawice	5096	1926	Silesia	277
+Boguty-Pianki	5272	2242	Mazovia	277
+Bojadla	5195	1581	Lubusz	277
+Bojano	5447	1838	Pomerania	277
+Bojanow	5043	2195	Subcarpathia	277
+Bojanow	5003	1817	Silesia	277
+Bojanowo	5171	1675	Greater Poland	277
+Bojanowo Stare	5199	1658	Greater Poland	277
+Boza Wola	5219	2052	Mazovia	277
+Bozkow	5051	1658	Lower Silesia	277
+Bojszowy	5006	1910	Silesia	277
+Bojszowy Nowe	5005	1905	Silesia	277
+Bolecin	5012	1948	Lesser Poland	277
+Bolechowice	5015	1979	Lesser Poland	277
+Boleszkowice	5272	1457	West Pomerania	277
+Boleslaw	5027	2090	Lesser Poland	277
+Boleslaw	5030	1948	Lesser Poland	277
+Boleslawiec	5126	1557	Lower Silesia	277
+Boleslawiec	5120	1819	Łódź Voivodeship	277
+Bolimow	5208	2016	Łódź Voivodeship	277
+Bolkow	5092	1610	Lower Silesia	277
+Bolszewo	5462	1818	Pomerania	277
+Boniewo	5247	1889	Kujawsko-Pomorskie	277
+Borek	5002	2053	Lesser Poland	277
+Borek	5108	1701	Lower Silesia	277
+Borek Szlachecki	4996	1978	Lesser Poland	277
+Borek Wielkopolski	5192	1724	Greater Poland	277
+Borzecin	5007	2071	Lesser Poland	277
+Borzeta	4986	1998	Lesser Poland	277
+Borzytuchom	5420	1737	Pomerania	277
+Borki	5172	2252	Lublin	277
+Borkowice	5132	2068	Mazovia	277
+Borkowice	5074	1772	Opole Voivodeship	277
+Borkowice	5094	1816	Opole Voivodeship	277
+Borkowo Lostowickie	5430	1860	Pomerania	277
+Borne Sulinowo	5358	1653	West Pomerania	277
+Boronow	5067	1891	Silesia	277
+Borow	5088	1699	Lower Silesia	277
+Borowa	5039	2135	Subcarpathia	277
+Borowno	5093	1927	Silesia	277
+Borucin	5001	1816	Silesia	277
+Boryslawice	5165	1843	Łódź Voivodeship	277
+Bralin	5129	1790	Greater Poland	277
+Branice	5005	1779	Opole Voivodeship	277
+Braniewo	5438	1982	Warmia-Masuria	277
+Branszczyk	5263	2159	Mazovia	277
+Bransk	5274	2284	Podlasie	277
+Braszewice	5150	1845	Łódź Voivodeship	277
+Brdow	5235	1873	Greater Poland	277
+Brenna	4973	1890	Silesia	277
+Brenno	5192	1621	Greater Poland	277
+Bretowo	5437	1857	Pomerania	277
+Brzaczowice	4987	2004	Lesser Poland	277
+Brzeg	5086	1747	Opole Voivodeship	277
+Brzeg Dolny	5127	1671	Lower Silesia	277
+Brzezie	5012	1982	Lesser Poland	277
+Brzezinka	5014	1974	Lesser Poland	277
+Brzezinka	5004	1919	Lesser Poland	277
+Brzezinka	4984	1931	Lesser Poland	277
+Brzeziny	5077	2057	Świętokrzyskie	277
+Brzeziny	5180	1975	Łódź Voivodeship	277
+Brzeziny	5160	1826	Greater Poland	277
+Brzeziny Slaskie	5035	1898	Silesia	277
+Brzeznica	5010	2148	Subcarpathia	277
+Brzeznica	4996	2049	Lesser Poland	277
+Brzeznica	5171	1539	Lubusz	277
+Brzeznica	5054	1673	Lower Silesia	277
+Brzeznica	5015	1822	Silesia	277
+Brzeznica	4996	1962	Lesser Poland	277
+Brzeznica Bychawska	5153	2275	Lublin	277
+Brzeznio	5149	1862	Łódź Voivodeship	277
+Brzezno	5370	1579	West Pomerania	277
+Brzezno Gdanskie	5440	1863	Pomerania	277
+Brzezowa	4986	2006	Lesser Poland	277
+Brzesc Kujawski	5261	1890	Kujawsko-Pomorskie	277
+Brzeszcze	4998	1915	Lesser Poland	277
+Brzesko	4997	2061	Lesser Poland	277
+Brzoza Krolewska	5024	2233	Subcarpathia	277
+Brzoza Stadnicka	5020	2228	Subcarpathia	277
+Brzozie	5333	1960	Kujawsko-Pomorskie	277
+Brzozie Lubawskie	5334	1956	Warmia-Masuria	277
+Brzozow	4970	2202	Subcarpathia	277
+Brzozowa Gac	5140	2218	Lublin	277
+Brzoskwinia	5009	1971	Lesser Poland	277
+Brzostek	4988	2141	Subcarpathia	277
+Brzostowa	5089	2148	Świętokrzyskie	277
+Brzyska	4982	2139	Subcarpathia	277
+Brzyskorzystewko	5289	1769	Kujawsko-Pomorskie	277
+Brodla	5004	1959	Lesser Poland	277
+Brodnica	5326	1940	Kujawsko-Pomorskie	277
+Brodnica	5214	1689	Greater Poland	277
+Brody	5102	2122	Świętokrzyskie	277
+Brody	5244	1629	Greater Poland	277
+Brody	5206	1543	Lubusz	277
+Brody	5179	1477	Lubusz	277
+Brody	4987	1970	Lesser Poland	277
+Brody-Parcele	5248	2075	Mazovia	277
+Brojce	5396	1536	West Pomerania	277
+Brojce	5232	1567	Lubusz	277
+Brok	5270	2186	Mazovia	277
+Broniszewice	5197	1782	Greater Poland	277
+Bronow	4988	1892	Silesia	277
+Brudzen Duzy	5267	1950	Mazovia	277
+Brudzew	5210	1860	Greater Poland	277
+Brusy	5388	1772	Pomerania	277
+Brwinow	5214	2072	Mazovia	277
+Buczek	5150	1916	Łódź Voivodeship	277
+Buczkowice	4973	1907	Silesia	277
+Budziszewice	5167	1994	Łódź Voivodeship	277
+Budziska	5020	1828	Silesia	277
+Budzistowo	5416	1558	West Pomerania	277
+Budzow	5059	1671	Lower Silesia	277
+Budzow	4978	1967	Lesser Poland	277
+Budzyn	5289	1699	Greater Poland	277
+Bujakow	4985	1919	Silesia	277
+Buk	5236	1652	Greater Poland	277
+Bukow	4995	1985	Lesser Poland	277
+Bukowiec	5343	1824	Kujawsko-Pomorskie	277
+Bukowiec Opoczynski	5142	2027	Łódź Voivodeship	277
+Bukowina Tatrzanska	4934	2011	Lesser Poland	277
+Bukowno	5026	1946	Lesser Poland	277
+Bukowsko	4948	2206	Subcarpathia	277
+Bulowice	4988	1929	Lesser Poland	277
+Burzenin	5146	1883	Łódź Voivodeship	277
+Busko-Zdroj	5047	2072	Świętokrzyskie	277
+Bychawa	5102	2253	Lublin	277
+Byczyna	5111	1821	Opole Voivodeship	277
+Bydgoszcz	5312	1801	Kujawsko-Pomorskie	277
+Bystra	4966	2109	Lesser Poland	277
+Bystra	4976	1906	Silesia	277
+Bystra	4965	1978	Lesser Poland	277
+Bystra	4962	1919	Silesia	277
+Bystre	5038	2240	Subcarpathia	277
+Bystrzyca	5177	2231	Lublin	277
+Bystrzyca	5099	2241	Lublin	277
+Bystrzyca	4998	2173	Subcarpathia	277
+Bystrzyca	5096	1740	Lower Silesia	277
+Bystrzyca Klodzka	5030	1664	Lower Silesia	277
+Bytnica	5215	1517	Lubusz	277
+Bytom	5035	1893	Silesia	277
+Bytom Odrzanski	5173	1582	Lubusz	277
+Bytow	5417	1749	Pomerania	277
+Chalupki	4993	1832	Silesia	277
+Checiny	5080	2046	Świętokrzyskie	277
+Cedry Wielkie	5425	1885	Pomerania	277
+Cedynia	5288	1420	West Pomerania	277
+Ceglow	5215	2174	Mazovia	277
+Cekcyn	5357	1801	Kujawsko-Pomorskie	277
+Celestynow	5206	2139	Mazovia	277
+Chelm	5114	2347	Lublin	277
+Chelm	5434	1862	Pomerania	277
+Chelmek	5010	1925	Lesser Poland	277
+Chelmiec	4963	2066	Lesser Poland	277
+Chelmza	5318	1860	Kujawsko-Pomorskie	277
+Chelmno	5335	1843	Kujawsko-Pomorskie	277
+Chelm Slaski	5011	1920	Silesia	277
+Ceranow	5263	2223	Mazovia	277
+Cerkwica	5401	1511	West Pomerania	277
+Cewice	5444	1773	Pomerania	277
+Ciagowice	5045	1936	Silesia	277
+Ciasna	5075	1861	Silesia	277
+Cichawa	4995	2027	Lesser Poland	277
+Ciechanow	5288	2062	Mazovia	277
+Ciechanowiec	5268	2250	Podlasie	277
+Ciecierzyn	5132	2261	Lublin	277
+Ciecina	4960	1914	Silesia	277
+Ciechocin	5306	1893	Kujawsko-Pomorskie	277
+Ciechocinek	5288	1880	Kujawsko-Pomorskie	277
+Ciechow	5113	1657	Lower Silesia	277
+Ciezkowice	4979	2097	Lesser Poland	277
+Cieladz	5172	2034	Łódź Voivodeship	277
+Cieletniki	5130	1721	Lower Silesia	277
+Cielmice	5009	1902	Silesia	277
+Ciepielow	5125	2157	Mazovia	277
+Cieplewo	5423	1865	Pomerania	277
+Cieplice Slaskie Zdroj	5087	1568	Lower Silesia	277
+Cieplowody	5067	1691	Lower Silesia	277
+Cieszacin Wielki	4999	2259	Subcarpathia	277
+Cieszanow	5025	2313	Subcarpathia	277
+Cieszkow	5163	1736	Lower Silesia	277
+Cieszyn	4975	1863	Silesia	277
+Cigacice	5204	1561	Lubusz	277
+Cisek	5028	1820	Opole Voivodeship	277
+Cisiec	4959	1911	Silesia	277
+Cisownica	4972	1876	Silesia	277
+Czajkow	5149	1833	Greater Poland	277
+Czaniec	4985	1925	Silesia	277
+Czaplinek	5356	1623	West Pomerania	277
+Czapury	5232	1691	Greater Poland	277
+Czarkow	5002	1891	Silesia	277
+Czarlin	5405	1876	Pomerania	277
+Czarna	5237	2123	Mazovia	277
+Czarna	5011	2218	Subcarpathia	277
+Czarna	5007	2126	Subcarpathia	277
+Czarna	4933	2266	Subcarpathia	277
+Czarna Bialostocka	5331	2328	Podlasie	277
+Czarna Dabrowka	5436	1756	Pomerania	277
+Czarna Gora	4938	2013	Lesser Poland	277
+Czarna Woda	5384	1810	Pomerania	277
+Czarne	5368	1694	Pomerania	277
+Czarnkow	5290	1656	Greater Poland	277
+Czarnocin	5321	2208	Podlasie	277
+Czarnocin	5159	1968	Łódź Voivodeship	277
+Czarnochowice	5000	2007	Lesser Poland	277
+Czarnoglowy	5377	1491	West Pomerania	277
+Czarnozyly	5129	1856	Łódź Voivodeship	277
+Czarnow	5206	2110	Mazovia	277
+Czarnowasy	5073	1790	Opole Voivodeship	277
+Czarny Bor	5077	1613	Lower Silesia	277
+Czarny Dunajec	4944	1985	Lesser Poland	277
+Czaszyn	4945	2222	Subcarpathia	277
+Czastary	5126	1832	Łódź Voivodeship	277
+Czchow	4984	2068	Lesser Poland	277
+Czechowice-Dziedzice	4991	1900	Silesia	277
+Czeladz	5032	1908	Silesia	277
+Czemierniki	5167	2264	Lublin	277
+Czempin	5214	1676	Greater Poland	277
+Czeremcha	5252	2335	Podlasie	277
+Czermin	5034	2133	Subcarpathia	277
+Czermin	5195	1775	Greater Poland	277
+Czermno	5111	2003	Świętokrzyskie	277
+Czernica	5105	1725	Lower Silesia	277
+Czernica	5008	1840	Silesia	277
+Czernichow	4999	1968	Lesser Poland	277
+Czernichow	4975	1921	Silesia	277
+Czerniejewo	5243	1749	Greater Poland	277
+Czerniewice	5165	2016	Łódź Voivodeship	277
+Czerniewice	5251	1909	Kujawsko-Pomorskie	277
+Czernikowo	5295	1894	Kujawsko-Pomorskie	277
+Czersk	5196	2123	Mazovia	277
+Czersk	5380	1798	Pomerania	277
+Czerwiensk	5201	1542	Lubusz	277
+Czerwin	5295	2176	Mazovia	277
+Czerwinsk Nad Wisla	5240	2031	Mazovia	277
+Czerwionka-Leszczyny	5015	1868	Silesia	277
+Czerwonak	5246	1698	Greater Poland	277
+Czerwonka	5392	2090	Warmia-Masuria	277
+Czerwonka-Parcel	5222	2026	Mazovia	277
+Czestochowa	5080	1912	Silesia	277
+Czlopa	5309	1612	West Pomerania	277
+Czluchow	5367	1736	Pomerania	277
+Czudec	4994	2184	Subcarpathia	277
+Czulow	5006	1970	Lesser Poland	277
+Czyze	5277	2342	Podlasie	277
+Czyzew	5280	2231	Podlasie	277
+Czyzowek	5151	1516	Lubusz	277
+Czyzowice	4998	1840	Silesia	277
+Chlapowo	5480	1837	Pomerania	277
+Chlewiska	5124	2077	Mazovia	277
+Chlopice	4995	2267	Subcarpathia	277
+Chmielnik	5061	2075	Świętokrzyskie	277
+Chmielnik	4997	2215	Subcarpathia	277
+Chmielno	5433	1810	Pomerania	277
+Cmielow	5089	2151	Świętokrzyskie	277
+Chmielowice	5065	1787	Opole Voivodeship	277
+Cmolas	5030	2174	Subcarpathia	277
+Chocen	5249	1901	Kujawsko-Pomorskie	277
+Chocianow	5142	1590	Lower Silesia	277
+Chociwel	5347	1533	West Pomerania	277
+Chocz	5198	1787	Greater Poland	277
+Choczewo	5474	1789	Pomerania	277
+Chocznia	4987	1945	Lesser Poland	277
+Chodecz	5241	1903	Kujawsko-Pomorskie	277
+Chodel	5111	2213	Lublin	277
+Chodziez	5300	1692	Greater Poland	277
+Chodow	5225	1901	Greater Poland	277
+Chojna	5296	1443	West Pomerania	277
+Chojnice	5370	1756	Pomerania	277
+Chojno	5163	1701	Greater Poland	277
+Chojnow	5127	1594	Lower Silesia	277
+Cholerzyn	5006	1976	Lesser Poland	277
+Cholewiana Gora	5035	2208	Subcarpathia	277
+Chorzele	5326	2090	Mazovia	277
+Chorzow	5031	1897	Silesia	277
+Chorkowka	4965	2167	Subcarpathia	277
+Choron	5068	1926	Silesia	277
+Choroszcz	5314	2299	Podlasie	277
+Choszczno	5317	1542	West Pomerania	277
+Chotylub	5024	2323	Subcarpathia	277
+Chrzanow	5077	2260	Lublin	277
+Chrzanow	5014	1940	Lesser Poland	277
+Chrzastowice	5067	1807	Opole Voivodeship	277
+Chrzastowice	5035	1968	Lesser Poland	277
+Chrzypsko Wielkie	5263	1623	Greater Poland	277
+Chroscice	5078	1781	Opole Voivodeship	277
+Chroscina	5174	1654	Lower Silesia	277
+Chroscina	5067	1782	Opole Voivodeship	277
+Chroscina	5062	1737	Opole Voivodeship	277
+Chruszczobrod	5041	1933	Silesia	277
+Chwalowice	5077	2189	Subcarpathia	277
+Chwaszczyno	5444	1842	Pomerania	277
+Chybie	4990	1883	Silesia	277
+Cybinka	5219	1480	Lubusz	277
+Cycow	5130	2314	Lublin	277
+Cychry	5269	1470	West Pomerania	277
+Chyzne	4943	1967	Lesser Poland	277
+Chylice	5208	2106	Mazovia	277
+Chyliczki	5209	2107	Mazovia	277
+Cynkow	5056	1912	Silesia	277
+Dabie	5340	1468	West Pomerania	277
+Dabie	5209	1882	Greater Poland	277
+Dabie	5111	1708	Lower Silesia	277
+Dabrowa	5001	2025	Lesser Poland	277
+Dabrowa	5275	1794	Kujawsko-Pomorskie	277
+Dabrowa	5068	1775	Opole Voivodeship	277
+Dabrowa Bialostocka	5365	2335	Podlasie	277
+Dabrowa Biskupia	5278	1854	Kujawsko-Pomorskie	277
+Dabrowa Chelminska	5318	1831	Kujawsko-Pomorskie	277
+Dabrowa Gornicza	5033	1920	Silesia	277
+Dabrowa Zielona	5084	1956	Silesia	277
+Dabrowa Tarnowska	5017	2099	Lesser Poland	277
+Dabrowice	5231	1908	Łódź Voivodeship	277
+Dabrowka	5248	2130	Mazovia	277
+Dabrowno	5343	2004	Warmia-Masuria	277
+Dabrowno	5067	1954	Silesia	277
+Dalachow	5108	1858	Opole Voivodeship	277
+Daleszyce	5080	2081	Świętokrzyskie	277
+Damaslawek	5284	1750	Greater Poland	277
+Damienice	4999	2040	Lesser Poland	277
+Damnica	5450	1727	Pomerania	277
+Dargomysl	5271	1465	West Pomerania	277
+Darlowko	5444	1638	West Pomerania	277
+Darlowo	5442	1641	West Pomerania	277
+Daszewice	5230	1696	Greater Poland	277
+Daszyna	5216	1918	Łódź Voivodeship	277
+Debe	5180	1819	Greater Poland	277
+Debe Wielkie	5220	2144	Mazovia	277
+Debica	5005	2141	Subcarpathia	277
+Deblin	5156	2185	Lublin	277
+Debnica Kaszubska	5438	1716	Pomerania	277
+Debno	5020	2252	Subcarpathia	277
+Debno	4997	2072	Lesser Poland	277
+Debno	4947	2021	Lesser Poland	277
+Debno	5274	1470	West Pomerania	277
+Debno Polskie	5159	1688	Greater Poland	277
+Debogorze	5459	1846	Pomerania	277
+Debow	5004	2244	Subcarpathia	277
+Debowa Laka	5326	1910	Kujawsko-Pomorskie	277
+Debowiec	5080	2333	Lublin	277
+Debowiec	4968	2146	Subcarpathia	277
+Debowiec	4981	1872	Silesia	277
+Debrzno	5354	1724	Pomerania	277
+Deszczno	5267	1532	Lubusz	277
+Dziadowa Kloda	5124	1771	Lower Silesia	277
+Dzialdowo	5324	2017	Warmia-Masuria	277
+Dzialoszyce	5037	2035	Świętokrzyskie	277
+Dzialoszyn	5112	1887	Łódź Voivodeship	277
+Dziecmorowice	5077	1635	Lower Silesia	277
+Dziegielow	4972	1870	Silesia	277
+Dziekanow Bajkowy	5236	2085	Mazovia	277
+Dziekanow Lesny	5235	2085	Mazovia	277
+Dziemiany	5401	1777	Pomerania	277
+Dziergowice	5024	1829	Opole Voivodeship	277
+Dzierzgon	5392	1935	Pomerania	277
+Dzierzgowo	5315	2066	Mazovia	277
+Dzierzoniow	5073	1665	Lower Silesia	277
+Dzietrzkowice	5116	1833	Łódź Voivodeship	277
+Dziewin	5008	2045	Lesser Poland	277
+Dzikowiec	5027	2184	Subcarpathia	277
+Dzikow Stary	5025	2293	Subcarpathia	277
+Dziwnow	5403	1477	West Pomerania	277
+Dzwierzuty	5370	2096	Warmia-Masuria	277
+Dzwirzyno	5416	1541	West Pomerania	277
+Dzwola	5070	2257	Lublin	277
+Dlugie	4958	2204	Subcarpathia	277
+Dlugoleka	5118	1719	Lower Silesia	277
+Dlugomilowice	5028	1815	Opole Voivodeship	277
+Dlugosiodlo	5276	2159	Mazovia	277
+Dlutow	5156	1939	Łódź Voivodeship	277
+Dmosin	5192	1976	Łódź Voivodeship	277
+Dobczyce	4988	2009	Lesser Poland	277
+Dobiegniew	5297	1575	Lubusz	277
+Dobieszczyzna	5203	1767	Greater Poland	277
+Dobieszowice	5040	1901	Silesia	277
+Dobieszowice	5036	1803	Opole Voivodeship	277
+Dobra	4972	2025	Lesser Poland	277
+Dobra	5359	1531	West Pomerania	277
+Dobra	5349	1439	West Pomerania	277
+Dobra	5192	1862	Greater Poland	277
+Dobra	5187	1956	Łódź Voivodeship	277
+Dobra	5045	1791	Opole Voivodeship	277
+Dobrcz	5327	1815	Kujawsko-Pomorskie	277
+Dobre	5232	2168	Mazovia	277
+Dobre	5268	1858	Kujawsko-Pomorskie	277
+Dobre Miasto	5399	2040	Warmia-Masuria	277
+Dobrzany	5336	1543	West Pomerania	277
+Dobrzen Wielki	5077	1785	Opole Voivodeship	277
+Dobrzyca	5187	1760	Greater Poland	277
+Dobrzykowice	5109	1719	Lower Silesia	277
+Dobrzyn nad Wisla	5264	1932	Kujawsko-Pomorskie	277
+Dobrzyniewo Duze	5320	2301	Podlasie	277
+Dobrocin	5073	1671	Lower Silesia	277
+Dobrodzien	5073	1845	Opole Voivodeship	277
+Dobromierz	5091	1624	Lower Silesia	277
+Dobron	5164	1925	Łódź Voivodeship	277
+Dobroszyce	5127	1734	Lower Silesia	277
+Dobroszyce	5114	1941	Łódź Voivodeship	277
+Dojazdow	5012	2011	Lesser Poland	277
+Dolhobyczow	5059	2404	Lublin	277
+Dolice	5319	1520	West Pomerania	277
+Dolsk	5198	1706	Greater Poland	277
+Domaniewice	5201	1980	Łódź Voivodeship	277
+Domaniow	5089	1713	Lower Silesia	277
+Domaradz	4979	2195	Subcarpathia	277
+Domaradz	5095	1786	Opole Voivodeship	277
+Domaszowice	5087	2068	Świętokrzyskie	277
+Domaszowice	5104	1789	Opole Voivodeship	277
+Domaslaw	5101	1696	Lower Silesia	277
+Domeck	5062	1786	Opole Voivodeship	277
+Dominowo	5229	1736	Greater Poland	277
+Dopiewo	5236	1668	Greater Poland	277
+Dorohusk	5115	2380	Lublin	277
+Dorohusk-Osada	5117	2379	Lublin	277
+Doruchow	5142	1808	Greater Poland	277
+Draganowa	4959	2162	Subcarpathia	277
+Dragasz	5351	1874	Kujawsko-Pomorskie	277
+Drawno	5322	1576	West Pomerania	277
+Drawsko	5285	1603	Greater Poland	277
+Drawsko Pomorskie	5353	1581	West Pomerania	277
+Drezdenko	5284	1583	Lubusz	277
+Drelow	5191	2287	Lublin	277
+Drewnica	5429	1896	Pomerania	277
+Drzetowo-Grabowo	5345	1458	West Pomerania	277
+Drzewica	5145	2048	Łódź Voivodeship	277
+Drzonowo	5410	1544	West Pomerania	277
+Drzycim	5351	1831	Kujawsko-Pomorskie	277
+Drobin	5274	1999	Mazovia	277
+Drochlin	5073	1964	Silesia	277
+Drogomysl	4987	1876	Silesia	277
+Drohiczyn	5240	2266	Podlasie	277
+Drohobyczka	4986	2236	Subcarpathia	277
+Druzbice	5146	1939	Łódź Voivodeship	277
+Drwinia	5010	2044	Lesser Poland	277
+Dubeninki	5429	2256	Warmia-Masuria	277
+Dubiecko	4983	2239	Subcarpathia	277
+Dubienka	5105	2389	Lublin	277
+Duczki	5236	2129	Mazovia	277
+Duchnice	5220	2080	Mazovia	277
+Dukla	4956	2168	Subcarpathia	277
+Duszniki	5245	1641	Greater Poland	277
+Duszniki-Zdroj	5040	1639	Lower Silesia	277
+Dwikozy	5074	2179	Świętokrzyskie	277
+Dychow	5199	1506	Lubusz	277
+Dydnia	4969	2217	Subcarpathia	277
+Dygowo	5413	1572	West Pomerania	277
+Dynow	4982	2223	Subcarpathia	277
+Dys	5132	2259	Lublin	277
+Dywity	5384	2048	Warmia-Masuria	277
+Elblag	5415	1941	Warmia-Masuria	277
+Elgiszewo	5306	1892	Kujawsko-Pomorskie	277
+Elizowka	5130	2258	Lublin	277
+Elk	5383	2236	Warmia-Masuria	277
+Fabianki	5272	1911	Kujawsko-Pomorskie	277
+Facimiech	4997	1972	Lesser Poland	277
+Fajslawice	5110	2296	Lublin	277
+Falkow	5114	2011	Świętokrzyskie	277
+Filipow	5418	2262	Podlasie	277
+Filipowice	5016	1957	Lesser Poland	277
+Firlej	5156	2251	Lublin	277
+Fordon	5315	1817	Kujawsko-Pomorskie	277
+Frampol	5067	2267	Lublin	277
+Franciszkow	5202	2033	Mazovia	277
+Fredropol	4970	2275	Subcarpathia	277
+Frelichow	4991	1881	Silesia	277
+Frombork	5436	1968	Warmia-Masuria	277
+Frydek	5000	1907	Silesia	277
+Frydman	4945	2023	Lesser Poland	277
+Frydrychowice	4990	1942	Lesser Poland	277
+Frysztak	4984	2161	Subcarpathia	277
+Gabin	5240	1974	Mazovia	277
+Gac	5308	2225	Podlasie	277
+Gac	5003	2236	Subcarpathia	277
+Gadki	5231	1705	Greater Poland	277
+Gadow Maly	5112	1699	Lower Silesia	277
+Gadow-Popowice Poludniowe	5113	1697	Lower Silesia	277
+Gaj	5108	1704	Lower Silesia	277
+Gajkow	5106	1719	Lower Silesia	277
+Gajowice	5110	1700	Lower Silesia	277
+Galewice	5134	1826	Łódź Voivodeship	277
+Galkow Duzy	5174	1972	Łódź Voivodeship	277
+Galkow Maly	5173	1971	Łódź Voivodeship	277
+Garbatka-Letnisko	5148	2161	Mazovia	277
+Garbow	5136	2233	Lublin	277
+Garcz	5435	1810	Pomerania	277
+Gardawice	5012	1880	Silesia	277
+Gardeja	5361	1895	Pomerania	277
+Garki	5154	1764	Greater Poland	277
+Garwolin	5190	2161	Mazovia	277
+Gasawa	5277	1776	Kujawsko-Pomorskie	277
+Gaszowice	5011	1843	Silesia	277
+Gasocin	5274	2071	Mazovia	277
+Gawluszowice	5041	2138	Subcarpathia	277
+Gaworzyce	5163	1588	Lower Silesia	277
+Gdansk	5435	1865	Pomerania	277
+Gdow	4991	2020	Lesser Poland	277
+Gdynia	5452	1853	Pomerania	277
+Giby	5404	2336	Podlasie	277
+Gidle	5096	1947	Łódź Voivodeship	277
+Giebultow	5015	1988	Lesser Poland	277
+Giedlarowa	5023	2241	Subcarpathia	277
+Gielniow	5140	2048	Mazovia	277
+Gieraltowice	5022	1873	Silesia	277
+Gieraltowice	4994	1939	Lesser Poland	277
+Gierczyce	4995	2034	Lesser Poland	277
+Gierzwald	5354	2009	Warmia-Masuria	277
+Gierloz	5408	2150	Warmia-Masuria	277
+Gietrzwald	5375	2024	Warmia-Masuria	277
+Gizalki	5204	1777	Greater Poland	277
+Gizycko	5404	2176	Warmia-Masuria	277
+Gilowice	5000	1910	Silesia	277
+Gilowice	4971	1931	Silesia	277
+Glebokie	4955	2191	Subcarpathia	277
+Glinka	4946	1916	Silesia	277
+Glinojeck	5282	2029	Mazovia	277
+Glisno	5248	1524	Lubusz	277
+Gliwice	5030	1868	Silesia	277
+Glogoczow	4989	1987	Lesser Poland	277
+Glogow	5166	1608	Lower Silesia	277
+Glogowek	5035	1786	Opole Voivodeship	277
+Glogow Malopolski	5015	2196	Subcarpathia	277
+Glowaczow	5162	2132	Mazovia	277
+Glowczyce	5462	1737	Pomerania	277
+Glowno	5196	1972	Łódź Voivodeship	277
+Glubczyce	5020	1783	Opole Voivodeship	277
+Glucholazy	5032	1738	Opole Voivodeship	277
+Gluchow	5178	2008	Łódź Voivodeship	277
+Gluchow	5008	2227	Subcarpathia	277
+Gluszyca	5069	1637	Lower Silesia	277
+Gluszyca Gorna	5067	1638	Lower Silesia	277
+Gniazdow	5060	1911	Silesia	277
+Gniechowice	5099	1683	Lower Silesia	277
+Gniezdzewo	5475	1838	Pomerania	277
+Gniezno	5253	1758	Greater Poland	277
+Gniew	5384	1882	Pomerania	277
+Gniewino	5472	1802	Pomerania	277
+Gniewkowo	5289	1841	Kujawsko-Pomorskie	277
+Gniewoszow	5147	2181	Mazovia	277
+Gnojnik	4989	2061	Lesser Poland	277
+Gnojno	5060	2085	Świętokrzyskie	277
+Goczalkowice Zdroj	4994	1897	Silesia	277
+Godzianow	5190	2004	Łódź Voivodeship	277
+Godziesze Wielkie	5164	1817	Greater Poland	277
+Godziszka	4971	1908	Silesia	277
+Godziszow	5075	2250	Lublin	277
+Godziszow Drugi	5074	2251	Lublin	277
+Godziszow Pierwszy	5076	2248	Lublin	277
+Godziszow Trzeci	5074	2251	Lublin	277
+Godow	5097	2119	Świętokrzyskie	277
+Godow	4992	1848	Silesia	277
+Gogolin	5049	1802	Opole Voivodeship	277
+Gogolowa	4999	1859	Silesia	277
+Gozd	5138	2138	Mazovia	277
+Gozd	5098	2077	Świętokrzyskie	277
+Gozdnica	5144	1510	Lubusz	277
+Gozdowo	5272	1969	Mazovia	277
+Golancz	5294	1730	Greater Poland	277
+Golczewo	5382	1498	West Pomerania	277
+Golcowa	4977	2203	Subcarpathia	277
+Goldap	5431	2230	Warmia-Masuria	277
+Goleniow	5356	1483	West Pomerania	277
+Goleniowy	5063	1988	Silesia	277
+Goleszow	4974	1874	Silesia	277
+Golina	5224	1809	Greater Poland	277
+Golina	5191	1748	Greater Poland	277
+Golina Wielka	5170	1678	Greater Poland	277
+Golkow	5204	2097	Mazovia	277
+Golkowice	4991	1851	Silesia	277
+Golotczyzna	5279	2069	Mazovia	277
+Golub-Dobrzyn	5311	1905	Kujawsko-Pomorskie	277
+Goluchow	5185	1793	Greater Poland	277
+Golymin-Osrodek	5281	2087	Mazovia	277
+Gomunice	5117	1949	Łódź Voivodeship	277
+Goniadz	5349	2274	Podlasie	277
+Gora	5463	1812	Pomerania	277
+Gora	5167	1653	Lower Silesia	277
+Gora	4998	1910	Silesia	277
+Goraj	5072	2267	Lublin	277
+Gorazdze	5053	1801	Opole Voivodeship	277
+Gora Kalwaria	5198	2122	Mazovia	277
+Gora Wlodowska	5058	1945	Silesia	277
+Gorenice	5021	1962	Lesser Poland	277
+Gorzkowice	5122	1960	Łódź Voivodeship	277
+Gorzno	5185	2171	Mazovia	277
+Gorzno	5320	1964	Kujawsko-Pomorskie	277
+Gorzow Wielkopolski	5273	1523	Lubusz	277
+Gorzow Slaski	5103	1842	Opole Voivodeship	277
+Gorzyca	5249	1466	Lubusz	277
+Gorzyce	5067	2184	Subcarpathia	277
+Gorzyce	5018	2086	Lesser Poland	277
+Gorzyce	5013	2258	Subcarpathia	277
+Gorzyce	4996	1840	Silesia	277
+Gorzyce Wielkie	5164	1773	Greater Poland	277
+Gorzyczki	4995	1840	Silesia	277
+Gorka Duchowna	5195	1659	Greater Poland	277
+Gorki	4964	2204	Subcarpathia	277
+Gorki Male	4977	1886	Silesia	277
+Gorki Slaskie	5014	1839	Silesia	277
+Gorki Wielkie	4978	1883	Silesia	277
+Gorlice	4966	2116	Lesser Poland	277
+Gorliczyna	5009	2249	Subcarpathia	277
+Gorno	5085	2083	Świętokrzyskie	277
+Gorno	5028	2214	Subcarpathia	277
+Gorowo Ilaweckie	5429	2049	Warmia-Masuria	277
+Goscicino	5460	1815	Pomerania	277
+Goscieradow	5087	2201	Lublin	277
+Goscino	5405	1565	West Pomerania	277
+Goszczanow	5179	1851	Łódź Voivodeship	277
+Goszczyn	5173	2085	Mazovia	277
+Gostycyn	5349	1781	Kujawsko-Pomorskie	277
+Gostyn	5403	1495	West Pomerania	277
+Gostyn	5188	1701	Greater Poland	277
+Gostyn	5011	1888	Silesia	277
+Gostynin	5243	1946	Mazovia	277
+Gowarczow	5128	2044	Świętokrzyskie	277
+Goworowo	5290	2156	Mazovia	277
+Grabiszyn	5109	1698	Lower Silesia	277
+Grabiszynek	5109	1699	Lower Silesia	277
+Grabiszyn-Grabiszynek	5109	1698	Lower Silesia	277
+Graboszyce	4995	1945	Lesser Poland	277
+Grabow	5213	1900	Łódź Voivodeship	277
+Grabowiec	5082	2355	Lublin	277
+Grabowka	5094	2195	Lublin	277
+Grabow nad Prosna	5151	1812	Greater Poland	277
+Grabownica Starzenska	4966	2208	Subcarpathia	277
+Grabowo	5423	2224	Warmia-Masuria	277
+Grabowo	5347	2215	Podlasie	277
+Grabowo	5356	1982	Warmia-Masuria	277
+Grabowo Koscierskie	5417	1815	Pomerania	277
+Grabowo Krolewskie	5224	1762	Greater Poland	277
+Grajewo	5365	2246	Podlasie	277
+Gralewo	5275	1538	Lubusz	277
+Granica	5213	2080	Mazovia	277
+Granowo	5222	1653	Greater Poland	277
+Grebocice	5160	1617	Lower Silesia	277
+Grebow	5057	2187	Subcarpathia	277
+Grzechynia	4971	1965	Lesser Poland	277
+Grzegorzew	5220	1873	Greater Poland	277
+Grzegorzki	5006	1997	Lesser Poland	277
+Grzeska	5008	2245	Subcarpathia	277
+Grzmiaca	5384	1644	West Pomerania	277
+Grzybowa Gora	5113	2096	Świętokrzyskie	277
+Grzybowo	5416	1549	West Pomerania	277
+Grobla	5013	2043	Lesser Poland	277
+Grodek	5350	1836	Kujawsko-Pomorskie	277
+Grodek Nad Dunajcem	4975	2073	Lesser Poland	277
+Grodziczno	5341	1976	Warmia-Masuria	277
+Grodziec	5204	1806	Greater Poland	277
+Grodziec	4980	1887	Silesia	277
+Grodzisk	5258	2274	Podlasie	277
+Grodzisk Mazowiecki	5210	2063	Mazovia	277
+Grodzisko Dolne	5016	2246	Subcarpathia	277
+Grodzisko Gorne	5019	2244	Subcarpathia	277
+Grodzisk Wielkopolski	5223	1637	Greater Poland	277
+Grodkow	5070	1738	Opole Voivodeship	277
+Grodkow	5036	1911	Silesia	277
+Grojec	5186	2087	Mazovia	277
+Grojec	5090	2147	Świętokrzyskie	277
+Grojec	5009	1956	Lesser Poland	277
+Grojec	4998	1924	Lesser Poland	277
+Gromadka	5136	1576	Lower Silesia	277
+Gromnik	4984	2096	Lesser Poland	277
+Gronowo Elblaskie	5409	1931	Warmia-Masuria	277
+Gronowo Gorne	5414	1946	Warmia-Masuria	277
+Grudziadz	5348	1875	Kujawsko-Pomorskie	277
+Grudki	5309	2367	Podlasie	277
+Grudusk	5306	2062	Mazovia	277
+Grunwald	5348	2009	Warmia-Masuria	277
+Gruszow Wielki	5019	2103	Lesser Poland	277
+Gruta	5345	1896	Kujawsko-Pomorskie	277
+Grybow	4962	2095	Lesser Poland	277
+Gryfice	5392	1520	West Pomerania	277
+Gryfino	5325	1449	West Pomerania	277
+Gryfow Slaski	5103	1542	Lower Silesia	277
+Gubin	5195	1473	Lubusz	277
+Guzow	5212	2034	Mazovia	277
+Gwozdziany	5072	1853	Silesia	277
+Gwozdziec	5038	2199	Subcarpathia	277
+Gwozdziec	4989	2076	Lesser Poland	277
+Gwoznica Gorna	4983	2200	Subcarpathia	277
+Haczow	4966	2190	Subcarpathia	277
+Hadle Szklarskie	4991	2230	Subcarpathia	277
+Hazlach	4981	1865	Silesia	277
+Hajnowka	5274	2358	Podlasie	277
+Halinow	5223	2136	Mazovia	277
+Hanna	5172	2350	Lublin	277
+Handzlowka	5000	2222	Subcarpathia	277
+Hansk	5141	2340	Lublin	277
+Harasiuki	5048	2247	Subcarpathia	277
+Harbutowice	4981	1978	Lesser Poland	277
+Harbutowice	4978	1881	Silesia	277
+Harkabuz	4954	1984	Lesser Poland	277
+Harmeze	5002	1916	Lesser Poland	277
+Hel	5460	1880	Pomerania	277
+Henrykow	5065	1701	Lower Silesia	277
+Herby	5075	1889	Silesia	277
+Hornowek	5229	2081	Mazovia	277
+Horodlo	5089	2404	Lublin	277
+Horyniec-Zdroj	5019	2336	Subcarpathia	277
+Hrebenne	5087	2401	Lublin	277
+Hrubieszow	5081	2389	Lublin	277
+Huby	5109	1704	Lower Silesia	277
+Hucisko	5028	2230	Subcarpathia	277
+Hucisko Nienadowskie	4988	2242	Subcarpathia	277
+Humniska	4968	2205	Subcarpathia	277
+Huszlew	5214	2283	Lublin	277
+Husow	4998	2229	Subcarpathia	277
+Huta Stara B	5074	1913	Silesia	277
+Hyzne	4992	2218	Subcarpathia	277
+Idzikowice	5115	1769	Opole Voivodeship	277
+Izabelin	5230	2082	Mazovia	277
+Izabelin C	5230	2080	Mazovia	277
+Izbica	5089	2315	Lublin	277
+Izbica Kujawska	5242	1876	Kujawsko-Pomorskie	277
+Izbicko	5057	1816	Opole Voivodeship	277
+Izdebnik	4987	1977	Lesser Poland	277
+Ilawa	5360	1957	Warmia-Masuria	277
+Ilza	5116	2124	Mazovia	277
+Ilow	5234	2003	Mazovia	277
+Ilowa	5150	1520	Lubusz	277
+Ilowo -Osada	5317	2029	Warmia-Masuria	277
+Imielin	5015	1919	Silesia	277
+Inowlodz	5153	2022	Łódź Voivodeship	277
+Inowroclaw	5280	1826	Kujawsko-Pomorskie	277
+Insko	5344	1555	West Pomerania	277
+Inwald	4986	1939	Lesser Poland	277
+Irzadze	5063	1968	Silesia	277
+Iskrzyczyn	4980	1874	Silesia	277
+Istebna	4956	1891	Silesia	277
+Iwaniska	5073	2128	Świętokrzyskie	277
+Iwanowice	5023	1996	Lesser Poland	277
+Iwierzyce	5003	2175	Subcarpathia	277
+Iwkowa	4982	2059	Lesser Poland	277
+Iwonicz-Zdroj	4956	2179	Subcarpathia	277
+Zabawa	5012	2082	Lesser Poland	277
+Zabawa	5000	2009	Lesser Poland	277
+Zabianka-Wejhera-Jelitkowo-Tysiaclecia	5442	1857	Pomerania	277
+Zabia Wola	5203	2069	Mazovia	277
+Zabia Wola	5112	2251	Lublin	277
+Zabieniec	5206	2105	Mazovia	277
+Zabierzow	5011	1980	Lesser Poland	277
+Zabierzow Bochenski	5007	2032	Lesser Poland	277
+Zabki	5229	2111	Mazovia	277
+Zabkowice Slaskie	5059	1681	Lower Silesia	277
+Zablocie	4990	1878	Silesia	277
+Jablon	5173	2309	Lublin	277
+Jablonna	5238	2092	Mazovia	277
+Jablonna	5109	2259	Lublin	277
+Jablonna	5221	1621	Greater Poland	277
+Jablonna Lacka	5248	2244	Mazovia	277
+Jablon Dabrowa	5291	2270	Podlasie	277
+Jablonica	4979	2133	Subcarpathia	277
+Jablonica Polska	4970	2190	Subcarpathia	277
+Jablonka	5350	2056	Warmia-Masuria	277
+Jablonka	4969	2212	Subcarpathia	277
+Jablonka	4948	1969	Lesser Poland	277
+Jablonowo Pomorskie	5339	1916	Kujawsko-Pomorskie	277
+Zabludow	5301	2334	Podlasie	277
+Zabnica	4958	1916	Silesia	277
+Zabno	5085	2277	Lublin	277
+Zabno	5068	2197	Subcarpathia	277
+Zabno	5013	2089	Lesser Poland	277
+Zabor	5195	1572	Lubusz	277
+Zaborze	5002	1924	Lesser Poland	277
+Zaborze	4987	1880	Silesia	277
+Zaborow	5226	2068	Mazovia	277
+Zaborow	5015	2069	Lesser Poland	277
+Zabrze	5032	1879	Silesia	277
+Zabrzeg	4992	1894	Silesia	277
+Zabrodzie	5251	2142	Mazovia	277
+Zachelmna	4980	1969	Lesser Poland	277
+Zacisze	5112	1707	Lower Silesia	277
+Zacisze-Zalesie-Szczytniki	5111	1707	Lower Silesia	277
+Jaczkow	5081	1609	Lower Silesia	277
+Jachowka	4976	1969	Lesser Poland	277
+Jadamwola	4959	2051	Lesser Poland	277
+Zadzim	5178	1885	Łódź Voivodeship	277
+Jadow	5248	2163	Mazovia	277
+Jadowniki	4996	2064	Lesser Poland	277
+Jadowniki Mokre	5017	2073	Lesser Poland	277
+Zagan	5162	1531	Lubusz	277
+Jagiella	5009	2257	Subcarpathia	277
+Zagnansk	5098	2066	Świętokrzyskie	277
+Jagodno	5105	1706	Lower Silesia	277
+Zagorz	4951	2227	Subcarpathia	277
+Zagorze	5009	1940	Lesser Poland	277
+Zagorzyce	5002	2168	Subcarpathia	277
+Zagorzyn	4958	2041	Lesser Poland	277
+Zagornik	4984	1938	Lesser Poland	277
+Zagorow	5217	1790	Greater Poland	277
+Zagrodno	5119	1587	Lower Silesia	277
+Zahutyn	4953	2223	Subcarpathia	277
+Jazgarzew	5204	2100	Mazovia	277
+Zakliczyn	4986	2081	Lesser Poland	277
+Zaklikow	5076	2210	Subcarpathia	277
+Zakopane	4930	1995	Lesser Poland	277
+Zakrzew	5089	2259	Lublin	277
+Zakrzew	5192	1754	Greater Poland	277
+Zakrzewo	5341	1715	Greater Poland	277
+Zakrzewo	5276	1863	Kujawsko-Pomorskie	277
+Zakrzewo	5239	1673	Greater Poland	277
+Zakrzow	4983	1965	Lesser Poland	277
+Zakrzow	5117	1714	Lower Silesia	277
+Zakrzowek	5095	2238	Lublin	277
+Zakroczym	5243	2061	Mazovia	277
+Jaktorow	5208	2055	Mazovia	277
+Jakubow	5222	2168	Mazovia	277
+Zalas	5008	1962	Lesser Poland	277
+Zalesie	5001	2253	Subcarpathia	277
+Zalesie Gorne	5203	2104	Mazovia	277
+Zalesie i Stadion	5112	1709	Lower Silesia	277
+Zaleszany	5065	2189	Subcarpathia	277
+Zalewo	5385	1961	Warmia-Masuria	277
+Zaluczne	4949	1982	Lesser Poland	277
+Zamarski	4978	1867	Silesia	277
+Zambrow	5299	2224	Podlasie	277
+Zamch	5032	2303	Lublin	277
+Jamno	5425	1617	West Pomerania	277
+Zamosc	5072	2325	Lublin	277
+Zaniemysl	5216	1716	Greater Poland	277
+Janikow	5157	2158	Mazovia	277
+Janikowo	5422	2046	Warmia-Masuria	277
+Janikowo	5275	1811	Kujawsko-Pomorskie	277
+Jankowice	4996	2265	Subcarpathia	277
+Jankowice	5004	1944	Lesser Poland	277
+Jankowice	5000	1899	Silesia	277
+Jankowice Rybnickie	5004	1855	Silesia	277
+Jankow Przygodzki	5160	1779	Greater Poland	277
+Janow	5072	1943	Silesia	277
+Janowice	4989	2086	Lesser Poland	277
+Janowice	4988	1909	Silesia	277
+Janowice Wielkie	5088	1592	Lower Silesia	277
+Janowiec	5132	2189	Lublin	277
+Janowiec Wielkopolski	5276	1749	Kujawsko-Pomorskie	277
+Janow Lubelski	5071	2241	Lublin	277
+Janowo	5335	2192	Podlasie	277
+Janowo	5332	2067	Warmia-Masuria	277
+Janowo	5314	1958	Kujawsko-Pomorskie	277
+Janow Podlaski	5219	2321	Lublin	277
+Jantar	5434	1903	Pomerania	277
+Januszkowice	5039	1814	Opole Voivodeship	277
+Zapolice	5154	1888	Łódź Voivodeship	277
+Jaraczewo	5197	1730	Greater Poland	277
+Jarczow	5042	2359	Lublin	277
+Zareby Koscielne	5276	2212	Mazovia	277
+Zarzecze	5053	2220	Subcarpathia	277
+Zarzecze	4999	2254	Subcarpathia	277
+Zarzecze	4995	2192	Subcarpathia	277
+Zarzecze	4968	2148	Subcarpathia	277
+Zarzecze	5037	1970	Lesser Poland	277
+Zarzecze	4972	1918	Silesia	277
+Zarzyce Wielkie	4988	1973	Lesser Poland	277
+Zarki	5063	1936	Silesia	277
+Zarki	5008	1935	Lesser Poland	277
+Zarki-Letnisko	5062	1928	Silesia	277
+Zarki Wielkie	5159	1476	Lubusz	277
+Jarnoltow-Jerzmanowo	5112	1687	Lower Silesia	277
+Zarnow	5125	2017	Łódź Voivodeship	277
+Zarnowiec	5048	1986	Silesia	277
+Jarocin	5056	2232	Subcarpathia	277
+Jarocin	5197	1750	Greater Poland	277
+Jaroszowice	4986	1952	Lesser Poland	277
+Jaroszowiec	5034	1960	Lesser Poland	277
+Jaroslaw	5002	2268	Subcarpathia	277
+Jaroslawiec	5091	2370	Lublin	277
+Zarow	5094	1649	Lower Silesia	277
+Zarszyn	4958	2201	Subcarpathia	277
+Zary	5164	1514	Lubusz	277
+Zasan	4982	2005	Lesser Poland	277
+Jasien	4997	2057	Lesser Poland	277
+Jasien	5175	1501	Lubusz	277
+Jasienica	5241	2141	Mazovia	277
+Jasienica	5359	1454	West Pomerania	277
+Jasienica	4982	1984	Lesser Poland	277
+Jasienica	4981	1892	Silesia	277
+Jasienica Dolna	5052	1750	Opole Voivodeship	277
+Jasienica Rosielna	4975	2194	Subcarpathia	277
+Jasieniec	5182	2094	Mazovia	277
+Jasionow	4966	2198	Subcarpathia	277
+Jasionowka	5340	2304	Podlasie	277
+Jasiorowka	5255	2170	Mazovia	277
+Jaslo	4975	2147	Subcarpathia	277
+Zaspa-Mlyniec	5439	1860	Pomerania	277
+Zaspa-Rozstaje	5440	1861	Pomerania	277
+Jastarnia	5470	1868	Pomerania	277
+Jastkow	5130	2244	Lublin	277
+Jastrzab	5125	2095	Mazovia	277
+Jastrzab	5067	1918	Silesia	277
+Jastrzebia	5150	2124	Mazovia	277
+Jastrzebia	4980	2088	Lesser Poland	277
+Jastrzebia	4985	1976	Lesser Poland	277
+Jastrzebia Gora	5483	1831	Pomerania	277
+Jastrzebie	4959	2048	Lesser Poland	277
+Jastrzebie Zdroj	4996	1857	Silesia	277
+Jastrowie	5342	1682	Greater Poland	277
+Jaswily	5348	2295	Podlasie	277
+Zator	5000	1944	Lesser Poland	277
+Zatory	5260	2118	Mazovia	277
+Zawadzkie	5061	1848	Opole Voivodeship	277
+Zawady	5102	1892	Silesia	277
+Zawichost	5081	2185	Świętokrzyskie	277
+Zawidz	5283	1987	Mazovia	277
+Zawidow	5103	1506	Silesia	277
+Zawiercie	5049	1942	Silesia	277
+Zawoja	4964	1954	Lesser Poland	277
+Zawonia	5132	1720	Lower Silesia	277
+Jawor	5105	1619	Lower Silesia	277
+Jaworze	4979	1895	Silesia	277
+Jaworznik	5061	1941	Silesia	277
+Jaworzno	5021	1927	Silesia	277
+Jaworzyna Slaska	5091	1643	Lower Silesia	277
+Jaworzynka	4954	1887	Silesia	277
+Jawornik	4985	2189	Subcarpathia	277
+Jawornik	4986	1989	Lesser Poland	277
+Jawornik Polski	4989	2229	Subcarpathia	277
+Jaworowa	5214	2096	Mazovia	277
+Jaworsko	4991	2075	Lesser Poland	277
+Zbaszyn	5225	1593	Greater Poland	277
+Zbaszynek	5224	1582	Lubusz	277
+Zbiczno	5333	1937	Kujawsko-Pomorskie	277
+Zblewo	5393	1832	Pomerania	277
+Zbojna	5324	2179	Podlasie	277
+Zbojno	5301	1916	Kujawsko-Pomorskie	277
+Zbroslawice	5042	1875	Silesia	277
+Zbuczyn	5209	2244	Mazovia	277
+Zbytkow	4992	1873	Silesia	277
+Zdziechowice	5110	1839	Opole Voivodeship	277
+Zdziechowice Drugie	5078	2211	Subcarpathia	277
+Zdziechowice Pierwsze	5079	2211	Subcarpathia	277
+Zdzieszowice	5042	1812	Opole Voivodeship	277
+Zdow	5060	1953	Silesia	277
+Zdunska Wola	5160	1894	Łódź Voivodeship	277
+Zduny	5401	1863	Pomerania	277
+Zduny	5216	1982	Łódź Voivodeship	277
+Zduny	5165	1738	Greater Poland	277
+Zebowice	5076	1834	Opole Voivodeship	277
+Zebrzydowice	5010	1850	Silesia	277
+Zebrzydowice	4989	1967	Lesser Poland	277
+Zebrzydowice	4988	1861	Silesia	277
+Jedlicze	4972	2165	Subcarpathia	277
+Jedlina-Zdroj	5072	1635	Lower Silesia	277
+Jedlinsk	5151	2112	Mazovia	277
+Jedlnia-Letnisko	5143	2134	Mazovia	277
+Jednorozec	5314	2105	Mazovia	277
+Jedrzejow	5064	2030	Świętokrzyskie	277
+Jedrzychowice	5118	1502	Lower Silesia	277
+Jedwabne	5329	2230	Podlasie	277
+Jedwabno	5353	2073	Warmia-Masuria	277
+Zegocina	4981	2042	Lesser Poland	277
+Jezewo	5351	1849	Kujawsko-Pomorskie	277
+Jeziorany	5398	2075	Warmia-Masuria	277
+Jeziora Wielkie	5253	1827	Kujawsko-Pomorskie	277
+Jeziorzany	5160	2228	Lublin	277
+Jeziorzany	4999	1978	Lesser Poland	277
+Jejkowice	5011	1847	Silesia	277
+Jezow	5181	1997	Łódź Voivodeship	277
+Jezowe	5037	2213	Subcarpathia	277
+Jezow Sudecki	5094	1574	Lower Silesia	277
+Zelazkow	5185	1817	Greater Poland	277
+Jelcz	5102	1732	Lower Silesia	277
+Jelcz Laskowice	5102	1732	Lower Silesia	277
+Zelechow	5181	2190	Mazovia	277
+Jelenia Gora	5090	1573	Lower Silesia	277
+Jeleniewo	5421	2291	Podlasie	277
+Jelesnia	4964	1933	Silesia	277
+Zelistrzewo	5468	1842	Pomerania	277
+Zelkow	5016	1980	Lesser Poland	277
+Zelow	5146	1922	Łódź Voivodeship	277
+Zembrzyce	4978	1960	Lesser Poland	277
+Jemielnica	5055	1838	Opole Voivodeship	277
+Jenin	5270	1510	Lubusz	277
+Jerzmanowa	5160	1605	Lower Silesia	277
+Jerzmanowice	5021	1975	Lesser Poland	277
+Jerzmanowo-Jarnoltow-Strachowice-Osiniec	5112	1686	Lower Silesia	277
+Zerkow	5207	1756	Greater Poland	277
+Zernica	5025	1862	Silesia	277
+Zerniki	5112	1692	Lower Silesia	277
+Zerniki Wroclawskie	5103	1706	Lower Silesia	277
+Jesionka	5202	2035	Mazovia	277
+Zgierz	5186	1941	Łódź Voivodeship	277
+Zglobien	5001	2185	Subcarpathia	277
+Zgorzelec	5115	1501	Lower Silesia	277
+Zgorzelisko	5114	1713	Lower Silesia	277
+Ziebice	5060	1704	Lower Silesia	277
+Zielina	5044	1779	Opole Voivodeship	277
+Zielona Gora	5194	1551	Lubusz	277
+Zielonka	5230	2116	Mazovia	277
+Zielonki	5012	1992	Lesser Poland	277
+Zielonki-Wies	5225	2081	Mazovia	277
+Zlawies Wielka	5310	1833	Kujawsko-Pomorskie	277
+Zlocieniec	5353	1601	West Pomerania	277
+Zloczew	5142	1860	Łódź Voivodeship	277
+Zlota	5177	2016	Łódź Voivodeship	277
+Zlota	5066	2168	Świętokrzyskie	277
+Zlota	5038	2059	Świętokrzyskie	277
+Zlota	4988	2069	Lesser Poland	277
+Zlotniki	5249	1684	Greater Poland	277
+Zlotniki	5060	1789	Opole Voivodeship	277
+Zlotniki	5114	1689	Lower Silesia	277
+Zlotniki Kujawskie	5290	1815	Kujawsko-Pomorskie	277
+Zlotoria	5318	2293	Podlasie	277
+Zlotoryja	5113	1592	Lower Silesia	277
+Zlotow	5336	1704	Greater Poland	277
+Zloty Stok	5044	1688	Lower Silesia	277
+Zmiennica	4968	2197	Subcarpathia	277
+Zmigrod	5147	1691	Lower Silesia	277
+Zmudz	5102	2368	Lublin	277
+Znin	5285	1772	Kujawsko-Pomorskie	277
+Jodlowa	4987	2128	Subcarpathia	277
+Jodlowka	4999	2055	Lesser Poland	277
+Jodlowka	4989	2247	Subcarpathia	277
+Jodlowka-Walki	5005	2113	Lesser Poland	277
+Jodlownik	4978	2024	Lesser Poland	277
+Jodlownik	5065	1661	Lower Silesia	277
+Jozefoslaw	5210	2105	Mazovia	277
+Jozefow	5219	2070	Mazovia	277
+Jozefow	5214	2124	Mazovia	277
+Jozefow	5048	2305	Lublin	277
+Jozefow nad Wisla	5104	2183	Lublin	277
+Zoledowo	5322	1806	Kujawsko-Pomorskie	277
+Zoliborz	5227	2099	Mazovia	277
+Zolkiewka	5091	2283	Lublin	277
+Zoltnica	5367	1681	West Pomerania	277
+Zolynia	5016	2231	Subcarpathia	277
+Jonkowo	5383	2031	Warmia-Masuria	277
+Zorawina	5098	1704	Lower Silesia	277
+Jordanow	4965	1983	Lesser Poland	277
+Jordanow Slaski	5086	1687	Lower Silesia	277
+Zory	5005	1870	Silesia	277
+Zreczyce	4989	2022	Lesser Poland	277
+Zubrzyca Dolna	4953	1967	Lesser Poland	277
+Zubrzyca Gorna	4956	1965	Lesser Poland	277
+Jugow	5063	1652	Lower Silesia	277
+Zukowice	5167	1598	Lower Silesia	277
+Zukowo	5434	1836	Pomerania	277
+Zurawica	4982	2279	Subcarpathia	277
+Zurawiczki	5001	2250	Subcarpathia	277
+Zuromin	5307	1991	Mazovia	277
+Zurowa	4983	2117	Lesser Poland	277
+Juszczyn	4969	1969	Lesser Poland	277
+Juszczyna	4963	1922	Silesia	277
+Juszkowo	5426	1860	Pomerania	277
+Jutrosin	5165	1717	Greater Poland	277
+Zwardon	4950	1898	Silesia	277
+Zwierzyn	5283	1557	Lubusz	277
+Zwierzyniec	5061	2298	Lublin	277
+Zwolen	5136	2159	Mazovia	277
+Zychlin	5224	1963	Łódź Voivodeship	277
+Zyrakow	5009	2140	Subcarpathia	277
+Zyrardow	5205	2045	Mazovia	277
+Zyrzyn	5150	2209	Lublin	277
+Zytno	5093	1963	Łódź Voivodeship	277
+Zywiec	4969	1919	Silesia	277
+Kabaty	5213	2108	Mazovia	277
+Kaczeniec	5183	1534	Lubusz	277
+Kaczory	5310	1688	Greater Poland	277
+Kaczyce	4983	1859	Silesia	277
+Kadzidlo	5323	2146	Mazovia	277
+Kazimierz	5177	1921	Łódź Voivodeship	277
+Kazimierza Wielka	5027	2049	Świętokrzyskie	277
+Kazimierz Biskupi	5231	1817	Greater Poland	277
+Kazimierz Dolny	5132	2196	Lublin	277
+Kazmierz	5251	1658	Greater Poland	277
+Kakolewnica Wschodnia	5190	2271	Lublin	277
+Kalej	5084	1898	Silesia	277
+Kalety	5056	1889	Silesia	277
+Kalinowo	5387	2267	Warmia-Masuria	277
+Kalisz	5176	1809	Greater Poland	277
+Kalisz Pomorski	5404	1780	Pomerania	277
+Kalisz Pomorski	5330	1591	West Pomerania	277
+Kaliska	5391	1822	Pomerania	277
+Kaliska	5241	1912	Kujawsko-Pomorskie	277
+Kalkow	5041	1719	Opole Voivodeship	277
+Kalna	4971	1910	Silesia	277
+Kaluszyn	5221	2181	Mazovia	277
+Kalwaria Zebrzydowska	4987	1968	Lesser Poland	277
+Kamesznica	4956	1902	Silesia	277
+Kamien	5110	2359	Lublin	277
+Kamien	5034	2214	Subcarpathia	277
+Kamien	5001	1959	Lesser Poland	277
+Kamienna Gora	5078	1603	Lower Silesia	277
+Kamienica	4958	2035	Lesser Poland	277
+Kamienica	5348	1781	Kujawsko-Pomorskie	277
+Kamienica	5064	1899	Silesia	277
+Kamienica	5045	1695	Opole Voivodeship	277
+Kamienica Polska	5067	1912	Silesia	277
+Kamieniec	5217	1646	Greater Poland	277
+Kamieniec Zabkowicki	5053	1688	Lower Silesia	277
+Kamieniec Wroclawski	5107	1718	Lower Silesia	277
+Kamiennik	5057	1715	Opole Voivodeship	277
+Kamiennik Wielki	5418	1955	Warmia-Masuria	277
+Kamien Krajenski	5353	1752	Kujawsko-Pomorskie	277
+Kamien Pomorski	5397	1477	West Pomerania	277
+Kamiensk	5120	1950	Łódź Voivodeship	277
+Kamionka	5147	2246	Lublin	277
+Kamionka	5206	2098	Mazovia	277
+Kamionka Wielka	4957	2082	Lesser Poland	277
+Kampinos	5227	2046	Mazovia	277
+Kamyk	5090	1903	Silesia	277
+Kanczuga	4998	2241	Subcarpathia	277
+Kanie	5214	2077	Mazovia	277
+Kaniow	5099	2066	Świętokrzyskie	277
+Kaniow	4994	1905	Silesia	277
+Karczew	5208	2125	Mazovia	277
+Karczmiska	5123	2198	Lublin	277
+Karczow	5070	1778	Opole Voivodeship	277
+Kargowa	5207	1586	Lubusz	277
+Karlino	5404	1588	West Pomerania	277
+Karlowice	5114	1705	Lower Silesia	277
+Karlowice-Rozanka	5114	1704	Lower Silesia	277
+Karnice	5403	1505	West Pomerania	277
+Karniewo	5284	2099	Mazovia	277
+Karniowice	5015	1978	Lesser Poland	277
+Karpacz	5078	1576	Lower Silesia	277
+Karsin	5391	1792	Pomerania	277
+Kartuzy	5433	1820	Pomerania	277
+Karwia	5483	1821	Pomerania	277
+Karwodrza	4993	2107	Lesser Poland	277
+Kasina Wielka	4973	2014	Lesser Poland	277
+Kaszow	5004	1972	Lesser Poland	277
+Katowice	5026	1902	Silesia	277
+Katy Opolskie	5056	1797	Opole Voivodeship	277
+Katy Rybackie	5434	1923	Pomerania	277
+Katy Wroclawskie	5103	1677	Lower Silesia	277
+Kaweczyn	5171	2200	Lublin	277
+Kaweczyn	5067	2295	Lublin	277
+Kcynia	5299	1749	Kujawsko-Pomorskie	277
+Kedzierzyn-Kozle	5035	1823	Opole Voivodeship	277
+Kepice	5424	1689	Pomerania	277
+Kepie	5046	1994	Lesser Poland	277
+Kepie Zaleszanskie	5064	2188	Subcarpathia	277
+Kepno	5128	1799	Greater Poland	277
+Kesowo	5356	1772	Kujawsko-Pomorskie	277
+Ketrzyn	5408	2138	Warmia-Masuria	277
+Kety	4988	1922	Lesser Poland	277
+Kiczyce	4982	1880	Silesia	277
+Kielanowka	5003	2193	Subcarpathia	277
+Kielce	5087	2063	Świętokrzyskie	277
+Kielczow	5114	1718	Lower Silesia	277
+Kielczyglow	5124	1898	Łódź Voivodeship	277
+Kielpin	5236	2086	Mazovia	277
+Kiernozia	5227	1987	Łódź Voivodeship	277
+Kietrz	5008	1800	Opole Voivodeship	277
+Kije	5210	1554	Lubusz	277
+Kikol	5291	1912	Kujawsko-Pomorskie	277
+Kisielice	5361	1926	Warmia-Masuria	277
+Kiszkowo	5259	1727	Greater Poland	277
+Kiwity	5410	2077	Warmia-Masuria	277
+Klaj	4999	2030	Lesser Poland	277
+Klecza Dolna	4988	1954	Lesser Poland	277
+Klecza Gorna	4986	1956	Lesser Poland	277
+Kleczew	5237	1818	Greater Poland	277
+Kleczkow	5113	1703	Lower Silesia	277
+Klecko	5263	1743	Greater Poland	277
+Klembow	5241	2133	Mazovia	277
+Klenica	5199	1578	Lubusz	277
+Kleszczele	5257	2333	Podlasie	277
+Kleszczewo	5233	1717	Greater Poland	277
+Kleszczow	5122	1930	Łódź Voivodeship	277
+Kleszczow	5035	1853	Silesia	277
+Klikuszowa	4952	1998	Lesser Poland	277
+Klimontow	5066	2146	Świętokrzyskie	277
+Klimontow	5023	2032	Lesser Poland	277
+Klobuczyn	5162	1593	Lower Silesia	277
+Klobuck	5090	1894	Silesia	277
+Kloczew	5172	2196	Lublin	277
+Klodawa	5279	1521	Lubusz	277
+Klodawa	5225	1891	Greater Poland	277
+Klodzko	5043	1666	Lower Silesia	277
+Klomnice	5092	1936	Silesia	277
+Klonowa	5142	1842	Łódź Voivodeship	277
+Kluczbork	5097	1822	Opole Voivodeship	277
+Klucze	5034	1956	Lesser Poland	277
+Kluczewsko	5093	1992	Świętokrzyskie	277
+Kluki	5134	1924	Łódź Voivodeship	277
+Klukowo	5278	2251	Podlasie	277
+Kluszkowce	4945	2030	Lesser Poland	277
+Klwow	5153	2064	Mazovia	277
+Kmiecin	5419	1915	Pomerania	277
+Knurow	5022	1865	Silesia	277
+Knyszyn	5331	2292	Podlasie	277
+Kobiele Wielkie	5104	1962	Łódź Voivodeship	277
+Kobierzyce	5097	1694	Lower Silesia	277
+Kobiernice	4985	1922	Silesia	277
+Kobior	5006	1893	Silesia	277
+Kobyla	5009	1830	Silesia	277
+Kobyla Gora	5138	1784	Greater Poland	277
+Kobylanka	4967	2122	Lesser Poland	277
+Kobylanka	5334	1487	West Pomerania	277
+Kobylany	5015	1976	Lesser Poland	277
+Kobylin	5172	1723	Greater Poland	277
+Kobylka	5234	2120	Mazovia	277
+Kobylnica	5165	2158	Mazovia	277
+Kobylnica	5444	1700	Pomerania	277
+Kobylnica	5245	1708	Greater Poland	277
+Kochanowice	5071	1875	Silesia	277
+Koczala	5390	1707	Pomerania	277
+Kock	5164	2244	Lublin	277
+Kocmyrzow	5013	2013	Lesser Poland	277
+Koden	5191	2360	Lublin	277
+Kodrab	5110	1963	Łódź Voivodeship	277
+Kozanow	5114	1697	Lower Silesia	277
+Kozieglowki	5059	1918	Silesia	277
+Kozieglowy	5060	1916	Silesia	277
+Kozienice	5158	2155	Mazovia	277
+Kozle	5034	1814	Opole Voivodeship	277
+Kozlow	5083	2016	Świętokrzyskie	277
+Kozlow	5048	2002	Lesser Poland	277
+Kozlow	5031	1856	Silesia	277
+Kozlow Biskupi	5219	2019	Mazovia	277
+Kozlowka	5145	2250	Lublin	277
+Kozlowo	5331	2029	Warmia-Masuria	277
+Kozminek	5180	1834	Greater Poland	277
+Kozmin Wielkopolski	5183	1745	Greater Poland	277
+Kozubszczyzna	5122	2243	Lublin	277
+Kozuchow	5175	1559	Lubusz	277
+Kozy	4985	1915	Silesia	277
+Kokoszki	5436	1849	Pomerania	277
+Kokotow	5001	2008	Lesser Poland	277
+Kolaczkowo	5222	1762	Greater Poland	277
+Kolaczkowo	5303	1778	Kujawsko-Pomorskie	277
+Kolaczyce	4981	2143	Subcarpathia	277
+Kolbiel	5206	2148	Mazovia	277
+Kolbudy	5427	1847	Pomerania	277
+Kolbuszowa	5024	2178	Subcarpathia	277
+Kolczewo	5397	1462	West Pomerania	277
+Kolczyglowy	5424	1723	Pomerania	277
+Koleczkowo	5449	1834	Pomerania	277
+Kolno	5400	2099	Warmia-Masuria	277
+Kolno	5341	2193	Podlasie	277
+Kolo	5220	1864	Greater Poland	277
+Kolobrzeg	5418	1558	West Pomerania	277
+Kolonia Opacz	5218	2090	Mazovia	277
+Kolonowskie	5065	1838	Opole Voivodeship	277
+Kolsko	5196	1596	Lubusz	277
+Koluszki	5174	1982	Łódź Voivodeship	277
+Komancza	4934	2206	Subcarpathia	277
+Komarowka Podlaska	5180	2294	Lublin	277
+Komarow-Osada	5063	2348	Lublin	277
+Komorniki	5234	1681	Greater Poland	277
+Komorno	5036	1807	Opole Voivodeship	277
+Komorow	5215	2082	Mazovia	277
+Komprachcice	5064	1783	Opole Voivodeship	277
+Konarzyny	5382	1738	Pomerania	277
+Konary	5166	1704	Greater Poland	277
+Konary	5104	1639	Lower Silesia	277
+Konary	4994	1992	Lesser Poland	277
+Konczyce Male	4986	1863	Silesia	277
+Konczyce Wielkie	4984	1864	Silesia	277
+Kondratowice	5077	1693	Lower Silesia	277
+Koneck	5278	1872	Kujawsko-Pomorskie	277
+Koniakow	4955	1895	Silesia	277
+Konieczkowa	4984	2193	Subcarpathia	277
+Koniecpol	5077	1969	Silesia	277
+Konin	5222	1825	Greater Poland	277
+Konin Zaganski	5155	1520	Lubusz	277
+Konopiska	5073	1901	Silesia	277
+Konopnica	5123	2246	Lublin	277
+Konopnica	5135	1882	Łódź Voivodeship	277
+Konotop	5193	1590	Lubusz	277
+Konskie	5119	2041	Świętokrzyskie	277
+Konskowola	5141	2205	Lublin	277
+Konstancin-Jeziorna	5209	2112	Mazovia	277
+Konstantynow	5221	2309	Lublin	277
+Konstantynow Lodzki	5175	1933	Łódź Voivodeship	277
+Kopanka	4998	1979	Lesser Poland	277
+Koprzywnica	5059	2158	Świętokrzyskie	277
+Kopytkowo	5374	1865	Pomerania	277
+Korbielow	4957	1935	Silesia	277
+Korczew	5235	2261	Mazovia	277
+Korczowe	4996	2308	Subcarpathia	277
+Korczyna	4972	2181	Subcarpathia	277
+Korczyna	4971	2125	Lesser Poland	277
+Korfantow	5049	1760	Opole Voivodeship	277
+Korzenna	4969	2084	Lesser Poland	277
+Kornatka	4985	2008	Lesser Poland	277
+Kornica	5040	1791	Opole Voivodeship	277
+Kornik	5225	1709	Greater Poland	277
+Kornowac	5007	1833	Silesia	277
+Koronowo	5331	1794	Kujawsko-Pomorskie	277
+Korsze	5417	2114	Warmia-Masuria	277
+Kortowo	5376	2046	Warmia-Masuria	277
+Korycin	5345	2309	Podlasie	277
+Korytnica	5241	2185	Mazovia	277
+Korytnica	5066	2051	Świętokrzyskie	277
+Korytnica	5177	1771	Greater Poland	277
+Kosakowo	5459	1848	Pomerania	277
+Koscian	5209	1665	Greater Poland	277
+Koscielec	5020	2039	Lesser Poland	277
+Koscielec	5279	1816	Kujawsko-Pomorskie	277
+Koscielec	5217	1857	Greater Poland	277
+Koscielec	5191	1821	Greater Poland	277
+Koscielec	5090	1922	Silesia	277
+Koscielisko	4929	1989	Lesser Poland	277
+Koscierzyna	5412	1798	Pomerania	277
+Kosin	5082	2191	Lublin	277
+Kosina	5007	2233	Subcarpathia	277
+Koszalin	5419	1617	West Pomerania	277
+Koszarawa	4964	1940	Silesia	277
+Koszecin	5063	1884	Silesia	277
+Koszyce	5017	2058	Lesser Poland	277
+Koszyce	4997	2094	Lesser Poland	277
+Koszyce Wielkie	4998	2095	Lesser Poland	277
+Kosorowice	5057	1805	Opole Voivodeship	277
+Kosow Lacki	5260	2215	Mazovia	277
+Kostarowce	4959	2211	Subcarpathia	277
+Kostkowice	4979	1870	Silesia	277
+Kostomloty	5198	2366	Lublin	277
+Kostomloty	5105	1661	Lower Silesia	277
+Kostomloty Drugie	5093	2057	Świętokrzyskie	277
+Kostomloty Pierwsze	5092	2059	Świętokrzyskie	277
+Kostrzyn	5240	1723	Greater Poland	277
+Kostrzyn nad Odra	5259	1465	Lubusz	277
+Kostry	5170	2292	Lublin	277
+Kotla	5175	1604	Lower Silesia	277
+Kotlin	5192	1765	Greater Poland	277
+Kotun	5218	2207	Mazovia	277
+Kowal	5253	1915	Kujawsko-Pomorskie	277
+Kowala	5133	2107	Mazovia	277
+Kowale	5431	1856	Pomerania	277
+Kowale	5108	1847	Opole Voivodeship	277
+Kowale	4983	1884	Silesia	277
+Kowale	5113	1710	Lower Silesia	277
+Kowale Oleckie	5416	2242	Warmia-Masuria	277
+Kowale-Popiele	5113	1710	Lower Silesia	277
+Kowalewo Pomorskie	5315	1890	Kujawsko-Pomorskie	277
+Kowary	5079	1584	Lower Silesia	277
+Kraczkowa	5004	2217	Subcarpathia	277
+Krajenka	5330	1699	Greater Poland	277
+Krakow	5006	1994	Lesser Poland	277
+Krakowiec-Gorki Zachodnie	5436	1875	Pomerania	277
+Kramarzowka	4986	2250	Subcarpathia	277
+Kramsk	5226	1842	Greater Poland	277
+Krapkowice	5048	1797	Opole Voivodeship	277
+Kraszewice	5152	1822	Greater Poland	277
+Krasna	4978	2185	Subcarpathia	277
+Krasne	5292	2097	Mazovia	277
+Krasne	5142	2296	Lublin	277
+Krasne	5113	2319	Lublin	277
+Krasne	5086	2317	Lublin	277
+Krasne	5006	2209	Subcarpathia	277
+Krasne-Lasocice	4981	2023	Lesser Poland	277
+Krasnik	5092	2223	Lublin	277
+Krasnobrod	5055	2321	Lublin	277
+Krasnopol	5412	2320	Podlasie	277
+Krasnosielc	5303	2116	Mazovia	277
+Krasnystaw	5098	2317	Lublin	277
+Krasocin	5089	2012	Świętokrzyskie	277
+Krauszow	4947	1996	Lesser Poland	277
+Krempna	4951	2150	Subcarpathia	277
+Krzanowice	5002	1812	Silesia	277
+Krzczonow	4974	1992	Lesser Poland	277
+Krzczonow	5101	2271	Lublin	277
+Krzecin	5308	1549	West Pomerania	277
+Krzecin	4994	1974	Lesser Poland	277
+Krzeczow	4999	2049	Lesser Poland	277
+Krzeczowice	4999	2246	Subcarpathia	277
+Krzemienica	5006	2218	Subcarpathia	277
+Krzemieniewo	5186	1683	Greater Poland	277
+Krzepice	5097	1873	Silesia	277
+Krzeszow	5040	2234	Subcarpathia	277
+Krzeszow	5073	1607	Lower Silesia	277
+Krzeszow	4976	1949	Lesser Poland	277
+Krzeszowice	5014	1963	Lesser Poland	277
+Krzeszyce	5258	1501	Lubusz	277
+Krzyzanowice	4998	1827	Silesia	277
+Krzyzowa	5133	1568	Lower Silesia	277
+Krzyzowa	4959	1934	Silesia	277
+Krzyzowice	5081	1746	Opole Voivodeship	277
+Krzyzowice	4999	1867	Silesia	277
+Krzyz Wielkopolski	5288	1601	Greater Poland	277
+Krzykawka	5031	1942	Lesser Poland	277
+Krzyki	5107	1699	Lower Silesia	277
+Krzyki-Partynice	5106	1700	Lower Silesia	277
+Krzykosy	5211	1737	Greater Poland	277
+Krzynowloga Mala	5316	2079	Mazovia	277
+Krzyszkowice	4988	1992	Lesser Poland	277
+Krzywa	5010	2173	Subcarpathia	277
+Krzywa	5128	1581	Lower Silesia	277
+Krzywaczka	4989	1983	Lesser Poland	277
+Krzywcza	4980	2255	Subcarpathia	277
+Krzywda	5180	2220	Lublin	277
+Krzywin	5196	1682	Greater Poland	277
+Krzywoploty	5039	1963	Lesser Poland	277
+Krobia	5177	1698	Greater Poland	277
+Kroczyce	5056	1957	Silesia	277
+Krokowa	5478	1816	Pomerania	277
+Krolewiec	5220	2156	Mazovia	277
+Krolewo	5452	1666	West Pomerania	277
+Krolikowo	5296	1762	Kujawsko-Pomorskie	277
+Kroscienko	4947	2266	Subcarpathia	277
+Kroscienko nad Dunajcem	4944	2043	Lesser Poland	277
+Kroscienko Wyzne	4968	2183	Subcarpathia	277
+Krosinko	5223	1681	Greater Poland	277
+Krosnica	4945	2034	Lesser Poland	277
+Krosnice	5148	1736	Lower Silesia	277
+Krosniewice	5226	1917	Łódź Voivodeship	277
+Krosno	4969	2177	Subcarpathia	277
+Krosno	5222	1683	Greater Poland	277
+Krosno Odrzanskie	5205	1510	Lubusz	277
+Krotoszyce	5115	1605	Lower Silesia	277
+Krotoszyn	5285	1796	Kujawsko-Pomorskie	277
+Krotoszyn	5170	1744	Greater Poland	277
+Kruklanki	5409	2192	Warmia-Masuria	277
+Krupski Mlyn	5057	1862	Silesia	277
+Kruszwica	5268	1833	Kujawsko-Pomorskie	277
+Kruszyna	5097	1928	Silesia	277
+Krynica-Zdroj	4942	2096	Lesser Poland	277
+Krynica Morska	5438	1944	Pomerania	277
+Krynice	5059	2338	Lublin	277
+Krynki	5326	2377	Podlasie	277
+Kryry	5002	1881	Silesia	277
+Kryspinow	5004	1980	Lesser Poland	277
+Ksawerow	5168	1940	Łódź Voivodeship	277
+Ksiazenice	5208	2070	Mazovia	277
+Ksiazenice	5016	1860	Silesia	277
+Ksiaznice	4995	2030	Lesser Poland	277
+Ksiaz Wielki	5044	2014	Lesser Poland	277
+Ksiaz Wielkopolski	5206	1724	Greater Poland	277
+Ksieze	5108	1709	Lower Silesia	277
+Ksieze Male-Ksieze Wielkie	5107	1709	Lower Silesia	277
+Ksiezomierz	5091	2199	Lublin	277
+Ksiezpol	5042	2274	Lublin	277
+Kuczbork-Wies	5308	2004	Mazovia	277
+Kudowa-Zdroj	5044	1624	Lower Silesia	277
+Kujawy	5044	1781	Opole Voivodeship	277
+Kuznia Raciborska	5020	1831	Silesia	277
+Kuznica	5351	2365	Podlasie	277
+Kuzniki	5112	1695	Lower Silesia	277
+Kukow	4973	1948	Lesser Poland	277
+Kunice	5122	1625	Lower Silesia	277
+Kunice Zarskie	5160	1516	Lubusz	277
+Kunow	5096	2128	Świętokrzyskie	277
+Kup	5081	1788	Opole Voivodeship	277
+Kurzetnik	5340	1958	Warmia-Masuria	277
+Kurow	5139	2219	Lublin	277
+Kurow	4972	1944	Lesser Poland	277
+Kurylowka	5030	2247	Subcarpathia	277
+Kuslin	5236	1632	Greater Poland	277
+Kutno	5223	1936	Łódź Voivodeship	277
+Kwaczala	5006	1949	Lesser Poland	277
+Kwiatonowice	4972	2116	Lesser Poland	277
+Kwidzyn	5372	1893	Pomerania	277
+Kwilcz	5256	1609	Greater Poland	277
+Labiszyn	5295	1792	Kujawsko-Pomorskie	277
+Labowa	4953	2085	Lesser Poland	277
+Labunie	5066	2337	Lublin	277
+Laczany	4998	1958	Lesser Poland	277
+Laczna	5100	2080	Świętokrzyskie	277
+Lack	5247	1961	Mazovia	277
+Lacko	4956	2044	Lesser Poland	277
+Lachowice	4972	1947	Lesser Poland	277
+Ladek	5221	1793	Greater Poland	277
+Ladek-Zdroj	5034	1688	Lower Silesia	277
+Lag	5383	1807	Pomerania	277
+Lagiewniki	5079	1684	Lower Silesia	277
+Lagow	5137	2175	Mazovia	277
+Lagow	5078	2108	Świętokrzyskie	277
+Lagow	5233	1530	Lubusz	277
+Lagow	5116	1504	Lower Silesia	277
+Laziska	5114	2188	Lublin	277
+Laziska	5124	1561	Lower Silesia	277
+Laziska	5059	1837	Opole Voivodeship	277
+Laziska	4994	1845	Silesia	277
+Laziska	5238	1988	Mazovia	277
+Laziska Gorne	5015	1884	Silesia	277
+Lajski	5243	2095	Mazovia	277
+Lazy	5208	2087	Mazovia	277
+Lazy	5043	1939	Silesia	277
+Laka Prudnicka	5031	1753	Opole Voivodeship	277
+Laliki	4953	1901	Silesia	277
+Lambinowice	5054	1756	Opole Voivodeship	277
+Lanckorona	4984	1972	Lesser Poland	277
+Lancut	5007	2223	Subcarpathia	277
+Lanieta	5236	1928	Łódź Voivodeship	277
+Lapalice	5435	1813	Pomerania	277
+Lapanow	4987	2029	Lesser Poland	277
+Lapczyca	4996	2038	Lesser Poland	277
+Lapsze Nizne	4940	2024	Lesser Poland	277
+Lapy	5299	2288	Podlasie	277
+Lasek	4951	1998	Lesser Poland	277
+Lasin	5352	1909	Kujawsko-Pomorskie	277
+Laszczow	5053	2373	Lublin	277
+Laszki	5002	2290	Subcarpathia	277
+Lask	5159	1913	Łódź Voivodeship	277
+Laskarzew	5179	2159	Mazovia	277
+Laskowa	4976	2045	Lesser Poland	277
+Lasowice Male	5090	1826	Opole Voivodeship	277
+Lasowice Wielkie	5087	1823	Opole Voivodeship	277
+Latowicz	5203	2181	Mazovia	277
+Leba	5476	1756	Pomerania	277
+Lebork	5454	1775	Pomerania	277
+Leczna	5130	2288	Lublin	277
+Leczyca	5231	1688	Greater Poland	277
+Leczyca	5206	1920	Łódź Voivodeship	277
+Leczyce	5459	1786	Pomerania	277
+Lecka	4988	2201	Subcarpathia	277
+Ledziny	5014	1913	Silesia	277
+Ledyczek	5354	1696	Greater Poland	277
+Legionowo	5240	2093	Mazovia	277
+Legnica	5121	1616	Lower Silesia	277
+Legnickie Pole	5114	1624	Lower Silesia	277
+Legowo	5423	1864	Pomerania	277
+Lezachow	5015	2262	Subcarpathia	277
+Lezajsk	5026	2242	Subcarpathia	277
+Leka Opatowska	5121	1811	Greater Poland	277
+Lekawica	4972	1926	Silesia	277
+Leki	4984	2002	Lesser Poland	277
+Leki	4981	2166	Subcarpathia	277
+Leki Dolne	4997	2125	Subcarpathia	277
+Leki Dukielskie	4960	2168	Subcarpathia	277
+Leki Gorne	4997	2117	Subcarpathia	277
+Lekinsko	5122	1935	Łódź Voivodeship	277
+Leknica	5154	1474	Lubusz	277
+Lelis	5318	2156	Mazovia	277
+Lelkowo	5432	2022	Warmia-Masuria	277
+Lelow	5068	1963	Silesia	277
+Lemierzyce	5257	1491	Lubusz	277
+Lencze	4990	1974	Lesser Poland	277
+Leszno	5226	2059	Mazovia	277
+Leszno	5184	1657	Greater Poland	277
+Lesznowola	5209	2093	Mazovia	277
+Lesko	4947	2233	Subcarpathia	277
+Lesna	5102	1526	Lower Silesia	277
+Lesna	4967	1913	Silesia	277
+Lesna Podlaska	5213	2303	Lublin	277
+Lesnica	4940	2006	Lesser Poland	277
+Lesnica	5043	1819	Opole Voivodeship	277
+Lesnica-Ratyn-Pustki	5114	1685	Lower Silesia	277
+Letnica	5439	1865	Pomerania	277
+Letownia	5032	2223	Subcarpathia	277
+Letownia	4970	1987	Lesser Poland	277
+Lewin Brzeski	5075	1762	Opole Voivodeship	277
+Lewin Klodzki	5041	1629	Lower Silesia	277
+Lgota	5021	1956	Lesser Poland	277
+Lgota Gorna	5060	1924	Silesia	277
+Lgota Wielka	5115	1933	Łódź Voivodeship	277
+Libertow	4997	1989	Lesser Poland	277
+Libiaz	5010	1932	Lesser Poland	277
+Lichen Stary	5231	1836	Greater Poland	277
+Lichnowy	5412	1891	Pomerania	277
+Lidzbark	5326	1983	Warmia-Masuria	277
+Lidzbark Warminski	5413	2058	Warmia-Masuria	277
+Ligota	4990	1895	Silesia	277
+Limanowa	4971	2042	Lesser Poland	277
+Linia	5445	1793	Pomerania	277
+Liniewo	5408	1823	Pomerania	277
+Lipa Piotrowska	5117	1699	Lower Silesia	277
+Lipce Reymontowskie	5190	1994	Łódź Voivodeship	277
+Lipiany	5300	1497	West Pomerania	277
+Lipie	5101	1880	Silesia	277
+Lipinki	4967	2129	Lesser Poland	277
+Lipinki	5364	1848	Kujawsko-Pomorskie	277
+Lipinki	5347	1932	Warmia-Masuria	277
+Lipinki Luzyckie	5164	1500	Lubusz	277
+Lipka	5350	1725	Greater Poland	277
+Lipnica	5029	2189	Subcarpathia	277
+Lipnica	5400	1741	Pomerania	277
+Lipnica	5257	1648	Greater Poland	277
+Lipnica Dolna	4978	2138	Subcarpathia	277
+Lipnica Mala	4952	1963	Lesser Poland	277
+Lipnica Murowana	4986	2053	Lesser Poland	277
+Lipnica Wielka	4970	2087	Lesser Poland	277
+Lipnica Wielka	4947	1964	Lesser Poland	277
+Lipnik	4979	2008	Lesser Poland	277
+Lipnik	5123	1887	Łódź Voivodeship	277
+Lipno	5284	1918	Kujawsko-Pomorskie	277
+Lipno	5192	1657	Greater Poland	277
+Lipowa	4968	1909	Silesia	277
+Lipowiec Koscielny	5310	2018	Mazovia	277
+Lipsk	5373	2340	Podlasie	277
+Lipsko	5116	2165	Mazovia	277
+Lipusz	5410	1778	Pomerania	277
+Lisewo	5330	1869	Kujawsko-Pomorskie	277
+Lisewo	5315	1907	Kujawsko-Pomorskie	277
+Lisewo	5208	1769	Greater Poland	277
+Lisewo Malborskie	5410	1883	Pomerania	277
+Lisia Gora	5008	2104	Lesser Poland	277
+Liszki	5004	1977	Lesser Poland	277
+Liskow	5183	1840	Greater Poland	277
+Lisowice	5129	1635	Lower Silesia	277
+Lniano	5353	1821	Kujawsko-Pomorskie	277
+Lobez	5364	1562	West Pomerania	277
+Lobzenica	5326	1726	Greater Poland	277
+Lobodno	5093	1899	Silesia	277
+Lochow	5253	2168	Mazovia	277
+Lodz	5177	1947	Łódź Voivodeship	277
+Lodygowice	4973	1914	Silesia	277
+Lomazy	5190	2318	Lublin	277
+Lomianki	5233	2089	Mazovia	277
+Lomza	5318	2206	Podlasie	277
+Lomna	5238	2078	Mazovia	277
+Loniowa	4992	2069	Lesser Poland	277
+Lopiennik Gorny	5104	2302	Lublin	277
+Lopuszka Wielka	4993	2239	Subcarpathia	277
+Lopuszna	4947	2013	Lesser Poland	277
+Lopuszno	5095	2025	Świętokrzyskie	277
+Losice	5221	2272	Mazovia	277
+Losiow	5079	1757	Opole Voivodeship	277
+Lososina Dolna	4975	2063	Lesser Poland	277
+Lowicz	5211	1995	Łódź Voivodeship	277
+Lowyn	5250	1591	Greater Poland	277
+Lubaczow	5016	2312	Subcarpathia	277
+Luban	5112	1529	Lower Silesia	277
+Lubanie	5275	1892	Kujawsko-Pomorskie	277
+Lubanowo	5313	1461	West Pomerania	277
+Lubartow	5146	2261	Lublin	277
+Lubasz	5285	1652	Greater Poland	277
+Lubaszowa	4986	2104	Lesser Poland	277
+Lubawa	5350	1975	Warmia-Masuria	277
+Lubawka	5070	1600	Lower Silesia	277
+Lubenia	4993	2193	Subcarpathia	277
+Lubiana	5411	1787	Pomerania	277
+Lubianka	5314	1848	Kujawsko-Pomorskie	277
+Lubicz Dolny	5303	1875	Kujawsko-Pomorskie	277
+Lubicz Gorny	5303	1877	Kujawsko-Pomorskie	277
+Lubichowo	5385	1840	Pomerania	277
+Lubiecin	5189	1588	Lubusz	277
+Lubien	4972	1998	Lesser Poland	277
+Lubien Kujawski	5241	1916	Kujawsko-Pomorskie	277
+Lubieszewo	5419	1904	Pomerania	277
+Lubieszow	5026	1827	Opole Voivodeship	277
+Lubiewo	5347	1803	Kujawsko-Pomorskie	277
+Lubin	5294	1911	Kujawsko-Pomorskie	277
+Lubin	5196	1690	Greater Poland	277
+Lubin	5140	1620	Lower Silesia	277
+Lubiszyn	5278	1495	Lubusz	277
+Lublewo Gdanskie	5428	1850	Pomerania	277
+Lublin	5125	2257	Lublin	277
+Lubliniec	5067	1868	Silesia	277
+Lubniany	5079	1800	Opole Voivodeship	277
+Lubnice	5116	1829	Łódź Voivodeship	277
+Lubniewice	5252	1525	Lubusz	277
+Lubochnia	5161	2005	Łódź Voivodeship	277
+Lubomia	5004	1831	Silesia	277
+Lubomierz	4961	2020	Lesser Poland	277
+Lubomierz	5101	1551	Lower Silesia	277
+Lubomino	5407	2024	Warmia-Masuria	277
+Lubon	5235	1689	Greater Poland	277
+Luborzyca	5014	2011	Lesser Poland	277
+Lubowidz	5312	1985	Mazovia	277
+Lubowo	5359	1639	West Pomerania	277
+Lubowo	5251	1745	Greater Poland	277
+Lubraniec	5254	1883	Kujawsko-Pomorskie	277
+Lubrza	5230	1544	Lubusz	277
+Lubrza	5034	1763	Opole Voivodeship	277
+Lubsza	5092	1752	Opole Voivodeship	277
+Lubsza	5060	1900	Silesia	277
+Lubsko	5178	1497	Lubusz	277
+Lubycza Krolewska	5034	2352	Lublin	277
+Ludzmierz	4947	1998	Lesser Poland	277
+Ludmilowka	5093	2203	Lublin	277
+Ludwikowice Klodzkie	5062	1646	Lower Silesia	277
+Ludwin	5135	2291	Lublin	277
+Ludwinow	5135	2110	Mazovia	277
+Luzino	5457	1811	Pomerania	277
+Luzna	4971	2105	Lesser Poland	277
+Lukow	5193	2238	Lublin	277
+Lukowa	5072	2054	Świętokrzyskie	277
+Lukowa	5037	2294	Lublin	277
+Lukowa	5033	2237	Subcarpathia	277
+Lukowa	5009	2098	Lesser Poland	277
+Lukowe	4943	2224	Subcarpathia	277
+Lukowica	4961	2048	Lesser Poland	277
+Lukta	5381	2008	Warmia-Masuria	277
+Lupawa	5442	1741	Pomerania	277
+Lupowo	5270	1512	Lubusz	277
+Lusina	4997	1993	Lesser Poland	277
+Luszowice	5017	1940	Lesser Poland	277
+Lutocin	5298	1977	Mazovia	277
+Lutom	5263	1614	Greater Poland	277
+Lutomiersk	5175	1921	Łódź Voivodeship	277
+Lutoryz	4997	2191	Subcarpathia	277
+Lutowiska	4925	2269	Subcarpathia	277
+Lututow	5137	1843	Łódź Voivodeship	277
+Lutynia	5114	1678	Lower Silesia	277
+Lwowek	5245	1618	Greater Poland	277
+Lwowek Slaski	5111	1559	Lower Silesia	277
+Lyse	5336	2156	Mazovia	277
+Lyszkowice	5199	1991	Łódź Voivodeship	277
+Lyski	5012	1839	Silesia	277
+Lysomice	5309	1862	Kujawsko-Pomorskie	277
+Maciejowice	5169	2155	Mazovia	277
+Maciejowice	5050	1714	Opole Voivodeship	277
+Mackowka	5003	2252	Subcarpathia	277
+Magnuszew	5176	2138	Mazovia	277
+Mazancowice	4986	1898	Silesia	277
+Majdan Krolewski	5038	2175	Subcarpathia	277
+Mazowszany	5134	2114	Mazovia	277
+Makow	5195	2005	Łódź Voivodeship	277
+Makow	5135	2125	Mazovia	277
+Makow	5011	1808	Silesia	277
+Makow Mazowiecki	5286	2110	Mazovia	277
+Makow Podhalanski	4973	1968	Lesser Poland	277
+Malanow	5195	1839	Greater Poland	277
+Mala Wies	5246	2010	Mazovia	277
+Malbork	5404	1903	Pomerania	277
+Malczyce	5122	1649	Lower Silesia	277
+Maldyty	5392	1974	Warmia-Masuria	277
+Malec	4992	1925	Lesser Poland	277
+Malechowo	5431	1652	West Pomerania	277
+Malinowka	4970	2193	Subcarpathia	277
+Malkinia Gorna	5269	2203	Mazovia	277
+Malkowice	4986	2283	Subcarpathia	277
+Malkowice	5108	1682	Lower Silesia	277
+Malogoszcz	5081	2026	Świętokrzyskie	277
+Malomice	5156	1545	Lubusz	277
+Maly Plock	5330	2203	Podlasie	277
+Manasterz	4994	2235	Subcarpathia	277
+Maniowy	4946	2026	Lesser Poland	277
+Manowo	5413	1630	West Pomerania	277
+Marcinowice	5050	2000	Lesser Poland	277
+Marcinowice	5088	1658	Lower Silesia	277
+Marciszow	5084	1602	Lower Silesia	277
+Marcowka	4979	1962	Lesser Poland	277
+Marcyporeba	4994	1961	Lesser Poland	277
+Margonin	5297	1709	Greater Poland	277
+Marianowo	5338	1527	West Pomerania	277
+Marzecino	5424	1923	Pomerania	277
+Marki	5232	2110	Mazovia	277
+Marklowice	5002	1852	Silesia	277
+Markowa	5003	2233	Subcarpathia	277
+Markuszow	5137	2226	Lublin	277
+Markusy	5405	1940	Warmia-Masuria	277
+Marszowice	4992	2024	Lesser Poland	277
+Marszowice	5117	1688	Lower Silesia	277
+Maszewo	5350	1506	West Pomerania	277
+Maszewo Duze	5258	1963	Mazovia	277
+Maszewo Leborskie	5447	1774	Pomerania	277
+Maszkienice	4999	2069	Lesser Poland	277
+Maslice	5116	1693	Lower Silesia	277
+Maslice Male	5115	1694	Lower Silesia	277
+Maslice Wielkie	5116	1693	Lower Silesia	277
+Maslomiaca	5016	2000	Lesser Poland	277
+Maslow	5090	2072	Świętokrzyskie	277
+Maslowice	5126	1864	Łódź Voivodeship	277
+Matarnia	5439	1847	Pomerania	277
+Mecinka	5107	1610	Lower Silesia	277
+Mechowiec	5029	2181	Subcarpathia	277
+Medrzechow	5028	2095	Lesser Poland	277
+Medyka	4981	2292	Subcarpathia	277
+Melgiew	5123	2278	Lublin	277
+Meszna	4975	1906	Silesia	277
+Metkow	5005	1938	Lesser Poland	277
+Miaczyn	5074	2350	Lublin	277
+Miasteczko Krajenskie	5310	1700	Greater Poland	277
+Miasteczko Slaskie	5050	1894	Silesia	277
+Miastko	5400	1698	Pomerania	277
+Miastkow Koscielny	5188	2183	Mazovia	277
+Miastkowo	5315	2182	Podlasie	277
+Michalow	5074	2302	Lublin	277
+Michalow	5055	2360	Lublin	277
+Michalow	5050	2046	Świętokrzyskie	277
+Michalow	5074	1751	Opole Voivodeship	277
+Michalowice	5217	2088	Mazovia	277
+Michalowice	5016	1998	Lesser Poland	277
+Michalowo	5303	2361	Podlasie	277
+Michalow-Reginow	5242	2097	Mazovia	277
+Michow	5153	2231	Lublin	277
+Miechow	5036	2003	Lesser Poland	277
+Miechow	5126	1778	Greater Poland	277
+Miechow Charsznica	5040	1995	Lesser Poland	277
+Miechowice Male	5017	2077	Lesser Poland	277
+Miechowice Wielkie	5019	2074	Lesser Poland	277
+Miedziana Gora	5094	2055	Świętokrzyskie	277
+Miedzna	5247	2209	Mazovia	277
+Miedzna	4998	1905	Silesia	277
+Miedzno	5097	1898	Silesia	277
+Miedzyborz	5140	1767	Lower Silesia	277
+Miedzybrodzie Bialskie	4979	1920	Silesia	277
+Miedzychod	5260	1590	Greater Poland	277
+Miedzyzdroje	5393	1445	West Pomerania	277
+Miedzylesie	5214	1538	Lubusz	277
+Miedzylesie	5015	1667	Lower Silesia	277
+Miedzyrzecz	5244	1558	Lubusz	277
+Miedzyrzecze	5002	1907	Silesia	277
+Miedzyrzecze Dolne	4985	1895	Silesia	277
+Miedzyrzecze Gorne	4984	1894	Silesia	277
+Miedzyrzec Podlaski	5199	2278	Lublin	277
+Miedzyswiec	4978	1876	Silesia	277
+Miedzywodzie	5400	1470	West Pomerania	277
+Miedniewice	5196	2020	Łódź Voivodeship	277
+Miedniewice	5208	2030	Mazovia	277
+Miejsce Piastowe	4963	2179	Subcarpathia	277
+Miejska Gorka	5166	1696	Greater Poland	277
+Miekinia	5119	1674	Lower Silesia	277
+Miekinia	5016	1961	Lesser Poland	277
+Mielec	5029	2142	Subcarpathia	277
+Mieleszyn	5267	1750	Greater Poland	277
+Mieleszyn	5124	1820	Łódź Voivodeship	277
+Mielnik	5233	2304	Podlasie	277
+Mielno	5351	2019	Warmia-Masuria	277
+Mielno	5426	1606	West Pomerania	277
+Mierczyce	5109	1631	Lower Silesia	277
+Mierzecice	5045	1913	Silesia	277
+Mierzyn	5343	1447	West Pomerania	277
+Mieroszow	5067	1619	Lower Silesia	277
+Miescisko	5274	1733	Greater Poland	277
+Mieszkowice	5279	1449	West Pomerania	277
+Mietne	5192	2157	Mazovia	277
+Mikolajki	5380	2157	Warmia-Masuria	277
+Mikolajki Pomorskie	5385	1917	Pomerania	277
+Mikolow	5017	1890	Silesia	277
+Mikoszewo	5433	1897	Pomerania	277
+Mikstat	5153	1797	Greater Poland	277
+Milakowo	5401	2007	Warmia-Masuria	277
+Milanow	5170	2289	Lublin	277
+Milanowek	5212	2067	Mazovia	277
+Milejczyce	5252	2313	Podlasie	277
+Milejewo	5422	1955	Warmia-Masuria	277
+Milejow	5123	2292	Lublin	277
+Milicz	5153	1727	Lower Silesia	277
+Milki	5394	2188	Warmia-Masuria	277
+Milkowice	5126	1607	Lower Silesia	277
+Milocice	5023	2004	Lesser Poland	277
+Milocice	5105	1748	Lower Silesia	277
+Milomlyn	5376	1984	Warmia-Masuria	277
+Miloradz	5401	1892	Pomerania	277
+Miloszyce	5105	1731	Lower Silesia	277
+Miloslaw	5220	1749	Greater Poland	277
+Milowka	4956	1909	Silesia	277
+Minkowice Olawskie	5102	1746	Lower Silesia	277
+Minsk Mazowiecki	5218	2157	Mazovia	277
+Mircze	5065	2390	Lublin	277
+Mirzec	5113	2106	Świętokrzyskie	277
+Mirkow	5116	1717	Lower Silesia	277
+Mirocin	5004	2256	Subcarpathia	277
+Miroslawiec	5334	1609	West Pomerania	277
+Mirow Stary	5119	2104	Mazovia	277
+Mirsk	5097	1539	Lower Silesia	277
+Mlawa	5311	2038	Mazovia	277
+Mlodzieszyn	5230	2020	Mazovia	277
+Mlynary	5419	1972	Warmia-Masuria	277
+Mlyniska	5438	1864	Pomerania	277
+Mnich	4989	1881	Silesia	277
+Mnikow	5006	1973	Lesser Poland	277
+Mniow	5101	2048	Świętokrzyskie	277
+Mniszkow	5137	2004	Łódź Voivodeship	277
+Modliborzyce	5075	2233	Lublin	277
+Modlnica	5013	1986	Lesser Poland	277
+Modlniczka	5012	1986	Lesser Poland	277
+Mogielnica	5169	2072	Mazovia	277
+Mogilany	4994	1989	Lesser Poland	277
+Mogilno	5266	1796	Kujawsko-Pomorskie	277
+Mokobody	5227	2211	Mazovia	277
+Mokotow	5219	2103	Mazovia	277
+Mokrsko	5118	1849	Łódź Voivodeship	277
+Monki	5340	2280	Podlasie	277
+Morag	5392	1993	Warmia-Masuria	277
+Morawica	5075	2062	Świętokrzyskie	277
+Morawica	5008	1975	Lesser Poland	277
+Mordy	5221	2252	Mazovia	277
+Morzeszczyn	5384	1869	Pomerania	277
+Morzyczyn	5335	1492	West Pomerania	277
+Moryn	5286	1439	West Pomerania	277
+Mosina	5225	1685	Greater Poland	277
+Moszczanka	5160	2197	Lublin	277
+Moszczanka	5172	1774	Greater Poland	277
+Moszczanka	5030	1749	Opole Voivodeship	277
+Moszczenica	4974	2109	Lesser Poland	277
+Moszczenica	5150	1972	Łódź Voivodeship	277
+Moskorzew	5065	1994	Świętokrzyskie	277
+Mostkowo	5299	1506	West Pomerania	277
+Mosty	5461	1850	Pomerania	277
+Mosty	5355	1496	West Pomerania	277
+Mragowo	5386	2131	Warmia-Masuria	277
+Mrzezino	5465	1843	Pomerania	277
+Mrzezyno	5414	1529	West Pomerania	277
+Mrocza	5324	1760	Kujawsko-Pomorskie	277
+Mroczkow Goscinny	5138	2039	Łódź Voivodeship	277
+Mrozow	5119	1679	Lower Silesia	277
+Mrozy	5217	2180	Mazovia	277
+Mrozy	5202	2037	Mazovia	277
+Mszana	4997	1853	Silesia	277
+Mszana Dolna	4967	2008	Lesser Poland	277
+Mszana Gorna	4966	2010	Lesser Poland	277
+Mszczonow	5197	2052	Mazovia	277
+Mstow	5083	1929	Silesia	277
+Mucharz	4981	1955	Silesia	277
+Muchobor Maly	5111	1697	Lower Silesia	277
+Muchobor Wielki	5110	1694	Lower Silesia	277
+Murcki	5020	1904	Silesia	277
+Murzasichle	4930	2004	Lesser Poland	277
+Murow	5086	1795	Opole Voivodeship	277
+Murowana Goslina	5257	1701	Greater Poland	277
+Muszyna	4936	2090	Lesser Poland	277
+Myczkowce	4944	2241	Subcarpathia	277
+Mykanow	5092	1920	Silesia	277
+Mysiadlo	5210	2102	Mazovia	277
+Myszkow	5058	1932	Silesia	277
+Myszyniec	5338	2135	Mazovia	277
+Myslachowice	5019	1948	Lesser Poland	277
+Myslakowice	5084	1578	Lower Silesia	277
+Myslenice	4983	1994	Lesser Poland	277
+Mysliborz	5292	1487	West Pomerania	277
+Myslowice	5389	1563	West Pomerania	277
+Myslowice	5021	1917	Silesia	277
+Nadarzyn	5209	2081	Mazovia	277
+Nadodrze	5113	1703	Lower Silesia	277
+Naglowice	5068	2011	Świętokrzyskie	277
+Naklo	4988	2296	Subcarpathia	277
+Naklo	5066	1973	Silesia	277
+Naklo	5058	1812	Opole Voivodeship	277
+Naklo	5044	1891	Silesia	277
+Naklo nad Notecia	5314	1760	Kujawsko-Pomorskie	277
+Naleczow	5129	2222	Lublin	277
+Namyslow	5108	1772	Opole Voivodeship	277
+Naprawa	4965	1988	Lesser Poland	277
+Narew	5291	2352	Podlasie	277
+Narewka	5283	2376	Podlasie	277
+Narol	5035	2333	Subcarpathia	277
+Nasielsk	5259	2081	Mazovia	277
+Naszacowice	4956	2056	Lesser Poland	277
+Nawojowa	4957	2074	Lesser Poland	277
+Nedza	5016	1831	Silesia	277
+Nekla	5236	1741	Greater Poland	277
+Nidek	4990	1932	Lesser Poland	277
+Nidzica	5336	2043	Warmia-Masuria	277
+Niebieszczany	4950	2216	Subcarpathia	277
+Nieboczowy	5004	1826	Silesia	277
+Niebocko	4968	2210	Subcarpathia	277
+Nieborow	5208	2007	Łódź Voivodeship	277
+Niebylec	4986	2190	Subcarpathia	277
+Niechanowo	5247	1768	Greater Poland	277
+Nieciecza	5015	2085	Lesser Poland	277
+Niechlow	5169	1637	Lower Silesia	277
+Niechobrz	4999	2188	Subcarpathia	277
+Niechorze	5410	1508	West Pomerania	277
+Niedzica	4941	2030	Lesser Poland	277
+Niedzwiada	5154	2269	Lublin	277
+Niedzwiada	4999	2152	Subcarpathia	277
+Niedzwiedz	5022	2009	Lesser Poland	277
+Niedzwiedz	4962	2008	Lesser Poland	277
+Niedzwiedz	5054	1700	Lower Silesia	277
+Niedzwiedza	4990	2072	Lesser Poland	277
+Niedobczyce	5007	1850	Silesia	277
+Niedomice	5011	2090	Lesser Poland	277
+Niedrzwica Duza	5111	2239	Lublin	277
+Niegoslawice	5159	1571	Lubusz	277
+Niegowa	5064	1948	Silesia	277
+Niegowonice	5039	1942	Silesia	277
+Nielepice	5011	1970	Lesser Poland	277
+Nielisz	5080	2304	Lublin	277
+Niemce	5136	2264	Lublin	277
+Niemcza	5072	1684	Lower Silesia	277
+Niemodlin	5064	1762	Opole Voivodeship	277
+Nienadowa	4983	2243	Subcarpathia	277
+Niepolomice	5004	2022	Lesser Poland	277
+Nieporet	5243	2103	Mazovia	277
+Nieszawa	5283	1890	Kujawsko-Pomorskie	277
+Niesulowice	5022	1956	Lesser Poland	277
+Nisko	5052	2214	Subcarpathia	277
+Niwiska	5022	2163	Subcarpathia	277
+Niwiska	5182	1539	Lubusz	277
+Nochowo	5207	1698	Greater Poland	277
+Nozdrzec	4977	2220	Subcarpathia	277
+Nowa Brzeznica	5108	1918	Łódź Voivodeship	277
+Nowa Deba	5043	2175	Subcarpathia	277
+Nowa Gora	5017	1959	Lesser Poland	277
+Nowa Iwiczna	5209	2100	Mazovia	277
+Nowa Karczma	5413	1820	Pomerania	277
+Nowa Ruda	5058	1650	Lower Silesia	277
+Nowa Sarzyna	5032	2234	Subcarpathia	277
+Nowa Slupia	5086	2109	Świętokrzyskie	277
+Nowa Sol	5180	1572	Lubusz	277
+Nowa Wies	4991	1922	Lesser Poland	277
+Nowa Wies Szlachecka	5003	1970	Lesser Poland	277
+Nowa Wies Leborska	5456	1773	Pomerania	277
+Nowa Wies Wielka	5297	1809	Kujawsko-Pomorskie	277
+Nowa Wola	5209	2097	Mazovia	277
+Nowe	5365	1873	Kujawsko-Pomorskie	277
+Nowe Brzesko	5013	2038	Lesser Poland	277
+Nowe Brusno	5025	2332	Subcarpathia	277
+Nowe Grocholice	5216	2091	Mazovia	277
+Nowe Zduny	5214	1981	Łódź Voivodeship	277
+Nowe Zerniki-Kolonie Zernickie	5114	1692	Lower Silesia	277
+Nowe Lipiny	5236	2127	Mazovia	277
+Nowe Miasteczko	5169	1573	Lubusz	277
+Nowe Miasto	5266	2063	Mazovia	277
+Nowe Miasto Lubawskie	5342	1960	Warmia-Masuria	277
+Nowe Miasto nad Pilica	5162	2058	Mazovia	277
+Nowe Miasto nad Warta	5209	1741	Greater Poland	277
+Nowe Siolo	5023	2316	Subcarpathia	277
+Nowe Skalmierzyce	5171	1799	Greater Poland	277
+Nowe Warpno	5372	1429	West Pomerania	277
+Nowodwor	5164	2210	Lublin	277
+Nowogard	5367	1512	West Pomerania	277
+Nowogrod	5323	2188	Podlasie	277
+Nowogrod Bobrzanski	5180	1524	Lubusz	277
+Nowogrodziec	5120	1540	Lower Silesia	277
+Nowosielce	5006	2241	Subcarpathia	277
+Nowosielce-Gniewosz	4957	2207	Subcarpathia	277
+Nowy Duninow	5258	1948	Mazovia	277
+Nowy Dwor	5363	2354	Podlasie	277
+Nowy Dwor	5111	1696	Lower Silesia	277
+Nowy Dwor Gdanski	5421	1912	Pomerania	277
+Nowy Dwor Mazowiecki	5243	2072	Mazovia	277
+Nowy Zmigrod	4960	2152	Subcarpathia	277
+Nowy Korczyn	5030	2081	Świętokrzyskie	277
+Nowy Port	5440	1867	Pomerania	277
+Nowy Sacz	4962	2070	Lesser Poland	277
+Nowy Staw	5414	1901	Pomerania	277
+Nowy Targ	4948	2003	Lesser Poland	277
+Nowy Tomysl	5232	1613	Greater Poland	277
+Nowy Wisnicz	4991	2046	Lesser Poland	277
+Nur	5267	2232	Mazovia	277
+Nurzec-Stacja	5246	2309	Podlasie	277
+Nysa	5047	1733	Opole Voivodeship	277
+Objazda	5461	1704	Pomerania	277
+Objezierze	5260	1676	Greater Poland	277
+Oblegorek	5095	2048	Świętokrzyskie	277
+Oborzany	5274	1467	West Pomerania	277
+Oborniki	5265	1681	Greater Poland	277
+Oborniki Slaskie	5130	1691	Lower Silesia	277
+Obrazow	5069	2165	Świętokrzyskie	277
+Obrzycko	5270	1653	Greater Poland	277
+Obrowo	5297	1888	Kujawsko-Pomorskie	277
+Obryte	5272	2125	Mazovia	277
+Obsza	5032	2296	Lublin	277
+Ochaby	4984	1877	Silesia	277
+Ochla	5188	1547	Lubusz	277
+Ochodza	4997	1974	Lesser Poland	277
+Ochojno	4995	1997	Lesser Poland	277
+Ochota	5222	2099	Mazovia	277
+Ochotnica Dolna	4953	2034	Lesser Poland	277
+Ochotnica Gorna	4951	2024	Lesser Poland	277
+Odolanow	5157	1767	Greater Poland	277
+Odporyszow	5015	2091	Lesser Poland	277
+Odrzechowa	4954	2198	Subcarpathia	277
+Odrzykon	4974	2174	Subcarpathia	277
+Odrzywol	5152	2056	Mazovia	277
+Odrowaz	4950	1985	Lesser Poland	277
+Ogrodzieniec	5045	1952	Silesia	277
+Ogrodzona	4977	1873	Silesia	277
+Ozarow	5129	2230	Lublin	277
+Ozarow	5089	2167	Świętokrzyskie	277
+Ozarow	5114	1851	Łódź Voivodeship	277
+Ozarowice	5046	1904	Silesia	277
+Ozarow Mazowiecki	5221	2080	Mazovia	277
+Ozimek	5068	1821	Opole Voivodeship	277
+Ozorkow	5196	1929	Łódź Voivodeship	277
+Ojrzen	5277	2054	Mazovia	277
+Oklesna	5003	1953	Lesser Poland	277
+Okocim	4995	2060	Lesser Poland	277
+Okonek	5354	1685	Greater Poland	277
+Oksa	5073	2010	Świętokrzyskie	277
+Olawa	5095	1729	Lower Silesia	277
+Olbin	5112	1705	Lower Silesia	277
+Olecko	5403	2251	Warmia-Masuria	277
+Oleszyce	5017	2303	Subcarpathia	277
+Olesnica	5045	2106	Świętokrzyskie	277
+Olesnica	5121	1739	Lower Silesia	277
+Olesno	5020	2093	Lesser Poland	277
+Olesno	5088	1842	Opole Voivodeship	277
+Oliwa	5441	1855	Pomerania	277
+Olza	4995	1834	Silesia	277
+Olkusz	5028	1957	Lesser Poland	277
+Olpiny	4981	2120	Lesser Poland	277
+Olszana	4957	2052	Lesser Poland	277
+Olszanica	4948	2244	Subcarpathia	277
+Olszanica	5121	1580	Lower Silesia	277
+Olszanka	5103	2302	Lublin	277
+Olszanka	4956	2054	Lesser Poland	277
+Olszewo Borki	5307	2154	Mazovia	277
+Olszowka	4961	2003	Lesser Poland	277
+Olsztyn	5378	2049	Warmia-Masuria	277
+Olsztyn	5075	1927	Silesia	277
+Olsztynek	5358	2028	Warmia-Masuria	277
+Olszyna	5107	1537	Lower Silesia	277
+Olszynka	5434	1867	Pomerania	277
+Olszyny	4989	2082	Lesser Poland	277
+Olszyny	5005	1945	Lesser Poland	277
+Oltarzew	5221	2076	Mazovia	277
+Oltaszyn	5106	1703	Lower Silesia	277
+Opalenica	5231	1641	Greater Poland	277
+Opatow	5080	2143	Świętokrzyskie	277
+Opatow	5121	1815	Greater Poland	277
+Opatow	5096	1882	Silesia	277
+Opatowek	5174	1822	Greater Poland	277
+Opinogora Gorna	5291	2072	Mazovia	277
+Opoczno	5138	2028	Łódź Voivodeship	277
+Opole	5067	1793	Opole Voivodeship	277
+Opole Lubelskie	5115	2197	Lublin	277
+Orawka	4951	1972	Lesser Poland	277
+Orchowo	5251	1802	Greater Poland	277
+Orzech	5043	1892	Silesia	277
+Orzechowka	4973	2195	Subcarpathia	277
+Orzesze	5016	1878	Silesia	277
+Orzysz	5381	2195	Warmia-Masuria	277
+Orla	5271	2333	Podlasie	277
+Orle	5464	1817	Pomerania	277
+Orly	4987	2280	Subcarpathia	277
+Orneta	5411	2013	Warmia-Masuria	277
+Ornontowice	5019	1875	Silesia	277
+Oronsko	5131	2099	Mazovia	277
+Orunia Gorna-Gdansk Poludnie	5432	1862	Pomerania	277
+Orunia-Sw. Wojciech-Lipce	5431	1864	Pomerania	277
+Oseredek	5043	2316	Lublin	277
+Osie	5360	1834	Kujawsko-Pomorskie	277
+Osieciny	5263	1872	Kujawsko-Pomorskie	277
+Osieczany	4984	1998	Lesser Poland	277
+Osieczna	5377	1820	Pomerania	277
+Osieczna	5190	1668	Greater Poland	277
+Osiecznica	5208	1505	Lubusz	277
+Osiecznica	5133	1542	Lower Silesia	277
+Osieck	5197	2142	Mazovia	277
+Osiedle Henrykowskie	5109	1705	Lower Silesia	277
+Osiedle Kosmonautow	5113	1696	Lower Silesia	277
+Osiedle-Nowiny	5082	2054	Świętokrzyskie	277
+Osiedle Powstancow Slaskich	5109	1702	Lower Silesia	277
+Osiek	5052	2144	Świętokrzyskie	277
+Osiek	5372	1849	Pomerania	277
+Osiek	5317	1939	Kujawsko-Pomorskie	277
+Osiek	5293	1881	Kujawsko-Pomorskie	277
+Osiek	5137	1820	Łódź Voivodeship	277
+Osiek	5137	1623	Lower Silesia	277
+Osiek	5089	1729	Lower Silesia	277
+Osiek	5024	1960	Lesser Poland	277
+Osiek	4995	1926	Lesser Poland	277
+Osiek Jasielski	4964	2149	Subcarpathia	277
+Osiek Maly	5228	1860	Greater Poland	277
+Osiek nad Notecia	5312	1729	Greater Poland	277
+Osielec	4968	1978	Lesser Poland	277
+Osielsko	5319	1808	Kujawsko-Pomorskie	277
+Osina	5360	1501	West Pomerania	277
+Osjakow	5129	1879	Łódź Voivodeship	277
+Osno Lubuskie	5245	1488	Lubusz	277
+Osobnica	4971	2140	Subcarpathia	277
+Osobowice-Redzin	5117	1698	Lower Silesia	277
+Osowa	5443	1847	Pomerania	277
+Ostaszewo	5421	1895	Pomerania	277
+Ostreznica	5019	1957	Lesser Poland	277
+Ostrzeszow	5143	1793	Greater Poland	277
+Ostroda	5370	1996	Warmia-Masuria	277
+Ostroznica	5024	1808	Opole Voivodeship	277
+Ostroleka	5309	2158	Mazovia	277
+Ostrorog	5263	1645	Greater Poland	277
+Ostroszowice	5065	1664	Lower Silesia	277
+Ostrow	5010	2159	Subcarpathia	277
+Ostrow	4997	2279	Subcarpathia	277
+Ostrowek	5255	2176	Mazovia	277
+Ostrowek	5134	1862	Łódź Voivodeship	277
+Ostrowek	5239	2137	Mazovia	277
+Ostrowiec	5428	1667	West Pomerania	277
+Ostrowiec Swietokrzyski	5093	2139	Świętokrzyskie	277
+Ostrow Wielkopolski	5166	1781	Greater Poland	277
+Ostrowite	5363	1767	Pomerania	277
+Ostrowite	5342	1927	Warmia-Masuria	277
+Ostrowite	5314	1898	Kujawsko-Pomorskie	277
+Ostrowite	5307	1929	Kujawsko-Pomorskie	277
+Ostrowite	5238	1804	Greater Poland	277
+Ostrow Lubelski	5149	2285	Lublin	277
+Ostrow Mazowiecka	5280	2190	Mazovia	277
+Ostrowo	5483	1824	Pomerania	277
+Ostrowsko	4948	2010	Lesser Poland	277
+Ostrowy	5230	1917	Łódź Voivodeship	277
+Ostrowy Baranowskie	5034	2166	Subcarpathia	277
+Ostrowy nad Oksza	5098	1905	Silesia	277
+Ostrowy Tuszowskie	5032	2165	Subcarpathia	277
+Oswiecim	5003	1921	Lesser Poland	277
+Otmuchow	5047	1717	Opole Voivodeship	277
+Otrebusy	5213	2076	Mazovia	277
+Otwock	5211	2126	Mazovia	277
+Otyn	5185	1571	Lubusz	277
+Owczarnia	5211	2070	Mazovia	277
+Pabianice	5166	1935	Łódź Voivodeship	277
+Pacanow	5040	2104	Świętokrzyskie	277
+Paczkow	5046	1701	Opole Voivodeship	277
+Padew Narodowa	5044	2150	Subcarpathia	277
+Pajeczno	5114	1900	Łódź Voivodeship	277
+Pakosc	5280	1809	Kujawsko-Pomorskie	277
+Pakoszowka	4962	2211	Subcarpathia	277
+Pakoslaw	5119	2118	Mazovia	277
+Pakoslaw	5243	1625	Greater Poland	277
+Pakoslaw	5161	1706	Greater Poland	277
+Pakoslawice	5054	1737	Opole Voivodeship	277
+Palcza	4980	1974	Lesser Poland	277
+Palecznica	5148	2267	Lublin	277
+Palecznica	5029	2030	Lesser Poland	277
+Pamiatkowo	5255	1668	Greater Poland	277
+Paniowki	5023	1878	Silesia	277
+Panki	5088	1875	Silesia	277
+Pantalowice	4995	2244	Subcarpathia	277
+Papowo Biskupie	5325	1857	Kujawsko-Pomorskie	277
+Paprotnia	5221	2042	Mazovia	277
+Paprotnia	5163	2166	Lublin	277
+Paprotnia	5217	1842	Greater Poland	277
+Paradyz	5131	2011	Łódź Voivodeship	277
+Parczew	5164	2290	Lublin	277
+Parchowo	5421	1767	Pomerania	277
+Parzeczew	5195	1921	Łódź Voivodeship	277
+Partynice	5107	1701	Lower Silesia	277
+Parysow	5198	2168	Mazovia	277
+Pasiecznik	5096	1557	Lower Silesia	277
+Paszkowka	4994	1968	Lesser Poland	277
+Paszowice	5101	1615	Lower Silesia	277
+Paslek	5406	1966	Warmia-Masuria	277
+Pasym	5365	2079	Warmia-Masuria	277
+Patnow	5114	1862	Łódź Voivodeship	277
+Pawlikowice	4995	2005	Lesser Poland	277
+Pawlosiow	5000	2265	Subcarpathia	277
+Pawlow	5125	2082	Mazovia	277
+Pawlow	5115	2321	Lublin	277
+Pawlow	5096	2112	Świętokrzyskie	277
+Pawlow	5011	1813	Silesia	277
+Pawlowice	4996	1872	Silesia	277
+Pawlowice-Klokoczyce	5116	1710	Lower Silesia	277
+Pawlowiczki	5025	1805	Opole Voivodeship	277
+Pawonkow	5069	1858	Silesia	277
+Pcim	4975	1997	Lesser Poland	277
+Peczniew	5180	1872	Łódź Voivodeship	277
+Pecna	5218	1680	Greater Poland	277
+Pelczyce	5304	1530	West Pomerania	277
+Pelplin	5393	1870	Pomerania	277
+Pepowo	5437	1839	Pomerania	277
+Pepowo	5177	1713	Greater Poland	277
+Perzow	5128	1781	Greater Poland	277
+Pewel Slemienska	4969	1933	Silesia	277
+Pewel Wielka	4967	1937	Silesia	277
+Piaseczno	5208	2102	Mazovia	277
+Piasek	5001	1895	Silesia	277
+Piaski	5114	2285	Lublin	277
+Piaski	5188	1707	Greater Poland	277
+Piastow	5218	2084	Mazovia	277
+Piatek	5207	1948	Łódź Voivodeship	277
+Piatnica	5320	2210	Podlasie	277
+Piecki	5376	2134	Warmia-Masuria	277
+Piecki-Migowo	5436	1858	Pomerania	277
+Piechowice	5085	1560	Lower Silesia	277
+Piekary	5002	1980	Lesser Poland	277
+Piekary Slaskie	5038	1893	Silesia	277
+Piekielnik	4948	1977	Lesser Poland	277
+Piekoszow	5088	2046	Świętokrzyskie	277
+Pielgrzymka	4962	2144	Subcarpathia	277
+Pielgrzymka	5112	1581	Lower Silesia	277
+Pielgrzymowice	4991	1865	Silesia	277
+Pielnia	4954	2205	Subcarpathia	277
+Pieniazkowice	4950	1988	Lesser Poland	277
+Pieniezno	5424	2013	Warmia-Masuria	277
+Piensk	5125	1505	Lower Silesia	277
+Pierzchnica	5070	2075	Świętokrzyskie	277
+Pierzchow	4993	2028	Lesser Poland	277
+Piersciec	4983	1881	Silesia	277
+Pierwoszyno	5460	1850	Pomerania	277
+Pieszcz	5446	1678	West Pomerania	277
+Pieszyce	5071	1658	Lower Silesia	277
+Pietrzykowice	5106	1688	Lower Silesia	277
+Pietrzykowice	4970	1916	Silesia	277
+Pietrowice Wielkie	5008	1809	Silesia	277
+Pila	5315	1674	Greater Poland	277
+Pila Koscielecka	5013	1946	Lesser Poland	277
+Pilawa	5196	2153	Mazovia	277
+Pilawa Gorna	5068	1674	Lower Silesia	277
+Pilczyce	5114	1696	Lower Silesia	277
+Pilczyce-Kozanow-Popowice Polnocne	5113	1698	Lower Silesia	277
+Pilchowice	5098	1564	Lower Silesia	277
+Pilchowice	5022	1856	Silesia	277
+Pilchowo	5350	1448	West Pomerania	277
+Pilica	5047	1966	Silesia	277
+Pilzno	4998	2129	Subcarpathia	277
+Pilszcz	5000	1792	Opole Voivodeship	277
+Pinczow	5052	2053	Świętokrzyskie	277
+Pinczyce	5054	1923	Silesia	277
+Pionki	5148	2145	Mazovia	277
+Piotrkow Kujawski	5255	1850	Kujawsko-Pomorskie	277
+Piotrkow Trybunalski	5141	1970	Łódź Voivodeship	277
+Pisarzowice	5114	1523	Lower Silesia	277
+Pisarzowice	4988	1915	Silesia	277
+Pisarowce	4956	2210	Subcarpathia	277
+Pisz	5363	2181	Warmia-Masuria	277
+Piszczac	5198	2338	Lublin	277
+Piskorowice	5024	2253	Subcarpathia	277
+Piwniczna-Zdroj	4944	2071	Lesser Poland	277
+Plac Grunwaldzki	5111	1706	Lower Silesia	277
+Plaza	5010	1946	Lesser Poland	277
+Platerow	5230	2282	Mazovia	277
+Platerowka	5106	1517	Lower Silesia	277
+Plawno	5098	1946	Łódź Voivodeship	277
+Pleszew	5190	1779	Greater Poland	277
+Plesna	4993	2095	Lesser Poland	277
+Plewiska	5237	1681	Greater Poland	277
+Plock	5255	1971	Mazovia	277
+Ploki	5021	1951	Lesser Poland	277
+Plonsk	5262	2038	Mazovia	277
+Plosnica	5327	2001	Warmia-Masuria	277
+Ploty	5380	1527	West Pomerania	277
+Ploty	5199	1541	Lubusz	277
+Pluznica	5330	1878	Kujawsko-Pomorskie	277
+Pniewy	5251	1626	Greater Poland	277
+Pobiedziska	5248	1729	Greater Poland	277
+Pobierowo	5406	1493	West Pomerania	277
+Poborszow	5038	1808	Opole Voivodeship	277
+Poczesna	5071	1913	Silesia	277
+Poddebice	5189	1896	Łódź Voivodeship	277
+Podeblocie	5164	2174	Mazovia	277
+Podegrodzie	4958	2059	Lesser Poland	277
+Podgorzyn	5083	1568	Lower Silesia	277
+Podjuchy	5336	1460	West Pomerania	277
+Podkowa Lesna	5212	2073	Mazovia	277
+Podleze	5001	2017	Lesser Poland	277
+Podlesie Duze	5163	2115	Mazovia	277
+Podsarnie	4955	1979	Lesser Poland	277
+Podwilk	4955	1974	Lesser Poland	277
+Pogorze	5456	1848	Pomerania	277
+Pogorze	4980	1884	Silesia	277
+Pogorzel	5211	2159	Mazovia	277
+Pogorzela	5182	1723	Greater Poland	277
+Pogorzela	5079	1749	Opole Voivodeship	277
+Pogorzyce	5010	1942	Lesser Poland	277
+Pogorska Wola	5002	2116	Lesser Poland	277
+Pogrzebien	5007	1830	Silesia	277
+Pogwizdow	4980	1860	Silesia	277
+Pozezdrze	5414	2186	Warmia-Masuria	277
+Poznan	5241	1693	Greater Poland	277
+Pozowice	4997	1970	Lesser Poland	277
+Pokoj	5090	1784	Opole Voivodeship	277
+Pokrzywnica	5262	2102	Mazovia	277
+Pokrzywnica	5033	1806	Opole Voivodeship	277
+Pokrowka	5109	2346	Lublin	277
+Polajewo	5280	1673	Greater Poland	277
+Polanczyk	4937	2242	Subcarpathia	277
+Polanica-Zdroj	5040	1651	Lower Silesia	277
+Polaniec	5043	2128	Świętokrzyskie	277
+Polanka	4986	1994	Lesser Poland	277
+Polanka Wielka	4999	1933	Lesser Poland	277
+Polanow	5412	1669	West Pomerania	277
+Polanowice-Poswietne-Ligota	5116	1704	Lower Silesia	277
+Polczyn-Zdroj	5376	1610	West Pomerania	277
+Police	5355	1457	West Pomerania	277
+Police	5237	1847	Greater Poland	277
+Policzna	5146	2163	Mazovia	277
+Polkowice	5150	1607	Lower Silesia	277
+Polomia	4990	2189	Subcarpathia	277
+Polomia	4999	1855	Silesia	277
+Polska Cerekiew	5023	1813	Opole Voivodeship	277
+Pomiechowek	5247	2073	Mazovia	277
+Poniatowa	5118	2213	Lublin	277
+Poniec	5176	1681	Greater Poland	277
+Ponikiew	4983	1947	Lesser Poland	277
+Popielow	5083	1774	Opole Voivodeship	277
+Porabka	4982	1922	Silesia	277
+Porabka Uszewska	4994	2069	Lesser Poland	277
+Poraj	5068	1922	Silesia	277
+Poraz	4949	2222	Subcarpathia	277
+Poreba	4980	2002	Lesser Poland	277
+Poreba	5049	1934	Silesia	277
+Poreba Gorna	5035	1979	Lesser Poland	277
+Poreba Spytkowska	4994	2055	Lesser Poland	277
+Poreba Wielka	5001	1928	Lesser Poland	277
+Poronin	4934	2000	Lesser Poland	277
+Postomino	5449	1671	West Pomerania	277
+Poswietne	5116	1703	Lower Silesia	277
+Potegowo	5448	1749	Pomerania	277
+Potok Gorny	5038	2256	Lublin	277
+Potok Zloty	5071	1943	Silesia	277
+Potok Wielki	5079	2222	Lublin	277
+Potok Wielki	5060	2023	Świętokrzyskie	277
+Potworow	5151	2072	Mazovia	277
+Powidz	5241	1792	Greater Poland	277
+Powstancow Slaskich Zachod-Centrum Poludniow	5110	1702	Lower Silesia	277
+Powstancow Slaskich Wschod	5109	1702	Lower Silesia	277
+Prabuty	5376	1921	Pomerania	277
+Pracze Odrzanskie-Janowek	5119	1691	Lower Silesia	277
+Praga Polnoc	5225	2103	Mazovia	277
+Praga Poludnie	5224	2109	Mazovia	277
+Praszka	5105	1845	Opole Voivodeship	277
+Predocin	5115	2133	Mazovia	277
+Pregowo	5425	1848	Pomerania	277
+Przasnysz	5302	2088	Mazovia	277
+Przecieszyn	4998	1917	Lesser Poland	277
+Przeciszow	5001	1938	Lesser Poland	277
+Przecza	5073	1766	Opole Voivodeship	277
+Przeclaw	5019	2148	Subcarpathia	277
+Przeclaw	5337	1447	West Pomerania	277
+Przechlewo	5380	1725	Pomerania	277
+Przedborz	5109	1987	Łódź Voivodeship	277
+Przedecz	5233	1890	Greater Poland	277
+Przedzel	5049	2222	Subcarpathia	277
+Przedmiescie Dubieckie	4984	2237	Subcarpathia	277
+Przedmiescie Olawskie	5110	1705	Lower Silesia	277
+Przedmiescie Swidnickie	5110	1703	Lower Silesia	277
+Przedmosc	5109	1844	Opole Voivodeship	277
+Przeginia	5024	1969	Lesser Poland	277
+Przeginia Duchowna	5002	1965	Lesser Poland	277
+Przeginia Narodowa	5001	1966	Lesser Poland	277
+Przejazdowo	5433	1874	Pomerania	277
+Przelewice	5310	1508	West Pomerania	277
+Przemet	5201	1630	Greater Poland	277
+Przemkow	5153	1579	Lower Silesia	277
+Przemysl	4978	2277	Subcarpathia	277
+Przerobka	5437	1868	Pomerania	277
+Przerosl	5425	2266	Podlasie	277
+Przesmyki	5227	2258	Mazovia	277
+Przewoz	5148	1495	Lubusz	277
+Przeworno	5069	1717	Lower Silesia	277
+Przeworsk	5006	2249	Subcarpathia	277
+Przodkowo	5438	1829	Pomerania	277
+Przybedza	4963	1913	Silesia	277
+Przybiernow	5376	1479	West Pomerania	277
+Przyborow	5003	2134	Subcarpathia	277
+Przyborow	5003	2066	Lesser Poland	277
+Przyborow	5180	1577	Lubusz	277
+Przyborow	4962	1939	Silesia	277
+Przybynow	5065	1932	Silesia	277
+Przybyszew	5166	2085	Mazovia	277
+Przybyszowka	5005	2193	Subcarpathia	277
+Przybyslawice	5137	2228	Lublin	277
+Przybyslawice	5016	2080	Lesser Poland	277
+Przybyslawice	5171	1771	Greater Poland	277
+Przychojec	5030	2240	Subcarpathia	277
+Przygodzice	5159	1782	Greater Poland	277
+Przykona	5198	1861	Greater Poland	277
+Przylek	5131	2175	Mazovia	277
+Przylek	5028	2161	Subcarpathia	277
+Przylek	5052	1678	Lower Silesia	277
+Przymorze Male	5441	1858	Pomerania	277
+Przymorze Wielkie	5441	1860	Pomerania	277
+Przyrow	5080	1953	Silesia	277
+Przysietnica	4973	2205	Subcarpathia	277
+Przyszowice	5025	1875	Silesia	277
+Przystajn	5088	1869	Silesia	277
+Przysucha	5136	2063	Mazovia	277
+Przytkowice	4992	1969	Lesser Poland	277
+Przytoczna	5258	1568	Lubusz	277
+Przytoczno	5162	2227	Lublin	277
+Przytyk	5147	2091	Mazovia	277
+Przywidz	5420	1832	Pomerania	277
+Prochowice	5127	1637	Lower Silesia	277
+Proszkow	5058	1787	Opole Voivodeship	277
+Proszowice	5019	2029	Lesser Poland	277
+Prostki	5370	2243	Warmia-Masuria	277
+Pruchna	4987	1868	Silesia	277
+Pruchnik	4991	2252	Subcarpathia	277
+Prudnik	5032	1757	Opole Voivodeship	277
+Prusice	5137	1696	Lower Silesia	277
+Prusinowice	5054	1741	Opole Voivodeship	277
+Pruszcz	5333	1820	Kujawsko-Pomorskie	277
+Pruszcz Gdanski	5426	1864	Pomerania	277
+Pruszkow	5217	2081	Mazovia	277
+Psary	5271	2119	Mazovia	277
+Psary	5166	1801	Greater Poland	277
+Psary	5119	1703	Lower Silesia	277
+Psary	5073	1982	Świętokrzyskie	277
+Psary	5061	1897	Silesia	277
+Psary	5038	1912	Silesia	277
+Psary	5017	1953	Lesser Poland	277
+Psie Pole	5115	1704	Lower Silesia	277
+Psie Pole Zawidawie	5115	1711	Lower Silesia	277
+Psie Pole Polnoc	5115	1711	Lower Silesia	277
+Psie Pole Poludnie-Kielczow	5115	1713	Lower Silesia	277
+Pszczew	5248	1578	Lubusz	277
+Pszczolki	5417	1870	Pomerania	277
+Pszczyna	4998	1895	Silesia	277
+Pszow	5004	1839	Silesia	277
+Puchaczow	5131	2297	Lublin	277
+Puck	5472	1841	Pomerania	277
+Pulawy	5142	2197	Lublin	277
+Pultusk	5270	2108	Mazovia	277
+Puncow	4972	1866	Silesia	277
+Punsk	5425	2318	Podlasie	277
+Purda	5371	2071	Warmia-Masuria	277
+Puszcza Marianska	5198	2035	Mazovia	277
+Puszczykowo	5229	1685	Greater Poland	277
+Pyzdry	5217	1769	Greater Poland	277
+Pyzowka	4951	1994	Lesser Poland	277
+Pyrzyce	5315	1489	West Pomerania	277
+Pysznica	5057	2213	Subcarpathia	277
+Pyskowice	5040	1863	Silesia	277
+Raba Wyzna	4957	1988	Lesser Poland	277
+Rabino	5387	1594	West Pomerania	277
+Rabka-Zdroj	4961	1997	Lesser Poland	277
+Rachanie	5054	2355	Lublin	277
+Raciaz	5278	2012	Mazovia	277
+Raciaz	5366	1779	Kujawsko-Pomorskie	277
+Raciazek	5286	1881	Kujawsko-Pomorskie	277
+Raciborz	5009	1822	Silesia	277
+Raciechowice	4984	2014	Lesser Poland	277
+Raczki	5399	2278	Podlasie	277
+Raczna	5001	1977	Lesser Poland	277
+Raclawice	5051	2217	Subcarpathia	277
+Raclawice	5033	2024	Lesser Poland	277
+Raclawice	4975	2119	Lesser Poland	277
+Raclawice	5019	1968	Lesser Poland	277
+Raclawice Slaskie	5031	1778	Opole Voivodeship	277
+Radecznica	5075	2283	Lublin	277
+Radgoszcz	5021	2111	Lesser Poland	277
+Radzanow	5294	2009	Mazovia	277
+Radzanowo	5257	1989	Mazovia	277
+Radziechowice Pierwsze	5107	1933	Łódź Voivodeship	277
+Radziechowy	4965	1913	Silesia	277
+Radziejow	5262	1853	Kujawsko-Pomorskie	277
+Radziejowice	5201	2055	Mazovia	277
+Radzilow	5341	2241	Podlasie	277
+Radzionkow	5040	1890	Silesia	277
+Radziszow	4994	1982	Lesser Poland	277
+Radzymin	5242	2118	Mazovia	277
+Radzyn Chelminski	5339	1894	Kujawsko-Pomorskie	277
+Radzyn Podlaski	5178	2262	Lublin	277
+Radkow	5071	1999	Świętokrzyskie	277
+Radkow	5050	1640	Lower Silesia	277
+Radlin	5005	1848	Silesia	277
+Radlow	5008	2085	Lesser Poland	277
+Radlow	5093	1854	Opole Voivodeship	277
+Radocza	4992	1947	Lesser Poland	277
+Radom	5140	2115	Mazovia	277
+Radomin	5309	1919	Kujawsko-Pomorskie	277
+Radomsko	5107	1944	Łódź Voivodeship	277
+Radomysl	5068	2194	Subcarpathia	277
+Radomysl Wielki	5020	2128	Subcarpathia	277
+Radoszyce	5107	2026	Świętokrzyskie	277
+Radostowice	5000	1888	Silesia	277
+Radowo Male	5367	1545	West Pomerania	277
+Radwanice	5157	1595	Lower Silesia	277
+Radwanice	5105	1711	Lower Silesia	277
+Radymno	4995	2282	Subcarpathia	277
+Rajcza	4951	1911	Silesia	277
+Rajgrod	5373	2271	Podlasie	277
+Rajsko	5001	1919	Lesser Poland	277
+Rakoniewice	5214	1627	Greater Poland	277
+Rakow	5067	2105	Świętokrzyskie	277
+Rakowiec-Opatowice	5109	1710	Lower Silesia	277
+Rakszawa	5016	2224	Subcarpathia	277
+Ranizow	5026	2197	Subcarpathia	277
+Raszczyce	5012	1830	Silesia	277
+Raszkow	5172	1773	Greater Poland	277
+Raszowa	5040	1818	Opole Voivodeship	277
+Raszyn	5216	2092	Mazovia	277
+Ratowice	5103	1727	Lower Silesia	277
+Rawa Mazowiecka	5176	2025	Łódź Voivodeship	277
+Rawicz	5161	1686	Greater Poland	277
+Rebkow	5188	2155	Mazovia	277
+Recz	5326	1555	West Pomerania	277
+Reczno	5119	1985	Łódź Voivodeship	277
+Reda	5461	1835	Pomerania	277
+Redziny	5086	1922	Silesia	277
+Regimin	5294	2055	Mazovia	277
+Regulice	5008	1953	Lesser Poland	277
+Reguly	5218	2086	Mazovia	277
+Rejon alei Kromera	5113	1707	Lower Silesia	277
+Rejon placu Grunwaldzkiego	5112	1706	Lower Silesia	277
+Rejon placu Swietego Macieja	5112	1704	Lower Silesia	277
+Rejon ulicy Borowskiej-Poludnie	5108	1703	Lower Silesia	277
+Rejon ulicy Kleczkowskiej	5113	1703	Lower Silesia	277
+Rejon ulicy Mieleckiej	5109	1700	Lower Silesia	277
+Rejon ulicy Saperow	5109	1700	Lower Silesia	277
+Rejon ulicy Traugutta	5110	1705	Lower Silesia	277
+Rejowiec	5109	2328	Lublin	277
+Rejowiec Fabryczny	5111	2325	Lublin	277
+Rekowo Dolne	5463	1836	Pomerania	277
+Rembertow	5226	2116	Mazovia	277
+Renska Wies	5032	1813	Opole Voivodeship	277
+Repki	5239	2239	Mazovia	277
+Reszel	5405	2115	Warmia-Masuria	277
+Resko	5377	1541	West Pomerania	277
+Rewa	5463	1851	Pomerania	277
+Rewal	5408	1501	West Pomerania	277
+Rzaska	5010	1985	Lesser Poland	277
+Rzasnia	5122	1904	Łódź Voivodeship	277
+Rzasnik	5271	2137	Mazovia	277
+Rzeczenica	5376	1711	Pomerania	277
+Rzeczkow	5127	2106	Mazovia	277
+Rzeczniow	5113	2144	Mazovia	277
+Rzeczyca	5196	2275	Lublin	277
+Rzeczyca	5160	2029	Łódź Voivodeship	277
+Rzeczyca Ziemianska	5084	2218	Lublin	277
+Rzezawa	4999	2052	Lesser Poland	277
+Rzekun	5305	2162	Mazovia	277
+Rzepedz	4937	2211	Subcarpathia	277
+Rzepiennik Marciszewski	4983	2100	Lesser Poland	277
+Rzepiennik Strzyzewski	4981	2104	Lesser Poland	277
+Rzepin	5235	1483	Lubusz	277
+Rzepin Drugi	5098	2112	Świętokrzyskie	277
+Rzepin Pierwszy	5098	2108	Świętokrzyskie	277
+Rzeszotary	4995	1997	Lesser Poland	277
+Rzeszow	5004	2200	Subcarpathia	277
+Rzgow	5166	1949	Łódź Voivodeship	277
+Rzgow Pierwszy	5215	1805	Greater Poland	277
+Rzozow	4995	1980	Lesser Poland	277
+Rzyki	4981	1940	Lesser Poland	277
+Roczyny	4985	1932	Lesser Poland	277
+Rogalin	5224	1694	Greater Poland	277
+Rogalinek	5225	1690	Greater Poland	277
+Rogoznik	5039	1904	Silesia	277
+Rogozno	5046	2339	Lublin	277
+Rogozno	5007	2237	Subcarpathia	277
+Rogozno	5354	1893	Kujawsko-Pomorskie	277
+Rogozno	5275	1699	Greater Poland	277
+Rogozno	5204	1981	Łódź Voivodeship	277
+Rogow	5120	2043	Świętokrzyskie	277
+Rogow	5120	2101	Mazovia	277
+Rogow	5182	1989	Łódź Voivodeship	277
+Rogow	4999	1835	Silesia	277
+Rogowo	5298	1938	Kujawsko-Pomorskie	277
+Rogowo	5272	1765	Kujawsko-Pomorskie	277
+Rozan	5289	2139	Mazovia	277
+Rozanka-Polanka	5114	1702	Lower Silesia	277
+Rozborz	5006	2255	Subcarpathia	277
+Rozdrazew	5178	1750	Greater Poland	277
+Rojewo	5290	1828	Kujawsko-Pomorskie	277
+Rozkochow	5037	1794	Opole Voivodeship	277
+Rozkochow	5004	1949	Lesser Poland	277
+Rozniatow	4998	2252	Subcarpathia	277
+Rozogi	5349	2136	Warmia-Masuria	277
+Rozprza	5130	1965	Łódź Voivodeship	277
+Rozwadza	5043	1810	Opole Voivodeship	277
+Rozwienica	4995	2259	Subcarpathia	277
+Rokiciny	5165	1980	Łódź Voivodeship	277
+Rokiciny	4957	1992	Lesser Poland	277
+Rokiciny-Kolonia	5166	1978	Łódź Voivodeship	277
+Rokietnica	4990	2264	Subcarpathia	277
+Rokietnica	5251	1675	Greater Poland	277
+Rokitnica	5427	1868	Pomerania	277
+Rokitno	5212	2330	Lublin	277
+Rokitno	5058	1978	Silesia	277
+Rokitno Szlacheckie	5043	1943	Silesia	277
+Role	5198	2241	Lublin	277
+Ropa	4959	2104	Lesser Poland	277
+Ropczyce	5005	2161	Subcarpathia	277
+Rosciszewo	5290	1977	Mazovia	277
+Rotmanka	5427	1860	Pomerania	277
+Ruciane-Nida	5364	2154	Warmia-Masuria	277
+Ruda-Huta	5124	2359	Lublin	277
+Ruda Maleniecka	5115	2022	Świętokrzyskie	277
+Ruda Slaska	5026	1886	Silesia	277
+Rudawa	5012	1971	Lesser Poland	277
+Rudziczka	5004	1876	Silesia	277
+Rudziniec	5035	1841	Silesia	277
+Rudka	5272	2273	Podlasie	277
+Rudna	5151	1626	Lower Silesia	277
+Rudna Mala	5010	2196	Subcarpathia	277
+Rudna Wielka	5009	2195	Subcarpathia	277
+Rudnik	5088	2297	Lublin	277
+Rudnik	5013	1819	Silesia	277
+Rudnik	4985	1985	Lesser Poland	277
+Rudniki	5104	1860	Opole Voivodeship	277
+Rudniki	5088	1925	Silesia	277
+Rudniki	5052	1943	Silesia	277
+Rudniki	5435	1871	Pomerania	277
+Rudnik Maly	5065	1906	Silesia	277
+Rudnik nad Sanem	5044	2225	Subcarpathia	277
+Rudnik Pierwszy	5096	2244	Lublin	277
+Rudnik Wielki	5066	1909	Silesia	277
+Rudno	5010	1958	Lesser Poland	277
+Rudy	5019	1845	Silesia	277
+Rudy-Rysie	5006	2064	Lesser Poland	277
+Rumia	5457	1839	Pomerania	277
+Rusiec	5132	1899	Łódź Voivodeship	277
+Rusinow	5144	2059	Mazovia	277
+Ruszelczyce	4981	2252	Subcarpathia	277
+Rusocice	5000	1961	Lesser Poland	277
+Russocice	5211	1848	Greater Poland	277
+Rusocin	5423	1863	Pomerania	277
+Rutki-Kossaki	5309	2244	Podlasie	277
+Rybarzowice	4973	1910	Silesia	277
+Rybczewice	5103	2285	Lublin	277
+Rybie	5215	2094	Mazovia	277
+Rybnica	5092	1562	Lower Silesia	277
+Rybnik	5010	1854	Silesia	277
+Rybno	5257	2141	Mazovia	277
+Rybno	5224	2010	Mazovia	277
+Rybno	5468	1809	Pomerania	277
+Rybno	5338	1993	Warmia-Masuria	277
+Rybno	5261	1729	Greater Poland	277
+Rycerka Dolna	4948	1906	Silesia	277
+Rycerka Gorna	4944	1902	Silesia	277
+Ryczow	4998	1955	Lesser Poland	277
+Ryczywol	5169	2142	Mazovia	277
+Ryczywol	5281	1683	Greater Poland	277
+Rychliki	5399	1953	Warmia-Masuria	277
+Rychtal	5115	1785	Greater Poland	277
+Rychwal	5207	1817	Greater Poland	277
+Rychwald	4991	2094	Lesser Poland	277
+Rydzyna	5179	1667	Greater Poland	277
+Rydultowy	5006	1842	Silesia	277
+Ryglice	4988	2114	Lesser Poland	277
+Ryjewo	5384	1896	Pomerania	277
+Ryki	5163	2193	Lublin	277
+Ryman	5394	1553	West Pomerania	277
+Rymanow	4958	2187	Subcarpathia	277
+Ryn	5394	2155	Warmia-Masuria	277
+Rypin	5307	1941	Kujawsko-Pomorskie	277
+Rytro	4949	2067	Lesser Poland	277
+Rytwiany	5053	2121	Świętokrzyskie	277
+Sabaudia	5047	2344	Lublin	277
+Saczow	5044	1903	Silesia	277
+Sadki	5316	1745	Kujawsko-Pomorskie	277
+Sadkowice	5173	2051	Łódź Voivodeship	277
+Sadlinki	5367	1887	Pomerania	277
+Sadowie	5085	2137	Świętokrzyskie	277
+Sadowne	5264	2185	Mazovia	277
+Sandomierz	5068	2175	Świętokrzyskie	277
+Sanniki	5233	1987	Mazovia	277
+Sanka	5007	1965	Lesser Poland	277
+Sanok	4956	2221	Subcarpathia	277
+Santok	5274	1541	Lubusz	277
+Sarbinowo	5425	1596	West Pomerania	277
+Sarbinowo	5285	1767	Kujawsko-Pomorskie	277
+Sarbinowo	5266	1468	West Pomerania	277
+Sarnaki	5232	2289	Mazovia	277
+Sarnow	5186	2230	Lublin	277
+Sarnow	5037	1915	Silesia	277
+Sasieczno	5294	1886	Kujawsko-Pomorskie	277
+Saspow	5023	1977	Lesser Poland	277
+Sawin	5127	2343	Lublin	277
+Sciejowice	5000	1978	Lesser Poland	277
+Scinawa	5142	1643	Lower Silesia	277
+Secemin	5077	1984	Świętokrzyskie	277
+Sedziejowice	5151	1903	Łódź Voivodeship	277
+Sedziszow	5057	2006	Świętokrzyskie	277
+Sedziszowa	5103	1588	Lower Silesia	277
+Sedziszow Malopolski	5007	2170	Subcarpathia	277
+Sejny	5411	2335	Podlasie	277
+Sekowa	4962	2120	Lesser Poland	277
+Sepolno	5111	1710	Lower Silesia	277
+Sepolno Krajenskie	5345	1753	Kujawsko-Pomorskie	277
+Sepopol	5427	2101	Warmia-Masuria	277
+Serock	5251	2107	Mazovia	277
+Serokomla	5170	2233	Lublin	277
+Sianow	5423	1629	West Pomerania	277
+Sicienko	5320	1780	Kujawsko-Pomorskie	277
+Sidzina	5057	1745	Opole Voivodeship	277
+Sidzina	4999	1987	Lesser Poland	277
+Sidzina	4959	1971	Lesser Poland	277
+Sidra	5355	2345	Podlasie	277
+Sieciechowice	5024	1997	Lesser Poland	277
+Siechnice	5103	1715	Lower Silesia	277
+Siedlce	5217	2229	Mazovia	277
+Siedlce	5074	2049	Świętokrzyskie	277
+Siedlce	4969	2078	Lesser Poland	277
+Siedlce	5435	1862	Pomerania	277
+Siedlec	4995	2032	Lesser Poland	277
+Siedlec	5214	1600	Greater Poland	277
+Siedlec	5179	1713	Greater Poland	277
+Siedlec	5069	1937	Silesia	277
+Siedlec Duzy	5063	1913	Silesia	277
+Siedleczka	4996	2238	Subcarpathia	277
+Siedliszcze	5128	2364	Lublin	277
+Siedliszcze	5119	2316	Lublin	277
+Siedliska	4995	2195	Subcarpathia	277
+Siedliska	4987	2100	Lesser Poland	277
+Siedlisko	5299	1639	Greater Poland	277
+Siedlisko	5177	1581	Lubusz	277
+Siekierczyn	5112	1519	Lower Silesia	277
+Siemianice	5118	1814	Greater Poland	277
+Siemianowice Slaskie	5033	1903	Silesia	277
+Siemiatycze	5243	2286	Podlasie	277
+Siemiechow	4985	2091	Lesser Poland	277
+Siemien	5163	2277	Lublin	277
+Siemkowice	5120	1890	Łódź Voivodeship	277
+Siemysl	5403	1553	West Pomerania	277
+Sieniawa	5018	2261	Subcarpathia	277
+Sieniawa	4957	2193	Subcarpathia	277
+Sieniawa	5236	1538	Lubusz	277
+Sieniawa	4954	1993	Lesser Poland	277
+Sieniawa Zarska	5164	1506	Lubusz	277
+Sieniawka	5090	1484	Lower Silesia	277
+Siennica	5209	2162	Mazovia	277
+Siennica Rozana	5100	2332	Lublin	277
+Sieniczno	5027	1961	Lesser Poland	277
+Sienno	5109	2148	Mazovia	277
+Siepraw	4991	1996	Lesser Poland	277
+Sieradz	5160	1873	Łódź Voivodeship	277
+Sieradza	5013	2093	Lesser Poland	277
+Sierakow	5265	1608	Greater Poland	277
+Sierakowice	5435	1789	Pomerania	277
+Sierakow Slaski	5080	1858	Silesia	277
+Sieroszewice	5163	1797	Greater Poland	277
+Sierpc	5286	1967	Mazovia	277
+Sietesz	4999	2235	Subcarpathia	277
+Siewierz	5047	1923	Silesia	277
+Simoradz	4981	1876	Silesia	277
+Sitno	5075	2336	Lublin	277
+Sitno	5366	1667	West Pomerania	277
+Szadek	5169	1898	Łódź Voivodeship	277
+Szaflary	4943	2003	Lesser Poland	277
+Szamocin	5303	1713	Greater Poland	277
+Szamotuly	5261	1658	Greater Poland	277
+Szarow	5000	2027	Lesser Poland	277
+Szastarka	5086	2232	Lublin	277
+Szczaniec	5227	1568	Lubusz	277
+Szczawin	5190	1949	Łódź Voivodeship	277
+Szczawnica	4942	2048	Lesser Poland	277
+Szczawno-Zdroj	5080	1626	Lower Silesia	277
+Szczebrzeszyn	5069	2298	Lublin	277
+Szczecin	5343	1455	West Pomerania	277
+Szczecinek	5371	1670	West Pomerania	277
+Szczekociny	5063	1982	Silesia	277
+Szczepanow	5001	2065	Lesser Poland	277
+Szczepanow	5120	1661	Lower Silesia	277
+Szczepin	5112	1701	Lower Silesia	277
+Szczerbice	5009	1845	Silesia	277
+Szczercow	5133	1911	Łódź Voivodeship	277
+Szczodre	5119	1718	Lower Silesia	277
+Szczucin	5031	2107	Lesser Poland	277
+Szczuczyn	5356	2229	Podlasie	277
+Szczurowa	5012	2064	Lesser Poland	277
+Szczutowo	5294	1957	Mazovia	277
+Szczyglice	5009	1983	Lesser Poland	277
+Szczyrzyc	4978	2019	Lesser Poland	277
+Szczyrk	4972	1903	Silesia	277
+Szczytna	5041	1645	Lower Silesia	277
+Szczytniki	4997	2023	Lesser Poland	277
+Szczytniki	5169	1833	Greater Poland	277
+Szczytniki	5111	1708	Lower Silesia	277
+Szczytno	5356	2099	Warmia-Masuria	277
+Szemud	5449	1822	Pomerania	277
+Szepietowo	5287	2254	Podlasie	277
+Szerzyny	4981	2125	Lesser Poland	277
+Szerszenie	5240	2296	Podlasie	277
+Szklarska Poreba	5083	1552	Lower Silesia	277
+Szlachta	5377	1811	Pomerania	277
+Szlembark	4948	2021	Lesser Poland	277
+Szlichtyngowa	5171	1624	Lubusz	277
+Szpetal Gorny	5268	1910	Kujawsko-Pomorskie	277
+Szprotawa	5157	1554	Lubusz	277
+Szrensk	5301	2012	Mazovia	277
+Sztabin	5368	2310	Podlasie	277
+Sztum	5392	1903	Pomerania	277
+Sztutowo	5433	1918	Pomerania	277
+Szubin	5301	1774	Kujawsko-Pomorskie	277
+Szudzialowo	5330	2365	Podlasie	277
+Szumowo	5292	2208	Podlasie	277
+Szydlow	5059	2101	Świętokrzyskie	277
+Szydlow	5061	1773	Opole Voivodeship	277
+Szydlowiec	5123	2086	Mazovia	277
+Szydlowo	5308	2045	Mazovia	277
+Szydlowo	5316	1661	Greater Poland	277
+Szymanowo	5161	1689	Greater Poland	277
+Szynwald	4997	2112	Lesser Poland	277
+Skala	5023	1985	Lesser Poland	277
+Skalbmierz	5032	2040	Świętokrzyskie	277
+Skalmierzyce	5170	1796	Greater Poland	277
+Skape	5322	1862	Kujawsko-Pomorskie	277
+Skarbimierz Osiedle	5085	1742	Opole Voivodeship	277
+Skarzysko-Kamienna	5111	2087	Świętokrzyskie	277
+Skarzysko Koscielne	5114	2091	Świętokrzyskie	277
+Skarszewy	5407	1844	Pomerania	277
+Skaryszew	5131	2125	Mazovia	277
+Skawica	4968	1962	Lesser Poland	277
+Skawina	4998	1983	Lesser Poland	277
+Skawinki	4982	1971	Lesser Poland	277
+Skepe	5287	1936	Kujawsko-Pomorskie	277
+Skibno	5424	1629	West Pomerania	277
+Skidzin	4998	1920	Lesser Poland	277
+Skierbieszow	5085	2336	Lublin	277
+Skierniewice	5195	2016	Łódź Voivodeship	277
+Skoczow	4980	1879	Silesia	277
+Skoki	5267	1716	Greater Poland	277
+Skolyszyn	4975	2134	Subcarpathia	277
+Skomielna Czarna	4973	1984	Lesser Poland	277
+Skomlin	5117	1839	Łódź Voivodeship	277
+Skorcz	5379	1853	Pomerania	277
+Skorzec	5211	2213	Mazovia	277
+Skorogoszcz	5076	1768	Opole Voivodeship	277
+Skoroszyce	5060	1738	Opole Voivodeship	277
+Skrzatusz	5320	1658	Greater Poland	277
+Skrzydlna	4975	2019	Lesser Poland	277
+Skrzyszow	4999	2106	Lesser Poland	277
+Skrzyszow	4995	1849	Silesia	277
+Skrwilno	5302	1962	Kujawsko-Pomorskie	277
+Skulsk	5248	1833	Greater Poland	277
+Skwierzyna	5260	1551	Lubusz	277
+Skwierzynka	5423	1621	West Pomerania	277
+Slawa	5188	1607	Lubusz	277
+Slawatycze	5176	2355	Lublin	277
+Slawiecice	5037	1832	Opole Voivodeship	277
+Slawkow	5030	1939	Silesia	277
+Slawno	5139	2101	Mazovia	277
+Slawno	5436	1668	West Pomerania	277
+Slawoborze	5389	1571	West Pomerania	277
+Sledziejowice	5000	2008	Lesser Poland	277
+Slemien	4972	1937	Silesia	277
+Slesin	5317	1770	Kujawsko-Pomorskie	277
+Slesin	5237	1831	Greater Poland	277
+Sliwice	5371	1817	Kujawsko-Pomorskie	277
+Sliwnica	4986	2241	Subcarpathia	277
+Slomniki	5024	2008	Lesser Poland	277
+Slonsk	5256	1481	Lubusz	277
+Slopnice	4968	2034	Lesser Poland	277
+Slotowa	4995	2129	Subcarpathia	277
+Slotwina	4970	1907	Silesia	277
+Slubice	5237	1994	Mazovia	277
+Slubice	5235	1456	Lubusz	277
+Slupca	5229	1787	Greater Poland	277
+Slupia	5038	2104	Świętokrzyskie	277
+Slupia	5186	1997	Łódź Voivodeship	277
+Slupia	5060	1997	Świętokrzyskie	277
+Slupia Kapitulna	5161	1696	Greater Poland	277
+Slupia pod Kepnem	5124	1804	Greater Poland	277
+Slupia Wielka	5222	1722	Greater Poland	277
+Slupiec	5033	2119	Lesser Poland	277
+Slupno	5238	2116	Mazovia	277
+Slupno	5251	1984	Mazovia	277
+Slupsk	5446	1703	Pomerania	277
+Smegorzow	5023	2100	Lesser Poland	277
+Smetowo Graniczne	5375	1869	Pomerania	277
+Smigiel	5201	1653	Greater Poland	277
+Smilowo	5314	1692	Greater Poland	277
+Smoldzino	5466	1721	Pomerania	277
+Smolec	5107	1688	Lower Silesia	277
+Smykow	5014	2113	Lesser Poland	277
+Sniadowo	5304	2199	Podlasie	277
+Sobienie Jeziory	5193	2130	Mazovia	277
+Sobkow	5070	2045	Świętokrzyskie	277
+Soblowka	4944	1914	Silesia	277
+Sobolew	5174	2166	Mazovia	277
+Soborzyce	5086	1962	Silesia	277
+Sobotka	5080	2168	Świętokrzyskie	277
+Sobotka	5178	1786	Greater Poland	277
+Sobotka	5090	1674	Lower Silesia	277
+Sochaczew	5223	2024	Mazovia	277
+Sochocin	5269	2047	Mazovia	277
+Sokolka	5341	2350	Podlasie	277
+Sokolniki	5064	2181	Subcarpathia	277
+Sokolniki	5225	1771	Greater Poland	277
+Sokolniki	5131	1833	Łódź Voivodeship	277
+Sokolniki	5064	1960	Silesia	277
+Sokolow Malopolski	5023	2212	Subcarpathia	277
+Sokolow Podlaski	5241	2225	Mazovia	277
+Sokoly	5299	2270	Podlasie	277
+Sol	4949	1904	Silesia	277
+Solec	5211	1733	Greater Poland	277
+Solec-Zdroj	5037	2089	Świętokrzyskie	277
+Solec Kujawski	5308	1823	Kujawsko-Pomorskie	277
+Solec Nad Wisla	5114	2177	Mazovia	277
+Solniki Wielkie	5116	1747	Lower Silesia	277
+Soltysowice	5115	1707	Lower Silesia	277
+Somianka	5256	2129	Mazovia	277
+Somonino	5428	1820	Pomerania	277
+Sompolno	5239	1850	Greater Poland	277
+Sonina	5006	2227	Subcarpathia	277
+Sonsk	5278	2070	Mazovia	277
+Sopot	5444	1856	Pomerania	277
+Sopotnia Wielka	4957	1928	Silesia	277
+Sorkwity	5385	2114	Warmia-Masuria	277
+Sosnica	4990	2287	Subcarpathia	277
+Sosnica	5186	1768	Greater Poland	277
+Sosnicowice	5027	1853	Silesia	277
+Sosnie	5147	1763	Greater Poland	277
+Sosno	5339	1769	Kujawsko-Pomorskie	277
+Sosnowica	5152	2309	Lublin	277
+Sosnowice	4994	1972	Lesser Poland	277
+Sosnowiec	5029	1910	Silesia	277
+Sosnowka	5175	2334	Lublin	277
+Sosnowka	5090	2109	Świętokrzyskie	277
+Sosnowka	5082	1572	Lower Silesia	277
+Spiczyn	5134	2275	Lublin	277
+Sprecowo	5388	2044	Warmia-Masuria	277
+Spytkowice	5000	1951	Lesser Poland	277
+Spytkowice	4958	1983	Lesser Poland	277
+Srem	5209	1702	Greater Poland	277
+Sroda Slaska	5116	1660	Lower Silesia	277
+Sroda Wielkopolska	5223	1728	Greater Poland	277
+Srodmiescie	5223	2102	Mazovia	277
+Srodmiescie	5435	1866	Pomerania	277
+Srodmiescie	5111	1708	Lower Silesia	277
+Srokowo	5421	2152	Warmia-Masuria	277
+Stablowice	5115	1690	Lower Silesia	277
+Stalowa Wola	5058	2205	Subcarpathia	277
+Stanin	5187	2220	Lublin	277
+Stanislaw Dolny	4990	1965	Lesser Poland	277
+Stanislaw Gorny	4991	1963	Lesser Poland	277
+Stanislawice	4999	2035	Lesser Poland	277
+Stanislawow	5241	2096	Mazovia	277
+Stanislawow	5229	2155	Mazovia	277
+Stanislawow	5051	2314	Lublin	277
+Stanislawow Pierwszy	5237	2105	Mazovia	277
+Stanowice	5093	1637	Lower Silesia	277
+Stanowice	5013	1867	Silesia	277
+Staporkow	5114	2057	Świętokrzyskie	277
+Starachowice	5104	2107	Świętokrzyskie	277
+Stara Dabrowa	5342	1514	West Pomerania	277
+Stara Kamienica	5092	1557	Lower Silesia	277
+Stara Kiszewa	5399	1817	Pomerania	277
+Stara Kornica	5218	2294	Mazovia	277
+Stara Slupia	5088	2112	Świętokrzyskie	277
+Stara Wies	4972	2200	Subcarpathia	277
+Starcza	5066	1904	Silesia	277
+Stare Babice	5226	2083	Mazovia	277
+Stare Bielice	5418	1612	West Pomerania	277
+Stare Bogaczowice	5085	1619	Lower Silesia	277
+Stare Czarnowo	5328	1478	West Pomerania	277
+Stare Grabie	5237	2132	Mazovia	277
+Stare Juchy	5392	2217	Warmia-Masuria	277
+Stare Kurowo	5286	1568	Lubusz	277
+Stare Miasto	5029	2243	Subcarpathia	277
+Stare Miasto	5218	1821	Greater Poland	277
+Stare Miasto	5111	1704	Lower Silesia	277
+Stare Pole	5406	1921	Pomerania	277
+Stare Polichno	5272	1543	Lubusz	277
+Stargard	5334	1505	West Pomerania	277
+Starogard Gdanski	5396	1853	Pomerania	277
+Starozreby	5263	1999	Mazovia	277
+Starokrzepice	5095	1865	Silesia	277
+Starowa Gora	5169	1948	Łódź Voivodeship	277
+Stary Barcik	5238	1983	Mazovia	277
+Stary Zamosc	5082	2317	Lublin	277
+Stary Las	5038	1741	Opole Voivodeship	277
+Stary Sacz	4956	2063	Lesser Poland	277
+Stary Targ	5392	1917	Pomerania	277
+Stary Wisnicz	4993	2049	Lesser Poland	277
+Staszow	5056	2117	Świętokrzyskie	277
+Stawiguda	5366	2040	Warmia-Masuria	277
+Stawiszyn	5192	1811	Greater Poland	277
+Stawiski	5338	2215	Podlasie	277
+Stegna	5433	1911	Pomerania	277
+Stezyca	5158	2177	Lublin	277
+Stezyca	5421	1796	Pomerania	277
+Stepnica	5365	1463	West Pomerania	277
+Sterdyn	5258	2229	Mazovia	277
+Sterkowiec	4999	2068	Lesser Poland	277
+Steszew	5228	1670	Greater Poland	277
+Stoczek	5254	2190	Mazovia	277
+Stoczek Lukowski	5196	2197	Lublin	277
+Stolno	5332	1850	Kujawsko-Pomorskie	277
+Stopnica	5044	2094	Świętokrzyskie	277
+Stoszowice	5060	1674	Lower Silesia	277
+Strachocina	4961	2209	Subcarpathia	277
+Strachocin-Wojnow	5110	1715	Lower Silesia	277
+Strachowice-Osiniec	5111	1689	Lower Silesia	277
+Straszydle	4990	2198	Subcarpathia	277
+Straszyn	5427	1858	Pomerania	277
+Strawczyn	5094	2042	Świętokrzyskie	277
+Strzalkowo	5231	1782	Greater Poland	277
+Strzebin	5062	1890	Silesia	277
+Strzegocice	4995	2132	Subcarpathia	277
+Strzegom	5096	1635	Lower Silesia	277
+Strzegowo	5289	2029	Mazovia	277
+Strzelce	5231	1941	Łódź Voivodeship	277
+Strzelce	5107	1786	Opole Voivodeship	277
+Strzelce Krajenskie	5288	1553	Lubusz	277
+Strzelce Opolskie	5051	1830	Opole Voivodeship	277
+Strzelce Wielkie	5009	2058	Lesser Poland	277
+Strzelce Wielkie	5114	1915	Łódź Voivodeship	277
+Strzeleczki	5046	1786	Opole Voivodeship	277
+Strzelin	5078	1706	Lower Silesia	277
+Strzelno	5479	1833	Pomerania	277
+Strzelno	5263	1817	Kujawsko-Pomorskie	277
+Strzyza	5439	1859	Pomerania	277
+Strzyzow	4987	2179	Subcarpathia	277
+Strzyzowice	5105	2244	Lublin	277
+Strzyzowice	5039	1908	Silesia	277
+Stroza	4980	1992	Lesser Poland	277
+Stromiec	5165	2109	Mazovia	277
+Stronie	4983	1967	Lesser Poland	277
+Stronie Slaskie	5030	1687	Lower Silesia	277
+Strumien	4992	1877	Silesia	277
+Strykow	5190	1961	Łódź Voivodeship	277
+Stryszawa	4971	1952	Lesser Poland	277
+Stryszow	4983	1962	Lesser Poland	277
+Stubno	4990	2296	Subcarpathia	277
+Studzienice	5409	1758	Pomerania	277
+Studzionka	4996	1877	Silesia	277
+Stupsk	5302	2044	Mazovia	277
+Subkowy	5400	1877	Pomerania	277
+Sucha	5162	2095	Mazovia	277
+Sucha Beskidzka	4974	1959	Lesser Poland	277
+Suchacz	5429	1945	Warmia-Masuria	277
+Suchan	5328	1533	West Pomerania	277
+Suchanino	5435	1860	Pomerania	277
+Suchedniow	5105	2083	Świętokrzyskie	277
+Suchozebry	5226	2225	Mazovia	277
+Suchowola	5358	2311	Podlasie	277
+Suchy Dab	5421	1877	Pomerania	277
+Suchy Las	5247	1688	Greater Poland	277
+Sulbiny Gorne	5187	2163	Mazovia	277
+Sulecin	5244	1512	Lesser Poland	277
+Suleczyno	5423	1777	Pomerania	277
+Sulechow	5208	1563	Lubusz	277
+Sulejow	5135	1989	Łódź Voivodeship	277
+Sulejowek	5225	2127	Mazovia	277
+Sulikow	5108	1507	Lower Silesia	277
+Sulkowice	5192	2109	Mazovia	277
+Sulkowice	5179	1704	Greater Poland	277
+Sulkowice	4984	1980	Lesser Poland	277
+Sulkowice	4982	1936	Lesser Poland	277
+Sulmierzyce	5161	1753	Greater Poland	277
+Sulmierzyce	5118	1920	Łódź Voivodeship	277
+Suloszowa	5027	1973	Lesser Poland	277
+Sulow	5091	2236	Lublin	277
+Sulow	5150	1717	Lower Silesia	277
+Suprasl	5321	2334	Podlasie	277
+Suraz	5295	2296	Podlasie	277
+Susiec	5042	2320	Lublin	277
+Susz	5372	1934	Warmia-Masuria	277
+Suszec	5003	1879	Silesia	277
+Suwalki	5411	2293	Podlasie	277
+Swarzedz	5241	1709	Greater Poland	277
+Swarzewo	5476	1840	Pomerania	277
+Swarzow	5020	2096	Lesser Poland	277
+Swarzynice	5200	1575	Lubusz	277
+Swiatki	5393	2024	Warmia-Masuria	277
+Swiatniki Gorne	4993	1995	Lesser Poland	277
+Swidnica	5189	1539	Lubusz	277
+Swidnica	5084	1649	Lower Silesia	277
+Swidnik	5122	2270	Lublin	277
+Swidwin	5377	1578	West Pomerania	277
+Swiebodzice	5086	1632	Lower Silesia	277
+Swiebodzin	5225	1553	Lubusz	277
+Swiebodna	4990	2244	Subcarpathia	277
+Swiecie	5341	1845	Kujawsko-Pomorskie	277
+Swieciechowa	5186	1650	Greater Poland	277
+Swiecie nad Osa	5344	1910	Kujawsko-Pomorskie	277
+Swiedziebnia	5315	1955	Kujawsko-Pomorskie	277
+Swiekatowo	5342	1810	Kujawsko-Pomorskie	277
+Swieradow-Zdroj	5091	1534	Lower Silesia	277
+Swiercze	5267	2076	Mazovia	277
+Swierczewo	5343	1451	West Pomerania	277
+Swierczow	5112	2063	Świętokrzyskie	277
+Swierzawa	5101	1590	Lower Silesia	277
+Swierze	5122	2374	Lublin	277
+Swierzno	5396	1497	West Pomerania	277
+Swierklaniec	5044	1894	Silesia	277
+Swierklany Dolne	5002	1858	Silesia	277
+Swierklany Gorne	5003	1859	Silesia	277
+Swierkle	5076	1793	Opole Voivodeship	277
+Swietajno	5400	2232	Warmia-Masuria	277
+Swietajno	5357	2122	Warmia-Masuria	277
+Swieta Katarzyna	5103	1711	Lower Silesia	277
+Swietochlowice	5030	1892	Silesia	277
+Swietoszowka	4980	1890	Silesia	277
+Swilcza	5007	2190	Subcarpathia	277
+Swinna	4966	1925	Silesia	277
+Swinna Poreba	4984	1952	Lesser Poland	277
+Swiniary	5120	1698	Lower Silesia	277
+Swiniary Nowe	5054	2153	Świętokrzyskie	277
+Swiniary Stare	5054	2153	Świętokrzyskie	277
+Swinice Warckie	5204	1892	Łódź Voivodeship	277
+Swinoujscie	5391	1425	West Pomerania	277
+Swojczyce	5112	1713	Lower Silesia	277
+Sycow	5131	1772	Lower Silesia	277
+Sypniewo	5347	1661	Greater Poland	277
+Sypniewo	5337	1733	Kujawsko-Pomorskie	277
+Syrynia	5002	1835	Silesia	277
+Tanowo	5354	1447	West Pomerania	277
+Tarczyn	5198	2083	Mazovia	277
+Targanice	4981	1932	Lesser Poland	277
+Targowek	5229	2105	Mazovia	277
+Targowisko	4998	2029	Lesser Poland	277
+Tarlow	5100	2171	Świętokrzyskie	277
+Tarnawa Dolna	4948	2226	Subcarpathia	277
+Tarnawa Dolna	4978	1957	Lesser Poland	277
+Tarnawa Gorna	4946	2226	Subcarpathia	277
+Tarnawatka	5053	2340	Lublin	277
+Tarnobrzeg	5057	2168	Subcarpathia	277
+Tarnogaj	5108	1706	Lower Silesia	277
+Tarnogora	5037	2232	Subcarpathia	277
+Tarnogrod	5036	2274	Lublin	277
+Tarnow	5001	2099	Lesser Poland	277
+Tarnow	5058	1679	Lower Silesia	277
+Tarnowa	5210	1837	Greater Poland	277
+Tarnowiec	4998	2099	Lesser Poland	277
+Tarnowiec	4973	2158	Subcarpathia	277
+Tarnowka	5334	1685	Greater Poland	277
+Tarnowo Podgorne	5247	1666	Greater Poland	277
+Tarnow Opolski	5058	1808	Opole Voivodeship	277
+Tarnowskie Gory	5045	1886	Silesia	277
+Tczew	5409	1878	Pomerania	277
+Tczow	5133	2145	Mazovia	277
+Telatyn	5053	2384	Lublin	277
+Tenczynek	5012	1961	Lesser Poland	277
+Teresin	5220	2042	Mazovia	277
+Tereszpol	5058	2288	Lublin	277
+Terespol	5208	2362	Lublin	277
+Tluchowo	5275	1947	Kujawsko-Pomorskie	277
+Tluszcz	5243	2144	Mazovia	277
+Tokarnia	4973	1987	Lesser Poland	277
+Tolkmicko	5432	1953	Warmia-Masuria	277
+Tomaszkowice	4998	2010	Lesser Poland	277
+Tomaszowice	5014	1985	Lesser Poland	277
+Tomaszow Lubelski	5045	2342	Lublin	277
+Tomaszow Mazowiecki	5153	2001	Łódź Voivodeship	277
+Tomice	5207	1774	Greater Poland	277
+Tomice	4990	1948	Lesser Poland	277
+Toporzysko	5310	1829	Kujawsko-Pomorskie	277
+Toporzysko	4962	1980	Lesser Poland	277
+Torzym	5231	1508	Lubusz	277
+Torun	5301	1860	Kujawsko-Pomorskie	277
+Toszek	5045	1852	Silesia	277
+Trabki	5195	2160	Mazovia	277
+Trabki	4996	2014	Lesser Poland	277
+Trabki Wielkie	5417	1854	Pomerania	277
+Trablice	5135	2113	Mazovia	277
+Trawniki	5114	2300	Lublin	277
+Tresna	4974	1921	Silesia	277
+Trzciana	5031	2134	Subcarpathia	277
+Trzciana	5007	2184	Subcarpathia	277
+Trzciana	4984	2037	Lesser Poland	277
+Trzcianne	5335	2268	Podlasie	277
+Trzcianka	5304	1646	Greater Poland	277
+Trzciel	5237	1587	Lubusz	277
+Trzcinna	5288	1501	West Pomerania	277
+Trzcinica	4974	2142	Subcarpathia	277
+Trzcinica	5117	1800	Greater Poland	277
+Trzcinsko Zdroj	5296	1461	West Pomerania	277
+Trzebiatow	5406	1526	West Pomerania	277
+Trzebiechow	5202	1574	Lubusz	277
+Trzebiez	5366	1452	West Pomerania	277
+Trzebiel	5163	1482	Lubusz	277
+Trzebielino	5420	1709	Pomerania	277
+Trzebieszow	5199	2256	Lublin	277
+Trzebinia	5016	1947	Lesser Poland	277
+Trzebinia	4965	1922	Silesia	277
+Trzebiszewo	5263	1540	Lubusz	277
+Trzebnica	5131	1706	Lower Silesia	277
+Trzebownisko	5008	2204	Subcarpathia	277
+Trzebunia	4979	1985	Lesser Poland	277
+Trzemeszno	5256	1782	Greater Poland	277
+Trzemesnia	4983	2002	Lesser Poland	277
+Trzeszczany	5082	2374	Lublin	277
+Trzesn	5022	2167	Subcarpathia	277
+Trzyciaz	5031	1977	Lesser Poland	277
+Trojanow	5169	2181	Mazovia	277
+Troszyn	5303	2173	Mazovia	277
+Troszyn	5277	1456	West Pomerania	277
+Truskaw	5230	2078	Mazovia	277
+Truskolasy	5087	1883	Silesia	277
+Trute	4949	1997	Lesser Poland	277
+Tryncza	5016	2255	Subcarpathia	277
+Tuczepy	5052	2099	Świętokrzyskie	277
+Tuczno	5319	1615	West Pomerania	277
+Tuchola	5359	1786	Kujawsko-Pomorskie	277
+Tuchomie	5412	1734	Pomerania	277
+Tuchow	4989	2105	Lesser Poland	277
+Tuliszkow	5208	1830	Greater Poland	277
+Tulowice	5060	1765	Opole Voivodeship	277
+Tuplice	5168	1483	Lubusz	277
+Turawa	5074	1808	Opole Voivodeship	277
+Turek	5202	1850	Greater Poland	277
+Turza Slaska	4997	1844	Silesia	277
+Turze	5019	1826	Silesia	277
+Turze Pole	4966	2200	Subcarpathia	277
+Turobin	5082	2274	Lublin	277
+Turosl	5339	2173	Podlasie	277
+Turosn Koscielna	5301	2306	Podlasie	277
+Tuszow Narodowy	5037	2146	Subcarpathia	277
+Tuszyn	5161	1953	Łódź Voivodeship	277
+Twardawa	5034	1799	Opole Voivodeship	277
+Twardogora	5136	1747	Lower Silesia	277
+Tworkow	5001	1824	Silesia	277
+Tworog	5053	1872	Silesia	277
+Tyczyn	4996	2203	Subcarpathia	277
+Tychowo	5393	1626	West Pomerania	277
+Tychy	5014	1897	Silesia	277
+Tykocin	5321	2277	Podlasie	277
+Tylicz	4940	2102	Lesser Poland	277
+Tymbark	4973	2033	Lesser Poland	277
+Tymien	5420	1585	West Pomerania	277
+Tyniec Maly	5102	1692	Lower Silesia	277
+Tyrawa Woloska	4958	2237	Subcarpathia	277
+Tyszowce	5062	2370	Lublin	277
+Ubieszyn	5016	2258	Subcarpathia	277
+Uchanie	5091	2365	Lublin	277
+Uciechow	5075	1668	Lower Silesia	277
+Udanin	5104	1645	Lower Silesia	277
+Uherce Mineralne	4946	2240	Subcarpathia	277
+Ujazd	5160	1992	Łódź Voivodeship	277
+Ujazd	5039	1835	Opole Voivodeship	277
+Ujezna	5007	2259	Subcarpathia	277
+Ujescisko-Lostowice	5432	1860	Pomerania	277
+Ujscie	5305	1673	Greater Poland	277
+Ujsoly	4948	1914	Silesia	277
+Ulan-Majorat	5181	2249	Lublin	277
+Ulanow	5049	2226	Subcarpathia	277
+Ulez	5159	2211	Lublin	277
+Ulhowek	5045	2380	Lublin	277
+Uniejow	5197	1879	Łódź Voivodeship	277
+Uniescie	5427	1610	West Pomerania	277
+Unislaw	5321	1839	Kujawsko-Pomorskie	277
+Uraz	5125	1685	Lower Silesia	277
+Urzedow	5099	2214	Lublin	277
+Urzejowice	5001	2246	Subcarpathia	277
+Urszulin	5139	2319	Lublin	277
+Ursus	5220	2088	Mazovia	277
+Ursynow	5215	2105	Mazovia	277
+Uscie Gorlickie	4952	2114	Lesser Poland	277
+Uscie Solne	5012	2051	Lesser Poland	277
+Uscimow Nowy	5146	2292	Lublin	277
+Ustka	5458	1686	Pomerania	277
+Ustrzyki Dolne	4943	2259	Subcarpathia	277
+Ustron	4972	1880	Silesia	277
+Ustronie Morskie	5422	1576	West Pomerania	277
+Wabrzezno	5328	1895	Kujawsko-Pomorskie	277
+Wachock	5107	2101	Świętokrzyskie	277
+Wadowice	4988	1949	Lesser Poland	277
+Wadowice Gorne	5026	2130	Subcarpathia	277
+Wadroze Wielkie	5112	1633	Lower Silesia	277
+Waganiec	5280	1888	Kujawsko-Pomorskie	277
+Wagrowiec	5281	1720	Greater Poland	277
+Waksmund	4948	2008	Lesser Poland	277
+Walbrzych	5077	1628	Lower Silesia	277
+Walce	5037	1800	Opole Voivodeship	277
+Walcz	5328	1647	West Pomerania	277
+Walichnowy	5130	1838	Łódź Voivodeship	277
+Walim	5070	1644	Lower Silesia	277
+Wapielsk	5314	1928	Kujawsko-Pomorskie	277
+Wapno	5291	1748	Greater Poland	277
+Warka	5178	2119	Mazovia	277
+Warlubie	5359	1863	Kujawsko-Pomorskie	277
+Warnice	5325	1499	West Pomerania	277
+Warsaw	5223	2101	Mazovia	277
+Warta	5171	1862	Łódź Voivodeship	277
+Warta Boleslawiecka	5123	1567	Lower Silesia	277
+Wartkowice	5198	1900	Łódź Voivodeship	277
+Wasewo	5287	2167	Mazovia	277
+Wasilkow	5320	2321	Podlasie	277
+Wasosz	5352	2232	Podlasie	277
+Wasosz	5156	1669	Lower Silesia	277
+Wawer	5220	2118	Mazovia	277
+Wawolnica	5129	2215	Lublin	277
+Wawrzenczyce	5011	2032	Lesser Poland	277
+Wawrow	5275	1530	Lubusz	277
+Wegierka	4989	2256	Subcarpathia	277
+Wegierska Gorka	4961	1912	Silesia	277
+Weglew	5223	1816	Greater Poland	277
+Wegliniec	5129	1523	Lower Silesia	277
+Weglowka	4973	2009	Lesser Poland	277
+Wegorzewo	5422	2174	Warmia-Masuria	277
+Wegorzyno	5354	1556	West Pomerania	277
+Wegrzce Wielkie	5001	2011	Lesser Poland	277
+Wegrow	5240	2202	Mazovia	277
+Wegry	5074	1802	Opole Voivodeship	277
+Wegry	5093	1704	Lower Silesia	277
+Wejherowo	5461	1824	Pomerania	277
+Werbkowice	5075	2376	Lublin	277
+Wesola	5225	2122	Mazovia	277
+Wesola	4980	2210	Subcarpathia	277
+Wiazow	5081	1720	Lower Silesia	277
+Wiazowna	5217	2129	Mazovia	277
+Wiazownica	5008	2271	Subcarpathia	277
+Wicko	5467	1762	Pomerania	277
+Widawa	5144	1894	Łódź Voivodeship	277
+Widawa	5117	1702	Lower Silesia	277
+Widawa-Lipa Piotrowska-Polanowice	5117	1702	Lower Silesia	277
+Widuchowa	5049	2080	Świętokrzyskie	277
+Widuchowa	5313	1439	West Pomerania	277
+VII Dwor	5439	1857	Pomerania	277
+Wiecbork	5335	1749	Kujawsko-Pomorskie	277
+Wieckowice	5014	1976	Lesser Poland	277
+Wiekszyce	5034	1810	Opole Voivodeship	277
+Wielbark	5340	2095	Warmia-Masuria	277
+Wielen	5289	1617	Greater Poland	277
+Wielgie	5124	2150	Mazovia	277
+Wielgie	5300	1910	Kujawsko-Pomorskie	277
+Wielgie	5274	1926	Kujawsko-Pomorskie	277
+Wielgolas	5203	2173	Mazovia	277
+Wielgomlyny	5101	1976	Łódź Voivodeship	277
+Wieliczka	4999	2006	Lesser Poland	277
+Wieliczki	5398	2256	Warmia-Masuria	277
+Wielichowo	5212	1635	Greater Poland	277
+Wieliszew	5245	2097	Mazovia	277
+Wielka Wies	5119	2059	Świętokrzyskie	277
+Wielka Wies	5107	2097	Świętokrzyskie	277
+Wielka Wies	4994	2082	Lesser Poland	277
+Wielka Wies	5016	1984	Lesser Poland	277
+Wielki Buczek	5113	1797	Greater Poland	277
+Wielkie Oczy	5002	2316	Subcarpathia	277
+Wielkie Walichnowy	5392	1885	Pomerania	277
+Wielki Kack	5447	1849	Pomerania	277
+Wielopole Skrzynskie	4995	2161	Subcarpathia	277
+Wielowies	5051	1862	Silesia	277
+Wielun	5122	1857	Łódź Voivodeship	277
+Wieniawa	5136	2079	Mazovia	277
+Wieprz	4989	1936	Lesser Poland	277
+Wieprz	4965	1918	Silesia	277
+Wierzawice	5024	2245	Subcarpathia	277
+Wierzbica	5125	2108	Mazovia	277
+Wierzbica	5102	2211	Lublin	277
+Wierzbna	5003	2260	Subcarpathia	277
+Wierzbno	5164	1767	Greater Poland	277
+Wierzbno	5094	1718	Lower Silesia	277
+Wierzchlas	5120	1867	Łódź Voivodeship	277
+Wierzchoslawice	5002	2086	Lesser Poland	277
+Wierzchoslawice	5287	1836	Kujawsko-Pomorskie	277
+Wierzchoslawice	5089	1609	Lower Silesia	277
+Wierzchowisko	5038	1982	Lesser Poland	277
+Wierzchowo	5346	1610	West Pomerania	277
+Wierzchucino	5479	1800	Pomerania	277
+Wieruszow	5129	1816	Łódź Voivodeship	277
+Wieszowa	5038	1876	Silesia	277
+Wietrzychowice	5019	2077	Lesser Poland	277
+Wizajny	5437	2287	Podlasie	277
+Wijewo	5192	1619	Greater Poland	277
+Wizna	5320	2238	Podlasie	277
+Wilamowice	4992	1915	Silesia	277
+Wilanow	5216	2109	Mazovia	277
+Wilcza	5019	1860	Silesia	277
+Wilczogora	5247	1817	Greater Poland	277
+Wilczyce	5075	2166	Świętokrzyskie	277
+Wilczyce	4967	2020	Lesser Poland	277
+Wilczyce	5113	1715	Lower Silesia	277
+Wilczyn	5249	1816	Greater Poland	277
+Wilga	5185	2138	Mazovia	277
+Wilkolaz	5101	2235	Lublin	277
+Wilkow	5110	1766	Opole Voivodeship	277
+Wilkow	5109	1593	Lower Silesia	277
+Wilkowice	5189	1653	Greater Poland	277
+Wilkowice	4976	1909	Silesia	277
+Wilkow Wielki	5075	1685	Lower Silesia	277
+Wilkowo	5225	1547	Lubusz	277
+Winnica	5264	2094	Mazovia	277
+Winow	5064	1791	Opole Voivodeship	277
+Winsko	5147	1661	Lower Silesia	277
+Wiorek	5230	1691	Greater Poland	277
+Wioska	5220	1625	Greater Poland	277
+Wiselka	5397	1457	West Pomerania	277
+Wisznia Mala	5125	1704	Lower Silesia	277
+Wisznice	5179	2321	Lublin	277
+Wiskitki	5209	2039	Mazovia	277
+Wisla	4966	1886	Silesia	277
+Wislica	5035	2067	Świętokrzyskie	277
+Wislica	4982	1878	Silesia	277
+Wislinka	5434	1880	Pomerania	277
+Wisniew	5226	2172	Mazovia	277
+Wisniew	5207	2229	Mazovia	277
+Wisniowa	5059	2125	Świętokrzyskie	277
+Wisniowa	5000	2175	Subcarpathia	277
+Wisniowa	4987	2166	Subcarpathia	277
+Wisniowa	4979	2012	Lesser Poland	277
+Wisniowa	5081	2109	Świętokrzyskie	277
+Witanowice	4992	1953	Lesser Poland	277
+Witaszyce	5194	1756	Greater Poland	277
+Witkowice	4991	1928	Lesser Poland	277
+Witkowo	5276	1918	Kujawsko-Pomorskie	277
+Witkowo	5244	1777	Greater Poland	277
+Witnica	5287	1447	West Pomerania	277
+Witnica	5267	1490	Lubusz	277
+Witonia	5215	1930	Łódź Voivodeship	277
+Witow	4932	1983	Lesser Poland	277
+Wzgorze Mickiewicza	5434	1861	Pomerania	277
+Wladyslawow	5210	1848	Greater Poland	277
+Wladyslawowo	5479	1840	Pomerania	277
+Wlen	5102	1567	Lower Silesia	277
+Wloclawek	5265	1907	Kujawsko-Pomorskie	277
+Wlochy	5218	2095	Mazovia	277
+Wlodawa	5155	2355	Lublin	277
+Wlodowice	5058	1648	Lower Silesia	277
+Wlodowice	5056	1945	Silesia	277
+Wlosienica	5002	1932	Lesser Poland	277
+Wloszakowice	5193	1636	Greater Poland	277
+Wloszczowa	5085	1997	Świętokrzyskie	277
+Wodzislaw	5052	2019	Świętokrzyskie	277
+Wodzislaw Slaski	5000	1847	Silesia	277
+Wodynie	5204	2196	Mazovia	277
+Wohyn	5176	2279	Lublin	277
+Wojaszowka	4978	2167	Subcarpathia	277
+Wojciechow	5124	2225	Lublin	277
+Wojciechow	5090	1839	Opole Voivodeship	277
+Wojciechowice	5045	1671	Lower Silesia	277
+Wojcieszkow	5177	2232	Lublin	277
+Wojcieszow	5095	1592	Lower Silesia	277
+Wojkowice	5037	1904	Silesia	277
+Wojnicz	4996	2084	Lesser Poland	277
+Wozniki	5059	1906	Silesia	277
+Wozniki	4994	1949	Lesser Poland	277
+Wojszyce	5106	1705	Lower Silesia	277
+Wojslawice	5092	2355	Lublin	277
+Wojslawice	5165	1892	Łódź Voivodeship	277
+Wokowice	5001	2070	Lesser Poland	277
+Wola	5223	2096	Mazovia	277
+Wola	5002	1912	Silesia	277
+Wola Batorska	5005	2027	Lesser Poland	277
+Wola Debinska	4998	2069	Lesser Poland	277
+Wola Drzewiecka	5191	1998	Łódź Voivodeship	277
+Wola Filipowska	5013	1958	Lesser Poland	277
+Wola Idzikowska	5110	2298	Lublin	277
+Wola Zabierzowska	5007	2033	Lesser Poland	277
+Wola Jachowa	5085	2086	Świętokrzyskie	277
+Wola Zalezna	5139	2032	Łódź Voivodeship	277
+Wola Zarczycka	5029	2225	Subcarpathia	277
+Wola Krzysztoporska	5134	1958	Łódź Voivodeship	277
+Wolanow	5138	2098	Mazovia	277
+Wola Radziszowska	4991	1979	Lesser Poland	277
+Wola Rakowa	5167	1961	Łódź Voivodeship	277
+Wola Rebkowska	5190	2156	Mazovia	277
+Wola Sernicka	5145	2268	Lublin	277
+Wola Uhruska	5132	2363	Lublin	277
+Wola Wisniowa	5082	2000	Świętokrzyskie	277
+Wolborz	5150	1983	Łódź Voivodeship	277
+Wolbrom	5038	1976	Lesser Poland	277
+Wolczyn	5102	1805	Opole Voivodeship	277
+Wolin	5384	1461	West Pomerania	277
+Wolka	5126	2264	Lublin	277
+Wolka Grodziska	5019	2240	Subcarpathia	277
+Wolka Letowska	5032	2221	Subcarpathia	277
+Wolka Niedzwiedzka	5024	2219	Subcarpathia	277
+Wolka Pelkinska	5010	2262	Subcarpathia	277
+Wolka Podlesna	5012	2211	Subcarpathia	277
+Wolka Tanewska	5050	2226	Subcarpathia	277
+Wolomin	5234	2124	Mazovia	277
+Wolow	5134	1664	Lower Silesia	277
+Wolowice	4999	1973	Lesser Poland	277
+Wolsztyn	5212	1612	Greater Poland	277
+Wreczyca Wielka	5085	1892	Silesia	277
+Wrzasowice	4996	1995	Lesser Poland	277
+Wrzeszcz	5438	1861	Pomerania	277
+Wrzeszcz Dolny	5438	1861	Pomerania	277
+Wrzeszcz Gorny	5438	1860	Pomerania	277
+Wrzesnia	5233	1757	Greater Poland	277
+Wrzoski	5068	1782	Opole Voivodeship	277
+Wroblew	5115	1841	Łódź Voivodeship	277
+Wroblowa	4979	2140	Subcarpathia	277
+Wroblowice	4988	2085	Lesser Poland	277
+Wroblowka	4945	1989	Lesser Poland	277
+Wroclaw	5110	1703	Lower Silesia	277
+Wronki	5271	1638	Greater Poland	277
+Wschowa	5181	1632	Lubusz	277
+Wydminy	5398	2203	Warmia-Masuria	277
+Wylewa	5019	2262	Subcarpathia	277
+Wymiarki	5151	1508	Lubusz	277
+Wymyslow	5097	2134	Świętokrzyskie	277
+Wymyslow	5041	1899	Silesia	277
+Wyrzysk	5315	1727	Greater Poland	277
+Wyry	5013	1890	Silesia	277
+Wyszkow	5259	2146	Mazovia	277
+Wyszogrod	5239	2019	Mazovia	277
+Wysmierzyce	5162	2081	Mazovia	277
+Wysoka	5004	2226	Subcarpathia	277
+Wysoka	5318	1708	Greater Poland	277
+Wysoka	5278	1504	Lubusz	277
+Wysoka	5043	1935	Silesia	277
+Wysoka	5002	1782	Opole Voivodeship	277
+Wysoka	4991	1960	Lesser Poland	277
+Wysoka	4962	1985	Lesser Poland	277
+Wysoka Glogowska	5016	2202	Subcarpathia	277
+Wysoka Lelowska	5064	1934	Silesia	277
+Wysoka Strzyzowska	4983	2174	Subcarpathia	277
+Wysokie	5091	2267	Lublin	277
+Wysokie	5075	2322	Lublin	277
+Wysokie	4965	2054	Lesser Poland	277
+Wysokie Mazowieckie	5292	2252	Podlasie	277
+Wyspa Sobieszewska	5433	1889	Pomerania	277

@@ -1,0 +1,4200 @@
+Nagargul	1727	7854	4003	4
+Nagarigutta	1953	7925	3743	20
+Nagarjunasagar Project Colony	1693	7978	2030	21
+Nagar Karnul	1648	7832			t
+Nagarkunta	1719	7817	2835	13
+Nagarlapalli	1826	7971	4900	24
+Nagarpadu	1694	8043	4118	7
+Nagarpalli	1875	7947	4194	1
+Nagasampalli	1801	7816	1592	11
+Nagasamudram	1809	7909	4579	22
+Nagasanipalli	1615	7804	36	24
+Nagasanpalli	1742	7781	76	14
+Nagasanpalli Tanda	1743	7784	76	12
+Nagasaram	1721	7769	361	12
+Nagasaram	1692	7755	2653	18
+Nagavaram	1749	7860			t
+Nagavaram	1760	8079	1201	9
+Nagawaram	1766	7828	4007	9
+Nagawaram	1636	7805	36	2
+Nagawaram	1841	7956	4900	14
+Nagawaram	1840	7956	4900	13
+Nagayyagudem	1721	7985	402	26
+Nagayapalli	1800	7970	4517	6
+Nagdhar	1811	7783	1386	10
+Nagepalli	1879	7986	3124	10
+Nagepalli	1864	7956	6478	9
+Nagiahpalli	1851	7884	91	6
+Naginenipalli	1683	7791	4496	10
+Naginettipalli	1764	7867	6481	18
+Nagireddiguda	1773	7838	4007	8
+Nagireddiguda	1730	7833	4540	7
+Nagireddipalle	1714	7771	361	18
+Nagireddipalli	1784	7897	2427	24
+Nagireddipalli	1659	7747	1385	18
+Nagireddipalli	1689	7760	1385	19
+Nagireddipalli	1643	7773	5638	9
+Nagireddipuram	1859	7903	1961	13
+Naglai	1935	7987	3918	15
+Nagnul	1647	7831	1462	2
+Nagnur	1806	7904	4579	17
+Nagnur	1850	7914	4822	5
+Nagol	1738	7856	4117	3
+Nagompalli	1687	7760	1385	18
+Nagpur	1786	7888	2804	21
+Nagpur	1637	7829	1462	14
+Nagrajpalli	1803	7903	4579	18
+Nagram	1841	7827	2278	12
+Nagreddipalli	1743	7894	3376	11
+Nagreddipalli	1716	7836	3997	8
+Nagreddipalli Tanda	1715	7836	3997	8
+Nagsal	1674	7816	4544	2
+Nagsanpalli	1696	7773	4496	34
+Nagsanpalli	1759	7801	777	7
+Nagsanpalli	1790	7844	4969	8
+Nagulanchagudem	1732	7920	896	12
+Nagulapalli	1710	7820	2835	3
+Nagulapalli	1858	7921	1961	16
+Nagulapalli	1952	7976	504	19
+Nagulpeta	1879	7871	1992	4
+Nagulur	1762	7843	2930	2
+Naghur	1849	7910	1961	1
+Nagur Buzurg	1818	7760	3723	20
+Nagur Khurd	1818	7758	3723	19
+Nagwanpalli	1753	7877	3360	6
+Naibhavi	1723	7921	3108	8
+Naidunur	1832	7914	2212	14
+Naikagudem	1903	7944	2187	1
+Naikangudem	1720	7989	2030	23
+Naikarpet	1917	7972	4112	27
+Naikpalli	1898	7889	2480	21
+Naikpalli	1868	7935	5650	5
+Naikpugudem	1914	7859	4497	11
+Naik Tanda	1666	7893	2990	4
+Naik Tanda	1661	7943	4519	12
+Naimpalli	1828	7810	11	13
+Nainal	1760	7978	4547	13
+Nainanpalli	1659	7840	2287	13
+Nainipalli	1837	7891	498	10
+Nain Jalalpur	1795	7826	1592	11
+Nainpaka	1839	7974	5649	14
+Nazdik Singaram	1704	7861	2535	18
+Nazibnagar	1730	7829	436	5
+Nazkal	1817	7855	1369	19
+Najkhanpalle	1710	7765	361	18
+Nakkaguda	1666	7992	1059	20
+Nakkalapalli	1728	7927	3108	17
+Nakkalapalli	1792	7962	4515	3
+Nakkalapenta	1660	7912	5645	18
+Nakkalapet	1897	7906	1862	20
+Nakkalgura	1928	7940	4246	9
+Nakkalgura	1929	7942	4246	7
+Nakkalpalle	1608	7787	2808	18
+Nakalpalli	1904	7975	3124	20
+Nakkalpalli	1633	7834	1462	16
+Nakalwada	1935	7826	2531	22
+Nakkapalli	1868	7912	1961	20
+Nakarkomla	1818	7914	4579	29
+Nakkavanigudem	1779	7902	2427	16
+Nakepalli	1909	7947	4112	4
+Nakiripeta	1766	8079	4673	9
+Nakrekal	1716	7943			t
+Nallaballi	1779	7964	4515	14
+Nallabandagudem	1688	7993	2030	14
+Nallabelli	1804	7986	1372	13
+Nallacheru Tanda	1714	7832	3997	4
+nalaganada	1705	7927			aNalgonda
+Nallagonda	1859	7892	91	14
+Nallagonda	1831	7919	2212	16
+nalagonda	1705	7927			aNalgonda
+Nallagundla Colony	1748	7831	4138	2
+Nallagunta	1767	8100	3441	12
+Nallagunta	1765	8109	3441	21
+Nallagunta	1753	8117	3441	34
+Nallaguntapalli	1846	7920	2212	8
+Nallaguntlagudem	1728	7930	3108	19
+Nallakapalli	1829	7932	4900	18
+Nallakunta	1792	7963	4515	4
+Nallakunta	1728	8102	4134	17
+Nallakunta Tanda	1760	7933	2427	23
+Nallamadugu	1829	7812	11	16
+Nallapadu	1729	8113	4134	28
+Nallapalli	1772	7836	4007	7
+Nallapalli	1678	7779	1767	22
+Nallapalli	1851	7828	4576	14
+Nalapur	1923	7950	4246	12
+Nallapur	1807	7854	1369	13
+Nallaramayagudem	1710	7939	1437	8
+Naldurti	1902	7858	4497	7
+Nalleni Tanda	1718	7976	402	15
+Naleshwar	1891	7806	2959	23
+Nalgonda	1705	7927			t
+Nalgonda	1853	7894	91	11
+Naliaselamula	1652	7900	2990	21
+Nallibanda	1719	7941	1437	4
+Nalikadur	1657	7829	1462	10
+Nallikodur	1758	7975	4547	10
+Nallonigudem	1732	7928	3108	19
+Nalpalli	1648	7825	1462	7
+Nalsabgadda	1762	7809	708	1
+Naltur	1760	7832	4536	5
+Nallur	1894	7835	478	3
+Nalwelli	1700	7873	2535	23
+Namananagar	1933	7954	4246	7
+Namapalli	1844	7887	91	2
+Namapur	1867	7908	1961	19
+Namapur	1801	7810	4008	15
+Namapur	1829	7867	498	18
+Namapuram	1702	7893	4518	15
+Nammapuram Tanda	1663	7921	4519	12
+Namatpalli	1746	7893	3376	8
+Nambara	1936	7924	3743	4
+Namdarkhanpet	1720	7819	436	10
+Namdarpur	1712	7774	361	22
+Namgani Tanda	1680	7894	5645	11
+Namilekalva	1735	7901	896	11
+Namiligonda	1783	7940	4513	3
+Namiligudupalli	1856	7887	91	10
+Namle	1773	7895	5648	16
+Namlekonda	1859	7897	1961	17
+Namnur	1884	7935	1696	9
+Nampalli	1739	7847	2536	2
+Nampalli	1689	7896	4518	15
+Namwaram	1713	7976	402	15
+Nanagani Tanda	1694	7822	2835	16
+Nanajpur	1723	7829	436	5
+Nanakramguda	1742	7835	4538	3
+Nanakrampet	1794	7853	4969	8
+Nanapur	1724	7753	361	5
+Nancharimadur	1761	7960	4547	7
+Nancharipeta	1747	7907	5648	19
+Nancherla	1692	7786	4496	21
+Nancherla	1872	7909	2480	20
+Nancheru	1729	7806	76	17
+Nandagiri	1865	7904	1961	18
+Nandagiri	1865	7904	1961	18
+Nandalapalli	1869	7950	6478	8
+Nandalpalli	1906	7963	4112	14
+Nandan	1912	7814	3432	18
+Nandanam	1781	7954	4515	12
+Nandanam	1745	7892	3376	9
+Nandapuram	1746	7941	4547	29
+Nandaram	1696	7817	2835	14
+Nandaram	1803	7913	4579	27
+Nandarampalli	1902	7991	506	20
+Nandigam	1684	7818	2493	9
+Nandigama	1846	8009	5649	24
+Nandigama	1763	8110	3441	23
+Nandigaon	1712	7826	3997	5
+Nandigaon	1751	7820	3995	3
+Nandigaon	1921	7990	3918	25
+Nandigaon	1681	7773	1385	26
+Nandigaon	1957	7842	4115	14
+Nandigaon	1812	7851	1369	13
+Nandigokulam	1818	7853	1369	18
+Nandikandi	1761	7799	777	4
+Nandimalla	1635	7772	3734	9
+Nandi Musalaiguda	1736	7844	2536	3
+Nandipad	1693	7764	1385	26
+Nandipadu	1746	8113	3441	35
+Nandipalli	1719	7840	4157	7
+Nandipet	1658	7790	5638	18
+Nandipet	1649	7841	1462	9
+Nandipeta	1888	7816	3811	16
+Nandiwada	1828	7821	2278	14
+Nandiwanparti	1704	7863	2535	17
+Nandkonda	1660	7930	4519	3
+Nandpa	1936	7937	3743	9
+Nandrapuram	1917	7889	4548	22
+Nandwaram	1702	7759	361	25
+Nannial	1907	7963	4112	15
+Naodari	1953	7930	3743	19
+Naptolguda	1740	7896	3376	15
+Naradimhalapalli	1900	7900	2480	24
+Narainpeta	1861	7848	3811	30
+Narainpur	1836	7866	498	16
+Narakonda	1783	8117	2001	23
+Narala	1973	7860	3929	9
+Narampalem	1712	8085	4674	10
+Narapalli	1742	7863	4001	3
+Narasannagudem	1738	7907	896	10
+Narasanpalli	1797	7858	4969	13
+Narasanpuram	1876	7981	3124	11
+Narasapur	1867	7792	3291	4
+Narasapuram	1777	8088	4673	9
+Narasapuram	1776	8135	2001	6
+Narasimapalli	1876	7956	6478	4
+Narasimhalagudem	1693	7899	4518	9
+Narasimhalapalli	1900	7900	2480	24
+Narasimhalapalli	1855	7892	91	11
+Narasimhalapalli	1865	7898	2480	18
+Narasimhalapalli	1824	7903	4579	22
+Narasimhalapalli	1841	7941	4900	14
+Narasimhalapet	1827	7964	4900	16
+Narasimhapalli	1674	7845	2287	9
+Narasimhapur	1686	8055	4118	21
+Narasimhapuram	1697	7880	4518	28
+Narasimhapuram	1689	7884	2990	24
+Narasimharaopalem	1711	8067	5716	7
+Narasimhareddinagar	1655	7768	5638	18
+Narasimhasagavaram	1818	8054	4589	11
+Narasingapeta	1783	8116	2001	25
+Narasingapeta	1768	8102	3441	14
+Narasingapuram	1809	7932	4901	24
+Narasingapuram	1879	7959	6478	7
+Narasingapuram	1756	7950	4547	17
+Narasingapuram	1834	7943	4900	8
+Narasingapuram	1818	7939	4900	17
+Narasingapuram	1827	7960	4900	12
+Narasingaraopalli	1837	7913	2212	7
+Nara Tanda	1771	7965	4547	14
+Narawa	1885	7957	4447	8
+Narayanapur	1736	8111	4134	29
+Narayanapuram	1719	8058	5716	9
+Narayanapuram	1794	8089	4126	7
+Narayanapuram	1767	8095	3441	6
+Narayanapuram	1821	7913	2212	26
+Narayanaraopalli	1846	7923	2212	11
+Narayanaraopeta	1771	8139	2001	11
+Narayanavarigudem	1726	8108	4134	23
+Narayandasguda	1725	7819	436	7
+Narayangiri	1799	7938	4514	14
+Narayangiri	1734	7878	4005	5
+Narayanguda	1740	7849	4541	4
+Narayangudem	1707	7985	2030	15
+Narayankhed	1803	7777			aNarayankher
+Narayankher	1803	7777			t
+Narayanpalli	1808	7795	596	5
+Narayanpalli	1855	7926	1102	14
+Narayanpet	1675	7750			t
+Narayanpeta	1873	7826	3811	7
+Narayanpur	1716	7888	4926	11
+Narayanpur	1601	7793	5032	19
+Narayanpur	1777	7829	4007	14
+Narayanpur	1833	7992	5649	12
+Narayanpur	1929	7828	1299	22
+Narayanpur	1718	7918	3108	8
+Narayanpur	1860	7900	1961	15
+Narayanpur	1802	8070	4126	17
+Narayanpur	1769	7868	2804	18
+Narayanpuram	1882	7982	3124	5
+Narayanpuram	1775	7969	4547	19
+Narayanpuram	1764	7986	1768	16
+Narayanpuram	1713	7988	2030	17
+Narayanpuram	1775	7901	2427	16
+Narayanpuram	1773	7925	2427	10
+Narayanraopet	1821	7878	553	14
+Narayanraopeta	1760	8081	3441	11
+Narboyangudem	1706	7913	4518	11
+Nareddiguda	1714	7815	2835	9
+Nareguda	1740	7802	3996	14
+Naregudem	1726	7929	3108	18
+Narregudem	1753	7831	4535	2
+Narella	1891	7900	2480	15
+Narelapalli	1937	7824	2531	23
+Narriguda	1763	7833	4007	5
+Narikampadu	1693	8059	5716	21
+Narkatpalli	1720	7920	3108	8
+Narkuda	1726	7834	436	9
+Narkuda	1899	7822	478	14
+Narkuda	1873	7836	3811	11
+Narkura	1818	7964	4901	20
+Narlangagudem	1675	7976	1565	24
+Narlanga Tanda	1661	7915	4519	19
+Narlapur	1831	8020	4589	30
+Narlapur	1656	7798	1767	20
+Narlapur	1948	7930	3743	14
+Narlapur	1937	7941	4246	7
+Narlapur	1897	7946	4120	1
+Narlapuram	1824	7960	4900	14
+Narlaram	1750	8129	2001	36
+Narlavai	1791	7977	1372	13
+Narmeta	1789	7916	2427	18
+Narnenkunta	1664	7780	5638	22
+Narnur	1950	7885	4548	16
+Narsaipalli	1643	7808	36	7
+Narsaipalli	1618	7825	36	28
+Narsaipalli	1639	7832	1462	10
+Narsakhanpet	1837	7900	2212	16
+Narsakapalli	1820	7966	4900	22
+Narsalpalli	1631	7853	6477	14
+Narsampalli	1771	7867	2804	15
+Narsampalli	1691	7812	2493	15
+Narsampalli	1678	7875	2990	21
+Narsampalli	1806	7846	1369	4
+Narsampalli	1793	7854	4969	10
+Narsampalli	1784	7854	2804	15
+Narsampet	1793	7989			t
+Narsampet	1778	7875	2804	11
+Narsannagudem	1720	7906	3108	8
+Narsandoddi	1632	7768	3734	14
+Narsanpalli	1848	7947	1102	17
+Narsappaguda	1715	7825	3997	4
+Narsappagudem	1701	7927	1431	5
+Narsapalli	1874	7948	4194	2
+Narsapur	1909	7816	1299	20
+Narsapur	1774	7828	4007	12
+Narsapur	1836	7794	3582	6
+Narsapur	1807	7782	1386	6
+Narsapur	1705	7758	361	22
+Narsapur	1757	7784	777	14
+Narsapur	1689	7753	2653	14
+Narsapur	1671	7796	1767	5
+Narsapur	1905	7871	4497	8
+Narsapur	1907	7871	4497	7
+Narsapur	1739	7917	896	14
+Narsapur	1935	7851	2531	10
+Narsapur	1948	7874	150	14
+Narsapur	1810	7888			aNarsapuram
+Narsapur	1919	7936	4774	17
+Narsapur	1899	7913	1862	16
+Narsapur	1673	7960	1565	17
+Narsapur	1782	7843	4969	17
+Narsapur	1773	7856	1591	14
+Narsapur	1774	7889	5648	17
+Narsapuram	1872	7854	4125	17
+Narsapuram	1810	7888			t
+Narsapuram	1825	8053	4589	5
+Narsapuram	1854	7927	1102	13
+Narsapuru	1685	8056	4118	23
+Narsaraopalli	1822	7787	11	16
+Narsayapalli	1794	7902	4579	23
+Narsenapalli	1827	7836	2278	5
+Narsiagudem	1717	7989	2030	20
+Narsiapalli	1851	7926	2212	16
+Narsimagudem	1791	7955	4515	4
+Narsimbatla	1703	7913	4518	10
+Narsimhalagudam	1726	7992	2118	23
+Narsimhalagudem	1713	7982	402	21
+Narsimhanipet	1865	7910	1961	17
+Narsimhapuram	1712	7938	1437	7
+Narsimhapuram	1726	7986	402	28
+Narsimha Tanda	1786	8000	1372	13
+Narsimhlapalli	1871	7928	5650	11
+Narsimhulupalli Kotla	1864	7906	1961	17
+Narsimlaguda	1757	7987	1768	14
+Narsimlagudem	1769	7995	1768	12
+Narsimlapalli	1829	7884	498	11
+Narsimlapet	1751	7980	4547	18
+Narsimpeta	1862	7847	3811	28
+Narsingabhavi	1637	7897	5721	35
+Narsingaipalli	1638	7810	36	4
+Narsinganaikguda	1772	7988	1768	19
+Narsingapalli	1859	7812	4576	9
+Narsingapuram	1869	7913	1862	21
+Narsingapuram	1772	7938	4513	14
+Narsingapuram	1700	7992	2030	5
+Narsingapuram	1794	7916	2427	24
+Narsingapuram	1911	7890	4497	29
+Narsingapuram	1876	7892	2480	3
+Narsingapuram	1856	7882	91	12
+Narsingapuram	1845	7898	91	12
+Narsingapuram	1847	8011	5649	26
+Narsingapuram	1885	7933	1696	10
+Narsingaraopalli	1795	7943	4514	8
+Narsingaraopalli	1806	7806	596	16
+Narsingi	1804	7843			t
+Narsingi	1739	7836			t
+Narsingi	1802	7807	4008	16
+Narsupalli	1804	7827	1592	1
+Narullaguda	1737	7899	896	14
+Narva	1648	7768	5638	14
+Narwa	1826	7797	11	9
+Narwaipet	1900	7959	4112	12
+Nasaram	1743	7855	165	3
+Nasaram	1799	7887	4579	12
+Nasarlapalli	1680	7886	2990	13
+Nashatarpalli	1867	7996	506	20
+Nasimpet	1725	7972	402	16
+Nasirabad	1909	7817	1299	18
+Nasirabad	1715	7819	2835	8
+Naskal	1789	7943	4513	7
+Naspur	1885	7946			t
+Nasrullabad	1848	7787	3582	11
+Nastepur	1770	7822	4007	16
+Nasurullabad	1673	7820	4544	7
+Nasurullabad Tanda	1672	7821	4544	8
+Natakanipalli	1858	7926	1102	13
+Nattampad	1633	7760	3734	23
+Nathkhanpalli	1698	7844	3997	25
+Natnayapalli	1768	7829	4007	8
+Naubat Pahar	1740	7847	2536	3
+Naulaipalli	1734	7804	76	14
+Nauvanandi	1861	7847	3811	29
+Nawabpet	1767	7924	2427	11
+Nawabpet	1690	7803	4496	14
+Nawabpet	1861	7957	1635	11
+Nawabpet	1834	7966	4900	18
+Nawabpet	1743	7796	76	12
+Navallagudem	1691	7894	4518	15
+Navandgi	1725	7743			aKiadgira
+Nawaper	1774	7815	3800	12
+Nawapet	1772	7840	4007	7
+Navapeta	1865	7892	2480	16
+Nawegaon	1940	7851	2531	7
+Navipet	1877	7801	1293	14
+Nayakangudem	1710	8069	5716	8
+Nayakgudem	1720	8067	5716	11
+Nayakpalli	1775	7996	1768	18
+Nayalkal	1785	7766	3357	17
+Nayalkal	1863	7810	1293	4
+Nayanakunta	1671	7922	4519	18
+Nayanakunta Tanda	1670	7922	4519	17
+Nayanpol	1767	8086	3441	3
+Nehrunagar	1855	7792	3291	13
+Nehrunagar	1741	7849	4541	2
+Nehrunampuram	1739	7838	4538	2
+Nekalpuram	1896	7815	478	22
+Nekkonda	1678	7823	4544	9
+Nekonda	1779	7980	1372	18
+Nela Bekkam	1605	7811	3889	19
+Nelamarri	1704	7976	402	18
+Nelikal	1664	7933	4519	6
+Nellikonda	1652	7779	5638	8
+Nellikonda	1647	7833	1462	2
+Nellikudru	1641	7844	1462	15
+Nellikuduru	1657	7841	1462	13
+Nellipaka	1774	8082	4673	8
+Nellipaka	1766	8100	3441	12
+Nelpatla	1720	8000	2118	16
+Nelpatla Tanda	1722	7999	2118	17
+Nelpatla Tanda	1720	7998	2118	18
+Nellutla	1770	7920	2427	5
+Nelvalpalli	1682	7890	2990	15
+Nemalipuri	1675	8004	5728	17
+Nemanapalli	1860	7934	1102	4
+Nemargomla	1748	7873	4004	6
+Nemillapalli	1677	7762	1385	14
+Nemilipuri	1673	7915	5645	16
+Nemlimet	1806	7784	1386	7
+Nemur	1892	7956	6480	9
+Nendnur	1704	7845	3997	21
+Nerada	1719	7913	3108	5
+Neradgum	1653	7746	4495	21
+Neradmet	1747	7854	4119	3
+Nerala	1816	7957	4901	15
+Neralla	1830	7882	498	10
+Nerallacheruvu	1695	7822	2835	14
+Neralapalli	1667	7829	4544	18
+Nerallapalli	1694	7815	2835	16
+Nerallapalli	1694	7897	4518	11
+Neredcherla	1689	7969	1565	14
+Neredgummu	1662	7898	2990	10
+Neredikonda	1930	7841	2531	15
+Nernamula	1732	7909	896	3
+Neronbhavi	1729	7900	896	10
+Nerpalli	1929	7940	4246	8
+Netapur	1672	7942	4519	19
+Netapur Tanda	1674	7942	4519	20
+Neta Tanda	1762	7962	4547	6
+Niala Kondapalle	1710	8005	2030	15
+Nichin Dona	1672	7993	5728	26
+Nidamanoor	1682	7937	1565	22
+Nidhanpalli	1732	7908	896	4
+Nidanpuru	1692	8042	4118	6
+Nidigonda	1773	7923	2427	9
+Nidigonda	1772	7923	2427	9
+Nidigonda	1772	7922	2427	7
+Nidigonda	1773	7924	2427	9
+Nidijinta	1683	7767	1385	21
+Nidjapla	1785	7788	2366	20
+Nidudavelli	1690	7835	2835	25
+Nidugurti	1668	7755	1385	10
+ni er ma er	1910	7834			aNirmal
+Nigni	1934	7821	2531	28
+Nigrala	1971	7880	3929	28
+Nighwa	1919	7786	3432	14
+Nijalapur	1659	7799	1767	17
+Nizamabad	1867	7810			t
+Nizamabad	1654	7866	4546	16
+Nizamabad	1848	7873	498	13
+Nizamnagar	1663	7878	2990	16
+Nizampet	1809	7788	596	6
+Nizampet	1716	7801	2835	23
+Nizampet	1752	7838	4537	3
+Nizampet	1813	7853	1369	15
+Nizampet Khurd	1815	7857	1369	19
+Nizampur	1768	7800	777	9
+Nizampuram	1886	7805	1293	22
+Nizamsagar Colony	1822	7796	11	6
+Nijanapuram	1748	7971	4547	13
+Nijatigudem	1834	7924	2212	16
+Nilambhavi	1747	7889	3376	5
+Nilampalli	1782	7777	6479	22
+Nillapatla	1732	7895	4926	9
+Nilgiri	1626	7867	4546	16
+Nilguda	1725	8043	5716	24
+Niligudem	1903	7918	4774	18
+Nilihalli	1629	7761	2808	21
+Nilingapalli	1873	7922	1862	15
+Nilkantapalli	1800	7795	596	7
+Nilkurti	1742	7983	4547	26
+Nilojpalli	1842	7894	91	9
+Nilwal	1906	7983	3124	22
+Nimmaguda	1722	7853	4003	7
+Nimmagudem	1856	8010	5649	28
+Nimmalagudem	1699	7924	1431	8
+Nimmalagudem	1777	8095	4673	12
+Nimmalagudem	1775	8139	2001	6
+Nimmani	1723	7923	3108	11
+Nimapalli	1852	7867	498	21
+Nimmatotagudem	1756	7912	2427	19
+Nimbal	1924	7945	4246	10
+Nimbala	1892	7914	1862	10
+Nimmekal	1724	7966	402	12
+Nimguda	1950	7930	3743	16
+Ningnakpalli	1802	7783	1386	7
+Nintur	1781	7860	2804	10
+Nipani	1975	7846	4122	12
+Nirada	1753	7992	1768	11
+Niradavai	1725	7989	2118	27
+Niral	1845	7807	3582	22
+Niralapalli	1726	7873	4925	6
+Nirdapalli	1840	7972	5649	15
+Nirmal	1910	7834			t
+Nirmal	1829	7855	2278	23
+Nirmala	1910	7834			aNirmal
+Nirmala	1757	7925	2427	20
+Nirmata	1701	7898	4518	9
+Nirpeta	1745	7857	4922	4
+Nirukula	1849	7930	1102	16
+Nishani	1945	7919	3743	14
+Nittur	1705	7757	361	22
+Nittur	1860	7933	1102	4
+Nokulvarigudem	1702	7942	1437	16
+Nomul	1717	7869	2535	5
+Nomula	1720	7945	1437	5
+Norakal	1842	7941	4900	15
+Norala	1858	7864	91	28
+Nowgaon	1933	7939	4246	8
+Nowgaon	1948	7939	3743	17
+Nowgura	1946	7925	3743	11
+nrml	1910	7834			aNirmal
+Nugur	1834	8056	4589	10
+Nukalumari	1856	7885	91	10
+Nukanpalli	1872	7891	2480	9
+Nuktipad	1699	7767	361	30
+Nulagondi	1943	7880	150	8
+Nunegudem	1752	7931	2427	28
+Nurjahanpet	1703	7971	402	16
+Nurmitta	1805	7898	4579	12
+Nustlapur	1832	7916	2212	13
+Nutalkal	1768	7844	1591	7
+Nutankal	1733	7970	402	22
+Nuthapadu	1708	8071	5716	12
+Nutigudem	1760	8132	2001	24
+Nutpalli	1894	7823	478	13
+Nuvapet	1818	7917	2212	29
+Nyalapogula	1763	7927	2427	16
+Nyalta	1735	7811	3996	14
+Obaipalli	1814	7830	1592	12
+Obalapur	1667	7747	1385	9
+Obalapur	1645	7745	6106	13
+Obgalapuram	1832	7944	4900	5
+Oblapuram	1900	7867	4497	6
+Oblapuram	1773	7948	4513	17
+Oblayapalli	1667	7788	1767	14
+Obuladrigudem	1739	7974	4547	23
+Odagudem	1870	8024	506	33
+Odagudem	1870	8009	506	21
+Oddagudem	1819	8062	4589	16
+Odela	1846	7945	4900	18
+Odepalli	1867	7798	3291	10
+Oddlagudem	1720	8096	4134	11
+Oddugudem	1924	7978	3918	31
+Oddugudem	1911	7985	3124	29
+Oddugudem	1911	7986	3124	29
+Oddugudem	1828	8058	4589	10
+Ogalapuram	1806	7967	4517	7
+Ogodu	1725	7946	1437	11
+Olampalli	1847	7915	4822	4
+Omerkhan Daira	1727	7867			aUmarkhanguda
+Omlagani Tanda	1679	7982	2030	28
+Omlapuram	1812	7897	4579	9
+Ompalle	1833	8042	4589	10
+Onajipeta	1854	7839	4576	22
+Onnampalli	1824	7932	4900	19
+Onnampalli	1814	7945	4901	16
+Onnaram	1850	7911	1961	2
+Ongravanpalli	1639	7889	4546	27
+Ontichintagudem	1812	8074	4126	23
+Onti Mamidi	1927	7919	3743	14
+Oopal	1741	7856			aUppal Kalan
+Orlakonda	1725	7986	402	28
+Orugallu	1800	7958			aWarangal
+Osirikapalli	1782	7840	4007	18
+Osmannagar	1852	7932	1102	12
+Osmannagar	1710	7934	1431	9
+Osmannagar	1744	7828	4138	6
+Osmania University	1741	7853			t
+Ourga	1907	7809	3432	14
+Pachchagani Tanda	1679	7980	1565	27
+Pacharla	1594	7774	5032	31
+Pacharla Bhavi	1673	7898	5645	3
+Pachgaon	1931	7945	4246	3
+Pachgaon	1886	7917	1862	5
+Pachilla	1750	7929	2427	29
+Pach Tanda	1717	7971	402	10
+Padakanti	1869	7828	3811	11
+Padamati Tanda	1663	7911	5645	15
+Padampalli	1840	7761	2916	17
+Padgal	1883	7838	3811	12
+Padgapur	1830	8022	4589	29
+Padigapuram	1846	8047	4589	22
+Padikuntapalli	1831	7899	2212	20
+Padkal	1708	7826	2835	6
+Padkal	1694	7840	2835	26
+Padmanabanpalli	1811	7872	553	14
+Padmapuram	1804	8051	4589	25
+Padmati Tanda	1763	7935	2427	23
+Padra	1644	7888	4546	26
+Padrae	1851	7860	498	26
+Padrai	1836	7870	498	12
+Padrivarigudem	1711	7945	1437	6
+Padukanti Tanda	1709	7837	3997	11
+Pagadabanda	1643	7745	6106	12
+Pagadepalle	1716	7755	361	10
+Pagadimarri	1670	7749	1385	6
+Pagadpalli	1800	7779	1386	5
+Pagdial	1722	7771	361	14
+Pagdi Gowila	1797	7839	4969	7
+Pagdimarri	1700	7917	1431	12
+Pagerigudem	1923	7941	4246	13
+Pagidipalli	1753	7987	1768	16
+Pagidipalli	1677	7899	5645	6
+Pagidipalli	1749	7884	2673	1
+Pagidyala	1688	7775	4496	28
+Pagrapalli	1919	7942	4246	16
+Pagrapalli	1920	7941	4246	16
+Pagrapalli	1851	7947	1102	16
+Pagunta	1628	7755	6106	22
+Pahadisharif	1727	7847	4539	4
+Paharibanda	1929	7926	3743	8
+Pahelvanpuram	1742	7898	3376	14
+Paidagudem	1792	8098	4126	17
+Paidagudem	1760	8123	2001	28
+Paidakulamadugu	1790	8096	4126	14
+Paidimal	1845	7800	3582	15
+Paidiipalli	1802	7962	4517	4
+Paidipalli	1822	7970	4900	24
+Paidpalli	1911	7903	4548	32
+Painampalli	1729	7986	402	30
+Paipadu	1596	7787	5032	19
+Pairawaram	1761	7873	2673	17
+Paithra	1796	7809	4008	10
+Pazraguda	1715	7939	1437	4
+Pajur	1707	7937	1431	11
+Pakal	1851	7851	2278	27
+Pakhal	1755	7947	4547	20
+Pakpatla	1899	7833	478	3
+Paladgu	1787	7784	1386	20
+Paladugu	1740	7920	896	17
+Pallaguda	1781	7893	5648	25
+Palagudem	1800	8069	4126	17
+Palagudem	1771	8102	3441	14
+Palagudem	1753	8114	3441	31
+Palagudem	1767	8120	2001	25
+Palagudem	1779	8136	2001	3
+Palagutta	1729	7817	436	9
+Pallagutta	1788	7933	2754	6
+Palakeedu	1680	7971	1565	17
+Palakurti	1766	7943	4513	21
+Palakurthy	1872	7938			t
+Pallamarri	1656	7780	5638	13
+Palamokala	1809	7896	4579	9
+Palampet	1830	7993	5594	12
+Palapnur	1766	7817	708	10
+Palarancha	1794	7803	4008	11
+Pallarguda	1792	7974	4516	12
+Palat	1779	7846	4007	17
+Palawaram	1709	7997	2030	11
+Palay	1615	7777	2808	10
+Palcherla	1626	7772	2808	9
+Palda	1877	7808	1293	11
+Pallegadda	1795	7797	596	12
+Pallegadda	1692	7803	4496	16
+Pallelabhavi	1734	7922	896	15
+Palem	1723	7946	1437	8
+Palem	1829	8060	4589	12
+Palem	1828	8060	4589	11
+Palem Annaram	1693	7993	2030	8
+Pallepadu	1607	7800	5032	24
+Pallepahad	1732	7927	3108	18
+Pallepahad	1752	7918	2427	23
+Palerla	1691	7762	1385	22
+Pallerla	1742	7915	896	15
+Palleru	1721	7992	2030	24
+Pallevada	1717	8073	4674	12
+Pallewada	1733	7918	896	10
+Pallevampu	1742	7896	3376	13
+Palgukoti Tanda	1666	7901	5645	6
+Palgul	1882	7981	3124	4
+Palliam	1886	7844	478	15
+Palligadda	1662	7774	5638	21
+Palligudem	1741	7878	3360	7
+Pallikonda	1867	7848	4125	25
+Pallipadu Tanda	1671	7904	5645	4
+Pallipahad	1794	7876	2804	13
+Pallipahad	1760	7882	3376	12
+Pallipahad	1682	7912	5645	17
+Palipalpula	1711	7911	3108	13
+Palli Tanda	1680	7878	2990	19
+Palkapalli	1641	7860	6477	3
+Palmakul	1719	7830	3997	5
+Palmala	1867	8022	506	33
+Palmamaddi	1805	7853	1369	11
+Paloncha	1760	8071			t
+Paloncha	1758	8068			aPalwancha
+Palsi	1923	7790	3432	15
+Paltam	1868	7932	5650	8
+Paltoni Tanda	1667	7924	4519	13
+Palugalagadda	1695	7813	2835	16
+Palugumidi Tanda	1663	7912	5645	16
+Palugu Tanda	1707	7773	361	26
+Palugu Tanda	1673	7949	1565	18
+Paluncha	1832	7844	2278	10
+Palluru	1759	8121	2001	30
+Paluvayi	1676	7903	5645	6
+Palwancha	1758	8068			t
+Palvatla	1788	7792	2366	17
+Palwela	1713	7904	3108	15
+Palvelpula	1804	7955	4901	1
+Pamalawada	1933	7897	4548	8
+Pamalparti	1777	7870	2804	9
+Pamana	1727	7812	436	14
+Pamangundla	1718	7926	1431	14
+Pambapur	1927	7974	504	29
+Pambapuram	1848	8004	5649	19
+Pamkunta	1776	7891	5648	20
+Pampad	1791	7776	1386	14
+Pampalli	1789	7823	4008	14
+Pamreddipalli	1646	7808	36	10
+Pamregadi	1633	7905	5721	34
+Pamulapalle	1790	8088	4126	6
+Pamulpad	1707	7955	402	11
+Pamunuru	1837	8059	4589	15
+Pannalgudem	1721	7943	1437	5
+Panapalli	1616	7778	2808	9
+Panapatar	1942	7886	4548	7
+Panchadevpadu	1636	7755	6106	20
+Panchaguda	1896	7809	3432	21
+Panchalingal	1641	7757	6106	23
+Panchalingala	1756	7781	777	16
+Panchgaon	1800	7777	1386	4
+Pandanepalli	1724	7932	1437	14
+Pandharwara	1980	7860	3929	16
+Pandela	1847	7950	4900	18
+Panderpad	1922	7786	3432	16
+Pandevarugudem	1765	8104	3441	16
+Pandiam	1774	8021	13	21
+Pandibore Penta	1608	7881	435	6
+Pandikunta	1857	7903	1961	10
+Pandimadagu	1854	7854	2278	32
+Pandipampula	1842	8015	5649	31
+Pandirajupalle	1761	8125	2001	26
+Pandlapuram	1836	7897	91	16
+Pandlavarigudem	1733	8119	4134	35
+Pandu Farm	1868	7790	3291	2
+Panduguda	1942	7855	2531	11
+Pandulapalli	1866	7961	1635	6
+Pandurangapuram	1767	8097	3441	8
+Pandwapur	1909	7880	4497	17
+Pangadipalli	1841	7964	4900	19
+Pangadipalli	1820	7955	4900	13
+Pangal	1625	7799	1973	15
+Pangal	1625	7813	36	14
+Pangal	1708	7929	1431	3
+Pangdi	1950	7843	2531	9
+Pangra	1918	7796	3432	7
+Pangra	1866	7812	1293	3
+Pangrapipri	1960	7848	4115	7
+Pangri	1896	7973	3124	13
+Pangri	1911	7790	3432	6
+Pangri	1938	7897	4548	7
+Pangri Madra	1925	7915	3743	18
+Panguvankunta	1674	7932	4519	18
+Panguvankunta Tanda	1674	7931	4519	17
+Panigiri	1742	7947	4547	27
+Panjagudam	1707	7856	2535	17
+Panjagutta	1742	7845	2536	4
+Panjugula	1660	7847	2287	7
+Panzu Mahajangura	1927	7941	4246	9
+Pankana	1867	8019	506	31
+Pankera	1783	7982	1372	14
+Pantang	1725	7896	4926	7
+Pantapalle	1741	8141	1023	30
+Panthini	1785	7960	4515	7
+Pantulavaribhavi	1749	7910	5648	20
+Pantulugani Tanda	1789	7936	2754	4
+Panukabanda	1743	7922	896	21
+Panumativanigudem	1740	7896	3376	15
+Paonur	1869	7967	1635	5
+Papagal	1666	7831	2287	19
+Papakkapalli	1838	7954	4900	10
+Papammagudem	1908	7905	1862	30
+Papannapalli	1826	7901	4579	23
+Papannapet	1804	7809	4008	18
+Papanpet	1931	7991	3918	15
+Papatlabavi	1696	7913	4518	8
+Papayyagudem	1802	8056	4589	29
+Papayapalli	1836	7949	4900	6
+Papayapalli	1819	7942	4900	15
+Papayyapet	1784	7991	1372	10
+Papiapalli	1837	7884	498	4
+Papireddigudem	1697	7901	4518	5
+Papkapuram	1830	8045	4589	6
+Papponibavigudem	1691	7906	4518	8
+Papreddyguda	1701	7827	2835	11
+Papureddipalem	1686	8055	4118	21
+Para	1940	7889	4548	3
+Para	1943	7913	3743	18
+Parachikalagudem	1728	7922	3108	11
+Parada	1722	7928	3108	16
+Paradpalli	1831	7780	3582	11
+Paralagadda Tanda	1709	7885	4926	19
+Paralpalli	1785	7845	4969	14
+Paramat Garlapadu	1588	7778	5032	25
+Paramdoli	1954	7895	4548	19
+Paramidkancha Tanda	1717	7838	4157	10
+Parasamba	1705	8011	2030	16
+Parasdari	1966	7836	4115	16
+Pardhi	1808	8091	4126	19
+Pardi	1967	7864	3929	11
+Pardi	1956	7969	504	15
+Pardi Buzurg	1924	7799	3432	15
+Pardi Buzurg	1941	7830	2531	17
+Pardiguda	1728	7844	4157	4
+Pardi Khurd	1940	7828	2531	19
+Pardi Tanda	1941	7829	2531	17
+Pareddigudem	1686	7976	1565	21
+Parepalli	1751	7922	2427	25
+Pareswara	1959	7879	150	24
+Pareula	1635	7758	6106	23
+Pargaon	1953	7962	504	7
+Pargi	1718	7788	76	18
+Paridupur	1655	7777	5638	12
+Parigapuram	1851	8033	4589	32
+Pariwada	1816	7915	4579	29
+Parivedala	1667	7922	4519	14
+Parkal	1820	7970	4517	23
+Parkal	1878	7921	1862	10
+Parkalgunta	1814	8063	4589	20
+Parkapalli	1854	7938	1102	8
+Parked	1770	7966	4547	13
+Parkipalli	1865	7991	506	23
+Parlapalli	1679	7905	5645	9
+Parlapalli	1861	8005	5649	28
+Parlapalli	1829	7922	2212	20
+Parlapalli	1833	7959	4900	11
+Parmala	1620	7777	2808	4
+Parmalla	1820	7813	11	12
+Parmandoddi	1642	7750	6106	16
+Parmataguda	1711	7900	4518	16
+Parmatpalli	1669	7880	2990	13
+Parnasala	1793	8090	4126	7
+Parotapur	1754	7872	4004	11
+Parpalli	1775	7895	5648	18
+Parpalli	1889	7985	3124	7
+Parpalli	1677	7782	1767	18
+Parpalli	1897	7845	478	10
+Parpalli	1851	7960	1635	17
+Parpalligudem	1708	7917	1431	10
+Parshagani Tanda	1684	7907	5645	15
+Parsaipalli	1737	7952	1437	25
+Parshan Nambal	1929	7935	3743	11
+Parsapur	1707	7765	361	21
+Parshegani Tanda	1696	7827	2835	14
+Parsewada	1951	7906	4548	22
+Parthakulalanka	1751	8102	3441	22
+Partanapalli	1885	7928	1862	7
+Partapur	1765	7867	6481	19
+Partapur	1739	7861	4923	2
+Paruguda	1706	7845	3997	20
+Parusapur	1691	7759	1385	21
+Paruta Singaram	1739	7866	4001	7
+Parvatagiri	1698	7921	1431	11
+Parvataipalli	1659	7829	1462	12
+Parvatamgudem	1759	7978	4547	13
+Parvatapur	1707	7806	2835	15
+Parvatapur	1646	7848	1462	17
+Parvatapuram	1815	7833	1592	14
+Parvatapuram	1705	8086	4674	18
+Parvatgiri	1757	7993	1768	9
+Parvatgiri	1774	7973	4547	19
+Parvatgudem	1751	7977	4547	14
+Parvatipet	1926	7970	4246	25
+Parweda	1741	7810	3996	8
+Pashamvanigudem	1681	7902	5645	11
+Pasarkonda	1809	7967	4517	11
+Pasarmadla	1774	7911	2427	5
+Passavonigudem	1670	7933	4519	13
+Pasmamla	1735	7865	4001	8
+Pasnur	1740	7955	4547	23
+Pasnur	1867	7877	1992	18
+Paspul	1637	7753	6106	19
+Paspul	1629	7833	1462	22
+Pasra	1820	8017	5594	24
+Pastala	1742	7954	4547	22
+Pasunur	1683	7893	5645	14
+Pasupul	1660	7769	5638	22
+Pasupula	1924	7859	4497	23
+Pata Chinnamagudem	1716	8067	5716	8
+Pata Dongakurti	1868	7931	5650	9
+Pata Duntapalli	1817	7833	1592	16
+Pata Ganesapadu	1723	8090	4134	4
+Pata Agiryal	1702	7806	2835	16
+Pataguda	1914	7929	4774	12
+Patagudem	1957	7850	4115	9
+Pata Gudibanda	1696	7997	2030	5
+Pata Gudur	1876	7922	1862	12
+Patagura	1959	7877	150	24
+Pata Indarweli	1949	7867	150	18
+Pata Issipet	1828	7965	4900	18
+Pathakodangal	1709	7765	361	20
+Pata Alugaon	1899	7993	506	16
+Pata Madiral	1878	7932	5650	10
+Patan	1972	7881	3929	29
+Pata Narsimbatla	1702	7913	4518	9
+Patancheroo	1753	7826			aPatancheru
+Patancheru	1753	7826			t
+Patapalem	1627	7761	2808	20
+Patapalli	1663	7762	1385	18
+Patapalli	1614	7802	36	26
+Pata Perur	1854	8039	4589	32
+Pata Rajampet	1828	7835	2278	4
+Pata Rayudupalem	1714	8066	5716	6
+Patarchad	1651	7765	5638	18
+Patthargatti	1736	7848	2536	3
+Patarlapad	1729	7967	402	18
+Patarlapad	1736	7996	2891	22
+Patarlapalli	1827	7956	4900	8
+Pata Singapuram	1912	7859	4497	10
+Pata Suriapet	1723	7964	402	11
+Pata Utnur	1938	7877	150	1
+Pata Vangividu	1697	8034	4118	6
+Pata Yerraboinpalle	1713	8052	5716	9
+Patelcheruvu	1713	7880	2535	17
+Patelguda	1710	7827	3997	6
+Patelguda	1717	7863	2535	4
+Patelguda	1768	7908	2427	10
+Patelguda	1768	7922	2427	9
+Patelgudam	1716	7814	2835	11
+Patelgudem	1755	7829	1134	3
+Patel Tanda	1664	7913	5645	16
+Pati	1860	8031	4589	42
+Patti	1854	7974	1635	15
+Patti	1750	7824	1134	4
+Patial	1880	7935	5650	10
+Patigadda	1697	7836	2835	20
+Patigadda	1690	7808	2493	15
+Pattikunta	1857	7900	1961	13
+Patimatla	1742	7931	896	27
+Pattipak	1869	7914	1862	21
+Pattipaka	1778	7979	1372	20
+Pattipaka	1762	8129	2001	23
+Pattipalli	1771	7796	777	11
+Patlopalli	1792	7834	4969	13
+Patlur	1759	7779	777	17
+Patnapur	1934	7827	2531	21
+Patnapur	1947	7891	4548	10
+Patnapur	1937	7912	3743	17
+Patrapuram	1829	8059	4589	11
+Patrela Chenu Penta	1642	7899	2990	32
+Pattubadi Buggaram	1929	7845	2531	15
+Pattuchira	1771	8105	3441	18
+Patur	1809	7832	1592	8
+Patur	1778	7828	4007	16
+Patur	1776	7830	4007	13
+Patur Bayal	1623	7883	435	18
+Paunampalli	1688	7885	2990	22
+Paurguda	1953	7941	504	18
+Pawarguda	1938	7893	4548	2
+Pavargudem	1937	7903	4548	13
+Pavuralagattu	1659	7914	4519	19
+Payabatala	1844	8050	4589	19
+Payam Munda	1784	7838	4969	17
+Payapuram	1718	8051	5716	13
+Payarmur	1915	7824	1299	12
+Pebberu	1621	7799	36	20
+Peddabaigudem	1732	7901	896	10
+Pedda Bamapur	1872	8000	506	14
+Pedda Banda	1945	7956	504	4
+Pedda Bandirevu	1773	8110	3441	23
+Pedda Bashirabad	1751	7848	4130	3
+Pedda Bhavi	1757	7910	5648	16
+Peddabhavi	1733	7922	896	14
+Pedda Bhavigudem	1755	7908	5648	15
+Pedda Bhavigudem	1745	7922	896	23
+Peddabavigudem	1695	7901	4518	6
+Peddabavigudem	1674	7904	5645	4
+Peddabhavigudem	1729	7927	3108	17
+Pedda Bekkam	1605	7811	3889	19
+Pedda Bellala	1908	7881	4497	18
+Pedda Bodha	1909	7952	4112	5
+Pedda Boparam	1908	7959	4112	11
+Pedda Borgaon	1872	7813	1293	7
+Pedda Bunkur	1857	7937	1102	5
+Pedda Achampalli	1848	7899	1961	11
+Pedda Chikod	1821	7863	553	25
+Pedda Chintakunta	1659	7777	5638	16
+Pedda Chintakunta	1777	7827	4007	16
+Pedda Chintanapalle	1770	8143	2001	13
+Peddachintarevula	1632	7773	3734	9
+Pedda Dagada	1605	7816	3889	19
+Pedda Dhanavadu	1589	7767	2860	24
+Pedda Dharpalli	1681	7794	4496	6
+Peddadinne	1610	7783	2808	15
+Pedda Adirala	1685	7830	2493	19
+Pedda Adsarlapalli	1669	7907	5645	8
+Pedda Edgi	1839	7759	2916	18
+Pedda Ekuthota	1772	8141	2001	10
+Peddagattu Tanda	1661	7922	4519	10
+Pedda Gollagudem	1848	8047	4589	23
+Pedda Gopavaram	1685	8047	4118	14
+Peddagudem	1738	7877	4005	7
+Pedda Gummadam	1661	7915	4519	18
+Peddagutta	1775	7838	4007	10
+Peddagutta Tanda	1722	7826	436	5
+Peddaipalli	1693	7819	2835	16
+Pedda Jatram	1666	7758	1385	13
+Pedda Kalwala	1858	7936	1102	4
+Peddakaparti	1724	7907	3108	6
+Pedda Karpamla	1630	7839	1462	22
+Pedda Kodapak	1817	7974	4517	21
+Pedda Kodapgal	1828	7776	3582	17
+Pedda Kodur	1815	7889	4579	5
+Pedda Koinur	1933	7893	4548	5
+Peddakomatipalli	1834	7960	4900	12
+Peddakonda	1755	8140	2001	28
+Pedda Kondur	1732	7890	4926	7
+Peddakothapalle	1630	7836	1462	21
+Pedda Kurpal	1775	7985	1372	20
+Peddalavaripalle	1863	7908	1961	15
+Pedda Lingalched	1682	7774	1385	27
+Pedda Lingapur	1828	7888	498	14
+Pedda Madhawaram	1729	7945	1437	14
+Pedda Madur	1760	7930	2427	21
+Peddammagadda Tanda	1652	7909	5645	24
+Peddamal	1734	7766	361	13
+Pedda Mallareddi	1817	7846	1369	15
+Pedda Mandandi	1643	7802	36	8
+Pedda Manepalli	1945	7979	3918	23
+Pedda Mangaiaram	1734	7826	436	8
+Pedda Marur	1600	7815	3889	14
+Pedda Marur	1601	7816	3889	15
+Peddamma Tanda	1714	7831	3997	3
+Pedda Mattapalle	1760	8134	2001	24
+Peddamidisileru	1809	8086	4126	18
+Peddammogudem	1763	7833	4007	5
+Peddampalli	1841	7964	4900	20
+Peddampeta	1848	7950	4900	20
+Pedda Mudnur	1639	7836	1462	11
+Pedda Mungal	1660	7910	5645	17
+Pedda Mungalched	1651	7791	5638	13
+Pedda Munugal	1717	8030	6482	17
+Pedda Mupparam	1748	7968	4547	12
+Pedda Nagaram	1746	7982	4547	22
+Pedda Nallaballi	1790	8093	4126	11
+Pedda Nandigaon	1706	7761	361	22
+Pedda Narasingapeta	1762	8119	2001	29
+Pedda Nekonda	1779	7976	1372	20
+Peddanemla	1735	7977	402	28
+Pedda Netnur	1929	7897	4548	11
+Peddangal	1869	7842	3811	18
+Peddangal	1869	7839	3811	17
+Peddangal	1867	7838	3811	18
+Pedda Padsala	1747	7933	896	32
+Peddapadu	1739	8126	1023	43
+Peddapahad	1628	7774	2808	8
+Peddapahad	1778	7910	2427	8
+Peddapalle	1801	8085	4126	9
+Peddapalli	1861	7937			t
+Peddapalli	1637	7840	1462	15
+Peddapalli	1617	7776	2808	8
+Peddapalli	1719	7901	3108	13
+Peddapalli	1680	7810	2493	5
+Peddapalli	1957	7844	4115	12
+Peddapalli	1823	7833	2278	10
+Peddapalli	1829	7944	4900	6
+Pedda Pendyala	1792	7941	4513	9
+Peddapet	1867	8009	506	23
+Peddapet	1921	7960	4246	20
+Peddapeta	1872	7955	6478	2
+Peddapetta	1899	7911	1862	18
+Peddapetta	1891	7928	1862	8
+Peddapetta	1880	7943	880	2
+Pedda Potulapadu	1594	7797	5032	10
+Peddapur	1790	7798	2366	12
+Peddapur	1761	7803	4498	6
+Peddapur	1747	7776	76	22
+Peddapur	1641	7827	1462	10
+Peddapur	1649	7854	6477	14
+Peddapur	1905	7934	4774	1
+Peddapur	1789	7839	4969	12
+Peddapuram	1862	7922	1102	17
+Peddapuram	1683	7774	1385	27
+Peddapuram	1690	7897	4518	13
+Peddapuram	1881	7866	4125	5
+Peddapuram	1719	8101	4134	16
+Peddapuram	1803	7973	4517	9
+Pedda Purla	1660	7754	1385	17
+Pedda Rajamur	1666	7778	5638	24
+Pedda Ratipalli	1850	7956	1635	20
+Peddareddiguda	1758	7892	5648	2
+Peddareddigudem	1686	7910	4518	14
+Peddareddipet	1777	7795	3800	14
+Peddareddipet	1815	7804	11	5
+Pedda Revalli	1691	7826	2835	20
+Pedda Arukuru	1765	8127	2001	21
+Pedda Shakarga	1853	7762	2916	5
+Pedda Sangam	1834	7809	11	17
+Pedda Sitaram Tanda	1700	7975	402	21
+Pedda Sivanur	1793	7850	4969	6
+Pedda Suraram	1710	7936	1437	10
+Pedda Tandrapadu	1593	7777	5032	27
+Pedatapalli	1805	7819	1592	7
+Peddatupra	1717	7831	3997	3
+Pedda Uppal	1741	7856			aUppal Kalan
+Pedda Wadala	1858	7973	1635	10
+Pedda Vangera	1756	7958	4547	8
+Pedda Vangera Tanda	1753	7959	4547	9
+Pedda Varwal	1697	7781	4496	29
+Peddawedu	1721	7820	436	9
+Pedavidu	1676	7984	2030	29
+Peddavuru	1673	7921	4519	20
+Pedmadagu	1887	7877	1992	8
+Pedmajiwadi	1844	7824	2278	17
+Peddonibhavi	1715	7935	1437	9
+Peddur	1637	7844	1462	17
+Peddur	1910	7877	4497	15
+Peddur	1838	7877	498	4
+Pega	1779	8121	2001	19
+Pegadapalli	1870	7907	2480	19
+Pegadapalli	1882	7958	4447	9
+Pegadapalli	1805	7958	4901	5
+Pegadpalli	1874	7790	3291	8
+Pegallapadu	1684	8045	4118	13
+Pegarapalli	1851	8012	5649	29
+Pegarla	1876	7865	1992	10
+Pekalgudem	1919	7978	4112	33
+Pelgu Tanda	1679	7877	2990	20
+Pembarti	1769	7912	2427	6
+Pembarti	1808	7954	4901	6
+Pembatla	1887	7893	2480	9
+Pembi	1920	7864	4497	16
+Penaballi	1721	8066	5716	13
+Penagadapa	1743	8062	5646	10
+Penchakalpadu	1739	8118	4134	37
+Penchikalpadu	1612	7796	2808	22
+Penchikalpet	1925	7978	3918	30
+Penchkaipahad	1751	7894	3376	6
+Penchkalpahad	1913	7808	3432	13
+Pendaldari	1928	7823	1299	23
+Pendelwara	1971	7835	4115	18
+Pendirloddi	1958	7857	4115	10
+Pendlipakala	1667	7899	5645	6
+Pendpalli	1909	7807	3432	11
+Pendyal	1713	7837	3997	9
+Penkonda	1765	7992	1768	11
+Penpahad	1702	7968	402	15
+Penpaka	1802	8069	4126	18
+Pentahkalam Farm	1872	7792	3291	7
+Penta Khurd	1864	7785	3291	5
+Pentlavelli	1608	7826	1414	24
+Penugolu	1852	8058	4589	30
+Penupaka	1761	8080	1201	10
+Perakapalli	1866	7920	1102	19
+Perakpalli	1906	7955	4112	6
+Perakunta	1926	7927	3743	12
+Peralla	1835	7903	2212	15
+Perapalli	1677	7752	1385	4
+Perentpalle	1746	8148	1023	30
+Perindammagudem	1714	7936	1437	8
+Peerzadguda	1739	7859			aPirzadaguda
+Perkabhavigudem	1718	7939	1437	5
+Perkakondawaram	1725	7943	1437	10
+Perkampalle	1719	7755	361	8
+Perkapalli	1882	7892	2480	3
+Perkasingawaram	1716	7995	2030	18
+Perket	1879	7831	3811	3
+Perpalli	1879	7924	1862	8
+Perpalli	1865	7947	1102	11
+Perugukosampeta	1773	8093	4673	8
+Perumandlabhavigudem	1733	7926	3108	18
+Perumandlagudem	1785	7958	4515	7
+Perur	1803	7822	1592	5
+Perur	1853	8040	4589	31
+Peruvancha	1717	8058	5716	7
+Perwal	1662	7903	5645	11
+Pesarkunta	1930	7967	4246	22
+Peta	1694	8041	4118	6
+Peta	1726	7859	4003	1
+Petta	1829	7800	11	10
+Petta	1888	7832	3811	11
+Petta Chintalpalli	1874	7931	5650	8
+Pettapahad	1701	7965	402	15
+Pialmaddi	1708	7761	361	19
+Pichara	1797	7930	2754	15
+Pidampalli	1687	7751	2653	13
+Pidarpalli	1835	7922	2212	14
+Pide Sherla	1831	7961	4900	12
+Pidikiryal	1705	7816	2835	5
+Pidiripahad	1682	7758	1385	13
+Pikalnayak Tanda	1714	7967	402	5
+Pikilipur	1732	7874	4005	9
+Pillaipalli	1737	7874	4005	9
+Pillalamarri	1717	7958	402	5
+Pillamadugu	1945	7870	150	12
+Pillaniguda	1721	7829	3997	7
+Pilaram	1738	7782	76	10
+Pilgamma	1728	7870	4925	4
+Pilligudem	1728	7918	3108	7
+Pilligundla	1758	7786	777	11
+Pilligundla Tanda	1667	7765	1385	19
+Pilligundla Tanda	1666	7907	5645	10
+Pilligundla Tanda	1665	7934	4519	8
+Pillipalli	1700	7860	2535	22
+Pilluni	1774	7784	777	18
+Pilutla	1781	7833	4007	17
+Pimpalgaon	1897	7797	2959	15
+Pinnaram	1892	7984	3124	8
+Pinnavuru	1672	7918	5645	19
+Pinnayapalem	1719	7957	402	8
+Pinchakalpet	1816	7941	4900	18
+Pindipole	1730	7994	2118	22
+Pinjarla	1711	7832	3997	6
+Pioneer Bazaar	1753	7852	4010	3
+Pippaldhari	1933	7830	2531	20
+Pipalgaon	1970	7866	3929	13
+Pipalpahad	1722	7885	4926	7
+Pipalpalli	1786	7778	1386	19
+Pipardari	1960	7864	3929	13
+Piparwada	1978	7857	3929	12
+Piperi	1800	7776	1386	4
+Pipri	1911	7800	3432	4
+Pipri	1943	7842	2531	4
+Pipri	1954	7859	4115	15
+Pipri	1962	7883	4548	28
+Pipri	1897	7813	3432	23
+Pipri	1883	7828	3811	5
+Pipri	1865	7848	4125	27
+Pirancheru	1736	7838	3998	2
+Phirangipatar	1927	7892	4548	12
+Piriapalli	1774	7881	2804	18
+Pirikivid	1673	7788	1767	12
+Pirzadaguda	1739	7859			t
+Pirlaguda	1705	7814	2835	8
+Pirlaguda	1734	7860	4117	5
+Pirlaguda	1727	7874	4925	7
+Pirlapalli	1789	7866	2804	6
+Pirmalpalli	1634	7839	1462	17
+Pirohed	1791	7870	2804	7
+Pisra	1923	7850	1299	22
+Pisupalem	1826	7920	2212	21
+Pisupalli	1832	7907	2212	14
+Pittabangaram	1946	7863	150	18
+Pittalagudem	1689	7911	4518	11
+Pittalanka	1755	8088	3441	13
+Pittalguda	1762	7860	1591	12
+Pitampalli	1721	7903	3108	10
+Pittampalli	1714	7925	1431	9
+Pitarikunta	1975	7847	4122	11
+Pithgaon	1968	7883	3929	30
+Pitlam	1822	7782	3582	18
+Pitlapur	1838	7768	3582	21
+Pochammagudem	1722	7938	1437	8
+Pochammagudi	1924	7904	4548	21
+Pochammapalli	1841	7929	2212	17
+Pochammaralu Tanda	1703	7854	2535	22
+Pochampad	1897	7833	478	3
+Pochampalli	1835	7883	498	5
+Pochampalli	1735	7882			t
+Pochampalli	1853	7980	5649	13
+Pochampalli	1919	7854	4497	19
+Pochampalli	1690	7905	4518	9
+Pochampalli	1758	7955	4547	11
+Pochampalli	1940	7861	2531	17
+Pochampalli	1883	7839	3811	13
+Pochampalli	1866	7848	4125	26
+Pochampalli	1749	7895	3376	7
+Pochampet	1899	7901	2480	24
+Pochannapet	1775	7904	2427	13
+Pochanikunta	1745	7917	896	20
+Pochanpalli	1913	7943	4112	11
+Pochanpalli	1842	7956	4900	15
+Pocharam	1718	7860	2535	6
+Pocharam	1830	7770	3582	21
+Pocharam	1871	7800	1293	11
+Pocharam	1841	7791	3582	5
+Pocharam	1796	7783	1386	10
+Pocharam	1755	7824	4011	2
+Pocharam	1812	7817	1592	12
+Pocharam	1814	7968	4517	17
+Pocharam	1744	7864	4004	5
+Pochatpalli	1805	7819	1592	7
+Pochavaram	1773	7795	777	12
+Pochavaram	1760	8115	3441	28
+Pochawaram	1727	7994	2118	21
+Pochawaram	1750	7959	4547	11
+Pochera	1934	7836	2531	14
+Pochetpalli	1851	7884	91	6
+Pochiraddiguda	1723	7839	4157	4
+Pochra	1970	7850	4122	5
+Pochvaram	1747	8141	1023	35
+Poddatur	1740	7820	3995	10
+Poddatur	1736	7896	4926	13
+Podur	1615	7782	2808	10
+Podur	1862	7896	2480	19
+Pogakugudem	1666	7905	5645	8
+Pogilonpalli	1799	7801	596	12
+Pogulla	1640	7917	4519	26
+Pogullapalle	1755	8088	3441	14
+Pohar	1969	7877	3929	24
+Poklaguda	1746	7866	4004	3
+Pokkur	1873	7981	3124	14
+Polaipalli	1644	7852	6477	13
+Polakonda	1754	7944	4547	24
+Polamapalli	1854	8001	5649	20
+Polampalli	1927	7966	4246	21
+Polampalli	1916	7961	4112	17
+Polampalli	1830	7924	2212	19
+Polampalli	1798	7844	4969	2
+Polaram	1853	7998	5649	17
+Polaram	1721	7816	436	12
+Polas	1883	7896	2480	6
+Polavaram	1765	8081	4673	8
+Polayagudem	1702	7984	2030	14
+Polegani Tanda	1658	7885	2990	15
+Polepalle	1668	7919	4519	18
+Polepalle Tanda	1667	7919	4519	17
+Polepalli	1663	7889	2990	8
+Polepalli	1683	7812	2493	6
+Polepalli	1755	7971	4547	6
+Polesar	1937	7895	4548	4
+Polimadagu	1895	7945	4844	2
+Polimerajulabhavigudem	1750	7914	5648	23
+Polipaka	1761	8112	3441	26
+Polkampalli	1722	7871	4925	6
+Polkampalli	1768	7786	777	12
+Polkampalli	1694	7757	2653	20
+Polkampalli	1676	7913	5645	15
+Polkanti	1911	7900	4548	31
+Polkapahad	1642	7817	36	12
+Polmalla	1738	7970	4547	23
+Polsettipalli	1639	7860	6477	3
+Polukammagutta	1704	7832	3997	13
+Polumuru	1654	7844	1462	14
+Pomala	1696	7801	4496	20
+Pomalpalli	1695	7829	2835	17
+Ponna	1944	7852	2531	7
+Ponagutta Tanda	1744	7822	3995	7
+Ponnakal	1799	7978	1372	14
+Ponal	1761	7863	6481	13
+Ponalla	1806	7886	553	5
+Ponara	1971	7884	4899	31
+Ponnaram	1873	7975	1635	13
+Ponnnaram	1893	7955	4120	9
+Ponnari	1968	7848	4115	4
+Pondurti	1825	7836	2278	8
+Pongad	1781	7995	1372	15
+Pongode	1692	7973	1565	19
+Ponkal	1900	7854	4497	11
+Ponugodu	1695	7910	4518	5
+Ponnur	1864	7955	6478	10
+Ponyala	1775	7812	3800	9
+Pop	1867	7821	4576	7
+Poradipalli	1810	7907	4579	20
+Poradpalli	1872	7947	4194	4
+Porannapalli	1821	7938	4900	16
+Porandla	1884	7891	2480	5
+Poreddigudem	1706	7952	402	14
+Poremalla	1886	7883	2480	12
+Porur	1762	7853	1591	5
+Posai	1976	7857	3929	10
+Posal	1853	7931	1102	12
+Posalagudem	1889	7929	1862	9
+Posammaralu	1811	7812	11	14
+Posanipet	1785	7808	2366	2
+Posanipeta	1871	7870	1992	13
+Posanipot	1840	7833	2278	9
+Posanpalli	1821	7802	11	2
+Posanpalli	1788	7888	2804	21
+Poshapuram	1818	7777	1386	16
+Posarlu	1755	8124	2001	33
+Poshatpalli	1810	7784	596	9
+Posettipalli	1904	7814	3432	20
+Poslaongura	1933	7927	3743	4
+Postanpalli	1895	7946	4844	2
+Pottagudem	1752	8087	3441	16
+Potal	1896	7964	4120	17
+Potalbagda	1785	7840	4969	15
+Potalbugda	1791	7792	596	15
+Potamamidi	1742	8148	1023	27
+Potampalle	1776	8143	2001	7
+Potampalli	1792	7852	4969	9
+Potanapalli	1806	7785	596	7
+Potanenipalli	1722	7922	3108	10
+Potanga Khurd	1839	7808	3582	21
+Potangal	1857	7777	3291	16
+Potangal	1880	7803	1293	16
+Potangal Kalan	1838	7807	3582	20
+Potanpalli	1888	7968	3124	12
+Potanpalli	1669	7787	1767	14
+Potapalli	1823	7818	11	18
+Potapalli	1888	7924	1862	3
+Potapalli	1757	7854	4010	6
+Potapalli	1784	7898	2427	22
+Potaram	1760	7837	4006	3
+Potaram	1766	7867	1591	20
+Potaram	1893	7895	2480	16
+Potaram	1902	7853	4497	12
+Potaram	1793	7914	2427	23
+Potaram	1836	7843	2278	10
+Potaram	1866	7868	1992	18
+Potaram	1865	7886	2480	17
+Potaram	1874	7890	2480	7
+Potaram	1822	7902	4579	20
+Potaram	1812	7923	2754	34
+Potaram	1803	7912	4579	27
+Potaram	1854	7961	1635	14
+Potareddipalle	1804	8073	4126	16
+Potareddipalli	1761	7777	6479	16
+Potareddipalli	1674	7909	5645	9
+Potareddipalli	1661	7827	1462	15
+Potareddipalli	1841	7872	498	10
+Potareddipalli Tanda	1825	7783	3582	15
+Potareddipet	1813	7857	1369	18
+Potawaram	1779	7844	4007	16
+Potawaram	1823	7862	498	27
+Pottegani Tanda	1669	7924	4519	14
+Potemshetpalli	1798	7820	1592	10
+Potepalli	1925	7942	4246	10
+Potepalli	1930	7971	504	24
+Potepalli	1940	7983	3918	19
+Potgal	1830	7872	498	14
+Potgal	1840	7912	2212	4
+Pothgal	1836	7962	4900	15
+Potgal Samal	1780	7809	3800	2
+Pottichelma	1667	7928	4519	11
+Pothireddipalli	1764	7955	4547	13
+Potkapalli	1842	7947	4900	13
+Potla	1860	7997	5649	23
+Potlapalli	1814	7918	4579	32
+Potlapalli Agraharam	1690	7820	2493	15
+Potlavaya	1760	8119	2001	31
+Potlavaya	1758	8119	2001	33
+Potnagpalli	1809	7776	1386	6
+Potnur	1861	7843	4576	25
+Potpalli	1815	7769	1386	16
+Potpalli	1906	7805	3432	10
+Potpalli Buzurg	1907	7813	3432	18
+Potraddipalli	1788	7892	4579	25
+Potrajguda	1741	7872	4004	6
+Potrajpalli	1782	7848	4969	17
+Pothreddipalle	1759	7808			aPotreddipalli
+Potreddipalli	1824	7783	3582	16
+Potreddipalli	1700	7774	361	33
+Potreddipalli	1759	7808			t
+Potreddipalli	1728	7803	76	15
+Potreddipalli	1837	7946	4900	8
+Potrediipalli	1782	7831	4007	19
+Potreddipeta	1827	7941	4900	9
+Potubanda Tanda	1703	7855	2535	21
+Potugal	1722	7813	436	14
+Potulapalle	1804	8068	4126	19
+Potunuru	1670	7917	5645	18
+Potur	1839	7899	4822	15
+Potureddipalli	1749	7919	896	25
+Potya	1926	7819	1299	24
+Pragallapalle	1838	8053	4589	14
+Pragtur	1600	7804	5032	17
+Pragtur	1602	7805	3889	18
+Prakashamnagar	1744	7848	4541	3
+Prakasreddipet	1799	7955	35	4
+Pratapgiri	1862	7999	5649	25
+Pratapgiri	1861	7999	5649	24
+Pratapnagar	1654	7879	2990	22
+Prathwanpalli	1648	7870	4546	11
+Premavatipet	1733	7842	4540	3
+Prigayanpuram	1783	7870	2804	2
+Puchagandi	1747	8137	2001	37
+Puchakayalgudem	1701	7951	1565	17
+Puchanur	1843	7930	2212	18
+Pucharlakunta Tanda	1705	7832	3997	11
+Pudched	1737	7927	896	21
+Pudgurti	1719	7802	76	21
+Pudur	1727	7796	76	10
+Pulachornapalle	1807	8079	4126	16
+Pullagaon	1896	7994	506	12
+Pullagiri	1668	7817	4544	9
+Pullagiri Tanda	1667	7814	4544	10
+Pulai	1920	7812	3432	19
+Pullaigudem	1743	7921	896	20
+Pullappaguda	1707	7809	2835	13
+Pulapalli	1738	7802	76	13
+Pulara	1953	7929	3743	19
+Pulavanigudem	1671	7928	4519	14
+Pullaya Banjar	1722	8052	5716	15
+Pullemla	1703	7901	4518	7
+Pulera	1938	7897	4548	6
+Pulgamkunta	1716	8088	4674	7
+Pulgarcherla	1617	7809	36	22
+Pulicherla	1666	7916	5645	18
+Puligalla	1823	7964	4900	18
+Puligilla	1746	7903	3376	16
+Puligundala	1797	8097	4126	16
+Pulligundu	1850	7809	4576	17
+Pulikallu	1592	7758	2860	20
+Pullikota	1802	7827	1592	3
+Pulikunta	1922	7942	4246	13
+Pulikunta	1922	7943	4246	13
+Pulimamidi	1659	7759	1385	21
+Puljal	1650	7841	1462	9
+Puljal	1644	7865	4546	5
+Pulkal	1840	7777	3582	12
+Pulkal	1773	7799	777	13
+Pulkampalle	1873	7908	2480	19
+Pulkampet	1817	7816	11	15
+Pulkurti	1811	7966	4517	13
+Phulmamadi	1707	7842	3997	17
+Pulpunpalli	1686	7791	4496	12
+Phulsingh Tanda	1670	7897	5645	4
+Pulsumamdi	1709	7807	2835	15
+Pulur	1816	7881	553	8
+Puluru	1588	7800	5032	3
+Pulusanalabhavi	1740	7922	896	18
+Pulusumamidi	1758	8138	2001	25
+Punjanur	1640	7746	6106	11
+Punkal	1657	7794	5638	19
+Punnole	1787	7959	4515	4
+Puppalguda	1740	7838	4538	2
+Puranapeta	1870	7846	3811	22
+Purandala	1706	7838	3997	14
+Purandala	1836	7920	2212	12
+Purani Haveli	1737	7848	2536	3
+Purastaguda	1753	7854	643	3
+Pureddipalle	1816	8056	4589	14
+Puriakan Tanda	1650	7876	4546	17
+Pursampalli	1694	7797	4496	18
+Purushottamgudam	1741	7995	2891	22
+Purushottapatnam	1766	8091	3441	3
+Pusalpad	1666	7777	5638	24
+Pusalpahad	1802	7769	1386	9
+Pusalpahad	1721	7922	3108	10
+Pusapalli	1763	7993	1768	9
+Pusirallu	1751	8123	2001	36
+Pushpantapur	1667	7833	2287	17
+Puspur	1905	7803	3432	10
+Puspur Tanda	1903	7802	3432	11
+Pusugudem	1755	8076	1201	8
+Pusuguppa	1819	8082	4126	28
+Pusukapalli	1882	7989	506	9
+Pusuru	1841	8047	4589	16
+Puttamgandi Tanda	1661	7912	5645	17
+Puttampalle	1649	7922	4519	14
+Putampalli	1617	7784	2808	8
+Puttandoddi	1609	7791	2808	20
+Puttaniguda	1701	7830	2835	12
+Puttapahad	1696	7787	4496	24
+Puttapaka	1711	7893	4926	17
+Putapalli	1869	7931	5650	8
+Puttapalli	1654	7785	5638	12
+Puttatogu	1758	8091	3441	10
+Puttiguda	1909	7902	1862	32
+Puttigutta Tanda	1851	7790	3582	15
+Putnal Tanda	1669	7815	4544	8
+Putnilamadugu	1856	8048	4589	33
+Putnur	1874	7934	5650	6
+Puttupaka	1864	7962	1635	5
+Putturajpalli	1797	7966	4516	2
+Pyadaguda	1798	7835	1369	10
+Pyaram	1796	7784	1386	11
+Pyaranagar	1772	7834	4007	7
+Pylon Colony	1659	7932	4519	1
+Pyragarh	1918	7910	3743	28
+Pyrapalli	1917	7875	4497	18
+Rabaldopalli	1854	7936	1102	8
+Rachalapalli	1669	7840	2287	10
+Rachapalle	1832	8058	4589	11
+Rachapalli	1874	7979	3124	13
+Rachapalli	1871	7932	5650	7
+Rachapalli	1866	7960	1635	7
+Rachapalli	1836	7954	4900	8
+Rachlur	1712	7854	2535	15
+Rachur	1839	7765	2916	19
+Rachurpalli	1732	8106	4134	22
+Rachuru	1674	7847	2287	8
+Radha Gamballa	1906	7949	4112	1
+Radhaipalli	1843	7833	2278	12
+Radipalem	1711	8076	4674	14
+Ragadagutta	1764	8106	3441	18
+Ragadappa	1674	7951	1565	16
+Ragadu	1842	7882	498	3
+Ragamchipalli	1820	7861	1369	26
+Ragampet	1864	7914	1961	17
+Raganadu	1868	7938	5650	4
+Ragapur	1724	7766	361	8
+Ragapur	1741	7918	896	16
+Ragapur	1935	7891	4548	2
+Ragapur	1924	7911	3743	23
+Ragapuram	1804	7969	4517	7
+Raghapuram	1676	7977	1565	25
+Raghareddipet	1838	7962	4900	16
+Raghawapur	1818	7877	553	11
+Ragavapuram	1829	7962	4900	14
+Raghavapuram	1782	7933	2754	5
+Raghavapuram	1683	7995	5728	17
+Raghavapuram	1692	7811	2493	17
+Raghavapuram	1772	7905	2427	11
+Raghavapuram	1844	7965	4900	23
+Raghavpur	1714	7977	402	16
+Ragibhavi	1742	7921	896	19
+Ragichettugudem	1802	8072	4126	15
+Ragidoba	1930	7859	150	20
+Ragipadu	1745	7888	3376	7
+Ragopalli	1812	7807	11	10
+Raghopeta	1892	7866	4125	9
+Ragulapad	1821	7901	4579	18
+Raghunadapalam	1729	8020	6482	5
+Ragunathagudem	1714	8056	5716	6
+Ragunathapalem	1674	7990	5728	27
+Ragunathpalayam	1806	8053	4589	24
+Raghunathpalem	1732	7986	2118	32
+Raghunathpalli	1775	7926	2427	12
+Raghunathpalli	1787	7948	4513	11
+Raghunathpalli	1847	7827	4576	18
+Raghunathpuram	1768	7896	5648	10
+Ragupalli	1937	7843	2531	7
+Raghupathipeta	1651	7848	2287	17
+Raghwapuram	1742	7879	3360	6
+Ragwapuram	1864	7941	1102	5
+Rahamatapuram	1665	7875	2990	19
+Rahim Khanguda	1745	7879	3360	2
+Rahimkhanpet	1748	7920	896	23
+Rahimkhanpet	1832	7893	498	15
+Rahmataliguda	1738	7804	3996	14
+Rahpalli	1935	7936	3743	8
+Raichintala	1623	7791	2808	13
+Raicod	1648	7763	5638	20
+Raichur	1709	7754	361	18
+Raidandi	1881	7945	880	1
+Raidhari	1921	7852	4497	22
+Raidhari	1908	7851	4497	14
+Raidhari Tanda	1909	7851	4497	15
+Raigir	1754	7894	5648	6
+Raiglagudem	1903	7942	2187	2
+Raiguda	1943	7853	2531	8
+Raigudem	1709	7907	4518	12
+Raigudem	1793	7936	2754	9
+Raigunda	1810	7914	4579	28
+Raikal	1890	7881	1992	13
+Raikal	1701	7819	2835	8
+Raikal	1816	7932	4900	24
+Raikanapalli	1785	7815	4008	6
+Raikod	1784	7775	6479	22
+Raikuntapalli	1756	7907	5648	13
+Railamarg	1807	7783	1386	7
+Railapur	1783	7823	4008	14
+Raillapur	1810	7850	1369	10
+Raincharu	1809	7825	1592	5
+Rainkunta	1829	7913	2212	17
+Rainlaguda	1763	7844	2930	4
+Rainpalli	1807	7835	1369	9
+Raipad	1780	7796	2366	12
+Raipak	1827	7898	4579	21
+Raipakul	1642	7841	1462	11
+Raipalli	1789	7781	1386	17
+Raipalli	1781	7780	6479	23
+Raipalli	1685	7814	2493	8
+Raipalli	1881	7904	2480	13
+Raipalli	1883	7932	1862	11
+Raipalli	1884	7932	1862	11
+Raipalli Kota	1867	8004	506	21
+Raiparthi	1770	7961	4547	14
+Raipatnam	1889	7914	1862	8
+Raipeta	1882	7980	3124	4
+Raipol	1794	7863	2804	11
+Raipol	1720	7871	2535	7
+Raipur	1843	7791	3582	6
+Raipur	1772	7970	4547	16
+Raipur Kandali	1902	7807	3432	15
+Rairal Kalan	1739	7872	4004	8
+Rairal Khurd	1738	7873	4004	9
+Raisupeta	1807	8083	4126	15
+Rajagani Tanda	1675	7897	5645	5
+Rajagudem	1716	8073	4674	13
+Rajahpur	1863	7959	1635	9
+Rajahpuran	1869	7987	506	20
+Rajakhanpet	1836	7852	2278	19
+Razakpet	1811	7855	1369	15
+Rajampalli	1937	7991	3918	11
+Rajampet	1762	7808	708	1
+Rajampet	1636	7800	1973	7
+Rajampet	1909	7880	4497	17
+Rajampet	1826	7833	2278	6
+Rajampet	1896	7920	1862	10
+Rajampeta	1867	7875	1992	17
+Rajanagar	1638	7804	36	3
+Rajanagaram	1890	7888	2480	12
+Rajannaguda	1684	7793	4496	9
+Rajannagudem	1746	7923	896	24
+Rajannapalli	1847	7881	91	6
+Rajannapet	1841	7864	498	18
+Rajannapet	1846	7893	91	6
+Rajanapeta	1855	8037	4589	34
+Rajanpalli	1941	7833	2531	13
+Rajanpalli	1775	7993	1768	19
+Rajanpalli	1800	7887	4579	11
+Rajapalli	1649	7764	5638	18
+Rajapalli	1884	7919	1862	4
+Rajapatnam	1877	7903	2480	12
+Rajapet	1773	7892	5648	16
+Rajapeta	1805	8069	4126	20
+Rajapeta	1847	7948	4900	19
+Rajapeta	1835	7945	4900	7
+Rajapur	1835	7777	3582	12
+Rajapur	1920	7809	3432	17
+Rajapur	1627	7821	36	18
+Rajapur	1687	7816	2493	10
+Rajapuram	1592	7756	2860	19
+Rajapuram	1832	7935	4900	15
+Razapuram	1779	7950	4513	14
+Rajaram	1897	7906	1862	20
+Rajaram	1911	7983	3124	28
+Rajaram	1888	7991	506	7
+Rajaram	1790	7937	2754	5
+Rajaram	1788	7938	2754	4
+Rajaram	1874	7891	2480	6
+Rajaram	1923	7948	4246	11
+Rajaram	1923	7948	4246	12
+Rajaram	1921	7962	4246	21
+Rajaram	1876	7940	5650	5
+Rajarampalli	1868	7911	1961	20
+Rajarampalli	1876	7919	1862	13
+Rajaram Tanda	1818	7765	1386	21
+Rajareddipalli	1790	7869	2804	6
+Rajaroddipalli	1785	7869	2804	1
+Raja Tanda	1717	7977	402	17
+Rajawaram	1671	7942	4519	17
+Rajawaram	1728	7987	2118	29
+Rajavolu	1589	7783	5032	21
+Razdar Khanpet	1767	7864	1591	17
+Rajendranagar	1732	7840	4540	2
+Rajgopalpet	1809	7895	4579	7
+Rajipet	1818	7969	4517	21
+Rajkonda Tanda	1718	7879	4926	14
+Rajhojipeta	1871	7880	2480	15
+Rajoli	1650	7783	5638	7
+Rajpalli	1791	7986	1372	4
+Rajpet	1784	7827	4008	18
+Rajpet	1795	7992	1372	4
+Rajpet	1714	7993	2030	17
+Rajpet	1815	7819	1592	14
+Rajpet	1817	8063	4589	19
+Rajpet	1789	7891	4579	24
+Rajpet Tanda	1853	7795	3291	17
+Rajsurajpeta	1883	7858	4125	6
+Rajula	1842	7768	2916	19
+Rajula Kottapalli	1761	7981	4547	16
+Rajuldevipadu	1690	8048	4118	13
+Rajulwadi	1949	7833	2531	14
+Rajupalem	1686	8056	4118	23
+Rajupeta	1773	8093	4673	8
+Rajupeta	1764	8107	3441	20
+Rajupeta	1755	8128	2001	30
+Rajur	1936	7934	3743	6
+Rajura	1925	7796	3432	15
+Rajura	1904	7815	1299	21
+Rajura	1915	7859	4497	13
+Rajura Tanda	1915	7859	4497	13
+Rakampalli	1797	7982	1372	9
+Rakonda	1663	7779	5638	21
+Rakonda	1644	7849	6477	15
+Rakur	1860	7785	3291	7
+Rakur Farm	1861	7785	3291	7
+Ralabai	1683	7762	1385	16
+Rallacheruvu Tanda	1672	7823	4544	9
+Rallaguda	1726	7837	4157	5
+Ralagudem	1929	7959	4246	14
+Rallakatwa	1763	7828	4007	9
+Rallamadugu	1804	7823	1592	3
+Ralapalli	1866	7901	2480	18
+Ralapet	1836	7878	498	4
+Ralapet	1930	7942	4246	6
+Ralapet	1932	7942	4246	5
+Ralapet	1912	7950	4112	7
+Rala Ramannapet	1848	7892	91	6
+Rali	1897	7932	4774	8
+Ramachandragudem	1759	7917	2427	15
+Ramachandrapalli	1862	7854	4125	27
+Ramachandrapalli	1836	7970	5649	19
+Ramachandrapeta	1815	8061	4589	19
+Ramachandrapur	1750	7969	4547	10
+Ramachandrapur	1823	7909	2212	24
+Ramachandrapuram	1861	7907	1961	13
+Ramachandrapuram	1767	7934	4513	19
+Ramachandrapuram	1695	7912	4518	8
+Ramachandrapuram	1776	8100	3441	16
+Ramachandrapuram	1766	8116	2001	28
+Ramachandrapuram	1756	8123	2001	32
+Ramachandrapuram	1752	7830	4534	2
+Ramachandrapuran	1751	7829			t
+Ramachandrarao Banjar	1721	8068	5716	14
+Rammadagu	1862	7831	4576	12
+Rammadagu	1855	7843	4576	25
+Ramadugu	1858	7906	1961	10
+Ramagiri	1706	7927	1431	1
+Ramagiri	1650	7848	1462	17
+Ramagiri	1864	7954	6478	10
+ramagndm	1876	7947			aRamagundam
+Ramagopalapuram	1768	8101	3441	13
+Ramaguda	1786	7874	2804	6
+Ramagundam	1880	7945			aRamgundam
+Ramagundam	1876	7947			t
+Ramai	1966	7864	3929	11
+Ramaipalli	1822	7815	11	14
+Ramaipalli	1776	7861	2804	13
+Ramaiyapalli	1892	7911	1862	13
+Ramajipalli	1807	7796	596	5
+Ramajipalli	1785	7780	1386	21
+Ramajipalli	1679	7835	2287	21
+Ramajipalli	1636	7858	6477	7
+Ramajipet	1831	7887	498	11
+Ramajipet	1758	7899	5648	5
+Ramajipet	1759	7899	5648	5
+Ramajipeta	1892	7882	1992	16
+Ramakka	1743	8109	4134	31
+Ramakapalli	1813	7805	11	8
+Ramakapet	1819	7863	553	24
+Ramakapet	1777	7863	2804	10
+Ramakrishnapuram	1693	7838	2835	24
+Ramakrishnapuram	1861	7892	91	17
+Ramakrishnayyapalli	1668	7773	1385	26
+Ramalachhmanapeta	1877	7861	4125	9
+Ramalakshmipuram	1690	7993	2030	11
+Ramalapalli	1820	7936	4900	18
+Ramalingayyapalli	1856	7920	1961	14
+Ramanabhavi	1746	7885	2673	4
+Ramannaguda	1734	7811	3996	14
+Ramannaguda	1743	7802	3996	12
+Ramannagudem	1755	7941	4547	26
+Ramannagudem	1732	7953	1437	20
+Ramannagudem	1729	7972	402	20
+Ramannagudem	1733	7968	402	22
+Ramannagudem	1704	7977	402	19
+Ramannagudem	1670	7925	4519	15
+Ramannagudem	1759	7974	4547	9
+Ramannagudem	1720	7957	402	8
+Ramannagudem	1832	8046	4589	7
+Ramannapalem	1713	8068	5716	7
+Ramannapalem	1716	8077	4674	9
+Ramannapalem	1770	8141	2001	11
+Ramanapalli	1685	7777	4496	25
+Ramannapalli	1678	7769	1385	21
+Ramannapalli	1833	7882	498	7
+Ramannapalli	1805	7885	553	6
+Ramannapalli	1817	7895	4579	10
+Ramannapalli	1948	7948	504	10
+Ramannapalli	1826	7953	4900	6
+Ramannapet	1770	7934	4513	17
+Ramannapet	1798	7959	35	3
+Ramannapet	1844	7879	498	6
+Ramannapet	1817	7912	4579	27
+Ramanapeta	1729	7909			t
+Ramanapeta	1876	7843	3811	17
+Ramanapeta	1858	7880	91	15
+Ramanapeta	1872	7890	2480	8
+Ramancha	1816	7884	553	7
+Ramancherla	1773	7907	2427	9
+Ramanjapur	1833	7862	498	21
+Ramanjapuram	1763	7973	4547	9
+Ramanpalli	1790	7881	2804	15
+Ramanpatla	1814	7892	4579	6
+Ramantapur	1744	7813	3996	3
+Ramantapur	1739	7854	6476	3
+Ramanujapuram	1723	7825	436	4
+Ramanujapuram	1734	7931	3108	23
+Ramanujapuram	1746	7970	4547	14
+Ramapur	1740	7776	76	17
+Ramapur	1758	7777	6479	18
+Ramapur	1798	7851	4969	6
+Ramapuram	1621	7795	2808	17
+Ramapuram	1794	7945	4514	7
+Ramapuram	1707	7989	2030	11
+Ramapuram	1685	8000	5728	11
+Ramapuram	1700	7992	2030	4
+Ramapuram	1967	7863	3929	10
+Ramapuram	1818	7857	1369	21
+Ramapuram	1600	7784	5032	24
+Ramarajupuram	1808	8079	4126	18
+Ramaram	1791	7859	2804	13
+Ramaram	1753	7842	1935	5
+Ramaram	1795	7984	1372	6
+Ramaran	1752	7927	2427	26
+Ramaraopet	1882	7952	4447	2
+Ramaraopeta	1864	7892	2480	17
+Ramareddi	1841	7831	2278	10
+Ramareddigudem	1915	7897	4548	26
+Ramareddipalli	1697	7887	4518	20
+Ramareddipalli	1825	7855	2278	24
+Ramareddipalli	1835	7966	4900	19
+Ramareddy	1841	7837	2278	11
+Ramasagar	1790	7862	2804	9
+Ramasagaram	1848	7832	2278	17
+Ramasamudram	1654	7762	5638	23
+Ramasamudram	1709	7980	2030	20
+Ramasaram	1825	7904	2212	22
+Ramasingaram	1757	8116	3441	31
+Ramaswamigudi	1760	7917	2427	14
+Ramavaram	1836	8053	4589	10
+Ramavaram	1810	8062	4589	23
+Ramavaram	1780	8091	4673	12
+Ramavaram	1756	8078	1201	9
+Ramavaram	1781	8100	4673	19
+Ramavaram	1748	8121	3441	40
+Ramavaram	1767	8132	2001	16
+Ramawaram	1707	7933	1431	7
+Ramawaram	1771	7952	4547	21
+Ramawaram	1724	7955	402	13
+Ramawaram	1859	7829	4576	10
+Ramawaram	1802	7913	4579	28
+Ramavat Tanda	1676	7892	2990	8
+Ramayampet	1812	7844	1369	8
+Ramayanpalli	1794	7832	1592	13
+Ramayapalli	1778	7847	1591	17
+Ramayapalli	1805	7839	1369	4
+Ramayapalli	1863	7961	1635	7
+Rambhadrapalli	1870	7910	1961	22
+Rambagh	1736	7843	2536	3
+Rambojigudem	1762	7932	2427	21
+Ramchanderpalli	1877	7821	3811	7
+Ramchanderpeta	1881	7861	4125	4
+Ramchandraguda	1713	7839	3997	11
+Ramchandraguda	1780	7899	2427	20
+Ramchandrapalli	1715	7936	1437	7
+Ramchandrapur	1775	7791	777	16
+Ramchandrapur	1670	7790	1767	10
+Ramchandrapur	1709	7807	2835	14
+Ramchandrapur	1799	7976	4516	12
+Ramchandrapur	1828	7882	498	12
+Ramchandrapur	1673	7981	1059	29
+Ramchandrapur	1778	7854	2804	16
+Ramchandrapur	1788	7878	2804	11
+Ramchandrapur	1750	7896	3376	8
+Ramchandrapuram	1773	7824	4007	15
+Ramchandrapuram	1785	7966	4515	10
+Ramchandrapuram	1726	7954	402	16
+Ramchandrapuram	1742	7966	4547	18
+Ramchandrapuram	1715	7988	2030	19
+Ramchandrapuram	1690	7803	4496	14
+Ramchandrapuram	1818	7851	1369	18
+Ramdhan Tanda	1777	7965	4515	17
+Ramdaspalli	1724	7863	2535	5
+Ramdas Tanda	1725	7983	402	26
+Ramdeoguda	1737	7839	3998	2
+Ramencha	1827	7914	2212	19
+Rameshwaram Banda	1756	7828	1134	3
+Rameswarampalli	1815	7859	1369	21
+Rameshwarpalli	1819	7839	2278	15
+Rameswarunipalli	1833	7837	2278	3
+Ramgir	1858	7956	1635	13
+Ramgiri	1732	7938	1437	18
+Ramgiri	1630	7859	6477	12
+Ramgundam	1880	7945			t
+Ramiapalli	1870	7931	5650	8
+Ramkishapuram	1873	7948	4194	3
+Ramkistapur	1896	7948	4120	1
+Ramkistnapuram	1836	7943	4900	9
+Ramkoti Tanda	1713	7966	402	5
+Ramkrishnapuram	1842	7962	4900	19
+Ramkrishtapur	1859	7966	1635	7
+Ramlachhmanpalli	1836	7871	498	11
+Ramlakshmipalli	1833	7813	11	19
+Ramlingampalli	1758	7870	4000	14
+Ramlingampalli	1738	7885	4005	5
+Ramlingpet	1939	7877	150	2
+Ramnagar	1797	7951	4514	1
+Ramnagar	1706	7981	2030	18
+Ramnagar	1831	8046	4589	5
+Ramnur	1883	7925	1862	5
+Rampalldayara	1750	7866	4004	6
+Rampalem	1677	7916	5645	18
+Rampalli	1747	7864	4004	5
+Rampalli	1802	7887	4579	9
+Rampalli	1858	7943	1102	7
+Rampet	1795	7951	4514	1
+Rampikunta	1867	7947	4194	10
+Rampur	1845	8000	5649	15
+Rampur	1919	7990	3918	27
+Rampur	1885	7990	506	7
+Rampur	1873	7785	3291	8
+Rampur	1855	7785	3291	14
+Rampur	1705	7762	361	22
+Rampur	1701	7771	361	30
+Rampur	1677	7784	1767	16
+Rampur	1909	7819	1299	17
+Rampur	1947	7841	2531	6
+Rampur	1977	7852	3929	11
+Rampur	1685	7841	2287	23
+Rampur	1737	7845	2536	2
+Rampur	1636	7850	6477	14
+Rampur	1631	7861	6477	10
+Rampur	1987	7832	1184	29
+Rampur	1977	7840	4115	18
+Rampur	1969	7851	4122	3
+Rampur	1945	7857	2531	13
+Rampur	1964	7886	4548	30
+Rampur	1826	7806	11	8
+Rampur	1800	7823	1592	6
+Rampur	1813	7878	553	8
+Rampur	1844	8045	4589	19
+Rampur	1932	7940	4246	7
+Rampur	1913	7949	4112	8
+Rampur	1927	7965	4246	20
+Rampur	1917	7958	4112	16
+Rampur	1904	7909	1862	23
+Rampur	1799	7871	2804	16
+Rampuram	1649	7772	5638	11
+Rampuram	1800	7794	596	6
+Rampuram	1700	7790	4496	26
+Rampuram	1797	7970	4516	6
+Rampuram	1667	7906	5645	8
+Rampuram	1742	7978	4547	22
+Rampuram	1795	7903	4579	23
+Rampuram	1882	7824	3811	5
+Rampuram	1879	7812	1293	13
+Rampuram	1893	7849	478	15
+Rampuram	1858	7827	4576	9
+Rampuram	1874	7887	2480	8
+Rampuram	1808	7900	4579	12
+Rampuram	1842	7913	2212	2
+Rampuram	1885	7929	1862	8
+Rampuram	1821	7943	4900	12
+Rampuram Tanda	1721	7984	402	24
+Rampur Banjara Tanda	1945	7841	2531	5
+Rampur Kalan	1832	7785	3582	7
+Ramrajapalli	1793	7919	2754	20
+Ramrajpalli	1759	7923	2427	17
+Ramraopet	1894	7924	1862	8
+Ramraopet	1872	7936	5650	2
+Ramreddibhavi	1772	7842	4007	9
+Ramreddigudem	1708	7996	2030	9
+Ramreddipalli	1676	7839	2287	15
+Ramreddipalli	1645	7842	1462	11
+Ramreddipet	1813	7791	596	9
+Ramsagar	1791	7892	4579	21
+Ramsagar	1867	7889	2480	15
+Ramsamudram	1763	7906	5648	13
+Ramsanpalli	1788	7802	2366	7
+Ramsingh Tanda	1927	7819	1299	25
+Ramtapur	1793	7845	4969	5
+Ramtek	1904	7791	3432	10
+Ramtirth	1816	7764	1386	20
+Ramtirth	1807	7808	11	15
+Ramulabanda	1707	7919	1431	9
+Ramulapalli	1873	7909	2480	19
+Ramulapalli	1848	7937	1102	15
+Ramulapalli	1829	7949	4900	1
+Ramulayya Tanda	1694	7981	2030	18
+Ramwaram	1756	7874	3360	12
+Ranampalli	1859	7787	3291	8
+Ranampalli Farm	1859	7787	3291	9
+Ranapur	1796	7776	1386	8
+Ranapuram	1870	7945	4194	7
+Randapuram	1755	7953	4547	14
+Rangadham	1709	7812	2835	9
+Ranga Dhampalli	1875	7909	1862	18
+Rangadampalli	1808	7887	4579	2
+Rangaddharigudem	1913	7944	4112	9
+Rangagudem	1681	8051	4118	20
+Rangaipalli	1776	7851	1591	14
+Rangaipalli	1799	7986	1372	8
+Rangaipalli	1823	7888	553	15
+Rangaiyapalli	1857	7969	1635	10
+Rangamma Banjar	1721	8052	5716	14
+Rangammagudem	1732	7920	896	11
+Rangampalli	1707	7814	2835	7
+Rangampalli	1697	7808	2835	18
+Rangampalli	1892	7916	1862	9
+Rangampalli	1849	7928	1102	17
+Rangampet	1839	7832	2278	8
+Rangampet	1859	7938	1102	2
+Rangampet	1785	7862	2804	6
+Rangampeta	1689	7834	2493	25
+Rangampeta	1850	7861	498	25
+Ranganaikalupalli	1836	7922	2212	13
+Ranganaiklapalli	1830	7910	2212	15
+Ranganibavigudem	1693	7908	4518	6
+Rangapalli	1922	7951	4246	13
+Rangapet	1836	7896	91	15
+Rangapet	1908	7955	4112	7
+Rangapet	1894	7925	1862	9
+Rangapet	1843	7925	2212	13
+Rangapeta	1912	7870	4497	10
+Rangapeta	1890	7891	2480	11
+Rangapur	1712	7829	3997	3
+Rangapur	1709	7872	2535	14
+Rangapur	1765	7994	1768	9
+Rangapur	1640	7871	4546	8
+Rangapur	1743	8116	4134	37
+Rangapur	1827	7968	4900	21
+Rangapur	1757	7871	4004	13
+Rangapuram	1617	7797	2808	19
+Rangapuram	1772	7942	4513	15
+Rangapuram	1793	7979	1372	11
+Rangapuram	1703	7976	402	19
+Rangapuram	1695	7978	2030	20
+Rangapuram	1737	7979	4547	28
+Rangapuram	1728	7984	402	28
+Rangapuram	1875	7880	1992	12
+Rangapuram	1866	7944	1102	9
+Rangapuram	1822	7942	4900	12
+Rangapuram	1747	7878	3360	1
+Rangaraigudam	1774	7938	4513	12
+Rangarao Banjar	1725	8068	5716	17
+Rangarao Banjar	1723	8068	5716	15
+Rangaraopet	1852	7900	1961	10
+Rangaraopeta	1877	7857	4125	11
+Rangareddiguda	1703	7808	2835	14
+Rangareddigudem	1670	7913	5645	14
+Rangareddigudem	1690	7818	2493	15
+Rangareddipalli	1693	7778	4496	28
+Rangasagar	1903	7893	2480	26
+Rangasaipalli	1856	7909	1961	7
+Rangashaipet	1795	7959	4515	4
+Ranga Shivni	1922	7804	3432	15
+Rangawaram	1615	7806	36	24
+Rangavarigudem	1723	8102	4134	17
+Rangayyagudem	1707	7973	402	14
+Rangayapalli	1814	7934	4900	24
+Rangigudem	1779	7899	2427	19
+Rangondia	1670	7933	4519	13
+Rangopalli	1798	7834	1592	11
+Rangraopet	1889	7943	1696	2
+Raniganj	1743	7849			t
+Ranipeta	1675	7827	4544	13
+Ranipeta	1805	8060	4589	27
+Raniratnam	1785	7849	4969	13
+Ranjal	1875	7795	3291	11
+Ranjerla	1889	7841	478	10
+Ranweli	1954	7981	4786	24
+Raojipet	1911	7876	4497	14
+Raowari	1964	7842	4115	10
+Raovarigudem	1707	7955	402	11
+Rapak	1738	7932	896	26
+Rapak	1748	7922	896	25
+Rapaka	1766	8128	2001	20
+Rapakagommu	1755	8126	2001	31
+Rapalli	1825	7974	5594	23
+Rapanpalli	1863	7991	5649	23
+Raparti	1815	7785	596	13
+Raparti	1822	7966	4900	20
+Rasala	1654	7789	5638	14
+Rasamallegudam	1710	7819	2835	3
+Rashangudem	1926	7952	4246	10
+Rasidgadda Tanda	1716	7832	3997	4
+Rasimetta	1941	7898	4548	8
+Rasimettaguda	1943	7897	4548	9
+Rasnam	1725	7773	361	17
+Rasol	1820	7768	1386	21
+Raspalli	1923	7977	3918	32
+Raspalli	1924	7979	3918	29
+Raspalli	1802	7830	1592	5
+Raspalli	1932	7961	4246	15
+Raspalli	1892	7915	1862	9
+Rasput Tanda	1763	7974	4547	11
+Rasulabad	1802	7929	2754	21
+Rasulabad	1791	7888	4579	21
+Rasulgudem	1716	7935	1437	8
+Rasulgudem	1700	7932	1431	8
+Rasumetla	1917	7850	1299	18
+Ratipalli	1714	7910	3108	11
+Ratnagiri	1813	7936	4901	22
+Ratnagirpalli	1839	7856	2278	24
+Ratnakapalli	1830	7907	2212	17
+Ratnampet	1847	7893	91	6
+Ratnapur	1783	7834	4007	18
+Ratnapur	1961	7833	4533	14
+Ratnapur	1786	7849	4969	13
+Ratnapuram	1724	7954	402	14
+Ratnapuram	1893	7833	478	5
+Ratnapuram	1777	8142	2001	6
+Ratnapuram	1863	7955	6478	11
+Ratnawaram	1707	7991	2030	10
+Raunakpet	1742	8116	4134	37
+Rauralagudem	1730	7939	1437	15
+Rauta	1927	7934	3743	12
+Rauta	1928	7933	3743	10
+Ravalcheruvu	1613	7784	2808	13
+Rawalgadda Tanda	1664	7944	4519	14
+Rawalkol	1766	7853	1591	6
+Rawalpalle	1705	7752	361	23
+Rawalpalli	1918	7994	3918	27
+Rawalpalli	1883	7989	506	7
+Rawalpalli	1856	7979	5649	17
+Rawalpalli	1748	7777	76	21
+Rawalpalli	1754	7786	777	13
+Rawalpalli	1748	7962	4547	12
+Rawalpalli Kalan	1741	7884	4005	7
+Ravanakapeta	1818	8064	4589	18
+Ravannapalem	1692	8048	4118	13
+Ravarukal	1815	7877	553	9
+Rawatla	1861	7849	3811	30
+Rawatla Gandi	1858	7853	4125	31
+Raviched	1698	7842	3997	23
+Raviched	1647	7871	4546	11
+Ravigudem	1804	8075	4126	15
+Ravigudem	1791	8088	4126	6
+Ravigudem	1794	8088	4126	6
+Ravigudem	1763	8093	3441	6
+Ravigudem	1758	8114	3441	28
+Ravigudem	1764	8129	2001	20
+Ravigudem	1772	8136	2001	10
+Ravipahad	1671	7973	1565	26
+Ravipakla	1634	7829	1462	17
+Raviral	1760	7980	4547	15
+Rawiral	1722	7851	4003	9
+Rawiyyal	1705	7801	2835	21
+Ravpahad	1724	7978	402	20
+Ravulapalli	1856	7929	1102	10
+Rawulapalli	1735	7820	436	11
+Rawulapalli	1744	7808	3996	5
+Ravulapenta	1702	7958	402	14
+Ravur	1773	7971	4547	17
+Rayalgandi Tanda	1642	7887	4546	25
+Rayannaguda	1725	7829	436	4
+Rayannagudem	1715	7957	402	6
+Rayanakunta	1790	7969	4516	10
+Rayanapalli	1622	7809	36	16
+Rayanapeta	1699	8033	4118	8
+Rayandgudem	1692	7982	2030	18
+Rayangudem	1702	7936	1431	10
+Rayangudem	1687	7884	2990	21
+Rayapalli	1747	7912	896	20
+Rayapalli	1609	7781	2808	16
+Rayapalli	1822	7944	4900	10
+Rayapatnam	1689	8035	4118	3
+Rayapuram	1716	7945	1437	2
+Rayarpet	1749	7872	4004	6
+Rayasetlupad	1785	7994	1372	10
+Rayawaram	1785	7877	2804	9
+Rayibavigudem	1697	7911	4518	6
+Rayunipeta	1765	8096	3441	8
+Reballi	1681	7899	5645	10
+Reballi	1665	7996	1059	20
+Reebana	1926	7942	4246	10
+Rebanpalli	1895	7917	1862	10
+Rebarti	1794	7908	2427	25
+Rebena	1941	7975	504	20
+Rebna	1911	7966	4112	19
+Rebra	1925	7940	4246	12
+Rechapalli	1893	7893	2480	15
+Rechipalli	1912	7875	4497	14
+Rechni	1918	7950	4112	14
+Rechni	1936	7988	3918	14
+Reddammagadda	1791	7994	1372	6
+Reddiganapur	1723	7751	361	7
+Reddigudem	1732	7941	1437	17
+Reddigudem	1742	7967	4547	18
+Reddigudem	1755	8105	3441	22
+Reddigudem	1740	8104	4134	24
+Reddigudem	1748	8122	2001	40
+Reddi Khanapur	1769	7817	708	11
+Reddipalayam	1717	7832	3997	4
+Reddipalem	1779	7954	4515	14
+Reddipalemu	1673	7825	4544	12
+Reddipalli	1737	7825	4538	12
+Reddipalli	1799	7847	4969	2
+Reddipalli	1778	7826	4007	17
+Reddipalli	1892	7962	6480	16
+Reddipalli	1798	7791	596	8
+Reddipalli	1692	7780	4496	26
+Reddipalli	1837	7941	4900	11
+Reddipalli	1804	7959	35	4
+Reddipet	1842	7842	2278	14
+Reddi Tanda	1672	7844	2287	8
+Redlawada	1774	7978	4547	21
+Regadagadda	1779	8130	2001	9
+Regadagutta	1782	8101	4673	21
+Regadagutta	1779	8102	4673	19
+Regadi Doswada	1722	7808	436	19
+Regadi Tanda	1665	7883	2990	11
+Regad Mailwaram	1712	7767	361	17
+Regalagudem	1744	8120	4134	41
+Regalgadda	1675	7944	1565	19
+Regalgadda Tanda	1663	7946	4519	16
+Regalgudem	1863	7988	5649	22
+Regalgudium	1961	7856	4115	7
+Regatta	1699	7912	4518	6
+Regatlapalli	1815	7837	1369	13
+Regigani Tanda	1661	7904	5645	13
+Regigudem	1797	8082	4126	5
+Regod	1798	7785	596	10
+Regonda	1824	7977	5594	18
+Regtulpalli	1806	7912	4579	26
+Reguballi	1779	8088	4673	11
+Regula	1761	7955	4547	12
+Regulagadda Tanda	1694	7979	2030	19
+Regulagudem	1847	8013	5649	29
+Regulagudem	1845	8014	5649	29
+Regulakunta	1703	7839	3997	17
+Regulapadu	1848	8045	4589	24
+Regulapadu	1772	8135	2001	10
+Regulapalli	1841	7899	91	14
+Regulpad	1777	7790	777	18
+Regunda	1887	7862	4125	3
+Regunta	1894	7877	1992	14
+Regunta	1809	8080	4126	18
+Rejarla	1717	8081	4674	6
+Rejintala	1758	7796	777	4
+Rekal Gadda	1650	7905	5645	25
+Rekalpalli	1863	7840	4576	22
+Rekapalle	1757	8130	2001	28
+Rekashpet	1864	7789	3291	3
+Reklawaram	1645	7915	4519	23
+Rekonda	1825	7924	2212	24
+Rekulachaudapuram	1692	7808	2493	18
+Rekulapalli	1906	7899	2480	30
+Rekulpalli	1628	7818	36	16
+Rekurti	1847	7911			t
+Rekurti	1846	7911	4822	1
+Remadgudem	1762	8129	2001	23
+Remaddul	1632	7817	36	12
+Remidicherla	1680	8050	4118	20
+Rendlagadda	1755	7827	1134	2
+Rengandi	1732	7866	4925	6
+Renganghat	1943	7920	3743	12
+Renkunta	1772	7891	5648	15
+Renlapalli	1937	7825	2531	22
+Renukapalli	1803	7828	1592	3
+Renuvatla	1682	7761	1385	15
+Reonipalli	1810	7837	1369	8
+Repaia	1711	7981	402	20
+Repaka	1828	7973	5649	22
+Repallevada	1802	8070	4126	17
+Repliwadi	1918	7943	4112	15
+Repuni	1746	7974	4547	16
+Retibavdi	1740	7843	2536	3
+Retikuntanaikangudem	1902	7905	1862	25
+Revalgudem	1923	7907	4548	23
+Revalli	1671	7837	2287	14
+Revalli	1637	7827	1462	14
+Rewelli	1864	7913	1961	16
+Revulapalli	1633	7771	3734	11
+Revur	1682	7999	5728	13
+Riakal	1809	7776	1386	6
+Riakaldevipalli	1855	7929	1102	12
+Ringalgudem	1778	8130	2001	10
+Ringinguda	1931	7925	3743	7
+Ripalliwadi	1817	7801	11	3
+Riwampalli	1736	7883	4005	1
+Riyasatnagar	1734	7849	3999	3
+RMD	1876	7947			aRamagundam
+Rohilapalli	1895	7992	506	12
+Roza Alipet	1757	7999	1768	3
+Rokmaipalli	1825	7821	2278	15
+Rollabanda Penta	1628	7876	4546	18
+Rollakall	1775	7968	4547	19
+Rollakall Tanda	1776	7967	4515	18
+Rollakallu	1674	7906	5645	7
+Rolapahad	1920	7947	4246	15
+Rolapur	1906	7906	1862	27
+Rolmamda	1927	7842	2531	18
+Rompalli	1910	7924	4774	13
+Rompimalla	1703	8036	4118	11
+Rotepalli	1909	7936	4774	6
+Royyapalli	1765	7831	4007	6
+Royur	1838	8044	4589	14
+Rudrajupalle	1726	8085	4134	3
+Rudrakshapalle	1860	7902	1961	14
+Rudram Kalan	1858	7990	5649	17
+Rudramkota	1756	8125	2001	31
+Rudram Khurd	1858	7991	5649	18
+Rudrangi	1863	7870	1992	22
+Rudrapur	1927	7926	3743	10
+Rudrapur	1943	7979	3918	22
+Rudrar	1798	7781	1386	7
+Rudraram	1713	7751	361	15
+Rudraram	1686	7802	4496	9
+Rudraram	1808	7863	4969	22
+Rudraram	1842	7891	91	6
+Rudraram	1798	7842	4969	4
+Rudrasamudram	1647	7755	6106	23
+Rudravaram	1856	7909	1961	7
+Rudrawaram	1756	7817	4499	4
+Rudrawaram	1813	7799	11	7
+Rudrawaram	1724	7816	436	11
+Rudraweli	1741	7878	3360	7
+Rudrayapalli	1798	7905	4579	22
+Rudrur	1858	7788	3291	9
+Rukkampalli	1689	7805	4496	13
+Rukmapur	1800	7849	4969	4
+Rukmapur	1773	7865	2804	14
+Rukmapuram	1853	7915	1961	7
+Rukmoshpalli	1799	7800	596	11
+Rumipuram	1875	7963	6478	7
+Rumkum	1972	7883	3929	31
+Ruplagani Tanda	1756	7944	4547	23
+Rupnarayanpeta	1840	7948	4900	10
+Rupreddipalli	1822	7974	5594	22
+Rushegaon	1844	7768	2916	17
+Rustumpet	1774	7826	4007	15
+Rusumpalli	1696	7783	4496	26
+Sabada	1605	7783	2808	20
+Sabasgudam	1785	7888	2804	21
+Sabaspalli	1781	7843	4969	18
+Sabdapur	1817	7802	11	3
+Sabbidigudem	1728	7927	3108	16
+Sabitam	1864	7947	1102	10
+sa da xi wo pei te	1762	7795			aSadasivpet
+Sadala Mettagudem	1749	8130	2001	36
+Sadarpur	1968	7879	3929	27
+Sadarshapur	1745	7933	896	31
+Sadaseopet	1762	7795			aSadasivpet
+sadasibapeta	1762	7795			aSadasivpet
+Sadasivanpet	1715	8084	4674	6
+Sadashivnagar	1843	7824	2278	16
+Sadasivpet	1762	7795			t
+Sadipur	1835	7837	2278	5
+Sadmal	1847	7808	4576	20
+Shadnagar	1706	7821	2835	2
+Sadpalli	1721	8084			t
+Sadula Lachhmapur	1848	7805	4576	21
+Sadullanagar	1768	7821	4009	13
+Sadhupalli	1766	7897	5648	8
+Safilguda	1747	7855	4119	3
+Sagannagudem	1722	7964	402	9
+Sagaram	1780	7950	4513	14
+Sagnam	1917	7961	4112	18
+Sagubhavigudem	1731	7901	896	9
+Shahabad	1716	7813	2835	12
+Shahabaspalli	1844	7892	91	7
+Shah Abdullapur	1699	7913	4518	8
+Shahadnagar	1790	7785	1386	17
+Shah Ali Gaurawaram	1731	7938	1437	17
+Shahapuram	1749	7931	2427	31
+Shahgaspur	1680	7901	5645	9
+Sahibguda	1720	7857	4003	8
+Sahibnagar	1732	7858	4117	4
+Shahinapalli	1804	7819	1592	8
+Shahmirpet	1759	7857	6481	9
+Shahpalle	1831	8037	4589	14
+Shahpet	1783	7793	2366	15
+Shahpur	1780	7923	2427	11
+Shahpur	1722	7834	3997	9
+Shahpur	1790	7776	1386	15
+Shahpur	1732	7824	436	6
+Shahpur	1784	7967	4515	12
+Shahpuram	1890	7817	3811	16
+Shahpurnagar	1751	7845	4130	2
+Shahrajipet	1763	7911	2427	12
+Saidabad	1736	7851	4114	2
+Saidalipur	1750	7782	777	19
+Saidapur	1762	7894	5648	3
+Saidapur	1754	7795	777	9
+Saidapur	1821	7929	4900	23
+Saidpur	1962	7874	3929	22
+Saidupur Tanda	1852	7798	3582	19
+Saifabad	1740	7846	2536	2
+Saiganipalli	1830	7919	2212	17
+Saigudem	1763	7907	2427	13
+sai kang de la ba de	1750	7854			aSecunderabad
+Shaikpet	1740	7840	4538	5
+Shaimpet	1798	7956	35	3
+Shaimpet	1792	7969	4516	8
+Saipet	1797	7941	4514	11
+Saipeta	1876	7836	3811	9
+Saireddiguda	1726	7815	436	11
+Shaireddiguda	1719	7819	3997	11
+Saireddigudem	1690	7879	2990	27
+Saireddipalli	1776	7978	1372	22
+Saiyid Alipet	1771	7826	4007	12
+Sajanapur	1682	7746	1385	9
+Sajanpalli	1818	7812	11	11
+Sakalguda	1727	7824	436	2
+Sakali Seripalli	1693	7875	2535	31
+Sakali Seripalli	1692	7876	2990	31
+Sakalpalli	1686	7798	4496	9
+Sakalpalli	1638	7818	36	12
+Sakanpalli	1756	7911	5648	18
+Shakapur	1655	7795	1973	19
+Shakapur	1624	7818	36	18
+Sakapuram	1882	7919	1862	6
+Shakapuram	1809	7787	596	6
+Shakhapuram	1623	7794	2808	15
+Shakapur Tanda	1623	7818	36	19
+Shakharam	1778	7859	2804	13
+Shakarapur	1663	7795	1767	13
+Shakarga	1854	7760	2916	3
+Shakarnagar	1866	7790	3291	2
+Sakda	1946	7907	4548	20
+Sakelli	1664	7895	2990	6
+Sakla Sionara	1962	7891	4548	28
+Saklorapalli	1836	7905	2212	12
+Shaknavidu	1690	8046	4118	10
+Saknepalli	1893	7946			t
+Sakra	1940	7833	2531	13
+Sakra	1948	7870	150	14
+Sakunta	1853	7918	1961	10
+Salabatpur	1785	7818	4008	9
+Shalagarga	1864	7835	4576	17
+Salagiri	1831	7972	5649	20
+Salagpalli	1939	7982	3918	20
+Salaivada	1944	7870	150	11
+Salakpuram	1789	7903	2427	22
+Salampad	1865	7783	3291	6
+Salampad Camp	1865	7784	3291	5
+Salarnagar	1696	7781	4496	28
+Salbaka	1841	8037	4589	20
+Saled	1700	7783	4496	29
+Saleguda	1950	7842	2531	8
+Salegura	1940	7930	3743	5
+Sale Imdapur	1722	7774	361	18
+Salepet	1810	7823	1592	7
+Saligaon	1919	7969	4112	26
+Salimpur	1700	7764	361	29
+Salimpuram	1866	7845	3811	23
+Shalipet	1804	7839	1369	4
+Salkanur	1702	7955	402	16
+Salkarpet	1693	7779	4496	27
+Salkarpet	1644	7822	1462	12
+Salojpalli	1797	7801	596	13
+Salolpalli	1844	7885	91	3
+Salonpalli	1681	7791	4496	9
+Salorah	1869	7782	3291	7
+Salorah Camp	1868	7784	3291	5
+Salorpalli	1835	7894	498	14
+Salpa Annaram	1930	7931	3743	7
+Saluwandraguda	1711	7829	3997	4
+Salwapur	1781	7888	2804	21
+Salwapur	1781	7859	2804	11
+Samaka	1953	7865	3929	20
+Samanur	1666	7744	1385	11
+Samawaram	1768	7969	4547	11
+Sambaya Banjar	1722	8059	5716	12
+Sambayyapalli	1856	7912	1961	7
+Sambhunapalli	1814	7952	4901	13
+Shambupuram	1756	7837	4536	3
+Samela	1934	7928	3743	2
+Samela	1944	7933	3743	10
+Samella	1746	8135	2001	39
+Samilbanda	1702	7815	2835	8
+Saminpet	1630	7846	6477	21
+Shamirpet	1774	7913	2427	2
+Samistapur	1663	7747	1385	14
+Shamlingaiahbhavi	1755	7915	2427	19
+Shamnapur	1811	7832	1592	9
+Sampalli	1697	7773	4496	35
+Sampatraopalli	1610	7819	3889	25
+Shampur	1942	7874	150	7
+Shamsabad	1726	7840	4157	3
+Shamsabad	1833	7927	2212	19
+Shamshabad	1725	7842			t
+Samudrala	1776	7940	4513	10
+Samulonibavi	1691	7911	4518	9
+Samundrapalli	1904	7819	1299	17
+Shamunpet	1795	7960	4515	5
+Shanagar	1857	7904	1961	10
+Shanaipalli	1639	7828	1462	11
+Sanakunta	1842	7948	4900	13
+Sanatnagar	1746	7844	1935	5
+Sanbanda	1706	7905	4518	9
+Sandaipalli	1888	7904	2480	15
+Sandalapadu	1768	8083	4673	4
+Sandampet	1779	7810	3800	3
+Sandanapuram	1872	7958	6478	1
+Sandarsala	1878	7982	3124	10
+Sandepalli	1862	7937	1102	1
+Sandgaon	1957	7966	504	13
+Sandigudem	1802	8076	4126	12
+Sandral	1811	7912	4579	26
+Sandupatlaguda	1744	7871	4004	3
+Sangaipalle	1710	7755	361	17
+Sangaipalle	1703	7761	361	25
+Sangaipalli	1683	7838	2287	22
+Sangaipet	1796	7813	4008	10
+Sangaipet	1793	7852	4969	8
+Sangal	1623	7776	2808	4
+Sangam	1703	7830	2835	12
+Sangam	1736	7893	4005	12
+Sangam	1816	7773	1386	15
+Sangam	1860	7792	3291	7
+Sangam	1845	7792	3582	9
+Sangam	1722	7763	361	7
+Sangam	1789	7971	4516	12
+Sangam	1735	7963	402	24
+Sangam	1737	7842	3998	4
+Sangam	1892	7832	478	7
+Sangam	1837	7912	2212	8
+Sangambanda	1653	7748	6106	22
+Sangam Buzurg	1736	7746	3127	12
+Sangampalle	1816	8061	4589	18
+Sangampalli	1887	7899	2480	11
+Sangampalli	1932	7987	3918	17
+Sanganapalli	1613	7817	36	28
+Sanganathanpalli	1822	7845	2278	16
+Sanganurpalli	1676	7772	1385	24
+Sangapur	1778	7779	6479	21
+Sangapur	1782	7866	2804	4
+Shangaram	1818	7960	4900	17
+Sangareddi	1762	7809			t
+Sangareddipet	1762	7809			aSangareddi
+Sangareddipet	1809	7797	596	8
+Sangareddipet	1816	7814	11	13
+Sangareddypeta	1762	7809			aSangareddi
+Sangarpalle	1750	8126	2001	37
+Sangayapalli	1800	7839	1369	6
+Sangiam	1880	7871	1992	3
+Sangiguda	1720	7839	4157	7
+Sangiguda	1709	7827	3997	7
+Sangojipet	1842	7800	3582	13
+Sangrigundal	1610	7880	435	8
+Sangui	1857	7872	91	19
+Sangupet	1779	7807	3800	3
+Sangvi	1946	7905	4548	18
+Sangvi	1920	7796	3432	10
+Sangvi	1903	7824	1299	13
+Sangwi	1960	7876	3929	25
+Sangwi	1954	7889	4548	19
+Sangwi Buzurg	1976	7872	3929	21
+Sangwi Kalan	1980	7862	3929	17
+Sangyam	1791	8094	4126	12
+Sangyam	1760	8082	3441	11
+Shanidnagar	1784	7838	4969	17
+Sanjapuram	1664	7847	2287	4
+Sanjivapuram	1703	7804	2835	18
+Sanjivapuram	1637	7837	1462	13
+Sanjivaraopet	1809	7780	1386	7
+Sanjivareddinagar	1744	7845	4541	5
+Sankalamaddi	1659	7798	1767	17
+Sankalapalli	1880	7921	1862	7
+Sankanipalli	1726	7899	4926	9
+Shankapuram	1885	7804	1293	20
+Shankaraipalle	1678	7810	2493	4
+Sankaram	1891	7976	3124	7
+Shankarampet A	1805	7791			aShankrampet
+Sankarapatnam	1827	7930	4900	21
+Shankarapur	1898	7978	3124	13
+Shankarapur	1861	7990	5649	21
+Shankarapur	1927	7840	2531	18
+Sankaraspalle	1839	8043	4589	15
+Shankardeopalli	1744	7814	3996	3
+Shankarpalli	1745	7813	3996	2
+Shankarpuram	1721	7838	4157	7
+Sankayapalli	1806	7841	1369	2
+Sankepalli	1740	7806	3996	10
+Sankepalli	1845	7890	91	4
+Sankepalli	1930	7934	3743	8
+Sankepalli	1938	7937	3743	10
+Sankerapalliguda	1718	7814	2835	13
+Sanklapalli	1881	7892	2480	2
+Shankora	1854	7795	3291	15
+Shankrajpalli	1790	7838	4969	12
+Shankrampet	1805	7791			t
+Shankrampet	1799	7840	4969	6
+Sanpanbol	1763	7862	6481	14
+Sanrallabodu	1782	8085	4126	12
+Santajpalli	1802	7972	4517	8
+Shantapur	1833	7773	3582	16
+Santapuram	1947	7854	2531	10
+Santayipet	1824	7825	2278	14
+Santhepur	1699	7838	3997	20
+Shantigudem	1667	7877	2990	16
+Shantinagar	1740	7846	2536	2
+Santlapalli	1811	7826	1592	7
+Sannur	1764	7964	4547	6
+Sannur Tanda	1765	7963	4547	8
+Sanwarpeta	1867	7887	2480	15
+Sanyargaon	1966	7850	4115	2
+Saorgaon	1972	7849	4122	8
+Saori	1961	7885	4548	27
+Sappaguttapalem	1688	8048	4118	13
+Shapalli	1774	7943	4513	12
+Shapalli	1725	7928	3108	16
+Sapawat Tanda	1661	7939	4519	8
+Sarafpalli	1773	7809	3800	9
+Saragandlagudem	1750	7924	2427	26
+Saragudem	1758	7841	2930	3
+Saragudem Tanda	1663	7943	4519	12
+Sarakvai	1953	7848	2531	12
+Saralapalli	1625	7882	435	20
+Sarampalli	1830	7834	2278	2
+Sarampet	1699	7890	4518	17
+Sarandi	1946	7930	3743	12
+Sarangapalli	1895	7951	4120	4
+Sarangapur	1904	7872	4497	9
+Sarangapuram	1894	7896	2480	16
+Sarangaraupalli	1693	7774	4496	32
+Sarangpuram	1870	7805	1293	6
+Saranpalli	1833	7881	498	7
+Sarapaka	1769	8087			t
+Saraprajpuram	1887	7875	1992	6
+Saraswatiguda	1717	7850	4157	12
+Sharbapuram	1679	7893	2990	10
+Sardanna	1808	7818	1592	10
+Sardapur	1837	7873	498	9
+Sardapur	1836	7876	498	7
+Sardapur	1919	7965	4112	22
+Sardarnagar	1709	7817	2835	4
+Sardarnagar	1722	7848	4157	8
+Sarikenapalli	1832	7948	4900	3
+Sarivela	1779	8129	2001	11
+Sarjakhanpet	1702	7774	361	31
+Sarkepalli	1945	7941	4246	15
+Sarlapalli	1704	7854	2535	21
+Sarnenigudem	1731	7900	896	10
+Sarojinidevi	1740	7845	2536	2
+Saroli	1891	7804	2959	20
+Sarsala	1931	7965	4246	19
+Sarsana	1972	7872	3929	20
+Sarubhanapuram	1759	7909	5648	15
+Saruvapuram	1813	8007	5594	15
+Sarvai	1849	8033	4589	30
+Sarvaipalli	1836	7863	498	20
+Sarvaipet	1868	8024	506	34
+Sarwapet	1895	7981	3124	10
+Sarvapur	1815	7965	4517	17
+Sarwapur	1836	7799	3582	12
+Sarvapuram	1835	7850	2278	16
+Sarvapuram	1869	7896	2480	13
+Sarvaram	1704	7945	1437	14
+Sarwaram	1856	7958	1635	14
+Sarwaram	1855	7959	1635	14
+Sarvavaram	1689	7980	2030	22
+Sarwawaram	1725	7981	402	24
+Sarwel	1716	7893	4926	11
+Sarvepalli	1746	7910	896	19
+Sarveshvarapuram	1692	8000	2030	9
+Sarvireddipalli	1863	7907	1961	15
+Sasanpalli	1676	7753	1385	4
+Sasnur	1611	7794	2808	21
+Shasturlapalli	1864	7970	1635	4
+Satakapalli	1884	7857	4125	6
+Sattalapadu	1755	8120	2001	35
+Sathaliguda	1740	7865	4001	5
+Satamrayi	1728	7841	4157	3
+Sattanpalli	1908	7867	4497	4
+Satapuram	1766	7936	4513	21
+Sataram	1890	7875	1992	10
+Satharam	1890	7875	1992	10
+Sattaronipalli Tanda	1699	7805	2835	18
+Saterla	1604	7777	2808	22
+Satgaon	1907	7807	3432	12
+Satipalli	1897	7978	3124	12
+Sathnambar	1938	7844	2531	6
+Satrajpalli	1849	7960	1635	19
+Satrajupalli	1851	7888	91	5
+Sathupalle	1725	8087			aSathupalli
+Sathupalle	1721	8084			aSadpalli
+Sathupalli	1725	8087			t
+Sathupally	1725	8087			aSathupalli
+Satvaram	1642	7747	6106	14
+Sathyagaon	1800	7781	1386	5
+Satyam	1920	7802	3432	11
+Satyanarayanpuram	1853	7789	3291	14
+Sathyaram	1641	7762	5638	20
+Saudaram	1775	7918	2427	5
+Saulagudem	1703	7934	1431	8
+Saulagudem	1677	7908	5645	10
+Saulapalli	1805	7971	4517	9
+Sawaigudem	1628	7802	36	11
+Savaluru	1771	8149	2001	15
+Savanapalli	1897	7957	4120	10
+Savanpalli	1653	7761	5638	23
+Sawapur	1976	7858	3929	11
+Savargaon	1930	7843	2531	14
+Sawargaon	1831	7765	3582	25
+Savarkeda	1946	7915	3743	18
+Savati	1958	7927	3207	20
+Sawdaripalli	1682	7838	2287	21
+Savel	1895	7843	478	8
+Savullagudem	1712	7954	402	9
+Savurgaon	1889	7802	2959	18
+Savutgudem	1930	7909	3743	21
+Sayyad Hussainpalli	1787	7932	2754	5
+Sayampadu	1832	7950	4900	2
+Sayampet	1812	7974	4517	17
+Sayannaguda	1745	7802	3996	11
+Sayanapeta	1825	8052	4589	4
+Sayempet	1873	7924	5650	15
+Sayenpalli	1648	7817	36	16
+Secunderabad	1750	7854			t
+Secunderabad	1743	7849			aRaniganj
+Secunderapuram	1867	7841	3811	20
+Secunderapuram	1866	7843	3811	21
+Secunderapuram	1815	7899	4579	13
+Secundrapur	1868	7824	4576	9
+Sedharpeta	1864	7849	4125	27
+Sedeli	1940	7993	3918	8
+Segisar	1812	8067	4589	25
+Sehaj	1962	7874	3929	22
+Sehaj	1961	7874	3929	22
+Sheikpalli	1613	7792	2808	18
+Shekapur	1979	7858	3929	14
+Shekhapur	1846	7766	2916	13
+Shekotla	1797	7846	4969	1
+Shekhpalli	1687	7782	4496	21
+Shekpalli	1690	7789	4496	17
+Sekunderabad	1750	7854			aSecunderabad
+Shelgira	1803	7774	1386	4
+Sembalgudem	1709	8067	5716	7
+Semunapalli	1828	7972	5649	23
+Sengaripalli	1856	7991	5649	16
+Sheoghat	1968	7862	3929	9
+Sheonur	1794	7849	4969	4
+Seranpalli	1674	7756	1385	6
+Sherbhavi	1752	7911	5648	19
+Seri Damargidda	1804	7765	1386	13
+Serigadda	1824	7857	2278	26
+Seriguda	1721	7862	2535	4
+Seriguda	1748	7819	3995	2
+Seriguda	1718	7814	2835	13
+Seriguda Bhadrapalli	1708	7836	3997	11
+Sherigudam	1704	7896	4518	12
+Serigudem	1716	7918	3108	10
+Sherigudem	1699	7827	2835	12
+Sherigudem	1693	7820	2835	17
+Serilingampalle	1749	7830			t
+Serilingampally	1749	7830			aSerilingampalle
+Serimallareddipalli	1787	7799	2366	9
+Seripalle	1600	7807	3889	15
+Seripalli	1779	7862	2804	9
+Seripalli	1675	7890	2990	7
+Seripalli	1798	7858	4969	13
+Seripalli	1793	7869	2804	10
+Sheripalli	1819	7854	1369	20
+Seripeddareddipet	1777	7794	3800	15
+Seri Ramreddiguda	1772	7808	3800	10
+Seri Sultanpur	1756	7831	4535	4
+Sherkhanpalli	1767	7829	4007	8
+Sherkonda	1886	7911	1862	11
+Serlulla	1733	7889	4926	8
+Sernapalli	1882	7805	1293	17
+Sherpalli	1600	7807	3889	15
+Sherpalli	1817	7817	11	16
+Sherpalli	1800	7815	1592	13
+Serwai	1966	7891	4899	27
+Seshammagudem	1705	7932	1431	6
+Setapeta	1856	7837	4576	20
+Shettigudani	1726	7979	402	22
+Setti Harapnur	1929	7892	4548	9
+Shetlur	1846	7775	3582	16
+Setpalli	1888	7843	478	12
+Shetpalli	1796	7830	1592	11
+Shetpalli	1822	7812	11	11
+Setupalli	1919	7867	4497	16
+Sevdarguda	1762	7834	4006	4
+Sevnagalpalli	1847	7869	498	16
+Shibapuram	1817	7806	11	6
+Siddambhavi	1732	7922	896	14
+Sidapalli	1868	7846	3811	23
+Siddapur	1706	7835	3997	12
+Siddapur	1876	7784	2007	9
+Siddapur	1861	7784	3291	7
+Siddapur	1828	7784	3582	11
+Siddapur	1760	7796	777	2
+Siddapur	1654	7885	2990	19
+Siddapur	1744	7914	896	17
+Siddapur	1847	7802	3582	18
+Siddapur	1936	7984	3918	18
+Siddapur	1809	7960	4901	9
+Sidapuram	1888	7823	3811	11
+Sidapuram	1817	7824	1592	13
+Siddapuram Tanda	1828	7785	3582	12
+Siddapur Farm	1862	7784	3291	7
+Siddharam	1747	8134	2001	38
+Siddhavaram	1718	8084	4674	4
+Siddenki	1771	7909	2427	6
+Sidenti	1727	7839	4157	3
+Siderampalli	1861	7963	1635	5
+Sidinapet	1808	7903	4579	16
+Siddipet	1810	7885			t
+Siddipet	1867	7949	4194	10
+siddipeta	1810	7885			aSiddipet
+Sidiur	1736	7800	76	11
+Sidhotam	1683	7804	4496	7
+Siddur	1914	7796	3432	3
+Siglipuram	1716	7844	4157	11
+Sigurumamidi	1749	8131	2001	36
+Sikandrapuram	1776	7820	3800	14
+Shikarkhana	1804	7758	3357	16
+Shikarkhana	1680	7817	2493	4
+Sikindalapuram	1775	7843	4007	12
+Sikindarnagar	1753	7905	5648	13
+Silarmiangudem	1701	7943	1437	17
+Silarpuram	1693	7846	3997	30
+Silgapur	1673	7936	4519	17
+Shimanpalli	1855	7854	2278	33
+Simrajpalli	1887	7812	3811	19
+Sindalapet	1845	7799	3582	14
+Sindhanuru	1596	7754	2860	22
+Sindur Tanda	1736	7994	2891	24
+Singaipalli	1785	7867	2804	2
+Singaipalli	1630	7820	36	16
+Singaipalli	1769	7862	1591	16
+Singaipalli	1755	7854	643	5
+Singaipalli Tanda	1631	7818	36	14
+Singamapalli	1858	8019	5649	38
+Singamdoddi	1682	7827	2493	15
+Singannaguba	1773	7856	1591	14
+Singanagudem	1727	8110	4134	25
+Singanagudem	1777	8135	2001	5
+Singanuram	1882	7950			t
+Singappaguda	1736	7811	3996	12
+Singapur	1747	7813			t
+Singapur	1882	7950			aSinganuram
+Singapur	1813	7774	1386	12
+Singapur	1922	7921	3743	17
+Singapur	1824	7937	4900	15
+Singapuram	1911	7859	4497	9
+Singapuram	1886	7863	4125	2
+Singaraipeta	1885	7886	2480	8
+Singaraipeta	1907	7911	1862	26
+Singarajpalli	1809	7963	4517	11
+Singarajupalli	1759	7927	2427	19
+Singarajupalli	1675	7908	5645	10
+Singaram	1766	7843	4006	6
+Singaram	1674	7754	1385	4
+Singaram	1711	7909	3108	14
+Singaram	1735	7940	1437	22
+Singaram	1790	7957	4515	3
+Singaram	1649	7874	4546	15
+Singaram	1751	7911	5648	20
+Singaram	1834	7865	498	18
+Singaram	1841	8016	5649	31
+Singaram	1847	8037	4589	26
+Singaram	1839	7974	5649	14
+Singaram	1810	7971	4517	14
+Singaram	1792	7875	2804	11
+Singaraopalli	1837	7841	2278	9
+Singareddipalle	1808	8074	4126	19
+Singareddipalem	1706	7966	402	10
+Singareddipalli	1873	7957	6478	1
+Singareni	1750	8027	13	12
+Singasamudram	1810	8081	4126	19
+Singatam	1791	7872	2804	8
+Singatam	1831	7795	3582	10
+Singavaram	1799	8084	4126	6
+Singavaram	1777	8094	4673	12
+Singawaram	1780	7889	2804	23
+Singawaram	1608	7821	3889	24
+Singawaram	1756	7985	1768	17
+Singawaram	1705	7994	2030	7
+Singawaram	1670	7919	4519	19
+Singojiwada	1836	7825	2278	11
+Singraopet	1932	7931	3743	4
+Singtam	1779	7778	6479	21
+Singur	1776	7794	777	15
+Singwatam	1616	7813	36	24
+Sirakunta	1895	7953	4120	6
+Sirala	1907	7790	3432	8
+Sirampet	1767	7811	708	6
+Sirasanapalle	1774	8153	2001	17
+Sirasgaon	1934	7919	3743	10
+Sirasivada	1664	7835	2287	16
+Sirdepalli	1702	7907	4518	4
+Sirgarpalli	1782	7872	2804	5
+Sirian Moar	1934	7913	3743	16
+Sirikonda	1717	7970	402	10
+Siripalli	1619	7802	36	21
+Siripuram	1713	7990	2030	16
+Siripuram	1763	7916	2427	10
+Siripuram	1700	8036	4118	9
+Sirisadu	1829	7954	4900	6
+Sirisannagudam	1764	7945	4547	23
+sirisilla	1839	7881			aSirsilla
+Sirkonda	1942	7856	2531	11
+Sirkonda	1858	7845	4576	27
+Sirkonda	1826	7888	498	16
+Sirnapalli	1848	7828	4576	17
+Sironchakota	1887	7907	1862	15
+Sirpalli	1924	7788	3432	17
+Sirpur	1948	7958			t
+Sirpur	1781	7814	3800	7
+Sirpur	1855	7773	2916	16
+Sirpur	1934	7895	4548	6
+Sirpuram	1848	8057	4589	25
+Sirpuram	1752	7784	777	16
+Sirpuram	1899	7820	478	17
+Sirpuram	1861	7809	1293	7
+Sirpuram	1894	7868	4125	11
+Sirpuram	1872	7960	6478	3
+Sirpur Dabha	1947	7977	504	20
+Sirpur-Tandura	1948	7958			aSirpur
+Sirsa	1893	7994	506	10
+Sirsamandar	1842	7776	3582	13
+Sirsangundia	1800	7883	553	12
+Sirsanpalli	1824	7941	4900	10
+Sirsilla	1839	7881			t
+Sirur	1789	7779	1386	16
+Sirvankunta	1742	7891	3376	11
+Sitagundi	1936	7900	4548	9
+Sithaipalli	1835	7801	3582	14
+Sita Khairi	1942	7905	4548	16
+Sitala Tanda	1694	7994	2030	7
+Sitampet	1858	7968	1635	9
+Sitampeta	1803	8070	4126	17
+Sitampeta	1773	8091	4673	6
+Sitampeta	1755	8128	2001	31
+Sitampeta	1833	7956	4900	8
+Sitampeta	1810	7951	4901	8
+Sitanagar	1782	7994	1372	13
+Sitanagaram	1720	8096	4134	11
+Sitanagaram	1800	7792	596	5
+Sitanagaram	1711	7979	402	18
+Sitanagaram	1801	7806	4008	15
+Sitanagaram	1849	8042	4589	25
+Sitanagaram	1807	7958	4901	6
+Sitaramapuram	1687	7978	1565	23
+Sitaramapuram	1694	7991	2030	8
+Sitaramguda	1737	7855	4114	3
+Sitarampalli	1834	7774	3582	15
+Sitarampalli	1820	7875	553	15
+Sitarampalli	1892	7925	1862	7
+Sitarampalli	1819	7927	4900	27
+Sitarampalli	1779	7856	2804	15
+Sitarampallli	1824	7848	2278	18
+Sitarampet	1717	7868	2535	4
+Sitarampet	1878	7836	3811	9
+Sitarampeta	1652	7778	5638	8
+Sitarampur	1721	7813	436	15
+Sitarampur	1785	7979	1372	14
+Sitarampur	1775	7827	4007	14
+Sitarampur	1747	7848	4130	4
+Sitarampur	1846	7912	4822	1
+Sitarampur	1804	7931	2754	22
+Sitarampur	1818	7968	4517	21
+Sitarampur	1805	7969	4517	8
+Sitarampuram	1756	7933	2427	26
+Sitarampuram	1734	7953	1437	23
+Sitarampuram	1763	7980	4547	16
+Sitarampuram	1739	7989	1768	26
+Sitarampuram	1728	7997	2118	19
+Sitarampuram	1755	7924	2427	22
+Sitarampuram	1802	8073	4126	14
+Sitarampuram	1776	8136	2001	5
+Sitarampuram	1772	8131	2001	12
+Sitaram Tanda	1695	7983	2030	15
+Sita Tanda	1717	7989	2030	21
+Shivaigudem	1774	7836	4007	8
+Shivaipalli	1805	7795	596	4
+Sivaipalli	1824	7835	2278	9
+Sivaipalli	1808	7849	1369	8
+Siwaipalli	1804	7830	1592	5
+Shivajinagar	1797	7960	35	4
+Shivalingapur	1888	7980	3124	3
+Sivampalli	1783	7859	2804	10
+Siwampet	1779	7837	4007	14
+Sivanagar	1761	7827	4009	8
+Shivannaguda	1700	7889	4518	19
+Shivanampalli	1611	7785	2808	16
+Shivanenigudem	1726	7913	3108	3
+Sivapur	1933	7947	4246	1
+Shivapuram	1829	7771	3582	20
+Sivapuram	1828	8041	4589	9
+Siwaram	1869	7969	1635	5
+Sivarampalli	1901	7993	506	19
+Sivarampalli	1733	7843	4540	4
+Sivarampalli	1845	7903	1961	8
+Shivarampuram	1816	7859	1369	22
+Sivareddigudem	1737	7887	4005	6
+Shivunipalle	1784	7938			aSivunipalli
+Sivunipalli	1784	7938			t
+Sivupalli	1852	7927	1102	15
+Soampalli	1864	7822	4576	4
+Soanpeta	1897	7836			t
+Shobhanadripuram	1735	7909	896	7
+Sobbanapalle	1754	8075	1201	8
+Sodala	1852	7935	1102	11
+Sodarpalli	1799	7784	1386	9
+Sodshapalli	1797	7935	2754	13
+Sogalammapalli	1854	7934	1102	8
+Soinur	1936	7886	4548	5
+Shokatpur	1808	7852	1369	11
+Solipet	1728	7952	1437	16
+Solipet	1760	7874	2673	15
+Solipur	1704	7821	2835	4
+Solipur	1705	7906	4518	7
+Solipur	1728	7983	402	27
+Solipur	1795	7915	2427	25
+Somajiguda	1743	7846	4541	4
+Somakkapeta	1603	7794	5032	21
+Somalagani Tanda	1682	7977	1565	23
+Somalapalli	1691	7903	4518	9
+Somalapayara	1808	8079	4126	18
+Somal Tanda	1756	7995	1768	7
+Somanaik Tanda	1666	7896	2990	5
+Somanamallu	1758	8144	2001	26
+Somanapalli	1871	7974	1635	10
+Somannapalli	1817	7911	4579	26
+Somanpalli	1887	7899	2480	12
+Somanpalli	1908	7972	4112	24
+Somanpalli	1880	7936	880	9
+Somaram	1899	7972	3124	17
+Somaram	1768	7850	1591	6
+Somaram	1773	7900	2427	16
+Somaram	1778	7971	4515	19
+Somaram	1847	7813	4576	17
+Somar Paya	1642	7910	4519	30
+Somarpet	1841	7853	2278	23
+Somawaram	1743	7876	3360	5
+Somawaram	1827	7829	2278	8
+Somawaram	1824	7930	4900	21
+Somawarampet	1826	7895	4579	20
+Somavarapet	1956	7853	4115	11
+Sombaipalli	1847	7923	2212	12
+Someshwarbanda	1658	7747	1385	19
+Somgudem	1902	7946	2187	2
+Sommi	1931	7995	3918	13
+Somidi	1799	7950	4514	3
+Somineni Tanda	1707	7862	2535	15
+Sompalle	1760	8083	3441	10
+Sompet	1787	7814	4008	4
+Sompur	1866	7778	3291	11
+Sompur	1626	7771	2808	10
+Somula Banjara	1748	7985	1768	21
+Somulagudem	1762	8075	1201	5
+Somulagudem	1766	8131	2001	18
+Somur	1842	7760	2916	14
+Somwarpet	1820	7799	11	3
+Son	1901	7838	478	5
+Sonala	1853	7765	2916	8
+Sonala	1942	7832	2531	14
+Sonapur	1945	7888	4548	9
+Sonapur	1953	7936	3743	21
+Sonapur	1908	7932	4774	5
+Sonapur	1919	7931	4774	17
+Sonapur	1919	7934	4774	17
+Sonapur Pard	1923	7935	3743	16
+Sonari	1920	7791	3432	11
+Sondila	1876	7955	6478	5
+Songapur	1955	7880	150	20
+Songudem	1735	7890	4005	8
+Sonkhas	1967	7881	3929	28
+Sonpalli	1950	7833	2531	15
+Sonpalli	1940	7856	2531	11
+Sonrallapalli	1865	7888	2480	17
+Soraram	1795	7840	4969	7
+Sordapur	1952	7857	2531	15
+Sowllagudem	1727	7944	1437	12
+Sowna	1917	7797	3432	7
+Sownli	1916	7790	3432	9
+Srichelma	1932	7854	2531	15
+Sridhara	1762	8089	3441	5
+Shrihagar	1736	7833	4538	4
+Sri Kanchanbhavi	1746	7922	896	23
+Shrinagar	1854	7792	3291	14
+Srinagar	1720	7847	4157	8
+Srinivasapalli	1672	7821	4544	8
+Srinivasapuram	1712	7990	2030	15
+Srinivasapuram	1686	7982	2030	22
+Srinivasapuram	1770	7909	2427	8
+Srinivaspet	1868	7788	3291	2
+Srinivaspur	1634	7806	36	3
+Srinivaspuram	1771	7879	2804	19
+Srinivasulaguda	1714	7820	2835	7
+Sripatipalli	1796	7922	2754	20
+Sripur	1646	7827	1462	6
+Sripuram	1729	7905	896	4
+Sriramagiri	1753	8129	2001	32
+Sriramalupet	1828	7951	4900	3
+Sri Rama Nagar	1727	7826			aSriramnagar
+Sriramanagaram	1849	8046	4589	24
+Sriramgiri	1759	7982	4547	17
+Sriramnagar	1727	7826			t
+Srirampalli	1859	7895	91	17
+Srirampalli	1854	7935	1102	8
+Srirampur	1672	7930	4519	15
+Srirampur	1772	7856	1591	13
+Srirampuram	1894	7825	478	11
+Srirampuram	1720	8057	5716	11
+Srirampuram	1849	7953	4900	21
+Srirampuri	1886	7949	6480	1
+Srirampuri	1884	7948	4845	2
+Srirampur Tanda	1671	7931	4519	14
+Sriramulapalli	1860	7905	1961	12
+Sriramulapeta	1839	7941	4900	12
+Sriranganayakupalli	1806	7867	553	20
+Srirangapur	1619	7805	36	20
+Srirangapur	1709	7808	2835	13
+Srirangapuram	1709	7990	2030	12
+Srirangapuram	1699	7998	2030	2
+Staffordpeta	1779	8146	2001	8
+Subbakkapalli	1836	7964	4900	17
+Subbampeta	1810	8076	4126	20
+Subhanpur	1710	7835	3997	8
+Subbarampalli	1883	7980	3124	3
+Subbaraopeta	1782	8091	4673	15
+Subbayagudem	1711	8066	5716	5
+Subbayapalli	1800	7950	4514	4
+Subedari	1800	7954	4901	4
+Subepalli	1886	7930	1862	9
+Subnadriguda	1670	7997	5728	25
+Sucharevudu	1757	8122	2001	31
+Suddabaigudem	1732	7902	896	9
+Suddabai Tanda	1652	7910	5645	24
+Suddagudem	1778	8104	3441	20
+Suddagudem	1781	8135	2001	3
+Suddakallu	1658	7843	2287	12
+Sudal	1883	7974	3124	6
+Suddal	1847	7880	91	8
+Suddala	1753	7920	2427	22
+Sudanapalli	1803	7932	2754	21
+Sudanpalli	1748	7995	1768	15
+Suddapalli	1873	7902	2480	13
+Suddapalli	1682	7879	2990	20
+Sudhapal Tanda	1714	7830	3997	1
+Sudepalli	1863	7821	4576	3
+Sudibaka	1834	8050	4589	8
+Sudlam	1853	7783	3291	16
+Sudlam	1865	7831	4576	13
+Sudhdhsbsnda	1690	7756	2653	18
+Sugapur	1941	7900	4548	11
+Sugnanapuram	1789	8099	4126	18
+Sugur	1614	7799	2808	23
+Shuhkishala	1661	7919	4519	14
+Sujanapalli	1813	7958	4901	12
+Sujathanagar	1748	8057	5646	6
+Sukaltirth	1820	7767	1386	22
+Sukkamettu	1716	7808	2835	16
+Sukanpur	1961	7840	4115	12
+Sukkapuram	1832	7848	2278	15
+Sukkaraopalli	1839	7902	2212	12
+Suklalpet	1810	7826	1592	6
+Sukmamidi	1780	8163	2001	26
+Sukrawaram	1857	7957	1635	14
+Sukrawarampalli	1857	7969	1635	9
+Sulakampalli	1764	7828	4007	9
+Sulemannagar	1858	7786	3291	9
+Sullimada	1814	7851	1369	14
+Sultalapalli	1863	7961	1635	6
+Sultanabad	1816	7775	1386	14
+Sultannagar	1823	7795	11	8
+Sultannagar	1746	7843	1935	4
+Sultan Bazar	1739	7849	2536	3
+Sultanpalle	1727	7830	436	5
+Sultanpalli	1880	7975	3124	8
+Sultanpet	1847	7769	2916	15
+Sultanpur	1772	7809	3800	11
+Sultanpur	1853	7924	4822	15
+Sultanpur	1854	7924	4822	15
+Sultanpur	1618	7750	945	16
+Sultanpur	1694	7753	2653	17
+Sultanpur	1683	7903	5645	13
+Sultanpur	1728	7849	4539	3
+Sultanpur	1811	7825	1592	8
+Sultanpur	1671	7984	1059	26
+Sultanshahi	1735	7849	4114	4
+Sumputum	1913	7986	3124	31
+Sumputum	1912	7987	3124	31
+Sunnambatti	1788	8090	4126	9
+Sunnamgudem	1761	8132	2001	23
+Sundarapuram	1693	7834	2835	22
+Sundergiri	1820	7919	2212	28
+Sundlapur	1817	7886	553	7
+Sundraspalli	1681	7780	4496	21
+Sungarampalli	1653	7799	1973	18
+Sunigram	1819	7902	4579	18
+Sunkali	1913	7805	3432	9
+Sunkani	1863	7775	3291	15
+Sunkeri	1967	7842	4115	10
+Shunketcheru	1808	7830	1592	6
+Shunkishala	1668	7937	4519	12
+Shunkishala	1679	7898	5645	8
+Sunkishala	1741	7902	896	16
+Sunkita	1879	7843	3811	16
+Sunkudi	1944	7854	2531	9
+Supaka	1904	7991	506	21
+Surabhiral	1886	7830	3811	8
+Suraipalli	1738	7891	4005	10
+Suraipalli	1824	7816	11	16
+Suraiyapalli	1864	7967	1635	2
+Surakunta	1780	8119	2001	21
+Surampalli	1799	7861	4969	16
+Surampalli	1804	7799	596	8
+Surampet	1812	7969	4517	15
+Surampeta	1864	7881	2480	20
+Surangal	1730	7827	436	4
+Surapur	1630	7852	6477	16
+Suraram	1868	8000	506	19
+Suraram	1762	7790	777	6
+Suraram	1683	7775	4496	26
+Suraram	1755	7843	4130	6
+Suraram	1698	7812	2835	13
+Suraram	1736	7922	896	16
+Suraram	1912	7975	4112	28
+Suraram	1877	7923	1862	11
+Suraram	1887	7926	1862	4
+Suraram	1813	7945	4901	14
+Surarampalli	1851	7946	1102	15
+Suravaram	1780	8089	4673	13
+Surawaram	1776	7944	4513	11
+Suraya Banjar	1716	8070	5716	11
+Surdapur	1934	7826	2531	22
+Surdapur	1927	7835	1299	20
+Surdapur	1946	7911	3743	21
+Surdepalli	1709	7999	2030	11
+Suredu	1817	8070	4589	25
+Surepalli	1674	7905	5645	6
+Surepalli	1675	7940	4519	20
+Surgapalli	1936	7979	3918	23
+Suriapahad	1673	7968	1565	20
+Suriapet	1714	7962			t
+Suriapet Tanda	1785	7984	1372	10
+Suripet	1818	7926	4900	27
+Surjapalli	1829	7935	4900	15
+Surjapur	1902	7864	4497	3
+Surmayaguda	1729	7869	4925	3
+Surpalli	1780	7985	1372	16
+Sururnagar	1736	7853	4114	2
+Suruvada	1768	8153	2001	21
+Suryanagar	1940	7833	2531	13
+Suryanayak Tanda	1716	7968	402	6
+Suryapalli	1700	7763	361	29
+Suryapalli	1651	7800	1973	16
+Suryapet	1714	7962			aSuriapet
+Suryapur	1921	7808	3432	16
+Susmir	1932	7992	3918	13
+Sutaguda	1761	7848	1591	3
+Sutarpalli	1809	7848	1369	8
+Sutlagudem	1769	8148	2001	16
+Swamulawari Lingotam	1691	7890	4518	19
+Swamulwadi Lingawatam	1729	7895	4926	7
+Swarna	1924	7821	1299	21
+Syed Allipuru	1693	8045	4118	10
+Tadapala	1829	8074	4589	27
+Tad Harapnur	1946	7883	150	11
+Taddarpalli	1775	7868	2804	10
+Tadbund Hyderabad	1735	7845	2536	4
+Tadcharla	1854	7973	1635	14
+Tadgaon	1877	7802	1293	14
+Tadgur Buzurg	1847	7760	2916	9
+Tadgur Khurd	1847	7758	2916	9
+Thadi Hiparga	1853	7766	2916	9
+Tadikal	1831	7929	4900	21
+Tadikonda	1667	7799	1767	9
+Tadikonda	1787	7930	2754	8
+Tadkal	1823	7770	1386	23
+Tadla Kottapet	1880	7929	1862	11
+Tadlamadla	1720	8086	4674	3
+Tadla Malkapuram	1694	7980	2030	19
+Tadlapalli	1724	7812	436	14
+Tadlapalli	1764	7809	708	2
+Tadlapenta	1724	8062	5716	14
+Tadlasingaram	1731	7965	402	19
+Tadla Singawaram	1726	7892	4926	3
+Tadlavoi	1897	7887	2480	20
+Tadldori	1851	7900	1961	10
+Tadlogadda	1661	7800	1767	15
+Tadmanur	1781	7798	2366	10
+Tadori	1852	7899	1961	11
+Tadpakal	1895	7846	478	12
+Tadpalli	1880	7884	2480	8
+Tadparti	1639	7811	36	5
+Tadur	1809	7807	11	13
+Tadur	1838	7883	498	3
+Taduru	1652	7836	1462	6
+Taduvai	1706	7980	2030	18
+Tadvai	1824	8031	4589	19
+Tadvoi	1831	7825	2278	9
+Tagalapalli	1854	7786	3291	14
+Tahguda	1953	7858	4115	16
+Takkalapahad	1804	7968	4517	6
+Takkallapahad	1728	7932	1437	17
+Takalapalli	1885	7898	2480	10
+Takalapalli	1872	7899	2480	12
+Takkallapalli	1692	7878	2990	30
+Takapuram	1748	7893	3376	6
+Takkarpalli Buzurg	1835	7771	3582	18
+Takkarpalli Khurd	1835	7771	3582	18
+Takkellapadu	1688	8046	4118	11
+Takkellapalli Tanda	1701	7868	2535	21
+Takkinagaram	1762	7861	6481	13
+Taklapalli	1774	7786	777	17
+Taklapalli	1921	7945	4246	14
+Taklapalli	1872	7938	5650	1
+Takli	1915	7793	3432	5
+Takli	1865	7779	3291	10
+Takli	1971	7874	3929	21
+Takli Buzurg	1855	7771	2916	14
+Takurti	1832	7953	4900	5
+Tallabhavigudem	1711	7927	1431	7
+Tallacheruvu	1729	7997	2118	19
+Tallada	1721	8042	5716	23
+Talla Dharmawaram	1905	7898	2480	29
+Talagandi	1747	8138	1023	37
+Talaguda	1719	7874	2535	9
+Tallaguda	1718	7828	3997	4
+Tallagudem	1774	8091	4673	7
+Tallagudem	1765	8139	2001	18
+Tallagudem	1771	8137	2001	10
+Tallagudem	1762	7899	5648	6
+Tala Gurjala	1907	7953	4112	4
+Talai	1930	7995	3918	14
+Tallakhammampad	1707	7962	402	8
+Tallakunta	1719	7949	1437	7
+Talamadri	1941	7851	2531	7
+Talamadugu	1964	7839	4115	12
+Talamala	1897	7927	4774	12
+Talankerini	1651	7741	4495	16
+Thallapalle	1883	7949			aTarlapalli
+Talapalli	1864	7856	4125	24
+Talapalli	1812	7857	1369	17
+Talapalli	1826	7899	4579	21
+Talapalli	1832	7899	2212	19
+Tallapalli	1650	7844	1462	12
+Talapet	1906	7911	1862	24
+Talapnur	1641	7824	1462	12
+Talapur	1747	7828	4138	3
+Talla Ukal	1737	7982	4547	29
+Talavada	1766	8155	2001	23
+Talawaram	1736	7806	3996	14
+Talchetupalli	1830	7899	2212	21
+Talleda	1888	7810	3811	21
+Talema	1784	7797	2366	10
+Talkanapalli	1895	7926	1862	10
+Talkatta	1730	7821	436	6
+Talkondapalli	1689	7842	2287	26
+Talmadla	1823	7836	2278	10
+Talrabalagu	1855	7852	2278	32
+Taltapalli	1751	7992	1768	13
+Talvelmula	1715	7905	3108	12
+Tammadapalli	1783	7946	4513	9
+Tammadapalli	1681	7922	5645	26
+Tammadapalli	1777	7907	2427	10
+Tamadpalli	1697	7877	2535	28
+Tammarpalli	1773	7946	4513	15
+Tamatkunta	1718	7962	402	5
+Tamawaram	1668	7996	1059	24
+Tammayapeta	1758	8134	2001	25
+Tamburu	1714	8086	4674	8
+Tammera	1701	7999	2030	3
+Tamnur	1795	7776	1386	9
+Tamplur	1799	7799	596	11
+Tamsi	1969	7842	4115	10
+Tamsi	1981	7846	3929	17
+Tanagal	1596	7774	2808	31
+Tana Kalan	1867	7801	1293	10
+Tana Khurd	1863	7813	1293	5
+Tanda	1757	7782	777	15
+Tanda	1609	7807	3889	24
+Tanda	1705	7996	2030	6
+Tanda	1737	7980	4547	28
+Tanda	1736	7979	4547	28
+Tanda	1734	7983	402	31
+Tanda	1729	7976	402	22
+Tanda	1727	7980	402	24
+Tanda	1737	7986	1768	29
+Tanda	1737	7983	4547	30
+Tanda	1722	7954	402	12
+Tanda Dharmaram	1743	7995	1768	19
+Tandlagadda	1876	7983	3124	11
+Tandra	1942	7869	150	10
+Tandral	1869	7871	1992	15
+Tandur	1915	7945	4112	12
+Tandur	1725	7758			t
+Tandur	1647	7865	4546	8
+Tandur	1799	7894	4579	14
+Thanedarpalli	1780	7940	4513	6
+Thanedarpalli	1706	7933	1431	7
+Thanedarpalli	1697	7889	4518	18
+Tannery	1868	7807	1293	3
+Tannery	1752	7850	4010	3
+Tangadagi	1643	7730	6106	9
+Tangadpalli	1737	7806	3996	13
+Tangadpalli	1760	7788	777	8
+Tangallapalli	1704	7805	2835	17
+Tangallapalli	1675	7821	4544	7
+Tangallapalli	1837	7882	498	2
+Tangallapalli	1819	7905	4579	21
+Tanganipalli	1691	7800	4496	15
+Tangapur	1640	7863			t
+Tangatur	1741	7818	3996	8
+Tangedupalli	1724	7889	4926	2
+Tanglepalli	1920	7965	4112	23
+Tangtur	1765	7911	2427	10
+Tangula	1838	7951	4900	8
+Tanimurgu	1900	7918	1862	16
+Taniparti	1820	8068	4589	22
+Tankara	1682	7795	4496	6
+Tanomcherla	1735	7980	402	30
+Tantoli	1963	7856	4122	6
+Tanur	1901	7784	2959	13
+Tapalapur	1906	7907	1862	26
+Tapaspalli	1790	7885	2804	18
+Taragupal	1794	7918	2754	23
+Taranagar	1749	7832	4138	2
+Tarapnagar	1880	7847	4125	18
+Tararpalli	1794	7951	4514	2
+Tarchanna	1976	7852	3929	10
+Tardanpalli	1770	7808	708	8
+Tardmatipeta	1736	7868	4001	10
+Tarkhanpet	1769	7821	4009	14
+Tarkapalli	1838	7851	2278	19
+Tarkol	1838	7788	3582	1
+Tarlagudem	1769	8089	4673	2
+Tarlapadu	1907	7865	4497	3
+Tarlapalli	1883	7949			t
+Tarlapalli	1850	7941	1102	13
+Tarnaka	1743	7854	6476	2
+Tharnam	1965	7860	3929	7
+Tarnam Buzurg	1933	7846	2531	11
+Tarnam Khurd	1934	7844	2531	10
+Tarnikalu	1663	7846	2287	6
+Taroda	1901	7794	3432	12
+Tarodi	1951	7974	504	18
+Tarora	1969	7848	4115	5
+Tarora Buzurg	1974	7857	3929	8
+Tarpalli	1958	7971	4786	16
+Tarpalli	1845	7955	4900	18
+Tarur	1729	7861	4003	5
+Taskhanguda	1702	7904	4518	4
+Thatagugudem	1774	8143	2001	9
+Tatamamanpalli	1786	7848	4969	12
+Thatgudem	1804	8056	4589	26
+Thatiguda	1925	7860	4497	22
+Thatiguda	1925	7859	4497	23
+Tatigudem	1930	7891	4548	8
+Tatigundal	1625	7890	5721	20
+Tattigura	1937	7938	3743	10
+Tatikal	1714	7939	1437	5
+Tatikayala	1791	7939	2754	7
+Tatikol	1665	7886	2990	8
+Tatilanka	1769	8118	2001	26
+Tatipamla	1748	7938	4547	32
+Tatipamula	1624	7803	36	15
+Tatiparti	1700	7860	2535	22
+Tatpalli	1793	7781	1386	12
+Tatpalli	1775	7780	6479	20
+Tatpalli	1856	7859	498	30
+Tatpalli	1869	7898	2480	13
+Tatukuru	1752	8126	2001	34
+Tatukurugommu	1752	8128	2001	33
+Tavurgani Tanda	1681	7977	1565	23
+Tayalpur	1813	7971	4517	16
+Tegada	1804	8084	4126	12
+Teegalpahad	1886	7949			t
+Tegarajpalli	1783	7971	4515	15
+Tejagura	1945	7929	3743	10
+Tejapur	1932	7839	2531	14
+Tejapur	1947	7858	2531	14
+Tejapur	1931	7880	150	7
+Tejapur	1943	7929	3743	8
+Tejapur	1943	7929	3743	8
+Teja Tanda	1680	7980	1565	26
+Tekalapalli	1876	7872	1992	7
+Tekalkot	1710	7752	361	18
+Tekalpalle	1720	8062	5716	10
+Tekalpalli	1752	7795	777	11
+Teklabor	1851	8039	4589	28
+Teklagudem	1911	7945	4112	8
+Teklapalli	1913	7958	4112	13
+Tekmal	1797	7804	4008	13
+Tekmanda	1853	7804	1293	17
+Tekmatla	1881	7955	4447	5
+Tekmatla	1717	7955	402	8
+Tekmetla	1838	7963	4900	18
+Tekral	1834	7830	2278	5
+Tekubaka	1759	8117	3441	31
+Tekulabodu	1758	8125	2001	28
+Tekulagudem	1800	7947	4514	6
+Tekulagudem	1856	8041	4589	34
+Tekulagudem	1779	8085	4673	11
+Tekulaloddi	1772	8129	2001	14
+Tekulapalli	1756	8048	5646	14
+Tekulpad	1920	7814	3432	21
+Tekulpalli	1652	7756	1385	26
+Tekul Somaram	1741	7895	3376	14
+Tekuluru	1765	8143	2001	18
+Tekupalle	1746	8141	1023	35
+Tekuru	1749	8136	2001	35
+Tellaballi	1704	7991	2030	8
+Telakantigudem	1696	7924	1431	11
+Tellapadu	1682	8049	4118	17
+Tellapalle	1746	8125	2001	41
+Tellavagu	1776	8117	2001	23
+Teldevarpalli	1651	7895	2990	20
+Telgapur	1833	7794	3582	9
+Telkapalli	1644	7846	1462	15
+Telkunta	1860	7923	1102	15
+Telongudem	1722	7936	1437	10
+Telrallapalli	1619	7818	36	23
+Telrallapalli Tanda	1619	7819	36	24
+Teluga Mangela	1904	7895	2480	28
+Telugavaram	1713	8064	5716	4
+Telugudam	1740	7867	4004	5
+Telugudam	1668	7794	1767	8
+Telugupalli	1623	7787	2808	8
+Telugupalli	1662	7885	2990	11
+Telugupalli	1639	7882	4546	20
+Tembhi	1950	7841	2531	9
+Temburgura	1969	7879	3929	26
+Temburni	1907	7817	1299	19
+Tenepalli	1687	7907	4518	12
+Thengupalli	1923	7963	4246	20
+Tenguwanipalli	1825	7888	498	17
+Tenkampet	1791	7861	2804	10
+Tenkati	1807	7787	596	5
+Teppalamadaka	1676	7924	4519	22
+Teratigudem	1682	7914	5645	18
+Teratpalli	1705	7894	4518	15
+Teryala	1754	7917	2427	21
+Tiakalguda	1953	7855	2531	15
+Tided Venkatampet	1679	7891	2990	11
+Thidugu	1781	7950	4513	13
+Tigalacheruvu Tanda	1678	7985	2030	27
+Tigala Kondannapalli	1855	7902	1961	9
+Tigalapalli	1682	7804	4496	6
+Tigal Dharmawaram	1901	7903	1862	25
+Tigalguttapalli	1847	7914	4822	3
+Tigalnagar	1754	7828	1134	2
+Tigal Narsapur	1786	7886	2804	19
+Tigalpalli	1631	7827	1462	20
+Tigalveni	1773	7996	1768	15
+Tigapur	1716	7827	3997	2
+Tigaram	1780	7942	4513	6
+Tigavaram	1762	7943	4513	25
+Thiglapalli	1818	7911	4579	26
+Tigula	1782	7877	2804	10
+Tikalpalli	1714	7808	2835	15
+Tikanapalli	1888	7931	1862	10
+Tikkepalli	1930	7993	3918	15
+Tiladru	1720	8042	5716	23
+Tilaknagar	1713	7963	402	1
+Tilani	1917	7927	4774	17
+Tileru	1662	7775	5638	20
+Tilgongura	1932	7932	3743	6
+Timmagupalli	1600	7781	2808	27
+Timmaiahpalli	1697	7801	4496	21
+Timmaiguda	1737	7865	4001	6
+Timmaipalle	1717	7760	361	9
+Timmaipalli	1790	7849	4969	9
+Timmaipalli	1796	7862	2804	13
+Timmaipalli	1783	7870	2804	3
+Timmaipalli	1699	7753	2653	20
+Timmaipalli	1866	7890	2480	15
+Timmaipalli	1804	7896	4579	10
+Timmaipalli	1755	7862	4000	7
+Thimmaiyapalli	1812	7828	1592	9
+Timmajigudem	1693	7920	1431	15
+Timmajipalli	1700	7822	2835	9
+Timajipet	1667	7819	4544	11
+Timmajiwadi	1845	7822	4576	18
+Timmakkapet	1729	7999	2118	17
+Timakpalli	1838	7838	2278	7
+Timakpalli	1827	7831	2278	6
+Timmakpalli	1801	7828	1592	4
+Timmampet	1769	7985	1768	19
+Timmampet	1797	7984	1372	7
+Timmampeta	1781	7945	4513	8
+Timmanagar	1821	7780	1386	19
+Timmanagar	1806	7833	1592	7
+Timmanagudem	1767	7798	777	7
+Timmannagudem	1695	7924	1431	12
+Timannapalli	1672	7838	2287	14
+Timannapalli	1804	7819	1592	7
+Timmapalli	1795	7964	4516	3
+Timmapalli	1804	7806	596	16
+Timmapeta	1758	8090	3441	10
+Timmapur	1812	7872	553	13
+Timmapur	1727	7800	76	13
+Timmapur	1713	7856	2535	12
+Timmapur	1785	7824	4008	15
+Timmapur	1764	7873	2673	20
+Timmapur	1758	7886	3376	8
+Timmapur	1748	7778	76	20
+Timmapur	1802	7774	1386	3
+Timmapur	1857	7798	3291	14
+Timmapur	1799	7788	596	7
+Timmapur	1911	7807	3432	12
+Timmapur	1917	7817	1299	20
+Timmapur	1905	7864			t
+Timmapur	1717	7830	3997	3
+Timmapur	1792	7957	4515	3
+Timmapur	1787	7973	4516	15
+Timmapur	1728	7956	402	17
+Timmapur	1745	7913	896	18
+Timmapur	1714	7972	402	11
+Timmapur	1838	7810	11	23
+Timmapur	1820	7805	11	4
+Timmapur	1840	7860	498	22
+Timmapur	1920	7966	4112	24
+Timmapur	1921	7967	4246	25
+Timmapur	1891	7912	1862	11
+Timmapur	1905	7908	1862	25
+Timmapur	1812	7952	4901	10
+Timmapur	1673	7955	1565	16
+Timmapur	1778	7834	4007	13
+Timmapur	1772	7852	1591	11
+Timmapur	1784	7880	2804	12
+Timapuram	1892	7945	4844	1
+Timmapuram	1846	7783	3582	11
+Timmapuram	1618	7791	2808	14
+Timmapuram	1661	7895	2990	9
+Timmapuram	1777	7946	4513	12
+Timmapuram	1779	7965	4515	15
+Timmapuram	1886	7847	4125	16
+Timmapuram	1892	7862	4125	8
+Timmapuram	1881	7895	2480	3
+Timmapuram	1858	7880	91	14
+Timmapuram	1822	8053	4589	7
+Timmapuram	1814	8057	4589	17
+Timmapuram	1722	8078	4674	6
+Timmapuram	1731	8112	4134	28
+Timmapuram	1891	7924	1862	5
+Timmapuram	1837	7917	2212	9
+Timmaraipet	1737	8037	2891	24
+Timmarajgudem	1777	7899	2427	18
+Timmaraopet	1785	7989	1372	8
+Timmareddiguda	1724	7811	436	16
+Timmareddiguda	1696	7899	4518	8
+Timmareddigudem	1700	7980	2030	18
+Timmareddipalli	1696	7755	2653	20
+Timmareddipalli	1681	7772	1385	25
+Timmareddipalli	1693	7825	2835	17
+Timmareddipalli	1624	7886	5721	19
+Timmareddipet	1824	7800	11	5
+Thimmasanipalli	1676	7801	4545	3
+Timmasanipalli	1838	7807	3582	20
+Timmayapalem	1820	7905	4579	21
+Thimmayapalli	1707	7852	2535	20
+Timayapalli	1698	7774	361	34
+Timmayepalli	1652	7796	1973	15
+Timedipalli Tanda	1671	7758	1385	10
+Timinareddipalli	1794	7886	4579	19
+Timrian Moar	1933	7912	3743	18
+Tippaigudam	1718	7878	2535	14
+Tippaipalli	1610	7803	3889	27
+Tippalammagudem	1701	7941	1431	16
+Tippalleni Gauraram	1661	7881	2990	15
+Tipanapet	1883	7893	2480	4
+Tipapur	1846	7887	91	1
+Tipapur	1829	7893	498	16
+Tippapur	1649	7865	4546	10
+Tippapur	1819	7837	2278	14
+Tippapuram	1823	8072	4589	25
+Tippapuram	1812	8089	4126	22
+Tipparam	1791	7875	2804	10
+Tipparam	1842	7814	4576	22
+Tippareddigudam	1737	7998	2891	20
+Tipparti	1702	7941	1431	16
+Tippatigulalanka	1754	8109	3441	26
+Tippiapalli	1859	7892	91	15
+Tipuraspalli	1669	7752	1385	7
+Tirgandlapalli	1696	7878	2535	30
+Tirmadi	1828	7876	498	13
+Tirmaigiri	1672	7934	4519	15
+Tirmalagiri	1687	7826	2493	17
+Tirmalagiri	1668	7912	5645	13
+Tirmalagiri	1686	7894	5645	17
+Tirmalampalli	1680	7780	4496	20
+Tirmalapur	1722	7806	76	21
+Tirmalapur	1794	7860	2804	14
+Tirmalapur	1770	7881	5648	18
+Tirmalapur	1863	7906	1961	15
+Tirmalapur	1715	7765	361	14
+Tirmalapur	1649	7748	6106	19
+Tirmalapur	1693	7755	2653	18
+Tirmalapur	1635	7813	36	7
+Tirmalapur	1651	7829	1462	5
+Tirmalapur	1635	7889	4546	28
+Tirmalapur	1912	7937	4774	9
+Tirmalapur	1880	7901	2480	10
+Tirmalapur	1877	7908	1862	18
+Tirmalapur	1781	7829	4007	18
+Tirmalapuram	1806	7792	596	1
+Tirmalapuram	1674	7765	1385	16
+Tirmalapuram	1681	7888	2990	14
+Tirmalapuram	1866	7887	2480	16
+Tirmalarainigudem	1730	7937	1437	16
+Tirmalayapalli	1772	7957	4547	18
+Tirmalgiri	1747	7944	4547	27
+Tirmalgiri	1771	7940	4513	15
+Tirmalgiri	1725	7922	3108	10
+Tirmalgiri	1710	7974	402	13
+Tirmalgiri	1798	7872	2804	15
+Tirmalgiri	1754	7876	3360	8
+Tirmalgiri	1755	7894	5648	4
+Tirmangudem	1914	7896	4548	27
+Tirmanpalli	1855	7825	4576	9
+Tirmanpalli	1843	7830	2278	12
+Tirpol	1754	7803	4498	8
+Tirumalapur	1858	7778	3291	14
+Tirumalapur	1832	7969	5649	21
+Tirumalapuram	1689	7811	2493	13
+Tirumalapuram	1799	8081	4126	6
+Tirumalapuram	1751	8129	2001	35
+Tirumalapur Kotta	1832	7791	3582	7
+Tirumalapur Pata	1833	7791	3582	6
+Tirumalayapalem	1731	8004	2118	13
+Tirumalayyapalli	1672	7764	1385	16
+Tirumalgiri	1686	7789	4496	14
+Tirumalgiri	1808	7974	4517	14
+Tirumalkunta	1736	8102	4134	20
+Tiruvur	1810	8063	4589	24
+Tiryani	1917	7927	4774	16
+Tiviti	1940	7830	2531	16
+Tivitipalli	1940	7831	2531	15
+Tocham	1953	7856	4115	15
+Thogapalle	1713	8064	5716	3
+Togapur	1702	7772	361	30
+Togarayi	1693	7995	2030	8
+Togarrayi	1847	7936	1102	16
+Togarpaalli	1759	7802	4498	6
+Togaru Mallavarikunta	1859	7918	1961	14
+Tograi	1797	7980	1372	11
+Toiguda	1954	7857	4115	14
+Tokaguda	1725	8084	4134	3
+Tokagudem	1759	8078	1201	8
+Tokagudem	1739	8104	4134	24
+Tokapur	1801	7874	553	15
+Toketa	1808	7825	1592	4
+Toketa	1801	7872	553	17
+Tokkudubanda Tanda	1666	7892	2990	3
+Tolagutta Tanda	1672	7771	1385	23
+Tolichowki	1740	7841	2536	5
+Tolkatta	1730	7821	436	6
+Tolondi	1919	7927	4774	18
+Tolluruguda	1754	7828	1134	2
+Tommidirekula	1688	7832	2493	23
+Tonapalli	1725	7837	4157	5
+Thonda	1749	7947	4547	22
+Tondal Gopavaram	1685	8042	4118	10
+Tondalvai	1725	7924	3108	12
+Tondelguda	1760	7807	4498	2
+Tondkur	1890	7818	3811	15
+Tongandla	1812	7837	1369	10
+Tonkni	1951	7961	504	5
+Tontipaka	1761	8099	3441	13
+Topenpalli	1772	7982	4547	23
+Topkonda	1750	7808	3994	4
+Toragugudem	1790	8083	4126	3
+Thorlapadu	1684	8043	4118	12
+Tornal	1812	7876	553	10
+Torur	1758	7966			t
+Torurdubba Tanda	1757	7967	4547	2
+Thotta	1789	7959	4515	2
+Totagudem	1894	7920	1862	8
+Totapalle	1763	8106	3441	19
+Thottapalli	1834	7968	4900	20
+Totapalli	1663	7839	2287	11
+Totapalli	1810	7921	2754	32
+Totepalli	1827	7907	2212	20
+Tottinenidoddi	1598	7755	2860	24
+Totisingavaram	1794	8080	4126	3
+Tourya Tanda	1669	7818	4544	9
+Toyaguda	1963	7869	3929	17
+Toyagura	1959	7894	4548	24
+Trimbakpeta	1852	7820	4576	10
+Trimulgherry	1748	7851	4119	4
+Tripurapantavidu	1762	8107	3441	20
+Thripuraram	1683	7947	1565	10
+Tripurwaram	1709	7994	2030	11
+Tsallagavamu	1772	8123	2001	19
+Tsattivirapuram	1776	8138	2001	5
+Thudimidi	1734	7940	1437	20
+Tudkapalli	1806	7880	553	7
+Tudkurti	1643	7824	1462	11
+Tugheli	1872	7782	3291	10
+Tukkajiwadi	1844	7822	2278	19
+Tukkapuram	1744	7918	896	19
+Tukkaraopalli	1839	7879	498	2
+Thukkuguda	1721	7848	4157	8
+Tulanguda	1701	7834	3997	17
+Tulasipakalu	1773	8152	2001	16
+Tule Kalan	1710	7863	2535	11
+Tuljapur	1782	7828	4007	20
+Tuljarampet	1772	7826	4007	13
+Tuljaraopet	1709	7971	402	11
+Tulsinagar	1709	7845	3997	19
+Tulugonda	1778	8158	2001	21
+Tummagudem	1725	7987	402	29
+Tumainpet	1639	7854	6477	9
+Tummala	1778	8131	2001	9
+Tummalacheruvu	1777	8079	4673	12
+Tummalakunta	1757	8090	3441	11
+Tummalapalli	1695	7901	4518	6
+Tummalapalli	1682	7900	5645	11
+Tummalapalli	1590	7783	5032	20
+Tummalasuguru	1657	7830	1462	10
+Tummala Tanda	1678	7981	1565	28
+Tummalgudem	1734	7905	896	7
+Tumalpalle	1719	8065	5716	9
+Tumalpalli	1717	7985	2030	23
+Tummalpalli	1758	7784	777	13
+Tummalpalli	1713	7801	2835	21
+Tummalpalli	1730	7885	4926	6
+Tummalpenpahad	1722	7974	402	15
+Tummal Tanda	1716	7994	2030	18
+Tummanagudem	1770	8138	2001	12
+Tumanapalli	1823	7937	4900	15
+Tumbai Tanda	1720	7883	4926	10
+Tumberaopeta	1883	7883	2480	10
+Tummella	1598	7785	5032	23
+Tummella	1589	7775	5032	28
+Tummileru	1747	8145	1023	32
+Tuminala	1895	7906	1862	19
+Tumkuhta	1759	7870	4000	15
+Tumkunta	1757	7855	6481	6
+Tumkunta	1613	7819	3889	28
+Tumkunta Tanda	1615	7818	36	27
+Tumlur	1713	7846	4157	14
+Tumpalli	1710	7801	2835	21
+Tumpalli	1849	7839	2278	20
+Tumpalli	1625	7789	2808	10
+Tumpalli	1934	7926	3743	3
+Tumri	1958	7979	4786	19
+Tunchipalli	1941	7957	504	7
+Tundla Buzurg	1852	7979	5649	13
+Tundla Khurd	1855	7979	5649	16
+Tungalgudem	1702	7981	2030	17
+Tungani	1889	7805	2959	21
+Tungapadu	1687	7887	2990	21
+Tungapati Gauraram	1688	7889	4518	21
+Tungara	1931	7948	4246	2
+Tungaturti	1741	7959	4547	21
+Tungaturti	1672	7924	4519	17
+Tungaturti	1711	7953	402	10
+Tunguru	1902	7899	2480	26
+Tunikinatla Tanda	1666	7939	4519	11
+Tunikioheruvu	1772	8098	3441	11
+Tunki	1781	7823	4008	15
+Tunki	1776	7857	2804	15
+Tunki Bolarum	1773	7859	1591	16
+Tunkimitla	1715	7773	361	20
+Tunkinapur	1661	7795	1767	16
+Tunkipalli	1827	7793	11	12
+Tuppadarallu	1598	7764	2860	28
+Tupakulagudem	1857	8039	4589	36
+Tupakulapalli	1777	7844	4007	15
+Tupata Tanda	1668	7816	4544	9
+Tupdagadda Tanda	1682	7830	4544	18
+Tupdal	1835	7772	3582	17
+Tuprampeta	1729	7876	4005	9
+Tupran	1785	7848	4969	14
+Turakapalli	1690	7920	4518	18
+Turati	1911	7812	3432	17
+Turkadayara	1751	7866	4004	7
+Turkadinni	1629	7823	36	19
+Turkaguda	1732	7881	4005	3
+Turkaguda	1715	7862	2535	6
+Turkaguda	1710	7853	2535	16
+Turkagudem	1721	7978	402	19
+Turkagudem	1724	7997	2118	19
+Turkagudem	1765	7830	4007	7
+Turkai Khanapur	1769	7821	4009	14
+Turkalagudem	1758	8124	2001	30
+Turkalapalli	1660	7845	2287	9
+Turkal Maddikunta	1864	7933	1102	6
+Turkal Muhammadapur	1802	7835	1369	9
+Turkamalla	1729	7929	3108	19
+Turkapalli	1767	7859	1591	13
+Turkapalli	1766	7883	5648	14
+Turkapalli	1894	7952	4120	6
+Turkapalli	1827	7793	11	12
+Turkapalli	1808	7777	1386	5
+Turkapalli	1691	7837	2835	26
+Turkapalli	1635	7879	4546	17
+Turkapalli	1743	7911	896	15
+Turkapalli	1735	7923	896	16
+Turkapalli	1743	7912	896	16
+Turkapalli	1805	7932	4514	22
+Turkapalli	1754	7852	4010	3
+Turkavanipalli	1646	7805	36	11
+Turkayamjal	1727	7858			aYamjal
+Turkonibavi	1693	7918	4518	14
+Turkonkunta Tanda	1747	7822	3995	4
+Turk Wadgaon	1819	7762	3723	23
+Turlikunda	1875	7831	3811	6
+Turmalpalli	1875	7808	1293	9
+Turnal	1801	7909	4579	24
+Turpubhavigudem	1717	7929	1431	14
+Turpu Garlapadu	1589	7785	5032	18
+Turpugudem	1711	7900	4518	15
+Turpugudem	1744	7963	4547	16
+Turpugudem	1761	7912	2427	14
+Turpu Tanda	1672	7899	5645	2
+Turti	1888	7844	478	14
+Turti	1865	7874	1992	20
+Turubaka	1776	8089	4673	8
+Turukagudem	1728	8116	4134	31
+Turukonipalli	1624	7784	2808	5
+Turupguda	1730	7893	4926	6
+Ualapalli	1728	7844	4157	4
+Ubagunta	1719	7808	2835	18
+Ubalkeshavapuram	1775	7908	2427	9
+Uchanur	1834	7912	2212	11
+Udakatla	1650	7795	1973	13
+Udamgadda	1732	7846	4539	4
+Udampur	1921	7888	4548	19
+Udandapur	1681	7807	4545	7
+Udandapuram	1607	7780	2808	18
+Udepur	1792	7860	2804	12
+Udimalla	1639	7902	2990	35
+Udimilgidda	1684	7747	2653	9
+Udkali	1952	7955	504	6
+Udumeshwaram	1714	7761	361	13
+Udutalapalli	1698	7909	4518	3
+Uduthiala	1697	7811	2835	15
+Uggampalli	1749	7987	1768	18
+Uganur	1721	7757	361	4
+Ugarvai	1833	7839	2278	5
+Ugipur	1730	7746	2057	5
+Ujjal	1657	7744	4495	19
+Ujalampahad	1811	7770	1386	11
+Ukal	1794	7971	4516	8
+Ukal	1767	7966	4547	10
+Ukundi	1713	7907	3108	12
+Ullah	1918	7807	3432	13
+Ullampalli	1818	7922	2212	30
+Ullepalli	1745	7992	1768	19
+Ulipitta	1928	7923	3743	10
+Ulumuru	1770	8135	2001	12
+Ulvapur	1804	7844	1369	2
+Ummadadevupalle	1708	8041	4118	18
+Uma Maheshwaram	1637	7873	4546	10
+Ummapur	1691	7877	2990	29
+Umarkhanguda	1727	7867			t
+Ummatnagaram	1839	7943	4900	11
+Umchaipalem	1672	7951	1565	18
+Ummidivaram	1758	8133	2001	26
+Umra	1895	7811	3432	24
+Umram	1967	7843	4115	9
+Umri	1952	7890	4548	16
+Umri	1975	7871	3929	20
+Umri	1964	7833	2053	13
+Umri	1948	7855	2531	12
+Umri	1944	7875	150	9
+Umri	1947	7914	3743	20
+Umri Khurd	1906	7787	3432	12
+Unnawaram Tanda	1770	7971	4547	14
+Undavelli	1595	7804	5032	11
+Undera	1879	7930	1862	12
+Undey	1805	7870	553	17
+Undial	1643	7776	5638	5
+Undrakonda	1710	7970	402	9
+Unikacherla	1802	7947	4514	7
+Unkumpalli	1888	7808	3811	23
+Upaka	1802	8072	4126	15
+Upal	1741	7856			aUppal Kalan
+Uppal	1818	7948	4900	14
+Uppal	1597	7768	2860	31
+Uppalancha	1735	7932	3108	24
+Uppalapadu	1749	7921	896	26
+Upalle	1875	7905	2480	15
+Upalguda	1741	7854	6476	1
+Uppalguda	1730	7865	4925	5
+Uppalgudem	1726	7971	402	17
+Uppalgutta	1797	7962	4516	3
+Uppal Kalan	1741	7856			t
+Uppal Nowgaon	1941	7928	3743	6
+Uppalpahad	1768	7971	4547	12
+Uppalpahad	1715	7954	402	9
+Uppalpalli	1829	7927	2212	22
+Upalvai	1842	7833	2278	11
+Uppanapalle	1770	8122	2001	21
+Upparagudem	1688	7896	4518	16
+Uparapalli	1819	7851	1369	19
+Uparapalli	1856	7935	1102	7
+Upparapalli	1800	7932	2754	17
+Upparapalli	1684	7889	2990	17
+Upparguda	1719	7862	2535	4
+Upparguda	1773	7807	3800	10
+Uppargudem	1759	7958	4547	8
+Uppargudem	1744	8117	4134	39
+Uppargudem	1735	8119	4134	36
+Upariguda	1750	7862	4000	2
+Upparigudem	1823	8064	4589	17
+Upparigudem	1809	8081	4126	18
+Upparigudem	1745	7855	4119	2
+Uparmadagu	1889	7886	2480	12
+Upar Malial	1853	7899	1961	12
+Upparoni Gadda	1794	7912	2427	24
+Uparpalli	1757	7859	6481	7
+Uparpalli	1852	7940	1102	10
+Uparpalli	1819	7935	4900	20
+Upparpalli	1781	7963	4515	12
+Upparpalli	1788	7980	1372	11
+Upparpalli	1771	7992	1768	15
+Upparpalli	1736	7842	3998	3
+Upparpalli	1645	7853	6477	12
+Upatla	1871	7963	6478	6
+Uppedu	1828	8057	4589	9
+Uperapalli	1802	7857	4969	13
+Upperu	1632	7766	3734	16
+Upperu	1759	8104	3441	18
+Uplingapalli	1793	7836	4969	11
+Uplur	1887	7851	4125	12
+Upnotla	1634	7893	5721	30
+Uppugadda Tanda	1714	7841	4157	12
+Uppugal	1786	7945	4513	8
+Uppuguda	1734	7849	3999	4
+Uppununtala	1646	7859	6477	8
+Uppusaga	1763	8076	1201	6
+Urabhavi Tanda	1667	7926	4519	11
+Uraganta	1700	7762	2653	28
+Urakonda	1673	7841	2287	11
+Urakondapet	1674	7843	2287	11
+Uralla	1736	7813	3996	13
+Uratam	1834	8024	4589	28
+Urmadla	1719	7909	3108	6
+Urspalli	1868	7808	1293	3
+Urthagudem	1784	7953	4515	10
+Urukonda	1807	7969	4517	9
+Usegaon	1938	7887	4548	5
+Usegaon	1939	7887	4548	4
+Usikebhavi	1752	7829	4534	1
+Usirlagudem	1737	8108	4134	27
+Uslavanipalli	1694	7772	1385	32
+Usufnagar	1887	7867	4125	5
+Utampalli	1903	7943	2187	1
+Utarpalli	1755	7807	4498	5
+Uthatur	1727	7917	3108	6
+Utkur	1665	7751	1385	11
+Utkur	1888	7917	1862	5
+Utkur	1728	7942	1437	14
+Utkurgudem	1706	7952	402	14
+Utla	1763	7831	4007	7
+Utlapalli	1701	7853	2535	24
+Utlapalli	1686	7904	4518	13
+Utlapalli	1663	7917	4519	16
+Utlapalli	1729	8111	4134	26
+Utnur	1937	7878			t
+Utnur	1845	7820	4576	18
+Utpalli	1808	7764	1386	15
+Utpalli	1863	7794	3291	7
+Utpalli	1874	7865	1992	11
+Utpalli	1939	7980	3918	22
+Utrasualli	1714	7807	2835	16
+Uttulur	1806	7794	596	3
+Utturu	1846	7932	1102	18
+Uyyalamadugu	1812	8087	4126	22
+Vada	1797	7959	35	3
+Waddad	1870	7881	2480	15
+Wadagaon	1943	7866	150	14
+Vadagupalli	1756	7830	1134	5
+Wadala	1922	7959	4246	18
+Wadalparti	1814	7815	1592	15
+Vaddalur	1833	7904	2212	15
+Wadhaman	1648	7821	1462	12
+Vaddapalli	1853	7790	3291	15
+Waddapalli	1788	7858	2804	12
+Waddapalli	1800	7953	4901	3
+Wadaparti	1756	7883	3376	7
+Waddaramavaram	1755	8077	1201	9
+Waddarapalli	1825	7790	11	14
+Waddarigudem	1706	7943	1437	12
+Wadecherur	1897	7802	3432	17
+Waddegudem	1777	7948	4513	13
+Vaddepalli	1594	7784	5032	21
+Waddepalli	1767	7824	4009	13
+Waddepalli	1690	7892	4518	17
+Vaderpalli	1869	7817	1293	8
+Wadgaon	1908	7794	3432	5
+Wadgudem	1884	7992	506	4
+Wadi	1915	7800	3432	6
+Wadi	1815	7822	1592	13
+Wadi	1808	7813	1592	14
+Wadi	1855	7838	4576	21
+Wadi	1871	7836	3811	13
+Wadi	1831	7846	2278	12

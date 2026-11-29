@@ -1,0 +1,1956 @@
+Abcoude	5227	497	Utrecht	262
+Abcoven	5153	508	North Brabant	262
+Abdissenbosch	5092	603	Limburg	262
+Abbekerk	5273	502	North Holland	262
+Abbenes	5224	459	North Holland	262
+Acquoy	5188	514	Gelderland	262
+Achlum	5315	548	Friesland	262
+Achterberg	5197	559	Utrecht	262
+Achterveld	5214	550	Utrecht	262
+Achtmaal	5145	458	North Brabant	262
+Adegeest	5214	445	South Holland	262
+Adorp	5328	653	Groningen	262
+Aduard	5326	646	Groningen	262
+Aerdt	5189	608	Gelderland	262
+Afferden	5188	563	Gelderland	262
+Aagtdorp	5269	470	North Holland	262
+Aagtekerke	5155	351	Zeeland	262
+Akersloot	5256	473	North Holland	262
+Akert	5141	556	North Brabant	262
+Akkrum	5305	583	Friesland	262
+Axel	5127	391	Zeeland	262
+Aalanden	5253	610	Overijssel	262
+Alblasserdam	5187	466	South Holland	262
+Aalburg	5175	513	North Brabant	262
+Aldeboarn	5305	590	Friesland	262
+Aalden	5279	672	Drenthe	262
+Aldlan-Oost	5319	583	Friesland	262
+Aldtsjerk	5327	589	Friesland	262
+Aldwald	5328	611	Friesland	262
+Alem	5179	534	Gelderland	262
+Alkmaar	5263	475	North Holland	262
+Almelo	5236	666	Overijssel	262
+Almen	5216	630	Gelderland	262
+Almere Duin	5234	514	Flevoland	262
+Almere Stad	5237	521	Flevoland	262
+Almkerk	5177	496	North Brabant	262
+Alphen	5148	496	North Brabant	262
+Alphen aan den Rijn	5213	466	South Holland	262
+Aalsmeer	5226	476	North Holland	262
+Aalsmeerderbrug	5227	475	North Holland	262
+Aalst	5140	548	North Brabant	262
+Aalst	5178	513	Gelderland	262
+Aalten	5192	658	Gelderland	262
+Alteveer	5305	699	Groningen	262
+Alteveer	5268	649	Drenthe	262
+Altweerterheide	5122	568	Limburg	262
+Alverna	5180	576	Gelderland	262
+Amby	5086	573	Limburg	262
+Ameide	5196	496	Utrecht	262
+America	5144	598	Limburg	262
+Ammerzoden	5175	522	Gelderland	262
+Amerongen	5200	546	Utrecht	262
+Amersfoort	5216	539	Utrecht	262
+Ammerstol	5193	481	South Holland	262
+Amsteleind	5177	550	North Brabant	262
+Amstelveen	5230	486	North Holland	262
+Amstenrade	5094	592	Limburg	262
+Amsterdam	5237	489	North Holland	262
+Amsterdam-Zuidoost	5231	497	North Holland	262
+Anna Paulowna	5286	484	North Holland	262
+Andel	5178	506	North Brabant	262
+Andelst	5191	573	Gelderland	262
+Andijk	5275	522	North Holland	262
+Annen	5306	672	Drenthe	262
+Angelslo	5278	693	Drenthe	262
+Angeren	5192	596	Gelderland	262
+Angerlo	5200	613	Gelderland	262
+Anjum	5337	613	Friesland	262
+Ankeveense Rade	5226	510	North Holland	262
+Anklaar	5223	598	Gelderland	262
+Appel	5219	554	Gelderland	262
+Apeldoorn	5221	597	Gelderland	262
+Appelscha	5296	635	Friesland	262
+Appingedam	5332	686	Groningen	262
+Arcen	5148	618	Limburg	262
+Aardenburg	5127	345	Zeeland	262
+Arensgenhout	5089	584	Limburg	262
+Arkel	5186	499	South Holland	262
+Aarle-Rixtel	5151	564	North Brabant	262
+Arnemuiden	5150	368	Zeeland	262
+Arnhem	5198	591	Gelderland	262
+Arum	5313	548	Friesland	262
+Assen	5300	656	Drenthe	262
+Assendelft	5247	474	North Holland	262
+Asenray	5119	605	Limburg	262
+Asten	5140	575	North Brabant	262
+Augustinusga	5322	616	Friesland	262
+Austerlitz	5208	532	Utrecht	262
+Avenhorn	5262	495	North Holland	262
+Babberich	5191	611	Gelderland	262
+Baflo	5336	651	Groningen	262
+Baak	5208	623	Gelderland	262
+Bakel	5150	574	North Brabant	262
+Bakenberg	5201	588	Gelderland	262
+Bakkeveen	5308	626	Friesland	262
+Bakhuizen	5287	546	Friesland	262
+Bakkum	5256	466	North Holland	262
+Ballast	5267	673	Drenthe	262
+Baalder	5259	665	Overijssel	262
+Balk	5290	558	Friesland	262
+Baambrugge	5225	499	Utrecht	262
+Bangert	5274	518	North Holland	262
+Banholt	5079	581	Limburg	262
+Bant	5277	575	Flevoland	262
+Bantega	5284	580	Friesland	262
+Barchem	5212	644	Gelderland	262
+Baardwijk	5169	510	North Brabant	262
+Barendrecht	5186	453	South Holland	262
+Bargeres	5276	688	Drenthe	262
+Barger-Oosterveld	5277	696	Drenthe	262
+Baarle-Nassau	5145	493	North Brabant	262
+Baarlo	5133	609	Limburg	262
+Baarn	5221	529	Utrecht	262
+Barneveld	5214	558	Gelderland	262
+Barsingerhorn	5278	486	North Holland	262
+Batadorp	5149	540	North Brabant	262
+Batenburg	5182	563	Gelderland	262
+Bathmen	5225	629	Overijssel	262
+Bavel	5157	483	North Brabant	262
+Bedum	5330	660	Groningen	262
+Beegden	5119	592	Limburg	262
+Beilen	5286	651	Drenthe	262
+Beinsdorp	5229	460	North Holland	262
+Beek	5153	563	North Brabant	262
+Beek	5094	580	Limburg	262
+Beekbergen	5216	596	Gelderland	262
+Beek gem Montferland	5191	619	Gelderland	262
+Belcrum	5160	477	North Brabant	262
+Belfeld	5131	612	Limburg	262
+Belfort	5085	566	Limburg	262
+Bellingwolde	5312	717	Groningen	262
+Beltrum	5207	656	Gelderland	262
+Belt-Schutsloot	5267	606	Overijssel	262
+Bemmel	5189	590	Gelderland	262
+Beemte-Broekland	5226	599	Gelderland	262
+Bennebroek	5232	460	North Holland	262
+Bennekom	5200	568	Gelderland	262
+Bentelo	5222	668	Overijssel	262
+Benthuizen	5208	454	South Holland	262
+Bentveld	5236	457	North Holland	262
+Berg	5100	577	Limburg	262
+Berg	5086	578	Limburg	262
+Bergharen	5185	567	Gelderland	262
+Berghem	5177	557	North Brabant	262
+Bergen	5267	470	North Holland	262
+Berg en Bos	5222	593	Gelderland	262
+Berg en Dal	5182	592	Gelderland	262
+Bergen op Zoom	5150	429	North Brabant	262
+Bergeyk	5132	536	North Brabant	262
+Bergschenhoek	5199	450	South Holland	262
+Bergstoep	5192	478	South Holland	262
+Beringe	5134	595	Limburg	262
+Berkel en Rodenrijs	5199	448	South Holland	262
+Berkenwoude	5194	471	South Holland	262
+Berkhout	5264	500	North Holland	262
+Berkum	5252	614	Overijssel	262
+Berlicum	5168	540	North Brabant	262
+Berltsum	5324	565	Friesland	262
+Beers	5173	583	North Brabant	262
+Beersdal	5091	596	Limburg	262
+Beesd	5189	519	Gelderland	262
+Beesel	5127	604	Limburg	262
+Besoijen	5168	505	North Brabant	262
+Best	5151	539	North Brabant	262
+Besterd	5156	509	North Brabant	262
+Beets	5259	498	North Holland	262
+Beetsterzwaag	5306	608	Friesland	262
+Beuningen	5186	577	Gelderland	262
+Beusichem	5195	529	Gelderland	262
+Beverwijk	5248	466	North Holland	262
+Biddinghuizen	5246	569	Flevoland	262
+Biezenmortel	5162	518	North Brabant	262
+Bierum	5338	686	Groningen	262
+Biesdonk	5161	479	North Brabant	262
+Biesland	5084	568	Limburg	262
+Biest-Houtakker	5151	516	North Brabant	262
+Biggekerke	5150	353	Zeeland	262
+Bijvanck	5229	527	North Holland	262
+Bilgaard	5322	580	Friesland	262
+Bilthoven	5213	520	Utrecht	262
+Binnenhof	5216	454	South Holland	262
+Binnenstad	5221	596	Gelderland	262
+Bingelrade	5098	593	Limburg	262
+Bitgummole	5324	570	Friesland	262
+Bitswijk	5167	561	North Brabant	262
+Bladel	5137	522	North Brabant	262
+Blaricum	5227	524	North Holland	262
+Blaarthem	5143	546	North Brabant	262
+Blauwhuis	5302	553	Friesland	262
+Bleijerheide	5086	607	Limburg	262
+Bleiswijk	5201	453	South Holland	262
+Blerick	5137	615	Limburg	262
+Bleskensgraaf	5187	478	South Holland	262
+Blijham	5311	708	Groningen	262
+Blije	5335	586	Friesland	262
+Blitterswijck	5153	611	Limburg	262
+Bloemendaal	5203	469	South Holland	262
+Bloemendaal	5240	462	North Holland	262
+Bloemhof	5190	450	South Holland	262
+Blokzijl	5273	596	Overijssel	262
+Bocholtz	5082	601	Limburg	262
+Bocholtzerheide	5082	599	Limburg	262
+Bodegraven	5208	475	South Holland	262
+Boekel	5160	568	North Brabant	262
+Boekend	5138	612	Limburg	262
+Boelenslaan	5316	614	Friesland	262
+Boerdonk	5156	562	North Brabant	262
+Boijl	5291	620	Friesland	262
+Boxmeer	5165	595	North Brabant	262
+Boxtel	5159	533	North Brabant	262
+Bolnes	5190	458	South Holland	262
+Bolsward	5307	553	Friesland	262
+Bong	5133	608	Limburg	262
+Borculo	5212	652	Gelderland	262
+Borgharen	5088	569	Limburg	262
+Borgele	5228	615	Overijssel	262
+Borger	5292	679	Drenthe	262
+Borkel	5130	544	North Brabant	262
+Born	5103	581	Limburg	262
+Boornbergum	5308	605	Friesland	262
+Borne	5230	675	Overijssel	262
+Bornerbroek	5231	665	Overijssel	262
+Borssele	5142	373	Zeeland	262
+Bosch en Duin	5212	524	Utrecht	262
+Bosschenhoofd	5156	454	North Brabant	262
+Boskamp	5233	613	Overijssel	262
+Boskant	5155	542	North Brabant	262
+Boskoop	5208	466	South Holland	262
+Boukoul	5122	605	Limburg	262
+Boven-Hardinxveld	5182	488	South Holland	262
+Brabander	5154	597	Limburg	262
+Brachterbeek	5115	590	Limburg	262
+Brakel	5182	509	Gelderland	262
+Brakkenstein	5181	587	Gelderland	262
+Braamt	5192	627	Gelderland	262
+Brand	5146	562	North Brabant	262
+Breda	5159	478	North Brabant	262
+Bredeweg	5176	594	Gelderland	262
+Bredevoort	5194	662	Gelderland	262
+Breezand	5289	480	North Holland	262
+Breskens	5140	356	Zeeland	262
+Breugel	5152	551	North Brabant	262
+Breukelen	5217	500	Utrecht	262
+Brielle	5190	416	South Holland	262
+Brigdamme	5152	361	Zeeland	262
+Brinkhoek	5254	612	Overijssel	262
+Brinkhorst	5221	595	Gelderland	262
+Britsum	5325	579	Friesland	262
+Broekdijk	5245	593	Gelderland	262
+Broekhem	5087	582	Limburg	262
+Broekerhaven	5269	525	North Holland	262
+Broek in Waterland	5243	500	North Holland	262
+Broek op Langedijk	5267	481	North Holland	262
+Broekhoven	5155	509	North Brabant	262
+Broeksittard	5100	590	Limburg	262
+Broeksterwald	5327	600	Friesland	262
+Broekhuizen	5149	616	Limburg	262
+Broekhuizenvorst	5150	616	Limburg	262
+Brouwershaven	5173	391	Zeeland	262
+Bruchem	5179	524	Gelderland	262
+Bruinisse	5166	409	Zeeland	262
+Brukske	5152	599	Limburg	262
+Brummelhof	5221	597	Gelderland	262
+Brummen	5209	616	Gelderland	262
+Brunnepe	5256	590	Overijssel	262
+Brunssum	5095	597	Limburg	262
+Buchten	5104	581	Limburg	262
+Budel	5127	558	North Brabant	262
+Budel-Dorplein	5124	559	North Brabant	262
+Budel-Schoot	5125	557	North Brabant	262
+Budschop	5129	576	Limburg	262
+Buinen	5293	684	Drenthe	262
+Buitenpost	5325	614	Friesland	262
+Bunde	5090	573	Limburg	262
+Bunnik	5207	520	Utrecht	262
+Bunschoten	5224	538	Utrecht	262
+Burdaard	5329	588	Friesland	262
+Buren	5345	580	Friesland	262
+Buren	5191	533	Gelderland	262
+Burgh	5169	373	Zeeland	262
+Burgemeesterswijk	5199	590	Gelderland	262
+Burgerbrug	5275	470	North Holland	262
+Burgum	5319	599	Friesland	262
+Buurmalsen	5189	529	Gelderland	262
+Burum	5327	623	Friesland	262
+Bussum	5227	516	North Holland	262
+Butterhuizen	5265	482	North Holland	262
+Cabauw	5196	490	Utrecht	262
+Callantsoog	5284	470	North Holland	262
+Chaam	5151	486	North Brabant	262
+Camminghaburen	5321	584	Friesland	262
+Capelle aan den IJssel	5193	458	South Holland	262
+Capelle-West	5192	457	South Holland	262
+Carnisse	5189	448	South Holland	262
+Castenray	5149	603	Limburg	262
+Casteren	5140	524	North Brabant	262
+Castricum	5255	467	North Holland	262
+Catsop	5094	577	Limburg	262
+Ceresdorp	5297	697	Groningen	262
+Chevremont	5088	606	Limburg	262
+Coendersborg	5319	659	Groningen	262
+Coevering	5142	557	North Brabant	262
+Coevorden	5266	674	Drenthe	262
+Colijnsplaat	5160	385	Zeeland	262
+Commandeurs	5251	466	North Holland	262
+Componistenkwartier	5219	597	Gelderland	262
+Corlaer	5222	547	Gelderland	262
+Cothen	5200	531	Utrecht	262
+Cranendonck	5130	559	North Brabant	262
+Creil	5276	566	Flevoland	262
+Cromvoirt	5166	523	North Brabant	262
+Cruquius	5234	463	North Holland	262
+Cuijk	5173	588	North Brabant	262
+Culemborg	5196	523	Gelderland	262
+Dalem	5183	501	South Holland	262
+Dalen	5270	676	Drenthe	262
+Dalerpeel	5268	666	Drenthe	262
+Dalfsen	5251	626	Overijssel	262
+Damwald	5329	600	Friesland	262
+Dapperbuurt	5236	493	North Holland	262
+Daarle	5243	654	Overijssel	262
+Darp	5278	620	Drenthe	262
+Dauwendaele	5149	363	Zeeland	262
+De Bilt	5211	518	Utrecht	262
+De Blaak	5155	504	North Brabant	262
+De Blesse	5284	604	Friesland	262
+De Bouwhof	5219	595	Gelderland	262
+De Cocksdorp	5316	487	North Holland	262
+Dedemsvaart	5260	646	Overijssel	262
+De Domp	5303	568	Friesland	262
+De Doornakkers	5144	551	North Brabant	262
+De Drait	5310	607	Friesland	262
+De Glip	5233	461	North Holland	262
+De Goorn	5263	495	North Holland	262
+De Greiden	5295	591	Friesland	262
+De Hagen	5199	510	Utrecht	262
+De Haven	5221	597	Gelderland	262
+De Heeg	5082	572	Limburg	262
+De Heeze	5220	595	Gelderland	262
+De Horst	5177	597	Gelderland	262
+De Hoven	5225	614	Overijssel	262
+Deil	5188	524	Gelderland	262
+Deinum	5319	572	Friesland	262
+De Kieviet	5212	436	South Holland	262
+De Klomp	5205	557	Gelderland	262
+De Knipe	5297	597	Friesland	262
+De Koog	5310	476	North Holland	262
+De Kruiskamp	5170	526	North Brabant	262
+De Kwakel	5224	479	North Holland	262
+Delden	5226	671	Overijssel	262
+Delfzijl	5333	692	Groningen	262
+Delfshaven	5190	445	South Holland	262
+Delfstrahuizen	5287	582	Friesland	262
+Delft	5201	436	South Holland	262
+De Lier	5198	425	South Holland	262
+De Loo	5267	674	Drenthe	262
+De Maer	5252	468	North Holland	262
+De Meern	5208	504	Utrecht	262
+De Mheen	5222	599	Gelderland	262
+De Moer	5162	501	North Brabant	262
+De Mortel	5154	571	North Brabant	262
+Den Burg	5305	480	North Holland	262
+Den Dolder	5214	524	Utrecht	262
+Den Dungen	5166	537	North Brabant	262
+De Engel	5224	454	South Holland	262
+Den Ham	5247	650	Overijssel	262
+Den Helder	5296	476	North Holland	262
+Den Hoorn	5302	475	North Holland	262
+Den Hout	5166	481	North Brabant	262
+Den Ilp	5245	491	North Holland	262
+Den Oever	5293	503	North Holland	262
+De Noord	5271	485	North Holland	262
+De Peulen	5182	482	South Holland	262
+De Reit	5156	505	North Brabant	262
+De Rijp	5256	485	North Holland	262
+De Rips	5155	581	North Brabant	262
+De Rompert	5172	532	North Brabant	262
+Deest	5189	567	Gelderland	262
+De Steeg	5202	606	Gelderland	262
+De Uithof	5209	517	Utrecht	262
+Deuteren	5169	527	North Brabant	262
+Deventer	5226	616	Overijssel	262
+De Weere	5273	499	North Holland	262
+De Westereen	5326	604	Friesland	262
+De Wijert	5319	657	Groningen	262
+De Wijk	5267	629	Drenthe	262
+De Wilgen	5310	603	Friesland	262
+Didam	5194	613	Gelderland	262
+Diemen	5234	496	North Holland	262
+Diepenheim	5220	656	Overijssel	262
+Diepswal	5315	637	Groningen	262
+Dieren	5205	610	Gelderland	262
+Diessen	5148	518	North Brabant	262
+Dieteren	5108	585	Limburg	262
+Diever	5285	632	Drenthe	262
+Dinxperlo	5186	649	Gelderland	262
+Dinteloord	5164	437	North Brabant	262
+Dirksland	5175	410	South Holland	262
+Dirkshorn	5275	478	North Holland	262
+Dodewaard	5191	566	Gelderland	262
+Doezum	5320	625	Groningen	262
+Doenrade	5097	591	Limburg	262
+Doesburg	5207	562	Gelderland	262
+Doesburg	5201	614	Gelderland	262
+Doetinchem	5196	629	Gelderland	262
+Dokkum	5332	600	Friesland	262
+Dolphia	5222	695	Overijssel	262
+Domburg	5156	350	Zeeland	262
+Dommelen	5135	543	North Brabant	262
+Dongen	5163	494	North Brabant	262
+Doonheide	5157	569	North Brabant	262
+Donk	5154	563	North Brabant	262
+Donkerbroek	5302	624	Friesland	262
+Dordrecht	5181	467	South Holland	262
+Doorn	5203	535	Utrecht	262
+Doornenburg	5189	600	Gelderland	262
+Doornspijk	5242	582	Gelderland	262
+Doornsteeg	5223	545	Gelderland	262
+Dorst	5159	486	North Brabant	262
+Doorwerth	5198	580	Gelderland	262
+Drachten	5311	610	Friesland	262
+Drachtstercompagnie	5313	614	Friesland	262
+Dreischor	5169	398	Zeeland	262
+Drempt	5201	618	Gelderland	262
+Driebergen-Rijsenburg	5205	528	Utrecht	262
+Driebruggen	5204	480	South Holland	262
+Driehuizen	5221	594	Gelderland	262
+Driezum	5330	605	Friesland	262
+Driel	5196	581	Gelderland	262
+Driemanspolder	5205	449	South Holland	262
+Driemond	5231	502	North Holland	262
+Driewegen	5142	380	Zeeland	262
+Drogeham	5320	611	Friesland	262
+Dronryp	5320	565	Friesland	262
+Dronten	5252	572	Flevoland	262
+Drouwenermond	5298	691	Drenthe	262
+Drumpt	5190	541	Gelderland	262
+Druten	5189	561	Gelderland	262
+Duizel	5137	530	North Brabant	262
+Duindorp	5209	426	South Holland	262
+Duinzigt	5210	432	South Holland	262
+Duiven	5195	601	Gelderland	262
+Duivendrecht	5233	494	North Holland	262
+Durgerdam	5238	499	North Holland	262
+Dussen	5173	496	North Brabant	262
+Dwingeloo	5283	637	Drenthe	262
+Ee	5333	610	Friesland	262
+Eastermar	5317	606	Friesland	262
+Easternijtsjerk	5338	605	Friesland	262
+Eckart	5147	549	North Brabant	262
+Eckelrade	5081	577	Limburg	262
+Eck en Wiel	5197	546	Gelderland	262
+Echt	5111	587	Limburg	262
+Echteld	5191	550	Gelderland	262
+Echtenerbrug	5287	582	Friesland	262
+Edam	5251	505	North Holland	262
+Ede	5203	566	Gelderland	262
+Eede	5125	344	Zeeland	262
+Ederveen	5206	558	Gelderland	262
+Eefde	5217	622	Gelderland	262
+Egchel	5131	597	Limburg	262
+Egmond aan den Hoef	5262	465	North Holland	262
+Egmond aan Zee	5262	463	North Holland	262
+Egmond-Binnen	5260	466	North Holland	262
+Eibergen	5210	665	Gelderland	262
+Eijsden	5078	572	Limburg	262
+Eikenheuvel	5164	561	North Brabant	262
+Eindhoven	5144	548	North Brabant	262
+Einighausen	5100	583	Limburg	262
+Ezinge	5331	644	Groningen	262
+Ekenrooi	5140	549	North Brabant	262
+Exloo	5288	686	Drenthe	262
+Eext	5302	673	Drenthe	262
+Eexta	5316	698	Groningen	262
+Elburg	5245	584	Gelderland	262
+Eelde	5314	656	Drenthe	262
+Elden	5196	588	Gelderland	262
+Ellecom	5203	609	Gelderland	262
+Elsen	5227	654	Overijssel	262
+Elsendorp	5158	577	North Brabant	262
+Elsloo	5095	577	Limburg	262
+Elshof	5239	620	Overijssel	262
+Elshout	5170	514	North Brabant	262
+Elspeet	5229	579	Gelderland	262
+Elst	5192	584	Gelderland	262
+Eemdijk	5226	533	Utrecht	262
+Emmeloord	5271	575	Flevoland	262
+Emmen	5278	691	Drenthe	262
+Emmer-Compascuum	5281	705	Drenthe	262
+Emmer-Erfscheidenveen	5281	699	Drenthe	262
+Emmermeer	5280	689	Drenthe	262
+Emmerhout	5279	694	Drenthe	262
+Emmerschans	5280	694	Drenthe	262
+Eemnes	5225	526	Utrecht	262
+Empe	5216	614	Gelderland	262
+Emst	5232	597	Gelderland	262
+Een	5308	640	Drenthe	262
+Eeneind	5145	555	North Brabant	262
+Engelbert	5321	665	Groningen	262
+Enkhuizen	5270	529	North Holland	262
+Eenrum	5336	646	Groningen	262
+Ens	5264	583	Flevoland	262
+Enschede	5222	690	Overijssel	262
+Enschot	5158	514	North Brabant	262
+Enter	5229	658	Overijssel	262
+Epe	5235	598	Gelderland	262
+Epen	5078	591	Limburg	262
+Epse	5222	620	Gelderland	262
+Eerbeek	5210	606	Gelderland	262
+Eerde	5160	550	North Brabant	262
+Ermelo	5230	562	Gelderland	262
+Erp	5160	561	North Brabant	262
+Eerschot	5157	547	North Brabant	262
+Eersel	5136	532	North Brabant	262
+Esbeek	5146	514	North Brabant	262
+Esch	5161	529	North Brabant	262
+Essesteijn	5209	437	South Holland	262
+Espel	5272	564	Flevoland	262
+Eethen	5173	505	North Brabant	262
+Etten	5192	634	Gelderland	262
+Everdingen	5196	516	Utrecht	262
+Farmsum	5332	693	Groningen	262
+Feanwalden	5324	599	Friesland	262
+Feijenoord	5191	451	South Holland	262
+Ferwert	5334	583	Friesland	262
+Fijnaart	5164	447	North Brabant	262
+Flevowijk	5255	591	Overijssel	262
+Foxhol	5317	672	Groningen	262
+Franeker	5319	554	Friesland	262
+Frankhuis	5252	607	Overijssel	262
+Frieschepalen	5311	621	Friesland	262
+Froombosch	5319	678	Groningen	262
+Gageldonk	5160	474	North Brabant	262
+Galder	5152	478	North Brabant	262
+Gameren	5180	520	Gelderland	262
+Garderen	5223	571	Gelderland	262
+Garyp	5317	597	Friesland	262
+Gasselte	5297	679	Drenthe	262
+Gasselternijveen	5299	685	Drenthe	262
+Gasselternijveenschemond	5299	690	Drenthe	262
+Gastel	5129	556	North Brabant	262
+Geffen	5174	546	North Brabant	262
+Geitenkamp	5200	594	Gelderland	262
+Geldermalsen	5188	529	Gelderland	262
+Geldermalsen-West	5188	528	Gelderland	262
+Geldrop	5142	556	North Brabant	262
+Geleen	5097	583	Limburg	262
+Gemert	5156	569	North Brabant	262
+Gemonde	5162	536	North Brabant	262
+Genderen	5174	509	North Brabant	262
+Gendringen	5187	638	Gelderland	262
+Gendt	5188	597	Gelderland	262
+Genemuiden	5262	604	Overijssel	262
+Gennep	5170	597	Limburg	262
+Geenhoven	5136	546	North Brabant	262
+Genoenhuis	5141	554	North Brabant	262
+Gerkesklooster	5324	620	Friesland	262
+Geertruidenberg	5170	486	North Brabant	262
+Gerwen	5149	556	North Brabant	262
+Gees	5275	669	Drenthe	262
+Geesbrug	5273	663	Drenthe	262
+Geesteren	5214	653	Gelderland	262
+Giesbeek	5199	607	Gelderland	262
+Giessen	5179	503	North Brabant	262
+Giessenburg	5185	489	South Holland	262
+Giessendam	5183	484	South Holland	262
+Gieten	5300	676	Drenthe	262
+Gieterveen	5303	684	Drenthe	262
+Giethoorn	5274	608	Overijssel	262
+Gilze	5154	494	North Brabant	262
+Ginneken	5157	479	North Brabant	262
+Glimmen	5314	663	Groningen	262
+Goedereede	5182	398	South Holland	262
+Goes	5150	389	Zeeland	262
+Goirle	5152	507	North Brabant	262
+Goor	5223	659	Overijssel	262
+Gorredijk	5301	606	Friesland	262
+Gorinchem	5184	497	South Holland	262
+Gorssel	5220	620	Gelderland	262
+Gouda	5202	471	South Holland	262
+Gouderak	5198	468	South Holland	262
+Goudswaard	5179	428	South Holland	262
+Goutum	5318	580	Friesland	262
+Gouwsluis	5212	467	South Holland	262
+Gracht	5085	603	Limburg	262
+Graaf	5198	498	Utrecht	262
+Grafhorst	5258	593	Overijssel	262
+Graft	5256	483	North Holland	262
+Grashoek	5136	594	Limburg	262
+Grasrijk	5144	542	North Brabant	262
+Grauwaart	5210	506	Utrecht	262
+Grave	5176	574	North Brabant	262
+Grevenbicht	5104	578	Limburg	262
+Griffioen	5151	360	Zeeland	262
+Grijpskerk	5326	631	Groningen	262
+Grijpskerke	5153	356	Zeeland	262
+Groede	5138	351	Zeeland	262
+Groenekan	5212	515	Utrecht	262
+Groenewoud	5154	509	North Brabant	262
+Groenlo	5204	661	Gelderland	262
+Groenstraat	5091	605	Limburg	262
+Groenswaard	5205	465	South Holland	262
+Groesbeek	5178	594	Gelderland	262
+Groeseind	5158	509	North Brabant	262
+Groessen	5193	603	Gelderland	262
+Groet	5272	467	North Holland	262
+Grolloo	5294	667	Drenthe	262
+Groningen	5322	657	Groningen	262
+Gronsveld	5081	573	Limburg	262
+Groot-Ammers	5192	482	South Holland	262
+Grootegast	5321	627	Groningen	262
+Groot IJsselmonde	5188	455	South Holland	262
+Grootschermer	5258	485	North Holland	262
+Grou	5309	584	Friesland	262
+Grubbenvorst	5142	615	Limburg	262
+Gulden Bodem	5199	589	Gelderland	262
+Gulpen	5082	589	Limburg	262
+Guttecoven	5102	582	Limburg	262
+Gytsjerk	5324	590	Friesland	262
+Haelen	5124	596	Limburg	262
+Haaften	5182	521	Gelderland	262
+Hagestein	5198	512	Utrecht	262
+Haghorst	5150	521	North Brabant	262
+Haaksbergen	5216	674	Overijssel	262
+Haalderen	5189	593	Gelderland	262
+Halle	5199	643	Gelderland	262
+Halfweg	5252	493	North Holland	262
+Halfweg	5238	475	North Holland	262
+Halsteren	5153	427	North Brabant	262
+Hallum	5331	578	Friesland	262
+Haamstede	5170	374	Zeeland	262
+Handel	5158	571	North Brabant	262
+Hank	5174	490	North Brabant	262
+Haanrade	5088	607	Limburg	262
+Hapert	5137	526	North Brabant	262
+Haps	5169	586	North Brabant	262
+Hardenberg	5258	662	Overijssel	262
+Harderwijk	5234	562	Gelderland	262
+Haaren	5160	522	North Brabant	262
+Haren	5317	661	Groningen	262
+Haren	5180	558	North Brabant	262
+Harfsen	5221	630	Gelderland	262
+Harkema	5318	613	Friesland	262
+Harkstede	5321	670	Groningen	262
+Haarle	5236	638	Overijssel	262
+Haarlem	5238	464	North Holland	262
+Harlingen	5317	542	Friesland	262
+Harmelen	5209	496	Utrecht	262
+Harskamp	5213	575	Gelderland	262
+Haarsteeg	5171	520	North Brabant	262
+Hasselt	5259	610	Overijssel	262
+Haskerhorne	5295	583	Friesland	262
+Haastrecht	5200	478	South Holland	262
+Hattem	5248	606	Gelderland	262
+Hattemerbroek	5247	602	Gelderland	262
+Hatert	5181	583	Gelderland	262
+Haulerwijk	5306	633	Friesland	262
+Hauwert	5271	510	North Holland	262
+Havelte	5277	624	Drenthe	262
+Heechterp	5321	582	Friesland	262
+Hedel	5175	526	Gelderland	262
+Heeg	5297	561	Friesland	262
+Hegelsom	5144	604	Limburg	262
+Heide	5124	604	Limburg	262
+Heide	5107	587	Limburg	262
+Hei- en Boeicop	5194	508	Utrecht	262
+Heihoek	5176	550	North Brabant	262
+Heijen	5168	598	Limburg	262
+Heijningen	5166	441	North Brabant	262
+Heijplaat	5189	442	South Holland	262
+Heiligerlee	5316	701	Groningen	262
+Heilig Landstichting	5182	588	Gelderland	262
+Heiloo	5260	469	North Holland	262
+Heinenoord	5183	448	South Holland	262
+Heino	5244	623	Overijssel	262
+Heeze	5138	557	North Brabant	262
+Heksenberg	5092	597	Limburg	262
+Heel	5118	589	Limburg	262
+Helden	5132	600	Limburg	262
+Helenaveen	5139	592	North Brabant	262
+Hellendoorn	5239	645	Overijssel	262
+Hellevoetsluis	5183	413	South Holland	262
+Helmond	5148	566	North Brabant	262
+Hellouw	5183	518	Gelderland	262
+Helpman	5320	658	Groningen	262
+Heelsum	5198	576	Gelderland	262
+Hellum	5324	684	Groningen	262
+Helwijk	5168	443	North Brabant	262
+Helvoirt	5163	523	North Brabant	262
+Hem	5266	518	North Holland	262
+Hemelum	5288	546	Friesland	262
+Heemskerk	5251	467	North Holland	262
+Heemskerkerduin	5251	463	North Holland	262
+Heemstede	5235	462	North Holland	262
+Hendrik-Ido-Ambacht	5184	464	South Holland	262
+Hengelo	5227	679	Overijssel	262
+Hengelo	5205	631	Gelderland	262
+Hengevelde	5220	664	Overijssel	262
+Hengstdal	5183	588	Gelderland	262
+Hensbroek	5266	488	North Holland	262
+Heenweg	5198	418	South Holland	262
+Heer	5084	573	Limburg	262
+Heerde	5239	604	Gelderland	262
+Heerenveen	5296	592	Friesland	262
+Heerewaarden	5182	539	Gelderland	262
+Heerjansdam	5184	456	South Holland	262
+Herkenbosch	5115	606	Limburg	262
+Heerle	5152	436	North Brabant	262
+Heerlen	5088	598	Limburg	262
+Hernen	5183	568	Gelderland	262
+Herpen	5177	564	North Brabant	262
+Herpt	5173	516	North Brabant	262
+Herten	5118	596	Limburg	262
+Heerhugowaard	5267	485	North Holland	262
+Herwen	5188	610	Gelderland	262
+Herwijnen	5183	513	Gelderland	262
+Hees	5184	583	Gelderland	262
+Heesch	5173	553	North Brabant	262
+Heeseind	5174	542	North Brabant	262
+Heesterakker	5149	550	North Brabant	262
+Heeswijk	5205	497	Utrecht	262
+Heeswijk-Dinther	5165	548	North Brabant	262
+Heteren	5196	576	Gelderland	262
+Het Loo	5223	595	Gelderland	262
+Het Oostrik	5225	622	Overijssel	262
+Heugem	5083	571	Limburg	262
+Heumen	5176	584	Gelderland	262
+Heusden	5173	514	North Brabant	262
+Heusden	5138	576	North Brabant	262
+Heusdenhout	5159	482	North Brabant	262
+Heveadorp	5198	581	Gelderland	262
+Heythuysen	5125	590	Limburg	262
+Hierden	5236	568	Gelderland	262
+Hijken	5290	650	Drenthe	262
+Hillegom	5229	458	South Holland	262
+Hilvarenbeek	5149	514	North Brabant	262
+Hilversum	5222	518	North Holland	262
+Hilversumse Meent	5227	514	North Holland	262
+Hindeloopen	5294	540	Friesland	262
+Hingen	5110	590	Limburg	262
+Hippolytushoef	5291	496	North Holland	262
+Hoek	5320	580	Friesland	262
+Hoek van Holland	5198	413	South Holland	262
+Hoenderloo	5212	588	Gelderland	262
+Hoensbroek	5092	593	Limburg	262
+Hoevelaken	5218	546	Gelderland	262
+Hoeven	5167	563	North Brabant	262
+Hoeven	5158	458	North Brabant	262
+Hoofddorp	5230	469	North Holland	262
+Hoofdplaat	5137	366	Zeeland	262
+Hofgeest	5244	466	North Holland	262
+Hooghalen	5292	654	Drenthe	262
+Hoogblokland	5188	498	South Holland	262
+Hoogbraak	5145	492	North Brabant	262
+Hoogezand	5316	676	Groningen	262
+Hooge Zwaluwe	5169	474	North Brabant	262
+Hoogeloon	5140	527	North Brabant	262
+Hooge Mierde	5139	513	North Brabant	262
+Hoge Mors	5216	446	South Holland	262
+Hoge Enk	5243	584	Gelderland	262
+Hoogerheide	5142	432	North Brabant	262
+Hoogeveen	5272	648	Drenthe	262
+Hoge Vucht	5161	479	North Brabant	262
+Hoogkamp	5200	588	Gelderland	262
+Hoogkerk	5321	650	Groningen	262
+Hoogland	5218	537	Utrecht	262
+Hoogmade	5217	458	South Holland	262
+Hoogvliet	5186	436	South Holland	262
+Hoogwoud	5272	494	North Holland	262
+Hollandsche Rading	5218	518	Utrecht	262
+Holz	5086	607	Limburg	262
+Holtum	5105	582	Limburg	262
+Hollum	5344	564	Friesland	262
+Holwerd	5337	590	Friesland	262
+Holwierde	5336	687	Groningen	262
+Hommelbrink	5224	596	Gelderland	262
+Hommert	5094	592	Limburg	262
+Hommerts	5298	565	Friesland	262
+Honselersdijk	5201	422	South Holland	262
+Hopel	5089	605	Limburg	262
+Hoorn	5264	506	North Holland	262
+Hoornsterzwaag	5300	617	Friesland	262
+Horssen	5186	561	Gelderland	262
+Horst	5145	605	Limburg	262
+Horstermeer	5225	508	North Holland	262
+Hout-Blerick	5136	613	Limburg	262
+Houthem	5087	579	Limburg	262
+Houten	5203	517	Utrecht	262
+Houtigehage	5315	615	Friesland	262
+Huijbergen	5143	438	North Brabant	262
+Huizen	5230	524	North Holland	262
+Huizum	5319	581	Friesland	262
+Huissen	5194	593	Gelderland	262
+Hulsberg	5089	586	Limburg	262
+Hulsdonk	5153	444	North Brabant	262
+Hulsel	5139	518	North Brabant	262
+Hulsen	5238	647	Overijssel	262
+Hulshorst	5236	573	Gelderland	262
+Hulst	5128	405	Zeeland	262
+Hummelo	5200	623	Gelderland	262
+Hunnerberg	5184	588	Gelderland	262
+Hurdegaryp	5321	594	Friesland	262
+Hurwenen	5181	532	Gelderland	262
+Husken	5090	596	Limburg	262
+IJzendijke	5132	362	Zeeland	262
+IJzendoorn	5191	553	Gelderland	262
+IJlst	5301	562	Friesland	262
+IJmuiden	5246	461	North Holland	262
+IJhorst	5266	629	Overijssel	262
+IJsselmuiden	5256	593	Overijssel	262
+IJsselstein	5202	504	Utrecht	262
+Ilpendam	5246	495	North Holland	262
+Ingen	5196	548	Gelderland	262
+Itteren	5090	570	Limburg	262
+Jabeek	5098	594	Limburg	262
+Jagershoef	5147	547	North Brabant	262
+Zaltbommel	5181	524	Gelderland	262
+Zaamslag	5131	391	Zeeland	262
+Zaandam	5244	483	North Holland	262
+Zandberg	5157	478	North Brabant	262
+Zaandijk	5247	481	North Holland	262
+Zanddijk	5154	366	Zeeland	262
+Zandweg-Oostwaard	5214	505	Utrecht	262
+Zandvoort	5237	453	North Holland	262
+Zaanstad	5245	481	North Holland	262
+Zeddam	5190	626	Gelderland	262
+Zegge	5156	452	North Brabant	262
+Zegveld	5212	484	Utrecht	262
+Zeilberg	5145	582	North Brabant	262
+Zeist	5209	523	Utrecht	262
+Zeeland	5170	568	North Brabant	262
+Zeldam	5226	663	Overijssel	262
+Zelhem	5201	635	Gelderland	262
+Zeelst	5142	542	North Brabant	262
+Zenderen	5232	672	Overijssel	262
+Zesgehuchten	5142	555	North Brabant	262
+Zetten	5193	571	Gelderland	262
+Zevenaar	5193	607	Gelderland	262
+Zevenbergschen Hoek	5167	468	North Brabant	262
+Zevenhoven	5218	478	South Holland	262
+Zevenhuizen	5222	598	Gelderland	262
+Zeewolde	5233	554	Flevoland	262
+Zeyen	5305	655	Drenthe	262
+Zierikzee	5165	392	Zeeland	262
+Zijderveld	5194	514	Utrecht	262
+Zijtaart	5159	554	North Brabant	262
+Jirnsum	5308	579	Friesland	262
+Jistrum	5321	607	Friesland	262
+Zoelen	5191	540	Gelderland	262
+Zoelmond	5194	531	Gelderland	262
+Zoetermeer	5206	449	South Holland	262
+Zoeterwoude-Dorp	5212	450	South Holland	262
+Zonderwijk	5141	539	North Brabant	262
+Zondveld	5157	556	North Brabant	262
+Zonnemaire	5171	395	Zeeland	262
+Zonnemaat	5193	606	Gelderland	262
+Joure	5297	580	Friesland	262
+Zoutelande	5150	348	Zeeland	262
+Zoutkamp	5334	630	Groningen	262
+Jubbega	5300	612	Friesland	262
+Zuid-Beijerland	5175	437	South Holland	262
+Zuid-Berghuizen	5230	693	Overijssel	262
+Zuidbroek	5316	686	Groningen	262
+Zuidbuurt	5211	450	South Holland	262
+Zuiderburen	5317	584	Friesland	262
+Zuidzijde	5208	477	South Holland	262
+Zuidlaren	5309	668	Drenthe	262
+Zuidhorn	5325	640	Groningen	262
+Zuiddorpe	5124	390	Zeeland	262
+Zuidhoven	5180	467	South Holland	262
+Zuid-Scharwoude	5269	481	North Holland	262
+Zuidschermer	5258	478	North Holland	262
+Zuidveen	5278	611	Overijssel	262
+Zuidwijk	5188	449	South Holland	262
+Zuidwolde	5326	659	Groningen	262
+Zuilichem	5181	514	Gelderland	262
+Julianadorp	5289	474	North Holland	262
+Zundert	5147	466	North Brabant	262
+Zutphen	5214	620	Gelderland	262
+Zwaagdijk-Oost	5271	514	North Holland	262
+Zwaagdijk-West	5268	505	North Holland	262
+Zwanenburg	5238	475	North Holland	262
+Zwaanshoek	5231	462	North Holland	262
+Zwartebroek	5218	550	Gelderland	262
+Zwartewaal	5188	422	South Holland	262
+Zwartsluis	5264	607	Overijssel	262
+Zwijndrecht	5182	463	South Holland	262
+Zwolle	5251	609	Overijssel	262
+Kadoelen	5242	491	North Holland	262
+Kakert	5090	600	Limburg	262
+Kaalheide	5087	604	Limburg	262
+Kalsdonk	5154	447	North Brabant	262
+Kampen	5256	591	Overijssel	262
+Kamperland	5157	370	Zeeland	262
+Kamperveen	5251	593	Overijssel	262
+Kantens	5337	663	Groningen	262
+Kapelle	5149	396	Zeeland	262
+Katendrecht	5190	448	South Holland	262
+Katlijk	5295	601	Friesland	262
+Katwijk aan den Rijn	5219	442	South Holland	262
+Katwijk aan Zee	5220	440	South Holland	262
+Kedichem	5186	505	Utrecht	262
+Keijenborg	5203	629	Gelderland	262
+Keldonk	5159	558	North Brabant	262
+Kelpen-Oler	5122	583	Limburg	262
+Keent	5124	570	Limburg	262
+Kerckebosch	5208	527	Utrecht	262
+Kerensheide	5097	578	Limburg	262
+Kerkdriel	5177	533	Gelderland	262
+Kerkehout	5211	438	South Holland	262
+Kerkelanden	5222	514	North Holland	262
+Kerkenveld	5267	650	Drenthe	262
+Kerkrade	5087	606	Limburg	262
+Kerkwerve	5169	390	Zeeland	262
+Kerschoten	5223	597	Gelderland	262
+Kessel	5129	605	Limburg	262
+Kesseleik	5128	602	Limburg	262
+Kesteren	5194	557	Gelderland	262
+Ketelhaven	5258	576	Flevoland	262
+Kiel-Windeweer	5311	678	Groningen	262
+Kijkduin	5207	422	South Holland	262
+Kilder	5194	623	Gelderland	262
+Kinderdijk	5189	463	South Holland	262
+Kitskensberg	5117	600	Limburg	262
+Klazienaveen	5272	699	Drenthe	262
+Klarenbeek	5151	361	Zeeland	262
+Klarenbeek	5217	606	Gelderland	262
+Klaaswaal	5177	445	South Holland	262
+Klein Driene	5227	682	Overijssel	262
+Klein-Zundert	5148	465	North Brabant	262
+Klijndijk	5283	686	Drenthe	262
+Klimmen	5088	588	Limburg	262
+Kloetinge	5150	392	Zeeland	262
+Kloosterburen	5339	639	Groningen	262
+Klundert	5166	453	North Brabant	262
+Knegsel	5140	535	North Brabant	262
+Koekange	5270	632	Drenthe	262
+Koewacht	5123	397	Zeeland	262
+Kolham	5318	674	Groningen	262
+Kolhorn	5279	489	North Holland	262
+Kollum	5328	615	Friesland	262
+Kollumersweach	5326	608	Friesland	262
+Kommerzijl	5329	632	Groningen	262
+Koningsbosch	5105	596	Limburg	262
+Koningslust	5136	599	Limburg	262
+Kop van Zuid	5191	449	South Holland	262
+Korrewegwijk	5323	657	Groningen	262
+Kornhorn	5318	624	Groningen	262
+Kortenhoef	5224	511	North Holland	262
+Korteraar	5217	473	South Holland	262
+Korvel	5155	507	North Brabant	262
+Kootstertille	5321	609	Friesland	262
+Kootwijkerbroek	5215	567	Gelderland	262
+Koudekerke	5148	355	Zeeland	262
+Koudum	5292	545	Friesland	262
+Kraggenburg	5266	590	Flevoland	262
+Krakeel	5272	651	Drenthe	262
+Kreileroord	5284	508	North Holland	262
+Krimpen aan den IJssel	5192	460	South Holland	262
+Kronenberg	5142	600	Limburg	262
+Krooswijk	5165	459	North Brabant	262
+Kruisberg	5094	597	Limburg	262
+Kruisland	5157	441	North Brabant	262
+Kruisstraat	5173	539	North Brabant	262
+Kudelstaart	5223	475	North Holland	262
+Kuinre	5279	584	Overijssel	262
+Quirijnstok	5158	510	North Brabant	262
+Kunrade	5088	593	Limburg	262
+Kwadijk	5253	498	North Holland	262
+Kwintsheul	5201	426	South Holland	262
+Lage Mierde	5141	515	North Brabant	262
+Laag-Soeren	5208	608	Gelderland	262
+Lakerlopen	5144	550	North Brabant	262
+Lammerenburg	5147	356	Zeeland	262
+Landsmeer	5243	492	North Holland	262
+Langeheit	5249	476	North Holland	262
+Langezwaag	5298	600	Friesland	262
+Langenboom	5170	573	North Brabant	262
+Langenoord	5219	538	Utrecht	262
+Langeraar	5219	471	South Holland	262
+Langeweg	5165	467	North Brabant	262
+Langweer	5296	572	Friesland	262
+Laar	5128	571	Limburg	262
+Laren	5226	523	North Holland	262
+Laren	5219	637	Gelderland	262
+Lathum	5199	602	Gelderland	262
+Lauradorp	5091	605	Limburg	262
+Leiden	5216	449	South Holland	262
+Leiderdorp	5216	453	South Holland	262
+Leimuiden	5222	467	South Holland	262
+Leek	5316	638	Groningen	262
+Lelystad	5251	548	Flevoland	262
+Lemmer	5285	571	Friesland	262
+Lemiers	5079	599	Limburg	262
+Leende	5135	555	North Brabant	262
+Lennisheuvel	5157	532	North Brabant	262
+Leens	5336	638	Groningen	262
+Lent	5186	587	Gelderland	262
+Lepelstraat	5155	428	North Brabant	262
+Leerdam	5189	509	Utrecht	262
+Leersum	5201	543	Utrecht	262
+Leest	5161	554	North Brabant	262
+Leesten	5213	623	Gelderland	262
+Leuken	5125	573	Limburg	262
+Leunen	5151	598	Limburg	262
+Leusden	5213	543	Utrecht	262
+Leusden-Zuid	5212	541	Utrecht	262
+Leuth	5184	599	Gelderland	262
+Leeuwarden	5320	581	Friesland	262
+Leeuwen	5121	600	Limburg	262
+Leveroy	5125	585	Limburg	262
+Lichtenberg	5090	603	Limburg	262
+Lichtenvoorde	5199	657	Gelderland	262
+Liempde	5157	537	North Brabant	262
+Lienden	5195	552	Gelderland	262
+Lieren	5216	599	Gelderland	262
+Lierop	5142	568	North Brabant	262
+Liessel	5141	582	North Brabant	262
+Lieshout	5152	559	North Brabant	262
+Liesveld	5193	483	South Holland	262
+Lievendaal	5144	543	North Brabant	262
+Lijnden	5235	476	North Holland	262
+Limbricht	5101	584	Limburg	262
+Limmel	5087	571	Limburg	262
+Limmen	5257	469	North Holland	262
+Lindenheuvel	5099	582	Limburg	262
+Lindenholt	5183	579	Gelderland	262
+Linne	5116	594	Limburg	262
+Linschoten	5206	492	Utrecht	262
+Lippenhuizen	5302	609	Friesland	262
+Lisse	5226	456	South Holland	262
+Lisserbroek	5226	457	North Holland	262
+Lith	5181	544	North Brabant	262
+Lithoijen	5180	546	North Brabant	262
+Loo	5225	634	Overijssel	262
+Lobith	5186	612	Gelderland	262
+Lochem	5216	641	Gelderland	262
+Loenen	5212	602	Gelderland	262
+Loenen aan de Vecht	5221	502	Utrecht	262
+Loil	5195	614	Gelderland	262
+Lomm	5145	617	Limburg	262
+Lombardijen	5187	452	South Holland	262
+Loon op Zand	5163	508	North Brabant	262
+Loppersum	5333	675	Groningen	262
+Lopik	5197	495	Utrecht	262
+Lopikerkapel	5199	505	Utrecht	262
+Loosbroek	5168	551	North Brabant	262
+Losser	5226	700	Overijssel	262
+Lottum	5146	616	Limburg	262
+Loven	5156	510	North Brabant	262
+Lunetten	5206	513	Utrecht	262
+Lunteren	5208	562	Gelderland	262
+Luttelgeest	5274	585	Flevoland	262
+Lutjebroek	5270	520	North Holland	262
+Lutjegast	5323	626	Groningen	262
+Luyksgestel	5129	532	North Brabant	262
+Macharen	5181	554	North Brabant	262
+Made	5168	479	North Brabant	262
+Magele	5247	652	Overijssel	262
+Makkinga	5298	622	Friesland	262
+Makkum	5305	540	Friesland	262
+Malberg	5086	565	Limburg	262
+Malburgen West	5197	590	Gelderland	262
+Malta	5165	393	Zeeland	262
+Mantgum	5313	572	Friesland	262
+Maarheeze	5131	562	North Brabant	262
+Maren-Kessel	5180	539	North Brabant	262
+Margraten	5082	582	Limburg	262
+Mariaheide	5163	558	North Brabant	262
+Mariahout	5154	557	North Brabant	262
+Mariarade	5093	593	Limburg	262
+Markelo	5224	650	Overijssel	262
+Marken	5246	510	North Holland	262
+Marknesse	5271	587	Flevoland	262
+Marle	5242	648	Overijssel	262
+Maarn	5206	537	Utrecht	262
+Maarsbergen	5206	541	Utrecht	262
+Marsdijk	5302	659	Drenthe	262
+Maarssen	5214	504	Utrecht	262
+Maarsseveen	5214	507	Utrecht	262
+Marsum	5321	573	Friesland	262
+Maartensdijk	5216	518	Utrecht	262
+Martenshoek	5316	673	Groningen	262
+Marrum	5332	580	Friesland	262
+Marum	5314	626	Groningen	262
+Maasbracht	5114	589	Limburg	262
+Maasbree	5136	605	Limburg	262
+Maasdam	5179	456	South Holland	262
+Maasdijk	5196	421	South Holland	262
+Maaskantje	5166	537	North Brabant	262
+Maasland	5193	427	South Holland	262
+Maassluis	5192	425	South Holland	262
+Maaspoort	5173	530	North Brabant	262
+Maastricht	5085	569	Limburg	262
+Matendonk	5220	601	Gelderland	262
+Matendreef	5220	599	Gelderland	262
+Matengaarde	5220	600	Gelderland	262
+Matenhoeve	5219	601	Gelderland	262
+Matenhorst	5220	599	Gelderland	262
+Matenveld	5219	600	Gelderland	262
+Maurik	5196	542	Gelderland	262
+Mechelen	5080	593	Limburg	262
+Medemblik	5277	511	North Holland	262
+Meeden	5314	693	Groningen	262
+Meddo	5201	671	Gelderland	262
+Megchelen	5184	639	Gelderland	262
+Megen	5182	556	North Brabant	262
+Meijel	5134	588	Limburg	262
+Meezenbroek	5090	599	Limburg	262
+Mekkelholt	5224	689	Overijssel	262
+Melderslo	5146	609	Limburg	262
+Melle	5166	563	North Brabant	262
+Melick	5116	602	Limburg	262
+Meliskerke	5151	351	Zeeland	262
+Menaam	5322	566	Friesland	262
+Meppel	5270	619	Drenthe	262
+Merenwijk	5218	451	South Holland	262
+Merkelbeek	5095	594	Limburg	262
+Meerlo	5151	608	Limburg	262
+Meerhoven	5144	541	North Brabant	262
+Meers	5096	574	Limburg	262
+Merselo	5153	593	Limburg	262
+Meerssen	5089	575	Limburg	262
+Merum	5117	596	Limburg	262
+Meerveldhoven	5142	542	North Brabant	262
+Meerwijck	5315	671	Groningen	262
+Meteren	5186	528	Gelderland	262
+Meterik	5146	602	Limburg	262
+Meeuwen	5173	501	North Brabant	262
+Mheer	5078	579	Limburg	262
+Middelbeers	5147	525	North Brabant	262
+Middelburg	5150	361	Zeeland	262
+Middelharnis	5176	417	South Holland	262
+Middelie	5253	502	North Holland	262
+Middelrode	5166	542	North Brabant	262
+Middelsluis	5174	444	South Holland	262
+Middelstum	5335	664	Groningen	262
+Middenbeemster	5255	491	North Holland	262
+Middenmeer	5281	500	North Holland	262
+Midlum	5318	545	Friesland	262
+Midsland	5338	529	Friesland	262
+Midwolda	5320	701	Groningen	262
+Midwoud	5272	508	North Holland	262
+Mierlo	5144	562	North Brabant	262
+Mijdrecht	5221	486	Utrecht	262
+Mijnsheerenland	5180	449	South Holland	262
+Mill	5169	578	North Brabant	262
+Mildam	5294	600	Friesland	262
+Milheeze	5150	578	North Brabant	262
+Milsbeek	5172	595	Limburg	262
+Minnertsga	5325	560	Friesland	262
+Mitselwier	5336	607	Friesland	262
+Moerdijk	5170	463	North Brabant	262
+Moesel	5124	572	Limburg	262
+Mook	5175	588	Limburg	262
+Molenhoek	5171	537	North Brabant	262
+Molenschot	5157	488	North Brabant	262
+Monnickendam	5246	504	North Holland	262
+Monster	5203	418	South Holland	262
+Montfoort	5205	495	Utrecht	262
+Montfort	5113	595	Limburg	262
+Muiden	5233	507	North Holland	262
+Muiderberg	5233	512	North Holland	262
+Munein	5325	592	Friesland	262
+Munstergeleen	5098	586	Limburg	262
+Muschberg en Geestenberg	5144	552	North Brabant	262
+Mussel	5296	704	Groningen	262
+Musselkanaal	5293	702	Groningen	262
+Nagele	5264	572	Flevoland	262
+Naaldwijk	5199	421	South Holland	262
+Naarden	5230	516	North Holland	262
+Naastenbest	5150	539	North Brabant	262
+Neede	5213	661	Gelderland	262
+Neder-Hardinxveld	5183	485	South Holland	262
+Nederasselt	5177	574	Gelderland	262
+Nederhemert	5177	517	Gelderland	262
+Nederhemert-Noord	5176	517	Gelderland	262
+Nederweert	5129	575	Limburg	262
+Nederwetten	5149	552	North Brabant	262
+Nederwoud	5210	557	Gelderland	262
+Neerbeek	5095	582	Limburg	262
+Neerkant	5137	587	North Brabant	262
+Nes	5345	577	Friesland	262
+Nes	5305	585	Friesland	262
+Netersel	5140	521	North Brabant	262
+Niebert	5316	633	Groningen	262
+Niekerk	5322	635	Groningen	262
+Nietap	5316	640	Drenthe	262
+Nieuwaal	5181	518	Gelderland	262
+Nieuw-Amsterdam	5271	686	Drenthe	262
+Nieuw-Balinge	5277	661	Drenthe	262
+Nieuw-Beijerland	5181	434	South Holland	262
+Nieuw-Bergen	5160	605	Limburg	262
+Nieuw-Buinen	5296	695	Drenthe	262
+Nieuw-Dijk	5193	616	Gelderland	262
+Nieuw-Dordrecht	5275	697	Drenthe	262
+Nieuwdorp	5096	577	Limburg	262
+Nieuwegein	5203	508	Utrecht	262
+Nieuwehorne	5295	606	Friesland	262
+Nieuwveen	5220	476	South Holland	262
+Nieuwendijk	5178	492	North Brabant	262
+Nieuw-Vennep	5226	463	North Holland	262
+Nieuwenhoorn	5185	414	South Holland	262
+Nieuwe-Niedorp	5274	490	North Holland	262
+Nieuw- en Sint Joosland	5148	366	Zeeland	262
+Nieuwe Pekela	5308	697	Groningen	262
+Nieuwerbrug aan den Rijn	5208	481	South Holland	262
+Nieuwerkerk	5165	400	Zeeland	262
+Nieuwerkerk aan den IJssel	5197	461	South Holland	262
+Nieuwe Wetering	5221	462	South Holland	262
+Nieuwkoop	5215	478	South Holland	262
+Nieuwkuijk	5169	518	North Brabant	262
+Nieuwland	5190	501	Utrecht	262
+Nieuw-Lekkerland	5189	469	South Holland	262
+Nieuw-Loosdrecht	5220	514	North Holland	262
+Nieuw-Lotbroek	5091	593	Limburg	262
+Nieuw Moscou	5267	654	Drenthe	262
+Nieuw-Namen	5129	416	Zeeland	262
+Nieuwolda	5324	698	Groningen	262
+Nieuwoord	5247	655	Overijssel	262
+Nieuw-Vossemeer	5159	422	North Brabant	262
+Nieuwpoort	5194	487	South Holland	262
+Nieuw-Roden	5313	640	Drenthe	262
+Nieuw-Schoonebeek	5265	699	Drenthe	262
+Nijemirdum	5286	557	Friesland	262
+Nijenheim	5209	522	Utrecht	262
+Nijkerk	5222	549	Gelderland	262
+Nijkerkerveen	5220	547	Gelderland	262
+Nijland	5305	558	Friesland	262
+Nijmegen	5184	585	Gelderland	262
+Nijnsel	5155	548	North Brabant	262
+Nijrees	5234	666	Overijssel	262
+Nijswiller	5081	596	Limburg	262
+Nijverdal	5236	647	Overijssel	262
+Nispen	5148	446	North Brabant	262
+Nistelrode	5170	556	North Brabant	262
+Noardburgum	5322	601	Friesland	262
+Noorbeek	5077	581	Limburg	262
+Noordbarge	5277	689	Drenthe	262
+Noordbroek	5320	687	Groningen	262
+Noordeinde	5202	448	South Holland	262
+Noordeloos	5190	494	South Holland	262
+Noordgeest	5151	428	North Brabant	262
+Noordhoek	5164	453	North Brabant	262
+Noord-Hofland	5214	446	South Holland	262
+Noordhorn	5326	640	Groningen	262
+Noord-Scharwoude	5270	481	North Holland	262
+Noordwijk-Binnen	5223	444	South Holland	262
+Noordwijkerhout	5226	449	South Holland	262
+Noordwolde	5289	614	Friesland	262
+Norg	5307	646	Drenthe	262
+Nootdorp	5204	440	South Holland	262
+Nuenen	5147	555	North Brabant	262
+Nuis	5315	631	Groningen	262
+Nuland	5173	543	North Brabant	262
+Numansdorp	5173	444	South Holland	262
+Nunspeet	5238	579	Gelderland	262
+Nuth	5092	589	Limburg	262
+Obdam	5268	491	North Holland	262
+Obergum	5333	652	Groningen	262
+Obbicht	5103	578	Limburg	262
+Ochten	5191	557	Gelderland	262
+Odijk	5205	524	Utrecht	262
+Odiliapeel	5164	571	North Brabant	262
+Odoorn	5285	685	Drenthe	262
+Oegstgeest	5218	447	South Holland	262
+Oene	5234	605	Gelderland	262
+Oentsjerk	5325	590	Friesland	262
+Oerle	5142	537	North Brabant	262
+Offenbeek	5128	610	Limburg	262
+Oog in Al	5209	508	Utrecht	262
+Ooievaarsnest	5142	543	North Brabant	262
+Ooij	5185	594	Gelderland	262
+Oijen	5182	550	North Brabant	262
+Oirlo	5151	604	Limburg	262
+Oirsbeek	5095	591	Limburg	262
+Oirschot	5150	531	North Brabant	262
+Oisterwijk	5158	519	North Brabant	262
+Olland	5158	541	North Brabant	262
+Oldeberkoop	5294	613	Friesland	262
+Oldebroek	5244	590	Gelderland	262
+Oldeholtpade	5289	605	Friesland	262
+Oldehove	5330	640	Groningen	262
+Oldekerk	5322	634	Groningen	262
+Oldemarkt	5282	598	Overijssel	262
+Oldenzaal	5231	693	Overijssel	262
+Olst	5234	611	Overijssel	262
+Ommel	5142	575	North Brabant	262
+Ommelanderwijk	5309	691	Groningen	262
+Ommen	5252	642	Overijssel	262
+Ommoord	5196	455	South Holland	262
+Onderdendam	5333	659	Groningen	262
+Onderdijk	5274	514	North Holland	262
+Onstwedde	5304	704	Groningen	262
+Op Buuren	5213	506	Utrecht	262
+Opeinde	5313	606	Friesland	262
+Ophemert	5184	539	Gelderland	262
+Opende	5317	620	Groningen	262
+Oppenhuizen	5301	569	Friesland	262
+Opperdoes	5276	508	North Holland	262
+Opperduit	5190	471	South Holland	262
+Opheusden	5193	563	Gelderland	262
+Opijnen	5183	530	Gelderland	262
+Oploo	5161	587	North Brabant	262
+Opmeer	5271	494	North Holland	262
+Ophoven	5099	586	Limburg	262
+Oranjewijk	5205	465	South Holland	262
+Oranjewoud	5295	595	Friesland	262
+Orden	5220	593	Gelderland	262
+Orthen	5171	530	North Brabant	262
+Oss	5176	552	North Brabant	262
+Ossendrecht	5139	433	North Brabant	262
+Ospel	5130	578	Limburg	262
+Oost	5080	571	Limburg	262
+Oostburg	5133	349	Zeeland	262
+Oostdijk	5144	408	Zeeland	262
+Oostdorp	5215	439	South Holland	262
+Oosteind	5164	490	North Brabant	262
+Oosteinde	5228	480	North Holland	262
+Oostelbeers	5147	527	North Brabant	262
+Oostendorp	5245	585	Gelderland	262
+Oosterbeek	5199	585	Gelderland	262
+Oosterblokker	5267	512	North Holland	262
+Oosterend	5310	562	Friesland	262
+Oosterend	5308	488	North Holland	262
+Oosterhesselen	5275	672	Drenthe	262
+Oosterzee	5287	578	Friesland	262
+Oosterzij	5258	471	North Holland	262
+Oosterland	5165	404	Zeeland	262
+Oostermeenthe	5279	613	Overijssel	262
+Oosterhoogebrug	5323	660	Groningen	262
+Oosterholt	5256	596	Overijssel	262
+Oosterhout	5188	583	Gelderland	262
+Oosterhout	5164	486	North Brabant	262
+Oosterpark	5322	659	Groningen	262
+Oosterstreek	5290	616	Friesland	262
+Oosterhuizen	5216	601	Gelderland	262
+Oosterwolde	5299	629	Friesland	262
+Oosterwolde	5247	589	Gelderland	262
+Oostkapelle	5157	355	Zeeland	262
+Oostknollendam	5252	479	North Holland	262
+Oostrum	5153	602	Limburg	262
+Oosthuizen	5257	500	North Holland	262
+Oost-Vlieland	5330	507	Friesland	262
+Oostwold	5320	705	Groningen	262
+Oostvoorne	5191	410	South Holland	262
+Oostwoud	5273	509	North Holland	262
+Othene	5133	386	Zeeland	262
+Oterleek	5264	483	North Holland	262
+Otterlo	5210	577	Gelderland	262
+Ottersum	5170	598	Limburg	262
+Ootmarsum	5241	690	Overijssel	262
+Ottoland	5189	487	South Holland	262
+Oud-Beijerland	5182	441	South Holland	262
+Oud-Caberg	5087	566	Limburg	262
+Oude Bildtzijl	5330	572	Friesland	262
+Oudega	5313	600	Friesland	262
+Oudega	5299	555	Friesland	262
+Oudehaske	5296	587	Friesland	262
+Oudehorne	5296	608	Friesland	262
+Oudemirdum	5285	554	Friesland	262
+Oudenbosch	5159	453	North Brabant	262
+Oude Pekela	5310	701	Groningen	262
+Ouderkerk aan de Amstel	5230	491	North Holland	262
+Ouderkerk aan den IJssel	5193	464	South Holland	262
+Oudeschild	5304	485	North Holland	262
+Oudeschoot	5293	596	Friesland	262
+Oudesluis	5283	481	North Holland	262
+Oudewater	5202	487	Utrecht	262
+Oude Wetering	5221	464	South Holland	262
+Oud Gastel	5159	446	North Brabant	262
+Oud-Zuilen	5213	507	Utrecht	262
+Oudkarspel	5272	481	North Holland	262
+Oud-Loosdrecht	5221	508	North Holland	262
+Ouddorp	5181	393	South Holland	262
+Oud-Vossemeer	5157	420	Zeeland	262
+Overasselt	5176	579	Gelderland	262
+Overberg	5204	549	Utrecht	262
+Overloon	5157	595	North Brabant	262
+Overhoven	5101	587	Limburg	262
+Overschie	5194	443	South Holland	262
+Overveen	5239	461	North Holland	262
+Ooy	5192	606	Gelderland	262
+Ooyerhoek	5213	622	Gelderland	262
+Palemig	5090	598	Limburg	262
+Palenstein	5206	451	South Holland	262
+Pannerden	5189	604	Gelderland	262
+Panningen	5133	598	Limburg	262
+Papendrecht	5183	469	South Holland	262
+Papenhoven	5104	578	Limburg	262
+Papenveer	5218	472	South Holland	262
+Passart	5092	595	Limburg	262
+Paterswolde	5314	657	Drenthe	262
+Pathmos	5221	688	Overijssel	262
+Peij	5109	590	Limburg	262
+Peize	5315	650	Drenthe	262
+Peelo	5302	656	Drenthe	262
+Pendrecht	5187	447	South Holland	262
+Pernis	5189	439	South Holland	262
+Petten	5277	466	North Holland	262
+Pierik	5250	611	Overijssel	262
+Piershil	5179	431	South Holland	262
+Pijnacker	5202	443	South Holland	262
+Plaspoelpolder	5204	433	South Holland	262
+Poederoijen	5179	508	Gelderland	262
+Poeldijk	5202	422	South Holland	262
+Poortvliet	5154	414	Zeeland	262
+Posterholt	5112	603	Limburg	262
+Pottenberg	5085	566	Limburg	262
+Princenhage	5158	474	North Brabant	262
+Prinsenbeek	5160	471	North Brabant	262
+Puiflijk	5188	559	Gelderland	262
+Purmerend	5250	496	North Holland	262
+Puth	5095	587	Limburg	262
+Putte	5136	440	North Brabant	262
+Putten	5226	561	Gelderland	262
+Radewijk	5257	671	Overijssel	262
+Raerd	5310	576	Friesland	262
+Raalte	5239	628	Overijssel	262
+Raam	5166	564	North Brabant	262
+Raamsdonk	5169	491	North Brabant	262
+Raamsdonksveer	5170	487	North Brabant	262
+Randenbroek	5215	540	Utrecht	262
+Randwijk	5195	571	Gelderland	262
+Ransdaal	5086	589	Limburg	262
+Ravenstein	5180	565	North Brabant	262
+Rheden	5200	603	Gelderland	262
+Reduzum	5312	579	Friesland	262
+Reijmerstok	5080	584	Limburg	262
+Reitdiep	5324	652	Groningen	262
+Rheezerveen	5257	652	Overijssel	262
+Reek	5175	568	North Brabant	262
+Rhenen	5196	557	Utrecht	262
+Renesse	5173	378	Zeeland	262
+Renkum	5198	573	Gelderland	262
+Rhenoy	5188	515	Gelderland	262
+Renswoude	5207	554	Utrecht	262
+Reusel	5136	517	North Brabant	262
+Reuver	5128	608	Limburg	262
+Reeuwijk	5205	472	South Holland	262
+Ridderkerk	5187	460	South Holland	262
+Rietmolen	5214	666	Gelderland	262
+Riethoven	5135	539	North Brabant	262
+Rijckholt	5080	573	Limburg	262
+Rijen	5159	492	North Brabant	262
+Rijnsaterwoude	5220	467	South Holland	262
+Rijnsburg	5219	444	South Holland	262
+Rijpwetering	5219	458	South Holland	262
+Rijsbergen	5152	470	North Brabant	262
+Rijssen	5231	652	Overijssel	262
+Rijsenhout	5226	471	North Holland	262
+Rijsoord	5185	460	South Holland	262
+Rijswijk	5204	433	South Holland	262
+Rijswijk	5180	503	North Brabant	262
+Rimburg	5092	608	Limburg	262
+Rinsumageast	5330	595	Friesland	262
+Rivierenkwartier	5219	598	Gelderland	262
+Rockanje	5187	407	South Holland	262
+Roden	5314	642	Drenthe	262
+Roodeschool	5342	677	Groningen	262
+Roelofarendsveen	5220	463	South Holland	262
+Roermond	5119	599	Limburg	262
+Rozenburg	5190	425	South Holland	262
+Rozendaal	5201	596	Gelderland	262
+Rolde	5298	665	Drenthe	262
+Rhoon	5186	442	South Holland	262
+Roosendaal	5153	447	North Brabant	262
+Roosteren	5108	582	Limburg	262
+Rossum	5235	692	Overijssel	262
+Rossum	5180	533	Gelderland	262
+Rothem	5088	574	Limburg	262
+Rotterdam	5192	448	South Holland	262
+Rottevalle	5315	610	Friesland	262
+Rotsterhaule	5292	585	Friesland	262
+Rottum	5294	589	Friesland	262
+Rucphen	5153	456	North Brabant	262
+Rugge	5190	415	South Holland	262
+Ruinen	5276	635	Drenthe	262
+Ruinerwold	5272	625	Drenthe	262
+Rumpt	5188	518	Gelderland	262
+Ruurlo	5209	645	Gelderland	262
+Rutten	5280	570	Flevoland	262
+Ryptsjerk	5322	592	Friesland	262
+Salderes	5152	539	North Brabant	262
+Sappemeer	5316	679	Groningen	262
+Sassenheim	5222	452	South Holland	262
+Sas van Gent	5123	380	Zeeland	262
+Saasveld	5233	681	Overijssel	262
+Sauwerd	5329	653	Groningen	262
+Schagen	5279	480	North Holland	262
+Schagerbrug	5280	476	North Holland	262
+Schaijk	5175	563	North Brabant	262
+Schalkhaar	5227	619	Overijssel	262
+Scharendijke	5174	384	Zeeland	262
+Scharmer	5320	671	Groningen	262
+Scharn	5085	573	Limburg	262
+Scharnegoutum	5306	568	Friesland	262
+Scharsterbrug	5294	578	Friesland	262
+Schellinkhout	5264	512	North Holland	262
+Schelluinen	5184	493	South Holland	262
+Scheemda	5317	697	Groningen	262
+Schermerhorn	5260	489	North Holland	262
+Scherpenisse	5155	411	Zeeland	262
+Scherpenzeel	5208	549	Gelderland	262
+Scheveningen	5210	428	South Holland	262
+Schiebroek	5196	447	South Holland	262
+Schiedam	5192	439	South Holland	262
+Schiermonnikoog	5348	615	Friesland	262
+Schijf	5150	456	North Brabant	262
+Schijndel	5162	543	North Brabant	262
+Schilberg	5110	589	Limburg	262
+Schildwolde	5323	682	Groningen	262
+Schimmert	5091	582	Limburg	262
+Schinnen	5094	589	Limburg	262
+Schin op Geul	5085	587	Limburg	262
+Schinveld	5097	598	Limburg	262
+Schipborg	5308	667	Drenthe	262
+Schipluiden	5198	431	South Holland	262
+Schoondijke	5135	356	Zeeland	262
+Schoonebeek	5266	688	Drenthe	262
+Schoonhoven	5195	485	South Holland	262
+Schoonoord	5285	676	Drenthe	262
+Schoonrewoerd	5192	512	Utrecht	262
+Schoorl	5270	470	North Holland	262
+Schuttersveld	5094	598	Limburg	262
+Schutsboom	5146	562	North Brabant	262
+Sexbierum	5322	548	Friesland	262
+Sellingen	5295	715	Groningen	262
+Selwerd	5324	655	Groningen	262
+'s-Heerenberg	5188	626	Gelderland	262
+Serooskerke	5155	359	Zeeland	262
+'s-Hertogenbosch	5170	530	North Brabant	262
+Sevenum	5141	604	Limburg	262
+s-Gravendeel	5178	462	South Holland	262
+'s-Gravenzande	5200	417	South Holland	262
+'s-Gravenland	5192	455	South Holland	262
+'s Gravenmoer	5166	494	North Brabant	262
+Sibbe	5084	583	Limburg	262
+Siddeburen	5325	687	Groningen	262
+Siegerswoude	5310	624	Friesland	262
+Silvolde	5191	639	Gelderland	262
+Simpelveld	5083	598	Limburg	262
+Sint Annaparochie	5328	566	Friesland	262
+Sint Anthonis	5163	588	North Brabant	262
+Sint Gerlach	5087	579	Limburg	262
+Sint Geertruid	5080	577	Limburg	262
+Sint Jacobiparochie	5327	560	Friesland	262
+Sint Jansklooster	5268	601	Overijssel	262
+Sintjohannesga	5293	586	Friesland	262
+Sint Joost	5112	590	Limburg	262
+Sint Laurens	5153	360	Zeeland	262
+Sint Maarten	5277	475	North Holland	262
+Sint Maartensbrug	5278	473	North Holland	262
+Sint Maartensvlotbrug	5279	471	North Holland	262
+Sint-Michielsgestel	5164	535	North Brabant	262
+Sint Nicolaasga	5292	574	Friesland	262
+Sint Odilienberg	5114	600	Limburg	262
+Sint-Oedenrode	5157	546	North Brabant	262
+Sint Pancras	5266	478	North Holland	262
+Sint Philipsland	5162	417	Zeeland	262
+Sint Hubert	5168	581	North Brabant	262
+Sint Willebrord	5155	459	North Brabant	262
+Sion	5201	432	South Holland	262
+Sittard	5100	587	Limburg	262
+Slek	5109	588	Limburg	262
+Sleen	5277	680	Drenthe	262
+Sleeuwijk	5182	495	North Brabant	262
+Sliedrecht	5182	478	South Holland	262
+Slikkerveer	5189	460	South Holland	262
+Slochteren	5322	681	Groningen	262
+Slootdorp	5284	497	North Holland	262
+Sloten	5289	565	Friesland	262
+Sluis	5131	339	Zeeland	262
+Sluiskil	5128	384	Zeeland	262
+Sluisoord	5222	598	Gelderland	262
+Smitshoek	5186	448	South Holland	262
+Sneek	5303	566	Friesland	262
+Snelrewaard	5203	491	Utrecht	262
+Soerendonk	5130	558	North Brabant	262
+Soest	5217	529	Utrecht	262
+Soestdijk	5219	528	Utrecht	262
+Soesterberg	5212	529	Utrecht	262
+Sommelsdijk	5176	415	South Holland	262
+Someren	5138	571	North Brabant	262
+Someren-Eind	5136	573	North Brabant	262
+Son	5151	549	North Brabant	262
+Spainkbos	5222	595	Gelderland	262
+Spakenburg	5225	537	Utrecht	262
+Spangen	5192	444	South Holland	262
+Spankeren	5206	611	Gelderland	262
+Spaubeek	5094	584	Limburg	262
+Spechtenkamp	5214	502	Utrecht	262
+Spekholzerheide	5086	602	Limburg	262
+Speelheide	5151	541	North Brabant	262
+Spierdijk	5265	494	North Holland	262
+Spijk	5339	684	Groningen	262
+Spijk	5185	615	Gelderland	262
+Spijk	5177	512	North Brabant	262
+Spijkenisse	5184	433	South Holland	262
+Spoordonk	5152	527	North Brabant	262
+Spoorwijk	5205	431	South Holland	262
+Sprengenbos	5222	594	Gelderland	262
+Sprengenweg-Noord	5222	595	Gelderland	262
+Sprenkelaar	5223	600	Gelderland	262
+Sprundel	5154	460	North Brabant	262
+Stadbroek	5100	588	Limburg	262
+Stadsfenne	5304	568	Friesland	262
+Stadskanaal	5299	695	Groningen	262
+Stampersgat	5161	444	North Brabant	262
+Standdaarbuiten	5161	451	North Brabant	262
+Staphorst	5264	621	Overijssel	262
+Statenkwartier	5209	428	South Holland	262
+Staatsliedenkwartier	5220	598	Gelderland	262
+Stavenisse	5159	401	Zeeland	262
+Stavoren	5289	536	Friesland	262
+Stedum	5332	670	Groningen	262
+Steggerda	5286	608	Friesland	262
+Stegeslag	5194	606	Gelderland	262
+Stein	5200	478	South Holland	262
+Stein	5097	577	Limburg	262
+Steenbergen	5158	432	North Brabant	262
+Steenderen	5206	619	Gelderland	262
+Steensel	5138	535	North Brabant	262
+Steenwijk	5279	612	Overijssel	262
+Steenwijkerwold	5280	606	Overijssel	262
+Steenwijksmoer	5267	670	Drenthe	262
+Stepekolk	5146	561	North Brabant	262
+Sterrenberg	5211	528	Utrecht	262
+Sterrenberg	5199	588	Gelderland	262
+Sterksel	5135	561	North Brabant	262
+Steyl	5133	612	Limburg	262
+Stiens	5326	576	Friesland	262
+Stoof	5160	448	North Brabant	262
+Stokkum	5221	651	Overijssel	262
+Stokkum	5188	622	Gelderland	262
+Stolwijk	5197	477	South Holland	262
+Stompetoren	5261	482	North Holland	262
+Stramproy	5119	572	Limburg	262
+Strijen	5175	455	South Holland	262
+Strijp	5203	430	South Holland	262
+Stroe	5219	569	Gelderland	262
+Stuifakker	5188	406	South Holland	262
+Sumar	5318	600	Friesland	262
+Surhuizum	5320	618	Friesland	262
+Surhuisterveen	5318	617	Friesland	262
+Suwald	5318	593	Friesland	262
+Swartbroek	5123	577	Limburg	262
+Sweagerbosk	5325	605	Friesland	262
+Sweikhuizen	5095	585	Limburg	262
+Swifterbant	5257	564	Flevoland	262
+Swolgen	5149	612	Limburg	262
+t Harde	5242	588	Gelderland	262
+Tegelen	5134	614	Limburg	262
+The Hague	5208	430	South Holland	262
+Ten Boer	5328	669	Groningen	262
+Ten Post	5330	673	Groningen	262
+Ter Apel	5288	706	Groningen	262
+Ter Apelkanaal	5290	705	Groningen	262
+Ter Aar	5217	471	South Holland	262
+Terborg	5192	635	Gelderland	262
+Terbregge	5195	452	South Holland	262
+Theereheide	5164	534	North Brabant	262
+Ter Heijde	5203	417	South Holland	262
+Terheijden	5164	475	North Brabant	262
+Terherne	5303	578	Friesland	262
+Termaar	5087	589	Limburg	262
+Ternaard	5338	597	Friesland	262
+Terneuzen	5134	383	Zeeland	262
+Terschuur	5216	552	Gelderland	262
+Terwinselen	5087	602	Limburg	262
+Terwispel	5302	605	Friesland	262
+Terwolde	5228	610	Gelderland	262
+Teteringen	5161	482	North Brabant	262
+t Goy	5200	522	Utrecht	262
+Tiel	5189	543	Gelderland	262
+Tienray	5150	609	Limburg	262
+Tijnje	5303	599	Friesland	262
+Tilburg	5156	509	North Brabant	262
+Tilligte	5241	695	Overijssel	262
+Tinga	5302	565	Friesland	262
+Tivoli	5142	551	North Brabant	262
+Tjalleberd	5300	594	Friesland	262
+'t Zand	5284	476	North Holland	262
+Tzum	5316	556	Friesland	262
+Tzummarum	5324	555	Friesland	262
+t Loo	5244	595	Gelderland	262
+'t Hofke	5145	552	North Brabant	262
+Tollebeek	5268	568	Flevoland	262
+Tholen	5153	422	Zeeland	262
+Tolkamer	5186	610	Gelderland	262
+Tongelre	5145	552	North Brabant	262
+Thorn	5116	584	Limburg	262
+Tricht	5189	527	Gelderland	262
+Tubbergen	5241	678	Overijssel	262
+Tuikwerd	5332	690	Groningen	262
+Tuil	5182	524	Gelderland	262
+Tuindorp	5193	438	South Holland	262
+Tuitjenhorn	5274	475	North Holland	262
+Tuk	5280	609	Overijssel	262
+Tungelroy	5121	573	Limburg	262
+Tweede Exloermond	5291	693	Drenthe	262
+Twekkelerveld	5223	686	Overijssel	262
+t Veld	5274	486	North Holland	262
+Twello	5224	610	Gelderland	262
+Twijzel	5323	609	Friesland	262
+Twijzelerheide	5324	605	Friesland	262
+Twisk	5274	505	North Holland	262
+Tynaarlo	5308	662	Drenthe	262
+Tytsjerk	5321	591	Friesland	262
+Ubachsberg	5085	595	Limburg	262
+Ubbergen	5184	590	Gelderland	262
+Uddel	5226	578	Gelderland	262
+Uden	5166	562	North Brabant	262
+Udenhout	5161	514	North Brabant	262
+Uffelte	5279	628	Drenthe	262
+Ugchelen	5218	593	Gelderland	262
+Uitgeest	5253	471	North Holland	262
+Uithoorn	5224	483	North Holland	262
+Uithuizen	5341	667	Groningen	262
+Uithuizermeeden	5341	672	Groningen	262
+Uitweg	5198	502	Utrecht	262
+Ulestraten	5091	578	Limburg	262
+Ulft	5189	638	Gelderland	262
+Ulrum	5336	633	Groningen	262
+Ulvenhout	5155	480	North Brabant	262
+Ureterp	5309	617	Friesland	262
+Urk	5266	560	Flevoland	262
+Urmond	5099	577	Limburg	262
+Usquert	5340	661	Groningen	262
+Utrecht	5209	512	Utrecht	262
+Wadenoijen	5187	537	Gelderland	262
+Waddinxveen	5204	465	South Holland	262
+Vaesrade	5093	591	Limburg	262
+Wagenberg	5166	475	North Brabant	262
+Wagenborgen	5326	693	Groningen	262
+Wageningen	5197	567	Gelderland	262
+Valburg	5191	579	Gelderland	262
+Valendries	5181	573	Gelderland	262
+Valkenburg	5218	443	South Holland	262
+Valkenburg	5087	583	Limburg	262
+Valkenswaard	5135	546	North Brabant	262
+Waalre	5139	544	North Brabant	262
+Vaals	5077	602	Limburg	262
+Walsberg	5147	580	North Brabant	262
+Valthe	5285	689	Drenthe	262
+Valthermond	5288	696	Drenthe	262
+Walterswald	5330	603	Friesland	262
+Waalwijk	5168	507	North Brabant	262
+Wanroij	5166	582	North Brabant	262
+Van Starkenborgh	5324	657	Groningen	262
+Wanssum	5154	608	Limburg	262
+Wapenveld	5243	607	Gelderland	262
+Waarde	5142	407	Zeeland	262
+Waardenburg	5183	526	Gelderland	262
+Waarder	5206	482	South Holland	262
+Warder	5256	503	North Holland	262
+Warffum	5339	656	Groningen	262
+Warga	5315	584	Friesland	262
+Varik	5182	537	Gelderland	262
+Warken	5214	627	Gelderland	262
+Waarland	5273	483	North Holland	262
+Warmenhuizen	5272	474	North Holland	262
+Warmond	5220	450	South Holland	262
+Warns	5288	540	Friesland	262
+Warnsveld	5214	623	Gelderland	262
+Varsseveld	5194	646	Gelderland	262
+Vaartbroek	5148	550	North Brabant	262
+Warten	5315	590	Friesland	262
+Vaassen	5229	597	Gelderland	262
+Wassenaar	5215	440	South Holland	262
+Waskemeer	5306	628	Friesland	262
+Waspik	5169	494	North Brabant	262
+Waterakkers	5250	466	North Holland	262
+Waterdonken	5161	480	North Brabant	262
+Waubach	5092	605	Limburg	262
+Weebosch	5131	529	North Brabant	262
+Wedde	5307	708	Groningen	262
+Veghel	5162	555	North Brabant	262
+Wehl	5196	621	Gelderland	262
+Weidum	5315	574	Friesland	262
+Weijpoort	5208	480	South Holland	262
+Weiteveen	5267	699	Drenthe	262
+Wezep	5246	600	Gelderland	262
+Wekerom	5211	571	Gelderland	262
+Well	5155	609	Limburg	262
+Welberg	5158	433	North Brabant	262
+Velden	5141	617	Limburg	262
+Veldhoven	5142	540	North Brabant	262
+Velddriel	5177	530	Gelderland	262
+Veldhuizen	5204	564	Gelderland	262
+Veldhuizen	5208	501	Utrecht	262
+Wellerlooi	5153	614	Limburg	262
+Veelerveen	5306	713	Groningen	262
+Welgelegen	5221	598	Gelderland	262
+Velp	5200	597	Gelderland	262
+Velsen-Zuid	5246	465	North Holland	262
+Velserbroek	5243	466	North Holland	262
+Welsum	5234	609	Overijssel	262
+Veltum	5152	596	Limburg	262
+Wemeldinge	5152	400	Zeeland	262
+Veen	5178	511	North Brabant	262
+Ven	5164	555	North Brabant	262
+Veendam	5311	688	Groningen	262
+Veenendaal	5203	556	Utrecht	262
+Venhorst	5161	574	North Brabant	262
+Veenhuizen	5303	640	Drenthe	262
+Venhuizen	5266	520	North Holland	262
+Ven-Zelderheide	5171	602	Limburg	262
+Venlo	5137	617	Limburg	262
+Veenoord	5271	685	Drenthe	262
+Venray	5152	598	Limburg	262
+Weerdinge	5282	692	Drenthe	262
+Veere	5155	367	Zeeland	262
+Weerestein	5230	459	South Holland	262
+Werkendam	5181	489	North Brabant	262
+Werkhoven	5202	524	Utrecht	262
+Wernhout	5146	464	North Brabant	262
+Weerselo	5235	686	Overijssel	262
+Weert	5125	571	Limburg	262
+Vessem	5142	529	North Brabant	262
+Wessem	5116	588	Limburg	262
+Veessen	5238	609	Gelderland	262
+Weesp	5231	504	North Holland	262
+Westbroek	5215	512	Utrecht	262
+Westdorpe	5123	383	Zeeland	262
+Westeinde	5321	577	Friesland	262
+Westeneng	5213	572	Gelderland	262
+Westenenk	5220	596	Gelderland	262
+Westerhaar-Vriezenveensewijk	5246	662	Overijssel	262
+Westerbork	5285	661	Drenthe	262
+Westergeast	5329	608	Friesland	262
+Westerzicht	5146	359	Zeeland	262
+Westerland	5289	493	North Holland	262
+Westerlee	5315	699	Groningen	262
+Westerhoven	5133	540	North Brabant	262
+West-Terschelling	5336	521	Friesland	262
+Westervoort	5196	597	Gelderland	262
+West-Graftdijk	5255	480	North Holland	262
+Westkapelle	5153	344	Zeeland	262
+Westlaren	5308	666	Drenthe	262
+Westmaas	5179	447	South Holland	262
+West-Souburg	5146	359	Zeeland	262
+Westwoud	5268	513	North Holland	262
+Veulen	5148	595	Limburg	262
+Vianen	5199	509	Utrecht	262
+Vianen	5172	586	North Brabant	262
+Wiene	5224	665	Overijssel	262
+Wierden	5236	659	Overijssel	262
+Wieringerwaard	5284	487	North Holland	262
+Wieringerwerf	5285	503	North Holland	262
+Vierpolders	5188	418	South Holland	262
+Wijbosch	5162	547	North Brabant	262
+Wijchen	5181	572	Gelderland	262
+Wijckel	5289	562	Friesland	262
+Wijdenes	5264	516	North Holland	262
+Wijhe	5239	613	Overijssel	262
+Vijfhuizen	5235	468	North Holland	262
+Wijk aan Zee	5249	459	North Holland	262
+Wijk bij Duurstede	5197	534	Utrecht	262
+Vijlen	5079	597	Limburg	262
+Wijlre	5083	590	Limburg	262
+Wijnandsrade	5091	588	Limburg	262
+Wijngaarden	5184	476	South Holland	262
+Wijnjewoude	5306	620	Friesland	262
+Wijster	5282	652	Drenthe	262
+Wijthmen	5249	617	Overijssel	262
+Villapark	5144	549	North Brabant	262
+Wilbertoord	5166	578	North Brabant	262
+Wildervank	5308	686	Groningen	262
+Willemsoord	5282	606	Overijssel	262
+Willemstad	5169	444	North Brabant	262
+Wilhelminadorp	5153	390	Zeeland	262
+Wilhelminadorp	5150	539	North Brabant	262
+Wilhelminaoord	5286	616	Drenthe	262
+Wilnis	5220	490	Utrecht	262
+Wilp	5222	615	Gelderland	262
+Wilsum	5253	597	Overijssel	262
+Vilt	5086	581	Limburg	262
+Winkel	5275	490	North Holland	262
+Vinkeveen	5222	493	Utrecht	262
+Winkewijert	5219	596	Gelderland	262
+Winschoten	5314	703	Groningen	262
+Winsum	5333	652	Groningen	262
+Winsum	5315	563	Friesland	262
+Wintelre	5144	534	North Brabant	262
+Winterswijk	5197	672	Gelderland	262
+Wirdum	5315	580	Friesland	262
+Wisch	5193	642	Gelderland	262
+Wisselaar	5161	478	North Brabant	262
+Wissenkerke	5158	375	Zeeland	262
+Witmarsum	5310	547	Friesland	262
+Vlagtwedde	5303	711	Groningen	262
+Vlaardingen	5191	434	South Holland	262
+Vledder	5286	621	Drenthe	262
+Vleuten	5211	502	Utrecht	262
+Vliedberg	5169	519	North Brabant	262
+Vlierden	5144	576	North Brabant	262
+Vlietwijk	5212	446	South Holland	262
+Vlissingen	5144	357	Zeeland	262
+Vlist	5198	482	South Holland	262
+Vlodrop	5113	608	Limburg	262
+Vlokhoven	5147	548	North Brabant	262
+Woensdrecht	5143	430	North Brabant	262
+Woenselse Heide	5148	547	North Brabant	262
+Woerden	5208	488	Utrecht	262
+Woerdense Verlaat	5216	486	South Holland	262
+Voerendaal	5088	593	Limburg	262
+Vogelenzang	5232	458	North Holland	262
+Vogelkwartier	5220	597	Gelderland	262
+Vogelwijk	5208	425	South Holland	262
+Woolde	5227	676	Overijssel	262
+Woldendorp	5327	703	Groningen	262
+Wolder	5084	566	Limburg	262
+Voldijn	5140	547	North Brabant	262
+Wooldrik	5222	692	Overijssel	262
+Volendam	5250	507	North Holland	262
+Vollenhove	5268	595	Overijssel	262
+Wolfheze	5200	579	Gelderland	262
+Wolfsbos	5272	650	Drenthe	262
+Volkel	5164	565	North Brabant	262
+Wolphaartsdijk	5153	382	Zeeland	262
+Wolvega	5288	600	Friesland	262
+Wommels	5311	559	Friesland	262
+Vondelwijk	5205	465	South Holland	262
+Voorburg	5207	436	South Holland	262
+Vorden	5210	631	Gelderland	262
+Workum	5298	545	Friesland	262
+Voorhout	5222	448	South Holland	262
+Voorschoten	5213	445	South Holland	262
+Voorst	5217	614	Gelderland	262
+Vorstenbosch	5165	555	North Brabant	262
+Voorthuizen	5219	561	Gelderland	262
+Voorweg	5209	462	South Holland	262
+Woubrugge	5217	464	South Holland	262
+Woudenberg	5208	542	Utrecht	262
+Woudrichem	5182	500	North Brabant	262
+Woudsend	5294	563	Friesland	262
+Woudhuis	5221	601	Gelderland	262
+Wouw	5152	439	North Brabant	262
+Wouwse Plantage	5148	439	North Brabant	262
+Vredenburg	5195	590	Gelderland	262
+Vreeswijk	5201	509	Utrecht	262
+Vreewijk	5188	452	South Holland	262
+Vrieheide	5092	597	Limburg	262
+Vriezenveen	5241	662	Overijssel	262
+Vries	5307	658	Drenthe	262
+Vroomshoop	5246	657	Overijssel	262
+Vrouwenparochie	5328	570	Friesland	262
+Vrouwenpolder	5158	362	Zeeland	262
+Vught	5165	529	North Brabant	262
+Vuren	5182	505	Gelderland	262
+Yde	5312	659	Drenthe	262
+Yerseke	5149	405	Zeeland	262
+Ypenburg	5204	437	South Holland	262
+Ysbrechtum	5304	563	Friesland	262
+Ysselsteyn	5149	590	Limburg	262

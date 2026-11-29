@@ -1,0 +1,2533 @@
+2.Bezirk	4663	1431	Carinthia	23
+3.Bezirk	4662	1431	Carinthia	23
+4.Bezirk	4662	1431	Carinthia	23
+Abfaltersbach	4676	1253	Tyrol	23
+Absam	4730	1151	Tyrol	23
+Absdorf	4840	1598	Lower Austria	23
+Abtenau	4756	1335	State of Salzburg	23
+Abtissendorf	4700	1546	Styria	23
+Abwinden	4826	1443	Upper Austria	23
+Achau	4808	1639	Lower Austria	23
+Achenkirch	4753	1171	Tyrol	23
+Adlwang	4799	1422	Upper Austria	23
+Admont	4758	1446	Styria	23
+Adnet	4770	1313	State of Salzburg	23
+Affental	4724	1559	Styria	23
+Aflenz Kurort	4754	1524	Styria	23
+Ahorn	4771	1360	Upper Austria	23
+Aigen	4770	1353	State of Salzburg	23
+Aigen im Muehlkreis	4865	1397	Upper Austria	23
+Ainet	4687	1269	Tyrol	23
+Axams	4723	1128	Tyrol	23
+Alland	4806	1608	Lower Austria	23
+Alberndorf	4870	1610	Lower Austria	23
+Alberndorf in der Riedmark	4841	1441	Upper Austria	23
+Alberschwende	4745	983	Vorarlberg	23
+Albersdorf	4712	1570	Styria	23
+Aldrans	4725	1145	Tyrol	23
+Allentsteig	4870	1533	Lower Austria	23
+Allerheiligen	4847	1344	Upper Austria	23
+Allerheiligen bei Wildon	4691	1555	Styria	23
+Allhaming	4815	1417	Upper Austria	23
+Allhartsberg	4803	1479	Lower Austria	23
+Alkoven	4829	1411	Upper Austria	23
+Alpbach	4740	1194	Tyrol	23
+Alpl	4768	1557	Styria	23
+Alsergrund	4822	1636	State of Vienna	23
+Altach	4735	965	Vorarlberg	23
+Alt-Dietmanns	4879	1538	Lower Austria	23
+Altheim	4825	1323	Upper Austria	23
+Altenberg	4834	1623	Lower Austria	23
+Altenberg bei Linz	4837	1435	Upper Austria	23
+Altenfelden	4849	1397	Upper Austria	23
+Altenhof am Hausruck	4813	1368	Upper Austria	23
+Altenmarkt an der Triesting	4802	1600	Lower Austria	23
+Altenmarkt bei Fuerstenfeld	4707	1605	Styria	23
+Altenmarkt bei Sankt Gallen	4772	1465	Styria	23
+Altenmarkt bei Wies	4672	1525	Styria	23
+Altenmarkt im Pongau	4738	1342	State of Salzburg	23
+Altlengbach	4815	1593	Lower Austria	23
+Alt Lenzing	4797	1362	Upper Austria	23
+Altlichtenberg	4836	1426	Upper Austria	23
+Altlichtenwarth	4864	1680	Lower Austria	23
+Altmuenster	4790	1376	Upper Austria	23
+Altnagelberg	4885	1500	Lower Austria	23
+Altneudoerfl	4670	1597	Styria	23
+Althofen	4687	1447	Carinthia	23
+Amaliendorf	4883	1508	Lower Austria	23
+Am Feuersang	4737	1340	State of Salzburg	23
+Ampass	4726	1146	Tyrol	23
+Ampflwang	4808	1357	Upper Austria	23
+Amras	4725	1142	Tyrol	23
+Amstetten	4812	1487	Lower Austria	23
+Annaberg im Lammertal	4751	1343	State of Salzburg	23
+Annabichl	4665	1432	Carinthia	23
+Andau	4777	1703	Burgenland	23
+Andelsbuch	4741	989	Vorarlberg	23
+Andorf	4837	1357	Upper Austria	23
+Andritz	4711	1542	Styria	23
+Annenheim	4666	1390	Carinthia	23
+Angath	4751	1207	Tyrol	23
+Anger	4727	1569	Styria	23
+Anger	4777	1323	State of Salzburg	23
+Anger	4716	1311	State of Salzburg	23
+Angerberg	4751	1204	Tyrol	23
+Angern an der March	4838	1683	Lower Austria	23
+Anif	4775	1307	State of Salzburg	23
+Ansfelden	4821	1429	Upper Austria	23
+Antau	4777	1648	Burgenland	23
+Anthering	4788	1302	State of Salzburg	23
+Antiesenhofen	4834	1340	Upper Austria	23
+Apetlon	4774	1683	Burgenland	23
+Arbesbach	4849	1495	Lower Austria	23
+Arbesthal	4807	1670	Lower Austria	23
+Arbing	4823	1470	Upper Austria	23
+Ardagger Markt	4817	1482	Lower Austria	23
+Ardagger Stift	4815	1483	Lower Austria	23
+Ardning	4759	1436	Styria	23
+Arzberg	4789	1448	Upper Austria	23
+Arzberg	4725	1552	Styria	23
+Arzl	4728	1143	Tyrol	23
+Arzl im Pitztal	4721	1076	Tyrol	23
+Arnfels	4668	1540	Styria	23
+Arnoldstein	4655	1371	Carinthia	23
+Aschach an der Donau	4836	1402	Upper Austria	23
+Aschach an der Steyr	4801	1434	Upper Austria	23
+Aschau	4727	1190	Tyrol	23
+Aschau im Zillertal	4727	1190	Tyrol	23
+Aschbach Markt	4807	1475	Lower Austria	23
+Aspach	4819	1330	Upper Austria	23
+Aspang Markt	4755	1608	Lower Austria	23
+Asparn an der Zaya	4858	1650	Lower Austria	23
+Aspern	4822	1648	State of Vienna	23
+Asperhofen	4825	1593	Lower Austria	23
+Asten	4822	1442	Upper Austria	23
+Atzenbrugg	4829	1591	Lower Austria	23
+Atzing	4736	1280	State of Salzburg	23
+Attnang	4802	1372	Upper Austria	23
+Attnang-Puchheim	4801	1372	Upper Austria	23
+Au	4770	1307	State of Salzburg	23
+Au	4732	998	Vorarlberg	23
+Au	4756	1334	State of Salzburg	23
+Au am Anzbach	4820	1592	Lower Austria	23
+Au am Leithaberge	4792	1656	Lower Austria	23
+Au an der Donau	4823	1458	Upper Austria	23
+Au an der Traun	4818	1411	Upper Austria	23
+Audorf	4822	1428	Upper Austria	23
+Auen	4688	1482	Carinthia	23
+Auen	4660	1384	Carinthia	23
+Auersthal	4837	1664	Lower Austria	23
+Auffach	4740	1203	Tyrol	23
+Aufhausen	4730	1276	State of Salzburg	23
+Aurach	4741	1243	Tyrol	23
+Aurolzmuenster	4825	1346	Upper Austria	23
+Ausserbraz	4715	990	Vorarlberg	23
+Ausserschmirn	4708	1153	Tyrol	23
+Aussertreffling	4833	1435	Upper Austria	23
+Ausserweg	4713	1148	Tyrol	23
+Ausservillgraten	4679	1243	Tyrol	23
+Bad Haering	4751	1212	Tyrol	23
+Bad Hall	4804	1421	Upper Austria	23
+Bad Aussee	4761	1378	Styria	23
+Bad Eisenkappel	4649	1459	Carinthia	23
+Baden	4801	1623	Lower Austria	23
+Bad Erlach	4773	1621	Lower Austria	23
+Bad Deutsch-Altenburg	4813	1691	Lower Austria	23
+Bad Fischau	4783	1617	Lower Austria	23
+Bad Gams	4687	1522	Styria	23
+Bad Gastein	4712	1313	State of Salzburg	23
+Bad Gleichenberg	4688	1591	Styria	23
+Bad Goisern	4764	1362	Upper Austria	23
+Bad Ischl	4771	1362	Upper Austria	23
+Bad Zell	4835	1467	Upper Austria	23
+Bad Kreuzen	4827	1481	Upper Austria	23
+Bad Hofgastein	4717	1310	State of Salzburg	23
+Bad Pirawarth	4845	1660	Lower Austria	23
+Bad Radkersburg	4669	1599	Styria	23
+Bad Sankt Leonhard im Lavanttal	4696	1479	Carinthia	23
+Bad Sauerbrunn	4777	1633	Burgenland	23
+Bad Schallerbach	4823	1392	Upper Austria	23
+Bad Tatzmannsdorf	4733	1623	Burgenland	23
+Bad Duerrnberg	4767	1309	State of Salzburg	23
+Bad Waltersdorf	4717	1601	Styria	23
+Bad Vigaun	4767	1313	State of Salzburg	23
+Bad Voeslau	4797	1621	Lower Austria	23
+Baernbach	4707	1513	Styria	23
+Baierdorf-Umgebung	4729	1571	Styria	23
+Bairisch Koelldorf	4687	1593	Styria	23
+Baldramsdorf	4680	1345	Carinthia	23
+Bartholomaeberg	4709	991	Vorarlberg	23
+Barwies	4730	1097	Tyrol	23
+Batschuns	4728	967	Vorarlberg	23
+Baumgarten am Tullnerfeld	4828	1603	Lower Austria	23
+Baumgartenberg	4821	1474	Upper Austria	23
+Baumgarten im Burgenland	4774	1650	Burgenland	23
+Baumkirchen	4730	1157	Tyrol	23
+Bezau	4738	990	Vorarlberg	23
+Berg	4810	1704	Lower Austria	23
+Berg	4675	1313	Carinthia	23
+Berg	4829	1425	Upper Austria	23
+Bergham	4828	1423	Upper Austria	23
+Berg bei Rohrbach	4858	1399	Upper Austria	23
+Bergheim	4836	1405	Upper Austria	23
+Bergheim	4785	1303	State of Salzburg	23
+Bergern	4817	1411	Upper Austria	23
+Bergland	4816	1519	Lower Austria	23
+Bernardin	4816	1401	Upper Austria	23
+Berndorf	4795	1611	Lower Austria	23
+Berndorf	4742	1527	Styria	23
+Berndorf bei Salzburg	4800	1306	State of Salzburg	23
+Bernhardsthal	4869	1687	Lower Austria	23
+Bernstein	4741	1626	Burgenland	23
+Beschling	4719	968	Vorarlberg	23
+Biberbach	4803	1471	Lower Austria	23
+Biberwier	4738	1090	Tyrol	23
+Bichlbach	4742	1079	Tyrol	23
+Biedermannsdorf	4808	1635	Lower Austria	23
+Bierbaum	4696	1542	Styria	23
+Bizau	4737	993	Vorarlberg	23
+Bildstein	4745	977	Vorarlberg	23
+Birgitz	4724	1130	Tyrol	23
+Birkfeld	4735	1568	Styria	23
+Bisamberg	4833	1636	Lower Austria	23
+Bischofshofen	4742	1322	State of Salzburg	23
+Bischofstetten	4812	1547	Lower Austria	23
+Bleiberg-Kreuth	4663	1364	Carinthia	23
+Bleiburg/Pliberk	4659	1480	Carinthia	23
+Blindendorf	4827	1449	Upper Austria	23
+Blindenmarkt	4813	1499	Lower Austria	23
+Bludenz	4715	982	Vorarlberg	23
+Bludesch	4720	973	Vorarlberg	23
+Blumegg	4693	1532	Styria	23
+Bockfliess	4836	1660	Lower Austria	23
+Bocksdorf	4714	1618	Burgenland	23
+Bodensdorf	4669	1397	Carinthia	23
+Boder	4753	1438	Styria	23
+Boeheimkirchen	4820	1576	Lower Austria	23
+Boehlerwerk	4798	1475	Lower Austria	23
+Bramberg am Wildkogel	4727	1234	State of Salzburg	23
+Brand	4710	974	Vorarlberg	23
+Brandenberg	4749	1189	Tyrol	23
+Brandln	4815	1400	Upper Austria	23
+Braunau am Inn	4826	1304	Upper Austria	23
+Braunau Neustadt	4825	1304	Upper Austria	23
+Bregenz	4750	975	Vorarlberg	23
+Breitenau	4773	1614	Lower Austria	23
+Breitenbach am Inn	4748	1197	Tyrol	23
+Breitenbrunn	4794	1673	Burgenland	23
+Breitenfurt bei Wien	4813	1615	Lower Austria	23
+Breitensee	4824	1688	Lower Austria	23
+Breitenwaida	4852	1607	Lower Austria	23
+Breitenwang	4749	1073	Tyrol	23
+Brigittenau	4824	1638	State of Vienna	23
+Brixen im Thale	4745	1225	Tyrol	23
+Brixlegg	4743	1188	Tyrol	23
+Brodersdorf	4712	1562	Styria	23
+Bruck am Ziller	4739	1185	Tyrol	23
+Bruck an der Grossglocknerstrasse	4728	1282	State of Salzburg	23
+Bruck an der Leitha	4802	1678	Lower Austria	23
+Bruck an der Mur	4742	1528	Styria	23
+Bruckmuehl	4753	1435	Styria	23
+Bruckneudorf	4802	1678	Burgenland	23
+Brueckl	4675	1454	Carinthia	23
+Brunn	4695	1602	Styria	23
+Brunn	4673	1530	Styria	23
+Brunn	4789	1314	State of Salzburg	23
+Brunn am Gebirge	4811	1628	Lower Austria	23
+Brunn an der Schneebergbahn	4782	1616	Lower Austria	23
+Brunn im Felde	4843	1570	Lower Austria	23
+Bsuch	4740	1284	State of Salzburg	23
+Bubing	4845	1346	Upper Austria	23
+Buch	4749	982	Vorarlberg	23
+Buch in Tirol	4737	1175	Tyrol	23
+Buchkirchen	4822	1402	Upper Austria	23
+Buchschachen	4732	1610	Burgenland	23
+Buermoos	4798	1292	State of Salzburg	23
+Buers	4715	980	Vorarlberg	23
+Buerserberg	4715	978	Vorarlberg	23
+Bullendorf	4858	1667	Lower Austria	23
+Burgau	4714	1610	Styria	23
+Burgauberg	4715	1612	Burgenland	23
+Burgfried	4852	1430	Upper Austria	23
+Burgfried	4768	1311	State of Salzburg	23
+Burgfried	4688	1583	Styria	23
+Burgkirchen	4820	1310	Upper Austria	23
+Burk	4729	1249	State of Salzburg	23
+Dalaas	4712	999	Vorarlberg	23
+Debant	4683	1282	Tyrol	23
+Dechantskirchen	4742	1602	Styria	23
+Dellach	4666	1308	Carinthia	23
+Dellach im Drautal	4674	1308	Carinthia	23
+Deuchendorf	4747	1532	Styria	23
+Deutschbrodersdorf	4794	1647	Lower Austria	23
+Deutschfeistritz	4720	1534	Styria	23
+Deutsch Jahrndorf	4801	1711	Burgenland	23
+Deutsch Kaltenbrunn	4709	1611	Burgenland	23
+Deutschkreutz	4760	1663	Burgenland	23
+Deutschlandsberg	4682	1522	Styria	23
+Deutsch Tschantschendorf	4710	1628	Burgenland	23
+Deutsch-Wagram	4830	1657	Lower Austria	23
+Dickerldorf	4818	1406	Upper Austria	23
+Diemlach	4744	1527	Styria	23
+Dienersdorf	4724	1590	Styria	23
+Dienten am Hochkoenig	4738	1300	State of Salzburg	23
+Diesseits	4829	1344	Upper Austria	23
+Dietach	4809	1442	Upper Austria	23
+Dietachdorf	4808	1443	Upper Austria	23
+Dietenberg	4700	1522	Styria	23
+Dietersdorf	4721	1466	Styria	23
+Dietersdorf bei Fuerstenfeld	4702	1610	Styria	23
+Dietmanns	4873	1493	Lower Austria	23
+Dobermannsdorf	4860	1682	Lower Austria	23
+Dobersberg	4892	1532	Lower Austria	23
+Dobldorf	4695	1537	Styria	23
+Doebling	4825	1633	State of Vienna	23
+Doebriach	4678	1366	Carinthia	23
+Doelsach	4683	1285	Tyrol	23
+Doerfl	4801	1365	Upper Austria	23
+Doerfla	4700	1547	Styria	23
+Doerfl im Burgenland	4748	1648	Burgenland	23
+Doernbach	4828	1420	Upper Austria	23
+Donaustadt	4823	1646	State of Vienna	23
+Donawitz	4737	1507	Styria	23
+Donnerskirchen	4789	1665	Burgenland	23
+Doppl	4825	1425	Upper Austria	23
+Doren	4749	988	Vorarlberg	23
+Dorf	4790	1395	Upper Austria	23
+Dorf Au	4807	1546	Lower Austria	23
+Dorfgastein	4724	1310	State of Salzburg	23
+Dorfheim	4743	1284	State of Salzburg	23
+Dorfwerfen	4746	1321	State of Salzburg	23
+Dornbirn	4741	974	Vorarlberg	23
+Drassburg	4775	1649	Burgenland	23
+Drasenhofen	4875	1665	Lower Austria	23
+Drassmarkt	4752	1640	Burgenland	23
+Dreistetten	4786	1610	Lower Austria	23
+Droesing	4854	1690	Lower Austria	23
+Dross	4846	1558	Lower Austria	23
+Drosendorf	4887	1562	Lower Austria	23
+Duernau	4800	1364	Upper Austria	23
+Duernberg	4834	1421	Upper Austria	23
+Duerndorf	4796	1402	Upper Austria	23
+Duernkrut	4847	1685	Lower Austria	23
+Duernrohr	4833	1590	Lower Austria	23
+Durchholzen	4763	1228	Tyrol	23
+Duttendorf	4815	1285	Upper Austria	23
+Ebendorf	4855	1658	Lower Austria	23
+Ebenfurth	4788	1637	Lower Austria	23
+Eben im Pongau	4740	1340	State of Salzburg	23
+Ebensee	4781	1378	Upper Austria	23
+Ebenthal	4843	1678	Lower Austria	23
+Ebenthal	4661	1436	Carinthia	23
+Ebergassing	4805	1652	Lower Austria	23
+Eberndorf	4659	1464	Carinthia	23
+Ebersberg	4820	1589	Lower Austria	23
+Ebersdorf	4720	1596	Styria	23
+Ebersdorf	4658	1478	Carinthia	23
+Eberstalzell	4804	1398	Upper Austria	23
+Eberstein	4681	1456	Carinthia	23
+Ebreichsdorf	4796	1641	Lower Austria	23
+Ebbs	4763	1222	Tyrol	23
+Eching	4797	1289	State of Salzburg	23
+Eck	4792	1378	Upper Austria	23
+Echsenbach	4872	1522	Lower Austria	23
+Edelhof	4812	1456	Lower Austria	23
+Edelsbach bei Feldbach	4699	1584	Styria	23
+Edelschrott	4702	1505	Styria	23
+Edelsgrub	4703	1560	Styria	23
+Edelstal	4810	1699	Burgenland	23
+Edlbach	4771	1434	Upper Austria	23
+Edlitz	4760	1614	Lower Austria	23
+Edramsberg	4831	1417	Upper Austria	23
+Eferding	4831	1402	Upper Austria	23
+Egg	4743	990	Vorarlberg	23
+Eggelsberg	4808	1299	Upper Austria	23
+Egelsdorf	4712	1582	Styria	23
+Egelsee	4842	1556	Lower Austria	23
+Eggenberg	4707	1540	Styria	23
+Eggenburg	4864	1582	Lower Austria	23
+Eggendorf	4730	1601	Styria	23
+Eggendorf	4786	1632	Lower Austria	23
+Eggendorf	4813	1562	Lower Austria	23
+Eggendorf im Traunkreis	4813	1414	Upper Austria	23
+Eggersdorf bei Graz	4712	1560	Styria	23
+Ehenbichl	4747	1070	Tyrol	23
+Ehrenhausen	4672	1559	Styria	23
+Ehrenschachen	4741	1605	Styria	23
+Ehrwald	4740	1092	Tyrol	23
+Eibesthal	4858	1660	Lower Austria	23
+Eibiswald	4669	1525	Styria	23
+Eichberg-Trautenburg	4669	1545	Styria	23
+Eichelwang	4760	1219	Tyrol	23
+Eidenberg	4839	1423	Upper Austria	23
+Eisbach	4712	1527	Styria	23
+Eisenerz	4753	1488	Styria	23
+Eisenstadt	4785	1652	Burgenland	23
+Eitzing	4824	1343	Upper Austria	23
+Eitweg	4677	1488	Carinthia	23
+Ellboegen	4717	1145	Tyrol	23
+Elixhausen	4787	1307	State of Salzburg	23
+Ellmau	4751	1230	Tyrol	23
+Elsbach	4825	1605	Lower Austria	23
+Elsbethen	4776	1308	State of Salzburg	23
+Eltendorf	4701	1620	Burgenland	23
+Emmersdorf an der Donau	4824	1534	Lower Austria	23
+Endach	4757	1216	Tyrol	23
+Engabrunn	4845	1576	Lower Austria	23
+Engelhartstetten	4818	1688	Lower Austria	23
+Engerwitzdorf	4835	1444	Upper Austria	23
+Enzenkirchen	4839	1365	Upper Austria	23
+Enzenreith	4767	1595	Lower Austria	23
+Enzersberg	4785	1320	State of Salzburg	23
+Enzersdorf an der Fischa	4809	1661	Lower Austria	23
+Enzersfeld	4836	1642	Lower Austria	23
+Enns	4821	1448	Upper Austria	23
+Ennsdorf	4821	1450	Lower Austria	23
+Entschendorf bei Gleisdorf	4705	1570	Styria	23
+Erl	4768	1218	Tyrol	23
+Erla	4820	1457	Lower Austria	23
+Erlauf	4818	1518	Lower Austria	23
+Ernstbrunn	4853	1635	Lower Austria	23
+Ernsthofen	4813	1448	Lower Austria	23
+Erpersdorf	4834	1592	Lower Austria	23
+Erpfendorf	4758	1247	Tyrol	23
+Ertl	4798	1463	Lower Austria	23
+Esch	4784	1309	State of Salzburg	23
+Eschenau	4805	1557	Lower Austria	23
+Essling	4821	1652	State of Vienna	23
+Esternberg	4854	1357	Upper Austria	23
+Etzersdorf	4827	1575	Lower Austria	23
+Etzersdorf	4720	1568	Styria	23
+Etsdorf am Kamp	4844	1574	Lower Austria	23
+Eugenbach	4787	1313	State of Salzburg	23
+Eugendorf	4787	1313	State of Salzburg	23
+Euratsfeld	4808	1493	Lower Austria	23
+Faistenau	4778	1323	State of Salzburg	23
+Faak am See	4657	1391	Carinthia	23
+Falkenburg	4750	1408	Styria	23
+Falkenstein	4745	1568	Styria	23
+Farrach	4718	1473	Styria	23
+Favoriten	4816	1638	State of Vienna	23
+Fehring	4694	1601	Styria	23
+Feistritz am Wechsel	4760	1605	Lower Austria	23
+Feistritz an der Drau	4670	1366	Carinthia	23
+Feistritz an der Gail	4658	1361	Carinthia	23
+Feistritz bei Knittelfeld	4727	1489	Styria	23
+Feistritz im Rosental	4652	1417	Carinthia	23
+Felben	4728	1248	State of Salzburg	23
+Feld am See	4678	1375	Carinthia	23
+Feldbach	4695	1589	Styria	23
+Feldkirch	4724	960	Vorarlberg	23
+Feldkirchen an der Donau	4835	1405	Upper Austria	23
+Feldkirchen bei Graz	4702	1545	Styria	23
+Feldkirchen in Kaernten	4672	1410	Carinthia	23
+Felgitsch	4694	1558	Styria	23
+Felixdorf	4788	1624	Lower Austria	23
+Fels am Wagram	4843	1582	Lower Austria	23
+Ferlach	4653	1430	Carinthia	23
+Ferndorf	4674	1363	Carinthia	23
+Fernitz	4697	1550	Styria	23
+Ferschnitz	4809	1498	Lower Austria	23
+Feuersbrunn	4843	1578	Lower Austria	23
+Feyregg	4803	1419	Upper Austria	23
+Fieberbrunn	4748	1254	Tyrol	23
+Fiecht	4735	1170	Tyrol	23
+Filzmoos	4743	1352	State of Salzburg	23
+Finkenberg	4715	1182	Tyrol	23
+Finkenstein	4656	1387	Carinthia	23
+Finkenstein am Faaker See	4656	1387	Carinthia	23
+Finsing	4733	1186	Tyrol	23
+Fiss	4706	1062	Tyrol	23
+Fischamend	4812	1661	Lower Austria	23
+Fischamend-Markt	4812	1660	Lower Austria	23
+Fischbach	4744	1565	Styria	23
+Fisching	4822	1443	Upper Austria	23
+Flachau	4734	1339	State of Salzburg	23
+Fladnitz an der Teichalm	4729	1548	Styria	23
+Fladnitz im Raabtal	4699	1579	Styria	23
+Flattendorf	4727	1592	Styria	23
+Flaurling	4729	1112	Tyrol	23
+Fliess	4712	1062	Tyrol	23
+Flirsch	4715	1040	Tyrol	23
+Floecking	4708	1567	Styria	23
+Floridsdorf	4825	1640	State of Vienna	23
+Foederlach I	4660	1396	Carinthia	23
+Foelz	4753	1523	Styria	23
+Foetschach	4668	1548	Styria	23
+Fohnsdorf	4721	1468	Styria	23
+Forchtenau	4826	1345	Upper Austria	23
+Forchtenstein	4771	1635	Burgenland	23
+Forstau	4738	1356	State of Salzburg	23
+Forstviertel	4715	1535	Styria	23
+Fraham	4828	1403	Upper Austria	23
+Fraxern	4731	967	Vorarlberg	23
+Frankenburg	4807	1349	Upper Austria	23
+Frankenmarkt	4798	1342	Upper Austria	23
+Frastanz	4722	963	Vorarlberg	23
+Frauenburg	4720	1443	Styria	23
+Frauenhofen	4867	1563	Lower Austria	23
+Frauenkirchen	4784	1693	Burgenland	23
+Freidorf an der Lassnitz	4682	1525	Styria	23
+Freindorf	4823	1430	Upper Austria	23
+Freistadt	4851	1450	Upper Austria	23
+Fresach	4672	1369	Carinthia	23
+Fressnitz	4754	1553	Styria	23
+Fressnitzviertel	4717	1538	Styria	23
+Freudenstein	4835	1409	Upper Austria	23
+Friedburg	4802	1325	Upper Austria	23
+Friedrichsdorf	4817	1306	Upper Austria	23
+Friesach	4696	1441	Carinthia	23
+Fritzens	4731	1159	Tyrol	23
+Frohnleiten	4727	1532	Styria	23
+Frohsdorf	4775	1626	Lower Austria	23
+Frojach	4713	1431	Styria	23
+Fuegen	4735	1185	Tyrol	23
+Fuegenberg	4735	1184	Tyrol	23
+Fuenfhaus	4820	1632	State of Vienna	23
+Fuenfing bei Sankt Ruprecht an der Raab	4713	1565	Styria	23
+Fuernitz	4656	1382	Carinthia	23
+Fuerstenfeld	4705	1608	Styria	23
+Fulpmes	4715	1135	Tyrol	23
+Furth bei Goettweig	4837	1561	Lower Austria	23
+Fussach	4748	966	Vorarlberg	23
+Fuschl am See	4780	1330	State of Salzburg	23
+Gablitz	4823	1615	Lower Austria	23
+Gaaden	4805	1620	Lower Austria	23
+Gaenserndorf	4834	1672	Lower Austria	23
+Gaflenz	4790	1472	Upper Austria	23
+Gailitz	4656	1370	Carinthia	23
+Gainfarn	4796	1619	Lower Austria	23
+Gaissau	4747	960	Vorarlberg	23
+Gaissau	4771	1320	State of Salzburg	23
+Gaisberg	4785	1334	Upper Austria	23
+Gaishorn	4749	1455	Styria	23
+Gallbrunn	4805	1663	Lower Austria	23
+Gallzein	4737	1177	Tyrol	23
+Gallneukirchen	4835	1442	Upper Austria	23
+Gallspach	4821	1381	Upper Austria	23
+Galtuer	4697	1018	Tyrol	23
+Gaming	4793	1509	Lower Austria	23
+Gamlitz	4672	1555	Styria	23
+Gampern	4799	1355	Upper Austria	23
+Gams bei Hieflau	4767	1478	Styria	23
+Gansbach	4831	1547	Lower Austria	23
+Garnei	4765	1313	State of Salzburg	23
+Gars am Kamp	4860	1566	Lower Austria	23
+Garsten	4802	1441	Upper Austria	23
+Gaschurn	4699	1003	Vorarlberg	23
+Gassing	4747	1534	Styria	23
+Gaspoltshofen	4814	1374	Upper Austria	23
+Gattendorf	4802	1698	Burgenland	23
+Gaumberg	4828	1427	Upper Austria	23
+Gaweinstal	4848	1659	Lower Austria	23
+Geidorf	4708	1544	Styria	23
+Geinberg	4826	1329	Upper Austria	23
+Gemeinlebarn	4834	1581	Lower Austria	23
+Gemmersdorf	4675	1492	Carinthia	23
+Georgenberg	4763	1315	State of Salzburg	23
+Gerasdorf bei Wien	4829	1647	Lower Austria	23
+Gerersdorf	4707	1625	Burgenland	23
+Gerersdorf	4820	1556	Lower Austria	23
+Gerlos	4722	1203	Tyrol	23
+Gersdorf an der Feistritz	4717	1585	Styria	23
+Getzersdorf	4833	1570	Lower Austria	23
+Gfoehl	4852	1548	Lower Austria	23
+Giesshuebl	4810	1623	Lower Austria	23
+Glanegg	4775	1300	State of Salzburg	23
+Glasenbach	4777	1308	State of Salzburg	23
+Gleichenberg Dorf	4688	1590	Styria	23
+Gleinstaetten	4675	1537	Styria	23
+Gleisdorf	4711	1571	Styria	23
+Gloggnitz	4767	1594	Lower Austria	23
+Gmuend	4877	1498	Lower Austria	23
+Gmuend	4691	1353	Carinthia	23
+Gmunden	4792	1380	Upper Austria	23
+Gnadenwald	4732	1157	Tyrol	23
+Gnas	4687	1583	Styria	23
+Gneixendorf	4844	1562	Lower Austria	23
+Gniebing	4696	1586	Styria	23
+Gnies	4710	1585	Styria	23
+Gobelsburg	4846	1570	Lower Austria	23
+Goefis	4723	963	Vorarlberg	23
+Goellersdorf	4849	1612	Lower Austria	23
+Goelsen	4804	1574	Lower Austria	23
+Goepfritz an der Wild	4872	1540	Lower Austria	23
+Goeritz	4749	1533	Styria	23
+Goess	4736	1510	Styria	23
+Goesselsdorf	4657	1464	Carinthia	23
+Goessendorf	4700	1549	Styria	23
+Goesting	4710	1540	Styria	23
+Goestling an der Ybbs	4781	1494	Lower Austria	23
+Goettelsberg	4722	1560	Styria	23
+Goetzendorf an der Leitha	4802	1658	Lower Austria	23
+Goetzens	4724	1131	Tyrol	23
+Goetzis	4733	963	Vorarlberg	23
+Goettlesbrunn	4805	1673	Lower Austria	23
+Goettsbach	4817	1507	Lower Austria	23
+Gois	4777	1297	State of Salzburg	23
+Goldgeben	4838	1612	Lower Austria	23
+Goldwoerth	4833	1410	Upper Austria	23
+Golling	4820	1518	Lower Austria	23
+Golling an der Salzach	4760	1317	State of Salzburg	23
+Gols	4790	1691	Burgenland	23
+Goritschach	4661	1381	Carinthia	23
+Gortipohl	4701	1000	Vorarlberg	23
+Gosau	4758	1353	Upper Austria	23
+Gosdorf	4673	1579	Styria	23
+Gossendorf	4691	1593	Styria	23
+Gottsdorf	4819	1511	Lower Austria	23
+Graben	4810	1390	Upper Austria	23
+Gradenberg	4708	1507	Styria	23
+Grafenbach	4768	1601	Lower Austria	23
+Grafendorf	4666	1311	Carinthia	23
+Grafendorf bei Hartberg	4734	1599	Styria	23
+Grafenschachen	4736	1607	Burgenland	23
+Grafenstein	4661	1447	Carinthia	23
+Grafenweg	4745	1211	Tyrol	23
+Grafenwoerth	4841	1578	Lower Austria	23
+Graz	4707	1544	Styria	23
+Gralla	4681	1556	Styria	23
+Gramastetten	4838	1419	Upper Austria	23
+Gramatneusiedl	4803	1649	Lower Austria	23
+Grambach	4701	1550	Styria	23
+Grasberg	4788	1373	Upper Austria	23
+Graschuh	4688	1527	Styria	23
+Gratkorn	4713	1535	Styria	23
+Gratwein	4712	1532	Styria	23
+Greifenburg	4675	1318	Carinthia	23
+Grein	4823	1486	Upper Austria	23
+Greinsfurth	4811	1484	Lower Austria	23
+Gresten	4799	1503	Lower Austria	23
+Gries	4683	1485	Carinthia	23
+Gries	4706	1542	Styria	23
+Gries am Brenner	4704	1148	Tyrol	23
+Gries bei Oberndorf	4807	1521	Lower Austria	23
+Grieselstein	4695	1612	Burgenland	23
+Gries im Sellrain	4720	1116	Tyrol	23
+Grieskirchen	4823	1383	Upper Austria	23
+Griffen	4670	1473	Carinthia	23
+Grimmenstein	4762	1613	Lower Austria	23
+Grinzens	4723	1125	Tyrol	23
+Grins	4714	1051	Tyrol	23
+Groebming	4744	1390	Styria	23
+Groedig	4774	1304	State of Salzburg	23
+Gross Sankt Florian	4682	1532	Styria	23
+Grossarl	4723	1320	State of Salzburg	23
+Grosshart	4717	1595	Styria	23
+Grossau	4796	1617	Lower Austria	23
+Gross-Schweinbarth	4841	1663	Lower Austria	23
+Grossdorf	4743	992	Vorarlberg	23
+Grossebersdorf	4836	1647	Lower Austria	23
+Gross-Engersdorf	4836	1657	Lower Austria	23
+Gross-Enzersdorf	4820	1655	Lower Austria	23
+Gross-Gerungs	4857	1496	Lower Austria	23
+Grossgmain	4772	1291	State of Salzburg	23
+Gross-Siegharts	4879	1540	Lower Austria	23
+Gross Sierning	4819	1546	Lower Austria	23
+Gross-Inzersdorf	4853	1676	Lower Austria	23
+Grosskadolz	4871	1619	Lower Austria	23
+Grossklein	4674	1544	Styria	23
+Grosskrut	4864	1672	Lower Austria	23
+Grosskufhaus	4792	1374	Upper Austria	23
+Grosslobming	4718	1480	Styria	23
+Grossmugl	4850	1623	Lower Austria	23
+Grosssoeding	4700	1530	Styria	23
+Grosshoeflein	4784	1648	Burgenland	23
+Grosspertholz	4863	1482	Lower Austria	23
+Grosspetersdorf	4724	1632	Burgenland	23
+Grossraming	4788	1455	Upper Austria	23
+Grossrussbach	4847	1642	Lower Austria	23
+Grosssteinbach	4715	1588	Styria	23
+Grosssulz	4695	1549	Styria	23
+Grosswarasdorf	4754	1655	Burgenland	23
+Grossvassach	4663	1385	Carinthia	23
+Grossweikersdorf	4847	1598	Lower Austria	23
+Grossveitsch	4759	1547	Styria	23
+Grosswilfersdorf	4708	1598	Styria	23
+Grub	4808	1611	Lower Austria	23
+Gruenau im Almtal	4785	1396	Upper Austria	23
+Gruenbach	4854	1454	Upper Austria	23
+Gruenbach am Schneeberg	4780	1599	Lower Austria	23
+Gruenbichl	4835	1452	Upper Austria	23
+Gruenburg	4797	1426	Upper Austria	23
+Gschaid bei Birkfeld	4735	1570	Styria	23
+Gschwandt	4763	1362	Upper Austria	23
+Gschwandt	4794	1385	Upper Austria	23
+Gschwandt	4774	1340	State of Salzburg	23
+Gschwendt	4772	1343	State of Salzburg	23
+Gschwendt	4718	1557	Styria	23
+Guenselsdorf	4794	1626	Lower Austria	23
+Guessing	4706	1632	Burgenland	23
+Guettenbach	4716	1629	Burgenland	23
+Guggenberg	4788	1333	Upper Austria	23
+Gugging	4831	1625	Lower Austria	23
+Gumpoldskirchen	4805	1628	Lower Austria	23
+Gunskirchen	4813	1395	Upper Austria	23
+Guntersdorf	4865	1605	Lower Austria	23
+Guntramsdorf	4805	1631	Lower Austria	23
+Gurgl	4688	1103	Tyrol	23
+Gurk	4687	1429	Carinthia	23
+Gurten	4824	1334	Upper Austria	23
+Gusen	4826	1446	Upper Austria	23
+Gusswerk	4774	1531	Styria	23
+Guttaring	4689	1451	Carinthia	23
+Gutau	4842	1461	Upper Austria	23
+Habach	4782	1316	State of Salzburg	23
+Hadersdorf am Kamp	4846	1572	Lower Austria	23
+Haderswoerth	4773	1625	Lower Austria	23
+Hadres	4871	1613	Lower Austria	23
+Haeselgehr	4732	1050	Tyrol	23
+Hafendorf	4746	1532	Styria	23
+Haag	4827	1427	Upper Austria	23
+Haag	4819	1590	Lower Austria	23
+Haag	4811	1457	Lower Austria	23
+Haag am Hausruck	4818	1364	Upper Austria	23
+Hagenberg im Muehlkreis	4837	1452	Upper Austria	23
+Hagenbrunn	4833	1640	Lower Austria	23
+Haid	4820	1425	Upper Austria	23
+Haid	4741	1282	State of Salzburg	23
+Haid	4833	1443	Upper Austria	23
+Haiden	4772	1357	Upper Austria	23
+Haidershofen	4808	1446	Lower Austria	23
+Haidl	4817	1405	Upper Austria	23
+Haiming	4725	1088	Tyrol	23
+Hainburg an der Donau	4815	1695	Lower Austria	23
+Hainfeld	4803	1577	Lower Austria	23
+Hainzenberg	4722	1190	Tyrol	23
+Hall bei Admont	4759	1446	Styria	23
+Halbenrain	4672	1595	Styria	23
+Halbturn	4787	1698	Burgenland	23
+Hallein	4768	1310	State of Salzburg	23
+Hall in Tirol	4728	1152	Tyrol	23
+Hallstatt	4756	1365	Upper Austria	23
+Hallwang	4785	1308	State of Salzburg	23
+Hanfthal	4870	1637	Lower Austria	23
+Hard	4748	968	Vorarlberg	23
+Haringsee	4819	1679	Lower Austria	23
+Harland	4816	1564	Lower Austria	23
+Harmannsdorf	4840	1637	Lower Austria	23
+Hart	4827	1426	Upper Austria	23
+Hart	4815	1562	Lower Austria	23
+Hart bei Eggersdorf	4713	1557	Styria	23
+Hart bei Graz	4704	1552	Styria	23
+Hartberg	4728	1597	Styria	23
+Hartheim	4828	1411	Upper Austria	23
+Hart im Zillertal	4735	1186	Tyrol	23
+Hartkirchen	4836	1400	Upper Austria	23
+Hartl	4718	1592	Styria	23
+Hartmannsdorf	4705	1584	Styria	23
+Haschendorf	4789	1634	Lower Austria	23
+Haselbach	4825	1306	Upper Austria	23
+Haslach	4836	1434	Upper Austria	23
+Haslach an der Muehl	4858	1404	Upper Austria	23
+Haslau an der Donau	4812	1672	Lower Austria	23
+Hatting	4728	1117	Tyrol	23
+Hatzendorf	4698	1600	Styria	23
+Haugsdorf	4871	1608	Lower Austria	23
+Haus	4741	1377	Styria	23
+Hausbrunn	4863	1683	Lower Austria	23
+Haus im Ennstal	4741	1377	Styria	23
+Hauskirchen	4861	1676	Lower Austria	23
+Hausleiten	4838	1610	Lower Austria	23
+Hausmanning	4791	1412	Upper Austria	23
+Hausmannstaetten	4699	1551	Styria	23
+Hausmening	4807	1481	Lower Austria	23
+Hautzendorf	4698	1540	Styria	23
+Hautzendorf	4843	1648	Lower Austria	23
+Heidenreichstein	4887	1512	Lower Austria	23
+Heiligenblut	4704	1284	Carinthia	23
+Heiligeneich	4830	1589	Lower Austria	23
+Heiligenkreuz	4806	1612	Lower Austria	23
+Heiligenkreuz am Waasen	4696	1559	Styria	23
+Heiligenkreuz im Lafnitztal	4699	1626	Burgenland	23
+Heiligkreuz	4729	1149	Tyrol	23
+Heimschuh	4676	1549	Styria	23
+Heinrichsbrunn	4824	1453	Upper Austria	23
+Heissingfelding	4716	1311	State of Salzburg	23
+Heiterwang	4745	1075	Tyrol	23
+Helfenstein	4733	1187	Tyrol	23
+Hellmonsoedt	4843	1430	Upper Austria	23
+Henndorf am Wallersee	4790	1318	State of Salzburg	23
+Hennersdorf	4811	1636	Lower Austria	23
+Herzogenburg	4828	1569	Lower Austria	23
+Herzogsdorf	4843	1411	Upper Austria	23
+Hermagor	4663	1337	Carinthia	23
+Hernals	4823	1631	State of Vienna	23
+Herrnbaumgarten	4870	1668	Lower Austria	23
+Hessenberg	4740	1502	Styria	23
+Hetzendorf	4718	1468	Styria	23
+Hieflau	4761	1475	Styria	23
+Hiesendorf	4819	1448	Upper Austria	23
+Hietzing	4819	1630	State of Vienna	23
+Himberg	4808	1643	Lower Austria	23
+Himmelberg	4676	1403	Carinthia	23
+Himmelreich	4779	1299	State of Salzburg	23
+Hinterberg	4736	1507	Styria	23
+Hinterbruehl	4809	1625	Lower Austria	23
+Hinterglemm	4738	1260	State of Salzburg	23
+Hinterleiten	4817	1597	Lower Austria	23
+Hintersdorf	4830	1622	Lower Austria	23
+Hinterthiersee	4758	1207	Tyrol	23
+Hippach	4720	1187	Tyrol	23
+Hippach-Schwendberg	4720	1185	Tyrol	23
+Hirm	4779	1645	Burgenland	23
+Hirnsdorf	4719	1583	Styria	23
+Hirschbach	4874	1513	Lower Austria	23
+Hirschegg	4702	1496	Styria	23
+Hirschegg	4735	1017	Vorarlberg	23
+Hirtenberg	4793	1618	Lower Austria	23
+Hittisau	4746	996	Vorarlberg	23
+Hitzendorf	4703	1530	Styria	23
+Hitzing	4827	1420	Upper Austria	23
+Hochfilzen	4747	1262	Tyrol	23
+Hochpoint	4816	1404	Upper Austria	23
+Hochtregist	4710	1513	Styria	23
+Hochwolkersdorf	4766	1628	Lower Austria	23
+Hoech	4737	1338	State of Salzburg	23
+Hoechst	4746	964	Vorarlberg	23
+Hoef	4713	1549	Styria	23
+Hoefen	4747	1068	Tyrol	23
+Hoefen	4815	1313	Upper Austria	23
+Hoeflein	4807	1678	Lower Austria	23
+Hoeflein an der Donau	4835	1627	Lower Austria	23
+Hoenigsberg	4758	1565	Styria	23
+Hoenigthal	4708	1557	Styria	23
+Hoerbranz	4755	975	Vorarlberg	23
+Hoergas	4715	1530	Styria	23
+Hoermsdorf	4669	1526	Styria	23
+Hoersching	4823	1418	Upper Austria	23
+Hoertendorf	4663	1440	Carinthia	23
+Hoetting	4727	1137	Tyrol	23
+Hof	4787	1332	Upper Austria	23
+Hof	4735	1332	State of Salzburg	23
+Hof am Leithaberge	4795	1658	Lower Austria	23
+Hof bei Salzburg	4782	1321	State of Salzburg	23
+Hofkirchen	4725	1589	Styria	23
+Hofkirchen an der Trattnach	4822	1374	Upper Austria	23
+Hofkirchen im Traunkreis	4814	1438	Upper Austria	23
+Hofkirchen im Muehlkreis	4848	1381	Upper Austria	23
+Hofmarkt	4731	1330	State of Salzburg	23
+Hofstaetten an der Raab	4707	1573	Styria	23
+Hofstetten	4810	1551	Lower Austria	23
+Hohenau an der March	4860	1690	Lower Austria	23
+Hohenberg	4791	1562	Lower Austria	23
+Hohenbrugg an der Raab	4695	1607	Styria	23
+Hoheneich	4877	1503	Lower Austria	23
+Hohenems	4736	969	Vorarlberg	23
+Hohenruppersdorf	4846	1665	Lower Austria	23
+Hohenweiler	4758	978	Vorarlberg	23
+Hollabrunn	4855	1608	Lower Austria	23
+Hollenstein an der Ybbs	4780	1477	Lower Austria	23
+Holzhausen	4822	1410	Upper Austria	23
+Hopfgarten im Brixental	4745	1216	Tyrol	23
+Horitschon	4759	1655	Burgenland	23
+Horn	4866	1566	Lower Austria	23
+Hornstein	4788	1644	Burgenland	23
+Hub	4715	1542	Styria	23
+Huerm	4816	1541	Lower Austria	23
+Huettendorf	4855	1653	Lower Austria	23
+Huettschlag	4718	1323	State of Salzburg	23
+Hundsheim	4812	1694	Lower Austria	23
+Hutten	4818	1599	Lower Austria	23
+Igls	4723	1141	Tyrol	23
+Ilz	4709	1593	Styria	23
+Illmitz	4776	1680	Burgenland	23
+Imbach	4844	1557	Lower Austria	23
+Imst	4725	1074	Tyrol	23
+Imsterberg	4721	1070	Tyrol	23
+Innerbraz	4715	992	Vorarlberg	23
+Innere Stadt	4821	1637	State of Vienna	23
+Innere Stadt	4662	1431	Carinthia	23
+Innere Stadt	4707	1544	Styria	23
+Innermanzing	4813	1591	Lower Austria	23
+Innerschwand	4783	1340	Upper Austria	23
+Innertreffling	4835	1438	Upper Austria	23
+Innervillgraten	4681	1237	Tyrol	23
+Inzersdorf im Kremstal	4793	1408	Upper Austria	23
+Inzersdorf ob der Traisen	4832	1566	Lower Austria	23
+Inzing	4727	1120	Tyrol	23
+Innsbruck	4726	1139	Tyrol	23
+Irdning	4751	1410	Styria	23
+Irenental	4821	1610	Lower Austria	23
+Irrsdorf	4797	1328	State of Salzburg	23
+Ischgl	4701	1029	Tyrol	23
+Itter	4747	1214	Tyrol	23
+Jabing	4724	1628	Burgenland	23
+Jadorf	4764	1315	State of Salzburg	23
+Zagersdorf	4776	1651	Burgenland	23
+Jainzen	4772	1362	Upper Austria	23
+Jakling	4676	1485	Carinthia	23
+Jakomini	4705	1545	Styria	23
+Zams	4716	1059	Tyrol	23
+Jaritzberg	4708	1525	Styria	23
+Zaubertal	4830	1425	Upper Austria	23
+Jedenspeigen	4850	1687	Lower Austria	23
+Zederhaus	4716	1351	State of Salzburg	23
+Zehetner	4796	1428	Upper Austria	23
+Zeil	4725	1578	Styria	23
+Zeillern	4813	1481	Lower Austria	23
+Zeil-Poellau	4732	1584	Styria	23
+Zeiselmauer	4833	1618	Lower Austria	23
+Zell	4758	1215	Tyrol	23
+Zellach	4686	1485	Carinthia	23
+Zell am Ziller	4723	1188	Tyrol	23
+Zell am Moos	4790	1332	Upper Austria	23
+Zell am See	4732	1280	State of Salzburg	23
+Zell an der Pram	4832	1363	Upper Austria	23
+Zell-Arzberg	4795	1479	Lower Austria	23
+Zellerndorf	4870	1596	Lower Austria	23
+Zell-Markt	4796	1478	Lower Austria	23
+Zeltweg	4718	1475	Styria	23
+Zemendorf	4776	1645	Burgenland	23
+Jenbach	4739	1177	Tyrol	23
+Jennersdorf	4694	1614	Burgenland	23
+Jerzens	4715	1075	Tyrol	23
+Ziersdorf	4853	1593	Lower Austria	23
+Zilling	4785	1310	State of Salzburg	23
+Zillingdorf	4785	1633	Lower Austria	23
+Zillingdorf-Bergwerk	4784	1638	Lower Austria	23
+Zillingtal	4781	1641	Burgenland	23
+Zirknitz	4695	1526	Styria	23
+Zirl	4727	1124	Tyrol	23
+Zistersdorf	4854	1676	Lower Austria	23
+Jochberg	4738	1242	Tyrol	23
+Zoebern	4751	1613	Lower Austria	23
+Zoebing	4848	1568	Lower Austria	23
+Jois	4796	1680	Burgenland	23
+Jormannsdorf	4735	1622	Burgenland	23
+Josefstadt	4821	1635	State of Vienna	23
+Judenau	4828	1601	Lower Austria	23
+Judenburg	4717	1467	Styria	23
+Judendorf	4740	1510	Styria	23
+Judendorf	4712	1535	Styria	23
+Julbach	4866	1387	Upper Austria	23
+Zurndorf	4798	1700	Burgenland	23
+Zwentendorf	4835	1591	Lower Austria	23
+Zwettl an der Rodl	4847	1427	Upper Austria	23
+Zwettl Stadt	4861	1517	Lower Austria	23
+Zwoelfaxing	4811	1646	Lower Austria	23
+Kaeferheim	4778	1295	State of Salzburg	23
+Kainbach	4708	1552	Styria	23
+Kaindorf	4723	1591	Styria	23
+Kaindorf an der Sulm	4679	1554	Styria	23
+Kaisersdorf	4754	1639	Burgenland	23
+Kallham	4828	1371	Upper Austria	23
+Kalsdorf bei Graz	4697	1548	Styria	23
+Kaltenbach	4771	1361	Upper Austria	23
+Kaltenbach	4728	1187	Tyrol	23
+Kaltenleutgeben	4812	1620	Lower Austria	23
+Kaltschach	4662	1395	Carinthia	23
+Kalwang	4743	1475	Styria	23
+Kammern im Liesingtal	4739	1490	Styria	23
+Kaning	4683	1371	Carinthia	23
+Kapfenberg	4744	1529	Styria	23
+Kapfing	4733	1185	Tyrol	23
+Kappl	4707	1038	Tyrol	23
+Kaprun	4727	1276	State of Salzburg	23
+Karres	4722	1078	Tyrol	23
+Karlstein	4888	1540	Lower Austria	23
+Karlstetten	4826	1557	Lower Austria	23
+Karnburg	4669	1432	Carinthia	23
+Karnerviertel	4747	1589	Styria	23
+Karroesten	4723	1077	Tyrol	23
+Kartitsch	4673	1250	Tyrol	23
+Katzelsdorf	4828	1611	Lower Austria	23
+Katzelsdorf	4778	1627	Lower Austria	23
+Katsch an der Mur	4715	1428	Styria	23
+Katsdorf	4832	1447	Upper Austria	23
+Kaufing	4806	1380	Upper Austria	23
+Kaumberg	4802	1590	Lower Austria	23
+Kaunertal	4703	1075	Tyrol	23
+Kauns	4708	1069	Tyrol	23
+Kautendorf	4867	1648	Lower Austria	23
+Kautzen	4893	1524	Lower Austria	23
+Kefermarkt	4844	1454	Upper Austria	23
+Kellau	4761	1318	State of Salzburg	23
+Kelchsau	4738	1213	Tyrol	23
+Kematen am Innbach	4818	1386	Upper Austria	23
+Kematen an der Krems	4811	1419	Upper Austria	23
+Kematen an der Ybbs	4803	1476	Lower Austria	23
+Kematen in Tirol	4725	1127	Tyrol	23
+Kemeten	4725	1615	Burgenland	23
+Kennelbach	4748	977	Vorarlberg	23
+Kettlasbrunn	4855	1665	Lower Austria	23
+Keuschen	4783	1330	Upper Austria	23
+Kierling	4831	1628	Lower Austria	23
+Kilb	4810	1541	Lower Austria	23
+Kindberg	4750	1545	Styria	23
+Kinderdorf Sankt Isidor	4826	1427	Upper Austria	23
+Kirchbach	4829	1620	Lower Austria	23
+Kirchbach in Steiermark	4693	1566	Styria	23
+Kirchberg am Wagram	4843	1590	Lower Austria	23
+Kirchberg am Walde	4872	1509	Lower Austria	23
+Kirchberg am Wechsel	4761	1599	Lower Austria	23
+Kirchberg an der Raab	4699	1577	Styria	23
+Kirchberg an der Pielach	4803	1543	Lower Austria	23
+Kirchberg in Tirol	4745	1232	Tyrol	23
+Kirchbichl	4752	1210	Tyrol	23
+Kirchdorf	4735	1532	Styria	23
+Kirchdorf an der Krems	4791	1412	Upper Austria	23
+Kirchdorf in Tirol	4756	1245	Tyrol	23
+Kirchenviertel	4749	1572	Styria	23
+Kirchenviertel	4747	1579	Styria	23
+Kirchenviertel	4713	1535	Styria	23
+Kirchham	4797	1390	Upper Austria	23
+Kirchschlag bei Linz	4841	1428	Upper Austria	23
+Kirchschlag in der Buckligen Welt	4750	1628	Lower Austria	23
+Kirchstetten	4818	1582	Lower Austria	23
+Kirnberg an der Mank	4807	1532	Lower Austria	23
+Kitzbuehel	4745	1239	Tyrol	23
+Kittsee	4809	1706	Burgenland	23
+Klagenfurt am Woerthersee	4662	1431	Carinthia	23
+Klaus	4736	988	Vorarlberg	23
+Klaus	4731	965	Vorarlberg	23
+Klausen-Leopoldsdorf	4809	1602	Lower Austria	23
+Kledering	4813	1644	Lower Austria	23
+Kleinarl	4728	1332	State of Salzburg	23
+Kleinedling	4681	1483	Carinthia	23
+Klein-Engersdorf	4833	1638	Lower Austria	23
+Klein-Neusiedl	4809	1661	Lower Austria	23
+Kleingaisfeld	4703	1521	Styria	23
+Kleinhoeflein im Burgenland	4784	1650	Burgenland	23
+Kleinzell	4798	1574	Lower Austria	23
+Klein-Poechlarn	4822	1522	Lower Austria	23
+Kleinraming	4800	1448	Upper Austria	23
+Kleinreifling	4782	1463	Upper Austria	23
+Kleinreith	4794	1380	Upper Austria	23
+Klein Sankt Paul	4684	1454	Carinthia	23
+Kleinsemmering	4719	1558	Styria	23
+Kleinsoeding	4700	1528	Styria	23
+Kleinsoell	4749	1199	Tyrol	23
+Kleinsoelk	4739	1394	Styria	23
+Kleinstuebing	4718	1532	Styria	23
+Kleinvassach	4663	1385	Carinthia	23
+Kleinwolkersdorf	4775	1625	Lower Austria	23
+Kliening	4695	1477	Carinthia	23
+Klingenbach	4775	1654	Burgenland	23
+Kloesterle	4713	1008	Vorarlberg	23
+Klosterneuburg	4831	1633	Lower Austria	23
+Knittelfeld	4722	1482	Styria	23
+Kobenz	4725	1485	Styria	23
+Kobersdorf	4760	1639	Burgenland	23
+Koblach	4733	960	Vorarlberg	23
+Koeflach	4707	1508	Styria	23
+Koenigsberg	4758	1613	Lower Austria	23
+Koenigsbrunn im Weinviertel	4835	1641	Lower Austria	23
+Koenigsdorf	4700	1617	Burgenland	23
+Koenigstetten	4830	1614	Lower Austria	23
+Koenigswiesen	4840	1484	Upper Austria	23
+Koessen	4767	1241	Tyrol	23
+Koestendorf	4795	1320	State of Salzburg	23
+Koettmannsdorf	4656	1423	Carinthia	23
+Koetschach	4668	1301	Carinthia	23
+Kohfidisch	4717	1636	Burgenland	23
+Kollerschlag	4861	1384	Upper Austria	23
+Kollmitzberg	4817	1485	Lower Austria	23
+Kolsass	4730	1163	Tyrol	23
+Kolsassberg	4728	1165	Tyrol	23
+Konradsheim	4795	1472	Lower Austria	23
+Kopfing im Innkreis	4844	1366	Upper Austria	23
+Korneuburg	4835	1633	Lower Austria	23
+Kottingbrunn	4795	1623	Lower Austria	23
+Kothvogel	4688	1525	Styria	23
+Kraig	4681	1437	Carinthia	23
+Krakaudorf	4718	1402	Styria	23
+Krakauhintermuehlen	4718	1398	Styria	23
+Kraubath an der Mur	4730	1493	Styria	23
+Krems an der Donau	4841	1561	Lower Austria	23
+Kremsdorf	4820	1426	Upper Austria	23
+Kremsmuenster	4805	1413	Upper Austria	23
+Krenglbach	4821	1396	Upper Austria	23
+Krensdorf	4779	1641	Burgenland	23
+Kreutern	4772	1359	Upper Austria	23
+Krieglach	4755	1556	Styria	23
+Krimml	4722	1217	State of Salzburg	23
+Kristein	4822	1445	Upper Austria	23
+Kristen	4724	1129	Tyrol	23
+Kritzendorf	4833	1630	Lower Austria	23
+Kroessenbach	4728	1282	State of Salzburg	23
+Kronstorf	4814	1446	Upper Austria	23
+Kropfing	4809	1390	Upper Austria	23
+Krottendorf	4720	1563	Styria	23
+Krottendorf bei Ligist	4702	1522	Styria	23
+Krumbach	4748	994	Vorarlberg	23
+Krumbach Markt	4752	1619	Lower Austria	23
+Krumegg	4702	1563	Styria	23
+Krumnussbaum	4821	1516	Lower Austria	23
+Krummnussbaum an der Donauuferbahn	4822	1517	Lower Austria	23
+Krumpendorf	4663	1422	Carinthia	23
+Kuchl	4763	1314	State of Salzburg	23
+Kuehnsdorf	4662	1464	Carinthia	23
+Kuernberg	4800	1453	Lower Austria	23
+Kufstein	4758	1217	Tyrol	23
+Kukmirn	4708	1621	Burgenland	23
+Kumberg	4716	1553	Styria	23
+Kundl	4747	1198	Tyrol	23
+Laa	4695	1542	Styria	23
+Laab	4826	1305	Upper Austria	23
+Laab im Walde	4815	1617	Lower Austria	23
+Lacken	4838	1409	Upper Austria	23
+Lackenbach	4759	1647	Burgenland	23
+Lackendorf	4759	1650	Burgenland	23
+Ladendorf	4853	1648	Lower Austria	23
+Ladis	4707	1065	Tyrol	23
+Laengenfeld	4707	1097	Tyrol	23
+Lafnitz	4737	1601	Styria	23
+Laahen	4817	1401	Upper Austria	23
+Lahrndorf	4799	1438	Upper Austria	23
+Laideregg	4742	1320	State of Salzburg	23
+Laimach	4722	1187	Tyrol	23
+Laimbach am Ostrong	4832	1512	Lower Austria	23
+Laintal	4743	1504	Styria	23
+Laakirchen	4798	1382	Upper Austria	23
+Laxenburg	4807	1636	Lower Austria	23
+Lambach	4809	1387	Upper Austria	23
+Lammertal	4750	1337	State of Salzburg	23
+Lamprechtshausen	4799	1295	State of Salzburg	23
+Lannach	4695	1534	Styria	23
+Landeck	4714	1057	Tyrol	23
+Landegg	4790	1640	Lower Austria	23
+Landersdorf	4842	1563	Lower Austria	23
+Laa an der Thaya	4872	1638	Lower Austria	23
+Landscha bei Weiz	4722	1562	Styria	23
+Landschach	4720	1483	Styria	23
+Landskron	4663	1388	Carinthia	23
+Landstrasse	4820	1639	State of Vienna	23
+Land-UEbelbach	4722	1526	Styria	23
+Langau	4883	1572	Lower Austria	23
+Langen	4752	982	Vorarlberg	23
+Langenegg	4747	990	Vorarlberg	23
+Langenzersdorf	4830	1636	Lower Austria	23
+Langenlebarn-Oberaigen	4833	1611	Lower Austria	23
+Langenlois	4847	1567	Lower Austria	23
+Langenrohr	4830	1601	Lower Austria	23
+Langenstein	4825	1448	Upper Austria	23
+Langenwang	4757	1562	Styria	23
+Langholzfeld	4824	1425	Upper Austria	23
+Langschlag	4857	1488	Lower Austria	23
+Langwies	4777	1372	Upper Austria	23
+Lanzendorf	4857	1657	Lower Austria	23
+Lanzendorf	4856	1658	Lower Austria	23
+Lanzendorf	4811	1644	Lower Austria	23
+Lanzenkirchen	4774	1622	Lower Austria	23
+Lans	4724	1143	Tyrol	23
+Lasberg	4847	1454	Upper Austria	23
+Lassee	4822	1682	Lower Austria	23
+Lassnitz	4682	1525	Styria	23
+Lassnitzhoehe	4707	1558	Styria	23
+Lassnitzthal	4708	1565	Styria	23
+Latschach ober dem Faakersee	4656	1393	Carinthia	23
+Launsdorf	4677	1445	Carinthia	23
+Laussa	4795	1445	Upper Austria	23
+Lauterach	4748	973	Vorarlberg	23
+Lebern	4700	1545	Styria	23
+Lebring	4685	1554	Styria	23
+Lech	4721	1014	Vorarlberg	23
+Lechaschau	4749	1071	Tyrol	23
+Ledenitzen	4657	1396	Carinthia	23
+Lehen	4787	1302	State of Salzburg	23
+Leiben	4825	1527	Lower Austria	23
+Leibnitz	4678	1554	Styria	23
+Leibsdorf	4665	1448	Carinthia	23
+Leisach	4681	1275	Tyrol	23
+Leithaprodersdorf	4793	1648	Burgenland	23
+Leitendorf	4737	1508	Styria	23
+Leitersdorf bei Hartberg	4715	1603	Styria	23
+Leitersdorf im Raabtal	4694	1593	Styria	23
+Leitzersdorf	4842	1625	Lower Austria	23
+Leitring	4678	1556	Styria	23
+Lembach im Muehlkreis	4850	1390	Upper Austria	23
+Lend	4730	1305	State of Salzburg	23
+Lend	4708	1542	Styria	23
+Lendorf	4684	1343	Carinthia	23
+Lengau	4801	1322	Upper Austria	23
+Lengenfeld	4847	1560	Lower Austria	23
+Lengfelden	4785	1305	State of Salzburg	23
+Lenzing	4797	1361	Upper Austria	23
+Lenzing	4745	1282	State of Salzburg	23
+Leoben	4738	1509	Styria	23
+Leobendorf	4838	1632	Lower Austria	23
+Leobersdorf	4793	1622	Lower Austria	23
+Leonding	4828	1425	Upper Austria	23
+Leonstein	4790	1423	Upper Austria	23
+Leopoldsdorf	4812	1639	Lower Austria	23
+Leopoldsdorf im Marchfelde	4822	1669	Lower Austria	23
+Lerchenfeld	4841	1563	Lower Austria	23
+Lerchenreith	4760	1377	Styria	23
+Lermoos	4740	1088	Tyrol	23
+Leutasch	4737	1114	Tyrol	23
+Leutschach	4667	1547	Styria	23
+Lichendorf	4671	1570	Styria	23
+Lichtenegg	4815	1400	Upper Austria	23
+Lichtenwoerth	4783	1630	Lower Austria	23
+Liebenau	4703	1547	Styria	23
+Liebenfels	4674	1429	Carinthia	23
+Liebensdorf	4698	1557	Styria	23
+Lieboch	4697	1534	Styria	23
+Liezen	4757	1423	Styria	23
+Lienz	4683	1277	Tyrol	23
+Lieserbruecke	4683	1348	Carinthia	23
+Liesfeld	4748	1200	Tyrol	23
+Liesingtal	4735	1501	Styria	23
+Ligist	4699	1521	Styria	23
+Lixlau	4799	1366	Upper Austria	23
+Limbach	4815	1466	Lower Austria	23
+Limbach im Burgenland	4707	1617	Burgenland	23
+Lind	4677	1336	Carinthia	23
+Lind	4662	1385	Carinthia	23
+Lind bei Scheifling	4716	1440	Styria	23
+Lindl	4672	1410	Carinthia	23
+Lind ob Velden	4660	1400	Carinthia	23
+Lingenau	4745	992	Vorarlberg	23
+Linz	4831	1429	Upper Austria	23
+Linzerberg	4834	1441	Upper Austria	23
+Litzelsdorf	4721	1617	Burgenland	23
+Litschau	4894	1504	Lower Austria	23
+Lochau	4753	975	Vorarlberg	23
+Lochen	4801	1318	Upper Austria	23
+Lockenhaus	4741	1642	Burgenland	23
+Loebenau	4738	1348	State of Salzburg	23
+Loedersdorf I	4696	1595	Styria	23
+Loeffelbach	4728	1593	Styria	23
+Lofer	4758	1269	State of Salzburg	23
+Lohnsburg	4814	1341	Upper Austria	23
+Loidesthal	4848	1675	Lower Austria	23
+Loipersbach	4772	1612	Lower Austria	23
+Loipersbach im Burgenland	4770	1648	Burgenland	23
+Loipersdorf bei Fuerstenfeld	4700	1610	Styria	23
+Loipersdorf im Burgenland	4733	1608	Burgenland	23
+Loosdorf	4820	1540	Lower Austria	23
+Losenstein	4792	1444	Upper Austria	23
+Losensteinleiten	4812	1436	Upper Austria	23
+Ludersdorf	4710	1569	Styria	23
+Ludesch	4720	978	Vorarlberg	23
+Luftenberg an der Donau	4827	1441	Upper Austria	23
+Lumplgraben	4787	1453	Upper Austria	23
+Lunz am See	4786	1503	Lower Austria	23
+Lustenau	4743	966	Vorarlberg	23
+Lutzmannsburg	4746	1664	Burgenland	23
+Maeder	4735	962	Vorarlberg	23
+Maierhof	4824	1346	Upper Austria	23
+Maierhof	4816	1357	Upper Austria	23
+Maiersdorf	4782	1606	Lower Austria	23
+Mailberg	4867	1618	Lower Austria	23
+Mainsdorf	4677	1517	Styria	23
+Maissau	4857	1583	Lower Austria	23
+Maishofen	4737	1280	State of Salzburg	23
+Malta	4695	1351	Carinthia	23
+Mannersdorf am Leithagebirge	4797	1660	Lower Austria	23
+Mannersdorf an der Rabnitz	4743	1653	Burgenland	23
+Mank	4811	1534	Lower Austria	23
+Mannswoerth	4815	1651	Lower Austria	23
+Marchegg	4826	1691	Lower Austria	23
+Marchtrenk	4819	1411	Upper Austria	23
+Margareten	4819	1635	State of Vienna	23
+Margarethen am Moos	4803	1660	Lower Austria	23
+Maria Elend	4653	1409	Carinthia	23
+Maria Ellend	4810	1668	Lower Austria	23
+Maria Enzersdorf	4810	1628	Lower Austria	23
+Maria Gail	4659	1388	Carinthia	23
+Mariahilf	4820	1635	State of Vienna	23
+Mariahof	4710	1440	Styria	23
+Mariazell	4777	1532	Styria	23
+Maria Lanzendorf	4810	1642	Lower Austria	23
+Maria Lankowitz	4706	1507	Styria	23
+Maria Alm am Steinernen Meer	4741	1290	State of Salzburg	23
+Maria Neustift	4793	1460	Upper Austria	23
+Maria-Anzbach	4819	1593	Lower Austria	23
+Mariapfarr	4715	1375	State of Salzburg	23
+Maria Rain	4655	1430	Carinthia	23
+Maria Saal	4668	1435	Carinthia	23
+Mariatal	4745	1187	Tyrol	23
+Mariatrost	4710	1547	Styria	23
+Marz	4772	1642	Burgenland	23
+Markersdorf an der Pielach	4818	1550	Lower Austria	23
+Markgrafneusiedl	4827	1663	Lower Austria	23
+Markstein	4670	1411	Carinthia	23
+Markt	4774	1345	Upper Austria	23
+Markt Allhau	4728	1608	Burgenland	23
+Marktl	4802	1560	Lower Austria	23
+Markt Neuhodis	4730	1640	Burgenland	23
+Markt Piesting	4787	1613	Lower Austria	23
+Markt Sankt Martin	4756	1643	Burgenland	23
+Maschl	4737	1320	State of Salzburg	23
+Mattersburg	4773	1640	Burgenland	23
+Mattighofen	4811	1315	Upper Austria	23
+Matzen	4840	1670	Lower Austria	23
+Matzendorf	4789	1621	Lower Austria	23
+Matzing	4795	1307	State of Salzburg	23
+Matzleinsdorf	4820	1527	Lower Austria	23
+Matrei am Brenner	4713	1145	Tyrol	23
+Matrei in Osttirol	4700	1253	Tyrol	23
+Mattsee	4797	1310	State of Salzburg	23
+Mauerbach	4825	1617	Lower Austria	23
+Mauer bei Amstetten	4810	1480	Lower Austria	23
+Mauer bei Melk	4823	1542	Lower Austria	23
+Mauerkirchen	4819	1313	Upper Austria	23
+Mauern	4710	1147	Tyrol	23
+Maurach	4742	1175	Tyrol	23
+Mauthausen	4824	1452	Upper Austria	23
+Mauthen	4667	1300	Carinthia	23
+Mautern	4839	1558	Lower Austria	23
+Mauterndorf	4713	1368	State of Salzburg	23
+Mautern in Steiermark	4740	1483	Styria	23
+Mayrhofen	4717	1187	Tyrol	23
+Medraz	4714	1134	Tyrol	23
+Mehrn	4742	1188	Tyrol	23
+Mehrnbach	4821	1344	Upper Austria	23
+Meidling	4817	1633	State of Vienna	23
+Meiningen	4730	958	Vorarlberg	23
+Mellach	4693	1552	Styria	23
+Mellau	4735	988	Vorarlberg	23
+Melk	4823	1533	Lower Austria	23
+Metnitz	4698	1422	Carinthia	23
+Micheldorf	4691	1443	Carinthia	23
+Micheldorf in Oberoesterreich	4788	1413	Upper Austria	23
+Michelhausen	4829	1594	Lower Austria	23
+Mieders	4717	1138	Tyrol	23
+Miesenbach	4784	1598	Lower Austria	23
+Mils bei Imst	4721	1067	Tyrol	23
+Mils bei Solbad Hall	4728	1153	Tyrol	23
+Millstatt	4680	1358	Carinthia	23
+Mining	4828	1316	Upper Austria	23
+Mischendorf	4719	1631	Burgenland	23
+Mistelbach	4857	1658	Lower Austria	23
+Mittelberg	4735	1017	Vorarlberg	23
+Mittelberg	4721	964	Vorarlberg	23
+Mitterhausleiten	4808	1472	Lower Austria	23
+Mitterberg	4746	1395	Styria	23
+Mitterberghuetten	4740	1322	State of Salzburg	23
+Mitterdorf im Muerztal	4753	1552	Styria	23
+Mitterfladnitz	4701	1580	Styria	23
+Mitterland	4759	1210	Tyrol	23
+Mitterlimberg	4673	1523	Styria	23
+Mitterndorf	4795	1400	Upper Austria	23
+Mitterndorf	4758	1217	Tyrol	23
+Mitterndorf an der Fischa	4800	1647	Lower Austria	23
+Mitterndorf im Steirischen Salzkammergut	4756	1393	Styria	23
+Mitterhofen	4738	1280	State of Salzburg	23
+Mitterperwend	4821	1409	Upper Austria	23
+Mitterpullendorf	4749	1652	Burgenland	23
+Mittersill	4728	1248	State of Salzburg	23
+Mittertreffling	4834	1437	Upper Austria	23
+Mittlern	4660	1472	Carinthia	23
+Moederbrugg	4728	1448	Styria	23
+Moedling	4809	1629	Lower Austria	23
+Moeggers	4757	982	Vorarlberg	23
+Moellbruecke	4684	1337	Carinthia	23
+Moellersdorf	4803	1631	Lower Austria	23
+Moenchdorf	4836	1479	Upper Austria	23
+Moenchhof	4788	1694	Burgenland	23
+Moenichkirchen	4751	1603	Lower Austria	23
+Moerbisch am See	4775	1667	Burgenland	23
+Moertelsdorf	4713	1379	State of Salzburg	23
+Moetz	4728	1095	Tyrol	23
+Mogersdorf	4695	1623	Burgenland	23
+Molln	4789	1426	Upper Austria	23
+Mollram	4776	1609	Lower Austria	23
+Mondsee	4786	1335	Upper Austria	23
+Moosbrunn	4802	1645	Lower Austria	23
+Moosburg	4666	1417	Carinthia	23
+Mooskirchen	4698	1528	Styria	23
+Muckendorf an der Donau	4833	1616	Lower Austria	23
+Muehlau	4728	1140	Tyrol	23
+Muehlbach	4830	1419	Upper Austria	23
+Muehlbach	4792	1302	State of Salzburg	23
+Muehlbach am Hochkoenig	4738	1313	State of Salzburg	23
+Muehldorf	4790	1395	Upper Austria	23
+Muehldorf	4686	1335	Carinthia	23
+Muehldorf bei Feldbach	4694	1591	Styria	23
+Muehlgang	4814	1562	Lower Austria	23
+Muehlgraben	4767	1218	Tyrol	23
+Muehling	4810	1513	Lower Austria	23
+Muellendorf	4784	1646	Burgenland	23
+Muenchendorf	4803	1638	Lower Austria	23
+Muenichsthal	4838	1647	Lower Austria	23
+Muenzbach	4827	1471	Upper Austria	23
+Muenzkirchen	4848	1357	Upper Austria	23
+Muenster	4742	1183	Tyrol	23
+Muerzhofen	4748	1538	Styria	23
+Muerzzuschlag	4761	1567	Styria	23
+Munderfing	4807	1318	Upper Austria	23
+Muntlix	4728	966	Vorarlberg	23
+Murau	4711	1417	Styria	23
+Mureck	4671	1577	Styria	23
+Muttendorf	4693	1537	Styria	23
+Mutters	4723	1138	Tyrol	23
+Muthmannsdorf	4784	1611	Lower Austria	23
+Nachdemsee	4787	1377	Upper Austria	23
+Naarn im Machlande	4823	1461	Upper Austria	23
+Nassereith	4732	1083	Tyrol	23
+Natternbach	4840	1375	Upper Austria	23
+Natters	4723	1137	Tyrol	23
+Natschbach	4771	1610	Lower Austria	23
+Nauders	4689	1050	Tyrol	23
+Neckenmarkt	4760	1655	Burgenland	23
+Nenzing	4718	971	Vorarlberg	23
+Nestelbach bei Graz	4706	1561	Styria	23
+Nestelbach im Ilztal	4708	1587	Styria	23
+Neualm	4769	1309	State of Salzburg	23
+Neu-Anif	4774	1305	State of Salzburg	23
+Neubach	4749	1340	State of Salzburg	23
+Neubau	4822	1419	Upper Austria	23
+Neubau	4820	1635	State of Vienna	23
+Neuberg	4745	1348	State of Salzburg	23
+Neuberg im Burgenland	4717	1626	Burgenland	23
+Neuda	4820	1518	Lower Austria	23
+Neudau	4718	1610	Styria	23
+Neudauberg	4717	1612	Burgenland	23
+Neudoerfl	4780	1630	Burgenland	23
+Neudorf bei Parndorf	4802	1693	Burgenland	23
+Neudorf im Weinviertel	4872	1649	Lower Austria	23
+Neue Heimat	4825	1304	Upper Austria	23
+Neu-Feffernitz	4669	1368	Carinthia	23
+Neufellach	4662	1381	Carinthia	23
+Neufeld an der Leitha	4787	1638	Burgenland	23
+Neufelden	4848	1400	Upper Austria	23
+Neufurth	4808	1481	Lower Austria	23
+Neu-Guntramsdorf	4806	1632	Lower Austria	23
+Neuhaus	4800	1605	Lower Austria	23
+Neuhofen	4755	1393	Styria	23
+Neuhofen an der Krems	4814	1423	Upper Austria	23
+Neuhofen an der Ybbs	4806	1485	Lower Austria	23
+Neuhofen im Innkreis	4819	1347	Upper Austria	23
+Neuzeltweg	4719	1474	Styria	23
+Neuzeug	4805	1433	Upper Austria	23
+Neukirchen	4788	1371	Upper Austria	23
+Neukirchen am Grossvenediger	4725	1228	State of Salzburg	23
+Neukirchen am Walde	4841	1378	Upper Austria	23
+Neulengbach	4820	1590	Lower Austria	23
+Neumarkt am Wallersee	4795	1323	State of Salzburg	23
+Neumarkt an der Ybbs	4814	1506	Lower Austria	23
+Neumarkt im Hausruckkreis	4827	1373	Upper Austria	23
+Neumarkt im Muehlkreis	4843	1448	Upper Austria	23
+Neumarkt in Steiermark	4707	1443	Styria	23
+Neunkirchen	4772	1608	Lower Austria	23
+Neusiedl	4710	1618	Burgenland	23
+Neusiedl	4789	1596	Lower Austria	23
+Neusiedl am See	4795	1684	Burgenland	23
+Neusiedl an der Zaya	4860	1678	Lower Austria	23
+Neustadtl-Markt	4819	1490	Lower Austria	23
+Neustift an der Lafnitz	4737	1603	Burgenland	23
+Neustift im Stubaital	4712	1132	Tyrol	23
+Neustift im Muehlkreis	4853	1376	Upper Austria	23
+Neutal	4755	1645	Burgenland	23
+Neu-Terfens	4732	1164	Tyrol	23
+Neutillmitsch	4682	1553	Styria	23
+Nickelsdorf	4794	1707	Burgenland	23
+Niederabsdorf	4857	1685	Lower Austria	23
+Niederaigen	4757	1550	Styria	23
+Niederalm	4773	1306	State of Salzburg	23
+Niederau	4745	1208	Tyrol	23
+Niederbreitenbach	4753	1208	Tyrol	23
+Niederdorf	4662	1440	Carinthia	23
+Niederkreuzstetten	4848	1648	Lower Austria	23
+Niederland	4767	1273	State of Salzburg	23
+Niederleis	4855	1640	Lower Austria	23
+Niederndorf	4765	1222	Tyrol	23
+Niederneukirchen	4816	1434	Upper Austria	23
+Niedernsill	4728	1265	State of Salzburg	23
+Niederhollabrunn	4843	1630	Lower Austria	23
+Niederottensheim	4834	1419	Upper Austria	23
+Niederschoeckl	4715	1550	Styria	23
+Niederstrass	4801	1373	Upper Austria	23
+Niederthan	4818	1400	Upper Austria	23
+Niederrussbach	4845	1603	Lower Austria	23
+Niederwaldkirchen	4845	1409	Upper Austria	23
+Niederwoelz	4715	1437	Styria	23
+Nikelsdorf	4671	1365	Carinthia	23
+Nikitsch	4754	1666	Burgenland	23
+Niklasdorf	4738	1515	Styria	23
+Nikolsdorf	4679	1291	Tyrol	23
+Nitscha	4712	1575	Styria	23
+Noechling	4822	1498	Lower Austria	23
+Noestlbach	4817	1425	Upper Austria	23
+Noetsch	4658	1362	Carinthia	23
+Noetsch bei Bleiberg	4662	1365	Carinthia	23
+Nueziders	4717	980	Vorarlberg	23
+Nussbach	4797	1416	Upper Austria	23
+Nussdorf	4683	1280	Tyrol	23
+Nussdorf am Attersee	4788	1352	Upper Austria	23
+Nussdorf am Haunsberg	4796	1301	State of Salzburg	23
+Nussdorf ob der Traisen	4835	1570	Lower Austria	23
+Obdach	4707	1468	Styria	23
+Oberhaag	4669	1533	Styria	23
+Oberaich	4740	1522	Styria	23
+Oberhaid	4818	1401	Upper Austria	23
+Oberalm	4770	1310	State of Salzburg	23
+Oberhart	4818	1405	Upper Austria	23
+Oberau	4744	1205	Tyrol	23
+Oberhausen	4818	1659	Lower Austria	23
+Oberdorf im Burgenland	4722	1622	Burgenland	23
+Obere Fellach	4663	1381	Carinthia	23
+Oberhehenfeld	4793	1362	Upper Austria	23
+Obere Klaus	4739	1365	Styria	23
+Oberfeistritz	4725	1570	Styria	23
+Obergaenserndorf	4842	1637	Lower Austria	23
+Obergaeu	4759	1318	State of Salzburg	23
+Ober-Grafendorf	4815	1555	Lower Austria	23
+Obergruenburg	4795	1425	Upper Austria	23
+Oberzeiring	4725	1448	Styria	23
+Oberkrimml	4722	1217	State of Salzburg	23
+Oberlangenberg	4764	1319	State of Salzburg	23
+Oberlangkampfen	4752	1209	Tyrol	23
+Oberlienz	4685	1273	Tyrol	23
+Oberloisdorf	4745	1651	Burgenland	23
+Obermieming	4731	1097	Tyrol	23
+Obermillstatt	4681	1360	Carinthia	23
+Obernberg am Inn	4832	1333	Upper Austria	23
+Oberndorf	4762	1222	Tyrol	23
+Oberndorf an der Melk	4806	1522	Lower Austria	23
+Oberndorf bei Salzburg	4794	1295	State of Salzburg	23
+Oberndorf bei Schwanenstadt	4806	1376	Upper Austria	23
+Oberndorf in der Ebene	4827	1569	Lower Austria	23
+Oberndorf in Tirol	4750	1238	Tyrol	23
+Oberneuberg	4732	1587	Styria	23
+Oberneukirchen	4846	1422	Upper Austria	23
+Oberhofen im Inntal	4730	1109	Tyrol	23
+Oberrohrbach	4840	1630	Lower Austria	23
+Oberperfuss	4724	1125	Tyrol	23
+Oberpetersdorf	4762	1638	Burgenland	23
+Oberpiesting	4788	1610	Lower Austria	23
+Oberpremstaetten	4697	1540	Styria	23
+Oberpullendorf	4750	1650	Burgenland	23
+Obersaifen	4732	1578	Styria	23
+Oberschoeckl	4715	1548	Styria	23
+Oberschuetzen	4735	1621	Burgenland	23
+Obersdorf	4837	1652	Lower Austria	23
+Obersiebenbrunn	4827	1671	Lower Austria	23
+Oberstrass	4800	1371	Upper Austria	23
+Obersulz	4850	1667	Lower Austria	23
+Obertraun	4756	1369	Upper Austria	23
+Obertressen	4762	1378	Styria	23
+Obertrum am See	4794	1308	State of Salzburg	23
+Oberwagram	4820	1565	Lower Austria	23
+Oberwaltersdorf	4798	1632	Lower Austria	23
+Oberwang	4787	1343	Upper Austria	23
+Oberwart	4729	1621	Burgenland	23
+Oberweg	4715	1463	Styria	23
+Oberweg	4713	1152	Tyrol	23
+Obervellach	4694	1320	Carinthia	23
+Oberwoelbling	4832	1559	Lower Austria	23
+Obervogau	4674	1558	Styria	23
+Obritz	4870	1615	Lower Austria	23
+Obsteig	4730	1093	Tyrol	23
+OEblarn	4746	1399	Styria	23
+Oed	4818	1488	Lower Austria	23
+Oedt	4821	1421	Upper Austria	23
+Oedt bei Feldbach	4694	1586	Styria	23
+Oehling	4810	1480	Lower Austria	23
+OEhndorf	4821	1419	Upper Austria	23
+Oetz	4720	1090	Tyrol	23
+OEtztal-Bahnhof	4723	1085	Tyrol	23
+Oeynhausen	4799	1629	Lower Austria	23
+Offenhausen	4815	1383	Upper Austria	23
+Oftering	4823	1414	Upper Austria	23
+Oggau	4783	1667	Burgenland	23
+Ohlsdorf	4796	1379	Upper Austria	23
+Olbendorf	4718	1620	Burgenland	23
+Ollersbach	4819	1584	Lower Austria	23
+Ollersdorf	4840	1680	Lower Austria	23
+Ollersdorf im Burgenland	4718	1617	Burgenland	23
+Orth an der Donau	4815	1670	Lower Austria	23
+Ortgraben	4745	1605	Styria	23
+Ort im Innkreis	4832	1343	Upper Austria	23
+Ossarn	4827	1572	Lower Austria	23
+Oslip	4783	1662	Burgenland	23
+Ostermiething	4805	1283	Upper Austria	23
+Osternberg	4825	1303	Upper Austria	23
+Ottakring	4822	1630	State of Vienna	23
+Ottendorf an der Rittschein	4705	1590	Styria	23
+Ottenheim	4818	1598	Lower Austria	23
+Ottenschlag	4842	1522	Lower Austria	23
+Ottensheim	4833	1417	Upper Austria	23
+Otterthal	4762	1593	Lower Austria	23
+Ottnang am Hausruck	4810	1366	Upper Austria	23
+Pachfurth	4805	1682	Lower Austria	23
+Palbersdorf	4753	1523	Styria	23
+Paldau	4694	1580	Styria	23
+Palt	4838	1561	Lower Austria	23
+Palterndorf	4858	1682	Lower Austria	23
+Pama	4805	1703	Burgenland	23
+Pamhagen	4770	1691	Burgenland	23
+Panzendorf	4675	1247	Tyrol	23
+Pankrazberg	4732	1182	Tyrol	23
+Parndorf	4800	1686	Burgenland	23
+Parschlug	4748	1529	Styria	23
+Passail	4728	1552	Styria	23
+Pasching	4826	1420	Upper Austria	23
+Paasdorf	4853	1653	Lower Austria	23
+Paternion	4671	1364	Carinthia	23
+Patsch	4721	1142	Tyrol	23
+Paudorf	4835	1562	Lower Austria	23
+Payerbach	4769	1586	Lower Austria	23
+Peggau	4720	1535	Styria	23
+Peilstein im Muehlviertel	4862	1390	Upper Austria	23
+Peisching	4773	1611	Lower Austria	23
+Pellendorf	4810	1645	Lower Austria	23
+Penningberg	4742	1213	Tyrol	23
+Penz	4803	1448	Lower Austria	23
+Penzendorf	4730	1597	Styria	23
+Penzing	4820	1627	State of Vienna	23
+Perchtoldsdorf	4812	1627	Lower Austria	23
+Perg	4825	1463	Upper Austria	23
+Pernau	4817	1404	Upper Austria	23
+Pernegg an der Mur	4736	1534	Styria	23
+Pernitz	4790	1596	Lower Austria	23
+Persenbeug	4819	1509	Lower Austria	23
+Pertisau	4744	1169	Tyrol	23
+Pertlstein	4694	1596	Styria	23
+Pettenbach	4796	1402	Upper Austria	23
+Petersdorf II	4700	1568	Styria	23
+Petzenkirchen	4815	1515	Lower Austria	23
+Pettnau	4729	1116	Tyrol	23
+Pettneu	4715	1034	Tyrol	23
+Petronell-Carnuntum	4811	1687	Lower Austria	23
+Peuerbach	4835	1377	Upper Austria	23
+Pfaffendorf	4718	1473	Styria	23
+Pfaffenhofen	4730	1108	Tyrol	23
+Pfaffstaett	4808	1314	Upper Austria	23
+Pfaffstaetten	4802	1626	Lower Austria	23
+Pfalzau	4816	1606	Lower Austria	23
+Pfarrkirchen bei Bad Hall	4803	1420	Upper Austria	23
+Pflach	4752	1072	Tyrol	23
+Pfons	4714	1146	Tyrol	23
+Pfunds	4697	1055	Tyrol	23
+Pians	4713	1051	Tyrol	23
+Piberbach	4812	1423	Upper Austria	23
+Pichl	4739	1361	Styria	23
+Pichl	4728	1285	State of Salzburg	23
+Pichl bei Wels	4819	1390	Upper Austria	23
+Pichling bei Koeflach	4705	1507	Styria	23
+Pichling bei Mooskirchen	4702	1527	Styria	23
+Pichling bei Stainz	4691	1528	Styria	23
+Pichlwang	4799	1362	Upper Austria	23
+Piesendorf	4729	1272	State of Salzburg	23
+Pill	4732	1168	Tyrol	23
+Pilgersdorf	4744	1635	Burgenland	23
+Pillichsdorf	4835	1653	Lower Austria	23
+Pinggau	4744	1607	Styria	23
+Pinkafeld	4737	1612	Burgenland	23
+Pinsdorf	4793	1377	Upper Austria	23
+Pirching am Traubenberg	4695	1560	Styria	23
+Piringsdorf	4745	1642	Burgenland	23
+Pirka	4700	1538	Styria	23
+Pischeldorf	4668	1445	Carinthia	23
+Pischelsdorf	4800	1657	Lower Austria	23
+Pischelsdorf in der Steiermark	4717	1581	Styria	23
+Pistorf	4677	1537	Styria	23
+Pitten	4772	1618	Lower Austria	23
+Pittermann	4742	1578	Styria	23
+Plainfeld	4783	1318	State of Salzburg	23
+Plankenau	4733	1319	State of Salzburg	23
+Plankenwarth	4709	1531	Styria	23
+Plesching	4832	1434	Upper Austria	23
+Podersdorf am See	4785	1684	Burgenland	23
+Poeckau	4655	1374	Carinthia	23
+Poechlarn	4820	1520	Lower Austria	23
+Poeggstall	4832	1520	Lower Austria	23
+Poellach	4778	1335	State of Salzburg	23
+Poellau	4730	1583	Styria	23
+Poellau bei Gleisdorf	4707	1580	Styria	23
+Poels	4722	1458	Styria	23
+Poertschach am Woerthersee	4664	1415	Carinthia	23
+Poettelsdorf	4775	1644	Burgenland	23
+Poettsching	4780	1637	Burgenland	23
+Poggersdorf	4665	1445	Carinthia	23
+Polling im Innkreis	4823	1328	Upper Austria	23
+Polling in Tirol	4728	1115	Tyrol	23
+Pottenbrunn	4823	1570	Lower Austria	23
+Pottendorf	4790	1638	Lower Austria	23
+Pottenstein	4796	1609	Lower Austria	23
+Potzneusiedl	4805	1695	Burgenland	23
+Pottschach	4770	1601	Lower Austria	23
+Poysdorf	4867	1663	Lower Austria	23
+Pradl	4727	1142	Tyrol	23
+Praetis	4735	1581	Styria	23
+Pram	4824	1361	Upper Austria	23
+Prambachkirchen	4832	1390	Upper Austria	23
+Pratsdorf	4796	1405	Upper Austria	23
+Prebensdorf	4713	1578	Styria	23
+Preding	4718	1565	Styria	23
+Preding	4686	1541	Styria	23
+Pregarten	4835	1453	Upper Austria	23
+Preising	4799	1371	Upper Austria	23
+Prellenkirchen	4807	1695	Lower Austria	23
+Pressbaum	4818	1608	Lower Austria	23
+Priel	4683	1483	Carinthia	23
+Prinzersdorf	4820	1552	Lower Austria	23
+Probstdorf	4817	1662	Lower Austria	23
+Proleb	4740	1513	Styria	23
+Prottes	4839	1674	Lower Austria	23
+Pruggern	4742	1388	Styria	23
+Prutz	4708	1067	Tyrol	23
+Pubersdorf	4665	1443	Carinthia	23
+Puch	4667	1376	Carinthia	23
+Puch bei Hallein	4772	1309	State of Salzburg	23
+Puch bei Weiz	4722	1573	Styria	23
+Puchberg am Schneeberg	4779	1591	Lower Austria	23
+Puchegg	4738	1589	Styria	23
+Puchen	4763	1376	Styria	23
+Puchenau	4831	1424	Upper Austria	23
+Puchheim	4800	1372	Upper Austria	23
+Pucking	4819	1419	Upper Austria	23
+Puchkirchen am Trattberg	4804	1357	Upper Austria	23
+Pulkau	4870	1586	Lower Austria	23
+Puntigam	4703	1543	Styria	23
+Purbach am Neusiedler See	4791	1670	Burgenland	23
+Purgstall	4806	1513	Lower Austria	23
+Purgstall	4712	1557	Styria	23
+Purkersdorf	4821	1618	Lower Austria	23
+Pusarnitz	4683	1340	Carinthia	23
+Putzleinsdorf	4852	1387	Upper Austria	23
+Putzmannsdorf	4769	1600	Lower Austria	23
+Pyhra	4816	1569	Lower Austria	23
+Raab	4835	1365	Upper Austria	23
+Raaba	4703	1550	Styria	23
+Raabau	4696	1591	Styria	23
+Rabensburg	4865	1690	Lower Austria	23
+Rabenstein an der Pielach	4807	1547	Lower Austria	23
+Rabenwald	4740	1590	Styria	23
+Rabnitz	4715	1552	Styria	23
+Raabs an der Thaya	4885	1550	Lower Austria	23
+Radenthein	4680	1371	Carinthia	23
+Radfeld	4745	1191	Tyrol	23
+Radstadt	4738	1345	State of Salzburg	23
+Raffelstetten	4824	1440	Upper Austria	23
+Raggal	4721	984	Vorarlberg	23
+Ragelsdorf	4824	1564	Lower Austria	23
+Raggendorf	4839	1666	Lower Austria	23
+Raglitz	4775	1605	Lower Austria	23
+Raiding	4757	1653	Burgenland	23
+Rain	4661	1439	Carinthia	23
+Rainbach im Muehlkreis	4856	1447	Upper Austria	23
+Rainfeld	4805	1571	Lower Austria	23
+Rax	4694	1617	Burgenland	23
+Ramingstein	4707	1384	State of Salzburg	23
+Ramsau	4800	1580	Lower Austria	23
+Ramsau	4784	1426	Upper Austria	23
+Ramsau am Dachstein	4742	1366	Styria	23
+Ramsau im Zillertal	4720	1188	Tyrol	23
+Ramseiden	4742	1287	State of Salzburg	23
+Rannersdorf	4813	1646	Lower Austria	23
+Ranggen	4726	1121	Tyrol	23
+Raning	4685	1582	Styria	23
+Rankweil	4727	964	Vorarlberg	23
+Ranshofen	4823	1302	Upper Austria	23
+Ranten	4716	1408	Styria	23
+Rapperswinkel	4821	1426	Upper Austria	23
+Raasdorf	4825	1657	Lower Austria	23
+Rastenfeld	4857	1533	Lower Austria	23
+Ratzersdorf an der Traisen	4823	1567	Lower Austria	23
+Ratschendorf	4674	1582	Styria	23
+Rauchenwarth	4808	1653	Lower Austria	23
+Rauris	4723	1299	State of Salzburg	23
+Ravelsbach	4855	1585	Lower Austria	23
+Rechnitz	4730	1644	Burgenland	23
+Reding	4682	1485	Carinthia	23
+Regau	4799	1369	Upper Austria	23
+Rehberg	4843	1559	Lower Austria	23
+Rehmen	4732	1000	Vorarlberg	23
+Reichenau an der Rax	4770	1585	Lower Austria	23
+Reichenau im Muehlkreis	4846	1435	Upper Austria	23
+Reichendorf	4719	1576	Styria	23
+Reichenfels	4701	1474	Carinthia	23
+Reichenthal	4854	1438	Upper Austria	23
+Reichersberg	4834	1336	Upper Austria	23
+Reichersdorf	4834	1570	Lower Austria	23
+Reichersdorf	4660	1437	Carinthia	23
+Reichraming	4788	1445	Upper Austria	23
+Reidling	4832	1582	Lower Austria	23
+Reifnitz	4661	1418	Carinthia	23
+Rein	4713	1528	Styria	23
+Reinbach	4735	1319	State of Salzburg	23
+Reisenberg	4799	1652	Lower Austria	23
+Reith	4827	1424	Upper Austria	23
+Reith	4829	1418	Upper Austria	23
+Reith bei Kitzbuehel	4747	1235	Tyrol	23
+Reith bei Seefeld	4730	1120	Tyrol	23
+Reitberg	4785	1316	State of Salzburg	23
+Reitdorf	4737	1338	State of Salzburg	23
+Reiterndorf	4770	1363	Upper Austria	23
+Reith im Alpbachtal	4742	1188	Tyrol	23
+Rekawinkel	4818	1602	Lower Austria	23
+Rettenbach	4773	1366	Upper Austria	23
+Rettenegg	4753	1578	Styria	23
+Rettenschoess	4766	1227	Tyrol	23
+Rettenstein	4735	1322	State of Salzburg	23
+Retz	4876	1595	Lower Austria	23
+Reuthe	4737	989	Vorarlberg	23
+Reutte	4748	1072	Tyrol	23
+Riederberg	4825	1610	Lower Austria	23
+Riedersbach	4802	1285	Upper Austria	23
+Ried im Innkreis	4821	1349	Upper Austria	23
+Ried im Zillertal	4730	1187	Tyrol	23
+Ried im Oberinntal	4705	1065	Tyrol	23
+Ried im Traunkreis	4803	1407	Upper Austria	23
+Ried in der Riedmark	4827	1453	Upper Austria	23
+Riedlingsdorf	4735	1613	Burgenland	23
+Riefensberg	4750	996	Vorarlberg	23
+Riegersbach	4742	1590	Styria	23
+Riegersburg	4700	1593	Styria	23
+Riegersdorf	4655	1378	Carinthia	23
+Riezlern	4736	1019	Vorarlberg	23
+Ries	4708	1548	Styria	23
+Rietz	4729	1103	Tyrol	23
+Rinn	4725	1150	Tyrol	23
+Rindbach	4781	1379	Upper Austria	23
+Rinnegg	4716	1549	Styria	23
+Ring	4729	1596	Styria	23
+Ringelsdorf	4857	1687	Lower Austria	23
+Ritzing	4761	1650	Burgenland	23
+Ritzing	4685	1484	Carinthia	23
+Roeschitz	4867	1589	Lower Austria	23
+Roethis	4729	965	Vorarlberg	23
+Roetz	4712	1532	Styria	23
+Rofansiedlung	4741	1180	Tyrol	23
+Rohrbach	4822	1435	Upper Austria	23
+Rohrbach	4705	1528	Styria	23
+Rohrbach an der Goelsen	4805	1574	Lower Austria	23
+Rohrbach an der Lafnitz	4738	1600	Styria	23
+Rohrbach bei Mattersburg	4771	1643	Burgenland	23
+Rohrbach in Oberoesterreich	4857	1399	Upper Austria	23
+Rohrberg	4723	1192	Tyrol	23
+Rohrbrunn	4712	1612	Burgenland	23
+Rohrendorf bei Krems	4842	1566	Lower Austria	23
+Rohr im Kremstal	4807	1419	Upper Austria	23
+Rohrmoos	4738	1367	Styria	23
+Roith	4778	1375	Upper Austria	23
+Roitham	4802	1382	Upper Austria	23
+Roppen	4722	1082	Tyrol	23
+Rosenau am Sonntagberg	4801	1474	Lower Austria	23
+Rosenthal	4725	1225	State of Salzburg	23
+Rosental an der Kainach	4705	1512	Styria	23
+Rotheau	4807	1560	Lower Austria	23
+Rottenmann	4753	1436	Styria	23
+Rotenturm an der Pinka	4725	1625	Burgenland	23
+Rudersdorf	4705	1612	Burgenland	23
+Rudmanns	4860	1521	Lower Austria	23
+Rueckersdorf	4839	1637	Lower Austria	23
+Rufling	4828	1422	Upper Austria	23
+Rum	4728	1145	Tyrol	23
+Ruprechtshofen	4814	1528	Lower Austria	23
+Rust	4780	1667	Burgenland	23
+Rutzenmoos	4797	1371	Upper Austria	23
+Rutzing	4821	1419	Upper Austria	23
+Sachsenburg	4683	1336	Carinthia	23
+Safenau	4727	1598	Styria	23
+Saxen	4821	1479	Upper Austria	23
+Saalbach	4739	1264	State of Salzburg	23
+Saalfelden am Steinernen Meer	4743	1285	State of Salzburg	23
+Salzburg	4780	1304	State of Salzburg	23
+Sammersdorf	4818	1417	Upper Austria	23
+Sandl	4856	1464	Upper Austria	23
+Sankt Aegyd am Neuwalde	4785	1557	Lower Austria	23
+Sankt Agatha	4839	1388	Upper Austria	23
+Sankt Andrae	4677	1482	Carinthia	23
+Sankt Andrae	4664	1389	Carinthia	23
+Sankt Andrae	4702	1237	Tyrol	23
+Sankt Andrae am Zicksee	4778	1694	Burgenland	23
+Sankt Andrae an der Traisen	4830	1572	Lower Austria	23
+Sankt Andrae im Lungau	4715	1378	State of Salzburg	23
+Sankt Andrae vor dem Hagenthale	4832	1621	Lower Austria	23
+Sankt Anton im Montafon	4712	987	Vorarlberg	23
+Sankt Bartholomae	4705	1526	Styria	23
+Sankt Blasen	4708	1430	Styria	23
+Sankt Dionysen	4822	1425	Upper Austria	23
+Sankt Erhard	4738	1545	Styria	23
+Sankt Florian	4821	1438	Upper Austria	23
+Sankt Gallen	4769	1462	Styria	23
+Sankt Gallenkirch	4702	997	Vorarlberg	23
+Sankt Georgen	4672	1492	Carinthia	23
+Sankt Georgen	4663	1380	Carinthia	23
+Sankt Georgen am Leithagebirge	4785	1655	Burgenland	23
+Sankt Georgen am Walde	4836	1490	Upper Austria	23
+Sankt Georgen am Ybbsfelde	4813	1495	Lower Austria	23
+Sankt Georgen an der Gusen	4827	1445	Upper Austria	23
+Sankt Georgen an der Stiefing	4687	1558	Styria	23
+Sankt Georgen bei Neumarkt	4707	1444	Styria	23
+Sankt Georgen im Attergau	4794	1348	Upper Austria	23
+Sankt Georgen in der Klaus	4798	1470	Lower Austria	23
+Sankt Gilgen	4777	1337	State of Salzburg	23
+Sankt Jakob	4714	1029	Tyrol	23
+Sankt Jakob	4683	1483	Carinthia	23
+Sankt Jakob	4655	1406	Carinthia	23
+Sankt Jakob in Haus	4750	1255	Tyrol	23
+Sankt Jakob-Breitenau	4739	1543	Styria	23
+Sankt Johann	4682	1487	Carinthia	23
+Sankt Johann am Wimberg	4849	1413	Upper Austria	23
+Sankt Johann im Pongau	4735	1320	State of Salzburg	23
+Sankt Johann in der Haide	4728	1603	Styria	23
+Sankt Johann in Engstetten	4807	1462	Lower Austria	23
+Sankt Johann in Tirol	4752	1242	Tyrol	23
+Sankt Josef (Weststeiermark)	4691	1534	Styria	23
+Sankt Kathrein am Hauenstein	4749	1569	Styria	23
+Sankt Kathrein am Offenegg	4730	1558	Styria	23
+Sankt Kathrein am Offenegg I Viertel	4730	1558	Styria	23
+Sankt Kathrein am Offenegg II Viertel	4733	1557	Styria	23
+Sankt Konrad	4791	1389	Upper Austria	23
+Sankt Lambrecht	4707	1430	Styria	23
+Sankt Leonhard	4773	1305	State of Salzburg	23
+Sankt Leonhard	4663	1386	Carinthia	23
+Sankt Leonhard	4707	1546	Styria	23
+Sankt Leonhard am Forst	4814	1528	Lower Austria	23
+Sankt Leonhard bei Freistadt	4844	1468	Upper Austria	23
+Sankt Leonhard im Pitztal	4707	1085	Tyrol	23
+Sankt Lorenz	4783	1335	Upper Austria	23
+Sankt Lorenzen am Wechsel	4744	1595	Styria	23
+Sankt Lorenzen bei Knittelfeld	4725	1490	Styria	23
+Sankt Lorenzen im Muerztal	4748	1537	Styria	23
+Sankt Lorenzen ob Murau	4710	1409	Styria	23
+Sankt Magdalen	4662	1388	Carinthia	23
+Sankt Marein bei Graz-Markt	4702	1569	Styria	23
+Sankt Marein bei Graz-Umgebung	4702	1570	Styria	23
+Sankt Marein im Muerztal	4747	1537	Styria	23
+Sankt Margarethen an der Raab	4705	1575	Styria	23
+Sankt Margarethen an der Sierning	4816	1549	Lower Austria	23
+Sankt Margarethen bei Knittelfeld	4722	1487	Styria	23
+Sankt Margarethen bei Lebring	4686	1553	Styria	23
+Sankt Margarethen im Burgenland	4780	1661	Burgenland	23
+Sankt Margarethen im Lavanttal	4686	1480	Carinthia	23
+Sankt Margarethen im Lungau	4708	1370	State of Salzburg	23
+Sankt Marien	4815	1428	Upper Austria	23
+Sankt Marienkirchen an der Polsenz	4827	1393	Upper Austria	23
+Sankt Marienkirchen bei Schaerding	4839	1345	Upper Austria	23
+Sankt Martin	4662	1428	Carinthia	23
+Sankt Martin	4662	1383	Carinthia	23
+Sankt Martin	4823	1427	Upper Austria	23
+Sankt Martin	4745	1528	Styria	23
+Sankt Martin	4710	1365	State of Salzburg	23
+Sankt Martin am Ybbsfelde	4816	1502	Lower Austria	23
+Sankt Martin an der Raab	4692	1613	Burgenland	23
+Sankt Martin bei Lofer	4757	1270	State of Salzburg	23
+Sankt Martin im Muehlkreis	4842	1404	Upper Austria	23
+Sankt Michael	4683	1480	Carinthia	23
+Sankt Michael am Bruckbach	4802	1460	Lower Austria	23
+Sankt Michael im Burgenland	4713	1627	Burgenland	23
+Sankt Michael im Lungau	4710	1363	State of Salzburg	23
+Sankt Michael in Obersteiermark	4734	1502	Styria	23
+Sankt Michael ob Bleiburg	4658	1474	Carinthia	23
+Sankt Nikolai ob Drassling	4681	1566	Styria	23
+Sankt Oswald bei Freistadt	4850	1458	Upper Austria	23
+Sankt Oswald bei Plankenwarth	4709	1528	Styria	23
+Sankt Pantaleon	4821	1457	Lower Austria	23
+Sankt Pantaleon	4801	1289	Upper Austria	23
+Sankt Paul im Lavanttal	4670	1488	Carinthia	23
+Sankt Peter	4705	1547	Styria	23
+Sankt Peter	4663	1434	Carinthia	23
+Sankt Peter	4667	1418	Carinthia	23
+Sankt Peter am Kammersberg	4719	1418	Styria	23
+Sankt Peter am Ottersbach	4680	1576	Styria	23
+Sankt Peter am Wimberg	4850	1408	Upper Austria	23
+Sankt Peter-Freienstein	4738	1502	Styria	23
+Sankt Peter in der Au Dorf	4805	1464	Lower Austria	23
+Sankt Peter in der Au Markt	4804	1462	Lower Austria	23
+Sankt Poelten	4821	1564	Lower Austria	23
+Sankt Radegund bei Graz	4718	1549	Styria	23
+Sankt Ruprecht	4660	1432	Carinthia	23
+Sankt Ruprecht	4673	1410	Carinthia	23
+Sankt Ruprecht an der Raab	4715	1566	Styria	23
+Sankt Salvator	4697	1436	Carinthia	23
+Sankt Stefan	4681	1485	Carinthia	23
+Sankt Stefan im Rosental	4690	1571	Styria	23
+Sankt Stefan ob Leoben	4732	1498	Styria	23
+Sankt Stefan ob Stainz	4693	1526	Styria	23
+Sankt Ulrich	4675	1412	Carinthia	23
+Sankt Ulrich	4661	1392	Carinthia	23
+Sankt Ulrich am Pillersee	4753	1257	Tyrol	23
+Sankt Ulrich am Waasen	4693	1553	Styria	23
+Sankt Ulrich bei Steyr	4802	1444	Upper Austria	23
+Sankt Valentin	4817	1452	Lower Austria	23
+Sankt Valentin-Landschach	4768	1602	Lower Austria	23
+Sankt Veit am Vogau	4674	1564	Styria	23
+Sankt Veit an der Glan	4677	1436	Carinthia	23
+Sankt Veit an der Goelsen	4804	1567	Lower Austria	23
+Sankt Veit im Pongau	4733	1315	State of Salzburg	23
+Sankt Veit im Muehlkreis	4847	1416	Upper Austria	23
+Sankt Wolfgang im Salzkammergut	4774	1345	Upper Austria	23
+Sarasdorf	4802	1668	Lower Austria	23
+Sarleinsbach	4855	1390	Upper Austria	23
+Satteins	4722	967	Vorarlberg	23
+Sattledt	4807	1405	Upper Austria	23
+Saubersdorf	4779	1612	Lower Austria	23
+Sautens	4721	1086	Tyrol	23
+Schachen bei Vorau	4738	1586	Styria	23
+Schadendorf	4698	1532	Styria	23
+Schaerding	4845	1344	Upper Austria	23
+Schaerding Innere Stadt	4846	1343	Upper Austria	23
+Schaerding Vorstadt	4845	1344	Upper Austria	23
+Schafwiesen	4817	1407	Upper Austria	23
+Schalchen	4812	1316	Upper Austria	23
+Schalchham	4800	1367	Upper Austria	23
+Schaldorf	4747	1537	Styria	23
+Schalkham	4793	1322	State of Salzburg	23
+Schardenberg	4852	1350	Upper Austria	23
+Scharnitz	4739	1126	Tyrol	23
+Scharnstein	4790	1396	Upper Austria	23
+Schattendorf	4771	1651	Burgenland	23
+Scheffau am Tennengebirge	4759	1322	State of Salzburg	23
+Scheffau am Wilden Kaiser	4753	1225	Tyrol	23
+Scheiblingkirchen	4766	1613	Lower Austria	23
+Scheibbs	4800	1517	Lower Austria	23
+Scheifling	4715	1441	Styria	23
+Schenkenfelden	4850	1436	Upper Austria	23
+Schiefling am See	4660	1410	Carinthia	23
+Schiltern	4852	1562	Lower Austria	23
+Schladming	4739	1369	Styria	23
+Schlatten	4765	1625	Lower Austria	23
+Schleedorf	4795	1315	State of Salzburg	23
+Schleifen	4683	1483	Carinthia	23
+Schleinbach	4842	1648	Lower Austria	23
+Schleissheim	4816	1407	Upper Austria	23
+Schlierbach	4794	1412	Upper Austria	23
+Schlins	4720	970	Vorarlberg	23
+Schlitters	4738	1184	Tyrol	23
+Schlossberg	4665	1548	Styria	23
+Schluesslberg	4822	1387	Upper Austria	23
+Schmitten	4733	1278	State of Salzburg	23
+Schneegattern	4802	1329	Upper Austria	23
+Schnifis	4722	973	Vorarlberg	23
+Schoefens	4713	1146	Tyrol	23
+Schoenau an der Triesting	4793	1625	Lower Austria	23
+Schoenau im Muehlkreis	4839	1473	Upper Austria	23
+Schoenberg	4852	1570	Lower Austria	23
+Schoenberg im Stubaital	4718	1142	Tyrol	23
+Schoendorf	4800	1366	Upper Austria	23
+Schoenering	4830	1416	Upper Austria	23
+Schoengrabern	4860	1605	Lower Austria	23
+Schoenkirchen-Reyersdorf	4835	1669	Lower Austria	23
+Schoenwies	4720	1066	Tyrol	23
+Schoerfling	4795	1360	Upper Austria	23
+Schoppernau	4731	1002	Vorarlberg	23
+Schrattenberg	4872	1672	Lower Austria	23
+Schrems	4878	1507	Lower Austria	23
+Schrick	4850	1662	Lower Austria	23
+Schruns	4708	992	Vorarlberg	23
+Schuetzen am Gebirge	4785	1662	Burgenland	23
+Schwadorf	4807	1658	Lower Austria	23
+Schwaighofen	4783	1314	State of Salzburg	23
+Schwaz	4735	1171	Tyrol	23
+Schwanberg	4676	1521	Styria	23
+Schwanenstadt	4806	1378	Upper Austria	23
+Schwarzach	4745	976	Vorarlberg	23
+Schwarzach im Pongau	4732	1315	State of Salzburg	23
+Schwarzau am Steinfeld	4773	1617	Lower Austria	23
+Schwarzenau	4874	1526	Lower Austria	23
+Schwarzenbach	4764	1635	Lower Austria	23
+Schwarzenberg	4741	985	Vorarlberg	23
+Schwechat	4813	1647	Lower Austria	23
+Schweiggers	4867	1507	Lower Austria	23
+Schweizersberg	4772	1428	Upper Austria	23
+Schweinbach	4834	1442	Upper Austria	23
+Schwemmberg	4740	1348	State of Salzburg	23
+Schwendau	4720	1186	Tyrol	23
+Schwendt	4763	1239	Tyrol	23
+Schwertberg	4827	1458	Upper Austria	23
+Schwoich	4755	1214	Tyrol	23
+See	4730	1097	Tyrol	23
+See	4708	1047	Tyrol	23
+Seebach	4662	1387	Carinthia	23
+Seebenstein	4770	1614	Lower Austria	23
+Sebersdorf	4719	1599	Styria	23
+Seeboden	4682	1351	Carinthia	23
+Seckau	4727	1478	Styria	23
+Seefeld in Tirol	4733	1119	Tyrol	23
+Seggauberg	4677	1552	Styria	23
+Seeham	4797	1308	State of Salzburg	23
+Seibersdorf	4796	1652	Lower Austria	23
+Seibersdorf am Hammerwald	4733	1599	Styria	23
+Seiersberg	4700	1540	Styria	23
+Seitenstetten Markt	4803	1465	Lower Austria	23
+Seekirchen am Wallersee	4790	1313	State of Salzburg	23
+Selzthal	4755	1431	Styria	23
+Selpritsch	4660	1403	Carinthia	23
+Sellrain	4722	1122	Tyrol	23
+Semmering	4763	1583	Lower Austria	23
+Semriach	4722	1540	Styria	23
+Senftenberg	4845	1554	Lower Austria	23
+Serfaus	4704	1060	Tyrol	23
+Seewalchen	4795	1358	Upper Austria	23
+Seewalchen	4790	1313	State of Salzburg	23
+Seyring	4833	1648	Lower Austria	23
+Siebenhaus	4793	1623	Lower Austria	23
+Siebenhirten	4860	1653	Lower Austria	23
+Siedlung	4808	1356	Upper Austria	23
+Sieghartskirchen	4826	1601	Lower Austria	23
+Siegendorf im Burgenland	4778	1654	Burgenland	23
+Siegenfeld	4804	1618	Lower Austria	23
+Siegersdorf	4790	1635	Lower Austria	23
+Sieggraben	4765	1638	Burgenland	23
+Siezenheim	4782	1299	State of Salzburg	23
+Sierndorf	4843	1617	Lower Austria	23
+Sierning	4804	1431	Upper Austria	23
+Sigharting	4840	1360	Upper Austria	23
+Sigless	4778	1640	Burgenland	23
+Sigmundsherberg	4868	1575	Lower Austria	23
+Silbertal	4709	998	Vorarlberg	23
+Sillian	4675	1242	Tyrol	23
+Silz	4727	1093	Tyrol	23
+Simmering	4818	1643	State of Vienna	23
+Sinabelkirchen	4710	1583	Styria	23
+Sipbachzell	4810	1411	Upper Austria	23
+Sistrans	4723	1145	Tyrol	23
+Sittendorf	4808	1616	Lower Austria	23
+Sitzendorf an der Schmida	4860	1594	Lower Austria	23
+Soechau	4703	1602	Styria	23
+Soedingberg	4711	1517	Styria	23
+Soell	4750	1219	Tyrol	23
+Soelden	4697	1100	Tyrol	23
+Soisgegend	4799	1546	Lower Austria	23
+Sollenau	4790	1625	Lower Austria	23
+Sommer	4757	1553	Styria	23
+Sommerein	4798	1665	Lower Austria	23
+Sonnberg	4742	1332	State of Salzburg	23
+Sonnberg	4853	1605	Lower Austria	23
+Sonnberg	4745	1273	State of Salzburg	23
+Sonnseite	4752	1231	Tyrol	23
+Sooss	4798	1622	Lower Austria	23
+Spannberg	4846	1674	Lower Austria	23
+Spatenhof	4696	1536	Styria	23
+Spielberg bei Knittelfeld	4722	1478	Styria	23
+Spielfeld	4671	1564	Styria	23
+Spillern	4838	1625	Lower Austria	23
+Spital am Pyhrn	4766	1434	Upper Austria	23
+Spital am Semmering	4761	1575	Styria	23
+Spittal an der Drau	4680	1350	Carinthia	23
+Spitz	4837	1541	Lower Austria	23
+Spratzern	4817	1562	Lower Austria	23
+Stadl-Hausruck	4808	1385	Upper Austria	23
+Stadl-Traun	4808	1386	Upper Austria	23
+Stadtschlaining	4732	1628	Burgenland	23
+St. Agathen und Perau	4661	1386	Carinthia	23
+Stainach	4753	1411	Styria	23
+Stainz	4689	1527	Styria	23
+Stall	4689	1304	Carinthia	23
+Stallhof	4688	1528	Styria	23
+Stallhofen	4705	1522	Styria	23
+Stams	4728	1098	Tyrol	23
+Stangental	4801	1558	Lower Austria	23
+Stanz bei Landeck	4715	1055	Tyrol	23
+Stans	4737	1172	Tyrol	23
+St Anton am Arlberg	4713	1026	Tyrol	23
+Stattersdorf	4818	1563	Lower Austria	23
+Statz	4712	1145	Tyrol	23
+Statzing	4827	1443	Upper Austria	23
+Staudach	4731	1595	Styria	23
+Stegersbach	4717	1617	Burgenland	23
+Stein	4819	1598	Lower Austria	23
+Steinabrueckl	4787	1620	Lower Austria	23
+Steinach am Brenner	4708	1147	Tyrol	23
+Steinakirchen am Forst	4807	1505	Lower Austria	23
+Stein an der Donau	4840	1558	Lower Austria	23
+Steinbach am Ziehberg	4789	1403	Upper Austria	23
+Steinbach an der Steyr	4797	1427	Upper Austria	23
+Steinberg	4707	1532	Styria	23
+Steinberg an der Rabnitz	4747	1649	Burgenland	23
+Steinberg bei Ligist	4698	1522	Styria	23
+Steinbrunn	4783	1642	Burgenland	23
+Steindorf	4796	1357	Upper Austria	23
+Steindorf	4796	1324	State of Salzburg	23
+Steindorf	4729	1264	State of Salzburg	23
+Steindorf am Ossiacher See	4670	1401	Carinthia	23
+Steinerkirchen an der Traun	4808	1396	Upper Austria	23
+Steinfeld	4676	1325	Carinthia	23
+Steinfeld	4771	1363	Upper Austria	23
+Steinhaus	4812	1402	Upper Austria	23
+Steinhaus am Semmering	4762	1580	Styria	23
+Steinwandleiten	4807	1563	Lower Austria	23
+Stephanshart	4815	1482	Lower Austria	23
+Stetteldorf am Wagram	4841	1602	Lower Austria	23
+Stetten	4837	1638	Lower Austria	23
+Steyr	4804	1442	Upper Austria	23
+Steyregg	4829	1437	Upper Austria	23
+Steyrling	4781	1413	Upper Austria	23
+Stixneusiedl	4805	1668	Lower Austria	23
+Stinatz	4720	1613	Burgenland	23
+Stiwoll	4710	1522	Styria	23
+St. Martin of Tennengebirge	4746	1338	State of Salzburg	23
+Stoob	4753	1648	Burgenland	23
+Stockerau	4838	1622	Lower Austria	23
+Stoettera	4777	1646	Burgenland	23
+Stollhof	4783	1607	Lower Austria	23
+Stollhofen	4835	1576	Lower Austria	23
+Stotzing	4791	1655	Burgenland	23
+Strallegg	4741	1573	Styria	23
+Strass	4847	1573	Lower Austria	23
+Strassham	4828	1415	Upper Austria	23
+Strassburg-Stadt	4689	1433	Carinthia	23
+Strassen	4675	1248	Tyrol	23
+Strassengel	4712	1533	Styria	23
+Strassgang	4703	1540	Styria	23
+Strass im Zillertal	4740	1182	Tyrol	23
+Strass in Steiermark	4673	1562	Styria	23
+Strasshof an der Nordbahn	4832	1667	Lower Austria	23
+Strasswalchen	4798	1326	State of Salzburg	23
+Stratzing	4845	1560	Lower Austria	23
+Strem	4704	1641	Burgenland	23
+Strengberg	4815	1465	Lower Austria	23
+Strengen	4713	1046	Tyrol	23
+Strienzing	4798	1410	Upper Austria	23
+Strobl	4772	1348	State of Salzburg	23
+Stronsdorf	4865	1630	Lower Austria	23
+St. Sebastian	4778	1531	Styria	23
+Stubenberg	4724	1580	Styria	23
+Stuhlfelden	4729	1253	State of Salzburg	23
+Stumm	4729	1189	Tyrol	23
+Stummerberg	4728	1192	Tyrol	23
+Stuppach	4768	1596	Lower Austria	23
+St. Veiter Vorstadt	4663	1431	Carinthia	23
+Suben	4841	1343	Upper Austria	23
+Suetschach	4653	1416	Carinthia	23
+Sulz	4729	965	Vorarlberg	23
+Sulzau	4750	1317	State of Salzburg	23
+Sulzbach	4770	1362	Upper Austria	23
+Sulz bei Gleisdorf	4707	1573	Styria	23
+Sulzberg	4752	991	Vorarlberg	23
+Sulz im Wienerwald	4810	1614	Lower Austria	23
+Summerau	4855	1444	Upper Austria	23
+Tadten	4776	1699	Burgenland	23
+Tainach	4663	1453	Carinthia	23
+Taiskirchen im Innkreis	4826	1357	Upper Austria	23
+Takern Zwei	4703	1577	Styria	23
+Taxach	4773	1307	State of Salzburg	23
+Taxenbach	4729	1296	State of Salzburg	23
+Tal	4727	970	Vorarlberg	23
+Thal	4708	1536	Styria	23
+Thalgau	4784	1325	State of Salzburg	23
+Thalgauberg	4786	1326	State of Salzburg	23
+Thalheim bei Wels	4815	1403	Upper Austria	23
+Thaling	4818	1447	Upper Austria	23
+Tamsweg	4713	1381	State of Salzburg	23
+Tannheim	4750	1052	Tyrol	23
+Tarrenz	4727	1077	Tyrol	23
+Tattendorf	4795	1630	Lower Austria	23
+Taufkirchen an der Pram	4841	1354	Upper Austria	23
+Taugl	4765	1320	State of Salzburg	23
+Tauplitz	4756	1401	Styria	23
+Thaur	4729	1148	Tyrol	23
+Thaya	4885	1529	Lower Austria	23
+Theiss	4840	1569	Lower Austria	23
+Telfes im Stubai	4717	1137	Tyrol	23
+Telfs	4731	1107	Tyrol	23
+Thenneberg	4802	1597	Lower Austria	23
+Thening	4826	1417	Upper Austria	23
+Theresienfeld	4785	1623	Lower Austria	23
+Ternberg	4795	1436	Upper Austria	23
+Thernberg	4765	1618	Lower Austria	23
+Ternitz	4772	1604	Lower Austria	23
+Teesdorf	4795	1628	Lower Austria	23
+Teufelhof	4818	1562	Lower Austria	23
+Teufenbach	4713	1436	Styria	23
+Tiefgraben	4787	1331	Upper Austria	23
+Tillmitsch	4681	1552	Styria	23
+Tillmitsch Links der Lassnitz	4681	1552	Styria	23
+Timelkam	4800	1361	Upper Austria	23
+Timmersdorf	4738	1498	Styria	23
+Tobadill	4713	1051	Tyrol	23
+Toesens	4702	1061	Tyrol	23
+Tolleterau	4823	1378	Upper Austria	23
+Thondorf	4701	1548	Styria	23
+Thor	4742	1284	State of Salzburg	23
+Torren	4760	1315	State of Salzburg	23
+Tragwein	4833	1462	Upper Austria	23
+Traisen	4803	1560	Lower Austria	23
+Traiskirchen	4801	1629	Lower Austria	23
+Traismauer	4835	1573	Lower Austria	23
+Trasdorf	4831	1588	Lower Austria	23
+Trattenbach	4760	1587	Lower Austria	23
+Traun	4822	1424	Upper Austria	23
+Traunkirchen	4784	1379	Upper Austria	23
+Trausdorf an der Wulka	4781	1656	Burgenland	23
+Trautmannsdorf an der Leitha	4802	1663	Lower Austria	23
+Trautmannsdorf in Oststeiermark	4688	1588	Styria	23
+Treffen	4667	1386	Carinthia	23
+Treibach	4687	1447	Carinthia	23
+Tresdorf	4838	1635	Lower Austria	23
+Treubach	4820	1321	Upper Austria	23
+Tribuswinkel	4801	1627	Lower Austria	23
+Trieben	4749	1449	Styria	23
+Trins	4708	1142	Tyrol	23
+Tristach	4682	1279	Tyrol	23
+Trofaiach	4743	1501	Styria	23
+Trumau	4799	1634	Lower Austria	23
+Tschagguns	4707	990	Vorarlberg	23
+Tschoeran	4668	1396	Carinthia	23
+Tschurndorf	4761	1641	Burgenland	23
+Thueringen	4720	977	Vorarlberg	23
+Thueringerberg	4721	978	Vorarlberg	23
+Tuerkstetten	4837	1421	Upper Austria	23
+Tuernitz	4793	1549	Lower Austria	23
+Tux	4716	1173	Tyrol	23
+Tulbing	4829	1612	Lower Austria	23
+Tulfes	4726	1153	Tyrol	23
+Tulln	4833	1606	Lower Austria	23
+Tullnerbach-Lawies	4819	1609	Lower Austria	23
+Tumeltsham	4823	1350	Upper Austria	23
+Thumersbach	4733	1282	State of Salzburg	23
+Tumpen	4717	1090	Tyrol	23
+Turnau	4756	1534	Styria	23
+Uderns	4732	1187	Tyrol	23
+UEbelbach	4723	1524	Styria	23
+UEbersaxen	4725	967	Vorarlberg	23
+UEbersbach	4702	1606	Styria	23
+Ufer	4825	1450	Upper Austria	23
+Ulmerfeld	4808	1482	Lower Austria	23
+Ulrichsberg	4867	1391	Upper Austria	23
+Ulrichskirchen	4840	1648	Lower Austria	23
+Umhausen	4714	1093	Tyrol	23
+Ungerdorf	4708	1567	Styria	23
+Unzmarkt	4720	1445	Styria	23
+Unterrabnitz	4745	1638	Burgenland	23
+Unterach (Attersee)	4780	1349	Upper Austria	23
+Unterradlberg	4825	1568	Lower Austria	23
+Unteraigen	4833	1613	Lower Austria	23
+Unteramt	4800	1504	Lower Austria	23
+Unterhart	4820	1408	Upper Austria	23
+Unterbergern	4837	1555	Lower Austria	23
+Unterbuch	4723	1599	Styria	23
+Unterdorf	4784	1323	State of Salzburg	23
+Untere Fellach	4663	1383	Carinthia	23
+Untereisenfeld	4817	1404	Upper Austria	23
+Unterretzbach	4877	1600	Lower Austria	23
+Unterfrauenhaid	4757	1650	Burgenland	23
+Unterfreundorf	4826	1394	Upper Austria	23
+Untergreith	4672	1535	Styria	23
+Untergrossau	4710	1581	Styria	23
+Untergruenburg	4797	1426	Upper Austria	23
+Unterlamm	4698	1606	Styria	23
+Unterlangkampfen	4755	1210	Tyrol	23
+Untermieming	4729	1098	Tyrol	23
+Unternalb	4874	1596	Lower Austria	23
+Unternberg	4711	1374	State of Salzburg	23
+Unterneuberg	4732	1585	Styria	23
+Unterrohr	4725	1605	Styria	23
+Unterolberndorf	4843	1648	Lower Austria	23
+Unterpremstaetten	4696	1540	Styria	23
+Unterpuchenau	4833	1423	Upper Austria	23
+Untersee	4762	1365	Upper Austria	23
+Untersiebenbrunn	4826	1675	Lower Austria	23
+Unterstinkenbrunn	4867	1635	Lower Austria	23
+Untertweng	4679	1374	Carinthia	23
+Unterwagram	4821	1565	Lower Austria	23
+Unterwald	4802	1447	Upper Austria	23
+Unterwaltersdorf	4795	1642	Lower Austria	23
+Unterwart	4726	1623	Burgenland	23
+Unterweissenbach	4844	1478	Upper Austria	23
+Unterweissenbach	4695	1585	Styria	23
+Unterweitersdorf	4837	1447	Upper Austria	23
+Urgental	4741	1524	Styria	23
+Ursprung	4713	1543	Styria	23
+Uttendorf	4816	1312	Upper Austria	23
+Uttendorf	4728	1257	State of Salzburg	23
+Utzenaich	4828	1346	Upper Austria	23
+Utschtal	4740	1520	Styria	23
+Waehring	4823	1634	State of Vienna	23
+Waengle	4749	1069	Tyrol	23
+Wagna	4677	1556	Styria	23
+Wagnitz	4698	1547	Styria	23
+Wagrain	4801	1367	Upper Austria	23
+Wagram	4824	1423	Upper Austria	23
+Wagram ob der Traisen	4836	1571	Lower Austria	23
+Waidach	4769	1314	State of Salzburg	23
+Waidendorf	4847	1682	Lower Austria	23
+Waidhofen an der Thaya	4882	1528	Lower Austria	23
+Waidhofen an der Ybbs	4796	1477	Lower Austria	23
+Waidring	4758	1257	Tyrol	23
+Waiern	4673	1408	Carinthia	23
+Waizenkirchen	4833	1386	Upper Austria	23
+Waisenegg	4739	1568	Styria	23
+Walbersdorf	4774	1642	Burgenland	23
+Walchen	4729	1269	State of Salzburg	23
+Walchsee	4765	1232	Tyrol	23
+Wald	4720	1077	Tyrol	23
+Wald am Arlberg	4713	1003	Vorarlberg	23
+Wald am Schoberpass	4745	1468	Styria	23
+Waldhausen im Strudengau	4827	1495	Upper Austria	23
+Walding	4835	1416	Upper Austria	23
+Waldzell	4814	1343	Upper Austria	23
+Waldneukirchen	4800	1426	Upper Austria	23
+Waldprechting	4790	1312	State of Salzburg	23
+Wallern an der Trattnach	4823	1395	Upper Austria	23
+Wallern im Burgenland	4773	1694	Burgenland	23
+Walpersbach	4772	1623	Lower Austria	23
+Vals	4705	1153	Tyrol	23
+Wals	4778	1297	State of Salzburg	23
+Wallsee	4817	1472	Lower Austria	23
+Walserberg	4777	1296	State of Salzburg	23
+Walserfeld	4779	1298	State of Salzburg	23
+Waltendorf	4707	1547	Styria	23
+Wampersdorf	4792	1642	Lower Austria	23
+Vandans	4710	987	Vorarlberg	23
+Wang	4805	1503	Lower Austria	23
+Wanghausen	4815	1282	Upper Austria	23
+Wanzenoed	4805	1448	Lower Austria	23
+Warmbad-Judendorf	4660	1382	Carinthia	23
+Warth	4765	1612	Lower Austria	23
+Wartberg	4753	1548	Styria	23
+Wartberg an der Krems	4799	1412	Upper Austria	23
+Wartberg ob der Aist	4835	1451	Upper Austria	23
+Wartmannstetten	4769	1608	Lower Austria	23
+Wasenbruck	4799	1656	Lower Austria	23
+Wasserhofen	4662	1462	Carinthia	23
+Vasoldsberg	4702	1556	Styria	23
+Wattenberg	4728	1160	Tyrol	23
+Wattens	4729	1159	Tyrol	23
+Weibern	4818	1370	Upper Austria	23
+Weichstetten	4812	1432	Upper Austria	23
+Weiden am See	4793	1687	Burgenland	23
+Weidling	4829	1631	Lower Austria	23
+Weidlingbach	4827	1625	Lower Austria	23
+Weifersdorf	4813	1423	Upper Austria	23
+Weigelsdorf	4795	1640	Lower Austria	23
+Weiz	4722	1562	Styria	23
+Weikendorf	4834	1677	Lower Austria	23
+Weikersdorf am Steinfelde	4781	1614	Lower Austria	23
+Weiler	4730	965	Vorarlberg	23
+Weinburg	4811	1553	Lower Austria	23
+Weinzierl	4813	1513	Lower Austria	23
+Weissach	4757	1216	Tyrol	23
+Weissbriach	4668	1325	Carinthia	23
+Weissenbach	4770	1350	State of Salzburg	23
+Weissenbach	4742	1378	Styria	23
+Weissenbach am Lech	4744	1064	Tyrol	23
+Weissenbach an der Triesting	4798	1604	Lower Austria	23
+Weissenbach bei Liezen	4757	1420	Styria	23
+Weissenkirchen in der Wachau	4840	1547	Lower Austria	23
+Weissenstein	4669	1373	Carinthia	23
+Weisskirchen an der Traun	4816	1412	Upper Austria	23
+Weisskirchen in Steiermark	4715	1474	Styria	23
+Weistrach	4805	1458	Lower Austria	23
+Weitendorf	4690	1547	Styria	23
+Weitensfeld	4685	1419	Carinthia	23
+Weitersfeld	4878	1581	Lower Austria	23
+Weitersfeld an der Mur	4670	1572	Styria	23
+Weitra	4870	1488	Lower Austria	23
+Velden am Woerther See	4661	1404	Carinthia	23
+Velm	4803	1643	Lower Austria	23
+Wels	4817	1403	Upper Austria	23
+Weng im Gesaeuse	4760	1450	Styria	23
+Weng im Innkreis	4824	1318	Upper Austria	23
+Wenns	4717	1073	Tyrol	23
+Weppersdorf	4758	1643	Burgenland	23
+Weer	4730	1164	Tyrol	23
+Weerberg	4730	1167	Tyrol	23
+Werfen	4748	1319	State of Salzburg	23
+Werfenweng	4746	1326	State of Salzburg	23
+Wernberg	4662	1393	Carinthia	23
+Werndorf	4692	1549	Styria	23
+Wernstein am Inn	4851	1346	Upper Austria	23
+Westendorf	4743	1221	Tyrol	23
+Wetzelsdorf	4705	1540	Styria	23
+Wettmannstaetten	4683	1539	Styria	23
+Weyer	4786	1466	Upper Austria	23
+Weyregg	4790	1357	Upper Austria	23
+Viechtwang	4792	1396	Upper Austria	23
+Viehhausen	4778	1298	State of Salzburg	23
+Viehdorf	4815	1489	Lower Austria	23
+Viehhofen	4737	1273	State of Salzburg	23
+Viehofen	4822	1562	Lower Austria	23
+Vienna	4821	1637	State of Vienna	23
+Wienerherberg	4806	1655	Lower Austria	23
+Wiener Neudorf	4808	1631	Lower Austria	23
+Wiener Neustadt	4780	1623	Lower Austria	23
+Wienersdorf	4801	1629	Lower Austria	23
+Wieselburg	4813	1513	Lower Austria	23
+Wiesen	4774	1634	Burgenland	23
+Wiesen	4795	1375	Upper Austria	23
+Wiesfleck	4738	1615	Burgenland	23
+Wiesing	4740	1180	Tyrol	23
+Wiesmath	4762	1628	Lower Austria	23
+Viktring	4659	1427	Carinthia	23
+Viktringer Vorstadt	4662	1431	Carinthia	23
+Vill	4723	1140	Tyrol	23
+Villach	4661	1386	Carinthia	23
+Villacher Vorstadt	4662	1429	Carinthia	23
+Villach-Innere Stadt	4661	1385	Carinthia	23
+Wildenau	4821	1332	Upper Austria	23
+Wildenduernbach	4876	1650	Lower Austria	23
+Wildermieming	4732	1102	Tyrol	23
+Wildon	4688	1552	Styria	23
+Willendorf am Steinfelde	4779	1606	Lower Austria	23
+Wilfersdorf	4858	1663	Lower Austria	23
+Wilfersdorf	4828	1610	Lower Austria	23
+Wilfersdorf bei Gleisdorf	4710	1567	Styria	23
+Wilfleinsdorf	4802	1672	Lower Austria	23
+Wilhelmsburg	4811	1561	Lower Austria	23
+Vils	4755	1063	Tyrol	23
+Wilten	4726	1139	Tyrol	23
+Wimberg	4772	1315	State of Salzburg	23
+Wimpassing	4817	1398	Upper Austria	23
+Wimpassing an der Leitha	4792	1643	Burgenland	23
+Wimpassing im Schwarzatale	4770	1603	Lower Austria	23
+Wimsbach	4807	1390	Upper Austria	23
+Wimmsiedlung	4789	1312	State of Salzburg	23
+Windhag	4798	1480	Lower Austria	23
+Windhaag bei Perg	4829	1468	Upper Austria	23
+Winden am See	4795	1676	Burgenland	23
+Windischgarsten	4772	1433	Upper Austria	23
+Windorf	4699	1540	Styria	23
+Winzendorf	4781	1611	Lower Austria	23
+Winklarn	4809	1485	Lower Austria	23
+Winklern	4687	1287	Carinthia	23
+Wipfing	4805	1399	Upper Austria	23
+Virgen	4700	1246	Tyrol	23
+Wirts	4793	1476	Lower Austria	23
+Wispl	4816	1400	Upper Austria	23
+Wittau	4818	1660	Lower Austria	23
+Vitis	4876	1518	Lower Austria	23
+Voecklabruck	4800	1366	Upper Austria	23
+Voecklamarkt	4800	1348	Upper Austria	23
+Woellersdorf	4786	1617	Lower Austria	23
+Woelfnitz	4667	1426	Carinthia	23
+Voelkendorf	4661	1383	Carinthia	23
+Voelkermarkt	4666	1463	Carinthia	23
+Voelkermarkter Vorstadt	4662	1432	Carinthia	23
+Voels	4725	1133	Tyrol	23
+Woerdern	4833	1621	Lower Austria	23
+Woergl	4749	1206	Tyrol	23
+Woerschach	4755	1415	Styria	23
+Woerth bei Kirchberg an der Raab	4697	1577	Styria	23
+Woertherberg	4721	1298	State of Salzburg	23
+WOES	4817	1404	Upper Austria	23
+Voesendorf	4812	1634	Lower Austria	23
+Vogau	4673	1561	Styria	23
+Voitsberg	4704	1515	Styria	23
+Volders	4728	1157	Tyrol	23
+Voldoepp	4744	1188	Tyrol	23
+Wolfau	4725	1610	Burgenland	23
+Wolfern	4808	1437	Upper Austria	23
+Wolfpassing	4831	1618	Lower Austria	23
+Wolfpassing an der Hochleithen	4845	1652	Lower Austria	23
+Wolfsbach	4808	1467	Lower Austria	23
+Wolfsberg	4684	1484	Carinthia	23
+Wolfsberg im Schwarzautal	4684	1566	Styria	23
+Wolfsegg am Hausruck	4811	1367	Upper Austria	23
+Wolfsgraben	4816	1612	Lower Austria	23
+Wolfshoferamt	4859	1555	Lower Austria	23
+Wolfsthal	4813	1700	Lower Austria	23
+Wolfurt	4747	975	Vorarlberg	23
+Wolkersdorf im Weinviertel	4838	1652	Lower Austria	23
+Vomp	4733	1168	Tyrol	23
+Vomperbach	4733	1167	Tyrol	23
+Vorau	4741	1589	Styria	23
+Vorchdorf	4800	1392	Upper Austria	23
+Vorderbruck	4788	1591	Lower Austria	23
+Vordernberg	4749	1499	Styria	23
+Vorderschneeberg	4714	1311	State of Salzburg	23
+Vorderschroffenau	4780	1319	State of Salzburg	23
+Vordersee	4775	1325	State of Salzburg	23
+Vorderthiersee	4758	1210	Tyrol	23
+Vorderweissenbach	4855	1422	Upper Austria	23
+Vornholz	4740	1583	Styria	23
+Vorstadt	4720	1428	Styria	23
+Wuenschendorf	4710	1572	Styria	23
+Wuerflach	4778	1605	Lower Austria	23
+Wuermla	4825	1586	Lower Austria	23
+Wuernitz	4843	1642	Lower Austria	23
+Wullersdorf	4863	1610	Lower Austria	23
+Wulzeshofen	4872	1630	Lower Austria	23
+Wulkaprodersdorf	4780	1650	Burgenland	23
+Wundschuh	4693	1545	Styria	23
+Ybbs an der Donau	4817	1508	Lower Austria	23
+Ybbsitz	4795	1489	Lower Austria	23
+Ysper	4829	1506	Lower Austria	23

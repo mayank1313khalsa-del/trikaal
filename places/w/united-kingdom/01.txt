@@ -1,0 +1,98 @@
+Woodhall Spa	5315	-21	England	154
+Woodham Mortimer	5171	62	England	154
+Woodbridge	5209	132	England	154
+Woodbury	5068	-340	England	154
+Woodcote	5273	-233	England	154
+Woodchurch	5108	77	England	154
+Woodford	5238	-58	England	154
+Woodford Green	5161	2	England	154
+Wood Green	5160	-12	England	154
+Woodplumpton	5381	-276	England	154
+Woodsetts	5335	-117	England	154
+Woodside	5169	-40	England	154
+Woodstock	5185	-135	England	154
+Wood Street Village	5125	-64	England	154
+Woodton	5250	138	England	154
+Wookey	5121	-269	England	154
+Woking	5132	-56	England	154
+Wokingham	5141	-84	England	154
+Wool	5068	-222	England	154
+Woolacombe	5117	-421	England	154
+Wollaston	5226	-67	England	154
+Woolaston	5170	-259	England	154
+Woolavington	5116	-294	England	154
+Woldingham	5129	-3	England	154
+Wooler	5555	-201	England	154
+Woolfardisworthy	5096	-438	England	154
+Woolpit	5222	89	England	154
+Wolsingham	5473	-188	England	154
+Wolston	5238	-140	England	154
+Woolston	5089	-138	England	154
+Woolton	5337	-287	England	154
+Wolverhampton	5259	-212	England	154
+Wolvercote	5178	-129	England	154
+Wolvey	5249	-137	England	154
+Wombourne	5253	-218	England	154
+Wombwell	5352	-140	England	154
+Worcester	5219	-222	England	154
+Worcester Park	5138	-24	England	154
+Woore	5298	-240	England	154
+Workington	5464	-354	England	154
+Worksop	5330	-112	England	154
+Worlaby	5361	-47	England	154
+World's End	5166	-11	England	154
+Worlington	5234	49	England	154
+Worlingworth	5227	125	England	154
+Worminghall	5177	-107	England	154
+Wormley	5114	-65	England	154
+Worth	5126	135	England	154
+Worthing	5082	-38	England	154
+Worton	5132	-204	England	154
+Wootton	5210	-53	England	154
+Wootton	5117	118	England	154
+Wootton	5073	-124	England	154
+Wotton-under-Edge	5163	-235	England	154
+Wouldham	5135	46	England	154
+Wragby	5328	-30	England	154
+Wrangle	5304	13	England	154
+Wrawby	5357	-46	England	154
+Wrea Green	5378	-292	England	154
+Wrexham	5305	-299	Wales	154
+Wrentham	5238	167	England	154
+Wrestlingworth	5211	-16	England	154
+Wrington	5136	-276	England	154
+Writtle	5173	43	England	154
+Wroxall	5234	-167	England	154
+Wroxall	5062	-122	England	154
+Wrotham	5131	31	England	154
+Wroughton	5152	-180	England	154
+Wybunbury	5305	-245	England	154
+Wychbold	5229	-212	England	154
+Wye	5118	94	England	154
+Wylam	5498	-182	England	154
+Wymeswold	5281	-111	England	154
+Wymondham	5276	-74	England	154
+Yaxley	5252	-26	England	154
+Yalding	5122	43	England	154
+Yapton	5082	-61	England	154
+Yardley Hastings	5221	-73	England	154
+Yarm	5450	-136	England	154
+Yarmouth	5071	-150	England	154
+Yarnton	5180	-131	England	154
+Yate	5154	-242	England	154
+Yateley	5134	-83	England	154
+Yatton	5139	-282	England	154
+Yatton Keynell	5149	-219	England	154
+Yeadon	5386	-169	England	154
+Yealmpton	5035	-400	England	154
+Yelvertoft	5237	-112	England	154
+Yelverton	5049	-408	England	154
+Yeovil	5094	-263	England	154
+Yetminster	5090	-258	England	154
+Y Felinheli	5319	-420	Wales	154
+Ynysybwl	5164	-336	Wales	154
+Yoxall	5277	-179	England	154
+Yoxford	5227	151	England	154
+York	5396	-108	England	154
+Youlgreave	5317	-169	England	154
+Ystalyfera	5177	-378	Wales	154

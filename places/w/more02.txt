@@ -1,0 +1,3134 @@
+Costa Rica	Zarcero	1018	-8439	Alajuela Province	116
+Costa Rica	Upala	1090	-8501	Alajuela Province	116
+Costa Rica	Turrialba	990	-8368	Cartago Province	116
+Costa Rica	Tucurrique	985	-8372	Cartago Province	116
+Costa Rica	Tres Rios	991	-8399	Cartago Province	116
+Costa Rica	Tobosi	984	-8398	Cartago Province	116
+Costa Rica	Tilaran	1047	-8497	Guanacaste Province	116
+Costa Rica	Tejar	974	-8423	San José	116
+Costa Rica	Sixaola	950	-8261	Limón Province	116
+Costa Rica	Siquirres	1010	-8351	Limón Province	116
+Costa Rica	Sardinal	1052	-8565	Guanacaste Province	116
+Costa Rica	San Vito	882	-8297	Puntarenas Province	116
+Costa Rica	San Vicente	996	-8405	San José	116
+Costa Rica	Santo Domingo	1006	-8415	Heredia Province	116
+Costa Rica	Santiago	1002	-8444	Alajuela Province	116
+Costa Rica	Santiago	985	-8431	San José	116
+Costa Rica	Santa Cruz	1026	-8559	Guanacaste Province	116
+Costa Rica	Santa Ana	993	-8418	San José	116
+Costa Rica	San Ramon	1009	-8447	Alajuela Province	116
+Costa Rica	San Rafael Arriba	988	-8407	San José	116
+Costa Rica	San Rafael Abajo	983	-8429	San José	116
+Costa Rica	San Rafael	1006	-8447	Alajuela Province	116
+Costa Rica	San Rafael	1002	-8409	Heredia Province	116
+Costa Rica	San Rafael	993	-8414	San José	116
+Costa Rica	San Pedro	993	-8405	San José	116
+Costa Rica	San Pablo	1000	-8410	Heredia Province	116
+Costa Rica	San Miguel	987	-8406	San José	116
+Costa Rica	San Marcos	966	-8402	San José	116
+Costa Rica	San Juan de Dios	988	-8408	San José	116
+Costa Rica	San Juan	1010	-8432	Alajuela Province	116
+Costa Rica	San Juan	996	-8408	San José	116
+Costa Rica	San Josecito	1001	-8411	Heredia Province	116
+Costa Rica	San Jose	1095	-8514	Alajuela Province	116
+Costa Rica	San Jose	993	-8408	San José	116
+Costa Rica	San Isidro	937	-8370	San José	116
+Costa Rica	San Ignacio	980	-8416	San José	116
+Costa Rica	San Francisco	999	-8413	Heredia Province	116
+Costa Rica	San Felipe	990	-8411	San José	116
+Costa Rica	San Diego	990	-8400	Cartago Province	116
+Costa Rica	San Antonio	998	-8419	Heredia Province	116
+Costa Rica	Samara	988	-8553	Guanacaste Province	116
+Costa Rica	Salitrillos	985	-8409	San José	116
+Costa Rica	Salitral	991	-8418	San José	116
+Costa Rica	Sabanilla	1007	-8422	Alajuela Province	116
+Costa Rica	Sabanilla	995	-8403	San José	116
+Costa Rica	Roxana	1027	-8375	Limón Province	116
+Costa Rica	Rio Segundo	1024	-8432	Alajuela Province	116
+Costa Rica	Quesada	1033	-8443	Alajuela Province	116
+Costa Rica	Quepos	943	-8416	Puntarenas Province	116
+Costa Rica	Purral	996	-8403	San José	116
+Costa Rica	Puntarenas	998	-8484	Puntarenas Province	116
+Costa Rica	Limon	999	-8304	Limón Province	116
+Costa Rica	Poco Sol	1036	-8465	Alajuela Province	116
+Costa Rica	Pocora	1017	-8360	Limón Province	116
+Costa Rica	Pital	1045	-8427	Alajuela Province	116
+Costa Rica	Pejibaye	981	-8370	Cartago Province	116
+Costa Rica	Patarra	988	-8404	San José	116
+Costa Rica	Parrita	952	-8432	Puntarenas Province	116
+Costa Rica	Paraiso	984	-8387	Cartago Province	116
+Costa Rica	Paquera	982	-8494	Puntarenas Province	116
+Costa Rica	Palmichal	984	-8420	San José	116
+Costa Rica	Pacayas	981	-8405	Cartago Province	116
+Costa Rica	Orotina	991	-8452	Alajuela Province	116
+Costa Rica	Orosi	980	-8385	Cartago Province	116
+Costa Rica	Nicoya	1015	-8545	Guanacaste Province	116
+Costa Rica	Naranjo	1010	-8438	Alajuela Province	116
+Costa Rica	Nandayure	1003	-8520	Guanacaste Province	116
+Costa Rica	Miramar	1009	-8473	Puntarenas Province	116
+Costa Rica	Mercedes Norte	1001	-8413	Heredia Province	116
+Costa Rica	Mercedes	927	-8358	San José	116
+Costa Rica	Matina	1008	-8328	Limón Province	116
+Costa Rica	Macacona	1000	-8464	Puntarenas Province	116
+Costa Rica	Los Chiles	1103	-8472	Alajuela Province	116
+Costa Rica	Llorente	1000	-8416	Heredia Province	116
+Costa Rica	Liberia	1064	-8544	Guanacaste Province	116
+Costa Rica	La Suiza	985	-8362	Cartago Province	116
+Costa Rica	Laguna	1021	-8440	Alajuela Province	116
+Costa Rica	La Cruz	1107	-8563	Guanacaste Province	116
+Costa Rica	La Asuncion	998	-8417	Heredia Province	116
+Costa Rica	Juntas	1028	-8496	Guanacaste Province	116
+Costa Rica	Jimenez	1017	-8377	Limón Province	116
+Costa Rica	Jaco	961	-8463	Puntarenas Province	116
+Costa Rica	Ipis	997	-8402	San José	116
+Costa Rica	Hojancha	1006	-8542	Guanacaste Province	116
+Costa Rica	Heredia	1000	-8412	Heredia Province	116
+Costa Rica	Guapiles	1022	-8378	Limón Province	116
+Costa Rica	Guadalupe	995	-8406	San José	116
+Costa Rica	Guacimo	1021	-8369	Limón Province	116
+Costa Rica	Granadilla	993	-8402	San José	116
+Costa Rica	Golfito	860	-8311	Puntarenas Province	116
+Costa Rica	La Fortuna	1067	-8520	Guanacaste Province	116
+Costa Rica	La Fortuna	1047	-8465	Alajuela Province	116
+Costa Rica	Florencia	1036	-8447	Alajuela Province	116
+Costa Rica	Esquipulas	1006	-8442	Alajuela Province	116
+Costa Rica	Esparza	999	-8467	Puntarenas Province	116
+Costa Rica	Escazu	992	-8414	San José	116
+Costa Rica	Desamparados	995	-8451	Alajuela Province	116
+Costa Rica	Daniel Flores	934	-8367	San José	116
+Costa Rica	Curridabat	991	-8404	San José	116
+Costa Rica	Cot	989	-8387	Cartago Province	116
+Costa Rica	Corredor	864	-8295	Puntarenas Province	116
+Costa Rica	Concepcion	993	-8400	Cartago Province	116
+Costa Rica	Colon	991	-8424	San José	116
+Costa Rica	Colima	996	-8408	San José	116
+Costa Rica	Puerto Cortes	896	-8352	Puntarenas Province	116
+Costa Rica	Chacarita	998	-8478	Puntarenas Province	116
+Costa Rica	Cartago	986	-8392	Cartago Province	116
+Costa Rica	Carrillos	1003	-8427	Alajuela Province	116
+Costa Rica	Capellades	992	-8379	Cartago Province	116
+Costa Rica	Canoas	853	-8284	Puntarenas Province	117
+Costa Rica	Canas	1043	-8510	Guanacaste Province	116
+Costa Rica	Calle Blancos	995	-8407	San José	116
+Costa Rica	Cahuita	974	-8284	Limón Province	116
+Costa Rica	Buenos Aires	917	-8333	Puntarenas Province	116
+Costa Rica	Bijagua	1073	-8506	Alajuela Province	116
+Costa Rica	Belen	1041	-8559	Guanacaste Province	116
+Costa Rica	Batan	1008	-8333	Limón Province	116
+Costa Rica	Bagaces	1053	-8526	Guanacaste Province	116
+Costa Rica	Atenas	997	-8438	Alajuela Province	116
+Costa Rica	Aserri	986	-8409	San José	116
+Costa Rica	Angeles	999	-8406	Heredia Province	116
+Costa Rica	Alajuelita	990	-8410	San José	116
+Costa Rica	Alajuela	1002	-8421	Alajuela Province	116
+Costa Rica	San Vicente de Moravia	996	-8405	San José	116
+Costa Rica	Tamarindo	1030	-8584	Guanacaste Province	116
+Croatia	Vranjic	4353	1647	Split-Dalmatia	174
+Croatia	Zupanja	4508	1870	Vukovar-Srijem	174
+Croatia	Zrnovo	4295	1711	Dubrovnik-Neretva	174
+Croatia	Zrnovnica	4352	1656	Split-Dalmatia	174
+Croatia	Zrinski Topolovac	4602	1676	Bjelovar-Bilogora	174
+Croatia	Zminj	4514	1391	Istria	174
+Croatia	Zmajevac	4580	1881	County of Osijek-Baranja	174
+Croatia	Zlatar	4609	1607	Krapina-Zagorje	174
+Croatia	Zerjavinec	4587	1617	Zagreb	174
+Croatia	Sveti Ivan Zelina	4596	1624	Zagreb County	174
+Croatia	Zdralovi	4588	1688	Bjelovar-Bilogora	174
+Croatia	Zdenci Brdovecki	4587	1575	Zagreb County	174
+Croatia	Zdenci	4559	1795	Virovitica-Podravina	174
+Croatia	Zbandaj	4521	1368	Istria	174
+Croatia	Zaton	4422	1517	Zadar	174
+Croatia	Zaton	4379	1583	Šibenik-Knin	174
+Croatia	Zaton	4269	1804	Dubrovnik-Neretva	174
+Croatia	Zasadbreg	4645	1641	Međimurje	174
+Croatia	Zarovnica	4626	1604	Varaždin	174
+Croatia	Zapresic	4586	1581	Zagreb County	174
+Croatia	Zagvozd	4340	1706	Split-Dalmatia	174
+Croatia	Zagrovic	4406	1617	Šibenik-Knin	174
+Croatia	Dubrava	4583	1606	Zagreb County	174
+Croatia	Zagreb	4581	1598	Zagreb	174
+Croatia	Zadvorsko	4572	1591	Zagreb	174
+Croatia	Zadubravlje	4516	1815	Brod-Posavina	174
+Croatia	Zadar	4412	1523	Zadar	174
+Croatia	Sveti Kriz Zacretje	4608	1591	Krapina-Zagorje	174
+Croatia	Zabok	4603	1590	Krapina-Zagorje	174
+Croatia	Sveti Ivan Zabno	4595	1661	Koprivnica-Križevci	174
+Croatia	Vukovina	4568	1612	Zagreb County	174
+Croatia	Vukovar	4535	1900	Vukovar-Srijem	174
+Croatia	Vukosavljevica	4588	1723	Virovitica-Podravina	174
+Croatia	Vuka	4543	1850	County of Osijek-Baranja	174
+Croatia	Vrvari	4522	1364	Istria	174
+Croatia	Vrsi	4426	1523	Zadar	174
+Croatia	Vrsar	4515	1361	Istria	174
+Croatia	Vrpolje	4521	1841	Brod-Posavina	174
+Croatia	Vrpolje	4368	1601	Šibenik-Knin	174
+Croatia	Vrlika	4391	1640	Split-Dalmatia	174
+Croatia	Vrh	4505	1453	Primorje-Gorski Kotar	174
+Croatia	Vrgorac	4321	1737	Split-Dalmatia	174
+Croatia	Vrginmost	4535	1587	Sisak-Moslavina	174
+Croatia	Vrbovsko	4537	1508	Primorje-Gorski Kotar	174
+Croatia	Vrbovec	4588	1642	Zagreb County	174
+Croatia	Vrbovac Podborski	4559	1725	Bjelovar-Bilogora	174
+Croatia	Vrbova	4522	1758	Brod-Posavina	174
+Croatia	Vrboska	4318	1667	Split-Dalmatia	174
+Croatia	Vrbnik	4508	1467	Primorje-Gorski Kotar	174
+Croatia	Vrbica	4531	1856	County of Osijek-Baranja	174
+Croatia	Vrbanovec	4626	1652	Varaždin	174
+Croatia	Vrbanja	4498	1893	Vukovar-Srijem	174
+Croatia	Vratisinec	4648	1646	Međimurje	174
+Croatia	Seget Vranjica	4351	1619	Split-Dalmatia	174
+Croatia	Vrana	4396	1556	Zadar	174
+Croatia	Voloder	4555	1668	Sisak-Moslavina	174
+Croatia	Vojnic	4532	1570	Karlovac	174
+Croatia	Vodnjan	4496	1385	Istria	174
+Croatia	Voginci	4528	1861	Vukovar-Srijem	174
+Croatia	Vodice	4376	1578	Šibenik-Knin	174
+Croatia	Vocin	4562	1755	Virovitica-Podravina	174
+Croatia	Vladislavci	4546	1857	County of Osijek-Baranja	174
+Croatia	Visnjevac	4557	1861	County of Osijek-Baranja	174
+Croatia	Visnjan - Visignano	4528	1372	Istria	174
+Croatia	Viskovci	4534	1846	County of Osijek-Baranja	174
+Croatia	Vis	4306	1618	Split-Dalmatia	174
+Croatia	Virovitica	4583	1739	Virovitica-Podravina	174
+Croatia	Virje	4607	1699	Koprivnica-Križevci	174
+Croatia	Vir	4430	1509	Zadar	174
+Croatia	Vinogradi Ludbreski	4623	1663	Varaždin	174
+Croatia	Vinkuran	4484	1386	Istria	174
+Croatia	Vinkovci	4529	1880	Vukovar-Srijem	174
+Croatia	Vinisce	4349	1611	Split-Dalmatia	174
+Croatia	Vinica	4634	1615	Varaždin	174
+Croatia	Vinez	4510	1411	Istria	174
+Croatia	Viljevo	4575	1806	County of Osijek-Baranja	174
+Croatia	Vidovec	4628	1624	Varaždin	174
+Croatia	Vid	4308	1763	Dubrovnik-Neretva	174
+Croatia	Vetovo	4542	1779	Požega-Slavonia	174
+Croatia	Veprinac	4534	1428	Primorje-Gorski Kotar	174
+Croatia	Veliskovci	4569	1832	County of Osijek-Baranja	174
+Croatia	Velimirovac	4552	1811	County of Osijek-Baranja	174
+Croatia	Veli Losinj	4452	1450	Primorje-Gorski Kotar	174
+Croatia	Veliko Trojstvo	4594	1693	Bjelovar-Bilogora	174
+Croatia	Veliko Trgovisce	4600	1585	Krapina-Zagorje	174
+Croatia	Veliki Zdenci	4567	1709	Bjelovar-Bilogora	174
+Croatia	Veliki Grgevac	4575	1705	Bjelovar-Bilogora	174
+Croatia	Veliki Bukovec	4629	1671	Varaždin	174
+Croatia	Veliki Bastaji	4565	1733	Bjelovar-Bilogora	174
+Croatia	Velika Ves	4613	1589	Krapina-Zagorje	174
+Croatia	Velika Rakovica	4578	1572	Zagreb County	174
+Croatia	Velika Pisanica	4580	1707	Bjelovar-Bilogora	174
+Croatia	Velika Ostrna	4579	1628	Zagreb County	174
+Croatia	Velika Mlaka	4574	1603	Zagreb County	174
+Croatia	Velika Ludina	4561	1659	Sisak-Moslavina	174
+Croatia	Velika Kopanica	4516	1839	Brod-Posavina	174
+Croatia	Velika Gorica	4571	1608	Zagreb County	174
+Croatia	Velika Buna	4563	1606	Zagreb County	174
+Croatia	Velika	4545	1766	Požega-Slavonia	174
+Croatia	Veli Brgud	4542	1427	Primorje-Gorski Kotar	174
+Croatia	Vela Luka	4296	1672	Dubrovnik-Neretva	174
+Croatia	Vardarac	4563	1877	County of Osijek-Baranja	174
+Croatia	Varazdinske Toplice	4621	1642	Varaždin	174
+Croatia	Varazdin Breg	4623	1638	Varaždin	174
+Croatia	Varazdin	4630	1634	Varaždin	174
+Croatia	Valtura	4491	1396	Istria	174
+Croatia	Valpovo	4566	1842	County of Osijek-Baranja	174
+Croatia	Umag	4543	1352	Istria	174
+Croatia	Ugljan	4413	1510	Zadar	174
+Croatia	Udbina	4453	1577	Lika-Senj	174
+Croatia	Tvrgavica	4557	1868	County of Osijek-Baranja	174
+Croatia	Tuzno	4626	1624	Varaždin	174
+Croatia	Tusilovic	4540	1562	Karlovac	174
+Croatia	Turopolje	4565	1614	Zagreb County	174
+Croatia	Turjaci	4365	1667	Split-Dalmatia	174
+Croatia	Turanovac	4589	1740	Virovitica-Podravina	174
+Croatia	Turanj	4397	1541	Zadar	174
+Croatia	Tuhovec	4621	1645	Varaždin	174
+Croatia	Tugonica	4603	1610	Krapina-Zagorje	174
+Croatia	Tugare	4347	1665	Split-Dalmatia	174
+Croatia	Tucepi	4327	1705	Split-Dalmatia	174
+Croatia	Trpinja	4542	1890	Vukovar-Srijem	174
+Croatia	Trpanj	4301	1727	Dubrovnik-Neretva	174
+Croatia	Trogir	4351	1625	Split-Dalmatia	174
+Croatia	Trnovec Bartolovecki	4629	1640	Varaždin	174
+Croatia	Trnjani	4519	1814	Brod-Posavina	174
+Croatia	Trnava	4526	1825	County of Osijek-Baranja	174
+Croatia	Trilj	4362	1672	Split-Dalmatia	174
+Croatia	Tribunj	4376	1574	Šibenik-Knin	174
+Croatia	Tribalj	4522	1468	Primorje-Gorski Kotar	174
+Croatia	Trenkovo	4540	1766	Požega-Slavonia	174
+Croatia	Trema	4598	1660	Koprivnica-Križevci	174
+Croatia	Tovarnik	4516	1915	Vukovar-Srijem	174
+Croatia	Tordinci	4537	1880	Vukovar-Srijem	174
+Croatia	Topusko	4529	1597	Sisak-Moslavina	174
+Croatia	Topolovac	4546	1644	Sisak-Moslavina	174
+Croatia	Tkon	4392	1542	Zadar	174
+Croatia	Korenica	4474	1571	Lika-Senj	174
+Croatia	Tinj	4402	1547	Zadar	174
+Croatia	Tisno	4380	1564	Šibenik-Knin	174
+Croatia	Tenja	4550	1875	County of Osijek-Baranja	174
+Croatia	Tar	4530	1363	Istria	174
+Croatia	Svibovec Podravski	4636	1628	Varaždin	174
+Croatia	Sveti Petar u Sumi	4518	1387	Istria	174
+Croatia	Sveti Petar Ludbreski	4625	1669	Varaždin	174
+Croatia	Sveti Petar	4527	1521	Karlovac	174
+Croatia	Sveti Matej	4597	1607	Krapina-Zagorje	174
+Croatia	Sveti Ilija	4625	1633	Varaždin	174
+Croatia	Sveti Durg	4628	1660	Varaždin	174
+Croatia	Sveti Durag	4574	1825	County of Osijek-Baranja	174
+Croatia	Sveta Nedjelja	4580	1578	Zagreb County	174
+Croatia	Sveta Marija	4633	1674	Međimurje	174
+Croatia	Sutivan	4339	1648	Split-Dalmatia	174
+Croatia	Supetarska Draga	4480	1472	Primorje-Gorski Kotar	174
+Croatia	Supetar	4338	1655	Split-Dalmatia	174
+Croatia	Sunja	4537	1657	Sisak-Moslavina	174
+Croatia	Sumece	4508	1788	Brod-Posavina	174
+Croatia	Sukosan	4405	1532	Zadar	174
+Croatia	Suhovare	4416	1541	Zadar	174
+Croatia	Suhopolje	4580	1750	Virovitica-Podravina	174
+Croatia	Struzec	4553	1655	Sisak-Moslavina	174
+Croatia	Strozanac - Donji	4350	1654	Split-Dalmatia	174
+Croatia	Strmec Stubicki	4597	1592	Krapina-Zagorje	174
+Croatia	Strmec Podravski	4636	1618	Varaždin	174
+Croatia	Strmec	4582	1579	Zagreb County	174
+Croatia	Strmec	4571	1592	Zagreb	174
+Croatia	Strizivojna	4523	1842	County of Osijek-Baranja	174
+Croatia	Strahoninec	4637	1642	Međimurje	174
+Croatia	Ston	4284	1770	Dubrovnik-Neretva	174
+Croatia	Stobrec	4350	1652	Split-Dalmatia	174
+Croatia	Stitar	4510	1864	Vukovar-Srijem	174
+Croatia	Stefanec	4637	1650	Međimurje	174
+Croatia	Staro Topolje	4519	1825	Brod-Posavina	174
+Croatia	Staro Petrovo Selo	4523	1752	Brod-Posavina	174
+Croatia	Staro Cice	4569	1612	Zagreb County	174
+Croatia	Stari Slatnik	4518	1785	Brod-Posavina	174
+Croatia	Stari Perkovci	4522	1835	Brod-Posavina	174
+Croatia	Stari Mikanovci	4529	1856	Vukovar-Srijem	174
+Croatia	Stari Jankovci	4526	1891	Vukovar-Srijem	174
+Croatia	Stari Gradac	4592	1729	Virovitica-Podravina	174
+Croatia	Starigrad	4430	1544	Zadar	174
+Croatia	Stari Grad	4318	1660	Split-Dalmatia	174
+Croatia	Stare Plavnice	4589	1681	Bjelovar-Bilogora	174
+Croatia	Gradina	4586	1751	Virovitica-Podravina	174
+Croatia	Stankovci	4391	1570	Zadar	174
+Croatia	Stancic	4585	1628	Zagreb County	174
+Croatia	Moravice	4542	1501	Primorje-Gorski Kotar	174
+Croatia	Srinjine	4349	1660	Split-Dalmatia	174
+Croatia	Srima	4375	1581	Šibenik-Knin	174
+Croatia	Sracinec	4633	1628	Varaždin	174
+Croatia	Split	4351	1644	Split-Dalmatia	174
+Croatia	Spisic-Bukovica	4586	1730	Virovitica-Podravina	174
+Croatia	Sotin	4530	1910	Vukovar-Srijem	174
+Croatia	Soljani	4495	1897	Vukovar-Srijem	174
+Croatia	Solin	4354	1649	Split-Dalmatia	174
+Croatia	Smrika	4525	1460	Primorje-Gorski Kotar	174
+Croatia	Smokvica	4293	1690	Dubrovnik-Neretva	174
+Croatia	Slunj	4511	1558	Karlovac	174
+Croatia	Slobodnica	4516	1793	Brod-Posavina	174
+Croatia	Slivnica	4424	1545	Zadar	174
+Croatia	Slavonski Kobas	4511	1775	Brod-Posavina	174
+Croatia	Slavonski Brod	4516	1802	Brod-Posavina	174
+Croatia	Pozega	4534	1769	Požega-Slavonia	174
+Croatia	Slatine	4350	1633	Split-Dalmatia	174
+Croatia	Slano	4279	1789	Dubrovnik-Neretva	174
+Croatia	Slakovec	4641	1638	Međimurje	174
+Croatia	Slakovci	4522	1895	Vukovar-Srijem	174
+Croatia	Sladojevci	4572	1766	Virovitica-Podravina	174
+Croatia	Skrljevo	4532	1453	Primorje-Gorski Kotar	174
+Croatia	Skradin	4382	1592	Šibenik-Knin	174
+Croatia	Skrad	4543	1491	Primorje-Gorski Kotar	174
+Croatia	Skaricevo	4613	1585	Krapina-Zagorje	174
+Croatia	Skabrnje	4409	1545	Zadar	174
+Croatia	Sivica	4645	1650	Međimurje	174
+Croatia	Siskovci	4520	1865	Vukovar-Srijem	174
+Croatia	Sisan	4485	1394	Istria	174
+Croatia	Sisak	4547	1638	Sisak-Moslavina	174
+Croatia	Siroko Polje	4541	1847	County of Osijek-Baranja	174
+Croatia	Sirac	4552	1726	Bjelovar-Bilogora	174
+Croatia	Sinj	4370	1664	Split-Dalmatia	174
+Croatia	Siljakovina	4563	1602	Zagreb County	174
+Croatia	Sikirevci	4511	1846	Brod-Posavina	174
+Croatia	Sigetec Ludbreski	4626	1664	Varaždin	174
+Croatia	Sigetec	4619	1694	Koprivnica-Križevci	174
+Croatia	Sibinj	4519	1791	Brod-Posavina	174
+Croatia	Sibenik	4373	1589	Šibenik-Knin	174
+Croatia	Sesvete	4583	1612	Zagreb	174
+Croatia	Senkovec	4641	1642	Međimurje	174
+Croatia	Senj	4499	1491	Lika-Senj	174
+Croatia	Semovec	4630	1647	Varaždin	174
+Croatia	Semeljci	4536	1854	County of Osijek-Baranja	174
+Croatia	Selnik	4626	1661	Varaždin	174
+Croatia	Selnica	4649	1639	Međimurje	174
+Croatia	Selnica	4603	1604	Krapina-Zagorje	174
+Croatia	Selci Dakovacki	4531	1835	County of Osijek-Baranja	174
+Croatia	Selce	4516	1472	Primorje-Gorski Kotar	174
+Croatia	Selca	4330	1685	Split-Dalmatia	174
+Croatia	Sela	4551	1630	Sisak-Moslavina	174
+Croatia	Scitarjevo	4577	1612	Zagreb County	174
+Croatia	Satnica Dakovacka	4536	1838	County of Osijek-Baranja	174
+Croatia	Satnica	4561	1849	County of Osijek-Baranja	174
+Croatia	Sasinovec	4585	1617	Zagreb	174
+Croatia	Sarvas	4553	1884	County of Osijek-Baranja	174
+Croatia	Sandrovac	4591	1702	Bjelovar-Bilogora	174
+Croatia	Samobor	4580	1572	Zagreb County	174
+Croatia	Samatovci	4560	1850	County of Osijek-Baranja	174
+Croatia	Slavonski Samac	4507	1849	Brod-Posavina	174
+Croatia	Sali	4394	1516	Zadar	174
+Croatia	Ruscica	4515	1808	Brod-Posavina	174
+Croatia	Runovic	4339	1724	Split-Dalmatia	174
+Croatia	Rukavac	4536	1429	Primorje-Gorski Kotar	174
+Croatia	Rugvica	4574	1623	Zagreb County	174
+Croatia	Rude	4577	1567	Zagreb County	174
+Croatia	Ruda	4367	1678	Split-Dalmatia	174
+Croatia	Rubesi	4537	1435	Primorje-Gorski Kotar	174
+Croatia	Rovisce	4594	1674	Bjelovar-Bilogora	174
+Croatia	Rovinjsko Selo	4511	1372	Istria	174
+Croatia	Rovinj	4508	1363	Istria	174
+Croatia	Rokovci	4523	1874	Vukovar-Srijem	174
+Croatia	Rogoznica	4353	1597	Šibenik-Knin	174
+Croatia	Rogotin	4305	1748	Dubrovnik-Neretva	174
+Croatia	Rijeka	4533	1444	Primorje-Gorski Kotar	174
+Croatia	Ribnica	4571	1615	Zagreb County	174
+Croatia	Rezovac	4581	1741	Virovitica-Podravina	174
+Croatia	Retkovci	4523	1865	Vukovar-Srijem	174
+Croatia	Resetari	4526	1742	Brod-Posavina	174
+Croatia	Repusnica	4549	1673	Sisak-Moslavina	174
+Croatia	Remetinec	4619	1633	Varaždin	174
+Croatia	Reka	4613	1677	Koprivnica-Križevci	174
+Croatia	Razanac	4428	1535	Zadar	174
+Croatia	Ravna Gora	4537	1494	Primorje-Gorski Kotar	174
+Croatia	Raslina	4381	1585	Šibenik-Knin	174
+Croatia	Rasinja	4618	1671	Koprivnica-Križevci	174
+Croatia	Rasa	4508	1408	Istria	174
+Croatia	Rakov Potok	4574	1580	Zagreb County	174
+Croatia	Rakitovica	4572	1819	County of Osijek-Baranja	174
+Croatia	Rakitovec	4566	1614	Zagreb County	174
+Croatia	Rakitje	4579	1582	Zagreb County	174
+Croatia	Rajevo Selo	4492	1878	Vukovar-Srijem	174
+Croatia	Radovin	4423	1537	Zadar	174
+Croatia	Radoboj	4617	1592	Krapina-Zagorje	174
+Croatia	Racinovci	4486	1896	Vukovar-Srijem	174
+Croatia	Rabac	4508	1416	Istria	174
+Croatia	Pustodol	4597	1596	Krapina-Zagorje	174
+Croatia	Puscine	4635	1637	Međimurje	174
+Croatia	Punitovci	4543	1842	County of Osijek-Baranja	174
+Croatia	Punat	4501	1463	Primorje-Gorski Kotar	174
+Croatia	Pula	4487	1385	Istria	174
+Croatia	Puhovo	4579	1625	Zagreb County	174
+Croatia	Pucisca	4335	1673	Split-Dalmatia	174
+Croatia	Prvca	4524	1736	Brod-Posavina	174
+Croatia	Prugovo	4363	1648	Split-Dalmatia	174
+Croatia	Prugovac	4597	1712	Koprivnica-Križevci	174
+Croatia	Gornji Prozor	4484	1527	Lika-Senj	174
+Croatia	Privlaka	4519	1884	Vukovar-Srijem	174
+Croatia	Privlaka	4426	1512	Zadar	174
+Croatia	Dicmo Prisoje	4363	1661	Split-Dalmatia	174
+Croatia	Primosten	4359	1592	Šibenik-Knin	174
+Croatia	Primorski Dolac	4364	1616	Split-Dalmatia	174
+Croatia	Prikraj	4583	1631	Zagreb County	174
+Croatia	Prigorje Brdovecko	4588	1574	Zagreb County	174
+Croatia	Pridraga	4415	1558	Zadar	174
+Croatia	Pribislavec	4639	1648	Međimurje	174
+Croatia	Prgomelje	4589	1675	Bjelovar-Bilogora	174
+Croatia	Prezid	4564	1458	Primorje-Gorski Kotar	174
+Croatia	Premantura	4480	1391	Istria	174
+Croatia	Prelog	4634	1662	Međimurje	174
+Croatia	Pregrada	4616	1575	Krapina-Zagorje	174
+Croatia	Predavac	4594	1678	Bjelovar-Bilogora	174
+Croatia	Praputnjak	4530	1457	Primorje-Gorski Kotar	174
+Croatia	Poznanovec	4605	1603	Krapina-Zagorje	174
+Croatia	Povljana	4435	1512	Zadar	174
+Croatia	Potravlje	4378	1656	Split-Dalmatia	174
+Croatia	Potok	4555	1659	Sisak-Moslavina	174
+Croatia	Postira	4338	1663	Split-Dalmatia	174
+Croatia	Posedarje	4421	1548	Zadar	174
+Croatia	Porec	4523	1360	Istria	174
+Croatia	Popovec	4585	1614	Zagreb	174
+Croatia	Popovaca	4557	1662	Sisak-Moslavina	174
+Croatia	Popovac	4581	1866	County of Osijek-Baranja	174
+Croatia	Poljica	4342	1711	Split-Dalmatia	174
+Croatia	Poljanica Bistranska	4590	1588	Zagreb County	174
+Croatia	Poljanec	4627	1657	Varaždin	174
+Croatia	Poljane	4532	1427	Primorje-Gorski Kotar	174
+Croatia	Policnik	4418	1538	Zadar	174
+Croatia	Polaca	4402	1552	Zadar	174
+Croatia	Pojatno	4590	1580	Zagreb County	174
+Croatia	Podvinje	4519	1803	Brod-Posavina	174
+Croatia	Podturen	4646	1654	Međimurje	174
+Croatia	Podstrana	4349	1655	Split-Dalmatia	174
+Croatia	Podravske Sesvete	4600	1721	Koprivnica-Križevci	174
+Croatia	Slatina	4570	1770	Virovitica-Podravina	174
+Croatia	Podhum	4539	1448	Primorje-Gorski Kotar	174
+Croatia	Podgorje	4599	1613	Krapina-Zagorje	174
+Croatia	Podgorac	4546	1822	County of Osijek-Baranja	174
+Croatia	Podgora	4324	1708	Split-Dalmatia	174
+Croatia	Podgajci Posavski	4495	1883	Vukovar-Srijem	174
+Croatia	Podgajci Podravski	4573	1827	County of Osijek-Baranja	174
+Croatia	Podevcevo	4621	1629	Varaždin	174
+Croatia	Podbrest	4633	1655	Međimurje	174
+Croatia	Ploce	4306	1743	Dubrovnik-Neretva	174
+Croatia	Pleternica	4529	1781	Požega-Slavonia	174
+Croatia	Plaski	4508	1537	Karlovac	174
+Croatia	Pitomaca	4595	1723	Virovitica-Podravina	174
+Croatia	Piskorevci	4526	1840	County of Osijek-Baranja	174
+Croatia	Pirovac	4382	1567	Šibenik-Knin	174
+Croatia	Petrovina Turopoljska	4569	1603	Zagreb County	174
+Croatia	Petrovcy	4529	1894	Vukovar-Srijem	174
+Croatia	Petrinja	4544	1629	Sisak-Moslavina	174
+Croatia	Petrijevci	4561	1854	County of Osijek-Baranja	174
+Croatia	Petrijanec	4635	1623	Varaždin	174
+Croatia	Petraca	4263	1819	Dubrovnik-Neretva	174
+Croatia	Petlovac	4576	1853	County of Osijek-Baranja	174
+Croatia	Peteranec	4619	1689	Koprivnica-Križevci	174
+Croatia	Pescenica	4560	1617	Sisak-Moslavina	174
+Croatia	Perusic	4465	1538	Lika-Senj	174
+Croatia	Peroj	4495	1380	Istria	174
+Croatia	Peklenica	4650	1647	Međimurje	174
+Croatia	Pazin	4524	1394	Istria	174
+Croatia	Pavucnjak	4571	1576	Zagreb County	174
+Croatia	Palovec	4639	1655	Međimurje	174
+Croatia	Palinovec	4640	1660	Međimurje	174
+Croatia	Pakrac	4544	1719	Požega-Slavonia	174
+Croatia	Pakostane	4391	1551	Zadar	174
+Croatia	Pag	4444	1506	Zadar	174
+Croatia	Ozalj	4561	1548	Karlovac	174
+Croatia	Otrovanec	4592	1721	Virovitica-Podravina	174
+Croatia	Otok	4515	1888	Vukovar-Srijem	174
+Croatia	Otok	4369	1673	Split-Dalmatia	174
+Croatia	Otocac	4487	1524	Lika-Senj	174
+Croatia	Ostarije	4522	1527	Karlovac	174
+Croatia	Osijek	4555	1869	County of Osijek-Baranja	174
+Croatia	Osekovo	4552	1662	Sisak-Moslavina	174
+Croatia	Orubica	4515	1746	Brod-Posavina	174
+Croatia	Oroslavje	4600	1592	Krapina-Zagorje	174
+Croatia	Oriovac	4517	1776	Brod-Posavina	174
+Croatia	Oresje	4582	1580	Zagreb County	174
+Croatia	Orehovica	4633	1651	Međimurje	174
+Croatia	Orebic	4298	1719	Dubrovnik-Neretva	174
+Croatia	Orasac	4270	1801	Dubrovnik-Neretva	174
+Croatia	Orahovica	4553	1788	Virovitica-Podravina	174
+Croatia	Opuzen	4302	1757	Dubrovnik-Neretva	174
+Croatia	Oprisavci	4515	1822	Brod-Posavina	174
+Croatia	Opatija	4534	1431	Primorje-Gorski Kotar	174
+Croatia	Omisalj	4521	1455	Primorje-Gorski Kotar	174
+Croatia	Omis	4344	1669	Split-Dalmatia	174
+Croatia	Okucani	4526	1720	Brod-Posavina	174
+Croatia	Ogulin	4527	1523	Karlovac	174
+Croatia	Odra Sisacka	4550	1634	Sisak-Moslavina	174
+Croatia	Odra	4573	1599	Zagreb	174
+Croatia	Obrovac Sinjski	4374	1669	Split-Dalmatia	174
+Croatia	Obrovac	4420	1568	Zadar	174
+Croatia	Odranski Obrez	4572	1593	Zagreb	174
+Croatia	Oborovo	4568	1626	Zagreb County	174
+Croatia	Obedisce	4563	1655	Zagreb County	174
+Croatia	Nustar	4533	1884	Vukovar-Srijem	174
+Croatia	Novska	4534	1698	Sisak-Moslavina	174
+Croatia	Novo Selo Rok	4643	1646	Međimurje	174
+Croatia	Novo Selo na Dravi	4633	1643	Međimurje	174
+Croatia	Novo Selo	4542	1638	Sisak-Moslavina	174
+Croatia	Novoseljani	4589	1687	Bjelovar-Bilogora	174
+Croatia	Novoselec	4565	1654	Zagreb County	174
+Croatia	Novo Cice	4570	1612	Zagreb County	174
+Croatia	Novi Vinodolski	4513	1479	Primorje-Gorski Kotar	174
+Croatia	Novi Mikanovci	4529	1859	Vukovar-Srijem	174
+Croatia	Novi Marof	4616	1633	Varaždin	174
+Croatia	Novi Jankovci	4524	1890	Vukovar-Srijem	174
+Croatia	Novigrad Podravski	4608	1695	Koprivnica-Križevci	174
+Croatia	Novigrad	4532	1356	Istria	174
+Croatia	Nova Ves	4632	1623	Varaždin	174
+Croatia	Nova Vas	4526	1366	Istria	174
+Croatia	Nova Subocka	4537	1692	Sisak-Moslavina	174
+Croatia	Novalja	4456	1489	Lika-Senj	174
+Croatia	Novakovec	4645	1657	Međimurje	174
+Croatia	Novaki Bistranski	4588	1586	Zagreb County	174
+Croatia	Nova Kapela	4520	1764	Brod-Posavina	174
+Croatia	Nova Gradiska	4526	1738	Brod-Posavina	174
+Croatia	Nova Bukovica	4566	1777	Virovitica-Podravina	174
+Croatia	Njivice	4516	1454	Primorje-Gorski Kotar	174
+Croatia	Nijemci	4514	1904	Vukovar-Srijem	174
+Croatia	Nerezisce	4333	1658	Split-Dalmatia	174
+Croatia	Neoric	4368	1652	Split-Dalmatia	174
+Croatia	Negoslavci	4528	1900	Vukovar-Srijem	174
+Croatia	Nedescina	4514	1411	Istria	174
+Croatia	Nedeljanec	4629	1628	Varaždin	174
+Croatia	Nedelisce	4638	1639	Međimurje	174
+Croatia	Nasice	4549	1809	County of Osijek-Baranja	174
+Croatia	Narta	4583	1679	Bjelovar-Bilogora	174
+Croatia	Mursko Sredisce	4651	1644	Međimurje	174
+Croatia	Murvica	4415	1532	Zadar	174
+Croatia	Murter	4382	1559	Šibenik-Knin	174
+Croatia	Mrzovic	4533	1859	County of Osijek-Baranja	174
+Croatia	Mrkopalj	4532	1486	Primorje-Gorski Kotar	174
+Croatia	Mravince	4353	1652	Split-Dalmatia	174
+Croatia	Mraclin	4567	1610	Zagreb County	174
+Croatia	Mozgenec	4615	1635	Varaždin	174
+Croatia	Podravska Moslavina	4579	1798	County of Osijek-Baranja	174
+Croatia	Moscenica	4544	1636	Sisak-Moslavina	174
+Croatia	Moravce	4593	1617	Zagreb	174
+Croatia	Molvice	4577	1576	Zagreb County	174
+Croatia	Molve	4611	1703	Koprivnica-Križevci	174
+Croatia	Mokosica	4268	1809	Dubrovnik-Neretva	174
+Croatia	Mlini	4262	1821	Dubrovnik-Neretva	174
+Croatia	Mirkovci	4527	1885	Vukovar-Srijem	174
+Croatia	Dulovac	4567	1743	Bjelovar-Bilogora	174
+Croatia	Milna	4333	1645	Split-Dalmatia	174
+Croatia	Mikleus	4562	1780	Virovitica-Podravina	174
+Croatia	Mihovljan	4641	1645	Međimurje	174
+Croatia	Mihovljan	4613	1597	Krapina-Zagorje	174
+Croatia	Mihaljevci	4538	1767	Požega-Slavonia	174
+Croatia	Micevec	4575	1606	Zagreb County	174
+Croatia	Metkovic	4305	1765	Dubrovnik-Neretva	174
+Croatia	Medulin	4482	1394	Istria	174
+Croatia	Mece	4562	1872	County of Osijek-Baranja	174
+Croatia	Matulji	4536	1432	Primorje-Gorski Kotar	174
+Croatia	Maslenica	4422	1554	Zadar	174
+Croatia	Cepinski Martinci	4551	1847	County of Osijek-Baranja	174
+Croatia	Martin	4549	1807	County of Osijek-Baranja	174
+Croatia	Markusica	4537	1871	Vukovar-Srijem	174
+Croatia	Markovac Trojstveni	4592	1688	Bjelovar-Bilogora	174
+Croatia	Markovac Nasicki	4550	1812	County of Osijek-Baranja	174
+Croatia	Marjanci	4567	1829	County of Osijek-Baranja	174
+Croatia	Marinici	4536	1439	Primorje-Gorski Kotar	174
+Croatia	Marina	4351	1611	Split-Dalmatia	174
+Croatia	Marija Bistrica	4601	1611	Krapina-Zagorje	174
+Croatia	Marcelji	4540	1439	Primorje-Gorski Kotar	174
+Croatia	Marcana	4496	1395	Istria	174
+Croatia	Marcan	4633	1615	Varaždin	174
+Croatia	Malinska	4512	1453	Primorje-Gorski Kotar	174
+Croatia	Mali Losinj	4453	1447	Primorje-Gorski Kotar	174
+Croatia	Mali Bukovec	4628	1674	Varaždin	174
+Croatia	Mala Subotica	4638	1653	Međimurje	174
+Croatia	Mala Rakovica	4579	1572	Zagreb County	174
+Croatia	Mala Mlaka	4573	1598	Zagreb	174
+Croatia	Mala Erpenja	4610	1579	Krapina-Zagorje	174
+Croatia	Makarska	4330	1702	Split-Dalmatia	174
+Croatia	Majerje	4633	1625	Varaždin	174
+Croatia	Mackovec	4642	1643	Međimurje	174
+Croatia	Mace	4609	1604	Krapina-Zagorje	174
+Croatia	Luzani	4517	1771	Brod-Posavina	174
+Croatia	Luzan	4588	1620	Zagreb	174
+Croatia	Lupoglav	4580	1635	Zagreb County	174
+Croatia	Lumbarda	4292	1717	Dubrovnik-Neretva	174
+Croatia	Luka Vrbovecka	4588	1638	Zagreb County	174
+Croatia	Lukavec	4570	1599	Zagreb County	174
+Croatia	Lug	4566	1878	County of Osijek-Baranja	174
+Croatia	Ludbreg	4625	1661	Varaždin	174
+Croatia	Lucko	4576	1588	Zagreb	174
+Croatia	Lucane	4372	1659	Split-Dalmatia	174
+Croatia	Lovran	4529	1427	Primorje-Gorski Kotar	174
+Croatia	Lovas	4523	1917	Vukovar-Srijem	174
+Croatia	Lopatinec	4643	1638	Međimurje	174
+Croatia	Lopar	4483	1473	Primorje-Gorski Kotar	174
+Croatia	Lonjica	4586	1633	Zagreb County	174
+Croatia	Loborika	4492	1391	Istria	174
+Croatia	Ljupina	4522	1738	Brod-Posavina	174
+Croatia	Ljubescica	4617	1639	Varaždin	174
+Croatia	Liznjan	4483	1396	Istria	174
+Croatia	Lisane Ostrovicke	4397	1576	Zadar	174
+Croatia	Lipovac	4506	1907	Vukovar-Srijem	174
+Croatia	Lipik	4541	1715	Požega-Slavonia	174
+Croatia	Martinska Ves	4559	1637	Sisak-Moslavina	174
+Croatia	Licko Lesce	4480	1532	Lika-Senj	174
+Croatia	Licki Osik	4460	1542	Lika-Senj	174
+Croatia	Lepoglava	4621	1604	Varaždin	174
+Croatia	Lekenik	4559	1621	Sisak-Moslavina	174
+Croatia	Legrad	4630	1686	Koprivnica-Križevci	174
+Croatia	Laz Bistricki	4598	1611	Krapina-Zagorje	174
+Croatia	Laslovo	4542	1870	County of Osijek-Baranja	174
+Croatia	Lasinja	4553	1586	Karlovac	174
+Croatia	Ladimirevci	4563	1845	County of Osijek-Baranja	174
+Croatia	Labin	4510	1412	Istria	174
+Croatia	Kutjevo	4543	1788	Požega-Slavonia	174
+Croatia	Kutinska Slatina	4552	1678	Sisak-Moslavina	174
+Croatia	Kutina	4548	1678	Sisak-Moslavina	174
+Croatia	Kusevac	4535	1843	County of Osijek-Baranja	174
+Croatia	Kursanec	4633	1640	Međimurje	174
+Croatia	Kupljenovo	4593	1581	Zagreb County	174
+Croatia	Kupinec	4566	1579	Zagreb County	174
+Croatia	Kupari	4262	1819	Dubrovnik-Neretva	174
+Croatia	Kukuljanovo	4533	1452	Primorje-Gorski Kotar	174
+Croatia	Kucice	4343	1680	Split-Dalmatia	174
+Croatia	Kuce	4568	1614	Zagreb County	174
+Croatia	Kucan Marof	4629	1637	Varaždin	174
+Croatia	Krusevo	4418	1565	Zadar	174
+Croatia	Krusevica	4508	1848	Brod-Posavina	174
+Croatia	Krk	4503	1458	Primorje-Gorski Kotar	174
+Croatia	Krizovec	4649	1649	Međimurje	174
+Croatia	Krizevci	4602	1654	Koprivnica-Križevci	174
+Croatia	Kriz	4566	1652	Zagreb County	174
+Croatia	Kristanovec	4644	1645	Međimurje	174
+Croatia	Kravarsko	4558	1605	Zagreb County	174
+Croatia	Krasica	4531	1456	Primorje-Gorski Kotar	174
+Croatia	Krasic	4566	1552	Zagreb County	174
+Croatia	Krapinske Toplice	4609	1584	Krapina-Zagorje	174
+Croatia	Krapina	4616	1587	Krapina-Zagorje	174
+Croatia	Kraljev Vrh	4594	1591	Zagreb County	174
+Croatia	Kraljevica	4527	1457	Primorje-Gorski Kotar	174
+Croatia	Kraljevec Kupinecki	4568	1585	Zagreb	174
+Croatia	Dicmo Kraj	4364	1658	Split-Dalmatia	174
+Croatia	Kozinscak	4581	1626	Zagreb County	174
+Croatia	Kozino	4417	1520	Zadar	174
+Croatia	Kozarac	4572	1868	County of Osijek-Baranja	174
+Croatia	Kovacevac	4527	1735	Brod-Posavina	174
+Croatia	Kotoriba	4636	1682	Međimurje	174
+Croatia	Kosute	4363	1670	Split-Dalmatia	174
+Croatia	Kostrena	4530	1451	Primorje-Gorski Kotar	174
+Croatia	Kostanje	4344	1683	Split-Dalmatia	174
+Croatia	Hrvatska Kostajnica	4523	1654	Sisak-Moslavina	174
+Croatia	Koska	4555	1829	County of Osijek-Baranja	174
+Croatia	Kornic	4505	1461	Primorje-Gorski Kotar	174
+Croatia	Koritna	4538	1857	County of Osijek-Baranja	174
+Croatia	Korcula	4296	1714	Dubrovnik-Neretva	174
+Croatia	Koprivnica	4616	1683	Koprivnica-Križevci	174
+Croatia	Koncanica	4564	1717	Bjelovar-Bilogora	174
+Croatia	Komletinci	4515	1895	Vukovar-Srijem	174
+Croatia	Komiza	4304	1609	Split-Dalmatia	174
+Croatia	Komin	4304	1754	Dubrovnik-Neretva	174
+Croatia	Kobilic	4573	1610	Zagreb County	174
+Croatia	Kninsko Polje	4406	1621	Šibenik-Knin	174
+Croatia	Knin	4404	1620	Šibenik-Knin	174
+Croatia	Knezevi Vinogradi	4575	1873	County of Osijek-Baranja	174
+Croatia	Klostar Podravski	4598	1716	Koprivnica-Križevci	174
+Croatia	Klostar Ivanic	4574	1642	Zagreb County	174
+Croatia	Klokocevac	4591	1677	Bjelovar-Bilogora	174
+Croatia	Kljuc Brdovecki	4588	1569	Zagreb County	174
+Croatia	Kljuc	4617	1636	Varaždin	174
+Croatia	Klis	4356	1652	Split-Dalmatia	174
+Croatia	Klinca Sela	4569	1574	Zagreb County	174
+Croatia	Klenovnik	4627	1607	Varaždin	174
+Croatia	Klanjec	4605	1574	Krapina-Zagorje	174
+Croatia	Klana	4545	1438	Primorje-Gorski Kotar	174
+Croatia	Kistanje	4398	1596	Šibenik-Knin	174
+Croatia	Kesinci	4535	1856	County of Osijek-Baranja	174
+Croatia	Kerestinec	4577	1581	Zagreb County	174
+Croatia	Kelemen	4626	1644	Varaždin	174
+Croatia	Kastel Sucurac	4355	1643	Split-Dalmatia	174
+Croatia	Kastel Stari	4355	1635	Split-Dalmatia	174
+Croatia	Kastel Stafilic	4355	1633	Split-Dalmatia	174
+Croatia	Kastel Novi	4355	1634	Split-Dalmatia	174
+Croatia	Kastel Luksic	4356	1637	Split-Dalmatia	174
+Croatia	Kastel Kambelovac	4355	1638	Split-Dalmatia	174
+Croatia	Kastel Gomilica	4355	1640	Split-Dalmatia	174
+Croatia	Kastel	4543	1367	Istria	174
+Croatia	Kastav	4538	1435	Primorje-Gorski Kotar	174
+Croatia	Kasina	4591	1612	Zagreb	174
+Croatia	Karanac	4576	1868	County of Osijek-Baranja	174
+Croatia	Karakasica	4373	1664	Split-Dalmatia	174
+Croatia	Kaptol	4543	1773	Požega-Slavonia	174
+Croatia	Kaniza	4511	1789	Brod-Posavina	174
+Croatia	Kalinovac	4603	1712	Koprivnica-Križevci	174
+Croatia	Kali	4406	1521	Zadar	174
+Croatia	Jusici	4538	1432	Primorje-Gorski Kotar	174
+Croatia	Sveti Juraj	4493	1492	Lika-Senj	174
+Croatia	Jurdani	4538	1432	Primorje-Gorski Kotar	174
+Croatia	Ivanovac	4549	1864	County of Osijek-Baranja	174
+Croatia	Josipovac Punitovacki	4542	1842	County of Osijek-Baranja	174
+Croatia	Josipovac	4558	1858	County of Osijek-Baranja	174
+Croatia	Josipdol	4519	1529	Karlovac	174
+Croatia	Jezera	4379	1564	Šibenik-Knin	174
+Croatia	Jezdovec	4577	1585	Zagreb	174
+Croatia	Jesenice	4346	1660	Split-Dalmatia	174
+Croatia	Jertovec	4604	1619	Krapina-Zagorje	174
+Croatia	Jerovec	4624	1611	Varaždin	174
+Croatia	Jelsa	4316	1669	Split-Dalmatia	174
+Croatia	Jelisavac	4553	1816	County of Osijek-Baranja	174
+Croatia	Javorje	4586	1576	Zagreb County	174
+Croatia	Jastrebarsko	4567	1565	Zagreb County	174
+Croatia	Jasenovac	4527	1691	Sisak-Moslavina	174
+Croatia	Jaruge	4512	1842	Brod-Posavina	174
+Croatia	Jarmina	4532	1873	Vukovar-Srijem	174
+Croatia	Jalzabet	4626	1648	Varaždin	174
+Croatia	Jalkovec	4628	1632	Varaždin	174
+Croatia	Jaksic	4536	1776	Požega-Slavonia	174
+Croatia	Jakovlje	4594	1586	Zagreb County	174
+Croatia	Jagodno	4570	1614	Zagreb County	174
+Croatia	Jagodnjak	4570	1858	County of Osijek-Baranja	174
+Croatia	Jadreski	4487	1392	Istria	174
+Croatia	Jadranovo	4523	1462	Primorje-Gorski Kotar	174
+Croatia	Jablanovec	4588	1585	Zagreb County	174
+Croatia	Ivanska	4578	1681	Bjelovar-Bilogora	174
+Croatia	Ivanovec	4637	1648	Međimurje	174
+Croatia	Ivanovci Gorjanski	4537	1842	County of Osijek-Baranja	174
+Croatia	Ivankovo	4529	1868	Vukovar-Srijem	174
+Croatia	Ivanja Reka	4580	1612	Zagreb	174
+Croatia	Ivanic-Grad	4571	1640	Zagreb County	174
+Croatia	Ivanec Bistranski	4585	1583	Zagreb County	174
+Croatia	Ivanec	4622	1612	Varaždin	174
+Croatia	Imotski	4345	1722	Split-Dalmatia	174
+Croatia	Ilova	4546	1684	Sisak-Moslavina	174
+Croatia	Ilok	4522	1938	Vukovar-Srijem	174
+Croatia	Ilaca	4518	1910	Vukovar-Srijem	174
+Croatia	Igrisce	4596	1588	Zagreb County	174
+Croatia	Icici	4531	1428	Primorje-Gorski Kotar	174
+Croatia	Hvar	4317	1644	Split-Dalmatia	174
+Croatia	Husain	4547	1681	Sisak-Moslavina	174
+Croatia	Hum na Sutli	4621	1569	Krapina-Zagorje	174
+Croatia	Hrzenica	4630	1657	Varaždin	174
+Croatia	Hrvatski Leskovac	4574	1589	Zagreb	174
+Croatia	Hrvace	4376	1661	Split-Dalmatia	174
+Croatia	Hreljin	4528	1460	Primorje-Gorski Kotar	174
+Croatia	Hrastovsko	4625	1658	Varaždin	174
+Croatia	Hrasce Turopoljsko	4573	1601	Zagreb	174
+Croatia	Horvati	4570	1582	Zagreb	174
+Croatia	Hodosan	4640	1664	Međimurje	174
+Croatia	Hlebine	4616	1696	Koprivnica-Križevci	174
+Croatia	Hlapicina	4652	1640	Međimurje	174
+Croatia	Heresin	4618	1687	Koprivnica-Križevci	174
+Croatia	Hercegovac	4566	1701	Bjelovar-Bilogora	174
+Croatia	Gunja	4489	1883	Vukovar-Srijem	174
+Croatia	Gundinci	4516	1849	Brod-Posavina	174
+Croatia	Gudovac	4588	1678	Bjelovar-Bilogora	174
+Croatia	Gruda	4252	1837	Dubrovnik-Neretva	174
+Croatia	Grubisno Polje	4570	1717	Bjelovar-Bilogora	174
+Croatia	Grizane	4520	1472	Primorje-Gorski Kotar	174
+Croatia	Greda Marusevecka	4628	1621	Varaždin	174
+Croatia	Greda	4552	1628	Sisak-Moslavina	174
+Croatia	Grebastica	4364	1597	Šibenik-Knin	174
+Croatia	Gradiste	4515	1871	Vukovar-Srijem	174
+Croatia	Gradici	4571	1604	Zagreb County	174
+Croatia	Gradac	4531	1781	Požega-Slavonia	174
+Croatia	Gradac	4311	1734	Split-Dalmatia	174
+Croatia	Gracec	4583	1632	Zagreb County	174
+Croatia	Gracac	4430	1585	Zadar	174
+Croatia	Grabovac	4570	1874	County of Osijek-Baranja	174
+Croatia	Graberje Ivanicko	4571	1647	Zagreb County	174
+Croatia	Grab	4365	1676	Split-Dalmatia	174
+Croatia	Gospic	4455	1537	Lika-Senj	174
+Croatia	Okrug Gornji	4349	1627	Split-Dalmatia	174
+Croatia	Gornji Laduc	4588	1571	Zagreb County	174
+Croatia	Kucan Gornji	4628	1639	Varaždin	174
+Croatia	Gornji Kraljevec	4646	1647	Međimurje	174
+Croatia	Gornji Kneginec	4625	1638	Varaždin	174
+Croatia	Gornji Karin	4414	1563	Zadar	174
+Croatia	Gornji Hrascan	4638	1635	Međimurje	174
+Croatia	Gornji Desinec	4569	1569	Zagreb County	174
+Croatia	Gornji Bogicevci	4526	1724	Brod-Posavina	174
+Croatia	Gornje Vratno	4636	1615	Varaždin	174
+Croatia	Gornje Plavnice	4594	1686	Bjelovar-Bilogora	174
+Croatia	Gornje Ladanje	4632	1616	Varaždin	174
+Croatia	Gornje Jesenje	4621	1591	Krapina-Zagorje	174
+Croatia	Gornja Vrba	4516	1807	Brod-Posavina	174
+Croatia	Gornja Stubica	4598	1602	Krapina-Zagorje	174
+Croatia	Gornja Pusca	4593	1577	Zagreb County	174
+Croatia	Gornja Jelenska	4560	1669	Sisak-Moslavina	174
+Croatia	Gornja Greda	4581	1632	Zagreb County	174
+Croatia	Gornja Gracenica	4551	1670	Sisak-Moslavina	174
+Croatia	Gornja Bistra	4592	1590	Zagreb County	174
+Croatia	Gorjani	4540	1837	County of Osijek-Baranja	174
+Croatia	Gorican	4638	1668	Međimurje	174
+Croatia	Gorica	4514	1402	Istria	174
+Croatia	Gorica	4404	1541	Zadar	174
+Croatia	Golubic	4410	1622	Šibenik-Knin	174
+Croatia	Gola	4620	1706	Koprivnica-Križevci	174
+Croatia	Gojanec	4629	1630	Varaždin	174
+Croatia	Glogovac	4612	1687	Koprivnica-Križevci	174
+Croatia	Glina	4534	1609	Sisak-Moslavina	174
+Croatia	Glavina Donja	4344	1720	Split-Dalmatia	174
+Croatia	Glavice	4371	1666	Split-Dalmatia	174
+Croatia	Gerovo	4551	1464	Primorje-Gorski Kotar	174
+Croatia	Gata	4347	1670	Split-Dalmatia	174
+Croatia	Gat	4571	1833	County of Osijek-Baranja	174
+Croatia	Gasinci	4533	1832	County of Osijek-Baranja	174
+Croatia	Garesnica	4557	1694	Bjelovar-Bilogora	174
+Croatia	Gardinovec	4643	1656	Međimurje	174
+Croatia	Garcin	4518	1818	Brod-Posavina	174
+Croatia	Galovac	4407	1539	Zadar	174
+Croatia	Galizana	4493	1387	Istria	174
+Croatia	Galgovo	4574	1575	Zagreb County	174
+Croatia	Gala	4372	1671	Split-Dalmatia	174
+Croatia	Fuzine	4531	1472	Primorje-Gorski Kotar	174
+Croatia	Funtana	4517	1360	Istria	174
+Croatia	Sveti Filip i Jakov	4396	1543	Zadar	174
+Croatia	Fericanci	4553	1798	County of Osijek-Baranja	174
+Croatia	Ferdinandovac	4606	1719	Koprivnica-Križevci	174
+Croatia	Fazana	4493	1380	Istria	174
+Croatia	Ernestinovo	4545	1866	County of Osijek-Baranja	174
+Croatia	Erdut	4553	1906	County of Osijek-Baranja	174
+Croatia	Eminovci	4536	1773	Požega-Slavonia	174
+Croatia	Dvor	4507	1638	Sisak-Moslavina	174
+Croatia	Durmanec	4620	1584	Krapina-Zagorje	174
+Croatia	GJurgevac	4604	1707	Koprivnica-Križevci	174
+Croatia	Durgenovac	4554	1805	County of Osijek-Baranja	174
+Croatia	Durgekovec	4588	1612	Zagreb	174
+Croatia	Dunjkovec	4639	1637	Međimurje	174
+Croatia	Dumovec	4580	1616	Zagreb	174
+Croatia	Dugo Selo	4581	1624	Zagreb County	174
+Croatia	Dugopolje	4358	1660	Split-Dalmatia	174
+Croatia	Dugi Rat	4345	1664	Split-Dalmatia	174
+Croatia	Duga Resa	4545	1550	Karlovac	174
+Croatia	Duce	4344	1667	Split-Dalmatia	174
+Croatia	Dubrovnik	4264	1811	Dubrovnik-Neretva	174
+Croatia	Dubrovcan	4605	1580	Krapina-Zagorje	174
+Croatia	Dubravice	4385	1594	Šibenik-Knin	174
+Croatia	Dubrava	4374	1595	Šibenik-Knin	174
+Croatia	Dubrava	4584	1654	Zagreb County	174
+Croatia	Hrvatska Dubica	4519	1680	Sisak-Moslavina	174
+Croatia	Druzbinec	4635	1622	Varaždin	174
+Croatia	Drnje	4621	1692	Koprivnica-Križevci	174
+Croatia	Drnis	4386	1616	Šibenik-Knin	174
+Croatia	Novo Virje	4609	1715	Koprivnica-Križevci	174
+Croatia	Drenovci	4492	1891	Vukovar-Srijem	174
+Croatia	Drenova	4535	1443	Primorje-Gorski Kotar	174
+Croatia	Drazice	4539	1447	Primorje-Gorski Kotar	174
+Croatia	Drage	4389	1554	Zadar	174
+Croatia	Draganici	4560	1560	Karlovac	174
+Croatia	Zemunik Donji	4411	1538	Zadar	174
+Croatia	Donji Vidovec	4633	1679	Međimurje	174
+Croatia	Donji Seget	4352	1623	Split-Dalmatia	174
+Croatia	Donji Prolozac	4347	1716	Split-Dalmatia	174
+Croatia	Donji Muc	4369	1646	Split-Dalmatia	174
+Croatia	Donji Miholjac	4576	1817	County of Osijek-Baranja	174
+Croatia	Donji Mihaljevec	4634	1671	Međimurje	174
+Croatia	Donji Lapac	4455	1596	Lika-Senj	174
+Croatia	Donji Laduc	4588	1573	Zagreb County	174
+Croatia	Donji Kucan	4628	1639	Varaždin	174
+Croatia	Donji Kraljevec	4637	1665	Međimurje	174
+Croatia	Donji Kneginec	4626	1638	Varaždin	174
+Croatia	Donji Dragonozec	4566	1595	Zagreb	174
+Croatia	Donji Desinec	4568	1571	Zagreb County	174
+Croatia	Donji Daruvar	4561	1723	Bjelovar-Bilogora	174
+Croatia	Donji Andrijevci	4519	1830	Brod-Posavina	174
+Croatia	Petrcane	4419	1517	Zadar	174
+Croatia	Donje Ladanje	4630	1617	Varaždin	174
+Croatia	Donja Zelina	4591	1623	Zagreb County	174
+Croatia	Donja Zdencina	4567	1577	Zagreb County	174
+Croatia	Donja Vrba	4517	1811	Brod-Posavina	174
+Croatia	Donja Voca	4630	1610	Varaždin	174
+Croatia	Donja Visnjica	4629	1601	Varaždin	174
+Croatia	Donja Stubica	4598	1597	Krapina-Zagorje	174
+Croatia	Donja Pusca	4592	1578	Zagreb County	174
+Croatia	Donja Pacetina	4609	1588	Krapina-Zagorje	174
+Croatia	Donja Moticina	4549	1802	County of Osijek-Baranja	174
+Croatia	Donja Lomnica	4571	1602	Zagreb County	174
+Croatia	Donja Kupcina	4554	1580	Zagreb County	174
+Croatia	Donja Gracenica	4551	1667	Sisak-Moslavina	174
+Croatia	Glavnica Donja	4594	1614	Zagreb	174
+Croatia	Donja Dubrava	4631	1681	Međimurje	174
+Croatia	Brela	4337	1693	Split-Dalmatia	174
+Croatia	Donja Bistra	4591	1585	Zagreb County	174
+Croatia	Domaslovec	4581	1575	Zagreb County	174
+Croatia	Domasinec	4643	1660	Međimurje	174
+Croatia	Doljani	4557	1723	Bjelovar-Bilogora	174
+Croatia	Dobrodol	4586	1610	Zagreb	174
+Croatia	Dezanovac	4557	1709	Bjelovar-Bilogora	174
+Croatia	Delnice	4540	1480	Primorje-Gorski Kotar	174
+Croatia	Delekovec	4625	1687	Koprivnica-Križevci	174
+Croatia	Dekanovec	4645	1658	Međimurje	174
+Croatia	Debeljak	4405	1536	Zadar	174
+Croatia	Deanovec	4569	1647	Zagreb County	174
+Croatia	Davor	4512	1752	Brod-Posavina	174
+Croatia	Daruvar	4559	1723	Bjelovar-Bilogora	174
+Croatia	Darda	4563	1870	County of Osijek-Baranja	174
+Croatia	Dalj	4548	1899	County of Osijek-Baranja	174
+Croatia	GJakovo	4531	1841	County of Osijek-Baranja	174
+Croatia	Cvetkovic	4565	1565	Zagreb County	174
+Croatia	Crno	4411	1529	Zadar	174
+Croatia	Crnkovci	4571	1830	County of Osijek-Baranja	174
+Croatia	Crnec Biskupecki	4627	1635	Varaždin	174
+Croatia	Crikvenica	4518	1469	Primorje-Gorski Kotar	174
+Croatia	Cres	4496	1441	Primorje-Gorski Kotar	174
+Croatia	Covici	4483	1530	Lika-Senj	174
+Croatia	Cirkvena	4593	1666	Koprivnica-Križevci	174
+Croatia	Cirkovljan	4634	1665	Međimurje	174
+Croatia	Cibaca	4263	1817	Dubrovnik-Neretva	174
+Croatia	Cernik	4535	1449	Primorje-Gorski Kotar	174
+Croatia	Cernik	4529	1738	Brod-Posavina	174
+Croatia	Cerna	4518	1869	Vukovar-Srijem	174
+Croatia	Ceric	4531	1886	Vukovar-Srijem	174
+Croatia	Ceralije	4562	1769	Virovitica-Podravina	174
+Croatia	Cepin	4552	1858	County of Osijek-Baranja	174
+Croatia	Ceminac	4569	1867	County of Osijek-Baranja	174
+Croatia	Cehovec	4636	1662	Međimurje	174
+Croatia	Cazma	4575	1661	Bjelovar-Bilogora	174
+Croatia	Cavtat	4258	1822	Dubrovnik-Neretva	174
+Croatia	Cavle	4535	1448	Primorje-Gorski Kotar	174
+Croatia	Cara	4294	1693	Dubrovnik-Neretva	174
+Croatia	Cakovec	4638	1643	Međimurje	174
+Croatia	Cagavica	4574	1785	Virovitica-Podravina	174
+Croatia	Cacinci	4560	1787	Virovitica-Podravina	174
+Croatia	Cabuna	4575	1758	Virovitica-Podravina	174
+Croatia	Buzinija	4534	1359	Istria	174
+Croatia	Buzin	4575	1600	Zagreb	174
+Croatia	Buzet	4541	1397	Istria	174
+Croatia	Busevec	4563	1612	Zagreb County	174
+Croatia	Busetina	4590	1736	Virovitica-Podravina	174
+Croatia	Bunjani	4570	1650	Zagreb County	174
+Croatia	Bukovlje	4519	1807	Brod-Posavina	174
+Croatia	Buje	4541	1366	Istria	174
+Croatia	Budrovci	4527	1845	County of Osijek-Baranja	174
+Croatia	Budinscina	4613	1621	Krapina-Zagorje	174
+Croatia	Budimci	4546	1832	County of Osijek-Baranja	174
+Croatia	Budasevo	4547	1644	Sisak-Moslavina	174
+Croatia	Brtonigla	4538	1363	Istria	174
+Croatia	Brsadin	4536	1891	Vukovar-Srijem	174
+Croatia	Brodski Varos	4518	1798	Brod-Posavina	174
+Croatia	Brodski Stupnik	4517	1780	Brod-Posavina	174
+Croatia	Drenovac	4522	1775	Požega-Slavonia	174
+Croatia	Brocice	4531	1695	Sisak-Moslavina	174
+Croatia	Brnaze	4368	1665	Split-Dalmatia	174
+Croatia	Brisevo	4416	1530	Zadar	174
+Croatia	Brinje	4500	1513	Lika-Senj	174
+Croatia	Bribir	4516	1476	Primorje-Gorski Kotar	174
+Croatia	Brezovica	4573	1591	Zagreb	174
+Croatia	Brezovac	4587	1684	Bjelovar-Bilogora	174
+Croatia	Breznica Nasicka	4554	1821	County of Osijek-Baranja	174
+Croatia	Breznica	4607	1627	Varaždin	174
+Croatia	Brezje	4642	1639	Međimurje	174
+Croatia	Brestovac	4533	1760	Požega-Slavonia	174
+Croatia	Brestovac Daruvarski	4562	1713	Bjelovar-Bilogora	174
+Croatia	Brestaca	4536	1696	Sisak-Moslavina	174
+Croatia	Brijesce	4552	1863	County of Osijek-Baranja	174
+Croatia	Koprivnicki Bregi	4614	1691	Koprivnica-Križevci	174
+Croatia	Bregana	4584	1569	Zagreb County	174
+Croatia	Brdovec	4587	1577	Zagreb County	174
+Croatia	Brckovljani	4583	1630	Zagreb County	174
+Croatia	Bratina	4562	1583	Zagreb County	174
+Croatia	Branjin Vrh	4580	1861	County of Osijek-Baranja	174
+Croatia	Bosnjaci	4505	1876	Vukovar-Srijem	174
+Croatia	Borova	4579	1746	Virovitica-Podravina	174
+Croatia	Bol	4326	1666	Split-Dalmatia	174
+Croatia	Bogdanovci	4534	1893	Vukovar-Srijem	174
+Croatia	Bobota	4542	1885	Vukovar-Srijem	174
+Croatia	Blato	4294	1679	Dubrovnik-Neretva	174
+Croatia	Blaskovec	4591	1619	Zagreb County	174
+Croatia	Bjelovar	4590	1685	Bjelovar-Bilogora	174
+Croatia	Bizovac	4559	1846	County of Osijek-Baranja	174
+Croatia	Bistrinci	4569	1840	County of Osijek-Baranja	174
+Croatia	Biskupec Zelinski	4596	1623	Zagreb County	174
+Croatia	Biograd na Moru	4394	1545	Zadar	174
+Croatia	Bilje	4561	1874	County of Osijek-Baranja	174
+Croatia	Bilice	4379	1587	Šibenik-Knin	174
+Croatia	Bijelo Brdo	4552	1887	County of Osijek-Baranja	174
+Croatia	Bibinje	4407	1528	Zadar	174
+Croatia	Betina	4382	1560	Šibenik-Knin	174
+Croatia	Beretinec	4625	1630	Varaždin	174
+Croatia	Beravci	4515	1843	Brod-Posavina	174
+Croatia	Benkovac	4403	1561	Zadar	174
+Croatia	Beljevina	4556	1801	County of Osijek-Baranja	174
+Croatia	Belisce	4568	1841	County of Osijek-Baranja	174
+Croatia	Beli Manastir	4577	1860	County of Osijek-Baranja	174
+Croatia	Belica	4640	1652	Međimurje	174
+Croatia	Beletinec	4622	1631	Varaždin	174
+Croatia	Beketinci	4546	1848	County of Osijek-Baranja	174
+Croatia	Bednja	4623	1598	Varaždin	174
+Croatia	Bedenec	4624	1607	Varaždin	174
+Croatia	Bedekovcina	4604	1600	Krapina-Zagorje	174
+Croatia	Batrina	4519	1767	Brod-Posavina	174
+Croatia	Batina	4585	1885	County of Osijek-Baranja	174
+Croatia	Baska Voda	4336	1695	Split-Dalmatia	174
+Croatia	Baska	4497	1475	Primorje-Gorski Kotar	174
+Croatia	Bartolovec	4630	1644	Varaždin	174
+Croatia	Barbat	4474	1480	Primorje-Gorski Kotar	174
+Croatia	Bapska	4520	1926	Vukovar-Srijem	174
+Croatia	Banova Jaruga	4544	1689	Sisak-Moslavina	174
+Croatia	Banjole	4482	1387	Istria	174
+Croatia	Banjol	4475	1477	Primorje-Gorski Kotar	174
+Croatia	Bale	4504	1378	Istria	174
+Croatia	Bakar	4531	1453	Primorje-Gorski Kotar	174
+Croatia	Badljevina	4551	1719	Požega-Slavonia	174
+Croatia	Bacina	4308	1739	Dubrovnik-Neretva	174
+Croatia	Babina Greda	4512	1854	Vukovar-Srijem	174
+Croatia	Antunovac	4549	1868	County of Osijek-Baranja	174
+Croatia	Antin	4538	1875	Vukovar-Srijem	174
+Croatia	Andrijasevci	4522	1874	Vukovar-Srijem	174
+Croatia	Andrasevec	4599	1594	Krapina-Zagorje	174
+Croatia	Adamovec	4590	1616	Zagreb	174
+Croatia	Zvekovica	4258	1824	Dubrovnik-Neretva	174
+Croatia	Mala Gorica	4576	1578	Zagreb County	174
+Croatia	Gornji Stupnik	4575	1584	Zagreb County	174
+Croatia	Kladje	4578	1573	Zagreb County	174
+Croatia	Novaki	4580	1580	Zagreb County	174
+Croatia	Jankomir	4579	1590	Zagreb	174
+Croatia	Bestovje	4581	1582	Zagreb County	174
+Croatia	Novi Zagreb	4578	1598	Zagreb	174
+Croatia	Plano	4354	1628	Split-Dalmatia	174
+Croatia	Brodarica	4368	1592	Šibenik-Knin	174
+Croatia	Pavlovec-Zabocki	4602	1588	Krapina-Zagorje	174
+Croatia	Buzdohanj	4535	1449	Primorje-Gorski Kotar	174
+Croatia	Otric-Seoci	4316	1745	Dubrovnik-Neretva	174
+Croatia	Stasevica	4314	1743	Dubrovnik-Neretva	174
+Croatia	Donji Vinjani	4345	1724	Split-Dalmatia	174
+Croatia	Vukojevci	4548	1816	County of Osijek-Baranja	174
+Croatia	Vedrine	4362	1674	Split-Dalmatia	174
+Croatia	Godinjak	4524	1750	Brod-Posavina	174
+Croatia	Donje Mrzlo Polje	4546	1550	Karlovac	174
+Croatia	Mastrinka	4351	1628	Split-Dalmatia	174
+Croatia	Lipovljani	4540	1689	Sisak-Moslavina	174
+Croatia	Draskovec	4635	1668	Međimurje	174
+Croatia	Kukljica	4403	1525	Zadar	174
+Croatia	Preko	4408	1519	Zadar	174
+Croatia	Zlatar bistrica	4605	1609	Krapina-Zagorje	174
+Croatia	Madzarevo	4617	1631	Varaždin	174
+Croatia	Starigrad	4614	1681	Koprivnica-Križevci	174
+Croatia	Koprivnicki Ivanec	4620	1682	Koprivnica-Križevci	174
+Croatia	Cista Mlaka	4577	1618	Zagreb County	174
+Croatia	Blagusa	4593	1613	Zagreb	174
+Croatia	Podgradina	4418	1549	Zadar	174
+Croatia	Celine	4589	1640	Zagreb County	174
+Croatia	Nin	4424	1518	Zadar	174
+Croatia	Stari Grad	4443	1506	Zadar	174
+Croatia	Horvati	4572	1582	Zagreb	174
+Croatia	Oborovo	4591	1588	Zagreb County	174
+Croatia	Stubicka Slatina	4598	1587	Krapina-Zagorje	174
+Croatia	Kampor	4478	1472	Primorje-Gorski Kotar	174
+Croatia	Senkovec	4589	1570	Zagreb County	174
+Croatia	Vranovci	4518	1809	Brod-Posavina	174
+Croatia	Vidovci	4533	1771	Požega-Slavonia	174
+Croatia	Dervisaga	4533	1773	Požega-Slavonia	174
+Croatia	Bartolovci	4518	1793	Brod-Posavina	174
+Croatia	Borovo	4541	1898	Vukovar-Srijem	174
+Croatia	Brasina	4263	1820	Dubrovnik-Neretva	174
+Croatia	Cilipi	4255	1828	Dubrovnik-Neretva	174
+Croatia	Kovacic	4405	1622	Šibenik-Knin	174
+Croatia	Radosic	4370	1660	Split-Dalmatia	174
+Croatia	Celine	4364	1657	Split-Dalmatia	174
+Croatia	Suhac	4371	1664	Split-Dalmatia	174
+Croatia	Kamen	4351	1651	Split-Dalmatia	174
+Croatia	Kucine	4353	1653	Split-Dalmatia	174
+Croatia	Strazica	4335	1711	Split-Dalmatia	174
+Croatia	Zmijavci	4341	1721	Split-Dalmatia	174
+Croatia	Drum	4342	1718	Split-Dalmatia	174
+Croatia	Greda	4362	1669	Split-Dalmatia	174
+Croatia	Gornji Vinjani	4348	1724	Split-Dalmatia	174
+Croatia	Grabovci	4349	1720	Split-Dalmatia	174
+Croatia	Kraj	4314	1728	Split-Dalmatia	174
+Croatia	Grubine	4343	1716	Split-Dalmatia	174
+Croatia	Korenica	4522	1817	Brod-Posavina	174
+Croatia	Brijest	4552	1867	County of Osijek-Baranja	174
+Croatia	Livana	4553	1862	County of Osijek-Baranja	174
+Croatia	Posavski Bregi	4568	1635	Zagreb County	174
+Croatia	Hrastelnica	4550	1642	Sisak-Moslavina	174
+Croatia	Milanovac	4580	1739	Virovitica-Podravina	174
+Croatia	Murine	4545	1354	Istria	174
+Croatia	Karlovac	4549	1555	Karlovac	174
+Croatia	Centar	4581	1598	Zagreb	174
+Croatia	Cerovac Vukmanicki	4543	1561	Karlovac	174
+Croatia	Dramalj	4519	1467	Primorje-Gorski Kotar	174
+Croatia	Zaboric	4366	1595	Šibenik-Knin	174
+Croatia	Stubicke Toplice	4598	1593	Krapina-Zagorje	174
+Croatia	Viskovo	4538	1438	Primorje-Gorski Kotar	174
+Croatia	Lazina Cicka	4572	1614	Zagreb County	174
+Croatia	Velika Kosnica	4576	1608	Zagreb County	174
+Croatia	Poljana Cicka	4568	1618	Zagreb County	174
+Croatia	Donji Stupnik	4574	1586	Zagreb County	174
+Croatia	Grljevac	4348	1656	Split-Dalmatia	174
+Croatia	Hrascica	4632	1629	Varaždin	174
+Croatia	Mihotici	4536	1431	Primorje-Gorski Kotar	174
+Croatia	Turcin	4626	1636	Varaždin	174
+Croatia	Opric	4531	1427	Primorje-Gorski Kotar	174
+Croatia	Poljica	4352	1613	Split-Dalmatia	174
+Croatia	Pobri	4535	1431	Primorje-Gorski Kotar	174
+Croatia	Pjescana uvala	4484	1385	Istria	174
+Croatia	Kukci	4526	1363	Istria	174
+Croatia	Valbandon	4492	1381	Istria	174
+Croatia	Konjscina	4605	1617	Krapina-Zagorje	174
+Croatia	Vucetinec	4644	1637	Međimurje	174
+Croatia	Palit	4477	1476	Primorje-Gorski Kotar	174
+Croatia	Presika	4508	1412	Istria	174
+Croatia	Kapelica	4508	1410	Istria	174
+Croatia	Parag	4638	1631	Međimurje	174
+Croatia	Staro Pracno	4549	1635	Sisak-Moslavina	174
+Croatia	Pretetinec	4639	1637	Međimurje	174
+Croatia	Gornji Kursanec	4633	1636	Međimurje	174
+Croatia	Savska Ves	4637	1643	Međimurje	174
+Croatia	Piskorovec	4642	1658	Međimurje	174
+Croatia	Sibice	4586	1578	Zagreb County	174
+Croatia	Kopcevec	4580	1621	Zagreb County	174
+Croatia	Demerje	4573	1588	Zagreb	174
+Croatia	Veliko Polje	4574	1602	Zagreb	174
+Croatia	Lukarisce	4581	1628	Zagreb County	174
+Croatia	Soblinec	4586	1615	Zagreb	174
+Croatia	Dreznik Brezovicki	4572	1590	Zagreb	174
+Croatia	Presecno	4620	1635	Varaždin	174
+Croatia	Babinec	4637	1611	Varaždin	174
+Croatia	Sroki	4539	1438	Primorje-Gorski Kotar	174
+Croatia	Sarsoni	4539	1441	Primorje-Gorski Kotar	174
+Croatia	Brezje	4579	1579	Zagreb County	174
+Croatia	Mladenici	4538	1440	Primorje-Gorski Kotar	174
+Croatia	Postranje	4347	1714	Split-Dalmatia	174
+Croatia	Mavrinci	4535	1450	Primorje-Gorski Kotar	174
+Croatia	Kosi	4540	1437	Primorje-Gorski Kotar	174
+Croatia	Prekopakra	4544	1718	Požega-Slavonia	174
+Croatia	Lug Samoborski	4583	1570	Zagreb County	174
+Croatia	Mreznicki Varos	4544	1551	Karlovac	174
+Croatia	Hrastina Samoborska	4581	1574	Zagreb County	174
+Croatia	Donja Semnica	4612	1593	Krapina-Zagorje	174
+Croatia	Zavrsje Podbelsko	4621	1627	Varaždin	174
+Croatia	Garesnicki Brestovac	4561	1695	Bjelovar-Bilogora	174
+Croatia	Spickovina	4603	1596	Krapina-Zagorje	174
+Croatia	Klokovec	4609	1583	Krapina-Zagorje	174
+Croatia	Podgorje	4582	1735	Virovitica-Podravina	174
+Croatia	Cresnjevo	4625	1627	Varaždin	174
+Croatia	Podstrana - Miljevac	4349	1654	Split-Dalmatia	174
+Croatia	Podstrana - Zminjaca	4349	1655	Split-Dalmatia	174
+Croatia	Podstrana - Sveti Martin	4348	1656	Split-Dalmatia	174
+Croatia	Podstrana - Grbavac	4348	1656	Split-Dalmatia	174
+Croatia	Primosten Burnji	4361	1597	Šibenik-Knin	174
+Croatia	Bregi	4535	1430	Primorje-Gorski Kotar	174
+Croatia	Crnac	4544	1642	Sisak-Moslavina	174
+Croatia	Prudnice	4587	1573	Zagreb County	174
+Croatia	Korija	4585	1733	Virovitica-Podravina	174
+Croatia	Cemernica	4581	1744	Virovitica-Podravina	174
+Croatia	Zoljan	4548	1806	County of Osijek-Baranja	174
+Croatia	Benkovacko Selo	4404	1562	Zadar	174
+Croatia	Podstrana - Strozanac Gornji	4350	1654	Split-Dalmatia	174
+Croatia	Polje Krapinsko	4614	1588	Krapina-Zagorje	174
+Croatia	Samoborski Otok	4584	1573	Zagreb County	174
+Croatia	Lug Poznanovecki	4605	1602	Krapina-Zagorje	174
+Croatia	Ivanovci GJakovacki	4537	1841	County of Osijek-Baranja	174
+Croatia	Mokrice	4600	1590	Krapina-Zagorje	174
+Croatia	Drenje Brdovecko	4587	1571	Zagreb County	174
+Croatia	Lug Zabocki	4602	1592	Krapina-Zagorje	174
+Croatia	Kunovec Breg	4619	1676	Koprivnica-Križevci	174
+Croatia	Dubrava Zabocka	4602	1595	Krapina-Zagorje	174
+Croatia	Gornja Semnica	4616	1594	Krapina-Zagorje	174
+Croatia	Belajske Poljice	4544	1555	Karlovac	174
+Croatia	Ciglenica Zagorska	4608	1592	Krapina-Zagorje	174
+Croatia	Podgora Krapinska	4618	1586	Krapina-Zagorje	174
+Croatia	Gradna	4582	1573	Zagreb County	174
+Croatia	Podvrh	4583	1569	Zagreb County	174
+Croatia	Donji Macelj	4623	1584	Krapina-Zagorje	174
+Croatia	Calinec	4629	1618	Varaždin	174
+Croatia	Caginec	4571	1645	Zagreb County	174
+Croatia	Nova Mokosica	4267	1812	Dubrovnik-Neretva	174
+Croatia	Gornje Mrzlo Polje	4547	1550	Karlovac	174
+Croatia	Vugrovec	4588	1610	Zagreb	174
+Croatia	Prekvrsje	4590	1611	Zagreb	174
+Croatia	Paruzevina	4589	1613	Zagreb	174
+Croatia	Prozor	4485	1527	Lika-Senj	174
+Croatia	Rajic	4530	1711	Sisak-Moslavina	174
+Croatia	Podstrana - Sita	4350	1654	Split-Dalmatia	174
+Cuba	Zaza del Medio	2200	-7937	Sancti Spíritus Province	118
+Cuba	Yara	2027	-7695	Granma Province	118
+Cuba	Yaguajay	2233	-7924	Sancti Spíritus Province	118
+Cuba	Vinales	2262	-8371	Pinar del Río	118
+Cuba	Vibora Park	2308	-8235	Havana	118
+Cuba	Vertientes	2126	-7815	Camagüey	118
+Cuba	Venezuela	2174	-7879	Ciego de Ávila Province	118
+Cuba	Vega Alta	2255	-7982	Villa Clara Province	118
+Cuba	Vedado del Cotorro	2305	-8225	Havana	118
+Cuba	Vedado	2314	-8239	Havana	118
+Cuba	Varadero	2316	-8124	Matanzas Province	118
+Cuba	San German	2060	-7613	Holguín Province	118
+Cuba	Union de Reyes	2280	-8154	Matanzas Province	118
+Cuba	Trinidad	2180	-7998	Sancti Spíritus Province	118
+Cuba	Topes de Collantes	2192	-8002	Sancti Spíritus Province	118
+Cuba	Tarara	2317	-8221	Havana	118
+Cuba	Soroa	2280	-8301	Artemisa	118
+Cuba	Sibanicu	2124	-7753	Camagüey	118
+Cuba	Santo Domingo	2259	-8024	Villa Clara Province	118
+Cuba	Santiago de las Vegas	2297	-8239	Havana	118
+Cuba	Santiago de Cuba	2002	-7582	Santiago de Cuba Province	118
+Cuba	Santa Cruz del Sur	2072	-7800	Camagüey	118
+Cuba	Santa Cruz del Norte	2315	-8192	Mayabeque	118
+Cuba	Santa Clara	2241	-7997	Villa Clara Province	118
+Cuba	San Nicolas de Bari	2278	-8191	Mayabeque	118
+Cuba	San Miguel del Padron	2310	-8233	Havana	118
+Cuba	San Luis	2228	-8376	Pinar del Río	118
+Cuba	San Luis	2019	-7585	Santiago de Cuba Province	118
+Cuba	San Jose de las Lajas	2296	-8215	Mayabeque	118
+Cuba	San Francisco de Paula	2306	-8230	Havana	118
+Cuba	San Diego de Los Banos	2265	-8337	Pinar del Río	118
+Cuba	Sancti Spiritus	2193	-7944	Sancti Spíritus Province	118
+Cuba	San Cristobal	2272	-8306	Artemisa	118
+Cuba	San Antonio de los Banos	2289	-8250	Artemisa	118
+Cuba	Sagua la Grande	2281	-8008	Villa Clara Province	118
+Cuba	Sagua de Tanamo	2058	-7524	Holguín Province	118
+Cuba	Rodas	2234	-8056	Cienfuegos Province	118
+Cuba	Rio Guayabal de Yateras	2037	-7502	Guantánamo Province	118
+Cuba	Rio Cauto	2056	-7692	Granma Province	118
+Cuba	Remedios	2250	-7955	Villa Clara Province	118
+Cuba	Regla	2312	-8233	Havana	118
+Cuba	Ranchuelo	2237	-8015	Villa Clara Province	118
+Cuba	Rancho Veloz	2288	-8039	Villa Clara Province	118
+Cuba	Quivican	2282	-8236	Mayabeque	118
+Cuba	Quemado de Gueines	2279	-8025	Villa Clara Province	118
+Cuba	Puerto Padre	2120	-7660	Las Tunas Province	118
+Cuba	Puentes Grandes	2310	-8240	Havana	118
+Cuba	Primero de Enero	2195	-7843	Ciego de Ávila Province	118
+Cuba	Playa Baracoa	2305	-8257	Artemisa	118
+Cuba	Placetas	2231	-7965	Villa Clara Province	118
+Cuba	Pinar del Rio	2242	-8370	Pinar del Río	118
+Cuba	Pilon	1991	-7732	Granma Province	118
+Cuba	Perico	2277	-8102	Matanzas Province	118
+Cuba	Pedro Betancourt	2273	-8129	Matanzas Province	118
+Cuba	Palmira	2224	-8039	Cienfuegos Province	118
+Cuba	Palma Soriano	2021	-7599	Santiago de Cuba Province	118
+Cuba	Nuevitas	2155	-7727	Camagüey	118
+Cuba	Nueva Gerona	2189	-8281	Isla de la Juventud	118
+Cuba	Niquero	2005	-7758	Granma Province	118
+Cuba	Naranjito	2308	-8238	Havana	118
+Cuba	Moron	2211	-7863	Ciego de Ávila Province	118
+Cuba	Moa	2066	-7495	Holguín Province	118
+Cuba	Minas de Matahambre	2259	-8395	Pinar del Río	118
+Cuba	Minas	2149	-7761	Camagüey	118
+Cuba	Media Luna	2014	-7744	Granma Province	118
+Cuba	Matanzas	2304	-8158	Matanzas Province	118
+Cuba	Marti	2295	-8092	Matanzas Province	118
+Cuba	Mariel	2299	-8275	Artemisa	118
+Cuba	Marianao	2307	-8242	Havana	118
+Cuba	Manzanillo	2034	-7712	Granma Province	118
+Cuba	Mantua	2229	-8429	Pinar del Río	118
+Cuba	Mantilla	2307	-8234	Havana	118
+Cuba	Manicaragua	2215	-7998	Villa Clara Province	118
+Cuba	Manguito	2259	-8091	Matanzas Province	118
+Cuba	Manati	2131	-7693	Las Tunas Province	118
+Cuba	Maisi	2025	-7415	Guantánamo Province	118
+Cuba	Madruga	2291	-8186	Mayabeque	118
+Cuba	Los Palacios	2259	-8325	Pinar del Río	118
+Cuba	Los Arabos	2273	-8072	Matanzas Province	118
+Cuba	Limonar	2295	-8141	Matanzas Province	118
+Cuba	Leader	2303	-8225	Havana	118
+Cuba	Vibora	2309	-8237	Havana	118
+Cuba	Las Tunas	2096	-7695	Las Tunas Province	118
+Cuba	La Sierpe	2177	-7927	Sancti Spíritus Province	118
+Cuba	La Salud	2287	-8242	Mayabeque	118
+Cuba	La Luz	2253	-7980	Villa Clara Province	118
+Cuba	Lajas	2241	-8029	Cienfuegos Province	118
+Cuba	Havana	2313	-8238	Havana	118
+Cuba	Puerto Esperanza	2277	-8373	Pinar del Río	118
+Cuba	La Casualidad	2300	-8222	Mayabeque	118
+Cuba	Jovellanos	2280	-8119	Matanzas Province	118
+Cuba	Jobabo	2097	-7630	Holguín Province	118
+Cuba	Jobabo	2091	-7728	Las Tunas Province	118
+Cuba	Jiguani	2037	-7643	Granma Province	118
+Cuba	Jesus Menendez	2116	-7648	Las Tunas Province	118
+Cuba	Jatibonico	2194	-7917	Sancti Spíritus Province	118
+Cuba	Jaruco	2304	-8201	Mayabeque	118
+Cuba	Jamaica	2298	-8217	Mayabeque	118
+Cuba	Jagueey Grande	2253	-8113	Matanzas Province	118
+Cuba	Isabela de Sagua	2294	-8001	Villa Clara Province	118
+Cuba	Holguin	2089	-7626	Holguín Province	118
+Cuba	Guisa	2025	-7654	Granma Province	118
+Cuba	Gueira de Melena	2280	-8251	Artemisa	118
+Cuba	Gueines	2284	-8203	Mayabeque	118
+Cuba	Guayos	2205	-7946	Sancti Spíritus Province	118
+Cuba	Guantanamo	2014	-7521	Guantánamo Province	118
+Cuba	Guane	2220	-8408	Pinar del Río	118
+Cuba	Guanajay	2293	-8269	Artemisa	118
+Cuba	Guanabo	2317	-8214	Havana	118
+Cuba	Guanabacoa	2313	-8230	Havana	118
+Cuba	Guaimaro	2105	-7735	Camagüey	118
+Cuba	Gibara	2111	-7613	Holguín Province	118
+Cuba	Fontanar	2302	-8241	Havana	118
+Cuba	Fomento	2210	-7972	Sancti Spíritus Province	118
+Cuba	Florida	2153	-7823	Camagüey	118
+Cuba	Florencia	2215	-7897	Ciego de Ávila Province	118
+Cuba	Esperanza	2245	-8010	Villa Clara Province	118
+Cuba	Esmeralda	2185	-7812	Camagüey	118
+Cuba	Encrucijada	2262	-7987	Villa Clara Province	118
+Cuba	El Corojal	2296	-8320	Artemisa	118
+Cuba	El Cobre	2005	-7595	Santiago de Cuba Province	118
+Cuba	El Caney	2130	-7848	Camagüey	118
+Cuba	Cumanayagua	2215	-8020	Cienfuegos Province	118
+Cuba	Cueto	2065	-7593	Holguín Province	118
+Cuba	Cruces	2234	-8027	Cienfuegos Province	118
+Cuba	Corralillo	2298	-8059	Villa Clara Province	118
+Cuba	Contramaestre	2030	-7625	Santiago de Cuba Province	118
+Cuba	Consolacion del Sur	2250	-8351	Pinar del Río	118
+Cuba	Condado	2188	-7984	Sancti Spíritus Province	118
+Cuba	Colon	2272	-8090	Matanzas Province	118
+Cuba	Colombia	2099	-7743	Las Tunas Province	118
+Cuba	Cojimar	2316	-8230	Havana	118
+Cuba	Ciro Redondo	2202	-7870	Ciego de Ávila Province	118
+Cuba	Cifuentes	2265	-8005	Villa Clara Province	118
+Cuba	Cienfuegos	2215	-8045	Cienfuegos Province	118
+Cuba	Ciego de Avila	2184	-7876	Ciego de Ávila Province	118
+Cuba	Chambas	2220	-7891	Ciego de Ávila Province	118
+Cuba	Cerro	2311	-8239	Havana	118
+Cuba	Cauto Cristo	2056	-7647	Granma Province	118
+Cuba	Casablanca	2314	-8234	Havana	118
+Cuba	Luis Arcos Bergnes	2250	-7982	Villa Clara Province	118
+Cuba	Cardenas	2304	-8121	Matanzas Province	118
+Cuba	Candelaria	2274	-8296	Artemisa	118
+Cuba	Campo Florido	2281	-8100	Matanzas Province	118
+Cuba	Campechuela	2023	-7728	Granma Province	118
+Cuba	Camajuani	2248	-7975	Villa Clara Province	118
+Cuba	Camagueey	2138	-7792	Camagüey	118
+Cuba	Calimete	2253	-8091	Matanzas Province	118
+Cuba	Calabazar de Sagua	2265	-7990	Villa Clara Province	118
+Cuba	Caibarien	2252	-7947	Villa Clara Province	118
+Cuba	Cacocum	2074	-7633	Holguín Province	118
+Cuba	Cabanas	2298	-8292	Artemisa	118
+Cuba	Cabaiguan	2208	-7950	Sancti Spíritus Province	118
+Cuba	Bolondron	2276	-8145	Matanzas Province	118
+Cuba	Bejucal	2293	-8239	Mayabeque	118
+Cuba	Bayamo	2037	-7664	Granma Province	118
+Cuba	Bauta	2298	-8255	Artemisa	118
+Cuba	Batabano	2272	-8229	Mayabeque	118
+Cuba	Bartolome Maso	2017	-7694	Granma Province	118
+Cuba	Baragua	2168	-7863	Ciego de Ávila Province	118
+Cuba	Baracoa	2035	-7450	Guantánamo Province	118
+Cuba	Banes	2096	-7572	Holguín Province	118
+Cuba	Balcon de la Lisa	2305	-8245	Havana	118
+Cuba	Bahia Honda	2290	-8316	Artemisa	118
+Cuba	Artemisa	2281	-8276	Artemisa	118
+Cuba	Arroyo Naranjo	2304	-8238	Havana	118
+Cuba	Amancio	2082	-7758	Las Tunas Province	118
+Cuba	Alta Habana	2306	-8240	Havana	118
+Cuba	Alquizar	2281	-8258	Artemisa	118
+Cuba	Almendares	2311	-8242	Havana	118
+Cuba	Alamar	2316	-8228	Havana	118
+Cuba	Alacranes	2277	-8157	Matanzas Province	118
+Cuba	Aguada de Pasajeros	2239	-8085	Cienfuegos Province	118
+Cuba	Aguada de Moya	2255	-7972	Villa Clara Province	118
+Cuba	Abreus	2228	-8057	Cienfuegos Province	118
+Cuba	Ciudad Camilo Cienfuegos	2316	-8233	Havana	118
+Cuba	Centro Habana	2314	-8236	Havana	118
+Cuba	La Habana Vieja	2313	-8235	Havana	118
+Cuba	Australia	2250	-8113	Matanzas Province	118
+Cuba	Jimaguayu	2124	-7783	Camagüey	118
+Cuba	Crucero Carmita	2246	-7979	Villa Clara Province	118
+Cuba	Boyeros	2301	-8240	Havana	118
+Cuba	Diez de Octubre	2309	-8236	Havana	118
+Cuba	Plaza de la Revolucion	2312	-8239	Havana	118
+Cuba	Chorreron	2253	-7971	Villa Clara Province	118
+Cuba	Naval Station Guantanamo Bay	1992	-7514	Guantánamo Province	119
+Curacao	Willemstad	1212	-6889		121
+Curacao	Sint Michiel Liber	1215	-6898		121
+Curacao	Santa Rosa	1212	-6888		121
+Curacao	Salina	1210	-6890		121
+Curacao	Sabana Westpunt	1237	-6915		121
+Curacao	Otrabanda	1211	-6894		121
+Curacao	Dorp Soto	1228	-6911		121
+Curacao	Brievengat	1215	-6890		121
+Curacao	Barber	1229	-6907		121
+Curacao	St. Michiel	1214	-6899		121
+Curacao	Grote Berg	1219	-6900		121
+Curacao	Bandariba	1209	-6883		121
+Curacao	Bandabou	1227	-6907		121
+Cyprus	Protaras	3501	3406	Ammochostos	123
+Cyprus	Zygi	3473	3334	Larnaka	123
+Cyprus	Ypsonas	3469	3296	Limassol	123
+Cyprus	Giolou	3492	3247	Pafos	123
+Cyprus	Aigialousa	3554	3419	Ammochostos	124
+Cyprus	Germasogeia	3472	3308	Limassol	123
+Cyprus	Geri	3511	3342	Nicosia	123
+Cyprus	Xylotymbou	3502	3374	Larnaka	123
+Cyprus	Xylofagou	3498	3385	Larnaka	123
+Cyprus	Tseri	3507	3332	Nicosia	123
+Cyprus	Voroklini	3498	3366	Larnaka	123
+Cyprus	Tsada	3484	3247	Pafos	123
+Cyprus	Troulloi	3503	3362	Larnaka	123
+Cyprus	Trikomo	3529	3389	Ammochostos	124
+Cyprus	Trachoni	3466	3297		123
+Cyprus	Timi	3473	3252	Pafos	123
+Cyprus	Tersefanou	3485	3355	Larnaka	123
+Cyprus	Tala	3484	3243	Pafos	123
+Cyprus	Strovolos	3515	3333	Nicosia	123
+Cyprus	Stroumpi	3489	3248	Pafos	123
+Cyprus	Sotira	3471	3286	Limassol	123
+Cyprus	Sia	3496	3339	Nicosia	123
+Cyprus	Rizokarpaso	3560	3438	Ammochostos	124
+Cyprus	Pyrgos	3474	3318	Limassol	123
+Cyprus	Pyla	3500	3369	Larnaka	123
+Cyprus	Psimolofou	3506	3326	Nicosia	123
+Cyprus	Psevdas	3494	3346	Larnaka	123
+Cyprus	Potami	3510	3303	Nicosia	123
+Cyprus	Pomos	3516	3255	Pafos	123
+Cyprus	Polis	3503	3243	Pafos	123
+Cyprus	Polemi	3489	3251	Pafos	123
+Cyprus	Pissouri	3467	3270	Limassol	123
+Cyprus	Frenaros	3504	3392	Ammochostos	123
+Cyprus	Pegeia	3488	3238	Pafos	123
+Cyprus	Perivolia	3483	3358	Larnaka	123
+Cyprus	Peristerona	3513	3308	Nicosia	123
+Cyprus	Pergamos	3504	3371	Larnaka	124
+Cyprus	Pera	3503	3325	Nicosia	123
+Cyprus	Pelendri	3490	3297	Limassol	123
+Cyprus	Parekklisha	3475	3316	Limassol	123
+Cyprus	Paralimni	3504	3398	Ammochostos	123
+Cyprus	Paphos	3478	3242	Pafos	123
+Cyprus	Pano Polemidia	3471	3299	Limassol	123
+Cyprus	Pano Panagia	3492	3263	Pafos	123
+Cyprus	Pano Lefkara	3482	3328	Larnaka	123
+Cyprus	Pano Kivides	3476	3286	Limassol	123
+Cyprus	Pano Deftera	3508	3327	Nicosia	123
+Cyprus	Palodeia	3475	3301	Limassol	123
+Cyprus	Pachna	3478	3279	Limassol	123
+Cyprus	Orounta	3510	3309	Nicosia	123
+Cyprus	Ormidhia	3499	3378	Larnaka	123
+Cyprus	Nicosia	3517	3335	Nicosia	123
+Cyprus	Mouttagiaka	3472	3310	Limassol	123
+Cyprus	Mosfiloti	3495	3343	Larnaka	123
+Cyprus	Morfou	3520	3299	Nicosia	124
+Cyprus	Mitsero	3504	3312	Nicosia	123
+Cyprus	Mesogi	3482	3246	Pafos	123
+Cyprus	Mesa Chorio	3481	3246	Pafos	123
+Cyprus	Meneou	3486	3359	Larnaka	123
+Cyprus	Mazotos	3480	3349	Larnaka	123
+Cyprus	Mathiatis	3496	3334	Nicosia	123
+Cyprus	Maroni	3476	3336	Larnaka	123
+Cyprus	Mammari	3518	3320	Nicosia	123
+Cyprus	Lythrodontas	3495	3330	Nicosia	123
+Cyprus	Lympia	3500	3346	Nicosia	123
+Cyprus	Livadia	3496	3363	Larnaka	123
+Cyprus	Liopetri	3501	3389	Ammochostos	123
+Cyprus	Limassol	3468	3304	Limassol	123
+Cyprus	Leonarisso	3547	3414	Ammochostos	124
+Cyprus	Lempa	3481	3241	Pafos	123
+Cyprus	Lefkonoiko	3526	3373	Ammochostos	124
+Cyprus	Lefka	3511	3285	Nicosia	124
+Cyprus	Larnaca	3492	3363	Larnaka	123
+Cyprus	Lapithos	3534	3317	Keryneia	124
+Cyprus	Kyrenia	3534	3332	Keryneia	124
+Cyprus	Kyperounta	3494	3298	Limassol	123
+Cyprus	Kouklia	3471	3257	Pafos	123
+Cyprus	Kornos	3492	3340	Larnaka	123
+Cyprus	Korakou	3504	3289	Nicosia	123
+Cyprus	Kofinou	3482	3339	Larnaka	123
+Cyprus	Konia	3479	3246	Pafos	123
+Cyprus	Kolossi	3467	3293	Larnaka	123
+Cyprus	Kokkinotrimithia	3515	3320	Nicosia	123
+Cyprus	Klirou	3502	3318	Nicosia	123
+Cyprus	Kiti	3485	3358	Larnaka	123
+Cyprus	Kissonerga	3482	3240	Pafos	123
+Cyprus	Chlorakas	3480	3241	Pafos	123
+Cyprus	Choirokoitia	3480	3334	Larnaka	123
+Cyprus	Kato Pyrgos	3518	3269	Nicosia	123
+Cyprus	Kato Polemidia	3470	3299	Limassol	123
+Cyprus	Kato Lakatameia	3512	3333	Nicosia	123
+Cyprus	Kato Deftera	3508	3328	Nicosia	123
+Cyprus	Kalo Chorio	3493	3354	Larnaka	123
+Cyprus	Kalavasos	3476	3331	Larnaka	123
+Cyprus	Kakopetria	3499	3290	Nicosia	123
+Cyprus	Galata	3500	3290	Nicosia	123
+Cyprus	Famagusta	3512	3394	Ammochostos	124
+Cyprus	Aglantzia	3515	3340	Nicosia	123
+Cyprus	Evrychou	3504	3290	Nicosia	123
+Cyprus	Avdimou	3469	3276	Limassol	123
+Cyprus	Erimi	3468	3292	Limassol	123
+Cyprus	Episkopeio	3504	3325	Nicosia	123
+Cyprus	Egkomi	3516	3388	Ammochostos	124
+Cyprus	Emba	3481	3242	Pafos	123
+Cyprus	Dhromolaxia	3488	3359	Larnaka	123
+Cyprus	Deryneia	3506	3396	Ammochostos	123
+Cyprus	Dali	3502	3342	Nicosia	123
+Cyprus	Agios Tychon	3473	3314	Larnaka	123
+Cyprus	Agios Dometios	3517	3334	Nicosia	123
+Cyprus	Ayia Napa	3498	3400	Ammochostos	123
+Cyprus	Avgorou	3504	3384	Ammochostos	123
+Cyprus	Achna	3506	3378	Ammochostos	124
+Cyprus	Athienou	3506	3354	Larnaka	123
+Cyprus	Astromeritis	3514	3304	Nicosia	123
+Cyprus	Ergates	3505	3324	Nicosia	123
+Cyprus	Argaka	3507	3249	Pafos	123
+Cyprus	Aradippou	3495	3359	Larnaka	123
+Cyprus	Arediou	3505	3320	Nicosia	123
+Cyprus	Anarita	3474	3253	Pafos	123
+Cyprus	Anafotida	3482	3346	Larnaka	123
+Cyprus	Alethriko	3486	3349	Larnaka	123
+Cyprus	Alampra	3499	3340	Nicosia	123
+Cyprus	Acheritou	3510	3386	Ammochostos	124
+Cyprus	Akaki	3513	3313	Nicosia	123
+Cyprus	Agros	3492	3302	Limassol	123
+Cyprus	Meniko	3511	3314	Nicosia	123
+Cyprus	Geroskipou	3476	3245	Pafos	123
+Democratic Republic of the Congo	Yangambi	77	2444	Tshopo	97
+Democratic Republic of the Congo	Watsa	304	2954	Haut-Uele	97
+Democratic Republic of the Congo	Wamba	215	2799	Haut-Uele	97
+Democratic Republic of the Congo	Uvira	-340	2914	South Kivu	97
+Democratic Republic of the Congo	Tshikapa	-642	2080	Kasai	97
+Democratic Republic of the Congo	Sake	-157	2904	North Kivu	97
+Democratic Republic of the Congo	Rutshuru	-119	2945	North Kivu	97
+Democratic Republic of the Congo	Pweto	-847	2890	Haut-Katanga	97
+Democratic Republic of the Congo	Pepa	-770	2978	Tanganyika	97
+Democratic Republic of the Congo	Nyunzu	-596	2802	Tanganyika	97
+Democratic Republic of the Congo	Mwene-Ditu	-701	2345	Lomami	97
+Democratic Republic of the Congo	Mweka	-485	2156	Kasai	97
+Democratic Republic of the Congo	Mulongo	-783	2700	Haut-Lomami	97
+Democratic Republic of the Congo	Mangbwalu	194	3004	Ituri	97
+Democratic Republic of the Congo	Baudhuinville	-708	2974	Tanganyika	97
+Democratic Republic of the Congo	Miabi	-622	2339	East Kasai	97
+Democratic Republic of the Congo	Mbuji-Mayi	-614	2359	East Kasai	97
+Democratic Republic of the Congo	Manono	-730	2740	Tanganyika	97
+Democratic Republic of the Congo	Malemba-Nkulu	-804	2680	Haut-Lomami	97
+Democratic Republic of the Congo	Lusambo	-498	2344	Sankuru	97
+Democratic Republic of the Congo	Luputa	-716	2370	Lomami	97
+Democratic Republic of the Congo	Lukula	-387	2388	Sankuru	97
+Democratic Republic of the Congo	Luebo	-535	2142	Kasai	97
+Democratic Republic of the Congo	Lubero	-16	2924	North Kivu	97
+Democratic Republic of the Congo	Lubao	-539	2575	Lomami	97
+Democratic Republic of the Congo	Lodja	-352	2360	Sankuru	97
+Democratic Republic of the Congo	Lisala	215	2152	Mongala	98
+Democratic Republic of the Congo	Kongolo	-539	2700	Tanganyika	97
+Democratic Republic of the Congo	Kisangani	52	2519	Tshopo	97
+Democratic Republic of the Congo	Kirumba	-109	2929	North Kivu	97
+Democratic Republic of the Congo	Kipamba	-821	2642	Haut-Lomami	97
+Democratic Republic of the Congo	Kindu	-294	2592	Maniema	97
+Democratic Republic of the Congo	Kayna	-61	2917	North Kivu	97
+Democratic Republic of the Congo	Katwa	9	2931	North Kivu	97
+Democratic Republic of the Congo	Katanda	-83	2936	North Kivu	97
+Democratic Republic of the Congo	Kasongo	-443	2667	Maniema	97
+Democratic Republic of the Congo	Kanyobagonga	-70	2917	North Kivu	97
+Democratic Republic of the Congo	Kanyama	-752	2417	Haut-Lomami	97
+Democratic Republic of the Congo	Kananga	-590	2242	Kasai-Central	97
+Democratic Republic of the Congo	Kampene	-360	2667	Maniema	97
+Democratic Republic of the Congo	Kamina	-874	2500	Haut-Lomami	97
+Democratic Republic of the Congo	Kalima	-549	2822	Tanganyika	97
+Democratic Republic of the Congo	Kalemie	-595	2919	Tanganyika	97
+Democratic Republic of the Congo	Kabinda	-614	2448	Lomami	97
+Democratic Republic of the Congo	Kabeya-Kamwanga	-600	2325	East Kasai	97
+Democratic Republic of the Congo	Kabare	-250	2879	South Kivu	97
+Democratic Republic of the Congo	Kabalo	-605	2691	Tanganyika	97
+Democratic Republic of the Congo	Isiro	277	2762	Haut-Uele	97
+Democratic Republic of the Congo	Isamba	-403	2198	Kasai	97
+Democratic Republic of the Congo	Ilebo	-433	2059	Kasai	97
+Democratic Republic of the Congo	Goma	-167	2923	North Kivu	97
+Democratic Republic of the Congo	Gbadolite	428	2100	Nord-Ubangi	98
+Democratic Republic of the Congo	Gandajika	-675	2395	Lomami	97
+Democratic Republic of the Congo	Djugu	192	3050	Ituri	97
+Democratic Republic of the Congo	Demba	-550	2227	Kasai-Central	97
+Democratic Republic of the Congo	Butembo	14	2929	North Kivu	97
+Democratic Republic of the Congo	Buta	279	2473	Bas-Uele	97
+Democratic Republic of the Congo	Businga	334	2089	Nord-Ubangi	98
+Democratic Republic of the Congo	Bunia	156	3025	Ituri	97
+Democratic Republic of the Congo	Bumba	219	2247	Mongala	98
+Democratic Republic of the Congo	Bukavu	-249	2884	South Kivu	97
+Democratic Republic of the Congo	Bukama	-920	2585	Haut-Lomami	97
+Democratic Republic of the Congo	Bongandanga	151	2107	Mongala	98
+Democratic Republic of the Congo	Bondo	381	2369	Bas-Uele	97
+Democratic Republic of the Congo	Boende	-28	2088	Tshuapa	98
+Democratic Republic of the Congo	Binga	237	2050	Mongala	98
+Democratic Republic of the Congo	Beni	49	2947	North Kivu	97
+Democratic Republic of the Congo	Basoko	124	2362	Tshopo	97
+Democratic Republic of the Congo	Bakwa	413	2740	Haut-Uele	97
+Democratic Republic of the Congo	Babamba	18	2748	Tshopo	97
+Democratic Republic of the Congo	Aru	286	3084	Ituri	97
+Democratic Republic of the Congo	Aketi	274	2378	Bas-Uele	97
+Democratic Republic of the Congo	Tshilenge	-1097	2290	Lualaba	97
+Democratic Republic of the Congo	Mokambo	-1243	2835	Haut-Katanga	97
+Democratic Republic of the Congo	Malemba	-1038	2455	Lualaba	97
+Democratic Republic of the Congo	Lubumbashi	-1166	2748	Haut-Katanga	97
+Democratic Republic of the Congo	Likasi	-1098	2674	Haut-Katanga	97
+Democratic Republic of the Congo	Kolwezi	-1071	2547	Lualaba	97
+Democratic Republic of the Congo	Kipushi	-1176	2725	Haut-Katanga	97
+Democratic Republic of the Congo	Kambove	-1087	2660	Haut-Katanga	97
+Democratic Republic of the Congo	Fungurume	-1062	2632	Lualaba	97
+Democratic Republic of the Congo	Zongo	434	1859	Sud-Ubangi	98
+Democratic Republic of the Congo	Tshela	-500	1295	Bas-Congo	98
+Democratic Republic of the Congo	Nioki	-272	1769	Mai-Ndombe	98
+Democratic Republic of the Congo	Mushie	-302	1692	Mai-Ndombe	98
+Democratic Republic of the Congo	Moanda	-593	1237	Bas-Congo	98
+Democratic Republic of the Congo	Mbanza-Ngungu	-526	1486	Bas-Congo	98
+Democratic Republic of the Congo	Mbandaka	5	1826	Équateur	98
+Democratic Republic of the Congo	Matadi	-584	1346	Bas-Congo	98
+Democratic Republic of the Congo	Masi-Manimba	-478	1789	Kwilu	98
+Democratic Republic of the Congo	Mangai	-402	1953	Kwilu	98
+Democratic Republic of the Congo	Lukolela	-106	1718	Équateur	98
+Democratic Republic of the Congo	Libenge	365	1864	Sud-Ubangi	98
+Democratic Republic of the Congo	Kutu	-272	1815	Mai-Ndombe	98
+Democratic Republic of the Congo	Kinshasa	-433	1531	Kinshasa	98
+Democratic Republic of the Congo	Kimpese	-556	1443	Bas-Congo	98
+Democratic Republic of the Congo	Kikwit	-504	1882	Kwilu	98
+Democratic Republic of the Congo	Kenge	-577	1366	Bas-Congo	98
+Democratic Republic of the Congo	Kasongo-Lunda	-648	1682	Kwango	98
+Democratic Republic of the Congo	Kasangulu	-458	1517	Bas-Congo	98
+Democratic Republic of the Congo	Inongo	-193	1829	Mai-Ndombe	98
+Democratic Republic of the Congo	Inkisi	-513	1505	Bas-Congo	98
+Democratic Republic of the Congo	Idiofa	-497	1959	Kwilu	98
+Democratic Republic of the Congo	Gemena	326	1977	Sud-Ubangi	98
+Democratic Republic of the Congo	Dungu	-362	1885	Mai-Ndombe	98
+Democratic Republic of the Congo	Dibaya-Lubwe	-416	1986	Kwilu	98
+Democratic Republic of the Congo	Bulungu	-454	1860	Kwilu	98
+Democratic Republic of the Congo	Bosobolo	419	1988	Nord-Ubangi	98
+Democratic Republic of the Congo	Boma	-585	1305	Bas-Congo	98
+Democratic Republic of the Congo	Bolobo	-216	1623	Mai-Ndombe	98
+Democratic Republic of the Congo	Bolenge	0	1822	Équateur	98
+Democratic Republic of the Congo	Basankusu	122	1980	Équateur	98
+Democratic Republic of the Congo	Bandundu Province	-332	1738	Kwilu	98
+Democratic Republic of the Congo	Masina	-438	1539	Kinshasa	98
+Democratic Republic of the Congo	Hyosha	70	2952	North Kivu	97
+Democratic Republic of the Congo	Mwene	-982	2287	Lualaba	97
+Democratic Republic of the Congo	Kituku	-758	3021	Tanganyika	97
+Democratic Republic of the Congo	Mangina	60	2931	North Kivu	97
+Denmark	Vra	5735	994	North Denmark	130
+Denmark	Vordingborg	5501	1191	Zealand	130
+Denmark	Vorbasse	5563	908	South Denmark	130
+Denmark	Vojens	5525	931	South Denmark	130
+Denmark	Voersa	5721	1049	North Denmark	130
+Denmark	Vodskov	5711	1002	North Denmark	130
+Denmark	Vivild	5648	1045	Central Jutland	130
+Denmark	Vissenbjerg	5538	1014	South Denmark	130
+Denmark	Virklund	5613	956	Central Jutland	130
+Denmark	Vipperod	5567	1174	Zealand	130
+Denmark	Vindinge	5562	1214	Zealand	130
+Denmark	Vinderup	5648	878	Central Jutland	130
+Denmark	Vindeby	5504	1061	South Denmark	130
+Denmark	Vildbjerg	5620	877	Central Jutland	130
+Denmark	Vigerslev	5566	1248	Capital Region	130
+Denmark	Videbaek	5609	863	Central Jutland	130
+Denmark	Viby	5612	1015	Central Jutland	130
+Denmark	Viby	5555	1202	Zealand	130
+Denmark	Viborg	5645	940	Central Jutland	130
+Denmark	Vaeggerlose	5471	1193	Zealand	130
+Denmark	Vestervig	5676	832	North Denmark	130
+Denmark	Vester-Skerninge	5507	1046	South Denmark	130
+Denmark	Vester Hornum	5683	936	North Denmark	130
+Denmark	Vester Hassing	5707	1013	North Denmark	130
+Denmark	Vestbjerg	5713	996	North Denmark	130
+Denmark	Vemb	5634	834	Central Jutland	130
+Denmark	Vekso	5575	1224	Capital Region	130
+Denmark	Vejle	5571	954	South Denmark	130
+Denmark	Vejen	5548	914	South Denmark	130
+Denmark	Varde	5562	848	South Denmark	130
+Denmark	Vanlose	5568	1249	Capital Region	130
+Denmark	Vammen	5653	957	Central Jutland	130
+Denmark	Vamdrup	5543	928	South Denmark	130
+Denmark	Vallensbaek	5562	1239	Capital Region	130
+Denmark	Valby	5567	1251	Capital Region	130
+Denmark	Vadum	5712	986	North Denmark	130
+Denmark	Undlose	5560	1159	Zealand	130
+Denmark	Ulstrup	5639	979	Central Jutland	130
+Denmark	Ullerslev	5536	1065	South Denmark	130
+Denmark	Ulfborg	5627	832	Central Jutland	130
+Denmark	Uldum	5585	959	Central Jutland	130
+Denmark	Tylstrup	5719	995	North Denmark	130
+Denmark	Tune	5559	1217	Zealand	130
+Denmark	Trorod	5584	1254	Capital Region	130
+Denmark	Troense	5503	1064	South Denmark	130
+Denmark	Trige	5625	1015	Central Jutland	130
+Denmark	Tranekaer	5500	1084	South Denmark	130
+Denmark	Tranebjerg	5583	1060	Central Jutland	130
+Denmark	Tranbjerg	5610	1014	Central Jutland	130
+Denmark	Toreby	5475	1179	Zealand	130
+Denmark	Torring	5585	948	Central Jutland	130
+Denmark	Tonder	5493	887	South Denmark	130
+Denmark	Tollose	5561	1177	Zealand	130
+Denmark	Tommerup Stationsby	5535	1018	South Denmark	130
+Denmark	Tommerup	5532	1021	South Denmark	130
+Denmark	Toftlund	5519	907	South Denmark	130
+Denmark	Tjaereborg	5546	858	South Denmark	130
+Denmark	Tisvilde	5606	1210	Capital Region	130
+Denmark	Tistrup	5572	861	South Denmark	130
+Denmark	Tinglev	5494	926	South Denmark	130
+Denmark	Tim	5620	831	Central Jutland	130
+Denmark	Tilst	5619	1011	Central Jutland	130
+Denmark	Tikob	5602	1245	Capital Region	130
+Denmark	Thyboron	5670	821	Central Jutland	130
+Denmark	Thuro By	5505	1066	South Denmark	130
+Denmark	Thorso	5630	979	Central Jutland	130
+Denmark	Thisted	5696	869	North Denmark	130
+Denmark	Them	5609	955	Central Jutland	130
+Denmark	Tejn	5525	1484	Capital Region	130
+Denmark	Taulov	5555	962	South Denmark	130
+Denmark	Taastrup	5565	1230	Capital Region	130
+Denmark	Tars	5738	1012	North Denmark	130
+Denmark	Tarnby	5563	1260	Capital Region	130
+Denmark	Tarm	5591	853	Central Jutland	130
+Denmark	Svogerslev	5563	1201	Zealand	130
+Denmark	Svinninge	5588	1161	Zealand	130
+Denmark	Svinninge	5572	1147	Zealand	130
+Denmark	Svenstrup	5697	985	North Denmark	130
+Denmark	Svenstrup	5660	994	North Denmark	130
+Denmark	Svendborg	5506	1061	South Denmark	130
+Denmark	Svejbaek	5613	963	Central Jutland	130
+Denmark	Svebolle	5565	1129	Zealand	130
+Denmark	Svaneke	5514	1514	Capital Region	130
+Denmark	Sunds	5621	901	Central Jutland	130
+Denmark	Sulsted	5716	996	North Denmark	130
+Denmark	Studstrup	5626	1034	Central Jutland	130
+Denmark	Stubbekobing	5489	1204	Zealand	130
+Denmark	Struer	5649	859	Central Jutland	130
+Denmark	Stroby Egede	5541	1225	Zealand	130
+Denmark	Strib	5554	977	South Denmark	130
+Denmark	Strandby	5749	1050	North Denmark	130
+Denmark	Storvorde	5700	1010	North Denmark	130
+Denmark	Store Merlose	5554	1171	Zealand	130
+Denmark	Store Heddinge	5531	1239	Zealand	130
+Denmark	Store Darum	5543	865	South Denmark	130
+Denmark	Store Damme	5492	1216	Zealand	130
+Denmark	Store Andst	5548	923	South Denmark	130
+Denmark	Stovring	5689	984	North Denmark	130
+Denmark	Stoholm	5648	915	Central Jutland	130
+Denmark	Stilling	5606	999	Central Jutland	130
+Denmark	Stige	5544	1041	South Denmark	130
+Denmark	Stensved	5500	1203	Zealand	130
+Denmark	Stenlose	5577	1220	Capital Region	130
+Denmark	Stenlille	5554	1159	Zealand	130
+Denmark	Stege	5499	1228	Zealand	130
+Denmark	Stavtrup	5613	1012	Central Jutland	130
+Denmark	Stavnsholt	5581	1241	Capital Region	130
+Denmark	Starup	5524	954	South Denmark	130
+Denmark	Saerslev	5551	1018	South Denmark	130
+Denmark	Spentrup	5654	1004	Central Jutland	130
+Denmark	Soro	5543	1156	Zealand	130
+Denmark	Sovang	5557	1262	Capital Region	130
+Denmark	Sonderso	5549	1026	South Denmark	130
+Denmark	Sonderborg	5491	979	South Denmark	130
+Denmark	Sonder Bjert	5545	957	South Denmark	130
+Denmark	Sollested	5481	1127	Zealand	130
+Denmark	Soften	5624	1009	Central Jutland	130
+Denmark	Solrod Strand	5553	1222	Zealand	130
+Denmark	Solrod	5554	1218	Zealand	130
+Denmark	Solbjerg	5604	1009	Central Jutland	130
+Denmark	Snoghoj	5552	972	South Denmark	130
+Denmark	Snogebaek	5503	1512	Capital Region	130
+Denmark	Snejbjerg	5613	890	Central Jutland	130
+Denmark	Smorumnedre	5574	1230	Capital Region	130
+Denmark	Slangerup	5585	1218	Capital Region	130
+Denmark	Slagelse	5540	1135	Zealand	130
+Denmark	Skaevinge	5591	1215	Capital Region	130
+Denmark	Skaerbaek	5516	877	South Denmark	130
+Denmark	Skovby	5616	995	Central Jutland	130
+Denmark	Skorping	5684	989	North Denmark	130
+Denmark	Skodsborg	5582	1257	Capital Region	130
+Denmark	Skaelskor	5525	1129	Zealand	130
+Denmark	Skjern	5595	850	Central Jutland	130
+Denmark	Skive	5657	903	Central Jutland	130
+Denmark	Skibby	5575	1196	Capital Region	130
+Denmark	Skanderborg	5603	993	Central Jutland	130
+Denmark	Skals	5656	940	Central Jutland	130
+Denmark	Skagen	5772	1058	North Denmark	130
+Denmark	Sindal	5747	1020	North Denmark	130
+Denmark	Silkeborg	5617	955	Central Jutland	130
+Denmark	Seem	5531	882	South Denmark	130
+Denmark	Seden	5543	1044	South Denmark	130
+Denmark	Saeby	5733	1052	North Denmark	130
+Denmark	Sandved	5526	1152	Zealand	130
+Denmark	Sakskobing	5480	1163	Zealand	130
+Denmark	Sabro	5621	1003	Central Jutland	130
+Denmark	Ryslinge	5524	1054	South Denmark	130
+Denmark	Ryomgard	5638	1050	Central Jutland	130
+Denmark	Ry	5609	977	Central Jutland	130
+Denmark	Ruds-Vedby	5554	1138	Zealand	130
+Denmark	Rudkobing	5494	1071	South Denmark	130
+Denmark	Roskilde	5564	1208	Zealand	130
+Denmark	Rorvig	5594	1175	Zealand	130
+Denmark	Ronnede	5526	1202	Zealand	130
+Denmark	Ronne	5510	1471	Capital Region	130
+Denmark	Ronde	5630	1048	Central Jutland	130
+Denmark	Rodvig	5526	1238	Zealand	130
+Denmark	Rodovre	5568	1245	Capital Region	130
+Denmark	Rodekro	5507	934	South Denmark	130
+Denmark	Rodding	5537	906	South Denmark	130
+Denmark	Rodbyhavn	5466	1136	Zealand	130
+Denmark	Rodby	5469	1139	Zealand	130
+Denmark	Ringsted	5544	1179	Zealand	130
+Denmark	Ringkobing	5609	824	Central Jutland	130
+Denmark	Ringe	5524	1048	South Denmark	130
+Denmark	Ribe	5533	877	South Denmark	130
+Denmark	Reerso	5552	1111	Zealand	130
+Denmark	Ravnsnaes	5586	1246	Capital Region	130
+Denmark	Ravnsbjerg	5553	844	South Denmark	130
+Denmark	Ranum	5690	923	North Denmark	130
+Denmark	Randers	5646	1004	Central Jutland	130
+Denmark	Ramlose	5601	1212	Capital Region	130
+Denmark	Rageleje	5610	1217	Capital Region	130
+Denmark	Praesto	5512	1204	Zealand	130
+Denmark	Pandrup	5722	968	North Denmark	130
+Denmark	Padborg	5483	936	South Denmark	130
+Denmark	Outrup	5572	834	South Denmark	130
+Denmark	Over Holluf	5536	1047	South Denmark	130
+Denmark	Otterup	5552	1040	South Denmark	130
+Denmark	Osted	5556	1196	Zealand	130
+Denmark	Ostbirk	5596	976	Central Jutland	130
+Denmark	Orum	5648	963	Central Jutland	130
+Denmark	Orslev	5504	1197	Zealand	130
+Denmark	Orbaek	5526	1067	South Denmark	130
+Denmark	Olstykke	5580	1216	Capital Region	130
+Denmark	Olsted	5592	1207	Capital Region	130
+Denmark	Olgod	5581	863	South Denmark	130
+Denmark	Oksbol	5563	829	South Denmark	130
+Denmark	Odense	5540	1039	South Denmark	130
+Denmark	Odder	5597	1015	Central Jutland	130
+Denmark	Nysted	5467	1173	Zealand	130
+Denmark	Nyrad	5501	1196	Zealand	130
+Denmark	Nykobing Falster	5477	1187	Zealand	130
+Denmark	Nykobing Sjaelland	5592	1167	Zealand	130
+Denmark	Nykobing Mors	5679	885	North Denmark	130
+Denmark	Nyker	5514	1476	Capital Region	130
+Denmark	Nyborg	5531	1079	South Denmark	130
+Denmark	Naestved	5523	1176	Zealand	130
+Denmark	Nordby	5545	840	South Denmark	130
+Denmark	Nordborg	5506	974	South Denmark	130
+Denmark	Norre Vorupor	5695	838	North Denmark	130
+Denmark	Norre Vejrup	5552	878	South Denmark	130
+Denmark	Norresundby	5706	992	North Denmark	130
+Denmark	Norre Nebel	5578	830	South Denmark	130
+Denmark	Norre Broby	5525	1023	South Denmark	130
+Denmark	Norre Bindslev	5754	1020	North Denmark	130
+Denmark	Norre Alslev	5490	1188	Zealand	130
+Denmark	Norre Aby	5546	988	South Denmark	130
+Denmark	Norager	5671	963	North Denmark	130
+Denmark	Nodebo	5598	1235	Capital Region	130
+Denmark	Niva	5593	1250	Capital Region	130
+Denmark	Nissumby	5656	840	Central Jutland	130
+Denmark	Nibe	5698	964	North Denmark	130
+Denmark	Nexo	5506	1513	Capital Region	130
+Denmark	Neder Vindinge	5503	1188	Zealand	130
+Denmark	Neder Holluf	5536	1045	South Denmark	130
+Denmark	Nakskov	5483	1114	Zealand	130
+Denmark	Nagelsti	5475	1184	Zealand	130
+Denmark	Munkebo	5546	1055	South Denmark	130
+Denmark	Muleby	5516	1472	Capital Region	130
+Denmark	Morkov	5565	1150	Zealand	130
+Denmark	Middelfart	5551	973	South Denmark	130
+Denmark	Mern	5505	1206	Zealand	130
+Denmark	Marstal	5486	1052	South Denmark	130
+Denmark	Marslet	5607	1016	Central Jutland	130
+Denmark	Marielyst	5469	1196	Zealand	130
+Denmark	Maribo	5478	1150	Zealand	130
+Denmark	Mariager	5665	998	North Denmark	130
+Denmark	Malov	5576	1232	Capital Region	130
+Denmark	Malling	5604	1020	Central Jutland	130
+Denmark	Lystrup	5650	1047	Central Jutland	130
+Denmark	Lystrup	5624	1024	Central Jutland	130
+Denmark	Lynge	5584	1228	Capital Region	130
+Denmark	Lunderskov	5548	930	South Denmark	130
+Denmark	Lundby Stationsby	5511	1187	Zealand	130
+Denmark	Lumby	5546	1038	South Denmark	130
+Denmark	Losning	5580	970	Central Jutland	130
+Denmark	Lonstrup	5747	980	North Denmark	130
+Denmark	Lokken	5737	971	North Denmark	130
+Denmark	Lojt Kirkeby	5509	946	South Denmark	130
+Denmark	Logumkloster	5506	896	South Denmark	130
+Denmark	Logten	5627	1031	Central Jutland	130
+Denmark	Logstrup	5651	934	Central Jutland	130
+Denmark	Logstor	5696	926	North Denmark	130
+Denmark	Liseleje	5601	1197	Capital Region	130
+Denmark	Lisbjerg	5622	1017	Central Jutland	130
+Denmark	Lind	5611	898	Central Jutland	130
+Denmark	Vaerlose	5578	1237	Capital Region	130
+Denmark	Lille Skensved	5551	1214	Zealand	130
+Denmark	Lillerod	5587	1235	Capital Region	130
+Denmark	Lemvig	5655	831	Central Jutland	130
+Denmark	Lejre	5560	1197	Zealand	130
+Denmark	Lasby	5615	981	Central Jutland	130
+Denmark	Langeskov	5536	1058	South Denmark	130
+Denmark	Langa	5639	989	Central Jutland	130
+Denmark	Kvistgard	5599	1250	Capital Region	130
+Denmark	Kundby	5571	1152	Zealand	130
+Denmark	Krusa	5485	940	South Denmark	130
+Denmark	Korsor	5533	1114	Zealand	130
+Denmark	Koge	5546	1218	Zealand	130
+Denmark	Copenhagen	5568	1257	Capital Region	130
+Denmark	Kongens Lyngby	5577	1250	Capital Region	130
+Denmark	Kolt	5611	1007	Central Jutland	130
+Denmark	Kolding	5549	947	South Denmark	130
+Denmark	Knebel	5621	1049	Central Jutland	130
+Denmark	Knabstrup	5566	1155	Zealand	130
+Denmark	Kloster	5613	818	Central Jutland	130
+Denmark	Klitmoller	5704	849	North Denmark	130
+Denmark	Klinteby Frihed	5520	1160	Zealand	130
+Denmark	Klemensker	5517	1481	Capital Region	130
+Denmark	Klarup	5701	1006	North Denmark	130
+Denmark	Kjellerup	5629	944	Central Jutland	130
+Denmark	Kirke Hvalso	5559	1186	Zealand	130
+Denmark	Kirke Eskilstrup	5557	1177	Zealand	130
+Denmark	Kirke-Esbonderup	5605	1235	Capital Region	130
+Denmark	Kibaek	5603	886	Central Jutland	130
+Denmark	Kettinge	5470	1173	Zealand	130
+Denmark	Kerteminde	5545	1066	South Denmark	130
+Denmark	Kas	5720	967	North Denmark	130
+Denmark	Karup	5631	917	Central Jutland	130
+Denmark	Karise	5531	1220	Zealand	130
+Denmark	Kalundborg	5568	1109	Zealand	130
+Denmark	Jystrup	5552	1186	Zealand	130
+Denmark	Jyllinge	5575	1210	Zealand	130
+Denmark	Jyderup	5584	1155	Zealand	130
+Denmark	Jyderup	5566	1142	Zealand	130
+Denmark	Juelsminde	5571	1002	Central Jutland	130
+Denmark	Jaegerspris	5585	1199	Capital Region	130
+Denmark	Jerup	5753	1042	North Denmark	130
+Denmark	Jersie	5553	1216	Zealand	130
+Denmark	Jelling	5576	943	South Denmark	130
+Denmark	Janderup	5563	837	South Denmark	130
+Denmark	Ishoj	5562	1235	Capital Region	130
+Denmark	Isenvad	5610	920	Central Jutland	130
+Denmark	Ikast	5614	916	Central Jutland	130
+Denmark	Idestrup	5474	1196	Zealand	130
+Denmark	Hvidovre	5564	1248	Capital Region	130
+Denmark	Hvide Sande	5600	813	Central Jutland	130
+Denmark	Hvalpsund	5670	920	North Denmark	130
+Denmark	Hurup	5675	842	North Denmark	130
+Denmark	Hundested	5596	1185	Capital Region	130
+Denmark	Humlebaek	5596	1253	Capital Region	130
+Denmark	Humble	5483	1070	South Denmark	130
+Denmark	Horslunde	5491	1122	Zealand	130
+Denmark	Horsens	5586	985	Central Jutland	130
+Denmark	Hornsyld	5576	986	Central Jutland	130
+Denmark	Hornslet	5632	1032	Central Jutland	130
+Denmark	Hornbaek	5609	1246	Capital Region	130
+Denmark	Horbelev	5482	1206	Zealand	130
+Denmark	Horve	5575	1145	Zealand	130
+Denmark	Horuphav	5491	990	South Denmark	130
+Denmark	Horsholm	5588	1250	Capital Region	130
+Denmark	Horning	5641	1020	Central Jutland	130
+Denmark	Horning	5609	1004	Central Jutland	130
+Denmark	Hong	5551	1129	Zealand	130
+Denmark	Hojer	5496	870	South Denmark	130
+Denmark	Hojby	5591	1160	Zealand	130
+Denmark	Hojby	5533	1044	South Denmark	130
+Denmark	Holsted	5551	892	South Denmark	130
+Denmark	Holstebro	5636	862	Central Jutland	130
+Denmark	Holeby	5471	1146	Zealand	130
+Denmark	Holbaek	5572	1171	Zealand	130
+Denmark	Hobro	5664	979	North Denmark	130
+Denmark	Hjortshoj	5625	1027	Central Jutland	130
+Denmark	Hjordkaer	5503	931	South Denmark	130
+Denmark	Hjorring	5746	998	North Denmark	130
+Denmark	Hjallerup	5716	1015	North Denmark	130
+Denmark	Hirtshals	5759	996	North Denmark	130
+Denmark	Hinnerup	5673	906	Central Jutland	130
+Denmark	Hinnerup	5627	1006	Central Jutland	130
+Denmark	Hillerod	5593	1230	Capital Region	130
+Denmark	Herskind	5618	997	Central Jutland	130
+Denmark	Herning	5614	898	Central Jutland	130
+Denmark	Hemmet	5585	838	Central Jutland	130
+Denmark	Helsingor	5604	1261	Capital Region	130
+Denmark	Helsinge	5602	1220	Capital Region	130
+Denmark	Hellebaek	5607	1256	Capital Region	130
+Denmark	Hee	5614	828	Central Jutland	130
+Denmark	Hedensted	5577	970	Central Jutland	130
+Denmark	Hedehusene	5565	1220	Capital Region	130
+Denmark	Havdrup	5554	1212	Zealand	130
+Denmark	Hatting	5585	977	Central Jutland	130
+Denmark	Hasselager	5611	1010	Central Jutland	130
+Denmark	Haslev	5532	1196	Zealand	130
+Denmark	Hasle	5518	1471	Capital Region	130
+Denmark	Harndrup	5547	1002	South Denmark	130
+Denmark	Harlev	5614	1000	Central Jutland	130
+Denmark	Harlev	5535	1223	Zealand	130
+Denmark	Haarby	5522	1012	South Denmark	130
+Denmark	Harboore	5662	818	Central Jutland	130
+Denmark	Hanstholm	5712	862	North Denmark	130
+Denmark	Hammerum	5613	906	Central Jutland	130
+Denmark	Hammel	5626	986	Central Jutland	130
+Denmark	Hals	5700	1031	North Denmark	130
+Denmark	Hadsund	5671	1012	North Denmark	130
+Denmark	Hadsten	5633	1005	Central Jutland	130
+Denmark	Haderslev	5525	949	South Denmark	130
+Denmark	Gundsomagle	5574	1215	Zealand	130
+Denmark	Guldborg	5487	1174	Zealand	130
+Denmark	Gudhjem	5521	1497	Capital Region	130
+Denmark	Guderup	5499	987	South Denmark	130
+Denmark	Graested	5607	1229	Capital Region	130
+Denmark	Grindsted	5576	893	South Denmark	130
+Denmark	Greve	5558	1230	Zealand	130
+Denmark	Grenaa	5642	1088	Central Jutland	130
+Denmark	Gredstedbro	5540	874	South Denmark	130
+Denmark	Grasten	5492	960	South Denmark	130
+Denmark	Gram	5529	905	South Denmark	130
+Denmark	Gorlev	5554	1123	Zealand	130
+Denmark	Gording	5547	880	South Denmark	130
+Denmark	Glumso	5536	1169	Zealand	130
+Denmark	Glostrup	5567	1240	Capital Region	130
+Denmark	Glamsbjerg	5527	1010	South Denmark	130
+Denmark	Gjol	5707	972	North Denmark	130
+Denmark	Gjern	5623	974	Central Jutland	130
+Denmark	Gjellerup	5616	1013	Central Jutland	130
+Denmark	Gjellerup	5615	905	Central Jutland	130
+Denmark	Give	5585	924	South Denmark	130
+Denmark	Gistrup	5699	999	North Denmark	130
+Denmark	Gilleleje	5612	1231	Capital Region	130
+Denmark	Gevninge	5565	1196	Zealand	130
+Denmark	Gelsted	5540	997	South Denmark	130
+Denmark	Gedved	5593	985	Central Jutland	130
+Denmark	Gedsted	5669	934	North Denmark	130
+Denmark	Gedser	5458	1193	Zealand	130
+Denmark	Ganlose	5579	1226	Capital Region	130
+Denmark	Gandrup	5706	1018	North Denmark	130
+Denmark	Galten	5616	992	Central Jutland	130
+Denmark	Gadstrup	5557	1209	Zealand	130
+Denmark	Fuglebjerg	5531	1155	Zealand	130
+Denmark	Frejlev	5701	982	North Denmark	130
+Denmark	Frederiksvaerk	5597	1202	Capital Region	130
+Denmark	Frederikssund	5584	1207	Capital Region	130
+Denmark	Frederikshavn	5744	1054	North Denmark	130
+Denmark	Frederiksberg	5568	1253	Capital Region	130
+Denmark	Frederiksberg	5542	1157	Zealand	130
+Denmark	Fredericia	5557	975	South Denmark	130
+Denmark	Fredensborg	5598	1240	Capital Region	130
+Denmark	Framlev	5616	1001	Central Jutland	130
+Denmark	Forlev	5537	1126	Zealand	130
+Denmark	Flong	5566	1219	Capital Region	130
+Denmark	Fjerritslev	5709	927	North Denmark	130
+Denmark	Fensmark	5528	1180	Zealand	130
+Denmark	Farum	5581	1236	Capital Region	130
+Denmark	Farso	5677	934	North Denmark	130
+Denmark	Faxe Ladeplads	5522	1217	Zealand	130
+Denmark	Faxe	5526	1212	Zealand	130
+Denmark	Faaborg	5510	1024	South Denmark	130
+Denmark	Espergaerde	5599	1255	Capital Region	130
+Denmark	Eskilstrup	5486	1189	Zealand	130
+Denmark	Esbjerg	5547	845	South Denmark	130
+Denmark	Elling	5748	1048	North Denmark	130
+Denmark	Ejby	5569	1185	Zealand	130
+Denmark	Ejby	5549	1208	Zealand	130
+Denmark	Ejby	5543	993	South Denmark	130
+Denmark	Egtved	5562	931	South Denmark	130
+Denmark	Ebeltoft	5619	1068	Central Jutland	130
+Denmark	Dybvad	5727	1036	North Denmark	130
+Denmark	Dybbol	5491	974	South Denmark	130
+Denmark	Dronninglund	5716	1029	North Denmark	130
+Denmark	Dragor	5559	1267	Capital Region	130
+Denmark	Dianalund	5553	1149	Zealand	130
+Denmark	Christianshavn	5567	1260	Capital Region	130
+Denmark	Christiansfeld	5536	949	South Denmark	130
+Denmark	Christiania	5567	1260	Capital Region	130
+Denmark	Charlottenlund	5575	1257	Capital Region	130
+Denmark	Bullerup	5543	1047	South Denmark	130
+Denmark	Bryndum	5554	848	South Denmark	130
+Denmark	Bruunshab	5642	944	Central Jutland	130
+Denmark	Brovst	5710	952	North Denmark	130
+Denmark	Brorup	5548	902	South Denmark	130
+Denmark	Bronderslev	5727	994	North Denmark	130
+Denmark	Brondbyvester	5565	1241	Capital Region	130
+Denmark	Brondby Strand	5562	1242	Capital Region	130
+Denmark	Broager	5489	967	South Denmark	130
+Denmark	Brenderup	5548	998	South Denmark	130
+Denmark	Brejning	5567	967	South Denmark	130
+Denmark	Bredsten	5570	938	South Denmark	130
+Denmark	Bredebro	5505	883	South Denmark	130
+Denmark	Braedstrup	5597	961	Central Jutland	130
+Denmark	Brande	5594	913	Central Jutland	130
+Denmark	Bramming	5547	870	South Denmark	130
+Denmark	Borup	5569	1163	Zealand	130
+Denmark	Borup	5549	1198	Zealand	130
+Denmark	Borre	5500	1245	Zealand	130
+Denmark	Bording Kirkeby	5617	924	Central Jutland	130
+Denmark	Borkop	5564	965	South Denmark	130
+Denmark	Bonnerup Strand	5653	1072	Central Jutland	130
+Denmark	Bogense	5557	1009	South Denmark	130
+Denmark	Boeslunde	5530	1127	Zealand	130
+Denmark	Baelum	5683	1012	North Denmark	130
+Denmark	Blovstrod	5587	1239	Capital Region	130
+Denmark	Blommenslyst	5539	1026	South Denmark	130
+Denmark	Blenstrup	5688	1001	North Denmark	130
+Denmark	Baekmarksbro	5642	831	Central Jutland	130
+Denmark	Baekke	5557	914	South Denmark	130
+Denmark	Bjaeverskov	5546	1204	Zealand	130
+Denmark	Bjerringbro	5638	966	Central Jutland	130
+Denmark	Birkerod	5585	1243	Capital Region	130
+Denmark	Birkende	5538	1056	South Denmark	130
+Denmark	Birkelse	5715	969	North Denmark	130
+Denmark	Billund	5573	911	South Denmark	130
+Denmark	Bellinge	5534	1032	South Denmark	130
+Denmark	Beder	5606	1021	Central Jutland	130
+Denmark	Baring	5549	991	South Denmark	130
+Denmark	Ballerup	5573	1236	Capital Region	130
+Denmark	Avlum	5627	879	Central Jutland	130
+Denmark	Avedore	5563	1246	Capital Region	130
+Denmark	Auning	5643	1038	Central Jutland	130
+Denmark	Augustenborg	5495	987	South Denmark	130
+Denmark	Astrup	5748	1010	North Denmark	130
+Denmark	Assentoft	5644	1015	Central Jutland	130
+Denmark	Assens	5668	1006	North Denmark	130
+Denmark	Assens	5527	990	South Denmark	130
+Denmark	Asnaes	5581	1150	Zealand	130
+Denmark	Arup	5537	1004	South Denmark	130
+Denmark	Arslev	5530	1046	South Denmark	130
+Denmark	Aars	5680	951	North Denmark	130
+Denmark	Arhus	5616	1021	Central Jutland	130
+Denmark	Arden	5677	986	North Denmark	130
+Denmark	Ans	5631	959	Central Jutland	130
+Denmark	Alsgarde	5608	1254	Capital Region	130
+Denmark	Allinge	5528	1480	Capital Region	130
+Denmark	Allingabro	5646	1032	Central Jutland	130
+Denmark	Allerod	5587	1236	Capital Region	130
+Denmark	Alholm	5466	1172	Zealand	130
+Denmark	Algestrup	5538	1208	Zealand	130
+Denmark	Alestrup	5669	949	North Denmark	130
+Denmark	Aalborg	5705	992	North Denmark	130
+Denmark	Albaek	5759	1040	North Denmark	130
+Denmark	Albaek	5549	864	South Denmark	130
+Denmark	Albertslund	5566	1236	Capital Region	130
+Denmark	Akirkeby	5507	1492	Capital Region	130
+Denmark	AEroskobing	5489	1041	South Denmark	130
+Denmark	Abybro	5716	973	North Denmark	130
+Denmark	Aabenraa	5504	942	South Denmark	130
+Denmark	Sundby	5477	1185	Zealand	130
+Denmark	Indre By	5568	1257	Capital Region	130
+Denmark	Vibekevang	5571	1256	Capital Region	130
+Denmark	Cortex Park	5537	1043	South Denmark	130
+Djibouti	Yoboki	1151	4211	Dikhil	129
+Djibouti	Oue'a	1150	4286	Djibouti	129
+Djibouti	Tadjoura	1179	4288	Tadjourah	129
+Djibouti	Randa	1185	4266	Tadjourah	129
+Djibouti	Obock	1197	4329	Obock	129
+Djibouti	Medeho	1197	4303	Obock	129
+Djibouti	Loyada	1146	4325	Djibouti	129
+Djibouti	Khor Angar	1239	4333	Obock	129
+Djibouti	Holhol	1131	4293	Ali Sabieh	129
+Djibouti	Dorra	1215	4248	Tadjourah	129
+Djibouti	Djibouti	1159	4315	Djibouti	129
+Djibouti	Dikhil	1110	4237	Dikhil	129
+Djibouti	'As 'Ela	1100	4210	Dikhil	129
+Djibouti	Arta	1153	4285	Arta	129
+Djibouti	Ali Sabih	1116	4271	Ali Sabieh	129
+Djibouti	'Ali 'Adde	1113	4289	Ali Sabieh	129
+Djibouti	Airolaf	1177	4265	Tadjourah	129
+Djibouti	Alaili Dadda`	1242	4290	Obock	129
+Djibouti	Damerdjog	1149	4319	Djibouti	129
+Djibouti	Goubetto	1142	4300	Ali Sabieh	129
+Djibouti	Galafi	1172	4184	Dikhil	129
+Djibouti	Kouta Bouyya	1102	4196	Dikhil	129
+Djibouti	Waddi	1235	4293	Obock	129
+Djibouti	Gorabous	1130	4222	Dikhil	129
+Djibouti	Chabelley	1149	4308	Ali Sabieh	129
+Djibouti	Adailou	1195	4291	Tadjourah	129
+Djibouti	Ali Oune	1139	4314	Ali Sabieh	129
+Djibouti	Assa Hougoud	1139	4283	Ali Sabieh	129
+Djibouti	Guelile	1109	4265		129
+Djibouti	Egahlou	1212	4294	Obock	129
+Djibouti	Dasbiyo	1125	4280	Ali Sabieh	129
+Dominica	Woodford Hill	1558	-6133	Saint Andrew Parish	131
+Dominica	Wesley	1557	-6132	Saint Andrew Parish	131
+Dominica	Vieille Case	1561	-6141	Saint Andrew Parish	131
+Dominica	Soufriere	1523	-6136	Saint Mark Parish	131
+Dominica	Salisbury	1544	-6144	Saint Joseph Parish	131
+Dominica	Saint Joseph	1541	-6142	Saint Joseph Parish	131
+Dominica	Roseau	1530	-6139	Saint George Parish	131
+Dominica	Rosalie	1537	-6127	Saint David Parish	131
+Dominica	Portsmouth	1558	-6146	Saint John Parish	131
+Dominica	Pont Casse	1537	-6135	Saint Paul Parish	131
+Dominica	Pointe Michel	1526	-6137	Saint Luke Parish	131
+Dominica	Massacre	1535	-6139	Saint Paul Parish	131
+Dominica	Marigot	1554	-6128	Saint Andrew Parish	131
+Dominica	Mahaut	1536	-6140	Saint Paul Parish	131
+Dominica	La Plaine	1533	-6125	Saint Patrick Parish	131
+Dominica	Colihaut	1548	-6146	Saint Peter Parish	131
+Dominica	Castle Bruce	1544	-6126	Saint David Parish	131
+Dominica	Calibishie	1559	-6135	Saint Andrew Parish	131
+Dominica	Berekua	1523	-6132	Saint Patrick Parish	131
+Dominica	Castle Comfort	1528	-6137	Saint George Parish	131
+Dominican Republic	Yayas de Viajama	1861	-7093	Azua Province	132
+Dominican Republic	Yamasa	1877	-7003	Monte Plata Province	132
+Dominican Republic	Yaguate	1834	-7018	San Cristóbal	132
+Dominican Republic	Villa Vasquez	1974	-7145	Monte Cristi Province	132
+Dominican Republic	Villa Tapia	1930	-7042	Hermanas Mirabal	132
+Dominican Republic	Villarpando	1866	-7104	Azua Province	132
+Dominican Republic	Villa Riva	1918	-6991	Duarte Province	132
+Dominican Republic	Villa Jaragua	1849	-7148	Baoruco Province	132
+Dominican Republic	Villa Isabela	1982	-7106	Puerto Plata	132
+Dominican Republic	Villa Gonzalez	1954	-7079	Santiago Province	132
+Dominican Republic	Villa Francisca	1848	-6989	Nacional	132
+Dominican Republic	Villa Elisa	1969	-7127	Monte Cristi Province	132
+Dominican Republic	Villa Consuelo	1848	-6990	Nacional	132
+Dominican Republic	Villa Bisono	1956	-7088	Santiago Province	132
+Dominican Republic	Villa Altagracia	1867	-7017	San Cristóbal	132
+Dominican Republic	Vicente Noble	1838	-7118	Barahona Province	132
+Dominican Republic	Veragua Arriba	1958	-7033	Espaillat Province	132
+Dominican Republic	Vallejuelo	1865	-7133	San Juan Province	132
+Dominican Republic	Tireo Arriba	1894	-7069	La Vega	132
+Dominican Republic	Tenares	1937	-7035	Hermanas Mirabal	132
+Dominican Republic	Tamboril	1949	-7061	Santiago Province	132
+Dominican Republic	Tamayo	1839	-7120	Baoruco Province	132
+Dominican Republic	Tabara Arriba	1857	-7088	Azua Province	132
+Dominican Republic	Sosua	1975	-7052	Puerto Plata	132
+Dominican Republic	San Victor Arriba	1948	-7054	Espaillat Province	132
+Dominican Republic	Santo Domingo	1847	-6989	Nacional	132
+Dominican Republic	Santiago de los Caballeros	1945	-7069	Santiago Province	132
+Dominican Republic	Santa Cruz de El Seibo	1876	-6904	El Seíbo	132
+Dominican Republic	Santa Cruz de Barahona	1821	-7110	Barahona Province	132
+Dominican Republic	Samana	1920	-6933	Samaná	132
+Dominican Republic	San Rafael del Yuma	1843	-6867	La Altagracia Province	132
+Dominican Republic	San Pedro de Macoris	1845	-6931	San Pedro de Macorís	132
+Dominican Republic	San Juan de la Maguana	1881	-7123	San Juan Province	132
+Dominican Republic	San Jose de Ocoa	1855	-7051	San José de Ocoa	132
+Dominican Republic	San Jose de Las Matas	1934	-7094	Santiago Province	132
+Dominican Republic	San Gregorio de Nigua	1838	-7005	San Cristóbal	132
+Dominican Republic	San Francisco de Macoris	1929	-7025	Duarte Province	132
+Dominican Republic	San Fernando de Monte Cristi	1985	-7165	Monte Cristi Province	132
+Dominican Republic	Puerto Plata	1979	-7069	Puerto Plata	132
+Dominican Republic	Sanchez	1923	-6961	Samaná	132
+Dominican Republic	San Carlos	1848	-6989	Nacional	132
+Dominican Republic	Salvaleon de Higueey	1862	-6871	La Altagracia Province	132
+Dominican Republic	Salsipuedes	1941	-7038	Hermanas Mirabal	132
+Dominican Republic	Salcedo	1938	-7042	Hermanas Mirabal	132
+Dominican Republic	San Ignacio de Sabaneta	1948	-7134	Santiago Rodríguez	132
+Dominican Republic	Sabana Yegua	1872	-7102	Azua Province	132
+Dominican Republic	Sabana Iglesia	1932	-7076	Santiago Province	132
+Dominican Republic	Sabana Grande de Palenque	1826	-7015	San Cristóbal	132
+Dominican Republic	Sabana Grande de Boya	1894	-6979	Monte Plata Province	132
+Dominican Republic	Sabana del Puerto	1907	-7042	Monseñor Nouel	132
+Dominican Republic	Sabana de la Mar	1906	-6939	Hato Mayor Province	132
+Dominican Republic	Sabana Buey	1827	-7052	Peravia	132
+Dominican Republic	Rio Verde Arriba	1932	-7057	La Vega	132
+Dominican Republic	Rio San Juan	1964	-7008	María Trinidad Sánchez	132
+Dominican Republic	Rio Limpio	1925	-7153	Elías Piña	132
+Dominican Republic	Rio Grande	1967	-7077	Puerto Plata	132
+Dominican Republic	Rincon	1912	-7041	La Vega	132
+Dominican Republic	Restauracion	1932	-7169	Dajabón	132
+Dominican Republic	Ramon Santana	1854	-6918	San Pedro de Macorís	132
+Dominican Republic	Quisqueya	1856	-6941	San Pedro de Macorís	132
+Dominican Republic	Punta Cana	1858	-6840	La Altagracia Province	132
+Dominican Republic	Pueblo Viejo	1840	-7077	Azua Province	132
+Dominican Republic	Postrer Rio	1854	-7164	Independencia	132
+Dominican Republic	Polo	1808	-7129	Barahona Province	132
+Dominican Republic	Pizarrete	1830	-7023	Peravia	132
+Dominican Republic	Pimentel	1918	-7011	Duarte Province	132
+Dominican Republic	Piedra Blanca	1884	-7032	Monseñor Nouel	132
+Dominican Republic	Pescaderia	1827	-7117	Barahona Province	132
+Dominican Republic	Peralta	1858	-7077	Azua Province	132
+Dominican Republic	Pepillo Salcedo	1970	-7175	Monte Cristi Province	132
+Dominican Republic	Pedro Santana	1911	-7169	Elías Piña	132
+Dominican Republic	Pedro Sanchez	1886	-6911	El Seíbo	132
+Dominican Republic	Pedro Garcia	1959	-7065	Santiago Province	132
+Dominican Republic	Pedro Corto	1885	-7141	San Juan Province	132
+Dominican Republic	Pedernales	1804	-7175	Pedernales Province	132
+Dominican Republic	Paya	1826	-7030	Peravia	132
+Dominican Republic	Partido	1948	-7155	Dajabón	132
+Dominican Republic	Paraiso	1799	-7117	Barahona Province	132
+Dominican Republic	Palmar de Ocoa	1830	-7059	Azua Province	132
+Dominican Republic	Palmar Arriba	1954	-7074	Santiago Province	132
+Dominican Republic	Padre Las Casas	1873	-7094	Azua Province	132
+Dominican Republic	Oviedo	1780	-7140	Pedernales Province	132
+Dominican Republic	Otra Banda	1865	-6866	La Altagracia Province	132
+Dominican Republic	Nizao	1825	-7021	Peravia	132
+Dominican Republic	Neiba	1849	-7142	Baoruco Province	132
+Dominican Republic	Nagua	1938	-6985	María Trinidad Sánchez	132
+Dominican Republic	Monte Plata	1881	-6978	Monte Plata Province	132
+Dominican Republic	Monte Llano	1973	-7060	Puerto Plata	132
+Dominican Republic	Moncion	1941	-7115	Santiago Rodríguez	132
+Dominican Republic	Moca	1939	-7052	Espaillat Province	132
+Dominican Republic	Miches	1898	-6905	El Seíbo	132
+Dominican Republic	Mella	1836	-7142	Independencia	132
+Dominican Republic	Matayaya	1889	-7159	San Juan Province	132
+Dominican Republic	Matanzas	1824	-7042	Peravia	132
+Dominican Republic	Mao	1955	-7108	Valverde Province	132
+Dominican Republic	Majagual	1904	-6984	Monte Plata Province	132
+Dominican Republic	Maizal	1964	-7103	Valverde Province	132
+Dominican Republic	Luperon	1989	-7096	Puerto Plata	132
+Dominican Republic	Los Rios	1852	-7159	Baoruco Province	132
+Dominican Republic	Los Llanos	1862	-6950	San Pedro de Macorís	132
+Dominican Republic	Los Hidalgos	1973	-7103	Puerto Plata	132
+Dominican Republic	Los Botados	1873	-7000	Monte Plata Province	132
+Dominican Republic	Loma de Cabrera	1943	-7160	Dajabón	132
+Dominican Republic	Licey al Medio	1943	-7060	Santiago Province	132
+Dominican Republic	La Uvilla	1836	-7121	Baoruco Province	132
+Dominican Republic	Las Terrenas	1931	-6954	Samaná	132
+Dominican Republic	Las Salinas	1827	-7132	Barahona Province	132
+Dominican Republic	Las Matas de Santa Cruz	1967	-7150	Monte Cristi Province	132
+Dominican Republic	Las Matas de Farfan	1887	-7152	San Juan Province	132
+Dominican Republic	Las Guaranas	1919	-7021	Duarte Province	132
+Dominican Republic	Las Charcas	1845	-7062	Azua Province	132
+Dominican Republic	La Romana	1842	-6897	La Romana	132
+Dominican Republic	La Pena	1928	-7017	Duarte Province	132
+Dominican Republic	La Julia	1847	-6993	Nacional	132
+Dominican Republic	Laguna Salada	1965	-7108	Valverde Province	132
+Dominican Republic	La Entrada	1955	-6991	María Trinidad Sánchez	132
+Dominican Republic	La Descubierta	1857	-7173	Independencia	132
+Dominican Republic	La Cienaga	1807	-7111	Barahona Province	132
+Dominican Republic	La Caya	1970	-7112	Valverde Province	132
+Dominican Republic	La Canela	1947	-7082	Santiago Province	132
+Dominican Republic	La Agustina	1850	-6993	Nacional	132
+Dominican Republic	Juncalito Abajo	1922	-7082	Santiago Province	132
+Dominican Republic	Juan Santiago	1870	-7159	Elías Piña	132
+Dominican Republic	Juan Lopez Abajo	1943	-7050	Espaillat Province	132
+Dominican Republic	Juan de Herrera	1887	-7124	San Juan Province	132
+Dominican Republic	Juancho	1786	-7129	Pedernales Province	132
+Dominican Republic	Juan Adrian	1876	-7034	Monseñor Nouel	132
+Dominican Republic	Jose Contreras	1947	-7045	Espaillat Province	132
+Dominican Republic	Joba Arriba	1957	-7027	Espaillat Province	132
+Dominican Republic	Jimani	1849	-7185	Independencia	132
+Dominican Republic	Jima Abajo	1913	-7038	La Vega	132
+Dominican Republic	Jicome	1965	-7095	Valverde Province	132
+Dominican Republic	Jarabacoa	1912	-7064	La Vega	132
+Dominican Republic	Jaquimeyes	1831	-7116	Barahona Province	132
+Dominican Republic	Jamao al Norte	1964	-7045	Espaillat Province	132
+Dominican Republic	Jaibon	1961	-7115	Valverde Province	132
+Dominican Republic	Imbert	1975	-7083	Puerto Plata	132
+Dominican Republic	Hostos	1918	-7002	Duarte Province	132
+Dominican Republic	Hondo Valle	1872	-7170	Elías Piña	132
+Dominican Republic	Hato Mayor del Rey	1877	-6926	Hato Mayor Province	132
+Dominican Republic	Hatillo Palma	1966	-7119	Monte Cristi Province	132
+Dominican Republic	Guaymate	1859	-6898	La Romana	132
+Dominican Republic	Guayabo Dulce	1865	-6928	Hato Mayor Province	132
+Dominican Republic	Guayabal	1860	-7164	Independencia	132
+Dominican Republic	Guatapanal	1951	-7092	Valverde Province	132
+Dominican Republic	Guananico	1973	-7092	Puerto Plata	132
+Dominican Republic	Gonzalo	1895	-6975	Monte Plata Province	132
+Dominican Republic	Gaspar Hernandez	1963	-7028	Espaillat Province	132
+Dominican Republic	Galvan	1850	-7134	Baoruco Province	132
+Dominican Republic	Fundacion	1829	-7118	Barahona Province	132
+Dominican Republic	Fantino	1912	-7030	Sánchez Ramírez	132
+Dominican Republic	Estero Hondo	1983	-7117	Puerto Plata	132
+Dominican Republic	Estebania	1846	-7064	Azua Province	132
+Dominican Republic	Esperanza	1958	-7098	Valverde Province	132
+Dominican Republic	Esperalvillo	1882	-7004	Monte Plata Province	132
+Dominican Republic	Ensanche Luperon	1850	-6990	Nacional	132
+Dominican Republic	Enriquillo	1790	-7123	Barahona Province	132
+Dominican Republic	El Valle	1898	-6938	Hato Mayor Province	132
+Dominican Republic	El Rubio	1937	-7107	Santiago Province	132
+Dominican Republic	El Puerto	1878	-6947	San Pedro de Macorís	132
+Dominican Republic	El Pino	1944	-7148	Dajabón	132
+Dominican Republic	El Penon	1830	-7118	Barahona Province	132
+Dominican Republic	El Palmar	1841	-7125	Baoruco Province	132
+Dominican Republic	El Llano	1882	-7163	Elías Piña	132
+Dominican Republic	El Guayabal	1875	-7084	Azua Province	132
+Dominican Republic	El Factor	1932	-6989	María Trinidad Sánchez	132
+Dominican Republic	El Carril	1845	-7003	San Cristóbal	132
+Dominican Republic	El Cacao	1853	-7030	San Cristóbal	132
+Dominican Republic	Duverge	1838	-7152	Independencia	132
+Dominican Republic	Don Juan	1883	-6995	Monte Plata Province	132
+Dominican Republic	Dajabon	1955	-7171	Dajabón	132
+Dominican Republic	Cristo Rey	1850	-6993	Nacional	132
+Dominican Republic	Cristobal	1829	-7129	Independencia	132
+Dominican Republic	Cotui	1905	-7015	Sánchez Ramírez	132
+Dominican Republic	Constanza	1891	-7074	La Vega	132
+Dominican Republic	La Vega	1922	-7053	La Vega	132
+Dominican Republic	Comendador	1888	-7170	Elías Piña	132
+Dominican Republic	Ciudad Nueva	1847	-6989	Nacional	132
+Dominican Republic	Cevicos	1900	-6998	Sánchez Ramírez	132
+Dominican Republic	Cercado Abajo	1873	-7152	San Juan Province	132
+Dominican Republic	Cenovi	1925	-7037	Duarte Province	132
+Dominican Republic	Cayetano Germosen	1934	-7048	Espaillat Province	132
+Dominican Republic	Castillo	1921	-7003	Duarte Province	132
+Dominican Republic	Castanuelas	1971	-7150	Monte Cristi Province	132
+Dominican Republic	Canoa	1835	-7116	Barahona Province	132
+Dominican Republic	Cana Chapeton	1961	-7126	Monte Cristi Province	132
+Dominican Republic	Cambita Garabitos	1845	-7020	San Cristóbal	132
+Dominican Republic	Cachon	1825	-7119	Barahona Province	132
+Dominican Republic	Cabrera	1964	-6990	María Trinidad Sánchez	132
+Dominican Republic	Cabral	1825	-7122	Barahona Province	132
+Dominican Republic	Cabarete	1975	-7041	Puerto Plata	132
+Dominican Republic	Bonao	1894	-7041	Monseñor Nouel	132
+Dominican Republic	Bohechio	1878	-7099	San Juan Province	132
+Dominican Republic	Boca de Yuma	1838	-6861	La Altagracia Province	132
+Dominican Republic	Boca Chica	1845	-6960	Santo Domingo Province	132
+Dominican Republic	San Cristobal	1842	-7011	San Cristóbal	132
+Dominican Republic	Bella Vista	1846	-6995	Nacional	132
+Dominican Republic	Bayaguana	1875	-6964	Monte Plata Province	132
+Dominican Republic	Banica	1908	-7171	Elías Piña	132
+Dominican Republic	Bani	1828	-7033	Peravia	132
+Dominican Republic	Bajos de Haina	1842	-7003	San Cristóbal	132
+Dominican Republic	Baitoa	1933	-7070	Santiago Province	132
+Dominican Republic	Azua	1845	-7073	Azua Province	132
+Dominican Republic	Arroyo Salado	1950	-6990	María Trinidad Sánchez	132
+Dominican Republic	Arenoso	1919	-6986	Duarte Province	132
+Dominican Republic	Amina	1955	-7100	Valverde Province	132
+Dominican Republic	Altamira	1968	-7084	Puerto Plata	132
+Dominican Republic	Agua Santa del Yuna	1915	-6980	Duarte Province	132
+Dominican Republic	Zona Colonial	1847	-6989	Nacional	132
+Dominican Republic	Santo Domingo Oeste	1850	-7000	Santo Domingo Province	132
+Dominican Republic	Santo Domingo Este	1849	-6985	Santo Domingo Province	132
+Ecuador	Zaruma	-369	-7961	El Oro	134
+Ecuador	Zamora	-406	-7895	Zamora Chinchipe	134
+Ecuador	Yantzaza	-383	-7876	Zamora Chinchipe	134
+Ecuador	Yaguachi Nuevo	-210	-7969	Guayas	134
+Ecuador	Vinces	-156	-7975	Los Ríos	134
+Ecuador	Ventanas	-144	-7946	Los Ríos	134
+Ecuador	El Empalme	-104	-7964	Guayas	134
+Ecuador	Valencia	-95	-7936	Los Ríos	134
+Ecuador	Valdez	125	-7898	Esmeraldas	134
+Ecuador	Tulcan	81	-7772	Carchi	134
+Ecuador	Tosagua	-79	-8023	Manabí	134
+Ecuador	Tena	-100	-7781	Napo	134
+Ecuador	Sucua	-246	-7817	Morona-Santiago Province	134
+Ecuador	Sucre	-128	-8042	Manabí	134
+Ecuador	Saquisili	-84	-7867	Cotopaxi	134
+Ecuador	Santo Domingo de los Colorados	-25	-7918	Santo Domingo de los Tsáchilas	134
+Ecuador	Santa Rosa	-346	-7996	El Oro	134
+Ecuador	Santa Lucia	-218	-8000	Guayas	134
+Ecuador	Santa Elena	-223	-8086	Santa Elena	134
+Ecuador	Santa Ana de Vuelta Larga	-121	-8037	Manabí	134
+Ecuador	San Miguel	-105	-7859	Cotopaxi	134
+Ecuador	San Miguel de Bolivar	-171	-7904	Bolívar	134
+Ecuador	San Lorenzo de Esmeraldas	129	-7884	Esmeraldas	134
+Ecuador	San Juan	-167	-7977	Los Ríos	134
+Ecuador	Sangolqui	-33	-7845	Pichincha	134
+Ecuador	San Gabriel	59	-7783	Carchi	134
+Ecuador	Samborondon	-196	-7973	Guayas	134
+Ecuador	Salinas	-221	-8095	Santa Elena	134
+Ecuador	Rosa Zarate	33	-7947	Esmeraldas	134
+Ecuador	Rocafuerte	-92	-8045	Manabí	134
+Ecuador	Riobamba	-167	-7866	Chimborazo Province	134
+Ecuador	Quito	-23	-7852	Pichincha	134
+Ecuador	Quevedo	-103	-7946	Los Ríos	134
+Ecuador	Puyo	-149	-7800	Pastaza Province	134
+Ecuador	Pujili	-96	-7870	Cotopaxi	134
+Ecuador	Puerto Villamil	-96	-9097	Galápagos	135
+Ecuador	Puerto Francisco de Orellana	-45	-7700	Orellana Province	134
+Ecuador	Puerto Bolivar	-327	-8000	El Oro	134
+Ecuador	Puerto Baquerizo Moreno	-90	-8961	Galápagos	135
+Ecuador	Puerto Ayora	-74	-9031	Galápagos	135
+Ecuador	Posorja	-271	-8025	Guayas	134
+Ecuador	Portoviejo	-106	-8045	Manabí	134
+Ecuador	Portovelo	-372	-7962	El Oro	134
+Ecuador	Pomasqui	-5	-7845	Pichincha	134
+Ecuador	Playas	-263	-8039	Guayas	134
+Ecuador	Pinas	-368	-7968	El Oro	134
+Ecuador	Pimampiro	39	-7794	Imbabura	134
+Ecuador	Pillaro	-117	-7855	Tungurahua Province	134
+Ecuador	Pelileo	-133	-7855	Tungurahua Province	134
+Ecuador	Pedro Carbo	-182	-8023	Guayas	134
+Ecuador	Pedernales	7	-8005	Manabí	134
+Ecuador	Pasaje	-333	-7981	El Oro	134
+Ecuador	Palora	-170	-7797	Morona-Santiago Province	134
+Ecuador	Palestina	-194	-7971	Guayas	134
+Ecuador	Palenque	-144	-7976	Los Ríos	134
+Ecuador	Pajan	-155	-8043	Manabí	134
+Ecuador	Otavalo	23	-7826	Imbabura	134
+Ecuador	Nulti	-292	-7885	Azuay	134
+Ecuador	Nuevo Rocafuerte	-93	-7540	Orellana Province	134
+Ecuador	Naranjito	-217	-7946	Guayas	134
+Ecuador	Naranjal	-268	-7962	Guayas	134
+Ecuador	Muisne	61	-8002	Esmeraldas	134
+Ecuador	Montecristi	-105	-8066	Manabí	134
+Ecuador	Montalvo	-179	-7929	Los Ríos	134
+Ecuador	Milagro	-213	-7959	Guayas	134
+Ecuador	Marcabeli	-378	-7991	El Oro	134
+Ecuador	Manta	-95	-8073	Manabí	134
+Ecuador	Machala	-326	-7996	El Oro	134
+Ecuador	Machachi	-51	-7857	Pichincha	134
+Ecuador	Macas	-231	-7812	Morona-Santiago Province	134
+Ecuador	Macara	-438	-7995	Loja	134
+Ecuador	Lomas de Sargentillo	-188	-8008	Guayas	134
+Ecuador	Loja	-399	-7920	Loja	134
+Ecuador	Llacao	-287	-7888	Azuay	134
+Ecuador	La Union	-285	-7878	Azuay	134
+Ecuador	La Troncal	-242	-7934	Canar	134
+Ecuador	Latacunga	-93	-7862	Cotopaxi	134
+Ecuador	La Mana	-94	-7923	Cotopaxi	134
+Ecuador	La Libertad	-223	-8091	Guayas	134
+Ecuador	Nueva Loja	9	-7690	Sucumbíos	134
+Ecuador	Junin	-93	-8021	Manabí	134
+Ecuador	Jipijapa	-135	-8058	Manabí	134
+Ecuador	Ibarra	35	-7812	Imbabura	134
+Ecuador	Huaquillas	-348	-8023	El Oro	134
+Ecuador	Guayaquil	-220	-7989	Guayas	134
+Ecuador	Guaranda	-159	-7900	Bolívar	134
+Ecuador	Guano	-161	-7864	Chimborazo Province	134
+Ecuador	Gualaquiza	-340	-7858	Morona-Santiago Province	134
+Ecuador	Gualaceo	-289	-7878	Azuay	134
+Ecuador	Guabo	-324	-7983	El Oro	134
+Ecuador	Esmeraldas	96	-7965	Esmeraldas	134
+Ecuador	El Triunfo	-193	-7997	Guayas	134
+Ecuador	Eloy Alfaro	-217	-7984	Guayas	134
+Ecuador	El Angel	62	-7794	Carchi	134
+Ecuador	Daule	-186	-7998	Guayas	134
+Ecuador	Cuenca	-290	-7900	Azuay	134
+Ecuador	Cotacachi	30	-7827	Imbabura	134
+Ecuador	Coronel Marcelino Mariduena	-221	-7944	Guayas	134
+Ecuador	Colimes	-155	-8001	Guayas	134
+Ecuador	Chone	-70	-8009	Manabí	134
+Ecuador	Celica	-410	-7996	Loja	134
+Ecuador	Cayambe	4	-7815	Pichincha	134
+Ecuador	Catarama	-157	-7947	Los Ríos	134
+Ecuador	Catamayo	-399	-7936	Loja	134
+Ecuador	Catacocha	-405	-7965	Loja	134
+Ecuador	Cariamanga	-433	-7956	Loja	134
+Ecuador	Canar	-256	-7894	Canar	134
+Ecuador	Calceta	-85	-8016	Manabí	134
+Ecuador	Pampanal de Bolivar	135	-7889	Esmeraldas	134
+Ecuador	Boca Suno	-70	-7714	Orellana Province	134
+Ecuador	Banos	-140	-7842	Tungurahua Province	134
+Ecuador	Balsas	-376	-7982	El Oro	134
+Ecuador	Balzar	-137	-7991	Guayas	134
+Ecuador	Balao	-291	-7982	Guayas	134
+Ecuador	Bahia de Caraquez	-60	-8042	Manabí	134
+Ecuador	Babahoyo	-180	-7952	Los Ríos	134
+Ecuador	Baba	-178	-7968	Los Ríos	134
+Ecuador	Azogues	-274	-7885	Canar	134
+Ecuador	Atuntaqui	33	-7822	Imbabura	134
+Ecuador	Arenillas	-355	-8007	El Oro	134
+Ecuador	Archidona	-91	-7781	Napo	134
+Ecuador	Ambato	-125	-7862	Tungurahua Province	134
+Ecuador	Alfredo Baquerizo Moreno	-192	-7952	Guayas	134
+Ecuador	Alausi	-220	-7885	Chimborazo Province	134
+Ecuador	Tres Postes	-199	-7960	Guayas	134
+Ecuador	Oyambarillo	-20	-7833	Pichincha	134
+Egypt	Zefta	3071	3124	Gharbia	137
+Egypt	Zawyat Umm ar Rakham	3140	2705	Matruh	137
+Egypt	Zaafarana	2911	3266	Red Sea	137
+Egypt	Tukh	3035	3120	Qalyubia	137
+Egypt	Timayy al Imdid	3094	3153	Dakahlia	137
+Egypt	Tima	2691	3143	Sohag	137
+Egypt	Tud	2558	3253	Luxor	137
+Egypt	Tanta	3079	3100	Gharbia	137
+Egypt	Tamiyah	2948	3096	Faiyum	137
+Egypt	Talkha	3105	3138	Dakahlia	137
+Egypt	Tala	3068	3094	Monufia	137
+Egypt	Tahta	2677	3150	Sohag	137
+Egypt	Taba	2949	3490	South Sinai	137
+Egypt	Sumusta as Sultani	2892	3085	Beni Suweif	137
+Egypt	Sumusta al Waqf	2892	3085	Beni Suweif	137
+Egypt	Sohag	2656	3169	Sohag	137
+Egypt	Siwah	2920	2552	Matruh	137
+Egypt	Sirs al Layyanah	3044	3097	Monufia	137
+Egypt	Sinnuris	2941	3087	Faiyum	137
+Egypt	Sidi Salim	3127	3079	Kafr el-Sheikh	137
+Egypt	Sidi Ghazi	3121	3105	Kafr el-Sheikh	137
+Egypt	Sidi Barani	3161	2593	Matruh	137
+Egypt	Sidfa	2697	3138	Asyut	137
+Egypt	Shubrakhit	3103	3071	Beheira	137
+Egypt	Shubra al Khaymah	3013	3125	Qalyubia	137
+Egypt	Shirbin	3120	3152	Dakahlia	137
+Egypt	Shibin al Qanatir	3031	3132	Qalyubia	137
+Egypt	Shibin al Kawm	3055	3101	Monufia	137
+Egypt	Sharm el-Sheikh	2792	3433	South Sinai	137
+Egypt	Saqultah	2666	3167	Sohag	137
+Egypt	San al Hajar al Qibliyah	3097	3187	Sharqia	137
+Egypt	Samannud	3096	3124	Gharbia	137
+Egypt	Samalut	2831	3071	Minya	137
+Egypt	Rosetta	3140	3042	Beheira	137
+Egypt	Ras Gharib	2836	3308	Red Sea	137
+Egypt	Ras el-Barr	3151	3183	Dakahlia	137
+Egypt	Rafah	3128	3424	North Sinai	137
+Egypt	Quwaysina	3056	3116	Monufia	137
+Egypt	Qutur	3097	3096	Gharbia	137
+Egypt	Qus	2592	3276	Qena	137
+Egypt	Qina	2616	3273	Qena	137
+Egypt	Qift	2600	3282	Qena	137
+Egypt	Qasr al Farafirah	2706	2797	New Valley	137
+Egypt	Qalyub	3018	3121	Qalyubia	137
+Egypt	Qillin	3105	3085	Kafr el-Sheikh	137
+Egypt	Qaha	3028	3121	Qalyubia	137
+Egypt	Nuwaybi`a	2905	3466	South Sinai	137
+Egypt	Naqadah	2590	3272	Qena	137
+Egypt	Nag Hammadi	2605	3224	Qena	137
+Egypt	Nabaruh	3110	3130	Dakahlia	137
+Egypt	Mutubas	3129	3052	Kafr el-Sheikh	137
+Egypt	Mut	2549	2898	New Valley	137
+Egypt	Mit Salsil	3117	3180	Dakahlia	137
+Egypt	Mit Ghamr	3072	3126	Dakahlia	137
+Egypt	Mit Abu Ghalib	3129	3168	Damietta	137
+Egypt	Minyat an Nasr	3113	3164	Dakahlia	137
+Egypt	Minya al Qamh	3052	3135	Sharqia	137
+Egypt	Munuf	3047	3093	Monufia	137
+Egypt	Munsha'at Abu 'Umar	3091	3202	Sharqia	137
+Egypt	Matay	2842	3078	Minya	137
+Egypt	Mashtul as Suq	3036	3138	Sharqia	137
+Egypt	Marsa Matruh	3135	2724	Matruh	137
+Egypt	Marsa Alam	2506	3489	Red Sea	137
+Egypt	Manshiyat al Qanatir	3018	3111	Giza	137
+Egypt	Manfalut	2731	3097	Asyut	137
+Egypt	Mallawi	2773	3084	Minya	137
+Egypt	Mahallat Damanah	3107	3150	Dakahlia	137
+Egypt	Maghaghah	2865	3084	Minya	137
+Egypt	6th of October City	2982	3105	Giza	137
+Egypt	Madinat as Sadat	3037	3051	Beheira	137
+Egypt	Madinat an Nasr	3007	3130	Cairo	137
+Egypt	Al 'Ashir min Ramadan	3030	3175	Sharqia	137
+Egypt	Ash Shaykh Zuwayd	3122	3411	North Sinai	137
+Egypt	Kirdasah	3003	3111	Giza	137
+Egypt	Kom Ombo	2448	3295	Aswan	137
+Egypt	Kawm Hamadah	3076	3070	Beheira	137
+Egypt	Kafr Shukr	3055	3124	Monufia	137
+Egypt	Kafr Saqr	3079	3163	Sharqia	137
+Egypt	Kafr Sa'd	3136	3168	Damietta	137
+Egypt	Kafr az Zayyat	3082	3082	Gharbia	137
+Egypt	As Salahat	3100	3163	Dakahlia	137
+Egypt	Kafr ash Shaykh	3111	3094	Kafr el-Sheikh	137
+Egypt	Kafr al Kurdi	3117	3177	Dakahlia	137
+Egypt	Kafr al Battikh	3140	3174	Damietta	137
+Egypt	Kafr ad Dawwar	3113	3013	Beheira	137
+Egypt	Juhaynah	2667	3150	Sohag	137
+Egypt	Girga	2634	3189	Sohag	137
+Egypt	Jarajus	2587	3276	Qena	137
+Egypt	`Izbat al Burj	3151	3184	Dakahlia	137
+Egypt	Itay al Barud	3089	3067	Beheira	137
+Egypt	Itsa	2924	3079	Faiyum	137
+Egypt	Esna	2529	3255	Qena	137
+Egypt	Ihnasiyah	2909	3102	Beni Suweif	137
+Egypt	Idku	3131	3030	Beheira	137
+Egypt	Edfu	2498	3288	Aswan	137
+Egypt	Ibshaway	2936	3068	Faiyum	137
+Egypt	Halwan	2984	3130	Cairo	137
+Egypt	Hihya	3067	3159	Sharqia	137
+Egypt	Hawsh 'Isa	3091	3029	Beheira	137
+Egypt	Hada'iq al Qubbah	3009	3128	Cairo	137
+Egypt	Fuwwah	3120	3055	Kafr el-Sheikh	137
+Egypt	Farshut	2606	3216	Qena	137
+Egypt	Faraskur	3133	3172	Damietta	137
+Egypt	Faqus	3073	3180	Sharqia	137
+Egypt	Fayid	3031	3231	Ismailia	137
+Egypt	Damietta	3142	3181	Damietta	137
+Egypt	Diyarb Najm	3075	3144	Sharqia	137
+Egypt	Disuq	3113	3065	Kafr el-Sheikh	137
+Egypt	Dishna	2612	3247	Qena	137
+Egypt	Dikirnis	3109	3159	Dakahlia	137
+Egypt	Dahab	2848	3450	South Sinai	137
+Egypt	Dayrut	2756	3081	Asyut	137
+Egypt	Dayr Mawas	2764	3085	Minya	137
+Egypt	Daraw	2441	3292	Aswan	137
+Egypt	Damanhur	3103	3047	Beheira	137
+Egypt	Bush	2915	3113	Beni Suweif	137
+Egypt	Port Said	3127	3230	Port Said	137
+Egypt	Safaga	2675	3394	Red Sea	137
+Egypt	Burj al 'Arab	3090	2955	Alexandria	137
+Egypt	Bulaq Abu al 'Ila	3006	3123	Cairo	137
+Egypt	Biyala	3117	3122	Kafr el-Sheikh	137
+Egypt	Birkat as Sab'	3063	3108	Monufia	137
+Egypt	Bilqas	3121	3136	Dakahlia	137
+Egypt	Bilbeis	3042	3156	Sharqia	137
+Egypt	Biba	2892	3099	Beni Suweif	137
+Egypt	Basyun	3094	3081	Gharbia	137
+Egypt	Bani 'Ubayd	2795	3078	Minya	137
+Egypt	Bani Suwayf	2907	3110	Beni Suweif	137
+Egypt	Bani Mazar	2849	3081	Minya	137
+Egypt	Banha	3046	3118	Qalyubia	137
+Egypt	Baltim	3156	3109	Kafr el-Sheikh	137
+Egypt	Az Zayniyah Qibli	2575	3268	Luxor	137
+Egypt	Zagazig	3059	3150	Sharqia	137
+Egypt	Al 'Ayn as Sukhnah	2959	3234	Suez	137
+Egypt	Awsim	3012	3114	Giza	137
+Egypt	El-Tor	2824	3362	South Sinai	137
+Egypt	At Tall al Kabir	3054	3179	Sharqia	137
+Egypt	Atfih	2941	3125	Giza	137
+Egypt	Assiut	2718	3118	Asyut	137
+Egypt	Aswan	2409	3290	Aswan	137
+Egypt	Suez	2997	3253	Suez	137
+Egypt	As Sinbillawayn	3088	3146	Dakahlia	137
+Egypt	As Siba'iyah	2519	3268	Aswan	137
+Egypt	As Sarw	3124	3165	Damietta	137
+Egypt	As Santah	3075	3113	Gharbia	137
+Egypt	As Sallum	3155	2516	Matruh	137
+Egypt	As Sahil	2706	3134	Asyut	137
+Egypt	As Saff	2956	3128	Giza	137
+Egypt	Ash Shuhada'	3060	3090	Monufia	137
+Egypt	Ashmun	3030	3098	Monufia	137
+Egypt	Ar Rahmaniyah	3110	3064	Beheira	137
+Egypt	Ar Radisiyah Qibli	2491	3289	Red Sea	137
+Egypt	Armant	2562	3254	Qena	137
+Egypt	Al Yasiniyah	3095	3007	Beheira	137
+Egypt	Al Wasitah	2934	3121	Faiyum	137
+Egypt	Al Waqf	2609	3242	Qena	137
+Egypt	Luxor	2570	3264	Luxor	137
+Egypt	Al Qusiyah	2744	3082	Asyut	137
+Egypt	Al Qusayr	2611	3428	Red Sea	137
+Egypt	Al Qurayn	3062	3174	Sharqia	137
+Egypt	Al Qassasin	3056	3193	Sharqia	137
+Egypt	Al Qantarah	3086	3231	Ismailia	137
+Egypt	Al Qanayat	3062	3146	Sharqia	137
+Egypt	Al Qanatir al Khayriyah	3019	3114	Qalyubia	137
+Egypt	Cairo	3006	3125	Cairo	137
+Egypt	Minya	2809	3076	Minya	137
+Egypt	Al Matariyah	3118	3203	Dakahlia	137
+Egypt	Al Maraghah	2670	3160	Sohag	137
+Egypt	Al Manzalah	3116	3194	Dakahlia	137
+Egypt	Al Mansurah	3104	3138	Dakahlia	137
+Egypt	Al Minshah	2648	3180	Sohag	137
+Egypt	Al Mahmudiyah	3118	3052	Beheira	137
+Egypt	Al Mahallah al Kubra	3097	3117	Gharbia	137
+Egypt	Al Khusus	3015	3132	Qalyubia	137
+Egypt	Al Kharjah	2545	3055	New Valley	137
+Egypt	Al Khankah	3021	3137	Qalyubia	137
+Egypt	Giza	3001	3121	Giza	137
+Egypt	Al Jammaliyah	3118	3186	Dakahlia	137
+Egypt	Ismailia	3060	3227	Ismailia	137
+Egypt	Alexandria	3120	2992	Alexandria	137
+Egypt	Al 'Idwah	2870	3077	Minya	137
+Egypt	Al Ibrahimiyah	3072	3156	Sharqia	137
+Egypt	'Izbat 'Ali as Sayyid	3116	3015	Beheira	137
+Egypt	Al Husayniyah	3086	3192	Sharqia	137
+Egypt	Al Hawamidiyah	2990	3125	Giza	137
+Egypt	Al Hamul	3131	3115	Kafr el-Sheikh	137
+Egypt	Al Hammam	3085	2939	Matruh	137
+Egypt	Hurghada	2726	3381	Red Sea	137
+Egypt	Al Ghanayim	2688	3133	Asyut	137
+Egypt	Al Fayyum	2931	3084	Faiyum	137
+Egypt	Al Fashn	2882	3090	Beni Suweif	137
+Egypt	Al Burj	3158	3098	Kafr el-Sheikh	137
+Egypt	Al Bayadiyah	2566	3264	Luxor	137
+Egypt	Al Bawiti	2835	2887	Giza	137
+Egypt	Al Basaliyah Bahri	2515	3272	Aswan	137
+Egypt	Al Balyana	2624	3200	Sohag	137
+Egypt	Al Bajur	3043	3104	Monufia	137
+Egypt	Al Badrashayn	2985	3127	Giza	137
+Egypt	Al Badari	2699	3142	Asyut	137
+Egypt	Al 'Ayyat	2962	3126	Giza	137
+Egypt	Arish	3113	3380	North Sinai	137
+Egypt	Al `Alamayn	3083	2896	Matruh	137
+Egypt	Akhmim	2656	3175	Sohag	137
+Egypt	Aga	3094	3129	Dakahlia	137
+Egypt	Ad Dilinjat	3083	3054	Beheira	137
+Egypt	El Dabaa	3103	2844	Matruh	137
+Egypt	Abu Tisht	2612	3210	Qena	137
+Egypt	Abu Tij	2705	3132	Asyut	137
+Egypt	Abu Suweir-el-Mahatta	3057	3211	Sharqia	137
+Egypt	Abu Simbel	2235	3162	Aswan	137
+Egypt	Abu Qurqas	2793	3084	Minya	137
+Egypt	Abu Kabir	3073	3167	Sharqia	137
+Egypt	Abu Hummus	3109	3031	Beheira	137
+Egypt	Abu Hammad	3054	3168	Sharqia	137
+Egypt	Abu an Numrus	2995	3120	Giza	137
+Egypt	Abu al Matamir	3091	3017	Beheira	137
+Egypt	Abnub	2727	3115	Asyut	137
+Egypt	Hala'ib	2222	3665	Red Sea	137
+Egypt	An Nubariyah	3067	3007	Beheira	137
+Egypt	Awlad Saqr	3093	3170	Sharqia	137
+Egypt	Bi'r al 'Abd	3102	3301	North Sinai	137
+Egypt	Badr	3014	3172	Cairo	137
+Egypt	Ar Riyad	3124	3095	Kafr el-Sheikh	137
+Egypt	Az Zarqa	3121	3164	Damietta	137
+Egypt	Dumyat al Jadidah	3143	3168	Damietta	137
+Egypt	Badr	3058	3071	Beheira	137
+Egypt	Bani Suwayf al Jadidah	2903	3111	Red Sea	137
+Egypt	As Salihiyah al Jadidah	3063	3194	Sharqia	137
+Egypt	Burj al 'Arab al Jadidah	3089	2958	Alexandria	137
+Egypt	Madinat Wadi an Natrun	3038	3035	Beheira	137
+Egypt	An Nasiriyah	2721	3120	Asyut	137
+Egypt	Dar as Salam	2628	3206	Sohag	137
+Egypt	El Gouna	2739	3368	Red Sea	137
+Egypt	Makadi Bay	2699	3390	Red Sea	137
+Egypt	Ain Sukhna	2960	3232	Suez	137
+Egypt	New Cairo	3003	3147	Cairo	137
+Egypt	El Shorouk	3014	3162	Cairo	137
+Egypt	Masakin Shirkat Abu al Wafa lil Muqawalat wa al Istithmar al 'Aqari	3003	3130	Cairo	137
+Egypt	Al Qahirah al Jadidah	3004	3144		137
+Egypt	Jam'iyat Iskan ad Dubbat bi Akadimiyat ash Shurtah	3006	3142		137
+Egypt	Saint Catherine	2856	3395	South Sinai	137
+Egypt	Shalateen	2313	3559	Red Sea	137
+Egypt	At Tarif	2574	3264	New Valley	137
+Egypt	Munshat 'Ali Agha	3116	3070	Kafr el-Sheikh	137
+Egypt	Shalatin	2314	3560	Red Sea	137
+Egypt	Al-'Ubur	3023	3148	Qalyubia	137
+Egypt	Al-Kharijah	2525	3055	New Valley	137
+Egypt	Al-Minya al-Jadidah	2809	3081	Minya	137
+Egypt	An-Najaylah	3141	2658	Matruh	137
+Egypt	Ar-Rawdah	3132	3176	Damietta	137
+Egypt	Ash-Shaykh Zayid	3002	3100	Giza	137
+Egypt	Yusuf as-Siddiq	2938	3056	Faiyum	137
+Egypt	New Bani Sewif City	2904	3112	Beni Suweif	137
+El Salvador	Zaragoza	1359	-8929	La Libertad Department	173
+El Salvador	Zacatecoluca	1351	-8887	La Paz Department	173
+El Salvador	Victoria	1395	-8863	Cabanas	173
+El Salvador	Usulutan	1334	-8844	Usulutan	173
+El Salvador	Turin	1397	-8977	Ahuachapan	173
+El Salvador	Tonacatepeque	1378	-8912	San Salvador Department	173
+El Salvador	Texistepeque	1413	-8950	Santa Ana Department	173
+El Salvador	Tenancingo	1383	-8898	Cuscatlan	173
+El Salvador	Tecoluca	1379	-8901	Cuscatlan	173
+El Salvador	Tacuba	1390	-8993	Ahuachapan	173
+El Salvador	Suchitoto	1394	-8903	Cuscatlan	173
+El Salvador	Soyapango	1371	-8914	San Salvador Department	173
+El Salvador	Sonzacate	1373	-8971	Sonsonate Department	173
+El Salvador	Sonsonate	1372	-8972	Sonsonate Department	173
+El Salvador	Sociedad	1370	-8802	Morazan	173
+El Salvador	Sesori	1372	-8837	San Miguel Department	173
+El Salvador	Sensuntepeque	1388	-8863	Cabanas	173
+El Salvador	San Vicente	1364	-8878	San Vicente Department	173
+El Salvador	Santo Tomas	1364	-8913	San Salvador Department	173
+El Salvador	Santiago Nonualco	1352	-8895	La Paz Department	173
+El Salvador	Santiago de Maria	1348	-8847	Usulutan	173
+El Salvador	Santa Rosa de Lima	1362	-8789	La Union	173
+El Salvador	Santa Elena	1338	-8842	Usulutan	173
+El Salvador	Santa Ana	1399	-8956	Santa Ana Department	173
+El Salvador	San Sebastian	1373	-8883	San Vicente Department	173
+El Salvador	San Salvador	1369	-8919	San Salvador Department	173
+El Salvador	San Rafael Oriente	1338	-8835	San Miguel Department	173
+El Salvador	San Pedro Masahuat	1354	-8904	La Paz Department	173
+El Salvador	San Pablo Tacachico	1398	-8934	La Libertad Department	173
+El Salvador	San Miguel	1348	-8818	San Miguel Department	173
+El Salvador	San Martin	1378	-8892	Cuscatlan	173
+El Salvador	San Marcos	1366	-8918	San Salvador Department	173
+El Salvador	San Juan Opico	1388	-8936	La Libertad Department	173
+El Salvador	San Francisco Morazan	1418	-8905	Chalatenango Department	173
+El Salvador	San Francisco Menendez	1384	-9002	Ahuachapan	173
+El Salvador	San Francisco	1369	-8810	Morazan	173
+El Salvador	San Antonio del Monte	1372	-8974	Sonsonate Department	173
+El Salvador	San Alejo	1343	-8796	La Union	173
+El Salvador	San Agustin	1343	-8860	Usulutan	173
+El Salvador	Rosario de Mora	1358	-8921	San Salvador Department	173
+El Salvador	Quezaltepeque	1383	-8927	La Libertad Department	173
+El Salvador	Puerto El Triunfo	1328	-8855	Usulutan	173
+El Salvador	Pasaquina	1358	-8784	La Union	173
+El Salvador	Panchimalco	1361	-8918	San Salvador Department	173
+El Salvador	Ozatlan	1338	-8850	Usulutan	173
+El Salvador	Olocuilta	1357	-8912	La Paz Department	173
+El Salvador	Nuevo Cuscatlan	1365	-8927	La Libertad Department	173
+El Salvador	Santa Tecla	1368	-8928	La Libertad Department	173
+El Salvador	Nueva Guadalupe	1353	-8835	San Miguel Department	173
+El Salvador	Nueva Esparta	1378	-8784	La Union	173
+El Salvador	Nueva Concepcion	1413	-8930	Chalatenango Department	173
+El Salvador	Nahuizalco	1378	-8974	Sonsonate Department	173
+El Salvador	Moncagua	1353	-8825	San Miguel Department	173
+El Salvador	Metapan	1433	-8945	Santa Ana Department	173
+El Salvador	Mejicanos	1372	-8919	San Salvador Department	173
+El Salvador	Lolotique	1355	-8835	San Miguel Department	173
+El Salvador	La Union	1334	-8784	La Union	173
+El Salvador	La Libertad	1349	-8932	La Libertad Department	173
+El Salvador	Jujutla	1379	-8986	Ahuachapan	173
+El Salvador	Jucuaran	1325	-8825	Usulutan	173
+El Salvador	Jucuapa	1352	-8838	Usulutan	173
+El Salvador	Juayua	1384	-8975	Sonsonate Department	173
+El Salvador	Jocoro	1362	-8802	Morazan	173
+El Salvador	Jiquilisco	1332	-8858	Usulutan	173
+El Salvador	Izalco	1374	-8967	Sonsonate Department	173
+El Salvador	Intipuca	1320	-8805	La Union	173
+El Salvador	Ilopango	1370	-8911	San Salvador Department	173
+El Salvador	Guazapa	1388	-8917	San Salvador Department	173
+El Salvador	Guaymango	1375	-8984	Ahuachapan	173
+El Salvador	Guatajiagua	1367	-8820	Morazan	173
+El Salvador	El Transito	1335	-8835	San Miguel Department	173
+El Salvador	El Rosario	1350	-8903	La Paz Department	173
+El Salvador	El Paisnal	1397	-8922	San Salvador Department	173
+El Salvador	El Congo	1391	-8950	Santa Ana Department	173
+El Salvador	Delgado	1372	-8917	San Salvador Department	173
+El Salvador	Cuscatancingo	1373	-8918	San Salvador Department	173
+El Salvador	Corinto	1381	-8797	Morazan	173
+El Salvador	Conchagua	1331	-8786	La Union	173
+El Salvador	Concepcion de Ataco	1387	-8985	Ahuachapan	173
+El Salvador	Concepcion Batres	1335	-8837	Usulutan	173
+El Salvador	Cojutepeque	1372	-8893	Cuscatlan	173
+El Salvador	Coatepeque	1393	-8950	Santa Ana Department	173
+El Salvador	Ciudad Barrios	1377	-8827	San Miguel Department	173
+El Salvador	Ciudad Arce	1384	-8945	La Libertad Department	173
+El Salvador	Chirilagua	1322	-8814	San Miguel Department	173
+El Salvador	Chinameca	1350	-8835	San Miguel Department	173
+El Salvador	Chapeltique	1363	-8827	San Miguel Department	173
+El Salvador	Chalchuapa	1399	-8968	Santa Ana Department	173
+El Salvador	Chalatenango	1404	-8894	Chalatenango Department	173
+El Salvador	Candelaria de La Frontera	1412	-8965	Santa Ana Department	173
+El Salvador	Cacaopera	1377	-8808	Morazan	173
+El Salvador	Berlin	1350	-8853	Usulutan	173
+El Salvador	Ayutuxtepeque	1374	-8920	San Salvador Department	173
+El Salvador	Atiquizaya	1398	-8975	Ahuachapan	173
+El Salvador	Armenia	1374	-8950	Sonsonate Department	173
+El Salvador	Apopa	1381	-8918	San Salvador Department	173
+El Salvador	Apastepeque	1367	-8878	San Vicente Department	173
+El Salvador	Antiguo Cuscatlan	1366	-8925	La Libertad Department	173
+El Salvador	Anamoros	1374	-8787	La Union	173
+El Salvador	Ahuachapan	1392	-8984	Ahuachapan	173
+El Salvador	Aguilares	1396	-8919	San Salvador Department	173
+El Salvador	Acajutla	1359	-8983	Sonsonate Department	173
+Equatorial Guinea	Santiago de Baney	370	891	Bioko Norte	166
+Equatorial Guinea	Aual	-145	563	Annobon	166
+Equatorial Guinea	San Antonio de Pale	-141	563	Annobon	166
+Equatorial Guinea	Rio Campo	234	982	Litoral	166
+Equatorial Guinea	Rebola	372	883	Bioko Norte	166
+Equatorial Guinea	Nsok	113	1127	Wele-Nzas	166
+Equatorial Guinea	Nsang	202	1095	Kié-Ntem	166
+Equatorial Guinea	Ncue	202	1047	Kié-Ntem	166
+Equatorial Guinea	Mongomo	163	1131	Wele-Nzas	166
+Equatorial Guinea	Moca	333	867	Bioko Sur	166
+Equatorial Guinea	Mikomeseng	214	1061	Kié-Ntem	166
+Equatorial Guinea	Mbini	158	961	Litoral	166
+Equatorial Guinea	Machinda	188	995	Litoral	166
+Equatorial Guinea	Evinayong	144	1055	Centro Sur	166
+Equatorial Guinea	Ebebiyin	215	1133	Kié-Ntem	166
+Equatorial Guinea	Cogo	108	969	Litoral	166
+Equatorial Guinea	Riaba	338	876	Bioko Sur	166
+Equatorial Guinea	Malabo	376	878	Bioko Norte	166
+Equatorial Guinea	Luba	346	855	Bioko Sur	166
+Equatorial Guinea	Bitica	143	962	Litoral	166
+Equatorial Guinea	Bicurga	158	1047	Centro Sur	166
+Equatorial Guinea	Bata	186	977	Litoral	166
+Equatorial Guinea	Ayene	186	1069	Wele-Nzas	166
+Equatorial Guinea	Anisoc	187	1077	Wele-Nzas	166
+Equatorial Guinea	Acurenam	103	1065	Centro Sur	166
+Equatorial Guinea	Aconibe	130	1094	Wele-Nzas	166
+Equatorial Guinea	Ciudad de la Paz	159	1082	Djibloho	166
+Eritrea	Teseney	1511	3666	Gash-Barka	139
+Eritrea	Massawa	1561	3947	Northern Red Sea	139
+Eritrea	Keren	1578	3845	Anseba	139
+Eritrea	Himora	1430	3661	Gash-Barka	139
+Eritrea	Edd	1393	4169	Southern Red Sea	139
+Eritrea	Dbarwa	1510	3883	Debub	139
+Eritrea	Dek'emhare	1507	3905	Debub	139
+Eritrea	Dehalak' Kebir	1568	4002	Northern Red Sea	139
+Eritrea	Barentu	1511	3759	Gash-Barka	139
+Eritrea	Asmara	1534	3893	Maekel	139
+Eritrea	Assab	1301	4274	Southern Red Sea	139
+Eritrea	Areza	1493	3857	Debub	139
+Eritrea	Ak'ordat	1555	3788	Gash-Barka	139
+Eritrea	Mendefera	1489	3882	Debub	139
+Eritrea	Adi Keyh	1484	3938	Debub	139
+Eritrea	Badme	1473	3780	Gash-Barka	139
+Eritrea	Quandeba	1551	3888	Maekel	139
+Estonia	Vaendra	5865	2504	Pärnumaa	136
+Estonia	Voru	5783	2702	Võrumaa	136
+Estonia	Vonnu	5828	2705	Tartu	136
+Estonia	Voka	5941	2758	Ida-Virumaa	136
+Estonia	Voiste	5847	2448	Pärnumaa	136
+Estonia	Voisiku	5863	2592	Jõgevamaa	136
+Estonia	Vohma	5863	2555	Viljandimaa	136
+Estonia	Roela	5917	2660	Lääne-Virumaa	136
+Estonia	Virtsu	5857	2352	Pärnumaa	136
+Estonia	Vinni	5930	2643	Lääne-Virumaa	136
+Estonia	Viljandi	5836	2559	Viljandimaa	136
+Estonia	Viiratsi	5836	2564	Viljandimaa	136
+Estonia	Viimsi	5951	2485	Harjumaa	136
+Estonia	Veriora	5800	2735	Põlvamaa	136
+Estonia	Vasalemma	5924	2429	Harjumaa	136
+Estonia	Vastseliina	5773	2729	Võrumaa	136
+Estonia	Vastse-Kuuste	5817	2693	Põlvamaa	136
+Estonia	Vana-Voidu	5839	2565	Viljandimaa	136
+Estonia	Vana-Vigala	5877	2427	Raplamaa	136
+Estonia	Vana-Antsla	5787	2653	Võrumaa	136
+Estonia	Valjala	5841	2280	Saare	136
+Estonia	Valkla	5947	2532	Harjumaa	136
+Estonia	Valga	5778	2605	Valgamaa	136
+Estonia	Vaeimela	5789	2702	Võrumaa	136
+Estonia	Vaeike-Maarja	5913	2625	Lääne-Virumaa	136
+Estonia	Vaida	5929	2498	Harjumaa	136
+Estonia	Vaatsa	5889	2545	Järvamaa	136
+Estonia	Uulu	5828	2459	Pärnumaa	136
+Estonia	Uuemoisa	5894	2359	Lääne	136
+Estonia	UElenurme	5832	2673	Tartu	136
+Estonia	Tueri-Alliku	5882	2545	Järvamaa	136
+Estonia	Tueri	5881	2543	Järvamaa	136
+Estonia	Turba	5908	2422	Harjumaa	136
+Estonia	Tostamaa	5833	2400	Pärnumaa	136
+Estonia	Torva	5800	2594	Valgamaa	136
+Estonia	Torma	5881	2674	Jõgevamaa	136
+Estonia	Tori	5848	2482	Pärnumaa	136
+Estonia	Tootsi	5858	2479	Pärnumaa	136
+Estonia	Toila	5942	2751	Ida-Virumaa	136
+Estonia	Tihemetsa	5815	2504	Pärnumaa	136
+Estonia	Tartu	5838	2673	Tartu	136
+Estonia	Tapa	5926	2596	Lääne-Virumaa	136
+Estonia	Tamsalu	5916	2612	Lääne-Virumaa	136
+Estonia	Tallinn	5944	2475	Harjumaa	136
+Estonia	Taebla	5895	2375	Lääne	136
+Estonia	Tabasalu	5943	2455	Harjumaa	136
+Estonia	Suure-Jaani	5854	2547	Viljandimaa	136
+Estonia	Sonda	5934	2684	Ida-Virumaa	136
+Estonia	Sindi	5840	2467	Pärnumaa	136
+Estonia	Sillamaee	5940	2776	Ida-Virumaa	136
+Estonia	Siimusti	5873	2634	Jõgevamaa	136
+Estonia	Sauga	5843	2449	Pärnumaa	136
+Estonia	Saue	5932	2455	Harjumaa	136
+Estonia	Saerevere	5879	2543	Järvamaa	136
+Estonia	Salme	5816	2226	Saare	136
+Estonia	Saku	5930	2466	Harjumaa	136
+Estonia	Rummu	5954	2480	Harjumaa	136
+Estonia	Rongu	5815	2625	Tartu	136
+Estonia	Risti	5856	2384	Pärnumaa	136
+Estonia	Riisipere	5911	2431	Harjumaa	136
+Estonia	Rapla	5901	2479	Raplamaa	136
+Estonia	Raepina	5810	2746	Põlvamaa	136
+Estonia	Randvere	5951	2491	Harjumaa	136
+Estonia	Rakvere	5935	2636	Lääne-Virumaa	136
+Estonia	Rakke	5898	2625	Lääne-Virumaa	136
+Estonia	Raasiku	5937	2518	Harjumaa	136
+Estonia	Puurmani	5858	2628	Jõgevamaa	136
+Estonia	Puunsi	5955	2480	Harjumaa	136
+Estonia	Puessi	5936	2705	Ida-Virumaa	136
+Estonia	Puka	5805	2623	Valgamaa	136
+Estonia	Puhja	5834	2631	Tartu	136
+Estonia	Pringi	5953	2480	Harjumaa	136
+Estonia	Polva	5806	2707	Põlvamaa	136
+Estonia	Poltsamaa	5865	2597	Jõgevamaa	136
+Estonia	Peetri	5939	2481	Harjumaa	136
+Estonia	Paernu-Jaagupi	5861	2451	Pärnumaa	136
+Estonia	Paernu	5839	2450	Pärnumaa	136
+Estonia	Palivere	5897	2390	Lääne	136
+Estonia	Paldiski	5936	2405	Harjumaa	136
+Estonia	Palamuse	5868	2658	Jõgevamaa	136
+Estonia	Pajusti	5927	2642	Lääne-Virumaa	136
+Estonia	Paikuse	5838	2463	Pärnumaa	136
+Estonia	Paide	5889	2554	Järvamaa	136
+Estonia	Otepaeae	5806	2650	Valgamaa	136
+Estonia	Orissaare	5856	2308	Saare	136
+Estonia	Orgita	5893	2443	Raplamaa	136
+Estonia	Olustvere	5855	2556	Viljandimaa	136
+Estonia	Karksi-Nuia	5810	2556	Viljandimaa	136
+Estonia	Noo	5828	2654	Tartu	136
+Estonia	Nomme	5938	2469	Harjumaa	136
+Estonia	Narva-Joesuu	5946	2804	Ida-Virumaa	136
+Estonia	Narva	5938	2819	Ida-Virumaa	136
+Estonia	Mustvee	5885	2694	Jõgevamaa	136
+Estonia	Mustla	5813	2510	Pärnumaa	136
+Estonia	Mustla	5823	2587	Viljandimaa	136
+Estonia	Moisakuela	5809	2519	Viljandimaa	136
+Estonia	Maerjamaa	5890	2443	Raplamaa	136
+Estonia	Mammaste	5807	2705	Põlvamaa	136
+Estonia	Maeetaguse	5923	2727	Ida-Virumaa	136
+Estonia	Maardu	5947	2498	Harjumaa	136
+Estonia	Luunja	5836	2688	Tartu	136
+Estonia	Luige	5933	2478	Harjumaa	136
+Estonia	Loo	5943	2495	Harjumaa	136
+Estonia	Loksa	5958	2572	Harjumaa	136
+Estonia	Lohkva	5837	2680	Tartu	136
+Estonia	Lihula	5868	2385	Pärnumaa	136
+Estonia	Lehola	5929	2431	Harjumaa	136
+Estonia	Lavassaare	5851	2439	Pärnumaa	136
+Estonia	Lagedi	5940	2494	Harjumaa	136
+Estonia	Kuusalu	5944	2544	Harjumaa	136
+Estonia	Kuressaare	5825	2249	Saare	136
+Estonia	Kuremaa	5874	2652	Jõgevamaa	136
+Estonia	Kunda	5950	2653	Lääne-Virumaa	136
+Estonia	Kunda	5948	2653	Lääne-Virumaa	136
+Estonia	Kostivere	5943	2510	Harjumaa	136
+Estonia	Kose-Uuemoisa	5920	2511	Harjumaa	136
+Estonia	Kose	5946	2488	Harjumaa	136
+Estonia	Korvekuela	5842	2678	Tartu	136
+Estonia	Koosa	5852	2707	Tartu	136
+Estonia	Kohtla-Jaerve	5940	2727	Ida-Virumaa	136
+Estonia	Kohtla-Nomme	5935	2718	Ida-Virumaa	136
+Estonia	Kohila	5917	2476	Raplamaa	136
+Estonia	Koeru	5896	2603	Järvamaa	136
+Estonia	Klooga	5932	2421	Harjumaa	136
+Estonia	Kivioli	5935	2697	Ida-Virumaa	136
+Estonia	Kilingi-Nomme	5815	2496	Pärnumaa	136
+Estonia	Kiiu	5945	2538	Harjumaa	136
+Estonia	Kiisa	5924	2469	Harjumaa	136
+Estonia	Kiili	5931	2484	Harjumaa	136
+Estonia	Keila	5930	2441	Harjumaa	136
+Estonia	Kehtna	5893	2488	Raplamaa	136
+Estonia	Kehra	5934	2532	Harjumaa	136
+Estonia	Kaerla	5834	2226	Saare	136
+Estonia	Karksi	5812	2559	Viljandimaa	136
+Estonia	Kaerdla	5900	2275	Hiiumaa	136
+Estonia	Kanepi	5798	2676	Põlvamaa	136
+Estonia	Kambja	5823	2670	Tartu	136
+Estonia	Kallaste	5866	2716	Tartu	136
+Estonia	Kaeina	5883	2278	Hiiumaa	136
+Estonia	Kaerepere	5897	2484	Raplamaa	136
+Estonia	Kadrina	5933	2614	Lääne-Virumaa	136
+Estonia	Juuru	5906	2495	Raplamaa	136
+Estonia	Jueri	5936	2492	Harjumaa	136
+Estonia	Johvi	5936	2742	Ida-Virumaa	136
+Estonia	Jogeva	5875	2639	Jõgevamaa	136
+Estonia	Jaerve	5941	2731	Ida-Virumaa	136
+Estonia	Jaervakandi	5878	2483	Raplamaa	136
+Estonia	Jaerva-Jaani	5904	2589	Järvamaa	136
+Estonia	Ilmatsalu	5839	2655	Tartu	136
+Estonia	Iisaku	5910	2731	Ida-Virumaa	136
+Estonia	Hulja	5935	2621	Lääne-Virumaa	136
+Estonia	Himmaste	5808	2707	Põlvamaa	136
+Estonia	Harku	5913	2437	Harjumaa	136
+Estonia	Haljala	5943	2626	Lääne-Virumaa	136
+Estonia	Haapsalu	5894	2354	Lääne	136
+Estonia	Haeaedemeeste	5808	2450	Pärnumaa	136
+Estonia	Haabneeme	5951	2482	Harjumaa	136
+Estonia	Elva	5822	2642	Tartu	136
+Estonia	Avinurme	5898	2686	Jõgevamaa	136
+Estonia	Audru	5841	2437	Pärnumaa	136
+Estonia	Aste	5834	2246	Saare	136
+Estonia	Aseri	5945	2687	Lääne-Virumaa	136
+Estonia	Arukuela	5937	2508	Harjumaa	136
+Estonia	Ardu	5910	2537	Harjumaa	136
+Estonia	Aravete	5914	2576	Järvamaa	136
+Estonia	Alu	5902	2476	Raplamaa	136
+Estonia	Ahja	5820	2707	Põlvamaa	136
+Estonia	Aegviidu	5929	2561	Harjumaa	136
+Estonia	Adavere	5871	2590	Jõgevamaa	136
+Estonia	Abja-Paluoja	5813	2535	Viljandimaa	136
+Estonia	AEaesmaee	5924	2452	Harjumaa	136
+Estonia	Lehtmetsa	5932	2536	Harjumaa	136
+Estonia	Kareda	5896	2581	Järvamaa	136
+Estonia	Someru	5936	2644	Lääne-Virumaa	136
+Estonia	Olgina	5940	2813	Ida-Virumaa	136
+Estonia	Ramsi	5831	2554	Viljandimaa	136
+Estonia	Kaeaerdi	5821	2641	Tartu	136
+Estonia	Soinaste	5834	2669	Tartu	136
+Estonia	Suure-Kambja	5822	2671	Tartu	136
+Estonia	Kose	5781	2704	Võrumaa	136
+Estonia	Parksepa	5791	2698	Võrumaa	136
+Estonia	Ridala	5888	2362	Lääne	136
+Estonia	Laagri	5935	2461	Harjumaa	136
+Estonia	Viimsi	5950	2486	Harjumaa	136
+Estonia	Maenniku	5938	2472	Harjumaa	136
+Eswatini	Thunzini	-2596	3173	Lubombo Region	334
+Eswatini	Siteki	-2645	3195	Lubombo Region	334
+Eswatini	Sidvokodvo	-2663	3142	Manzini Region	334
+Eswatini	Piggs Peak	-2596	3125	Hhohho Region	334
+Eswatini	Nsoko	-2703	3194	Lubombo Region	334
+Eswatini	Nhlangano	-2711	3120	Shiselweni	334
+Eswatini	Mhlume	-2603	3181	Lubombo Region	334
+Eswatini	Mhlambanyatsi	-2645	3105	Manzini Region	334
+Eswatini	Mbabane	-2632	3113	Hhohho Region	334
+Eswatini	Manzini	-2650	3138	Manzini Region	334
+Eswatini	Malkerns	-2653	3119	Manzini Region	334
+Eswatini	Lobamba	-2647	3120	Hhohho Region	334
+Eswatini	Lavumisa	-2731	3189	Shiselweni	334
+Eswatini	Kwaluseni	-2648	3133	Manzini Region	334
+Eswatini	Kubuta	-2688	3148	Shiselweni	334
+Eswatini	Hluti	-2722	3159	Shiselweni	334
+Eswatini	Hlathikhulu	-2698	3133	Shiselweni	334
+Eswatini	Darkton	-2623	3103	Hhohho Region	334
+Eswatini	Bulembu	-2595	3113	Hhohho Region	334
+Eswatini	Bhunya	-2654	3101	Manzini Region	334
+Eswatini	Vuvulane	-2607	3188	Lubombo Region	334

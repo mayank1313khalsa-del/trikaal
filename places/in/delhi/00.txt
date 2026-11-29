@@ -1,0 +1,651 @@
+AB2 Pandara Road	2861	7723	1321	2
+Adarshnagar	2872	7718	4415	2
+Adb Chini	2854	7720	4419	2
+Azadnagar	2866	7728	4428	2
+Azadpur	2871	7718	4415	3
+Akbarpur Majra	2884	7718	4383	2
+Ali	2852	7731			t
+Aliganj	2858	7722	1321	4
+Alipur	2880	7713			t
+Alumgirpur	2874	7713	4413	1
+Amandgram	2869	7732	4426	2
+Ambar Hai	2858	7705	4408	5
+Anandnagar	2867	7717	2205	3
+Anand Parbat	2866	7718	2205	2
+Ansarinagar	2857	7721	4419	5
+Arjunnugar	2856	7721	4419	5
+Asalatpur Khadar	2862	7708	4407	2
+Asalatpur Khadar	2854	7695	4408	6
+Asian Games Village	2855	7721	4419	4
+Asmara Lines	2858	7715	4416	2
+Ashoknagar	2864	7710	4407	5
+Asola	2846	7718			t
+Auchandi	2882	7700	4370	2
+Auhammadpur Majri	2873	7704			t
+Aulia Masjid	2851	7718	3155	2
+Aya Nagar	2847	7713			t
+Baba Haridas Enclave	2865	7696	3988	1
+Baba Haridasnagar	2869	7697	4566	1
+Baba Haridasnagar	2862	7697	1440	2
+Babarpur	2869	7729			t
+Badarpur	2850	7730	5893	1
+Badosra	2853	7699	4408	4
+Bhagol	2857	7727	5876	3
+Bagrola	2857	7707	735	4
+Baird Place	2860	7713	3016	1
+Bhajanpura	2870	7726	5885	1
+Bazidpur Thakuran	2881	7700	4370	1
+Baqargarh	2860	7688	3990	4
+Bakarwala	2867	7702			t
+Baqiabad	2873	7725			t
+Bakhtawarpur	2882	7718			t
+Balbirnagar	2868	7729	4427	1
+Balinagar	2865	7713	3016	6
+Bhalswa Jahangirpur	2874	7717			t
+Bamnoli	2854	7703	4408	3
+Bankauli	2881	7714			aBankoli
+Bankner	2885	7708			t
+Bankoli	2881	7714			t
+Bapraula	2864	7701			aBaprola
+Baprola	2864	7701			t
+Bharatnagar	2868	7718	2205	4
+Bharatnagar	2857	7727	5871	3
+Bharaula	2872	7717	4415	2
+Bharthal	2854	7705	4410	4
+Barwala	2876	7706			t
+Basal Darapur	2866	7714	2205	5
+Basantgaon	2857	7716	4416	1
+Bhati	2843	7723			t
+Bawana	2880	7703			t
+Bawana Delhi	2880	7703			aBawana
+Bawri	2860	7704	4407	4
+Begampur	2873	7707			t
+Begampur	2854	7721	4419	2
+Begum Pur	2873	7707			aBegampur
+Behlolpur Bangar	2859	7726	5890	5
+Bengali Colony	2854	7726	5871	2
+Ber Sarai	2855	7718	5883	3
+Betaista Enclave	2860	7698	3992	1
+Biharipur	2871	7726	5887	1
+Bijwasan	2853	7705	4410	3
+Bhikaji Cama Place	2857	7719	5883	3
+Bhili Bhulaiyan	2867	7718	2205	3
+Bindapur	2861	7707	4407	3
+Bhogal	2858	7725	4429	5
+Bholanathnagar	2867	7729	4428	2
+Bhorgarh	2883	7710			t
+Brahmapuri	2868	7727	4428	1
+Budhela	2864	7707	4407	1
+Budhpur Bijapur	2878	7714	3871	2
+Bhupendrasinghnagar	2863	7708	4407	3
+Burari	2876	7720			t
+Chanakyapuri	2860	7719	1321	4
+Chanakyapuri Colony	2858	7720	1321	4
+Chandan Hola	2847	7718			t
+Chandarnagar	2865	7728	4428	3
+Chandnagar	2865	7710	4405	4
+Chandni Chauk	2866	7723	3017	1
+Chandpur Kalan	2875	7701	4394	2
+Chandpur Khurd	2876	7701	4394	3
+Chara Mandi	2861	7699	4567	1
+Char Minar	2855	7721	4419	3
+Chatarpur	2850	7718			aChhatarpur
+Chatesar	2876	7697	4565	3
+Chaukandi	2865	7710	4407	4
+Chetan Vihar	2861	7696	1440	1
+Chhatarpur	2850	7718			t
+Chhawala	2856	7700			t
+Chilla Saroda Khadar	2859	7730			t
+Chilla Soroda Bangar	2860	7730			t
+Chiragh Delhi	2854	7723	4418	3
+Chittaranjan Park	2854	7725	4418	3
+Chitral Lines	2860	7713	3016	1
+Civil Line	2867	7722	3017	3
+Civil Lines	2868	7723	3017	3
+Connaught Place	2863	7722	1321	1
+Dabri	2861	7709	4407	4
+Daehli	2865	7723			aDelhi
+Dahirpur	2872	7721	4421	2
+Dhaka	2871	7721	4421	2
+Dallo Pura	2861	7732			aDalupura
+Dalupura	2861	7732			t
+Dhansa	2856	7687	3990	7
+Dharmapura	2860	7699	3991	1
+Darya Ganj	2865	7725	3017	2
+Daryapur Kalan	2881	7701			t
+Daryapur Khurd	2855	7691	3990	4
+Dasghara	2874	7709	4373	2
+Dasghara	2862	7716	3016	4
+Dashrath Puri	2860	7709	3016	4
+Dhaula Kuan	2876	7715	4386	1
+Daulatpur	2855	7696	4408	5
+Daulotpur	2874	7709	4373	2
+Dayal Pur	2872	7727			t
+Defence Colony	2857	7723	1321	6
+Dehli	2865	7723			aDelhi
+Dehroti	2873	7727			aKarawalnagar
+DEL	2865	7723			aDelhi
+Delhi	2865	7723			t
+Delhi Cantonment	2860	7713			t
+Dellium Novum	2862	7721			aNew Delhi
+Deoli	2850	7723			t
+Dera	2844	7718			aDera Mandi
+Dera Mandi	2844	7718			t
+Devnagar	2865	7719	2205	1
+Dichaon Kalan	2864	7698	4567	2
+Dilli	2862	7721			aNew Delhi
+Dindarpur	2860	7699			t
+Dindarput	2860	7699			aDindarpur
+Dhola Kuan	2859	7717	4416	3
+Dhul Sira	2855	7703	4408	3
+Durga Vihar	2859	7699	3993	1
+Dwarka	2859	7705	4407	5
+East Of Kailash	2856	7725	5871	4
+East Patelnagar	2865	7718	2205	2
+Fatehnagar	2863	7710	4407	4
+Fateh Pur Beri	2846	7718			t
+Firozpur Bangar	2883	7698	4370	3
+Friends Colony	2856	7727	5871	3
+Gazipur	2863	7732	4435	2
+Ghalibpur	2853	7688	3990	8
+Gandhinagar	2866	7727	4428	2
+Ganeshnagar	2864	7709	4407	3
+Gangatoli	2879	7707	4371	2
+Gaonri	2869	7726	4249	1
+Garhi Bakhtawarpur	2883	7718	4383	1
+Garhi Mendhu	2870	7725	5896	1
+Garhi Pira	2868	7709	5897	2
+Garhi Rindhala	2873	7697	4565	3
+Gharroli	2862	7733			t
+Gharonda Neemka Bangar	2862	7729			t
+Gautamnagar	2856	7721	4419	5
+Gheora	2869	7700			t
+Geeta Colony	2865	7728	4428	3
+Ghitorni	2849	7714			t
+Gobindpura	2865	7729	5890	3
+Goela Khurd	2859	7701	3993	2
+Ghoga	2883	7705	4378	4
+Gokalpur	2870	7729			t
+Ghonda	2869	7727	4428	1
+Gopalnagar	2861	7697	1440	1
+Gopalnagar	2861	7697	1440	1
+Gopalnagar	2860	7696	3992	1
+Gopal Nagar Extension	2861	7696	3989	1
+Gopalpur	2872	7722	4421	2
+Govindpuri	2854	7726	5871	2
+Goyindpuri Extension	2853	7726	5871	2
+Green Park	2856	7721	4419	4
+Green Park Extension	2856	7720	5883	5
+Gummanhera	2853	7693	3990	6
+Guru Angadnagar	2864	7728	5890	3
+Guru Nanaknogar	2865	7709	4405	4
+Guru Ramdasnagar	2864	7728	5890	2
+Guru Ravidasnagar	2868	7706	1408	1
+Haibatpur	2862	7697	1440	2
+Hazrat Nizamuddin	2859	7725	5890	5
+Hakikatnagar	2870	7721	4421	3
+Halderpur	2872	7715	4415	2
+Hamidpur	2883	7715	4382	2
+Hansnagar	2857	7695	3992	3
+Hareoli	2883	7701	4370	2
+Harijan Colony	2871	7721	4421	3
+Harinagar	2863	7712	3016	3
+Harinagar	2863	7710	4407	4
+Harjokri	2851	7712			aRijokri
+Hasanpur	2863	7731	4435	3
+Hasanpur	2855	7694	3990	5
+Hashtsal	2863	7706			t
+Hauz Khas	2855	7719	5883	3
+Hauz Khas Enclave	2855	7720	4419	3
+Hauz Rani	2853	7721	4419	1
+Hiranki	2880	7718	4384	3
+Holambi Kalan	2880	7710	4377	3
+Holambi Khurd	2880	7710	4376	2
+Humayunpur	2856	7719	5883	3
+Ibrahimpur	2878	7718			t
+Indranagar	2872	7718	4415	2
+Indraprasiha	2861	7724	1321	3
+Indrapuri	2863	7715	3016	4
+Indrapuri	2849	7731	5893	1
+Iradatnagar	2879	7709	4376	1
+Isapur	2854	7703	4408	4
+Isapur	2857	7687	3990	6
+Isharheri	2863	7693	3988	3
+Ishwaenagar	2856	7728	5871	2
+Jafarabad	2868	7727			t
+Jafarpur Kalan	2859	7692			t
+Jafarpur Kalan	2867	7700	4404	2
+Jaffrabad	2868	7727			aJafarabad
+Jagatpur	2874	7722	4421	2
+Jainpur	2853	7693	3990	7
+Jamirnagar	2856	7728	5871	3
+Janakpuri	2862	7709	4407	4
+Zangirpur	2875	7718	5891	1
+Jhangola	2883	7720	4383	3
+Jangpura	2858	7724	1321	5
+Janta Colony	2866	7712	5897	5
+Janti Khurd	2885	7716	4383	3
+Jharera	2858	7714	4416	2
+Jharoda Kalan	2865	7695			t
+Jharoda Mazra Burari	2873	7721			t
+Jasaula	2855	7729	5871	2
+Jaunti	2875	7697	4565	3
+Jawaharnagar	2868	7721	2205	3
+Jawalaheri	2867	7710	5897	4
+Jia Sarai	2855	7719	5883	3
+Ziauddin Pur	2871	7728			t
+Jhiljhili	2854	7690	3990	6
+Zindpur	2879	7716	4385	2
+Jhiwarpura	2876	7698	4565	3
+Joga Bai	2857	7728	5876	3
+Jogmaya Mandir	2853	7718	4419	2
+Jona Pur	2847	7715			t
+JOR BAGH	2859	7722	1321	4
+Jhumil Colony	2867	7731	4427	3
+Zumredpur	2856	7724	5871	4
+Kabul Lines	2860	7713	3016	1
+Kabulnagar	2868	7729	4427	1
+Kachhipur	2869	7731	4426	1
+Kadipur	2877	7716			t
+Kailashnagar	2866	7726	4428	2
+Kair	2862	7692	3989	3
+Khaira	2859	7697			t
+Qazipur	2858	7688	3990	4
+Khajoori Khas	2871	7726			t
+Kajpura	2869	7720	2205	4
+Khajuri	2871	7726	5896	1
+Kakanagar	2860	7723	1321	3
+Kakrola	2861	7702	3993	3
+Kalkaji Devi	2855	7725	5871	3
+Kalu Sarai	2854	7720	4419	3
+Kalyanpuri	2861	7732	4430	1
+Kamal Pur Majra Burari	2875	7719			t
+Kamaruddinnagar	2868	7705			t
+Kamlanagar	2868	7720	2205	4
+Khampur	2882	7713	4382	2
+Kanganheri	2855	7699	4408	2
+Kanjhawala	2874	7701			t
+Kankerkhera	2876	7710	4376	2
+Khanpur	2851	7723	4417	1
+Khanpur Raya	2865	7716	2205	3
+Khan Pur Dhani	2871	7728			t
+Kapas Herd	2853	7708			t
+Karala	2874	7704			t
+Karawalnagar	2873	7727			t
+Kardampur	2869	7729	4427	1
+Karkar Duman	2865	7730	5890	4
+Kharkhari Jatmal	2858	7695	3990	3
+Kharkhari Nahar	2858	7696	3992	1
+Kharkhari Raund	2856	7694	3990	4
+Karol Bagh	2865	7719			t
+Kasturbanagar	2858	7723	1321	5
+Kasturbanagar	2867	7730	4427	3
+Kasturb Nikelan	2857	7725	5871	5
+Kateora	2880	7698	4305	2
+Katwaria Sarai	2854	7719	4419	3
+Khera	2859	7697			aKhaira
+Khera	2868	7730	4427	2
+Khera Dabar	2858	7694	3990	2
+Khera Garhi	2877	7712	4375	1
+Khera Kalan	2877	7712			t
+Khera Khurd	2878	7710			t
+Keren Lines	2860	7716	3016	2
+Kethwara	2868	7726	4428	1
+Khiata	2866	7710	1408	4
+Khichripur	2862	7732	4434	1
+Kidwainagar	2857	7721	1321	6
+Kilokri	2858	7727	5876	4
+King's Way Camp	2870	7721	4421	4
+Kirari Sulemannagar	2870	7706			t
+Kirbi Place	2861	7713	3016	1
+Kirtinagar	2865	7714	2205	5
+Kishanganj	2864	7728	5890	3
+Kishangarh	2852	7717	5881	2
+Khitki	2853	7722	4419	2
+Kondli	2861	7733			t
+Khor Jat	2879	7698	4305	2
+Khor Punjab	2878	7696	4305	3
+Kotla	2858	7712	3016	3
+Kotla	2861	7730	5890	1
+Kotla Mahigiran	2854	7728			t
+Krishan Vihar	2861	7698	1440	1
+Krishnanagar	2865	7719	2205	1
+Krishnanagar	2857	7719	5883	3
+Krishnanagar	2866	7729	4428	3
+Krishnapuri	2864	7708	4407	3
+Quammruddin Nagar	2868	7705			aKamaruddinnagar
+Khuraili Khas	2864	7729	5890	3
+Khuranja	2866	7728	4428	3
+Kureni	2884	7710	4377	1
+Khushk	2880	7718	4383	2
+Khushk	2878	7717	4385	1
+Khushk Khurd	2877	7716	4385	1
+Kusum Pur	2855	7716			t
+Qutab Garh	2880	7696			aOutabgarh
+Kutbapur	2858	7702	4408	2
+Khyber Lines	2859	7715	3016	2
+Lado Sarai	2853	7719	4419	1
+Ladpur	2874	7700			t
+Lahri Colony	2866	7730	4428	3
+Laikuari	2850	7728	5895	1
+Lajpat Bhavan	2856	7724	5871	5
+Lajpat Nagar	2857	7724	5871	6
+Laksmibainagar	2858	7721	1321	5
+Lakshminagar	2863	7728	5890	2
+Lakshmi Vihar	2863	7700	4567	1
+Lampur	2885	7707	4378	1
+Libaspur	2875	7715			t
+Lodi Colony	2858	7723	1321	4
+Lodi Estate	2859	7723	1321	3
+Luksar	2862	7687	3990	6
+Madangir	2852	7723	4418	2
+Madanpur Dobas	2872	7703	4398	1
+Madanpur Khadar	2853	7730	5873	1
+Madipur	2867	7712	5897	5
+Mahanbirnag	2864	7709	4407	3
+Maharanibagh	2857	7726	5876	4
+Mahipalpur	2854	7713	4411	1
+Mahipalpur Extension	2855	7713	4411	2
+Mahrauli	2852	7718	4419	2
+Maidan Garhi	2850	7721			t
+Malakand Lines	2860	7714	3016	1
+Malakpur	2871	7720	4421	3
+Malakpur Zer Najafgarh	2855	7690	3990	5
+Malakpur Kohi Rangpur	2854	7712			t
+Malik Pur Kohi	2854	7712			aMalakpur Kohi Rangpur
+Malka Ganj	2868	7721	2205	3
+Mal-Viyanagar	2853	7721	4419	2
+Mandaoli	2863	7729	5890	1
+Mandhela Kalan	2861	7689	3990	3
+Mandhela Khurd	2862	7689	3990	4
+Mandoli	2870	7731			t
+Mangolpur Kalan	2870	7710	5897	3
+Mangolpur Khurd	2870	7709	4401	2
+Masudabad	2862	7699	4567	1
+Masudpur	2853	7715	5883	3
+Matmy Memar	2872	7717	4415	2
+Matola	2861	7705	4407	3
+Maude Lines	2858	7712	3016	3
+Maujpur	2869	7727	4249	1
+Mauricenagar	2869	7721	2205	4
+Mehramnagar	2856	7713	4416	2
+Mirpur	2872	7726	5887	1
+Mir Pur Turk	2870	7726			t
+Mithepur	2850	7732			t
+Mitraon	2861	7695			t
+Model Town	2871	7719	4421	3
+Mohammad Pur Majri	2873	7704			aAuhammadpur Majri
+Molarband	2850	7731			t
+Moradabad Pahari	2856	7715			aMuradabad Pahari
+Moti Bagh	2858	7718	4416	3
+Motingagar	2866	7714	2205	5
+Mubarakpur Dobas	2871	7704			t
+Muhammadpur	2857	7719	5883	3
+Muhammadpur Ramzanpur	2881	7718	4383	2
+Muharakpur Kotla	2857	7722	1321	5
+Mujahidpur	2856	7722	4419	5
+Mukandpur	2874	7718			t
+Mukmelpur	2879	7716	4385	2
+Mundka	2868	7703			t
+Mungashpur	2882	7697	4305	2
+Munirka	2856	7717	5883	2
+Munirpur	2887	7707	4378	2
+Muradabad Pahari	2856	7715			t
+Mustafabad	2872	7727			t
+Nagla Panchi	2861	7725	5890	3
+Nahri	2886	7705	4378	3
+Najafgarh	2861	7698			t
+Najafgarli	2861	7698			aNajafgarh
+Najfargharh	2861	7698			aNajafgarh
+na jia fu ga er	2861	7698			aNajafgarh
+Nanarpur	2871	7712	4401	4
+Nangal	2861	7712	3016	2
+Nangal Dewat	2855	7710	735	2
+Nangal Raya	2861	7711	3016	2
+Nangal Thakuran	2881	7701	4370	1
+Nangli	2860	7728	4429	2
+Nangli Jalib	2863	7709	4407	3
+Nangli Puna	2877	7715	4385	2
+Nangli Sakraoti	2862	7702	5886	2
+Nangli Sakraoti	2862	7700	4567	1
+Nangli Sakrawat	2862	7699			t
+Nangloi	2868	7707			aNangloi Jat
+Nangloi Jat	2868	7707			t
+Nangloi Saiyea	2866	7708	1408	3
+Naraina	2862	7714	3016	3
+Narela	2885	7709			t
+Nari Niketan	2862	7710	3016	4
+Nasirpur	2860	7709	3016	4
+Nathunagar	2869	7730	4426	1
+Nathupura	2877	7718	4384	1
+Navin Place	2863	7697	1440	2
+Navin Shahdara	2868	7728	4428	1
+Naya Usmanpur	2869	7726	4428	1
+Neb Sarai	2851	7720			t
+Nehrunagar	2857	7725	5871	5
+Netajinagar	2857	7719	5883	4
+New Cantonment	2860	7713			aDelhi Cantonment
+New Delhi	2862	7721			t
+New Friends Colony	2857	7727	5871	3
+New Layalpur Colony	2865	7729	4428	4
+New Multannagar	2868	7711	5897	3
+New Rajendranagar	2863	7718	2205	2
+New Rashanpura	2860	7699	3991	1
+Nicholson Lines	2860	7715	3016	2
+Nizampur Rashidpur	2872	7696	3667	4
+Nizamuddin West	2859	7725	1321	5
+Nilhari	2871	7706	5892	1
+Nilithi	2865	7706			t
+Nilothi	2865	7706			aNilithi
+Nilwal	2867	7698	4566	2
+Nirankari Colony	2871	7721	4421	2
+Nithari	2870	7705			t
+Niwada	2862	7703	5886	1
+Niwada Mazra	2862	7705	4407	1
+N'ju-Deli	2862	7721			aNew Delhi
+Northern Railway Colony	2860	7717	3016	3
+North Moti Bagh	2858	7717	4416	3
+Nurnagar	2856	7729	5871	2
+nyrla	2885	7709			aNarela
+Ojwah	2857	7691	3990	3
+Okhla	2853	7728	5871	1
+Okhla	2856	7729	5876	3
+Okhla Phase I	2853	7728	5873	1
+Old Chandrawal	2869	7723	5896	4
+Outabgarh	2880	7696			t
+Pahar Ganj	2864	7722	3017	2
+Pahar Ganj	2864	7721	3017	2
+Palla	2884	7719	4383	2
+Palam	2859	7708	4407	5
+Palam Enclave	2859	7709	3016	4
+Pandavnagar	2862	7729	5890	1
+Paprawat	2859	7698	3992	1
+Patparganj	2861	7730	5890	1
+Pehladpur	2858	7710	3016	4
+Pehladpur Bangar	2875	7708			t
+Pindwala Kalan	2857	7696	3992	3
+Pindwala Khurd	2856	7696	4408	4
+Pipal Thola	2872	7717	4415	2
+Pir Ghaib	2868	7722	3017	3
+Pitampura	2869	7713	5897	5
+Pochanpur	2856	7705	4408	4
+Poshangipur	2862	7709	4407	3
+Pooth Kalan	2871	7708			aPuth Kalan
+Pooth Khurd	2877	7705			aPuth Khurd
+Pratapnagar	2862	7711	3016	4
+Pratappura	2869	7728	4427	1
+Premnagar	2866	7716	2205	3
+Premnagar	2858	7722	1321	5
+Premnagar	2860	7698	1440	1
+Premnagar	2857	7698	4408	3
+Preetnagar	2864	7730	5890	3
+Preet Vihar	2864	7729	5890	3
+Pul Pehlad	2850	7729			t
+Punjabi Bagh	2866	7713	5897	6
+Punjabi Bagh	2867	7714	2205	5
+Purana Roshan Pura	2861	7698	1440	1
+Puth Kalan	2871	7708			t
+Puth Khurd	2877	7705			t
+Radhepuri	2865	7729	4428	3
+Raghopur	2852	7701	4408	5
+Raghubir Enclave	2862	7698	1440	1
+Railway Colony	2850	7729	5895	1
+Razapur	2872	7713	4413	4
+Raja Pur Khurd	2864	7703			t
+Rajendranangar	2864	7718	2205	2
+Rajeev Colony	2859	7691	3990	1
+Rajgarh Colony	2866	7727	4428	2
+Rajokri	2851	7712			aRijokri
+Raj Pur Khurd	2849	7719			t
+Ramakrishnapuram	2856	7718	5883	3
+Rameshnagar	2865	7713	3016	6
+Ramgarn	2873	7716	4415	1
+Ramlila Ground	2864	7723	3017	1
+Ramnagar	2868	7730	4427	1
+Ramnagar	2866	7729	4428	3
+Rampura	2868	7716	2205	4
+Rangpur	2853	7714	4411	2
+Ranhola	2866	7704	5888	1
+Ranibagh	2869	7713	5897	5
+Rani Khera	2871	7703			t
+Raota	2852	7690	3990	8
+Rasulpur	2871	7702	4398	1
+Reola Khanpur	2856	7698	4408	2
+Rijokri	2851	7712			t
+Rithala	2872	7710	4401	3
+Rohini	2874	7707			t
+Rohtasnagar	2868	7729	4427	1
+Roopnagar	2868	7720	2205	4
+Roshan Mandi	2861	7699	4567	1
+Roshanpura	2861	7699	3991	1
+Roshanpura	2860	7699			t
+Roshan Vihar	2860	7698	3991	1
+Sabzi Mandi	2867	7721	2205	3
+Saboli	2871	7731	4426	1
+Sadatpur	2872	7727	4423	1
+Sadatpur Gujran	2873	7725			t
+Shadipur	2865	7716	2205	3
+Sadhnagar	2859	7709	3016	4
+Sadr Bazar	2866	7721	3017	2
+Safdarjung Enclave	2856	7720	5883	4
+Shafipur	2866	7705	4405	1
+Shafi Pur Ranhola	2866	7704			t
+Sagarpur	2859	7711	3016	3
+Shahabad Muhamadpur	2856	7707	735	3
+Shahdara	2868	7729	4427	1
+Shahdara	2860	7714	3016	1
+Sahibabad Daulotpur	2875	7711			t
+Sahibpura	2865	7709	4405	4
+Sahipur	2872	7716	4415	2
+Shahlapur	2852	7706	4410	3
+Shahpur Garhi	2882	7711	4377	2
+Shahpur Jat	2855	7722	4419	3
+Saidabad	2853	7729			t
+Shaidpur	2864	7691	3988	5
+Saidul Azaib	2852	7720			aSaiyad-ul-ajaib
+Shaikhpur	2854	7722	4419	3
+Saiyad-ul-ajaib	2852	7720			t
+Shakar Pur Baramad	2862	7728	5890	1
+Shakarpur Khas	2863	7728	5890	1
+Saket	2852	7721	4419	1
+Shaktinagar	2868	7720	2205	3
+Shakurbasti	2868	7713	5897	6
+Shakurpur	2868	7714	2205	6
+Salahpur Majra	2877	7700	4565	4
+Shalamar	2872	7716	4415	2
+Salimgarh	2866	7724	3017	2
+Samalka	2853	7709			t
+Shamapur	2875	7715	4386	1
+Shamaspur	2861	7729	5890	1
+Samaspur Khalsa	2858	7691	3990	2
+Sambhalka	2853	7709			aSamalka
+Shamnagar	2865	7710	4405	5
+Sannaiyat Lines	2859	7713	3016	1
+Shankarnagar	2866	7728	4428	2
+Shankarpura	2876	7719	4387	1
+Sanoth	2881	7707	4377	3
+Shantinagar	2856	7720	5883	4
+Santnagar	2855	7725	5871	4
+Shantnagar	2868	7716	2205	4
+Sanwalnagar	2856	7723	4419	5
+Saotgarn	2865	7709	4405	3
+Sarai Jolina	2856	7727	5871	3
+Sarangpur	2854	7689	3990	6
+Shardapuri Colony	2865	7713	3016	5
+Sarojininagar	2858	7720	5883	5
+Shastrinagar	2864	7728	5890	3
+Sauda	2871	7698	4399	3
+Shekhawati Lines	2858	7711	3016	3
+Seelampur	2867	7727	4428	1
+Sherpur	2871	7726	5896	1
+Shiamgir	2867	7725	4428	2
+Shikarpur	2853	7695	4408	6
+Silampur	2867	7727	4428	1
+Silampurbasti	2867	7727	4428	1
+Shingaipur	2870	7716	4415	4
+Singhola	2884	7712	4379	1
+Singhu	2885	7713	4379	2
+Siraspur	2876	7713			t
+Shiv Enclave Block A	2862	7699	4567	1
+Shiv Enclave Block B	2862	7699	4567	1
+Shiv Enclave Block C	2862	7699	4567	1
+Sohal Sarai	2856	7711	4411	2
+Soreda	2860	7694	3989	1
+South Moti Bagh	2858	7717	4416	3
+South Patelnagar	2865	7716	2205	3
+South Vinaynagar	2857	7719	5883	4
+Shri Krishna Colony	2862	7699	4567	1
+Srinagar	2868	7714	2205	6
+Srinagar Madipur	2867	7711	5897	4
+Sriniwaspuri	2856	7726	5871	4
+Subhashnagar	2864	7711	3016	4
+Shubhpur	2875	7725	5879	2
+Sultan Pur	2850	7716			t
+Sultanpur Dabas	2877	7704	4371	1
+Sultan Pur Majra	2869	7708			t
+Sultanpur Mazra	2869	7708	5897	1
+Shumran Lines	2858	7712	3016	2
+Sundarnagar	2860	7724	1321	3
+Sungarpur	2882	7719	4383	1
+Surkhpur	2863	7694	3989	2
+Suryakunj	2863	7697	4567	2
+Shyam Enclave	2859	7699	3993	1
+Shyamnagar	2855	7727	5871	1
+Taharpur	2869	7732	4426	2
+Taimurnagar	2857	7727	5871	4
+Taj Pul	2849	7731			t
+Tajpur	2850	7731	4437	1
+Tajpur Kalan	2884	7717	4383	2
+Tajpur Khurd	2858	7701	4408	2
+Tankle	2852	7706	4410	2
+Tatarpur	2865	7711	3016	5
+Tehar	2863	7711	3016	4
+Teen Murti	2861	7720	1321	2
+Tiggipur	2882	7719	4383	1
+Tighri	2851	7724			t
+Tikhand	2852	7728	5873	1
+Tikri Kalan	2868	7697			t
+Tikri Khurd	2884	7712			t
+Tilak Nagar	2864	7709	4407	3
+Tilangpur	2865	7703	5878	1
+Tilang Pur Kotla	2865	7703			t
+Timarpur	2870	7722	4421	3
+Todapur	2862	7716	3016	4
+Trilokpuri	2861	7732	4430	1
+Tughlakabad	2851	7727	5873	3
+Tukhmir Pur	2872	7726			t
+Tulsinagar	2867	7717	2205	3
+Usmanpur	2868	7725	4428	2
+Uttamnagar	2862	7706	4407	1
+Wazirabad	2872	7722	4421	2
+Wazirabad Mandirwala	2872	7723	4420	2
+Wazirpur	2869	7717	2205	5
+Vasant Kunj	2854	7715	5883	1
+West Patelnagar	2865	7716	2205	3
+Vijay Ghat	2865	7725	3017	2
+Vijaynagar	2869	7720	4421	4
+Vinoba Enclave	2863	7696	3988	3
+Vinodnagar	2862	7731	4434	2
+Vishwasnagar	2866	7729	4428	2
+Yamuna Vihar	2870	7727			t
+Yusuf Sarai	2856	7721	4419	5

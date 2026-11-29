@@ -1,0 +1,2925 @@
+Iran	Takht-e Qeysar	3206	4887	Khuzestan	2
+Iran	Lavasan	3582	5164	Tehran	2
+Iran	Mahidasht	3427	4680	Kermanshah Province	2
+Iran	Nafar Kheyl	3647	5245	Māzandarān	2
+Iran	'Abdollahabad	3650	5213	Māzandarān	2
+Iran	Kordlar	3796	4599	East Azerbaijan	2
+Iran	Lasku Kalayeh	3738	5003	Gilan Province	2
+Iran	Gol Soleymanabad	3695	4625	West Azerbaijan	2
+Iran	Turchi	3698	4620	West Azerbaijan	2
+Iran	Buridar	3520	4651	Kurdistan Province	2
+Iran	Vari-ye Kalak	3338	4647	Ilam Province	2
+Iran	RostamKhan	3390	4617	Ilam Province	2
+Iran	Haft Cheshmeh	3363	4636	Ilam Province	2
+Iran	Tazehabad	3671	5117	Māzandarān	2
+Iran	Tarsiab	3659	5228	Māzandarān	2
+Iran	Tuleh Kola	3649	5240	Māzandarān	2
+Iran	Siahrud Sar	3664	5232	Māzandarān	2
+Iran	Nursar	3669	5133	Māzandarān	2
+Iran	Molkar	3659	5171	Māzandarān	2
+Iran	Kolaksar	3650	5234	Māzandarān	2
+Iran	Kuk Deh	3649	5225	Māzandarān	2
+Iran	Kohneh Dun	3653	5241	Māzandarān	2
+Iran	Kelikan	3652	5237	Māzandarān	2
+Iran	Karatkati	3649	5215	Māzandarān	2
+Iran	Kia Kola	3669	5131	Māzandarān	2
+Iran	Hendu Kola	3647	5243	Māzandarān	2
+Iran	Geleyerd	3654	5229	Māzandarān	2
+Iran	Galesh Pol	3658	5229	Māzandarān	2
+Iran	Faramdeh	3658	5238	Māzandarān	2
+Iran	Faqihabad	3672	5103	Māzandarān	2
+Iran	Bandpey	3661	5158	Māzandarān	2
+Iran	Mesedeh	3667	5132	Māzandarān	2
+Iran	Bala Hashtal	3649	5243	Māzandarān	2
+Iran	Abandanak	3662	5152	Māzandarān	2
+Iran	Harabdeh	3662	5230	Māzandarān	2
+Iran	Zarrin Kola-ye Pa'in	3655	5193	Māzandarān	2
+Iran	Zangi Kola	3657	5234	Māzandarān	2
+Iran	Vazeyak	3659	5237	Māzandarān	2
+Iran	Vaskas	3659	5247	Māzandarān	2
+Iran	Varka Deh	3653	5225	Māzandarān	2
+Iran	Tajnik	3651	5229	Māzandarān	2
+Iran	Shir Mahalleh	3663	5250	Māzandarān	2
+Iran	Shir Kola	3652	5222	Māzandarān	2
+Iran	Siar Kola	3659	5227	Māzandarān	2
+Iran	Rudbar	3656	5236	Māzandarān	2
+Iran	Rafi'abad	3655	5239	Māzandarān	2
+Iran	Qassab Koti	3655	5230	Māzandarān	2
+Iran	Najjar Deh	3661	5157	Māzandarān	2
+Iran	Mateverij	3663	5232	Māzandarān	2
+Iran	Latingan	3663	5156	Māzandarān	2
+Iran	Kalardasht	3651	5117	Māzandarān	2
+Iran	Hashtal	3650	5243	Māzandarān	2
+Iran	Gilapey	3656	5228	Māzandarān	2
+Iran	Ezbaran	3665	5249	Māzandarān	2
+Iran	Eshkardasht	3664	5144	Māzandarān	2
+Iran	Darzi Kola	3650	5241	Māzandarān	2
+Iran	Chamestan	3648	5212	Māzandarān	2
+Iran	Chaksar	3667	5243	Māzandarān	2
+Iran	Bari Kola	3645	5220	Māzandarān	2
+Iran	Howz Koti	3659	5169	Māzandarān	2
+Iran	Hamzeh Deh-e Sofla	3658	5170	Māzandarān	2
+Iran	'Azizabad	3754	5570	Golestan	2
+Iran	Sufian	3747	5550	Golestan	2
+Iran	Kesr Pishkamar	3752	5562	Golestan	2
+Iran	Bavaras	3625	5022	Qazvin Province	2
+Iran	Varas	3630	5028	Qazvin Province	2
+Iran	Taleqan	3617	5077	Alborz Province	2
+Iran	Sefid Tameshk	3696	5059	Māzandarān	2
+Iran	Nosratabad	3616	5010	Qazvin Province	2
+Iran	Mazubon-e Sofla	3673	5095	Māzandarān	2
+Iran	Kuraneh	3628	5012	Qazvin Province	2
+Iran	Kashku	3677	5082	Māzandarān	2
+Iran	Hamidabad	3627	5014	Qazvin Province	2
+Iran	Kalinak	3617	5075	Alborz Province	2
+Iran	Ardaheh	3602	5078	Alborz Province	2
+Iran	Alvand	3619	5006	Qazvin Province	2
+Iran	Ajin Dojin	3599	5084	Alborz Province	2
+Iran	Yekeh Tut	3683	5330	Māzandarān	2
+Iran	Saru Kola	3646	5289	Māzandarān	2
+Iran	Namak Chal	3683	5337	Māzandarān	2
+Iran	Varmatan	3649	5257	Māzandarān	2
+Iran	Seraj Kola	3648	5281	Māzandarān	2
+Iran	Marzbal-e Pa'in	3655	5258	Māzandarān	2
+Iran	Marmat	3651	5312	Māzandarān	2
+Iran	Mian Dasteh	3653	5255	Māzandarān	2
+Iran	Gol Chini	3654	5306	Māzandarān	2
+Iran	Chamaz Tappeh	3675	5320	Māzandarān	2
+Iran	Boneh Kenar	3665	5251	Māzandarān	2
+Iran	Zir Ab	3618	5297	Māzandarān	2
+Iran	Bala Afrakoti	3648	5292	Māzandarān	2
+Iran	Moradlu	3875	4775	Ardabil Province	2
+Iran	Lahrud	3851	4783	Ardabil Province	2
+Iran	Davechi-ye 'Olya	3865	4788	Ardabil Province	2
+Iran	Oshtorinan	3402	4864	Lorestan Province	2
+Iran	Azadshahr	3479	4857	Hamadan Province	2
+Iran	Deh-e Nowmilas-e Sofla	3148	5080	Chaharmahal and Bakhtiari	2
+Iran	Tall-e Marun	3148	5079	Chaharmahal and Bakhtiari	2
+Iran	Bagh Anar-e Milas	3148	5076	Chaharmahal and Bakhtiari	2
+Iran	Nir	3803	4800	Ardabil Province	2
+Iran	Aliabad-e Keshmar	3529	5810	Razavi Khorasan	2
+Iran	Angut	3904	4775	Ardabil Province	2
+Iran	Qayah Bashi	3911	4722	East Azerbaijan	2
+Iran	Janan Lu	3912	4688	East Azerbaijan	2
+Iran	Ebrahimabad-e Ajirlu	3962	4792	Ardabil Province	2
+Iran	Valin Jeq	3748	4595	East Azerbaijan	2
+Iran	Taleb Khan	3739	4621	East Azerbaijan	2
+Iran	Serej	3734	4617	East Azerbaijan	2
+Iran	Qeshlaq	3777	4587	East Azerbaijan	2
+Iran	Qeshlaq-e Chelqa'i	3732	4610	East Azerbaijan	2
+Iran	Qareh Khezer	3703	4616	East Azerbaijan	2
+Iran	Qandhar	3703	4619	East Azerbaijan	2
+Iran	Nebrin	3744	4594	East Azerbaijan	2
+Iran	Nanesa'	3743	4593	East Azerbaijan	2
+Iran	Meydan Jiq	3715	4613	East Azerbaijan	2
+Iran	Lahijan	3798	4609	East Azerbaijan	2
+Iran	Khazineh Anbar-e Jadid	3712	4604	West Azerbaijan	2
+Iran	Kandovan	3779	4625	East Azerbaijan	2
+Iran	Kalajah	3793	4609	East Azerbaijan	2
+Iran	Ekis	3725	4621	East Azerbaijan	2
+Iran	Dush	3739	4614	East Azerbaijan	2
+Iran	Bayram	3794	4607	East Azerbaijan	2
+Iran	Bayqut	3716	4605	East Azerbaijan	2
+Iran	Alin Jaq	3749	4595	East Azerbaijan	2
+Iran	Aq Kand-e Qareh Khezer	3704	4615	West Azerbaijan	2
+Iran	Qotlu	3751	4514	West Azerbaijan	2
+Iran	Razhan	3738	4487	West Azerbaijan	2
+Iran	Band	3750	4500	West Azerbaijan	2
+Iran	Nushin Shar	3773	4505	West Azerbaijan	2
+Iran	Harisan	3491	5040	Markazi	2
+Iran	Varmahang	3480	4689	Kurdistan Province	2
+Iran	Pashabadi	3497	4675	Kurdistan Province	2
+Iran	Kahriz	3438	4706	Kermanshah Province	2
+Iran	Nurabad	3407	4797	Lorestan Province	2
+Iran	Sarab Bas-e Seyyed 'Ali	3476	4634	Kermanshah Province	2
+Iran	Javanrud	3481	4649	Kermanshah Province	2
+Iran	Firuzeh	3760	5879	Razavi Khorasan	2
+Iran	Mahmudabad	3672	4651	West Azerbaijan	2
+Iran	Tang Kabud	3351	4715	Lorestan Province	2
+Iran	Sarab-e Kalan	3357	4672	Ilam Province	2
+Iran	Pahleh	3301	4688	Ilam Province	2
+Iran	Cham Ruteh	3346	4696	Ilam Province	2
+Iran	Nam Kul	3338	4721	Lorestan Province	2
+Iran	Cheleh Ban	3342	4714	Lorestan Province	2
+Iran	Gandab	3305	4726	Ilam Province	2
+Iran	Anjireh	3308	4719	Ilam Province	2
+Iran	Mohsenabad	3738	5014	Gilan Province	2
+Iran	Galesh Kalam	3721	5025	Gilan Province	2
+Iran	Navideh	3726	4974	Gilan Province	2
+Iran	Lukh	3738	5012	Gilan Province	2
+Iran	Gilakajan	3709	5035	Gilan Province	2
+Iran	Deh Sar	3735	4994	Gilan Province	2
+Iran	Chalekash-e Lat	3741	4989	Gilan Province	2
+Iran	Tazehabad-e Chaf	3729	5021	Gilan Province	2
+Iran	Pahmadan	3728	5005	Gilan Province	2
+Iran	Istgah-e Rah Ahan-e Garmsar	3523	5231	Semnan	2
+Iran	Golzar-e Bala	3545	5171	Tehran	2
+Iran	Qarchak	3543	5158	Tehran	2
+Iran	Salehieh	3551	5119	Tehran	2
+Iran	Khavar Shahr	3556	5156	Tehran	2
+Iran	Golestan	3552	5118	Tehran	2
+Iran	Shahrak-e Emam Hasan	3549	5135	Tehran	2
+Iran	Shahre Jadide Andisheh	3568	5102	Tehran	2
+Iran	Sefidar	3547	5111	Tehran	2
+Iran	Qal'eh Boland	3521	5179	Tehran	2
+Iran	Morteza Gerd	3560	5135	Tehran	2
+Iran	Kabud Gonbad	3547	5175	Tehran	2
+Iran	Hamadanak	3554	5114	Tehran	2
+Iran	Ferdowsiyeh	3560	5106	Tehran	2
+Iran	Alvard	3560	5113	Tehran	2
+Iran	Samsami	3217	5027	Chaharmahal and Bakhtiari	2
+Iran	Oghlu	3818	4622	East Azerbaijan	2
+Iran	Markid	3850	4563	East Azerbaijan	2
+Iran	Babelabad	3888	4510	West Azerbaijan	2
+Iran	Allah Verdi Kandi	3884	4509	West Azerbaijan	2
+Iran	Saheb Divan	3851	4753	Ardabil Province	2
+Iran	Hiq	3838	4758	Ardabil Province	2
+Iran	Dadeh Beyglu	3856	4784	Ardabil Province	2
+Iran	Mazafa	3870	4771	Ardabil Province	2
+Iran	Gonbadan	3507	4838	Hamadan Province	2
+Iran	Shahrak-e Towhid	3229	4843	Khuzestan	2
+Iran	Sharafat	3209	4877	Khuzestan	2
+Iran	Saleh Shahr	3221	4867	Khuzestan	2
+Iran	Shahrak-e Shahid Mohammad Nuri	3201	4883	Khuzestan	2
+Iran	Montazeran	3227	4838	Khuzestan	2
+Iran	Gavmishabad	3201	4885	Khuzestan	2
+Iran	Dezful	3242	4822	Khuzestan	2
+Iran	Choghamish	3221	4855	Khuzestan	2
+Iran	Davan	3794	4889	Gilan Province	2
+Iran	Lisar	3796	4891	Gilan Province	2
+Iran	Jama Kuh	3784	4893	Gilan Province	2
+Iran	Qoruq	3783	4896	Gilan Province	2
+Iran	Owlom	3746	4909	Gilan Province	2
+Iran	Ahmad Sar Gurab	3713	4937	Gilan Province	2
+Iran	Farab	3773	4830	Ardabil Province	2
+Iran	Viznah	3826	4888	Gilan Province	2
+Iran	Seyyed Mahalleh	3808	4888	Gilan Province	2
+Iran	Omidcheh	3829	4814	Ardabil Province	2
+Iran	Moshend	3839	4869	Gilan Province	2
+Iran	Lalakah Mahalleh	3819	4889	Gilan Province	2
+Iran	Li Sara	3803	4889	Gilan Province	2
+Iran	Keriq	3819	4856	Ardabil Province	2
+Iran	Kola Sar	3834	4854	Ardabil Province	2
+Iran	Jeyd	3848	4848	Ardabil Province	2
+Iran	Kolalu	3833	4851	Ardabil Province	2
+Iran	Beris	3825	4860	Ardabil Province	2
+Iran	Bijarehbin	3843	4883	Gilan Province	2
+Iran	Babalu	3814	4886	Gilan Province	2
+Iran	Palasi	3820	4887	Gilan Province	2
+Iran	Haviq	3815	4889	Gilan Province	2
+Iran	Arallu	3814	4842	Ardabil Province	2
+Iran	Aladizgeh	3828	4859	Ardabil Province	2
+Iran	Hur	3820	4865	Ardabil Province	2
+Iran	Hajj Yadollah Mahalleh	3817	4890	Gilan Province	2
+Iran	Yunaki	3126	5123	Chaharmahal and Bakhtiari	2
+Iran	Qarah Qashli	3690	5417	Golestan	2
+Iran	Jelin	3685	5454	Golestan	2
+Iran	Moghan	3638	5496	Semnan	2
+Iran	Aq Qayeh	3727	5516	Golestan	2
+Iran	Tamer-e Qarah Quzi	3750	5550	Golestan	2
+Iran	Khivali	3707	5471	Golestan	2
+Iran	Kord	3702	5465	Golestan	2
+Iran	Kalat	2746	5273	Bushehr	2
+Iran	Ab Garmak	2790	5223	Bushehr	2
+Iran	Pir Saqqa	3633	4901	Zanjan	2
+Iran	Khorramdarreh	3621	4920	Zanjan	2
+Iran	Qal'eh-ye Hoseyniyeh	3625	4917	Zanjan	2
+Iran	Juben	3687	4948	Gilan Province	2
+Iran	Padegan-e Manjil	3674	4942	Gilan Province	2
+Iran	Now Kand	3591	5066	Alborz Province	2
+Iran	Kargalin	3586	5069	Alborz Province	2
+Iran	Kamalshahr	3586	5087	Alborz Province	2
+Iran	Qebchaq	3566	5092	Tehran	2
+Iran	Shahrak-e Mohandesi-ye Zera'i	3577	5096	Alborz Province	2
+Iran	Sorkhab	3588	5071	Alborz Province	2
+Iran	Rezaabad-e Sufian	3585	5067	Alborz Province	2
+Iran	Dowlatabad	3583	5062	Alborz Province	2
+Iran	Eqbaliyeh	3582	5063	Alborz Province	2
+Iran	Aran	3586	5069	Alborz Province	2
+Iran	'Abbasabad-e Bozorg	3586	5073	Alborz Province	2
+Iran	Sonqorabad	3586	5079	Alborz Province	2
+Iran	Qeshlaq	3564	5098	Tehran	2
+Iran	Esfandabad	3564	5094	Tehran	2
+Iran	Yusefabad-e Qavam	3568	5090	Tehran	2
+Iran	Yabarak	3562	5099	Tehran	2
+Iran	Mazhin	3296	4779	Ilam Province	2
+Iran	Nezeheh	3124	4913	Khuzestan	2
+Iran	Taherabad	2995	5658	Kerman	2
+Iran	Kavar	2921	5269	Fars	2
+Iran	Shahrak-e Taleqani	3084	5020	Khuzestan	2
+Iran	Abadeh	2883	5317	Fars	2
+Iran	Yasuj	3067	5159	Kohgiluyeh and Boyer-Ahmad	2
+Iran	Bazar Jom'eh-ye Shanderman	3741	4912	Gilan Province	2
+Iran	Taqanak	3222	5084	Chaharmahal and Bakhtiari	2
+Iran	Azadshahr	3709	5517	Golestan	2
+Iran	Zonuz	3859	4583	East Azerbaijan	2
+Iran	Ziaran	3612	5053	Qazvin Province	2
+Iran	Zeyabar	3743	4925	Gilan Province	2
+Iran	Zia'abad	3599	4945	Qazvin Province	2
+Iran	Zarzar	3629	4844	Zanjan	2
+Iran	Zarrinabad	3643	4828	Zanjan	2
+Iran	Zarand	3081	5656	Kerman	2
+Iran	Zanjan	3668	4850	Zanjan	2
+Iran	Zamanabad	3555	5152	Tehran	2
+Iran	Yengi Kand-e Seyyedlar	3645	4826	Zanjan	2
+Iran	Yazd	3190	5437	Yazd Province	2
+Iran	Yengi Emam	3594	5072	Alborz Province	2
+Iran	Yamchi	3852	4564	East Azerbaijan	2
+Iran	Payam	3836	4581	East Azerbaijan	2
+Iran	Yalquz Aghaj	3848	4565	East Azerbaijan	2
+Iran	Yalabad	3495	5031	Markazi	2
+Iran	Veyar	3635	4884	Zanjan	2
+Iran	Vasian	3349	4805	Lorestan Province	2
+Iran	Veys	3149	4888	Khuzestan	2
+Iran	Vanush	3656	5186	Māzandarān	2
+Iran	Valisdeh	3646	5227	Māzandarān	2
+Iran	Varjavi	3733	4624	East Azerbaijan	2
+Iran	Vardij	3581	5118	Tehran	2
+Iran	Varavi	2747	5305	Fars	2
+Iran	Varamin	3532	5165	Tehran	2
+Iran	Vanak	3153	5133	Isfahan	2
+Iran	Valuja	3678	5318	Māzandarān	2
+Iran	Bineh	3602	5084	Alborz Province	2
+Iran	Valiabad	3678	5094	Māzandarān	2
+Iran	Vafs	3485	4938	Markazi	2
+Iran	Tuyserkan	3455	4844	Hamadan Province	2
+Iran	Tutkabon	3689	4953	Gilan Province	2
+Iran	Torp	3835	4616	East Azerbaijan	2
+Iran	Tureh	3404	4929	Markazi	2
+Iran	Towlash	3755	4854	Ardabil Province	2
+Iran	Torkaman	3759	4739	East Azerbaijan	2
+Iran	Torbat-e Heydariyeh	3527	5922	Razavi Khorasan	2
+Iran	Tonekabon	3682	5087	Māzandarān	2
+Iran	Tamchal	3731	4996	Gilan Province	2
+Iran	Til	3825	4546	East Azerbaijan	2
+Iran	Teshniz	3207	5080	Chaharmahal and Bakhtiari	2
+Iran	Tehran	3569	5142	Tehran	2
+Iran	Tovir	3639	5126	Māzandarān	2
+Iran	Tavilan-e Sofla	3480	4787	Hamadan Province	2
+Iran	Tasuj	2927	5270	Fars	2
+Iran	Tarvizak	3587	4961	Qazvin Province	2
+Iran	Torpaq Tappeh	3559	5098	Tehran	2
+Iran	Torkalaki	3224	4885	Khuzestan	2
+Iran	Tankaman	3589	5062	Alborz Province	2
+Iran	Hashtpar	3780	4891	Gilan Province	2
+Iran	Talem Seh Shanbeh	3717	4969	Gilan Province	2
+Iran	Taleh Gerd	3647	4823	Zanjan	2
+Iran	Taleb abad	3550	5153	Tehran	2
+Iran	Tala Tappeh	3772	4518	West Azerbaijan	2
+Iran	Takestan	3607	4970	Qazvin Province	2
+Iran	Takab	3640	4711	West Azerbaijan	2
+Iran	Tajrish	3580	5143	Tehran	2
+Iran	Herat	3005	5437	Yazd Province	2
+Iran	Taht-e Mahal	3403	4935	Markazi	2
+Iran	Taher Gurab	3738	4923	Gilan Province	2
+Iran	Taft	3174	5420	Yazd Province	2
+Iran	Tafresh	3469	5002	Markazi	2
+Iran	Tabriz	3808	4629	East Azerbaijan	2
+Iran	Tabl	2676	5573	Hormozgan	2
+Iran	Tabas	3360	5692	Yazd Province	2
+Iran	Surian	3046	5365	Fars	2
+Iran	Sureshjan	3232	5068	Chaharmahal and Bakhtiari	2
+Iran	Sura Posht	3780	4893	Gilan Province	2
+Iran	Surak	3659	5321	Māzandarān	2
+Iran	Suleqan	3582	5126	Tehran	2
+Iran	Nur	3657	5202	Māzandarān	2
+Iran	Suha	3826	4865	Ardabil Province	2
+Iran	Sud Jan	3252	5040	Chaharmahal and Bakhtiari	2
+Iran	Subashi	3516	4824	Hamadan Province	2
+Iran	Sis	3820	4581	East Azerbaijan	2
+Iran	Sowme'eh Sara	3730	4932	Gilan Province	2
+Iran	Sorkhrud-e Gharbi	3668	5245	Māzandarān	2
+Iran	Sorkheh Tut	3512	4656	Kurdistan Province	2
+Iran	Sonqor	3478	4760	Kermanshah Province	2
+Iran	Soltanabad	3586	5069	Alborz Province	2
+Iran	Eqbaliyeh	3623	4992	Qazvin Province	2
+Iran	Sojas	3624	4855	Zanjan	2
+Iran	Shirud	3685	5080	Māzandarān	2
+Iran	Sirjan	2945	5568	Kerman	2
+Iran	Sir Avand	3480	4800	Hamadan Province	2
+Iran	Silvana	3742	4485	West Azerbaijan	2
+Iran	Sigah Rud	3715	5020	Gilan Province	2
+Iran	Sibon	3682	4974	Gilan Province	2
+Iran	Siah Shir-e 'Olya	3087	5007	Kohgiluyeh and Boyer-Ahmad	2
+Iran	Siahkalrud	3702	5044	Gilan Province	2
+Iran	Siahkal	3715	4987	Gilan Province	2
+Iran	Shushtar	3205	4885	Khuzestan	2
+Iran	Shush	3219	4824	Khuzestan	2
+Iran	Shurjestan	3138	5243	Fars	2
+Iran	Shur Daraq	3835	4589	East Azerbaijan	2
+Iran	Shumia	3656	5226	Māzandarān	2
+Iran	Shizand	3574	4952	Qazvin Province	2
+Iran	Shiveh	3634	4839	Zanjan	2
+Iran	Shit	3698	4870	Zanjan	2
+Iran	Shishavan	3746	4589	East Azerbaijan	2
+Iran	Shirvaneh	3480	4696	Kurdistan Province	2
+Iran	Shirvan	3740	5793	North Khorasan	2
+Iran	Shiraz	3743	4591	East Azerbaijan	2
+Iran	Shiraz	2961	5253	Fars	2
+Iran	Shiramin	3764	4587	East Azerbaijan	2
+Iran	Sheykh Mahalleh	3788	4891	Gilan Province	2
+Iran	Shesh Bahreh-ye Bala	3150	5081	Chaharmahal and Bakhtiari	2
+Iran	Shendabad	3814	4563	East Azerbaijan	2
+Iran	Shevir	3624	4909	Zanjan	2
+Iran	Sharifabad	3621	5015	Qazvin Province	2
+Iran	Sharifabad	3543	5178	Tehran	2
+Iran	Sharifabad	3231	5403	Yazd Province	2
+Iran	Mianrud	3215	4844	Khuzestan	2
+Iran	Shamsabad	3230	4843	Khuzestan	2
+Iran	Shamsabad	3217	5085	Chaharmahal and Bakhtiari	2
+Iran	Shalman	3716	5021	Gilan Province	2
+Iran	Shalamzar	3205	5082	Chaharmahal and Bakhtiari	2
+Iran	Shal	3590	4977	Qazvin Province	2
+Iran	Shahrestan	3742	4981	Gilan Province	2
+Iran	Shahr-e Kord	3233	5086	Chaharmahal and Bakhtiari	2
+Iran	Shahr-e Babak	3012	5512	Kerman	2
+Iran	Kian	3228	5089	Chaharmahal and Bakhtiari	2
+Iran	Anbar Alum	3713	5462	Golestan	2
+Iran	Shaft	3717	4940	Gilan Province	2
+Iran	Shadegan	3065	4866	Khuzestan	2
+Iran	Shabestar	3818	4570	East Azerbaijan	2
+Iran	Sarizjan	2928	5201	Fars	2
+Iran	Senjan	3405	4962	Markazi	2
+Iran	Semnan	3558	5339	Semnan	2
+Iran	Semirom	3142	5157	Isfahan	2
+Iran	Seh Talvan	3120	4990	Khuzestan	2
+Iran	Seftejan	3294	5036	Isfahan	2
+Iran	Aq Gonbad	3782	4542	East Azerbaijan	2
+Iran	sedeyen-e Yek	3136	4882	Khuzestan	2
+Iran	Sedeyen-e Do	3137	4882	Khuzestan	2
+Iran	Saveh	3502	5036	Markazi	2
+Iran	Sarvabad	3531	4637	Kurdistan Province	2
+Iran	Sarteshniz	3211	5089	Chaharmahal and Bakhtiari	2
+Iran	Sar Mashhad	2929	5170	Fars	2
+Iran	Sari	3656	5306	Māzandarān	2
+Iran	Sara'eyn	3815	4807	East Azerbaijan	2
+Iran	Sarimsaqlu	3676	4837	Zanjan	2
+Iran	Sardrud	3803	4615	East Azerbaijan	2
+Iran	Sardasht	3616	4548	West Azerbaijan	2
+Iran	Sardasht-e Zeydun	3033	5022	Khuzestan	2
+Iran	Sardaran	3202	4879	Khuzestan	2
+Iran	Sarbisheh	3258	5980	South Khorasan Province	2
+Iran	Sarayan	3386	5852	South Khorasan Province	2
+Iran	Saray	3786	4556	East Azerbaijan	2
+Iran	Sarab-e Dureh	3356	4802	Lorestan Province	2
+Iran	Sarab Bagh	3290	4757	Ilam Province	2
+Iran	Sarab	3794	4754	East Azerbaijan	2
+Iran	Saqqez	3625	4627	Kurdistan Province	2
+Iran	Sankhvast	3710	5685	North Khorasan	2
+Iran	Sangar	3718	4969	Gilan Province	2
+Iran	Sanandaj	3531	4700	Kurdistan Province	2
+Iran	Saman	3245	5091	Chaharmahal and Bakhtiari	2
+Iran	Salmas	3820	4477	West Azerbaijan	2
+Iran	Soleh Bon	3577	5256	Tehran	2
+Iran	Salehabad	3492	4834	Hamadan Province	2
+Iran	Ramsar	3692	5065	Māzandarān	2
+Iran	Shahin Dezh	3668	4657	West Azerbaijan	2
+Iran	Sa'idabad	3567	5119	Tehran	2
+Iran	Sahneh	3448	4769	Kermanshah Province	2
+Iran	Saheb	3620	4646	Kurdistan Province	2
+Iran	Saggez Abad	3577	4994	Qazvin Province	2
+Iran	Katalem va Sadat Shahr	3689	5070	Māzandarān	2
+Iran	Sabzevar	3621	5768	Razavi Khorasan	2
+Iran	Sa'adat Shahr	3008	5313	Fars	2
+Iran	Ruyan	3635	5500	Semnan	2
+Iran	Rudsar	3714	5029	Gilan Province	2
+Iran	Rud Pish	3723	4939	Gilan Province	2
+Iran	Rudehen	3573	5191	Tehran	2
+Iran	Rudboneh	3726	5001	Gilan Province	2
+Iran	Rud Bardeh	3719	4970	Gilan Province	2
+Iran	Khalilabad	3681	4941	Gilan Province	2
+Iran	Rudak	3569	4989	Qazvin Province	2
+Iran	Rostam Kola	3668	5343	Māzandarān	2
+Iran	Rostamabad	3690	4950	Gilan Province	2
+Iran	Rostamabad	3209	5055	Chaharmahal and Bakhtiari	2
+Iran	Robat Karim	3548	5108	Tehran	2
+Iran	Riz	2805	5207	Bushehr	2
+Iran	Rezvanshahr	3755	4914	Gilan Province	2
+Iran	Reshtaqun	3633	5015	Qazvin Province	2
+Iran	Razi	3863	4809	Ardabil Province	2
+Iran	Razab	3526	4640	Kurdistan Province	2
+Iran	Ravar	3127	5681	Kerman	2
+Iran	Ravansar	3472	4665	Kermanshah Province	2
+Iran	Rasht	3728	4959	Gilan Province	2
+Iran	Ramshir	3089	4941	Khuzestan	2
+Iran	Ramsheh	3182	5250	Isfahan	2
+Iran	Ramhormoz	3128	4960	Khuzestan	2
+Iran	Rafsanjan	3041	5599	Kerman	2
+Iran	Radekan	3599	4958	Qazvin Province	2
+Iran	Rabor	2929	5691	Kerman	2
+Iran	Quchan	3711	5851	Razavi Khorasan	2
+Iran	Qorveh	3517	4781	Kurdistan Province	2
+Iran	Qom Tappeh	3822	4601	East Azerbaijan	2
+Iran	Qom	3464	5088	Qom Province	2
+Iran	Qoltuq	3650	4807	Zanjan	2
+Iran	Qojar	3575	4703	Kurdistan Province	2
+Iran	Qohurd-e `Olya	3544	4807	Hamadan Province	2
+Iran	Qir	2848	5303	Fars	2
+Iran	Qidar	3611	4859	Zanjan	2
+Iran	Qeshm	2695	5627	Hormozgan	2
+Iran	Qeshlaq-e Charkhlu	3580	4980	Qazvin Province	2
+Iran	Qazvin	3627	5000	Qazvin Province	2
+Iran	Qazian Bala Mahalleh	3709	4968	Gilan Province	2
+Iran	Qazanchi	3444	4702	Kermanshah Province	2
+Iran	Qatar Qu'i	3533	4810	Hamadan Province	2
+Iran	Qarnabad	3682	5459	Golestan	2
+Iran	Qarah Zia' od Din	3889	4503	West Azerbaijan	2
+Iran	Qods	3572	5111	Tehran	2
+Iran	Arkavaz	3338	4660	Ilam Province	2
+Iran	Qal'eh Bin	3794	4891	Gilan Province	2
+Iran	Qahrizjan	3282	5090	Isfahan	2
+Iran	Farrokh Shahr	3227	5098	Chaharmahal and Bakhtiari	2
+Iran	Qa'en	3373	5918	South Khorasan Province	2
+Iran	Qa'em Shahr	3646	5286	Māzandarān	2
+Iran	Qadimabad	3618	4997	Qazvin Province	2
+Iran	Pul	3640	5159	Māzandarān	2
+Iran	Posht-e Pian	3197	4978	Khuzestan	2
+Iran	Sarpol-e Zahab	3446	4586	Kermanshah Province	2
+Iran	Pol-e Sefid	3612	5306	Māzandarān	2
+Iran	Poldokhtar	3315	4771	Lorestan Province	2
+Iran	Poldasht	3935	4507	West Azerbaijan	2
+Iran	Pishva	3531	5173	Tehran	2
+Iran	Pishkenar	3714	4971	Gilan Province	2
+Iran	Pishkamar	3753	5559	Golestan	2
+Iran	Pir Yusefian	3616	5002	Qazvin Province	2
+Iran	Pir Bazar	3734	4955	Gilan Province	2
+Iran	Piranshahr	3670	4514	West Azerbaijan	2
+Iran	Paveh	3504	4636	Kermanshah Province	2
+Iran	Paskuhan	3608	4854	Zanjan	2
+Iran	Parsbanej	3547	4939	Qazvin Province	2
+Iran	Parsabad	3965	4792	Ardabil Province	2
+Iran	Pardanjan	3225	5060	Chaharmahal and Bakhtiari	2
+Iran	Palangabad	3573	5062	Alborz Province	2
+Iran	Otaqvar	3711	5011	Gilan Province	2
+Iran	Osku	3792	4612	East Azerbaijan	2
+Iran	Oshnaviyeh	3704	4510	West Azerbaijan	2
+Iran	Orumiyeh	3755	4508	West Azerbaijan	2
+Iran	Omidiyeh	3076	4970	Khuzestan	2
+Iran	Owchunak	3557	5224	Tehran	2
+Iran	Nushabad	3408	5144	Isfahan	2
+Iran	Nurabad	3011	5152	Fars	2
+Iran	Nuq	3429	5816	Razavi Khorasan	2
+Iran	Nowzarabad	3681	5325	Māzandarān	2
+Iran	Now Shahr	3809	4842	Ardabil Province	2
+Iran	Nowshahr	3665	5150	Māzandarān	2
+Iran	Now Kandeh	3674	5391	Golestan	2
+Iran	Kahak	3439	5086	Qom Province	2
+Iran	Novin	3519	4636	Kurdistan Province	2
+Iran	Nosratabad	2990	5998	Sistan and Baluchestan	2
+Iran	Nah Neh Karan	3837	4852	Ardabil Province	2
+Iran	Nimvar	3389	5057	Markazi	2
+Iran	Nikuyeh	3629	4956	Qazvin Province	2
+Iran	Niknamdeh	3582	5173	Tehran	2
+Iran	Nig	3354	5910	South Khorasan Province	2
+Iran	Neyasar	3397	5115	Isfahan	2
+Iran	Niaraq	3827	4863	Ardabil Province	2
+Iran	Nezamabad	3629	4986	Qazvin Province	2
+Iran	Neyshabur	3621	5880	Razavi Khorasan	2
+Iran	Neyriz	2920	5433	Fars	2
+Iran	Neshlaj	3399	5107	Isfahan	2
+Iran	Nesa	3608	5132	Alborz Province	2
+Iran	Narjeh	3599	4963	Qazvin Province	2
+Iran	Neqab	3671	5742	Razavi Khorasan	2
+Iran	Neka	3665	5330	Māzandarān	2
+Iran	Nazarabad	3595	5061	Alborz Province	2
+Iran	Nav	3518	4634	Kurdistan Province	2
+Iran	Natanz	3351	5192	Isfahan	2
+Iran	Nasimabad	3281	5095	Isfahan	2
+Iran	Nashtarud	3675	5102	Māzandarān	2
+Iran	Anarestan	2803	5206	Bushehr	2
+Iran	Narenjak	3513	4809	Kurdistan Province	2
+Iran	Naqneh	3193	5133	Chaharmahal and Bakhtiari	2
+Iran	Naqadeh	3696	4539	West Azerbaijan	2
+Iran	Namin	3843	4848	Ardabil Province	2
+Iran	Na'in	3286	5309	Isfahan	2
+Iran	Khoramdasht	3593	4952	Qazvin Province	2
+Iran	Nahavand	3419	4837	Hamadan Province	2
+Iran	Naghan-e Sofla	3152	5076	Chaharmahal and Bakhtiari	2
+Iran	Nafech	3242	5079	Chaharmahal and Bakhtiari	2
+Iran	Musaabad	3209	5090	Chaharmahal and Bakhtiari	2
+Iran	Murmuri	3273	4768	Ilam Province	2
+Iran	Muchesh	3506	4715	Kurdistan Province	2
+Iran	Mud	3271	5952	South Khorasan Province	2
+Iran	Salmanshahr	3670	5120	Māzandarān	2
+Iran	Moshrageh	3101	4944	Khuzestan	2
+Iran	Meshkin Dasht	3575	5094	Tehran	2
+Iran	Moshkenan	3272	5261	Isfahan	2
+Iran	Moradlu	3928	4814	Ardabil Province	2
+Iran	Mohr	2755	5288	Fars	2
+Iran	Mohammadabad	3583	5062	Alborz Province	2
+Iran	Mobarakeh-ye Karvan	3282	5098	Isfahan	2
+Iran	Mobarakabad	3718	4606	East Azerbaijan	2
+Iran	Minudasht	3723	5537	Golestan	2
+Iran	Minab	2713	5709	Hormozgan	2
+Iran	Minabad	3847	4852	Ardabil Province	2
+Iran	Milas	3147	5078	Chaharmahal and Bakhtiari	2
+Iran	Milajerd	3462	4921	Markazi	2
+Iran	Mianeh	3742	4772	East Azerbaijan	2
+Iran	Miandoab	3697	4611	West Azerbaijan	2
+Iran	Miab	3870	4580	East Azerbaijan	2
+Iran	Meyvaleh	3483	4786	Hamadan Province	2
+Iran	Meybod	3225	5402	Yazd Province	2
+Iran	Meshgin Shahr	3840	4768	Ardabil Province	2
+Iran	Mahriz	3158	5444	Yazd Province	2
+Iran	Mehran	3312	4616	Ilam Province	2
+Iran	Mehdi Rajeh	3670	5366	Māzandarān	2
+Iran	Mehdiabad	3617	4988	Qazvin Province	2
+Iran	Mazinan	3631	5682	Razavi Khorasan	2
+Iran	Mavarz	3215	5010	Chaharmahal and Bakhtiari	2
+Iran	Masuleh	3715	4899	Gilan Province	2
+Iran	Masjed Soleyman	3194	4930	Khuzestan	2
+Iran	Mashtan	2957	5164	Fars	2
+Iran	Bardsir	2992	5657	Kerman	2
+Iran	Moshiran	3868	4754	Ardabil Province	2
+Iran	Mashhad	3630	5961	Razavi Khorasan	2
+Iran	Maryanaj	3483	4846	Hamadan Province	2
+Iran	Marvdasht	2987	5280	Fars	2
+Iran	Marvast	3048	5421	Yazd Province	2
+Iran	Marjaghal	3728	4937	Gilan Province	2
+Iran	Marivan	3552	4618	Kurdistan Province	2
+Iran	Marenj	3507	4714	Kurdistan Province	2
+Iran	Mahdasht	3573	5081	Tehran	2
+Iran	Marbachcheh	3127	4943	Khuzestan	2
+Iran	Marand	3843	4577	East Azerbaijan	2
+Iran	Maragheh	3739	4624	East Azerbaijan	2
+Iran	Maragheh	3583	5963	Razavi Khorasan	2
+Iran	Marab	3476	4683	Kurdistan Province	2
+Iran	Mansuriyeh	3063	5030	Khuzestan	2
+Iran	Manjil	3674	4940	Gilan Province	2
+Iran	Ma'mulan	3338	4796	Lorestan Province	2
+Iran	Malekan	3714	4610	East Azerbaijan	2
+Iran	Malayer	3430	4882	Hamadan Province	2
+Iran	Malard	3567	5098	Tehran	2
+Iran	Maku	2785	5242	Bushehr	2
+Iran	Majidabad	3623	4860	Zanjan	2
+Iran	Mahmudabad	3663	5226	Māzandarān	2
+Iran	Mahallat	3391	5045	Markazi	2
+Iran	Mohajeran	3508	4862	Hamadan Province	2
+Iran	Mahabad	3676	4572	West Azerbaijan	2
+Iran	Lushkan	3591	4972	Qazvin Province	2
+Iran	Lowshan	3663	4951	Gilan Province	2
+Iran	Lordegan	3151	5083	Chaharmahal and Bakhtiari	2
+Iran	Lemir	3823	4889	Gilan Province	2
+Iran	Livar-e Bala	3855	4568	East Azerbaijan	2
+Iran	Limu Chah	3733	4981	Gilan Province	2
+Iran	Lilab	3867	4621	East Azerbaijan	2
+Iran	Likak	3089	5009	Kohgiluyeh and Boyer-Ahmad	2
+Iran	Leylan	3701	4621	East Azerbaijan	2
+Iran	Landeh	3098	5042	Kohgiluyeh and Boyer-Ahmad	2
+Iran	Lazur	3587	5257	Tehran	2
+Iran	Laz	2682	5332	Hormozgan	2
+Iran	Lavandevil	3831	4887	Gilan Province	2
+Iran	Latifi	2769	5439	Fars	2
+Iran	Lesga'	3499	4854	Hamadan Province	2
+Iran	Lasht-e Nesha	3736	4986	Gilan Province	2
+Iran	Lashgarabad	3586	5075	Alborz Province	2
+Iran	Larim	3672	5294	Māzandarān	2
+Iran	Lar	2768	5434	Fars	2
+Iran	Langarud	3720	5015	Gilan Province	2
+Iran	Lamerd	2733	5318	Fars	2
+Iran	Lali	3233	4909	Khuzestan	2
+Iran	Lalan	3599	5158	Tehran	2
+Iran	Lalaklu	3704	4592	West Azerbaijan	2
+Iran	Lalejin	3497	4848	Hamadan Province	2
+Iran	Laklar	3711	4608	East Azerbaijan	2
+Iran	Lahijan	3720	5001	Gilan Province	2
+Iran	Bandar-e Laft	2690	5576	Hormozgan	2
+Iran	Safiabad	3226	4842	Khuzestan	2
+Iran	Kut-e 'Abdollah	3124	4866	Khuzestan	2
+Iran	Kushk-e Nar	2725	5287	Hormozgan	2
+Iran	Kumeleh	3715	5017	Gilan Province	2
+Iran	Kujanaq	3849	4751	Ardabil Province	2
+Iran	Kuhin	3637	4966	Qazvin Province	2
+Iran	Kuhdasht	3353	4761	Lorestan Province	2
+Iran	Kuhbanan	3141	5628	Kerman	2
+Iran	Kuchesfahan	3728	4977	Gilan Province	2
+Iran	Koshksaray	3846	4557	East Azerbaijan	2
+Iran	Kord Kuy	3679	5411	Golestan	2
+Iran	Konjineh	3479	4863	Hamadan Province	2
+Iran	Kondor	3626	4972	Qazvin Province	2
+Iran	Kolur	3739	4872	Ardabil Province	2
+Iran	Kolu Deh	3655	5231	Māzandarān	2
+Iran	Kolm-e Bala	3336	4691	Ilam Province	2
+Iran	Kolka Sara	3713	5027	Gilan Province	2
+Iran	Kish	2656	5402	Hormozgan	2
+Iran	Deh Kian	3173	5024	Khuzestan	2
+Iran	Kia Kola	3658	5281	Māzandarān	2
+Iran	Khowy	3855	4495	West Azerbaijan	2
+Iran	Khvansar	3322	5031	Isfahan	2
+Iran	Khvachekin	3738	4965	Gilan Province	2
+Iran	Khvajeh Kari Mahalleh	3788	4892	Gilan Province	2
+Iran	Khusf	3278	5889	South Khorasan Province	2
+Iran	Khur	3601	5071	Alborz Province	2
+Iran	Khur	2765	5434	Fars	2
+Iran	Khujin	3760	4855	Ardabil Province	2
+Iran	Khosrowshahr	3795	4605	East Azerbaijan	2
+Iran	Shahr-e Emam	3223	4843	Khuzestan	2
+Iran	Khoshkrud	3540	5033	Markazi	2
+Iran	Khoshk Estalkh	3744	4984	Gilan Province	2
+Iran	Khoshk Bijar	3737	4976	Gilan Province	2
+Iran	Khorramshahr	3044	4818	Khuzestan	2
+Iran	Khorramabad	3678	5087	Māzandarān	2
+Iran	Khorramabad	3349	4836	Lorestan Province	2
+Iran	Khondab	3439	4918	Markazi	2
+Iran	Khomeyn	3364	5008	Markazi	2
+Iran	Khomarlu	3916	4703	East Azerbaijan	2
+Iran	Khomam	3739	4966	Gilan Province	2
+Iran	Khezerlu	3743	4596	East Azerbaijan	2
+Iran	Khesht Sar	3661	5220	Māzandarān	2
+Iran	Khasht	2723	5344	Fars	2
+Iran	Khatunabad	3001	5542	Kerman	2
+Iran	Pardeh Gusheh	3771	4889	Gilan Province	2
+Iran	Kharaji	3209	5083	Chaharmahal and Bakhtiari	2
+Iran	Khanian	3748	4593	East Azerbaijan	2
+Iran	Khandan Qoli	3569	4742	Kurdistan Province	2
+Iran	Khondab	3626	4849	Zanjan	2
+Iran	Khan Bebin	3701	5499	Golestan	2
+Iran	Khaneqah	3762	4582	East Azerbaijan	2
+Iran	Khalkhal	3762	4853	Ardabil Province	2
+Iran	Khakriz	3478	4808	Hamadan Province	2
+Iran	Kermanshah	3431	4706	Kermanshah Province	2
+Iran	Kerman	3028	5708	Kerman	2
+Iran	Kazzaz-e Bala	3400	4944	Markazi	2
+Iran	Kazerun	2962	5165	Fars	2
+Iran	Kavand	3661	4815	Zanjan	2
+Iran	Katra	3674	5099	Māzandarān	2
+Iran	Kashmar	3524	5847	Razavi Khorasan	2
+Iran	Keshavarz	3684	4636	West Azerbaijan	2
+Iran	Karizak-e Nagahani	3531	5939	Razavi Khorasan	2
+Iran	Karimabad	3585	5061	Alborz Province	2
+Iran	Karimabad	3496	4836	Hamadan Province	2
+Iran	Karkaj	3804	4643	East Azerbaijan	2
+Iran	Karaj	3583	5099	Alborz Province	2
+Iran	Karahrud	3406	4964	Markazi	2
+Iran	Karf-e 'Olya	3152	5071	Chaharmahal and Bakhtiari	2
+Iran	Karabad	3526	4642	Kurdistan Province	2
+Iran	Kangavar	3450	4797	Kermanshah Province	2
+Iran	Bandar-e Kangan	2783	5206	Bushehr	2
+Iran	Konarak-e 'Olya	3180	5115	Chaharmahal and Bakhtiari	2
+Iran	Kamyaran	3480	4694	Kurdistan Province	2
+Iran	Kamand	3811	4646	East Azerbaijan	2
+Iran	Kamalabad	3614	5006	Qazvin Province	2
+Iran	Kalbi Bak	3193	5097	Chaharmahal and Bakhtiari	2
+Iran	Kelarabad	3670	5126	Māzandarān	2
+Iran	Kalantar	3907	4733	East Azerbaijan	2
+Iran	Kalan	3340	4628	Ilam Province	2
+Iran	Kalaleh	3738	5549	Golestan	2
+Iran	Kala Chay	3708	5040	Gilan Province	2
+Iran	Kakhk	3415	5865	Razavi Khorasan	2
+Iran	Kujuvar	3806	4614	East Azerbaijan	2
+Iran	Kaj	3206	5058	Chaharmahal and Bakhtiari	2
+Iran	Kahrizak	3535	5184	Tehran	2
+Iran	Kahrizak	3583	5071	Alborz Province	2
+Iran	Kafterud	3734	4952	Gilan Province	2
+Iran	Kabudarahang	3521	4872	Hamadan Province	2
+Iran	Juybar	3664	5291	Māzandarān	2
+Iran	Juraqan	3488	4855	Hamadan Province	2
+Iran	Juqin	3637	4832	Zanjan	2
+Iran	Julfa	3894	4563	West Azerbaijan	2
+Iran	Jirandeh	3670	4979	Gilan Province	2
+Iran	Jildan	3739	4984	Gilan Province	2
+Iran	Jereh	2925	5198	Fars	2
+Iran	Khark	2926	5033	Bushehr	2
+Iran	Javash	3840	4584	East Azerbaijan	2
+Iran	Javanrud	3480	4652	Kermanshah Province	2
+Iran	Jongiyeh	3126	4862	Khuzestan	2
+Iran	Jam Khaneh	3659	5326	Māzandarān	2
+Iran	Jam	2783	5233	Bushehr	2
+Iran	Jannat Makan	3218	4882	Khuzestan	2
+Iran	Jahrom	2850	5356	Fars	2
+Iran	Jan Khani	3093	5027	Kohgiluyeh and Boyer-Ahmad	2
+Iran	Jadval-e Torki	2927	5191	Fars	2
+Iran	Izeh	3183	4987	Khuzestan	2
+Iran	Izad Khvast	3152	5213	Fars	2
+Iran	Ivand	3835	4612	East Azerbaijan	2
+Iran	Ilam	3364	4642	Ilam Province	2
+Iran	Ich	3645	4821	Zanjan	2
+Iran	Ij	2902	5425	Fars	2
+Iran	Hoveyzeh	3146	4807	Khuzestan	2
+Iran	Hormoz	2710	5645	Hormozgan	2
+Iran	Halor	2697	5608	Hormozgan	2
+Iran	Hiv	3603	5065	Alborz Province	2
+Iran	Hidaj	3626	4913	Zanjan	2
+Iran	Hey	3566	4871	Zanjan	2
+Iran	Hashatjin	3737	4832	Ardabil Province	2
+Iran	Hesar Kharvan	3621	5022	Qazvin Province	2
+Iran	Hendijan	3024	4971	Khuzestan	2
+Iran	Hellak	2952	5184	Fars	2
+Iran	Hachirud	3668	5134	Māzandarān	2
+Iran	Hashtgerd	3596	5068	Alborz Province	2
+Iran	Horr	3214	4839	Khuzestan	2
+Iran	Hashcheh-ye Sofla	3071	4913	Khuzestan	2
+Iran	Harsin	3427	4759	Kermanshah Province	2
+Iran	Haq ol Khvajeh	3715	5599	Semnan	2
+Iran	Hamidiyeh	3148	4843	Khuzestan	2
+Iran	Hamgin	3191	5147	Isfahan	2
+Iran	Hamadan	3480	4851	Hamadan Province	2
+Iran	Hajji Qushan	3743	5536	Golestan	2
+Iran	Hajjilar	3887	4509	West Azerbaijan	2
+Iran	Hajjiabad	2831	5590	Hormozgan	2
+Iran	Haft Juy	3573	5103	Tehran	2
+Iran	Haftkel	3145	4953	Khuzestan	2
+Iran	Hafshejan	3223	5079	Chaharmahal and Bakhtiari	2
+Iran	Gushkhani	3529	4643	Kurdistan Province	2
+Iran	Gurab Zarmikh	3729	4924	Gilan Province	2
+Iran	Gukjeh	3751	5554	Golestan	2
+Iran	Gujan	3225	5054	Chaharmahal and Bakhtiari	2
+Iran	Guk Tappeh	3933	4823	Ardabil Province	2
+Iran	Gorgan	3684	5444	Golestan	2
+Iran	Gonbad-e Kavus	3725	5517	Golestan	2
+Iran	Gonabad	3435	5868	Razavi Khorasan	2
+Iran	Gol Tappeh Kabir	3549	5156	Tehran	2
+Iran	Gol Tappeh	3522	4821	Hamadan Province	2
+Iran	Golshan	3745	4965	Gilan Province	2
+Iran	Golpayegan	3345	5029	Isfahan	2
+Iran	Golmakan	3648	5916	Razavi Khorasan	2
+Iran	Golestanak	3578	5090	Alborz Province	2
+Iran	Golan	3342	4626	Ilam Province	2
+Iran	Gikh	2927	5202	Fars	2
+Iran	Gheyzaniyeh	3122	4918	Khuzestan	2
+Iran	Gharghan	3290	5037	Isfahan	2
+Iran	Geri Dowji	3708	5473	Golestan	2
+Iran	Gerdian	3433	4805	Hamadan Province	2
+Iran	Gerash	2767	5414	Fars	2
+Iran	Ja'fariyeh	3477	5052	Qom Province	2
+Iran	Gav Khaneh	3415	4972	Markazi	2
+Iran	Gugan	3778	4590	East Azerbaijan	2
+Iran	Parsian	2721	5304	Hormozgan	2
+Iran	Govaz	3511	4666	Kurdistan Province	2
+Iran	Gotvand	3225	4881	Khuzestan	2
+Iran	Germi	3902	4808	Ardabil Province	2
+Iran	Gareh Chogha	3434	4810	Hamadan Province	2
+Iran	Garab	3347	4724	Lorestan Province	2
+Iran	Ganjgah	3771	4826	Ardabil Province	2
+Iran	Bandar-e Genaveh	2958	5052	Bushehr	2
+Iran	Galugah	3673	5381	Māzandarān	2
+Iran	Galugah	3631	5263	Māzandarān	2
+Iran	Galikesh	3727	5543	Golestan	2
+Iran	Galehdar	2766	5266	Fars	2
+Iran	Fuman	3722	4931	Gilan Province	2
+Iran	Fishvar	2780	5368	Fars	2
+Iran	Firuzan	3436	4812	Hamadan Province	2
+Iran	Firuzabad	3555	5148	Tehran	2
+Iran	Firuzabad	2884	5257	Fars	2
+Iran	Filestan	3543	5167	Tehran	2
+Iran	Filabad	3230	5050	Chaharmahal and Bakhtiari	2
+Iran	Ferunabad	3552	5162	Tehran	2
+Iran	Fereydunshahr	3294	5012	Isfahan	2
+Iran	Fereydun Kenar	3668	5252	Māzandarān	2
+Iran	Fazelabad	3690	5475	Golestan	2
+Iran	Fashand	3603	5076	Alborz Province	2
+Iran	Fasham	3593	5153	Tehran	2
+Iran	Fasa	2894	5365	Fars	2
+Iran	Faruj	3723	5822	North Khorasan	2
+Iran	Farsan	3226	5056	Chaharmahal and Bakhtiari	2
+Iran	Farsijin	3603	4942	Qazvin Province	2
+Iran	Farrokhabad	3572	5091	Tehran	2
+Iran	Farrashband	2886	5209	Fars	2
+Iran	Farmahin	3450	4968	Markazi	2
+Iran	Farfar	3848	4569	East Azerbaijan	2
+Iran	Farsafaj	3449	4829	Hamadan Province	2
+Iran	Fordu	3426	5090	Qom Province	2
+Iran	Fannuj	2658	5964	Sistan and Baluchestan	2
+Iran	pamas	3404	4846	Hamadan Province	2
+Iran	Famenin	3512	4897	Hamadan Province	2
+Iran	Fakhrabad	3740	4987	Gilan Province	2
+Iran	Evaz	2776	5400	Fars	2
+Iran	Estahban	2913	5404	Fars	2
+Iran	Eslamabad-e Gharb	3411	4653	Kermanshah Province	2
+Iran	Eshtehard	3573	5037	Alborz Province	2
+Iran	Eshkanan	2723	5361	Fars	2
+Iran	Mazra'eh-ye Esfian	3398	5870	South Khorasan Province	2
+Iran	Esfarayen	3708	5751	North Khorasan	2
+Iran	Esfarjan	3167	5192	Isfahan	2
+Iran	Esfahlan	3799	4611	East Azerbaijan	2
+Iran	Dastgerd-e Emamzadeh	3210	5099	Chaharmahal and Bakhtiari	2
+Iran	Shahrud	3642	5498	Semnan	2
+Iran	Emam Qeys	3175	5130	Chaharmahal and Bakhtiari	2
+Iran	Ebrahim Sami'	3896	4667	East Azerbaijan	2
+Iran	Ebrahimabad	3597	4683	Kurdistan Province	2
+Iran	Ebrahimabad	3582	4987	Qazvin Province	2
+Iran	Ebrahimabad	3420	5005	Markazi	2
+Iran	Doshtur	3856	4750	Ardabil Province	2
+Iran	Dowlatabad	3845	4583	East Azerbaijan	2
+Iran	Dowgur	3729	4935	Gilan Province	2
+Iran	Doveyreh	2907	5107	Bushehr	2
+Iran	Dorud	3349	4906	Lorestan Province	2
+Iran	Domrustan	3347	4722	Lorestan Province	2
+Iran	Dogonbadan	3036	5080	Kohgiluyeh and Boyer-Ahmad	2
+Iran	Do Asb	3671	4857	Zanjan	2
+Iran	Dizaj Hoseyn Beyg	3847	4562	East Azerbaijan	2
+Iran	Dizaj-e 'Olya	3840	4578	East Azerbaijan	2
+Iran	Dizajabad	3663	4859	Zanjan	2
+Iran	Divandarreh	3591	4702	Kurdistan Province	2
+Iran	Dishmuk	3130	5040	Kohgiluyeh and Boyer-Ahmad	2
+Iran	Dinarabad	3496	4846	Hamadan Province	2
+Iran	Deylaman	3689	4991	Gilan Province	2
+Iran	Deyhuk	3329	5752	South Khorasan Province	2
+Iran	Delijan	3399	5068	Markazi	2
+Iran	Deh Shadabad-e Bala	3561	5113	Tehran	2
+Iran	Deh Pahn	3435	4714	Kermanshah Province	2
+Iran	Dehnow	2745	5274	Bushehr	2
+Iran	Dehloran	3269	4727	Ilam Province	2
+Iran	Dehlor	3441	4789	Kermanshah Province	2
+Iran	Dehkadeh	3146	4846	Khuzestan	2
+Iran	Dehdez	3171	5029	Khuzestan	2
+Iran	Dehdasht	3079	5057	Kohgiluyeh and Boyer-Ahmad	2
+Iran	Dastjerd	3501	4853	Hamadan Province	2
+Iran	Dastna'	3206	5077	Chaharmahal and Bakhtiari	2
+Iran	Dastak	3739	5014	Gilan Province	2
+Iran	Dashti	2718	5300	Hormozgan	2
+Iran	Susangerd	3156	4819	Khuzestan	2
+Iran	Dashtak	3216	5045	Chaharmahal and Bakhtiari	2
+Iran	Dasht	3731	5601	North Khorasan	2
+Iran	Shahrak-e Darya Kenar	3670	5259	Māzandarān	2
+Iran	Darreh Shahr	3314	4738	Ilam Province	2
+Iran	Darjuneh	3152	5079	Chaharmahal and Bakhtiari	2
+Iran	Dargahan	2696	5606	Hormozgan	2
+Iran	Daran	3299	5041	Isfahan	2
+Iran	Darab	2875	5454	Fars	2
+Iran	Daqdaqabad	3518	4879	Hamadan Province	2
+Iran	Danesfahan	3581	4974	Qazvin Province	2
+Iran	Damghan	3617	5434	Semnan	2
+Iran	Damavand	3572	5207	Tehran	2
+Iran	Damaneh	3302	5049	Isfahan	2
+Iran	Dakan	3599	4958	Qazvin Province	2
+Iran	Chuzuk	3630	4843	Zanjan	2
+Iran	Chunchenan	3744	4985	Gilan Province	2
+Iran	Chubin Dar	3623	4995	Qazvin Province	2
+Iran	Chubar	3818	4889	Gilan Province	2
+Iran	Churs	3883	4503	West Azerbaijan	2
+Iran	Chubar	3709	4942	Gilan Province	2
+Iran	Bandar-e Chiru'iyeh	2671	5373	Hormozgan	2
+Iran	Chini Jan	3715	5026	Gilan Province	2
+Iran	Chenar-e Sofla	3477	4798	Hamadan Province	2
+Iran	Chenaran	3665	5912	Razavi Khorasan	2
+Iran	Chayjan	3703	5046	Gilan Province	2
+Iran	Chu'ebdeh-ye Yek	3020	4855	Khuzestan	2
+Iran	Chavar	3370	4630	Ilam Province	2
+Iran	Chargar	3642	4905	Zanjan	2
+Iran	Charam	3076	5075	Kohgiluyeh and Boyer-Ahmad	2
+Iran	Chamkhaleh	3723	5025	Gilan Province	2
+Iran	Chamaz Koti	3649	5287	Māzandarān	2
+Iran	Chalus	3666	5142	Māzandarān	2
+Iran	Chaleshtar	3238	5079	Chaharmahal and Bakhtiari	2
+Iran	Chalandar	3657	5169	Māzandarān	2
+Iran	Chahar Borj-e Qadim	3713	4598	West Azerbaijan	2
+Iran	Chadegan	3277	5063	Isfahan	2
+Iran	Chaboksar	3697	5057	Gilan Province	2
+Iran	Bushehr	2897	5084	Bushehr	2
+Iran	Bumahen	3573	5187	Tehran	2
+Iran	Bukan	3652	4621	West Azerbaijan	2
+Iran	Bozbaz	2747	5272	Bushehr	2
+Iran	Barzaljin	3575	4956	Qazvin Province	2
+Iran	Borujerd	3390	4875	Lorestan Province	2
+Iran	Borujen	3197	5129	Chaharmahal and Bakhtiari	2
+Iran	Borazjan	2927	5122	Bushehr	2
+Iran	Shahrak-e Kuluri	3235	4847	Khuzestan	2
+Iran	Boldaji	3194	5105	Chaharmahal and Bakhtiari	2
+Iran	Bojnurd	3747	5733	North Khorasan	2
+Iran	Bizaki	3662	5286	Māzandarān	2
+Iran	Birjand	3287	5922	South Khorasan Province	2
+Iran	Bileh Savar	3938	4835	Ardabil Province	2
+Iran	Bijar	3587	4761	Kurdistan Province	2
+Iran	Bihud	3377	5886	South Khorasan Province	2
+Iran	Bid Zard	2935	5188	Fars	2
+Iran	Bidkhun	2748	5267	Bushehr	2
+Iran	Bid Gineh	3650	4820	Zanjan	2
+Iran	Bibalan-e Pa'in	3705	5039	Gilan Province	2
+Iran	Biashush	3481	4656	Kermanshah Province	2
+Iran	Beyram	2743	5351	Fars	2
+Iran	Beytabaj	3405	5869	South Khorasan Province	2
+Iran	Bakandi	3639	4957	Qazvin Province	2
+Iran	Benab-e Marand	3843	4591	East Azerbaijan	2
+Iran	Bonab	3734	4606	East Azerbaijan	2
+Iran	Ben	3254	5075	Chaharmahal and Bakhtiari	2
+Iran	Behshahr	3669	5355	Māzandarān	2
+Iran	Bahnemir	3667	5276	Māzandarān	2
+Iran	Behdan	3714	4961	Gilan Province	2
+Iran	Behbahan	3060	5024	Khuzestan	2
+Iran	Bahabad	3433	5872	Razavi Khorasan	2
+Iran	Shahbaz	3388	4953	Markazi	2
+Iran	Baz Kia Gurab	3722	4996	Gilan Province	2
+Iran	Masal	3736	4913	Gilan Province	2
+Iran	Bavaleh	3489	4772	Kermanshah Province	2
+Iran	Bastam	3649	5500	Semnan	2
+Iran	Basht	3036	5116	Kohgiluyeh and Boyer-Ahmad	2
+Iran	Besatin	2739	5266	Bushehr	2
+Iran	Baruq	3696	4632	West Azerbaijan	2
+Iran	Baruj	3850	4569	East Azerbaijan	2
+Iran	Barg-e Jahan	3584	5173	Tehran	2
+Iran	Bargeh	3680	5321	Māzandarān	2
+Iran	Bardestan	2787	5196	Bushehr	2
+Iran	Bardaskan	3526	5797	Razavi Khorasan	2
+Iran	Baravat	2907	5840	Kerman	2
+Iran	Bar Aftab-e Milas	3150	5079	Chaharmahal and Bakhtiari	2
+Iran	Baneh	3600	4589	Kurdistan Province	2
+Iran	Bandar-e Torkaman	3690	5407	Golestan	2
+Iran	Bandar-e Mahshahr	3056	4919	Khuzestan	2
+Iran	Bandar-e Lengeh	2656	5488	Hormozgan	2
+Iran	Bandar-e Gaz	3677	5395	Golestan	2
+Iran	Bandar-e Deylam	3005	5016	Bushehr	2
+Iran	Bandar-e Anzali	3747	4946	Gilan Province	2
+Iran	Bandar Abbas	2719	5628	Hormozgan	2
+Iran	Banak	2787	5203	Bushehr	2
+Iran	Bam	2911	5836	Kerman	2
+Iran	Balanej	3740	4516	West Azerbaijan	2
+Iran	Baladeh	3620	5181	Māzandarān	2
+Iran	Bala Deh	2740	5358	Fars	2
+Iran	Bahram	3843	4572	East Azerbaijan	2
+Iran	Bahar	3491	4844	Hamadan Province	2
+Iran	Bahador Bayk	3495	4831	Hamadan Province	2
+Iran	Baghkomish	3570	5179	Tehran	2
+Iran	Bagh-e Malek	3152	4989	Khuzestan	2
+Iran	Bagh Dasht	2922	5198	Fars	2
+Iran	Baghdadeh	3377	5832	South Khorasan Province	2
+Iran	Baghan	2930	5265	Fars	2
+Iran	Baghan	2821	5188	Bushehr	2
+Iran	Baghan	2787	5312	Fars	2
+Iran	Baft	2923	5660	Kerman	2
+Iran	Bafran	3284	5314	Isfahan	2
+Iran	Bafq	3160	5540	Yazd Province	2
+Iran	Bad Khowreh	3474	4808	Hamadan Province	2
+Iran	Babolsar	3670	5265	Māzandarān	2
+Iran	Babol	3655	5268	Māzandarān	2
+Iran	Baban	3521	4877	Hamadan Province	2
+Iran	Baba Heydar	3233	5047	Chaharmahal and Bakhtiari	2
+Iran	Azna	3361	4893	Lorestan Province	2
+Iran	Azna	3346	4946	Lorestan Province	2
+Iran	Ozgoleh	3483	4584	Kermanshah Province	2
+Iran	Hashtrud	3748	4705	East Azerbaijan	2
+Iran	Shazand	3393	4941	Markazi	2
+Iran	Ayask	3389	5838	South Khorasan Province	2
+Iran	Aveh	3479	5042	Markazi	2
+Iran	Astara	3843	4887	Gilan Province	2
+Iran	Astaneh-ye Ashrafiyeh	3726	4994	Gilan Province	2
+Iran	Astaneh	3388	4935	Markazi	2
+Iran	Aslan Duz	3944	4741	Ardabil Province	2
+Iran	Ashtian	3452	5001	Markazi	2
+Iran	Ashnestan	3629	5018	Qazvin Province	2
+Iran	'Askari	2742	5275	Bushehr	2
+Iran	'Asgaran Kardan	3287	5085	Isfahan	2
+Iran	Asfarvarin	3593	4975	Qazvin Province	2
+Iran	Asara	3604	5119	Alborz Province	2
+Iran	Asalem	3773	4895	Gilan Province	2
+Iran	Asadabad	3478	4812	Hamadan Province	2
+Iran	Aruq	3714	4615	East Azerbaijan	2
+Iran	Arsanjan	2991	5331	Fars	2
+Iran	Armardeh	3593	4580	Kurdistan Province	2
+Iran	Arjomand	3581	5251	Tehran	2
+Iran	Ardestan	3338	5237	Isfahan	2
+Iran	Ardaq	3605	4982	Qazvin Province	2
+Iran	Ardal	3200	5066	Chaharmahal and Bakhtiari	2
+Iran	Ardakan	3231	5402	Yazd Province	2
+Iran	Ardabil	3825	4829	Ardabil Province	2
+Iran	Arbatan	3848	4572	East Azerbaijan	2
+Iran	Aran	3441	4793	Kermanshah Province	2
+Iran	Aran Bidgol	3406	5148	Isfahan	2
+Iran	Arak	3409	4970	Markazi	2
+Iran	Aq Kahrizak	3715	5859	Razavi Khorasan	2
+Iran	Aqa Baba	3634	4977	Qazvin Province	2
+Iran	Anuch	3411	4857	Hamadan Province	2
+Iran	Andimeshk	3246	4835	Khuzestan	2
+Iran	Andarvar	3658	5173	Māzandarān	2
+Iran	Andabil	3763	4855	Ardabil Province	2
+Iran	Anbuh	3666	4999	Gilan Province	2
+Iran	Anbar Sar	3739	5009	Gilan Province	2
+Iran	'Anbaran	3849	4843	Ardabil Province	2
+Iran	'Anbarabad	2848	5785	Kerman	2
+Iran	Anar	3087	5527	Kerman	2
+Iran	Amol	3647	5235	Māzandarān	2
+Iran	Amlash	3710	5019	Gilan Province	2
+Iran	Amir Rud	3663	5157	Māzandarān	2
+Iran	Amir Kola	3660	5267	Māzandarān	2
+Iran	Amirabad	3574	4999	Qazvin Province	2
+Iran	Alvand	3632	4917	Zanjan	2
+Iran	Olusjerd	3496	5034	Markazi	2
+Iran	Aluni	3155	5106	Chaharmahal and Bakhtiari	2
+Iran	Alu'ak	3545	5173	Tehran	2
+Iran	Alani	3844	4773	Ardabil Province	2
+Iran	Shahriar	3566	5106	Tehran	2
+Iran	Alikuh	3213	5050	Chaharmahal and Bakhtiari	2
+Iran	Aligudarz	3340	4969	Lorestan Province	2
+Iran	Ziba Kenar	3743	4987	Gilan Province	2
+Iran	Alek	3480	4685	Kurdistan Province	2
+Iran	Alavijeh	3305	5108	Isfahan	2
+Iran	Aleshtar	3386	4826	Lorestan Province	2
+Iran	Alasht	3607	5284	Māzandarān	2
+Iran	Alard	3551	5106	Tehran	2
+Iran	Alanjeq	3843	4608	East Azerbaijan	2
+Iran	Ruyan	3657	5196	Māzandarān	2
+Iran	Akhand	2744	5275	Bushehr	2
+Iran	Akbarabad	3011	5311	Fars	2
+Iran	Akbarabad	2925	5278	Fars	2
+Iran	Akand	3670	5308	Māzandarān	2
+Iran	Ajab Shir	3748	4589	East Azerbaijan	2
+Iran	Ahvaz	3132	4868	Khuzestan	2
+Iran	Ahu Dasht	3650	5215	Māzandarān	2
+Iran	Ahi Mahalleh	3661	5233	Māzandarān	2
+Iran	Ahar	3848	4707	East Azerbaijan	2
+Iran	Aqkand	3726	4807	East Azerbaijan	2
+Iran	Aghajari	3070	4983	Khuzestan	2
+Iran	Afjan	3281	5097	Isfahan	2
+Iran	Abyek	3607	5055	Markazi	2
+Iran	Abyek	3604	5053	Qazvin Province	2
+Iran	Ab Sard	3562	5215	Tehran	2
+Iran	Abnik	3599	5162	Tehran	2
+Iran	Abi-ye Sofla	3603	4860	Zanjan	2
+Iran	Abhar	3615	4922	Zanjan	2
+Iran	Abi Beyglu	3828	4855	Ardabil Province	2
+Iran	'Abd ol Mow'men	3543	4835	Hamadan Province	2
+Iran	Abdanan	3299	4742	Ilam Province	2
+Iran	Abdan	2808	5177	Bushehr	2
+Iran	'Abas Abad	3673	5111	Māzandarān	2
+Iran	Ab Bariki	3352	4765	Lorestan Province	2
+Iran	Abadeh	3116	5265	Fars	2
+Iran	Abadan	3034	4830	Khuzestan	2
+Iran	Ojaksar	3669	5261	Māzandarān	2
+Iran	Kalleh Bast	3664	5263	Māzandarān	2
+Iran	'Azinabad	3670	5281	Māzandarān	2
+Iran	Karim Kola	3668	5275	Māzandarān	2
+Iran	Rowshandan	3667	5279	Māzandarān	2
+Iran	Dunchal	3668	5286	Māzandarān	2
+Iran	Petrud	3671	5287	Māzandarān	2
+Iran	Kuhi Kheyl	3669	5291	Māzandarān	2
+Iran	Arateh	3649	5295	Māzandarān	2
+Iran	Tazehabad Kola	3677	5327	Māzandarān	2
+Iran	Tabaqdeh	3676	5320	Māzandarān	2
+Iran	Dulmarz	3675	5319	Māzandarān	2
+Iran	Zenivand	3680	5332	Māzandarān	2
+Iran	Mahforujak	3650	5297	Māzandarān	2
+Iran	Bala Deza	3651	5307	Māzandarān	2
+Iran	Chehreh	3635	5273	Māzandarān	2
+Iran	Dang Sarak	3679	5325	Māzandarān	2
+Iran	Mehleban	3664	5252	Māzandarān	2
+Iran	Towqdar	3678	5303	Māzandarān	2
+Iran	Laharem Taluk	3646	5292	Māzandarān	2
+Iran	Asram	3661	5324	Māzandarān	2
+Iran	Zagh Marz	3680	5330	Māzandarān	2
+Iran	Ya'qub Lengeh	3684	5335	Māzandarān	2
+Iran	Zangelan-e Pa'in	3886	4513	West Azerbaijan	2
+Iran	Saroleh	3135	4986	Khuzestan	2
+Iran	Vanlujeq	3845	4553	East Azerbaijan	2
+Iran	Qarajeh-ye Feyzollah	3848	4553	East Azerbaijan	2
+Iran	Sufian	3828	4598	East Azerbaijan	2
+Iran	'Alalulu	3904	4736	East Azerbaijan	2
+Iran	Mardilu	3906	4749	East Azerbaijan	2
+Iran	Abish Ahmad	3904	4732	East Azerbaijan	2
+Iran	Lomeh Daraq	3908	4740	East Azerbaijan	2
+Iran	Salehabad	3347	4619	Ilam Province	2
+Iran	Kuh Sefid	2928	5680	Kerman	2
+Iran	Bezenjan	2926	5670	Kerman	2
+Iran	Pareh Sar	3760	4907	Gilan Province	2
+Iran	Parandak	3536	5068	Markazi	2
+Iran	Gilova	3728	4981	Gilan Province	2
+Iran	Mohammad Shahr	3576	5092	Alborz Province	2
+Iran	Garmdarreh	3575	5107	Alborz Province	2
+Iran	Ahmad Abad Mostufi	3564	5121	Tehran	2
+Iran	Baqershahr	3553	5140	Tehran	2
+Iran	Yolmeh Salian	3718	5473	Golestan	2
+Iran	Qiamdasht	3552	5165	Tehran	2
+Iran	Avajiq	3933	4415	West Azerbaijan	2
+Iran	Showt	3922	4477	West Azerbaijan	2
+Iran	Pasargad	3020	5318	Fars	2
+Iran	Forutaqeh	3521	5851	Razavi Khorasan	2
+Iran	Lumar	3357	4681	Ilam Province	2
+Iran	Ravesht-e Bozorg	3737	4611	East Azerbaijan	2
+Iran	Zavosht	3737	4608	East Azerbaijan	2
+Iran	Chal Tarkhan	3550	5148	Tehran	2
+Iran	Shahrak-e Pabedana	3113	5640	Kerman	2
+Iran	Dowrahak	2795	5196	Bushehr	2
+Iran	Arvand Kenar	2998	4852	Khuzestan	2
+Iran	Deh Kheyr	3553	5147	Tehran	2
+Iran	Deh Now	3551	5139	Tehran	2
+Iran	Vahidiyeh	3571	5147	Tehran	2
+Iran	Keshar-e 'Olya	3581	5123	Tehran	2
+Iran	Kamard	3577	5175	Tehran	2
+Iran	Javard	3580	5187	Tehran	2
+Iran	Deh-e Torkaman	3568	5161	Tehran	2
+Iran	Eslamabad	3556	5152	Tehran	2
+Iran	Qal'eh Now	3551	5152	Tehran	2
+Iran	Deh-e Zak	3208	5096	Chaharmahal and Bakhtiari	2
+Iran	Gahru	3200	5089	Chaharmahal and Bakhtiari	2
+Iran	Shahrak-e Baba Salman	3566	5112	Tehran	2
+Iran	Razkan	3563	5110	Tehran	2
+Iran	Eskaman	3561	5112	Tehran	2
+Iran	Nazarabad	3561	5116	Tehran	2
+Iran	Shahedshahr	3557	5108	Tehran	2
+Iran	Yusefabad	3558	5105	Tehran	2
+Iran	Asgharabad	3550	5108	Tehran	2
+Iran	Ovrin	3555	5113	Tehran	2
+Iran	Deh Hasan	3552	5111	Tehran	2
+Iran	Eqbaliyeh	3530	5154	Tehran	2
+Iran	Gileh Sara	3739	4913	Gilan Province	2
+Iran	Anush Mahalleh	3781	4892	Gilan Province	2
+Iran	Kofud Mozhdeh	3741	4913	Gilan Province	2
+Iran	Khvajeh Kari	3781	4893	Gilan Province	2
+Iran	Rahnama Mahalleh	3782	4894	Gilan Province	2
+Iran	Saragah	3782	4888	Gilan Province	2
+Iran	Zafreh	3250	5150	Isfahan	2
+Iran	Shahin Shahr	3286	5155	Isfahan	2
+Iran	Bejgerd	3248	5152	Isfahan	2
+Iran	Ozvar	3252	5192	Isfahan	2
+Iran	Zudan	3244	5158	Isfahan	2
+Iran	Jowlarestan	3258	5155	Isfahan	2
+Iran	Esfahran	3252	5147	Isfahan	2
+Iran	Koruj	3253	5148	Isfahan	2
+Iran	Mehdiabad	3281	5099	Isfahan	2
+Iran	Zazeran	3260	5150	Isfahan	2
+Iran	Zarrin Shahr	3239	5138	Isfahan	2
+Iran	Varnamkhvast	3236	5138	Isfahan	2
+Iran	Tiranchi	3263	5152	Isfahan	2
+Iran	Tiran	3270	5115	Isfahan	2
+Iran	Tad	3245	5152	Isfahan	2
+Iran	Sin	3285	5166	Isfahan	2
+Iran	Shorudan	3254	5149	Isfahan	2
+Iran	Shahpurabad	3284	5174	Isfahan	2
+Iran	Sedeh Lanjan	3238	5132	Isfahan	2
+Iran	Baharan Shahr	3251	5154	Isfahan	2
+Iran	Rehnan	3268	5160	Isfahan	2
+Iran	Shahreza	3201	5186	Isfahan	2
+Iran	Goldasht	3263	5144	Isfahan	2
+Iran	Qahjavarestan	3270	5184	Isfahan	2
+Iran	Qahderijan	3258	5145	Isfahan	2
+Iran	Pir Bakran	3247	5156	Isfahan	2
+Iran	Pelarat	3246	5158	Isfahan	2
+Iran	Imanshahr	3247	5148	Isfahan	2
+Iran	Najafabad	3263	5137	Isfahan	2
+Iran	Mulenjan	3272	5180	Isfahan	2
+Iran	Mohammadiyeh	3282	5100	Isfahan	2
+Iran	Mobarakeh	3235	5150	Isfahan	2
+Iran	Mirabad	3286	5105	Isfahan	2
+Iran	Madiseh	3237	5123	Isfahan	2
+Iran	Largan	3249	5151	Isfahan	2
+Iran	Kushk	3264	5150	Isfahan	2
+Iran	Kuhpayeh	3272	5244	Isfahan	2
+Iran	Komeshcheh	3291	5181	Isfahan	2
+Iran	Khowrzuq	3278	5165	Isfahan	2
+Iran	Khomeyni Shahr	3269	5154	Isfahan	2
+Iran	Khatunabad	3266	5179	Isfahan	2
+Iran	Kelishad va Sudarjan	3255	5153	Isfahan	2
+Iran	Kafoshan	3258	5150	Isfahan	2
+Iran	Jujil	3257	5149	Isfahan	2
+Iran	Jowzdan	3256	5137	Isfahan	2
+Iran	Jowharestan	3240	5162	Isfahan	2
+Iran	Huyeh	3258	5152	Isfahan	2
+Iran	Haratom	3243	5157	Isfahan	2
+Iran	Haftshuyeh	3270	5179	Isfahan	2
+Iran	Habibabad	3283	5178	Isfahan	2
+Iran	Gorgab	3287	5160	Isfahan	2
+Iran	Gaz-e Borkhar	3280	5162	Isfahan	2
+Iran	Karkevand	3234	5145	Isfahan	2
+Iran	Fulad Shahr	3249	5140	Isfahan	2
+Iran	Faradonbeh	3201	5121	Chaharmahal and Bakhtiari	2
+Iran	Falavarjan	3256	5151	Isfahan	2
+Iran	Fakhrabad	3242	5158	Isfahan	2
+Iran	Eshkavand	3258	5176	Isfahan	2
+Iran	Isfahan	3265	5167	Isfahan	2
+Iran	Dowlatabad	3280	5170	Isfahan	2
+Iran	Dizicheh	3239	5151	Isfahan	2
+Iran	Deh-e Sorkh	3241	5166	Isfahan	2
+Iran	Dastgerd	3280	5166	Isfahan	2
+Iran	Dastgerd-e Mehr Avaran	3241	5158	Isfahan	2
+Iran	Dargan	3244	5156	Isfahan	2
+Iran	Dorcheh Piaz	3262	5156	Isfahan	2
+Iran	Charmahin	3234	5119	Isfahan	2
+Iran	Chamgordan	3239	5134	Isfahan	2
+Iran	Barchan	3240	5159	Isfahan	2
+Iran	Baharestan	3249	5177	Isfahan	2
+Iran	Bagh Malek	3240	5160	Isfahan	2
+Iran	Abrisham	3256	5157	Isfahan	2
+Iran	Asgharabad	3265	5148	Isfahan	2
+Iran	Ahmadabad	3243	5159	Isfahan	2
+Iran	Eslamshahr	3555	5124	Tehran	2
+Iran	Zabol	3103	6149	Sistan and Baluchestan	2
+Iran	Zahedan	2950	6086	Sistan and Baluchestan	2
+Iran	Zehak	3089	6168	Sistan and Baluchestan	2
+Iran	Torbat-e Jam	3524	6062	Razavi Khorasan	2
+Iran	Taybad	3474	6078	Razavi Khorasan	2
+Iran	Saravan	2737	6233	Sistan and Baluchestan	2
+Iran	Sarakhs	3654	6116	Razavi Khorasan	2
+Iran	Rasak	2624	6140	Sistan and Baluchestan	2
+Iran	Qasr-e Qand	2625	6075	Sistan and Baluchestan	2
+Iran	Pir Sohrab	2573	6088	Sistan and Baluchestan	2
+Iran	Nikshahr	2623	6021	Sistan and Baluchestan	2
+Iran	Nehbandan	3154	6004	South Khorasan Province	2
+Iran	Kohak	3083	6176	Sistan and Baluchestan	2
+Iran	Konarak	2536	6040	Sistan and Baluchestan	2
+Iran	Khvaf	3458	6014	Razavi Khorasan	2
+Iran	Khash	2822	6122	Sistan and Baluchestan	2
+Iran	Jalq	2760	6271	Sistan and Baluchestan	2
+Iran	Iranshahr	2720	6068	Sistan and Baluchestan	2
+Iran	Hiduj	2700	6212	Sistan and Baluchestan	2
+Iran	Hiduj-e Bonab	2701	6212	Sistan and Baluchestan	2
+Iran	Itk	2661	6124	Sistan and Baluchestan	2
+Iran	Hichan	2635	6007	Sistan and Baluchestan	2
+Iran	Chabahar	2529	6064	Sistan and Baluchestan	2
+Iran	Shahrak-e Madani	3055	4926	Khuzestan	2
+Iran	Chamran	3071	4916	Khuzestan	2
+Iran	Sheyban	3141	4879	Khuzestan	2
+Iran	Shahrak-e Namju	2734	5633	Hormozgan	2
+Iran	Ramjin	3584	5077	Alborz Province	2
+Iran	Shahrak-e Nahal Va Bazr	3579	5095	Alborz Province	2
+Iran	Fardis	3576	5100	Tehran	2
+Iran	Mamuniyeh	3530	5050	Markazi	2
+Iran	Parand	3547	5098	Tehran	2
+Iran	Bidestan	3623	5012	Qazvin Province	2
+Iran	Mohammadiyeh	3622	5018	Qazvin Province	2
+Iran	Shenqar	3629	5014	Qazvin Province	2
+Iran	Hajjiabad	3265	5125	Isfahan	2
+Iran	Nehzatabad	3267	5120	Isfahan	2
+Iran	Sabbashahr	3558	5111	Tehran	2
+Iran	Nasim Shahr	3557	5116	Tehran	2
+Iran	Pardis	3575	5181	Tehran	2
+Iran	Bast-e Malakhi	2780	5237	Bushehr	2
+Iran	Ilkhchi	3794	4598	East Azerbaijan	2
+Iran	Mehr	3343	4647	Ilam Province	2
+Iran	Ban Rahman	3316	4636	Ilam Province	2
+Iran	Sartaf	3359	4638	Ilam Province	2
+Iran	Shahrak-e Vali'asr	3334	4699	Ilam Province	2
+Iran	Delgosha	3341	4659	Ilam Province	2
+Iran	'Abbasabad	3312	4736	Ilam Province	2
+Iran	Chah Kheyr	3354	4708	Lorestan Province	2
+Iran	Poshteh	3786	4894	Gilan Province	2
+Iran	Karband	3773	4895	Gilan Province	2
+Iran	Lonbar	3774	4852	Ardabil Province	2
+Iran	Mirranaq	3848	4851	Ardabil Province	2
+Iran	Mahajeran	3405	4943	Markazi	2
+Iran	Molla Sara	3727	4944	Gilan Province	2
+Iran	Jiroft	2868	5774	Kerman	2
+Iran	Famast	3404	4846	Hamadan Province	2
+Iran	Golbahar	3657	5919	Razavi Khorasan	2
+Iran	Mahdishahr	3571	5335	Semnan	2
+Iran	Shalash	3691	5393	Māzandarān	2
+Iran	Aq Qala	3701	5446	Golestan	2
+Iran	Barehsar	3677	4976	Gilan Province	2
+Iran	Mojtame'-e Maskuni-ye Namju	3547	5172	Tehran	2
+Iran	Kharmanan	3278	5099	Isfahan	2
+Iran	Izad Shahr	3660	5213	Māzandarān	2
+Iran	Judaneh	3638	5551	Semnan	2
+Iran	Lashgarak	3677	5090	Māzandarān	2
+Iran	Shahrak-e 'Ala'in	3558	5146	Tehran	2
+Iran	Darvisheh	3124	4867	Khuzestan	2
+Iran	Khabarabad	3554	5115	Tehran	2
+Iran	Bandar-e Emam Khomeyni	3044	4910	Khuzestan	2
+Iran	Shahr-e Jadid-e Mehestan	3599	5075	Alborz Province	2
+Iran	Ruchi	3425	5850		2
+Iran	Ab'ali	3576	5197	Tehran	2
+Iran	Salimabad	3678	5079	Māzandarān	2
+Iran	Ne'matabad	3675	5093	Māzandarān	2
+Iran	Gilandeh	3699	5056	Gilan Province	2
+Iran	Pakdasht	3548	5168	Tehran	2
+Iran	Boshruyeh	3387	5743	South Khorasan Province	2
+Iran	Givi	3769	4834	Ardabil Province	2
+Iran	Andisheh	3575	5128	Tehran	2
+Iran	Shahrak-e Ja'fariyeh	3566	5100	Tehran	2
+Iran	Nasimshahr	3557	5116	Tehran	2
+Iran	Dabudasht	3648	5245	Māzandarān	2
+Iran	Baghestan	3565	5113	Tehran	2
+Iran	Zibashahr	3238	5157	Isfahan	2
+Iran	Khalil Shahr	3670	5364	Māzandarān	2
+Iran	Sahand	3795	4611	East Azerbaijan	2
+Iran	Kuhsar	3596	5079	Tehran	2
+Iraq	Zaxo	3715	4269	Duhok	186
+Iraq	Umm Qasr	3004	4792	Basra	186
+Iraq	Tuz Khurmatu	3489	4463	Salah ad Din	186
+Iraq	Tikrit	3462	4368	Salah ad Din	186
+Iraq	Tazah Khurmatu	3530	4433	Kirkuk	186
+Iraq	Tallkayf	3649	4312	Nineveh	186
+Iraq	Ruye shen	3706	4388	Duhok	186
+Iraq	Sumayl	3686	4285	Duhok	186
+Iraq	Sinah	3681	4304	Duhok	186
+Iraq	Ash Sharqat	3552	4323	Salah ad Din	186
+Iraq	Shaqlawah	3640	4433	Erbil	186
+Iraq	Taxa Cheya	3704	4376	Duhok	186
+Iraq	Samarra'	3420	4389	Salah ad Din	186
+Iraq	Pirmam	3639	4420	Erbil	186
+Iraq	Safwan	3012	4772	Basra	186
+Iraq	Saddat al Hindiyah	3272	4428	Babil	186
+Iraq	Ruwandiz	3661	4452	Erbil	186
+Iraq	Rawah	3448	4192	Anbar	186
+Iraq	Ranyah	3626	4488	Sulaymaniyah	186
+Iraq	Al Qa'im	3439	4099	Anbar	186
+Iraq	Al-Hamdaniya	3627	4338	Nineveh	186
+Iraq	Qal'at Sukkar	3186	4607	Dhi Qar	186
+Iraq	Hetite	3711	4371	Duhok	186
+Iraq	Mawet	3590	4541	Sulaymaniyah	186
+Iraq	Mangesh	3704	4310	Duhok	186
+Iraq	Mandali	3375	4556	Diyala	186
+Iraq	Koysinceq	3608	4463	Erbil	186
+Iraq	Kifri	3469	4496	Diyala	186
+Iraq	Khanaqin	3435	4539	Diyala	186
+Iraq	Kirkuk	3547	4439	Kirkuk	186
+Iraq	Karbala	3262	4402	Karbala	186
+Iraq	Kelar	3463	4532	Sulaymaniyah	186
+Iraq	Erbil	3619	4401	Erbil	186
+Iraq	Hit	3364	4283	Anbar	186
+Iraq	Harir	3655	4435	Erbil	186
+Iraq	Halabja	3518	4599	Halabja	186
+Iraq	Hadithah	3414	4238	Anbar	186
+Iraq	Soran	3666	4454	Erbil	186
+Iraq	Dihok	3687	4299	Duhok	186
+Iraq	Jamjamal	3553	4483	Sulaymaniyah	186
+Iraq	Bayji	3493	4349	Salah ad Din	186
+Iraq	Begova	3724	4316	Duhok	186
+Iraq	Batifa	3717	4301	Duhok	186
+Iraq	Bartalah	3635	4338	Nineveh	186
+Iraq	Baqubah	3375	4461	Diyala	186
+Iraq	Baynjiwayn	3562	4595	Sulaymaniyah	186
+Iraq	Balad	3401	4415	Salah ad Din	186
+Iraq	Baharkah	3632	4404	Erbil	186
+Iraq	Baghdad	3334	4440	Baghdad	186
+Iraq	Az Zubayr	3039	4770	Basra	186
+Iraq	As Suwayrah	3293	4478	Wasit	186
+Iraq	Sulaymaniyah	3556	4543	Sulaymaniyah	186
+Iraq	As Samawah	3133	4529	Muthanna	186
+Iraq	Nahiyat ash Shinafiyah	3158	4465	Al-Qadisiyah	186
+Iraq	Ash Shatrah	3141	4617	Dhi Qar	186
+Iraq	Ash Shamiyah	3196	4460	Al-Qadisiyah	186
+Iraq	Ar Rutbah	3304	4029	Anbar	186
+Iraq	Ar Rumaythah	3153	4520	Muthanna	186
+Iraq	Ramadi	3342	4331	Anbar	186
+Iraq	'Aqrah	3676	4389	Nineveh	186
+Iraq	An Nu'maniyah	3256	4541	Wasit	186
+Iraq	Nasiriyah	3106	4626	Dhi Qar	186
+Iraq	Najaf	3203	4435	Najaf	186
+Iraq	'Anat al Qadimah	3447	4194	Anbar	186
+Iraq	Al Qurnah	3102	4743	Basra	186
+Iraq	Al-Qasim	3230	4468	Babil	186
+Iraq	Al-Musayab	3278	4429	Babil	186
+Iraq	Al Mishkhab	3180	4449	Najaf	186
+Iraq	Al Miqdadiyah	3398	4494	Diyala	186
+Iraq	Al Mawsil al Jadidah	3633	4311	Nineveh	186
+Iraq	Mosul	3634	4312	Nineveh	186
+Iraq	Al Mahmudiyah	3306	4437	Baghdad	186
+Iraq	Al Mahawil	3266	4441	Babil	186
+Iraq	Al Madinah	3096	4727	Basra	186
+Iraq	Al-Kut	3251	4582	Wasit	186
+Iraq	Kufa	3205	4444	Najaf	186
+Iraq	Khalis	3381	4453	Diyala	186
+Iraq	Nahiyat al Iskandariyah	3289	4435	Babil	186
+Iraq	'Ali al Gharbi	3246	4669	Maysan	186
+Iraq	Al Hindiyah	3254	4422	Karbala	186
+Iraq	Al Hillah	3246	4442	Babil	186
+Iraq	Al Hayy	3217	4604	Wasit	186
+Iraq	Al Harithah	3058	4776	Basra	186
+Iraq	Nahiyat Ghammas	3174	4462	Al-Qadisiyah	186
+Iraq	Nahiyat al Fuhud	3097	4672	Dhi Qar	186
+Iraq	Al Faw	2997	4847	Basra	186
+Iraq	Al Fallujah	3335	4379	Anbar	186
+Iraq	Basrah	3051	4778	Basra	186
+Iraq	Al 'Aziziyah	3291	4506	Wasit	186
+Iraq	Al 'Amarah	3184	4714	Maysan	186
+Iraq	'Afak	3206	4525	Al-Qadisiyah	186
+Iraq	Ad Dujayl	3385	4423	Salah ad Din	186
+Iraq	Al Diwaniyah	3199	4493	Al-Qadisiyah	186
+Iraq	Abu Ghurayb	3331	4418	Baghdad	186
+Iraq	Al Basrah al Qadimah	3050	4782	Basra	186
+Iraq	'Akra	3673	4388	Nineveh	186
+Iraq	Khasnahzan	3620	4414	Erbil	186
+Iraq	Khalifan	3661	4440	Erbil	186
+Iraq	Hajiawa	3624	4479	Sulaymaniyah	186
+Iraq	Sinjar	3632	4188	Nineveh	186
+Iraq	'Anah	3437	4198	Anbar	186
+Iraq	Al-'Alam	3471	4370	Salah ad Din	186
+Iraq	Kays Qal'ah	3663	4330	Nineveh	186
+Iraq	Sadr City	3339	4446	Baghdad	186
+Iraq	Hilora	3700	4385	Duhok	186
+Iraq	Taxe Cheya Azadiye	3705	4336	Duhok	186
+Iraq	Simele	3686	4285	Duhok	186
+Iraq	AlZwya	3526	4341	Salah ad Din	186
+Iraq	Hawe Ben Alean	3527	4338	Salah ad Din	186
+Iraq	Hetit	3704	4373	Duhok	186
+Iraq	Taxe Nerwa Doskiya	3703	4379	Duhok	186
+Iraq	Kuchka	3704	4385	Erbil	186
+Iraq	Shurash	3552	4484	Sulaymaniyah	186
+Iraq	Abu al-Kahsib	3044	4788	Basra	186
+Ireland	Buncrana	5513	-745	Ulster	181
+Ireland	Youghal	5195	-785	Munster	181
+Ireland	Wicklow	5298	-605	Leinster	181
+Ireland	Paulstown	5268	-702	Leinster	181
+Ireland	Whitegate	5183	-823	Munster	181
+Ireland	Whitechurch	5198	-851	Munster	181
+Ireland	Wexford	5233	-646	Leinster	181
+Ireland	Westport	5380	-952	Connacht	181
+Ireland	Watergrasshill	5201	-834	Munster	181
+Ireland	Waterford	5226	-711	Munster	181
+Ireland	Virginia	5383	-708	Ulster	181
+Ireland	Urlingford	5272	-758	Leinster	181
+Ireland	Twomileborris	5267	-772	Munster	181
+Ireland	Tullyallen	5374	-642	Leinster	181
+Ireland	Tullow	5280	-674	Leinster	181
+Ireland	Tullamore	5327	-749	Leinster	181
+Ireland	Tulla	5286	-876	Munster	181
+Ireland	Tuam	5352	-885	Connacht	181
+Ireland	Trim	5356	-679	Leinster	181
+Ireland	Tra Mhor	5216	-715	Munster	181
+Ireland	Tralee	5227	-970	Munster	181
+Ireland	Tower	5193	-861	Munster	181
+Ireland	Toormakeady	5365	-937	Connacht	181
+Ireland	Roundwood	5306	-623	Leinster	181
+Ireland	Tobercurry	5405	-873	Connacht	181
+Ireland	Tipperary	5247	-816	Munster	181
+Ireland	Tinahely	5280	-646	Leinster	181
+Ireland	Timahoe	5296	-721	Leinster	181
+Ireland	Thurles	5268	-780	Munster	181
+Ireland	Thomastown	5253	-714	Leinster	181
+Ireland	Termonfeckin	5376	-627	Leinster	181
+Ireland	Terenure	5331	-629	Leinster	181
+Ireland	Templemore	5279	-783	Munster	181
+Ireland	Tarmon	5254	-938	Munster	181
+Ireland	Tarbert	5257	-938	Munster	181
+Ireland	Tallow	5209	-801	Munster	181
+Ireland	Tallanstown	5392	-655	Leinster	181
+Ireland	Tallaght	5329	-637	Leinster	181
+Ireland	Taghmon	5232	-665	Leinster	181
+Ireland	Swords	5346	-622	Leinster	181
+Ireland	Swinford	5394	-894	Connacht	181
+Ireland	Sutton	5339	-611	Leinster	181
+Ireland	Summerhill	5348	-674	Leinster	181
+Ireland	Strokestown	5378	-810	Connacht	181
+Ireland	Straffan	5331	-661	Leinster	181
+Ireland	Stradbally	5302	-715	Leinster	181
+Ireland	Stamullin	5363	-627	Leinster	181
+Ireland	Sligo	5427	-847	Connacht	181
+Ireland	Slane	5371	-654	Leinster	181
+Ireland	Schull	5152	-955	Munster	181
+Ireland	Skibbereen	5155	-927	Munster	181
+Ireland	Skerries	5358	-611	Leinster	181
+Ireland	Sixmilebridge	5274	-877	Munster	181
+Ireland	Shinrone	5298	-792	Leinster	181
+Ireland	Shercock	5400	-690	Ulster	181
+Ireland	Shankill	5323	-612	Leinster	181
+Ireland	Shanagarry	5185	-803	Munster	181
+Ireland	Scarriff	5291	-853	Munster	181
+Ireland	Sandymount	5333	-622	Leinster	181
+Ireland	Sallins	5325	-667	Leinster	181
+Ireland	Patrickswell	5260	-871	Munster	181
+Ireland	St Johnston	5494	-746	Ulster	181
+Ireland	Saggart	5328	-644	Leinster	181
+Ireland	An Ros	5352	-610	Leinster	181
+Ireland	Rosslare	5227	-639	Leinster	181
+Ireland	Rosses Point	5431	-857	Connacht	181
+Ireland	Ross Carbery	5158	-903	Munster	181
+Ireland	Roscrea	5295	-780	Munster	181
+Ireland	Roscommon	5363	-818	Connacht	181
+Ireland	Roosky	5383	-792	Connacht	181
+Ireland	Rochfortbridge	5341	-730	Leinster	181
+Ireland	Robertstown	5327	-682	Leinster	181
+Ireland	Riverstick	5177	-849	Munster	181
+Ireland	Ringsend	5334	-623	Leinster	181
+Ireland	Ringaskiddy	5183	-832	Munster	181
+Ireland	Rhode	5335	-720	Leinster	181
+Ireland	Ratoath	5351	-646	Leinster	181
+Ireland	Rathwire	5351	-714	Leinster	181
+Ireland	Rathvilly	5288	-669	Leinster	181
+Ireland	Rathnew	5299	-609	Leinster	181
+Ireland	Rathmore	5208	-922	Munster	181
+Ireland	Rathmines	5332	-626	Leinster	181
+Ireland	Ramelton	5504	-765	Ulster	181
+Ireland	Rathkeale	5252	-894	Munster	181
+Ireland	Rathfarnham	5330	-628	Leinster	181
+Ireland	Rathdrum	5293	-623	Leinster	181
+Ireland	Rathdowney	5285	-758	Leinster	181
+Ireland	Rathcormac	5208	-828	Munster	181
+Ireland	Rathcoole	5328	-647	Leinster	181
+Ireland	Rathangan	5322	-700	Leinster	181
+Ireland	Raphoe	5487	-760	Ulster	181
+Ireland	Raheny	5339	-618	Leinster	181
+Ireland	Quin	5282	-887	Munster	181
+Ireland	Prosperous	5329	-675	Leinster	181
+Ireland	Portumna	5309	-822	Connacht	181
+Ireland	Portmarnock	5342	-614	Leinster	181
+Ireland	Portlaw	5229	-732	Munster	181
+Ireland	Portlaoise	5303	-730	Leinster	181
+Ireland	Portarlington	5316	-719	Leinster	181
+Ireland	Piltown	5235	-734	Leinster	181
+Ireland	Daingean	5330	-729	Leinster	181
+Ireland	Passage West	5187	-834	Munster	181
+Ireland	Passage East	5223	-697	Munster	181
+Ireland	Pallaskenry	5264	-887	Munster	181
+Ireland	Pallasgreen	5257	-834	Munster	181
+Ireland	Avoca	5285	-622	Leinster	181
+Ireland	Oughterard	5342	-933	Connacht	181
+Ireland	Oranmore	5327	-892	Connacht	181
+Ireland	Omeath	5409	-626	Leinster	181
+Ireland	Old Kilcullen	5311	-677	Leinster	181
+Ireland	Oldcastle	5377	-716	Leinster	181
+Ireland	Newtown Trim	5356	-677	Leinster	181
+Ireland	Newtown Cunningham	5500	-752	Ulster	181
+Ireland	New Ross	5240	-694	Leinster	181
+Ireland	Newport	5389	-955	Connacht	181
+Ireland	Newport	5271	-841	Munster	181
+Ireland	Newmarket on Fergus	5276	-890	Munster	181
+Ireland	Newmarket	5222	-900	Munster	181
+Ireland	Newcastle	5330	-650	Leinster	181
+Ireland	Newcastle	5307	-607	Leinster	181
+Ireland	Newcastle West	5245	-906	Munster	181
+Ireland	Droichead Nua	5318	-680	Leinster	181
+Ireland	Nenagh	5286	-820	Munster	181
+Ireland	Navan	5365	-668	Leinster	181
+Ireland	Naas	5322	-667	Leinster	181
+Ireland	An Muileann gCearr	5352	-734	Leinster	181
+Ireland	Mullagh	5381	-695	Ulster	181
+Ireland	Muff	5507	-727	Ulster	181
+Ireland	Moylough	5348	-857	Connacht	181
+Ireland	Moycullen	5334	-918	Connacht	181
+Ireland	Moville	5519	-704	Ulster	181
+Ireland	Mountrath	5300	-747	Leinster	181
+Ireland	Mountmellick	5311	-732	Leinster	181
+Ireland	Moroe	5265	-840	Munster	181
+Ireland	Moone	5298	-682	Leinster	181
+Ireland	Mooncoin	5229	-725	Leinster	181
+Ireland	Monkstown	5329	-615	Leinster	181
+Ireland	Monasterevin	5314	-707	Leinster	181
+Ireland	Monaghan	5425	-697	Ulster	181
+Ireland	Mohill	5392	-787	Connacht	181
+Ireland	Moate	5355	-772	Leinster	181
+Ireland	Mitchelstown	5227	-827	Munster	181
+Ireland	Miltown Malbay	5286	-940	Munster	181
+Ireland	Baile an Mhuilinn	5215	-972	Munster	181
+Ireland	Millstreet	5206	-906	Munster	181
+Ireland	Millford	5509	-770	Ulster	181
+Ireland	Midleton	5192	-818	Munster	181
+Ireland	Mount Merrion	5330	-622	Leinster	181
+Ireland	Maynooth	5338	-659	Leinster	181
+Ireland	Marino	5337	-624	Leinster	181
+Ireland	Manorhamilton	5431	-818	Connacht	181
+Ireland	Manorcunningham	5495	-762	Ulster	181
+Ireland	Mallow	5213	-863	Munster	181
+Ireland	Malahide	5345	-615	Leinster	181
+Ireland	Macroom	5191	-897	Munster	181
+Ireland	Lusk	5353	-616	Leinster	181
+Ireland	Lucan	5336	-645	Leinster	181
+Ireland	Louth	5395	-654	Leinster	181
+Ireland	Loughrea	5320	-857	Connacht	181
+Ireland	Loughlinstown	5324	-613	Leinster	181
+Ireland	Longwood	5345	-692	Leinster	181
+Ireland	Longford	5373	-780	Leinster	181
+Ireland	Lixnaw	5241	-962	Munster	181
+Ireland	Listowel	5245	-948	Munster	181
+Ireland	Lismore	5214	-793	Munster	181
+Ireland	Lisdoonvarna	5303	-929	Munster	181
+Ireland	Limerick	5266	-862	Munster	181
+Ireland	Leifear	5483	-748	Ulster	181
+Ireland	Letterkenny	5495	-773	Ulster	181
+Ireland	Leixlip	5337	-650	Leinster	181
+Ireland	Leitrim	5399	-806	Connacht	181
+Ireland	Leighlinbridge	5274	-697	Leinster	181
+Ireland	Lehinch	5293	-934	Munster	181
+Ireland	Laytown	5368	-624	Leinster	181
+Ireland	Strandhill	5427	-859	Connacht	181
+Ireland	Lanesborough	5367	-798	Leinster	181
+Ireland	Lackagh	5337	-888	Connacht	181
+Ireland	Knockbridge	5397	-649	Leinster	181
+Ireland	Knockaderry	5247	-897	Munster	181
+Ireland	Knock	5379	-892	Connacht	181
+Ireland	Kinvarra	5314	-893	Connacht	181
+Ireland	Kinsale	5171	-853	Munster	181
+Ireland	Kinnegad	5345	-710	Leinster	181
+Ireland	Kinlough	5445	-828	Connacht	181
+Ireland	Kingscourt	5391	-681	Ulster	181
+Ireland	Kilworth	5218	-824	Munster	181
+Ireland	Kiltamagh	5385	-900	Connacht	181
+Ireland	Kilsheelan	5236	-758	Munster	181
+Ireland	Kilrush	5264	-949	Munster	181
+Ireland	Kilrane	5224	-636	Leinster	181
+Ireland	Kilmuckridge	5251	-628	Leinster	181
+Ireland	Kilmessan	5356	-666	Leinster	181
+Ireland	Kilmeage	5325	-684	Leinster	181
+Ireland	Kilmallock	5240	-858	Munster	181
+Ireland	Kilmacthomas	5221	-743	Munster	181
+Ireland	Kilmacrenan	5503	-778	Ulster	181
+Ireland	Kilmacow	5232	-718	Leinster	181
+Ireland	Killygordon	5480	-768	Ulster	181
+Ireland	Killybegs	5463	-845	Ulster	181
+Ireland	Killumney	5187	-865	Munster	181
+Ireland	Killucan	5351	-714	Leinster	181
+Ireland	Killorglin	5210	-978	Munster	181
+Ireland	Killinaboy	5297	-908	Munster	181
+Ireland	Killenaule	5257	-767	Munster	181
+Ireland	Killeagh	5194	-800	Munster	181
+Ireland	Killarney	5206	-951	Munster	181
+Ireland	Killaloe	5281	-844	Munster	181
+Ireland	Killala	5421	-922	Connacht	181
+Ireland	Kilkishen	5281	-875	Munster	181
+Ireland	Kilkenny	5265	-725	Leinster	181
+Ireland	Kilkee	5268	-964	Munster	181
+Ireland	Cill Fhionain	5236	-847	Munster	181
+Ireland	Kildrum	5498	-741	Ulster	181
+Ireland	Kildare	5316	-691	Leinster	181
+Ireland	Kildalkey	5357	-690	Leinster	181
+Ireland	Kilcullen	5313	-674	Leinster	181
+Ireland	Kilcornan	5262	-888	Munster	181
+Ireland	Kilcoole	5310	-606	Leinster	181
+Ireland	Kilcock	5340	-667	Leinster	181
+Ireland	Kilbeggan	5337	-750	Leinster	181
+Ireland	Kenmare	5188	-958	Munster	181
+Ireland	Kells	5373	-688	Leinster	181
+Ireland	Keenagh	5362	-781	Leinster	181
+Ireland	Kanturk	5217	-890	Munster	181
+Ireland	Julianstown	5367	-629	Leinster	181
+Ireland	Johnstown	5324	-662	Leinster	181
+Ireland	Inishcrone	5422	-909	Connacht	181
+Ireland	Innishannon	5177	-866	Munster	181
+Ireland	Howth	5339	-607	Leinster	181
+Ireland	Hospital	5247	-843	Munster	181
+Ireland	Holycross	5264	-786	Munster	181
+Ireland	Headford	5347	-910	Connacht	181
+Ireland	Hacketstown	5286	-656	Leinster	181
+Ireland	Gweedore	5505	-823	Ulster	181
+Ireland	Greystones	5314	-606	Leinster	181
+Ireland	Grenagh	5202	-861	Munster	181
+Ireland	Greencastle	5520	-698	Ulster	181
+Ireland	Grange	5439	-853	Connacht	181
+Ireland	Granard	5378	-749	Leinster	181
+Ireland	Graiguenamanagh	5254	-695	Leinster	181
+Ireland	Gowran	5263	-707	Leinster	181
+Ireland	Gort	5307	-882	Connacht	181
+Ireland	Gormanston	5364	-624	Leinster	181
+Ireland	Gorey	5267	-629	Leinster	181
+Ireland	Glin	5257	-928	Munster	181
+Ireland	Glenties	5480	-828	Ulster	181
+Ireland	Glenealy	5296	-616	Leinster	181
+Ireland	Glasnevin	5338	-628	Leinster	181
+Ireland	Glanworth	5219	-836	Munster	181
+Ireland	Glanmire	5192	-840	Munster	181
+Ireland	Galway	5327	-905	Connacht	181
+Ireland	Freshford	5273	-740	Leinster	181
+Ireland	Foynes	5261	-911	Munster	181
+Ireland	Foxford	5398	-912	Connacht	181
+Ireland	Ford	5251	-628	Leinster	181
+Ireland	Finglas	5339	-630	Leinster	181
+Ireland	Fieries	5217	-960	Munster	181
+Ireland	Fethard	5247	-769	Munster	181
+Ireland	Ferns	5259	-650	Leinster	181
+Ireland	Fermoy	5214	-828	Munster	181
+Ireland	Ferbane	5327	-783	Leinster	181
+Ireland	Fenit	5228	-987	Munster	181
+Ireland	Fahan	5509	-747	Ulster	181
+Ireland	Ennistimon	5294	-929	Munster	181
+Ireland	Enniskerry	5319	-617	Leinster	181
+Ireland	Enniscorthy	5250	-656	Leinster	181
+Ireland	Ennis	5284	-899	Munster	181
+Ireland	Enfield	5341	-683	Leinster	181
+Ireland	Emyvale	5434	-696	Ulster	181
+Ireland	Elphin	5385	-820	Connacht	181
+Ireland	Edgeworthstown	5370	-762	Leinster	181
+Ireland	Edenderry	5334	-705	Leinster	181
+Ireland	Durrow	5284	-739	Leinster	181
+Ireland	Dunshaughlin	5351	-654	Leinster	181
+Ireland	Dunmore East	5215	-700	Munster	181
+Ireland	Dunmore	5362	-873	Connacht	181
+Ireland	Dunmanway	5172	-912	Munster	181
+Ireland	Dunlewy	5502	-810	Ulster	181
+Ireland	Dunleer	5384	-640	Leinster	181
+Ireland	Dun Laoghaire	5329	-614	Leinster	181
+Ireland	Dunlavin	5306	-670	Leinster	181
+Ireland	Dungloe	5495	-836	Ulster	181
+Ireland	Dungarvan	5209	-763	Munster	181
+Ireland	Dundrum	5329	-626	Leinster	181
+Ireland	Dundalk	5400	-642	Leinster	181
+Ireland	Dunboyne	5342	-647	Leinster	181
+Ireland	Duleek	5366	-642	Leinster	181
+Ireland	Dublin	5333	-625	Leinster	181
+Ireland	Drumshanbo	5405	-803	Connacht	181
+Ireland	Dromod	5386	-792	Connacht	181
+Ireland	Drumlish	5382	-777	Leinster	181
+Ireland	Dromahair	5423	-830	Connacht	181
+Ireland	Dromiskin	5393	-640	Leinster	181
+Ireland	Dromcolliher	5234	-891	Munster	181
+Ireland	Drogheda	5372	-635	Leinster	181
+Ireland	Douglas	5187	-844	Munster	181
+Ireland	Doon	5260	-824	Munster	181
+Ireland	Dooagh	5397	-1013	Connacht	181
+Ireland	Donore	5369	-642	Leinster	181
+Ireland	Donnybrook	5331	-622	Leinster	181
+Ireland	Doneraile	5222	-858	Munster	181
+Ireland	Donegal	5465	-811	Ulster	181
+Ireland	Donabate	5349	-615	Leinster	181
+Ireland	Dollymount	5336	-618	Leinster	181
+Ireland	Dingle	5214	-1027	Munster	181
+Ireland	Derrybeg	5508	-829	Ulster	181
+Ireland	Derrinturn	5334	-694	Leinster	181
+Ireland	Delvin	5361	-709	Leinster	181
+Ireland	Dalkey	5328	-610	Leinster	181
+Ireland	Crusheen	5294	-889	Munster	181
+Ireland	Crumlin	5332	-631	Leinster	181
+Ireland	Falcarragh	5513	-810	Ulster	181
+Ireland	Crossmolina	5410	-932	Connacht	181
+Ireland	Crosshaven	5180	-830	Munster	181
+Ireland	Croom	5252	-872	Munster	181
+Ireland	Crinkill	5308	-790	Leinster	181
+Ireland	Craughwell	5323	-873	Connacht	181
+Ireland	Cratloe	5270	-876	Munster	181
+Ireland	Courtown	5264	-623	Leinster	181
+Ireland	Courtmacsherry	5163	-871	Munster	181
+Ireland	Corrofin	5344	-887	Connacht	181
+Ireland	Corofin	5295	-906	Munster	181
+Ireland	Cork	5190	-847	Munster	181
+Ireland	Cootehill	5407	-708	Ulster	181
+Ireland	Coolaney	5417	-860	Connacht	181
+Ireland	Convoy	5486	-767	Ulster	181
+Ireland	Conna	5209	-811	Munster	181
+Ireland	Collooney	5418	-849	Connacht	181
+Ireland	Collon	5378	-649	Leinster	181
+Ireland	Cobh	5185	-829	Munster	181
+Ireland	Cloyne	5186	-812	Munster	181
+Ireland	Clonmellon	5366	-702	Leinster	181
+Ireland	Cluain Meala	5236	-770	Munster	181
+Ireland	Clones	5418	-723	Ulster	181
+Ireland	Clonee	5341	-644	Leinster	181
+Ireland	Clondalkin	5332	-640	Leinster	181
+Ireland	Clonaslee	5315	-752	Leinster	181
+Ireland	Clonakilty	5162	-887	Munster	181
+Ireland	Cloughjordan	5294	-804	Munster	181
+Ireland	Clogherhead	5379	-624	Leinster	181
+Ireland	Cloghan	5322	-788	Leinster	181
+Ireland	Clifden	5349	-1002	Connacht	181
+Ireland	Claremorris	5372	-900	Connacht	181
+Ireland	Claregalway	5334	-894	Connacht	181
+Ireland	Clara	5334	-761	Leinster	181
+Ireland	Clane	5329	-669	Leinster	181
+Ireland	Churchtown	5227	-873	Munster	181
+Ireland	Cherryville	5316	-697	Leinster	181
+Ireland	Charleville	5235	-868	Munster	181
+Ireland	Charlestown	5396	-879	Connacht	181
+Ireland	Chapelizod	5335	-634	Leinster	181
+Ireland	Celbridge	5334	-654	Leinster	181
+Ireland	Cavan	5399	-736	Ulster	181
+Ireland	Castletownbere	5165	-991	Munster	181
+Ireland	Castlerea	5377	-850	Connacht	181
+Ireland	Castlepollard	5368	-730	Leinster	181
+Ireland	Castlemartyr	5191	-805	Munster	181
+Ireland	Castleknock	5337	-636	Leinster	181
+Ireland	Castleisland	5223	-947	Munster	181
+Ireland	Castledermot	5291	-684	Leinster	181
+Ireland	Castlecomer	5281	-721	Leinster	181
+Ireland	Castlebridge	5239	-645	Leinster	181
+Ireland	Castleblayney	5412	-673	Ulster	181
+Ireland	Castlebellingham	5390	-639	Leinster	181
+Ireland	Castlebar	5385	-930	Connacht	181
+Ireland	Cashel	5252	-789	Munster	181
+Ireland	Carrigtwohill	5191	-826	Munster	181
+Ireland	Carrignavar	5199	-848	Munster	181
+Ireland	Carrigaline	5181	-840	Munster	181
+Ireland	Carrick-on-Suir	5235	-741	Munster	181
+Ireland	Carrick-on-Shannon	5395	-809	Connacht	181
+Ireland	Carrickmacross	5397	-672	Ulster	181
+Ireland	Carraroe	5326	-960	Connacht	181
+Ireland	Carragh	5324	-673	Leinster	181
+Ireland	Carnew	5271	-649	Leinster	181
+Ireland	Carndonagh	5525	-727	Ulster	181
+Ireland	Carlow	5284	-693	Leinster	181
+Ireland	Carlingford	5404	-619	Leinster	181
+Ireland	Carlanstown	5376	-684	Leinster	181
+Ireland	Cappoquin	5215	-785	Munster	181
+Ireland	Cappamore	5261	-834	Munster	181
+Ireland	Calverstown	5308	-680	Leinster	181
+Ireland	Callan	5254	-739	Leinster	181
+Ireland	Cahersiveen	5195	-1022	Munster	181
+Ireland	Caherconlish	5259	-847	Munster	181
+Ireland	Cahir	5238	-792	Munster	181
+Ireland	Cabinteely	5327	-616	Leinster	181
+Ireland	Buttevant	5223	-867	Munster	181
+Ireland	Bundoran	5448	-828	Ulster	181
+Ireland	Bunclody	5266	-665	Leinster	181
+Ireland	Bruree	5242	-866	Munster	181
+Ireland	Bruff	5247	-855	Munster	181
+Ireland	Bray	5320	-610	Leinster	181
+Ireland	Boyle	5397	-830	Connacht	181
+Ireland	Boston	5303	-893	Munster	181
+Ireland	Borrisoleigh	5275	-795	Munster	181
+Ireland	Borrisokane	5300	-813	Munster	181
+Ireland	Borris in Ossory	5294	-764	Leinster	181
+Ireland	Borris	5260	-692	Leinster	181
+Ireland	Blessington	5317	-653	Leinster	181
+Ireland	Blennerville	5225	-973	Munster	181
+Ireland	Blarney	5193	-857	Munster	181
+Ireland	Blanchardstown	5339	-638	Leinster	181
+Ireland	Blackwood	5329	-682	Leinster	181
+Ireland	Blackrock	5396	-637	Leinster	181
+Ireland	Blackrock	5330	-618	Leinster	181
+Ireland	Birr	5309	-791	Leinster	181
+Ireland	Bennettsbridge	5259	-718	Leinster	181
+Ireland	Belturbet	5410	-745	Ulster	181
+Ireland	Belmullet	5422	-999	Connacht	181
+Ireland	Ballinagh	5393	-742	Ulster	181
+Ireland	Belgooly	5174	-849	Munster	181
+Ireland	Bearna	5325	-915	Connacht	181
+Ireland	Bantry	5168	-945	Munster	181
+Ireland	Bandon	5175	-874	Munster	181
+Ireland	Banagher	5319	-799	Leinster	181
+Ireland	Baltinglass	5294	-671	Leinster	181
+Ireland	Balrothery	5359	-619	Leinster	181
+Ireland	Ballyshannon	5450	-818	Ulster	181
+Ireland	Ballysadare	5421	-851	Connacht	181
+Ireland	Ballyragget	5279	-733	Leinster	181
+Ireland	Ballymote	5408	-852	Connacht	181
+Ireland	Ballymore Eustace	5313	-661	Leinster	181
+Ireland	Ballymahon	5357	-777	Leinster	181
+Ireland	Ballyjamesduff	5387	-720	Ulster	181
+Ireland	Ballyheige	5238	-983	Munster	181
+Ireland	Ballyhaunis	5377	-877	Connacht	181
+Ireland	Ballyhaise	5405	-732	Ulster	181
+Ireland	Ballygarvan	5182	-846	Munster	181
+Ireland	Ballygar	5352	-833	Connacht	181
+Ireland	Ballyduff	5246	-966	Munster	181
+Ireland	Ballyconnell	5412	-758	Ulster	181
+Ireland	Ballyclerahan	5241	-776	Munster	181
+Ireland	Ballycanew	5261	-630	Leinster	181
+Ireland	Ballybunnion	5251	-967	Munster	181
+Ireland	Ballybofey	5480	-778	Ulster	181
+Ireland	Ballyboden	5328	-632	Leinster	181
+Ireland	Ballybay	5413	-690	Ulster	181
+Ireland	Ballon	5274	-677	Leinster	181
+Ireland	Ballivor	5353	-696	Leinster	181
+Ireland	Ballitore	5301	-682	Leinster	181
+Ireland	Ballinrobe	5363	-923	Connacht	181
+Ireland	Ballingarry	5247	-886	Munster	181
+Ireland	Ballincollig	5188	-858	Munster	181
+Ireland	Ballinasloe	5333	-822	Connacht	181
+Ireland	Ballinamore	5405	-780	Connacht	181
+Ireland	Ballina	5412	-917	Connacht	181
+Ireland	Ballina	5281	-844	Munster	181
+Ireland	Ballaghaderreen	5390	-858	Connacht	181
+Ireland	Balla	5380	-913	Connacht	181
+Ireland	Baldoyle	5340	-613	Leinster	181
+Ireland	Balbriggan	5361	-618	Leinster	181
+Ireland	Bailieborough	5392	-697	Ulster	181
+Ireland	Bagenalstown	5270	-696	Leinster	181
+Ireland	Aughrim	5330	-831	Connacht	181
+Ireland	Aughrim	5285	-633	Leinster	181
+Ireland	Athy	5299	-698	Leinster	181
+Ireland	Athgarvan	5315	-678	Leinster	181
+Ireland	Athenry	5330	-874	Connacht	181
+Ireland	Athboy	5362	-691	Leinster	181
+Ireland	Askeaton	5260	-898	Munster	181
+Ireland	Ashbourne	5351	-640	Leinster	181
+Ireland	Arklow	5279	-615	Leinster	181
+Ireland	Ardrahan	5316	-881	Connacht	181
+Ireland	Ardnacrusha	5271	-861	Munster	181
+Ireland	Ardfinnan	5231	-788	Munster	181
+Ireland	Ardfert	5232	-978	Munster	181
+Ireland	Ardee	5386	-654	Leinster	181
+Ireland	Ardara	5476	-841	Ulster	181
+Ireland	Aherla	5185	-873	Munster	181
+Ireland	Aghada	5184	-821	Munster	181
+Ireland	Adare	5256	-880	Munster	181
+Ireland	Abbeyleix	5291	-734	Leinster	181
+Ireland	Abbeyfeale	5238	-930	Munster	181
+Ireland	Castletown	5272	-619	Leinster	181
+Ireland	Knocknalower	5424	-982	Connacht	181
+Ireland	Portraine	5350	-611	Leinster	181
+Ireland	Loughshinny	5355	-608	Leinster	181
+Ireland	Bweeng	5205	-873	Munster	181
+Ireland	Drommahane	5210	-869	Munster	181
+Ireland	Scarriff	5186	-1017	Munster	181
+Ireland	Ballygerry	5225	-636	Leinster	181
+Ireland	Piercetown	5228	-649	Leinster	181
+Ireland	Ballinroad	5252	-641	Leinster	181
+Ireland	Mucklagh	5281	-639	Leinster	181
+Ireland	Annacotty	5267	-853	Munster	181
+Ireland	Castleconnell	5271	-850	Munster	181
+Ireland	Nenagh Bridge	5288	-820	Munster	181
+Ireland	Shannon	5270	-886	Munster	181
+Ireland	Kilconnell	5333	-839	Connacht	181
+Ireland	Athlone	5342	-794	Leinster	181
+Ireland	Kilcormac	5317	-773	Leinster	181
+Ireland	Moate	5339	-772	Leinster	181
+Ireland	Killenard	5313	-715	Leinster	181
+Ireland	Suncroft	5310	-686	Leinster	181
+Ireland	Brownstown Cross Roads	5314	-684	Leinster	181
+Ireland	Allenwood Cross Roads	5328	-686	Leinster	181
+Ireland	Kill	5325	-659	Leinster	181
+Ireland	Johnstown Bridge	5340	-686	Leinster	181
+Ireland	Ashford	5301	-611	Leinster	181
+Ireland	Kilpedder	5311	-611	Leinster	181
+Ireland	Valleymount	5310	-655	Leinster	181
+Ireland	Kilmacanoge	5317	-613	Leinster	181
+Ireland	Eadestown	5320	-658	Leinster	181
+Ireland	Little Bray	5320	-612	Leinster	181
+Ireland	Oughterard	5328	-656	Leinster	181
+Ireland	Firhouse	5328	-634	Leinster	181
+Ireland	Sandyford	5327	-623	Leinster	181
+Ireland	Foxrock	5327	-617	Leinster	181
+Ireland	Sallynoggin	5328	-614	Leinster	181
+Ireland	Rathgar	5331	-628	Leinster	181
+Ireland	Artane	5339	-621	Leinster	181
+Ireland	Beaumont	5339	-623	Leinster	181
+Ireland	Drumcondra	5337	-625	Leinster	181
+Ireland	Ballymun	5340	-627	Leinster	181
+Ireland	Cabra	5337	-629	Leinster	181
+Ireland	Walkinstown	5333	-634	Leinster	181
+Ireland	Hartstown	5339	-643	Leinster	181
+Ireland	Mulhuddart	5340	-640	Leinster	181
+Ireland	Ballyfermot	5334	-635	Leinster	181
+Ireland	Templeogue	5330	-631	Leinster	181
+Ireland	Oldbawn	5328	-637	Leinster	181
+Ireland	Cherry Orchard	5334	-638	Leinster	181
+Ireland	Rialto	5334	-630	Leinster	181
+Ireland	Milltown	5331	-625	Leinster	181
+Ireland	Clonskeagh	5331	-623	Leinster	181
+Ireland	Booterstown	5330	-620	Leinster	181
+Ireland	Ballinteer	5327	-625	Leinster	181
+Ireland	Greenhills	5333	-630	Leinster	181
+Ireland	Coolock	5339	-620	Leinster	181
+Ireland	Bonnybrook	5340	-621	Leinster	181
+Ireland	Donaghmede	5340	-616	Leinster	181
+Ireland	Darndale	5340	-619	Leinster	181
+Ireland	Donnycarney	5337	-621	Leinster	181
+Ireland	Bayside	5339	-614	Leinster	181
+Ireland	South Dublin	5329	-634	Leinster	181
+Ireland	Charlesland	5313	-606	Leinster	181
+Ireland	Moyross	5268	-864	Munster	181
+Ireland	Ballisodare	5421	-851	Connacht	181
+Ireland	Ballylinan	5294	-704	Leinster	181
+Ireland	Castletroy	5267	-855	Munster	181
+Ireland	Enniskeane	5174	-893	Munster	181
+Ireland	Fairview	5337	-624	Leinster	181
+Ireland	Knocklyon	5328	-633	Leinster	181
+Ireland	Palmerstown	5335	-638	Leinster	181
+Ireland	Clonlara	5272	-855	Munster	181
+Ireland	Castlefin	5480	-760	Ulster	181
+Ireland	Jobstown	5328	-641	Leinster	181
+Ireland	Killester	5337	-620	Leinster	181
+Ireland	Mountbellew	5347	-850	Connacht	181
+Ireland	Confey	5338	-649	Leinster	181
+Ireland	Dromcollogher	5234	-891	Munster	181
+Ireland	Kilfinnane	5236	-847	Munster	181
+Ireland	Newtownforbes	5377	-783	Leinster	181
+Ireland	Kentstown	5363	-653	Leinster	181
+Ireland	Ring	5205	-757	Munster	181
+Ireland	Kilquade	5310	-608	Leinster	181
+Ireland	Newtownmountkennedy	5309	-611	Leinster	181
+Ireland	Balally	5328	-624	Leinster	181
+Ireland	Moneenroe	5284	-716	Leinster	181
+Ireland	Fountainstown	5178	-830	Munster	181
+Ireland	Ballycannan	5270	-865	Munster	181
+Ireland	Rathard	5185	-874	Munster	181
+Ireland	Rivermeade	5345	-629	Leinster	181
+Ireland	Kinsealy-Drinan	5344	-620	Leinster	181
+Ireland	Mucklagh	5325	-755	Leinster	181
+Ireland	The Ballagh	5248	-642	Leinster	181
+Isle of Man	Ramsey	5432	-439	Ramsey	184
+Isle of Man	Port Erin	5408	-475	Port Erin	184
+Isle of Man	Peel	5422	-469	Peel	184
+Isle of Man	Laxey	5423	-440	Laxey	184
+Isle of Man	Douglas	5415	-448	Douglas	184
+Isle of Man	Castletown	5407	-465	Castletown	184
+Israel	Tel Qatsir	3271	3562	Northern District	182
+Israel	Majdal Shams	3327	3577	Northern District	182
+Israel	'Ein Quniya	3324	3573	Northern District	182
+Israel	Ghajar	3327	3562	Northern District	182
+Israel	Jerusalem	3177	3522	Jerusalem	182
+Israel	Giv`at Hananya	3177	3523	Jerusalem	182
+Israel	Kiryat Netafim	3212	3511		183
+Israel	Har Adar	3183	3513	Jerusalem	183
+Israel	Nahal Teqoa'	3165	3523	Jerusalem	183
+Israel	Mizpe Yeriho	3182	3539	Jerusalem	183
+Israel	Modi'in Makkabbim Re'ut	3189	3502	Central District	182
+Israel	Kokhav HaShahar	3196	3535	Jerusalem	183
+Israel	El'azar	3166	3514	Jerusalem	183
+Israel	Be'er Toviyya	3174	3472	Southern District	182
+Israel	TsurMoshe	3230	3491	Central District	182
+Israel	TsurHadassa	3172	3510	Jerusalem	182
+Israel	Tzova	3178	3512	Jerusalem	182
+Israel	Tsofit	3219	3492	Central District	182
+Israel	Ziqim	3161	3452	Southern District	182
+Israel	Tsippori	3275	3528	Northern District	182
+Israel	Zimrat	3145	3455	Southern District	182
+Israel	Zikhron Ya'aqov	3257	3495	Haifa	182
+Israel	Zetan	3198	3489	Central District	182
+Israel	Tsrufa	3265	3495	Haifa	182
+Israel	Tselafon	3180	3493	Jerusalem	182
+Israel	Misgav Dov	3182	3474	Central District	182
+Israel	Zekharya	3171	3494	Jerusalem	182
+Israel	Safed	3296	3550	Northern District	182
+Israel	Zavdi'el	3166	3476	Southern District	182
+Israel	Zanoah	3173	3500	Jerusalem	182
+Israel	Zalafa	3255	3519	Haifa	182
+Israel	Tsafriyya	3200	3486	Central District	182
+Israel	Yuval	3325	3560	Northern District	182
+Israel	Yotvata	2990	3506	Southern District	182
+Israel	Yoqne'am 'Illit	3265	3509	Northern District	182
+Israel	Yizre'el	3256	3532	Northern District	182
+Israel	Yish'i	3175	3497	Jerusalem	182
+Israel	Yirka	3295	3521	Northern District	182
+Israel	Yinnon	3174	3478	Southern District	182
+Israel	Yiftah	3313	3555	Northern District	182
+Israel	Yif'at	3268	3522	Northern District	182
+Israel	Yesud HaMa'ala	3306	3561	Northern District	182
+Israel	Yeroham	3099	3493	Southern District	182
+Israel	Yehud	3203	3489	Central District	182
+Israel	Yehi'am	3300	3522	Northern District	182
+Israel	Yatsits	3186	3486	Central District	182
+Israel	Yavne'el	3271	3550	Northern District	182
+Israel	Yavne	3188	3474	Central District	182
+Israel	Yas'ur	3290	3517	Northern District	182
+Israel	Yashresh	3191	3485	Central District	182
+Israel	Yarhiv	3215	3497	Central District	182
+Israel	Yaqum	3225	3484	Central District	182
+Israel	Yanuv	3231	3495	Central District	182
+Israel	Yakhini	3148	3460	Southern District	182
+Israel	Yajur	3276	3505	Haifa	182
+Israel	Yagur	3274	3508	Haifa	182
+Israel	Yagel	3199	3488	Central District	182
+Israel	Jaffa	3205	3475	Tel Aviv	182
+Israel	Yafa	3269	3528	Northern District	182
+Israel	Yad Rambam	3190	3490	Central District	182
+Israel	Yad Mordekhay	3159	3456	Southern District	182
+Israel	Yad Hanna	3233	3501	Central District	182
+Israel	Yad Binyamin	3180	3482	Central District	182
+Israel	Ya'ara	3307	3519	Northern District	182
+Israel	`Uzayr	3279	3532	Northern District	182
+Israel	Usha	3280	3512	Haifa	182
+Israel	Urim	3130	3452	Southern District	182
+Israel	Umm el Qutuf	3247	3506	Haifa	182
+Israel	Umm el Fahm	3252	3515	Haifa	182
+Israel	Udim	3226	3485	Central District	182
+Israel	Tushiyya	3143	3454	Southern District	182
+Israel	Tuba Zangariya	3297	3559	Northern District	182
+Israel	Tirat Yehuda	3201	3493	Central District	182
+Israel	Tirat Karmel	3276	3497	Haifa	182
+Israel	Timrat	3270	3522	Northern District	182
+Israel	Timmorim	3172	3476	Southern District	182
+Israel	Tifrah	3133	3468	Southern District	182
+Israel	Tidhar	3138	3463	Southern District	182
+Israel	Tiberias	3279	3553	Northern District	182
+Israel	Tequma	3145	3458	Southern District	182
+Israel	Tel Yosef	3256	3540	Northern District	182
+Israel	TelYitshaq	3225	3487	Central District	182
+Israel	Tel Mond	3225	3492	Central District	182
+Israel	Tel Aviv	3208	3478	Tel Aviv	182
+Israel	Telamim	3156	3467	Southern District	182
+Israel	Tel 'Adashim	3266	3530	Northern District	182
+Israel	Tarum	3178	3498	Jerusalem	182
+Israel	maalot Tarshiha	3302	3527	Northern District	182
+Israel	Tamra	3285	3520	Northern District	182
+Israel	Tal Shahar	3180	3490	Jerusalem	182
+Israel	Talme Yehi'el	3175	3476	Southern District	182
+Israel	Talme Yafe	3162	3461	Southern District	182
+Israel	Talme El'azar	3245	3498	Haifa	182
+Israel	Talme Bilu	3144	3464	Southern District	182
+Israel	Sulam	3261	3533	Northern District	182
+Israel	Sitriyya	3189	3484	Central District	182
+Israel	KfarHoshen	3301	3544	Northern District	182
+Israel	Shuva	3145	3454	Southern District	182
+Israel	Shoval	3141	3474	Southern District	182
+Israel	Shoresh	3180	3507	Jerusalem	182
+Israel	Shoqeda	3142	3452	Southern District	182
+Israel	Sho'eva	3180	3508	Jerusalem	182
+Israel	Shtulim	3177	3468	Southern District	182
+Israel	Shlomi	3307	3515	Northern District	182
+Israel	Shefayim	3222	3482	Central District	182
+Israel	Shefar'am	3281	3517	Northern District	182
+Israel	Shdema	3183	3474	Central District	182
+Israel	She'ar Yashuv	3323	3565	Northern District	182
+Israel	ShaveTsiyyon	3298	3508	Northern District	182
+Israel	Sharona	3273	3547	Northern District	182
+Israel	Shamir	3317	3566	Northern District	182
+Israel	Shomrat	3295	3509	Northern District	182
+Israel	Shalva	3156	3477	Southern District	182
+Israel	Shahar	3162	3472	Southern District	182
+Israel	Shafir	3170	3473	Southern District	182
+Israel	ShadmotDvora	3270	3544	Northern District	182
+Israel	Sha'ar Menashe	3245	3502	Haifa	182
+Israel	BetYitshaqSha'arHefer	3233	3489	Central District	182
+Israel	Sha'ar HaGolan	3269	3560	Northern District	182
+Israel	Sha'ar Ha'Amaqim	3272	3511	Haifa	182
+Israel	Sha'ar Efrayim	3229	3500	Central District	182
+Israel	Sha'alvim	3187	3499	Central District	182
+Israel	Sha`ab	3289	3524	Northern District	182
+Israel	Segula	3167	3478	Southern District	182
+Israel	`Atsmon Segev	3287	3525	Northern District	182
+Israel	Sdot Yam	3249	3489	Haifa	182
+Israel	Sde Zevi	3145	3471	Southern District	182
+Israel	Sde Yo'av	3165	3468	Southern District	182
+Israel	Sde Yizhaq	3240	3499	Haifa	182
+Israel	Sde Ya'aqov	3269	3514	Northern District	182
+Israel	Sde Warburg	3220	3491	Central District	182
+Israel	Sde 'Uziyyahu	3175	3468	Southern District	182
+Israel	Sderot	3152	3460	Southern District	182
+Israel	Sde Nehemya	3319	3562	Northern District	182
+Israel	Sde Nahum	3253	3548	Northern District	182
+Israel	Sde Moshe	3161	3480	Southern District	182
+Israel	Sde Ilan	3275	3542	Northern District	182
+Israel	Sde Hemed	3216	3494	Central District	182
+Israel	Sde Eliyyahu	3244	3551	Northern District	182
+Israel	Sde Eli'ezer	3305	3556	Northern District	182
+Israel	Sde Dawid	3158	3468	Southern District	182
+Israel	Savyon	3205	3488	Central District	182
+Israel	Sarid	3266	3523	Northern District	182
+Israel	Sandala	3252	3532	Northern District	182
+Israel	Sakhnin	3287	3530	Northern District	182
+Israel	Sajur	3294	3534	Northern District	182
+Israel	Sa'ar	3303	3511	Northern District	182
+Israel	Sa'ad	3147	3453	Southern District	182
+Israel	Rummana	3279	3531	Northern District	182
+Israel	Ruhama	3150	3471	Southern District	182
+Israel	Rosh Pinna	3297	3554	Northern District	182
+Israel	Rosh Ha'Ayin	3210	3496	Central District	182
+Israel	Rishpon	3220	3482	Central District	182
+Israel	Rishon LeTsiyyon	3197	3479	Central District	182
+Israel	Rinnatya	3204	3493	Central District	182
+Israel	Rihaniya	3305	3549	Northern District	182
+Israel	Revaha	3165	3473	Southern District	182
+Israel	Revivim	3104	3472	Southern District	182
+Israel	Revadim	3177	3482	Southern District	182
+Israel	Reshafim	3248	3548	Northern District	182
+Israel	Rekhasim	3275	3510	Haifa	182
+Israel	Rehovot	3189	3481	Central District	182
+Israel	Regba	3298	3510	Northern District	182
+Israel	Rannen	3134	3460	Southern District	182
+Israel	Ramot Menashe	3260	3506	Northern District	182
+Israel	Ram On	3253	3526	Northern District	182
+Israel	Ramla	3193	3486	Central District	182
+Israel	RamatTsvi	3259	3542	Northern District	182
+Israel	Ramat Yishay	3270	3516	Northern District	182
+Israel	Ramat Yohanan	3279	3512	Haifa	182
+Israel	Ramat HaShofet	3261	3510	Northern District	182
+Israel	Ramat HaSharon	3215	3484	Tel Aviv	182
+Israel	Ramat HaKovesh	3222	3494	Central District	182
+Israel	Ramat Gan	3208	3481	Tel Aviv	182
+Israel	RamatDavid	3268	3520	Northern District	182
+Israel	Rama	3294	3537	Northern District	182
+Israel	Ra'anana	3218	3487	Central District	182
+Israel	Qiryat Ye'arim	3180	3510	Jerusalem	182
+Israel	Qiryat Yam	3285	3507	Haifa	182
+Israel	Qiryat Tiv'on	3271	3513	Haifa	182
+Israel	QiryatShmona	3321	3557	Northern District	182
+Israel	QiryatMotsqin	3284	3508	Haifa	182
+Israel	Qiryat Mal'akhi	3173	3475	Southern District	182
+Israel	Qiryat HaYovel	3177	3517	Jerusalem	182
+Israel	Kiryat Gat	3161	3476	Southern District	182
+Israel	Qiryat Bialik	3283	3509	Haifa	182
+Israel	Qiryat Ata	3281	3511	Haifa	182
+Israel	Qidron	3181	3480	Central District	182
+Israel	QvutsatYavne	3182	3472	Central District	182
+Israel	Qalansuwa	3228	3498	Central District	182
+Israel	Poria Illit	3273	3555	Northern District	182
+Israel	Poriyya	3274	3554	Northern District	182
+Israel	Petah Tiqva	3209	3489	Central District	182
+Israel	Peduyim	3133	3461	Southern District	182
+Israel	Pattish	3133	3456	Southern District	182
+Israel	Parod	3293	3543	Northern District	182
+Israel	Pardesiyya	3231	3491	Central District	182
+Israel	Pardes Hanna Karkur	3247	3498	Haifa	182
+Israel	Pa'ame Tashaz	3144	3469	Southern District	182
+Israel	Otsem	3164	3470	Southern District	182
+Israel	Or Yehuda	3203	3486	Tel Aviv	182
+Israel	Or HaNer	3156	3460	Southern District	182
+Israel	Or Akiva	3251	3492	Haifa	182
+Israel	Ora	3176	3516	Jerusalem	182
+Israel	'Omer	3126	3485	Southern District	182
+Israel	'Olesh	3233	3499	Central District	182
+Israel	Ofaqim	3131	3462	Southern District	182
+Israel	Nordiyya	3231	3490	Central District	182
+Israel	Nogah	3162	3469	Southern District	182
+Israel	Nofekh	3204	3492	Central District	182
+Israel	Nizzane 'Oz	3231	3500	Central District	182
+Israel	NirTsevi	3195	3486	Central District	182
+Israel	NirYitshaq	3124	3436	Southern District	182
+Israel	Nir Yisra'el	3169	3464	Southern District	182
+Israel	Nir Yafe	3257	3524	Northern District	182
+Israel	Nir Moshe	3148	3463	Southern District	182
+Israel	Nir Hen	3161	3471	Southern District	182
+Israel	Nir Gallim	3183	3468	Southern District	182
+Israel	Nir`Etsyon	3270	3499	Haifa	182
+Israel	Nir Eliyyahu	3220	3495	Central District	182
+Israel	NirDavid	3250	3546	Northern District	182
+Israel	Nir Banim	3167	3475	Southern District	182
+Israel	Nir 'Aqiva	3147	3465	Southern District	182
+Israel	Nir'am	3152	3458	Southern District	182
+Israel	NevveYaraq	3213	3492	Central District	182
+Israel	NevveYamin	3217	3494	Central District	182
+Israel	NevveMikha'el	3167	3501	Jerusalem	182
+Israel	Neve Mivtah	3181	3474	Southern District	182
+Israel	Neve Ilan	3181	3508	Jerusalem	182
+Israel	Nevatim	3122	3488	Southern District	182
+Israel	Netivot	3142	3459	Southern District	182
+Israel	Netiv HaLamed He	3169	3498	Jerusalem	182
+Israel	Netanya	3233	3486	Central District	182
+Israel	Ness Ziona	3193	3480	Central District	182
+Israel	Nesher	3277	3504	Haifa	182
+Israel	Nes Harim	3175	3506	Jerusalem	182
+Israel	Ne'ot Mordekhay	3316	3560	Northern District	182
+Israel	Nein	3263	3535	Northern District	182
+Israel	Nehusha	3163	3495	Jerusalem	182
+Israel	Nehora	3162	3470	Southern District	182
+Israel	Nehalim	3206	3491	Central District	182
+Israel	Negba	3166	3468	Southern District	182
+Israel	Nazerat 'Illit	3271	3532	Northern District	182
+Israel	Nazareth	3270	3530	Northern District	182
+Israel	Na'ura	3261	3539	Northern District	182
+Israel	Nahshon	3183	3496	Jerusalem	182
+Israel	Nahsholim	3261	3492	Haifa	182
+Israel	Nahf	3293	3532	Northern District	182
+Israel	Nahariyya	3301	3510	Northern District	182
+Israel	Naham	3177	3500	Jerusalem	182
+Israel	Nahalal	3269	3520	Northern District	182
+Israel	Nahala	3166	3479	Southern District	182
+Israel	Na'an	3188	3486	Central District	182
+Israel	Musmus	3255	3516	Haifa	182
+Israel	Muqeibila	3251	3530	Northern District	182
+Israel	Motsa`Illit	3179	3516	Jerusalem	182
+Israel	Mizra'	3265	3529	Northern District	182
+Israel	Mitzpe Ramon	3061	3480	Southern District	182
+Israel	Mishmeret	3223	3492	Central District	182
+Israel	Mishmarot	3249	3499	Haifa	182
+Israel	Mishmar HaYarden	3301	3560	Northern District	182
+Israel	Mishmar HaSharon	3236	3490	Central District	182
+Israel	Mishmar HaNegev	3136	3472	Southern District	182
+Israel	Mishmar Ha'Emeq	3261	3514	Northern District	182
+Israel	MishmarDavid	3182	3490	Central District	182
+Israel	Mishmar Ayyalon	3187	3494	Central District	182
+Israel	Mikhmoret	3241	3487	Central District	182
+Israel	Mi`ilya	3303	3526	Northern District	182
+Israel	Migdal Ha'Emeq	3268	3524	Northern District	182
+Israel	Migdal	3284	3550	Northern District	182
+Israel	Mevo Betar	3172	3511	Jerusalem	182
+Israel	MevasseretTsiyyon	3180	3515	Jerusalem	182
+Israel	Metula	3328	3558	Northern District	182
+Israel	MesillatTsiyyon	3180	3501	Jerusalem	182
+Israel	Meshar	3182	3475	Central District	182
+Israel	Meron	3299	3544	Northern District	182
+Israel	Merhavya	3260	3531	Northern District	182
+Israel	Me'ona	3302	3526	Northern District	182
+Israel	Menuha	3166	3478	Southern District	182
+Israel	Menahemya	3267	3556	Northern District	182
+Israel	Megadim	3273	3496	Haifa	182
+Israel	Mefallesim	3150	3456	Southern District	182
+Israel	Matsuva	3306	3516	Northern District	182
+Israel	Matsliah	3191	3487	Central District	182
+Israel	Mazkeret Batya	3185	3485	Central District	182
+Israel	Ma`yanTsvi	3257	3494	Haifa	182
+Israel	Ma'yan Barukh	3324	3561	Northern District	182
+Israel	Matta'	3172	3506	Jerusalem	182
+Israel	Massu'otYitshaq	3170	3469	Southern District	182
+Israel	Maslul	3132	3459	Southern District	182
+Israel	Mash'en	3166	3462	Southern District	182
+Israel	Ma'or	3242	3501	Haifa	182
+Israel	Majd el Kurum	3292	3525	Northern District	182
+Israel	Maghar	3289	3541	Northern District	182
+Israel	Maggal	3239	3504	Haifa	182
+Israel	Ma'galim	3140	3460	Southern District	182
+Israel	Mabbu'im	3145	3465	Southern District	182
+Israel	Midrakh 'Oz	3260	3516	Northern District	182
+Israel	Ma'anit	3246	3503	Haifa	182
+Israel	Ma'ale HaHamisha	3182	3511	Jerusalem	182
+Israel	Ma'agan Mikha'el	3256	3492	Haifa	182
+Israel	Lod	3195	3489	Central District	182
+Israel	Li On	3168	3493	Jerusalem	182
+Israel	Lahavot Haviva	3240	3501	Haifa	182
+Israel	Lahavot HaBashan	3314	3565	Northern District	182
+Israel	Kokhav Michael Sobell	3163	3467	Southern District	182
+Israel	Kinneret Moshava	3272	3557	Northern District	182
+Israel	Kinneret Kvutsa	3271	3556	Northern District	182
+Israel	Meisir	3244	3504	Haifa	182
+Israel	Kerem Ben Zimra	3304	3547	Northern District	182
+Israel	KfarYona	3232	3494	Central District	182
+Israel	KfarWarburg	3172	3472	Southern District	182
+Israel	Kefar Vitqin	3238	3488	Central District	182
+Israel	KfarTavor	3269	3542	Northern District	182
+Israel	Kfar Szold	3320	3566	Northern District	182
+Israel	KfarSyrkin	3208	3492	Central District	182
+Israel	KfarShmu'el	3189	3493	Central District	182
+Israel	KfarShmaryahu	3219	3482	Tel Aviv	182
+Israel	Kfar Saba	3217	3491	Central District	182
+Israel	KfarRuppin	3246	3556	Northern District	182
+Israel	KfarRoshHaNiqra	3309	3512	Northern District	182
+Israel	KfarKisch	3267	3545	Northern District	182
+Israel	KfarPines	3248	3500	Haifa	182
+Israel	KfarNetter	3227	3487	Central District	182
+Israel	KfarMordekhay	3183	3476	Central District	182
+Israel	KfarMonash	3235	3492	Central District	182
+Israel	KfarMenahem	3173	3484	Southern District	182
+Israel	KfarMasaryk	3289	3510	Northern District	182
+Israel	KfarHittim	3280	3550	Northern District	182
+Israel	Kfar Hess	3225	3494	Central District	182
+Israel	KfarHaRo'e	3239	3491	Central District	182
+Israel	Nizzan	3174	3463	Southern District	182
+Israel	KfarHabad	3199	3485	Central District	182
+Israel	Kfar Gil'adi	3324	3558	Northern District	182
+Israel	Qiryat 'Eqron	3186	3482	Central District	182
+Israel	Kfar Blum	3317	3561	Northern District	182
+Israel	KfarBinNun	3186	3495	Central District	182
+Israel	KfarBilu	3188	3482	Central District	182
+Israel	KfarBialik	3282	3509	Haifa	182
+Israel	Kfar`Azza	3148	3453	Southern District	182
+Israel	KfarAhim	3174	3476	Southern District	182
+Israel	Kaukab Abu el Hija	3283	3525	Northern District	182
+Israel	Karmi'el	3291	3530	Northern District	182
+Israel	Kfar Yasif	3295	3516	Northern District	182
+Israel	Kafr Qasim	3211	3498	Central District	182
+Israel	Kafr Qari'	3251	3505	Haifa	182
+Israel	Kafr Misr	3265	3542	Northern District	182
+Israel	Kafr Manda	3281	3526	Northern District	182
+Israel	Kafr Kanna	3275	3534	Northern District	182
+Israel	Kafr Kamma	3272	3544	Northern District	182
+Israel	Kafr Bara	3213	3497	Central District	182
+Israel	Kabul	3287	3521	Northern District	182
+Israel	Kabri	3302	3515	Northern District	182
+Israel	Julis	3294	3518	Northern District	182
+Israel	Judeida Makr	3293	3516	Northern District	182
+Israel	Jisr ez Zarqa	3254	3491	Haifa	182
+Israel	Jish	3302	3545	Northern District	182
+Israel	Jatt	3240	3504	Haifa	182
+Israel	Jaljulya	3215	3495	Central District	182
+Israel	'Isfiya	3272	3507	Haifa	182
+Israel	'Ilut	3272	3526	Northern District	182
+Israel	Iksal	3268	3532	Northern District	182
+Israel	Ibtin	3276	3511	Haifa	182
+Israel	I'billin	3282	3519	Northern District	182
+Israel	Hurfeish	3302	3535	Northern District	182
+Israel	Hukok	3288	3550	Northern District	182
+Israel	Hulda	3183	3488	Central District	182
+Israel	Hulata	3305	3561	Northern District	182
+Israel	Hosen	3300	3530	Northern District	182
+Israel	Holon	3201	3478	Tel Aviv	182
+Israel	Hogla	3239	3493	Central District	182
+Israel	Hofit	3239	3487	Central District	182
+Israel	Hod HaSharon	3216	3489	Central District	182
+Israel	HibbatTsiyyon	3240	3491	Central District	182
+Israel	Herzliya	3217	3483	Tel Aviv	182
+Israel	Herut	3224	3492	Central District	182
+Israel	Herev Le'et	3240	3492	Central District	182
+Israel	Hemed	3202	3484	Central District	182
+Israel	HeftsiBah	3252	3543	Northern District	182
+Israel	Haifa	3281	3500	Haifa	182
+Israel	HaZore'im	3275	3550	Northern District	182
+Israel	HaZore`a	3265	3512	Northern District	182
+Israel	HatsorAshdod	3177	3472	Southern District	182
+Israel	Hatsor HaGlilit	3298	3554	Northern District	182
+Israel	Hatseva	3077	3528	Southern District	182
+Israel	HaYogev	3261	3520	Northern District	182
+Israel	HaSolelim	3275	3524	Northern District	182
+Israel	Harutsim	3223	3486	Central District	182
+Israel	Ha'Ogen	3236	3492	Central District	182
+Israel	Hanni'el	3233	3495	Central District	182
+Israel	Hanita	3309	3517	Northern District	182
+Israel	HaMa'pil	3238	3498	Central District	182
+Israel	HaHotrim	3275	3496	Haifa	182
+Israel	HaGoshrim	3322	3562	Northern District	182
+Israel	Hagor	3214	3495	Central District	182
+Israel	HafetsHayyim	3179	3480	Central District	182
+Israel	Hadid	3197	3493	Central District	182
+Israel	Hadera	3244	3490	Haifa	182
+Israel	Hadar 'Am	3235	3490	Central District	182
+Israel	Giv'at Yesha'yahu	3167	3494	Jerusalem	182
+Israel	Giv'at Ye'arim	3179	3509	Jerusalem	182
+Israel	Giv'at Shmuel	3208	3485	Tel Aviv	182
+Israel	Giv`atNili	3255	3504	Haifa	182
+Israel	Giv'at Koah	3203	3494	Central District	182
+Israel	Giv'ati	3173	3468	Southern District	182
+Israel	Giv'at Hayyim Ihud	3240	3493	Central District	182
+Israel	Giv`atHaShlosha	3210	3492	Central District	182
+Israel	Giv'at Brenner	3187	3480	Central District	182
+Israel	Givatayim	3207	3481	Tel Aviv	182
+Israel	Ginnosar	3285	3552	Northern District	182
+Israel	Ginnegar	3266	3526	Northern District	182
+Israel	Gimzo	3193	3494	Central District	182
+Israel	Gilat	3133	3465	Southern District	182
+Israel	Gevim	3151	3460	Southern District	182
+Israel	Gvat	3268	3521	Northern District	182
+Israel	Geva' Karmel	3266	3496	Haifa	182
+Israel	Geva'	3257	3537	Northern District	182
+Israel	Ge'ullim	3230	3495	Central District	182
+Israel	GesherHaZiv	3304	3511	Northern District	182
+Israel	Gelil Yam	3216	3483	Tel Aviv	182
+Israel	Gedera	3181	3478	Central District	182
+Israel	Ge'alya	3188	3477	Central District	182
+Israel	Ge'a	3163	3460	Southern District	182
+Israel	Gan Yoshiyya	3235	3499	Central District	182
+Israel	Gan Yavne	3179	3471	Central District	182
+Israel	GanShmu'el	3245	3495	Haifa	182
+Israel	GanShlomo	3188	3480	Central District	182
+Israel	Gannot Hadar	3232	3490	Central District	182
+Israel	Ganei Tikva	3206	3487	Central District	182
+Israel	Ga'ash	3223	3482	Central District	182
+Israel	Fassuta	3305	3531	Northern District	182
+Israel	Eyal	3221	3498	Central District	182
+Israel	'Evron	3300	3510	Northern District	182
+Israel	Even Yehuda	3227	3489	Central District	182
+Israel	Even Shemu'el	3158	3476	Southern District	182
+Israel	Even Sappir	3176	3513	Jerusalem	182
+Israel	Et Tira	3223	3495	Central District	182
+Israel	Et Taiyiba	3227	3501	Central District	182
+Israel	Taiyiba	3260	3544	Northern District	182
+Israel	Eshta'ol	3178	3501	Jerusalem	182
+Israel	Esh Sheikh Dannun	3299	3515	Northern District	182
+Israel	Eshbol	3145	3467	Southern District	182
+Israel	Er Reina	3272	3532	Northern District	182
+Israel	Erez	3156	3457	Southern District	182
+Israel	'En Zurim	3169	3472	Southern District	182
+Israel	'En Yahav	3066	3524	Southern District	182
+Israel	'En Ya'aqov	3301	3523	Northern District	182
+Israel	Ein Vered	3227	3493	Central District	182
+Israel	Ein Sarid	3227	3493	Central District	182
+Israel	'En Karmel	3268	3495	Haifa	182
+Israel	'En 'Iron	3248	3501	Haifa	182
+Israel	'En Hod	3270	3498	Haifa	182
+Israel	'En HaShofet	3260	3510	Northern District	182
+Israel	'En HaNaziv	3247	3550	Northern District	182
+Israel	`EnHaMifrats	3290	3510	Northern District	182
+Israel	'En HaHoresh	3239	3494	Central District	182
+Israel	'En Ha'Emeq	3263	3508	Northern District	182
+Israel	'En Gev	3278	3564	Northern District	182
+Israel	'En Gedi	3145	3538	Southern District	182
+Israel	'En Dor	3266	3542	Northern District	182
+Israel	`En Boqeq	3120	3536	Southern District	182
+Israel	'En Ayyala	3263	3494	Haifa	182
+Israel	'Enat	3208	3494	Central District	182
+Israel	Emunim	3174	3468	Southern District	182
+Israel	Elyashiv	3238	3491	Central District	182
+Israel	Elyakhin	3241	3492	Central District	182
+Israel	Elon	3306	3522	Northern District	182
+Israel	El Mazra`a	3298	3510	Northern District	182
+Israel	Elishama'	3215	3493	Central District	182
+Israel	Elifelet	3295	3555	Northern District	182
+Israel	Furaydis	3260	3495	Haifa	182
+Israel	Eilat	2956	3495	Southern District	182
+Israel	'Ein Rafa	3179	3512	Jerusalem	182
+Israel	'Ein Mahil	3272	3535	Northern District	182
+Israel	'Ein el Asad	3294	3540	Northern District	182
+Israel	'Eilabun	3284	3540	Northern District	182
+Israel	Ed Dahi	3262	3534	Northern District	182
+Israel	Dorot	3151	3465	Southern District	182
+Israel	Dimona	3107	3503	Southern District	182
+Israel	Dvira	3141	3483	Southern District	182
+Israel	Deir Hanna	3286	3536	Northern District	182
+Israel	Deir el Asad	3294	3526	Northern District	182
+Israel	Deganya Bet	3270	3558	Northern District	182
+Israel	Deganya Alef	3271	3557	Northern District	182
+Israel	Dan	3324	3565	Northern District	182
+Israel	Dalton	3302	3549	Northern District	182
+Israel	Daliyya	3259	3507	Northern District	182
+Israel	Daliyat al Karmel	3269	3505	Haifa	182
+Israel	Dafna	3323	3564	Northern District	182
+Israel	Dabburiya	3269	3537	Northern District	182
+Israel	Bustan HaGalil	3295	3508	Northern District	182
+Israel	Burgata	3233	3496	Central District	182
+Israel	Buqei'a	3298	3533	Northern District	182
+Israel	Bu`eina	3281	3536	Northern District	182
+Israel	Bizzaron	3179	3473	Southern District	182
+Israel	Bitha	3133	3463	Southern District	182
+Israel	Biriyya	3298	3550	Northern District	182
+Israel	Bir el Maksur	3278	3522	Northern District	182
+Israel	Binyamina-Giv`at `Ada	3252	3494	Haifa	182
+Israel	Al-Bi`na	3293	3527	Northern District	182
+Israel	Bet Zera'	3269	3557	Northern District	182
+Israel	Bet Zayit	3178	3516	Jerusalem	182
+Israel	BetYitshaq	3233	3489	Central District	182
+Israel	Bet Yehoshua'	3226	3486	Central District	182
+Israel	Bet 'Uzi'el	3187	3490	Central District	182
+Israel	Bet Shiqma	3164	3461	Southern District	182
+Israel	Bet Shemesh	3173	3499	Jerusalem	182
+Israel	Bet She'an	3250	3550	Northern District	182
+Israel	Bet Rabban	3182	3473	Central District	182
+Israel	Bet Qeshet	3272	3540	Northern District	182
+Israel	Bet Qama	3145	3476	Southern District	182
+Israel	Bet Nir	3165	3487	Southern District	182
+Israel	Bet Neqofa	3180	3513	Jerusalem	182
+Israel	Bet Me'ir	3179	3504	Jerusalem	182
+Israel	Bet Hilqiyya	3179	3481	Central District	182
+Israel	Bet Hillel	3321	3561	Northern District	182
+Israel	Beit Herut	3238	3487	Central District	182
+Israel	Bet HaShitta	3255	3544	Northern District	182
+Israel	Bet Hananya	3253	3493	Haifa	182
+Israel	Bet Hanan	3193	3477	Central District	182
+Israel	BetHaLevi	3235	3493	Central District	182
+Israel	Bet HaGaddi	3143	3461	Southern District	182
+Israel	Bet Guvrin	3161	3490	Southern District	182
+Israel	Bet Gamli'el	3186	3476	Central District	182
+Israel	Bet 'Ezra	3174	3466	Southern District	182
+Israel	Bet El'azari	3184	3480	Central District	182
+Israel	Bet Dagan	3200	3483	Central District	182
+Israel	Bet 'Arif	3200	3493	Central District	182
+Israel	Bet Alfa	3252	3543	Northern District	182
+Israel	Berosh	3137	3463	Southern District	182
+Israel	Beror Hayil	3156	3465	Southern District	182
+Israel	Berekhya	3167	3463	Southern District	182
+Israel	Beqoa'	3183	3493	Jerusalem	182
+Israel	Ben Zakkay	3186	3473	Central District	182
+Israel	Ben Shemen	3195	3492	Central District	182
+Israel	BneRe'em	3177	3479	Central District	182
+Israel	BneDror	3226	3490	Central District	182
+Israel	BneDarom	3182	3469	Central District	182
+Israel	Moledet	3259	3544	Northern District	182
+Israel	Bnei Brak	3208	3483	Tel Aviv	182
+Israel	Bnei Ayish	3179	3476	Central District	182
+Israel	Bne`Atarot	3202	3491	Central District	182
+Israel	Ben 'Ammi	3301	3513	Northern District	182
+Israel	Beit Jann	3296	3538	Northern District	182
+Israel	Be'er Ya'aqov	3194	3484	Central District	182
+Israel	Beersheba	3125	3479	Southern District	182
+Israel	Be'erotayim	3232	3498	Central District	182
+Israel	Be'er Ora	2971	3499	Southern District	182
+Israel	Be'eri	3142	3449	Southern District	182
+Israel	Batsra	3221	3488	Central District	182
+Israel	Bat Yam	3202	3475	Tel Aviv	182
+Israel	Basmat Tab'un	3274	3516	Northern District	182
+Israel	Barqay	3248	3503	Haifa	182
+Israel	Bar Giyyora	3173	3507	Jerusalem	182
+Israel	Bareqet	3202	3494	Central District	182
+Israel	Baqa el Gharbiya	3242	3504	Haifa	182
+Israel	Balfouriyya	3263	3530	Northern District	182
+Israel	Bahan	3235	3502	Central District	182
+Israel	'Azriqam	3175	3470	Southern District	182
+Israel	Azor	3202	3481	Tel Aviv	182
+Israel	Ayyelet HaShahar	3302	3558	Northern District	182
+Israel	Avigdor	3171	3474	Southern District	182
+Israel	Avi'ezer	3168	3502	Jerusalem	182
+Israel	Avi'el	3253	3499	Haifa	182
+Israel	'Avdon	3305	3518	Northern District	182
+Israel	Atlit	3269	3494	Haifa	182
+Israel	Ashkelon	3167	3457	Southern District	182
+Israel	Ashdot Ya'aqov Me'uhad	3266	3558	Northern District	182
+Israel	Ashdot Ya'aqov Ihud	3266	3558	Northern District	182
+Israel	Ashdod	3179	3465	Southern District	182
+Israel	'Aseret	3183	3475	Central District	182
+Israel	'Arugot	3174	3477	Southern District	182
+Israel	`Ara-`Ar`ara	3250	3509	Haifa	182
+Israel	Arad	3126	3521	Southern District	182
+Israel	'Amminadav	3175	3515	Jerusalem	182
+Israel	'Amir	3318	3562	Northern District	182
+Israel	Allonim	3272	3514	Northern District	182
+Israel	Allone Abba	3273	3517	Northern District	182
+Israel	Acre	3293	3508	Northern District	182
+Israel	Ahuzzam	3155	3477	Southern District	182
+Israel	Ahituv	3239	3499	Central District	182
+Israel	Ahisamakh	3194	3491	Central District	182
+Israel	Ahihud	3291	3517	Northern District	182
+Israel	Ahi'ezer	3198	3487	Central District	182
+Israel	'Agur	3170	3491	Jerusalem	182
+Israel	Afula	3261	3529	Northern District	182
+Israel	Afiqim	3268	3558	Northern District	182
+Israel	Afeq	3284	3513	Northern District	182
+Israel	Adderet	3166	3500	Jerusalem	182
+Israel	'Adanim	3214	3491	Central District	182
+Israel	Abu Sinan	3296	3517	Northern District	182
+Israel	Abu Ghaush	3181	3511	Jerusalem	182
+Israel	Magen Sha'ul	3252	3531	Northern District	182
+Israel	Shibli	3269	3539	Northern District	182
+Israel	Hosha'ya	3276	3529	Northern District	182
+Israel	Rumat al-Hayb	3278	3530	Northern District	182
+Israel	Bet Rimmon	3278	3533	Northern District	182
+Israel	Hararit	3285	3537	Northern District	182
+Israel	Shekhanya	3285	3525	Northern District	182
+Israel	Qoranit	3284	3525	Northern District	182
+Israel	Raqqefet	3285	3526	Northern District	182
+Israel	Lotem	3288	3536	Northern District	182
+Israel	Salama	3289	3537	Northern District	182
+Israel	Shorashim	3289	3526	Northern District	182
+Israel	Yuvallim	3288	3527	Northern District	182
+Israel	Eshhar	3289	3530	Northern District	182
+Israel	Kammon	3291	3536	Northern District	182
+Israel	Mikhmannim	3291	3533	Northern District	182
+Israel	Kfar Vradim	3299	3528	Northern District	182
+Israel	Bet Hashmonay	3189	3492	Central District	182
+Israel	Mazor	3205	3492	Central District	182
+Israel	Ramot	3285	3567	Northern District	182
+Israel	Nov	3283	3578	Northern District	182
+Israel	Hispin	3285	3579	Northern District	182
+Israel	Ramat Magshimim	3284	3581	Northern District	182
+Israel	Had Nes	3293	3564	Northern District	182
+Israel	Katzrin	3299	3569		182
+Israel	Marom Golan	3313	3578	Northern District	182
+Israel	Snir	3324	3568	Northern District	182
+Israel	Ashalim	3096	3470	Southern District	182
+Israel	Telalim	3099	3477	Southern District	182
+Israel	Lehavim	3137	3482	Southern District	182
+Israel	Midreshet Ben-Gurion	3085	3478	Southern District	182
+Israel	Caesarea	3252	3490	Haifa	182
+Israel	West Jerusalem	3178	3522	Jerusalem	182
+Israel	Meitar	3133	3494	Southern District	182
+Israel	Kelil	3298	3520	Northern District	182
+Israel	'Aramsha	3309	3523	Northern District	182
+Israel	Yated	3121	3433	Southern District	182
+Israel	Netiv Ha'Asara	3157	3454	Southern District	182
+Israel	Bat Hadar	3165	3460	Southern District	182
+Israel	Alumma	3165	3474	Southern District	182
+Israel	Merkaz Shapira	3170	3471	Southern District	182
+Israel	'Ezer	3174	3467	Southern District	182
+Israel	Or HaGanuz	3301	3545	Northern District	182
+Israel	Ahuzzat Baraq	3264	3534	Northern District	182
+Israel	Giv'at Avni	3278	3544	Northern District	182
+Israel	MitspeNetofa	3280	3539	Northern District	182
+Israel	Kokhav Ya'ir	3223	3500	Central District	182
+Israel	Shoshannat Ha'Amaqim	3235	3486	Central District	182
+Israel	Bat Hefer	3233	3501	Central District	182
+Israel	Harish	3246	3504	Haifa	182
+Israel	Zemer	3237	3503	Central District	182
+Israel	Karme Yosef	3185	3492	Central District	182
+Israel	'Ein Naquba	3179	3512	Jerusalem	182
+Israel	Sheqef	3152	3494	Southern District	182
+Israel	Rahat	3140	3476	Southern District	182
+Israel	Laqiyya	3132	3486	Southern District	182
+Israel	Segev Shalom	3120	3484	Southern District	182
+Israel	Modiin Ilit	3193	3504	Jerusalem	183
+Israel	Nof Ayalon	3187	3499	Central District	182
+Israel	Shilat	3192	3502		182
+Israel	Hashmonaim	3193	3502	Judea and Samaria Area	183
+Israel	Lapid	3192	3503	Central District	182
+Israel	Kfar NaOranim	3192	3504		183
+Israel	Beit Horon	3188	3513		183
+Israel	Nili	3196	3505		183
+Israel	Na'ale	3196	3507		183
+Israel	Giv'on HaHadasha	3185	3516		183
+Israel	Nahliel	3197	3514		183
+Israel	Talmon	3194	3514		183
+Israel	Dolev	3193	3513		183
+Israel	Ariel	3211	3518	Judea and Samaria Area	183
+Israel	Nirit	3215	3499	Central District	182
+Israel	Revava	3212	3513		183
+Israel	Tal El	3293	3518	Northern District	182
+Israel	Ya'ad	3288	3524	Northern District	182
+Israel	Manof	3285	3524	Northern District	182
+Israel	Moreshet	3283	3523	Northern District	182
+Israel	MitspeAviv	3284	3520	Northern District	182
+Israel	Zarzir	3273	3521	Northern District	182
+Israel	Shimshit	3273	3524	Northern District	182
+Israel	Giv'at Ela	3272	3524	Northern District	182
+Israel	Nofit	3276	3515	Haifa	182
+Israel	Ka`abiyya-Tabbash-Hajajra	3275	3518	Northern District	182
+Israel	Harduf	3276	3517	Northern District	182
+Israel	Allon HaGalil	3276	3522	Northern District	182
+Israel	'Adi	3278	3517	Northern District	182
+Israel	Ras 'Ali	3277	3516	Northern District	182
+Israel	Bar Yohay	3300	3545	Northern District	182
+Israel	Hamam	3283	3549	Northern District	182
+Israel	Karkom	3293	3561	Northern District	182
+Israel	Tel Sheva'	3125	3486	Southern District	182
+Israel	Gilon	3290	3523	Northern District	182
+Israel	Hannaton	3278	3524	Northern District	182
+Israel	Gan Ner	3253	3534	Northern District	182
+Israel	Retamim	3105	3469	Southern District	182
+Israel	Khirbat Abu Tulul	3114	3491	Southern District	182
+Israel	'Ar'ara BaNegev	3116	3502	Southern District	182
+Israel	Hura	3130	3494	Southern District	182
+Israel	Kuseifa	3125	3509	Southern District	182
+Israel	Shoham	3200	3495	Central District	182
+Israel	El'ad	3205	3495	Central District	182
+Israel	Matan	3216	3497	Central District	182
+Israel	Herzliya Pituah	3217	3480	Tel Aviv	182
+Israel	Neve Ziv	3303	3518	Northern District	182
+Israel	Huseiniya	3290	3532	Northern District	182
+Israel	Kammana	3291	3535	Northern District	182
+Israel	Merav	3245	3542	Northern District	182
+Israel	Manshiyet Zabda	3271	3519	Northern District	182
+Israel	Ed Dumeida	3282	3523	Northern District	182
+Israel	Yehud-Monosson	3203	3488	Tel Aviv	182
+Israel	Giv'at Hayyim Me'uhad	3239	3493	Central District	182
+Israel	Giv'ot Bar	3136	3476	Southern District	182
+Israel	Kadima Zoran	3228	3492	Central District	182
+Israel	Bu'ayna-Nujaydat	3281	3537	Northern District	182
+Israel	Yanuah Jat	3298	3524	Northern District	182
+Israel	Yoqneam	3265	3511	Northern District	182
+Israel	Kisra - Sume'a	3297	3530	Northern District	182
+Israel	Maale Iron	3255	3518	Northern District	182
+Israel	Tsur Itshak	3224	3500	Central District	182
+Israel	Be'er Ganim	3170	3461	Southern District	182
+Israel	Kiryat Ono	3206	3486	Tel Aviv	182
+Israel	Umm Batin	3128	3488	Southern District	182
+Israel	AlSayid Tribe	3128	3492	Southern District	182
+Israel	Bir Hadaj	3102	3471	Southern District	182
+Israel	Binyamina-Giv'at Ada	3252	3495	Haifa	182
+Israel	Drijat	3130	3508	Southern District	182
+Israel	Yanuh-Jat	3299	3525	Northern District	182
+Israel	Tirabin al-Sana	3134	3474	Southern District	182
+Israel	Shibli-Umm al-Ghanam	3268	3540	Northern District	182
+Israel	Basma	3253	3510	Haifa	182
+Jamaica	Sherwood Content	1839	-7763	Trelawny Parish	190
+Jamaica	Yallahs	1787	-7656	Saint Thomas Parish	190
+Jamaica	Williamsfield	1807	-7747	Manchester	190
+Jamaica	Wakefield	1841	-7772	Trelawny Parish	190
+Jamaica	Ulster Spring	1831	-7752	Trelawny Parish	190
+Jamaica	Trinity Ville	1796	-7651	Saint Thomas Parish	190
+Jamaica	Tower Hill	1801	-7665	Saint Andrew Parish	190
+Jamaica	Stony Hill	1808	-7679	Saint Andrew Parish	190
+Jamaica	Spanish Town	1799	-7696	Saint Catherine Parish	190
+Jamaica	Southfield	1789	-7767	St. Elizabeth	190
+Jamaica	Siloah	1817	-7770	St. Elizabeth	190
+Jamaica	Seaforth	1794	-7646	Saint Thomas Parish	190
+Jamaica	Savanna-la-Mar	1822	-7813	Westmoreland	190
+Jamaica	Santa Cruz	1805	-7770	St. Elizabeth	190
+Jamaica	Sandy Bay	1845	-7807	Hanover	190
+Jamaica	Saint Ann's Bay	1844	-7720	Saint Ann Parish	190
+Jamaica	Runaway Bay	1846	-7734	Saint Ann Parish	190
+Jamaica	Rocky Point	1777	-7726	Clarendon	190
+Jamaica	Riversdale	1817	-7696	Saint Catherine Parish	190
+Jamaica	Richmond	1825	-7689	Saint Mary Parish	190
+Jamaica	Race Course	1784	-7729	Clarendon	190
+Jamaica	Porus	1804	-7741	Manchester	190
+Jamaica	Port Royal	1794	-7684	Kingston	190
+Jamaica	Portmore	1797	-7689	Saint Catherine Parish	190
+Jamaica	Port Maria	1837	-7689	Saint Mary Parish	190
+Jamaica	Port Antonio	1818	-7645	Portland Parish	190
+Jamaica	Point Hill	1809	-7711	Saint Catherine Parish	190
+Jamaica	Petersfield	1826	-7807	Westmoreland	190
+Jamaica	Oracabessa	1840	-7695	Saint Mary Parish	190
+Jamaica	Old Harbour Bay	1791	-7710	Saint Catherine Parish	190
+Jamaica	Old Harbour	1794	-7711	Saint Catherine Parish	190
+Jamaica	Ocho Rios	1841	-7710	Saint Ann Parish	190
+Jamaica	New Kingston	1801	-7678	Saint Andrew Parish	190
+Jamaica	Negril	1827	-7835	Westmoreland	190
+Jamaica	Nain	1797	-7761	St. Elizabeth	190
+Jamaica	Mountain View Gardens	1799	-7677	Saint Andrew Parish	190
+Jamaica	Morant Bay	1788	-7641	Saint Thomas Parish	190
+Jamaica	Moore Town	1808	-7643	Portland Parish	190
+Jamaica	Montego Bay	1847	-7792	Saint James Parish	190
+Jamaica	Moneague	1828	-7711	Saint Ann Parish	190
+Jamaica	Mona Heights	1801	-7675	Saint Andrew Parish	190
+Jamaica	May Pen	1796	-7725	Clarendon	190
+Jamaica	Mavis Bank	1803	-7666	Saint Andrew Parish	190
+Jamaica	Maroon Town	1834	-7780	Saint James Parish	190
+Jamaica	Mandeville	1804	-7751	Manchester	190
+Jamaica	Manchioneal	1804	-7628	Portland Parish	190
+Jamaica	Malvern	1797	-7770	St. Elizabeth	190
+Jamaica	Maggotty	1816	-7776	St. Elizabeth	190
+Jamaica	Lucky Hill	1831	-7701	Saint Mary Parish	190
+Jamaica	Lucea	1845	-7817	Hanover	190
+Jamaica	Lluidas Vale	1813	-7715	Saint Catherine Parish	190
+Jamaica	Lionel Town	1781	-7724	Clarendon	190
+Jamaica	Linstead	1814	-7703	Saint Catherine Parish	190
+Jamaica	Lacovia	1809	-7777	St. Elizabeth	190
+Jamaica	Kingston	1800	-7679	Kingston	190
+Jamaica	Kellits	1817	-7723	Clarendon	190
+Jamaica	Islington	1831	-7685	Saint Mary Parish	190
+Jamaica	Hope Bay	1820	-7657	Portland Parish	190
+Jamaica	Hayes	1788	-7724	Clarendon	190
+Jamaica	Half Way Tree	1801	-7680	Saint Andrew Parish	190
+Jamaica	Gordon Town	1804	-7672	Saint Andrew Parish	190
+Jamaica	Golden Grove	1793	-7627	Saint Thomas Parish	190
+Jamaica	Gayle	1833	-7701	Saint Mary Parish	190
+Jamaica	Frome	1829	-7815	Westmoreland	190
+Jamaica	Falmouth	1849	-7766	Trelawny Parish	190
+Jamaica	Ewarton	1818	-7709	Saint Catherine Parish	190
+Jamaica	Easington	1792	-7659	Saint Thomas Parish	190
+Jamaica	Duncans	1847	-7754	Trelawny Parish	190
+Jamaica	Discovery Bay	1846	-7740	Saint Ann Parish	190
+Jamaica	Darliston	1824	-7798	Westmoreland	190
+Jamaica	Dalvey	1791	-7625	Saint Thomas Parish	190
+Jamaica	Constant Spring	1805	-7679	Saint Andrew Parish	190
+Jamaica	Coleyville	1821	-7751	Manchester	190
+Jamaica	Chapelton	1808	-7727	Clarendon	190
+Jamaica	Cascade	1840	-7810	Hanover	190
+Jamaica	Cambridge	1831	-7790	Saint James Parish	190
+Jamaica	Bull Savannah	1789	-7759	St. Elizabeth	190
+Jamaica	Buff Bay	1823	-7666	Portland Parish	190
+Jamaica	Bog Walk	1810	-7701	Saint Catherine Parish	190
+Jamaica	Bluefields	1817	-7803	Westmoreland	190
+Jamaica	Black River	1803	-7785	St. Elizabeth	190
+Jamaica	Bethel Town	1830	-7795	Westmoreland	190
+Jamaica	Bath	1795	-7635	Saint Thomas Parish	190
+Jamaica	Barbican	1845	-7810	Hanover	190
+Jamaica	Bamboo	1839	-7726	Saint Ann Parish	190
+Jamaica	Balaclava	1817	-7764	St. Elizabeth	190
+Jamaica	Annotto Bay	1827	-7677	Saint Mary Parish	190
+Jamaica	Anchovy	1841	-7793	Saint James Parish	190
+Jamaica	Alligator Pond	1787	-7757	Manchester	190
+Jamaica	Alexandria	1831	-7735	Saint Ann Parish	190
+Jamaica	Albert Town	1829	-7754	Trelawny Parish	190
+Jamaica	Accompong	1823	-7775	St. Elizabeth	190
+Jamaica	Above Rocks	1811	-7688	Saint Catherine Parish	190
+Jamaica	Limit	1815	-7747	Clarendon	190
+Jamaica	Penwood	1801	-7683	Saint Andrew Parish	190
+Jamaica	Torrington Park	1799	-7679	Saint Andrew Parish	190
+Jersey	Saint John	4925	-214	St John	189
+Jersey	Saint Helier	4919	-210	St Helier	189
+Jersey	Trinity	4923	-209	Trinity	189
+Jordan	Zahar	3257	3578	Irbid	191
+Jordan	Yarqa	3198	3570	Balqa	191
+Jordan	Waqqas	3254	3561	Irbid	191
+Jordan	Wadi Musa	3032	3548	Ma’an	191
+Jordan	Wadi as Sir	3195	3582	Amman	191
+Jordan	Umm Qays	3265	3568	Irbid	191
+Jordan	Umm as Summaq	3189	3585	Amman	191
+Jordan	Umm al Qittayn	3231	3663	Mafraq	191
+Jordan	Tibnah	3248	3573	Irbid	191
+Jordan	Tabaqat Fahl	3245	3561	Irbid	191
+Jordan	Suf	3231	3584	Jerash	191
+Jordan	Sarfa	3133	3565	Karak	191
+Jordan	Samma	3257	3569	Irbid	191
+Jordan	Sal	3257	3591	Irbid	191
+Jordan	Sakib	3228	3581	Jerash	191
+Jordan	Sakhrah	3237	3584	Ajloun	191
+Jordan	Saham al Kaffarat	3270	3577	Irbid	191
+Jordan	Sahab	3187	3600	Amman	191
+Jordan	Sabha	3233	3650	Mafraq	191
+Jordan	Rehab	3232	3609	Mafraq	191
+Jordan	Raymun	3228	3583	Jerash	191
+Jordan	Rasun	3240	3576	Ajloun	191
+Jordan	Qumaym	3257	3573	Irbid	191
+Jordan	Qasr al Hallabat	3210	3633	Zarqa	191
+Jordan	Qafqafa	3235	3594	Jerash	191
+Jordan	Malka	3268	3575	Irbid	191
+Jordan	Mahis	3199	3577	Balqa	191
+Jordan	Madaba	3172	3579	Madaba	191
+Jordan	Ma'an	3020	3573	Ma’an	191
+Jordan	Kurayyimah	3228	3560	Irbid	191
+Jordan	Kitim	3244	3590	Irbid	191
+Jordan	Khuraybat as Suq	3188	3592	Amman	191
+Jordan	Hayy Khilda	3199	3584	Amman	191
+Jordan	Kharja	3266	3589	Irbid	191
+Jordan	Kafr Sawm	3269	3580	Irbid	191
+Jordan	Kafr Asad	3260	3571	Irbid	191
+Jordan	Kafr Abil	3242	3566	Irbid	191
+Jordan	Judita	3241	3571	Irbid	191
+Jordan	Jawa	3185	3594	Amman	191
+Jordan	Jarash	3228	3590	Jerash	191
+Jordan	`Izra	3116	3569	Karak	191
+Jordan	Irbid	3256	3585	Irbid	191
+Jordan	Hatim	3264	3578	Irbid	191
+Jordan	Halawah	3238	3566	Ajloun	191
+Jordan	Hakama	3259	3588	Irbid	191
+Jordan	Dayr Yusuf	3249	3580	Irbid	191
+Jordan	Busayra	3073	3561	Tafielah	191
+Jordan	Burma	3222	3579	Jerash	191
+Jordan	Bayt Yafa	3252	3579	Irbid	191
+Jordan	Bayt Idis	3244	3570	Irbid	191
+Jordan	Balila	3239	3594	Jerash	191
+Jordan	Zarqa	3207	3609	Zarqa	191
+Jordan	Al Azraq ash Shamali	3188	3683	Zarqa	191
+Jordan	`Ayy	3113	3564	Karak	191
+Jordan	`Ayn Janna	3233	3576	Ajloun	191
+Jordan	Aydun	3251	3586	Irbid	191
+Jordan	At Turrah	3264	3599	Irbid	191
+Jordan	At Tayyibah	3254	3572	Irbid	191
+Jordan	Al Khinzirah	3105	3561	Karak	191
+Jordan	At-Taybeh	3025	3547	Ma’an	191
+Jordan	At Tafilah	3084	3560	Tafielah	191
+Jordan	As Salt	3204	3573	Balqa	191
+Jordan	Safi	3104	3547	Karak	191
+Jordan	Ash Shajarah	3264	3594	Irbid	191
+Jordan	Ar Ramtha	3256	3601	Irbid	191
+Jordan	Ar Rabbah	3127	3574	Karak	191
+Jordan	`Anjarah	3231	3575	Ajloun	191
+Jordan	Amman	3196	3595	Amman	191
+Jordan	Hayy al Quwaysimah	3191	3595	Amman	191
+Jordan	Al Quwayrah	2980	3531	Ma’an	191
+Jordan	Al Qatranah	3125	3605	Karak	191
+Jordan	Al Qasr	3131	3574	Karak	191
+Jordan	Al Mazar al Janubi	3107	3569	Karak	191
+Jordan	Mafraq	3234	3621	Mafraq	191
+Jordan	Al Kittah	3228	3584	Jerash	191
+Jordan	Al Karamah	3195	3558	Balqa	191
+Jordan	Qir Moav	3118	3570	Ma’an	191
+Jordan	Al Jubayhah	3201	3590	Amman	191
+Jordan	Al Jizah	3170	3596	Amman	191
+Jordan	Al Jafr	3032	3618	Ma’an	191
+Jordan	Al Hamra'	3244	3615	Mafraq	191
+Jordan	Al Fuhays	3200	3578	Balqa	191
+Jordan	Hayy al Bunayyat	3190	3588	Amman	191
+Jordan	Aqaba	2953	3501	Aqaba	191
+Jordan	'Ajlun	3233	3575	Ajloun	191
+Jordan	Adir	3120	3576	Karak	191
+Jordan	Karak City	3116	3576	Karak	191
+Jordan	Russeifa	3202	3605	Zarqa	191
+Jordan	Tala Bay	2941	3498	Aqaba	191
+Jordan	Az Zulayl	3212	3628	Zarqa	191
+Jordan	Ruwaished	3250	3820	Mafraq	191
+Jordan	Rukban	3331	3870	Mafraq	191
+Jordan	Suwaylih	3202	3584	Balqa	191
+Jordan	Marj Al Hamam	3190	3585	Amman	191
+Jordan	Ash-Shubak	3052	3556	Ma’an	191

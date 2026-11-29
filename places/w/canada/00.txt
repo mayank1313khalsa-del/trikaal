@@ -1,0 +1,3177 @@
+108 Mile Ranch	5175	-12137	British Columbia	74
+100 Mile House	5165	-12129	British Columbia	74
+Aberdeen	5065	-12037	British Columbia	74
+Abbeydale	5106	-11393	Alberta	75
+Abbottsfield	5357	-11339	Alberta	75
+Abbotsford	4906	-12225	British Columbia	74
+Academy Heights	4842	-8924	Ontario	76
+Acadia	5097	-11406	Alberta	75
+Acton	4363	-8004	Ontario	76
+Acton Vale	4565	-7257	Quebec	76
+Adelaide/Churchill	5210	-10665	Saskatchewan	80
+Adstock	4605	-7108	Quebec	76
+Advocate Harbour	4533	-6478	Nova Scotia	77
+Agassiz	4923	-12177	British Columbia	74
+Agincourt North	4380	-7928	Ontario	76
+Agincourt South-Malvern West	4379	-7927	Ontario	76
+Ahuntsic-Cartierville	4557	-7367	Quebec	76
+Airdrie	5130	-11404	Alberta	75
+Airport Heights	4760	-5275	Newfoundland and Labrador	83
+Ajax	4385	-7903	Ontario	76
+Azilda	4655	-8110	Ontario	76
+Aklavik	6822	-13501	Northwest Territories	78
+Akulivik	6080	-7820	Quebec	76
+Allard	5340	-11353	Alberta	75
+Albanel	4888	-7245	Quebec	76
+Albany	5363	-11355	Alberta	75
+Alberta Avenue	5357	-11348	Alberta	75
+Albert Bridge	4602	-6006	Nova Scotia	79
+Alberton	4682	-6407	Prince Edward Island	77
+Albert Park	5041	-10463	Saskatchewan	80
+Albert Park/Radisson Heights	5104	-11400	Alberta	75
+Albion	4919	-12256	British Columbia	74
+Albro Lake	4468	-6358	Nova Scotia	77
+Aldergrove	4906	-12247	British Columbia	74
+Aldergrove	5352	-11364	Alberta	75
+Aldergrove East	4906	-12245	British Columbia	74
+Alderwood	4360	-7955	Ontario	76
+Aldouane	4663	-6507	New Brunswick	81
+Alexandria	4531	-7464	Ontario	76
+Allendale	5350	-11351	Alberta	75
+Alix	5240	-11319	Alberta	75
+Alison	4336	-8030	Ontario	76
+Alliston	4415	-7987	Ontario	76
+Alma	4855	-7165	Quebec	76
+Almonte	4523	-7620	Ontario	76
+Alnwick	4722	-6518	New Brunswick	81
+Aloha Estates	4913	-12269	British Columbia	74
+Alpine	4342	-8048	Ontario	76
+Al Ritchie	5044	-10458	Saskatchewan	80
+Altadore	5102	-11410	Alberta	75
+Altamont	4934	-12320	British Columbia	74
+Alta Vista	4539	-7566	Ontario	76
+Altona	4910	-9756	Manitoba	82
+Ambleside	5343	-11360	Alberta	75
+Ambleside	4933	-12314	British Columbia	74
+Amethyst Harbour	4854	-8887	Ontario	76
+Amherst	4583	-6420	Nova Scotia	77
+Amherstburg	4210	-8310	Ontario	76
+Amigo Beach	4469	-7939	Ontario	76
+Amqui	4846	-6743	Quebec	76
+Amos	4857	-7812	Quebec	76
+Anahim Lake	5247	-12531	British Columbia	74
+Annapolis Royal	4474	-6552	Nova Scotia	77
+Ancaster	4322	-7999	Ontario	76
+Annex	4367	-7940	Ontario	76
+Ange-Gardien	4535	-7293	Quebec	76
+Anglemont	5096	-11916	British Columbia	74
+Angus	4432	-7988	Ontario	76
+Anzac	5645	-11104	Alberta	75
+Anmore	4932	-12285	British Columbia	74
+Anten Mills	4448	-7982	Ontario	76
+Antigonish	4562	-6200	Nova Scotia	79
+Appleton	4898	-5486	Newfoundland and Labrador	83
+Applewood Park	5104	-11392	Alberta	75
+April Road	4930	-12286	British Columbia	74
+Arbor Creek	5213	-10657	Saskatchewan	80
+Arborg	5091	-9722	Manitoba	82
+Arbour Lake	5113	-11420	Alberta	75
+Arbutus Ridge	4925	-12317	British Columbia	74
+Arcadia	4581	-6606	New Brunswick	81
+Arcola East	5043	-10454	Saskatchewan	80
+Arctic Bay	7304	-8515	Nunavut	84
+Ardmore	4864	-12347	British Columbia	74
+Ardrossan	5355	-11314	Alberta	75
+Argyll	5350	-11346	Alberta	75
+Argyle Park	5049	-10463	Saskatchewan	80
+Armdale	4464	-6363	Nova Scotia	77
+Armstrong	5045	-11920	British Columbia	74
+Arnold's Cove	4777	-5399	Newfoundland and Labrador	83
+Arnprior	4543	-7635	Ontario	76
+Arviat	6111	-9406	Nunavut	84
+Ashcroft	5072	-12128	British Columbia	74
+Assiniboia	4963	-10598	Saskatchewan	80
+Aspen Gardens	5348	-11354	Alberta	75
+Aspen Ridge	5218	-10655	Saskatchewan	80
+Aspen Woods	5104	-11419	Alberta	75
+Athabasca	5472	-11329	Alberta	75
+Attawapiskat	5293	-8242	Ontario	76
+Athens	4463	-7595	Ontario	76
+Atikokan	4876	-9162	Ontario	85
+Athlone	5359	-11355	Alberta	75
+Atholville	4799	-6671	New Brunswick	81
+Auburn Bay	5089	-11396	Alberta	75
+Auditorium	4345	-8047	Ontario	76
+Aurora	4400	-7947	Ontario	76
+Austin Heights	4925	-12287	British Columbia	74
+Avalon	5210	-10666	Saskatchewan	80
+Avondale	4742	-5320	Newfoundland and Labrador	83
+Avondale	4502	-6412	Nova Scotia	77
+Avonmore	5351	-11345	Alberta	75
+Ayer's Cliff	4517	-7204	Quebec	76
+Aylesford	4503	-6483	Nova Scotia	77
+Aylmer	4277	-8098	Ontario	76
+Aylmer	4540	-7581	Quebec	76
+Ayr	4328	-8045	Ontario	76
+Baddeck	4610	-6075	Nova Scotia	79
+Baden	4340	-8065	Ontario	76
+Badger	4898	-5603	Newfoundland and Labrador	83
+Baie-Comeau	4922	-6815	Quebec	76
+Baie-D'Urfe	4541	-7392	Quebec	76
+Baie-Saint-Paul	4744	-7050	Quebec	76
+Baie Ste. Anne	4705	-6495	New Brunswick	81
+Baie Verte	4993	-5618	Newfoundland and Labrador	83
+Baker-Brook	4730	-6851	New Brunswick	81
+Baker Lake	6432	-9602	Nunavut	84
+Baker Trails	4909	-12194	British Columbia	74
+Ballantrae	4403	-7930	Ontario	76
+Balgonie	5048	-10427	Saskatchewan	80
+Balmoral	4797	-6645	New Brunswick	81
+Balls Creek	4615	-6031	Nova Scotia	79
+Balwin	5359	-11345	Alberta	75
+Bally Haly	4759	-5270	Newfoundland and Labrador	83
+Banbury-Don Mills	4374	-7935	Ontario	76
+Bancroft	4506	-7786	Ontario	76
+Bannerman	5360	-11338	Alberta	75
+Bannerman	4757	-5271	Newfoundland and Labrador	83
+Banff	5118	-11557	Alberta	75
+Banff Trail	5107	-11411	Alberta	75
+Bankview	5103	-11410	Alberta	75
+Baranow	5361	-11353	Alberta	75
+Barraute	4843	-7763	Quebec	76
+Barrhead	5413	-11440	Alberta	75
+Barrie	4440	-7967	Ontario	76
+Barriere	5118	-12012	British Columbia	74
+Barrington	4356	-6556	Nova Scotia	77
+Barkers Point	4595	-6662	New Brunswick	81
+Barnwell	4977	-11225	Alberta	75
+Bassano	5079	-11247	Alberta	75
+Bas-Caraquet	4780	-6483	New Brunswick	81
+Bath	4418	-7678	Ontario	76
+Batchelor Hills	5072	-12037	British Columbia	74
+Batiscan	4649	-7225	Quebec	76
+Battleford	5273	-10831	Saskatchewan	86
+Bathurst	4762	-6565	New Brunswick	81
+Bathurst Manor	4376	-7946	Ontario	76
+Baturyn	5363	-11350	Alberta	75
+Bay Bulls	4732	-5281	Newfoundland and Labrador	83
+Bay Roberts	4760	-5326	Newfoundland and Labrador	83
+Bay St. George South	4823	-5884	Newfoundland and Labrador	83
+Bay Street Corridor	4366	-7939	Ontario	76
+Bayview	5097	-11412	Alberta	75
+Bayview Village	4378	-7938	Ontario	76
+Bayview Woods-Steeles	4380	-7938	Ontario	76
+Beacon Heights	5357	-11341	Alberta	75
+Beaconsfield	4543	-7387	Quebec	76
+Bearspaw	5113	-11430	Alberta	75
+Bearspaw	5344	-11350	Alberta	75
+Beaubassin East	4621	-6442	New Brunswick	81
+Beauceville	4622	-7078	Quebec	76
+Beauharnois	4531	-7387	Quebec	76
+Beaumaris	5362	-11351	Alberta	75
+Beaumont	5335	-11342	Alberta	75
+Beauport	4686	-7119	Quebec	76
+Beaupre	4704	-7090	Quebec	76
+Beaurivage	4668	-6496	New Brunswick	81
+Beausejour	5006	-9652	Manitoba	82
+Beausoleil	4630	-6460	New Brunswick	81
+Beaver Bank	4482	-6368	Nova Scotia	77
+Beaverlodge	5522	-11944	Alberta	75
+Becancour	4634	-7243	Quebec	76
+Beechborough-Greenbrook	4369	-7948	Ontario	76
+Beechville	4464	-6368	Nova Scotia	77
+Beechwood	4346	-8055	Ontario	76
+Beechwood West	4346	-8057	Ontario	76
+Bedford	4473	-6367	Nova Scotia	77
+Bedford	4512	-7298	Quebec	76
+Bedford Park-Nortown	4373	-7942	Ontario	76
+Beddington Heights	5113	-11408	Alberta	75
+Behchoko	6280	-11605	Northwest Territories	75
+Bella Bella	5216	-12814	British Columbia	74
+Bella Coola	5237	-12675	British Columbia	74
+Bell Acres	4908	-12187	British Columbia	74
+Bel Ayr Park	4468	-6351	Nova Scotia	77
+Belcarra	4932	-12293	British Columbia	74
+Belle-Baie	4777	-6574	New Brunswick	81
+Belledune	4789	-6581	New Brunswick	81
+Belle Rive	5362	-11348	Alberta	75
+Belleville	4417	-7738	Ontario	76
+Bellevue	5357	-11344	Alberta	75
+Belfast	4608	-6288	Prince Edward Island	77
+Belgravia	5351	-11353	Alberta	75
+Belmead	5353	-11364	Alberta	75
+Belmont	4288	-8108	Ontario	76
+Belmont	5359	-11339	Alberta	75
+Belmont	5087	-11406	Alberta	75
+Beloeil	4557	-7321	Quebec	76
+Bells Corners	4532	-7583	Ontario	76
+Bell's Turn	4759	-5273	Newfoundland and Labrador	83
+Beltline	5104	-11407	Alberta	75
+Belvedere	5359	-11344	Alberta	75
+Bendale	4377	-7925	Ontario	76
+Bentley	5247	-11405	Alberta	75
+Beresford	4769	-6570	New Brunswick	81
+Bergman	5358	-11341	Alberta	75
+Berthierville	4608	-7318	Quebec	76
+Bertrand	4776	-6507	New Brunswick	81
+Berwick	4505	-6473	Nova Scotia	77
+Berwyn	5615	-11774	Alberta	75
+Berry Mills Heights	4610	-6485	New Brunswick	81
+Bethany	4418	-7857	Ontario	76
+Beeton	4408	-7978	Ontario	76
+Betsiamites	4894	-6865	Quebec	76
+Beverly Heights	5357	-11340	Alberta	75
+Bible Hill	4538	-6324	Nova Scotia	77
+Bienfait	4914	-10280	Saskatchewan	80
+Biggar	5206	-10799	Saskatchewan	86
+Big Bend	4920	-12298	British Columbia	74
+Big Eddy	5100	-11822	British Columbia	74
+Big River	5383	-10702	Saskatchewan	86
+Big River	4758	-6567	New Brunswick	81
+Binbrook	4312	-7981	Ontario	76
+Birchcliffe-Cliffside	4369	-7927	Ontario	76
+Birchy Bay	4935	-5473	Newfoundland and Labrador	83
+Bisset	5346	-11340	Alberta	75
+Bishop's Falls	4902	-5548	Newfoundland and Labrador	83
+Blackburne	5343	-11350	Alberta	75
+Blackburn Hamlet	4544	-7556	Ontario	76
+Black Creek	4376	-7952	Ontario	76
+Black Diamond	5069	-11423	Alberta	75
+Blackfalds	5238	-11379	Alberta	75
+Blackmud Creek	5342	-11351	Alberta	75
+Black River-Hardwicke	4702	-6521	New Brunswick	81
+Blacks Harbour	4506	-6678	New Brunswick	81
+Blackstock	4410	-7882	Ontario	76
+Blackville	4674	-6583	New Brunswick	81
+Blainville	4567	-7388	Quebec	76
+Blairmore	4960	-11444	Alberta	75
+Blairmore	5213	-10674	Saskatchewan	80
+Blairmore Urban Centre	5213	-10676	Saskatchewan	80
+Blair Road	4337	-8033	Ontario	76
+Blake-Jones	4368	-7934	Ontario	76
+Blaketown	4748	-5356	Newfoundland and Labrador	83
+Blind Bay	5088	-11939	British Columbia	74
+Blind River	4618	-8296	Ontario	76
+Bloomfield	4838	-5390	Newfoundland and Labrador	83
+Blossom Park	4535	-7563	Ontario	76
+Blue Quill	5346	-11353	Alberta	75
+Blue Quill Estates	5346	-11354	Alberta	75
+Blueridge	4933	-12299	British Columbia	74
+Bluewater	4347	-8160	Ontario	76
+Blundell	4916	-12316	British Columbia	74
+Bobcaygeon	4455	-7854	Ontario	76
+Boisbriand	4562	-7383	Quebec	76
+Boischatel	4689	-7114	Quebec	76
+Bois-des-Filion	4567	-7375	Quebec	76
+Boissevain	4923	-10006	Manitoba	82
+Bois-Joli	4799	-6651	New Brunswick	81
+Bolton	4388	-7974	Ontario	76
+Bon Accord	5383	-11342	Alberta	75
+Bonaventure	4805	-6549	Quebec	76
+Bonavista	4865	-5311	Newfoundland and Labrador	83
+Bonavista Downs	5094	-11403	Alberta	75
+Bonnie Doon	5352	-11347	Alberta	75
+Bonnyville	5427	-11074	Alberta	75
+Borden-Carleton	4626	-6367	Prince Edward Island	77
+Boothill	5043	-10457	Saskatchewan	80
+Bothwell	4263	-8187	Ontario	76
+Botwood	4915	-5535	Newfoundland and Labrador	83
+Boucherville	4559	-7344	Quebec	76
+Bouchette	4622	-7597	Quebec	76
+Bouctouche	4647	-6474	New Brunswick	81
+Boulderwood	4462	-6360	Nova Scotia	77
+Boundary	4933	-12305	British Columbia	74
+Bourget	4543	-7516	Ontario	76
+Boutiliers Point	4467	-6395	Nova Scotia	77
+Bowden	5193	-11403	Alberta	75
+Bowen Island	4938	-12334	British Columbia	74
+Bow Island	4987	-11137	Alberta	75
+Bowmanville	4392	-7868	Ontario	76
+Bowness	5108	-11417	Alberta	75
+Boyle Street	5355	-11348	Alberta	75
+Bracebridge	4503	-7932	Ontario	76
+Brackley	4632	-6315	Prince Edward Island	77
+Bradner	4910	-12242	British Columbia	74
+Braemar	4935	-12305	British Columbia	74
+Braeside	5095	-11411	Alberta	75
+Bragg Creek	5095	-11456	Alberta	75
+Brampton	4368	-7977	Ontario	76
+Brander Gardens	5350	-11358	Alberta	75
+Brandon	4985	-9995	Manitoba	82
+Brant	4313	-8035	Ontario	76
+Brantford	4313	-8027	Ontario	76
+Brantville	4737	-6497	New Brunswick	81
+Breakeyville	4668	-7122	Quebec	76
+Breckenridge Greens	5352	-11368	Alberta	75
+Brentwood	5110	-11413	Alberta	75
+Brentwood Bay	4858	-12345	British Columbia	74
+Brentwood Park	4928	-12299	British Columbia	74
+Breslau	4347	-8042	Ontario	76
+Brevoort Park	5211	-10661	Saskatchewan	80
+Briar Hill-Belgravia	4370	-7945	Ontario	76
+Briarwood	5211	-10656	Saskatchewan	80
+Bridgeport	4348	-8048	Ontario	76
+Bridgeport	4920	-12311	British Columbia	74
+Bridgeport East	4348	-8047	Ontario	76
+Bridgeport North	4349	-8048	Ontario	76
+Bridgeport West	4348	-8048	Ontario	76
+Bridgetown	4484	-6529	Nova Scotia	77
+Bridgewater	4438	-6452	Nova Scotia	77
+Bridgeview	4467	-6366	Nova Scotia	77
+Bridgeview	4921	-12286	British Columbia	74
+Bridle Path-Sunnybrook-York Mills	4373	-7938	Ontario	76
+Bridlewood	5090	-11411	Alberta	75
+Brigadoon	4339	-8046	Ontario	76
+Brighouse-City Centre	4917	-12313	British Columbia	74
+Brighton	4624	-6314	Prince Edward Island	77
+Brighton	5213	-10656	Saskatchewan	80
+Brightwood	4468	-6357	Nova Scotia	77
+Brigus	4752	-5321	Newfoundland and Labrador	83
+Brintnell	5362	-11341	Alberta	75
+Britannia	5101	-11408	Alberta	75
+Britannia Youngstown	5355	-11360	Alberta	75
+British Properties	4935	-12313	British Columbia	74
+Broadmoor	4915	-12313	British Columbia	74
+Broadview North	4369	-7936	Ontario	76
+Brocklehurst	5071	-12041	British Columbia	74
+Brockville	4459	-7569	Ontario	76
+Brookhaven-Amesbury	4370	-7949	Ontario	76
+Brooklin	4396	-7896	Ontario	76
+Brooklyn	4501	-6401	Nova Scotia	77
+Brooks	5058	-11189	Alberta	75
+Brookside	4455	-6372	Nova Scotia	77
+Brookside	5349	-11357	Alberta	75
+Brookside West	4600	-6665	New Brunswick	81
+Brookswood	4907	-12267	British Columbia	74
+Bromont	4532	-7265	Quebec	76
+Brossard	4545	-7347	Quebec	76
+Brownsburg-Chatham	4568	-7442	Quebec	76
+Brow of the Hill	4920	-12292	British Columbia	74
+Brule Shore	4574	-6324	Nova Scotia	77
+Bruno	5227	-10552	Saskatchewan	80
+Brussels	4374	-8125	Ontario	76
+Buchans	4882	-5686	Newfoundland and Labrador	83
+Buckingham	4559	-7542	Quebec	76
+Buckmaster's Circle	4756	-5272	Newfoundland and Labrador	83
+Buena Vista	5211	-10667	Saskatchewan	80
+Buffalo Narrows	5586	-10848	Saskatchewan	80
+Bulyea Heights	5347	-11357	Alberta	75
+Burford	4310	-8043	Ontario	76
+Burgeo	4762	-5762	Newfoundland and Labrador	83
+Burin	4708	-5519	Newfoundland and Labrador	83
+Burke Mountain	4929	-12276	British Columbia	74
+Burkeville	4918	-12315	British Columbia	74
+Burk's Falls	4562	-7940	Ontario	76
+Burquitlam	4927	-12288	British Columbia	74
+Burlington	4339	-7984	Ontario	76
+Burnaby	4927	-12295	British Columbia	74
+Burnaby Heights	4928	-12300	British Columbia	74
+Burnside	4470	-6360	Nova Scotia	77
+Burnside-Gorge	4844	-12338	British Columbia	74
+Burns Lake	5423	-12576	British Columbia	74
+Burnt Church	4720	-6514	New Brunswick	81
+Burnt Islands	4760	-5888	Newfoundland and Labrador	83
+Butternut Valley	4583	-6553	New Brunswick	81
+ByWard Market	4543	-7569	Ontario	76
+Cabbagetown-South St.James Town	4367	-7937	Ontario	76
+Cabano	4768	-6888	Quebec	76
+Cache Bay	4637	-7998	Ontario	76
+Cache Creek	5081	-12132	British Columbia	74
+Cacouna	4792	-6950	Quebec	76
+Cadboro Bay	4847	-12330	British Columbia	74
+Caernarvon	5361	-11353	Alberta	75
+Caesarea	4415	-7883	Ontario	76
+Callaghan	5341	-11353	Alberta	75
+Callander	4622	-7937	Ontario	76
+Calder	5359	-11353	Alberta	75
+Caledon	4387	-7999	Ontario	76
+Caledonia-Fairbank	4369	-7946	Ontario	76
+Calgary	5105	-11409	Alberta	75
+Callingwood North	5351	-11362	Alberta	75
+Callingwood South	5350	-11362	Alberta	75
+Chalk River	4602	-7745	Ontario	76
+Calmar	5327	-11382	Alberta	75
+Calumet	4565	-7464	Quebec	76
+Chambery	5364	-11351	Alberta	75
+Chambly	4545	-7328	Quebec	76
+Chambord	4843	-7207	Quebec	76
+Cambrian Heights	5109	-11409	Alberta	75
+Cambridge	4506	-6463	Nova Scotia	77
+Cambridge	4336	-8031	Ontario	76
+Cambridge Bay	6911	-10505	Nunavut	87
+Cambridge-Narrows	4581	-6596	New Brunswick	81
+Cameron	4926	-12291	British Columbia	74
+Cameron Heights	5347	-11363	Alberta	75
+Camlachie	4304	-8216	Ontario	76
+Campbell Creek	5066	-12008	British Columbia	74
+Campbellford	4431	-7780	Ontario	76
+Campbell River	5002	-12524	British Columbia	74
+Campbellton	4801	-6667	New Brunswick	81
+Champdore	4639	-6478	New Brunswick	81
+Camperville	5199	-10014	Manitoba	82
+Champlain Heights	4921	-12303	British Columbia	74
+Campobello Island	4489	-6693	New Brunswick	81
+Camrose	5302	-11284	Alberta	75
+Canal Flats	5015	-11582	British Columbia	75
+Candiac	4538	-7352	Quebec	76
+Chandler	4835	-6468	Quebec	76
+Channel-Port aux Basques	4757	-5914	Newfoundland and Labrador	83
+Canning	4516	-6443	Nova Scotia	77
+Canmore	5108	-11535	Alberta	75
+Canoe	5075	-11923	British Columbia	74
+Canon Ridge	5358	-11338	Alberta	75
+Canora	5163	-10243	Saskatchewan	80
+Canora	5354	-11358	Alberta	75
+Canossa	5363	-11352	Alberta	75
+Cantley	4557	-7578	Quebec	76
+Canyon Heights	4935	-12310	British Columbia	74
+Canyon Meadows	5094	-11408	Alberta	75
+Canyon Springs	4929	-12280	British Columbia	74
+Cap-Acadie	4620	-6432	New Brunswick	81
+Chapais	4978	-7485	Quebec	76
+Chaparral	5089	-11403	Alberta	75
+Cap-aux-Meules	4738	-6186	Quebec	77
+Cap-Chat	4910	-6669	Quebec	76
+Cap-de-Richibucto	4659	-6478	New Brunswick	81
+Cape Horn	4923	-12284	British Columbia	74
+Cap-Pele	4621	-6428	New Brunswick	81
+Cape St. George	4849	-5918	Newfoundland and Labrador	83
+Capilano	5355	-11343	Alberta	75
+Capilano	4934	-12311	British Columbia	74
+Capitol Hill	5107	-11410	Alberta	75
+Capitol Hill	4928	-12298	British Columbia	74
+Chapleau	4784	-8340	Ontario	76
+Capreol	4671	-8092	Ontario	76
+Cap-Sante	4667	-7179	Quebec	76
+Caraquet	4779	-6494	New Brunswick	81
+Carberry	4987	-9936	Manitoba	82
+Carbonear	4774	-5323	Newfoundland and Labrador	83
+Cardston	4920	-11330	Alberta	75
+Carey	4847	-12339	British Columbia	74
+Cariboo	4925	-12288	British Columbia	74
+Carignan	4545	-7330	Quebec	76
+Carrington	5118	-11409	Alberta	75
+Carisbrooke	4934	-12307	British Columbia	74
+Charlemagne	4572	-7348	Quebec	76
+Charlesbourg	4690	-7131	Quebec	76
+Charleswood	5109	-11412	Alberta	75
+Charlesworth	5343	-11342	Alberta	75
+Carleton	4810	-6612	Quebec	76
+Carleton North	4650	-6756	New Brunswick	81
+Carleton Place	4513	-7615	Ontario	76
+Carleton-sur-Mer	4811	-6613	Quebec	76
+Carlisle	5360	-11352	Alberta	75
+Carlisle Road	4599	-6676	New Brunswick	81
+Charlo	4800	-6633	New Brunswick	81
+Charlottetown	4623	-6313	Prince Edward Island	77
+Carlton	5362	-11356	Alberta	75
+Carlyle	4963	-10227	Saskatchewan	80
+Carmacks	6209	-13629	Yukon	89
+Carman	4950	-9800	Manitoba	82
+Carmanville	4940	-5430	Newfoundland and Labrador	83
+Carnduff	4917	-10180	Saskatchewan	80
+Caronport	5045	-10582	Saskatchewan	80
+Carrot River	5328	-10358	Saskatchewan	80
+Carp	4535	-7603	Ontario	76
+Carseland	5085	-11347	Alberta	75
+Carstairs	5157	-11410	Alberta	75
+Carter Crest	5346	-11358	Alberta	75
+Chartersville	4608	-6473	New Brunswick	81
+Cartierville	4553	-7370	Quebec	76
+Chartwell	4935	-12315	British Columbia	74
+Casa Loma	4368	-7941	Ontario	76
+Cascade Heights	4925	-12302	British Columbia	74
+Chase	5082	-11969	British Columbia	74
+Casselman	4532	-7508	Ontario	76
+Casselman	5361	-11342	Alberta	75
+Chase River	4913	-12392	British Columbia	74
+Cassidy	4905	-12389	British Columbia	74
+Castlegar	4932	-11766	British Columbia	74
+Castleridge	5111	-11396	Alberta	75
+Caswell Hill	5214	-10668	Saskatchewan	80
+Catalina	4852	-5308	Newfoundland and Labrador	83
+Chatham	4241	-8218	Ontario	76
+Chateauguay	4538	-7375	Quebec	76
+Chateau-Richer	4696	-7103	Quebec	76
+Cathedral	5045	-10463	Saskatchewan	80
+Chateh	5867	-11868	Alberta	75
+Caulfeild	4935	-12325	British Columbia	74
+Causapscal	4836	-6723	Quebec	76
+Cawston	4918	-11976	British Columbia	74
+Cedar	4912	-12385	British Columbia	74
+Cedarbrae	5096	-11413	Alberta	75
+Cedar Cove	4929	-12306	British Columbia	74
+Cedar Hill	4344	-8048	Ontario	76
+Cedar Valley	4916	-12231	British Columbia	74
+Chelmsford	4658	-8120	Ontario	76
+Chelsea	4550	-7578	Quebec	76
+Chemainus	4892	-12372	British Columbia	74
+Centennial Place	4608	-6482	New Brunswick	81
+Centennial Scarborough	4378	-7915	Ontario	76
+Central	4346	-8052	Ontario	76
+Central Business District	5213	-10666	Saskatchewan	80
+Central Coquitlam	4926	-12284	British Columbia	74
+Central Frederick	4345	-8048	Ontario	76
+Central McDougall	5355	-11350	Alberta	75
+Central Moncton	4610	-6480	New Brunswick	81
+Central Lonsdale	4933	-12307	British Columbia	74
+Central Saanich	4857	-12342	British Columbia	74
+Central Lynn	4934	-12304	British Columbia	74
+Central York	4601	-6691	New Brunswick	81
+Centre District	4345	-8049	Ontario	76
+Centre Square	5044	-10461	Saskatchewan	80
+Centretown	4542	-7570	Ontario	76
+Centreville	4513	-6453	Nova Scotia	77
+Centreville	4643	-6771	New Brunswick	81
+Centreville Chicopee	4344	-8043	Ontario	76
+Centreville-Wareham-Trinity	4901	-5389	Newfoundland and Labrador	83
+Chertsey	4607	-7389	Quebec	76
+Cherry Hill	4344	-8051	Ontario	76
+Cherry Point	4871	-12356	British Columbia	74
+Cherryville	5024	-11862	British Columbia	74
+Chester	4454	-6424	Nova Scotia	77
+Chestermere	5103	-11382	Alberta	75
+Chetwynd	5570	-12164	British Columbia	90
+Chibougamau	4992	-7437	Quebec	76
+Chicoutimi	4842	-7106	Quebec	76
+Chilliwack	4917	-12195	British Columbia	74
+Chilliwack-Downtown	4916	-12196	British Columbia	74
+Chilliwack Mountain	4916	-12201	British Columbia	74
+Chinatown	5105	-11406	Alberta	75
+Chinatown	4928	-12311	British Columbia	74
+Chineside	4927	-12283	British Columbia	74
+Chinook Park	5098	-11409	Alberta	75
+Chippawa	4306	-7905	Ontario	76
+Chipman	4617	-6588	New Brunswick	81
+Chisasibi	5378	-7890	Quebec	76
+Citadel	5115	-11418	Alberta	75
+City Commercial Core	4345	-8049	Ontario	76
+City Park	5214	-10665	Saskatchewan	80
+Clair	4725	-6861	New Brunswick	81
+Clair Hills	4346	-8058	Ontario	76
+Clairlea-Birchmount	4371	-7928	Ontario	76
+Clairmont	5527	-11879	Alberta	75
+Clanton Park	4374	-7945	Ontario	76
+Clarence-Rockland	4555	-7529	Ontario	76
+Clarenville	4817	-5396	Newfoundland and Labrador	83
+Clarenville-Shoal Harbour	4818	-5397	Newfoundland and Labrador	83
+Claresholm	5003	-11359	Alberta	75
+Clareview Town Centre	5360	-11341	Alberta	75
+Clarke's Beach	4754	-5328	Newfoundland and Labrador	83
+Clayburn	4907	-12226	British Columbia	74
+Clayton Park	4466	-6365	Nova Scotia	77
+Clayton Park West	4466	-6367	Nova Scotia	77
+Clearwater	5164	-12003	British Columbia	74
+Cleveland	4936	-12309	British Columbia	74
+Cliff Bungalow	5103	-11407	Alberta	75
+Cliffcrest	4372	-7923	Ontario	76
+Clinton-Glenwood	4921	-12298	British Columbia	74
+Clovelly Trails	4762	-5271	Newfoundland and Labrador	83
+Cloverdale	5354	-11347	Alberta	75
+Cloverdale	4911	-12273	British Columbia	74
+Clyde River	4622	-6327	Prince Edward Island	77
+Clyde River	4363	-6548	Nova Scotia	77
+Clyde River	7047	-6859	Nunavut	88
+Coach Hill	5106	-11418	Alberta	75
+Coaldale	4972	-11262	Alberta	75
+Coal Harbour	4929	-12312	British Columbia	74
+Coalhurst	4975	-11293	Alberta	75
+Coaticook	4513	-7180	Quebec	76
+Cobden	4563	-7688	Ontario	76
+Cobourg	4396	-7817	Ontario	76
+Cocagne	4633	-6462	New Brunswick	81
+Cochrane	4907	-8103	Ontario	76
+Cochrane	5118	-11447	Alberta	75
+Cox's Cove	4912	-5808	Newfoundland and Labrador	83
+Coxheath	4612	-6023	Nova Scotia	79
+Cookshire	4542	-7163	Quebec	76
+Cookshire-Eaton	4542	-7163	Quebec	76
+Cookstown	4418	-7970	Ontario	76
+Coquitlam	4928	-12278	British Columbia	74
+Coquitlam Town Centre	4928	-12280	British Columbia	74
+Coquitlam West	4926	-12288	British Columbia	74
+Colby Village	4467	-6348	Nova Scotia	77
+Coldbrook	4507	-6458	Nova Scotia	77
+Cold Lake	5447	-11018	Alberta	75
+Coldstream	5022	-11920	British Columbia	74
+College Heights	4844	-8923	Ontario	76
+College Hill	4595	-6664	New Brunswick	81
+College Park	5212	-10659	Saskatchewan	80
+College Park	4928	-12288	British Columbia	74
+College Park	4839	-8929	Ontario	76
+College Park East	5212	-10658	Saskatchewan	80
+Cole Harbour	4467	-6348	Nova Scotia	77
+Coleman	4963	-11450	Alberta	75
+Colliers	4745	-5323	Newfoundland and Labrador	83
+Collingwood	4448	-8022	Ontario	76
+Collingwood	5108	-11410	Alberta	75
+Colonial Acres	4350	-8052	Ontario	76
+Columbia	4348	-8053	Ontario	76
+Columbia Hills	4347	-8060	Ontario	76
+Colville Street	4754	-5274	Newfoundland and Labrador	83
+Colwood	4843	-12349	British Columbia	74
+Coombs	4930	-12442	British Columbia	74
+Chomedey	4553	-7375	Quebec	76
+Commodore Park	4468	-6353	Nova Scotia	77
+Comox	4968	-12494	British Columbia	74
+Connaught Heights	4920	-12295	British Columbia	74
+Conception Bay South	4750	-5300	Newfoundland and Labrador	83
+Conception Harbour	4744	-5322	Newfoundland and Labrador	83
+Concord	4380	-7948	Ontario	76
+Confederation	5214	-10670	Saskatchewan	80
+Confederation Park	5214	-10674	Saskatchewan	80
+Confederation Urban Centre	5213	-10672	Saskatchewan	80
+Conservation	4349	-8058	Ontario	76
+Constance Bay	4550	-7608	Ontario	76
+Contrecoeur	4585	-7323	Quebec	76
+Convoy Place	4467	-6361	Nova Scotia	77
+Copperfield	5092	-11393	Alberta	75
+Coral Harbour	6414	-8317	Nunavut	85
+Coral Springs	5110	-11393	Alberta	75
+Cordova Bay	4852	-12337	British Columbia	74
+Core Neighbourhoods	5213	-10667	Saskatchewan	80
+Corner Brook	4895	-5795	Newfoundland and Labrador	83
+Cornwall	4623	-6322	Prince Edward Island	77
+Cornwall	4502	-7473	Ontario	76
+Coronation Park	5048	-10463	Saskatchewan	80
+Coronation Park	4928	-12282	British Columbia	74
+Corso Italia-Davenport	4368	-7945	Ontario	76
+Corunna	4288	-8243	Ontario	76
+Coteau-du-Lac	4530	-7418	Quebec	76
+Cote-Nord-du-Golfe-du-Saint-Laurent	5048	-5962	Quebec	91
+Cote-Saint-Luc	4547	-7367	Quebec	76
+Cougar Ridge	5107	-11421	Alberta	75
+Country Hills	4342	-8047	Ontario	76
+Country Hills	5116	-11405	Alberta	75
+Country Hills East	4342	-8047	Ontario	76
+Country Hills West	4341	-8049	Ontario	76
+Country Hills Village	5116	-11407	Alberta	75
+County Park	4846	-8925	Ontario	76
+Courcelles	4587	-7098	Quebec	76
+Courtenay	4969	-12499	British Columbia	74
+Cowan Heights	4753	-5277	Newfoundland and Labrador	83
+Cowansville	4520	-7275	Quebec	76
+Cow Bay	4463	-6343	Nova Scotia	77
+Cove Cliff	4932	-12295	British Columbia	74
+Coventry Hills	5117	-11406	Alberta	75
+Cowichan Bay	4873	-12362	British Columbia	74
+Cowie Hill	4463	-6362	Nova Scotia	77
+Crabtree	4597	-7347	Quebec	76
+Cranberry Portage	5459	-10138	Manitoba	82
+Cranbrook	4950	-11577	British Columbia	75
+Cranston	5089	-11398	Alberta	75
+Crawford Plains	5344	-11341	Alberta	75
+Creighton	5475	-10190	Saskatchewan	82
+Crescent Beach	4905	-12288	British Columbia	74
+Crescent Heights	5106	-11407	Alberta	75
+Crestmont	5109	-11426	Alberta	75
+Creston	4910	-11650	British Columbia	92
+Crestwood	5353	-11357	Alberta	75
+Crichton Park	4468	-6357	Nova Scotia	77
+Christie Park	5104	-11418	Alberta	75
+Christina Lake	4904	-11821	British Columbia	74
+Christopher-Champlain	4335	-8030	Ontario	76
+Crofton	4887	-12365	British Columbia	74
+Cromdale	5356	-11346	Alberta	75
+Crossfield	5143	-11404	Alberta	75
+Cross Lake 19A	5465	-9777	Manitoba	82
+Ct 0001	4560	-7351	Quebec	76
+Ct 0011	4558	-7354	Quebec	76
+Ct 0010	4558	-7353	Quebec	76
+Ct 0012	4558	-7354	Quebec	76
+Ct 0013	4557	-7354	Quebec	76
+Ct 0014	4556	-7354	Quebec	76
+Ct 0015	4555	-7354	Quebec	76
+Ct 0016	4555	-7353	Quebec	76
+Ct 0017	4555	-7353	Quebec	76
+Ct 0018	4555	-7354	Quebec	76
+Ct 0019	4555	-7354	Quebec	76
+Ct 0002	4560	-7352	Quebec	76
+Ct 0022	4554	-7354	Quebec	76
+Ct 0021	4555	-7354	Quebec	76
+Ct 0023	4554	-7355	Quebec	76
+Ct 0024	4554	-7355	Quebec	76
+Ct 0025	4554	-7355	Quebec	76
+Ct 0026	4555	-7355	Quebec	76
+Ct 0027	4555	-7355	Quebec	76
+Ct 0028	4554	-7355	Quebec	76
+Ct 0029	4555	-7355	Quebec	76
+Ct 0003	4561	-7353	Quebec	76
+Ct 0030	4555	-7355	Quebec	76
+Ct 0004	4561	-7352	Quebec	76
+Ct 0005	4561	-7351	Quebec	76
+Ct 0006	4560	-7351	Quebec	76
+Ct 0007	4559	-7353	Quebec	76
+Ct 0008	4559	-7351	Quebec	76
+Ct 0009	4558	-7352	Quebec	76
+Cultus Lake	4907	-12197	British Columbia	74
+Cumberland	4962	-12504	British Columbia	74
+Cumberland	5361	-11355	Alberta	75
+Churchill	5877	-9417	Manitoba	82
+Churchill Falls	5353	-6401	Newfoundland and Labrador	94
+Churchill Park	4758	-5272	Newfoundland and Labrador	83
+Church-Yonge Corridor	4366	-7938	Ontario	76
+Current River	4847	-8919	Ontario	76
+Currie Barracks	5102	-11412	Alberta	75
+Chute-aux-Outardes	4912	-6840	Quebec	76
+Daajing Giids	5325	-13209	British Columbia	74
+Dallas	5067	-12017	British Columbia	74
+Dalhousie	5111	-11416	Alberta	75
+Dalhousie	4806	-6637	New Brunswick	81
+Dalmeny	5234	-10677	Saskatchewan	80
+Daly Grove	5345	-11340	Alberta	75
+Danforth	4368	-7933	Ontario	76
+Danforth East York	4369	-7933	Ontario	76
+Danville	4578	-7202	Quebec	76
+Dartmouth	4467	-6358	Nova Scotia	77
+Dashwood	4937	-12452	British Columbia	74
+Dauphin	5115	-10005	Manitoba	82
+Daveluyville	4620	-7213	Quebec	76
+Davidson	5127	-10598	Saskatchewan	80
+Davie Village	4928	-12313	British Columbia	74
+Dawson City	6406	-13943	Yukon	95
+Dawson Creek	5576	-12024	British Columbia	90
+Dawson Heights	4846	-8926	Ontario	76
+Dearborn	4349	-8052	Ontario	76
+Debert	4543	-6347	Nova Scotia	77
+Dechene	5349	-11364	Alberta	75
+Delaware	4292	-8142	Ontario	76
+Delbrook	4935	-12308	British Columbia	74
+Delhi	4285	-8050	Ontario	76
+Deline	6520	-12341	Northwest Territories	78
+Delisle	5192	-10714	Saskatchewan	86
+Deloraine	4919	-10049	Manitoba	82
+Delson	4537	-7355	Quebec	76
+Delta	4914	-12291	British Columbia	74
+Delton	5358	-11348	Alberta	75
+Delwood	5359	-11346	Alberta	75
+Dennis-Weston	4524	-6728	New Brunswick	81
+Denman Island	4953	-12482	British Columbia	74
+Denman Island Trust Area	4955	-12480	British Columbia	74
+Departure Bay	4920	-12398	British Columbia	74
+Deep Cove	4933	-12295	British Columbia	74
+Deep Cove	4868	-12347	British Columbia	74
+Deep River	4610	-7750	Ontario	76
+Deer Ridge	5093	-11401	Alberta	75
+Deer Lake	4917	-5743	Newfoundland and Labrador	83
+Deer Run	5092	-11401	Alberta	75
+Desbiens	4842	-7195	Quebec	76
+Deseronto	4420	-7705	Ontario	76
+Desmarchais-Crawford	4545	-7358	Quebec	76
+Deux-Montagnes	4553	-7390	Quebec	76
+Dewdney	4917	-12220	British Columbia	74
+Dewdney East	5045	-10455	Saskatchewan	80
+Devon	4596	-6662	New Brunswick	81
+Devon	5337	-11374	Alberta	75
+Diamond Cove	5095	-11402	Alberta	75
+Didsbury	5167	-11414	Alberta	75
+Dieppe	4608	-6469	New Brunswick	81
+Dieppe-Westerra	5046	-10468	Saskatchewan	80
+Digby	4462	-6576	Nova Scotia	77
+Dildo	4757	-5355	Newfoundland and Labrador	83
+Dingwall	4690	-6047	Nova Scotia	79
+Discovery Ridge	5102	-11421	Alberta	75
+Disraeli	4590	-7135	Quebec	76
+Doaktown	4656	-6613	New Brunswick	81
+Dollard-Des Ormeaux	4549	-7382	Quebec	76
+Dollarton	4932	-12295	British Columbia	74
+Dolbeau-Mistassini	4888	-7223	Quebec	76
+Dominion	4622	-6002	Nova Scotia	79
+Donnacona	4668	-7172	Quebec	76
+Donkin	4618	-5987	Nova Scotia	79
+Donovans	4752	-5284	Newfoundland and Labrador	83
+Donsdale	5348	-11364	Alberta	75
+Doon South	4338	-8043	Ontario	76
+Don Valley Village	4378	-7935	Ontario	76
+Dorchester	4590	-6451	New Brunswick	81
+Dorchester	4298	-8107	Ontario	76
+Dorset Park	4375	-7928	Ontario	76
+Dorval	4545	-7375	Quebec	76
+Douglas	4598	-6673	New Brunswick	81
+Douglas	4900	-12274	British Columbia	74
+Douglas	4910	-12265	British Columbia	74
+Douglasdale	5094	-11399	Alberta	75
+Douglas-Gilpin	4924	-12298	British Columbia	74
+Dover	4887	-5396	Newfoundland and Labrador	83
+Dover	5102	-11399	Alberta	75
+Dovercourt	5357	-11356	Alberta	75
+Dovercourt-Wallace Emerson-Junction	4367	-7944	Ontario	76
+Dowling	4659	-8134	Ontario	76
+Downsview-Roding-CFB	4373	-7949	Ontario	76
+Downtown	5354	-11350	Alberta	75
+Downtown	5213	-10666	Saskatchewan	80
+Downtown Cambridge	4336	-8031	Ontario	76
+Downtown Charlottetown	4623	-6313	Prince Edward Island	77
+Downtown Commercial Core	5105	-11407	Alberta	75
+Downtown Dartmouth	4467	-6357	Nova Scotia	77
+Downtown Dieppe	4610	-6474	New Brunswick	81
+Downtown Eastside	4928	-12309	British Columbia	74
+Downtown Fredericton	4596	-6664	New Brunswick	81
+Downtown Halifax	4465	-6358	Nova Scotia	77
+Downtown Moncton	4609	-6479	New Brunswick	81
+Downtown St. John's	4756	-5271	Newfoundland and Labrador	83
+Downtown Vancouver	4928	-12313	British Columbia	74
+Downtown West End	5105	-11409	Alberta	75
+Drayton Valley	5322	-11499	Alberta	75
+Drumheller	5146	-11271	Alberta	75
+Drummond	4704	-6768	New Brunswick	81
+Drummondville	4588	-7248	Quebec	76
+Dryden	4978	-9275	Ontario	82
+Dubreuilville	4837	-8453	Ontario	76
+Dufferin	5067	-12038	British Columbia	74
+Dufferin Grove	4366	-7943	Ontario	76
+Duggan	5347	-11351	Alberta	75
+Dunbar-Southlands	4924	-12319	British Columbia	74
+Duncan	4878	-12370	British Columbia	74
+Dundarave	4934	-12319	British Columbia	74
+Dundonald	5215	-10673	Saskatchewan	80
+Dunham	4513	-7280	Quebec	76
+Dunlop	4769	-6573	New Brunswick	81
+Dunluce	5362	-11353	Alberta	75
+Dunmore	4997	-11060	Alberta	75
+Dunnville	4290	-7962	Ontario	76
+Duvernay	4558	-7367	Quebec	76
+Duvernay-Est	4565	-7361	Quebec	76
+Eagle Bay	5093	-11922	British Columbia	74
+Eagle Ridge	4929	-12282	British Columbia	74
+Ear Falls	5064	-9324	Ontario	82
+East Angus	4548	-7167	Quebec	76
+East Hastings	4927	-12306	British Columbia	74
+Eastbridge	4351	-8051	Ontario	76
+East Broughton	4621	-7108	Quebec	76
+East Cambie	4918	-12309	British Columbia	74
+East Clayton	4912	-12270	British Columbia	74
+East End	4840	-8923	Ontario	76
+Eastend	4952	-10882	Saskatchewan	86
+East End-Danforth	4368	-7930	Ontario	76
+Eastern Charlotte	4510	-6679	New Brunswick	81
+Eastern Hillsides	4914	-12183	British Columbia	74
+Eastern Kings	4643	-6210	Prince Edward Island	77
+Eastern Passage	4462	-6348	Nova Scotia	77
+East Hespeler	4343	-8030	Ontario	76
+East Galt	4336	-8030	Ontario	76
+East Gwillimbury	4410	-7944	Ontario	76
+East Meadows	4760	-5270	Newfoundland and Labrador	83
+Eastmount	4531	-6603	New Brunswick	81
+East Newton North	4914	-12281	British Columbia	74
+East Newton South	4913	-12281	British Columbia	74
+East Preston	4472	-6342	Nova Scotia	77
+East Richmond-Fraser Lands	4916	-12303	British Columbia	74
+East Royalty	4628	-6310	Prince Edward Island	77
+East Sooke	4837	-12368	British Columbia	74
+East Wellington	4917	-12402	British Columbia	74
+Eastview	5046	-10459	Saskatchewan	80
+Eastview	5209	-10661	Saskatchewan	80
+Eastwood	5357	-11347	Alberta	75
+Eastwood	4344	-8046	Ontario	76
+Eau Claire	5105	-11408	Alberta	75
+Eaux Claires	5362	-11349	Alberta	75
+Eckville	5236	-11437	Alberta	75
+Edenbridge-Humber Valley	4367	-7952	Ontario	76
+Edgemont	5113	-11415	Alberta	75
+Edgemont Village	4934	-12310	British Columbia	74
+Edmonds	4921	-12294	British Columbia	74
+Edmonton	5355	-11347	Alberta	75
+Edmundston	4737	-6833	New Brunswick	81
+Edson	5358	-11644	Alberta	75
+Eganville	4553	-7710	Ontario	76
+Eglinton East	4374	-7925	Ontario	76
+Ekota	5345	-11344	Alberta	75
+Exhibition	5210	-10668	Saskatchewan	80
+Elbow Park	5102	-11408	Alberta	75
+Elboya	5101	-11407	Alberta	75
+Ellenvale	4468	-6352	Nova Scotia	77
+Ellerslie	5343	-11346	Alberta	75
+Eel Ground	4697	-6563	New Brunswick	81
+Elliot Lake	4638	-8263	Ontario	76
+Ellison	4993	-11937	British Columbia	74
+Elkford	5002	-11492	British Columbia	75
+Elk Point	5390	-11090	Alberta	75
+Elmira	4360	-8055	Ontario	76
+Elms-Old Rexdale	4372	-7955	Ontario	76
+Elmvale	4458	-7987	Ontario	76
+Elmwood	5352	-11360	Alberta	75
+Elmwood Park	5358	-11346	Alberta	75
+Elora	4368	-8043	Ontario	76
+Eel River Crossing	4802	-6642	New Brunswick	81
+Elsinore	5364	-11350	Alberta	75
+Elsipogtog First Nation	4659	-6499	New Brunswick	81
+Embree	4930	-5504	Newfoundland and Labrador	83
+Embrun	4528	-7527	Ontario	76
+Emo	4863	-9383	Ontario	82
+Empire Park	5348	-11350	Alberta	75
+Enderby	5055	-11915	British Columbia	74
+Enfield	4494	-6354	Nova Scotia	77
+Englehart	4782	-7987	Ontario	76
+Englemount-Lawrence	4372	-7944	Ontario	76
+English Bay	4928	-12314	British Columbia	74
+English Corner	4473	-6378	Nova Scotia	77
+Englishman River South	4928	-12428	British Columbia	74
+Erin	4377	-8006	Ontario	76
+Erindale	5214	-10657	Saskatchewan	80
+Eringate-Centennial-West Deane	4366	-7958	Ontario	76
+Erin Woods	5102	-11397	Alberta	75
+Erlton	5103	-11406	Alberta	75
+Ermineskin	5346	-11350	Alberta	75
+Essex	4218	-8282	Ontario	76
+Eskasoni 3	4595	-6062	Nova Scotia	79
+Esquimalt	4844	-12341	British Columbia	74
+Essondale	4923	-12281	British Columbia	74
+Espanola	4626	-8177	Ontario	76
+Esterhazy	5065	-10208	Saskatchewan	80
+Estevan	4913	-10298	Saskatchewan	80
+Estey's Bridge	4604	-6671	New Brunswick	81
+Eston	5115	-10875	Saskatchewan	86
+Etobicoke	4364	-7957	Ontario	76
+Etobicoke West Mall	4365	-7957	Ontario	76
+Evansdale	5361	-11348	Alberta	75
+Evanston	5116	-11412	Alberta	75
+Evergreen	5093	-11410	Alberta	75
+Evergreen	5363	-11335	Alberta	75
+Evergreen	5217	-10657	Saskatchewan	80
+Evergreen Park	4611	-6486	New Brunswick	81
+Evergreen Village	4754	-5283	Newfoundland and Labrador	83
+Fairhaven	5212	-10673	Saskatchewan	80
+Fairfield	4842	-12335	British Columbia	74
+Fairfield	4907	-12232	British Columbia	74
+Fairfield	4346	-8050	Ontario	76
+Fairfield Island	4919	-12194	British Columbia	74
+Fairisle	4728	-6512	New Brunswick	81
+Fairmount	4464	-6363	Nova Scotia	77
+Fairvale	4540	-6597	New Brunswick	81
+Fairview	4465	-6364	Nova Scotia	77
+Fairview	5607	-11839	Alberta	75
+Fairview	5098	-11406	Alberta	75
+Fairview	4926	-12313	British Columbia	74
+Fairview Acres	4754	-5274	Newfoundland and Labrador	83
+Fairville Plateau	4525	-6610	New Brunswick	81
+Fairwinds	4928	-12413	British Columbia	74
+Falconer Heights	5347	-11359	Alberta	75
+Falconridge	5110	-11394	Alberta	75
+Falher	5573	-11720	Alberta	75
+Fallingbrook	4548	-7548	Ontario	76
+Falkland	5050	-11955	British Columbia	74
+Fall River	4482	-6362	Nova Scotia	77
+Fanny Bay	4949	-12481	British Columbia	74
+Farnham	4528	-7298	Quebec	76
+Fenelon Falls	4453	-7875	Ontario	76
+Fergus	4371	-8038	Ontario	76
+Ferme-Neuve	4670	-7545	Quebec	76
+Fermont	5279	-6708	Quebec	76
+Fernie	4950	-11507	British Columbia	75
+Fernwood	4843	-12334	British Columbia	74
+Fiddlesticks	4339	-8029	Ontario	76
+Five Rivers	4656	-6490	New Brunswick	81
+Flatrock	4770	-5271	Newfoundland and Labrador	83
+Flemingdon Park	4372	-7933	Ontario	76
+Fleetwood	4917	-12280	British Columbia	74
+Flin Flon	5477	-10187	Manitoba	82
+Florence	4626	-6027	Nova Scotia	79
+Florenceville-Bristol	4644	-6762	New Brunswick	81
+Foam Lake	5165	-10353	Saskatchewan	80
+Fogo Island	4972	-5417	Newfoundland and Labrador	83
+Fox Creek	5440	-11680	Alberta	75
+Fox Mountain	5214	-12211	British Columbia	74
+Forest Heights	4342	-8052	Ontario	76
+Forest Heights	5355	-11345	Alberta	75
+Forest Heights	5105	-11397	Alberta	75
+Forest Grove	5214	-10659	Saskatchewan	80
+Forest Hill North	4370	-7943	Ontario	76
+Forest Hills	4531	-6601	New Brunswick	81
+Forest Hills	4343	-8051	Ontario	76
+Forest Hills	4468	-6349	Nova Scotia	77
+Forest Hill South	4369	-7941	Ontario	76
+Forest Knolls	4915	-12258	British Columbia	74
+Forest Lawn	5104	-11397	Alberta	75
+Forestville	4874	-6908	Quebec	76
+Fort Albany	5221	-8168	Ontario	76
+Fort Chipewyan	5872	-11112	Alberta	75
+Fort-Coulonge	4584	-7674	Quebec	76
+Fort Erie	4290	-7893	Ontario	76
+Fort Frances	4862	-9340	Ontario	82
+Fort Good Hope	6626	-12864	Northwest Territories	78
+Fort Qu'Appelle	5077	-10380	Saskatchewan	80
+Fort Langley	4917	-12258	British Columbia	74
+Fort Liard	6024	-12347	Northwest Territories	78
+Fort Macleod	4972	-11342	Alberta	75
+Fort McMurray	5673	-11138	Alberta	75
+Fort McPherson	6744	-13489	Northwest Territories	78
+Fort Nelson	5881	-12270	British Columbia	93
+Fort Providence	6135	-11765	Northwest Territories	75
+Fort Saskatchewan	5370	-11321	Alberta	75
+Fort Simpson	6186	-12135	Northwest Territories	78
+Fort Smith	6000	-11189	Northwest Territories	75
+Fort St. James	5446	-12426	British Columbia	74
+Fort St. John	5625	-12085	British Columbia	90
+Fortune	4707	-5583	Newfoundland and Labrador	83
+Fort Vermilion	5839	-11601	Alberta	75
+Fort William	4757	-5270	Newfoundland and Labrador	83
+Fossambault-sur-le-Lac	4688	-7162	Quebec	76
+Franklin	4503	-7392	Quebec	76
+Fraser	5361	-11337	Alberta	75
+Fraser Heights	4920	-12278	British Columbia	74
+Fraser Lake	5406	-12485	British Columbia	74
+Fredericton	4595	-6667	New Brunswick	81
+Fredericton Junction	4566	-6661	New Brunswick	81
+Fredericton Northside	4598	-6664	New Brunswick	81
+French Creek	4934	-12436	British Columbia	74
+Fruitvale	4912	-11755	British Columbia	74
+Fulton Place	5355	-11342	Alberta	75
+Fundy Albert	4580	-6466	New Brunswick	81
+Fundy Bay	4474	-6676	New Brunswick	81
+Fundy Heights	4525	-6607	New Brunswick	81
+Fundy Shores	4517	-6639	New Brunswick	81
+Fundy-St. Martins	4541	-6544	New Brunswick	81
+Gabriola	4917	-12385	British Columbia	74
+Gagetown	4577	-6616	New Brunswick	81
+Galt	4336	-8031	Ontario	76
+Gambo	4878	-5421	Newfoundland and Labrador	83
+Gananoque	4433	-7617	Ontario	76
+Gander	4896	-5462	Newfoundland and Labrador	83
+Gander Bay North	4935	-5448	Newfoundland and Labrador	83
+Ganges	4885	-12350	British Columbia	74
+Garden City	4917	-12312	British Columbia	74
+Garden Creek	4596	-6671	New Brunswick	81
+Garden Creek	5870	-11389	Alberta	75
+Garden Village	4923	-12300	British Columbia	74
+Gardiner Mines	4621	-6005	Nova Scotia	79
+Gariepy	5349	-11362	Alberta	75
+Garrison Green	5100	-11412	Alberta	75
+Garrison Woods	5101	-11411	Alberta	75
+Garneau	5352	-11351	Alberta	75
+Garnish	4723	-5536	Newfoundland and Labrador	83
+Garson	5008	-9671	Manitoba	82
+Gaspe	4883	-6448	Quebec	76
+Gastown	4929	-12311	British Columbia	74
+Gatineau	4548	-7570	Quebec	76
+Gellatly	4982	-11962	British Columbia	74
+Genelle	4921	-11769	British Columbia	74
+Gentilly	4640	-7227	Quebec	76
+George's Brook-Milton	4822	-5396	Newfoundland and Labrador	83
+Georges River	4621	-6032	Nova Scotia	79
+Georgestown	4757	-5272	Newfoundland and Labrador	83
+Georgetown	4618	-6253	Prince Edward Island	77
+Georgetown	4365	-7992	Ontario	76
+Geraldton	4973	-8695	Ontario	76
+Gibbons	5383	-11334	Alberta	75
+Gibsons	4940	-12351	British Columbia	74
+Gillam	5635	-9471	Manitoba	82
+Gimli	5063	-9699	Manitoba	82
+Gjoa Haven	6863	-9588	Nunavut	87
+Glace Bay	4620	-5996	Nova Scotia	79
+Gladmer Park	5044	-10460	Saskatchewan	80
+Glamorgan	5102	-11415	Alberta	75
+Glastonbury	5350	-11367	Alberta	75
+Glenayre	4927	-12288	British Columbia	74
+Glenbrook	5103	-11415	Alberta	75
+Glenbrooke North	4922	-12292	British Columbia	74
+Glen Cairn	4612	-6485	New Brunswick	81
+Glencoe	4275	-8172	Ontario	76
+Glendale	5103	-11414	Alberta	75
+Glendale	4751	-5282	Newfoundland and Labrador	83
+Glenfield-Jane Heights	4375	-7951	Ontario	76
+Glengarry	5360	-11348	Alberta	75
+Glen Moir	4472	-6368	Nova Scotia	77
+Glenmore	4936	-12312	British Columbia	74
+Glenora	5355	-11355	Alberta	75
+Glenridge Crescent	4758	-5271	Newfoundland and Labrador	83
+Glenrosa	4985	-11967	British Columbia	74
+Glenwood	4898	-5488	Newfoundland and Labrador	83
+Glenwood	5354	-11360	Alberta	75
+Glenwood	4927	-12278	British Columbia	74
+Gloucester	4535	-7563	Ontario	76
+Glovertown	4868	-5403	Newfoundland and Labrador	83
+Godefroy	5175	-6808	Quebec	76
+Goderich	4374	-8171	Ontario	76
+Goodwood	4403	-7920	Ontario	76
+Gold Bar	5355	-11341	Alberta	75
+Golden	5130	-11697	British Columbia	75
+Golden	5106	-9374	Ontario	82
+Golden Village	4919	-12313	British Columbia	74
+Gold River	4978	-12605	British Columbia	74
+Gonzales	4842	-12333	British Columbia	74
+Gordon Head	4848	-12332	British Columbia	74
+Gore Bay	4591	-8246	Ontario	76
+Goulds	4746	-5278	Newfoundland and Labrador	83
+Government Road	4925	-12294	British Columbia	74
+Granby	4540	-7273	Quebec	76
+Grand Haven	5623	-12090	British Columbia	90
+Grand Bank	4710	-5577	Newfoundland and Labrador	83
+Grand Bay-Westfield	4534	-6625	New Brunswick	81
+Grand Bay-Westfield	4536	-6624	New Brunswick	81
+Grand-Bouctouche	4649	-6471	New Brunswick	81
+Grand Centre	5442	-11021	Alberta	75
+Grande-Anse	4781	-6519	New Brunswick	81
+Grande Cache	5388	-11914	Alberta	75
+Grande-Digue	4630	-6457	New Brunswick	81
+Grande Prairie	5517	-11880	Alberta	75
+Grandes-Piles	4669	-7273	Quebec	76
+Grand Falls	4705	-6774	New Brunswick	81
+Grand Falls-Windsor	4893	-5566	Newfoundland and Labrador	83
+Grand Forks	4903	-11844	British Columbia	74
+Grand Lake	4611	-6596	New Brunswick	81
+Grand Manan	4470	-6682	New Brunswick	81
+Grand River North	4346	-8043	Ontario	76
+Grand River South	4345	-8040	Ontario	76
+Grandview Heights	5350	-11355	Alberta	75
+Grandview-Woodlands	4928	-12307	British Columbia	74
+Granville	5350	-11368	Alberta	75
+Grassy Lake	4982	-11172	Alberta	75
+Gravelbourg	4988	-10655	Saskatchewan	80
+Gravenhurst	4492	-7937	Ontario	76
+Greater Lakeburn	4608	-6467	New Brunswick	81
+Greater Napanee	4425	-7695	Ontario	76
+Greater Sudbury	4649	-8099	Ontario	76
+Great Village	4542	-6360	Nova Scotia	77
+Greektown	4926	-12318	British Columbia	74
+Greely	4526	-7556	Ontario	76
+Green Acres	4459	-6360	Nova Scotia	77
+Greenbank	4415	-7902	Ontario	76
+Greendale	4525	-6610	New Brunswick	81
+Greendale	4912	-12205	British Columbia	74
+Grenfell	5042	-10293	Saskatchewan	80
+Greenfield	5347	-11353	Alberta	75
+Greenfield Park	4549	-7346	Quebec	76
+Greenough	4469	-6351	Nova Scotia	77
+Green's Harbour	4763	-5350	Newfoundland and Labrador	83
+Greenstone	4973	-8717	Ontario	76
+Greenway-Chaplin	4338	-8031	Ontario	76
+Greenview	5347	-11342	Alberta	75
+Greenview	5110	-11406	Alberta	75
+Greenwood	4497	-6493	Nova Scotia	77
+Greenwood	4910	-11869	British Columbia	74
+Greenwood-Coxwell	4368	-7933	Ontario	76
+Greenwood-Greenbriar	5109	-11423	Alberta	75
+Greystone Heights	5212	-10661	Saskatchewan	80
+Griesbach	5361	-11350	Alberta	75
+Grimshaw	5618	-11760	Alberta	75
+Grimsby	4320	-7957	Ontario	76
+Grindrod	5063	-11912	British Columbia	74
+Grosvenor Park	5212	-10663	Saskatchewan	80
+Grousewoods	4936	-12310	British Columbia	74
+Grovenor	5355	-11357	Alberta	75
+Grunthal	4941	-9686	Manitoba	82
+Guelph	4355	-8026	Ontario	76
+Guildford	4919	-12280	British Columbia	74
+Guildwood	4375	-7919	Ontario	76
+Gull Lake	5010	-10848	Saskatchewan	86
+Gunningsville	4607	-6477	New Brunswick	81
+Haddow	5346	-11360	Alberta	75
+Haileybury	4745	-7964	Ontario	76
+Haines Junction	6075	-13751	Yukon	89
+Hairsine	5360	-11339	Alberta	75
+Hazeldean	5350	-11348	Alberta	75
+Halfmoon Bay	4951	-12391	British Columbia	74
+Haliburton Village	4505	-7851	Ontario	76
+Halifax	4464	-6358	Nova Scotia	77
+Halifax North End	4467	-6361	Nova Scotia	77
+Halifax South End	4463	-6358	Nova Scotia	77
+Halifax West End	4465	-6362	Nova Scotia	77
+Halton Hills	4364	-7993	Ontario	76
+Hamilton	4325	-7985	Ontario	76
+Hamilton	4917	-12297	British Columbia	74
+Hammond	4922	-12265	British Columbia	74
+Hammonds Plains	4473	-6378	Nova Scotia	77
+Hampstead	4548	-7365	Quebec	76
+Hampton	4553	-6585	New Brunswick	81
+Hamptons	5114	-11415	Alberta	75
+Hampton Village	5215	-10672	Saskatchewan	80
+Hanna	5163	-11190	Alberta	75
+Hanceville	5192	-12304	British Columbia	74
+Handsworth	4935	-12310	British Columbia	74
+Haney	4922	-12260	British Columbia	74
+Hanover	4415	-8103	Ontario	76
+Hantsport	4507	-6418	Nova Scotia	77
+Hanwell	4588	-6677	New Brunswick	81
+Happy Valley-Goose Bay	5330	-6033	Newfoundland and Labrador	94
+Harbour Breton	4748	-5580	Newfoundland and Labrador	83
+Harbour Chines	4927	-12285	British Columbia	74
+Harbour Grace	4769	-5323	Newfoundland and Labrador	83
+Harbour Landing	5041	-10465	Saskatchewan	80
+Harbour Main-Chapel's Cove-Lakeview	4742	-5316	Newfoundland and Labrador	83
+Harbourview	4468	-6359	Nova Scotia	77
+Harbour Village	4927	-12282	British Columbia	74
+Hare Bay	4885	-5401	Newfoundland and Labrador	83
+Harewood	4915	-12395	British Columbia	74
+Harrietsfield	4457	-6363	Nova Scotia	77
+Harrison Hot Springs	4930	-12179	British Columbia	74
+Harriston	4391	-8087	Ontario	76
+Harrisville	4612	-6472	New Brunswick	81
+Hartland	4630	-6752	New Brunswick	81
+Harvest Hills	5115	-11405	Alberta	75
+Hastings-Sunrise	4928	-12303	British Columbia	74
+Hatzic	4915	-12225	British Columbia	74
+Hatzic Island	4916	-12224	British Columbia	74
+Haultain	5211	-10665	Saskatchewan	80
+Haute-Aboujagane	4615	-6440	New Brunswick	81
+Hauterive	4920	-6826	Quebec	76
+Hautes-Terres	4763	-6509	New Brunswick	81
+Haut-Madawaska	4726	-6864	New Brunswick	81
+Haut-Sheila	4775	-6491	New Brunswick	81
+Hawkesbury	4560	-7462	Ontario	76
+Hawkwood	5113	-11417	Alberta	75
+Havre-Saint-Pierre	5024	-6360	Quebec	76
+Hayes Subdivision	4506	-6459	Nova Scotia	77
+Hay River	6082	-11580	Northwest Territories	75
+Haysboro	5097	-11408	Alberta	75
+Headingley	4988	-9741	Manitoba	82
+Hearst	4968	-8367	Ontario	76
+Heart's Delight-Islington	4777	-5348	Newfoundland and Labrador	83
+Hebbville	4435	-6453	Nova Scotia	77
+Heffley Creek	5086	-12027	British Columbia	74
+Hemmingford	4505	-7358	Quebec	76
+Henderson Estates	5347	-11360	Alberta	75
+Henry Farm	4377	-7935	Ontario	76
+Herbert	5043	-10722	Saskatchewan	86
+Herring Cove	4457	-6357	Nova Scotia	77
+Heriot Bay	5010	-12521	British Columbia	74
+Heritage	5045	-10460	Saskatchewan	80
+Heritage Mountain	4929	-12283	British Columbia	74
+Heritage Park	4346	-8044	Ontario	76
+Heritage Pointe	5084	-11400	Alberta	75
+Heron Bay	4802	-6640	New Brunswick	81
+Heron Springs	4601	-6664	New Brunswick	81
+Herouxville	4667	-7263	Quebec	76
+Hespeler	4343	-8032	Ontario	76
+Hidden Valley	5115	-11411	Alberta	75
+Highfield Park	4469	-6359	Nova Scotia	77
+Highland Creek	4379	-7918	Ontario	76
+Highland Park	5108	-11407	Alberta	75
+Highlands	5357	-11343	Alberta	75
+Highlands	4934	-12310	British Columbia	74
+Highland West	4343	-8054	Ontario	76
+High Level	5852	-11714	Alberta	75
+High Park	5355	-11358	Alberta	75
+High Park North	4366	-7947	Ontario	76
+High Park-Swansea	4365	-7947	Ontario	76
+High Prairie	5543	-11649	Alberta	75
+High River	5058	-11387	Alberta	75
+Highway 11	4904	-12228	British Columbia	74
+Highwood	5109	-11408	Alberta	75
+Hillcrest Village	4380	-7935	Ontario	76
+Hildegarde	4612	-6485	New Brunswick	81
+Hillhurst	5105	-11409	Alberta	75
+Hillsborough	4592	-6466	New Brunswick	81
+Hillsborough Park	4627	-6311	Prince Edward Island	77
+Hillsdale	5042	-10461	Saskatchewan	80
+Hillside-Quadra	4844	-12336	British Columbia	74
+Hillview	5347	-11343	Alberta	75
+Hinton	5340	-11759	Alberta	75
+Hintonburg	4540	-7573	Ontario	76
+Historic Downtown	4905	-12229	British Columbia	74
+Hockaday	4930	-12277	British Columbia	74
+Hodgson	5346	-11356	Alberta	75
+Hollick-Kenyon	5362	-11342	Alberta	75
+Holiday Park	5211	-10670	Saskatchewan	80
+Holliston	5211	-10663	Saskatchewan	80
+Holmwood	5212	-10654	Saskatchewan	80
+Holyrood	4738	-5313	Newfoundland and Labrador	83
+Holyrood	5353	-11345	Alberta	75
+Homesteader	5358	-11340	Alberta	75
+Hope	4938	-12144	British Columbia	74
+Hopedale	5547	-6020	Newfoundland and Labrador	94
+Hopewell Cape	4585	-6458	New Brunswick	81
+Hornby Island	4953	-12467	British Columbia	74
+Hornepayne	4921	-8478	Ontario	76
+Horseshoe Bay	4937	-12327	British Columbia	74
+Hounsfield Heights/Briar Hill	5106	-11411	Alberta	75
+Houston	5440	-12667	British Columbia	74
+Howie Centre	4608	-6027	Nova Scotia	79
+Hubbards	4464	-6405	Nova Scotia	77
+Huberdeau	4598	-7463	Quebec	76
+Hubley	4467	-6382	Nova Scotia	77
+Hudson	4545	-7415	Quebec	76
+Hudson	5361	-11355	Alberta	75
+Hudson Bay	5285	-10238	Saskatchewan	80
+Hudson Bay Park	5215	-10669	Saskatchewan	80
+Hudson's Hope	5603	-12191	British Columbia	90
+Hull	4543	-7571	Quebec	76
+Humber Arm South	4901	-5813	Newfoundland and Labrador	83
+Humber Heights-Westmount	4369	-7952	Ontario	76
+Humbermede	4375	-7954	Ontario	76
+Humber Summit	4376	-7958	Ontario	76
+Humboldt	5220	-10513	Saskatchewan	80
+Humewood-Cedarvale	4369	-7943	Ontario	76
+Humphrey	4612	-6478	New Brunswick	81
+Humphreys Mills	4611	-6476	New Brunswick	81
+Huntingdon	4508	-7417	Quebec	76
+Huntingdon	4901	-12226	British Columbia	74
+Huntington Hills	5112	-11407	Alberta	75
+Huntsville	4533	-7922	Ontario	76
+Huron East	4362	-8130	Ontario	76
+Huron Park	4340	-8048	Ontario	76
+Hythe	5533	-11956	Alberta	75
+Idlewood	4345	-8043	Ontario	76
+Idylwylde	5352	-11345	Alberta	75
+Igloolik	6938	-8180	Nunavut	88
+Ignace	4942	-9166	Ontario	82
+Iqaluit	6375	-6852	Nunavut	88
+Ile-de-Lameque	4785	-6460	New Brunswick	81
+Ile des Chenes	4971	-9699	Manitoba	82
+Ile-des-Soeurs	4546	-7355	Quebec	76
+Imperoyal	4464	-6353	Nova Scotia	77
+Indian Head	5053	-10367	Saskatchewan	80
+Indian River	4932	-12296	British Columbia	74
+Indiantown	4528	-6608	New Brunswick	81
+Ingersoll	4303	-8088	Ontario	76
+Inglewood	5104	-11402	Alberta	75
+Inglewood	5356	-11354	Alberta	75
+Ingonish	4670	-6037	Nova Scotia	79
+Innisfail	5203	-11395	Alberta	75
+Innisfil	4430	-7965	Ontario	76
+Inkerman	4767	-6482	New Brunswick	81
+Inlet Centre	4928	-12285	British Columbia	74
+Intercity	4841	-8925	Ontario	76
+Inukjuak	5845	-7810	Quebec	76
+Inuvik	6836	-13373	Northwest Territories	78
+Invermere	5052	-11604	British Columbia	75
+Inverness	4623	-6130	Nova Scotia	79
+Ionview	4374	-7927	Ontario	76
+Irricana	5132	-11360	Alberta	75
+Irishtown	4619	-6479	New Brunswick	81
+Irishtown-Summerside	4898	-5798	Newfoundland and Labrador	83
+Iroquois Falls	4877	-8068	Ontario	76
+Ironwood	4913	-12310	British Columbia	74
+Island View Heights	4523	-6613	New Brunswick	81
+Isle aux Morts	4758	-5898	Newfoundland and Labrador	83
+Islington-City Centre West	4363	-7954	Ontario	76
+Jackson Heights	5348	-11341	Alberta	75
+Jaffray	4938	-11530	British Columbia	75
+James Bay	4842	-12338	British Columbia	74
+Jamieson Place	5349	-11365	Alberta	75
+Jarvis	4289	-8011	Ontario	76
+Jasper	5288	-11808	Alberta	75
+Jasper Park	5352	-11358	Alberta	75
+Jasper Park Lodge	5289	-11806	Alberta	75
+Zephyr	4420	-7927	Ontario	76
+Joe Batt's Arm-Barr'd Islands-Shoal Bay	4972	-5418	Newfoundland and Labrador	83
+Joliette	4602	-7342	Quebec	76
+Jonquiere	4842	-7125	Quebec	76
+Jubilee	4843	-12333	British Columbia	74
+Judique	4588	-6149	Nova Scotia	79
+Junction Area	4367	-7947	Ontario	76
+Juniper Ridge	5067	-12025	British Columbia	74
+Kahnawake	4541	-7368	Quebec	76
+Kazabazua	4595	-7602	Quebec	76
+Kaleden	4940	-11960	British Columbia	74
+Kameyosek	5346	-11344	Alberta	75
+Kamloops	5067	-12032	British Columbia	74
+Kamouraska	4757	-6987	Quebec	76
+Kamsack	5157	-10190	Saskatchewan	80
+Kanata	4530	-7592	Ontario	76
+Kangiqsualujjuaq	5869	-6595	Quebec	76
+Kangiqsujuaq	6160	-7196	Quebec	76
+Kapuskasing	4942	-8243	Ontario	76
+Karwood Estates	4753	-5285	Newfoundland and Labrador	83
+Kaslo	4992	-11692	British Columbia	74
+Kawawachikamach	5487	-6677	Quebec	76
+Kearney Lake	4469	-6368	Nova Scotia	77
+Keating	4857	-12340	British Columbia	74
+Kedgwick	4764	-6734	New Brunswick	81
+Keheewin	5345	-11350	Alberta	75
+Keith-Lynn	4932	-12307	British Columbia	74
+Keelesdale-Eglinton West	4369	-7947	Ontario	76
+Kelowna	4988	-11949	British Columbia	74
+Kelsey-Woodlawn	5215	-10666	Saskatchewan	80
+Kelvin	4922	-12293	British Columbia	74
+Kelvin Grove	5099	-11409	Alberta	75
+Kelvington	5217	-10353	Saskatchewan	80
+Kemptville	4502	-7564	Ontario	76
+Kennedy Park	4372	-7926	Ontario	76
+Kenilworth	5352	-11343	Alberta	75
+Kenmount Terrace	4755	-5279	Newfoundland and Labrador	83
+Kenora	4977	-9449	Ontario	82
+Kensington	4643	-6365	Prince Edward Island	77
+Kensington	5360	-11353	Alberta	75
+Kensington	5213	-10676	Saskatchewan	80
+Kensington-Cedar Cottage	4925	-12307	British Columbia	74
+Kensington-Chinatown	4365	-7940	Ontario	76
+Kentville	4508	-6450	Nova Scotia	77
+Keremeos	4920	-11984	British Columbia	74
+Kerrisdale	4923	-12316	British Columbia	74
+Kernohan	5359	-11338	Alberta	75
+Kerrobert	5192	-10913	Saskatchewan	86
+Keswick	4425	-7947	Ontario	76
+Keswick Ridge	4600	-6688	New Brunswick	81
+Keystone Village	4471	-6354	Nova Scotia	77
+Killam	5278	-11185	Alberta	75
+Killarney	4918	-9966	Manitoba	82
+Killarney	5359	-11348	Alberta	75
+Killarney	4923	-12304	British Columbia	74
+Kilbride	4751	-5276	Newfoundland and Labrador	83
+Kildare	5360	-11346	Alberta	75
+Kilkenny	5361	-11345	Alberta	75
+Kimberley	4967	-11598	British Columbia	75
+Kincardine	4418	-8163	Ontario	76
+Kincora	5116	-11413	Alberta	75
+Kindersley	5147	-10917	Saskatchewan	86
+King	4397	-7959	Ontario	76
+Kinngait	6423	-7654	Nunavut	88
+King City	4393	-7953	Ontario	76
+King East	4344	-8047	Ontario	76
+King Edward Park	5352	-11346	Alberta	75
+King George	5212	-10669	Saskatchewan	80
+Kingsclear	4588	-6691	New Brunswick	81
+Kingsey Falls	4585	-7207	Quebec	76
+Kingsland	5099	-11408	Alberta	75
+King's Point	4958	-5618	Newfoundland and Labrador	83
+Kingston	4499	-6494	Nova Scotia	77
+Kingston	4423	-7648	Ontario	76
+Kingsway-Beresford	4922	-12296	British Columbia	74
+Kingsway South	4365	-7951	Ontario	76
+Kingsview Village-The Westway	4370	-7955	Ontario	76
+Kingsville	4210	-8273	Ontario	76
+King William Estates	4761	-5270	Newfoundland and Labrador	83
+Kiniski Gardens	5348	-11340	Alberta	75
+Kippens	4855	-5863	Newfoundland and Labrador	83
+Kipling	5010	-10263	Saskatchewan	80
+Kirkland	4545	-7387	Quebec	76
+Kirkland Lake	4814	-8004	Ontario	76
+Kirkness	5361	-11339	Alberta	75
+Kirkstone	4933	-12304	British Columbia	74
+Kitchener	4343	-8051	Ontario	76
+Kitimat	5405	-12865	British Columbia	74
+Kitsilano	4927	-12317	British Columbia	74
+Kits Point	4927	-12315	British Columbia	74
+Klarvatten	5363	-11347	Alberta	75
+Koksilah	4877	-12368	British Columbia	74
+Qualicum Beach	4935	-12444	British Columbia	74
+Quarryville	4683	-6578	New Brunswick	81
+Quathiaski Cove	5005	-12522	British Columbia	74
+Quebec	4681	-7121	Quebec	76
+Queen Alexandra	5351	-11351	Alberta	75
+Queen Elizabeth	5210	-10666	Saskatchewan	80
+Queen Mary Park	5355	-11352	Alberta	75
+Queensborough	4918	-12293	British Columbia	74
+Queen Square	4596	-6664	New Brunswick	81
+Queensland	5094	-11402	Alberta	75
+Queens Park	4922	-12291	British Columbia	74
+Queenswood Heights	4547	-7551	Ontario	76
+Quesnel	5298	-12249	British Columbia	74
+Kugluktuk	6783	-11510	Nunavut	87
+Quidi Vidi	4758	-5268	Newfoundland and Labrador	83
+Quilchena	4924	-12315	British Columbia	74
+Quinpool District	4464	-6360	Nova Scotia	77
+Quinte West	4418	-7757	Ontario	76
+Quinton Heights	4525	-6612	New Brunswick	81
+Quispamsis	4542	-6595	New Brunswick	81
+Kuujjuaq	5811	-6840	Quebec	76
+Kuujjuarapik	5528	-7776	Quebec	76
+Labelle	4628	-7473	Quebec	76
+Labrador City	5295	-6691	Newfoundland and Labrador	94
+Labrecque	4867	-7153	Quebec	76
+Labrieville	4930	-6956	Quebec	76
+La Broquerie	4952	-9650	Manitoba	82
+Lac-Alouette	4582	-7396	Quebec	76
+Lac-au-Saumon	4842	-6735	Quebec	76
+Lac Baker	4733	-6864	New Brunswick	81
+Lac-Brome	4522	-7252	Quebec	76
+Lac-des-Aigles	4799	-6868	Quebec	76
+Lac du Bonnet	5025	-9606	Manitoba	82
+La Cite-Limoilou	4683	-7123	Quebec	76
+Lac La Biche	5477	-11197	Alberta	75
+Lac-Lapierre	4590	-7377	Quebec	76
+Lac-Megantic	4558	-7088	Quebec	76
+Lacolle	4508	-7337	Quebec	76
+Lacombe	5247	-11374	Alberta	75
+La Conception	4615	-7470	Quebec	76
+Lac-Connelly	4590	-7397	Quebec	76
+La Crete	5818	-11640	Alberta	75
+Lac-Simon	4616	-7474	Quebec	76
+Lachute	4565	-7433	Quebec	76
+Ladner	4909	-12308	British Columbia	74
+Ladysmith	4899	-12382	British Columbia	74
+Lafleche	4550	-7347	Quebec	76
+Lago Lindo	5364	-11348	Alberta	75
+La Haute-Saint-Charles	4689	-7137	Quebec	76
+Lake Bonavista	5094	-11405	Alberta	75
+Lakeburn	4610	-6468	New Brunswick	81
+Lake Charlotte	4477	-6295	Nova Scotia	77
+Lake Echo	4473	-6338	Nova Scotia	77
+Lake Country	5001	-11940	British Columbia	74
+Lake Cowichan	4882	-12405	British Columbia	74
+Lakefield	4443	-7827	Ontario	76
+Lakeland Ridges	4597	-6749	New Brunswick	81
+Lake Loon	4471	-6350	Nova Scotia	77
+Lake Louise	5143	-11618	Alberta	75
+Lakeridge	5209	-10658	Saskatchewan	80
+Lakeshore North-Conservation	4350	-8056	Ontario	76
+Lakeshore Village	4349	-8055	Ontario	76
+Lakeview	5043	-10462	Saskatchewan	80
+Lakeview	5210	-10660	Saskatchewan	80
+Lakeview	5100	-11412	Alberta	75
+Lakeview Heights	4987	-11953	British Columbia	74
+Lakewood	5211	-10659	Saskatchewan	80
+Lakewood Urban Centre	5210	-10657	Saskatchewan	80
+La Malbaie	4765	-7015	Quebec	76
+Lambton Baby Point	4366	-7950	Ontario	76
+Lambton Shores	4317	-8193	Ontario	76
+Lameque	4779	-6465	New Brunswick	81
+La Minerve	4625	-7493	Quebec	76
+Lamont	5377	-11280	Alberta	75
+L'Amoreaux	4380	-7931	Ontario	76
+Lancaster	4524	-6614	New Brunswick	81
+Lancaster Ridge	4469	-6357	Nova Scotia	77
+L'Ancienne-Lorette	4679	-7135	Quebec	76
+Landmark	4967	-9682	Manitoba	82
+Langham	5236	-10696	Saskatchewan	80
+Langdale	4943	-12348	British Columbia	74
+L'Ange-Gardien	4692	-7108	Quebec	76
+Langenburg	5085	-10172	Saskatchewan	80
+Langford	4845	-12350	British Columbia	74
+Langley	4910	-12266	British Columbia	74
+Lang's Farm	4340	-8034	Ontario	76
+Lanigan	5185	-10503	Saskatchewan	80
+Lanoraie	4597	-7322	Quebec	76
+Lansdowne	5349	-11355	Alberta	75
+L'Anse-au-Loup	5152	-5683	Newfoundland and Labrador	83
+Lansing-Westgate	4375	-7942	Ontario	76
+Lantz	4498	-6348	Nova Scotia	77
+Lantzville	4925	-12408	British Columbia	74
+Lappe	4857	-8935	Ontario	76
+La Perle	5354	-11364	Alberta	75
+La Pocatiere	4737	-7003	Quebec	76
+La Prairie	4542	-7350	Quebec	76
+Lark Harbour	4910	-5837	Newfoundland and Labrador	83
+Larkspur	5348	-11338	Alberta	75
+La Ronge	5510	-10528	Saskatchewan	80
+LaSalle	4224	-8306	Ontario	76
+La Sarre	4880	-7920	Quebec	76
+L'Ascension-de-Notre-Seigneur	4868	-7167	Quebec	76
+LaScie	4995	-5560	Newfoundland and Labrador	83
+L'Assomption	4582	-7343	Quebec	76
+La Tuque	4743	-7278	Quebec	76
+Lauderdale	5359	-11350	Alberta	75
+Laurel	5345	-11338	Alberta	75
+Laurelwood	4347	-8058	Ontario	76
+Laurentian Hills	4342	-8049	Ontario	76
+Laurentides	4713	-7228	Quebec	76
+Laurier Heights	5352	-11357	Alberta	75
+Laval	4557	-7369	Quebec	76
+Laval-des-Rapides	4556	-7370	Quebec	76
+Lavaltrie	4588	-7328	Quebec	76
+Lavington	5023	-11910	British Columbia	74
+Lawn	4695	-5553	Newfoundland and Labrador	83
+Lawrence Park North	4373	-7940	Ontario	76
+Lawrence Park South	4372	-7941	Ontario	76
+Lawrencetown	4466	-6337	Nova Scotia	77
+Lawrencetown	4488	-6517	Nova Scotia	77
+Lawson	5216	-10664	Saskatchewan	80
+Lawson Heights	5217	-10662	Saskatchewan	80
+Lawson Heights Urban Centre	5217	-10663	Saskatchewan	80
+Leamington	4205	-8260	Ontario	76
+Leaside-Bennington	4370	-7937	Ontario	76
+Lebel-sur-Quevillon	4905	-7698	Quebec	76
+Le Bic	4838	-6869	Quebec	76
+Leblanc	4827	-7435	Quebec	76
+Lebreton Flats	4542	-7571	Ontario	76
+Leech	4745	-6498	New Brunswick	81
+Leduc	5327	-11355	Alberta	75
+Lefebvre	4572	-7242	Quebec	76
+Legacy	5086	-11400	Alberta	75
+Leger	5346	-11358	Alberta	75
+Le Goulet	4771	-6471	New Brunswick	81
+Lexington	4350	-8049	Ontario	76
+LeMoyne	4550	-7349	Quebec	76
+Lendrum Place	5349	-11352	Alberta	75
+L'Epiphanie	4585	-7348	Quebec	76
+Le Plateau	4544	-7578	Quebec	76
+Le Plateau-Mont-Royal	4553	-7358	Quebec	76
+Lepreau	4517	-6647	New Brunswick	81
+Lee Ridge	5347	-11345	Alberta	75
+Les Cedres	4531	-7406	Quebec	76
+Les Coteaux	4528	-7423	Quebec	76
+Les Escoumins	4835	-6941	Quebec	76
+Les Rivieres	4682	-7127	Quebec	76
+Le Sud-Ouest	4547	-7359	Quebec	76
+Lethbridge	4837	-5386	Newfoundland and Labrador	83
+Lethbridge	4970	-11282	Alberta	75
+Le Vieux-Longueuil	4554	-7351	Quebec	76
+Lewin's Cove	4708	-5522	Newfoundland and Labrador	83
+Levis	4680	-7118	Quebec	76
+Lewis Point	4625	-6316	Prince Edward Island	77
+Lewisporte	4924	-5506	Newfoundland and Labrador	83
+Lewisville	4610	-6475	New Brunswick	81
+L'Ile-Bizard-Sainte-Genevieve	4549	-7390	Quebec	76
+L'Ile-Perrot	4538	-7395	Quebec	76
+Lillooet	5069	-12194	British Columbia	74
+Limoges	4533	-7525	Ontario	76
+Lincoln	4590	-6658	New Brunswick	81
+Lincoln	4350	-8051	Ontario	76
+Lincoln Heights	4591	-6659	New Brunswick	81
+Lincoln Park	4928	-12275	British Columbia	74
+Lincoln Park	5100	-11413	Alberta	75
+Lindsay	4435	-7873	Ontario	76
+Liniere	4600	-7042	Quebec	76
+Linwood	4358	-8073	Ontario	76
+Lions Bay	4945	-12324	British Columbia	74
+Lion's Head	4499	-8126	Ontario	76
+Lions Gate	4933	-12312	British Columbia	74
+L'Islet-sur-Mer	4713	-7037	Quebec	76
+Listowel	4373	-8095	Ontario	76
+Little Canada	4760	-5272	Newfoundland and Labrador	83
+Little Current	4598	-8192	Ontario	76
+Little Mountain	4918	-12192	British Columbia	74
+Little Portugal	4365	-7943	Ontario	76
+Little's Corners	4334	-8028	Ontario	76
+Lively	4643	-8115	Ontario	76
+Liverpool	4404	-6472	Nova Scotia	77
+Lochdale	4927	-12296	British Columbia	74
+Logan Lake	5049	-12081	British Columbia	74
+Logy Bay-Middle Cove-Outer Cove	4763	-5268	Newfoundland and Labrador	83
+London	4298	-8123	Ontario	76
+Long Branch	4359	-7953	Ontario	76
+Longlac	4978	-8653	Ontario	76
+Longueuil	4552	-7347	Quebec	76
+Lorraine	4568	-7378	Quebec	76
+Lorelei	5362	-11350	Alberta	75
+Lorette	4974	-9687	Manitoba	82
+L'Orignal	4562	-7469	Ontario	76
+Lorne	4787	-6613	New Brunswick	81
+Lorneville	4518	-6616	New Brunswick	81
+Lotbiniere	4662	-7193	Quebec	76
+Lougheed	4925	-12289	British Columbia	74
+Louisbourg	4592	-5997	Nova Scotia	79
+Louisdale	4561	-6107	Nova Scotia	79
+Louiseville	4626	-7294	Quebec	76
+Lourdes	4865	-5900	Newfoundland and Labrador	83
+Lower Doon	4339	-8041	Ontario	76
+Lower Economy	4540	-6399	Nova Scotia	77
+Lower Lonsdale	4931	-12307	British Columbia	74
+Lower Mount Royal	5104	-11409	Alberta	75
+Lower Nicola	5015	-12089	British Columbia	74
+Lower Sackville	4478	-6368	Nova Scotia	77
+Lowertown	4543	-7569	Ontario	76
+Lower West Lynn	4932	-12305	British Columbia	74
+Lloydminster	5327	-11002	Alberta	75
+Lucan	4318	-8140	Ontario	76
+Luceville	4854	-6840	Quebec	76
+Lumby	5025	-11897	British Columbia	74
+Lumsden	4930	-5360	Newfoundland and Labrador	83
+Lumsden	5065	-10487	Saskatchewan	80
+Lunenburg	4438	-6432	Nova Scotia	77
+Lutes Mountain	4614	-6491	New Brunswick	81
+Lymburn	5351	-11364	Alberta	75
+Lynn Canyon	4934	-12302	British Columbia	74
+Lyndhurst	4927	-12290	British Columbia	74
+Lynnmour	4932	-12303	British Columbia	74
+Lynnwood	5352	-11358	Alberta	75
+Lyons Brook	4567	-6279	Nova Scotia	77
+Mabou	4607	-6138	Nova Scotia	79
+Macamic	4875	-7900	Quebec	76
+MacEwan	5114	-11411	Alberta	75
+MacEwan	5343	-11353	Alberta	75
+Mackenzie	5534	-12309	British Columbia	74
+Macklin	5233	-10993	Saskatchewan	86
+Mactaggart	5344	-11356	Alberta	75
+Madeira Park	4962	-12402	British Columbia	74
+Madoc	4451	-7747	Ontario	76
+Magnetic Hill	4613	-6489	New Brunswick	81
+Magog	4527	-7215	Quebec	76
+Magrath	4942	-11287	Alberta	75
+Magrath Heights	5345	-11356	Alberta	75
+Mahogany	5090	-11392	Alberta	75
+Mahone Bay	4445	-6438	Nova Scotia	77
+Maillardville	4924	-12287	British Columbia	74
+Maisonnette	4782	-6500	New Brunswick	81
+Maxville	4529	-7486	Ontario	76
+Malakwa	5093	-11880	British Columbia	74
+Malartic	4814	-7813	Quebec	76
+Maliotenam	5021	-6618	Quebec	76
+Malmo Plains	5348	-11353	Alberta	75
+Malvern	4381	-7922	Ontario	76
+Manawan	4722	-7439	Quebec	76
+Manchester	5101	-11407	Alberta	75
+Mandeville	4637	-7335	Quebec	76
+Manners Sutton	4569	-6704	New Brunswick	81
+Mannheim	4340	-8055	Ontario	76
+Manning	5692	-11763	Alberta	75
+Manitouwadge	4912	-8584	Ontario	76
+Maniwaki	4638	-7597	Quebec	76
+Manor Park	4467	-6355	Nova Scotia	77
+Mannville	5333	-11117	Alberta	75
+Maple Bay	4882	-12362	British Columbia	74
+Maple Creek	4991	-10948	Saskatchewan	86
+Maple Hills	4621	-6487	New Brunswick	81
+Maple Leaf	4372	-7948	Ontario	76
+Maple Ridge	5096	-11404	Alberta	75
+Maple Ridge	5350	-11336	Alberta	75
+Maple Ridge	4922	-12260	British Columbia	74
+Maplewood	4930	-12301	British Columbia	74
+Maria	4817	-6599	Quebec	76
+Marieville	4543	-7317	Quebec	76
+Marion Bridge	4598	-6021	Nova Scotia	79
+Markham	4387	-7927	Ontario	76
+Markdale	4432	-8065	Ontario	76
+Markland Wood	4363	-7958	Ontario	76
+Markstay-Warren	4647	-8048	Ontario	76
+Marlborough	5106	-11397	Alberta	75
+Marlborough	4923	-12299	British Columbia	74
+Marlborough Park	5106	-11394	Alberta	75
+Marmora	4448	-7768	Ontario	76
+Marpole	4921	-12313	British Columbia	74
+Marpole South	4921	-12313	British Columbia	74
+Marshall-McCallum	4904	-12230	British Columbia	74
+Martensville	5228	-10667	Saskatchewan	80
+Martindale	5112	-11396	Alberta	75
+Mary Hill	4923	-12278	British Columbia	74
+Maryhill	4353	-8039	Ontario	76
+Marystown	4717	-5515	Newfoundland and Labrador	83
+Marysville	4598	-6658	New Brunswick	81
+Mascouche	4575	-7360	Quebec	76
+Masset	5401	-13215	British Columbia	74
+Massey Drive	4893	-5790	Newfoundland and Labrador	83
+Massey Place	5214	-10672	Saskatchewan	80
+Maskinonge	4623	-7302	Quebec	76
+Matagami	4976	-7763	Quebec	76
+Matane	4883	-6752	Quebec	76
+Mattawa	4632	-7870	Ontario	76
+Matt Berry	5362	-11344	Alberta	75
+Maugerville	4587	-6645	New Brunswick	81
+Mayerthorpe	5395	-11514	Alberta	75
+Mayfield	5355	-11360	Alberta	75
+Mayland Heights	5106	-11401	Alberta	75
+Mayliewan	5362	-11346	Alberta	75
+Mayo	6359	-13590	Yukon	89
+Maywood	4922	-12301	British Columbia	74
+McAdam	4559	-6731	New Brunswick	81
+McAllister	4531	-6602	New Brunswick	81
+McCauley	5356	-11348	Alberta	75
+McBride	5330	-12017	British Columbia	74
+McEwen	4615	-6479	New Brunswick	81
+McIver's	4908	-5813	Newfoundland and Labrador	83
+McKee	4906	-12224	British Columbia	74
+McKenzie Lake	5091	-11398	Alberta	75
+McKenzie Towne	5091	-11397	Alberta	75
+McKernan	5351	-11352	Alberta	75
+McQueen	5355	-11358	Alberta	75
+McLennan	5570	-11690	Alberta	75
+McLennan	4916	-12310	British Columbia	74
+McLeod	5361	-11343	Alberta	75
+McMasterville	4555	-7327	Quebec	76
+McMillan	4904	-12227	British Columbia	74
+McNab	5045	-10466	Saskatchewan	80
+McConachie Area	5364	-11343	Alberta	75
+Meadowbrook	4927	-12278	British Columbia	74
+Meadowgreen	5212	-10671	Saskatchewan	80
+Meadow Lake	5413	-10843	Saskatchewan	86
+Meadowlark Park	5100	-11408	Alberta	75
+Meadowlark Park	5353	-11360	Alberta	75
+Meadows	4899	-5805	Newfoundland and Labrador	83
+Meaford	4461	-8061	Ontario	76
+Medicine Hat	5004	-11068	Alberta	75
+Melfort	5287	-10462	Saskatchewan	80
+Melita	4927	-10100	Manitoba	82
+Melocheville	4532	-7394	Quebec	76
+Melville	5092	-10280	Saskatchewan	80
+Melville Cove	4463	-6361	Nova Scotia	77
+Membertou	4612	-6019	Nova Scotia	79
+Memramcook	4600	-6455	New Brunswick	81
+Menisa	5344	-11345	Alberta	75
+Mercier	4531	-7374	Quebec	76
+Mercier-Hochelaga-Maisonneuve	4557	-7355	Quebec	76
+Merritt	5011	-12079	British Columbia	74
+Metabetchouan	4837	-7202	Quebec	76
+Metabetchouan-Lac-a-la-Croix	4841	-7178	Quebec	76
+Metcalfe	4523	-7547	Ontario	76
+Metchosin	4838	-12354	British Columbia	74
+Metrotown	4922	-12300	British Columbia	74
+Meyokumin	5345	-11343	Alberta	75
+Meyonohk	5346	-11346	Alberta	75
+Michaels Park	5348	-11345	Alberta	75
+Micmac Village	4468	-6356	Nova Scotia	77
+Midland	4475	-7988	Ontario	76
+Middlegate	4922	-12295	British Columbia	74
+Middle Sackville	4478	-6370	Nova Scotia	77
+Middleton	4494	-6507	Nova Scotia	77
+Middleton	4572	-6318	Nova Scotia	77
+Midnapore	5092	-11406	Alberta	75
+Midway	4902	-11877	British Columbia	74
+Mill Bay	4865	-12355	British Columbia	74
+Millbrook	4415	-7845	Ontario	76
+Mill Courtland Woodside Park	4344	-8048	Ontario	76
+Mildmay	4404	-8112	Ontario	76
+Mile End	4552	-7360	Quebec	76
+Miller	5361	-11341	Alberta	75
+Millet	5309	-11347	Alberta	75
+Milford	4527	-6611	New Brunswick	81
+Milford Station	4504	-6344	Nova Scotia	77
+Millidgeville	4530	-6610	New Brunswick	81
+Milliken	4382	-7930	Ontario	76
+Millrise	5092	-11408	Alberta	75
+Milton	4352	-7988	Ontario	76
+Milton-Parc	4551	-7357	Quebec	76
+Milltown-Head of Bay D'Espoir	4793	-5573	Newfoundland and Labrador	83
+Millview	4471	-6367	Nova Scotia	77
+Mill Woods Town Centre	5346	-11343	Alberta	75
+Mimico	4362	-7951	Ontario	76
+Minchau	5347	-11341	Alberta	75
+Minnedosa	5025	-9984	Manitoba	82
+Mineville	4469	-6337	Nova Scotia	77
+Minto	4608	-6606	New Brunswick	81
+Mirabel	4565	-7408	Quebec	76
+Miramichi	4703	-6550	New Brunswick	81
+Miramichi River Valley	4661	-6590	New Brunswick	81
+Miscou	4794	-6457	New Brunswick	81
+Mission	5103	-11407	Alberta	75
+Mission	4913	-12230	British Columbia	74
+Mississauga	4358	-7966	Ontario	76
+Mississauga Beach	4326	-7909	Ontario	76
+Mississippi Mills	4523	-7620	Ontario	76
+Mistissini	5042	-7387	Quebec	76
+Moodyville	4931	-12306	British Columbia	74
+Moncton	4609	-6480	New Brunswick	81
+Montague	4617	-6265	Prince Edward Island	77
+Mont-Carmel	4744	-6986	Quebec	76
+Montebello	4565	-7493	Quebec	76
+Montebello	4470	-6354	Nova Scotia	77
+Monterey Park	5108	-11393	Alberta	75
+Montgomery	5108	-11416	Alberta	75
+Montgomery Place	5211	-10673	Saskatchewan	80
+Mont-Joli	4858	-6819	Quebec	76
+Mont-Laurier	4655	-7550	Quebec	76
+Montmagny	4698	-7055	Quebec	76
+Montreal	4551	-7359	Quebec	76
+Montreal-Est	4563	-7351	Quebec	76
+Montreal-Nord	4560	-7363	Quebec	76
+Montreal-Ouest	4545	-7365	Quebec	76
+Mont-Tremblant	4621	-7458	Quebec	76
+Montrose	5358	-11344	Alberta	75
+Montrose	4908	-11759	British Columbia	74
+Mont-Royal	4552	-7365	Quebec	76
+Mont-Saint-Gregoire	4533	-7317	Quebec	76
+Mont-Saint-Hilaire	4557	-7319	Quebec	76
+Morden	4919	-9810	Manitoba	82
+Morin-Heights	4590	-7425	Quebec	76
+Morinville	5380	-11365	Alberta	75
+Morris	4935	-9737	Manitoba	82
+Morrisburg	4490	-7518	Ontario	76
+Morley-Buckingham	4923	-12296	British Columbia	74
+Morningside	4379	-7921	Ontario	76
+Moose Factory	5127	-8062	Ontario	76
+Moose Jaw	5040	-10553	Saskatchewan	80
+Moose Lake	4921	-9531	Manitoba	82
+Moosomin	5014	-10167	Saskatchewan	80
+Moosonee	5128	-8063	Ontario	76
+Moss Park	4365	-7937	Ontario	76
+Mountain Meadows	4929	-12282	British Columbia	74
+Mount Albert	4413	-7932	Ontario	76
+Mount Brydges	4290	-8148	Ontario	76
+Mount Cashel	4759	-5271	Newfoundland and Labrador	83
+Mount Currie	5032	-12272	British Columbia	74
+Mount Currie 6	5033	-12266	British Columbia	74
+Mount Dennis	4369	-7949	Ontario	76
+Mount Lehman	4912	-12238	British Columbia	74
+Mount Moriah	4897	-5803	Newfoundland and Labrador	83
+Mount Olive-Silverstone-Jamestown	4375	-7959	Ontario	76
+Mount Hope Huron Park	4346	-8050	Ontario	76
+Mount Pearl	4752	-5278	Newfoundland and Labrador	83
+Mount Pleasant	5107	-11408	Alberta	75
+Mount Pleasant	4927	-12310	British Columbia	74
+Mount Pleasant East	4370	-7938	Ontario	76
+Mount Pleasant West	4370	-7939	Ontario	76
+Mount Royal	5214	-10670	Saskatchewan	80
+Mount Uniacke	4490	-6383	Nova Scotia	77
+Mt. Edward	4626	-6313	Prince Edward Island	77
+Mt Pleasant	4926	-12310	British Columbia	74
+Mulgrave	4561	-6139	Nova Scotia	79
+Mulgrave Park	4467	-6360	Nova Scotia	77
+Mundy Pond	4755	-5275	Newfoundland and Labrador	83
+Munster	4516	-7594	Ontario	76
+Murrayville	4908	-12262	British Columbia	74
+Murdochville	4896	-6550	Quebec	76
+Musgrave Harbour	4945	-5396	Newfoundland and Labrador	83
+Musgravetown	4841	-5389	Newfoundland and Labrador	83
+Musqueam	4923	-12319	British Columbia	74
+Musquodoboit Harbour	4478	-6315	Nova Scotia	77
+Myrtle Point	4980	-12448	British Columbia	74
+Nackawic	4600	-6724	New Brunswick	81
+Nackawic-Millville	4608	-6723	New Brunswick	81
+Nain	5654	-6170	Newfoundland and Labrador	94
+Nakusp	5025	-11780	British Columbia	74
+Namur	4590	-7493	Quebec	76
+Nanaimo	4917	-12394	British Columbia	74
+Nanoose Bay	4927	-12419	British Columbia	74
+Nanton	5035	-11377	Alberta	75
+Nantucket	4467	-6351	Nova Scotia	77
+Napanee	4425	-7695	Ontario	76
+Napanee Downtown	4425	-7695	Ontario	76
+Napierville	4519	-7340	Quebec	76
+Naramata	4960	-11959	British Columbia	74
+Nashwaaksis	4598	-6666	New Brunswick	81
+Natuashish	5592	-6112	Newfoundland and Labrador	94
+Naujaat	6653	-8624	Nunavut	84
+Nauwigewauk	4547	-6590	New Brunswick	81
+Neebing	4817	-8942	Ontario	76
+Neguac	4725	-6507	New Brunswick	81
+Nelson	4950	-11729	British Columbia	74
+Nelson-Miramichi	4698	-6554	New Brunswick	81
+Neepawa	5023	-9947	Manitoba	82
+Nepean	4534	-7572	Ontario	76
+Neufchatel-Est-Lebourgneuf	4685	-7134	Quebec	76
+Neustadt	4408	-8100	Ontario	76
+Neuville	4670	-7158	Quebec	76
+New Waterford	4625	-6008	Nova Scotia	79
+New Brighton	5092	-11395	Alberta	75
+New Carlisle	4801	-6534	Quebec	76
+Newcastle	4700	-6557	New Brunswick	81
+New Dundee	4335	-8054	Ontario	76
+New Edinburgh	4544	-7569	Ontario	76
+New Westminster	4921	-12291	British Columbia	74
+New-Wes-Valley	4915	-5356	Newfoundland and Labrador	83
+New Glasgow	4558	-6265	Nova Scotia	77
+New Hazelton	5525	-12759	British Columbia	74
+New Hamburg	4338	-8070	Ontario	76
+New Horizons	4928	-12278	British Columbia	74
+New Victoria	4625	-6013	Nova Scotia	79
+Newmarket	4405	-7947	Ontario	76
+New Maryland	4590	-6668	New Brunswick	81
+New Minas	4507	-6447	Nova Scotia	77
+New-Richmond	4816	-6586	Quebec	76
+Newton	5357	-11342	Alberta	75
+Newton	4913	-12285	British Columbia	74
+Newtonbrook East	4379	-7941	Ontario	76
+Newtonbrook West	4379	-7943	Ontario	76
+New Toronto	4360	-7951	Ontario	76
+Niagara	4364	-7941	Ontario	76
+Niagara Falls	4310	-7907	Ontario	76
+Niagara-on-the-Lake	4326	-7909	Ontario	76
+Nicholas Denys	4770	-6588	New Brunswick	81
+Nicolet	4623	-7261	Quebec	76
+Nigadoo	4774	-6571	New Brunswick	81
+Nipawin	5337	-10400	Saskatchewan	80
+Nipigon	4902	-8827	Ontario	76
+Niverville	4961	-9704	Manitoba	82
+Nolan Hill	5118	-11417	Alberta	75
+Noonan	4597	-6653	New Brunswick	81
+Noons Creek	4929	-12282	British Columbia	74
+Norfolk County	4283	-8038	Ontario	76
+Norgate	4932	-12312	British Columbia	74
+Norris Arm	4908	-5525	Newfoundland and Labrador	83
+Norris Point	4953	-5788	Newfoundland and Labrador	83
+Normandin	4883	-7253	Quebec	76
+Norman's Cove-Long Cove	4757	-5367	Newfoundland and Labrador	83
+Norman Wells	6528	-12683	Northwest Territories	78
+Normanview	5048	-10466	Saskatchewan	80
+Normanview West	5048	-10468	Saskatchewan	80
+Normetal	4900	-7937	Quebec	76
+North Battleford	5278	-10830	Saskatchewan	86
+North Bay	4632	-7947	Ontario	76
+North Central	5046	-10463	Saskatchewan	80
+North Cowichan	4884	-12369	British Columbia	74
+North Delta	4917	-12292	British Columbia	74
+North Devon	4597	-6663	New Brunswick	81
+Northeast Regina	5048	-10461	Saskatchewan	80
+North End	4527	-6608	New Brunswick	81
+North Tetagouche	4764	-6576	New Brunswick	81
+North Glenmore	5100	-11411	Alberta	75
+North Glenora	5355	-11356	Alberta	75
+North Hanwell	4596	-6668	New Brunswick	81
+North Haven	5110	-11409	Alberta	75
+North Haven Upper	5110	-11408	Alberta	75
+North Head	4476	-6675	New Brunswick	81
+North Kamloops	5070	-12037	British Columbia	74
+Northmount	5360	-11348	Alberta	75
+Norton	4564	-6570	New Brunswick	81
+North Oyster/Yellow Point	4905	-12383	British Columbia	74
+North Park	5215	-10665	Saskatchewan	80
+North Park	4843	-12335	British Columbia	74
+North Perth	4373	-8097	Ontario	76
+North Preston	4475	-6346	Nova Scotia	77
+North Riverdale	4367	-7935	Ontario	76
+North Rustico	4645	-6332	Prince Edward Island	77
+North Saanich	4867	-12342	British Columbia	74
+North St.James Town	4367	-7938	Ontario	76
+North Sydney	4621	-6025	Nova Scotia	79
+North Vancouver	4932	-12307	British Columbia	74
+Northward	4347	-8048	Ontario	76
+North West River	5353	-6013	Newfoundland and Labrador	94
+Northwood	4839	-8928	Ontario	76
+Norway House	5398	-9783	Manitoba	82
+Norwood	4438	-7798	Ontario	76
+Norwood Queens	4934	-12308	British Columbia	74
+Notre-Dame-de-Grace	4548	-7361	Quebec	76
+Notre-Dame-de-l'Ile-Perrot	4537	-7393	Quebec	76
+Notre-Dame-des-Erables	4764	-6524	New Brunswick	81
+Notre-Dame-des-Prairies	4605	-7343	Quebec	76
+Notre-Dame-du-Lac	4675	-7905	Quebec	76
+Notre-Dame-du-Mont-Carmel	4602	-7508	Quebec	76
+Nouvelle-Arcadie	4670	-6536	New Brunswick	81
+Noyan	4507	-7330	Quebec	76
+Nutana	5212	-10666	Saskatchewan	80
+Nutana Park	5209	-10663	Saskatchewan	80
+Nutana Sector	5210	-10664	Saskatchewan	80
+Nutana Urban Centre	5210	-10661	Saskatchewan	80
+Oakalla	4923	-12298	British Columbia	74
+Oak Bay	4845	-12330	British Columbia	74
+Oaklands	4844	-12334	British Columbia	74
+Oakmount	4474	-6365	Nova Scotia	77
+Oakridge	4370	-7928	Ontario	76
+Oakridge	5097	-11413	Alberta	75
+Oakridge	4923	-12312	British Columbia	74
+Oakville	4345	-7968	Ontario	76
+Oakwood Village	4368	-7944	Ontario	76
+O'Connor-Parkview	4371	-7931	Ontario	76
+Ogden	5099	-11401	Alberta	75
+Ogilvie Ridge	5346	-11356	Alberta	75
+Ohsweken	4307	-8012	Ontario	76
+Oil Springs	4278	-8212	Ontario	76
+Ozerna	5362	-11345	Alberta	75
+Oka	4546	-7409	Quebec	76
+Okanagan Centre	5005	-11945	British Columbia	74
+Okanagan Falls	4935	-11957	British Columbia	74
+Okanagan Mission	4982	-11948	British Columbia	74
+Okotoks	5073	-11398	Alberta	75
+Oxbow	4923	-10217	Saskatchewan	80
+Oxford	4573	-6387	Nova Scotia	77
+Oxford	5362	-11355	Alberta	75
+Oxford Heights	4928	-12276	British Columbia	74
+Oxford House	5495	-9527	Manitoba	82
+Old East York	4370	-7934	Ontario	76
+Old Perlican	4808	-5301	Newfoundland and Labrador	83
+Olds	5178	-11410	Alberta	75
+O'Leary	4672	-6423	Prince Edward Island	77
+Oleskiw	5350	-11361	Alberta	75
+Oliver	4918	-11955	British Columbia	74
+Olympic Village	4927	-12311	British Columbia	74
+Omemee	4430	-7856	Ontario	76
+Orangeville	4392	-8010	Ontario	76
+Orillia	4461	-7942	Ontario	76
+Orleans	4546	-7550	Ontario	76
+Ormsby Place	5350	-11364	Alberta	75
+Ormstown	4513	-7400	Quebec	76
+Oromocto	4584	-6648	New Brunswick	81
+Oshawa	4390	-7885	Ontario	76
+Osgoode	4515	-7560	Ontario	76
+Osoyoos	4903	-11945	British Columbia	74
+Ottawa	4541	-7570	Ontario	76
+Ottawa South	4539	-7569	Ontario	76
+Otterburn Park	4553	-7322	Quebec	76
+Ottewell	5353	-11343	Alberta	75
+Outlook	5149	-10706	Saskatchewan	86
+Outremont	4552	-7361	Quebec	76
+Owen Sound	4457	-8094	Ontario	76
+Overlanders	5358	-11338	Alberta	75
+Oyama	5012	-11937	British Columbia	74
+Oyster River	4987	-12513	British Columbia	74
+Pacific Heights	5213	-10674	Saskatchewan	80
+Paddle Prairie	5795	-11749	Alberta	75
+Paisley	4431	-8127	Ontario	76
+Paquetville	4767	-6510	New Brunswick	81
+Palliser	5096	-11411	Alberta	75
+Palmerston-Little Italy	4366	-7942	Ontario	76
+Pangnirtung	6615	-6570	Nunavut	88
+Panorama Hills	5115	-11408	Alberta	75
+Paper Mill Lake	4471	-6368	Nova Scotia	77
+Papineauville	4562	-7502	Quebec	76
+Paradise	4753	-5288	Newfoundland and Labrador	83
+Parc-Boutin	4529	-7326	Quebec	76
+Parc-Extension	4553	-7363	Quebec	76
+Paris	4320	-8038	Ontario	76
+Parkallen	5350	-11352	Alberta	75
+Parkdale	4625	-6312	Prince Edward Island	77
+Parkdale	5357	-11347	Alberta	75
+Parkdale	5106	-11414	Alberta	75
+Parkdale	4839	-8931	Ontario	76
+Parkhill	4316	-8168	Ontario	76
+Parkhill	5102	-11407	Alberta	75
+Parkland	5091	-11402	Alberta	75
+Park Ridge	4930	-12276	British Columbia	74
+Parkridge	5212	-10675	Saskatchewan	80
+Parksville	4932	-12432	British Columbia	74
+Parkton	4609	-6480	New Brunswick	81
+Parkway	4931	-12297	British Columbia	74
+Parkview	5352	-11357	Alberta	75
+Parkwoods-Donalda	4376	-7933	Ontario	76
+Parrsboro	4541	-6433	Nova Scotia	77
+Parry Sound	4535	-8004	Ontario	76
+Pasadena	4902	-5760	Newfoundland and Labrador	83
+Patterson	5106	-11417	Alberta	75
+Patricia Heights	5351	-11360	Alberta	75
+Patrick Fogarty Catholic Secondary School	4463	-7943	Ontario	76
+Peace River	5624	-11729	Alberta	75
+Peachland	4977	-11975	British Columbia	74
+Pearlgate	4750	-5280	Newfoundland and Labrador	83
+Pelican Narrows	5517	-10293	Saskatchewan	80
+Pelmo Park-Humberlea	4372	-7953	Ontario	76
+Pemberton	5032	-12280	British Columbia	74
+Pemberton Heights	4933	-12311	British Columbia	74
+Pembina	5360	-11355	Alberta	75
+Pembroke	4582	-7712	Ontario	76
+Penbrooke Meadows	5105	-11393	Alberta	75
+Penetanguishene	4478	-7992	Ontario	76
+Pennfield	4510	-6674	New Brunswick	81
+Penhold	5213	-11387	Alberta	75
+Penobsquis	4578	-6538	New Brunswick	81
+Penticton	4948	-11959	British Columbia	74
+Pepper Creek	4595	-6659	New Brunswick	81
+Perce	4849	-6430	Quebec	76
+Perth	4490	-7625	Ontario	76
+Perth-Andover	4674	-6770	New Brunswick	81
+Petawawa	4589	-7728	Ontario	76
+Peterborough	4430	-7832	Ontario	76
+Peterview	4912	-5535	Newfoundland and Labrador	83
+Petitcodiac	4594	-6518	New Brunswick	81
+Petite-Bourgogne	4549	-7357	Quebec	76
+Petit-Rocher	4778	-6572	New Brunswick	81
+Petit-Rocher-Nord	4781	-6573	New Brunswick	81
+Petrolia	4288	-8215	Ontario	76
+Petty Harbour-Maddox Cove	4747	-5271	Newfoundland and Labrador	83
+Pickering	4390	-7913	Ontario	76
+Picton	4400	-7715	Ontario	76
+Pictou	4568	-6271	Nova Scotia	77
+Pictou Landing	4567	-6268	Nova Scotia	77
+Picture Butte	4988	-11279	Alberta	75
+Piedmont	4590	-7413	Quebec	76
+Pierrefonds	4546	-7389	Quebec	76
+Pierrefonds-Roxboro	4550	-7384	Quebec	76
+Pierreville	4607	-7281	Quebec	76
+Pilot Butte	5048	-10442	Saskatchewan	80
+Pincher Creek	4948	-11395	Alberta	75
+Pincourt	4538	-7398	Quebec	76
+Pine Falls	5057	-9622	Manitoba	82
+Pineridge	5107	-11395	Alberta	75
+Pioneer Park	4339	-8044	Ontario	76
+Pitt Meadows	4922	-12269	British Columbia	74
+Placentia	4723	-5396	Newfoundland and Labrador	83
+Plantagenet	4553	-7499	Ontario	76
+Plaster Rock	4691	-6739	New Brunswick	81
+Plattsville	4331	-8062	Ontario	76
+Playter Estates-Danforth	4368	-7935	Ontario	76
+Pleasant Hill	5213	-10670	Saskatchewan	80
+Pleasantside	4929	-12285	British Columbia	74
+Pleasant View	4379	-7934	Ontario	76
+Pleasantview	5349	-11351	Alberta	75
+Pleasantville	4759	-5268	Newfoundland and Labrador	83
+Plessisville	4622	-7176	Quebec	76
+Pohenegamook	4746	-6923	Quebec	76
+Point de Bute	4590	-6424	New Brunswick	81
+Pointe-a-la-Croix	4802	-6668	Quebec	76
+Pointe-Calumet	4550	-7397	Quebec	76
+Pointe-Claire	4545	-7382	Quebec	76
+Pointe-du-Chene	4624	-6452	New Brunswick	81
+Pointe-du-Lac	4850	-7178	Quebec	76
+Pointe-Saint-Charles	4548	-7355	Quebec	76
+Pointe-Verte	4785	-6577	New Brunswick	81
+Point Leamington	4933	-5540	Newfoundland and Labrador	83
+Point McKay	5106	-11415	Alberta	75
+Pollard Meadows	5345	-11341	Alberta	75
+Pond Inlet	7270	-7796	Nunavut	88
+Ponoka	5268	-11358	Alberta	75
+Pont Rouge	4888	-7208	Quebec	76
+Pont-Rouge	4675	-7170	Quebec	76
+Pont-Viau	4557	-7369	Quebec	76
+Popcorn House	4342	-8030	Ontario	76
+Popkum	4920	-12174	British Columbia	74
+Portage la Prairie	4997	-9829	Manitoba	82
+Port Alberni	4924	-12480	British Columbia	74
+Port Alice	5038	-12745	British Columbia	74
+Port Haney	4921	-12260	British Columbia	74
+Port Hardy	5072	-12749	British Columbia	74
+Port au Choix	5072	-5736	Newfoundland and Labrador	83
+Port Hawkesbury	4562	-6136	Nova Scotia	79
+Port Blandford	4835	-5416	Newfoundland and Labrador	83
+Port Carling	4512	-7958	Ontario	76
+Port-Cartier	5003	-6687	Quebec	76
+Port Coquitlam	4927	-12277	British Columbia	74
+Port Colborne	4290	-7923	Ontario	76
+Port de Grave	4759	-5321	Newfoundland and Labrador	83
+Port Elgin	4444	-8139	Ontario	76
+Porters Lake	4474	-6331	Nova Scotia	77
+Portland Estates	4466	-6352	Nova Scotia	77
+Portland Hills	4466	-6350	Nova Scotia	77
+Port McNeill	5059	-12709	British Columbia	74
+Port Moody	4928	-12282	British Columbia	74
+Port Morien	4613	-5987	Nova Scotia	79
+Portneuf	4669	-7189	Quebec	76
+Port Hood	4602	-6153	Nova Scotia	79
+Port Hope	4402	-7840	Ontario	76
+Port Perry	4411	-7894	Ontario	76
+Port Rowan	4262	-8047	Ontario	76
+Port Saunders	5065	-5730	Newfoundland and Labrador	83
+Port Stanley	4267	-8122	Ontario	76
+Port Wallace	4470	-6355	Nova Scotia	77
+Port Williams	4510	-6442	Nova Scotia	77
+Potter Greens	5352	-11367	Alberta	75
+Pouce Coupe	5572	-12014	British Columbia	90
+Pouch Cove	4777	-5276	Newfoundland and Labrador	83
+Powassan	4603	-7935	Ontario	76
+Powell River	4983	-12452	British Columbia	74
+Powerview	5057	-9620	Manitoba	82
+Prairie View	5048	-10469	Saskatchewan	80
+Preeceville	5195	-10267	Saskatchewan	80
+Preissac	4840	-7837	Quebec	76
+Prescott	4472	-7552	Ontario	76
+Preston	4472	-6343	Nova Scotia	77
+Preston Centre	4339	-8036	Ontario	76
+Preston Heights	4340	-8038	Ontario	76
+Prevost	4587	-7408	Quebec	76
+Prince Albert	5320	-10577	Saskatchewan	80
+Prince Charles	5358	-11353	Alberta	75
+Prince Edward	4400	-7725	Ontario	76
+Prince George	5392	-12275	British Columbia	74
+Prince Rupert	5356	-11352	Alberta	75
+Prince Rupert	5432	-13032	British Columbia	74
+Princess-Rosethorn	4367	-7954	Ontario	76
+Princeton	4946	-12051	British Columbia	74
+Princeville	4577	-6130	Nova Scotia	79
+Princeville	4617	-7187	Quebec	76
+Pritchard	5068	-11982	British Columbia	74
+Promontory	4910	-12194	British Columbia	74
+Provost	5235	-11027	Alberta	75
+Pugwash	4585	-6367	Nova Scotia	77
+Pump Hill	5097	-11410	Alberta	75
+Punjabi Market	4923	-12310	British Columbia	74
+Puntledge	4967	-12503	British Columbia	74
+Puvirnituq	6004	-7727	Quebec	76
+Rabbit Town	4596	-6665	New Brunswick	81
+Rabbittown	4757	-5272	Newfoundland and Labrador	83
+Radium Hot Springs	5062	-11607	British Columbia	75
+Ramsay	5104	-11404	Alberta	75
+Ramsay Heights	5348	-11358	Alberta	75
+Ranchero	5065	-11920	British Columbia	74
+Ranchlands	5112	-11418	Alberta	75
+Ranch Park	4926	-12281	British Columbia	74
+Rankin Inlet	6281	-9209	Nunavut	84
+Rhatigan Ridge	5347	-11359	Alberta	75
+Rawdon	4605	-7372	Quebec	76
+Raymond	4946	-11266	Alberta	75
+Raymore	5141	-10453	Saskatchewan	80
+Rayside-Balfour	4661	-8121	Ontario	76
+Red Carpet	5104	-11394	Alberta	75
+Redcliff	5008	-11078	Alberta	75
+Red Head	4525	-6600	New Brunswick	81
+Red Deer	5227	-11380	Alberta	75
+Red Lake	5102	-9383	Ontario	82
+Red Lake	5107	-9373	Ontario	82
+Redstone	5117	-11396	Alberta	75
+Regent Park	4366	-7936	Ontario	76
+Regent Park	5047	-10465	Saskatchewan	80
+Regina	5045	-10462	Saskatchewan	80
+Regina Beach	5079	-10498	Saskatchewan	80
+Reidville	4923	-5738	Newfoundland and Labrador	83
+Rexdale-Kipling	4372	-7957	Ontario	76
+Rexton	4665	-6488	New Brunswick	81
+Renfrew	4547	-7668	Ontario	76
+Renfrew	5106	-11404	Alberta	75
+Renfrew-Collingwood	4924	-12304	British Columbia	74
+Renfrew Heights	4925	-12303	British Columbia	74
+Repentigny	4574	-7345	Quebec	76
+Reserve Mines	4618	-6002	Nova Scotia	79
+Revelstoke	5100	-11820	British Columbia	74
+Richelieu	4544	-7325	Quebec	76
+Richfield	5347	-11346	Alberta	75
+Richford	5343	-11351	Alberta	75
+Richibucto	4668	-6488	New Brunswick	81
+Richmond	4567	-7215	Quebec	76
+Richmond	4518	-7583	Ontario	76
+Richmond	5103	-11411	Alberta	75
+Richmond	4917	-12314	British Columbia	74
+Richmond Heights	5215	-10664	Saskatchewan	80
+Richmond Hill	4387	-7944	Ontario	76
+Rideau Park	5102	-11407	Alberta	75
+Rideau Park	5348	-11350	Alberta	75
+Ridgetown	4244	-8189	Ontario	76
+Rigaud	4548	-7430	Quebec	76
+Riley Park	4924	-12309	British Columbia	74
+Rimbey	5263	-11424	Alberta	75
+Rimouski	4845	-6852	Quebec	76
+Rio Terrace	5351	-11359	Alberta	75
+Ripon	4578	-7510	Quebec	76
+Ritchie	5351	-11348	Alberta	75
+Riverbend	5098	-11401	Alberta	75
+Riverdale	5354	-11347	Alberta	75
+River Heights	5216	-10663	Saskatchewan	80
+River John	4575	-6305	Nova Scotia	77
+Rivers	5003	-10024	Manitoba	82
+Riversdale	5213	-10668	Saskatchewan	80
+Riverside East	4932	-12301	British Columbia	74
+Riverside West	4932	-12301	British Columbia	74
+River Springs	4928	-12277	British Columbia	74
+Riverview	4605	-6482	New Brunswick	81
+Riverwood	4926	-12274	British Columbia	74
+Riviere-Bleue	4743	-6904	Quebec	76
+Riviere-des-Prairies-Pointe-aux-Trembles	4564	-7358	Quebec	76
+Riviere-du-Loup	4783	-6954	Quebec	76
+Riviere-du-Nord	4772	-6518	New Brunswick	81
+Riviere-Ouelle	4743	-7002	Quebec	76
+Riviere-Rouge	4642	-7487	Quebec	76
+Riviere-Verte	4732	-6814	New Brunswick	81
+Robert's Arm	4948	-5581	Newfoundland and Labrador	83
+Roberts Creek	4942	-12365	British Columbia	74
+Robertville	4770	-6577	New Brunswick	81
+Roberval	4852	-7223	Quebec	76
+Roblin	5123	-10136	Manitoba	82
+Rockcliffe Park	4545	-7568	Ontario	76
+Rockcliffe-Smythe	4367	-7949	Ontario	76
+Rock Forest	4536	-7200	Quebec	76
+Rockingham	4467	-6364	Nova Scotia	77
+Rock Island	4501	-7210	Quebec	76
+Rockland	4842	-12334	British Columbia	74
+Rockway	4344	-8046	Ontario	76
+Rockwood	4362	-8014	Ontario	76
+Rocky Harbour	4960	-5792	Newfoundland and Labrador	83
+Rocky Mountain House	5237	-11492	Alberta	75
+Rocky Ridge	5114	-11424	Alberta	75
+Roddickton	5087	-5613	Newfoundland and Labrador	83
+Rogersville	4673	-6543	New Brunswick	81
+Roxboro	4551	-7381	Quebec	76
+Roxton Pond	4548	-7267	Quebec	76
+Roncesvalles	4365	-7945	Ontario	76
+Rosscarrock	5104	-11415	Alberta	75
+Rossdale	5353	-11349	Alberta	75
+Rosedale	4918	-12180	British Columbia	74
+Rosedale	5106	-11408	Alberta	75
+Rosedale-Moore Park	4368	-7938	Ontario	76
+Rose Hill	5063	-12026	British Columbia	74
+Rosemere	4563	-7380	Quebec	76
+Rosemont	5108	-11409	Alberta	75
+Rosemont-La Petite-Patrie	4554	-7361	Quebec	76
+Rosemont-Mount Royal	5046	-10466	Saskatchewan	80
+Rosemount	4346	-8046	Ontario	76
+Rosetown	5155	-10800	Saskatchewan	86
+Rosewood	5209	-10655	Saskatchewan	80
+Rossland	4908	-11780	British Columbia	74
+Rosslyn	5360	-11350	Alberta	75
+Rosthern	5267	-10633	Saskatchewan	80
+Rothesay	4538	-6597	New Brunswick	81
+Rouge	4380	-7917	Ontario	76
+Rougemont	4543	-7305	Quebec	76
+Rouyn-Noranda	4824	-7902	Quebec	76
+Royal Gardens	5348	-11353	Alberta	75
+Royal Oak	5114	-11422	Alberta	75
+Royal Oak	4848	-12338	British Columbia	74
+Royston	4965	-12495	British Columbia	74
+Rundle	5107	-11397	Alberta	75
+Rundle Heights	5356	-11339	Alberta	75
+Runnymede-Bloor West Village	4366	-7949	Ontario	76
+Rural East-Country Squire	4352	-8050	Ontario	76
+Rural North East South Sturgeon	5362	-11333	Alberta	75
+Rural Saanich	4850	-12343	British Columbia	74
+Rusagonis	4580	-6662	New Brunswick	81
+Russell	4525	-7537	Ontario	76
+Russell Lake	4466	-6353	Nova Scotia	77
+Ruskin	4920	-12243	British Columbia	74
+Rustic	4371	-7950	Ontario	76
+Rutherford	5342	-11353	Alberta	75
+Rutland	4990	-11939	British Columbia	74
+Rutland Park	5102	-11414	Alberta	75
+Rycroft	5575	-11872	Alberta	75
+Ryder Lake	4910	-12188	British Columbia	74
+Sackville	4590	-6437	New Brunswick	81
+Sacre-Coeur	4823	-6980	Quebec	76
+Shad Bay	4452	-6379	Nova Scotia	77
+Saddle Ridge	5113	-11395	Alberta	75
+Shaganappi	5104	-11413	Alberta	75
+Sage Hill	5118	-11414	Alberta	75
+Saguenay	4842	-7107	Quebec	76
+Sahali	5065	-12033	British Columbia	74
+Saint-Adolphe-d'Howard	4597	-7433	Quebec	76
+Saint-Agapit	4656	-7144	Quebec	76
+Saint-Alexandre	5003	-6686	Quebec	76
+Saint-Alexandre	4550	-7575	Quebec	76
+Saint-Amable	4565	-7330	Quebec	76
+Saint-Ambroise	4855	-7132	Quebec	76
+Saint-Ambroise	4608	-7356	Quebec	76
+Saint-Andre	4768	-6972	Quebec	76
+Saint-Andre-Avellin	4572	-7507	Quebec	76
+Saint Andrews	4507	-6705	New Brunswick	81
+Saint-Anselme	4606	-6471	New Brunswick	81
+Saint-Anselme	4663	-7097	Quebec	76
+Saint-Antoine	4636	-6475	New Brunswick	81
+Saint-Antoine-de-Tilly	4666	-7157	Quebec	76
+Saint-Apollinaire	4661	-7151	Quebec	76
+Saint-Augustin	5123	-5865	Quebec	91
+Saint-Augustin-de-Desmaures	4674	-7145	Quebec	76
+Saint-Barnabe-Sud	4573	-7292	Quebec	76
+Saint-Basile	4739	-6827	New Brunswick	81
+Saint-Basile-le-Grand	4553	-7328	Quebec	76
+Saint-Bernard-de-l'Ile-aux-Coudres	4707	-7054	Quebec	76
+Saint-Boniface	4650	-7598	Quebec	76
+Saint-Bruno	4847	-7165	Quebec	76
+Saint-Bruno-de-Guigues	4747	-7943	Quebec	76
+Saint-Bruno-de-Montarville	4553	-7335	Quebec	76
+Saint-Canut	4572	-7408	Quebec	76
+Saint-Charles	4570	-7355	Quebec	76
+Saint-Charles-Borromee	4605	-7347	Quebec	76
+Saint-Charles-de-Bourget	4857	-7137	Quebec	76
+Saint-Celestin	4622	-7243	Quebec	76
+Saint-Cesaire	4542	-7300	Quebec	76
+Saint-Come--Liniere	4607	-7052	Quebec	76
+Saint-Constant	4537	-7357	Quebec	76
+Saint-Cyrille-de-Wendover	4593	-7243	Quebec	76
+Saint-Damase	4553	-7300	Quebec	76
+Saint-Denis-sur-Richelieu	4578	-7315	Quebec	76
+Saint-Donat-de-Montcalm	4632	-7422	Quebec	76
+Sainte-Adele	4595	-7413	Quebec	76
+Sainte-Agathe-des-Monts	4605	-7428	Quebec	76
+Sainte-Anne-de-Bellevue	4541	-7395	Quebec	76
+Sainte-Anne-de-la-Perade	4658	-7220	Quebec	76
+Sainte-Anne-de-Madawaska	4725	-6803	New Brunswick	81
+Sainte-Anne-des-Monts	4912	-6649	Quebec	76
+Sainte-Anne-des-Plaines	4576	-7381	Quebec	76
+Sainte-Beatrix	4620	-7362	Quebec	76
+Sainte-Catherine	4540	-7358	Quebec	76
+Sainte-Catherine	4632	-7257	Quebec	76
+Sainte Catherine de la Jacques Cartier	4685	-7162	Quebec	76
+Sainte-Cecile	4785	-6466	New Brunswick	81
+Sainte-Claire	4660	-7086	Quebec	76
+Sainte-Clotilde-de-Horton	4598	-7223	Quebec	76
+Sainte-Croix	4513	-7280	Quebec	76
+Saint-Edouard	4523	-7352	Quebec	76
+Sainte-Foy	4678	-7129	Quebec	76
+Sainte-Genevieve-de-Batiscan	4653	-7234	Quebec	76
+Sainte-Helene-de-Kamouraska	4759	-6973	Quebec	76
+Sainte-Jeanne-d'Arc	4887	-7208	Quebec	76
+Sainte-Julie	4558	-7333	Quebec	76
+Sainte-Julienne	4597	-7372	Quebec	76
+Saint Helen's Park	4919	-12287	British Columbia	74
+Saint-Elie-de-Caxton	4648	-7297	Quebec	76
+Sainte-Elisabeth	4610	-7335	Quebec	76
+Saint-Elzear	4560	-7373	Quebec	76
+Sainte-Madeleine	4560	-7310	Quebec	76
+Sainte-Marguerite-du-Lac-Masson	4603	-7407	Quebec	76
+Sainte-Marie	4643	-7101	Quebec	76
+Sainte-Marie-Saint-Raphael	4778	-6457	New Brunswick	81
+Sainte-Marthe-sur-le-Lac	4553	-7393	Quebec	76
+Sainte-Martine	4525	-7380	Quebec	76
+Saint-Emile-de-Suffolk	4593	-7492	Quebec	76
+Sainte-Monique	4873	-7185	Quebec	76
+Saint-Henri	4669	-7107	Quebec	76
+Saint-Henri	4547	-7360	Quebec	76
+Saint-Theophile	4593	-7048	Quebec	76
+Sainte-Perpetue	4706	-6993	Quebec	76
+Saint-Ephrem-de-Beauce	4607	-7095	Quebec	76
+Saint-Hermenegilde	4510	-7167	Quebec	76
+Sainte-Sophie	4582	-7390	Quebec	76
+Saint-Esprit	4590	-7367	Quebec	76
+Sainte-Thecle	4682	-7250	Quebec	76
+Sainte-Therese	4564	-7383	Quebec	76
+Saint-Eustache	4556	-7391	Quebec	76
+Saint-Faustin	4612	-7448	Quebec	76
+Saint-Felicien	4865	-7245	Quebec	76
+Saint-Felix-de-Valois	4617	-7343	Quebec	76
+Saint-Flavien	4651	-7160	Quebec	76
+Saint-Gabriel	4630	-7338	Quebec	76
+Saint-Gabriel-Lalemant	4738	-6993	Quebec	76
+Saint-Gedeon	4850	-7177	Quebec	76
+Saint-Georges	4611	-7067	Quebec	76
+Saint-Germain-de-Grantham	4583	-7257	Quebec	76
+Saint-Ignace	4670	-6508	New Brunswick	81
+Saint-Hippolyte	4593	-7402	Quebec	76
+Saint Irenee and Alderwood	4750	-6499	New Brunswick	81
+Saint-Isidore	4743	-7930	Quebec	76
+Saint-Isidore	4756	-6504	New Brunswick	81
+Saint-Tite	4673	-7257	Quebec	76
+Saint-Jacques-le-Mineur	4528	-7342	Quebec	76
+Saint-Jean-Baptiste	4538	-7401	Quebec	76
+Saint-Jean-de-Matha	4623	-7353	Quebec	76
+Saint-Jean-sur-Richelieu	4531	-7326	Quebec	76
+Saint-Jerome	4578	-7400	Quebec	76
+Saint John	4527	-6606	New Brunswick	81
+Saint John East	4529	-6604	New Brunswick	81
+Saint John West	4526	-6608	New Brunswick	81
+Saint-Joseph	4596	-7322	Quebec	76
+Saint-Joseph-de-Beauce	4630	-7087	Quebec	76
+Saint-Joseph-de-Coleraine	4597	-7137	Quebec	76
+Saint-Joseph-de-Sorel	4603	-7312	Quebec	76
+Saint-Joseph-du-Lac	4553	-7400	Quebec	76
+Saint-Zotique	4525	-7425	Quebec	76
+Saint-Quentin	4751	-6739	New Brunswick	81
+Saint-Lazare	4540	-7413	Quebec	76
+Saint-Lambert-de-Lauzon	4659	-7121	Quebec	76
+Saint-Laurent	4550	-7367	Quebec	76
+Saint-Leolin	4777	-6517	New Brunswick	81
+Saint-Leonard	4559	-7360	Quebec	76
+Saint-Leonard	4716	-6792	New Brunswick	81
+Saint-Leonard-d'Aston	4611	-7237	Quebec	76
+Saint-Liboire	4565	-7276	Quebec	76
+Saint-Lin-Laurentides	4585	-7377	Quebec	76
+Saint-Louis de Kent	4674	-6497	New Brunswick	81
+Saint-Louis-de-Terrebonne	4570	-7379	Quebec	76
+Saint-Louis-du-Ha Ha	4767	-6898	Quebec	76
+Saint-Marc-des-Carrieres	4668	-7205	Quebec	76
+Saint-Mathieu	4532	-7352	Quebec	76
+Saint-Mathieu-de-Rioux	4818	-6899	Quebec	76
+Saint-Michel	4557	-7362	Quebec	76
+Saint-Michel-des-Saints	4668	-7392	Quebec	76
+Saint-Narcisse	4656	-7247	Quebec	76
+Saint-Norbert	4617	-7331	Quebec	76
+Saint-Thomas	4602	-7335	Quebec	76
+Saint-Onesime-d'Ixworth	4733	-6998	Quebec	76
+Saint-Honore	4853	-7108	Quebec	76
+Saint-Pacome	4740	-6995	Quebec	76
+Saint-Pamphile	4696	-6978	Quebec	76
+Saint-Pascal	4752	-6980	Quebec	76
+Saint-Pie	4550	-7291	Quebec	76
+Saint-Pierre-de-Veronne-a-Pike-River	4512	-7307	Quebec	76
+Saint-Philippe	4538	-7348	Quebec	76
+Saint-Placide	4553	-7420	Quebec	76
+Saint-Prime	4859	-7234	Quebec	76
+Saint-Raphael	4625	-7602	Quebec	76
+Saint-Raphael	4680	-7076	Quebec	76
+Saint-Raymond	4547	-7361	Quebec	76
+Saint-Remi	4527	-7362	Quebec	76
+Saint-Roch-de-l'Achigan	4586	-7359	Quebec	76
+Saint-Roch-des-Aulnaies	4731	-7018	Quebec	76
+Saint Romuald	4676	-7124	Quebec	76
+Saint-Rosaire	4616	-7203	Quebec	76
+Saint-Sauveur	4589	-7418	Quebec	76
+Saint-Sauveur	4753	-6527	New Brunswick	81
+Saint-Sauveur-des-Monts	4590	-7417	Quebec	76
+Saint-Simeon	4784	-6988	Quebec	76
+Saint-Simon	4774	-6484	New Brunswick	81
+Saint-Ubalde	4675	-7227	Quebec	76
+Saint-Hubert	4550	-7342	Quebec	76
+Saint-Ulric	4879	-6770	Quebec	76
+Saint-Valere	4607	-7210	Quebec	76
+Saint-Victor	4561	-7352	Quebec	76
+Saint-Vincent-de-Paul	4562	-7365	Quebec	76
+Saint-Hyacinthe	4563	-7296	Quebec	76
+Sakaw	5344	-11343	Alberta	75
+Salaberry-de-Valleyfield	4525	-7413	Quebec	76
+Salisbury	4604	-6505	New Brunswick	81
+Salmo	4920	-11728	British Columbia	74
+Salmon Arm	5070	-11927	British Columbia	74
+Salmon Cove	4778	-5316	Newfoundland and Labrador	83
+Saltair	4895	-12377	British Columbia	74
+Salluit	6220	-7564	Quebec	76
+Sandstone Valley	5114	-11409	Alberta	75
+Saanich	4855	-12337	British Columbia	74
+Saanich Core	4845	-12337	British Columbia	74
+Saanichton	4860	-12342	British Columbia	74
+Sanikiluaq	5654	-7923	Nunavut	88
+Sanirajak	6879	-8124	Nunavut	88
+Shannon	4688	-7151	Quebec	76
+Sapperton	4923	-12289	British Columbia	74
+Saprae Creek	5665	-11114	Alberta	75
+Sharbot Lake	4477	-7669	Ontario	76
+Sardis	4913	-12195	British Columbia	74
+Sarnia	4298	-8240	Ontario	76
+Saskatoon	5213	-10667	Saskatchewan	80
+Satoo	5345	-11346	Alberta	75
+Shaughnessy	4925	-12313	British Columbia	74
+Sault Ste. Marie	4652	-8433	Ontario	76
+Saumarez	4750	-6494	New Brunswick	81
+Shaunavon	4965	-10842	Saskatchewan	86
+Shawville	4560	-7648	Quebec	76
+Shawinigan	4657	-7275	Quebec	76
+Shawnee Slopes	5093	-11408	Alberta	75
+Shawnessy	5091	-11408	Alberta	75
+Shawnigan Lake	4865	-12364	British Columbia	74
+Savona	5075	-12084	British Columbia	74
+Sayabec	4856	-6769	Quebec	76
+Scarboro	5104	-11410	Alberta	75
+Scarborough Village	4374	-7922	Ontario	76
+Scenic Acres	5112	-11422	Alberta	75
+Schmidtville	4464	-6358	Nova Scotia	77
+Schonsee	5363	-11345	Alberta	75
+Scott	4982	-7458	Quebec	76
+Scotch Creek	5090	-11945	British Columbia	74
+Scott Creek	4929	-12281	British Columbia	74
+Scotchtown	4624	-6010	Nova Scotia	79
+Schreiber	4881	-8726	Ontario	76
+Seafair	4915	-12318	British Columbia	74
+Seaforth	4355	-8140	Ontario	76
+Shea Heights	4755	-5271	Newfoundland and Labrador	83
+Seal Cove	4465	-6684	New Brunswick	81
+Shearwater	4463	-6351	Nova Scotia	77
+Seaview	4928	-12287	British Columbia	74
+Sechelt	4948	-12376	British Columbia	74
+Second Street	4922	-12292	British Columbia	74
+Secord	5353	-11370	Alberta	75
+Shediac	4622	-6454	New Brunswick	81
+Shediac Cape	4623	-6457	New Brunswick	81
+Shediac Bridge-Shediac River	4627	-6460	New Brunswick	81
+Sexsmith	5535	-11879	Alberta	75
+Shelbourne	4845	-12333	British Columbia	74
+Shellbrook	5322	-10640	Saskatchewan	80
+Shelburne	4376	-6532	Nova Scotia	77
+Shelburne	4408	-8020	Ontario	76
+Selkirk	5014	-9688	Manitoba	82
+Shellmont	4913	-12310	British Columbia	74
+Senneterre	4839	-7724	Quebec	76
+Shenley	4600	-7083	Quebec	76
+Sentinel Hill	4934	-12315	British Columbia	74
+Sept-Iles	5020	-6638	Quebec	76
+Sherbrooke	4540	-7190	Quebec	76
+Sherbrooke	5358	-11355	Alberta	75
+Sherwood	4627	-6313	Prince Edward Island	77
+Sherwood	5353	-11358	Alberta	75
+Sherwood	5116	-11415	Alberta	75
+Sherwood Heights	4468	-6367	Nova Scotia	77
+Sherwood-McCarthy	5049	-10468	Saskatchewan	80
+Sherwood Park	5352	-11332	Alberta	75
+Sesame Park	4752	-5276	Newfoundland and Labrador	83
+Sheshatshiu	5352	-6015	Newfoundland and Labrador	94
+Sheet Harbour	4492	-6253	Nova Scotia	77
+Seton	5087	-11395	Alberta	75
+Seymour Heights	4932	-12300	British Columbia	74
+Sicamous	5083	-11899	British Columbia	74
+Sidney	4865	-12340	British Columbia	74
+Sifton Park	5359	-11341	Alberta	75
+Signal Hill	5102	-11417	Alberta	75
+Signal Hill	4757	-5269	Newfoundland and Labrador	83
+Six Mile	4846	-12346	British Columbia	74
+Shilo	4981	-9965	Manitoba	82
+Silverado	5088	-11407	Alberta	75
+Silver Berry	5346	-11338	Alberta	75
+Silver Heights	4344	-8031	Ontario	76
+Silver Falls	4530	-6602	New Brunswick	81
+Silverspring	5216	-10659	Saskatchewan	80
+Silver Springs	5110	-11419	Alberta	75
+Silverwood	4597	-6676	New Brunswick	81
+Silverwood Heights	5218	-10662	Saskatchewan	80
+Simcoe	4283	-8030	Ontario	76
+Sion	4902	-11849	British Columbia	74
+Sioux Lookout	5010	-9192	Ontario	82
+Sioux Lookout	5007	-9198	Ontario	82
+Shippagan	4774	-6471	New Brunswick	81
+Skatepark	4425	-7694	Ontario	76
+Skidegate	5327	-13199	British Columbia	74
+Skowkale 10	4914	-12194	British Columbia	74
+Squamish	4970	-12316	British Columbia	74
+Skyline Acres	4593	-6664	New Brunswick	81
+Skyrattler	5345	-11352	Alberta	75
+Skyview Ranch	5116	-11396	Alberta	75
+Slave Lake	5528	-11477	Alberta	75
+Sliammon	4990	-12461	British Columbia	74
+Smith Creek	4985	-11962	British Columbia	74
+Smithers	5478	-12717	British Columbia	74
+Smiths Falls	4490	-7602	Ontario	76
+Smoky Lake	5412	-11247	Alberta	75
+Smooth Rock Falls	4928	-8163	Ontario	76
+Snowdon	4549	-7363	Quebec	76
+Snow Lake	5488	-10004	Manitoba	82
+Sointula	5063	-12702	British Columbia	74
+Sooke	4837	-12373	British Columbia	74
+Somerset	5090	-11409	Alberta	75
+Sorel-Tracy	4604	-7311	Quebec	76
+Souris	4635	-6225	Prince Edward Island	77
+Souris	4962	-10026	Manitoba	82
+South Arm	4914	-12312	British Columbia	74
+South Bar	4620	-6020	Nova Scotia	79
+South Bay	4526	-6614	New Brunswick	81
+South Calgary	5103	-11410	Alberta	75
+South Cambie	4925	-12312	British Columbia	74
+South Clearbrook	4904	-12233	British Columbia	74
+Southdale	4466	-6355	Nova Scotia	77
+Southdale	4343	-8049	Ontario	76
+South End	4915	-12393	British Columbia	74
+South End	4527	-6605	New Brunswick	81
+Southern Victoria	4677	-6772	New Brunswick	81
+South Terwillegar	5344	-11358	Alberta	75
+Southey	5093	-10450	Saskatchewan	80
+South Granville	4926	-12314	British Columbia	74
+South Huron	4332	-8152	Ontario	76
+Southlands	4749	-5282	Newfoundland and Labrador	83
+South Lynnmour	4931	-12304	British Columbia	74
+South Parkdale	4364	-7944	Ontario	76
+South Pender Harbour	4962	-12402	British Columbia	74
+Southport	4623	-6310	Prince Edward Island	77
+South River	4752	-5328	Newfoundland and Labrador	83
+South River	4583	-7938	Ontario	76
+South Riverdale	4365	-7934	Ontario	76
+South Slope	4922	-12300	British Columbia	74
+South Surrey	4905	-12279	British Columbia	74
+Southview	5103	-11398	Alberta	75
+Southwood	5096	-11408	Alberta	75
+Southwood	4334	-8033	Ontario	76
+Southwood Park	4592	-6663	New Brunswick	81
+Spallumcheen	5040	-11922	British Columbia	74
+Spaniard's Bay	4762	-5328	Newfoundland and Labrador	83
+Spanish	4620	-8235	Ontario	76
+Sparwood	4973	-11489	British Columbia	75
+Spirit River	5578	-11884	Alberta	75
+Spring Garden	4464	-6358	Nova Scotia	77
+Springbank Hill	5103	-11419	Alberta	75
+Springbrook	5218	-11388	Alberta	75
+Springdale	4950	-5606	Newfoundland and Labrador	83
+Springfield Lake	4481	-6374	Nova Scotia	77
+Springhill	4565	-6405	Nova Scotia	77
+Spring Park	4625	-6314	Prince Edward Island	77
+Spruce Avenue	5356	-11350	Alberta	75
+Spruce Cliff	5105	-11414	Alberta	75
+Spruce Grove	5353	-11392	Alberta	75
+Spruce Meadows	4760	-5272	Newfoundland and Labrador	83
+Spryfield	4461	-6362	Nova Scotia	77
+St. Adolphe	4967	-9711	Manitoba	82
+St. Alban's	4787	-5585	Newfoundland and Labrador	83
+St. Albert	5363	-11364	Alberta	75
+St-Andre	4710	-6776	New Brunswick	81
+St. Andrew-Windfields	4376	-7938	Ontario	76
+St. Andrews Heights	5106	-11412	Alberta	75
+Stanley Park	4345	-8044	Ontario	76
+Stanstead	4501	-7209	Quebec	76
+Stanstead-Est	4510	-7205	Quebec	76
+St. Anthony	5137	-5560	Newfoundland and Labrador	83
+St-Bruno	4746	-6975	Quebec	76
+St. Catharines	4317	-7924	Ontario	76
+St. Claude	4966	-9834	Manitoba	82
+St. Clements	4352	-8065	Ontario	76
+Ste. Anne	4967	-9665	Manitoba	82
+Steinbach	4953	-9668	Manitoba	82
+Steinhauer	5346	-11351	Alberta	75
+Stellarton	4556	-6266	Nova Scotia	77
+Steeles	4381	-7933	Ontario	76
+Stephenville	4855	-5858	Newfoundland and Labrador	83
+Stephenville Crossing	4850	-5844	Newfoundland and Labrador	83
+Stettler	5232	-11272	Alberta	75
+Stewart	5594	-12999	British Columbia	74
+Steveston	4913	-12318	British Columbia	74
+Stewiacke	4513	-6335	Nova Scotia	77
+St. Francois Xavier	4991	-9754	Manitoba	82
+St. George	4513	-6683	New Brunswick	81
+St. George	4324	-8025	Ontario	76
+St. George's	4843	-5848	Newfoundland and Labrador	83
+Stillwater Lake	4470	-6384	Nova Scotia	77
+Stirling	4430	-7755	Ontario	76
+Stittsville	4525	-7592	Ontario	76
+St. Jacques-Coomb's Cove	4747	-5552	Newfoundland and Labrador	83
+St. Jacobs	4353	-8056	Ontario	76
+St. Jean Baptiste	4927	-9734	Manitoba	82
+St-Jean-Port-Joli	4721	-7027	Quebec	76
+St. John's	4756	-5271	Newfoundland and Labrador	83
+St. Lawrence	4692	-5540	Newfoundland and Labrador	83
+St. Lunaire-Griquet	5152	-5546	Newfoundland and Labrador	83
+St. Marys	4325	-8113	Ontario	76
+St. Thomas	4277	-8118	Ontario	76
+Stonebridge	5208	-10662	Saskatchewan	80
+Stonegate-Queensway	4364	-7950	Ontario	76
+Stonepark	4627	-6312	Prince Edward Island	77
+Stoneridge	4463	-6363	Nova Scotia	77
+Stonewall	5013	-9733	Manitoba	82
+Stoney Creek	4322	-7977	Ontario	76
+Stoney Point	4427	-7953	Ontario	76
+Stony Plain	5353	-11400	Alberta	75
+Stouffville	4397	-7925	Ontario	76
+St. Paul	5398	-11129	Alberta	75
+St. Peter's	4566	-6087	Nova Scotia	79
+Strait Shores	4609	-6408	New Brunswick	81
+Strathcona	5352	-11348	Alberta	75
+Strathcona	4928	-12309	British Columbia	74
+Strathcona Park	5105	-11418	Alberta	75
+Strathearn	5353	-11346	Alberta	75
+Stratford	4622	-6308	Prince Edward Island	77
+Stratford	4337	-8095	Ontario	76
+Strathmore	5105	-11339	Alberta	75
+Strathroy	4296	-8162	Ontario	76
+Strawberry Hill	4913	-12288	British Columbia	74
+Stride Hill	4921	-12296	British Columbia	74
+St. Stephen	4518	-6730	New Brunswick	81
+Sturgeon Falls	4637	-7992	Ontario	76
+St. Walburg	5364	-10920	Saskatchewan	86
+Suder Greens	5352	-11368	Alberta	75
+Summerford	4948	-5478	Newfoundland and Labrador	83
+Summerland	4960	-11967	British Columbia	74
+Summerlea	5352	-11362	Alberta	75
+Summerside	4639	-6379	Prince Edward Island	77
+Summerside	5342	-11346	Alberta	75
+Sunalta	5104	-11410	Alberta	75
+Sunbury-York South	4584	-6661	New Brunswick	81
+Suncrest	4922	-12302	British Columbia	74
+Sundance	5090	-11404	Alberta	75
+Sundre	5180	-11464	Alberta	75
+Sundridge	4577	-7940	Ontario	76
+Shuniah	4846	-8921	Ontario	76
+Shuniah Township	4852	-8911	Ontario	76
+Sun Peaks	5088	-11991	British Columbia	74
+Sunset	4922	-12310	British Columbia	74
+Sunset Acres	4469	-6349	Nova Scotia	77
+Sunset Acres	4598	-6668	New Brunswick	81
+Sunshine Gardens	4596	-6666	New Brunswick	81
+Sunshine Hills	4912	-12290	British Columbia	74
+Sunny Brae	4610	-6478	New Brunswick	81
+Sunnybrae	5077	-11927	British Columbia	74
+Sunny Corner	4695	-6582	New Brunswick	81
+Sunnyside	5106	-11408	Alberta	75
+Surrey	4911	-12283	British Columbia	74
+Surrey Centre	4912	-12275	British Columbia	74
+Surrey City Centre	4919	-12285	British Columbia	74
+Sussex	4572	-6551	New Brunswick	81
+Sussex Corner	4571	-6548	New Brunswick	81
+Sutherland	5214	-10660	Saskatchewan	80
+Sutton	4510	-7262	Quebec	76
+Swan Hills	5472	-11540	Alberta	75
+Swan River	5211	-10127	Manitoba	82
+Sweet Grass	5346	-11352	Alberta	75
+Swift Current	5028	-10780	Saskatchewan	86
+Sydenham	4457	-8080	Ontario	76
+Sydney	4614	-6018	Nova Scotia	79
+Sydney Forks	4606	-6030	Nova Scotia	79
+Sydney Mines	4624	-6022	Nova Scotia	79
+Sylvan Lake	5231	-11408	Alberta	75
+Taber	4979	-11215	Alberta	75
+Tabusintac	4733	-6501	New Brunswick	81
+Tadoussac	4815	-6972	Quebec	76
+Tamarack	5346	-11336	Alberta	75
+Thamesford	4306	-8100	Ontario	76
+Tam O'Shanter Ridge	4469	-6353	Nova Scotia	77
+Tam O'Shanter-Sullivan	4378	-7930	Ontario	76
+Tantramar	4593	-6440	New Brunswick	81
+Tappen	5078	-11934	British Columbia	74
+Taradale	5112	-11394	Alberta	75
+Tatamagouche	4572	-6330	Nova Scotia	77
+Tawa	5346	-11342	Alberta	75
+Tavistock	4332	-8083	Ontario	76
+Taylor	5615	-12068	British Columbia	90
+Taylor-Massey	4370	-7930	Ontario	76
+The Beaches	4367	-7930	Ontario	76
+Tecumseh	4232	-8288	Ontario	76
+The Glebe	4540	-7569	Ontario	76
+The Hamptons	5349	-11368	Alberta	75
+Telkwa	5470	-12705	British Columbia	74
+Temiscaming	4672	-7910	Quebec	76
+Temiskaming Shores	4749	-7972	Ontario	76
+Temple	5109	-11395	Alberta	75
+Templeton-Est	4549	-7559	Quebec	76
+The Pas	5382	-10124	Manitoba	82
+Terrace	5452	-12860	British Columbia	74
+Terrace Bay	4878	-8710	Ontario	76
+Terrace Heights	5354	-11343	Alberta	75
+Terra Losa	5353	-11362	Alberta	75
+Terra Nova	4917	-12319	British Columbia	74
+Terrasse-des-Pins	4586	-7407	Quebec	76
+Terrebonne	4570	-7365	Quebec	76
+Terence Bay	4447	-6372	Nova Scotia	77
+Terwillegar Towne	5345	-11358	Alberta	75
+Thessalon	4625	-8357	Ontario	76
+Tete Jaune	5298	-11951	British Columbia	74
+Thetford-Mines	4609	-7131	Quebec	76
+The Willows	5208	-10665	Saskatchewan	80
+Tide Head	4799	-6678	New Brunswick	81
+Tidnish	4599	-6401	Nova Scotia	77
+Tignish	4695	-6403	Prince Edward Island	77
+Tillicum	4845	-12340	British Columbia	74
+Tillsonburg	4286	-8073	Ontario	76
+Timberlea	4466	-6375	Nova Scotia	77
+Timmins	4847	-8133	Ontario	76
+Tingwick	4588	-7194	Quebec	76
+Tipaskan	5346	-11346	Alberta	75
+Tisdale	5285	-10405	Saskatchewan	80
+Thistletown-Beaumond Heights	4374	-7956	Ontario	76
+Tobermory	4525	-8167	Ontario	76
+Tobique Valley	4693	-6739	New Brunswick	81
+Tofield	5337	-11267	Alberta	75
+Tofino	4915	-12591	British Columbia	74
+Thompson	5574	-9786	Manitoba	82
+Thompson	4917	-12317	British Columbia	74
+Torbay	4767	-5273	Newfoundland and Labrador	83
+Thorncliff	5352	-11362	Alberta	75
+Thorncliffe	5110	-11407	Alberta	75
+Thorncliffe Park	4371	-7935	Ontario	76
+Thornhill	4460	-6361	Nova Scotia	77
+Thorold	4312	-7920	Ontario	76
+Toronto	4371	-7940	Ontario	76
+Thorsby	5323	-11405	Alberta	75
+Tottenham	4402	-7981	Ontario	76
+Townline	4906	-12236	British Columbia	74
+Town Plat	4596	-6665	New Brunswick	81
+Tracadie-Sheila	4751	-6492	New Brunswick	81
+Tracy	4568	-6668	New Brunswick	81
+Traders Cove	4994	-11951	British Columbia	74
+Trail	4910	-11770	British Columbia	74
+Three Hills	5170	-11327	Alberta	75
+Trenton	4562	-6264	Nova Scotia	77
+Three Rivers	4618	-6257	Prince Edward Island	77
+Three Rivers	4591	-6515	New Brunswick	81
+Tres-Saint-Redempteur	4543	-7438	Quebec	76
+Trinity Bay North	4852	-5307	Newfoundland and Labrador	83
+Trinity-Bellwoods	4365	-7941	Ontario	76
+Triton	4952	-5561	Newfoundland and Labrador	83
+Trois Pistoles	4812	-6917	Quebec	76
+Trois-Rivieres	4635	-7255	Quebec	76
+Trout River	4948	-5813	Newfoundland and Labrador	83
+Trumpeter Area	5359	-11368	Alberta	75
+Truro	4537	-6327	Nova Scotia	77
+Tsawwassen	4902	-12308	British Columbia	74
+Tsleil-Waututh	4931	-12298	British Columbia	74
+Tufts Cove	4468	-6360	Nova Scotia	77
+Tuxedo Park	5107	-11406	Alberta	75
+Tuktoyaktuk	6944	-13303	Northwest Territories	78
+Tumbler Ridge	5513	-12099	British Columbia	90
+Thunder Bay	4838	-8925	Ontario	76
+Turner Valley	5067	-11429	Alberta	75
+Thurso	4560	-7525	Quebec	76
+Tuscany	5112	-11424	Alberta	75
+Tweed	4448	-7732	Ontario	76
+Tweddle Place	5348	-11346	Alberta	75
+Twillingate	4965	-5476	Newfoundland and Labrador	83
+Twin Brooks	5344	-11353	Alberta	75
+Twin Creeks	4930	-12283	British Columbia	74
+Twin Lakes	5050	-10468	Saskatchewan	80
+Two Hills	5371	-11175	Alberta	75
+Tyndall	5008	-9666	Manitoba	82
+Ucluelet	4894	-12555	British Columbia	74
+UDistrict	4903	-12229	British Columbia	74
+Uxbridge	4410	-7912	Ontario	76
+Umiujaq	5655	-7655	Quebec	76
+Union Bay	4958	-12489	British Columbia	74
+Unity	5245	-10917	Saskatchewan	86
+Univercity	4928	-12291	British Columbia	74
+University	4366	-7940	Ontario	76
+University Downs	4348	-8049	Ontario	76
+University Endowment Lands	4926	-12324	British Columbia	74
+University Heights	5107	-11414	Alberta	75
+University Heights	5214	-10658	Saskatchewan	80
+University Heights Urban Centre	5215	-10658	Saskatchewan	80
+U of S Lands South Management Area	5213	-10662	Saskatchewan	80
+Upper Hammonds Plains	4475	-6384	Nova Scotia	77
+Upper Delbrook	4935	-12308	British Columbia	74
+Upper Island Cove	4765	-5321	Newfoundland and Labrador	83
+Upper Liard	6005	-12891	Yukon	89
+Upper Lonsdale	4934	-12307	British Columbia	74
+Upper Lynn	4935	-12302	British Columbia	74
+Upper Miramichi	4647	-6641	New Brunswick	81
+Upper Mount Royal	5103	-11408	Alberta	75
+Upper Sackville	4482	-6376	Nova Scotia	77
+Upper West Lynn	4933	-12304	British Columbia	74
+Uplands	5049	-10461	Saskatchewan	80
+Uptown	4921	-12292	British Columbia	74
+Uptown Fredericton	4594	-6667	New Brunswick	81
+Uptown Saint John	4527	-6606	New Brunswick	81
+Wabana	4763	-5295	Newfoundland and Labrador	83
+Wabasca-Desmarais	5597	-11385	Alberta	75
+Wabush	5290	-6687	Newfoundland and Labrador	94
+Wadena	5195	-10380	Saskatchewan	80
+Wainwright	5283	-11085	Alberta	75
+Wakaw	5265	-10573	Saskatchewan	80
+Wakefield	4567	-7583	Quebec	76
+Wallace Heights	4469	-6361	Nova Scotia	77
+Val-Brillant	4853	-6755	Quebec	76
+Valcourt	4550	-7232	Quebec	76
+Val-David	4603	-7422	Quebec	76
+Waldheim	5262	-10665	Saskatchewan	80
+Walden	5087	-11403	Alberta	75
+Val-des-Arbres	4560	-7368	Quebec	76
+Val-des-Monts	4565	-7567	Quebec	76
+Val-des-Sources	4577	-7193	Quebec	76
+Val-d'Or	4810	-7780	Quebec	76
+Vallee-des-Rivieres	4722	-6796	New Brunswick	81
+Vallee-Jonction	4637	-7092	Quebec	76
+Valemount	5283	-11925	British Columbia	74
+Valley East	4664	-8100	Ontario	76
+Valley Ridge	5110	-11426	Alberta	75
+Valley Waters	4567	-6584	New Brunswick	81
+Valleyview	5507	-11729	Alberta	75
+Walker	5342	-11343	Alberta	75
+Walkerton	4413	-8115	Ontario	76
+Val-Morin	4600	-7418	Quebec	76
+Walnut Grove	4916	-12264	British Columbia	74
+Walpole Island	4262	-8251	Ontario	76
+Walsh Acres-Lakeridge-Garden Ridge	5050	-10466	Saskatchewan	80
+Vancouver	4925	-12312	British Columbia	74
+Vanderhoof	5402	-12402	British Columbia	74
+Vanier	4544	-7566	Ontario	76
+Vanier	4343	-8045	Ontario	76
+Warren	5013	-9755	Manitoba	82
+Varennes	4568	-7343	Quebec	76
+Warfield	4910	-11775	British Columbia	74
+Warman	5232	-10657	Saskatchewan	80
+Varsity	5109	-11416	Alberta	75
+Varsity View	5212	-10664	Saskatchewan	80
+Warwick	4595	-7198	Quebec	76
+Wasaga Beach	4452	-8002	Ontario	76
+Waskaganish	5148	-7875	Quebec	76
+Waswanipi	4973	-7617	Quebec	76
+Waterdown	4333	-7988	Ontario	76
+Waterford	4293	-8028	Ontario	76
+Waterford Valley	4753	-5275	Newfoundland and Labrador	83
+Waterfront Communities-The Island	4363	-7938	Ontario	76
+Waterloo	4535	-7252	Quebec	76
+Waterloo	4347	-8052	Ontario	76
+Waterloo Row	4595	-6663	New Brunswick	81
+Watford	4295	-8188	Ontario	76
+Watrous	5167	-10547	Saskatchewan	80
+Watson Lake	6006	-12871	Yukon	89
+Vaudreuil-Dorion	4540	-7403	Quebec	76
+Vaughan	4384	-7950	Ontario	76
+Vauxhall	5007	-11212	Alberta	75
+Wawa	4799	-8477	Ontario	76
+Vavenby	5158	-11972	British Columbia	74
+Waverley	4478	-6360	Nova Scotia	77
+Wawota	4990	-10203	Saskatchewan	80
+Webber Greens	5353	-11368	Alberta	75
+Vedder Crossing	4910	-12197	British Columbia	74
+Wedgewood	4468	-6367	Nova Scotia	77
+Wedgewood	5512	-11877	Alberta	75
+Wedgewood Heights	5348	-11365	Alberta	75
+Weedon Centre	4571	-7146	Quebec	76
+Vegreville	5350	-11205	Alberta	75
+Weinlos	5346	-11341	Alberta	75
+Wexford/Maryvale	4375	-7930	Ontario	76
+Welland	4298	-7925	Ontario	76
+Welcome Beach	4948	-12389	British Columbia	74
+Wellesley	4348	-8076	Ontario	76
+Wellington	5360	-11355	Alberta	75
+Wellington	4922	-12404	British Columbia	74
+Wells	4539	-6593	New Brunswick	81
+Wembley	5515	-11914	Alberta	75
+Wendake	4686	-7136	Quebec	76
+Wendover	4557	-7513	Ontario	76
+Venise-en-Quebec	4508	-7313	Quebec	76
+Vercheres	4578	-7335	Quebec	76
+Verdun	4546	-7357	Quebec	76
+Vermilion	5335	-11086	Alberta	75
+Vermilion Bay	4986	-9339	Ontario	82
+Vernon	5027	-11927	British Columbia	74
+Westbrook Estates	5347	-11355	Alberta	75
+West Cambie	4918	-12312	British Columbia	74
+West Clayton	4913	-12272	British Columbia	74
+West End	4928	-12313	British Columbia	74
+West End	4920	-12293	British Columbia	74
+West End	5067	-12035	British Columbia	74
+West End	4844	-8925	Ontario	76
+Westfort	4837	-8929	Ontario	76
+Westgate	5104	-11416	Alberta	75
+West Hill	4377	-7918	Ontario	76
+West Hillhurst	5105	-11412	Alberta	75
+West Jasper Place	5354	-11358	Alberta	75
+West Kelowna	4986	-11958	British Columbia	74
+Westlake	5522	-11880	Alberta	75
+Westlock	5415	-11387	Alberta	75
+West Lorne	4260	-8160	Ontario	76
+West Lynn Terrace	4933	-12303	British Columbia	74
+West Meadowlark Park	5353	-11361	Alberta	75
+Westminster-Branson	4378	-7945	Ontario	76
+Westmorland Heights	4529	-6604	New Brunswick	81
+Westmount	4614	-6022	Nova Scotia	79
+Westmount	4548	-7360	Quebec	76
+Westmount	4346	-8053	Ontario	76
+Westmount	5213	-10669	Saskatchewan	80
+Westmount	5355	-11354	Alberta	75
+Westmount	4935	-12322	British Columbia	74
+Westmount	4465	-6361	Nova Scotia	77
+West Nipissing	4637	-7992	Ontario	76
+Weston	4370	-7952	Ontario	76
+Weston-Pellam Park	4367	-7946	Ontario	76
+Westphal	4469	-6354	Nova Scotia	77
+West Point Grey	4927	-12320	British Columbia	74
+Westridge	5351	-11361	Alberta	75
+Westridge	4928	-12295	British Columbia	74
+West Royalty	4626	-6316	Prince Edward Island	77
+West Springs	5106	-11420	Alberta	75
+West St. Paul	5001	-9714	Manitoba	82
+Westsyde	5077	-12035	British Columbia	74
+West Humber-Clairville	4372	-7960	Ontario	76
+Westvale	4344	-8056	Ontario	76
+West Vancouver	4933	-12316	British Columbia	74
+Westview	5215	-10670	Saskatchewan	80
+Westview Village	5355	-11370	Alberta	75
+Westville	4557	-6272	Nova Scotia	77
+Westwood	5358	-11350	Alberta	75
+Westwood Plateau	4930	-12279	British Columbia	74
+Wetaskiwin	5297	-11337	Alberta	75
+Weyburn	4967	-10385	Saskatchewan	80
+Weymontachie	4790	-7378	Quebec	76
+Whalley	4918	-12287	British Columbia	74
+Whatcom	4904	-12224	British Columbia	74
+Whisky Creek	4931	-12451	British Columbia	74
+Whistler	5012	-12295	British Columbia	74
+Whitbourne	4742	-5353	Newfoundland and Labrador	83
+Whitby	4388	-7893	Ontario	76
+Whitchurch-Stouffville	4400	-7932	Ontario	76
+White City	5043	-10437	Saskatchewan	80
+Whitecourt	5415	-11569	Alberta	75
+Whitehorn	5108	-11397	Alberta	75
+Whitehorse	6072	-13505	Yukon	89
+White Lake	5088	-11930	British Columbia	74
+White River	4859	-8528	Ontario	76
+White Rock	4902	-12280	British Columbia	74
+Whitmore Park	5040	-10461	Saskatchewan	80
+Whitney Pier	4616	-6019	Nova Scotia	79
+Whonnock	4918	-12247	British Columbia	74
+Whycocomagh	4598	-6112	Nova Scotia	79
+Vickers Park	4838	-8926	Ontario	76
+Victoria	4777	-5323	Newfoundland and Labrador	83
+Victoria	4844	-12335	British Columbia	74
+Victoria-Downtown	4843	-12336	British Columbia	74
+Victoria-Fraserview	4922	-12307	British Columbia	74
+Victoria Hills	4344	-8052	Ontario	76
+Victoria West	4843	-12338	British Columbia	74
+Victoria Village	4373	-7931	Ontario	76
+Victoriaville	4605	-7197	Quebec	76
+Victory Heights	4924	-12290	British Columbia	74
+Vieux-Montreal	4551	-7354	Quebec	76
+View Royal	4846	-12345	British Columbia	74
+Wihkwentowin	5354	-11352	Alberta	75
+Viking	5310	-11178	Alberta	75
+Wild Rose	5347	-11338	Alberta	75
+Wildwood	5211	-10659	Saskatchewan	80
+Wildwood	5105	-11415	Alberta	75
+Wildwood Lake	4469	-6350	Nova Scotia	77
+Ville-Emard	4545	-7360	Quebec	76
+Ville-Marie	4733	-7943	Quebec	76
+Ville-Marie	4550	-7357	Quebec	76
+Villeray-Saint-Michel-Parc-Extension	4556	-7361	Quebec	76
+Williams Lake	5214	-12214	British Columbia	74
+Williams Lake	4462	-6361	Nova Scotia	77
+Willingdon Heights	4928	-12301	British Columbia	74
+Wilkie	5242	-10870	Saskatchewan	86
+Willoughby	4913	-12268	British Columbia	74
+Willowdale	4377	-7940	Ontario	76
+Willowdale	4348	-8050	Ontario	76
+Willowdale	4465	-6348	Nova Scotia	77
+Willowdale East	4377	-7940	Ontario	76
+Willowdale West	4377	-7943	Ontario	76
+Willowgrove	5215	-10655	Saskatchewan	80
+Willow Park	5096	-11406	Alberta	75
+Willowridge-Martingrove-Richview	4368	-7955	Ontario	76
+Winchester	4508	-7535	Ontario	76
+Windermere	5344	-11362	Alberta	75
+Windridge	4931	-12300	British Columbia	74
+Windsor	4498	-6413	Nova Scotia	77
+Windsor	4557	-7200	Quebec	76
+Windsor	4230	-8302	Ontario	76
+Windsor Junction	4479	-6364	Nova Scotia	77
+Windsor Park	5101	-11408	Alberta	75
+Windsor Park	5352	-11354	Alberta	75
+Windsor Park	4931	-12299	British Columbia	74
+Vineland	4315	-7939	Ontario	76
+Wingham	4389	-8131	Ontario	76
+Winnipeg	4988	-9715	Manitoba	82
+Winnipegosis	5165	-9993	Manitoba	82
+Winkler	4918	-9794	Manitoba	82
+Winsloe	4629	-6318	Prince Edward Island	77
+Winston Heights-Mountview	5107	-11404	Alberta	75
+Virden	4985	-10093	Manitoba	82
+Virgil	4322	-7913	Ontario	76
+Virgin Arm-Carter's Cove	4953	-5478	Newfoundland and Labrador	83
+Virginia Park	5356	-11345	Alberta	75
+Virginia Park	4760	-5269	Newfoundland and Labrador	83
+Wishingwell Park	4756	-5273	Newfoundland and Labrador	83
+Vista Heights	5107	-11401	Alberta	75
+Witless Bay	4728	-5283	Newfoundland and Labrador	83
+Woburn	4377	-7923	Ontario	76
+Woodhaven Court	4612	-6487	New Brunswick	81
+Woodbine	5094	-11413	Alberta	75
+Woodbine Corridor	4368	-7932	Ontario	76
+Woodbine-Lumsden	4369	-7931	Ontario	76
+Woodcroft	5357	-11356	Alberta	75
+Woodlands	5094	-11411	Alberta	75
+Woodlawn	4468	-6353	Nova Scotia	77
+Woodside	4465	-6355	Nova Scotia	77
+Woodstock	4616	-6758	New Brunswick	81
+Woodstock	4313	-8075	Ontario	76
+Woodwards	4915	-12315	British Columbia	74
+Wolfville	4508	-6437	Nova Scotia	77
+Wolf Willow	5087	-11401	Alberta	75
+Vulcan	5040	-11325	Alberta	75
+Wychwood	4368	-7942	Ontario	76
+Wynndel	4918	-11655	British Columbia	92
+Wynyard	5177	-10418	Saskatchewan	80
+Yaletown	4928	-12312	British Columbia	74
+Yamachiche	4628	-7283	Quebec	76
+Yarmouth	4383	-6612	Nova Scotia	77
+Yarrow	4908	-12205	British Columbia	74
+Yellowknife	6245	-11437	Northwest Territories	75
+Yennadon	4923	-12259	British Columbia	74
+Yonge-Eglinton	4370	-7940	Ontario	76
+Yonge-St.Clair	4369	-7940	Ontario	76
+York	5360	-11343	Alberta	75
+Yorkdale-Glen Park	4371	-7946	Ontario	76
+Yorkton	5122	-10247	Saskatchewan	80
+York University Heights	4377	-7949	Ontario	76
+Yorkville	5087	-11408	Alberta	75
+Youbou	4887	-12420	British Columbia	74
+Youngs Crossing	4597	-6660	New Brunswick	81

@@ -1,0 +1,3195 @@
+Sri Lanka	Welisara	703	7990	Western Province	215
+Sri Lanka	Weligama	598	8043	Southern Province	215
+Sri Lanka	Wattegama	680	8148	Uva Province	215
+Sri Lanka	Wattala	699	7989	Western Province	215
+Sri Lanka	Wanduruppa	611	8102	Southern Province	215
+Sri Lanka	Vavuniya	875	8050	Northern Province	215
+Sri Lanka	Valvedditturai	982	8017	Northern Province	215
+Sri Lanka	Vakarai	813	8143	Eastern Province	215
+Sri Lanka	Unawatuna	602	8025	Southern Province	215
+Sri Lanka	Trincomalee	858	8123	Eastern Province	215
+Sri Lanka	Tangalle	602	8080	Southern Province	215
+Sri Lanka	Talpe	600	8028	Southern Province	215
+Sri Lanka	Talawakele	694	8066	Central Province	215
+Sri Lanka	Sigiriya	795	8075	Central Province	215
+Sri Lanka	Ratnapura	669	8040	Sabaragamuwa Province	215
+Sri Lanka	Puttalam	804	7983	North Western Province	215
+Sri Lanka	Pottuvil	688	8183	Eastern Province	215
+Sri Lanka	Polonnaruwa	794	8100	North Central Province	215
+Sri Lanka	Point Pedro	982	8023	Northern Province	215
+Sri Lanka	Pita Kotte	689	7990	Western Province	215
+Sri Lanka	Peliyagoda	697	7988	Western Province	215
+Sri Lanka	Panadura	671	7990	Western Province	215
+Sri Lanka	Nuwara Eliya	697	8078	Central Province	215
+Sri Lanka	Negombo	721	7984	Western Province	215
+Sri Lanka	Mulleriyawa	693	7993	Western Province	215
+Sri Lanka	Mullaittivu	927	8082	Northern Province	215
+Sri Lanka	Dehiwala-Mount Lavinia	684	7987	Western Province	215
+Sri Lanka	Moratuwa	677	7988	Western Province	215
+Sri Lanka	Monaragala	687	8135	Uva Province	215
+Sri Lanka	Minuwangoda	717	7995	Western Province	215
+Sri Lanka	Mihintale	836	8051	North Central Province	215
+Sri Lanka	Mawalgama	692	8013	Western Province	215
+Sri Lanka	Matara	595	8054	Southern Province	215
+Sri Lanka	Matale	747	8062	Central Province	215
+Sri Lanka	Mannar	899	7988	Northern Province	215
+Sri Lanka	Maharagama	685	7993	Western Province	215
+Sri Lanka	Kurunegala	748	8037	North Western Province	215
+Sri Lanka	Kuliyapitiya	747	8004	North Western Province	215
+Sri Lanka	Sri Jayewardenepura Kotte	688	7991	Western Province	215
+Sri Lanka	Kotikawatta	693	7991	Western Province	215
+Sri Lanka	Kolonnawa	693	7988	Western Province	215
+Sri Lanka	Koggala	599	8033	Southern Province	215
+Sri Lanka	Kilinochchi	940	8040	Northern Province	215
+Sri Lanka	Keppapularu	928	8076	Northern Province	215
+Sri Lanka	Kelaniya	696	7992	Western Province	215
+Sri Lanka	Kegalle	725	8034	Sabaragamuwa Province	215
+Sri Lanka	Katunayaka	717	7989	Western Province	215
+Sri Lanka	Kataragama	641	8133	Uva Province	215
+Sri Lanka	Kandy	729	8063	Central Province	215
+Sri Lanka	Kandana	705	7989	Western Province	215
+Sri Lanka	Kalutara	658	7996	Western Province	215
+Sri Lanka	Kalmunai	741	8183	Eastern Province	215
+Sri Lanka	Kadugannawa	725	8052	Central Province	215
+Sri Lanka	Jaffna	967	8001	Northern Province	215
+Sri Lanka	Ja Ela	707	7989	Western Province	215
+Sri Lanka	Horana South	672	8006	Western Province	215
+Sri Lanka	Homagama	684	8000	Western Province	215
+Sri Lanka	Hikkaduwa	614	8010	Southern Province	215
+Sri Lanka	Hendala	699	7988	Western Province	215
+Sri Lanka	Hatton	689	8060	Central Province	215
+Sri Lanka	Haputale	677	8095	Uva Province	215
+Sri Lanka	Hanwella Ihala	690	8009	Western Province	215
+Sri Lanka	Hambantota	612	8112	Southern Province	215
+Sri Lanka	Gampola	716	8057	Central Province	215
+Sri Lanka	Gampaha	709	7999	Western Province	215
+Sri Lanka	Galle	605	8021	Southern Province	215
+Sri Lanka	Eravur Town	778	8160	Eastern Province	215
+Sri Lanka	Ella Town	688	8105	Uva Province	215
+Sri Lanka	Ekkassa	612	8100	Southern Province	215
+Sri Lanka	Devinuwara	593	8059	Southern Province	215
+Sri Lanka	Dambulla	786	8065	Central Province	215
+Sri Lanka	Colombo	694	7985	Western Province	215
+Sri Lanka	Chilaw	758	7980	North Western Province	215
+Sri Lanka	Bogahakumbura	709	8102	Uva Province	215
+Sri Lanka	Beruwala	648	7998	Western Province	215
+Sri Lanka	Bentota	643	8000	Southern Province	215
+Sri Lanka	Beliatta	605	8073	Southern Province	215
+Sri Lanka	Batticaloa	771	8169	Eastern Province	215
+Sri Lanka	Battaramulla South	690	7992	Western Province	215
+Sri Lanka	Badulla	698	8106	Uva Province	215
+Sri Lanka	Anuradhapura	831	8041	North Central Province	215
+Sri Lanka	Ampara	730	8168	Eastern Province	215
+Sri Lanka	Ambalantota	612	8102	Southern Province	215
+Sri Lanka	Ambalangoda	624	8005	Southern Province	215
+Sri Lanka	Horawala Junction	648	8013	Western Province	215
+Sri Lanka	Urawatawangoda	605	8084	Southern Province	215
+Sri Lanka	Wellawaya	674	8110	Uva Province	215
+Sri Lanka	Mirissa city	595	8046	Southern Province	215
+Sudan	Dongola	1918	3048	Northern State	320
+Sudan	Zalinjay	1291	2347	Central Darfur	320
+Sudan	Wagar	1615	3620	Kassala	320
+Sudan	Wad Rawah	1516	3314	Al Jazirah	320
+Sudan	Wad Medani	1440	3352	Al Jazirah	320
+Sudan	Wadi Halfa	2180	3137	Northern State	320
+Sudan	Wad az Zaki	1446	3221	White Nile	320
+Sudan	Umm Shawkah	1332	3377	Sennar	320
+Sudan	Umm Ruwaba	1291	3122	North Kordofan	320
+Sudan	Umm Kaddadah	1360	2669	Northern Darfur	320
+Sudan	Um Jar Al Gharbiyya	1380	3241	White Nile	320
+Sudan	Omdurman	1564	3248	Khartoum	320
+Sudan	Umm Dafog	1046	2332	Southern Darfur	320
+Sudan	Tullus	1109	2453	Southern Darfur	320
+Sudan	Tokar	1843	3773	Red Sea	320
+Sudan	Tandalti	1302	3187	White Nile	320
+Sudan	Talodi	1063	3038	Southern Kordofan	320
+Sudan	Sinkat	1884	3684	Red Sea	320
+Sudan	Singa	1315	3393	Sennar	320
+Sudan	Shendi	1669	3343	River Nile	320
+Sudan	Suakin	1911	3733	Red Sea	320
+Sudan	Sennar	1357	3357	Sennar	320
+Sudan	Rufa'a	1476	3337	Al Jazirah	320
+Sudan	Rahad al Bardi	1130	2388	Southern Darfur	320
+Sudan	Rabak	1318	3274	White Nile	320
+Sudan	Nyala	1205	2488	Southern Darfur	320
+Sudan	Mellit	1413	2555	Northern Darfur	320
+Sudan	Merowe	1847	3181	Northern State	320
+Sudan	Marabba	1235	3218	White Nile	320
+Sudan	Maiurno	1342	3367	Sennar	320
+Sudan	Kutum	1420	2467	Northern Darfur	320
+Sudan	Kosti	1316	3266	White Nile	320
+Sudan	Kurmuk	1056	3429	Blue Nile	320
+Sudan	Kuraymah	1855	3185	Northern State	320
+Sudan	Kinana	1404	3317	Sennar	320
+Sudan	Khashm al Qirbah	1497	3592	Al Qaḑārif	320
+Sudan	Kassala	1545	3640	Kassala	320
+Sudan	Kas	1251	2429	Southern Darfur	320
+Sudan	Karmah an Nuzul	1963	3042	Northern State	320
+Sudan	Kadugli	1101	2972	Southern Kordofan	320
+Sudan	Kabkabiyah	1365	2408	Northern Darfur	320
+Sudan	Jubayt	1895	3683	Red Sea	320
+Sudan	New Halfa	1533	3560	Kassala	320
+Sudan	Ghubaysh	1215	2735	West Kordofan	320
+Sudan	Gebeit	2107	3632	Red Sea	320
+Sudan	Jalqani	1245	3422	Sennar	320
+Sudan	Doka	1352	3577	Al Qaḑārif	320
+Sudan	Dilling	1205	2965	Southern Kordofan	320
+Sudan	Port Sudan	1962	3722	Red Sea	320
+Sudan	Buram	1086	2516	Southern Darfur	320
+Sudan	Berber	1802	3398	River Nile	320
+Sudan	Barah	1370	3037	North Kordofan	320
+Sudan	Babanusah	1133	2780	West Kordofan	320
+Sudan	Atbara	1770	3399	River Nile	320
+Sudan	As Suki	1332	3388	Sennar	320
+Sudan	Ash Shallal	1180	3440	Blue Nile	320
+Sudan	Er Roseires	1187	3439	Blue Nile	320
+Sudan	Ar Rahad	1272	3065	North Kordofan	320
+Sudan	Aroma	1582	3613	Kassala	320
+Sudan	Argo	1952	3042	Northern State	320
+Sudan	An Nuhud	1270	2843	West Kordofan	320
+Sudan	El Obeid	1318	3022	North Kordofan	320
+Sudan	Al Qitena	1486	3237	White Nile	320
+Sudan	Al Qadarif	1403	3538	Al Qaḑārif	320
+Sudan	Al Masallamiyya	1457	3334	Al Jazirah	320
+Sudan	Al Mijlad	1103	2773	West Kordofan	320
+Sudan	El Matama	1671	3336	River Nile	320
+Sudan	Al Manaqil	1425	3299	Al Jazirah	320
+Sudan	Al Lagowa	1140	2913	West Kordofan	320
+Sudan	Khartoum North	1565	3253	Khartoum	320
+Sudan	Khartoum	1555	3253	Khartoum	320
+Sudan	Al Kiremit al `Arakiyyin	1435	3294	Al Jazirah	320
+Sudan	Al Kawa	1375	3250	White Nile	320
+Sudan	El Geneina Fort	1347	2246	Western Darfur	320
+Sudan	Al-Junaynah	1345	2245	Western Darfur	320
+Sudan	Al Hilaliyya	1494	3323	Al Jazirah	320
+Sudan	Al Hawatah	1342	3463	Al Qaḑārif	320
+Sudan	Al Hasaheisa	1475	3330	Al Jazirah	320
+Sudan	Al Fulah	1173	2836	Southern Kordofan	320
+Sudan	El Fasher	1363	2535	Northern Darfur	320
+Sudan	El Bauga	1826	3391	River Nile	320
+Sudan	Ad Douiem	1400	3231	White Nile	320
+Sudan	El Daein	1146	2613	Eastern Darfur	320
+Sudan	Ad Dindar	1320	3417	Sennar	320
+Sudan	Ad-Damir	1760	3397	River Nile	320
+Sudan	Ad-Damazin	1179	3436	Blue Nile	320
+Sudan	Ad Dabbah	1805	3095	Northern State	320
+Sudan	Abyei	960	2843	West Kordofan	321
+Sudan	Abu Zabad	1235	2925	West Kordofan	320
+Sudan	Abu Jibeha	1146	3123	Southern Kordofan	320
+Sudan	Najaru qryt njrw	1447	3325	Al Jazirah	320
+Sudan	Gereida	1128	2514	Southern Darfur	320
+Sudan	Nagaro	1447	3325	Al Jazirah	320
+Sudan	Al Jazeera Aba	1332	3261	White Nile	320
+Sudan	ALdinigila wad dhahi	1388	3238	White Nile	320
+Sudan	Ad-Dindar	1333	3409	Sennar	320
+Sudan	Al-Fashaqah	1440	3587	Al Qaḑārif	320
+Sudan	Al-Faw	1411	3409	Al Qaḑārif	320
+Sudan	Al-Qutaynah	1473	3227	White Nile	320
+Sudan	'Ardamata	1348	2249	Western Darfur	320
+Sudan	Sh'iariah	1244	2558	Eastern Darfur	320
+Suriname	Wageningen	576	-5667	Nickerie District	330
+Suriname	Totness	588	-5633	Coronie District	330
+Suriname	Tamanredjo	579	-5502	Commewijne District	330
+Suriname	Rainville	583	-5514	Paramaribo District	330
+Suriname	Powakka	545	-5508	Para District	330
+Suriname	Paramaribo	587	-5517	Paramaribo District	330
+Suriname	Paradijs	590	-5690	Nickerie District	330
+Suriname	Onverwacht	559	-5519	Para District	330
+Suriname	Nieuw Nickerie	593	-5697	Nickerie District	330
+Suriname	Nieuw Amsterdam	589	-5509	Commewijne District	330
+Suriname	Moengo	561	-5440	Marowijne District	330
+Suriname	Meerzorg	581	-5514	Commewijne District	330
+Suriname	Marienburg	588	-5504	Commewijne District	330
+Suriname	Livorno	578	-5518	Paramaribo District	330
+Suriname	Lelydorp	570	-5523	Wanica District	330
+Suriname	Kampong Baroe	575	-5540	Saramacca District	330
+Suriname	Groningen	580	-5547	Saramacca District	330
+Suriname	Glasgow	592	-5692	Nickerie District	330
+Suriname	Flora	580	-5520	Paramaribo District	330
+Suriname	Calcutta	584	-5567	Saramacca District	330
+Suriname	Brownsweg	500	-5515	Brokopondo District	330
+Suriname	Brokopondo	506	-5498	Brokopondo District	330
+Suriname	Blauwgrond	584	-5512	Paramaribo District	330
+Suriname	Alkmaar	585	-5502	Commewijne District	330
+Suriname	Albina	550	-5406	Marowijne District	330
+Suriname	Benzdorp (Monte Hermon)	367	-5410	Sipaliwini District	330
+Suriname	Munder Buiten	584	-5518	Paramaribo District	330
+Suriname	Tammenga	583	-5520	Paramaribo District	330
+Suriname	Welgelegen	584	-5522	Paramaribo District	330
+Suriname	Beekhuizen	581	-5517	Paramaribo District	330
+Suriname	Van Pettenpolder	593	-5699	Nickerie District	330
+Suriname	Pontbuiten	579	-5521	Wanica District	330
+Suriname	Latour	580	-5521	Paramaribo District	330
+Suriname	Weg naar Zee	587	-5521	Paramaribo District	330
+Suriname	Jarikaba	581	-5533	Saramacca District	330
+Svalbard and Jan Mayen	Longyearbyen	7822	1565	Svalbard	326
+Sweden	Vuollerim	6643	2062	Norrbotten	322
+Sweden	Vittangi	6768	2164	Norrbotten	322
+Sweden	Viken	6473	2092	Västerbotten	322
+Sweden	Vidsel	6584	2052	Norrbotten	322
+Sweden	Ursviken	6471	2117	Västerbotten	322
+Sweden	Umea	6383	2026	Västerbotten	322
+Sweden	Tuolluvaara	6785	2033	Norrbotten	322
+Sweden	Toere	6591	2265	Norrbotten	322
+Sweden	Tallberg	6498	2080	Västerbotten	322
+Sweden	Taeftea	6384	2048	Västerbotten	322
+Sweden	Svarta	6503	2077	Västerbotten	322
+Sweden	Storvik	6515	2073	Västerbotten	322
+Sweden	Stensjoen	6498	2110	Västerbotten	322
+Sweden	Soedra Sunderbyn	6566	2194	Norrbotten	322
+Sweden	Skelleftehamn	6468	2123	Västerbotten	322
+Sweden	Skelleftea	6475	2095	Västerbotten	322
+Sweden	Ranea	6585	2229	Norrbotten	322
+Sweden	Saevar	6390	2055	Västerbotten	322
+Sweden	Sangis	6586	2350	Norrbotten	322
+Sweden	Rutvik	6567	2209	Norrbotten	322
+Sweden	Rosvik	6543	2170	Norrbotten	322
+Sweden	Rolfs	6585	2312	Norrbotten	322
+Sweden	Roknaes	6535	2120	Norrbotten	322
+Sweden	Robertsfors	6419	2085	Västerbotten	322
+Sweden	Roebaeck	6381	2019	Västerbotten	322
+Sweden	Risoegrund	6581	2324	Norrbotten	322
+Sweden	Saevast	6577	2173	Norrbotten	322
+Sweden	Pitea	6532	2148	Norrbotten	322
+Sweden	Pajala	6721	2337	Norrbotten	322
+Sweden	OEvertornea	6639	2365	Norrbotten	322
+Sweden	OEverkalix	6633	2284	Norrbotten	322
+Sweden	Ostvik	6488	2107	Västerbotten	322
+Sweden	Obbola	6370	2032	Västerbotten	322
+Sweden	Nyland	6482	2077	Västerbotten	322
+Sweden	Nyborg	6578	2320	Norrbotten	322
+Sweden	Norrfjaerden	6542	2150	Norrbotten	322
+Sweden	Medle	6474	2073	Västerbotten	322
+Sweden	Mattsund	6555	2190	Norrbotten	322
+Sweden	Malmberget	6718	2065	Norrbotten	322
+Sweden	Lulea	6558	2215	Norrbotten	322
+Sweden	Loevanger	6437	2130	Västerbotten	322
+Sweden	Langvik	6612	2223	Norrbotten	322
+Sweden	Langsele	6482	2025	Västerbotten	322
+Sweden	Koskullskulle	6718	2075	Norrbotten	322
+Sweden	Korpilombolo	6685	2306	Norrbotten	322
+Sweden	Kiruna	6786	2023	Norrbotten	322
+Sweden	Kalix	6585	2316	Norrbotten	322
+Sweden	Kage	6484	2098	Västerbotten	322
+Sweden	Jukkasjaervi	6785	2062	Norrbotten	322
+Sweden	Joern	6506	2004	Västerbotten	322
+Sweden	Jaevre	6515	2148	Norrbotten	322
+Sweden	Innertavle	6381	2041	Västerbotten	322
+Sweden	Hortlax	6528	2141	Norrbotten	322
+Sweden	Holmsund	6371	2036	Västerbotten	322
+Sweden	Haparanda	6584	2414	Norrbotten	322
+Sweden	Gammelstad	6564	2201	Norrbotten	322
+Sweden	Gaellivare	6713	2065	Norrbotten	322
+Sweden	Forsbacka	6477	2050	Västerbotten	322
+Sweden	Ersmark	6485	2090	Västerbotten	322
+Sweden	Ersmark	6388	2032	Västerbotten	322
+Sweden	Byske	6495	2121	Västerbotten	322
+Sweden	Bygdea	6406	2086	Västerbotten	322
+Sweden	Burtraesk	6452	2065	Västerbotten	322
+Sweden	Burea	6462	2120	Västerbotten	322
+Sweden	Boliden	6487	2038	Västerbotten	322
+Sweden	Boden	6583	2169	Norrbotten	322
+Sweden	Bergsviken	6530	2138	Norrbotten	322
+Sweden	Bergnaeset	6558	2211	Norrbotten	322
+Sweden	Bensbyn	6564	2224	Norrbotten	322
+Sweden	Backa	6498	2107	Västerbotten	322
+Sweden	Antnaes	6555	2184	Norrbotten	322
+Sweden	Anaset	6545	2088	Norrbotten	322
+Sweden	Anaeset	6427	2105	Västerbotten	322
+Sweden	AElvsbyn	6568	2100	Norrbotten	322
+Sweden	Alvik	6552	2177	Norrbotten	322
+Sweden	Alunda	6027	1840	Uppsala	322
+Sweden	Boda	6025	1838	Uppsala	322
+Sweden	Anneberg	6024	1842	Uppsala	322
+Sweden	Bjorklinge	6003	1755	Uppsala	322
+Sweden	Marieberg	6023	1850	Uppsala	322
+Sweden	Stromma	5971	1900	Stockholm	322
+Sweden	Ytternaes	5978	1760	Uppsala	322
+Sweden	Ytterhogdal	6218	1494	Jämtland	322
+Sweden	Ystad	5543	1382	Skåne	322
+Sweden	Yngsjoe	5588	1424	Skåne	322
+Sweden	Vrigstad	5735	1447	Jönköping	322
+Sweden	Vretstorp	5903	1487	Örebro	322
+Sweden	Vrena	5886	1670	Södermanland	322
+Sweden	Vollsjoe	5570	1379	Skåne	322
+Sweden	Vittsjoe	5634	1366	Skåne	322
+Sweden	Vittinge	5990	1707	Uppsala	322
+Sweden	Vissefjaerda	5653	1558	Kalmar	322
+Sweden	Vislanda	5678	1445	Kronoberg	322
+Sweden	Viskafors	5763	1285	Västra Götaland	322
+Sweden	Visby	5764	1830	Gotland	322
+Sweden	Virserum	5732	1558	Kalmar	322
+Sweden	Vintrosa	5925	1495	Örebro	322
+Sweden	Vintrie	5555	1297	Skåne	322
+Sweden	Vinsloev	5610	1392	Skåne	322
+Sweden	Vinninga	5845	1327	Västra Götaland	322
+Sweden	Vingaker	5904	1587	Södermanland	322
+Sweden	Vindeln	6420	1972	Västerbotten	322
+Sweden	Vinberg	5695	1254	Halland	322
+Sweden	Vimmerby	5767	1586	Kalmar	322
+Sweden	Villshaerad	5669	1270	Halland	322
+Sweden	Vilhelmina	6462	1666	Västerbotten	322
+Sweden	Viksaeter	5924	1761	Stockholm	322
+Sweden	Vikmanshyttan	6030	1583	Dalarna	322
+Sweden	Vikingstad	5838	1543	Östergötland	322
+Sweden	Viken	5615	1257	Skåne	322
+Sweden	Vikarbyn	6092	1502	Dalarna	322
+Sweden	Vika	6051	1572	Dalarna	322
+Sweden	Vi	6230	1717	Västernorrland	322
+Sweden	Vidja	5920	1807	Stockholm	322
+Sweden	Viby	6010	1720	Uppsala	322
+Sweden	Vibble	5760	1826	Gotland	322
+Sweden	Vetlanda	5743	1508	Jönköping	322
+Sweden	Vessigebro	5698	1265	Halland	322
+Sweden	Vemdalen	6245	1387	Jämtland	322
+Sweden	Vellinge	5547	1302	Skåne	322
+Sweden	Velanda	5920	1507	Örebro	322
+Sweden	Velanda	5823	1231	Västra Götaland	322
+Sweden	Vejbystrand	5632	1277	Skåne	322
+Sweden	Veinge	5655	1307	Halland	322
+Sweden	Vegby	5768	1338	Västra Götaland	322
+Sweden	Vedum	5817	1298	Västra Götaland	322
+Sweden	Vedevag	5953	1529	Örebro	322
+Sweden	Veddige	5727	1233	Halland	322
+Sweden	Veberoed	5563	1348	Skåne	322
+Sweden	Vaxtorp	5642	1312	Halland	322
+Sweden	Vaexjoe	5688	1481	Kronoberg	322
+Sweden	Vaxholm	5940	1835	Stockholm	322
+Sweden	Vattjom	6237	1700	Västernorrland	322
+Sweden	Vattholma	6002	1773	Uppsala	322
+Sweden	Vaestra Karup	5642	1275	Skåne	322
+Sweden	Vaestra Ingelstad	5549	1311	Skåne	322
+Sweden	Vaestra Froelunda	5765	1193	Västra Götaland	322
+Sweden	Vaestervik	5776	1664	Kalmar	322
+Sweden	Vaesterfaernebo	5995	1628	Västmanland	322
+Sweden	Vaesteras	5962	1655	Västmanland	322
+Sweden	Vassmoloesa	5660	1617	Kalmar	322
+Sweden	Vaese	5938	1385	Värmland	322
+Sweden	Vasastaden	5935	1803	Stockholm	322
+Sweden	Vartofta	5810	1363	Västra Götaland	322
+Sweden	Varsta	5917	1780	Stockholm	322
+Sweden	Vaersas	5835	1405	Västra Götaland	322
+Sweden	Vaeroebacka	5725	1218	Halland	322
+Sweden	Varnhem	5838	1365	Västra Götaland	322
+Sweden	Vaernamo	5719	1404	Jönköping	322
+Sweden	Vaering	5850	1397	Västra Götaland	322
+Sweden	Vargon	5836	1239	Västra Götaland	322
+Sweden	Vargarda	5804	1281	Västra Götaland	322
+Sweden	Varekil	5812	1171	Västra Götaland	322
+Sweden	Varby	5927	1788	Stockholm	322
+Sweden	Varberg	5711	1225	Halland	322
+Sweden	Vara	5826	1295	Västra Götaland	322
+Sweden	Vansbro	6051	1422	Dalarna	322
+Sweden	Vaennaesby	6392	1982	Västerbotten	322
+Sweden	Vaennaes	6391	1976	Västerbotten	322
+Sweden	Vaenersborg	5838	1232	Västra Götaland	322
+Sweden	Vamhus	6111	1447	Dalarna	322
+Sweden	Valskog	5944	1594	Västmanland	322
+Sweden	Vallentuna	5953	1808	Stockholm	322
+Sweden	Vallda	5748	1200	Halland	322
+Sweden	Vallberga	5647	1302	Halland	322
+Sweden	Vallargaerdet	5948	1359	Värmland	322
+Sweden	Vallakra	5596	1286	Skåne	322
+Sweden	Valla	6355	1380	Jämtland	322
+Sweden	Valla	5902	1638	Södermanland	322
+Sweden	Valje	5606	1454	Skåne	322
+Sweden	Valdemarsvik	5820	1660	Östergötland	322
+Sweden	Valbo	6065	1703	Gävleborg	322
+Sweden	Valberg	5939	1319	Värmland	322
+Sweden	Vajern	5838	1127	Västra Götaland	322
+Sweden	Vagnhaerad	5895	1749	Södermanland	322
+Sweden	Vaggeryd	5750	1415	Jönköping	322
+Sweden	Vadstena	5845	1489	Östergötland	322
+Sweden	Vaederstad	5832	1492	Östergötland	322
+Sweden	Vaeckelsang	5663	1492	Kronoberg	322
+Sweden	Urshult	5653	1478	Kronoberg	322
+Sweden	Uppsala	5986	1764	Uppsala	322
+Sweden	Upplands Vaesby	5952	1791	Stockholm	322
+Sweden	Upphaerad	5816	1230	Västra Götaland	322
+Sweden	Hjaerup	5567	1314	Skåne	322
+Sweden	Unnaryd	5695	1352	Halland	322
+Sweden	Undersaker	6332	1325	Jämtland	322
+Sweden	Ulricehamn	5779	1341	Västra Götaland	322
+Sweden	Ullervad	5867	1387	Västra Götaland	322
+Sweden	Ullared	5713	1272	Halland	322
+Sweden	Uddevalla	5835	1194	Västra Götaland	322
+Sweden	Uddeholm	6002	1362	Värmland	322
+Sweden	Ucklum	5808	1195	Västra Götaland	322
+Sweden	Tystberga	5885	1723	Södermanland	322
+Sweden	Tyringe	5616	1360	Skåne	322
+Sweden	Tygelsjoe	5552	1300	Skåne	322
+Sweden	Tving	5631	1547	Blekinge	322
+Sweden	Tvaaker	5704	1240	Halland	322
+Sweden	Tureholm	5932	1772	Stockholm	322
+Sweden	Tumlehed	5773	1174	Västra Götaland	322
+Sweden	Tumba	5920	1783	Stockholm	322
+Sweden	Tullinge	5920	1790	Stockholm	322
+Sweden	Trosa	5890	1755	Södermanland	322
+Sweden	Troenningenaes	5714	1223	Halland	322
+Sweden	Tronninge	5714	1229	Halland	322
+Sweden	Troenninge	5662	1293	Halland	322
+Sweden	Trollhaettan	5828	1229	Västra Götaland	322
+Sweden	Gimo	6017	1819	Uppsala	322
+Sweden	Trelleborg	5538	1316	Skåne	322
+Sweden	Trekanten	5670	1612	Kalmar	322
+Sweden	Traslovslage	5705	1228	Halland	322
+Sweden	Traryd	5658	1375	Kronoberg	322
+Sweden	Tranemo	5748	1335	Västra Götaland	322
+Sweden	Tranas	5804	1498	Jönköping	322
+Sweden	Torup	5696	1308	Halland	322
+Sweden	Torslanda	5772	1177	Västra Götaland	322
+Sweden	Torshaella	5942	1647	Södermanland	322
+Sweden	Torsby	6014	1301	Värmland	322
+Sweden	Torsas	5641	1600	Kalmar	322
+Sweden	Torsang	6047	1557	Dalarna	322
+Sweden	Torsaker	6307	1775	Västernorrland	322
+Sweden	Torsaker	6051	1647	Gävleborg	322
+Sweden	Tormestorp	5611	1375	Skåne	322
+Sweden	Torhamn	5610	1583	Blekinge	322
+Sweden	Torekov	5642	1263	Skåne	322
+Sweden	Toereboda	5871	1413	Västra Götaland	322
+Sweden	Tomtebo	6042	1572	Dalarna	322
+Sweden	Tomelilla	5554	1395	Skåne	322
+Sweden	Tollered	5795	1210	Västra Götaland	322
+Sweden	Tollered	5782	1242	Västra Götaland	322
+Sweden	Tollarp1	5617	1428	Skåne	322
+Sweden	Tollarp	5593	1398	Skåne	322
+Sweden	Toecksfors	5951	1184	Värmland	322
+Sweden	Tobo	6026	1766	Uppsala	322
+Sweden	Tjuvkil	5790	1173	Västra Götaland	322
+Sweden	Tjoernarp	5600	1363	Skåne	322
+Sweden	Tjaellmo	5872	1535	Östergötland	322
+Sweden	Tingsryd	5652	1498	Kronoberg	322
+Sweden	Timsfors	5648	1358	Kronoberg	322
+Sweden	Timra	6249	1733	Västernorrland	322
+Sweden	Timmersdala	5853	1375	Västra Götaland	322
+Sweden	Timmernabben	5697	1643	Kalmar	322
+Sweden	Timmele	5786	1343	Västra Götaland	322
+Sweden	Tillberga	5968	1662	Västmanland	322
+Sweden	Tierp	6034	1752	Uppsala	322
+Sweden	Tidan	5857	1400	Västra Götaland	322
+Sweden	Tidaholm	5818	1396	Västra Götaland	322
+Sweden	Tibro	5842	1416	Västra Götaland	322
+Sweden	Tenhult	5771	1432	Jönköping	322
+Sweden	Tegelhagen	5941	1798	Stockholm	322
+Sweden	Teckomatorp	5587	1308	Skåne	322
+Sweden	Taernsjoe	6015	1693	Uppsala	322
+Sweden	Tanumshede	5872	1133	Västra Götaland	322
+Sweden	Tangaberg	5717	1223	Halland	322
+Sweden	Tallboda	5843	1568	Östergötland	322
+Sweden	Taellberg	6082	1500	Dalarna	322
+Sweden	Tallasen	6430	1883	Västerbotten	322
+Sweden	Tallasen	6187	1602	Gävleborg	322
+Sweden	Taby	5944	1807	Stockholm	322
+Sweden	Taberg	5768	1409	Jönköping	322
+Sweden	Sylta	5953	1598	Västmanland	322
+Sweden	Svenstavik	6277	1444	Jämtland	322
+Sweden	Svenljunga	5750	1311	Västra Götaland	322
+Sweden	Sveg	6203	1437	Jämtland	322
+Sweden	Svedala	5551	1324	Skåne	322
+Sweden	Svartvik	6259	1791	Västernorrland	322
+Sweden	Svaertinge	5866	1603	Östergötland	322
+Sweden	Svarte	5543	1371	Skåne	322
+Sweden	Svaerdsjoe	6074	1590	Dalarna	322
+Sweden	Svaengsta	5627	1477	Blekinge	322
+Sweden	Svanesund	5814	1182	Västra Götaland	322
+Sweden	Svaneholm	5762	1282	Västra Götaland	322
+Sweden	Svanberga	5984	1867	Stockholm	322
+Sweden	Svalsta	5874	1687	Södermanland	322
+Sweden	Svaloev	5591	1311	Skåne	322
+Sweden	Surte	5783	1202	Västra Götaland	322
+Sweden	Surahammar	5971	1622	Västmanland	322
+Sweden	Sunningen	5833	1183	Västra Götaland	322
+Sweden	Sunne	5984	1314	Värmland	322
+Sweden	Sunnansjo	6409	1935	Västerbotten	322
+Sweden	Sunnansjoe	6022	1495	Dalarna	322
+Sweden	Sundsvall	6239	1731	Västernorrland	322
+Sweden	Sundsbruk	6246	1735	Västernorrland	322
+Sweden	Sundbyberg	5936	1797	Stockholm	322
+Sweden	Sundborn	6065	1577	Dalarna	322
+Sweden	Styrsoe	5762	1179	Västra Götaland	322
+Sweden	Sturkoe	5608	1570	Blekinge	322
+Sweden	Sturefors	5833	1573	Östergötland	322
+Sweden	Stugun	6317	1560	Jämtland	322
+Sweden	Stroevelstorp	5617	1284	Skåne	322
+Sweden	Stroemsund	6385	1556	Jämtland	322
+Sweden	Stroemstad	5894	1117	Västra Götaland	322
+Sweden	Stroemsnaesbruk	5655	1372	Kronoberg	322
+Sweden	Guojkkasuoluoj	6565	1810	Norrbotten	322
+Sweden	Stroemsholm	5953	1624	Västmanland	322
+Sweden	Stroemma	5928	1853	Stockholm	322
+Sweden	Straengnaes	5938	1703	Södermanland	322
+Sweden	Storvreta	5996	1771	Uppsala	322
+Sweden	Storvik	6058	1653	Gävleborg	322
+Sweden	Storuman	6510	1712	Västerbotten	322
+Sweden	Storfors	5953	1427	Värmland	322
+Sweden	Storebro	5758	1585	Kalmar	322
+Sweden	Stora Vika	5896	1779	Stockholm	322
+Sweden	Stora Melloesa	5922	1550	Örebro	322
+Sweden	Stora Levene	5832	1293	Västra Götaland	322
+Sweden	Stora Hoega	5802	1183	Västra Götaland	322
+Sweden	Stora	5971	1513	Örebro	322
+Sweden	Stoepen	5848	1387	Västra Götaland	322
+Sweden	Stoede	6242	1659	Västernorrland	322
+Sweden	Stockvik	6234	1737	Västernorrland	322
+Sweden	Stockholm	5933	1807	Stockholm	322
+Sweden	Stockaryd	5732	1459	Jönköping	322
+Sweden	Stoby	5618	1383	Skåne	322
+Sweden	Stjaernhov	5908	1700	Södermanland	322
+Sweden	Stigtomta	5880	1678	Södermanland	322
+Sweden	Stidsvig	5620	1313	Skåne	322
+Sweden	Stenungsund	5807	1182	Västra Götaland	322
+Sweden	Stenstorp	5848	1507	Östergötland	322
+Sweden	Stenstorp	5827	1371	Västra Götaland	322
+Sweden	Stensele	6507	1716	Västerbotten	322
+Sweden	Stenkullen	5779	1232	Västra Götaland	322
+Sweden	Steninge	5960	1780	Stockholm	322
+Sweden	Steninge	5677	1263	Halland	322
+Sweden	Stenhamra	5933	1769	Stockholm	322
+Sweden	Stehag	5590	1340	Skåne	322
+Sweden	Stavsnaes	5928	1868	Stockholm	322
+Sweden	Stangby	5575	1320	Skåne	322
+Sweden	Stallarholmen	5937	1720	Södermanland	322
+Sweden	Staffanstorp	5564	1321	Skåne	322
+Sweden	Gamla Stan	5933	1807	Stockholm	322
+Sweden	Sparreholm	5907	1682	Södermanland	322
+Sweden	Soesdala	5604	1368	Skåne	322
+Sweden	Sorvik	6413	1572	Jämtland	322
+Sweden	Soervik	6018	1516	Dalarna	322
+Sweden	Sorsele	6553	1754	Västerbotten	322
+Sweden	Soerforsa	6173	1698	Gävleborg	322
+Sweden	Soeraker	6251	1751	Västernorrland	322
+Sweden	Sommen	5813	1497	Jönköping	322
+Sweden	Soelvesborg	5605	1458	Blekinge	322
+Sweden	Solna	5936	1800	Stockholm	322
+Sweden	Solleroen	6092	1462	Dalarna	322
+Sweden	Sollentuna	5943	1795	Stockholm	322
+Sweden	Solleftea	6317	1727	Västernorrland	322
+Sweden	Sollebrunn	5812	1253	Västra Götaland	322
+Sweden	Soedra Vi	5774	1579	Kalmar	322
+Sweden	Sodra Sandby	5657	1662	Kalmar	322
+Sweden	Soedra Sandby	5572	1335	Skåne	322
+Sweden	Soedertaelje	5920	1763	Stockholm	322
+Sweden	Soedermalm	5931	1808	Stockholm	322
+Sweden	Soederkoeping	5848	1632	Östergötland	322
+Sweden	Soederhamn	6130	1706	Gävleborg	322
+Sweden	Soderfors	6482	1805	Västerbotten	322
+Sweden	Soederfors	6038	1723	Uppsala	322
+Sweden	Soederbaerke	6007	1556	Dalarna	322
+Sweden	Soderala	6128	1697	Gävleborg	322
+Sweden	Soederakra	5645	1607	Kalmar	322
+Sweden	Smygehamn	5534	1337	Skåne	322
+Sweden	Smoegen	5836	1122	Västra Götaland	322
+Sweden	Smedjebacken	6014	1541	Dalarna	322
+Sweden	Smedby	6070	1505	Dalarna	322
+Sweden	Smedby	5667	1624	Kalmar	322
+Sweden	Smalandsstenar	5716	1341	Jönköping	322
+Sweden	Anneberg	5772	1481	Jönköping	322
+Sweden	Slottsbron	5932	1310	Värmland	322
+Sweden	Sloeinge	5685	1268	Halland	322
+Sweden	Slite	5770	1880	Gotland	322
+Sweden	Slaka	5837	1555	Östergötland	322
+Sweden	Skyttorp	6008	1773	Uppsala	322
+Sweden	Skutskaer	6063	1742	Uppsala	322
+Sweden	Skurup	5548	1350	Skåne	322
+Sweden	Skultuna	5972	1642	Västmanland	322
+Sweden	Skultorp	5835	1383	Västra Götaland	322
+Sweden	Skruv	5715	1517	Kronoberg	322
+Sweden	Skruv	5668	1537	Kronoberg	322
+Sweden	Skrea	5688	1257	Halland	322
+Sweden	Skoevde	5839	1385	Västra Götaland	322
+Sweden	Skottsund	6229	1739	Västernorrland	322
+Sweden	Skottorp	5645	1296	Halland	322
+Sweden	Skoellersta	5914	1534	Örebro	322
+Sweden	Skoeldinge	5903	1645	Södermanland	322
+Sweden	Skogstorp	5932	1648	Södermanland	322
+Sweden	Skogsby	5664	1652	Kalmar	322
+Sweden	Skoghall	5932	1347	Värmland	322
+Sweden	Skivarp	5542	1357	Skåne	322
+Sweden	Skinnskatteberg	5983	1569	Västmanland	322
+Sweden	Skillinge	5942	1612	Västmanland	322
+Sweden	Skillinge	5547	1428	Skåne	322
+Sweden	Skillingaryd	5743	1409	Jönköping	322
+Sweden	Skepplanda	5798	1220	Västra Götaland	322
+Sweden	Skegrie	5541	1308	Skåne	322
+Sweden	Skee	5893	1127	Västra Götaland	322
+Sweden	Skattkaerr	5941	1367	Värmland	322
+Sweden	Skaerplinge	6047	1777	Uppsala	322
+Sweden	Skaerhamn	5799	1156	Västra Götaland	322
+Sweden	Skare	5538	1305	Skåne	322
+Sweden	Skare	5943	1343	Värmland	322
+Sweden	Skaerblacka	5857	1590	Östergötland	322
+Sweden	Skara	5839	1344	Västra Götaland	322
+Sweden	Skanninge	5993	1848	Stockholm	322
+Sweden	Skaenninge	5839	1509	Östergötland	322
+Sweden	Skaellinge	5718	1247	Halland	322
+Sweden	Sjuntorp	5820	1222	Västra Götaland	322
+Sweden	Sjovik	6015	1632	Dalarna	322
+Sweden	Sjoevik	5792	1237	Västra Götaland	322
+Sweden	Sjotorp	5948	1425	Värmland	322
+Sweden	Sjorrod	5628	1392	Skåne	322
+Sweden	Sjomarken	5772	1283	Västra Götaland	322
+Sweden	Sjoebo	5563	1371	Skåne	322
+Sweden	Simrishamn	5556	1435	Skåne	322
+Sweden	Simlangsdalen	5672	1313	Halland	322
+Sweden	Silverdalen	5754	1575	Kalmar	322
+Sweden	Siljansnaes	6078	1485	Dalarna	322
+Sweden	Sigtuna	5962	1772	Stockholm	322
+Sweden	Sibbhult	5627	1420	Skåne	322
+Sweden	Sexdrega	5758	1312	Västra Götaland	322
+Sweden	Selja	6102	1447	Dalarna	322
+Sweden	Segersaeng	5903	1793	Stockholm	322
+Sweden	Segeltorp	5928	1793	Stockholm	322
+Sweden	Saxdalen	6015	1499	Dalarna	322
+Sweden	Saevsjoe	5740	1466	Jönköping	322
+Sweden	Saevja	5982	1770	Uppsala	322
+Sweden	Save	5780	1192	Västra Götaland	322
+Sweden	Satofta	5592	1355	Skåne	322
+Sweden	Saetila	5754	1243	Västra Götaland	322
+Sweden	Saeter	6035	1575	Dalarna	322
+Sweden	Saro	5751	1193	Halland	322
+Sweden	Saerna	6169	1314	Dalarna	322
+Sweden	Sankt Olof	5563	1413	Skåne	322
+Sweden	Sandviken	6062	1677	Gävleborg	322
+Sweden	Sandhult	5777	1282	Västra Götaland	322
+Sweden	Sandhem	5802	1348	Västra Götaland	322
+Sweden	Sandhem	5798	1377	Jönköping	322
+Sweden	Sandarne	6126	1715	Gävleborg	322
+Sweden	Sandared	5771	1279	Västra Götaland	322
+Sweden	Saltsjoebaden	5928	1830	Stockholm	322
+Sweden	Saelen	6115	1327	Dalarna	322
+Sweden	Salanda	5798	1222	Västra Götaland	322
+Sweden	Sala	5992	1661	Västmanland	322
+Sweden	Sagmyra	6072	1528	Dalarna	322
+Sweden	Saeffle	5913	1293	Värmland	322
+Sweden	Ryssby	5772	1465	Jönköping	322
+Sweden	Ryssby	5687	1417	Kronoberg	322
+Sweden	Rydsgard	5547	1359	Skåne	322
+Sweden	Rydebaeck	5597	1277	Skåne	322
+Sweden	Rydboholm	5765	1288	Västra Götaland	322
+Sweden	Rydbo	5946	1819	Stockholm	322
+Sweden	Rydaholm	5698	1431	Jönköping	322
+Sweden	Ryd	5867	1508	Östergötland	322
+Sweden	Ryd	5647	1468	Kronoberg	322
+Sweden	Rundvik	6353	1943	Västerbotten	322
+Sweden	Ruda	5863	1577	Östergötland	322
+Sweden	Ruda	5711	1611	Kalmar	322
+Sweden	Rottne	5702	1490	Kronoberg	322
+Sweden	Rot	6125	1403	Dalarna	322
+Sweden	Roestanga	5600	1328	Skåne	322
+Sweden	Rosersberg	5958	1788	Stockholm	322
+Sweden	Rorvik	5990	1890	Stockholm	322
+Sweden	Roervik	5724	1458	Jönköping	322
+Sweden	Ronnebyhamn	5618	1530	Blekinge	322
+Sweden	Ronneby	5621	1528	Blekinge	322
+Sweden	Roennaeng	5793	1158	Västra Götaland	322
+Sweden	Romme	6043	1550	Dalarna	322
+Sweden	Roma	5750	1846	Gotland	322
+Sweden	Rolfstorp	5715	1245	Halland	322
+Sweden	Roedeby	5626	1562	Blekinge	322
+Sweden	Rockneby	5680	1635	Kalmar	322
+Sweden	Rinkeby	5939	1793	Stockholm	322
+Sweden	Rinkabyholm	5665	1627	Kalmar	322
+Sweden	Rinkaby	5947	1558	Örebro	322
+Sweden	Rinkaby	5598	1427	Skåne	322
+Sweden	Ringarum	5833	1645	Östergötland	322
+Sweden	Rindoe	5940	1839	Stockholm	322
+Sweden	Rimforsa	5814	1569	Östergötland	322
+Sweden	Rimbo	5975	1837	Stockholm	322
+Sweden	Resaroe	5943	1833	Stockholm	322
+Sweden	Rejmyre	5883	1592	Östergötland	322
+Sweden	Reftele	5717	1359	Jönköping	322
+Sweden	Raevlanda	5765	1250	Västra Götaland	322
+Sweden	Raettvik	6089	1512	Dalarna	322
+Sweden	Ratorp	5940	1349	Värmland	322
+Sweden	Rasunda	5937	1800	Stockholm	322
+Sweden	Ransta	5981	1664	Västmanland	322
+Sweden	Ramvik	6282	1785	Västernorrland	322
+Sweden	Ramsele	6407	1955	Västerbotten	322
+Sweden	Ramsele	6354	1647	Västernorrland	322
+Sweden	Ramnaes	5977	1620	Västmanland	322
+Sweden	Raksta	5922	1830	Stockholm	322
+Sweden	Raby	6010	1637	Dalarna	322
+Sweden	Raby	5953	1750	Uppsala	322
+Sweden	Piperskaerr	5778	1663	Kalmar	322
+Sweden	Perstorp	5614	1339	Skåne	322
+Sweden	Pershagen	5915	1765	Stockholm	322
+Sweden	Paskallavik	5717	1645	Kalmar	322
+Sweden	Paryd	5657	1592	Kalmar	322
+Sweden	Partille	5774	1211	Västra Götaland	322
+Sweden	Parksidan	5928	1785	Stockholm	322
+Sweden	Palsboda	5907	1534	Örebro	322
+Sweden	Paarp	5603	1282	Skåne	322
+Sweden	Oxie	5554	1310	Skåne	322
+Sweden	OExeryd	5774	1228	Västra Götaland	322
+Sweden	Oxeloesund	5867	1710	Södermanland	322
+Sweden	OEverum	5799	1631	Kalmar	322
+Sweden	OEverlida	5735	1290	Västra Götaland	322
+Sweden	Overhornas	6329	1858	Västernorrland	322
+Sweden	OEverhaerde	6062	1697	Gävleborg	322
+Sweden	Otterbaecken	5895	1403	Västra Götaland	322
+Sweden	OEstra Ljungby	5620	1309	Skåne	322
+Sweden	OEstra Karup	5643	1294	Skåne	322
+Sweden	OEstra Husby	5858	1655	Östergötland	322
+Sweden	OEstra Grevie	5547	1313	Skåne	322
+Sweden	Ostnor	6103	1448	Dalarna	322
+Sweden	OEsthammar	6026	1837	Uppsala	322
+Sweden	OEstervala	6018	1718	Uppsala	322
+Sweden	OEstersund	6318	1464	Jämtland	322
+Sweden	OEstermalm	5934	1808	Stockholm	322
+Sweden	OEsterbymo	5782	1527	Östergötland	322
+Sweden	OEsterbybruk	6020	1790	Uppsala	322
+Sweden	OEsterby	5772	1880	Gotland	322
+Sweden	Ostansjo	6609	1752	Norrbotten	322
+Sweden	OEstansjoe	5905	1498	Örebro	322
+Sweden	OEsmo	5898	1790	Stockholm	322
+Sweden	Oskarstroem	5680	1297	Halland	322
+Sweden	Oskarshamn	5726	1645	Kalmar	322
+Sweden	Oskar-Fredriksborg	5940	1843	Stockholm	322
+Sweden	Osby	5638	1399	Skåne	322
+Sweden	OErsundsbro	5973	1730	Uppsala	322
+Sweden	Orsa	6112	1462	Dalarna	322
+Sweden	Orrefors	5684	1575	Kalmar	322
+Sweden	OErnskoeldsvik	6329	1872	Västernorrland	322
+Sweden	Ornaes	6051	1554	Dalarna	322
+Sweden	Olmanas	5736	1209	Halland	322
+Sweden	OErkelljunga	5628	1328	Skåne	322
+Sweden	OEregrund	6033	1843	Uppsala	322
+Sweden	OErebro	5927	1521	Örebro	322
+Sweden	OErbyhus	6022	1770	Uppsala	322
+Sweden	Onslunda	5560	1405	Skåne	322
+Sweden	OEnnestad	5606	1402	Skåne	322
+Sweden	Olstorp	5882	1663	Södermanland	322
+Sweden	OElsta	5940	1765	Stockholm	322
+Sweden	Olsfors	5769	1270	Västra Götaland	322
+Sweden	Olofstroem	5628	1453	Blekinge	322
+Sweden	Olofstorp	5825	1400	Västra Götaland	322
+Sweden	Olofstorp	5780	1217	Västra Götaland	322
+Sweden	OElmbrotorp	5939	1524	Örebro	322
+Sweden	OEjersjoe	5770	1213	Västra Götaland	322
+Sweden	Odsmal	5872	1148	Västra Götaland	322
+Sweden	OEdsmal	5810	1185	Västra Götaland	322
+Sweden	OEdeshoeg	5823	1465	Östergötland	322
+Sweden	Odensjoe	5772	1417	Jönköping	322
+Sweden	Odensbacken	5917	1553	Örebro	322
+Sweden	OEdeborg	5855	1197	Västra Götaland	322
+Sweden	OEdakra	5610	1275	Skåne	322
+Sweden	OEckeroe	5771	1166	Västra Götaland	322
+Sweden	Ockelbo	6089	1672	Gävleborg	322
+Sweden	OEbonaes	5854	1619	Östergötland	322
+Sweden	Nynaeshamn	5890	1795	Stockholm	322
+Sweden	Nyland	6301	1776	Västernorrland	322
+Sweden	Nykvarn	5980	1830	Stockholm	322
+Sweden	Nykvarn	5918	1743	Stockholm	322
+Sweden	Nykroppa	5962	1430	Värmland	322
+Sweden	Nykoeping	5875	1701	Södermanland	322
+Sweden	Nyhammar	6028	1497	Dalarna	322
+Sweden	Nybro	5674	1591	Kalmar	322
+Sweden	Nusnaes	6097	1463	Dalarna	322
+Sweden	Nossebro	5819	1272	Västra Götaland	322
+Sweden	Norsjoe	6491	1948	Västerbotten	322
+Sweden	Norsholm	5851	1597	Östergötland	322
+Sweden	Norrtaelje	5976	1870	Stockholm	322
+Sweden	Norrsundet	6095	1713	Gävleborg	322
+Sweden	Norrkoeping	5859	1618	Östergötland	322
+Sweden	Norra Bro	5922	1525	Örebro	322
+Sweden	Norra Asum	5598	1415	Skåne	322
+Sweden	Norje	5612	1467	Blekinge	322
+Sweden	Nordmaling	6357	1950	Västerbotten	322
+Sweden	Norberg	6007	1592	Västmanland	322
+Sweden	Nora	5952	1504	Örebro	322
+Sweden	Nolvik	5778	1182	Västra Götaland	322
+Sweden	Nolby	6229	1737	Västernorrland	322
+Sweden	Nogersund	5600	1473	Blekinge	322
+Sweden	Njutanger	6161	1706	Gävleborg	322
+Sweden	Njurundabommen	6226	1738	Västernorrland	322
+Sweden	Naevekvarn	5863	1680	Södermanland	322
+Sweden	Naettraby	5620	1552	Blekinge	322
+Sweden	Naesviken	6177	1687	Gävleborg	322
+Sweden	Naesum	5618	1450	Skåne	322
+Sweden	Naessjoe	5765	1470	Jönköping	322
+Sweden	Naesaker	6344	1690	Västernorrland	322
+Sweden	Naelden	6335	1425	Jämtland	322
+Sweden	Nacka	5931	1816	Stockholm	322
+Sweden	Myresjoe	5739	1496	Jönköping	322
+Sweden	Myggenaes	5806	1175	Västra Götaland	322
+Sweden	Munkfors	5984	1354	Värmland	322
+Sweden	Munkedal	5847	1167	Västra Götaland	322
+Sweden	Munka-Ljungby	5625	1297	Skåne	322
+Sweden	Mullsjoe	5792	1388	Jönköping	322
+Sweden	Mullhyttan	5915	1468	Örebro	322
+Sweden	Motala	5854	1504	Östergötland	322
+Sweden	Mosas	5920	1513	Örebro	322
+Sweden	Mortnas	5932	1844	Stockholm	322
+Sweden	Moersil	6331	1366	Jämtland	322
+Sweden	Moerrum	5619	1475	Blekinge	322
+Sweden	Moerlunda	5732	1585	Kalmar	322
+Sweden	Morgongava	5993	1696	Uppsala	322
+Sweden	Moerbylanga	5652	1638	Kalmar	322
+Sweden	Moerarp	5606	1288	Skåne	322
+Sweden	Mora	6101	1454	Dalarna	322
+Sweden	Mora	6040	1560	Dalarna	322
+Sweden	Moensteras	5704	1644	Kalmar	322
+Sweden	Moelnlycke	5766	1212	Västra Götaland	322
+Sweden	Moelndal	5766	1201	Västra Götaland	322
+Sweden	Moelnbo	5905	1742	Stockholm	322
+Sweden	Moelltorp	5850	1440	Västra Götaland	322
+Sweden	Moelle	5628	1250	Skåne	322
+Sweden	Molkom	5960	1372	Värmland	322
+Sweden	Moholm	5861	1404	Västra Götaland	322
+Sweden	Moheda	5700	1457	Kronoberg	322
+Sweden	Mohed	6130	1681	Gävleborg	322
+Sweden	Mockfjaerd	6050	1497	Dalarna	322
+Sweden	Mjoelby	5833	1512	Östergötland	322
+Sweden	Mjallby	5668	1277	Halland	322
+Sweden	Mjaellby	5605	1468	Blekinge	322
+Sweden	Mellosa	5920	1550	Örebro	322
+Sweden	Melloesa	5910	1655	Södermanland	322
+Sweden	Mellerud	5870	1245	Västra Götaland	322
+Sweden	Mellbystrand	5649	1294	Halland	322
+Sweden	Mellansel	6343	1832	Västernorrland	322
+Sweden	Matfors	6235	1703	Västernorrland	322
+Sweden	Maersta	5962	1785	Stockholm	322
+Sweden	Markaryd	5646	1360	Kronoberg	322
+Sweden	Mariestad	5871	1382	Västra Götaland	322
+Sweden	Marieholm	5738	1385	Jönköping	322
+Sweden	Marieholm	5587	1315	Skåne	322
+Sweden	Mariefred	5926	1722	Södermanland	322
+Sweden	Mariannelund	5762	1557	Jönköping	322
+Sweden	Mantorp	5835	1528	Östergötland	322
+Sweden	Mankarbo	6023	1746	Uppsala	322
+Sweden	Malungsfors	6073	1355	Dalarna	322
+Sweden	Malung	6068	1372	Dalarna	322
+Sweden	Malsryd	5768	1305	Västra Götaland	322
+Sweden	Malmslaett	5841	1552	Östergötland	322
+Sweden	Malmoe	5561	1300	Skåne	322
+Sweden	Malmkoeping	5913	1673	Södermanland	322
+Sweden	Malmbaeck	5758	1446	Jönköping	322
+Sweden	Malilla	5739	1581	Kalmar	322
+Sweden	Mala	6519	1874	Västerbotten	322
+Sweden	Lysekil	5827	1144	Västra Götaland	322
+Sweden	Lycksele	6460	1867	Västerbotten	322
+Sweden	Lundsbrunn	5847	1345	Västra Götaland	322
+Sweden	Lund	5571	1319	Skåne	322
+Sweden	Lugnas	5864	1370	Västra Götaland	322
+Sweden	Ludvika	6015	1519	Dalarna	322
+Sweden	Ludvigsborg	5590	1360	Skåne	322
+Sweden	Lucksta	6230	1705	Västernorrland	322
+Sweden	Loevstaloet	5996	1758	Uppsala	322
+Sweden	Loevestad	5565	1389	Skåne	322
+Sweden	Loettorp	5717	1698	Kalmar	322
+Sweden	Lotorp	5873	1583	Östergötland	322
+Sweden	Loensboda	5640	1432	Skåne	322
+Sweden	Lomma	5567	1307	Skåne	322
+Sweden	Loegdea	6355	1939	Västerbotten	322
+Sweden	Loedoese	5803	1216	Västra Götaland	322
+Sweden	Loederup	5543	1412	Skåne	322
+Sweden	Loeddekoepinge	5577	1302	Skåne	322
+Sweden	Loeberoed	5578	1352	Skåne	322
+Sweden	Ljusne	6121	1713	Gävleborg	322
+Sweden	Ljusdal	6183	1609	Gävleborg	322
+Sweden	Ljungskile	5822	1192	Västra Götaland	322
+Sweden	Ljungsbro	5852	1550	Östergötland	322
+Sweden	Ljunghusen	5540	1292	Skåne	322
+Sweden	Ljungbyholm	5663	1617	Kalmar	322
+Sweden	Ljungbyhed	5607	1324	Skåne	322
+Sweden	Ljungby	5683	1394	Kronoberg	322
+Sweden	Ljungaverk	6249	1604	Västernorrland	322
+Sweden	Ljunga	5852	1635	Östergötland	322
+Sweden	Ljung	5799	1306	Västra Götaland	322
+Sweden	Lit	6332	1485	Jämtland	322
+Sweden	Listerby	5620	1540	Blekinge	322
+Sweden	Linneryd	5740	1415	Jönköping	322
+Sweden	Linkoeping	5841	1562	Östergötland	322
+Sweden	Linghem	5843	1578	Östergötland	322
+Sweden	Linghed	6078	1585	Dalarna	322
+Sweden	Lindsdal	5673	1630	Kalmar	322
+Sweden	Lindome	5757	1208	Västra Götaland	322
+Sweden	Lindoe	5862	1625	Östergötland	322
+Sweden	Lindholmen	5958	1810	Stockholm	322
+Sweden	Lindesberg	5959	1523	Örebro	322
+Sweden	Limmared	5754	1336	Västra Götaland	322
+Sweden	Lilla Tjaerby	5653	1306	Halland	322
+Sweden	Lilla Edet	5813	1213	Västra Götaland	322
+Sweden	Lidkoeping	5851	1316	Västra Götaland	322
+Sweden	Lidingoe	5937	1813	Stockholm	322
+Sweden	Lidhult	5795	1540	Östergötland	322
+Sweden	Lidhult	5683	1343	Kronoberg	322
+Sweden	Liatorp	5667	1427	Kronoberg	322
+Sweden	Lessebo	5675	1527	Kronoberg	322
+Sweden	Lesjoefors	5998	1418	Värmland	322
+Sweden	Lerum	5777	1227	Västra Götaland	322
+Sweden	Lerdala	5848	1371	Västra Götaland	322
+Sweden	Lenhovda	5700	1528	Kronoberg	322
+Sweden	Leksand	6073	1500	Dalarna	322
+Sweden	Lekeryd	5777	1440	Jönköping	322
+Sweden	Laxa	5899	1462	Örebro	322
+Sweden	Latorpsbruk	5927	1498	Örebro	322
+Sweden	Laenna	5987	1795	Uppsala	322
+Sweden	Langvik	5925	1852	Stockholm	322
+Sweden	Langshyttan	6045	1604	Dalarna	322
+Sweden	Langsele	6318	1707	Västernorrland	322
+Sweden	Laenghem	5760	1323	Västra Götaland	322
+Sweden	Langas	5698	1245	Halland	322
+Sweden	Landvetter	5769	1221	Västra Götaland	322
+Sweden	Landskrona	5587	1283	Skåne	322
+Sweden	Landsbro	5737	1490	Jönköping	322
+Sweden	Lammhult	5717	1458	Kronoberg	322
+Sweden	Laholm	5651	1304	Halland	322
+Sweden	Lagan	5692	1398	Kronoberg	322
+Sweden	Kyrkhult	5655	1327	Halland	322
+Sweden	Kyrkhult	5635	1458	Blekinge	322
+Sweden	Kyrkesund	5802	1152	Västra Götaland	322
+Sweden	Kvissleby	6229	1738	Västernorrland	322
+Sweden	Kvisljungeby	5775	1183	Västra Götaland	322
+Sweden	Kvidinge	5613	1305	Skåne	322
+Sweden	Kvicksund	5945	1632	Södermanland	322
+Sweden	Kvibille	5678	1283	Halland	322
+Sweden	Kvaenum	5830	1318	Västra Götaland	322
+Sweden	Kungsoer	5942	1610	Västmanland	322
+Sweden	Kungsholmen	5933	1804	Stockholm	322
+Sweden	Kungshamn	5836	1126	Västra Götaland	322
+Sweden	Kungsgarden	6300	1783	Västernorrland	322
+Sweden	Kungsgarden	6060	1662	Gävleborg	322
+Sweden	Kungsberga	5940	1763	Stockholm	322
+Sweden	Kungsbacka	5749	1208	Halland	322
+Sweden	Kungsaengen	5948	1775	Stockholm	322
+Sweden	Kungaelv	5787	1198	Västra Götaland	322
+Sweden	Kummelnas	5935	1828	Stockholm	322
+Sweden	Kumla	5913	1514	Örebro	322
+Sweden	Krylbo	6013	1622	Dalarna	322
+Sweden	Krokom	6333	1445	Jämtland	322
+Sweden	Krokek	5867	1637	Östergötland	322
+Sweden	Kristinehamn	5931	1411	Värmland	322
+Sweden	Kristianstad	5603	1415	Skåne	322
+Sweden	Kristdala	5740	1620	Kalmar	322
+Sweden	Kramfors	6293	1778	Västernorrland	322
+Sweden	Kosta	5684	1540	Kronoberg	322
+Sweden	Kortebo	5782	1415	Jönköping	322
+Sweden	Korsberga	5730	1513	Jönköping	322
+Sweden	Koppom	5970	1215	Värmland	322
+Sweden	Kopparmora	5933	1858	Stockholm	322
+Sweden	Kopparberg	5988	1499	Örebro	322
+Sweden	Koepmanholmen	6317	1857	Västernorrland	322
+Sweden	Koepingebro	5546	1393	Skåne	322
+Sweden	Koeping	5951	1599	Västmanland	322
+Sweden	Kolsva	5960	1583	Västmanland	322
+Sweden	Kolbaeck	5957	1623	Västmanland	322
+Sweden	Kode	5794	1185	Västra Götaland	322
+Sweden	Knutby	5991	1827	Uppsala	322
+Sweden	Knivsta	5973	1779	Uppsala	322
+Sweden	Knislinge	5618	1408	Skåne	322
+Sweden	Knaered	5652	1332	Halland	322
+Sweden	Kloevedal	5803	1158	Västra Götaland	322
+Sweden	Klippan	5614	1313	Skåne	322
+Sweden	Klintehamn	5739	1820	Gotland	322
+Sweden	Klingsta	6233	1722	Västernorrland	322
+Sweden	Klagstorp	5539	1337	Skåne	322
+Sweden	Klagerup	5559	1325	Skåne	322
+Sweden	Kjulaas	5938	1667	Södermanland	322
+Sweden	Kivik	5569	1422	Skåne	322
+Sweden	Kista	5940	1794	Stockholm	322
+Sweden	Kisa	5799	1563	Östergötland	322
+Sweden	Kinnarp	5808	1352	Västra Götaland	322
+Sweden	Kinna	5751	1269	Västra Götaland	322
+Sweden	Kimstad	5855	1596	Östergötland	322
+Sweden	Killeberg	5648	1410	Skåne	322
+Sweden	Kilafors	6123	1657	Gävleborg	322
+Sweden	Kil	5950	1331	Värmland	322
+Sweden	Kaxholmen	5785	1430	Jönköping	322
+Sweden	Kaevlinge	5579	1311	Skåne	322
+Sweden	Kattarp	5614	1278	Skåne	322
+Sweden	Katrineholm	5900	1621	Södermanland	322
+Sweden	Karsta	5966	1827	Stockholm	322
+Sweden	Kaerna	5785	1178	Västra Götaland	322
+Sweden	Karlstad	5938	1350	Värmland	322
+Sweden	Karlskrona	5616	1559	Blekinge	322
+Sweden	Karlskoga	5933	1452	Örebro	322
+Sweden	Karlshamn	5617	1486	Blekinge	322
+Sweden	Karlsborg	5854	1450	Västra Götaland	322
+Sweden	Karlholmsbruk	6052	1763	Uppsala	322
+Sweden	Karby	6015	1758	Uppsala	322
+Sweden	Karby	5956	1822	Stockholm	322
+Sweden	Kalmar	5666	1636	Kalmar	322
+Sweden	Kallinge	5625	1529	Blekinge	322
+Sweden	Kallered	5761	1205	Västra Götaland	322
+Sweden	Kaellby	5851	1331	Västra Götaland	322
+Sweden	Kahoeg	5775	1215	Västra Götaland	322
+Sweden	Kageroed	5600	1309	Skåne	322
+Sweden	Jursla	5865	1616	Östergötland	322
+Sweden	Junsele	6370	1688	Västernorrland	322
+Sweden	Joessefors	5967	1250	Värmland	322
+Sweden	Joerlanda	5799	1183	Västra Götaland	322
+Sweden	Jordbro	5915	1812	Stockholm	322
+Sweden	Jonstorp	5800	1272	Västra Götaland	322
+Sweden	Jonstorp	5623	1267	Skåne	322
+Sweden	Jonsered	5775	1217	Västra Götaland	322
+Sweden	Joenkoeping	5778	1416	Jönköping	322
+Sweden	Joenaker	5874	1672	Södermanland	322
+Sweden	Jokkmokk	6661	1982	Norrbotten	322
+Sweden	Johannishus	5622	1542	Blekinge	322
+Sweden	Johannedal	6243	1737	Västernorrland	322
+Sweden	Jaervsoe	6172	1617	Gävleborg	322
+Sweden	Jaerpen	6335	1347	Jämtland	322
+Sweden	Jaerpas	5838	1297	Västra Götaland	322
+Sweden	Jaernforsen	5742	1562	Kalmar	322
+Sweden	Jaerna	6053	1437	Dalarna	322
+Sweden	Jaerna	5909	1757	Stockholm	322
+Sweden	Jaerlasa	5988	1720	Uppsala	322
+Sweden	Jaerbo	6072	1660	Gävleborg	322
+Sweden	Jaemshoeg	5623	1452	Blekinge	322
+Sweden	Jaemjoe	5619	1584	Blekinge	322
+Sweden	Jakobsberg	5942	1784	Stockholm	322
+Sweden	Irsta	5970	1693	Uppsala	322
+Sweden	Irsta	5960	1670	Västmanland	322
+Sweden	Insjon	6440	1748	Västerbotten	322
+Sweden	Insjoen	6068	1509	Dalarna	322
+Sweden	Ingelstad	5675	1492	Kronoberg	322
+Sweden	Indal	6258	1710	Västernorrland	322
+Sweden	Iggesund	6164	1707	Gävleborg	322
+Sweden	Igelstorp	5840	1397	Västra Götaland	322
+Sweden	Idre	6186	1271	Dalarna	322
+Sweden	Idala	5562	1350	Skåne	322
+Sweden	Hyssna	5756	1254	Västra Götaland	322
+Sweden	Hyltebruk	5700	1324	Halland	322
+Sweden	Hyllinge	5610	1285	Skåne	322
+Sweden	Husum	6333	1917	Västernorrland	322
+Sweden	Huskvarna	5779	1430	Jönköping	322
+Sweden	Hunnebostrand	5844	1130	Västra Götaland	322
+Sweden	Hummelsta	5963	1694	Uppsala	322
+Sweden	Hultsfred	5749	1584	Kalmar	322
+Sweden	Hudiksvall	6173	1711	Gävleborg	322
+Sweden	Huddinge	5924	1798	Stockholm	322
+Sweden	Hovsta	5935	1522	Örebro	322
+Sweden	Hovmantorp	5679	1514	Kronoberg	322
+Sweden	Hoeviksnaes	5803	1177	Västra Götaland	322
+Sweden	Hova	5885	1422	Västra Götaland	322
+Sweden	Hoting	6411	1621	Jämtland	322
+Sweden	Hoervik	5604	1476	Blekinge	322
+Sweden	Horred	5735	1248	Västra Götaland	322
+Sweden	Hoernefors	6362	1991	Västerbotten	322
+Sweden	Horndal	6030	1642	Dalarna	322
+Sweden	Horn	5950	1628	Västmanland	322
+Sweden	Horn	5790	1583	Östergötland	322
+Sweden	Hoerby	5585	1366	Skåne	322
+Sweden	Hoeoer	5593	1354	Skåne	322
+Sweden	Hoenoe	5769	1165	Västra Götaland	322
+Sweden	Holsbybrunn	5743	1520	Jönköping	322
+Sweden	Holo	5928	1867	Stockholm	322
+Sweden	Hoeloe	5902	1753	Stockholm	322
+Sweden	Holm	5674	1285	Halland	322
+Sweden	Hoellviken	5541	1296	Skåne	322
+Sweden	Hoekoepinge	5549	1301	Skåne	322
+Sweden	Hoekerum	5784	1328	Västra Götaland	322
+Sweden	Hoekasen	5967	1658	Västmanland	322
+Sweden	Hok	5752	1428	Jönköping	322
+Sweden	Hogsjo	6252	1709	Västernorrland	322
+Sweden	Hoegsjoe	5903	1567	Södermanland	322
+Sweden	Hoegsby	5717	1603	Kalmar	322
+Sweden	Hoegsaeter	5990	1198	Värmland	322
+Sweden	Hoeganaes	5620	1256	Skåne	322
+Sweden	Hofterup	5580	1298	Skåne	322
+Sweden	Hofors	6055	1629	Gävleborg	322
+Sweden	Hjuvik	5770	1172	Västra Götaland	322
+Sweden	Hjo	5830	1429	Västra Götaland	322
+Sweden	Hjaernarp	5632	1292	Skåne	322
+Sweden	Hittarp	5628	1412	Skåne	322
+Sweden	Hittarp	5610	1263	Skåne	322
+Sweden	Hindas	5770	1245	Västra Götaland	322
+Sweden	Hillerstorp	5731	1388	Jönköping	322
+Sweden	Hillared	5763	1315	Västra Götaland	322
+Sweden	Hestra	5792	1458	Jönköping	322
+Sweden	Hestra	5744	1360	Jönköping	322
+Sweden	Herrljunga	5808	1303	Västra Götaland	322
+Sweden	Herrestad	5838	1480	Östergötland	322
+Sweden	Henan	5824	1168	Västra Götaland	322
+Sweden	Hemse	5724	1837	Gotland	322
+Sweden	Hemmesta	5932	1849	Stockholm	322
+Sweden	Helsingborg	5605	1269	Skåne	322
+Sweden	Hedesunda	6040	1700	Gävleborg	322
+Sweden	Hedemora	6028	1599	Dalarna	322
+Sweden	Hede	6241	1351	Jämtland	322
+Sweden	Heby	5994	1686	Uppsala	322
+Sweden	Haverdal	5672	1267	Halland	322
+Sweden	Haestveda	5628	1394	Skåne	322
+Sweden	Hassloe	5612	1548	Blekinge	322
+Sweden	Haessleholm	5616	1377	Skåne	322
+Sweden	Hasslarp	5613	1282	Skåne	322
+Sweden	Haesselby Villastad	5938	1781	Stockholm	322
+Sweden	Haerryda	5765	1236	Västra Götaland	322
+Sweden	Harplinge	5674	1273	Halland	322
+Sweden	Haernoesand	6263	1794	Västernorrland	322
+Sweden	Harmanger	6193	1722	Gävleborg	322
+Sweden	Harloesa	5572	1353	Skåne	322
+Sweden	Harbo	6010	1720	Uppsala	322
+Sweden	Haeradsbygden	6070	1503	Dalarna	322
+Sweden	Haerad	5936	1690	Södermanland	322
+Sweden	Haninge	5917	1814	Stockholm	322
+Sweden	Handen	5917	1814	Stockholm	322
+Sweden	Hanaskog	5616	1409	Skåne	322
+Sweden	Hamrangefjarden	6090	1707	Gävleborg	322
+Sweden	Hammerdal	6358	1537	Jämtland	322
+Sweden	Hammenhoeg	5550	1415	Skåne	322
+Sweden	Hammarstrand	6311	1635	Jämtland	322
+Sweden	Hammarslund	5602	1419	Skåne	322
+Sweden	Hammarby	6054	1657	Gävleborg	322
+Sweden	Hammar	5602	1422	Skåne	322
+Sweden	Hamburgsund	5855	1127	Västra Götaland	322
+Sweden	Haelsoe	5773	1166	Västra Götaland	322
+Sweden	Halmstad	5667	1286	Halland	322
+Sweden	Hallstavik	6005	1860	Stockholm	322
+Sweden	Hallstahammar	5961	1623	Västmanland	322
+Sweden	Hallsta	6300	1497	Jämtland	322
+Sweden	Hallsta	5929	1645	Södermanland	322
+Sweden	Hallsberg	5906	1511	Örebro	322
+Sweden	Haellevik	5602	1470	Blekinge	322
+Sweden	Haellevadsholm	5858	1154	Västra Götaland	322
+Sweden	Haellekis	5863	1344	Västra Götaland	322
+Sweden	Haelleforsnaes	5915	1650	Södermanland	322
+Sweden	Haellefors	5978	1452	Örebro	322
+Sweden	Haellbybrunn	5939	1642	Södermanland	322
+Sweden	Haellberga	5932	1660	Södermanland	322
+Sweden	Hallaryd	5747	1517	Jönköping	322
+Sweden	Haellaryd	5620	1495	Blekinge	322
+Sweden	Hallabrottet	5912	1520	Örebro	322
+Sweden	Haeljarp	5585	1292	Skåne	322
+Sweden	Hagfors	6002	1367	Värmland	322
+Sweden	Hagby	5980	1737	Uppsala	322
+Sweden	Hagby	5655	1619	Kalmar	322
+Sweden	Hackas	6292	1452	Jämtland	322
+Sweden	Habo	5791	1407	Jönköping	322
+Sweden	Gyttorp	5951	1497	Örebro	322
+Sweden	Gusum	5827	1650	Östergötland	322
+Sweden	Gustavsberg	5933	1839	Stockholm	322
+Sweden	Gustav Adolf	5602	1425	Skåne	322
+Sweden	Gunsta	5985	1783	Uppsala	322
+Sweden	Gunnebo	5772	1653	Kalmar	322
+Sweden	Gullspang	5899	1410	Västra Götaland	322
+Sweden	Gullringen	5780	1570	Kalmar	322
+Sweden	Gullbranna	5659	1295	Halland	322
+Sweden	Gullbrandstorp	5670	1273	Halland	322
+Sweden	Gualoev	5605	1442	Skåne	322
+Sweden	Grythyttan	5971	1453	Örebro	322
+Sweden	Grycksbo	6069	1549	Dalarna	322
+Sweden	Grundsund	5821	1142	Västra Götaland	322
+Sweden	Grums	5935	1311	Värmland	322
+Sweden	Groedby	5905	1788	Stockholm	322
+Sweden	Grimsloev	5673	1453	Kronoberg	322
+Sweden	Grimsas	5748	1355	Västra Götaland	322
+Sweden	Grillby	5963	1726	Uppsala	322
+Sweden	Grevie	5637	1280	Skåne	322
+Sweden	Grebo	5830	1587	Östergötland	322
+Sweden	Grebbestad	5870	1126	Västra Götaland	322
+Sweden	Graestorp	5833	1268	Västra Götaland	322
+Sweden	Graenna	5802	1447	Jönköping	322
+Sweden	Graengesberg	6007	1501	Dalarna	322
+Sweden	Graeddoe	5977	1903	Stockholm	322
+Sweden	Grabo	5784	1230	Västra Götaland	322
+Sweden	Goetene	5853	1349	Västra Götaland	322
+Sweden	Goeteborg	5771	1197	Västra Götaland	322
+Sweden	Goeta	5811	1215	Västra Götaland	322
+Sweden	Gnosjoe	5736	1374	Jönköping	322
+Sweden	Gnesta	5905	1731	Södermanland	322
+Sweden	Gnarp	6205	1726	Gävleborg	322
+Sweden	Glumsloev	5594	1281	Skåne	322
+Sweden	Glommen	5793	1235	Halland	322
+Sweden	Glommen	5693	1235	Halland	322
+Sweden	Glimakra	5630	1413	Skåne	322
+Sweden	Glanshammar	5932	1540	Örebro	322
+Sweden	Gislaved	5730	1354	Jönköping	322
+Sweden	Gimat	6332	1872	Västernorrland	322
+Sweden	Getinge	5682	1273	Halland	322
+Sweden	Genevad	5657	1303	Halland	322
+Sweden	Genarp	5560	1340	Skåne	322
+Sweden	Gemla	5687	1464	Kronoberg	322
+Sweden	Gavsta	5994	1788	Uppsala	322
+Sweden	Gaevle	6067	1714	Gävleborg	322
+Sweden	Garsnas	5942	1290	Värmland	322
+Sweden	Gaersnaes	5555	1418	Skåne	322
+Sweden	Garphyttan	5930	1495	Örebro	322
+Sweden	Garpenberg	6032	1620	Dalarna	322
+Sweden	Gaerds Koepinge	5593	1415	Skåne	322
+Sweden	Gantofta	5599	1280	Skåne	322
+Sweden	Ganghester	5770	1302	Västra Götaland	322
+Sweden	Gamleby	5789	1641	Kalmar	322
+Sweden	Gamla Uppsala	5990	1763	Uppsala	322
+Sweden	Gaellstad	5767	1343	Västra Götaland	322
+Sweden	Gaelloe	6291	1523	Jämtland	322
+Sweden	Gagnef	6060	1508	Dalarna	322
+Sweden	Fyllinge	5665	1292	Halland	322
+Sweden	Furuvik	6065	1733	Gävleborg	322
+Sweden	Furulund	5772	1213	Västra Götaland	322
+Sweden	Furulund	5577	1309	Skåne	322
+Sweden	Funaesdalen	6255	1254	Jämtland	322
+Sweden	Frufallan	5778	1297	Västra Götaland	322
+Sweden	Froevi	5947	1537	Örebro	322
+Sweden	Froesakull	5668	1273	Halland	322
+Sweden	Fritsla	5756	1278	Västra Götaland	322
+Sweden	Fristad	5782	1301	Västra Götaland	322
+Sweden	Frillesas	5732	1217	Halland	322
+Sweden	Friggesund	6190	1655	Gävleborg	322
+Sweden	Fridlevstad	5627	1553	Blekinge	322
+Sweden	Fredriksberg	6013	1438	Dalarna	322
+Sweden	Fraensta	6250	1617	Västernorrland	322
+Sweden	Frano	6291	1785	Västernorrland	322
+Sweden	Fraendefors	5850	1228	Västra Götaland	322
+Sweden	Fotoe	5767	1166	Västra Götaland	322
+Sweden	Forssjoe	5895	1629	Södermanland	322
+Sweden	Foersloev	5635	1282	Skåne	322
+Sweden	Forsheda	5716	1383	Jönköping	322
+Sweden	Forshaga	5953	1348	Värmland	322
+Sweden	Forserum	5770	1447	Jönköping	322
+Sweden	Forsby	6072	1713	Gävleborg	322
+Sweden	Forsbacka	6062	1688	Gävleborg	322
+Sweden	Fors	6342	1858	Västernorrland	322
+Sweden	Fors	6021	1631	Dalarna	322
+Sweden	Foellinge	6367	1462	Jämtland	322
+Sweden	Flyinge	5575	1337	Skåne	322
+Sweden	Floda	6051	1479	Dalarna	322
+Sweden	Floby	5813	1333	Västra Götaland	322
+Sweden	Fliseryd	5713	1627	Kalmar	322
+Sweden	Flen	5906	1659	Södermanland	322
+Sweden	Fjugesta	5917	1487	Örebro	322
+Sweden	Fjaerdhundra	5978	1692	Uppsala	322
+Sweden	Fjaeras kyrkby	5746	1218	Halland	322
+Sweden	Fjallbacka	5905	1257	Västra Götaland	322
+Sweden	Fjaellbacka	5860	1128	Västra Götaland	322
+Sweden	Fjaelkinge	5604	1428	Skåne	322
+Sweden	Fittja	5925	1786	Stockholm	322
+Sweden	Finspang	5871	1577	Östergötland	322
+Sweden	Finneroedja	5893	1443	Örebro	322
+Sweden	Finja	5617	1368	Skåne	322
+Sweden	Filsbaeck	5849	1325	Västra Götaland	322
+Sweden	Filipstad	5971	1417	Värmland	322
+Sweden	Figeholm	5737	1655	Kalmar	322
+Sweden	Fellingsbro	5943	1558	Örebro	322
+Sweden	Faroesund	5786	1906	Gotland	322
+Sweden	Farnas	6100	1463	Dalarna	322
+Sweden	Faerloev	5607	1408	Skåne	322
+Sweden	Faerjestaden	5665	1647	Kalmar	322
+Sweden	Faerila	6180	1584	Gävleborg	322
+Sweden	Faergelanda	5857	1199	Västra Götaland	322
+Sweden	Fanbyn	6241	1659	Västernorrland	322
+Sweden	Fanbyn	6337	1920	Västernorrland	322
+Sweden	Falun	6060	1563	Dalarna	322
+Sweden	Falkoeping	5817	1355	Västra Götaland	322
+Sweden	Falkenberg	5691	1249	Halland	322
+Sweden	Fagersta	6000	1579	Västmanland	322
+Sweden	Fagersanna	5847	1430	Västra Götaland	322
+Sweden	Everoed	5590	1410	Skåne	322
+Sweden	Essvik	6232	1739	Västernorrland	322
+Sweden	Esloev	5584	1330	Skåne	322
+Sweden	Eskilstuna	5937	1651	Södermanland	322
+Sweden	Eriksberg	5924	1782	Stockholm	322
+Sweden	Enviken	6080	1578	Dalarna	322
+Sweden	Enkoeping	5964	1708	Uppsala	322
+Sweden	Enebyberg	5943	1805	Stockholm	322
+Sweden	Enbacka	6041	1560	Dalarna	322
+Sweden	Enanger	6155	1701	Gävleborg	322
+Sweden	Emmaboda	5663	1554	Kalmar	322
+Sweden	Elloes	5818	1147	Västra Götaland	322
+Sweden	Eldsberga	5660	1300	Halland	322
+Sweden	Eksund	5859	1608	Östergötland	322
+Sweden	Eksjoe	5767	1497	Jönköping	322
+Sweden	Ekshaerad	6017	1350	Värmland	322
+Sweden	Ekeroe	5929	1781	Stockholm	322
+Sweden	Ekenaessjoen	5749	1502	Jönköping	322
+Sweden	Ekeby-Almby	5926	1533	Örebro	322
+Sweden	Ekeby	5925	1752	Stockholm	322
+Sweden	Ekaengen	5847	1563	Östergötland	322
+Sweden	Edsvalla	5943	1321	Värmland	322
+Sweden	Edsbyn	6138	1582	Gävleborg	322
+Sweden	Edsbro	5989	1849	Stockholm	322
+Sweden	Edane	5963	1283	Värmland	322
+Sweden	Ed	5891	1193	Västra Götaland	322
+Sweden	Dvaersaett	6332	1447	Jämtland	322
+Sweden	Duved	6340	1287	Jämtland	322
+Sweden	Doesjebro	5582	1303	Skåne	322
+Sweden	Dorotea	6426	1641	Västerbotten	322
+Sweden	Donsoe	5760	1180	Västra Götaland	322
+Sweden	Domsten	5612	1261	Skåne	322
+Sweden	Djursholm	5940	1806	Stockholm	322
+Sweden	Djuroe	5933	1871	Stockholm	322
+Sweden	Djurmo	6055	1518	Dalarna	322
+Sweden	Djuras	6056	1513	Dalarna	322
+Sweden	Diseroed	5793	1203	Västra Götaland	322
+Sweden	Dioe	5663	1422	Kronoberg	322
+Sweden	Dingtuna	5957	1639	Västmanland	322
+Sweden	Dingle	5853	1158	Västra Götaland	322
+Sweden	Dingersjo	6227	1738	Västernorrland	322
+Sweden	Delsbo	6180	1656	Gävleborg	322
+Sweden	Deje	5960	1347	Värmland	322
+Sweden	Degerfors	5924	1443	Örebro	322
+Sweden	Degeberga	5583	1408	Skåne	322
+Sweden	Danderyd	5940	1802	Stockholm	322
+Sweden	Dalstorp	5760	1352	Västra Götaland	322
+Sweden	Dals Rostock	5872	1235	Västra Götaland	322
+Sweden	Dals Langed	5893	1231	Västra Götaland	322
+Sweden	Dalsjoefors	5772	1308	Västra Götaland	322
+Sweden	Dalby	5567	1335	Skåne	322
+Sweden	Dalaroe	5913	1841	Stockholm	322
+Sweden	Charlottenberg	5988	1230	Värmland	322
+Sweden	Burseryd	5737	1478	Jönköping	322
+Sweden	Burseryd	5720	1328	Jönköping	322
+Sweden	Bunkeflostrand	5554	1292	Skåne	322
+Sweden	Bua	5724	1212	Halland	322
+Sweden	Brunna	6026	1601	Dalarna	322
+Sweden	Brunna	5952	1775	Stockholm	322
+Sweden	Brunn	5928	1843	Stockholm	322
+Sweden	Brunflo	6308	1483	Jämtland	322
+Sweden	Broesarp	5572	1410	Skåne	322
+Sweden	Bromoella	5608	1447	Skåne	322
+Sweden	Bromma	5934	1794	Stockholm	322
+Sweden	Broby	5626	1408	Skåne	322
+Sweden	Bro	5952	1763	Stockholm	322
+Sweden	Brevik	5935	1820	Stockholm	322
+Sweden	Brevik	5922	1838	Stockholm	322
+Sweden	Bredsand	5958	1707	Uppsala	322
+Sweden	Bredbyn	6345	1811	Västernorrland	322
+Sweden	Bredaryd	5717	1374	Jönköping	322
+Sweden	Brastad	5838	1148	Västra Götaland	322
+Sweden	Braennoe	5765	1178	Västra Götaland	322
+Sweden	Bralanda	5856	1235	Västra Götaland	322
+Sweden	Braekne-Hoby	5623	1512	Blekinge	322
+Sweden	Braecke	6275	1542	Jämtland	322
+Sweden	Braas	5707	1505	Kronoberg	322
+Sweden	Boxholm	5820	1505	Östergötland	322
+Sweden	Bottnaryd	5777	1383	Jönköping	322
+Sweden	Borrby	5546	1418	Skåne	322
+Sweden	Borlaenge	6049	1544	Dalarna	322
+Sweden	Borgholm	5688	1666	Kalmar	322
+Sweden	Borensberg	5857	1528	Östergötland	322
+Sweden	Boras	5772	1294	Västra Götaland	322
+Sweden	Bor	5712	1417	Jönköping	322
+Sweden	Boenan	6074	1731	Gävleborg	322
+Sweden	Bollstabruk	6300	1767	Västernorrland	322
+Sweden	Bollnaes	6135	1639	Gävleborg	322
+Sweden	Bollebygd	5767	1257	Västra Götaland	322
+Sweden	Bodafors	5750	1470	Jönköping	322
+Sweden	Boda	6102	1522	Dalarna	322
+Sweden	Boo	5933	1828	Stockholm	322
+Sweden	Blomstermala	5698	1633	Kalmar	322
+Sweden	Blidsberg	5793	1348	Västra Götaland	322
+Sweden	Blidoe	5962	1889	Stockholm	322
+Sweden	Blentarp	5558	1360	Skåne	322
+Sweden	Bjuv	5608	1292	Skåne	322
+Sweden	Bjursas	6074	1545	Dalarna	322
+Sweden	Bjurholm	6393	1921	Västerbotten	322
+Sweden	Bjoernlunda	5906	1716	Södermanland	322
+Sweden	Bjoerneborg	5924	1425	Värmland	322
+Sweden	Bjoernas	5612	1297	Skåne	322
+Sweden	Bjoernaenge	6338	1313	Jämtland	322
+Sweden	Bjoerlanda	5777	1183	Västra Götaland	322
+Sweden	Bjorkvik	6550	1557	Västerbotten	322
+Sweden	Bjoerkoe	5773	1168	Västra Götaland	322
+Sweden	Bjoerketorp	5743	1253	Västra Götaland	322
+Sweden	Bjoerke	6077	1720	Gävleborg	322
+Sweden	Bjoerboholm	5787	1233	Västra Götaland	322
+Sweden	Bjoerbo	6046	1472	Dalarna	322
+Sweden	Bjaesta	6320	1850	Västernorrland	322
+Sweden	Bjaerred	5572	1302	Skåne	322
+Sweden	Bjaernum	5629	1371	Skåne	322
+Sweden	Billingsfors	5898	1225	Västra Götaland	322
+Sweden	Billesholm	5605	1300	Skåne	322
+Sweden	Billeberga	5588	1300	Skåne	322
+Sweden	Billdal	5757	1193	Västra Götaland	322
+Sweden	Bie	5909	1621	Södermanland	322
+Sweden	Bestorp	5823	1573	Östergötland	322
+Sweden	Bergvik	6125	1683	Gävleborg	322
+Sweden	Bergsjoe	6198	1706	Gävleborg	322
+Sweden	Bergshamra	5938	1803	Stockholm	322
+Sweden	Bergshamra	5963	1863	Stockholm	322
+Sweden	Bergshammar	5874	1691	Södermanland	322
+Sweden	Bergkvara	5639	1607	Kalmar	322
+Sweden	Bergeforsen	6253	1738	Västernorrland	322
+Sweden	Bergby	6093	1704	Gävleborg	322
+Sweden	Berga	5722	1603	Kalmar	322
+Sweden	Berg	5849	1553	Östergötland	322
+Sweden	Bengtsheden	6071	1587	Dalarna	322
+Sweden	Bengtsfors	5903	1223	Västra Götaland	322
+Sweden	Bastad	5643	1285	Skåne	322
+Sweden	Baesna	6053	1520	Dalarna	322
+Sweden	Barsloev	5601	1281	Skåne	322
+Sweden	Barsebaeck	5577	1295	Skåne	322
+Sweden	Barnarp	5770	1418	Jönköping	322
+Sweden	Barkaroe	5955	1651	Västmanland	322
+Sweden	Bara	5868	1707	Södermanland	322
+Sweden	Bara	5558	1318	Skåne	322
+Sweden	Bankeryd	5786	1412	Jönköping	322
+Sweden	Balsta	5957	1753	Uppsala	322
+Sweden	Baelinge	5995	1753	Uppsala	322
+Sweden	Baggetorp	5915	1463	Örebro	322
+Sweden	Baeckefors	5880	1216	Västra Götaland	322
+Sweden	Backe	6382	1640	Jämtland	322
+Sweden	Backa	6092	1510	Dalarna	322
+Sweden	Axvall	5838	1357	Västra Götaland	322
+Sweden	Avesta	6014	1616	Dalarna	322
+Sweden	Atvidaberg	5820	1600	Östergötland	322
+Sweden	Astorp	5614	1294	Skåne	322
+Sweden	Asmundtorp	5588	1293	Skåne	322
+Sweden	Asljunga	5632	1337	Skåne	322
+Sweden	Askersund	5888	1490	Örebro	322
+Sweden	Askeby	5841	1585	Östergötland	322
+Sweden	Ashammar	6064	1656	Gävleborg	322
+Sweden	Asensbruk	5880	1242	Västra Götaland	322
+Sweden	Asele	6416	1735	Västerbotten	322
+Sweden	Aseda	5717	1534	Kronoberg	322
+Sweden	Asbro	5900	1505	Örebro	322
+Sweden	Asarp	5802	1357	Västra Götaland	322
+Sweden	Asa	5735	1212	Halland	322
+Sweden	As	6337	1658	Västernorrland	322
+Sweden	As	6325	1457	Jämtland	322
+Sweden	Aryd	5683	1498	Kronoberg	322
+Sweden	Arvika	5966	1259	Värmland	322
+Sweden	Arvidsjaur	6559	1917	Norrbotten	322
+Sweden	Arsunda	6052	1673	Gävleborg	322
+Sweden	Arsta	5930	1805	Stockholm	322
+Sweden	Aroed	5797	1178	Västra Götaland	322
+Sweden	Arno	6012	1863	Stockholm	322
+Sweden	Arnoe	5873	1702	Södermanland	322
+Sweden	Arnaes	5721	1221	Halland	322
+Sweden	Arloev	5563	1307	Skåne	322
+Sweden	AErla	5928	1668	Södermanland	322
+Sweden	Arkelstorp	5620	1382	Skåne	322
+Sweden	Arkelstorp	5617	1429	Skåne	322
+Sweden	Arjeplog	6605	1789	Norrbotten	322
+Sweden	Arjaeng	5939	1213	Värmland	322
+Sweden	Arild	5628	1258	Skåne	322
+Sweden	Ardala	5836	1334	Västra Götaland	322
+Sweden	Arbra	6147	1638	Gävleborg	322
+Sweden	Arboga	5939	1584	Västmanland	322
+Sweden	Annelund	6000	1603	Västmanland	322
+Sweden	Annelund	5799	1307	Västra Götaland	322
+Sweden	Ankarsvik	6237	1741	Västernorrland	322
+Sweden	Ankarsrum	5770	1633	Kalmar	322
+Sweden	Angered	5779	1210	Västra Götaland	322
+Sweden	AEngelholm	5624	1286	Skåne	322
+Sweden	Ange	6252	1566	Västernorrland	322
+Sweden	Aneby	5784	1481	Jönköping	322
+Sweden	Anderstorp	5888	1428	Västra Götaland	322
+Sweden	Anderstorp	5728	1363	Jönköping	322
+Sweden	Andersloev	5544	1332	Skåne	322
+Sweden	Amotfors	5976	1236	Värmland	322
+Sweden	Amal	5905	1270	Västra Götaland	322
+Sweden	AElvnaes	5928	1777	Stockholm	322
+Sweden	AElvkarleby	6057	1745	Uppsala	322
+Sweden	Alvik	5933	1798	Stockholm	322
+Sweden	Alvesta	5690	1456	Kronoberg	322
+Sweden	AElvdalen	6123	1404	Dalarna	322
+Sweden	AElvaengen	5796	1212	Västra Götaland	322
+Sweden	Alunda	6007	1808	Uppsala	322
+Sweden	Alta	5927	1818	Stockholm	322
+Sweden	Alstermo	5697	1565	Kronoberg	322
+Sweden	Alster	5940	1361	Värmland	322
+Sweden	Alsike	5975	1777	Uppsala	322
+Sweden	Almunge	5988	1805	Uppsala	322
+Sweden	AElmsta	5997	1880	Stockholm	322
+Sweden	AElmhult	5655	1414	Kronoberg	322
+Sweden	Allerum	5612	1269	Skåne	322
+Sweden	Alingsas	5793	1253	Västra Götaland	322
+Sweden	Algutsrum	5668	1653	Kalmar	322
+Sweden	Alfta	6135	1607	Gävleborg	322
+Sweden	Alem	5695	1638	Kalmar	322
+Sweden	Aled	5675	1293	Halland	322
+Sweden	AElandsbro	6268	1784	Västernorrland	322
+Sweden	Akers Styckebruk	5925	1708	Södermanland	322
+Sweden	Akersberga	5948	1830	Stockholm	322
+Sweden	Akarp	5823	1365	Västra Götaland	322
+Sweden	Akarp	5565	1311	Skåne	322
+Sweden	Ahus	5592	1428	Skåne	322
+Sweden	Abytorp	5913	1507	Örebro	322
+Sweden	Abyggeby	6092	1665	Gävleborg	322
+Sweden	Abyggeby	6073	1712	Gävleborg	322
+Sweden	Aby	5867	1618	Östergötland	322
+Sweden	Abborrberget	6015	1480	Dalarna	322
+Sweden	Abbekas	5540	1360	Skåne	322
+Sweden	Kurland	5538	1308	Skåne	322
+Sweden	Skepparkroken	5629	1280	Skåne	322
+Sweden	Vaestra Hagen	5742	1194	Halland	322
+Sweden	Grevie	5639	1278	Skåne	322
+Sweden	Enhagen-Ekbacken	5957	1653	Västmanland	322
+Sweden	Skavkulla	5618	1552	Blekinge	322
+Sweden	Gessie Villastad	5550	1296	Skåne	322
+Sweden	Sandskogen	5576	1298	Skåne	322
+Sweden	Saxtorpsskogen	5583	1294	Skåne	322
+Sweden	Andalen	5770	1176	Västra Götaland	322
+Sweden	Nolvik	5778	1183	Västra Götaland	322
+Sweden	Ammenaes	5831	1183	Västra Götaland	322
+Sweden	Vi	6243	1742	Västernorrland	322
+Sweden	Fisksaetra	5929	1825	Stockholm	322
+Sweden	Ekeby	5600	1297	Skåne	322
+Sweden	Skanoer med Falsterbo	5540	1285	Skåne	322
+Sweden	Ingared	5786	1245	Västra Götaland	322
+Sweden	Dalum	5790	1346	Västra Götaland	322
+Sweden	Majorna	5769	1192	Västra Götaland	322
+Sweden	Onsala	5743	1203	Halland	322
+Sweden	Tomtebo	6380	2037	Västerbotten	322
+Sweden	Olstorp	5782	1228	Västra Götaland	322
+Sweden	Klaeppa	5736	1216	Halland	322
+Sweden	Sylta	5948	1772	Stockholm	322
+Sweden	Stroemsfors	5868	1633	Östergötland	322
+Sweden	Akalla	5941	1791	Stockholm	322
+Sweden	Tensta	5939	1790	Stockholm	322
+Sweden	Bjoerkskatan	6561	2218	Norrbotten	322
+Sweden	Alby	5923	1785	Stockholm	322
+Sweden	Hammarkullen	5778	1204	Västra Götaland	322
+Sweden	Rannebergen	5780	1207	Västra Götaland	322
+Sweden	Eriksbo	5777	1204	Västra Götaland	322
+Sweden	Gardsten	5780	1203	Västra Götaland	322
+Sweden	Loevgaerdet	5782	1204	Västra Götaland	322
+Sweden	Tofta	5749	1813	Gotland	322
+Sweden	Are	6340	1308	Jämtland	322
+Sweden	Marielund	5925	1718	Södermanland	322
+Sweden	Or	5937	1798	Stockholm	322
+Sweden	Marielund	6585	2410	Norrbotten	322
+Sweden	Mariastaden	5608	1269	Skåne	322
+Sweden	Flogsta	5985	1760	Uppsala	322
+Syria	Zakiyah	3333	3616	Rif-dimashq	333
+Syria	Yabrud	3397	3666	Rif-dimashq	333
+Syria	Tayyibat al Imam	3527	3671	Hama	333
+Syria	Tartus	3489	3589	Tartus	333
+Syria	Tall Rif`at	3647	3709	Aleppo	333
+Syria	Tallkalakh	3467	3626	Homs	333
+Syria	Tallbisah	3484	3673	Homs	333
+Syria	Tafas	3274	3607	Daraa	333
+Syria	Tadmur	3456	3828	Homs	333
+Syria	Tadif	3635	3753	Aleppo	333
+Syria	Suran	3529	3675	Hama	333
+Syria	Subaykhan	3485	4060	Deir ez-Zor	333
+Syria	Shaykh Miskin	3283	3616	Daraa	333
+Syria	Shathah	3551	3624	Hama	333
+Syria	Shaqqa	3290	3670	Suwayda	333
+Syria	Shahba	3285	3663	Suwayda	333
+Syria	Saraqib	3586	3681	Idlib	333
+Syria	Samad	3248	3652	Daraa	333
+Syria	Salqin	3614	3645	Idlib	333
+Syria	Salkhad	3249	3671	Suwayda	333
+Syria	As Salamiyah	3501	3705	Hama	333
+Syria	Salakhid	3287	3657	Suwayda	333
+Syria	Safita	3482	3612	Tartus	333
+Syria	Qatana	3344	3608	Rif-dimashq	333
+Syria	Jasim	3299	3606	Daraa	333
+Syria	Qarah	3416	3674	Rif-dimashq	333
+Syria	Qanawat	3275	3661	Suwayda	333
+Syria	Kabbasin	3643	3757	Aleppo	333
+Syria	Nubl	3638	3699	Aleppo	333
+Syria	Nawa	3289	3604	Daraa	333
+Syria	Murak	3538	3669	Hama	333
+Syria	Mukharram al Fawqani	3482	3709	Homs	333
+Syria	Maharda	3525	3657	Hama	333
+Syria	Masyaf	3507	3634	Hama	333
+Syria	Manbij	3653	3795	Aleppo	333
+Syria	Ma`lula	3385	3655	Rif-dimashq	333
+Syria	Ma`arratmisrin	3601	3667	Idlib	333
+Syria	Qabbasin	3631	3816	Aleppo	333
+Syria	Khan Shaykhun	3544	3665	Idlib	333
+Syria	Kanakir	3327	3610	Rif-dimashq	333
+Syria	Kafr Zayta	3537	3660	Hama	333
+Syria	Kafr Takharim	3612	3652	Idlib	333
+Syria	Kafr Shams	3312	3611	Daraa	333
+Syria	Kafr Nasij	3315	3604	Daraa	333
+Syria	Kafranbel	3561	3656	Idlib	333
+Syria	Kafr Laha	3489	3650	Homs	333
+Syria	Kafr Buhum	3506	3670	Hama	333
+Syria	Kafr Saghir	3629	3726	Aleppo	333
+Syria	Judaydat Yabus	3365	3597	Rif-dimashq	333
+Syria	Jisr ash Shughur	3581	3632	Idlib	333
+Syria	Jinniyah	3632	3891	Raqqa	333
+Syria	Jayrud	3381	3674	Rif-dimashq	333
+Syria	Jarabulus	3682	3801	Aleppo	333
+Syria	Jindayris	3639	3669	Aleppo	333
+Syria	Jablah	3536	3593	Latakia	333
+Syria	Jaba	3316	3593	Quneitra	333
+Syria	Izra`	3287	3625	Daraa	333
+Syria	Lislamin	3586	3690	Idlib	333
+Syria	`Irbin	3354	3637	Rif-dimashq	333
+Syria	Inkhil	3302	3613	Daraa	333
+Syria	Idlib	3593	3663	Idlib	333
+Syria	Homs	3472	3673	Homs	333
+Syria	Harasta	3356	3637	Rif-dimashq	333
+Syria	Hamah	3513	3676	Hama	333
+Syria	Halfaya	3526	3661	Hama	333
+Syria	Aleppo	3620	3716	Aleppo	333
+Syria	Ghasam	3255	3638	Daraa	333
+Syria	Ad Duraykish	3490	3614	Tartus	333
+Syria	Duma	3357	3640	Rif-dimashq	333
+Syria	Damascus	3351	3629	Damascus Governorate	333
+Syria	Dayr Makir	3323	3603	Rif-dimashq	333
+Syria	Dayr Hafir	3616	3771	Aleppo	333
+Syria	Deir ez-Zor	3534	4014	Deir ez-Zor	333
+Syria	Dayr al 'Asafir	3347	3642	Rif-dimashq	333
+Syria	Ad Darbasiyah	3707	4065	Al-Hasakah	333
+Syria	Darayya	3346	3623	Rif-dimashq	333
+Syria	Dar'a	3262	3610	Daraa	333
+Syria	Da'il	3275	3613	Daraa	333
+Syria	Busra ash Sham	3252	3648	Daraa	333
+Syria	Burj Islam	3567	3580	Latakia	333
+Syria	Buq'ata	3320	3578	Quneitra	182
+Syria	Binnish	3596	3671	Idlib	333
+Syria	Batabo	3613	3674	Aleppo	333
+Syria	Basir	3306	3623	Daraa	333
+Syria	Baniyas	3518	3595	Tartus	333
+Syria	Az Zabadani	3372	3610	Rif-dimashq	333
+Syria	I`zaz	3659	3705	Aleppo	333
+Syria	Ayyubiyah	3503	3674	Hama	333
+Syria	'Ayn al 'Arab	3689	3835	Aleppo	333
+Syria	At Tall	3361	3631	Rif-dimashq	333
+Syria	Al-Tabqa	3584	3855	Raqqa	333
+Syria	As-Suwayda	3271	3657	Suwayda	333
+Syria	As Susah	3453	4096	Deir ez-Zor	333
+Syria	As Sanamayn	3307	3618	Daraa	333
+Syria	As Safirah	3608	3737	Aleppo	333
+Syria	Ar Rastan	3493	3673	Homs	333
+Syria	Ar Raqqah	3595	3901	Raqqa	333
+Syria	An Nabk	3402	3673	Rif-dimashq	333
+Syria	'Amuda	3710	4093	Al-Hasakah	333
+Syria	Al Ghantu	3482	3670	Homs	333
+Syria	Al Qutayfah	3374	3660	Rif-dimashq	333
+Syria	Al Qusayr	3451	3658	Homs	333
+Syria	Al Qurayya	3254	3660	Suwayda	333
+Syria	Al Qunaytirah	3313	3582	Quneitra	333
+Syria	Al Qaryatayn	3423	3724	Homs	333
+Syria	Al Qamishli	3705	4123	Al-Hasakah	333
+Syria	Al Musayfirah	3263	3634	Daraa	333
+Syria	Al Mayadin	3502	4045	Deir ez-Zor	333
+Syria	Al Malikiyah	3718	4214	Al-Hasakah	333
+Syria	Latakia	3553	3579	Latakia	333
+Syria	Al Kiswah	3336	3624	Rif-dimashq	333
+Syria	Al Hasakah	3650	4075	Al-Hasakah	333
+Syria	Al Hirak	3275	3631	Daraa	333
+Syria	Al Bab	3637	3752	Aleppo	333
+Syria	`Afrin	3651	3687	Aleppo	333
+Syria	Afis	3591	3680	Idlib	333
+Syria	Ad Dana	3621	3677	Idlib	333
+Syria	Albu Kamal	3445	4092	Deir ez-Zor	333
+Syria	Hajin	3470	4083	Deir ez-Zor	333
+Syria	Kaff al-Jaa	3509	3621	Tartus	333
+Syria	Tremseh	3527	3650	Hama	333
+Syria	Kafr Musa Al-Hmidiya	3458	3653	Homs	333
+Taiwan	Douliu	2371	12054	Taiwan	347
+Taiwan	Yongkang	2302	12026	Taiwan	347
+Taiwan	Yongjing	2392	12055	Taiwan	347
+Taiwan	Yujing	2312	12046	Taiwan	347
+Taiwan	Yuanlin	2396	12058	Taiwan	347
+Taiwan	Yingge	2496	12135	Taipei	347
+Taiwan	Wulai	2486	12155	Taipei	347
+Taiwan	Wufeng	2406	12070	Taiwan	347
+Taiwan	Citong	2376	12050	Taiwan	347
+Taiwan	Dongshi	2346	12015	Taiwan	347
+Taiwan	Donggang	2247	12045	Taiwan	347
+Taiwan	Caotun	2398	12069	Taiwan	347
+Taiwan	Toufen	2469	12091	Taiwan	347
+Taiwan	Tianwei	2389	12052	Taiwan	347
+Taiwan	Tianzhong	2386	12059	Taiwan	347
+Taiwan	Danshui	2517	12144	Taipei	347
+Taiwan	Taitung	2276	12114	Taiwan	347
+Taiwan	Taipei	2505	12153	Taiwan	347
+Taiwan	Taibao	2346	12033	Taiwan	347
+Taiwan	Xinying	2331	12031	Taiwan	347
+Taiwan	Tainan	2299	12021	Taiwan	347
+Taiwan	Taichung	2415	12068	Taiwan	347
+Taiwan	Daxi	2488	12129	Taiwan	347
+Taiwan	Shulin	2499	12142	Taipei	347
+Taiwan	Shiding	2499	12166	Taipei	347
+Taiwan	Shimen	2529	12157	Taipei	347
+Taiwan	Shetou	2390	12059	Taiwan	347
+Taiwan	Shenzhen	2496	12101	Taiwan	347
+Taiwan	Shanglin	2443	11823	Fukien	347
+Taiwan	Banqiao	2501	12147	Taipei	347
+Taiwan	Sanxia	2493	12137	Taipei	347
+Taiwan	Sanzhi	2526	12150	Taipei	347
+Taiwan	Buzi	2421	12057	Taiwan	347
+Taiwan	Budai	2338	12016	Taiwan	347
+Taiwan	Puli	2397	12097	Taiwan	347
+Taiwan	Pizitou	2349	12044	Taiwan	347
+Taiwan	Pitou	2390	12048	Taiwan	347
+Taiwan	Pinglin	2494	12171	Taipei	347
+Taiwan	Beidou	2387	12052	Taiwan	347
+Taiwan	Beigang	2357	12030	Taiwan	347
+Taiwan	Bade	2493	12128	Taiwan	347
+Taiwan	Neili	2497	12126	Taiwan	347
+Taiwan	Neihu	2508	12159	Taiwan	347
+Taiwan	Nantou	2392	12066	Taiwan	347
+Taiwan	Miaoli	2456	12082	Taiwan	347
+Taiwan	Magong	2357	11959	Taiwan	347
+Taiwan	Lugu	2375	12075	Taiwan	347
+Taiwan	Linnei	2376	12062	Taiwan	347
+Taiwan	Guanshan	2305	12116	Taiwan	347
+Taiwan	Fengshan	2263	12036	Takao	347
+Taiwan	Kaohsiung	2262	12031	Takao	347
+Taiwan	Yilan	2476	12175	Taiwan	347
+Taiwan	Hualien City	2398	12160	Taiwan	347
+Taiwan	Xiulin	2412	12163	Taiwan	347
+Taiwan	Xingang	2356	12035	Taiwan	347
+Taiwan	Hsinchu	2480	12097	Taiwan	347
+Taiwan	Jinhu	2444	11842	Fukien	347
+Taiwan	Xiluo	2380	12046	Taiwan	347
+Taiwan	Xihu	2396	12048	Taiwan	347
+Taiwan	Xizhi	2507	12166	Taipei	347
+Taiwan	Hengchun	2200	12074	Taiwan	347
+Taiwan	Xizhou	2428	12069	Taiwan	347
+Taiwan	Ershui	2381	12062	Taiwan	347
+Taiwan	Erlin	2390	12037	Taiwan	347
+Taiwan	Zhudong	2473	12109	Taiwan	347
+Taiwan	Zhushan	2376	12068	Taiwan	347
+Taiwan	Zhubei	2484	12101	Taiwan	347
+Taiwan	Zhongliao	2411	12054	Taiwan	347
+Taiwan	Jiufen	2511	12184	Taipei	347
+Taiwan	Jincheng	2443	11832	Fukien	347
+Taiwan	Keelung	2513	12174	Taiwan	347
+Taiwan	Chishang	2312	12122	Taiwan	347
+Taiwan	Jieshoucun	2615	11995	Fukien	347
+Taiwan	Chiayi City	2348	12045	Taiwan	347
+Taiwan	Alishan	2352	12081	Taiwan	347
+Taiwan	Chaozhou	2255	12054	Taiwan	347
+Taiwan	Chang-hua	2407	12056	Taiwan	347
+Taiwan	Changhua	2407	12055	Taiwan	347
+Taiwan	Taoyuan	2499	12130	Taiwan	347
+Taiwan	Nangan	2615	11993	Fukien	347
+Taiwan	Zhongxing New Village	2396	12069	Taiwan	347
+Taiwan	New Taipei City	2506	12146	Taipei	347
+Taiwan	Linhu	2443	11825	Fukien	347
+Taiwan	Shangqi Village	2441	11822	Fukien	347
+Taiwan	Xikou Village	2444	11824	Fukien	347
+Tajikistan	Yovon	3831	6904	Khatlon Province	338
+Tajikistan	Hulbuk	3781	6965	Khatlon Province	338
+Tajikistan	Vorukh	3985	7058	Sughd	338
+Tajikistan	Varzob	3877	6882	Republican Subordination	338
+Tajikistan	Vanj	3837	7145	Gorno-Badakhshan	338
+Tajikistan	Vakhsh	3771	6883	Khatlon Province	338
+Tajikistan	Istaravshan	3991	6900	Sughd	338
+Tajikistan	Tavildara	3870	7048	Republican Subordination	338
+Tajikistan	Tartiki	3758	6813	Khatlon Province	338
+Tajikistan	Tagob	3884	6890	Republican Subordination	338
+Tajikistan	Sovet	3805	6959	Khatlon Province	338
+Tajikistan	Shahrinav	3857	6833	Republican Subordination	338
+Tajikistan	Shahriston	3977	6881	Sughd	338
+Tajikistan	Shahritus	3726	6814	Khatlon Province	338
+Tajikistan	Sarikhosor	3854	6983	Khatlon Province	338
+Tajikistan	Rushon	3794	7156	Gorno-Badakhshan	338
+Tajikistan	Roghun	3878	6987	Republican Subordination	338
+Tajikistan	Bokhtar	3784	6878	Khatlon Province	338
+Tajikistan	Panj	3724	6910	Khatlon Province	338
+Tajikistan	Panjakent	3950	6761	Sughd	338
+Tajikistan	Farkhor	3749	6940	Khatlon Province	338
+Tajikistan	Orzu	3756	6882	Khatlon Province	338
+Tajikistan	Vahdat	3856	6901	Republican Subordination	338
+Tajikistan	Obigarm	3872	6971	Republican Subordination	338
+Tajikistan	Norak	3839	6932	Khatlon Province	338
+Tajikistan	Panji Poyon	3719	6858	Khatlon Province	338
+Tajikistan	Nijoni	3996	6892	Sughd	338
+Tajikistan	Novobod	3901	7015	Republican Subordination	338
+Tajikistan	Murghob	3817	7397	Gorno-Badakhshan	338
+Tajikistan	Muchun	3988	6918	Sughd	338
+Tajikistan	Mu'minobod	3811	7003	Khatlon Province	338
+Tajikistan	Bokhtariyon	3788	6873	Khatlon Province	338
+Tajikistan	Abdurahmoni Jomi	3795	6881	Khatlon Province	338
+Tajikistan	Kulob	3791	6978	Khatlon Province	338
+Tajikistan	Darband	3887	6997	Republican Subordination	338
+Tajikistan	Kolkhozobod	3759	6866	Khatlon Province	338
+Tajikistan	Kirov	3782	6886	Khatlon Province	338
+Tajikistan	Khorugh	3749	7155	Gorno-Badakhshan	338
+Tajikistan	Khodzha-Maston	3874	6863	Republican Subordination	338
+Tajikistan	Karakenja	3924	7152	Republican Subordination	338
+Tajikistan	Qalaikhumb	3845	7079	Gorno-Badakhshan	338
+Tajikistan	Ishqoshim	3672	7161	Gorno-Badakhshan	338
+Tajikistan	Hisor	3853	6855	Republican Subordination	338
+Tajikistan	Rasht	3903	7037	Republican Subordination	338
+Tajikistan	Gharavuti	3757	6845	Khatlon Province	338
+Tajikistan	Vahdat	3922	7119	Republican Subordination	338
+Tajikistan	Jilikul	3749	6853	Khatlon Province	338
+Tajikistan	Dusti	3735	6866	Khatlon Province	338
+Tajikistan	Dushanbe	3854	6878	Dushanbe	338
+Tajikistan	Danghara	3810	6934	Khatlon Province	338
+Tajikistan	Dalyoni Bolo	3975	6900	Sughd	338
+Tajikistan	Chubek	3761	6971	Khatlon Province	338
+Tajikistan	Chorbogh	3943	6776	Sughd	338
+Tajikistan	Boshchorbogh	3752	6813	Khatlon Province	338
+Tajikistan	Bustonqal'a	3785	6883	Khatlon Province	338
+Tajikistan	Boshkengash	3847	6881	Dushanbe	338
+Tajikistan	Zarhalol	3746	6817	Khatlon Province	338
+Tajikistan	Ayni	3939	6854	Sughd	338
+Tajikistan	Amondara	3951	6781	Sughd	338
+Tajikistan	Tursunzoda	3851	6823	Republican Subordination	338
+Tajikistan	Avzikent	3780	6928	Khatlon Province	338
+Tajikistan	Zarxoq	4027	7057	Sughd	338
+Tajikistan	Istiqlol	4057	6964	Sughd	338
+Tajikistan	Shurob	4005	7054	Sughd	338
+Tajikistan	Proletar	4017	6950	Sughd	338
+Tajikistan	Palos	4032	6974	Sughd	338
+Tajikistan	Pakhtakoron	4016	6875	Sughd	338
+Tajikistan	Neftobod	4022	7057	Sughd	338
+Tajikistan	Navgarzan	4100	7043	Sughd	338
+Tajikistan	Nov	4015	6937	Sughd	338
+Tajikistan	Quruqsoy	4058	6938	Sughd	338
+Tajikistan	Kim	4021	7047	Sughd	338
+Tajikistan	Khujand	4028	6962	Sughd	338
+Tajikistan	Qayroqqum	4027	6980	Sughd	338
+Tajikistan	Konsoy	4049	6970	Sughd	338
+Tajikistan	Konibodom	4029	7043	Sughd	338
+Tajikistan	Isfara	4013	7063	Sughd	338
+Tajikistan	Buston	4052	6933	Sughd	338
+Tajikistan	Shaydon	4067	7035	Sughd	338
+Tajikistan	Oltintopkan	4065	6960	Sughd	338
+Tajikistan	Adrasmon	4065	6998	Sughd	338
+Tajikistan	Buston	4023	6969	Sughd	338
+Tajikistan	Moskovskiy	3761	6858	Khatlon Province	338
+Tajikistan	Shhriston	3856	6899	Republican Subordination	338
+Tajikistan	20-solagii Istiklolijati Tocikiston	3755	6846	Khatlon Province	338
+Tanzania	Zanzibar	-616	3920	Zanzibar Urban/West	348
+Tanzania	Wete	-506	3973	Pemba North	348
+Tanzania	Vwawa	-911	3293	Songwe	348
+Tanzania	Vikindu	-701	3930	Pwani	348
+Tanzania	Uyovu	-328	3153	Geita	348
+Tanzania	Uwelini	-540	3968	Pemba South	348
+Tanzania	Uvinza	-510	3039	Kigoma	348
+Tanzania	Utete	-799	3876	Pwani	348
+Tanzania	Utengule	-890	3333	Mbeya	348
+Tanzania	Usoke	-517	3235	Tabora	348
+Tanzania	Ushirombo	-349	3196	Geita	348
+Tanzania	Usevia	-710	3123	Katavi	348
+Tanzania	Usangi	-370	3767	Kilimanjaro	348
+Tanzania	Usagara	-268	3300	Mwanza	348
+Tanzania	Usa River	-337	3685	Arusha	348
+Tanzania	Urunda	-865	3430	Mbeya	348
+Tanzania	Urambo	-507	3205	Tabora	348
+Tanzania	Ulenje	-893	3368	Mbeya	348
+Tanzania	Tunduma	-930	3277	Songwe	348
+Tanzania	Tumbi	-507	3273	Tabora	348
+Tanzania	Tukuyu	-925	3365	Mbeya	348
+Tanzania	Tinde	-388	3320	Shinyanga	348
+Tanzania	Tarime	-135	3437	Mara	348
+Tanzania	Tanga	-507	3910	Tanga	348
+Tanzania	Tabora	-502	3283	Tabora	348
+Tanzania	Sumbawanga	-797	3162	Rukwa	348
+Tanzania	Soni	-485	3837	Tanga	348
+Tanzania	Songwa	-352	3352	Shinyanga	348
+Tanzania	Somanda	-337	3395	Simiyu	348
+Tanzania	Sokoni	-643	3955	Zanzibar Central/South	348
+Tanzania	Sirari	-125	3448	Mara	348
+Tanzania	Singida	-482	3474	Singida	348
+Tanzania	Sikonge	-563	3277	Tabora	348
+Tanzania	Shirati	-113	3398	Mara	348
+Tanzania	Shinyanga	-366	3342	Shinyanga	348
+Tanzania	Shelui	-437	3420	Singida	348
+Tanzania	Shanwa	-317	3377	Simiyu	348
+Tanzania	Sepuka	-475	3453	Singida	348
+Tanzania	Sengerema	-267	3265	Mwanza	348
+Tanzania	Same	-407	3773	Kilimanjaro	348
+Tanzania	Rulenge	-272	3063	Kagera	348
+Tanzania	Rujewa	-870	3438	Mbeya	348
+Tanzania	Puma	-500	3473	Singida	348
+Tanzania	Poli	-336	3682	Arusha	348
+Tanzania	Pangani	-543	3897	Tanga	348
+Tanzania	Old Shinyanga	-355	3340	Shinyanga	348
+Tanzania	Nzega	-422	3318	Tabora	348
+Tanzania	Nyanguge	-255	3320	Mwanza	348
+Tanzania	Nyamuswa	-190	3402	Mara	348
+Tanzania	Nyalikungu	-318	3378	Simiyu	348
+Tanzania	Nyakahanga	-160	3114	Kagera	348
+Tanzania	Nyakabindi	-263	3398	Simiyu	348
+Tanzania	Nsunga	-114	3139	Kagera	348
+Tanzania	Nshamba	-180	3155	Kagera	348
+Tanzania	Nkove	-795	3085	Rukwa	348
+Tanzania	Nkoaranga	-333	3685	Arusha	348
+Tanzania	Njombe	-935	3477	Njombe	348
+Tanzania	Nguruka	-511	3104	Kigoma	348
+Tanzania	Ngudu	-297	3333	Mwanza	348
+Tanzania	Ngorongoro	-324	3549	Arusha	348
+Tanzania	Ngerengere	-675	3812	Morogoro	348
+Tanzania	Ngara	-251	3066	Kagera	348
+Tanzania	Nganane	-640	3955	Zanzibar Central/South	348
+Tanzania	Ndungu	-437	3805	Kilimanjaro	348
+Tanzania	Ndago	-460	3435	Singida	348
+Tanzania	Nansio	-213	3305	Mara	348
+Tanzania	Nangwa	-447	3545	Manyara	348
+Tanzania	Namanyere	-752	3105	Rukwa	348
+Tanzania	Namanga	-255	3678	Arusha	348
+Tanzania	Nakatunguru	-212	3307	Mara	348
+Tanzania	Naberera	-420	3693	Manyara	348
+Tanzania	Mwembe	-415	3785	Kilimanjaro	348
+Tanzania	Mwaya	-955	3395	Mbeya	348
+Tanzania	Mwanza	-252	3290	Mwanza	348
+Tanzania	Mwanga	-480	3820	Tanga	348
+Tanzania	Mwadui	-355	3360	Shinyanga	348
+Tanzania	Mvomero	-625	3867	Pwani	348
+Tanzania	Musoma	-150	3380	Mara	348
+Tanzania	Muriti	-198	3292	Mara	348
+Tanzania	Mungaa	-497	3488	Singida	348
+Tanzania	Muleba	-184	3165	Kagera	348
+Tanzania	Muheza	-517	3878	Tanga	348
+Tanzania	Mugumu	-185	3470	Mara	348
+Tanzania	Mugango	-168	3370	Mara	348
+Tanzania	Mtwango	-902	3480	Njombe	348
+Tanzania	Mto wa Mbu	-335	3585	Arusha	348
+Tanzania	Mtinko	-455	3485	Singida	348
+Tanzania	Mtimbira	-878	3635	Morogoro	348
+Tanzania	Mtambile	-538	3970	Pemba South	348
+Tanzania	Msowero	-653	3720	Morogoro	348
+Tanzania	Msanga	-605	3603	Dodoma	348
+Tanzania	Mpwapwa	-635	3648	Dodoma	348
+Tanzania	Mpanda	-634	3107	Katavi	348
+Tanzania	Moshi	-335	3733	Kilimanjaro	348
+Tanzania	Morogoro	-682	3766	Morogoro	348
+Tanzania	Monduli	-330	3645	Arusha	348
+Tanzania	Mlowo	-900	3298	Songwe	348
+Tanzania	Mlimba	-880	3582	Morogoro	348
+Tanzania	Mlangali	-978	3452	Njombe	348
+Tanzania	Mlandizi	-670	3873	Pwani	348
+Tanzania	Mlalo	-493	3893	Tanga	348
+Tanzania	Mkuranga	-712	3921	Pwani	348
+Tanzania	Mkokotoni	-588	3926	Zanzibar North	348
+Tanzania	Mkoani	-537	3965	Pemba South	348
+Tanzania	Mwandiga	-483	2966	Kigoma	348
+Tanzania	Misungwi	-285	3308	Mwanza	348
+Tanzania	Misasi	-300	3308	Mwanza	348
+Tanzania	Mikumi	-740	3698	Morogoro	348
+Tanzania	Micheweni	-497	3983	Pemba North	348
+Tanzania	Mhango	-328	3285	Shinyanga	348
+Tanzania	Mgandu	-595	3413	Singida	348
+Tanzania	Mbumi	-791	3921	Pwani	348
+Tanzania	Mbulu	-385	3553	Manyara	348
+Tanzania	Mbuguni	-357	3695	Arusha	348
+Tanzania	Mbeya	-890	3345	Mbeya	348
+Tanzania	Mazinde	-480	3822	Tanga	348
+Tanzania	Matundasi	-845	3328	Mbeya	348
+Tanzania	Matui	-480	3825	Tanga	348
+Tanzania	Matonga	-238	3408	Simiyu	348
+Tanzania	Matamba	-898	3397	Njombe	348
+Tanzania	Matai	-830	3152	Rukwa	348
+Tanzania	Maswa	-268	3398	Simiyu	348
+Tanzania	Masumbwe	-363	3218	Geita	348
+Tanzania	Masoko	-933	3375	Mbeya	348
+Tanzania	Maramba	-505	3862	Tanga	348
+Tanzania	Mapinga	-660	3907	Pwani	348
+Tanzania	Manyoni	-575	3483	Singida	348
+Tanzania	Maneromango	-720	3878	Pwani	348
+Tanzania	Malya	-298	3352	Mwanza	348
+Tanzania	Malinyi	-893	3613	Morogoro	348
+Tanzania	Malangali	-857	3485	Iringa	348
+Tanzania	Malampaka	-313	3353	Simiyu	348
+Tanzania	Makuyuni	-473	3810	Tanga	348
+Tanzania	Makuyuni	-355	3610	Arusha	348
+Tanzania	Makungu	-873	3528	Iringa	348
+Tanzania	Makumbako	-885	3483	Njombe	348
+Tanzania	Makongolosi	-840	3315	Mbeya	348
+Tanzania	Makanya	-437	3783	Kilimanjaro	348
+Tanzania	Majengo	-515	3898	Tanga	348
+Tanzania	Mahonda	-645	3947	Zanzibar Central/South	348
+Tanzania	Mahenge	-868	3672	Morogoro	348
+Tanzania	Mahanje	-993	3533	Ruvuma	348
+Tanzania	Kihangara	-258	3335	Mwanza	348
+Tanzania	Magugu	-402	3577	Manyara	348
+Tanzania	Magomeni	-680	3925	Dar es Salaam Region	348
+Tanzania	Magomeni	-523	3812	Tanga	348
+Tanzania	Magole	-638	3737	Morogoro	348
+Tanzania	Mafinga	-725	3507	Iringa	348
+Tanzania	Mabamba	-360	3050	Kigoma	348
+Tanzania	Mabama	-513	3253	Tabora	348
+Tanzania	Lushoto	-478	3828	Tanga	348
+Tanzania	Lupiro	-838	3667	Morogoro	348
+Tanzania	Lugoba	-645	3833	Pwani	348
+Tanzania	Lubata	-610	3745	Morogoro	348
+Tanzania	Longido	-273	3670	Arusha	348
+Tanzania	Liwale	-977	3793	Lindi	348
+Tanzania	Lembeni	-378	3762	Kilimanjaro	348
+Tanzania	Lalago	-345	3395	Simiyu	348
+Tanzania	Laela	-857	3205	Rukwa	348
+Tanzania	Kyela	-958	3385	Mbeya	348
+Tanzania	Kyaka	-125	3142	Kagera	348
+Tanzania	Kwakoa	-377	3772	Kilimanjaro	348
+Tanzania	Korogwe	-515	3848	Tanga	348
+Tanzania	Kongwa	-620	3642	Dodoma	348
+Tanzania	Kondoa	-490	3578	Dodoma	348
+Tanzania	Konde	-495	3975	Pemba North	348
+Tanzania	Koani Ndogo	-613	3928	Zanzibar Central/South	348
+Tanzania	Koani	-613	3928	Zanzibar Central/South	348
+Tanzania	Kiwira	-917	3354	Mbeya	348
+Tanzania	Kiwengwa	-599	3938	Zanzibar North	348
+Tanzania	Kisiwani	-413	3795	Kilimanjaro	348
+Tanzania	Kishapu	-362	3387	Shinyanga	348
+Tanzania	Kisesa	-255	3303	Mwanza	348
+Tanzania	Kisesa	-308	3415	Simiyu	348
+Tanzania	Kisarawe	-690	3907	Pwani	348
+Tanzania	Kisanga	-744	3770	Morogoro	348
+Tanzania	Kirya	-392	3748	Manyara	348
+Tanzania	Kirando	-742	3060	Rukwa	348
+Tanzania	Kiomboi	-427	3437	Singida	348
+Tanzania	Kintinku	-588	3523	Singida	348
+Tanzania	Kingori	-328	3698	Arusha	348
+Tanzania	Kimamba	-678	3713	Morogoro	348
+Tanzania	Kilwa Masoko	-893	3951	Lindi	348
+Tanzania	Kilosa	-683	3698	Morogoro	348
+Tanzania	Kilindoni	-791	3966	Pwani	348
+Tanzania	Kilimatinde	-585	3495	Singida	348
+Tanzania	Kijini	-585	3932	Zanzibar North	348
+Tanzania	Kihurio	-447	3807	Kilimanjaro	348
+Tanzania	Kigoma	-488	2963	Kigoma	348
+Tanzania	Kidodi	-760	3700	Morogoro	348
+Tanzania	Kidatu	-770	3696	Morogoro	348
+Tanzania	Kibondo	-359	3072	Kigoma	348
+Tanzania	Kibiti	-772	3894	Pwani	348
+Tanzania	Kibaya	-530	3657	Manyara	348
+Tanzania	Kibara	-215	3345	Mara	348
+Tanzania	Kibakwe	-672	3637	Dodoma	348
+Tanzania	Kibaha	-677	3892	Pwani	348
+Tanzania	Katumba	-923	3362	Mbeya	348
+Tanzania	Katoro	-300	3193	Geita	348
+Tanzania	Katoro	-140	3150	Kagera	348
+Tanzania	Katesh	-452	3538	Manyara	348
+Tanzania	Katerero	-140	3173	Kagera	348
+Tanzania	Kasulu	-458	3010	Kigoma	348
+Tanzania	Kasamwa	-285	3243	Geita	348
+Tanzania	Karema	-682	3044	Katavi	348
+Tanzania	Kiratu	-333	3567	Arusha	348
+Tanzania	Kandete	-915	3380	Mbeya	348
+Tanzania	Kamachumu	-162	3162	Kagera	348
+Tanzania	Kaliua	-506	3179	Tabora	348
+Tanzania	Kakonko	-328	3096	Kigoma	348
+Tanzania	Kahama	-383	3260	Shinyanga	348
+Tanzania	Kabanga	-264	3047	Kagera	348
+Tanzania	Izazi	-720	3573	Iringa	348
+Tanzania	Itumba	-940	3318	Songwe	348
+Tanzania	Itigi	-570	3448	Singida	348
+Tanzania	Issenye	-200	3433	Mara	348
+Tanzania	Isaka	-390	3293	Shinyanga	348
+Tanzania	Iringa	-777	3570	Iringa	348
+Tanzania	Ipinda	-948	3390	Mbeya	348
+Tanzania	Inyonga	-672	3207	Katavi	348
+Tanzania	Ilula	-768	3604	Iringa	348
+Tanzania	Ilongero	-467	3487	Singida	348
+Tanzania	Ilembula	-890	3458	Njombe	348
+Tanzania	Ilembo	-925	3338	Mbeya	348
+Tanzania	Ikwiriri	-796	3897	Pwani	348
+Tanzania	Ikungi	-513	3477	Singida	348
+Tanzania	Igurusi	-885	3385	Mbeya	348
+Tanzania	Igurubi	-400	3370	Tabora	348
+Tanzania	Igunga	-428	3388	Tabora	348
+Tanzania	Igugunu	-457	3463	Singida	348
+Tanzania	Ifakara	-813	3668	Morogoro	348
+Tanzania	Hedaru	-450	3790	Kilimanjaro	348
+Tanzania	Handeni	-543	3802	Tanga	348
+Tanzania	Geita	-287	3223	Geita	348
+Tanzania	Geiro	-615	3687	Morogoro	348
+Tanzania	Gamba	-590	3930	Zanzibar North	348
+Tanzania	Galappo	-427	3585	Manyara	348
+Tanzania	Endasak	-442	3552	Manyara	348
+Tanzania	Dunda	-812	3425	Mbeya	348
+Tanzania	Dongobesh	-407	3538	Manyara	348
+Tanzania	Dodoma	-617	3574	Dodoma	348
+Tanzania	Dar es Salaam	-682	3927	Dar es Salaam Region	348
+Tanzania	Dareda	-422	3555	Manyara	348
+Tanzania	Chimala	-886	3402	Mbeya	348
+Tanzania	Chato	-264	3177	Geita	348
+Tanzania	Chanika	-542	3802	Tanga	348
+Tanzania	Chalinze	-664	3835	Pwani	348
+Tanzania	Chala	-758	3127	Rukwa	348
+Tanzania	Chake Chake	-525	3977	Pemba South	348
+Tanzania	Butiama	-177	3397	Mara	348
+Tanzania	Buseresere	-305	3189	Geita	348
+Tanzania	Bungu	-763	3906	Pwani	348
+Tanzania	Bunda	-202	3387	Mara	348
+Tanzania	Bukonyo	-195	3293	Mara	348
+Tanzania	Bukoba	-133	3181	Kagera	348
+Tanzania	Bukene	-423	3288	Tabora	348
+Tanzania	Bugene	-159	3114	Kagera	348
+Tanzania	Bugarama	-287	3053	Kagera	348
+Tanzania	Bububu	-610	3922	Zanzibar Urban/West	348
+Tanzania	Boma la Ngombe	-333	3715	Kilimanjaro	348
+Tanzania	Biharamulo	-263	3131	Kagera	348
+Tanzania	Basotu	-437	3508	Manyara	348
+Tanzania	Bashanet	-423	3542	Manyara	348
+Tanzania	Bariadi	-280	3398	Simiyu	348
+Tanzania	Bagamoyo	-644	3890	Pwani	348
+Tanzania	Babati	-422	3575	Manyara	348
+Tanzania	Arusha	-337	3668	Arusha	348
+Tanzania	Tunduru	-1107	3735	Ruvuma	348
+Tanzania	Tingi	-1130	3503	Ruvuma	348
+Tanzania	Tandahimba	-1075	3963	Mtwara	348
+Tanzania	Songea	-1068	3565	Ruvuma	348
+Tanzania	Ruangwa	-1007	3893	Lindi	348
+Tanzania	Nyangao	-1033	3928	Lindi	348
+Tanzania	Newala Kisimani	-1095	3928	Mtwara	348
+Tanzania	Newala	-1093	3930	Mtwara	348
+Tanzania	Nanyamba	-1068	3983	Mtwara	348
+Tanzania	Nanhyanga	-1080	3955	Mtwara	348
+Tanzania	Nangomba	-1090	3850	Mtwara	348
+Tanzania	Nanganga	-1038	3915	Mtwara	348
+Tanzania	Namikupa	-1083	3960	Mtwara	348
+Tanzania	Namalenga	-1095	3910	Mtwara	348
+Tanzania	Nachingwea	-1037	3876	Lindi	348
+Tanzania	Mtwara	-1027	4018	Mtwara	348
+Tanzania	Mtama	-1030	3937	Lindi	348
+Tanzania	Mingoyo	-1011	3962	Lindi	348
+Tanzania	Mbinga	-1093	3502	Ruvuma	348
+Tanzania	Mbekenyera	-1000	3898	Lindi	348
+Tanzania	Mbamba Bay	-1128	3477	Ruvuma	240
+Tanzania	Matiri	-1075	3490	Ruvuma	348
+Tanzania	Masuguru	-1137	3842	Mtwara	348
+Tanzania	Masasi	-1072	3880	Mtwara	348
+Tanzania	Maposeni	-1058	3540	Ruvuma	348
+Tanzania	Manda	-1047	3458	Njombe	240
+Tanzania	Mahuta	-1087	3945	Mtwara	348
+Tanzania	Madimba	-1040	4033	Mtwara	348
+Tanzania	Lulindi	-1082	3913	Mtwara	348
+Tanzania	Lukuledi	-1057	3880	Mtwara	348
+Tanzania	Luchingu	-1090	3933	Mtwara	348
+Tanzania	Liuli	-1108	3463	Ruvuma	240
+Tanzania	Lindi	-1000	3972	Lindi	348
+Tanzania	Kitangari	-1065	3933	Mtwara	348
+Tanzania	Kitama	-1072	3973	Mtwara	348
+Tanzania	Kigonsera	-1080	3505	Ruvuma	348
+Tanzania	Chiungutwa	-1088	3898	Mtwara	348
+Tanzania	Merelani	-356	3698	Arusha	348
+Tanzania	Nungwi	-573	3930	Zanzibar North	348
+Tanzania	Magu	-259	3345	Mwanza	348
+Tanzania	Mhalamba	-258	3201	Geita	348
+Tanzania	Kisasa	-618	3579	Dodoma	348
+Tanzania	Tarakea	-300	3756	Kilimanjaro	348
+Tanzania	Diobahika	-334	3152	Geita	348
+Tanzania	Dumila	-638	3734	Morogoro	348
+Tanzania	Kibaigwa	-608	3665	Dodoma	348
+Tanzania	Madizini	-614	3764	Morogoro	348
+Tanzania	Mafinga	-830	3529	Iringa	348
+Tanzania	Matongo	-147	3452	Mara	348
+Tanzania	Mwandege	-698	3929	Pwani	348
+Tanzania	Mwanhuzi	-353	3432	Simiyu	348
+Tanzania	Ruaha	-766	3698	Morogoro	348
+Thailand	Don Sak	932	9969	Surat Thani	113
+Thailand	Tham Phannara	842	9940	Nakhon Si Thammarat	113
+Thailand	Ban Talat Yai	788	9840	Phuket	113
+Thailand	Ban Talat Nua	788	9839	Phuket	113
+Thailand	Sam Roi Yot	1227	9987	Prachuap Khiri Khan	113
+Thailand	Ban Nong Pradu	1449	9971	Kanchanaburi	113
+Thailand	Phrao	1937	9920	Chiang Mai	113
+Thailand	Phetchaburi	1311	9994	Phetchaburi	113
+Thailand	Mae Chai	1935	9981	Phayao	113
+Thailand	Wiang Sa	864	9937	Surat Thani	113
+Thailand	Trang	756	9961	Trang	113
+Thailand	Thung Song	816	9968	Nakhon Si Thammarat	113
+Thailand	Thoen	1761	9922	Lampang	113
+Thailand	Thap Than	1546	9989	Uthai Thani	113
+Thailand	Tha Muang	1396	9964	Kanchanaburi	113
+Thailand	Tha Maka	1390	9977	Kanchanaburi	113
+Thailand	Tak	1687	9913	Tak	113
+Thailand	Surat Thani	914	9933	Surat Thani	113
+Thailand	Sukhothai	1701	9982	Sukhothai	113
+Thailand	Si Satchanalai	1752	9976	Sukhothai	113
+Thailand	Sawankhalok	1732	9983	Sukhothai	113
+Thailand	San Pa Tong	1863	9890	Chiang Mai	113
+Thailand	San Kamphaeng	1874	9912	Chiang Mai	113
+Thailand	Sangkhla Buri	1516	9845	Kanchanaburi	113
+Thailand	Ron Phibun	818	9985	Nakhon Si Thammarat	113
+Thailand	Ratchaburi	1354	9982	Ratchaburi	113
+Thailand	Ranong	997	9863	Ranong province	113
+Thailand	Pran Buri	1238	9990	Prachuap Khiri Khan	113
+Thailand	Prachuap Khiri Khan	1182	9978	Prachuap Khiri Khan	113
+Thailand	Tha Kham	911	9923	Surat Thani	113
+Thailand	Phuket	789	9840	Phuket	113
+Thailand	Photharam	1369	9985	Ratchaburi	113
+Thailand	Phayao	1919	9988	Phayao	113
+Thailand	Phanom Thuan	1413	9970	Kanchanaburi	113
+Thailand	Phang Nga	845	9853	Phang Nga	113
+Thailand	Pa Sang	1853	9894	Lamphun	113
+Thailand	Pai	1936	9844	Chiang Mai	113
+Thailand	Om Koi	1780	9836	Chiang Mai	113
+Thailand	Nakhon Si Thammarat	843	9997	Nakhon Si Thammarat	113
+Thailand	Mae Tha	1846	9914	Lamphun	113
+Thailand	Mae Sot	1672	9857	Tak	113
+Thailand	Mae Sai	2043	9988	Chiang Rai	113
+Thailand	Mae Ramat	1698	9852	Tak	113
+Thailand	Mae Hong Son	1930	9797	Mae Hong Son	113
+Thailand	Mae Chan	2015	9985	Chiang Rai	113
+Thailand	Long	1807	9983	Phrae	113
+Thailand	Lat Yao	1575	9979	Nakhon Sawan	113
+Thailand	Lan Sak	1545	9958	Uthai Thani	113
+Thailand	Lan Krabue	1660	9985	Kamphaeng Phet	113
+Thailand	Lang Suan	995	9908	Chumphon	113
+Thailand	Lamphun	1858	9901	Lamphun	113
+Thailand	Lampang	1829	9949	Lampang	113
+Thailand	Kui Buri	1208	9985	Prachuap Khiri Khan	113
+Thailand	Krabi	807	9891	Krabi	113
+Thailand	Ko Lanta	753	9909	Krabi	113
+Thailand	Tha Khanon	903	9895	Surat Thani	113
+Thailand	Khiri Mat	1683	9980	Sukhothai	113
+Thailand	Khao Yoi	1324	9982	Phetchaburi	113
+Thailand	Khanu Woralaksaburi	1606	9986	Kamphaeng Phet	113
+Thailand	Kathu	792	9833	Phuket	113
+Thailand	Kantang	741	9952	Trang	113
+Thailand	Kanchanaburi	1400	9955	Kanchanaburi	113
+Thailand	Kamphaeng Phet	1648	9952	Kamphaeng Phet	113
+Thailand	Huai Yot	779	9963	Trang	113
+Thailand	Huai Khot	1529	9962	Uthai Thani	113
+Thailand	Hua Hin	1257	9996	Prachuap Khiri Khan	113
+Thailand	Hang Dong	1869	9892	Chiang Mai	113
+Thailand	Fang	1992	9921	Chiang Mai	113
+Thailand	Dok Kham Tai	1916	9999	Phayao	113
+Thailand	Damnoen Saduak	1352	9995	Ratchaburi	113
+Thailand	Chumphon	1050	9918	Chumphon	113
+Thailand	Chom Thong	1842	9867	Chiang Mai	113
+Thailand	Chom Bueng	1362	9959	Ratchaburi	113
+Thailand	Chiang Rai	1991	9983	Chiang Rai	113
+Thailand	Chiang Mai	1879	9898	Chiang Mai	113
+Thailand	Chawang	843	9950	Nakhon Si Thammarat	113
+Thailand	Chaiya	939	9920	Surat Thani	113
+Thailand	Chai Buri	846	9908	Surat Thani	113
+Thailand	Cha-am	1280	9997	Phetchaburi	113
+Thailand	Bo Phloi	1433	9951	Kanchanaburi	113
+Thailand	Ban Tak	1704	9908	Tak	113
+Thailand	Ko Samui	954	9994	Surat Thani	113
+Thailand	Ban Ko Sire	789	9843	Phuket	113
+Thailand	Rawai	778	9833	Phuket	113
+Thailand	Ban Pong	1382	9988	Ratchaburi	113
+Thailand	Ban Phru Nai	795	9859	Phang Nga	113
+Thailand	Nuea Khlong	807	9900	Krabi	113
+Thailand	Ban Na San	880	9936	Surat Thani	113
+Thailand	Ban Na	1702	9973	Sukhothai	113
+Thailand	Ban Mai Khao	813	9831	Phuket	113
+Thailand	Ban Mae Waen	1931	9919	Chiang Mai	113
+Thailand	Ban Mae Thalop	1972	9918	Chiang Mai	113
+Thailand	Ban Ko Kaeo	794	9840	Phuket	113
+Thailand	Ban Khao Lak	862	9824	Phang Nga	113
+Thailand	Ban Kata	782	9831	Phuket	113
+Thailand	Ban Karon	785	9830	Phuket	113
+Thailand	Ban Kamala	796	9828	Phuket	113
+Thailand	Ban I Lup	1507	9948	Uthai Thani	113
+Thailand	Ban I Let	1038	9924	Chumphon	113
+Thailand	Ban I Chang	1371	9990	Ratchaburi	113
+Thailand	Ban Ho Mae Salong	2017	9963	Chiang Rai	113
+Thailand	Bang Saphan	1121	9951	Prachuap Khiri Khan	113
+Thailand	Bang Phae	1369	9993	Ratchaburi	113
+Thailand	Ban Dan Lan Hoi	1701	9957	Sukhothai	113
+Thailand	Ban Ao Nang	805	9881	Krabi	113
+Thailand	Ban Aen Mai	1804	9863	Chiang Mai	113
+Thailand	Ao Luek	838	9872	Krabi	113
+Thailand	Ban Ao Makham	657	9963	Satun	113
+Thailand	Nong Kung Si	1665	10330	Kalasin	113
+Thailand	Ban Nong Wua So	1727	10322	Udon Thani	113
+Thailand	Nong Wua So	1716	10257	Udon Thani	113
+Thailand	Ban Nam Yuen	988	9887	Chumphon	113
+Thailand	Na Mom	696	10056	Songkhla	113
+Thailand	Ban Mai	720	10055	Songkhla	113
+Thailand	Ban Khlong Bang Bon	1364	10038	Bangkok	113
+Thailand	Ban Huai Thalaeng	1498	10265	Nakhon Ratchasima	113
+Thailand	Ban Khlong Bang Sao Thong	1364	10083	Samut Prakan	113
+Thailand	Na Klang	1731	10219	Nong Bua Lamphu	113
+Thailand	Yasothon	1579	10415	Yasothon	113
+Thailand	Yaring	687	10137	Pattani	113
+Thailand	Yan Nawa	1370	10054	Bangkok	113
+Thailand	Yang Talat	1640	10337	Kalasin	113
+Thailand	Yala	654	10128	Yala	113
+Thailand	Wiset Chaichan	1460	10034	Ang Thong	113
+Thailand	Wichian Buri	1566	10111	Phetchabun	113
+Thailand	Warin Chamrap	1519	10486	Ubon Ratchathani	113
+Thailand	Warichaphum	1729	10364	Sakon Nakhon	113
+Thailand	Wapi Pathum	1585	10338	Maha Sarakham	113
+Thailand	Wang Saphung	1730	10177	Loei	113
+Thailand	Wang Noi	1423	10072	Phra Nakhon Si Ayutthaya	113
+Thailand	Wang Nam Yen	1350	10218	Sa Kaeo	113
+Thailand	Wang Sai Phun	1639	10054	Phichit	113
+Thailand	Uttaradit	1763	10009	Uttaradit	113
+Thailand	Uthai Thani	1538	10002	Uthai Thani	113
+Thailand	Udon Thani	1742	10279	Udon Thani	113
+Thailand	Ubon Ratchathani	1524	10485	Ubon Ratchathani	113
+Thailand	Trat	1224	10252	Trat	113
+Thailand	Thon Buri	1372	10049	Bangkok	113
+Thailand	Tha Yang	1296	9991	Phetchaburi	113
+Thailand	That Phanom	1694	10471	Nakhon Phanom	113
+Thailand	Tha Ruea	1457	10073	Phra Nakhon Si Ayutthaya	113
+Thailand	Thap Khlo	1616	10060	Phichit	113
+Thailand	Tha Mai	1262	10200	Chanthaburi	113
+Thailand	Tha Bo	1785	10258	Nong Khai	113
+Thailand	Taphan Hin	1622	10042	Phichit	113
+Thailand	Taling Chan	1378	10046	Bangkok	113
+Thailand	Tak Bai	626	10205	Narathiwat	113
+Thailand	Suwannaphum	1560	10380	Roi Et	113
+Thailand	Surin	1488	10349	Surin	113
+Thailand	Suphan Buri	1447	10012	Suphan Buri	113
+Thailand	Sung Noen	1490	10182	Nakhon Ratchasima	113
+Thailand	Ban Su-ngai Pa Di	607	10187	Narathiwat	113
+Thailand	Su-ngai Kolok	603	10197	Narathiwat	113
+Thailand	Songkhla	720	10060	Songkhla	113
+Thailand	Soeng Sang	1443	10246	Nakhon Ratchasima	113
+Thailand	Si Sa Ket	1511	10433	Si Sa Ket	113
+Thailand	Si Racha	1317	10093	Chon Buri	113
+Thailand	Sing Buri	1489	10040	Sing Buri	113
+Thailand	Si Maha Phot	1397	10151	Prachin Buri	113
+Thailand	Si Chiang Mai	1796	10259	Nong Khai	113
+Thailand	Si Bun Rueang	1697	10228	Nong Bua Lamphu	113
+Thailand	Seka	1793	10396	Bueng Kan	113
+Thailand	Sawang Daen Din	1748	10346	Sakon Nakhon	113
+Thailand	Satun	662	10007	Satun	113
+Thailand	Satuek	1530	10329	Buriram	113
+Thailand	Sattahip	1267	10090	Chon Buri	113
+Thailand	Saraburi	1453	10092	Saraburi	113
+Thailand	Sangkhom	1806	10227	Nong Khai	113
+Thailand	Samut Songkhram	1341	10000	Samut Songkhram	113
+Thailand	Samut Sakhon	1355	10027	Samut Sakhon	113
+Thailand	Samut Prakan	1360	10060	Samut Prakan	113
+Thailand	Sam Phran	1373	10022	Nakhon Pathom	113
+Thailand	Samphanthawong	1374	10051	Bangkok	113
+Thailand	Sakon Nakhon	1716	10415	Sakon Nakhon	113
+Thailand	Sa Kaeo	1381	10207	Sa Kaeo	113
+Thailand	Sai Buri	670	10162	Pattani	113
+Thailand	Sadao	664	10042	Songkhla	113
+Thailand	Rong Kwang	1834	10032	Phrae	113
+Thailand	Roi Et	1606	10365	Roi Et	113
+Thailand	Rayong	1268	10126	Rayong	113
+Thailand	Rat Burana	1368	10051	Bangkok	113
+Thailand	Ranot	778	10032	Songkhla	113
+Thailand	Ra-ngae	630	10173	Narathiwat	113
+Thailand	Pueai Noi	1587	10291	Khon Kaen	113
+Thailand	Prakhon Chai	1461	10312	Buriram	113
+Thailand	Prachin Buri	1405	10137	Prachin Buri	113
+Thailand	Prachantakham	1406	10152	Prachin Buri	113
+Thailand	Pong Nam Ron	1290	10226	Chanthaburi	113
+Thailand	Pong	1915	10028	Phayao	113
+Thailand	Pom Prap Sattru Phai	1376	10051	Bangkok	113
+Thailand	Phu Kradueng	1688	10188	Loei	113
+Thailand	Phu Khiao	1638	10213	Chaiyaphum	113
+Thailand	Phra Pradaeng	1366	10053	Samut Prakan	113
+Thailand	Phra Phutthabat	1473	10080	Saraburi	113
+Thailand	Phra Nakhon Si Ayutthaya	1435	10058	Phra Nakhon Si Ayutthaya	113
+Thailand	Phra Khanong	1370	10060	Bangkok	113
+Thailand	Phrai Bueng	1475	10436	Si Sa Ket	113
+Thailand	Phrae	1815	10014	Phrae	113
+Thailand	Pho Thong	1467	10041	Ang Thong	113
+Thailand	Waeng	1630	10398	Roi Et	113
+Thailand	Phon Charoen	1803	10317	Nong Khai	113
+Thailand	Phon	1582	10260	Khon Kaen	113
+Thailand	Chai Wari	1633	10377	Roi Et	113
+Thailand	Phitsanulok	1682	10026	Phitsanulok	113
+Thailand	Phimai	1522	10249	Nakhon Ratchasima	113
+Thailand	Phichit	1644	10035	Phichit	113
+Thailand	Phibun Mangsahan	1524	10523	Ubon Ratchathani	113
+Thailand	Phetchabun	1642	10116	Phetchabun	113
+Thailand	Phayuha Khiri	1546	10014	Nakhon Sawan	113
+Thailand	Phayakkhaphum Phisai	1552	10319	Maha Sarakham	113
+Thailand	Phatthalung	762	10008	Phatthalung	113
+Thailand	Phasi Charoen	1371	10044	Bangkok	113
+Thailand	Phan Thong	1347	10109	Chon Buri	113
+Thailand	Phanom Sarakham	1375	10135	Chachoengsao	113
+Thailand	Phanat Nikhom	1345	10118	Chon Buri	113
+Thailand	Phak Hai	1446	10037	Phra Nakhon Si Ayutthaya	113
+Thailand	Phai Sali	1560	10065	Nakhon Sawan	113
+Thailand	Pattani	687	10125	Pattani	113
+Thailand	Pathum Thani	1401	10053	Pathum Thani	113
+Thailand	Pak Phanang	835	10020	Nakhon Si Thammarat	113
+Thailand	Pak Kret	1391	10050	Nonthaburi	113
+Thailand	Pak Chong	1471	10142	Nakhon Ratchasima	113
+Thailand	Pa Daet	1950	9999	Chiang Rai	113
+Thailand	Ongkharak	1412	10100	Nakhon Nayok	113
+Thailand	Non Thai	1520	10207	Nakhon Ratchasima	113
+Thailand	Mueang Nonthaburi	1386	10051	Nonthaburi	113
+Thailand	Non Sung	1518	10226	Nakhon Ratchasima	113
+Thailand	Non Sang	1687	10257	Nong Bua Lamphu	113
+Thailand	Nong Phai	1599	10106	Phetchabun	113
+Thailand	Nong Ki	1469	10254	Buriram	113
+Thailand	Nong Khai	1788	10274	Nong Khai	113
+Thailand	Nong Khaem	1371	10035	Bangkok	113
+Thailand	Nong Khae	1434	10087	Saraburi	113
+Thailand	Nong Chok	1386	10086	Bangkok	113
+Thailand	Nong Chik	684	10118	Pattani	113
+Thailand	Nong Bua Lamphu	1720	10244	Nong Bua Lamphu	113
+Thailand	Nong Bua	1586	10059	Nakhon Sawan	113
+Thailand	Na Wa	1749	10410	Nakhon Phanom	113
+Thailand	Narathiwat	643	10182	Narathiwat	113
+Thailand	Nang Rong	1464	10279	Buriram	113
+Thailand	Nan	1878	10078	Nan	113
+Thailand	Nam Som	1777	10219	Udon Thani	113
+Thailand	Nakhon Thai	1710	10084	Phitsanulok	113
+Thailand	Nakhon Sawan	1570	10014	Nakhon Sawan	113
+Thailand	Nakhon Ratchasima	1497	10210	Nakhon Ratchasima	113
+Thailand	Nakhon Phanom	1741	10478	Nakhon Phanom	113
+Thailand	Nakhon Pathom	1382	10004	Nakhon Pathom	113
+Thailand	Nakhon Nayok	1420	10121	Nakhon Nayok	113
+Thailand	Nakhon Luang	1446	10061	Phra Nakhon Si Ayutthaya	113
+Thailand	Mukdahan	1655	10472	Mukdahan	113
+Thailand	Moeiwadi	1639	10416	Roi Et	113
+Thailand	Makkasan	1375	10054	Bangkok	113
+Thailand	Maha Sarakham	1618	10330	Maha Sarakham	113
+Thailand	Lop Buri	1480	10065	Lopburi	113
+Thailand	Lom Sak	1678	10124	Phetchabun	113
+Thailand	Loei	1749	10173	Loei	113
+Thailand	Laem Sing	1248	10207	Chanthaburi	113
+Thailand	Laem Ngop	1217	10239	Trat	113
+Thailand	Kut Chap	1743	10257	Udon Thani	113
+Thailand	Kuchinarai	1654	10405	Kalasin	113
+Thailand	Bangkok	1375	10050	Bangkok	113
+Thailand	Krathum Baen	1365	10026	Samut Sakhon	113
+Thailand	Kranuan	1671	10308	Khon Kaen	113
+Thailand	Kosum Phisai	1625	10307	Maha Sarakham	113
+Thailand	Klaeng	1278	10165	Rayong	113
+Thailand	Khon Kaen	1645	10283	Khon Kaen	113
+Thailand	Khon Buri	1453	10225	Nakhon Ratchasima	113
+Thailand	Khlung	1245	10222	Chanthaburi	113
+Thailand	Khlong Yai	1178	10289	Trat	113
+Thailand	Khlong San	1373	10051	Bangkok	113
+Thailand	Khlong Luang	1406	10065	Pathum Thani	113
+Thailand	Khao Wong	1670	10409	Kalasin	113
+Thailand	Khao Saming	1235	10243	Trat	113
+Thailand	Kham Sakae Saeng	1533	10217	Nakhon Ratchasima	113
+Thailand	Kaset Wisai	1566	10358	Roi Et	113
+Thailand	Kaset Sombun	1628	10195	Chaiyaphum	113
+Thailand	Kao Liao	1585	10008	Nakhon Sawan	113
+Thailand	Kantharalak	1464	10465	Si Sa Ket	113
+Thailand	Kamalasai	1634	10358	Kalasin	113
+Thailand	Kalasin	1643	10351	Kalasin	113
+Thailand	Kaeng Khoi	1459	10100	Saraburi	113
+Thailand	Kaeng Khro	1611	10226	Chaiyaphum	113
+Thailand	Kabin Buri	1395	10172	Prachin Buri	113
+Thailand	In Buri	1501	10033	Sing Buri	113
+Thailand	Huai Mek	1659	10324	Kalasin	113
+Thailand	Hat Yai	701	10048	Songkhla	113
+Thailand	Godown	1372	10050	Bangkok	113
+Thailand	Dusit	1378	10052	Bangkok	113
+Thailand	Doembang Nangbuat	1483	10010	Suphan Buri	113
+Thailand	Det Udom	1491	10508	Ubon Ratchathani	113
+Thailand	Den Chai	1798	10005	Phrae	113
+Thailand	Dan Khun Thot	1521	10177	Nakhon Ratchasima	113
+Thailand	Chum Phae	1654	10210	Khon Kaen	113
+Thailand	Chong Nonsi	1369	10055	Bangkok	113
+Thailand	Chon Daen	1619	10086	Phetchabun	113
+Thailand	Chon Buri	1336	10098	Chon Buri	113
+Thailand	Chok Chai	1473	10217	Nakhon Ratchasima	113
+Thailand	Chiang Saen	2028	10009	Chiang Rai	113
+Thailand	Chiang Klang	1929	10086	Nan	113
+Thailand	Chiang Khong	2026	10040	Chiang Rai	113
+Thailand	Chiang Kham	1952	10030	Phayao	113
+Thailand	Chat Trakan	1728	10060	Phitsanulok	113
+Thailand	Chanthaburi	1261	10210	Chanthaburi	113
+Thailand	Chaiyaphum	1581	10203	Chaiyaphum	113
+Thailand	Chai Nat	1519	10012	Chai Nat	113
+Thailand	Chai Badan	1520	10113	Lopburi	113
+Thailand	Chachoengsao	1369	10107	Chachoengsao	113
+Thailand	Buri Ram	1499	10310	Buriram	113
+Thailand	Bueng Kan	1836	10365	Bueng Kan	113
+Thailand	Bua Yai	1559	10243	Nakhon Ratchasima	113
+Thailand	Bo Rai	1257	10254	Trat	113
+Thailand	Betong	577	10107	Yala	113
+Thailand	Ban Wat Bot	1404	10134	Prachin Buri	113
+Thailand	Ban Thung Klang	1902	10094	Nan	113
+Thailand	Ban Tha Ngam	1403	10141	Prachin Buri	113
+Thailand	Ban Tha Kham	1364	10044	Bangkok	113
+Thailand	Ban Thai Tan	1462	10049	Ang Thong	113
+Thailand	Ban Selaphum	1602	10395	Roi Et	113
+Thailand	Sawang Wirawong	1524	10509	Ubon Ratchathani	113
+Thailand	Ban Sang	1400	10122	Prachin Buri	113
+Thailand	Ban Sam Chuk	1474	10010	Suphan Buri	113
+Thailand	Ban Samae Dam	1359	10039	Bangkok	113
+Thailand	Ban Phra	1409	10139	Prachin Buri	113
+Thailand	Ban Phe	1263	10144	Rayong	113
+Thailand	Pattaya	1293	10088	Chon Buri	113
+Thailand	Ban Phan Don	1714	10297	Udon Thani	113
+Thailand	Ban Phai	1606	10273	Khon Kaen	113
+Thailand	Ban Phaeo	1359	10011	Samut Sakhon	113
+Thailand	Ban Non Hom	1408	10144	Prachin Buri	113
+Thailand	Ban Noen Hom	1418	10135	Prachin Buri	113
+Thailand	Thambon Na Mueang	1406	10137	Prachin Buri	113
+Thailand	Na Di	1412	10178	Prachin Buri	113
+Thailand	Ban Mo	1462	10073	Saraburi	113
+Thailand	Ban Lam Luk Ka	1398	10078	Pathum Thani	113
+Thailand	Ban Ko Lan	1292	10079	Chon Buri	113
+Thailand	Ban Khok Mai Lai	1414	10131	Prachin Buri	113
+Thailand	Ban Khlong Yai Tho	1405	10138	Prachin Buri	113
+Thailand	Ban Khlong Prawet	1372	10068	Bangkok	113
+Thailand	Khlong Khuean	1379	10116	Chachoengsao	113
+Thailand	Ban Khlong Bang Ramat	1377	10043	Bangkok	113
+Thailand	Ban Khlong Bang Phrom	1376	10041	Bangkok	113
+Thailand	Ban I Toeng	1700	10392	Sakon Nakhon	113
+Thailand	Ban I Pat	1254	10230	Chanthaburi	113
+Thailand	Ban I Loet	1700	10125	Phetchabun	113
+Thailand	Ban Hat Lek	1166	10291	Trat	113
+Thailand	Bang Yai	1384	10036	Nonthaburi	113
+Thailand	Bang Rakam	1676	10012	Phitsanulok	113
+Thailand	Bang Rak	1373	10052	Bangkok	113
+Thailand	Bang Racham	1489	10032	Sing Buri	113
+Thailand	Bang Pakong	1354	10099	Chachoengsao	113
+Thailand	Bang Pa-in	1423	10058	Phra Nakhon Si Ayutthaya	113
+Thailand	Bang Nam Priao	1385	10105	Chachoengsao	113
+Thailand	Bang Mun Nak	1603	10038	Phichit	113
+Thailand	Bang Len	1402	10017	Nakhon Pathom	113
+Thailand	Bang Lamung	1305	10093	Chon Buri	113
+Thailand	Bang Kruai	1380	10047	Nonthaburi	113
+Thailand	Bang Krathum	1658	10030	Phitsanulok	113
+Thailand	Bangkok Yai	1372	10048	Bangkok	113
+Thailand	Bangkok Noi	1376	10048	Bangkok	113
+Thailand	Bang Khun Thian	1366	10043	Bangkok	113
+Thailand	Bang Khlo	1370	10051	Bangkok	113
+Thailand	Bang Khla	1372	10121	Chachoengsao	113
+Thailand	Bang Kapi	1377	10065	Bangkok	113
+Thailand	Bang Bua Thong	1392	10042	Nonthaburi	113
+Thailand	Bang Ban	1437	10049	Phra Nakhon Si Ayutthaya	113
+Thailand	Ban Dung	1770	10326	Udon Thani	113
+Thailand	Ban Don Kaeo	1922	10032	Phayao	113
+Thailand	Ban Dong Phra Ram	1407	10140	Prachin Buri	113
+Thailand	Dong Khilek	1408	10143	Prachin Buri	113
+Thailand	Ban Chang	1272	10106	Rayong	113
+Thailand	Ban Bueng	1331	10111	Chon Buri	113
+Thailand	Bueng Na Rang	1617	10013	Phichit	113
+Thailand	Ban Talat Bueng	1307	10100	Chon Buri	113
+Thailand	Bang Phlat	1379	10050	Bangkok	113
+Thailand	Bang Na	1367	10064	Bangkok	113
+Thailand	Ban Bang Kadi	1400	10055	Pathum Thani	113
+Thailand	Ban Bang Decha	1401	10133	Prachin Buri	113
+Thailand	Bang Bo District	1358	10082	Samut Prakan	113
+Thailand	Ban Bang Boribun	1403	10143	Prachin Buri	113
+Thailand	Ban Bang Bao	1197	10231	Trat	113
+Thailand	Ban Bang Bamru	1378	10048	Bangkok	113
+Thailand	Ban Ang Sila	1334	10093	Chon Buri	113
+Thailand	Bamnet Narong	1550	10169	Chaiyaphum	113
+Thailand	Aranyaprathet	1369	10250	Sa Kaeo	113
+Thailand	Ang Thong	1459	10045	Ang Thong	113
+Thailand	Amnat Charoen	1586	10463	Amnat Charoen	113
+Thailand	Chaiyo	1468	10047	Ang Thong	113
+Thailand	Amphoe Sikhiu	1490	10171	Nakhon Ratchasima	113
+Thailand	Saladan	761	9904	Krabi	113
+Thailand	Din Daeng	1379	10057	Bangkok	113
+Thailand	Wichit	789	9839	Phuket	113
+Thailand	Ko Pha Ngan	976	10003	Surat Thani	113
+Thailand	Koh Tao	1010	9984	Surat Thani	113
+Thailand	Bang Sue	1381	10053	Bangkok	113
+Thailand	Ban Khlong Chak Phra	1377	10045	Bangkok	113
+Thailand	Muban Thep Thani	1370	10069	Bangkok	113
+Thailand	Khlong Toei	1371	10058	Bangkok	113
+Thailand	Ban Khlong Sakae	1373	10062	Bangkok	113
+Thailand	Patong	790	9830	Phuket	113
+Thailand	Lat Krabang	1372	10078	Bangkok	113
+Thailand	Bang Khae	1369	10041	Bangkok	113
+Thailand	Bang Kho Laem	1369	10050	Bangkok	113
+Thailand	Bueng Kum	1379	10067	Bangkok	113
+Thailand	Chatuchak	1383	10056	Bangkok	113
+Thailand	Chom Thong	1368	10048	Bangkok	113
+Thailand	Huai Khwang	1378	10058	Bangkok	113
+Thailand	Khan Na Yao	1383	10068	Bangkok	113
+Thailand	Lak Si	1389	10058	Bangkok	113
+Thailand	Lat Phrao	1380	10061	Bangkok	113
+Thailand	Pathum Wan	1374	10052	Bangkok	113
+Thailand	Phaya Thai	1378	10054	Bangkok	113
+Thailand	Ratchathewi	1376	10053	Bangkok	113
+Thailand	Sai Mai	1392	10065	Bangkok	113
+Thailand	Saphan Sung	1377	10068	Bangkok	113
+Thailand	Sathon	1371	10053	Bangkok	113
+Thailand	Suan Luang	1373	10065	Bangkok	113
+Thailand	Thawi Watthana	1378	10038	Bangkok	113
+Thailand	Thung Khru	1363	10051	Bangkok	113
+Thailand	Wang Thonglang	1379	10061	Bangkok	113
+Thailand	Watthana	1373	10059	Bangkok	113
+Thailand	Ban Chalong	784	9834	Phuket	113
+Thailand	Ban Ratsada	791	9840	Phuket	113
+Thailand	Ko Chang Tai	1200	10237	Trat	113
+Thailand	Phi Phi Don	774	9877	Krabi	113
+Thailand	Ko Phayam	973	9840	Ranong province	113
+Thailand	Nai Harn	778	9831	Phuket	113
+Thailand	Ta Lo Wow	670	9967	Satun	113
+Thailand	Son	663	9962	Satun	113
+Thailand	Pante Malakar	668	9964	Satun	113
+Thailand	Ban Khlong Bang Phran	1366	10039	Bangkok	113
+Thailand	Ban Lak Song	1369	10040	Bangkok	113
+Thailand	Khwaeng Bang Khae	1369	10040	Bangkok	113
+Thailand	Si Mahosot	1389	10141	Prachin Buri	113
+Thailand	Erawan	1730	10195	Loei	113
+Thailand	Ban Aranyik	1683	10028	Phitsanulok	113
+Thailand	Ban Phrao	1907	10090	Nan	113
+Thailand	Bang Bon	1366	10040	Bangkok	113
+Thailand	Ban Khao Nang Sang Hua	1454	9977	Kanchanaburi	113
+Thailand	Ban Sam Ek Neua	1491	10013	Suphan Buri	113
+Thailand	Ban Sam Ek Tai	1490	10013	Suphan Buri	113
+Thailand	Phra Nakhon	1377	10050	Bangkok	113
+Thailand	Sathorn	1375	10052	Bangkok	113
+Thailand	Bangkok Riverside	1375	10052	Bangkok	113
+Thailand	Huamak	1376	10065	Bangkok	113
+Thailand	Latkrabang	1373	10075	Bangkok	113
+Thailand	Samphantawong	1374	10051	Bangkok	113
+Thailand	Khet Rop Mueang	1406	10136	Prachin Buri	113
+Thailand	Mai Khet	1411	10133	Prachin Buri	113
+Thailand	Prachin Buri Town	1405	10137	Prachin Buri	113
+Thailand	Sam Sen Nai	1378	10055	Bangkok	113
+Thailand	Inner Huai Khwang	1378	10058	Bangkok	113
+Thailand	Khetsamsenok	1379	10058	Bangkok	113
+Thailand	Chorakhe Bua	1384	10061	Bangkok	113
+Thailand	Chan Kasem	1382	10058	Bangkok	113
+Thailand	Khwaeng Bang Plat	1379	10049	Bangkok	113
+Thailand	Khlong Sam Wa	1387	10074	Bangkok	113
+Thailand	Bang Bon Nuea	1365	10036	Bangkok	113
+Thailand	Bangbontai	1365	10037	Bangkok	113
+Thailand	Khlong Chan	1378	10065	Bangkok	113
+Thailand	Bang Khae Nuea	1371	10039	Bangkok	113
+Thailand	Bang Phai	1371	10039	Bangkok	113
+Thailand	Tha Raeng	1387	10065	Bangkok	113
+Thailand	Anusawari	1389	10061	Bangkok	113
+Thailand	Bang Kho Laem subdistrict	1369	10050	Bangkok	113
+Thailand	Bang O	1384	10046	Nonthaburi	113
+Thailand	Bang Yi Khan	1376	10049	Bangkok	113
+Thailand	Bang Rak Subdistrict	1373	10051	Bangkok	113
+Thailand	Bang Sue subdistrict	1381	10053	Bangkok	113
+Thailand	Wong Sawang	1382	10052	Bangkok	113
+Thailand	Siriraj	1376	10048	Bangkok	113
+Thailand	Ban Chang Lo	1375	10048	Bangkok	113
+Thailand	Bang Khun Non	1376	10047	Bangkok	113
+Thailand	Bang Khun Si	1375	10047	Bangkok	113
+Thailand	Arun Amarin	1377	10048	Bangkok	113
+Thailand	Wat Arun	1374	10049	Bangkok	113
+Thailand	Wat Tha Phra	1373	10048	Bangkok	113
+Thailand	Khlong Kum	1379	10068	Bangkok	113
+Thailand	Lat Yao	1385	10056	Bangkok	113
+Thailand	Sena Nikhom	1384	10058	Bangkok	113
+Thailand	Chomphon	1380	10056	Bangkok	113
+Thailand	Chatuchak subdistrict	1383	10056	Bangkok	113
+Thailand	Ko Chang	1205	10230	Trat	113
+Thailand	Ko Kood	1166	10254	Trat	113
+Timor Leste	Viqueque	-886	12636	Viqueque	340
+Timor Leste	Tilomar	-934	12511	Cova Lima	340
+Timor Leste	Suai	-931	12526	Cova Lima	340
+Timor Leste	Same	-900	12565	Manufahi	340
+Timor Leste	Pante Makasar	-920	12438	Oecusse	340
+Timor Leste	Metinaro	-853	12574	Dili Municipality	340
+Timor Leste	Atauro	-827	12560	Dili Municipality	340
+Timor Leste	Maubara	-861	12521	Liquiçá	340
+Timor Leste	Manatutu	-851	12601	Manatuto	340
+Timor Leste	Maliana	-899	12522	Bobonaro	340
+Timor Leste	Likisa	-859	12534	Liquiçá	340
+Timor Leste	Lifau	-920	12431	Oecusse	340
+Timor Leste	Lautem	-836	12690	Lautém	340
+Timor Leste	Hatoudo	-912	12559	Ainaro	340
+Timor Leste	Dili	-856	12557	Dili Municipality	340
+Timor Leste	Baukau	-848	12646	Baucau	340
+Timor Leste	Barique	-883	12607	Manatuto	340
+Timor Leste	Atsabe	-893	12540	Ermera	340
+Timor Leste	Ainaro	-899	12551	Ainaro	340
+Timor Leste	Aileu	-873	12557	Aileu	340
+Timor Leste	Lospalos	-852	12700	Lautém	340
+Timor Leste	Gleno	-872	12544	Ermera	340
+Timor Leste	Tutuala	-839	12726	Lautém	340
+Timor Leste	Aissirimou	-873	12557	Aileu	340
+Timor Leste	Dare	-859	12557	Dili Municipality	340
+Timor Leste	Venilale	-864	12638	Baucau	340
+Timor Leste	Fohorem	-928	12509	Cova Lima	340
+Timor Leste	Bobonaro	-903	12532	Bobonaro	340
+Timor Leste	Luro	-854	12683	Lautém	340
+Timor Leste	Abo	-863	12657	Baucau	340
+Timor Leste	Lifau	-920	12431	Oecusse	340
+Timor Leste	Irabin de Baixo	-875	12670	Viqueque	340
+Togo	Vogan	633	153	Maritime	337
+Togo	Tsevie	643	121	Maritime	337
+Togo	Tohoun	703	162	Plateaux	337
+Togo	Tchamba	903	142	Centrale	337
+Togo	Tandjouare	1066	20	Savanes	337
+Togo	Tabligbo	658	150	Maritime	337
+Togo	Sotouboua	856	98	Centrale	337
+Togo	Sokode	898	113	Centrale	337
+Togo	Notse	695	117	Plateaux	337
+Togo	Niamtougou	977	111	Kara	337
+Togo	Mango	1036	47	Savanes	337
+Togo	Mandouri	1085	82	Savanes	337
+Togo	Lome	613	122	Maritime	337
+Togo	Kpalime	690	63	Plateaux	337
+Togo	Pagouda	975	133	Kara	337
+Togo	Kouniohou	767	80	Plateaux	337
+Togo	Keve	643	93	Maritime	337
+Togo	Kara	955	119	Kara	337
+Togo	Kande	996	104	Kara	337
+Togo	Guerin-Kouka	969	61	Kara	337
+Togo	Elavagnon	728	72	Plateaux	337
+Togo	Dapaong	1086	21	Savanes	337
+Togo	Sinkasse	1110	1	Savanes	337
+Togo	Blitta	832	99	Centrale	337
+Togo	Bassar	925	78	Kara	337
+Togo	Bafilo	935	127	Kara	337
+Togo	Badou	758	60	Plateaux	337
+Togo	Atakpame	753	113	Plateaux	337
+Togo	Anie	775	120	Plateaux	337
+Togo	Aneho	623	159	Maritime	337
+Togo	Amlame	747	90	Plateaux	337
+Togo	Agou Gadzepe	688	73	Plateaux	337
+Togo	Afanyangan	648	165	Maritime	337
+Togo	Adeta	713	73	Plateaux	337
+Togo	Danyi-Apeyeme	720	70	Plateaux	337
+Tokelau	Nukunonu	-920	-17185	Nukunonu	339
+Tokelau	Atafu Village	-854	-17252	Atafu	339
+Tonga	Veitongo	-2118	-17521	Tongatapu	343
+Tonga	Vaini	-2119	-17518	Tongatapu	343
+Tonga	'Utulau	-2118	-17527	Tongatapu	343
+Tonga	Tokomololo	-2118	-17525	Tongatapu	343
+Tonga	Tefisi	-1863	-17401	Vavau	343
+Tonga	Te'ekiu	-2113	-17532	Tongatapu	343
+Tonga	Ta'anea	-1861	-17394	Vavau	343
+Tonga	Puke	-2113	-17524	Tongatapu	343
+Tonga	Pea	-2117	-17524	Tongatapu	343
+Tonga	Pangai	-1981	-17435	Haapai	343
+Tonga	Pangaimotu	-1869	-17400	Vavau	343
+Tonga	'Ohonua	-2134	-17496	ʻEua	343
+Tonga	Nukunuku	-2113	-17530	Tongatapu	343
+Tonga	Nuku'alofa	-2114	-17520	Tongatapu	343
+Tonga	Niutoua	-2113	-17505	Tongatapu	343
+Tonga	Neiafu	-1865	-17398	Vavau	343
+Tonga	Navutoka	-2112	-17510	Tongatapu	343
+Tonga	Mu'a	-2118	-17512	Tongatapu	343
+Tonga	Mataika	-1862	-17397	Vavau	343
+Tonga	Matahau	-2114	-17531	Tongatapu	343
+Tonga	Malapo	-2120	-17515	Tongatapu	343
+Tonga	Longoteme	-2118	-17517	Tongatapu	343
+Tonga	Longomapu	-1864	-17406	Vavau	343
+Tonga	Leimatu'a	-1860	-17398	Vavau	343
+Tonga	Lapaha	-2118	-17512	Tongatapu	343
+Tonga	Kolovai	-2110	-17534	Tongatapu	343
+Tonga	Kolonga	-2113	-17507	Tongatapu	343
+Tonga	Houma	-2117	-17530	Tongatapu	343
+Tonga	Holonga	-2119	-17514	Tongatapu	343
+Tonga	Hofoa	-2113	-17523	Tongatapu	343
+Tonga	Haveluloto	-2115	-17521	Tongatapu	343
+Tonga	Ha'ateiho	-2118	-17523	Tongatapu	343
+Tonga	Ha'asini	-2125	-17511	Tongatapu	343
+Tonga	Ha'alalo	-2118	-17528	Tongatapu	343
+Tonga	Ha'akame	-2118	-17528	Tongatapu	343
+Tonga	Fua'amotu	-2126	-17514	Tongatapu	343
+Tonga	Fo'ui	-2111	-17534	Tongatapu	343
+Tonga	Fangale'ounga	-1975	-17432	Haapai	343
+Tonga	Folaha	-2117	-17518	Tongatapu	343
+Tonga	Pelehake	-2121	-17514	Vavau	343
+Tonga	Tatakamotonga	-2119	-17512	Tongatapu	343
+Tonga	Tofoa-Koloua	-2116	-17523	Tongatapu	343
+Tonga	Sia'atoutai	-2113	-17526	Tongatapu	343
+Tonga	Popua	-2115	-17518	Tongatapu	343
+Tonga	Tukutonga	-2115	-17516	Tongatapu	343
+Trinidad and Tobago	Tunapuna	1065	-6139	Tunapuna/Piarco	345
+Trinidad and Tobago	Talparo	1050	-6127	Couva-Tabaquite-Talparo	345
+Trinidad and Tobago	Tabaquite	1039	-6130	Couva-Tabaquite-Talparo	345
+Trinidad and Tobago	Siparia	1015	-6151	Siparia Regional Corporation	345
+Trinidad and Tobago	Scarborough	1118	-6074	Tobago	345
+Trinidad and Tobago	Sangre Grande	1059	-6113	Sangre Grande Regional Corporation	345
+Trinidad and Tobago	San Fernando	1028	-6147	San Fernando	345
+Trinidad and Tobago	Rio Claro	1031	-6118	Mayaro	345
+Trinidad and Tobago	Princes Town	1027	-6137	Princes Town	345
+Trinidad and Tobago	Port of Spain	1067	-6152	Port of Spain	345
+Trinidad and Tobago	Point Fortin	1017	-6168	Point Fortin	345
+Trinidad and Tobago	Petit Valley	1070	-6155	Diego Martin Regional Corporation	345
+Trinidad and Tobago	Penal	1017	-6147	Penal/Debe	345
+Trinidad and Tobago	Paradise	1065	-6136	Tunapuna/Piarco	345
+Trinidad and Tobago	Mucurapo	1066	-6154	Port of Spain	345
+Trinidad and Tobago	Mon Repos	1028	-6145	San Fernando	345
+Trinidad and Tobago	Marabella	1031	-6145	San Fernando	345
+Trinidad and Tobago	Laventille	1065	-6150	San Juan/Laventille	345
+Trinidad and Tobago	Gasparillo	1032	-6143	Couva-Tabaquite-Talparo	345
+Trinidad and Tobago	Diego Martin	1072	-6157	Diego Martin Regional Corporation	345
+Trinidad and Tobago	Debe	1021	-6145	Penal/Debe	345
+Trinidad and Tobago	Couva	1042	-6147	Couva-Tabaquite-Talparo	345
+Trinidad and Tobago	Claxton Bay	1037	-6146	Couva-Tabaquite-Talparo	345
+Trinidad and Tobago	Chaguanas	1052	-6142	Chaguanas	345
+Trinidad and Tobago	California	1041	-6147	Couva-Tabaquite-Talparo	345
+Trinidad and Tobago	Arouca	1063	-6133	Tunapuna/Piarco	345
+Trinidad and Tobago	Arima	1064	-6128	Borough of Arima	345
+Tunisia	Matmata	3354	997	Gabès Governorate	342
+Tunisia	Zaouiet Sousse	3579	1063	Sousse Governorate	342
+Tunisia	Zaouiet Kountech	3563	1077	Monastir Governorate	342
+Tunisia	Zaouiet Medien	3677	909	Béja Governorate	342
+Tunisia	Zaouiet Azmour	3692	1101	Nabeul Governorate	342
+Tunisia	Zaouiat Djedidi	3664	1057	Nabeul Governorate	342
+Tunisia	Zriba-Village	3634	1025	Nabeul Governorate	342
+Tunisia	Souassi	3534	1055	Mahdia Governorate	342
+Tunisia	Zahanah	3704	1004	Bizerte Governorate	342
+Tunisia	Zaghouan	3640	1014	Zaghouan Governorate	342
+Tunisia	Zaafrane	3344	892	Kebili Governorate	342
+Tunisia	Wadi Maliz	3647	855	Jendouba Governorate	342
+Tunisia	Oued Lill	3683	1004	Manouba	342
+Tunisia	Wadhraf	3398	997	Gabès Governorate	342
+Tunisia	Moulares	3449	827	Gafsa	342
+Tunisia	Touza	3564	1083	Monastir Governorate	342
+Tunisia	Tunis	3682	1017	Tunis Governorate	342
+Tunisia	Tinja	3716	976	Bizerte Governorate	342
+Tunisia	Thelepte	3498	859	Kasserine Governorate	342
+Tunisia	Tazarka	3655	1084	Nabeul Governorate	342
+Tunisia	Tozeur	3392	813	Tozeur Governorate	342
+Tunisia	Tataouine	3293	1045	Tataouine	342
+Tunisia	Testour	3655	944	Béja Governorate	342
+Tunisia	Tamaghzah	3439	794	Tozeur Governorate	342
+Tunisia	Thala	3557	867	Kasserine Governorate	342
+Tunisia	Takelsa	3678	1063	Nabeul Governorate	342
+Tunisia	Tajerouine	3589	855	Kef Governorate	342
+Tunisia	Tabursuq	3646	925	Béja Governorate	342
+Tunisia	Tebourba	3683	984	Manouba	342
+Tunisia	Teboulbou	3385	1011	Gabès Governorate	342
+Tunisia	Teboulba	3564	1097	Monastir Governorate	342
+Tunisia	Tabarka	3695	876	Jendouba Governorate	342
+Tunisia	Sousse	3583	1064	Sousse Governorate	342
+Tunisia	Soliman	3670	1049	Nabeul Governorate	342
+Tunisia	Sukrah	3688	1025	Ariana Governorate	342
+Tunisia	Sbeitla	3523	912	Kasserine Governorate	342
+Tunisia	Siliana	3608	937	Siliana Governorate	342
+Tunisia	Sidi Amor Bou Hajela	3540	1005	Kairouan	342
+Tunisia	Sidi Alouane	3538	1094	Mahdia Governorate	342
+Tunisia	Sidi Tabet	3691	1004	Ariana Governorate	342
+Tunisia	Sidi Bouzid	3504	948	Sidi Bouzid Governorate	342
+Tunisia	Sidi Bou Rouis	3618	912	Siliana Governorate	342
+Tunisia	Sidi Bou Ali	3596	1047	Sousse Governorate	342
+Tunisia	Sidi Ben Nour	3553	1092	Monastir Governorate	342
+Tunisia	Sidi Ameur	3575	1070	Monastir Governorate	342
+Tunisia	Sidi el Hani	3567	1032	Sousse Governorate	342
+Tunisia	Sidi Bou Said	3687	1034	Tunis Governorate	342
+Tunisia	Sidi Abid	3470	1070	Sfax Governorate	342
+Tunisia	Chorbane	3529	1039	Mahdia Governorate	342
+Tunisia	Cheylus	3656	1006	Zaghouan Governorate	342
+Tunisia	Chebika	3432	794	Tozeur Governorate	342
+Tunisia	Sakiet Sidi Youssef	3622	836	Kef Governorate	342
+Tunisia	Sakiet ez Zit	3480	1076	Sfax Governorate	342
+Tunisia	Sakiet ed Daier	3479	1081	Sfax Governorate	342
+Tunisia	Skanes	3577	1079	Monastir Governorate	342
+Tunisia	Salakta	3539	1104	Mahdia Governorate	342
+Tunisia	Sejenane	3706	924	Bizerte Governorate	342
+Tunisia	Sfax	3474	1076	Sfax Governorate	342
+Tunisia	Sbiba	3554	907	Kasserine Governorate	342
+Tunisia	La Sebala du Mornag	3668	1029	Ben Arous Governorate	342
+Tunisia	Rass el Djebel	3722	1013	Bizerte Governorate	342
+Tunisia	Remada	3232	1040	Tataouine	342
+Tunisia	Rafraf	3719	1018	Bizerte Governorate	342
+Tunisia	Rades	3677	1027	Ben Arous Governorate	342
+Tunisia	Robaa Ouled Yahia	3609	957	Siliana Governorate	342
+Tunisia	Ksour Essaf	3542	1099	Mahdia Governorate	342
+Tunisia	Ksiba	3577	1063	Sousse Governorate	342
+Tunisia	Ksibet el Mediouni	3569	1084	Monastir Governorate	342
+Tunisia	Grombalia	3660	1050	Nabeul Governorate	342
+Tunisia	Korbous	3682	1057	Nabeul Governorate	342
+Tunisia	Korba	3658	1086	Nabeul Governorate	342
+Tunisia	Kelibia	3685	1109	Nabeul Governorate	342
+Tunisia	Goubellat	3654	966	Béja Governorate	342
+Tunisia	Kebili	3370	897	Kebili Governorate	342
+Tunisia	Ksar Hellal	3565	1089	Monastir Governorate	342
+Tunisia	Ksar el Ababsa	3315	1037	Tataouine	342
+Tunisia	Carthage	3686	1033	Tunis Governorate	342
+Tunisia	El Fahs	3637	991	Zaghouan Governorate	342
+Tunisia	Kalaat es Senam	3577	834	Kef Governorate	342
+Tunisia	Galaat el Andeless	3706	1012	Ariana Governorate	342
+Tunisia	Gafour	3632	932	Siliana Governorate	342
+Tunisia	Gafsa	3442	878	Gafsa	342
+Tunisia	Gabes	3388	1010	Gabès Governorate	342
+Tunisia	Nibbar	3629	877	Kef Governorate	342
+Tunisia	Nefta	3387	788	Tozeur Governorate	342
+Tunisia	Nabeul	3646	1074	Nabeul Governorate	342
+Tunisia	Midoun	3381	1099	Medenine Governorate	342
+Tunisia	Maatmeur	3575	1069	Monastir Governorate	342
+Tunisia	Mateur	3704	967	Bizerte Governorate	342
+Tunisia	Msaken	3573	1058	Sousse Governorate	342
+Tunisia	Mareth	3362	1029	Gabès Governorate	342
+Tunisia	Megrine	3677	1024	Tunis Governorate	342
+Tunisia	Menzel Temime	3678	1099	Nabeul Governorate	342
+Tunisia	Menzel Chaker	3496	1037	Sfax Governorate	342
+Tunisia	Menzel Salem	3586	848	Kef Governorate	342
+Tunisia	Menzel Kamel	3562	1067	Monastir Governorate	342
+Tunisia	Menzel Jemil	3724	991	Bizerte Governorate	342
+Tunisia	Menzel Heurr	3673	1096	Nabeul Governorate	342
+Tunisia	Mennzel Bou Zelfa	3668	1058	Nabeul Governorate	342
+Tunisia	Menzel Bourguiba	3715	979	Bizerte Governorate	342
+Tunisia	Menzel Abderhaman	3724	986	Bizerte Governorate	342
+Tunisia	Manouba	3681	1010	Manouba	342
+Tunisia	Mellouleche	3517	1104	Mahdia Governorate	342
+Tunisia	Maktar	3586	920	Siliana Governorate	342
+Tunisia	Medjez el Bab	3665	961	Béja Governorate	342
+Tunisia	Medenine	3335	1051	Medenine Governorate	342
+Tunisia	Lemta	3567	1088	Monastir Governorate	342
+Tunisia	Kesra	3581	936	Siliana Governorate	342
+Tunisia	Khunays	3572	1082	Monastir Governorate	342
+Tunisia	Kalaat Khasba	3566	859	Kef Governorate	342
+Tunisia	Jendouba	3650	878	Jendouba Governorate	342
+Tunisia	Jilma	3527	942	Sidi Bouzid Governorate	342
+Tunisia	Jerissa	3585	863	Kef Governorate	342
+Tunisia	Zarzis	3350	1111	Medenine Governorate	342
+Tunisia	Jemna	3358	901	Kebili Governorate	342
+Tunisia	Djemmal	3562	1076	Monastir Governorate	342
+Tunisia	Djebeniana	3503	1091	Sfax Governorate	342
+Tunisia	Houmt Souk	3388	1086	Medenine Governorate	342
+Tunisia	Harqalah	3603	1051	Sousse Governorate	342
+Tunisia	Hennchir Ksar Rhaleb	3698	1105	Nabeul Governorate	342
+Tunisia	El-Hamma-Djerid	3401	815	Tozeur Governorate	342
+Tunisia	Hammam Sousse	3586	1060	Sousse Governorate	342
+Tunisia	Hammam el Rhezez	3687	1111	Nabeul Governorate	342
+Tunisia	Hammam-Lif	3673	1034	Ben Arous Governorate	342
+Tunisia	Hamadet el Kebalou	3550	1087	Monastir Governorate	342
+Tunisia	La Goulette	3682	1031	Tunis Governorate	342
+Tunisia	Haidra	3557	844	Kasserine Governorate	342
+Tunisia	Haffouz	3563	968	Kairouan	342
+Tunisia	Ghomrassen	3306	1034	Tataouine	342
+Tunisia	Rhar el Melah	3717	1019	Bizerte Governorate	342
+Tunisia	Ghardimaou	3645	844	Jendouba Governorate	342
+Tunisia	Rhennouch	3394	1006	Gabès Governorate	342
+Tunisia	Fouchana	3670	1017	Ben Arous Governorate	342
+Tunisia	Feriana	3495	857	Kasserine Governorate	342
+Tunisia	Douz	3347	902	Kebili Governorate	342
+Tunisia	Degache	3398	821	Tozeur Governorate	342
+Tunisia	Douar Tindja	3717	975	Bizerte Governorate	342
+Tunisia	Dar Chabanne	3647	1075	Nabeul Governorate	342
+Tunisia	Dar Ouled Khalifa	3535	862	Kasserine Governorate	342
+Tunisia	Dar Ali Ben Hassene	3550	1070	Monastir Governorate	342
+Tunisia	Dahmani	3594	883	Kef Governorate	342
+Tunisia	Bou Arkoub	3654	1055	Nabeul Governorate	342
+Tunisia	Bou Chemma	3390	1006	Gabès Governorate	342
+Tunisia	Bou Salem	3661	897	Jendouba Governorate	342
+Tunisia	Borj Mejen Bel Abbes	3475	852	Kasserine Governorate	342
+Tunisia	Bou Merdes	3546	1073	Mahdia Governorate	342
+Tunisia	Bou Hadjar	3568	1087	Monastir Governorate	342
+Tunisia	Bou Ficha	3630	1045	Sousse Governorate	342
+Tunisia	Bou Attouche	3390	978	Gabès Governorate	342
+Tunisia	Bou Arada	3635	962	Siliana Governorate	342
+Tunisia	Bir M'cherga	3652	996	Zaghouan Governorate	342
+Tunisia	Bir Ali Ben Khalifa	3474	1009	Sfax Governorate	342
+Tunisia	Bir el Hafey	3493	919	Sidi Bouzid Governorate	342
+Tunisia	Ben Gardane	3314	1122	Medenine Governorate	342
+Tunisia	Ben Metir	3675	875	Jendouba Governorate	342
+Tunisia	Ben Arous	3675	1022	Ben Arous Governorate	342
+Tunisia	Le Bardo	3681	1013	Tunis Governorate	342
+Tunisia	Bizerte	3727	987	Bizerte Governorate	342
+Tunisia	Beni Khiar	3647	1078	Nabeul Governorate	342
+Tunisia	Beni Khalled	3665	1059	Nabeul Governorate	342
+Tunisia	Beni Kheddache	3325	1020	Medenine Governorate	342
+Tunisia	Beni Hassane	3557	1081	Monastir Governorate	342
+Tunisia	Banbalah	3570	1080	Monastir Governorate	342
+Tunisia	Beja	3673	918	Béja Governorate	342
+Tunisia	Zouila	3550	1106	Mahdia Governorate	342
+Tunisia	Zarat	3367	1035	Gabès Governorate	342
+Tunisia	Zeramedine	3558	1073	Monastir Governorate	342
+Tunisia	Ain Jaloulah	3580	980	Kairouan	342
+Tunisia	Aine Draham	3678	869	Jendouba Governorate	342
+Tunisia	Skhira	3430	1007	Sfax Governorate	342
+Tunisia	Sbikha	3593	1002	Kairouan	342
+Tunisia	Sejoumi	3676	1012	Tunis Governorate	342
+Tunisia	Seiada	3567	1089	Monastir Governorate	342
+Tunisia	Es Somaa	3654	1078	Nabeul Governorate	342
+Tunisia	Es Souda	3510	953	Sidi Bouzid Governorate	342
+Tunisia	As Sars	3608	902	Kef Governorate	342
+Tunisia	As Sanad	3446	926	Gafsa	342
+Tunisia	Sahline	3575	1071	Monastir Governorate	342
+Tunisia	Chebba	3524	1112	Mahdia Governorate	342
+Tunisia	Aryanah	3686	1019	Ariana Governorate	342
+Tunisia	Ar Rudayyif	3438	816	Gafsa	342
+Tunisia	Er Regueb	3486	979	Sidi Bouzid Governorate	342
+Tunisia	Rohia	3565	905	Kasserine Governorate	342
+Tunisia	Rejiche	3547	1104	Mahdia Governorate	342
+Tunisia	Enfidha	3614	1038	Sousse Governorate	342
+Tunisia	Ousseltia	3585	959	Kairouan	342
+Tunisia	Ouardenine	3571	1067	Monastir Governorate	342
+Tunisia	El Ksour	3590	888	Kef Governorate	342
+Tunisia	Kairouan	3568	1010	Kairouan	342
+Tunisia	El Guetar	3434	895	Gafsa	342
+Tunisia	Kasserine	3517	884	Kasserine Governorate	342
+Tunisia	El Ksar	3440	880	Gafsa	342
+Tunisia	Gremda	3479	1072	Sfax Governorate	342
+Tunisia	Kalaa Srira	3582	1056	Sousse Governorate	342
+Tunisia	Kelaa Kebira	3587	1054	Sousse Governorate	342
+Tunisia	El Golaa	3348	901	Kebili Governorate	342
+Tunisia	La Mornaghia	3676	1002	Manouba	342
+Tunisia	Monastir	3578	1083	Monastir Governorate	342
+Tunisia	Moknine	3563	1090	Monastir Governorate	342
+Tunisia	La Mohammedia	3667	1016	Tunis Governorate	342
+Tunisia	El Maknassi	3460	961	Sidi Bouzid Governorate	342
+Tunisia	El Mida	3673	1086	Nabeul Governorate	342
+Tunisia	Metlaoui	3432	840	Gafsa	342
+Tunisia	Mezzouna	3458	984	Sidi Bouzid Governorate	342
+Tunisia	Metouia	3396	1000	Gabès Governorate	342
+Tunisia	Al Matlin	3725	1005	Bizerte Governorate	342
+Tunisia	El Masdour	3568	1073	Monastir Governorate	342
+Tunisia	Messadine	3576	1060	Sousse Governorate	342
+Tunisia	La Marsa	3688	1032	Tunis Governorate	342
+Tunisia	El Mgarsa	3382	1099	Medenine Governorate	342
+Tunisia	El Maamoura	3646	1081	Nabeul Governorate	342
+Tunisia	Mahires	3453	1050	Sfax Governorate	342
+Tunisia	Mahdia	3550	1106	Mahdia Governorate	342
+Tunisia	M'dhilla	3425	875	Gafsa	342
+Tunisia	Khledia	3665	1019	Ben Arous Governorate	342
+Tunisia	Le Kram	3684	1032	Tunis Governorate	342
+Tunisia	Le Krib	3633	914	Siliana Governorate	342
+Tunisia	Kellabine	3471	1121	Sfax Governorate	342
+Tunisia	El Kef	3617	870	Kef Governorate	342
+Tunisia	Jedeida	3683	992	Manouba	342
+Tunisia	Djebibina	3612	1010	Zaghouan Governorate	342
+Tunisia	El Jem	3530	1072	Mahdia Governorate	342
+Tunisia	Djebel Abiod	3698	908	Béja Governorate	342
+Tunisia	El Haouaria	3705	1101	Nabeul Governorate	342
+Tunisia	Erriadh	3382	1085	Medenine Governorate	342
+Tunisia	Hencha	3512	1074	Sfax Governorate	342
+Tunisia	Hammamet	3640	1062	Nabeul Governorate	342
+Tunisia	El Hamma	3389	980	Gabès Governorate	342
+Tunisia	Ghraiba	3450	1021	Sfax Governorate	342
+Tunisia	Fernana	3666	870	Jendouba Governorate	342
+Tunisia	El Borma	3169	921	Tataouine	342
+Tunisia	El Bahira	3533	1100	Mahdia Governorate	342
+Tunisia	El Battan	3680	984	Manouba	342
+Tunisia	Bekalta	3562	1099	Monastir Governorate	342
+Tunisia	El Ain	3480	1078	Sfax Governorate	342
+Tunisia	El Aroussa	3638	945	Siliana Governorate	342
+Tunisia	Agareb	3474	1053	Sfax Governorate	342
+Tunisia	El Alia	3717	1003	Bizerte Governorate	342
+Tunisia	El Ala	3561	956	Kairouan	342
+Tunisia	El Abadlia	3514	985	Sidi Bouzid Governorate	342
+Tunisia	Akouda	3587	1057	Sousse Governorate	342
+Tunisia	Ajim	3373	1076	Medenine Governorate	342
+Tunisia	Dehiba	3201	1070	Tataouine	342
+Tunisia	Dar Haj Ahmed Ben Ameur	3567	997	Kairouan	342
+Tunisia	Douane	3645	1076	Nabeul Governorate	342
+Tunisia	Dar el Haj Taieb	3478	1074	Sfax Governorate	342
+Tunisia	Borj el Amri	3671	988	Manouba	342
+Tunisia	Hajeb el Aioun	3540	954	Kairouan	342
+Tunisia	Ez Zahra	3675	1031	Ben Arous Governorate	342
+Tunisia	Ailet Jridani	3510	1003	Kairouan	342
+Tunisia	Menzel M'heri	3542	985	Kairouan	342
+Tunisia	Port el Kantaoui	3589	1059	Sousse Governorate	342
+Tunisia	Borj Cedria	3670	1039	Ben Arous Governorate	342
+Tunisia	Jedelienne	3559	906	Kasserine Governorate	342
+Tunisia	Rouhia	3570	915	Siliana Governorate	342
+Tunisia	Nasrallah	3536	983	Kairouan	342
+Tunisia	Ouerdanine	3569	1068	Monastir Governorate	342
+Tunisia	La Gazelle	3689	1019	Ariana Governorate	342
+Tunisia	Aousja	3714	1010	Bizerte Governorate	342
+Tunisia	Chehimet Nord	3543	1039	Mahdia Governorate	342
+Tunisia	El Mourouj	3671	1021	Ben Arous Governorate	342
+Tunisia	Ezzouhour	3579	1058	Sousse Governorate	342
+Tunisia	Nouvelle Matmata	3363	1006	Gabès Governorate	342
+Tunisia	Maagoula	3671	921	Béja Governorate	342
+Tunisia	Kondhar	3593	1030	Sousse Governorate	342
+Tunisia	Ben Aoun	3485	914	Sidi Bouzid Governorate	342
+Tunisia	El Amra	3515	928	Sidi Bouzid Governorate	342
+Tunisia	Souk Lahad	3378	886	Kebili Governorate	342
+Tunisia	Den Den	3681	1011	Manouba	342
+Tunisia	Boumhel El Bassatine	3673	1023	Ben Arous Governorate	342
+Tunisia	Touiref	3634	859	Kef Governorate	342
+Tunisia	Hebira	3517	1023	Mahdia Governorate	342
+Tunisia	Menzel Fersi	3555	1087	Monastir Governorate	342
+Tunisia	Amiret El Fhoul	3544	1083	Monastir Governorate	342
+Tunisia	Amiret Touazra	3549	1076	Monastir Governorate	342
+Tunisia	Menzel Bouzaiane	3457	943	Sidi Bouzid Governorate	342
+Tunisia	Kerker	3548	1064	Mahdia Governorate	342
+Tunisia	Amiret Hajjaj	3550	1082	Monastir Governorate	342
+Tunisia	Menzel Ennour	3567	1078	Monastir Governorate	342
+Tunisia	Menzel Hayet	3554	1057	Monastir Governorate	342
+Tunisia	Bennane Bodheur	3568	1084	Monastir Governorate	342
+Tunisia	Bembla et Mnara	3570	1080	Monastir Governorate	342
+Tunisia	Chenini Nahal	3387	1006	Gabès Governorate	342
+Tunisia	Mnihla	3685	1011	Ariana Governorate	342
+Tunisia	Douar Hicher	3683	1009	Manouba	342
+Tunisia	Ettadhamen	3683	1011	Ariana Governorate	342
+Turkmenistan	Etrek	3766	5477	Balkan	341
+Turkmenistan	Esenguly	3747	5398	Balkan	341
+Turkmenistan	Yaslyk	3778	5889	Ahal	341
+Turkmenistan	Yangala	3812	5795	Ahal	341
+Turkmenistan	Gyzylbayyr	3822	5565	Balkan	341
+Turkmenistan	Ekerem	3807	5384	Balkan	341
+Turkmenistan	Oglanly	3985	5450	Balkan	341
+Turkmenistan	Nowata	3808	5797	Ahal	341
+Turkmenistan	Balkanabat	3951	5437	Balkan	341
+Turkmenistan	Gyzylsuw	3980	5301	Balkan	341
+Turkmenistan	Garagoel	3938	5317	Balkan	341
+Turkmenistan	Kaka	3735	5961	Ahal	341
+Turkmenistan	Yzgant	3818	5811	Ahal	341
+Turkmenistan	Gyzylarbat	3898	5628	Balkan	341
+Turkmenistan	Gumdag	3921	5459	Balkan	341
+Turkmenistan	Goekdepe	3816	5796	Ahal	341
+Turkmenistan	Bereket	3924	5552	Balkan	341
+Turkmenistan	Magtymguly	3844	5628	Balkan	341
+Turkmenistan	Arcabil	3792	5809	Ahal	341
+Turkmenistan	Jebel	3963	5423	Balkan	341
+Turkmenistan	Janahyr	3897	5623	Balkan	341
+Turkmenistan	Hazar	3941	5313	Balkan	341
+Turkmenistan	Abadan	3805	5820	Ahal	341
+Turkmenistan	Bokurdak	3876	5849		341
+Turkmenistan	Belek	3993	5384	Balkan	341
+Turkmenistan	Baeherden	3844	5743	Ahal	341
+Turkmenistan	Babaarap	3810	5811	Ahal	341
+Turkmenistan	Berkarar	3765	5915	Ahal	341
+Turkmenistan	Ashgabat	3795	5838	Ashgabat	341
+Turkmenistan	Arcman	3854	5716	Ahal	341
+Turkmenistan	AEnew	3789	5852	Ahal	341
+Turkmenistan	Garadepe	3803	5404	Balkan	341
+Turkmenistan	Yylanly	4183	5965	Dasoguz	341
+Turkmenistan	Gubadag	4208	5995	Dasoguz	341
+Turkmenistan	Goerogly	4165	5992	Dasoguz	341
+Turkmenistan	Saparmurat Turkmenbashy	4238	5881		341
+Turkmenistan	Oyrat	4195	5991	Dasoguz	341
+Turkmenistan	Akdepe	4206	5938	Dasoguz	341
+Turkmenistan	Guwlymayak	4024	5274	Balkan	341
+Turkmenistan	Tuerkmenbasy	4002	5296	Balkan	341
+Turkmenistan	Koeneuergenc	4233	5915	Dasoguz	341
+Turkmenistan	Boldumsaz	4213	5967	Dasoguz	341
+Turkmenistan	Tuerkmenbasy	4001	5312	Balkan	341
+Turkmenistan	Gyzylgaya	4062	5547		341
+Turkmenistan	Dasoguz	4184	5997	Dasoguz	341
+Turkmenistan	Garabogaz	4154	5257	Balkan	341
+Turkmenistan	Yoloeten	3730	6236	Mary	341
+Turkmenistan	Garlyk	3759	6634	Dasoguz	341
+Turkmenistan	Yagtyyol	3780	6202		341
+Turkmenistan	Tuerkmengala	3742	6234	Mary	341
+Turkmenistan	Tejen	3738	6051	Ahal	341
+Turkmenistan	Gannaly	3703	6080	Ahal	341
+Turkmenistan	Tallymerjen	3816	6550	Lebap	341
+Turkmenistan	Shatlyk	3761	6159	Mary	341
+Turkmenistan	Seydi	3948	6291	Mary	341
+Turkmenistan	Sayat	3878	6388	Lebap	341
+Turkmenistan	Sarahs	3652	6121	Ahal	341
+Turkmenistan	Murgap	3750	6197	Mary	341
+Turkmenistan	Mekan	3827	6458	Lebap	341
+Turkmenistan	Mary	3759	6183	Mary	341
+Turkmenistan	Kuenjek	3756	6642	Lebap	341
+Turkmenistan	Garassyzlyk	3739	6043		341
+Turkmenistan	Kommunizm	3761	6192	Mary	341
+Turkmenistan	Hojambaz	3812	6500	Lebap	341
+Turkmenistan	Halac	3807	6488	Lebap	341
+Turkmenistan	Kerki	3784	6521	Lebap	341
+Turkmenistan	Karabekaul	3848	6415	Lebap	341
+Turkmenistan	Serhetabat	3528	6234	Mary	341
+Turkmenistan	Magdanly	3781	6605	Lebap	341
+Turkmenistan	Farap	3917	6361	Lebap	341
+Turkmenistan	Dusak	3720	6002	Ahal	341
+Turkmenistan	Dostluk	3775	6534	Lebap	341
+Turkmenistan	Galkynys	3926	6318	Lebap	341
+Turkmenistan	Koeytendag	3752	6601	Lebap	341
+Turkmenistan	Tuerkmenabat	3907	6358	Lebap	341
+Turkmenistan	Burdalyk	3845	6438	Lebap	341
+Turkmenistan	Bayramaly	3762	6217	Mary	341
+Turkmenistan	Babadaykhan	3768	6043		341
+Turkmenistan	Babadayhan	3769	6039	Ahal	341
+Turkmenistan	Alnys	3726	6239		341
+Turkmenistan	Akguezer	3730	6227		341
+Turkmenistan	Takhta-Bazar	3596	6292	Mary	341
+Turkmenistan	Nyyazow	4184	6013		341
+Turkmenistan	Gazojak	4119	6140	Lebap	341
+Turkmenistan	Birata	4048	6216	Lebap	341
+Turkmenistan	Bowga	3812	5800	Ahal	341
+Turkmenistan	Buekri	3811	5798	Ahal	341
+Turkmenistan	Akdas	4004	5313	Balkan	341
+Turkmenistan	Uzboy	3934	5415	Balkan	341
+Turkmenistan	Garakoel	3685	6248	Mary	341
+Turkmenistan	Arkadag	3807	5807	Ahal	341
+Turkmenistan	Bereketli zaman	3780	5871	Ahal	341
+Turkmenistan	Altyn asyr	3728	6070	Ahal	341
+Turkmenistan	Asyr Kakabayew	4228	5872	Dasoguz	341
+Turkmenistan	Taeze eyyam	3817	5805	Ahal	341
+Turkmenistan	Bagtyyarlyk	3741	6044	Ahal	341
+Turkmenistan	Parahat	3751	6104	Mary	341
+Turkmenistan	Laelezar	3731	6225	Mary	341
+Turkmenistan	Caerjew	3909	6349	Lebap	341
+Turkmenistan	Goekcaege	4202	5986	Dasoguz	341
+Turkmenistan	Doewletli	3801	6557	Lebap	341
+Turks and Caicos Islands	Whitby	2195	-7197		335
+Turks and Caicos Islands	The Bight Settlements	2178	-7220		335
+Turks and Caicos Islands	Kew	2191	-7199		335
+Turks and Caicos Islands	Cockburn Town	2146	-7114		335
+Turks and Caicos Islands	Five Cays Settlement	2176	-7227		335
+Turks and Caicos Islands	Cockburn Harbour	2149	-7153		335
+Turks and Caicos Islands	Bottle Creek Settlements	2188	-7192		335
+Turks and Caicos Islands	Blue Hills Settlements	2181	-7228		335
+Turks and Caicos Islands	Wheeland	2181	-7228		335
+Turks and Caicos Islands	Palm Grove	2145	-7114		335
+Turks and Caicos Islands	Providenciales	2178	-7225		335
+Tuvalu	Funafuti	-852	17919	Funafuti	346
+Tuvalu	Vaiaku Village	-853	17919	Funafuti	346
+Tuvalu	Motufoua School	-749	17869	Vaitupu	346
+Tuvalu	Savave Village	-803	17831	Nukufetau	346
+Tuvalu	Alapi Village	-852	17920	Funafuti	346
+Tuvalu	Senala Village	-852	17920	Funafuti	346
+Tuvalu	Fakaifou Village	-852	17920	Funafuti	346
+Tuvalu	Teone Village	-850	17920	Funafuti	346
+U.S. Virgin Islands	Altona	1834	-6495	Saint Thomas Island	387
+U.S. Virgin Islands	Charlotte Amalie	1834	-6493	Saint Thomas Island	387
+U.S. Virgin Islands	Christiansted	1775	-6471	Saint Croix Island	387
+U.S. Virgin Islands	Coral Bay	1835	-6471	Saint John Island	387
+U.S. Virgin Islands	Cruz Bay	1833	-6479	Saint John Island	387
+U.S. Virgin Islands	Frederiksted	1771	-6488	Saint Croix Island	387
+U.S. Virgin Islands	Saint Croix	1773	-6475	Saint Croix Island	387
+U.S. Virgin Islands	Tutu	1834	-6489	Saint Thomas Island	387

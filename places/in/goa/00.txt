@@ -1,0 +1,507 @@
+Acaro	1554	7394	2360	1
+Adsulim	1526	7393	3468	1
+Advoi	1550	7410	1207	5
+Advolpale	1564	7390	3876	6
+Advota	1503	7405			aKankon
+Agacaim	1542	7390	3083	2
+Agarvado	1565	7379	3087	4
+Agas	1495	7406	4074	5
+Aglot	1543	7417	1207	10
+Aguada	1550	7377	1322	2
+Ajgaon	1577	7370	3774	10
+Azossim	1547	7394	5901	3
+Aquem	1526	7399			t
+Aldona	1559	7387			t
+Alorna	1570	7392	2923	12
+Amadaphon	1494	7414	4074	12
+Ambarim	1557	7388	3876	3
+Ambaulim	1520	7406	967	3
+Ambeachi-Gavol	1563	7418	118	12
+Ambedem	1555	7416	118	4
+Ambelim	1517	7397	3242	3
+Ambora	1533	7399	946	4
+Amona	1554	7398	1348	1
+Amonem	1498	7414	4074	9
+Anjuna	1558	7374			t
+Anjunem	1563	7409	4892	8
+Antiga Goa	1544	7389			aGoa Velha
+Arambol	1569	7370			t
+Ardifond	1500	7409	4074	5
+Aros	1578	7378	1081	7
+Arpora	1555	7376	3090	1
+Arvalem	1557	7405	4892	2
+Assagao	1560	7376	468	2
+Assolda	1510	7403	2251	8
+Assolna	1518	7397	3078	2
+Assonora	1562	7390	3876	4
+Astagal	1498	7415	4074	11
+Ashvem Beach	1565	7372	1681	1
+Baga	1557	7376	3793	2
+Bailital	1551	7403	1348	6
+Bally	1513	7404	3078	8
+Bambolim	1546	7385			t
+Banastarim	1549	7396	5901	3
+Band	1493	7411	4074	10
+Banda	1553	7406	4892	3
+Bandavado	1508	7423	702	18
+Bandir	1554	7422	118	9
+Bandoli	1531	7412	694	5
+Bandora	1541	7398			t
+Barcem	1506	7405	2251	4
+Bardez	1564	7383	3087	1
+Baripal	1500	7408	4074	3
+Bastora	1558	7383	2671	3
+Batim	1546	7388	2729	2
+Benaulim	1526	7393			t
+Betalbatim	1530	7392	3086	2
+Betgui	1551	7398	5898	2
+Betim	1551	7383	5907	1
+Betora	1538	7404	1020	4
+Betul	1514	7395	3242	4
+Bicholim	1559	7395			t
+Bicholim Town	1559	7395			aBicholim
+Birondem	1549	7413	118	5
+Biroudem	1551	7424	118	12
+bo en da	1540	7402			aPonda
+Bogmalo	1537	7385	3148	3
+Boma	1547	7397	5901	4
+Boma	1530	7427	702	15
+Bombedem	1554	7416	118	3
+Borim	1537	7400			t
+Borus	1496	7409	4074	6
+Botvado	1551	7413	118	2
+Bramacarambolim	1557	7416	118	5
+Buimpal	1555	7409	4892	3
+Butpal	1498	7417	4074	13
+Cazareachidat	1553	7421	118	8
+Calangute	1554	7376			t
+Calapor	1546	7385			t
+Calate	1531	7392	1271	2
+Camorlim	1563	7380	3087	3
+Cana	1527	7393	3468	1
+Canacona	1503	7405			aKankon
+Canasgal	1554	7421	118	7
+Cancarvornem	1571	7388	1081	9
+Candeapar	1543	7404	153	3
+Chandel	1573	7390	3610	10
+Candola	1552	7396			t
+Candolim	1552	7376			t
+Chandor	1528	7403	3075	2
+Cansaulim	1534	7390	86	3
+Canvorem	1513	7407	967	9
+Capao	1554	7391	2360	5
+Chapora	1560	7374	4110	1
+Carambolim	1548	7392	5901	2
+Carambolim-buzruco	1551	7418	118	5
+Caranzalem	1547	7381	379	2
+Caranzol	1551	7422	118	9
+Caranzol	1536	7429	702	20
+Carapur	1557	7399			t
+Carmona	1520	7395	3128	3
+Cassabe de Bicholim	1559	7395			aBicholim
+Cassabe-de-Pernem	1572	7380			aPernem
+Cassabe de Ponda	1540	7402			aPonda
+Chauri	1503	7405			aKankon
+Caveloesim	1517	7394			aCavelossim
+Cavelossim	1517	7394			t
+Chicalim	1540	7384			t
+Chicolna	1537	7384	1622	3
+Chiquilim	1540	7384			aChicalim
+Chimbel	1549	7387			t
+Chinchinim	1521	7398			t
+Chipali	1495	7412	4074	9
+Codal	1559	7421	118	10
+Codal	1507	7419	2251	16
+Codal	1555	7425	118	12
+Codar	1540	7405	1020	4
+Codiem	1550	7409	1207	4
+Codsai	1552	7404	4892	5
+Cola	1508	7397	2251	10
+Collem	1534	7424	702	15
+Colomba	1514	7415	702	10
+Colombi	1547	7403	153	5
+Colovale	1564	7382			t
+Colva	1528	7392			t
+Colvale	1564	7382			aColovale
+Compordem	1556	7413	118	4
+Comprol	1525	7413	694	2
+Concem	1535	7407	3274	7
+Conquirem	1547	7412	1207	4
+Consua	1538	7392	713	2
+Chopdem	1565	7376	1540	3
+Corgao	1571	7375	1081	5
+Corqui	1551	7414	118	3
+Corqui	1553	7417	118	3
+Corlim	1550	7393			t
+Cormonem	1532	7417	694	8
+Chorondem	1563	7413	118	11
+Chorondem	1559	7414	118	6
+Cortalim	1540	7391			t
+Cortolim	1540	7391			aCortalim
+Cosal Baem	1551	7404	4892	6
+Costi	1525	7417	702	3
+Cotigao	1500	7420	4074	16
+Cotorem	1548	7414	118	6
+Cudnem	1554	7400	696	2
+Cuelim	1536	7389	713	2
+Cuguyguy	1512	7393	3242	6
+Cumarconda	1552	7409	4892	5
+Cumbari	1517	7427	702	14
+Cumbarjua	1552	7395	2360	2
+Cumtol	1552	7420	118	7
+Cunchelim	1561	7382	3087	2
+Cuncolim	1518	7399			t
+Cundaim	1546	7398	1006	5
+Cupa	1517	7407	967	5
+Curca	1545	7387	2729	2
+Curchirem	1561	7400	696	5
+Curchorem	1526	7411			t
+Curchurem	1526	7411			aCurchorem
+Curdi	1515	7418	702	9
+Curpem	1513	7417	702	11
+Curti	1542	7402			t
+Curtorim	1528	7402			t
+Dabal	1535	7410	3077	10
+Dabem	1556	7411	118	4
+Dabocem	1553	7415	118	1
+Dabolim	1540	7386			t
+Damal	1520	7420	702	6
+Dandos Wadda	1567	7373	1681	2
+Darbandora	1539	7412	153	8
+Dargalim	1567	7384	3087	4
+Dauconda	1535	7412	3077	10
+Davem	1555	7418	118	5
+Davorlim	1527	7399			t
+Derem	1499	7405	4074	1
+Derodem	1560	7422	118	11
+Dicholi	1559	7395			aBicholim
+Dignem	1552	7403	4892	5
+Dindibag	1498	7405	4074	1
+Dona Paula	1546	7380	379	3
+Dondcol	1554	7405	4892	2
+Dongarvada	1551	7419	118	6
+Dongarvada	1553	7418	118	5
+Dongarvada	1554	7417	118	4
+Dongarvada	1559	7417	118	8
+Dongorvada	1561	7416	118	9
+Dramapur	1524	7398	5900	2
+Dumacem	1569	7392	2923	11
+Durbate	1538	7398	966	2
+Durlegal	1492	7408	4074	9
+Edorem	1556	7415	118	4
+Enadriem	1496	7420	4074	16
+Fal	1554	7402	696	3
+Fatorpa	1514	7400	3078	4
+fonda	1540	7402			aPonda
+Galiem	1496	7409	4074	6
+Galjibag	1497	7405	4074	3
+Gamle Goa	1544	7389			aGoa Velha
+Gandaulim	1551	7394	5901	2
+Gaundongrem	1503	7412	2251	8
+Gauntona	1555	7401	696	2
+Goa	1539	7381			aMormugao
+Goa City	1547	7390	5906	3
+Goa Velha	1544	7389			t
+Goa Vieja	1544	7389			aGoa Velha
+GOI	1540	7382			aVasco da Gama
+GOI	1540	7386			aDabolim
+Golaulim	1562	7416	118	10
+Goltim	1553	7390	5906	5
+Gouteli	1561	7406	4892	6
+Govanem	1546	7418	118	9
+Govolmol	1559	7415	118	7
+Guirdolim	1528	7405	3075	3
+Guirim	1558	7381			t
+Gululem	1561	7410	4892	8
+Ibrampur	1571	7394	2923	13
+Ivem-buzruco	1563	7415	118	11
+Jagvi	1508	7418	2251	16
+Jambavali	1518	7409	967	4
+Zarani	1556	7423	118	11
+Zormen	1557	7410	4892	5
+Jua	1553	7395			t
+Kajalkiyar	1494	7407	4074	7
+Kalangut	1554	7376			aCalangute
+Kankon	1503	7405			t
+Karai	1497	7406	4074	3
+Kargal	1496	7412	4074	9
+Kargal	1494	7413	4074	10
+karti	1542	7402			aCurti
+Kavat	1496	7410	4074	7
+Kavelossim	1517	7394			aCavelossim
+Kindalem	1500	7405	4074	1
+qiu er di	1542	7402			aCurti
+Kolva	1528	7392			aColva
+Kombegal	1499	7412	4074	8
+Kondyabag	1500	7406	4074	1
+Xeldem	1525	7408			t
+Xelopa-buzruco	1559	7416	118	7
+Xelvona	1527	7408	24	2
+Quela	1539	7399			aQueula
+Quelaudem	1563	7409	4892	9
+Quelossim	1539	7394	1791	2
+Quepem	1521	7408			t
+Quepem Town	1521	7408			aQuepem
+Queri	1499	7425	4074	22
+Querim	1560	7407	4892	6
+Querim	1545	7400	3076	4
+Queula	1539	7399			t
+kurti	1542	7402			aCurti
+Latambarcem	1565	7394	2923	7
+Ledo	2729	9574	5810	1
+Loliem	1494	7407	4074	6
+Loutolim	1534	7400	3274	3
+Macasana	1566	7383	3087	3
+Macasana	1529	7406	3075	5
+Maddal	1493	7411	4074	10
+Madgaon	1528	7396			t
+Madiem	1496	7405	4074	4
+Madkai	1541	7394			t
+Madkarni	1495	7423	2196	19
+Maem	1563	7390	3876	5
+Magdal	1497	7406	4074	3
+Maida	1515	7420	702	10
+Maina	1551	7400	1348	3
+Majorda	1531	7392	1271	2
+Makod	1500	7407	4074	2
+Malar	1553	7391	2360	4
+Malconda	1543	7423	118	15
+Malcopona	1519	7413	702	5
+Mallem	1494	7415	4074	13
+Malevado	1497	7407	4074	3
+Maloli	1558	7420	118	8
+Malvona	1545	7417	1207	9
+Mandrem	1565	7372			t
+Mandur	1545	7392	2729	4
+Mapuca	1559	7381			aMapusa
+Mapusa	1559	7381			t
+Marcaim	1541	7394			aMadkai
+Mardol	1544	7397	1006	3
+Margao	1528	7396			aMadgaon
+marko	1528	7396			aMadgaon
+Marmagao	1539	7381			aMormugao
+Marmagoa	1539	7381			aMormugao
+Marna	1561	7378	468	2
+Masem	1496	7406	4074	4
+Massordem	1553	7414	118	1
+Maulinguem	1561	7396	2923	3
+Maulinguem	1556	7401	696	1
+Maus	1555	7411	118	3
+Mayem	1558	7393	2923	3
+Mencurem	1570	7388	3087	10
+Merces	1548	7385	5902	1
+Mercurim	1543	7390	2729	2
+mhapusa	1559	7381			aMapusa
+Miramar	1547	7381	379	3
+Mobor Beach	1516	7395	3242	2
+Moira	1560	7384	1632	3
+Molcornem	1517	7416	702	6
+Molem	1538	7423	694	17
+Monem	1499	7415	4074	11
+Mopa	1575	7385	1081	7
+Mordzhim	1563	7374			aMorjim
+Morjim	1563	7374			t
+Morlem	1559	7405	4892	4
+Mormugao	1539	7381			t
+Morpirla	1510	7400	3078	9
+Muguli	1523	7417	702	2
+Mulem	1524	7404	5904	3
+Mulgao	1562	7392	2923	4
+Murda	1548	7385			t
+Mutal	1499	7406	4074	1
+Nachinola	1560	7386	3876	1
+Nadki	1498	7422	4074	19
+Nadora	1568	7387	3087	7
+Nagorgao	1557	7416	118	4
+Naina	1514	7410	967	8
+Naneli	1558	7415	118	6
+Nanodem	1558	7421	118	9
+Nanuz	1551	7413	118	3
+Naozor	1570	7385	1081	6
+Naroa	1555	7393	2360	3
+Navelim	1553	7398			t
+Navelim	1526	7397			t
+Nerul	1551	7378			t
+Netorlim	1508	7422	702	18
+Neura	1544	7392	2729	3
+Nevelim	1553	7400	1348	2
+Nirancal	1536	7409	153	8
+Nogorcem	1502	7403	2251	2
+Nova Goa	1550	7383			aPanjim
+Nundem	1507	7420	2251	17
+Nuvem	1532	7394			t
+Ozorim	1568	7388	3087	8
+Oxel	1563	7377	468	1
+Oxel	1528	7425	702	12
+Olaulim	1557	7387	3876	3
+Old Goa City	1550	7391	5901	2
+Onda	1556	7406			t
+Orgao	1551	7396	5898	1
+Orxel	1545	7382	379	3
+Orlim	1522	7395	109	1
+Pale	1536	7388	713	3
+Palle	1547	7408			t
+Palli	1559	7414	118	7
+Palichoval	1561	7415	118	9
+Paliem	1571	7372	3774	3
+Panadzhi	1550	7383			aPanjim
+Panadzi	1550	7383			aPanjim
+panemu	1572	7380			aPernem
+Panjim	1550	7383			t
+Parra	1558	7379	2671	1
+paranema	1572	7380			aPernem
+Parxem	1568	7378	1081	6
+Paroda	1523	7405	967	3
+Partagal	1499	7411	4074	6
+Pateh	1500	7414	4074	10
+Patnem	1500	7404	4074	1
+Peddem	1494	7408	4074	7
+Pendral	1555	7424	118	11
+Pendralvecho	1553	7424	118	11
+Penha de Franca	1552	7384			t
+Pensulem	1500	7405	4074	1
+Pernem	1572	7380			t
+Pilerne	1553	7380			t
+Piliem	1541	7408	153	4
+Piligao	1555	7395	2360	2
+Piplibag	1499	7404	4074	1
+Pirna	1567	7389	3087	8
+Pissurlem	1552	7406	4892	4
+Podocem	1558	7401	696	2
+Poliem	1491	7408	4074	10
+Pomburpa	1555	7385	630	1
+Poonawaddoo	1511	7429	702	20
+Ponda	1540	7402			t
+Poninguinim	1497	7409	4074	5
+Ponsuli	1563	7411	4892	9
+Poriem	1558	7404	4892	4
+Poroscodem	1574	7383	1081	4
+Postoaduaneirs	1563	7410	4892	9
+Potrem	1520	7426	702	12
+Priol	1542	7398			t
+Racaim	1534	7399	3274	3
+Rachol	1531	7400	946	4
+Raia	1530	7397			t
+Raneachovado	1559	7403	696	3
+Reis Magos	1551	7381			t
+Revora	1567	7386	3087	5
+Ribandar	1550	7387	5906	1
+Rivem	1562	7416	118	10
+Rivona	1518	7411	967	5
+Sadolasem	1499	7407	4074	2
+sa en qiao a lai	1538	7390			aSancoale
+sakhali	1556	7401			aSanquelim
+Salauli	1519	7417	702	5
+Saleli	1556	7408	4892	2
+Salem	1570	7392	3087	12
+Saligao	1555	7379			t
+Salvador do Mundo	1553	7384			t
+sanabhoradema	1526	7412			aSanvordem
+sanakola	1538	7390			aSancoale
+Sancoale	1538	7390			t
+Sancordem	1541	7416	1207	11
+sang ku ai li mu	1556	7401			aSanquelim
+Sangod	1538	7417	153	12
+Sangolda	1554	7382	1056	2
+Sanguem	1523	7415			t
+sang wo er de mu	1526	7412			aSanvordem
+sankavala	1538	7390			aSancoale
+sankelima	1556	7401			aSanquelim
+Sanquelim	1556	7401			t
+Santa Cruz	1548	7385	5902	1
+Sanvarden	1526	7412			aSanvordem
+Sanvorcem	1550	7414	118	3
+Sanvordem	1526	7412			t
+Sanvordem	1553	7417	118	4
+Sao Jose de Areal	1525	7401			t
+Sarzora	1521	7400	3128	3
+Sarvona	1558	7397	2923	3
+Satorem	1556	7414	118	3
+Satrem	1562	7424	118	14
+Seli	1493	7407	4074	7
+Serula	1555	7384			t
+Sigao	1533	7421	694	12
+Sigonem	1512	7425	702	16
+Sigonem	1560	7417	118	8
+Silidao	1545	7386	3619	1
+Sinchevhal	1498	7412	4074	8
+Sinquerim	1550	7377	1322	1
+Siolim	1562	7377			aSolim
+Sirangulim	1548	7418	118	7
+Sirigao	1560	7390	3876	3
+Siroda	1532	7404	3075	6
+Siroli	1562	7406	4892	7
+Sirsodem	1550	7417	118	5
+Sirvoi	1520	7408	967	2
+Socorro	1555	7384			aSerula
+Soliem	1554	7405	4892	3
+Solim	1562	7377			t
+Sonal	1554	7419	118	6
+Sonus	1553	7404	4892	3
+Sukangudi	1492	7411	4074	10
+Sulcorna	1510	7417	702	14
+Surla	1567	7417	118	16
+Surla	1550	7403	1348	6
+Surla	1542	7420	1207	13
+Talaulim	1538	7398	966	1
+Taleigao	1547	7383			t
+Talpona	1498	7404	4074	2
+Talvorda	1520	7403	967	5
+Tamanem	1497	7408	4074	4
+Tamboxem	1576	7384	1081	6
+Tanas	1492	7407	4074	8
+Tanem	1560	7414	118	8
+Tanjem	1493	7407	4074	8
+Telaulim	1524	7396	1349	2
+Terekhol	1573	7368	3774	5
+Tilamola	1522	7408	967	1
+Tirval	1500	7427	4074	23
+Tiswadi	1542	7390	3083	2
+Tivim	1562	7384	3087	3
+Toldem	1543	7420	1207	13
+Torxem	1578	7385	3610	3
+Trivol	1496	7414	4074	11
+Trivon	1495	7412	4074	9
+Tudou	1522	7422	702	7
+Tuem	1566	7380	3087	4
+Thurkunda	1555	7416	118	3
+Ucassaim	1559	7383	1632	2
+Uguem	1575	7383	1081	5
+Uguem	1522	7417	702	2
+Usgao	1543	7407			t
+Ustem	1556	7420	118	8
+Utorda	1533	7391	1271	3
+Vaddem	1540	7383	104	1
+Vagator	1560	7374			t
+Vainguinim	1557	7391	2923	5
+Vainguinim	1558	7423	118	12
+Valpoi	1553	7414			t
+Valpoi Town	1553	7414			aValpoi
+Valpoj	1553	7414			aValpoi
+Valpoy	1553	7414			aValpoi
+Vantem	1547	7410	1207	2
+Varca	1523	7394			t
+Varconda	1570	7383	1081	5
+Varguriem	1550	7408	1207	4
+Vasco	1540	7382			aVasco da Gama
+Vasco da Gama	1540	7382			t
+Vasko-da-Gama	1540	7382			aVasco da Gama
+Velcao	1535	7388	713	4
+Velguem	1550	7405	1207	5
+Velguem	1552	7415	118	2
+Velim	1516	7398	3078	2
+Velinga	1543	7397	1006	2
+Veljem	1491	7408	4074	10
+Velovado	1497	7408	4074	5
+Veluz	1554	7414	118	1
+Verdi	1555	7398	3243	2
+Verem	1551	7381	5903	1
+Verem	1547	7402	3076	6
+Verla	1559	7376	4110	2
+Verlem	1504	7425	2251	22
+Verna	1535	7392			t
+Vichondrem	1510	7420	702	16
+Viliena	1517	7423	702	11
+Virnora	1571	7382	1081	3
+Vitolapur	1556	7401	696	1
+Vonvoliem	1551	7406	4892	5

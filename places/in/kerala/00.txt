@@ -1,0 +1,4200 @@
+Abbannanur	1109	7657	1646	16
+Abdu Rahiman Nagar	1107	7594			t
+Achankovil	909	7712	5516	14
+Achencoil	907	7690	989	6
+Achur	1160	7604	2291	5
+Achur	1160	7601	2291	8
+Adaikod	1066	7638	3180	5
+Adakkaputtur	1088	7636	4243	6
+Adambanpara	951	7690	2856	24
+Adanattutekkumuri Kizhakku	908	7651			t
+Adanattutekkumuri Mekku	907	7651	5233	1
+Adanattuvadakkumuri Mekku	909	7650	5233	2
+Adatt	1054	7614			t
+Adayam	886	7678	5243	7
+Adekala	1277	7497	4752	4
+Adichanalloor	888	7672			aAdichanallur
+Adichanallur	888	7672			t
+Adichanallur Vadakku	889	7671	5243	1
+Adicherai	1062	7641	3180	11
+Adinad	908	7651			aAdanattutekkumuri Kizhakku
+Aditirutti	1054	7603	3183	2
+Adivarammala	966	7688	2856	11
+Adiyadka	1246	7505	4782	2
+Adiyakandiyun	1108	7659	1646	17
+Adiyur	1167	7558	4859	2
+Adkamola	1244	7516	4782	13
+Adkatbail	1245	7505	4782	1
+Adkatbiailu	1251	7498	2193	1
+Adkatodi	1253	7517	4783	14
+Adukkad	903	7661	5235	6
+Adukam	974	7683	2856	8
+Adukkatt	1165	7577	4874	7
+Adukkattukulangara	917	7667	3926	7
+Adumari	1183	7605	1191	11
+Adur	916	7673			t
+Adur	1184	7544	6156	1
+Adur Kasba	1256	7523	418	17
+Aduru	1255	7519	4783	17
+Adurumale	1254	7518	4783	15
+Adutalakulam	887	7675	5243	4
+Aduvad	1127	7595	1599	4
+Aduvathala	1171	7603	1191	6
+Aduvaturuttu	1014	7631	5175	3
+Advala	1258	7517	4783	16
+Adyal	1232	7507	4784	3
+Agalad	1064	7598	4890	1
+Agalanam	1073	7615	6127	1
+Agali	1110	7665	5091	18
+Agalpadi	1257	7510	4783	10
+Agalur	1077	7645	5163	3
+Agamkudi	927	7647	2603	2
+Agastiyakod	894	7692	989	9
+Agattettara	1081	7665	5191	2
+Aggimatai	1185	7576	2247	10
+Aikkad	918	7676	3926	4
+Aikkarakonam	901	7694	989	2
+Aikaranad	1000	7646	4955	6
+Ailara	895	7696	989	9
+Aimanam	961	7650			aAymanam
+Aimuri	1013	7649	4998	2
+Airanikulam	1020	7628	5189	3
+Airivayal	1168	7611	2291	8
+Airur	1018	7631	5179	4
+Airur	1015	7629	5174	2
+Airyur	1063	7600	4889	1
+Aithara	1187	7561	6144	3
+Aivarukala	908	7670	3926	9
+Aiyampuzha	1025	7648	5181	11
+Aiyangal	1236	7518	4784	10
+Aiyangal	1241	7524	4784	18
+Aiyappan Kovil	971	7703	2528	17
+Aiyarote	1242	7521	4784	16
+Ajanur	1234	7508	4784	2
+Ajanur	1234	7509			t
+Azhagam	1022	7640	3798	4
+Azhikkal	997	7625			aVypin
+Azhikkal	1194	7531			t
+Azhikkod	1192	7534			t
+Azhikod	1020	7617	5011	4
+Azhikode	1192	7534			aAzhikkod
+Azhikode North	1192	7534			aAzhikkod
+Azhikode South	1192	7534			aAzhikkod
+Azhinjilam	1120	7587	4770	2
+Azhiyannur	1088	7647	1646	12
+Azhiyur	1169	7556			t
+Azhoor	864	7680			t
+Akkakodupunna	948	7645	6207	10
+Akkal	1167	7576	4868	6
+Akkal	886	7682	5243	11
+Akamala	1069	7627	5155	3
+Akambadam	1131	7621	1309	4
+Akkamvayal	1160	7630	5089	13
+Akkapadi	1257	7529	418	11
+Akaparambu	1016	7637	4251	3
+Akkattettar	1083	7660	5192	4
+Akathiyoor	1068	7609			aAkathiyur
+Akathiyur	1068	7609			t
+Akathumuri	870	7676	5198	2
+Akkikavu	1069	7609	5149	1
+Akkoliseri	885	7665	5241	2
+Akkonam	888	7687	989	17
+Akulam	852	7691	6176	3
+Ala	1025	7619			t
+Aladi	967	7703	2528	21
+Aladi	966	7703	2528	22
+Alaiyathiparai	1066	7675	3109	4
+Alakkad	1214	7524	4788	6
+Alakode	1239	7507	4781	2
+Alamcode	1075	7603			aAlankod
+Alamkod	872	7681	3725	3
+Alamkod	872	7697	5201	13
+Alampatti	1032	7719	1630	5
+Alamula	1164	7633	5089	15
+Alanallur	1101	7635	1646	13
+Alandatte	1226	7520	4785	7
+Alangad	1010	7629			t
+Alangattukavu	1082	7599	5109	2
+Alangottukonam	859	7693	6189	1
+Alankadavu	1069	7678	3109	4
+Alankandi	1109	7661	1646	19
+Alankod	1075	7603			t
+Alankod	855	7691	6176	1
+Alanthangad	1248	7524	418	18
+Allanur	1075	7655	5190	9
+Alappad	864	7688	5023	5
+Alappadamba	1220	7525	4788	6
+Alapalli	949	7633			aAlappuzha
+Alappattu	906	7651	5233	2
+Alapolai	949	7633			aAlappuzha
+Alappuzha	949	7633			t
+Alappula	949	7633			aAlappuzha
+Alasseri	949	7633	3865	1
+Alattadi	1233	7520	2249	11
+Alattil	1181	7586	1086	3
+Alattiyur	1086	7594	383	2
+Alattuchira	1019	7654	4998	7
+Alathukavu	878	7686	3725	10
+Alathur	1186	7606	1191	14
+Alathur	1168	7636	5088	17
+Alathur	1025	7630	5180	3
+Alathur	1038	7628	5170	4
+Alattur	1065	7653			t
+Alattur	1064	7605	1906	2
+Alattur	1024	7630	5180	3
+Alayaman	892	7692	989	11
+Alcheri	1187	7567	2247	3
+Alengad	1012	7630			t
+Alikkara	1073	7610	4231	4
+Aliparamba	1092	7627	4243	7
+Aliparamba	1093	7631	4243	6
+Alirachu	918	7685	1131	13
+Aliyadu	1193	7566	2247	9
+Aliyikkal	893	7654	3182	4
+Aliyikonam	887	7676	5243	5
+Alkot	1240	7508	4781	3
+Alnera	859	7690	6189	2
+alubha	1011	7635			aAluva
+a luo ao er	987	7630			aAroor
+Alur	1080	7612	232	1
+Alur	1060	7610			t
+Alur	1033	7629	5170	3
+Alur	864	7681	6185	1
+alura	1011	7635			aAluva
+Alurummal	1167	7609	2291	7
+Aluva	1011	7635			aAlwaye
+Aluva	1011	7635			t
+alwa	1011	7635			aAluva
+Alwaye	1011	7635			t
+Amadipalla	1257	7521	418	19
+Ammagote	1247	7516	4783	13
+Amala	1011	7661	1979	5
+Amamturuttu	1002	7638	5178	4
+Ammani	1177	7610	1191	5
+Ammani	1184	7607	1191	12
+Amantakara	916	7672	3926	2
+Amarambalam	1122	7627	1309	7
+Amarambath	1162	7631	5089	14
+Amaravathy	996	7624	48	1
+Amayur	1117	7609	1654	7
+Amayur	1085	7619	5111	4
+Ambazhakad	1026	7628	5171	2
+Ambakad	1054	7617	5136	1
+Ambalabayilseri	894	7661	5236	1
+Ambalakara	895	7683	1960	8
+Ambalakunnu	1155	7615	2291	10
+Ambalapadu	1061	7628	5160	6
+Ambalapara	1083	7641	1253	7
+Ambalapuzha	938	7636	4698	7
+Ambalapuram	898	7676	1960	3
+Ambalattumbhagam	908	7665	6182	8
+Ambalavayal	1162	7621	2291	14
+Ambalavayal	1160	7624	5089	16
+Amballur	1043	7626			t
+Amballur	860	7687	5023	5
+Ambattur	864	7692	5023	4
+Ambikapuram	1079	7665			t
+Ambilikunnu	1166	7569	4868	3
+Ambladi	1243	7517	4781	13
+Amboori	847	7719	6390	6
+Ambunad	1007	7640	5178	2
+Ame	1249	7519	4783	15
+Amettikkara	1078	7604	2871	4
+Ameya	1250	7500	2193	1
+Amicheri Tekkepadipurakkal	941	7642	4698	6
+Amicheri Vadakkumbhagam	942	7641	4698	7
+Amminikkad	1097	7627	1087	5
+Amnudkulangaraseri	887	7661	964	3
+Ampthil Nagar	1030	7633	2036	1
+Anad	867	7699	1331	7
+Anaiadiambalam	1102	7646	1646	3
+Anaikal	957	7679	2856	13
+Anaikatti	1113	7657	5091	17
+Anaikkotanam	863	7687	5200	5
+Anaikulattuseri	893	7660	5239	1
+Anaithanam	966	7682	2856	6
+Anakallu	1108	7657	1646	15
+Anakkara	1081	7604	1883	4
+Annakara	1056	7611	5139	2
+Annakattumula	1000	7636	4930	3
+Anakkayam	1109	7612	1654	4
+Anakkottur	900	7674	1960	3
+Anakudi	873	7691	6129	8
+Anakulam	887	7699	989	18
+Anakunnam	882	7681	5246	11
+Annakunnu	1160	7629	5089	13
+Anali	1116	7661	5091	13
+Annallur	1029	7628	5171	3
+Annamanada	1024	7632	5180	1
+Anamangad	1094	7626	1087	6
+Anamatchini	1048	7655	3878	19
+Anamukra	1085	7668	5191	7
+Anamundakolam	1125	7629	1309	7
+Annamvayal	1170	7615	1191	9
+Anandanarayanapuram Ambalam	949	7634	3865	2
+Anandapuram	1038	7626	4963	3
+Anangur	893	7693	989	10
+Anantavur	1091	7598	4914	3
+Anapadi	1232	7522	4785	12
+Anapadi	1044	7681	84	17
+Annapadi	1251	7525	418	16
+Anapanthan	1038	7651	2036	21
+Anapara	1184	7604	1191	11
+Anapuzhakal Kadavu	891	7690	989	13
+Annara	1090	7591	269	2
+Anarivayal	1167	7608	2291	7
+Annassheri	1137	7577	4876	1
+Anavarambil Tekku	936	7649	5196	4
+Anavarambil Vadakku	936	7649	5196	5
+Anavattom	942	7707	2682	35
+Anayankunnu	1132	7601	6178	3
+Anayayle	1113	7652	1646	16
+Anchal	893	7691	989	10
+Anchandan	1137	7629	1309	13
+Ancharakandy	1188	7549			t
+Andazhi	1086	7670	5191	9
+Andalur	1179	7548	4834	1
+Andathode	1068	7597	2341	2
+Andikadu	1025	7627	5171	2
+Andona	1140	7594	6178	9
+Andur	1160	7622	2291	15
+Andur	893	7683	1960	10
+Andurkonam	861	7687	5023	5
+Anekal	1275	7499	4752	7
+Anekallu	1275	7499	4752	7
+Angadicchari	1175	7619	1191	12
+Angadikkal Tekkekara	920	7678	3926	7
+Angadimograr	1263	7502	4758	7
+Angadipram	1098	7620	1087	3
+Angakaran Kshetram	1099	7597	6204	4
+Angamali	1019	7639			t
+Angamally	1019	7639			aAngamali
+Angara	1069	7649	3878	7
+Anije	1247	7504	4782	3
+Anikkod	1077	7658	5190	6
+Aniyaram	1174	7558	4862	1
+Aniyur	857	7691	6189	2
+Anjamada	852	7697	5202	2
+Anjamvirutti	1016	7625	4166	2
+Anjanamukkund	1246	7523	4783	20
+Anjarkandi	1188	7551	4847	2
+Anjengo	867	7676	4582	1
+Anjukudi	1095	7588	4888	3
+Anjur	1059	7615			t
+Anjur	1064	7604	5119	2
+Anjuvilamud	893	7661	5239	2
+Anthaman	907	7677	1960	7
+Anthicad	1046	7612			t
+Antur	1199	7538	4828	2
+Annur	1213	7520	4790	2
+Annur	1064	7603	5118	2
+Annur	897	7675	1960	5
+ao te ta pu pa la mu	1077	7638			aOttapalam
+Appanadka	1252	7526	418	14
+Appatu	1170	7617	1191	12
+Apichadka	1244	7506	4782	2
+Arakkal	895	7687	989	10
+Arakanjarani	883	7683	5246	13
+Arakkapadi	1006	7646	5188	2
+Arakkod	1081	7670	5193	4
+Arakonam	885	7679	5243	8
+Arakkuparamba	1099	7632	1087	10
+Arakurisshi	1100	7647	1646	1
+Aralam	1229	7525	4785	13
+Aralam	1197	7574	2247	16
+Aralekadu	1237	7514	4784	6
+Arali	1116	7660	5091	13
+Aramangalam	1159	7603	2291	6
+Aramballa	1242	7514	4781	10
+Arambetta	1159	7631	5089	11
+Arambram	1134	7589	1907	4
+Aranattukara	1051	7620	235	2
+Arandanam	873	7691	6129	9
+Arandapallam	1071	7680	5217	5
+Arangam	1227	7548	6155	26
+Arangottukara	1076	7620	5112	3
+Arangottukara	1075	7621	5112	2
+Aranmula	933	7668	1949	3
+Arasinmudu	854	7689	6176	3
+Arasuparambu	859	7698	1331	2
+Arattakal	899	7653	1178	2
+Arathani	1160	7628	5089	13
+Arattungalbhagam	966	7630	4696	5
+Arathutara	1180	7602	1191	9
+Aravakkad	1084	7640	1253	8
+Aravanadka	1252	7517	4783	13
+Aravancheri	1091	7596	383	4
+Aravankara	1110	7607	1654	6
+Arayangod	1128	7596	4883	4
+Archai	896	7694	989	7
+Archinakunnu	1046	7671	1003	24
+Ariarni	1159	7629	5089	12
+Arichap	1247	7518	4783	14
+Aricheri	1020	7630	5180	5
+Arikkad	1094	7593	4885	2
+Arikkad	1081	7608	232	5
+Arikkad	1070	7602	4230	2
+Arikadi	1261	7494	4757	3
+Arikara	879	7670	5246	3
+Arikkod	1124	7605	5085	3
+Arimanal	1115	7633	1309	17
+Arimbra	1112	7603	6175	7
+Arimula	1169	7613	1191	8
+Aringula	1275	7491	4756	2
+arrinkal	870	7682			aAttingal
+Aripra	1100	7617	1087	6
+Aripra	1100	7617	1087	6
+Arivarikuzhi	876	7693	6129	12
+Ariyad North	955	7635	6222	2
+Ariyallur	1108	7585			t
+Ariyannur	1061	7608	5122	1
+Ariyapadi	1249	7510	4783	5
+Ariyiraksam	873	7672	108	1
+Ariyur	1098	7640	1646	7
+Ariyur Tekkummuri	1077	7639	1253	1
+Arnalod	1068	7641	3180	7
+Arnapalam	1138	7629	5089	14
+Aroli	1195	7536	4828	2
+Aroor	987	7630			t
+Arthat	1062	7605	5119	1
+Arthikodel	1262	7520	972	15
+Arttuvattala	948	7637	3865	5
+Arttuvattala	944	7639	3865	9
+Arthya	1253	7523	418	18
+Arudai	957	7700	2856	27
+Arukizhaya	1110	7612	1654	2
+Arukonam	884	7677	5246	7
+Arukundam	874	7674	108	2
+Arukunnur	888	7684	5243	14
+Arukutti	987	7635			t
+Arumalaivayal	1178	7584	1086	6
+Arunuttimangalam	923	7657	4944	2
+Arur	1165	7569	4868	4
+Arur	878	7686	3725	11
+arur	987	7630			aAroor
+arura	987	7630			aAroor
+Aruvapalam	920	7687	1131	12
+Aryakochi	1247	7512	4783	8
+Assamannur	1011	7655	5215	6
+Asinapuram	890	7659	964	2
+Ashtamudiseri	897	7660	5237	2
+Attadappa	1186	7544	4835	1
+Athalur	1083	7598	4887	3
+Attambayil	1160	7617	2291	10
+Attancheri	1190	7577	1086	11
+Athanda	1189	7605	1191	17
+Attangal	953	7679	2856	18
+Athani	1015	7636	5179	1
+Attappadi	1107	7656	1646	14
+Attapallam	1080	7679	5217	5
+Athara Vayal	1192	7603	1191	21
+Attasseri	1094	7637	4243	10
+Attayampathi	1061	7679	3109	11
+a te ting ge a er	870	7682			aAttingal
+Aticchalati	1167	7617	2291	11
+Aticchalati	1166	7631	5089	19
+Athickal House	1078	7638	1253	1
+Attikod	1075	7682	5217	3
+Attingal	870	7682			t
+Attipara	855	7688	6176	5
+Attippatta	1091	7611	5110	5
+Attipotta	1067	7648	3878	6
+Athirampuzha	967	7656			aEttumanur
+Athirath	1173	7616	1191	9
+Athiringal	915	7688	989	16
+Athirssheri	1097	7596	4885	2
+Athiyannur	839	7706			t
+Attiyode	1153	7584	1469	9
+Atholi	1139	7576			t
+Attungal	870	7682			aAttingal
+Attupuram	1018	7630	5179	5
+Attupuram	1017	7626	5159	2
+Attur	1070	7629	5164	4
+Atturkonam	886	7680	5243	10
+Attuvasseri	906	7673	1960	8
+Auchampitika	1176	7594	1086	13
+aupala	1268	7490			aUppala
+Avadakka	1160	7580	4874	4
+Avala	1159	7570	4866	4
+Avanavancheri	869	7684	6129	1
+Avanavancheri Gramam	869	7684	6129	2
+Avannikad	1092	7622	1087	6
+Avanisvaram	902	7685	989	8
+Avanoor	1061	7618	5144	1
+Avanur	1060	7618			t
+Avanur	901	7676	1960	2
+Avikkudi	867	7677	4582	1
+Avilora	1138	7591	1907	9
+Avinissery	1047	7623			t
+Avitanallur	1149	7582	1469	5
+awtapalam	1077	7638			aOttapalam
+Avvuvayal	1167	7620	2291	15
+Ayyazhi	1074	7635	1253	5
+Ayakkad	1061	7647	3878	8
+Ayakkurusshi	1073	7650	5163	7
+Ayam	1000	7670	1979	11
+Ayambare	1243	7509	4782	6
+Ayanavelikulangara Kesavapuram	904	7654	5234	2
+Ayanavelikulangara Tekku	904	7653	5234	1
+Ayanavelikulangara Vadakku	904	7652			t
+Ayancheri	1163	7567			t
+Ayanikkad	1054	7613	5137	2
+Ayanikattukonam	882	7682	5246	11
+Ayanikkod	1114	7623	1654	12
+Ayanivelikulangara	904	7652			aAyanavelikulangara Vadakku
+Ayanjikonam	872	7675	82	2
+Ayankadavu	1244	7509	4782	6
+Ayankalam	1084	7600	5109	3
+Ayyankoikkal	914	7674	3926	2
+Ayyankol	1167	7630	5089	19
+Ayyankol	1161	7632	5089	12
+Ayyanthol	1053	7618	5136	2
+Ayappankandam	911	7690	989	10
+Ayyappankavu	1098	7642	1646	5
+Ayaparambu	932	7644	2603	5
+Ayathil	890	7663	5240	3
+Ayattilaseri	889	7663	5242	4
+Ayyaya	1096	7592	4888	2
+Ayikkad	1008	7660	5215	4
+Ayilakkad	1077	7599	2871	3
+Ayilattu	872	7687	6129	4
+Ayinikkad	1154	7561	2508	2
+Ayinikkad	1101	7612	5086	2
+Ayinithara	1183	7604	1191	10
+Ayinur	1070	7606	5114	1
+Ayippulabhagam	893	7659	5239	1
+Ayipur	1198	7554	2509	1
+Ayiramtayilbhagam	968	7630	4696	4
+Ayiranallur	898	7699	989	9
+Ayirani	1093	7598	4886	4
+Ayirantenguseri	886	7665	5241	3
+Ayirapuram	1005	7650	5188	3
+Ayiroopara	861	7691			aIroopara
+Ayirur	1069	7596	2341	3
+Ayirur	1013	7661	1979	7
+Ayirur	877	7672	5247	4
+Ayirurpara	860	7691	5023	1
+Aylamola	1163	7618	2291	11
+Aymanam	961	7650			t
+Aynimala	1174	7614	1191	7
+Ayrediboti	1165	7627	5089	18
+Ayur	890	7686	989	15
+Babayanamule	1254	7524	418	16
+Bachuvalike	1275	7490	4756	2
+Badagara	1160	7558			t
+Badaje	1272	7491	4754	2
+Badiadka	1259	7508	4777	9
+Badiadke	1251	7505	4783	1
+Badibath	1165	7623	2291	17
+Badkekad	1218	7514	4787	3
+Bhadrakali Chetram	851	7690	6176	5
+Badur	1265	7504	4758	11
+Baduvakalam	1190	7601	1086	18
+Bhagavathi Ambalam	1085	7592	4887	3
+Bhagavathi Ambalmn	1086	7594	4887	2
+Bhagavati Chetram	1014	7627	5174	1
+Bhagavati Chetram	944	7642	4698	9
+Bhagavati Chetram	911	7652	2199	2
+Bhagavatikshetram	1097	7643	1646	5
+Baikod	1138	7634	5089	13
+Baimba	1238	7518	4784	10
+Baja	1261	7518	972	17
+Baje	1249	7514	4783	10
+Balla	1231	7508	4784	3
+Balla	1232	7510	2249	1
+Ballakar	1254	7525	418	15
+Balal	1238	7528	2249	20
+Balalkunnu	1236	7528	4785	19
+Balambat	1262	7509	4777	13
+Ballampara	1160	7630	5089	12
+Balangai	1252	7522	418	19
+Ballarakaje	1252	7521	4783	18
+Balarampuram	842	7704	6213	4
+Ballarchang	1182	7585	1086	2
+Balatt	1217	7547	6155	16
+Balatt Dev	1217	7549	6155	16
+Balavantadka	1253	7519	4783	16
+Baliapatam	1194	7531			aAzhikkal
+Balka	1253	7517	4783	14
+Balluru	1171	7613	1191	7
+Balussheri	1145	7583			t
+Bammanur	1075	7651	5163	9
+Banath	1235	7524	4785	15
+Bannatikan	1244	7517	4782	13
+Bandadka	1248	7527	418	15
+Bangad	1244	7509	4782	5
+Bangra Manjeshwar	1271	7489			aBangramanjeshvara
+Bangramanjeshvara	1271	7489			t
+barakala	873	7672			aVarkala
+barakara	1160	7558			aBadagara
+Bharananganam	970	7672	1859	3
+Bharanikavu	877	7679	5199	9
+Bharanikkavu	918	7656			aBharanikavu Tekku
+Bharanikavu Tekku	918	7656			t
+Bharanikavu Vadakku	920	7656	5229	2
+Bharatannur	877	7698	6129	17
+Bardandi	1167	7632	5089	19
+Bare	1245	7504			t
+Barikala	1247	7510	4783	7
+Barikala	1233	7526	4785	16
+Barkolu	1253	7514	4783	10
+Basanagundi	1251	7528	418	13
+Battela	1276	7494	4752	4
+Batur	1237	7514	4784	7
+Battuvati	1166	7630	5089	18
+Bavadka	1243	7517	4784	14
+Bavadka	1245	7520	4784	17
+Bavathu	1187	7550	6172	2
+Bhavikarebail	1250	7510	4783	5
+Bayar	1269	7502	54	11
+Bayavalap	1244	7524	4784	19
+Bedadka	1246	7516	4783	13
+Bedadka	1250	7518	4783	14
+Bedradka	1256	7498	4760	1
+Bedre	1245	7513	4782	10
+Begidda	1178	7617	1191	11
+Beipur	1117	7581			aBeypore
+Bekal	1240	7504	4780	1
+Bekuru	1267	7495	1670	4
+Bela	1259	7502	4777	5
+Bellacheri	1254	7522	418	18
+Bellakota	1245	7509	4782	5
+Belantadka	1245	7516	4782	12
+Bellantale	1238	7508	4781	2
+Belayi	1244	7516	4782	13
+Belledhal	1262	7516	972	16
+Beliapatanam	1194	7531			aAzhikkal
+Bellikoth	1238	7509	4781	4
+Belinja	1259	7514	4783	14
+Bellipadi	1250	7513	4783	8
+Bellipadi	1259	7531	418	9
+Belluru	1259	7518	4783	17
+Beluru	1238	7516	4784	9
+Beluru	1239	7520	4784	13
+Bembilath	1170	7620	1191	14
+Bennanur	1232	7518	2249	8
+Bendichal	1248	7504	4783	2
+Bepu	1249	7512	4783	8
+Beppur	1117	7581			aBeypore
+Berakke	1259	7520	4783	19
+Beralum	1254	7514	4783	11
+Bevinje	1250	7506	4783	1
+Beypore	1117	7581			t
+Beypur	1117	7581			aBeypore
+Bijantadka	1263	7518	972	15
+Bhimanad	1099	7638	1646	10
+Binacheri	1235	7509	4784	1
+Bitikal	1248	7508	4783	4
+Blangad	1056	7602	5128	1
+blkad	1077	7665			aPalakkad
+Bnagavathi Kshetram	1098	7598	4886	4
+Bombrana	1263	7495	4757	2
+Boyikan	1251	7509	4783	5
+Brahmakulam	1058	7607			t
+Brigton	957	7701	2856	28
+British Cochin	994	7626			aKochi
+Budimedu	1111	7665	5091	16
+Budiyur	1116	7658	3335	14
+Bungar Munjeshwar	1271	7489			aManjeshvar
+Bhuthagana	1236	7515	4784	7
+Chacka	849	7692	231	4
+Chadanbutti	1118	7626	1309	11
+Chadangankulam	1121	7622	1309	7
+Chaikkottukonam	866	7684	6129	3
+Chaikunhambu	1274	7488	4756	1
+Chazhiyattiri	1073	7617	6127	1
+Chakkachampakka	949	7649	6207	7
+Chakkekonam	857	7699	5026	1
+Chakkekonam	855	7699	5026	2
+Chakkuppallam	965	7715	2682	11
+Chakkuvarakal	899	7687	989	7
+Chakkuvarakkal	906	7687	989	7
+Chala	1185	7544			aChalakilakakara
+Chalai	848	7692	231	4
+Chalaika	1011	7640	5185	2
+Chalaka	1016	7629	5174	3
+Chalakal	1056	7612	6111	2
+Chalakkara	1173	7553	4063	2
+Chalakilakakara	1185	7544			t
+Chalakudi	1030	7634			aKizhake Chalakudi
+Cchallamkotu	1159	7624	5089	16
+Chalangal	1238	7510	4784	5
+Chalappadam	967	7631	4696	3
+Chalapadingarakara	1185	7543	4835	1
+Chalappuram	1077	7615	6127	4
+Chalatt	1188	7535	4826	1
+Chalavara	1082	7630	4233	6
+Chalayil	904	7656	5235	2
+Calecute	1125	7578			aKozhikode
+Challiat	1138	7606	6178	12
+Calicut	1125	7578			aKozhikode
+Chalil	1173	7550	335	2
+Chaliyar	1115	7582	6169	3
+Chalppuram	1076	7615	6127	3
+Chalungalpadam	955	7632	6186	2
+Chalur	1183	7606	1191	10
+Chalur	1185	7608	1191	13
+Chamala	1146	7595	3621	13
+Chamaliyur	1107	7668	3884	18
+Chammanad	1248	7501			t
+Chamandemad	1219	7513	4787	3
+Chammantata	1134	7633	1309	13
+Chammanur	1068	7602	5117	2
+Chammanur	1089	7635	4243	5
+Chamavila	903	7658	5235	4
+Chambad	1175	7557	4862	1
+Chambagapara	1186	7610	1191	13
+Chambannur	1018	7636	3798	3
+Champallapati	1177	7601	1191	7
+Chamrakkattur	1121	7604	5085	5
+Channali	1167	7615	2291	10
+Chanankara	859	7684	5200	4
+Cananor	1187	7536			aKannur
+Cannanore	1187	7536			aKannur
+Cannanore Karar	1185	7540	4158	2
+Channapatta	888	7697	989	17
+Chandanappalli	921	7677	1131	7
+Chandanatodu	1185	7581	1086	5
+Chandanathope	893	7664	5240	1
+Chandare	1218	7517	4787	2
+Chandragiri	1246	7500	4778	2
+Chandur	898	7674	1960	4
+Changadam	1175	7598	1191	11
+Changala	1250	7505	4783	1
+Changalayi	1053	7609	5131	1
+Changaliri	1095	7644	1646	5
+Changamkari	937	7646	4698	6
+Changanacheri	944	7654			t
+Changanacherry	944	7654			aChanganacheri
+Changanasseri	944	7654			aChanganacheri
+Changanassery	944	7654			aChanganacheri
+Changan Kulangara	910	7652	2199	2
+Changaramkulam	1167	7574	4868	3
+Changarott	1160	7578	4874	3
+Changoth	1189	7578	1086	10
+Channikodlu	1253	7525	418	15
+Chanol	867	7691	5023	7
+Chappakkad	1058	7679	5194	13
+Chappanangadi	1100	7606	5087	2
+Charamangalam	962	7636	6181	1
+Chariyakulam	956	7706	2682	24
+Charumbettapadam	1126	7635	1309	14
+Charvattu	1222	7514	4787	4
+Chattallur	1125	7612	5085	11
+Chattamangalam	1131	7592	4883	4
+Chattamrtam	1001	7672	1979	11
+Chattanakulamseri	893	7663	5240	2
+Chattanallur	1099	7621	1087	3
+Chattanattubhagam	950	7634	3865	2
+Chattanchirappadam	973	7634	99	2
+Chattangottupuram	1115	7620	1654	10
+Chattankarippadam	971	7632	99	2
+Chatanodai	969	7709	2682	17
+Chathannoor	886	7672	5243	2
+Chattanur	1074	7617	6127	1
+Chattanur	886	7671	5243	2
+Chatarttiyakari	945	7641	3865	10
+Chatayamangalam	887	7688	989	17
+Chatte	1248	7514	4783	10
+Chathedom	1019	7622	5159	3
+Chattikattipadam	967	7637	5228	1
+Chattiyara	914	7660	2170	6
+Chathoth	1226	7517	4785	3
+Chattukulam	1067	7601	5117	1
+Chathurthiakary	945	7641	4698	10
+Chaughat	1053	7605			aChetwayi
+Chavadiyur	1117	7667	5091	11
+Chavakkad	1053	7605			aChetwayi
+Chavakkad	1059	7604			aKarakkad
+Chavakkad	1058	7604	5126	1
+Chavanuravattam	883	7692	6129	18
+Chavara	897	7654			t
+Chavarodu	879	7677	5246	6
+Chavassheri	1195	7561	1612	5
+Chayalode	913	7680	3926	8
+Chedanampara	1249	7515	4783	11
+Chedleth	1175	7624	1191	18
+Chegadi	1184	7611	1191	12
+Cheganur	1081	7603	5109	3
+Chegat	1185	7603	1191	13
+Chegat	1185	7605	1191	12
+Chekkiad	1172	7564			t
+Chekkidikkad	936	7646	4698	5
+Chekkiparamba	1040	7642	2036	14
+Chekkod	1081	7607	1883	5
+Chelad	1008	7663	1979	2
+Chelakkad	1167	7570	4868	2
+Chelakkad	1092	7621	1087	7
+Chelakara	1069	7634			t
+Chelakod	1069	7638	3180	4
+Chellakote	1247	7507	4783	4
+Chelakkottukara	1051	7623	235	1
+Chelakulam	1005	7645	5187	3
+Chelamartam	1014	7646			t
+Chelamartam	1008	7671	1886	9
+Chelamattom	1014	7646			aChelamartam
+Chelambra	1115	7587			t
+Chellamkod	860	7699	1331	2
+Chelannur	1136	7578			aIcchannur
+Chelapalli	1061	7625	5008	3
+Chellappalli Kavu	911	7691	989	10
+Chelappanayam	888	7690	989	16
+Chelavur	1129	7585	1907	4
+Cheleri	1195	7540			aValavilcheleri
+cheleutalla	968	7634			aCherthala
+Cheliya	1142	7574	4869	3
+Chelora	1189	7544			t
+Chellur	1086	7603	1883	2
+Chelur	1093	7600	4886	5
+Chemmalassheri	1091	7618	1087	9
+Chemmanam	973	7640	128	2
+Chemmanam Tekkumbhagam	972	7641	128	3
+Chemmanathukara	973	7641	128	3
+Chemancheri	1140	7572			t
+Chemmaniyod	1105	7627	1087	9
+Chemmankadavu	1102	7608	5087	1
+Chemmantatta	1107	7623	1087	10
+Chemmanthatta	1065	7611	5148	2
+Chemmanur	1062	7606	5120	1
+Chemmarattur	1160	7564	6166	3
+Chemmarudi	876	7675	108	5
+Chemmaruttayi	1139	7598	6178	8
+Chemmaruthi	878	7677	5246	7
+Chembagacherikarippadam	974	7631	99	5
+Chembagacheri Mekku	941	7641	4698	6
+Chembagamangalam	865	7684	5200	3
+Chembakonam	856	7694	6214	2
+Chembalamkudi	970	7705	2528	20
+Chembalangad	1084	7613	5111	4
+Chembalgaya	1249	7515	4783	11
+Chembanam	886	7692	989	18
+Chembikod	1008	7665	1979	4
+Chembili	1147	7602	6178	17
+Chembilippad	861	7681	5200	2
+Chembilod	1188	7545	4838	2
+Chembinttatta	1163	7601	2291	8
+Chembra	1173	7553	4063	3
+Chembra	1140	7593	6178	10
+Chembra	1093	7592	4888	2
+Chembra	1086	7612	5110	3
+Chembrakulam	1076	7654	5190	10
+Chembrassheri	1113	7628	1309	16
+Chembumpuram	942	7639	4698	7
+Chembuthara	1056	7632	6117	6
+Chemnad	1248	7501			aChammanad
+Chempakappadi	1171	7611	1191	5
+Chempakaramanallur	892	7690	989	11
+Chempalandi	857	7692	6189	1
+Chempu	981	7639	1889	6
+Chemmuga	1078	7650	5163	8
+Chenad	963	7681	2856	7
+Chennalam	884	7695	6129	20
+Chennalamkundu	1063	7643	3878	11
+Chennalibhagam	967	7632	4696	3
+Chenamala	955	7679	2856	16
+Chennamkari	946	7640	3865	8
+Chennampallippuram	974	7636	5686	2
+Chennankari	947	7647	3202	8
+Chenappadi	951	7680	2856	20
+Chenappadi Kilakkumbhagam	950	7681	1949	21
+Chenappadi Vadakkumbhagam	951	7681	2856	20
+Chennara	1084	7593	4887	3
+Chendakuni	1167	7615	2291	10
+Chendamangalam	1016	7623			t
+Chendappuseri	890	7665	5242	2
+Chendola	1240	7520	4784	13
+Chendrappini	1036	7613			t
+Chengadakam	1231	7530	4785	18
+Chengal	1016	7643	5181	1
+Chengala	1250	7505			t
+Chengalam	962	7671	6170	11
+Chengalam	960	7647			t
+Chengalam South	960	7647			aChengalam
+Chengalur	1040	7629	4957	3
+Chengamanad	1015	7634			t
+Chengamanad	901	7683	1960	6
+Chenganda	971	7636	99	3
+Chengandabhagam	970	7636	99	2
+Chengannur	932	7662			t
+Chengara	1117	7608	1654	7
+Chengara	1003	7646	5187	4
+Chengavalam	1159	7620	2291	13
+Chengett	1181	7607	1191	7
+Chengodu Madham	1191	7600	1086	18
+Chengottur	1099	7608	5087	3
+Chennilaga	1182	7601	1191	11
+Chennilara	1181	7593	1086	8
+Chennilayi	1176	7607	1191	3
+Chennirkara	923	7673	1131	7
+Chennithala	928	7652			t
+Chenjerittala	856	7694	6214	2
+Chenkulam	899	7696	989	5
+Chenkulam	888	7675	5243	4
+Chenkur	889	7680	5243	9
+Chenoli	1154	7576	1580	2
+Chenott	1133	7593	4883	3
+Chentanplapalli	963	7687	2856	12
+Chennur	1006	7627	6184	2
+Chenur	1078	7666	1222	2
+Chennuvalibhagam	964	7630	4696	6
+Chepa	1063	7640	3180	10
+Cheppad	923	7647			t
+Cheppakavu	1175	7583	1086	9
+Cheppallur	897	7672	6197	6
+Cheppara	894	7680	1960	7
+Cheppenpadam	1131	7626	1309	5
+Cheppilotu	1176	7598	1191	11
+Cheppulli	1101	7642	1646	5
+Cherai	998	7627	5613	1
+Cherai	1014	7620	5158	3
+Cherai Beach	1014	7618	5158	4
+Cherakkambam	1165	7630	5089	17
+Cherakampadi	1179	7584	1086	5
+Cherakkaparamba	1098	7619	1087	4
+Cherakara	882	7674	5246	2
+Cherakkara	1185	7598	1086	13
+Cherakkod	1068	7649	3878	6
+Cherakunni	1175	7585	1086	9
+Cheralad	1008	7660	1979	3
+Cheralassheri	1080	7605	2871	5
+Cheralath	1234	7521	2249	12
+Cheramba	1111	7634	1646	19
+Cherambe	1243	7508	4782	5
+Cheranallur	1166	7610	2291	6
+Cheranallur	1017	7648	4998	2
+Cheranellur	1005	7629			t
+Cherangara	1075	7637	1253	3
+Cherangod	1164	7574	4868	6
+Cherangonam	1071	7631	3180	5
+Cherankolli	1164	7631	5089	15
+Cherapuram	1162	7570	4865	3
+Cherattiyambath	1172	7616	1191	9
+Cheratuthuradka	1245	7513	4782	10
+Cheravalli	916	7652	5230	2
+Cheraya	1087	7651	1646	14
+Cherayakad	1069	7602	4230	1
+Cheria Kadamakudi	1004	7625	5156	3
+Cheriakadapiram	1017	7628	5174	4
+Cherinchal	1130	7587	1907	1
+Cherippad	971	7679	2856	3
+Cheriyakanichodu	872	7689	6129	6
+Cheriyakumaramangalam	974	7676	2856	6
+Cheriyakumbalam	1164	7576	4874	7
+Cheriyakunda	1246	7513	4782	9
+Cheriyam	1102	7618	1087	7
+Cheriyamundam	1095	7596			t
+Cheriyaparappur	1085	7596	4887	2
+Cheriya Puttangadu	948	7633	3865	1
+Cheriyattikkot	1125	7627	1309	5
+Cheriyavelunallur	889	7683	5243	13
+Cherkala	1250	7507	4783	2
+Cherlapallituruttu	1013	7625	5157	2
+Chernathale	1229	7515	1307	4
+Cherpadi	1244	7518	4784	15
+Cherpu	1043	7620			t
+Cherpulassery	1088	7631			t
+Cherthala	968	7634			t
+certtalai	968	7634			aCherthala
+Chertkhala	968	7634			aCherthala
+Cherukad	1078	7620	6183	3
+Cherukkad	1152	7582	1469	6
+Cherukara	1171	7597	1191	12
+Cherukara	1094	7623	1087	4
+Cherukara	949	7647	6207	8
+Cherukara	881	7693	6129	17
+Cherukara	1173	7602	1191	6
+Cherukattupulam	1076	7632	4233	2
+Cherukattur	1177	7606	1191	4
+Cherukkattuseri	894	7663	5238	2
+Cherukavu	1117	7591			t
+Cherukod	1085	7623	6149	5
+Cherukolambu	1099	7610	5086	4
+Cherukolattur	1127	7591	1599	1
+Cherukonattubhagam	968	7632	4696	1
+Cherukudangad	1085	7612	5110	4
+Cherukkulam	896	7664	5238	1
+Cherukunnam	874	7674	82	3
+Cherukunnam	1010	7654	5215	6
+Cherukunnam	923	7656	4944	2
+Cherukkunnu	1102	7603	6208	1
+Cherukunnu	1200	7529			t
+Cherukunnu	1164	7575	4868	6
+Cherukunnu	1161	7573	4866	4
+Cherumalai	953	7686	2856	20
+Cherumangalur	1130	7598	6178	3
+Cherumartapula	1001	7632	6224	1
+Cherumaruthayur	1055	7605	5130	1
+Cherumat	1163	7628	5089	16
+Cherumundassheri	1083	7642	1253	8
+Cherumuttuseri	895	7666	5238	2
+Cherunarakankod	880	7692	6129	15
+Cherunivur	873	7675	82	3
+Cherunkayam	1038	7650	2036	19
+Cheruppa	1125	7592	1599	1
+Cheruppad	1126	7599	5085	4
+Cherupazhasshi	1196	7547	4841	2
+Cheruppatta	1159	7615	2291	8
+Cherupattur	1114	7604	2005	8
+Cherupulassheri	1087	7632	4243	1
+Cherupunna	1083	7592	4887	3
+Cheruppur	1075	7618	6127	3
+Cherur	1250	7504	4783	1
+Cheruseribhagam	899	7653	1178	2
+Cherusola	1098	7599	1962	3
+Cheruthazham	1208	7526			t
+Cherutana Tekku	930	7644	2603	2
+Cherutana Vadakku	932	7644	2603	4
+Cheruthuruthi	1075	7627			t
+Cheruthuruthi	1070	7605	5115	1
+Cheruvadi	1168	7609	2291	7
+Cheruvakkal	890	7681	5243	11
+Cheruval	1041	7625	4963	2
+Cheruvalli	952	7676	2856	19
+Cheruvalli Kilakkumbhagam	951	7678	2856	19
+Cheruvalli Padinjattubhagam	952	7675	2856	19
+Cheruvallur	1070	7601	4230	3
+Cheruvallur	893	7682	1960	10
+Cheruvalur	1153	7577	1580	3
+Cheruvalur	1025	7633	5172	1
+Cheruvannur	1157	7570	4866	4
+Cheruvannur	1093	7597	4886	2
+Cheruvannur	1119	7583			t
+Cheruvara	1246	7507	4782	4
+Cheruvaranam	965	7635	5228	1
+Cheruvatta	1130	7583	4879	4
+Cheruvathani	1065	7604	5119	3
+Cheruvattur	1094	7592	4888	2
+Cheruvattur	1005	7658	5215	2
+Cheruvaya	1069	7599	2341	2
+Cheruvaya	1068	7598	2341	2
+Cheruvayal	1169	7616	1191	11
+Cheruvaylkkara	1079	7597	2871	5
+Chettadi	902	7683	1960	6
+Chethakal	944	7686	1949	20
+Chettallur	1173	7611	1191	4
+Chettallur	1093	7634	4243	7
+Chettallur	1092	7633	4243	5
+Chettanakurisshi	1094	7625	1087	5
+Chettealattu	1185	7598	1086	13
+Chettetodu	1248	7513	4783	9
+Chetti	1127	7630	1309	8
+Chettianchal	1248	7506	4783	2
+Cheticheri	1199	7552	2509	3
+Chettikad	1018	7619	5011	2
+Chettikattu	954	7631	6186	1
+Chettivilagam	854	7696	6214	2
+Chettupuzha	1051	7617	5133	2
+Chetwagi	1053	7605			aChetwayi
+Chetwayi	1053	7605			t
+Chettythangalkalkulam	1132	7634	1309	14
+Cheurumathur	1191	7603	1191	20
+Chevayur	1129	7582	6217	4
+Chevvoor	1046	7621			t
+Chhidai	1180	7616	1191	12
+Chigadi Vayal	1183	7611	1191	11
+Chikkallur	1173	7609	1191	2
+Chikariani	855	7691	6176	1
+Chikkilod	1140	7579	6188	3
+Chilakkur	873	7672	108	1
+Chilampil	863	7683	5200	1
+Chilavil	1096	7594	4885	1
+Chima	1227	7525	4785	12
+Chimen	1226	7524	4788	11
+Chimeni	1224	7524	4788	8
+Chimoni	1044	7645	5165	20
+Chinnakkada	888	7659	964	1
+Chinnakanal	1004	7718	1499	14
+Chinnamulattara	1073	7686	5217	9
+Chinappadi	1255	7522	418	19
+Chindaki	1109	7653	1646	13
+Chingamala	1174	7625	1191	19
+Chingapuram	1149	7565	303	3
+Chingati	1174	7614	1191	7
+Chingeri	1162	7619	2291	11
+Chingoli	925	7645			t
+Chinikadavu	1134	7638	5089	18
+Chinikod	1064	7647	3878	7
+Chinkarappallli	899	7663	5236	5
+Chinthiranalur	879	7683	3725	10
+Chirakadavu	1046	7673	84	23
+Chirakadavu	954	7677	2856	16
+Chirakadavu Idabghagam	953	7677	2856	18
+Chirakadavu Padinjattubhagam	953	7676	2856	18
+Chirakagam	1008	7627	6184	1
+Chirakkakodu	1056	7629	5161	3
+Chirakkal	1191	7536			t
+Chirakkara	885	7672	5245	3
+Chirakkedavu	917	7651	1113	1
+Chirakutala	1183	7543	4158	1
+Chiralayam	1066	7607	1906	1
+Chiramanangad	1069	7612			t
+Chiramannur	1076	7627	566	1
+Chiramattabhagam	951	7679	2856	20
+Chiranellur	1063	7614			t
+Chirattamanna	1099	7622	1087	2
+Chiravayal	1175	7612	1191	5
+Chiravila	882	7684	5246	13
+Chiravur	881	7696	6129	19
+Chirayam	1010	7628	4933	1
+Chirayinkeezhu	865	7678	6185	2
+Chirayinkil	867	7677	4582	2
+Chiriyata	1163	7604	2291	5
+Chirkanda	1254	7525	418	15
+Chirtanad	1002	7639	5178	4
+Chirtela	871	7681	3725	2
+Chirtoti	1255	7520	4783	18
+Chirumkuzhi	1051	7632	6117	4
+Chiruvanjari	1181	7562	4854	3
+Chittala	1172	7601	1191	7
+Chittanda	1068	7621			t
+Chittanjur	1063	7605	5119	1
+Chittankod	855	7695	6214	1
+Chitapanpara	967	7714	2682	12
+Chithara	882	7697	6129	20
+Chittari	1237	7506	4781	2
+Chittari	1237	7508	4781	3
+Chittarikal	1232	7536	4788	24
+Chittariparamba	1184	7564	2247	3
+Chittattukara	1057	7607	5127	1
+Chittavattam	900	7670	6197	5
+Chittayamseri	896	7661	5236	1
+Chittesheri	1044	7626	5169	1
+Chittilapilli	1057	7615			t
+Chittilappilly	1057	7615			aChittilapilli
+Chittur	1070	7675			t
+Chittur	1106	7665	3884	19
+Chittur	1003	7627	4975	3
+Chittur	900	7653	1178	2
+Chittur-Cochin	1070	7675			aChittur
+City of Lord Anantha	849	7695			aThiruvananthapuram
+Chiyyanhur	1074	7604	5113	1
+Chiyaram	855	7691	6176	1
+Chiyyaram	1049	7623	6132	2
+CCJ	1125	7578			aKozhikode
+Clappana	911	7650	5233	3
+CNN	1193	7557			aMattanur
+CNN	1187	7536			aKannur
+Cochim	994	7626			aKochi
+Chockli	1173	7556			t
+Coilum	888	7658			aKollam
+Chozapurath Vayal	1184	7608	1191	11
+Chozhiyangod	1073	7646	5163	4
+COK	994	7626			aKochi
+Chokad	1123	7633	1309	12
+Chola	900	7656	3182	4
+Cholad	961	7680	2856	9
+Cholai	1198	7551	4842	3
+Cholambath	1171	7619	1191	13
+Cholamunda	1132	7633	1309	13
+Cholatadam	960	7685	2856	13
+Cholavayal	1166	7601	2291	9
+Choolissery	1059	7619			aChulissheri
+Chomati	1168	7613	1191	9
+Chombal	1167	7555	4860	3
+Choondal	1062	7609			aChundal
+Choppeyil	1179	7595	1086	12
+Choranad	896	7690	989	7
+Choornikkara	1009	7634			t
+Chorod	1163	7559			t
+Chorode	1163	7559			aChorod
+Chorottur	1075	7635	1253	4
+Chorur	1182	7606	1191	9
+Chorvallur	1061	7607	5123	2
+Chottanikkara	994	7638			t
+Coulao	888	7658			aKollam
+Chovannur	1066	7609	5149	2
+Chowara	835	7703	6158	3
+Chowwara	1013	7639			t
+Chovur	973	7681	2856	6
+Choyimula	1183	7601	1191	12
+Cranganore	1023	7620			aKodungallur
+Cranganur	1023	7620			aKodungallur
+Chuduvalattur	1076	7629	566	2
+Chulanur	1071	7647	5163	6
+Chulli	1233	7514	2249	4
+Chulli	1244	7522	4784	18
+Chulikad	1242	7515	4781	12
+Chullikaro	1241	7524	4784	18
+Chullimada	1080	7678	5217	5
+Chulimanchira	894	7665	5240	1
+Chullimanoor	864	7702	1331	5
+Chulliote	1160	7626	5089	14
+Chulissheri	1059	7619			t
+Chulliyot	1126	7632	1309	10
+Chulpadam	1063	7642	3180	11
+Chulpuram	1062	7603	5119	1
+Chulur	1130	7594	4883	2
+Chunakara Naduvile	920	7660	5229	4
+Chunakara Vadakku	921	7660	5229	5
+Chunangad	1080	7640	1253	4
+Chundakkara	1165	7633	5089	17
+Chundakkolli	1180	7617	1191	12
+Chundal	1062	7609			t
+Chundale	1157	7606	2291	5
+Chundampatta	1088	7620	5111	7
+Chundappadi	1168	7634	5088	19
+Chundarukote	1174	7603	1191	5
+Chungathara	1133	7627	1309	9
+Chunnur	1097	7605	5087	5
+Churakkattukara	1056	7618	5136	1
+Churakod	1004	7645	5187	3
+Churanadu	911	7663	6182	7
+Churikuni	1173	7625	1191	19
+Churipuratukad	1027	7625	5171	2
+Churni	1008	7634	6218	1
+Churtupad	1002	7631	6224	2
+Chuvakavu	1067	7638	3180	4
+Chuvannamannu	1056	7636	6117	10
+Dalavapuram	895	7655	3182	2
+Dalur	1238	7517	4784	9
+Darbeguni	1247	7515	4783	11
+Dharmadam	1178	7546			t
+Davana Kunnu	1158	7603	2291	7
+Delampadi	1259	7528	418	12
+Derisanavattam	873	7685	3725	5
+Desamangalam	1075	7623			t
+Desinganadu	888	7658			aKollam
+Devansahputhur	1063	7687	5194	8
+Devannur	892	7684	1960	12
+Devaratottam	895	7688	989	9
+Devarkoyil	1167	7576	4868	6
+Devikolam	1006	7711	1499	6
+di lu er	1091	7592			aTirur
+Dindikombu	1024	7718	1630	5
+Division Kacheri	889	7658	964	1
+Doddadaka	1245	7540	418	12
+Doddadka	1259	7520	972	19
+Doddagatti	1114	7660	5091	15
+Doddavaikol	1253	7516	4783	12
+Donikadavu	1248	7515	4783	11
+Dottappankolam	1166	7624	2291	18
+Dralayilkonam	874	7675	108	3
+Dymock	962	7709	2682	19
+Echankuli	896	7697	989	9
+Echipara	1030	7642	5173	9
+Echipoil	1181	7584	1086	3
+Ecchur	1192	7544	4840	1
+Edaccheri	1168	7562			t
+Edacheri	1176	7599	1191	9
+Edacheri	1164	7601	2291	9
+Edachova	1188	7539	4829	3
+Edakkad	1183	7545	6156	1
+Edakkazhiyur	1062	7600			t
+Edakalattur	1059	7612	4979	1
+Edakkalathur	1059	7612			t
+Edakkanad	1082	7592	4887	4
+Edakanam	1198	7564	1612	9
+Edakkara	1137	7578	4876	1
+Edakkara	1064	7599	4890	1
+Edakod	1184	7608	1191	11
+Edakkode	868	7685			t
+Edakkodpavukkonam	1081	7632	4233	3
+Edakkulam	1061	7618	5144	1
+Edakkulam	1141	7573	4869	1
+Edakkulam	1088	7599	4914	1
+Edakkunnam	954	7684	2856	17
+Edalayil	1177	7585	1086	7
+Edamaruku	974	7677	2856	6
+Edamon	900	7698	989	7
+Edanattuseri	886	7673	5243	2
+Edannur	1172	7553	1766	2
+Edapadi	1183	7602	1191	11
+Edappal	1078	7601			t
+Edappalam	1116	7622	1654	12
+Edappalam	1089	7616	5111	6
+Edappalam	1055	7632	6117	6
+Edappalli	1002	7631	6224	2
+Edappallitekkumbagam	1000	7630	6224	3
+Edappatta	1108	7628	1087	13
+Edasseri	856	7698	5026	1
+Edassheri	1091	7601	5108	4
+Edattala	1006	7638			t
+Edattanattukara	1104	7635	1646	14
+Edattar	861	7688	5023	4
+Edathara	1078	7658	5190	6
+Edattara	1093	7627	4243	7
+Edattara	867	7694	5201	7
+Edattaragramam	1078	7658	5190	6
+Edathil	1177	7607	1191	3
+Edattil	1179	7591	1086	7
+Edatilvid	1206	7531	4811	1
+Edathingalpadam	1043	7639	5167	13
+Edathirinji	1036	7617			aEdattirutti
+Edattirutti	1036	7617			t
+Edathiruthy	1036	7617			aEdattirutti
+Edatitta	920	7677	3926	6
+Edathora	911	7686	989	13
+Edatori	1167	7635	5088	17
+Edattuva	937	7648	5196	5
+Edava	876	7670	5247	1
+Edavaga	1180	7597	1086	13
+Edavaga	1175	7596	1191	13
+Edavai	876	7669			t
+Edavanna	1122	7614	1654	11
+Edavanacheri	905	7659	5235	3
+Edavanakad	1008	7621	5156	5
+Edavattam	900	7671	6197	6
+Edavilangu	1024	7617			t
+Edavur	1017	7647	4998	2
+Edayanur	1193	7551	4846	4
+Edayar	987	7655	1035	6
+Edayattur	1107	7624	1087	11
+Edayikunnam	1004	7629	5177	2
+Edayur	1093	7611	5110	8
+Edekkara	1067	7597	2341	1
+Ezhakkad	1087	7656	5192	10
+Ezhamkulam	916	7678	3926	5
+Ezhattumukam	1028	7643	5173	9
+Ezhikara	1010	7623	5157	2
+Ezhipram	1000	7648	5188	7
+Ezhome	1203	7528			t
+Ezhukone	898	7672	6197	6
+Ezhumangad	1077	7620	6183	4
+Ezhupunna	982	7630			t
+Ezhur	1091	7594	269	2
+Ezhuvantala	1085	7626	4243	6
+Ekkunnam	1009	7657	5215	3
+Ekvalli	1191	7603	1191	19
+Elad	1089	7625	4243	6
+Elakadu	906	7689	989	5
+Ellakkal	1000	7707	1499	9
+Elamattur	943	7672	1949	9
+Elambarai	1193	7555	1612	2
+Elambilacheri	1180	7611	1191	8
+Elambilad	1149	7563	303	2
+Elambulassheri	1093	7647	1646	7
+Elamkulam	855	7691	6176	1
+Elamkunnapuzha	1003	7622			t
+Elampakapalli	1015	7650	4998	2
+Elampalloor	896	7667			t
+Elampulavu	1093	7594	269	3
+Elamturutti	1049	7625	5166	2
+Elanad	1063	7639	3180	9
+Elangunnapuzha	1001	7623	4981	2
+Elanji	983	7654	1035	6
+Elanjivaliseri	895	7667	6197	1
+Elankulam	1091	7622	1087	7
+Elankur	1116	7618	1654	8
+Elappara	964	7698	2856	23
+Ellapatti	1013	7721	1499	17
+Elappulli	1075	7675	5217	5
+Elappulli	1076	7678	5217	1
+Elatteri	1143	7573	4869	2
+Elattur	1134	7574	4877	3
+Elavalli	1057	7609			t
+Elavupalam	878	7702	1331	20
+Elavur	1021	7633	5180	4
+Elavur	889	7696	989	15
+Elavuttur	1055	7611	5131	3
+Elayadam	1166	7568	4865	3
+Elayavoor	1189	7541			aElayavur
+Elayavur	1189	7541			t
+Elayur	1118	7607	1654	9
+Elettil	1140	7590	4878	8
+Elikode	1042	7640	4957	14
+Elinjipra	1032	7636	2036	3
+Elival	1088	7665	5192	8
+Eloor	1007	7628			aElur
+Elu	1010	7633	5176	1
+Elur	1007	7628			t
+Elurkizhakkumbagam	1007	7631	4584	2
+Elurtekkumbagam	1007	7629	2862	1
+Elurvadakkumbagam	1009	7629	4933	1
+Enamakkal	1051	7609	5132	1
+Enathu	909	7675	3926	8
+Enattu	913	7674	3926	3
+Engandiyur	1051	7607	5132	3
+Enikara	856	7698	5026	2
+Enkakad	1066	7626			t
+Eramala	1169	7559			t
+Eramalloor	983	7631	6187	1
+Eramalloor	1006	7657			aIramallur
+Eramangalam	1143	7579	4875	4
+Eramangalam	1072	7598	4891	3
+Eramangalam	1117	7623	1309	12
+Erambadi	1138	7625	1309	12
+Eranellur	1097	7590	4217	2
+Eranellur	1063	7614			aChiranellur
+Erannikkad	1122	7616	1309	9
+Erannoli	1177	7552			t
+Erannott	1176	7618	1191	12
+Eranthod	1099	7620	1087	3
+Erattakulam	1076	7680	5217	1
+Erattankadu	1169	7608	1191	5
+Erattappuzha	1057	7601	5128	2
+Eratti	873	7684	3725	5
+Erattu	895	7689	989	9
+Erattukulakkada	908	7676	1960	9
+Erattupetta	969	7678			t
+Erathu Vadakku	909	7680	1960	10
+Era Vail	889	7697	989	16
+Eravakkad	1076	7605	5113	2
+Eravannur	1136	7584	4879	3
+Eravathodi	1073	7642	5163	2
+Eravattur	1158	7574			t
+Eravattur	1020	7630	5180	5
+Eravimangalam	1095	7624	1087	3
+Eravimangalam	1050	7627	4987	1
+Eravu	1049	7613	5133	2
+Erayamkudi	1023	7634	5180	2
+Erayanvayal	1163	7636	5088	13
+Erballi	1183	7618	1191	15
+Ergpalli	1178	7617	1191	12
+Erichampathi	1074	7687	5217	9
+Ericheri	1071	7680	5217	5
+Erikkamanna	1078	7595	1016	3
+Erikkavu	927	7644	5197	1
+Erikolam	1230	7516	4785	6
+Erimala	1130	7596	4883	2
+Erinhipalam	1128	7578	1948	3
+Erinkozha	1177	7591	1086	9
+Eriyad	1022	7616	4980	3
+Erkkara	1096	7603	1962	5
+Ernad	914	7691	989	13
+Ernakulam	997	7629	5613	3
+Erokkona	1141	7592	4878	10
+Erotholiya	1143	7599	6178	12
+Erpattur	1183	7617	1191	14
+Erumakkuzhi	917	7664	2170	9
+Erumamunda	1136	7622	1309	10
+Erumappatta	1079	7602	2871	1
+Erumatala	1009	7637	3855	2
+Erumelikara	1002	7641	5187	2
+Erumely	948	7685	1949	22
+Eruppa	1077	7630	566	3
+Erur	893	7694	989	10
+Eruttanad	873	7687	6129	6
+Eruvatti	1181	7553			t
+Etakkad	1131	7577	6217	4
+Etakkal	1161	7623	2291	16
+Etakkare	1136	7630	1309	13
+Ettakuni	1229	7541	6119	26
+Etamunda	1177	7592	1086	11
+Etayattur	1023	7633	5180	1
+Ettikkulam	1201	7521	4791	4
+Etirakunnu	1167	7618	2291	13
+Ettumanoor	967	7657			t
+Ettumanur	967	7656			t
+Ettur	1185	7605	1191	13
+Eyyal	1066	7612			t
+Ferokh	1118	7584			t
+Feroke	1118	7584			aFerokh
+Firthakare	1251	7519	4783	16
+Fort Kochi	997	7624	48	1
+Gaddemula	1247	7514	4783	10
+Galachimala	1118	7670	5091	10
+Galisi	1117	7653	3335	16
+Galisi	1116	7653	3335	17
+Ganapathi Chetram	889	7690	989	14
+Ganapati Chetram	1015	7648	4998	1
+Ganapathimokkatt	1176	7610	1191	3
+Ganapathivattam	1166	7626	2291	20
+Gavi	944	7716	2682	29
+Gengadi	1164	7632	5089	16
+Gonipella	1249	7511	4783	6
+Gosad	1258	7513	4783	13
+Gottiyakandi	1112	7656	1646	18
+Gothurutha	1019	7621	5011	1
+Gramam	1192	7569	2247	9
+Gramam	1072	7595	4891	3
+Gramam	1139	7626	1309	14
+Gudalur	1172	7622	1191	16
+Gumichhi	1179	7615	1191	10
+Gundiyur	1185	7606	1191	13
+Gurupavanapuri	1059	7604			aGuruvayur
+Guruvayoor	1059	7604			aGuruvayur
+Guruvayur	1059	7604			t
+Hanuman Ambalam	1085	7595	4887	1
+Haripad	928	7646			t
+Harippad	928	7645	2603	1
+Harnad	1242	7505	4780	2
+Hassanhalli	1179	7620	1191	15
+Hatika	1166	7606	2291	6
+Hemambikanagar	1079	7665			aAmbikapuram
+Heruru	1264	7497	4757	4
+Hesabettu	1272	7489			t
+Hilimuthi	1186	7605	1191	14
+Hodotghat	1236	7514	4784	5
+Holli Konni	1180	7616	1191	11
+Hosabettu	1272	7489			aHesabettu
+Hosagame	1249	7513	4783	9
+Hosdrug	1232	7509	4784	2
+Iambadam	1128	7626	1309	4
+Icchakunnu	1172	7628	1191	23
+Icchannur	1136	7578			t
+Ichlampadi	1261	7497	4758	2
+Ichlangodu	1264	7495	4757	2
+Idaikod	867	7685	6129	1
+Idaiyankozhambu	1064	7675	3109	7
+Idakkadam	897	7673	6197	6
+Idakkattu	909	7667	6182	10
+Idakkod	896	7672	6197	5
+Idakkulangara	907	7655	5235	2
+Idakunnam	918	7662	2170	6
+Idamala	966	7685	2856	8
+Idamulakal	892	7689	989	12
+Idanad	1007	7660	5215	3
+Idappaman	922	7663	4944	7
+Idappanayara	912	7661	6182	5
+Idappankonam	889	7669	4966	2
+Idaparuttizattam	875	7671	108	2
+Idattara	883	7690	6129	18
+Idavattamseri	895	7666	5238	1
+Idavilagam	862	7684	5200	2
+Idavullala	971	7641	128	5
+Idayazham	969	7642	4145	5
+Idayar	1009	7630	4933	2
+Idayatu	894	7686	989	11
+Idiaki	985	7697			aIdukki
+Idikki	985	7697			aIdukki
+Idiyilkonam	856	7695	6214	2
+Idukki	985	7697			t
+Idukupara	1035	7650	2036	18
+Idupai	1177	7584	1086	7
+Izhavarankuzhi	897	7698	989	8
+Izhuvattirutti	1079	7595	1016	4
+Ilakaman	878	7673	5246	4
+Ilakollur	924	7683	1131	5
+Ilama	1002	7629	4975	3
+Ilamad	890	7684	5243	14
+Ilamba	871	7685	6129	3
+Ilamkulamthazham	881	7677	5246	6
+Ilamkulamthazhatuseri	883	7676	5246	5
+Ilampazhannur	885	7691	989	19
+Ilampal	902	7689	989	4
+Ilampalli	914	7667	3926	7
+Ilampra	1006	7661	1979	2
+Ilangamangalam	908	7677	1960	8
+Ilangippara	883	7681	5246	11
+Ilanni	1017	7626	5159	3
+Ilavannur	913	7682	3926	10
+Ilavarkad	903	7657	5235	3
+Ilaviyathadam	971	7701	2528	17
+Ilavukad	918	7665	3926	9
+Illiyambetta	1180	7610	1191	7
+Iluppakkulam	915	7655	2170	3
+Iluppakulangara	914	7655	5230	4
+Innamudi	1159	7629	5089	11
+Inchakkadu	903	7678	1960	3
+Inchavilseri	895	7661	5236	1
+Inchur	1004	7663	1979	3
+Indatinkadavu	1007	7627	6184	1
+Ingur	1081	7615	232	2
+Injakkadu	907	7663	6182	5
+Injiani	953	7687	2856	20
+Injipadipara	970	7714	2682	13
+Intad	1138	7581	4876	4
+Inthiyannur	1100	7604	5087	3
+Inthiyannur	1098	7606	5087	4
+Iramala	1008	7658	5215	3
+Iramallur	1006	7657			t
+Iramam	1010	7631	5176	1
+Iramun	922	7686	1131	10
+Irannur	896	7681	1960	7
+Irattiyambatt	1165	7618	2291	12
+Iravankara	924	7657	4944	1
+Iravichira Naduvil	908	7661	6182	4
+Iravichira Padinjara	908	7659	6182	2
+Iravipuram	886	7662	5241	4
+Irela	922	7652	1601	5
+Irela Vadakku	923	7653	1601	4
+Irikkur	1199	7555			t
+Irimba	857	7700	5026	1
+Irimbalassheri	1088	7629	4243	2
+Irimbiliyam	1086	7609			t
+Irimbranallur	1051	7610	6151	2
+Irimbuzhi	1109	7609	1732	5
+Irimbuzhi	1105	7609	1732	2
+Irinavu	1196	7532	1167	2
+Iringal	1156	7562			t
+Iringannur	1171	7560	6210	2
+Iringaprom	1061	7605			aIringappuram
+Iringappuram	1061	7605			t
+Iringappuram	1061	7606	5120	1
+Iringavur	1092	7596	4886	3
+Iringuttur	1076	7618	1117	4
+Irinjalakuda	1034	7621			t
+Irintanattur	1180	7586	1086	4
+Iritty	1199	7567	1612	13
+Iriveri	1186	7547			t
+Irivetti	1120	7608	5085	9
+Iriyal	1239	7516	4784	10
+Iriyanadka	1250	7513	4783	9
+Iriyel	1244	7508	4782	4
+Irodott	1218	7542	6155	16
+Iroopara	861	7691			t
+Irturti	1230	7520	4785	8
+Irukanni	1173	7616	1191	10
+Irukunnattudesam	854	7697	6214	2
+Irumbagassheri	1077	7619	1117	3
+Irumbanankad	900	7673	1960	5
+Irumpanam	997	7634	233	4
+Irungol	1011	7649	1079	2
+Iruttarakonam	863	7685	5200	2
+Iruvallur	1137	7583	4879	4
+Iruvapuzhanambram	1200	7547	4842	4
+Iruvutopu	973	7700	2528	13
+Iswaramangalam	1091	7642	1646	10
+Ittakad	1247	7519	4783	16
+Itakkod	887	7686	5243	16
+Ittikara	886	7669	5245	1
+Ittilatil	1176	7585	1086	9
+Ittiva	886	7692	989	18
+Ittonam	1073	7618	6127	2
+Iyyad	1142	7587	4878	5
+Iyyampilli	1012	7620	1144	5
+Iyyangod	1170	7566	1473	2
+Iyappenkolam	1125	7631	1309	9
+Jnarayilkonam	880	7681	5246	10
+Jnekkad	875	7677	82	6
+Jonakapuram	888	7658	964	1
+Jumath Palli	1073	7595	4891	3
+Kaccheri	1169	7561	4859	2
+Kaccheri	1128	7578	1948	4
+Kaccheri	1131	7599	6178	2
+Kacchinikkad	1102	7612	5086	3
+Kadacheri	910	7692	989	9
+Kadachira	1184	7545			t
+Kadagampalli	850	7692	231	4
+Kadagassheri	1085	7599	4914	3
+Kadakkad	922	7669	3926	9
+Kadakkal	883	7692	6129	19
+Kadakara	1011	7622	5157	3
+Kadakkavoor	868	7677			t
+kadakawwr	868	7677			aKadakkavoor
+Kadakkavur	868	7677	4582	1
+Kadakkod	896	7674	1960	6
+Kadallat	1156	7620	2291	14
+Kadalur	1139	7572	4869	1
+Kadalur	1147	7563	303	3
+Kadamakudi	1006	7625			t
+Kadamakkudy	1006	7625			aKadamakudi
+Kadambazhipuram	1089	7646	1646	12
+Kadambanad	909	7669	3926	9
+Kadambaru	1272	7492	4754	3
+Kadambur	1084	7641	1253	9
+Kadameri	1164	7567	4865	1
+Kadamparai	1109	7670	3884	18
+Kadampattukonam	880	7677	5246	6
+Kadannamanna	1104	7616	5086	7
+Kadannappalli	1210	7528			t
+Kadancheri	1083	7599	5109	2
+Kadangilavayal	1177	7584	1086	8
+Kadapa	904	7658	5235	3
+Kadapa	903	7660	5235	5
+Kadappakada	889	7660	964	2
+Kadaplamattom	972	7661	4451	6
+Kadappuram	1055	7602	5128	3
+Kadapuram	1017	7617	5158	4
+Kadar	1259	7509	4777	11
+Kadattur	909	7654	5232	1
+Kadatturu	910	7653	5232	1
+Kadavallur	1058	7608	5127	1
+Kadavanad	1076	7594	1016	2
+Kadavappara	956	7696	2856	25
+Kadavila	872	7685	3725	5
+Kadavur	924	7651	4697	4
+Kadavurseri	892	7659	5239	1
+Kadayattu	898	7668	6197	3
+Kadayattur	1136	7593	4883	6
+Kadayil	885	7676	5246	6
+Kadayilkulamvattam	869	7682	3725	1
+Kadayiruppu	1000	7645	5187	5
+Kadika	911	7676	3926	7
+Kadikkad	1067	7598			t
+Kadinamkulam	859	7683	5200	4
+Kadirampadi	1107	7664	1646	21
+Kadiyangad	1160	7576	4874	2
+Kadnemula	1223	7511	1307	4
+Kadonkota	1221	7514	4787	4
+Kadugur	1104	7611	5086	2
+Kadukamanna	1113	7653	1646	17
+Kadukkamkunnu	1081	7666	5191	2
+Kadukutti	1027	7631	5172	3
+Kadumane	1230	7534	4788	21
+Kadungalloor	1009	7632			aKadungalur
+Kadungallur	1092	7597	4886	3
+Kadungallur	1120	7603	5085	6
+Kadungalur	1009	7632			t
+Kadunganam	1012	7657	5215	6
+Kadungapuram	1098	7613	5086	6
+Kadungutt	1103	7611	5086	1
+Kaduthuruthy	975	7650	2846	11
+Kaduvakuzhi	1020	7625	5189	1
+Kaduvanadka	1252	7518	4783	14
+Kaduvankal	913	7657	2199	4
+Kaduvinal	913	7658	2199	5
+ka er pei te ta	1161	7608			aKalpatta
+Kaidakkad	1002	7645	5187	3
+Kaidakkad	885	7676	5243	6
+Kaidakkuli	888	7674	5243	2
+Kaida Tekku	923	7651	4697	5
+Kaida Vadakku	923	7652	4697	5
+Kaidavana	948	7634	3865	3
+Kaidavila	903	7657	5235	3
+Kaikotkado	1212	7517	4790	1
+Kaimalassheri	1085	7593	4887	2
+Kainakari	948	7639	3865	7
+Kainatti	950	7647	6207	7
+Kainoor	1050	7628			t
+Kainur	1050	7628	4987	1
+Kaippakancheri	1095	7599	4886	4
+Kaipamangalam	1033	7614			t
+Kaiparamba	1061	7614			t
+Kaipat	1183	7601	1191	12
+Kaipattur	923	7675	1131	5
+Kaipirasseri	1014	7637	6138	3
+Kaipram	1087	7614	5111	4
+Kaipuzha	967	7650	2846	6
+Kairady	1055	7658	3878	12
+Kaithakkal	1177	7602	1191	7
+Kaitakkod	901	7668	6197	6
+Kaitaram	1013	7624	5157	2
+Kaithari	1185	7559	4854	2
+Kaitayil	890	7679	5243	9
+Kaitodu	883	7686	5246	15
+Kaiyalikkalseri	887	7663	5241	4
+Kaiyaru	1267	7496	4757	5
+Kazhakuttam	857	7687	6176	5
+Kazhani	1066	7649	3878	5
+Kazhikattumula	1001	7636	4930	2
+Kazhinad	858	7696	6214	3
+Kazhinnikkara	1086	7595	4887	2
+Kazhukambalam	1004	7642	5187	1
+Kazhukottur	1180	7595	1086	11
+Kazhuthurutty	897	7710	5516	12
+Kakkad	988	7648	1035	3
+Kakkad	1130	7599	6178	4
+Kakkad	1066	7607	5116	2
+Kakkadam	1169	7622	1191	17
+Kakkadavu	1227	7529	4788	14
+Kakkadippuram	1076	7603	5113	1
+Kakkakod	898	7674	1960	5
+Kakalam	940	7636	4698	8
+Kakkampalli	1167	7564	1473	2
+Kakkanad	1002	7634			t
+Kakkancheri	1147	7575	4875	2
+Kakkapadi	1107	7655	1646	13
+Kakkapadi	1106	7656	1646	13
+Kakkaparata	1133	7632	1309	12
+Kakkassheri	1056	7608	5139	2
+Kakkat	1229	7514	1307	3
+Kakkata	1246	7521	4783	18
+Kakkattiri	1078	7611	232	3
+Kakkattur	1001	7664	1979	6
+Kakkaturutti	859	7684	5200	4
+Kakkavayal	1165	7614	2291	8
+Kakkayam	1125	7583	6177	3
+Kakkayur	1066	7664	6163	4
+Kakkodi	1132	7580			t
+Kakkon	1251	7513	4783	8
+Kakkottiri	1132	7592	4883	4
+Kakkottu	1126	7629	1309	7
+Kakkulisseri	1021	7629	5189	4
+Kakkundi	1159	7627	5089	14
+Kakkutt	1098	7623	1087	1
+Kallad	1166	7576	4868	6
+Kallad	1009	7664	1979	4
+Kalladattur	1079	7607	5113	6
+Kaladi	1017	7644	5181	2
+Kaladi	1082	7601			t
+Kalladikkod	1089	7654	5192	13
+Kalladipatta	1081	7623	6149	1
+Kaladittara	1089	7599	5108	2
+Kaladittara	1076	7601	2871	2
+Kalady	1082	7601			aKaladi
+Kalaikottu	880	7668	1159	1
+Kallakkadu	966	7679	2856	3
+Kallamala	1168	7556	4860	2
+Kallamalai	1105	7658	1646	14
+Kalamasseri	1005	7633	4584	1
+Kalamassery	1006	7633			t
+Kallambalam	876	7679	5199	8
+Kallampottai	853	7697	5202	2
+Kallamputtur	1177	7590	1086	8
+Kalamula	1121	7634	1309	15
+Kallana	1027	7660	4998	18
+Kalanadu	1250	7498	2193	1
+Kalanadu	1246	7502	4779	2
+Kallana Forest Bungalow	1028	7656	4998	16
+Kallangadi	1253	7496	4761	2
+Kallangalu	1174	7615	1191	9
+Kalangandi	1166	7637	5088	15
+Kalanjur	912	7685	989	13
+Kallanpara	1063	7625	5160	3
+Kalappana Tekku	910	7650	5233	2
+Kallapara	1065	7635	3180	4
+kalapetta	1161	7608			aKalpatta
+Kallar	1243	7527	418	20
+Kallar	982	7716	5518	15
+Kallar	871	7713	1331	18
+Kallara	1221	7535	6119	15
+Kallara	876	7694	6129	13
+Kalarantiri	1138	7594	6178	7
+Kallarapayi	1180	7602	1191	8
+Kalari	900	7654	1178	2
+Kalarkod	947	7635	3865	3
+Kallarmangalam	1095	7603	1962	6
+Kalat Ambalam	1094	7589	4888	3
+Kallatikolli	1172	7630	1191	24
+Kalattinkunnu	1126	7578	1948	2
+Kalat Kadapram	1094	7588	4888	3
+Kalathod	1052	7625	5162	2
+Kalathukadavu	972	7678	2856	4
+Kalattukkal	855	7700	5026	2
+Kalattumbadi	1079	7609	232	5
+Kalavankottubhagam	971	7633	99	1
+Kalavaturuttu	969	7646	4145	9
+Kalavayal	887	7677	5243	7
+Kalavoor	957	7633			t
+Kalayanad	901	7694	989	2
+Kalayanthani	987	7678	4288	7
+Kalayapuram	906	7678	1960	6
+Kallayi	1171	7553	1766	1
+Kallayi	1189	7552	4846	1
+Kallayi	1045	7636	5167	9
+Kallekkad	1075	7668	5193	3
+Kalleli	920	7689	1131	14
+Kallelibhagom	905	7656			aKalleribhagam
+Kallepadam	1067	7644	5163	8
+Kalleppulli	1079	7668	5193	3
+Kalleribhagam	905	7656			t
+Kallettumkara	1034	7627			t
+Kaleyaradka	1245	7513	4782	10
+Kalliampara	1078	7686	5217	9
+Kalliasseri	1198	7536			aKalliyassheri
+Kallikkad	1079	7661	5190	3
+Kalikavu	1117	7633	1309	16
+Kalikavu	1119	7625	1309	9
+Kalikunirayal	1163	7601	2291	9
+Kallimel	925	7659	4944	2
+Kalingal	1175	7585	1086	9
+Kallingapadam	1060	7643	3878	13
+Kalingat	1232	7518	4785	8
+Kallinkara	1174	7605	1191	3
+Kallinkara	1160	7630	5089	13
+Kalliot	1241	7515	4784	10
+Kalipara	1080	7668	5191	3
+Kalittatta	1163	7606	2291	4
+Kaliyali	1245	7512	4782	8
+Kalliyanapetta	1067	7679	3109	6
+Kalliyassheri	1198	7536			t
+Kaliyathil	1190	7575	2247	11
+Kalliyoor	843	7701			t
+Kaliyuru	1274	7494	4756	6
+Kalkulangara	899	7657	3182	4
+Kalmadi	1251	7497	4761	2
+Kalnad	1246	7500	4778	2
+Kallod	1158	7575	4866	2
+Kalloninelam	1163	7605	2291	4
+Kalloorkkad	997	7667	4288	10
+Kalpakathukonam	879	7678	5246	7
+Kalpalli	1125	7594	1599	3
+Kalpatta	1161	7608			t
+Kalpathi	1079	7665	5191	1
+Kalpatti	1114	7659	5091	16
+Kalpattur	1153	7572	6133	2
+Kalpetta	1161	7608			aKalpatta
+Kalthotti	971	7708	2682	19
+Kallur	1159	7575	4874	2
+Kallur	1084	7600	5109	2
+Kallur	1171	7621	1191	15
+Kallur	1166	7633	5088	18
+Kallur	1158	7631	5089	10
+Kallur	1065	7601	5118	1
+Kallur	1045	7628	5167	1
+Kallur	1081	7651	5163	12
+Kallur	863	7687	5200	4
+Kalur	1080	7593	1016	4
+Kallurat	1181	7602	1191	9
+Kallurma	1072	7602	4230	3
+Kallur Tekkumuri	1024	7632			t
+Kallur Vadakkumuri	1025	7632	5172	1
+Kallur Vadakummuri	1025	7633			t
+Kalluvazhi	1087	7638	4243	8
+Kalluvati	1163	7615	2291	8
+Kalluvathukkal	883	7675	5246	4
+Kalluvayal	1166	7620	2291	15
+Kalluvayal	1165	7626	2291	20
+Kammada	1236	7525	4785	17
+Kammadan	1230	7531	4788	19
+Kamala	1245	7517	4782	13
+Kamancheri	1083	7593	4887	2
+Kamaniya	1252	7519	4783	15
+Kambalathurai	1066	7682	3109	9
+Kambalur	1228	7534	4788	20
+Kambatti	1182	7593	1086	9
+Kambil	1197	7540	4830	1
+Kamblakat	1168	7608	1191	7
+Kamburuttu	1002	7637	4930	3
+Kamett	1188	7549	6172	1
+Kampamkod	891	7687	989	13
+Kamukamehari	905	7688	989	6
+Kana	1258	7497	4759	1
+Kannad	1083	7613	5111	3
+Kannadi	995	7682	4288	12
+Kannadi	1161	7577	4874	3
+Kannadi	946	7645	3202	10
+Kannadiparamba	1194	7540			t
+Kannadi Vadakkumbhagam	947	7645	3202	10
+Kanagari	970	7655	2846	4
+Kanakkannur	1066	7646	3878	8
+Kanakatodi	1259	7516	4783	16
+Kanakod	1257	7516	4783	15
+Kanal	1163	7633	5089	15
+Kanaleri	1190	7560	6144	3
+Kannallur	889	7668	5242	2
+Kanam	954	7670	6162	14
+Kanam	952	7697	2856	28
+Kannamangalam	1001	7669	1979	9
+Kannamangalam	1108	7599			t
+Kannamangalam Tekku	922	7650	4697	3
+Kannamangalam Vadakku	923	7652	4697	5
+Kannamba	875	7672	108	2
+Kannambail	1239	7507	4781	2
+Kannambra	1061	7644	3878	10
+Kannampariyaram	1080	7651	5163	10
+Kannamvelli	1175	7558	4862	1
+Kannanallurseri	889	7668	5242	1
+Kannanamkuzhi	916	7659	2170	3
+Kanancheri	1171	7609	1191	4
+Kannancheri	1164	7601	2291	9
+Kannangad	1231	7511			aKanhangad
+Kannankara	1135	7580	4876	3
+Kannankarakonam	856	7692	6176	2
+Kannankod	877	7687	3725	10
+Kannankod	915	7674	3926	1
+Kannankuzhi	1032	7656	4998	20
+Kannankulam	1050	7622	235	2
+Kananma	918	7661	2170	5
+Kannanur	1079	7616	1117	3
+Kannanur	1065	7647	3878	7
+Kannanur	1077	7667	1222	2
+Kannanurpattola	1064	7644	3878	10
+Kannapuram	1198	7530			t
+Kannara	1053	7633	6117	6
+Kanattukara	1053	7620	235	3
+Kannattupadani	1042	7638	4957	12
+Kanavaikuli	971	7710	2682	17
+Kannavam	1184	7566			t
+Kanayam	1080	7626	6149	5
+Kanayannur	1188	7547	6172	2
+Kanayannur	994	7638			aChottanikkara
+Kanayannur	997	7627			t
+Kanayi Vayal	1211	7527	6119	1
+Kandagattukunnumbagam	1017	7625	5159	1
+Kandakkadava	985	7627	4161	4
+Kandalloor	918	7647			t
+Kandalur	1093	7595	4886	3
+Kandalur	1022	7720	1630	8
+Kandamangalam	1102	7642	1646	6
+Kandamkunnu	1187	7558			t
+Kandanad	1005	7628	5177	1
+Kandanassery	1060	7608			aKandanissheri
+Kandanissheri	1060	7608			t
+Kandankarapadavuvattam	933	7649	5196	1
+Kandankavi	1209	7521	1105	2
+Kandanur	1137	7580	4876	2
+Kandanvail	1231	7513	2249	3
+Kanderi	1186	7557	6144	2
+Kanderipoyil	1187	7563	4854	4
+Kandott	1212	7522	1105	4
+Kannenkod	1142	7578	4875	4
+Kannetti Palam	904	7654	5234	1
+Kangazha	952	7670	6162	14
+Kanguturuttu	1014	7645	5182	1
+Kanhangad	1231	7511			t
+Kanhangad	1225	7510	1307	4
+Kanhirode	1192	7546			t
+Kaniankonam	896	7672	6197	5
+Kanikadavu	1143	7630	5089	10
+Kannikkavu	1146	7578	4875	2
+Kannikulam	1088	7655	5192	11
+Kannimari	1065	7680	3109	9
+Kannimel	908	7680	1960	9
+Kannimel	912	7655	2199	2
+Kannimelseri	891	7655	964	4
+Kanniparamba	1128	7594	1599	2
+Kanippayyur	1064	7608	1906	2
+Kanipura	1260	7495	4758	1
+Kannirakkod	1090	7595	383	3
+Kanniramukku	1077	7596	4891	4
+Kannirod	1192	7546	6143	1
+Kannittateruvu	950	7635	3865	3
+Kaniyadka	1247	7505	4783	3
+Kaniyambetta	1170	7608	1191	4
+Kanniyambram	1079	7635	4233	2
+Kaniyamkonam	867	7685	6129	1
+Kaniyara	1161	7637	5088	10
+Kaniyarakod-Kizhakumuri	1074	7643			t
+Kaniyarakod-Padinjathumuri	1075	7643	5163	1
+Kaniyaram	1181	7599	1191	12
+Kaniyarkode	1074	7643			aKaniyarakod-Kizhakumuri
+Kanniyur	1073	7602	5113	2
+Kanjikara	874	7698	6129	16
+Kanjikkod	1079	7675	6160	2
+Kanjingaladka	1244	7505	4782	1
+Kanjippadam	940	7637	4698	7
+Kanjirakod	1068	7623	5154	2
+Kanjirakkottuseri	897	7667	6197	2
+Kanjiramittam	986	7641	6209	5
+Kanjiramkulam	836	7705			t
+Kanjiranchira	950	7632	3865	2
+Kanjirapalli	956	7679	2856	14
+Kanjirappilli Palace	1030	7640	2036	7
+Kanjirassheri	1071	7626	5164	3
+Kanjur	1014	7643	5183	2
+Kankkanapatti	1066	7602	5117	1
+Kankol	1216	7523	4788	4
+Kanmanam	1091	7598	4914	4
+Kanora	1181	7601	1191	11
+Kannoth	1185	7599	1086	15
+Kanoth	1189	7582	1086	7
+Kanoth	1179	7580	1086	8
+Kannottu	1182	7592	1086	8
+Kanthalur	1079	7604	2871	3
+Kanthapuram	1143	7590	3621	8
+Kantur	1250	7515	4783	10
+Kannukkara	1166	7557	4857	4
+Kannukettiatara	969	7648	4148	9
+Kannukettuseri	971	7639	128	5
+Kannukod	887	7682	5243	11
+Kannukkolli	1160	7632	5089	11
+Kannur	1187	7536			t
+Kannur	1145	7574	4875	3
+Kanur	1088	7590	383	3
+Kanur	881	7699	6129	21
+Kannuru	1258	7498	4758	2
+Kappad	1188	7544	4838	2
+Kappadu	960	7678	2856	10
+Kappamana	1137	7629	1309	13
+Kappat	1164	7633	5089	16
+Kappat	1159	7635	5089	10
+Kappil	878	7668	1159	2
+Kappil Kizhakku	915	7653	5230	1
+Kappil Mekku	915	7653	5230	1
+Kapiye	1245	7509	4782	5
+Kappu	1162	7576	4874	4
+Kappukunnu	1169	7616	1191	11
+Kappummal	1176	7596	1191	13
+Kappumala	1167	7571	4868	2
+Kappur	1077	7606	5113	4
+Kappur	1062	7603	5119	2
+Kara	1192	7556	1612	2
+Kara	1023	7615	4980	2
+Karadimalai Estate	1047	7666	1003	24
+Karadipara	1063	7642	3180	11
+Karadka	1254	7515	4783	12
+Karaiyur	1112	7668	5091	16
+Karaiyur	1024	7719	1630	5
+Karakad	1070	7628	5164	5
+Karakkad	1076	7597	4891	2
+Karakkad	1079	7622	6183	1
+Karakkad	1059	7604			t
+Karakkad	1077	7629	566	3
+Karakatt Gramam	1015	7623	1144	1
+Karakod	1140	7635	5089	11
+Karakoda	1176	7586	1086	8
+Karakolli	1160	7637	5088	10
+Karakonam	857	7698	5026	2
+Karakkot	1136	7628	1309	12
+Karakulam	857	7699			aKidarakulam
+Karakuni	1163	7632	5089	14
+Karakunnu	1117	7613	1654	6
+Karakurisshi	1093	7649	1646	8
+Karalam	1040	7619	6136	2
+Karalam	900	7658	5237	6
+Karalikkot	1129	7629	1309	7
+Karalmanna	1090	7631	4243	2
+Karamel	1214	7520	4789	3
+Karamuck	1048	7610			t
+Karanal	1164	7632	5089	16
+Karandokund	1136	7633	1309	15
+Karandott	1166	7574	4868	4
+Karangnaikkotun	1167	7627	5089	21
+Karangnaikkotun	1168	7626	2291	20
+Karankod	873	7697	6129	14
+Karanma	913	7655	2199	3
+Karanthoor	1130	7586	1907	2
+Karantur	1130	7587	1907	1
+Karannur	1133	7577	4877	3
+Karaparamba	1129	7578	1948	4
+Karaputtur	1085	7611	5110	2
+Karara	974	7698	2528	13
+Kararai	1105	7662	1646	19
+Karassheri	1131	7599	6178	2
+Karattankayali	1169	7621	1191	16
+Karatichola	1085	7672	6160	8
+Karathondi	1133	7630	1309	10
+Karattukurusshi	1086	7632	4243	2
+Karattupalli	1012	7649	1079	2
+Karattur	1086	7596	4887	3
+Karattura	897	7653	3182	2
+Karavada	1111	7659	5091	19
+Karavalur	898	7693	989	5
+Karavaram	875	7681	3725	6
+Karavayal	1165	7621	2291	14
+Karavur	906	7694	989	5
+Karaya	1112	7623	1654	12
+Karayakkad	1095	7607	5087	7
+Karayamparambu	1021	7639	3798	2
+Karayappa	1193	7542	4832	2
+Karayur	1062	7603	5119	2
+Kareri Kunnu	1180	7610	1191	8
+Karetta	1190	7559	6144	3
+Kariath	1244	7511	4782	7
+Karichal	870	7683	3725	1
+Karichan	931	7646	2603	3
+Karichatti	866	7677	4582	2
+Karicheri	1246	7508	4782	4
+Karikad	1070	7607			t
+Karikkad	1114	7613	1654	3
+Karikkagam	850	7689	6176	6
+Karikkamittam	900	7683	1960	6
+Karikara	1186	7603	1191	14
+Karikattuturuttu	1006	7627	6184	2
+Karike	1245	7539	418	12
+Karikolam	1126	7631	1309	10
+Karikottuseri	892	7662	5240	3
+Karikkulattumel	873	7687	6129	5
+Karikkulivayal	885	7663	5241	2
+Karimala	960	7682	2856	10
+Karimba	1092	7652	1646	10
+Karimbil	1178	7588	1086	7
+Karimbli	1150	7595	3621	15
+Karimkunnum	985	7668	4288	6
+Karimpadam	1016	7623	4166	1
+Karimpuzha	1092	7643	1646	9
+Karimpulakkal	1131	7625	1309	5
+Karimudu	1191	7605	1191	19
+Karimudu	909	7688	989	9
+Karinchanamkodu	911	7691	989	10
+Karinchappadi	1099	7613	5086	5
+Karindala	1227	7524	4785	11
+Karingali	1183	7608	1191	10
+Karingamanna	1140	7595	6178	9
+Karingana	1260	7499	4758	3
+Karinganad	1088	7619	5111	6
+Karinganturuttu	1011	7627	4933	2
+Karingannur	886	7679	5243	9
+Karingari	1173	7599	1191	9
+Karinguzha	1009	7664	1979	3
+Karinkallu	1172	7577	4868	8
+Karinkappara	1099	7594	4884	1
+Karinkappara	1099	7594	4884	1
+Karinkarapalli	1076	7669	5193	2
+Karinkutti	1169	7627	5089	22
+Karintottuva	903	7667	6197	8
+Karinnuthi	1166	7606	2291	6
+Karipadadkathe	1245	7509	4782	6
+Karippadattupadam	972	7642	128	4
+Karipartala	856	7692	6176	1
+Karippira	895	7672	6197	5
+Karipodi	1242	7504	4780	2
+Karippur	1172	7630	1191	25
+Kariserituruttu	973	7648	128	9
+Karivalam	1157	7622	2291	16
+Karivallur	1188	7563	2247	5
+Karivil	857	7687	6176	6
+Kariyad	1169	7558	4859	1
+Kariyakkunnu	1125	7579	1948	1
+Kariyambathi	1168	7614	2291	9
+Kariyankod	1076	7656	5190	8
+Kariyannur	1068	7616			t
+Kariyanur	1084	7610	5110	3
+Kariyara	904	7688	989	5
+Kariyattu	872	7690	6129	7
+Kariyattukara	1050	7618	6109	2
+Kariyavattam	1102	7625	1087	6
+Karkari	1163	7634	5089	14
+Karketadka	1247	7511	4783	7
+Karkidagam	1103	7618	1087	8
+Karkidamkunnu	1104	7630	1087	10
+Karkod	860	7692	5023	1
+Karkundu	1237	7511	4784	4
+Karlath	1231	7524	4785	12
+Karlpasseri	1020	7634	5179	5
+Karod	1018	7625	5159	1
+Karttala	1089	7606	5107	2
+Karttigappalli	1165	7561	6199	3
+Kartikapalli	927	7645	4992	1
+Karthikappally	926	7645			t
+Karugai	1083	7673	6160	4
+Karugamad	1055	7603	3183	3
+Karugaputtur	1073	7616	6127	1
+Karugattirutti	1076	7595	1016	2
+Karukachal	950	7663	6162	9
+Karukkapara	1075	7683	5217	4
+Karukulam	1006	7643	5187	2
+Karukurti	1024	7640	3798	5
+Karulayi	1128	7630	1309	8
+Karumadi Kizhakku	938	7639	4698	3
+Karumala	1145	7588	3621	5
+Karumalloor	1013	7628			aKarumalur
+Karumalur	1013	7628			t
+Karumam	1179	7617	1191	12
+Karumanamkurusshi	1089	7633	4243	3
+Karumandakavundanur	1071	7687	5217	11
+Karumathara	1065	7627	5160	2
+Karumbala	881	7673	5246	2
+Karumpanai	955	7678	2856	15
+Karumpanaikunnu	971	7676	2856	3
+Karumulaikkal	917	7661	2170	5
+Karumutti	1029	7717	1630	1
+Karunagapalli	910	7654			aKarungappalli
+Karunagapalli	905	7653	5234	1
+Karunagappally	910	7654			aKarungappalli
+Karunapuram	976	7722	2276	8
+Karungappalli	910	7654			t
+Karunkadkudi	971	7705	2528	18
+Karur	1030	7631	2036	4
+Karur	938	7636	4698	6
+Karuva	895	7660			t
+Karuvakulam	971	7712	2682	14
+Karuvaltadka	1257	7509	4783	9
+Karuvambram	1113	7611	1654	2
+Karuvampoyil	1135	7593	4883	5
+Karuvancheri	1156	7565	4856	1
+Karuvangattu	1250	7514	4783	9
+Karuvanthuruthy	1117	7582			t
+Karuvapadna	1027	7620	6121	2
+Karuvarai	1107	7652	1646	11
+Karuvatta	931	7643	2603	4
+Karuvatta	916	7672	3926	1
+Karuvel	900	7670	6197	6
+Karuvellur	1218	7519			t
+Karuvettikonam	856	7691	6176	1
+Karuvila	889	7671	5243	2
+Karuvissheri	1130	7578	6217	3
+Karvarakundu	1111	7633	1087	19
+Kasaragod	1250	7499			t
+Kasaragod Fort	1250	7499			aKasaragod
+Kasur	855	7698	6214	2
+Kattachira	916	7654	5230	2
+Kattakada	850	7708	6211	1
+Kattakkada	850	7709	6211	1
+Kattakampala	1069	7603			t
+katakkavur	868	7677			aKadakkavoor
+Kattakod	1105	7665	3884	19
+Kattakukke	1266	7514	54	12
+Kattanam	918	7656			t
+Kathangath	1172	7628	1191	22
+Kattapalli	1227	7547	6155	27
+Kattappallikonam	876	7676	108	5
+Katharapalli	1177	7606	1191	3
+Katharottil	1183	7596	1086	11
+Katavallur	1072	7607			t
+kattayama	959	7652			aKottayam
+Kattayat	1167	7625	2291	19
+Kattayil	894	7677	1960	7
+Katikaje	1253	7527	418	13
+Kattikallu	1132	7631	1309	11
+Kattikudam	1025	7633	5172	1
+Kattilassheri	1098	7615	5086	7
+Kattilepadam	1132	7630	1309	9
+Kattipalle	1250	7511	4783	6
+Kattipparutti	1087	7605			t
+Katirur	1178	7553			t
+Kattiyadu	866	7687	6129	2
+Kathiyalam	1024	7615	4980	2
+Kathiyatmala	1135	7606	6178	10
+Kattiyeri	1176	7584	1086	9
+Katukkassheri	1074	7620	5112	4
+Kattukulam	1087	7641	4243	11
+Kattumangalam	949	7639	3865	7
+Kattungalpadam	957	7631	4583	2
+Kattungalpadam	954	7633	6186	1
+Katungod	1070	7614	5151	3
+Kattuparamalai	970	7685	2856	8
+Katupothuvayakalom	1131	7621	1309	5
+Kattuputhucheri	881	7680	5246	9
+Kattur	1194	7558	1612	1
+Kattur	957	7631	4583	1
+Kattur	1037	7617			t
+Kattuthayivayal	1132	7621	1309	6
+Kaudiar	852	7696	5202	3
+Kavalai	1038	7653	2036	23
+Kavalam	948	7646	6207	9
+Kavalangad	1006	7669	1979	7
+Kavallemmavu	951	7681	2856	20
+Kavalpad	1079	7663	5191	2
+Kavalur	872	7678	5199	3
+Kavana	1181	7603	1191	9
+Kavanad	892	7656	5239	3
+Kavanamchittur	1066	7608	5116	2
+Kavandikal	1109	7662	5091	19
+Kavanur	1120	7606	5085	7
+Kavapra	1080	7603	2871	3
+Kavaram Vadakku	931	7639	5197	6
+Kavvayi	1209	7518	1105	2
+Kavida	1062	7602	5125	2
+Kavil	1160	7562	6199	3
+Kavil	1148	7576	1469	2
+Kavilampara	1167	7577	4868	7
+Kavil Kadava	1023	7621	2024	1
+Kavilkonam	874	7682	3725	5
+Kaviyikonam	883	7675	5246	4
+Kaviyur	1171	7556	4063	1
+Kavudiyarkunnu	852	7697	5202	2
+Kavukkod	1074	7608	4231	3
+Kavu Kshetram	1096	7599	4886	3
+Kavumpadi	1192	7568	2247	9
+Kavumvattam	1146	7573	4875	4
+Kavundankalam	1071	7680	5217	5
+Kavundankalam	1068	7681	3109	8
+Kavungal	1179	7598	1191	11
+Kavungavayal	1157	7613	2291	6
+Kavuntara	1149	7574	1469	4
+Kavuntaya	1193	7548	4839	1
+Kayakkodi	1168	7572	4868	2
+Kayakkodi	1168	7575	4868	4
+Kayamkulam	918	7650			t
+Kayanna	1154	7580	1580	5
+Kayangulam	918	7650			aKayamkulam
+Kayani	1189	7556	6144	3
+Kayankulam	918	7650			aKayamkulam
+Kayanti	1009	7633	6218	1
+Kayaralam	1200	7542	4843	2
+Kayenikan	1254	7523	418	18
+Kayila	891	7678	5243	8
+Kayiliyad	1080	7629	566	5
+Kayippancheri	1166	7627	5089	19
+Kayippatta	1104	7601	6190	2
+keanteatti	1114	7597			aKondotty
+Kecheri	1062	7612	5143	2
+Keecheri	1196	7560	1612	5
+Kedambadi	1276	7491	4734	2
+Kedappalli	897	7674	1960	5
+Kedavur	1141	7594	6178	11
+Keezhallur	1190	7553			aKeevallur
+Keezhariyur	1150	7568			aKizhariyur
+Keezhattingal	869	7679			aKilattingal
+Keekan	1238	7506			aKikana
+Kelachampallam	1084	7672	6160	5
+Kelamangalam	936	7643	4698	2
+Kelamangalam	856	7694	6189	3
+Kelapuram	894	7665	5238	1
+Keloth	1237	7510	4784	4
+Keloth	1189	7581	1086	8
+Kelottor	1177	7607	1191	4
+Kellur	1175	7603	1191	6
+Kemrakulli	1163	7632	5089	15
+Kendagara	940	7643	4698	5
+Keraladhiswarapuram	1095	7589	4888	3
+Keralasseri	1083	7650	5163	12
+Keralassheri	1082	7651	5163	12
+Keerikkad	918	7649			t
+Kesavapuram	876	7686	3725	8
+ke ta ya mu	959	7652			aKottayam
+Keevallur	1190	7553			t
+Kiapalurkonam	856	7696	6214	1
+Kidagattuvila	873	7674	82	2
+Kidamangalam	1013	7622	1144	2
+Kidangazhi	1114	7610	1654	3
+Kidangayara Kannimel	906	7659	6182	2
+Kidangayara Naduvil	906	7661	6182	4
+Kidangayara Vadakku	907	7660	6182	2
+Kidangur	1020	7640	3798	2
+Kidankara	942	7650	3202	5
+Kidarakulam	857	7699			t
+Kiduru	1264	7498	4758	5
+Kizbakapuram	1014	7624	1144	2
+Kizhadur	1023	7630	5180	3
+Kizhakabhagathuvattam	873	7674	82	2
+Kizhakkancheri	1058	7649	3878	9
+Kizhakkanela	881	7684	3725	13
+Kizhakkanela	881	7678	5246	7
+Kizhakkebhagam	958	7636	5227	1
+Kizhakkebhagam	957	7635	5227	1
+Kizhakkebhagam	954	7635	6222	1
+Kizhake Chalakudi	1030	7634			t
+Kizhakke Kadungalur	1012	7633	4094	2
+Kizhakkekara Tekku	926	7642	5197	2
+Kizhakkekara Vadakku	927	7641	5197	2
+Kizhakke Kunnumel	948	7646	3202	9
+Kizhakkemanad	901	7671	6197	7
+Kizhake Manjanakad	1005	7623	1398	2
+Kizhakketheruvu	900	7680	1960	3
+Kizhakkott	1136	7590	1907	7
+Kizhakku	915	7662	2170	7
+Kizhakkumbagam	1013	7644			t
+Kizhakkumbhagam	975	7640	128	1
+Kizhakum Bhagam	880	7697	6129	18
+Kizhakkumbram	1081	7648	5163	9
+Kizhakkumcheri Tekku	974	7640	128	1
+Kizhakkumkara	902	7658	5235	5
+Kizhakkummuri	1042	7615			aVatakemuri
+Kizhakkummuri	1133	7582	4879	2
+Kizhakummuri	1025	7637	5173	3
+Kizhakkupurampadam	953	7632	6186	1
+Kizhal	1159	7562	2508	3
+Kizhanur	881	7699	6129	21
+Kizhariyur	1150	7568			t
+Kizhattur	1105	7625	1087	9
+Kizhattur	888	7687	989	16
+Kizhavallur	924	7683	1131	6
+Kizhayur	1079	7620	1117	2
+Kizhekudi	950	7719	2682	21
+Kizhe Ummathumpadika	1116	7664	5091	12
+Kizhillam	1006	7652	5215	5
+Kizhinnanyam	1157	7576	1580	1
+Kizhpalli	1197	7578	1086	17
+Kizhtalli	1187	7541	4833	3
+Kizhukkara	1072	7604	4231	3
+Kizhumuri	1096	7601	1962	4
+Kizhumuri	1081	7601	5109	1
+Kizhumuri	1086	7616	5111	3
+Kizhungattol	1094	7623	1087	5
+Kizhuparamba	1125	7602			t
+Kizhuppillikkara	1040	7614			t
+Kizhur	1198	7566	1612	11
+Kizhur	1065	7605	1906	1
+Kizhur	1084	7636	4233	7
+Kizhuthoni	887	7689	989	17
+Kizhuvalam-Koonthalloor	866	7681			t
+Kikana	1238	7506			t
+Kikana	1245	7513	4782	9
+Kikanam	1227	7523	4785	10
+Kilacheri	872	7688	6129	5
+Kilakkakara Tekku	906	7671	1960	10
+Kilakkebhagam	899	7656	3182	3
+Kilakke Ola Turuttu	896	7654	3182	1
+Kilakkettara	1062	7670	1003	7
+Kilakkumkara	864	7693	5201	4
+Kilalur	1185	7549	4836	2
+Kilalur	1062	7616	5144	2
+Kilamanjikandi	1111	7659	5091	18
+Kilandur	1023	7719	1630	7
+Killannur	1060	7622			t
+Kilappannur	859	7694	5201	2
+Kila Perundurai	963	7697	2856	22
+Kilattingal	869	7679			t
+Kilavara	886	7676	5243	5
+Kilavurseri	889	7666	5242	1
+Kilayikonam	870	7690	6129	5
+Kilayyikote	1224	7517	4785	4
+Kilikkollurseri	890	7663	5240	3
+Killimangalam	1072	7632	3180	4
+Kilimanur	876	7687	6129	9
+Kiliru	958	7648	5226	3
+Kiliyambilayi	1158	7579	4874	2
+Kilperur	877	7684	3725	9
+Kiluparamba	1127	7602	5085	2
+Kilvallam	867	7683	6194	2
+Kinalur	1147	7586	3621	5
+Kinanu	1237	7525	2249	17
+Kinanur	1231	7527	4785	16
+Kinassheri	1088	7639	4243	9
+Kinavallur	1081	7656	5192	8
+Kindipara	1171	7610	1191	5
+Kiningal	1260	7517	4783	17
+Kipallikavu	969	7676	2856	2
+Kiracchi	1187	7554	4847	2
+Kiralur	1131	7581	6217	1
+Kirampara	1010	7666	1979	5
+Kirapatta	1170	7612	1191	7
+Kirikarai	960	7705	2682	23
+Kiriyad	1203	7541	6155	1
+Klari	1099	7597	4884	4
+Klari	1100	7598	6204	2
+Kochangadi	961	7636	6181	1
+Kocchanur	1066	7603	5117	2
+Kochi	994	7626			t
+Kocchrapati	1156	7614	2291	8
+Kochu	914	7650	5231	1
+Kochunadukanam	960	7697	2856	23
+Kochunedampara	1025	7656	4998	13
+Kodakara	1036	7630	5170	4
+Koodali	1192	7547			aKudali
+Kodallur	1200	7538	4828	3
+Kodamthuruth	980	7630			t
+Kodanad	1018	7652	4998	5
+Kodanad	1078	7613	232	3
+Kodancheri	1169	7562	4858	1
+Kodancheri Palli	1073	7597	4891	1
+Kodanthur	1082	7612	232	2
+Kodannur	1047	7618			t
+Kodarmanna	1088	7643	1646	13
+Kodasheri	1035	7637	2036	6
+Kodassheri	1141	7577	6188	2
+Kodassheri	1113	7624	1654	13
+Kodassheri	1114	7627	1309	16
+Kodatura	854	7686	6176	6
+Kodavalipuram	1196	7555	2509	3
+Kodayattur	1128	7599	6178	5
+Koderi	1193	7556	1612	2
+Koderi	1137	7623	1309	11
+Kodibail	1267	7492	1670	1
+Kodikuthi	955	7692	2856	21
+Kodiyamme	1261	7497	4758	2
+Kodiyeri	1174	7552	4851	3
+Kodiyod	871	7681	3725	1
+Kodkat	1221	7519	4788	3
+Kodlamogar	1274	7497	4752	7
+Kodoth	1241	7519	4784	14
+Kodoth	1231	7519	4785	8
+Kodukulanji	927	7661	3176	5
+Koduman	918	7678	3926	6
+Kodumba	1075	7671	5193	3
+Kodumon	919	7677	3926	5
+Kodumudi	1088	7611	5110	2
+Kodumunda	1082	7613	232	2
+Kodunga	1037	7641	2036	10
+Kodungallur	1023	7620			t
+Kodunthirappulli	1077	7660	5190	4
+Kodur	1102	7607			t
+Kodusseri	1019	7635	5179	4
+Kodutturuttu	968	7646	4145	9
+Koduvazhangu	1012	7629	5175	1
+Koduvalanur	874	7687	6129	7
+Koduvalli	1135	7590	1907	5
+Koduvayur	1069	7666			t
+Koggra	1184	7585	1086	1
+Koikkabhagam	902	7664	5236	8
+Koikkavid	866	7679	6185	2
+Koipadi	1259	7496			t
+Koippalli Karanma	919	7652	2159	3
+Koipuram	867	7685	6129	1
+Kozhakkottur	1122	7605	5085	4
+Kozhancheri	935	7670			t
+Kozhencheri	935	7670			aKozhancheri
+Kozhichar Vayilu	1125	7619	1309	5
+Kozhikkaru	1075	7605	5113	1
+Kozhikkod	888	7677	5243	6
+Kozhikode	1125	7578			t
+Kozhikkottissheri	1083	7615	5111	1
+Kozhikkottu Kizhakku	903	7652	5234	2
+Kozhikkottu Mekku	903	7652	5234	1
+Kozhinnil	1104	7613	5086	4
+Kozhinjampara	1074	7684	5217	6
+Kozhipalli Kara	1001	7674	4288	13
+Kozhipram	1149	7564	303	2
+Kozhithottam	869	7674	5198	3
+Kozhukkallur	1151	7571			t
+Kozhukkully	1052	7628			t
+Kozhuvana	1160	7629	5089	13
+Koznipalli	1004	7663	1979	3
+Kokkad	1159	7579	4874	3
+Kokkal	1216	7515	4789	3
+Kokkallur	1145	7579	4875	3
+Kokkanissheri	1211	7521	1105	2
+Kokkothamangalam	968	7636			aKokotamangalam South
+Kokotamangalam North	968	7638	4145	2
+Kokotamangalam South	968	7636			t
+Kokkur	1073	7606	4231	2
+Kolaccheri	1198	7542			t
+Kolacherikonam	856	7696	6214	1
+Kolacherry	1198	7542			aKolaccheri
+Kolachira	894	7693	989	9
+Kolazhi	1057	7622			t
+Kollaka	904	7655	5235	2
+Kolakkad	1140	7574	4869	2
+Kolakkad	1148	7567	4870	2
+Kolakkad	1139	7577	6188	1
+Kolakkad	1086	7604	1883	2
+Kolakkad	1089	7637	4243	6
+Kolakkattukurisshi	1090	7645	1646	10
+Kollam	888	7658			t
+Kollam	1146	7568	965	2
+Kolambatt	1166	7614	2291	9
+Kollam Cantonment	889	7660	964	1
+Kolamukku	1082	7613	232	2
+Kolangattukkara	1058	7618	5142	1
+Kolangipoiga	872	7674	82	2
+Kollankadavu	1107	7657	1646	15
+Kolantha	1200	7554	2509	2
+Kollanur	1077	7605	5113	3
+Kolapadigai	1113	7658	5091	16
+Kolapperakonam	856	7695	6214	1
+Kolarangode	1243	7512	4782	9
+Kolari	1193	7561	1612	4
+Kolari	1158	7617	2291	10
+Kolat	1198	7555	2509	1
+Kolattol	1088	7602	5108	2
+Kolattu	900	7654	1178	2
+Kollatu	1227	7534	4788	19
+Kolattupacha	885	7681	5243	11
+Kolattupuzha	891	7705	989	19
+Kolathuputhur	1063	7683	5194	11
+Kolathur	1183	7609	1191	11
+Kolathur	1069	7633	3180	1
+Kolattur	1141	7579	4878	4
+Kolatturkara	853	7689	6176	4
+Kolaturu	1246	7511	4782	7
+Kolaturu	1246	7511	4782	7
+Kolavallur	1175	7562			t
+Kolavelloor	1175	7562			aKolavallur
+Kolavellu	1178	7608	1191	5
+Kollayakkod	1077	7671	5193	1
+Kolenchery	998	7647	898	6
+Kollengode	1062	7670	1003	7
+Kolentha	1201	7554	2509	3
+Kolleppullikalam	1080	7673	6160	1
+Koleri	1171	7616	1191	10
+Kolli	1159	7637	5088	9
+Koliadka	1250	7515	4783	11
+Koliakkod	864	7690	5023	3
+Kollikale	1145	7591	3621	9
+Kolimula	1167	7624	2291	18
+Koolimuttam	1029	7614			t
+Kolipara	1080	7684	5217	7
+Kolippura	1164	7633	5089	16
+Kolitottattutura	900	7652	1178	1
+Koliyankonam	854	7698	5202	2
+Koliyat	1185	7569	2247	3
+Koliyati	1159	7634	5089	9
+Kolliyil	1172	7611	1191	4
+Koliyura	1274	7496	4752	7
+Kolkalam	1098	7607	5087	4
+Kolkanni	1164	7628	5089	17
+Kolkare	1247	7521	4783	18
+Kololambu	1074	7599	4891	3
+Kolote	1248	7510	4783	6
+Kollumuri	852	7689	6176	5
+Kolur	1168	7634	5088	19
+Kollurvila	888	7661	964	3
+Kolluvila	876	7692	6129	11
+Kommadinilam	952	7634	6222	3
+Komakkal	1168	7622	2291	17
+Komalla	876	7680	3725	7
+Komalapara	1038	7658	4998	27
+Komalapuram	954	7634			t
+Komalattu	894	7692	989	8
+Komalipadam	1129	7627	1309	5
+Komaliur	918	7659	2170	4
+Komana	939	7636	4698	6
+Komanakolli	1180	7618	1191	13
+Kombazha	1058	7640	3180	14
+Kome	1247	7509	4783	5
+Kommeri	1185	7573	2247	7
+Komli	1164	7637	5088	13
+Konaindesam	871	7673	82	1
+Konnakad	885	7693	989	19
+Konnakkalkadavu	1052	7648	3878	15
+Konallur	1089	7599	5108	2
+Konamakara	915	7673	3926	1
+Konnamangalam	881	7693	6129	17
+Konnamannukulam	1131	7629	1309	8
+Konnancheri	1060	7648	3878	8
+Kona Vayal	1184	7607	1191	11
+Kondazhi	1071	7641	5163	5
+Kondalseri	880	7666	1159	1
+Kondayur	1077	7622	6183	2
+Kondimartam	1009	7670	1886	7
+Kondimule	1192	7603	1191	20
+Kondiparamba	1106	7623	1087	9
+Kondotti	1114	7597			aKondotty
+Kondotty	1114	7597			t
+Kondukkara	1080	7621	6149	1
+Kondur	970	7681	2856	4
+Kongad	1085	7652	5192	12
+Kongadu	956	7695	2856	24
+Kongaipadam	1081	7664	5192	2
+Kongannur	1138	7575	6188	1
+Kongarapalli	1010	7628	4933	2
+Kongiyambeth	1168	7616	1191	11
+Koni	923	7685	1131	9
+Konikara	1046	7626	5167	1
+Koniyankallu	1226	7545	6155	25
+Konott	1131	7585	1907	3
+kontotti	1114	7597			aKondotty
+Konundavayal	1132	7622	1309	6
+Konuttu	870	7687	6129	2
+Konuttummuri	1105	7612	5086	4
+Koppazhabhagam	972	7635	99	2
+Koppannihaili	1181	7621	1191	17
+Koppil	1123	7622	1309	4
+Koppumenon Challai	1079	7684	5217	7
+Korad	1098	7591	4217	1
+Koralambath	1166	7615	2291	9
+Koorali	960	7673	2856	11
+Koramballi	1104	7664	3884	19
+Korampadam	1005	7628	5177	2
+Korangad Vail	893	7697	989	11
+Korangattikallu Kandam	1003	7694	1499	15
+Korapuram	880	7667	1159	1
+Korati	1024	7637	5173	4
+Koratti	1156	7579	1580	3
+Koratti	1027	7635			t
+Korattikara	1070	7610	5150	2
+Koravankandi	1109	7660	1646	19
+Korom	1213	7523	1105	5
+Koroth	1174	7588	1086	10
+Kortankulangara	898	7654	3182	2
+Kotta	1093	7593	269	1
+Kottabhagam	944	7643	4698	10
+Kotacheri	1233	7507	4784	3
+Kothacchira	1073	7613	6127	4
+Kottad	1005	7627	2862	2
+Kottaikagam	924	7654	1601	2
+Kottaikkagam	927	7648	2603	3
+Kottaikkupiram Mekku	910	7651	5232	2
+Kotaiyur	1191	7605	1191	19
+Kottajam	959	7652			aKottayam
+Kottakkagam	899	7655	3182	2
+Kottakkakamseri	892	7660	5239	1
+Kottakkal	1100	7601			t
+Kottakkalinala	871	7673	82	1
+Kottakkara	1079	7637	1253	2
+Kotta Kombu	1020	7726	1630	13
+Kotakulangara	1020	7639	3798	1
+Kothakurisshi	1083	7634	4233	5
+Kothala	957	7666	6162	10
+Kottalakavu	895	7659	5237	1
+Koothali	1159	7577			aKuttali
+Kottamalai	1107	7666	3884	19
+Kotamangalam	1006	7663			t
+Kothamangalam	1144	7570	965	1
+Kottamangalam	1074	7681	5217	3
+Kottamballi	911	7653	2199	1
+Kottambath	1164	7617	2291	10
+Kottamkara	892	7665			aKottangara
+Kottampattur	1074	7625	5164	2
+Koottanad	1076	7612	232	5
+Kottanallur	914	7672	3926	2
+Kotancheri	1145	7601	6178	14
+Kotanehati	1085	7670	6160	7
+Kottangara	892	7665			t
+Kottappadam	1078	7610	232	4
+Kottapadi	1165	7604	2291	6
+Kottapadi	1010	7658	5215	5
+Kottappadi	1157	7613	2291	7
+Kottappalli	932	7638	4698	5
+Kottapaliam	1072	7679	5217	5
+Kottappally	1161	7566			t
+Kottappana	941	7646	4698	8
+Kothaparamba	1025	7619	6121	1
+Kottapiram	1013	7631	5175	1
+Kotapuram	901	7661	5236	6
+Kottapuram	1068	7619			t
+Kottapuram	1020	7621	5011	2
+Kottapuram	1094	7642	1646	7
+Kottara	891	7674	5243	5
+Kottarakara	900	7677			t
+Kottarakkat	1128	7628	1309	7
+Kottarakonam	869	7690	6129	5
+Kotarakunnu	1173	7627	1191	21
+Kottaram	949	7634	3865	2
+Kottaram	877	7687	6129	10
+Kottarassheri	1064	7644	3878	11
+Kottarkavu	925	7655	1601	2
+Kotharmudi	1038	7655	2036	25
+Kottathala	902	7675	1960	4
+Kottathala Kizhakku	902	7676	1960	3
+Kottattara	1168	7599	1191	12
+Kottattara	1080	7595	1016	4
+Kottatora	1114	7669	5091	14
+Kottattur	1070	7597	2341	4
+Kotta Vayal	1181	7610	1191	8
+Kottaya	1077	7653	5163	11
+Kottayad	1201	7545	4843	3
+Kottayam	1183	7555			t
+Kottayam	959	7652			t
+Kottayam	922	7682	1131	7
+Kottayam	891	7658	5239	2
+Kottayambram	1170	7562	4861	1
+Kottayat	1175	7602	1191	6
+Kotayem	1183	7555			aKottayam
+Kottayil	926	7641	5197	3
+Kottayil Tekku	925	7641	5197	3
+Kothayur	1079	7633	4233	1
+Kottekad	1057	7619	5140	2
+Kottekkad	1080	7669	5193	3
+Kotekar	1260	7496	4758	1
+Kottekulam	1053	7647	3878	15
+Kotekurpu	1219	7514	4787	3
+Kotepora	1224	7513	4785	2
+Koottickal	959	7689	2856	16
+Kotikal	1242	7502	4779	2
+Koottilangadi	1103	7610			aPeringottupulam
+Kottimunda	1168	7615	1191	10
+Kottiyam	887	7667	5244	1
+Kottiyana	1248	7511	4783	6
+Kotol	1071	7606	5114	1
+Kotoli	1139	7586	4878	5
+Kottoppadam	1099	7640	1646	7
+Kothore	1046	7626	5166	1
+Kottukad	899	7655	3182	2
+Kottukal	890	7690	989	14
+Kottukunnam	870	7689	6129	5
+Kottuli	1127	7580	1948	3
+Kottumbe	1255	7521	4783	18
+Koothuparamba	1183	7557			aKuttuparamba
+Kottupatta	1111	7611	1654	2
+Kottur	1150	7578	1469	1
+Kottur	1173	7607	1191	1
+Kottur	1165	7616	2291	10
+Kottur	1099	7603	1962	3
+Kottur	900	7656	3182	4
+Koturkolkara	953	7699	2856	29
+Kotturu	1182	7545	6156	2
+Kottuvad	1097	7615	1087	8
+Kottuvalli	1011	7625			t
+Kottuvallikad	1018	7619	5011	1
+Kottuvila	900	7664	5236	6
+Kovalam	837	7700			t
+Kovalam	839	7698	6201	3
+Kovvantala	1200	7547	4842	4
+Koovappady	1016	7649			t
+Kovilam	837	7700			aKovalam
+Kovilkandi	1144	7569			aKoyilandy
+Kovilodu	1186	7553	4847	1
+Kovukunnu	1168	7574	4868	3
+Kovummal	1218	7522	4788	3
+Kovumbhagam	1176	7549	335	2
+Kovur	1197	7551	4842	2
+Kovur	1126	7583	6177	4
+Kovur	887	7693	989	17
+Kovur	877	7675	108	6
+Kovur	902	7659	5235	5
+Koyadu	1186	7544	4835	1
+Koyakkad	1147	7576	4875	2
+Koyangodechal	1246	7506	4782	2
+Koyappalli Ambalam	1070	7599	2341	4
+Koyikkal	902	7665	6197	7
+Koyilandi	1144	7569			aKoyilandy
+Koyilandy	1144	7569			t
+Koyilpalaiyam	1078	7673	6160	2
+Koyilur	1018	7726	1630	15
+Koyimanna	1131	7591	1907	4
+Koyipuram	887	7673	5243	2
+Koyituruttu	1017	7627	5159	4
+Koyivila Tekkekara	899	7658	5237	5
+Koyivila Vadakkekara	899	7658	5237	5
+Krishitotam	898	7677	1960	2
+Krishnapuram	1052	7625	5162	1
+Krishnapuram	915	7652			t
+Kubanuru	1267	7494	1670	4
+Kudakkadu	1027	7714	1630	3
+Kudalapadu	1016	7647	4998	2
+Kudali	1192	7547			t
+Kudali	914	7686	3926	14
+Kudalmerkala	1266	7500	4757	8
+Kudallur	1083	7608	5110	4
+Kudambur	1181	7546	1513	2
+Kudana	1242	7511	4781	7
+Kudappanakkunnu	855	7696			t
+Kudassheri	1092	7602	5108	5
+Kudattayi	1140	7596	6178	9
+Kudavechur	967	7642	4145	4
+Kudayattur	980	7680	2856	13
+Kudiatakda	1250	7517	4783	13
+Kudikkod	893	7673	4966	4
+Kudiyadabhagam	929	7641	5197	3
+Kudiyanmala	1214	7555	2509	17
+Kudlu	1253	7498			t
+Kudumbanad	919	7666	3926	9
+Kudumbur	1246	7524	418	20
+Kudumpasseri	1012	7640	6138	2
+Kuduppisheri	1032	7625	6126	3
+Kuduretodu	1250	7514	4783	10
+Kuduvur Gramam	865	7686	6129	3
+Kuhdayam	908	7685	989	11
+Kuhzikandam	1177	7601	1191	8
+Quilandi	1144	7569			aKoyilandy
+Quilur	1198	7560	2509	6
+Kuzhakedikil	886	7694	989	18
+Kuzhantara	1089	7624	4243	8
+Kuzhimanna	1117	7601	2005	5
+Kuzhimattom	951	7654	6219	2
+Kuzhippilli	1011	7620	5157	5
+Kuzhithura	908	7649	5233	2
+Kuzhi Vayal	1177	7605	1191	4
+Kuzhiyanpadam	1072	7640	5163	5
+Kuzhukattisheri	1031	7627	5170	4
+Kuzhupilli	1015	7621	1144	2
+Kuzhur	1021	7629	5189	4
+Kuzhur	1005	7652	5188	5
+Kujur Tekkancheri	1019	7629	5189	5
+Kukampalaiyam	1109	7659	1646	18
+Kula	1262	7519	972	16
+Kulakkada	906	7675	1960	6
+Kulakkada Kizhakku	908	7674	1960	9
+Kulakkada Talattu	907	7672	3926	9
+Kulakkod	1129	7591	4882	3
+Kulamangalam	1090	7608	5107	4
+Kulamaniyenon Challai	1078	7685	5217	8
+Kulanada	925	7667	3176	10
+Kulangara	899	7653	3182	2
+Kulangarabhagam	954	7684	2856	18
+Kulappadam	1096	7642	1646	6
+Kulappalli	1079	7628	566	3
+Kulasekharamangalam	979	7640	128	5
+Kulasekarapuram	909	7653			t
+Kulathummal	851	7708			t
+Kulathupuzha	891	7706	5516	19
+Kulattur	1094	7615	1087	10
+Kulathurumannu	917	7689	1131	16
+Kulayanakonam	893	7678	1960	8
+Kulginda	1162	7634	5089	14
+Kulikal	1188	7557	6144	2
+Kulikkalidavaga	905	7670	1960	9
+Kulikkiliyad	1094	7641	1646	8
+Kulimatikkad	896	7670	6197	3
+Kullippadi	1165	7633	5089	16
+Kulittattam	886	7677	5243	7
+Kuliyat	1225	7526	4788	11
+Kuliyilkunnu	884	7682	5246	11
+Kuliyottukonam	855	7696	6214	1
+Kulukkallur	1086	7623	6149	7
+Kulukkapara	1075	7684	5217	6
+Kulukkur	1111	7674	5102	14
+Kuluru	1268	7494	1670	3
+Kulyadivati	1163	7628	5089	17
+Kummalur	887	7673	5243	2
+Kummanam	960	7650	4148	1
+Kummangod	1168	7564	1473	2
+Kummankod	1168	7565			aNadapuram
+Kummannur	921	7688	1131	12
+Kumaragam Tekkumbhagam	958	7644	5226	4
+Kumarakattupadam	958	7633	4583	1
+Kumarakom	960	7643	5226	4
+Kumaramangalam	1092	7593	269	1
+Kumaramputhur	1096	7644	1646	4
+Kumaramputtur	1099	7644	1646	3
+Kumaramugattukodi	893	7657	5239	2
+Kumaranallur	962	7658	6191	4
+Kumaranellur	1079	7605	2871	4
+Kumaranellur	1067	7625			t
+Kumarankari	946	7650	3202	5
+Kumarankudu	910	7697	989	10
+Kumaranur	1069	7684	5217	10
+Kumarapuram	932	7642	4698	4
+Kumarapuram	927	7643			t
+Kumarapuram	851	7693	231	4
+Kumbadaje	1259	7513	4783	13
+Kumbakod	1066	7641	3180	8
+Kumbalam	991	7631			t
+Kumbalam	899	7666	6197	4
+Kumbalangy	988	7628			t
+Kumbidi	1023	7632	5180	2
+Kumbla	1259	7494	4758	2
+Kumblavankavalai	975	7698	2528	11
+Kumeri	1248	7513	4783	9
+Kummi	1184	7604	1191	12
+Kumil	879	7694	6129	16
+kumpalam	991	7631			aKumbalam
+Kumudi	997	7693	2528	13
+Kumulli	1143	7576	4875	3
+Kunad	963	7688	2856	13
+Kunnada	911	7680	3926	9
+Kunnadivayal	893	7660	5239	1
+Kunnagei	1230	7528	4785	16
+Kunnaikal	1000	7653	6123	2
+Kunaimmal	1171	7604	1191	5
+Kunnakkad	1093	7641	1646	9
+Kunnakadu	1237	7537	418	22
+Kunnakkavu	1091	7624	1087	8
+Kunnakkavu	1090	7626	4243	6
+Kunnakurudi	1004	7652	6123	5
+Kunnam	965	7684	2856	8
+Kunnama	1168	7618	2291	13
+kunnamakulama	1065	7607			aKunnamkulam
+Kunnamangalam	1130	7588			t
+Kunammavukal	1010	7626	5157	2
+Kunnamkattupathi	1067	7683	3109	9
+Kunnamkulam	1065	7607			t
+Kunnamthanam	943	7661	6168	3
+kun na mu ku lan	1065	7607			aKunnamkulam
+Kunancheri	1144	7578	4875	2
+Kunnankari	944	7648	3202	6
+kunnankulam	1065	7607			aKunnamkulam
+Kunnapalli	1021	7634	5180	4
+Kunnappalli	1095	7622	1087	3
+Kunnaramvelli	1151	7578	1469	3
+Kunnariyam	1206	7522	4792	3
+Kunnassheri	1163	7578	4874	5
+Kunattara	1078	7631	4233	3
+Kunnath Edavaga	1162	7604	2291	4
+Kunnatnad	1004	7642			t
+Kunnatto	1113	7633	1309	19
+Kunnathra	1142	7576	6188	3
+Kunnattu	855	7696	6214	1
+Kunnathubhalu	1129	7622	1309	2
+Kunnathukal	839	7716	6404	4
+Kunnathunad	1004	7642			aKunnatnad
+Kunnattur Naduvile	906	7668	6182	11
+Kunayilseri	882	7668	1159	3
+Kundadka	1249	7503	4778	2
+Kundazhiyur	1052	7607	5132	2
+Kundazhiyur	1052	7608	5132	1
+Kundakochi	1249	7517	4783	13
+Kundalapara	974	7713	2682	14
+Kundalassheri	1084	7651	5192	14
+Kundalur	867	7680	6194	1
+Kundamankavu	876	7677	108	7
+Kundangoli	1246	7514	4783	10
+Kundangoli Kote	1246	7513	4782	10
+Kundanthodu	1056	7637	6117	11
+Kundaraseri	897	7669	6197	2
+Kundayattu	908	7684	989	11
+Kundayi	1141	7587	4878	5
+Kunduman	888	7671	5243	1
+Kundumulakunnu	1160	7628	5089	13
+Kundur	1160	7634	5089	11
+Kundur	1018	7629	5159	5
+Kundur	1079	7653	5192	11
+Kundya	1242	7508	4780	5
+Kungipalli	1168	7555	4860	2
+Kunnikkod	903	7684	1960	8
+Kunikuravu	1176	7593	1086	12
+Kuningad	1166	7564	4858	3
+Kunippalli	1081	7669	5193	4
+Kunipoyil	1187	7610	1191	15
+Kunithala	1189	7572	2247	9
+Kuniyil	1125	7603	5085	1
+Kuniyott	1161	7575	4874	4
+Kunjathur	1275	7489			aKunjatturu
+Kunjatturu	1275	7489			t
+Kunjithanny	1001	7706	1499	9
+Kunjithy	1017	7619	5158	1
+Kunoth	1196	7552	4842	4
+Kunthani	1163	7626	5089	18
+Kuntaru	1256	7521	418	19
+Kuntikana Mata	1261	7505	4777	9
+Kunnu	1016	7630	5174	4
+Kunnumma	936	7641			t
+Kunnummakkara	1167	7558	4859	2
+Kunnummal	1168	7571			t
+Kunnummal Ambalam	1072	7598	4891	2
+Kunnumel	936	7641	4698	1
+Kuppadi	1169	7626	1191	21
+Kuppadittara	1170	7600	1191	10
+Kuppanabhagam	893	7660	5239	1
+Kuppati	1164	7616	2291	9
+Kupravalli	1067	7600	5117	1
+Kurada	1084	7601	1883	2
+Kurakkanni	875	7672	108	1
+Kurakkod	861	7685	5200	3
+Kurrammab	1163	7630	5089	15
+Kuramb	1249	7520	4783	16
+Kurangara	1240	7514	4784	9
+Kuranniyur	1063	7601	4889	1
+Kurari	1199	7554	2509	1
+Kurattikkad	921	7656	5229	2
+Kurattissery	932	7653			t
+Kurratur	1180	7616	1191	12
+Kuravalangad	975	7657	4451	9
+Kuravanthur	907	7690	989	6
+Kurchamala	1160	7599	2291	10
+Kurchinadka	1246	7516	4783	12
+Kurchiyat	1178	7627	1191	22
+Kureekkad	993	7637			t
+Kuri	903	7682	1960	6
+Kuriachira	1051	7624	235	2
+Kuriarkutti	1041	7672	119	27
+Kuricchiakam	1163	7572	4866	5
+Kurichikalam	1069	7639	3180	5
+Kurichikara	1057	7626	5161	3
+Kurichikkara	1147	7573	6133	5
+Kurichilakod	1017	7650	4998	2
+Kurikkalat	1182	7599	1191	13
+Kurikkam	868	7687	6129	2
+Kurikkilad	1163	7561	6199	2
+Kuriko	1229	7524	4785	11
+Kurimbasseri	1016	7649	4998	1
+Kurinjiplamala	972	7679	2856	4
+Kurisukkod	867	7681	6194	1
+Kurivara	970	7641	4145	5
+Kuriya	1273	7498	4752	8
+Kuriyad	1099	7605	5087	3
+Kuriyipoulaseri	892	7658	5239	1
+Kuriyippula Tekkechira	892	7658	5239	2
+Kuriyod	886	7687	5243	18
+Kurkancheri	1050	7621	235	2
+Kurtikad	1008	7632	5176	2
+Kurukkanchal	1155	7621	2291	15
+Kurukkanchande	964	7637	5228	2
+Kurukattikallu	1113	7656	3335	18
+Kurumala	1068	7633	3180	2
+Kurumanda	881	7666	1159	2
+Kurumankod	867	7687	6129	3
+Kurumathur	1204	7541			t
+Kurumbakkal	1185	7556	6154	2
+Kurumbakara	910	7683	1960	12
+Kurumbakara Ambalam	908	7666	6182	9
+Kurumbala	1169	7598	1191	12
+Kurumbala	1158	7623	5089	16
+Kurumbattur	1090	7601	5108	3
+Kurumbrakottussher	1127	7577	1948	3
+Kurumpilavu	1041	7617			t
+Kurunnaliyod	1164	7563	6199	2
+Kurupampadi	1011	7652	1079	5
+Kuruppampady	1011	7651	1079	4
+Kurura	1006	7662	1979	1
+Kuruthikadavu	1085	7672	6160	7
+Kuruva	1098	7597	4885	4
+Kuruva	1102	7611	5086	2
+Kuruvallur	1142	7577	4875	4
+Kuruvallur	910	7689	989	10
+Kuruvambalam	1092	7617	1087	9
+Kuruvangad	1145	7572	965	3
+Kuruvattissheri	1097	7591	4217	2
+Kuruvattur	1134	7584			t
+Kuruvattur	1082	7625	6149	4
+Kuruvattur	1090	7637	4243	7
+Kuruveli	1218	7525	4788	6
+Kuruvilasseri	1024	7628	5171	3
+Kuttaivati	1166	7629	5089	19
+Kuttaje	1278	7496	4752	2
+Kutal	1254	7516	4783	12
+Kuthale	1250	7515	4783	11
+Kuttali	1159	7577			t
+Kuttali	1053	7630	6117	3
+Kuttammakkal	1085	7593	4887	2
+Kuttambra Mala	1137	7589	4879	7
+Kuttampala	1220	7537	6119	15
+Kuthampilli	1074	7640	5163	4
+Kuttampuzha	1015	7674			t
+Kuttamveli	1003	7670	1979	9
+Kuttanad	1074	7610	4231	4
+Kuttanad	890	7694	989	13
+Kuttancheri	1138	7605	6178	11
+Kuttancheri	1070	7618	5152	2
+Kuttanellur	1050	7625	5162	1
+Kuttangod	1069	7647	5163	7
+Kuttangol	1252	7515	4783	12
+Kuttani	859	7694	5201	1
+Kuttanissheri	1091	7637	4243	8
+Kuttanturuttu	1013	7625	5157	2
+Kutapanekal	1245	7507	4782	3
+Kuttarobur	1141	7585	4878	3
+Kutat	1222	7517	4787	3
+Kuttattukulam	987	7660	1035	11
+Kutavettur	894	7675	1960	7
+Kuttavu	1199	7553	2509	2
+Kutavur	888	7686	5243	16
+Kuttayi	1085	7590	383	5
+Kutiana	1249	7511	4783	7
+Kuttianchira	1072	7645	5163	3
+Kuttiani	860	7692	5023	1
+Kuthiathode	980	7633			aKutiatodu
+Kutiatodu	980	7633			t
+Kuttiattoor	1197	7549			aKuttyattur
+Kuttikkadukara	973	7650	2846	10
+Kuthikakam	1182	7543	4158	2
+Kuttikal	958	7689	2856	17
+Kuttikal	1014	7667	1886	7
+Kuttikkanam	958	7697	2856	24
+Kuttikkattoor	1126	7588			aKuttikkattur
+Kuttikkattur	1126	7588			t
+Kuttikkod	1086	7632	4243	2
+Kuttikkol	1201	7537	375	3
+Kuttikolu	1248	7521	4783	17
+Kuttil	1103	7620	1087	6
+Kuttilangi	1008	7657	5215	2
+Kuttimunda	1134	7626	1309	8
+Kuttippala	1077	7604	5113	3
+Kuttipallam	1070	7680	3109	6
+Kuttipalli	1159	7630	5089	12
+Kuttipram	1168	7570	4868	1
+Kuttippuram	1084	7603			t
+Kuttipuram	1099	7602	1962	2
+Kuttivattam	903	7654	5234	3
+Kuttiyatod	1018	7629	5159	5
+Kuttiyeri	1207	7535	4811	3
+Kutmad	1168	7629	5089	21
+Kuttoor	1056	7620			aKuttur
+Kuthulurmalai	1179	7575	2247	11
+Kuttuparamba	1183	7557			t
+Kuttur	1168	7575	4868	4
+Kuttur	1090	7596	4914	3
+Kuttur	1056	7620			t
+Kuttyadi	1165	7575	4868	6
+Kuttyattur	1197	7549			t
+Kuvam	972	7643	128	5
+Kuvamula	1177	7604	1191	5
+Kuvapadi	1015	7648	4998	1
+Kuvapalli	953	7683	2856	18
+Kuvare	1243	7513	4781	10
+Kuvatala Kilakkumbhagam	954	7679	2856	17
+Kuvatalavadakamuriyil Tokkukaru	954	7676	2856	17
+Kuvatalavadaku	955	7676	2856	16
+Kuvatalayadabhagam Padinjattu	954	7676	2856	17
+Kuvel	1178	7591	1086	9
+Kwumgatta	1003	7627	4975	2
+Labbepara	971	7709	2682	18
+Lakkidi	1152	7602	2291	12
+Lakkiti	1076	7644	5163	1
+Lakshmi Thottam	961	7701	2856	26
+Lakkur	923	7681	1131	5
+Lalam	972	7670			t
+Lalapudur	1078	7688	5217	11
+Lalur	1051	7619	6109	3
+Lamdachiraseri	893	7662	5236	2
+Lokamaleswaram	1022	7619	2024	1
+Machadka	1257	7532	418	8
+Machana	1167	7601	1191	10
+Machanturutu	1016	7620	5158	1
+Maccheri	1189	7545	4838	2
+Machipura	1248	7507	4783	3
+Mada	1055	7603	5128	2
+Madakai	1231	7512	2249	2
+Madakai	1236	7524	2249	16
+Madakkanur	1159	7633	5089	10
+Madakkara	1196	7531	123	2
+Madakkathara	1057	7626	5161	2
+Madakonam	877	7675	108	5
+Madamaturuttu	894	7655	3182	3
+Maddamkolli	1165	7631	5089	17
+Madancher	1179	7576	1086	11
+Madantakod	893	7672	4966	4
+Madappad	875	7684	3725	6
+Madappalli	899	7656	3182	4
+Madappathuru	1186	7562	4854	3
+Madapilaturutu	1018	7620	5011	1
+Madappulli	1074	7614	6127	3
+Madaraivirankoyil	1078	7673	6160	1
+Maddaru	1169	7620	1191	15
+Madattanapuzha	906	7673	1960	8
+Madathara	881	7702	6129	23
+Madattin Karanma	912	7654	2199	2
+Madattumpadi	1020	7627	5189	2
+Madattuvilagam	851	7695	231	3
+Madavakara	1044	7625	5169	1
+Madavana	1021	7618	2024	3
+Madavannur	1079	7614	232	2
+Madavayal	1136	7624	1309	9
+Madavur	1135	7588	4879	5
+Madavur	881	7683	5246	12
+Madayikonam	1037	7623			t
+Madevikad	926	7644	4992	1
+Madilassheri	1085	7602	1883	2
+Madiliseri	891	7659	5239	1
+Madiyur	1004	7666	1979	5
+Madkal	1210	7517	4790	2
+Madkekanda	1246	7515	4783	12
+Maduppillassheri	1119	7628	1309	11
+Madhur	1254	7501			aMadhuru
+Madur	1182	7592	1086	7
+Madhuru	1254	7501			t
+Maduru	1249	7504	4783	1
+Madwa	1262	7493	4757	1
+Magazine	956	7699	2856	27
+Mahe	1170	7553			t
+Maiapparamba	1128	7580	6217	4
+Maidanam	873	7672	108	1
+Maikat Ambalam	948	7639	3865	7
+Mailam	903	7679	1960	4
+Mailetadi	955	7687	2856	19
+Maire	1263	7506	4758	12
+Maiyanhana	1231	7525	4785	14
+Majjagadda	1181	7617	1191	13
+Mazhuvannur	1001	7650	6123	6
+Majibailu	1270	7492	4754	2
+Makh	1170	7553			aMahe
+Makkada	1133	7579	6217	2
+Makanayal	1015	7625	4166	2
+Makarachal	1020	7671	1886	6
+Makkaraparamba	1101	7613	5086	4
+Makreri	1185	7548	4837	1
+Makunnu	1172	7558	6210	1
+Mala	1024	7626	5171	3
+Mala	1078	7611	232	4
+Malla	1252	7510	4783	6
+Mallacheri	925	7684	1131	7
+Mallacheri	924	7680	1131	3
+Mallachi	1138	7627	1309	13
+Malachira	876	7691	6129	10
+Maladka	1244	7507	4782	3
+Malaikkal	880	7685	3725	12
+Mallakapadi	1005	7639	5178	1
+Malakari	1178	7584	1086	6
+Malakkat	1165	7615	2291	9
+Malamakkavu	1082	7608	5110	5
+Malampadam	1065	7636	3180	6
+Mallampare	1251	7523	418	17
+Malanga	1062	7630	5160	6
+Mallankadap	1251	7518	4783	14
+Malankara	1163	7617	2291	9
+Malankara	1164	7627	5089	18
+Mallapalli	945	7671	1949	11
+Malappar	1167	7631	5089	19
+Malapara	944	7731	485	17
+Malapperur	889	7688	989	15
+Malapouram	1104	7608			aMalappuram
+Mallappulasseri	934	7677	1949	8
+Malappuram	1104	7608			t
+Malapuram	1145	7596	6178	14
+Malapuram	874	7670	108	2
+Malapurama	1104	7608			aMalappuram
+Malapuramas	1104	7608			aMalappuram
+Malartara	1227	7522	4785	9
+Malaru	1276	7501	4752	8
+Malavayal	1163	7625	2291	18
+Malayala	1254	7521	4783	18
+Malayamma	1133	7594	4883	2
+Malayandikavundanur	1071	7686	5217	9
+Malayattur	1020	7653	4998	7
+Malayidamturuttu	1006	7642	5187	2
+Malayinkeezhu	849	7704			t
+Malenki	1258	7518	4783	17
+Mallesamangalam	1073	7647	5163	4
+Mali	972	7714	2682	12
+Malibhagam Vadakkumkara	896	7657	3182	3
+Malliga	920	7674	3926	5
+Malikkalbhagam	967	7634	585	2
+Malikkara	890	7663	5240	3
+Malipuram	1002	7623	4981	1
+Malkulangara	893	7685	1960	12
+Malott	1194	7541	4832	1
+Malothu	1238	7524	2249	16
+Malothu	1238	7534	418	21
+Malpacheri	1231	7518	4785	8
+Malpacheri	1225	7518	4785	4
+Malur	1189	7562	6144	5
+Malur	908	7683	1960	10
+Mallusseri	1019	7635	5179	3
+Maluvadi	863	7695	5201	2
+Mamba	1190	7549	6172	2
+Mambad	1125	7618	1309	6
+Mambadmula	1122	7632	1309	12
+Mambalappadam	967	7635	5225	1
+Mambana	1108	7661	1646	18
+Mambaram	1187	7560	6144	2
+Mambaraturuttu	1014	7630	5175	2
+Mambra	1022	7635	5180	3
+Mammiyur	1060	7604	2649	1
+Mampalakari	942	7648	3202	7
+Mampira	1023	7636	5180	4
+Mampra	1023	7634	5180	2
+Mampuzha	1110	7630	1087	15
+Mamukilakilakkumbhagam	896	7656	3182	2
+Mamyangsi	1244	7510	4782	7
+Mannadi	909	7672	3926	8
+Mannazhe	1098	7607	5087	3
+Manazhi	1108	7626	1087	12
+Manakad	1138	7629	1309	13
+Manakkad	874	7680	3725	5
+Manakkad	858	7685	5200	5
+Manakadu	1254	7520	4783	17
+Manakala	913	7672	3926	4
+Mannakandi	1169	7621	1191	16
+Manakkat	1164	7613	2291	6
+Manakkattupuram	1133	7599	6178	2
+Manakayi	1189	7555	4846	2
+Manakkod	1126	7592	1599	1
+Manakodam	1017	7623	4166	1
+Manakkody	1049	7617			t
+Manakottu	888	7696	989	16
+Manakunnam	989	7637			t
+Manaladi	1070	7630	3180	5
+Manaladi	944	7646	3202	8
+Manaladi Vayal	1179	7611	1191	7
+Manalambath	1175	7616	1191	9
+Manalamkunnu	1066	7598	4890	1
+Manala Vayal	1181	7605	1191	9
+Manalaya	1092	7627	4243	7
+Manali	1133	7629	1309	10
+Manali	1078	7666	1222	1
+Manalipouzha	1099	7593	4884	1
+Manalithara	1064	7629	5160	4
+Manalur	1049	7610			t
+Manal Vayal	1176	7610	1191	4
+Manalvayal	1160	7637	5088	10
+Mannalvayal	1155	7622	5089	15
+Mannam	962	7684	2856	11
+Mannamangalam	1146	7567	965	3
+Mannamangalam	1049	7634	5165	7
+Manambur	874	7680	3725	5
+Mannampatta	1091	7643	1646	10
+Manampizha	907	7668	3926	11
+Mannampoyil	1143	7582	4878	1
+Mannamturuttu	1008	7628	6184	1
+Mannanchery	957	7635			aMannanchori
+Mannanchori	957	7635			t
+Mannan Creek	956	7707	2682	24
+Mannangod	1087	7620	5111	6
+Mannangod	1087	7621	5111	6
+Mannankavu	1148	7574	4875	4
+Mannankodi	894	7658	5239	2
+Mannankulam	1097	7617	1087	6
+Mannantalakonam	855	7694	6214	2
+Manantheri	1184	7561			t
+Manantoddy	1180	7600	1191	10
+Mannanur	1075	7631	4233	4
+Mannapadam	1064	7646	3878	8
+Manappalli Takku	909	7658	6182	2
+Manappalli Vadakku	911	7657	6182	3
+Mannapra	1062	7647	3878	7
+Mannar	932	7649			aMeppadam
+Mannara	862	7688	5023	5
+Mannarakkat	1099	7646			t
+Manarakod	882	7699	6129	22
+Mannarmala	1101	7625	1087	5
+Manassheri	1131	7597	6178	2
+Mannat	1146	7575	4875	2
+Manattala	1058	7602	5128	1
+Manatanna	1191	7576	2247	13
+Manathanathu Temple	1130	7587	1907	1
+Mannati	1162	7625	5089	17
+Manattmangalam	1099	7623	1087	2
+Manavalassery	1036	7617			t
+Mannayat	1177	7548	2958	2
+Manayil	902	7655	1178	3
+Manayilkulamkaraseri	890	7656	964	4
+Manchakkunnupathi	1075	7687	5217	9
+Manchalur	908	7686	989	10
+manceri	1112	7612			aManjeri
+Manchukunnur	1077	7687	5217	10
+Mandakamula	1182	7597	1086	13
+Mandakkod	1077	7668	5193	2
+Mandalur	1183	7549	6148	1
+Mandammoli	1128	7628	1309	6
+Mandatamula	1162	7618	2291	11
+Mandebettu	1254	7524	418	16
+Mandokkara	1164	7626	5089	18
+Mandokkara	1164	7626	5089	18
+Mangad	1246	7504	4782	1
+Mangad	1141	7571	4869	2
+Mangad	1142	7589	4878	7
+Mangad	1068	7605	5115	1
+Mangad	1069	7619	5153	1
+Mangad	880	7693	6129	16
+Mangadi	1063	7641	3180	10
+Mangaladi	1179	7599	1191	10
+Mangala Kappu	1160	7627	5089	15
+Mangalam	1085	7592	4887	4
+Mangalam	1161	7628	5089	14
+Mangalam	1173	7628	1191	23
+Mangalam	1082	7611	232	2
+Mangalam	1077	7644	5163	3
+Mangalam	1061	7650	3878	6
+Mangalamkunnu	1089	7640	4243	10
+Mangalapadi	1267	7491			t
+Mangalapuram	863	7685	5200	2
+Mangalassheri	1174	7592	1086	13
+Mangalati	1181	7598	1191	13
+Mangalpady	1267	7491			aMangalapadi
+Manganam	958	7655	6191	2
+Mangapara	957	7687	2856	16
+Mangaram	923	7685	1131	9
+Mangattidam	1184	7554			t
+Mangattiri	1089	7592	383	1
+Mangatiumata	873	7673	82	1
+Mangattupulam	1104	7606	1732	2
+Mangattur	1081	7599	5109	2
+Mangattuseri	891	7662	5239	3
+Mangod	1089	7634	4243	4
+Manguttu	1129	7627	1309	5
+Maniamkulam	966	7681	2856	5
+Maniamkulam	964	7681	2856	6
+Manikkal	866	7692	5023	6
+Manikkamangalam	1018	7644	5181	2
+Manikkamangalam	867	7691	6129	6
+Manikod	1071	7646	5163	4
+Manikolli	1189	7602	1191	17
+Manimala	948	7675	1949	16
+Manipadi	1269	7500	4757	10
+Manniperumbalam	1083	7606	1883	4
+Manipuram	1137	7593	6178	7
+Manissheri	1077	7634	4233	2
+Mannivayal	1170	7615	1191	9
+Maniyamturuttu	968	7647	4148	9
+Maniyangote	1163	7607	2291	3
+Maniyani	1122	7630	1309	11
+Maniyankinaru	1055	7642	6117	16
+Maniyoor	1195	7545			aManiyur
+Maniyur	1195	7545			t
+Maniyur	1155	7565			t
+Manjadimudi	865	7679	6185	1
+Manjakkala	905	7684	1960	9
+Manjali	1015	7626	5174	3
+Manjalpara	1115	7637	1309	20
+Manjanadaka	1246	7538	418	11
+Manjapara	876	7691	6129	11
+Manjaparedattu	1255	7521	4783	18
+Manjapira	1021	7645	5181	5
+Manjaravayal	1134	7625	1309	8
+Manjeri	1112	7612			t
+Manjeshvar	1271	7489			t
+Manjeshwara	1271	7489			aManjeshvar
+man jie li	1112	7612			aManjeri
+Manjigot	1248	7504	4783	2
+Manjumal	1006	7630	5177	1
+Manjur	971	7650	2846	8
+Mankada	1101	7619	1087	6
+Mankara	1078	7650	5163	9
+Mankara	1214	7543	6155	11
+Mankombu	975	7681	2856	7
+Mankurisshi	1080	7652	5163	12
+Mantharattur	1157	7565	4856	2
+Mantharattur	1161	7568	6166	2
+Mannukara	904	7656	5235	2
+Mannupadam	1029	7625	5171	3
+Mannur	1198	7556	2509	2
+Mannur	1164	7578	4874	6
+Mannur	1165	7633	5089	17
+Mannur	1080	7647	5163	7
+Mannur	888	7694	989	16
+Mannur	1004	7653	6123	5
+Manur	896	7687	989	8
+Mannya	1248	7507	4783	3
+Manyukulam	961	7677	2856	8
+Mapilangad	1242	7506	4780	3
+Mappram	1126	7597	1599	6
+Maradi	1142	7632	5089	10
+Maradmule	1252	7513	4783	9
+Maradu	994	7632			t
+Maraiyoor	1028	7716			aMarayur
+Maraiyur	1028	7716			aMarayur
+Marakal	1054	7632	6117	5
+Marakkara	1095	7602	1962	6
+Marakkatturpadam	957	7634	4583	1
+Maralur	1147	7567	4870	3
+Marampilly	1011	7644			t
+Maranad	900	7671	1960	7
+Marancheri	1074	7597			t
+Marangattukonam	894	7685	1960	11
+Marangattuvila	928	7647	2603	2
+Mararikulam	961	7631	4583	5
+Marattadi	891	7655	5239	5
+Marattakara	1047	7626			t
+Marathinkadavu	1136	7633	1309	15
+Maravancheri	1083	7599	5109	2
+Maravantha	1082	7593	4887	3
+Maravanthuruthu	980	7640	128	5
+Maravur	902	7666	6197	7
+Marayamangalam	1089	7628	4243	4
+Marayattichai	1048	7635	5165	7
+Marayoor	1028	7716			aMarayur
+Marayur	1028	7716			t
+Maridalam	1245	7519	4782	16
+Mariyat	1218	7517	4787	2
+Marot	1169	7633	5088	21
+Marturu	1017	7643			t
+Marudakulangara Vadakku	906	7651	5233	2
+Marudaman	877	7694	6129	14
+Marumanatura	895	7654	3182	2
+Marungurvattam	965	7635	5228	2
+Maruntalaseri	893	7660	5239	2
+Marur	911	7683	3926	12
+Maruthad	1137	7581	4876	4
+Maruthamanpalli	889	7676	5243	5
+Marutannatu	1134	7631	1309	12
+Marutharod	1078	7670			t
+Maruthayi	1195	7557	1612	2
+Maruthayur	1056	7605	5130	1
+Maruteri	1154	7578	1580	3
+Maruthonkara	1164	7578	4874	6
+Maruthur	1082	7622	6149	2
+Maruvakuzhi	880	7687	3725	14
+Maruvancheri	1041	7628	4957	2
+Matakkara	1158	7617	2291	10
+Matakkara	1165	7634	5088	16
+Matakara Ambalam	1161	7627	5089	15
+Matakkolli	1171	7622	1191	16
+Matakunnu	1171	7630	5089	24
+Mathalampatta	1179	7612	1191	7
+Mattam	1060	7609	5122	1
+Mattamal	1212	7517	4790	2
+Mathamangalam	1176	7622	1191	16
+Mattam Tekku	924	7652	4970	4
+Matamula	1169	7615	1191	10
+Mattancheri	994	7625	3092	1
+Mattanur	1193	7557			t
+Mattanur	1083	7592	4887	4
+Mattapad	1132	7590	1907	3
+Matappalli	1180	7620	1191	16
+Mattappara	1164	7622	2291	15
+Mathara	899	7692	989	3
+Mattara	896	7676	1960	5
+Mattathur	1037	7635	2036	8
+Mattattur	1103	7603	6208	1
+Mattaya	1078	7617	1117	3
+Mathayilkonam	877	7685	3725	9
+Mathira	878	7695	6129	15
+Mathirappa	894	7689	989	10
+Matirapalli	1004	7661	1979	3
+Mattiyambath	1168	7618	2291	13
+Matkeri	1260	7521	972	18
+Mathodam	1193	7541	4832	1
+Mattoor	1017	7643			aMarturu
+Mathukkara	1053	7612	5137	3
+Mathukumnel	908	7678	1960	9
+Mathur	1174	7609	1191	1
+Mattur	1083	7597	4887	3
+Mattur	1074	7612	6127	5
+Mavadimala	969	7687	2856	10
+Mavalikara	926	7656			aMavelikara
+Mavandiyur	1093	7609	5107	7
+Mavartalkonam	854	7694	6176	2
+Mavatt	1149	7571	6133	3
+Mavati	1165	7625	2291	19
+Mavati	1159	7632	5089	11
+Maveli	901	7655	1178	3
+Mavelikara	926	7656			t
+Mavitayi	1184	7548			t
+Mavoor	1127	7592			t
+Mayyazhi	1170	7553			aMahe
+Mayanad	1128	7585	4881	3
+Mayyanad	884	7665			t
+Mayankunnu	1159	7615	2291	8
+Mayannur	1075	7638	1253	3
+Mayyannur	1161	7561	6199	2
+Mayikkampadam	1080	7656	5192	8
+Mayikan	1243	7506	4782	2
+Mayyil	1198	7544			t
+Mayilambadi	1169	7618	1191	13
+Mayilancheri	1216	7532	6119	8
+Mayilankulam	905	7673	1960	7
+Mayilappuseri	888	7665	5242	2
+Mayilati	1180	7596	1086	12
+Mayilur	1002	7664	1979	5
+Meddad	900	7653	1178	1
+Megoth	1237	7510	4784	4
+Mezhathur	1078	7613	232	2
+Mekkad	1017	7636	5179	3
+Mekaladi	1017	7646	5181	3
+Mekkumbhagam	898	7655	3182	2
+Meladi	1151	7561	303	3
+Meladur	1023	7629	5180	3
+Melazhiam	1082	7604	1883	2
+Melakka	1061	7629	5160	6
+Mellalmab	1163	7630	5089	15
+Mela Perundurai	962	7696	2856	21
+Melati	1190	7601	1191	18
+Melattur	1106	7628	1087	11
+Melekandiyur	1107	7659	1646	17
+Mele Ummathumpadika	1116	7663	5091	12
+Melila	900	7683	1960	6
+Melmuri	1107	7607	1732	3
+Melmuri	1096	7604	1962	6
+Melmuri	1081	7602	5109	2
+Melmuri	1086	7617	5111	3
+Melpadapu	1251	7523	418	18
+Melparambu	1247	7501	4778	1
+Meltonakkal	865	7685	6129	3
+Melur	1142	7571	965	2
+Melur	1083	7638	1253	6
+Melur	1029	7636	2036	2
+Mel Vettikkad	904	7659	5235	4
+Memana	912	7652	5231	2
+Memanakonam	883	7675	5246	4
+Memunda	1160	7560	3697	2
+Menachore	1209	7533	4811	3
+Meenad	885	7670			aMinad
+Menamkulam	856	7686	6176	7
+Menampalli	922	7652	2159	4
+Meenangadi	1166	7617	2291	11
+Mennanyam	1156	7576			t
+Menapram	1172	7558	6210	1
+Menappuram	1183	7598	1086	14
+Mengara	908	7658	6182	1
+Menhaniam	1156	7576			aMennanyam
+Meppadam	932	7649			t
+Meppadi	1155	7613	2291	8
+Mepparamba	1078	7662	5190	2
+Mepat	1243	7511	4782	8
+Meppayyur	1154	7574			t
+Mepperur	879	7683	3725	10
+Meruvambayi	1187	7557	6144	1
+Mettadi	1195	7555	1612	3
+Metala	1007	7655	5215	3
+Methala	1023	7620			aKodungallur
+Mettanam	1010	7629	4933	1
+Mettu Chowki	1014	7725	3289	17
+Mettuveni	927	7647	2603	2
+Mevarkala	873	7681	3725	4
+Miayana	888	7680	5243	9
+Midappalli	901	7654	1178	2
+Milagam	1113	7612	1654	1
+Minad	885	7670			t
+Minadattur	1094	7591	4888	1
+Minnagol	1249	7514	4783	10
+Minakshipuram	1063	7687	5194	9
+Minalur	1062	7622			t
+Minampalli	898	7656	3182	2
+Minangadi	1166	7616	2291	10
+Minnangolu	1243	7512	4781	9
+Minattu	911	7657	2199	4
+Minattuseri	892	7656	5239	3
+Minathutheri	908	7681	1960	9
+Mincat	1238	7512	4784	6
+Minja	1271	7496	1670	7
+Minkulam	888	7695	989	15
+Minmuttikkal	1170	7581	4868	11
+Mittale	1187	7595	1086	11
+Mitalot	1189	7548	6172	1
+Mithalur	1166	7616	2291	10
+Mitramkari	941	7647	3202	8
+Miyala	1259	7526	418	14
+Miyannur	890	7674	5243	3
+mnjyry	1112	7612			aManjeri
+Mocheri	1182	7547	6148	1
+Modakkallur	1143	7578	4875	2
+Modalakkilvayalkara	896	7661	5236	1
+Moduda	1203	7532	4811	3
+Mogaru	1256	7524	418	16
+Mogavur	1132	7577	6217	3
+Mogral	1257	7496			t
+Moikoch	1225	7518	4785	4
+Mozhikunnu	1085	7658	5192	7
+Mozhuvantara	1074	7617	6127	2
+Mokeri	1178	7557			t
+Mokeri	1168	7575	4868	4
+Molakkolli	1182	7616	1191	13
+Molehannur	1237	7516	4784	8
+Mongam	1113	7603	2005	8
+Moonniyur	1106	7590			t
+Monkam	892	7657	5239	2
+Monkombu	944	7642	4698	10
+Morankarai	1114	7631	1309	17
+Moraya	1199	7534	4828	3
+Morayur	1113	7602	2005	6
+Morgandam	1008	7665	1979	3
+Morikkara	1132	7579	6217	1
+Morkala	1002	7640	5187	4
+Moothakunnam	1019	7620			t
+Motal	1182	7586	1086	2
+Mottankara	1181	7607	1191	8
+Mottankara	1182	7611	1191	10
+Mottankara	1167	7616	2291	11
+Motlankote	1245	7511	4782	7
+Mouvan	1233	7533	4785	22
+Moyilottara	1165	7577	4874	7
+mubattupujha	998	7657			aMuvattupuzha
+mubattupuyha	998	7657			aMuvattupuzha
+Muchankulli	1252	7526	418	14
+Muchukunnu	1149	7566	4870	2
+Mudadi	1148	7566	4870	3
+Mudakkal	869	7689	6129	4
+Mudakkiraye	1012	7653	1079	6
+Mudakuzha	1013	7653	4998	5
+Mudambailu	1271	7494	4754	5
+Mudanvila	863	7680	6185	2
+Mudappakkad	1081	7613	232	1
+Mudappakkad	1071	7603	4230	2
+Mudappallur	1059	7652	3878	7
+Mudavarichal	1038	7662	1886	28
+Mudavur	1000	7656	6123	1
+Mudiakod	872	7675	82	3
+Mudikottu	1055	7631	6117	4
+Mudiyakonathu	882	7679	5246	8
+Mudiyurkonattu	923	7666	4944	10
+Mudukulam	1140	7626	5089	15
+Mudukurusshi	1098	7653	1646	7
+Muduvakkudi	1014	7704	1499	6
+Muduvilabhagam	896	7653	3182	1
+Mugattala	890	7666	5242	1
+Mugu	1262	7504	4758	9
+Muhamma	961	7636			t
+Muzhakkunnu	1193	7569	2247	10
+Muzhannamanna	1093	7625	1087	6
+Muzhappilangad	1180	7545			aMuluppilagadu
+Muzhikkamittal	1147	7574	4875	4
+Muzhikkara	1175	7554	4063	3
+Muzhikulam	1019	7633	5179	4
+Mukkad	893	7656	5239	4
+Mukkada	1251	7511	4783	7
+Mukkali	956	7682	2856	15
+Mukkalivangai	1107	7653	1646	11
+Mukkanur	1021	7640	3798	3
+Mukkattukara	1054	7625	5161	1
+Mukkattukara	1051	7627	5162	1
+Mukkie	1179	7584	1086	5
+Mukkoottuthara	945	7687	1949	22
+Mukkulam	961	7689	2856	15
+Mukkunnapuram	899	7656	3182	3
+Mukuttivitu	1174	7600	1191	8
+Mukkuttu	1127	7634	1309	12
+Mukkuttukonam	898	7671	6197	5
+Mulad	1151	7579	1469	3
+Mulagangal	1105	7679	5098	8
+Mullagode	1248	7517	4783	13
+Mulagunnathukavu	1060	7621	6161	1
+Mullaikkalbhagam	950	7634	3865	2
+Mulakad	1004	7673	1979	11
+Mullakara	1054	7629	6117	3
+Mulakuzha	927	7664	3176	6
+Mulakukotiyani	965	7676	2856	4
+Mulamkuzhi	1020	7655	4998	8
+Mulampilli	1004	7627	5177	3
+Mulampilli	1076	7680	5217	2
+Mulamthuruthy	990	7639			t
+Mulamvayal	1158	7634	5089	9
+Mulangod	1056	7649	3878	11
+Mulangodi	906	7656	5235	1
+Mulankatukuzhi	884	7695	989	20
+Mulannur	1079	7643	5163	5
+Mulapadi	1191	7598	1086	17
+Mulappilangad	1180	7545			aMuluppilagadu
+Mulappilangal	1180	7545			aMuluppilagadu
+Mullaramkod	876	7679	5199	7
+Mullaramkod	875	7678	5199	6
+Mullaringad	1002	7676	4288	14
+Mullassheri	1053	7609			t
+Mullassery	1053	7609			aMullassheri
+Mulathara	1181	7608	1191	8
+Mulavana	898	7668	6197	3
+Mulavukad	1001	7626			t
+Mulavur	1002	7659	1479	4
+Mulayakkonam	884	7688	3725	17
+Mulayam	1052	7629	6117	1
+Mullayekalpad	1120	7631	1309	12
+Mulayilvattam	920	7651	2159	2
+Mulleri	1254	7516	4783	13
+Mullikala	901	7659	5235	6
+Mulinja	1268	7491	1670	1
+Mulliyakurisshi	1102	7623	1087	5
+Muliyar	1251	7511	4783	7
+Mulloor	838	7700	1954	1
+Mullukkara	1080	7622	6149	1
+Muluppilagadu	1180	7545			t
+Mullur	1202	7532	4825	4
+Mullur	1055	7613	5137	1
+Mulur	1180	7547	4834	2
+Mullurkara	1071	7627	5164	3
+Munnad	1246	7519	4783	16
+mu na er	1009	7706			aMunnar
+Munnalam	915	7673	3926	1
+Munambam	1018	7617	5011	3
+Munambam Beach	1018	7617	5011	4
+Munnamkai	1168	7578	4868	8
+Munnar	1009	7706			t
+munara	1009	7706			aMunnar
+Munnarkod	1087	7637	4243	7
+mun'naru	1009	7706			aMunnar
+Mundakadavu	1131	7636	1309	15
+Mundakadu	1249	7512	4783	8
+Mundakai	1249	7508	4783	3
+Mundakkal	1128	7589	4882	1
+Mundakkal	887	7661	964	3
+Mundakkara	1145	7585	3621	2
+Mundakayam	954	7689	2856	20
+Mundakkolli	1161	7632	5089	13
+Mundakottakurisshi	1084	7628	4243	5
+Mundambra	1122	7603	5085	4
+Mundamuga	1075	7625	566	2
+Mundamveli	992	7626	3092	2
+Mundanadappu	1166	7620	2291	14
+Mundanallukara	1082	7633	4233	4
+Mundanchira	1054	7633	6117	6
+Mundanchira	860	7681	5200	3
+Mundangad	1001	7623	4981	3
+Mundapalli	963	7688	2856	13
+Mundapalli	965	7687	2856	11
+Mundapara	1215	7533	6119	7
+Mundapila	963	7695	2856	20
+Mundathikod	1064	7620			t
+Mundayad	1188	7541	4833	1
+Mundayatt	1183	7594	1086	9
+Mundekod	1260	7513	4783	14
+Mundemad	1224	7514	4785	2
+Munderi	1193	7545			t
+Munderi	1145	7627	5089	10
+Mundiyankavupadam	1081	7653	5192	10
+Mundonikara	878	7694	6129	15
+Mundott	1145	7575	4875	2
+Mundote	1232	7516	2249	6
+Mundrakkod	1081	7606	1883	4
+Mundukaridesam	857	7687	6176	6
+Mundur	1084	7658	5192	6
+Mungimadai	1070	7686	5217	11
+Mungottu	872	7677	5199	4
+Munimunta	1169	7630	5089	22
+Munnit	1235	7511	4784	3
+Munroe Island	899	7661	5236	4
+Munro Turuttu	900	7661	5236	5
+Munsif Challai	1080	7686	5217	10
+Munnur	1128	7598	4883	4
+Mupattadam	1009	7632	5176	1
+Muppili	1039	7641	2036	13
+Muppiliyam	1040	7634	4957	8
+Mupliyam	1040	7634	4957	8
+Muranikara	1165	7610	2291	5
+Murigalai	1110	7653	1646	14
+Murikad	1028	7626	5171	2
+Murikanked	894	7695	989	9
+Murikote	1184	7603	1191	12
+Muringodi	1191	7573	2247	10
+Muringur Thekummuri	1028	7634	5173	1
+Muringur Vadakummuri	1029	7634	2036	1
+Murinjakallu	919	7686	1131	12
+Murinjakallu	917	7683	3926	11
+Murinjakallu	916	7685	3926	13
+Murinjapuzha	956	7698	2856	26
+Muriyad	1036	7626	5170	2
+Mur'iyadu	1182	7559	1882	2
+Murkkanad	1095	7603	1962	6
+Murkkanad	1091	7615	5110	8
+Murukadi	962	7714	2682	14
+Murukkaman	885	7688	5246	18
+Murukungal	1038	7638	2036	11
+Muttaikkal	900	7657	3182	5
+Muttakal	1006	7687	1886	18
+Mutakunnu	1019	7620	5011	1
+Muttal	1164	7612	2291	5
+Muthalamada	1062	7678	3109	9
+Muthalantodu	1066	7678	3109	5
+Muttam	998	7638	4955	3
+Muttam	983	7675	4288	7
+Muttanam	877	7676	108	7
+Muttancheri	1133	7587	1907	3
+Muthanga	1167	7637	5088	16
+Muttannur	1117	7605	5085	9
+Muttanur	1194	7552	4842	4
+Muttapallam	875	7674	108	3
+Muttattangadi	969	7634	4696	1
+Muttatara	905	7690	989	4
+Muttattara	868	7679	5199	1
+Muttattipparambangadi	965	7637	5228	1
+Muttatodi	1253	7503	4777	3
+Muttattuteruvu	925	7647	4697	2
+Muttayatt	1134	7596	6178	2
+Muthayil	881	7695	6129	18
+Muttikal	1059	7627	5161	5
+Muthimula	1166	7613	2291	8
+Muttinagam	1008	7628	6184	1
+Mutiri	1128	7626	1309	4
+Muthiyanga	1181	7560	4854	4
+Mutiyarakonam	877	7680	3725	8
+Mutnadi	1245	7508	4782	4
+Muttodi	887	7692	989	17
+Mutholapuram	984	7657	1035	8
+Muttoli	1132	7581	6217	1
+Muthrarhikara	1040	7627	4963	2
+Muttuchirapadam	952	7632	6186	1
+Muthukad	1127	7625	1309	3
+Muttukkad	1001	7714	1499	13
+Mutukattu	1127	7625	1309	3
+Muthukavundankalam	1075	7687	5217	9
+Muthukulam	922	7646			t
+Muthukurisshi	1090	7625	4243	6
+Muthukutti	1187	7547	4837	2
+Muttungal	1162	7559	4857	1
+Muttuntale	1235	7507	4784	3
+Muthur	1090	7594	383	2
+Muttur	1080	7601	2871	2
+Muthureri	1179	7595	1086	11
+Muturni	1071	7677	3109	2
+Muthuru	1166	7604	2291	8
+Muthutala	1084	7616			t
+Muthuvad	1134	7581	4879	3
+Muthuvadattur	1167	7563	4858	1
+Muthuvammal	1066	7603	5118	3
+Muthuvannacha	1161	7576	4874	3
+Muthuvara	1055	7618	5136	1
+Muthuvattur	1059	7603	5125	1
+Muvalagupudur	1061	7680	3109	11
+Muvvangara	1085	7599	4914	2
+mu wa te tu pu zha	998	7657			aMuvattupuzha
+Muvattupuzha	998	7657			t
+Muvatupuzha	998	7658			aMuvattupula
+Muvattupula	998	7658			t
+Muvatupusha	998	7658			aMuvattupula
+Muyippett	1156	7569	6135	4
+Muyipram	1164	7561	4857	2
+Mylakkadu	887	7669	5244	2
+Mynagappally	904	7658	5235	3
+Nachipadapu	1251	7523	418	18
+Nachivayal	1025	7716	1630	3
+Nadaikavu	921	7653	2159	4
+Nadakkal	968	7679	2856	1
+Nadakkal	884	7675	5246	4
+Nadakkavu	1127	7578	1948	3
+Nadampadam	1045	7636	5167	10
+Nadapuram	1168	7565			t
+Nadavilekoratti	950	7684	2856	22
+Nadayara	876	7672	108	3
+Naderi	1146	7572	965	4
+Nadibail	1276	7494	4752	4
+Nadkau	1216	7518	4789	2
+Nadubhagam	940	7640	4698	5
+Nadukani	1008	7668	1979	6
+Nadukkil	1135	7597	6178	3
+Nadumbhagam	970	7631	99	4
+Nadumbirakkattubhagam	970	7635	99	2
+Nadungayam	1129	7634	1309	12
+Nadunkadu	1015	7717	1499	13
+Nadutheri	908	7679	1960	9
+Naduvallur	1139	7582	4878	3
+Naduvanthur	1189	7601	1191	18
+Naduvannur	1149	7578			t
+Naduvattam	1088	7600			t
+Naduvattam	1077	7601	2871	1
+Naduvattam	1087	7615	5111	3
+Naduvattam	1091	7631	4243	3
+Naduvattam	1020	7645	5181	4
+Naduvattam	927	7648	2603	3
+Naduvattam	900	7674	1960	4
+Naduvattambhagam	898	7656	3182	2
+Naduvattela	880	7683	5246	12
+Naduvattom	1088	7600			aNaduvattam
+Naduvattur	1148	7570	4870	3
+Naduvayal	1174	7611	1191	3
+Naduvila	909	7665	6182	8
+Naduvile	922	7671	3926	7
+Naduvile	919	7664	2170	8
+Naduvilebhagamcheri	919	7650	2159	1
+Nagalassheri	1075	7615	6127	3
+Nagamani Vayal	1193	7605	1191	21
+Nagamcheri	1009	7659	5215	4
+Nagaram	1126	7578	1948	1
+Nagaram	1166	7632	5089	17
+Nagarippuram	1079	7647	5163	6
+Nagarkate	1235	7510	4784	1
+Nagarur	875	7686	6129	8
+Nagarur	874	7685	3725	6
+Naikankudi	968	7704	2528	21
+Naikap	1259	7498	4758	2
+Nailekandam	1223	7519	4787	6
+Nakkapadi	1109	7663	5091	20
+Nakur	1261	7519	972	17
+Nalakurusshi	1089	7636	4243	6
+Nalamkeri	1196	7557	1612	3
+Nallamtanni	1137	7627	1309	12
+Nallanad	871	7692	6129	8
+Nallaparamba	1091	7597	4886	4
+Nallenkara	1053	7624	5134	2
+Nallepilli	1073	7679	5217	3
+Nallila	892	7671	4966	3
+Nallipadi	1109	7665	5091	20
+Nallur	1105	7621	1087	9
+Nallur	1081	7685	5217	9
+Nalluru	1194	7570	2247	11
+Nalluthambaray	1137	7633	5089	15
+Nambiyakonam	853	7691	6176	2
+Nambratt	1147	7570	4870	4
+Namburichallai	1067	7677	3109	4
+Nambyarkunnu	1159	7631	5089	11
+Namminikara	1043	7625			t
+Nannambra	1099	7591			t
+Nannamukku	1071	7603	4230	2
+Nannattukavu	862	7692	5023	1
+Nanattuparai	928	7701	1131	25
+Nandangudi	1159	7634	5089	10
+Nandankod	852	7696	231	3
+Nandauakonam	854	7694	6214	2
+Nandavanam	875	7684	3725	6
+Nandipulam	1040	7633	4957	6
+Nangattiri	1079	7618	1117	1
+Nangayarkulangara	925	7646	6139	1
+Naniccheri	1201	7540	6155	3
+Nanniyodu	1065	7678	3109	7
+Naniyur	1198	7541	4830	1
+Naniyurnambram	1199	7541	4830	2
+Nanjakkad	925	7659	4944	3
+Nanjarkulangara	926	7648	4697	3
+Nanminda	1142	7582			t
+Nanthiattukunnam	1013	7624	1144	2
+Nanthiyangod	1076	7612	232	5
+Narad	1195	7538	6130	1
+Narakal	1004	7622			t
+Narakkalseri	894	7660	5237	1
+Narakatra	947	7648	3202	7
+Narala	1253	7515	4783	12
+Narallur	1003	7643	5187	2
+Narampadi	1256	7512	4783	11
+Narandigol	1253	7518	4783	15
+Narangote	1245	7509	4782	6
+Narani	841	7716	6390	4
+Narasimokkai	1112	7664	5091	16
+Narath	1196	7539			t
+Naratt	1144	7575	4875	2
+Narayanamangalam	1025	7622	2024	4
+Narikkattiri	1166	7568	1473	3
+Narikole	1244	7520	4784	16
+Nariparamba	1087	7613	5110	4
+Naripparamba	1081	7597	4887	4
+Narippatta	1171	7572	4868	3
+Narippoyil	1126	7628	1309	6
+Nariyarattu	923	7673	1131	7
+Narkalakadu	1232	7533	4785	21
+Narnathara	1058	7619	5142	1
+Narni	1069	7678	3109	4
+Narukara	1112	7609	1654	4
+Nattakam	955	7651			t
+Nattangalvattam	866	7682	6194	1
+Natathara	1051	7626			t
+Natekal	1256	7513	4783	11
+Nattika	1042	7610	6179	2
+Nattiyamangalam	1090	7621	1087	9
+Nattukal	1097	7635	4243	11
+Natukkolli	1158	7624	5089	15
+Nattukkunnu	909	7687	989	10
+Natumula	1156	7620	2291	14
+Natur	1178	7549	4834	3
+Navaikulam	878	7679	5246	8
+Navalantodu	1063	7680	3109	10
+Nayarambalam	1006	7621	1398	3
+Nayarkuzhi	1129	7596	4883	2
+Nayitod	1017	7640	4251	2
+Naykatti	1167	7632	5089	19
+Nayyur	1082	7606	1883	4
+Nechulli	1102	7643	1646	5
+Nediattubhagam	973	7637	5686	3
+Nediyanad	1138	7588	4879	6
+Nediyapala	961	7679	2856	9
+Neduman	913	7677	3926	5
+Nedumana	893	7675	5243	7
+Nedumangad	860	7700			t
+Nedumankavu	895	7680	1960	6
+Nedumbassery	1016	7640			t
+Nedumbula	1133	7628	1309	9
+Nedumcherimala	964	7678	2856	6
+Nedumkanda	870	7674	5198	3
+Nedumkandam	984	7715	5518	15
+Nedumkayam	903	7691	989	2
+Nedumkuzhi	874	7699	1331	16
+Nedumpana	891	7669			t
+Nedumpanaikkal	892	7668	4966	2
+Nedumpura	1073	7626			t
+Nedumpuram	853	7696	6214	2
+Nedumudi	943	7640	4698	8
+Nedungad	1006	7623	5156	2
+Nedungappra	1012	7655	5215	7
+Nedungottur	1129	7579	6217	3
+Nedungottur	1089	7614	5110	6
+Nedungottur	1076	7626	566	2
+Nedungulam	884	7669	5245	2
+Neduva	1106	7587			t
+Neduvalfur	1197	7555	2509	1
+Neduvam	856	7696	6214	1
+Neduvankavu	892	7674	4966	5
+Neduvankonam	874	7689	6129	8
+Neduvannur	1014	7638	6138	2
+Neduvattur	899	7676	1960	2
+Neduvell	862	7691	5023	2
+Neduveli	888	7681	5243	10
+Neduyannur	904	7686	989	8
+Neilaccheri	1166	7559	4857	3
+Neithallur	1080	7597	2871	5
+Nejikadu	1259	7518	4783	17
+Nekaraje	1255	7510	4783	8
+Nekrekadu	1262	7515	972	17
+Nelladu	1001	7652	6123	3
+Nelakkamukku	869	7677	5198	1
+Neelamperoor	950	7651	6219	5
+Nellasingai	1108	7671	3884	17
+Nellaya	1087	7628	4243	3
+Nellayi	1040	7630	4957	4
+Nellekkad	1080	7604	2871	4
+Neeleshwar	1226	7510	1307	4
+Nelleti	879	7669	1159	2
+Nelhippatta	1174	7624	1191	18
+Nellikandam	1168	7622	2291	16
+Nellikkattiri	1077	7616	6127	4
+Nellikkod	1125	7582	1948	4
+Nellikuzhi	1008	7659	5215	3
+Nellikunnam	898	7678	1960	3
+Nellikunnu Beach	837	7700	1954	1
+Nellikkurisshi	1079	7642	5163	5
+Nellikkutt	1110	7618	1654	7
+Nellimedu	1064	7683	3109	11
+Nellimugal	912	7670	3926	5
+Nelliparambu	890	7677	5243	7
+Nellipoyil	1133	7632	1309	12
+Nellissheri	1077	7602	2871	2
+Nellissherittara	1075	7604	5113	1
+Nellithare	1235	7513	4784	4
+Nellivayal	1165	7629	5089	18
+Nelliyambam	1173	7610	1191	3
+Nelliyampathi	1053	7668	1003	17
+Nelliyat	1180	7606	1191	7
+Nelliyeri	1148	7582	3621	4
+Nellora	1165	7572	4868	3
+Nelluwaya	1068	7618			aNelluvayi
+Nelluvayi	1068	7618			t
+Nemmara	1059	7660	3878	9
+Neminikkad	1065	7603	5118	1
+Neendoor	969	7651	2846	6
+Nenmem	1159	7625	5089	15
+Nenmenikkara	1043	7625			aNamminikara
+Nenmini	1105	7621	1087	8
+Nenmini	1059	7606	5124	1
+Neentur	1016	7622	5158	2
+Neralakaje	1253	7524	418	16
+Neralakeje	1252	7523	418	17
+Nerampadi	1259	7512	4783	13
+Neriyamangalam	1005	7678	1886	12
+Nerodi	1250	7521	4783	17
+Nettanige	1261	7518	972	17
+Nettayam	890	7680	5243	9
+Nettayam	874	7691	6129	10
+Nettigudi	1009	7711	1499	5
+Nettikulam	1140	7625	1309	15
+Nettinampalli	1018	7645	5181	3
+Nethirimangalam	1081	7619	1117	1
+Nettissheri	1054	7626	5161	1
+Nettiyad	901	7655	1178	3
+Nettra	1190	7600	1086	17
+Nettuvengai	1086	7672	6160	8
+Neyyattinkara	840	7709			t
+Neyippillibhagam	967	7634	4696	1
+Nidakaratura	894	7654	3182	3
+Nidiyanga	1208	7549	6155	10
+Nidumbram	1174	7555	4063	1
+Niduvad	1193	7539	4832	1
+Niduvote	1250	7507	4783	2
+Nilamangalam	1090	7645	1646	10
+Nilambur	1127	7623			t
+Nilambur Taluk	1127	7623			aNilambur
+Nilamel	882	7688	3725	16
+Nilamel	872	7683	3725	3
+Nilenni	1134	7625	1309	8
+Nileshwar	1226	7514			t
+Nileswaram	1233	7510	4784	1
+Nileswaram	1018	7646	4998	4
+Nilikadava	1177	7601	1191	8
+Nilikulam	909	7652	5232	1
+Nilott	1176	7589	1086	9
+Nindakara	895	7654	3182	2
+Nindur	928	7647	2603	2
+Niralott	1175	7590	1086	10
+Niramaruthur	1092	7590	269	3
+Niravilseri	892	7660	5239	1
+Niringod	1011	7628	4933	2
+Nirkod	1070	7676	3109	1
+Nirkunnam	940	7636	4698	8
+Nirmallur	1147	7582	3621	3
+Nirpoyil	1177	7609	1191	4
+Nirpuzha Moku	1143	7625	5089	14
+Nirvallam	1076	7670	5193	2
+Nittam Turuttu	898	7662	5236	3
+Nitukalam	1198	7552	4842	3
+Nitumpoyil	1150	7571	6133	2
+Nittur	1165	7572	4868	4
+Nivalkolli	1176	7620	1191	14
+Njarackal	1004	7622			aNarakal
+Njarakkad	904	7683	1960	7
+Nocchad	1153	7575	4867	3
+Nochimel	1007	7636	5178	3
+Nocchipulli	1086	7657	5192	8
+Nocchipulli	1084	7660	5192	4
+Nombikodu	1076	7677	5217	2
+Norenkulam	1152	7580	1469	5
+North Thrikkaripur	1215	7517			aTrikarpur North
+Notchikad	1001	7635	4930	1
+Nuchipadpu	1255	7515	4783	12
+Nulpuyha	1161	7634	5089	12
+Nunneri	1193	7542	4832	2
+Nunni	1231	7513	2249	2
+Nyakkanal	914	7653	5230	1
+Oachira	913	7651			aOchira
+Ochanthururtha	1001	7623	4981	2
+Ochanthuruth	1000	7624	4981	3
+Ochathidle	1224	7519	4785	5
+Ochira	913	7651			t
+Odamala	1095	7628	1087	7
+Odanavattam	894	7677	1960	7
+Oddansahlai	1063	7681	3109	10
+Odanur	1078	7655	5190	9
+Odetti	875	7670	5247	2
+Odotadka	1245	7512	4782	9
+Odugampallampudur	1073	7688	5217	10
+Odumbumedu	1046	7673	84	23
+Oduvangad	1085	7659	5192	6
+Oozhathum Kadava	1024	7620	2024	1
+Ozhukkur	1115	7601	2005	4
+Ozhur	1096	7591	4888	1
+Okkal	1015	7646	5182	2
+Olagode	1191	7603	1191	19
+Olakara	1110	7592	4958	2
+Olakara	1052	7643	4987	17
+Olamathil	1115	7605	1654	8
+Ollancheri	1186	7605	1191	14
+Olasa	961	7648	5226	2
+Ola Turuttu	897	7661	5236	2
+Olaturuttu	896	7654	3182	1
+Olavanna	1122	7583			t

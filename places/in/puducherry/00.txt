@@ -1,0 +1,230 @@
+Adittala	1204	7527	6157	2
+Agarachchettur	1094	7974	249	9
+Akalanganni	1091	7977	249	6
+Akkaraivadi	1090	7984	2227	2
+Alangudi	1091	7979	249	5
+Alayangudi	1094	7976	2227	8
+Ammanankuppam	1194	7971	72	6
+Ambagarattur	1096	7973	5351	7
+Anandapuram	1192	7972	72	4
+Andikkuppam	1193	7969	72	7
+Andipalaiyam	1189	7976	72	2
+Andipalaiyam	1186	7980	5513	4
+Arasappanchavadi	1187	7973	72	6
+Arasur	1193	7976	72	1
+Aratil Vayal	1210	7526	6119	1
+Ariyankuppam	1190	7981			t
+Ariyasaippetta	1191	7974	72	2
+Arumattapuram	1192	7978	6356	2
+Arumulittevan	1090	7979	249	4
+Attippadi	1090	7980	2227	4
+Atiyadam	1204	7528	6157	1
+Avispakkam	1186	7978	5513	5
+Ayyankuttipalaiyam	1194	7977	6356	1
+birian'a	1191	7976			aVillianur
+Chellancheri	1186	7973	72	7
+Chempalli	1209	7523	4792	2
+Chempalli Kundu	1205	7523	4791	2
+Chinnababusamudram	1193	7969	72	7
+Chinnakattuppalaiyam	1184	7979	5513	6
+Chinnavirampatnam	1188	7982	5513	1
+Chittanur	1208	7528	5299	2
+Dharmapuram	1092	7982	2227	2
+Dharmapuri	1194	7978	6356	1
+Davalakuppam	1187	7979	5513	3
+Edanad	1210	7523	1105	3
+Ellupillaichavadi	1193	7980	5511	1
+Embalam	1187	7971	72	7
+Gudappakkam	1194	7973	72	4
+Gundupalaiyam	1194	7980			t
+Ichulli Kunnu	1205	7526	4791	3
+Idaiyarpalaiyam	1187	7980	5513	2
+Irisampalaiyam	1189	7979	5512	2
+Kadapperikuppam	1198	7973	6356	6
+Kadirkamam	1194	7979	5511	1
+Kakkalippattu	1201	7967	6356	13
+Kakkamuli	1089	7980	249	3
+Kakkayantoppu	1190	7982	5513	1
+Kallaraicheri	1192	7982	1019	2
+Kalingamalai	1198	7970	6356	9
+Kambilikkarankuppam	1185	7972	72	8
+Kandiyankuppam	1193	7971	72	5
+Karaikal	1092	7983			t
+Karakundu	1211	7533	4811	6
+Karanappattu	1185	7972	72	8
+Karasur	1198	7974	6356	6
+Karat Vayal	1208	7525	5299	1
+Karikal	1092	7983			aKaraikal
+Karkkangudi	1095	7977	2227	8
+Karkilambakkam	1186	7975	72	6
+Kasantittu	1186	7980	5513	4
+Kattuppalaiyam	1185	7979	5513	5
+Kilinjikkuppam	1189	7977	72	3
+Kil Kasakkudi	1095	7983	2227	4
+Kil Kuppam	1187	7971	72	7
+Kil Sattamangalam	1189	7973	72	4
+Kil Vanjiyur	1085	7985	5352	3
+Kodattur	1199	7967	122	12
+Kokkott Vayal	1211	7529	6119	1
+Kolakkaranchavadi	1184	7973	72	8
+Kolaparat Vayal	1205	7528	6157	3
+Kommapakkam	1191	7979	5512	2
+Konnakkovil	1100	7981	350	6
+Kondimedu	1198	7975	6356	5
+Konerikuppam	1193	7973	72	3
+Konsala	1194	7982	1019	1
+Korkkadu	1188	7974	72	4
+Korukkamedu	1186	7979	5513	4
+Kottamedu	1191	7975	72	1
+Kottappadi	1092	7974	249	8
+Kottuchcheri	1096	7982	2227	5
+Kovilpattu	1093	7983	2227	2
+Kumarakkudi	1095	7973	5351	8
+Kumarapalaiyam	1199	7968	6356	11
+Kumarappareddichavadi	1185	7973	72	8
+Kunichampattu	1200	7963	74	10
+Kunnimangalam	1207	7524			t
+Kurumbalam	1098	7977	2227	10
+Kurumbapet	1194	7977			t
+Kusappalaiyam	1194	7981	5511	1
+Madalappattu	1183	7979	5513	7
+Madayi	1203	7524			t
+Manakkuppam	1187	7970	72	8
+Manalippattu	1203	7963	74	9
+Manaveli	1187	7971	72	7
+Manaveli	1192	7977	72	2
+Manaveli	1189	7981			t
+Mangalam	1189	7974	72	3
+Mattukkaranchavadi	1196	7980	5511	2
+Mattul	1198	7528	4824	2
+Mel Alinjippattu	1184	7976	5513	7
+Mel Kasakkudi	1095	7979	2227	6
+Mel Vanjiyur	1084	7984	5352	4
+Mettuveli	1197	7971	6356	8
+Mudaliyarpettai	1192	7981	1019	2
+Mudrapalaiyam	1194	7978	6356	1
+Mukkuttikuppam	1186	7971	72	8
+Mulakkulam	1193	7979	5511	2
+Mumalinayakkankuppam	1190	7972	72	4
+Muppattankudi	1092	7975	249	7
+Murungappakkam	1191	7981	5512	1
+Muttarambattu	1199	7967	122	12
+Muttupillaipalaiyam	1193	7977	6356	1
+Nallareddipalaiyam	1189	7979	5512	2
+Nallattur	1187	7970	72	7
+Nallavadu	1186	7981	5513	4
+Narambai	1181	7980	5514	6
+Narayanapuram	1186	7970	72	9
+Narayanapuram	1192	7972	72	4
+Narimedu	1189	7976	72	2
+Nattamedu	1186	7972	72	7
+Navamal Marudur	1190	7969	72	8
+Nayinarmantapam	1191	7981	5512	2
+Nedungadu	1097	7977	2227	9
+Nellalandur	1095	7974	5351	9
+Nelambal	1095	7974	5351	9
+Nellittoppu	1193	7981	5511	2
+Nerkunam	1198	7967	122	11
+Niravi	1089	7982	5352	3
+Nonanguppam	1188	7980	5512	2
+Odantorai	1090	7981	2227	3
+Odaveli	1189	7981	5513	1
+Odiyambattu	1191	7978	72	3
+Ozhukarai	1194	7980			aGundupalaiyam
+Ottampalaiyam	1190	7979	5512	2
+Oulgaret	1194	7978	6356	1
+Palaiyam	1184	7977	5513	7
+Palakkod	1203	7523	4791	1
+Pallittennal	1190	7972	72	4
+Pandaravadai	1093	7974	249	9
+Pannittittu	1183	7980	5513	7
+Pappanchavadi	1190	7980	5512	1
+Paramanallur	1091	7975	249	6
+Paruttikkudi	1095	7976	2227	9
+Pattanachcheri	1088	7985	5352	2
+Perambai	1193	7976	72	2
+Periyababusamudram	1194	7968	72	8
+Perungalur	1187	7976	72	5
+Pettai	1091	7978	249	5
+Pettai	1195	7972	6356	6
+Pidarippattu	1199	7965	122	10
+Pillaittiruvasal	1094	7981	2227	3
+Pillaitottam	1194	7982	1019	1
+Pillaiyarkuppam	1196	7971	72	7
+PNY	1193	7983			aPuducherry
+Polavam	1086	7983	5352	1
+Pondicheri	1193	7983			aPuducherry
+Pondicero	1193	7983			aPuducherry
+Poracheri Vayal	1210	7526	6119	2
+Puducherry	1193	7983			t
+Pudukkadai	1186	7976	72	6
+Pudukkuppam	1202	7969	6356	13
+Pudukkuppam	1188	7972	72	5
+Pudukkuppam	1189	7979	5512	2
+Puduppalaiyam	1193	7981	5511	1
+Pudutturai	1091	7982	2227	2
+Punjolaikkuppam	1188	7978	5512	3
+Punjolaikuppam	1190	7973	72	3
+Purnankuppam	1187	7981	5513	3
+Puttakudi	1097	7980	2227	7
+Puthiyangadi	1202	7525	4791	2
+Rajapalaiyam	1186	7971	72	8
+Rajaputrapalaiyam	1193	7969	72	8
+Ramapura Ambala	1205	7527	6157	3
+Ramareddikulam	1187	7966	5504	10
+Rayampalaiyam	1097	7983	2227	5
+Reddichavadi	1184	7979	5513	6
+Reddiyarpalaiyam	1193	7980	5511	1
+Sadaiyandikkuppam	1192	7972	72	4
+Sandikkuppam	1190	7978	72	3
+Sattamangalam	1189	7972	72	5
+Sellayur	1093	7976	249	7
+Seliyamedur	1182	7975	5514	7
+Sembipalaiyam	1188	7973	72	4
+Settippattu	1201	7964	74	11
+Singarakkudi	1186	7978	5513	4
+Singareddippalaiyam	1202	7970	6356	12
+Sivanathapuram	1185	7980	5513	4
+Subbarayapuram	1094	7979	2227	5
+Sultanpettai	1192	7976	72	1
+Suragudi	1094	7978	2227	6
+Takkalur	1093	7981	2227	3
+Talatteruvu	1094	7983	2227	3
+Tamra	1093	7973	5351	9
+Tanampalaiyam	1186	7980	5513	4
+Tanattamedu	1188	7976	72	4
+Tandavamurtikuppam	1192	7971	72	5
+Tanikkuppam	1187	7973	72	6
+Tattanchavadi	1195	7980	5511	1
+Tattanchavadi	1192	7977	72	1
+Tennambakkam	1185	7972	72	8
+Tengattittu	1191	7982	5512	2
+Tettambakkam	1199	7968	6356	12
+Tirukkanji	1189	7977	72	3
+Thirumalairayanpattinam	1087	7983			aTirumalarajanpatnam
+Tirumalarajanpatnam	1087	7983			t
+Tirumangalam	1198	7965	122	9
+Tirunallar	1093	7979	2227	5
+Tiruvallikkeni	1194	7981	5511	1
+Tiruvattangudi	1098	7983	350	6
+Tukkanambakkam	1184	7970	1329	8
+Tulukkanattam	1186	7973	72	7
+Uzhavarkarai	1194	7980			aGundupalaiyam
+Uruvaiyar	1189	7975	72	3
+Vadamangalam	1190	7974	72	2
+Vadamattam	1097	7980	2227	7
+Vadapuram	1187	7976	72	5
+Vadasikarambattu	1184	7973	72	9
+Valandamangalam	1095	7976	2227	9
+Valudavur	1198	7970	6356	9
+Vaniyanattam	1187	7970	72	8
+Varachchakudi	1099	7983	350	5
+Varanakod Ambala	1206	7526	5299	2
+Varuppur	1091	7977	249	5
+Vellipalaiyam	1185	7980	5513	5
+Vemba Kirappalaiyam	1192	7983	1019	2
+Vengara	1204	7524	4791	1
+Villenour	1191	7976			aVillianur
+Villianur	1191	7976			t
+Villiyanur	1191	7976			aVillianur
+Virampatnam	1189	7983	5513	2

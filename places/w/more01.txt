@@ -1,0 +1,3193 @@
+Benin	Zounke	662	253	Ouémé	44
+Benin	Zinvie	662	236	Atlantique	44
+Benin	Ze	678	230	Atlantique	44
+Benin	Toviklin	689	184	Kouffo	44
+Benin	Toukountouna	1050	137	Atakora	44
+Benin	Tori-Bossito	650	214	Atlantique	44
+Benin	Tobre	1019	213	Atakora	44
+Benin	Tchaourou	889	260	Borgou	44
+Benin	Tanguieta	1062	127	Atakora	44
+Benin	Sinende	1035	238	Borgou	44
+Benin	Semi	637	262	Ouémé	44
+Benin	Segbana	1093	369	Alibori	44
+Benin	Se	651	183	Mono	44
+Benin	Save	803	249	Collines	44
+Benin	Savalou	793	198	Collines	44
+Benin	Sam	1103	273	Alibori	44
+Benin	Sakete	674	266	Plateau	44
+Benin	Porto-Novo	650	260	Ouémé	44
+Benin	Pobe	698	266	Plateau	44
+Benin	Perere	980	298	Borgou	44
+Benin	Pehonko	1023	200	Atakora	44
+Benin	Parakou	934	263	Borgou	44
+Benin	Ouinhi	708	248	Zou	44
+Benin	Ouidah	636	209	Atlantique	44
+Benin	Ouesse	849	243	Collines	44
+Benin	Nikki	994	321	Borgou	44
+Benin	Ndali	986	272	Borgou	44
+Benin	Natitingou	1030	138	Atakora	44
+Benin	Misserete	656	259	Ouémé	44
+Benin	Materi	1070	106	Atakora	44
+Benin	Malanville	1187	338	Alibori	44
+Benin	Lokossa	664	172	Mono	44
+Benin	Lalo	693	189	Kouffo	44
+Benin	Kouande	640	207	Atlantique	44
+Benin	Ketou	736	260	Plateau	44
+Benin	Kerou	1083	210	Atakora	44
+Benin	Kandi	1113	294	Alibori	44
+Benin	Kalale	1029	338	Borgou	44
+Benin	Hinvi	677	217	Atlantique	44
+Benin	Hevie	642	225	Atlantique	44
+Benin	Guilmaro	1057	172	Atakora	44
+Benin	Grand-Popo	628	182	Mono	44
+Benin	Gogounou	1084	283	Alibori	44
+Benin	Godome	639	235	Atlantique	44
+Benin	Glazoue	797	222	Collines	44
+Benin	Ganvie	646	239	Atlantique	44
+Benin	Ekpe	639	254	Ouémé	44
+Benin	Dogbo	680	178	Kouffo	44
+Benin	Djougou	971	167	Donga	44
+Benin	Djidja	734	193	Zou	44
+Benin	Djakotome	690	172	Kouffo	44
+Benin	Dassa-Zoume	775	218	Collines	44
+Benin	Cove	722	234	Zou	44
+Benin	Cotonou	637	242	Littoral	44
+Benin	Kopargo	984	154	Donga	44
+Benin	Come	641	188	Collines	44
+Benin	Boukoumbe	1018	111	Atakora	44
+Benin	Bohicon	718	207	Zou	44
+Benin	Beterou	920	226	Borgou	44
+Benin	Bembereke	1023	266	Borgou	44
+Benin	Bassila	901	167	Donga	44
+Benin	Bante	841	189	Collines	44
+Benin	Banikoara	1130	244	Alibori	44
+Benin	Banigbe	665	271	Plateau	44
+Benin	Avrankou	656	265	Ouémé	44
+Benin	Athieme	658	167	Mono	44
+Benin	Aplahoue	693	168	Kouffo	44
+Benin	Allada	667	215	Atlantique	44
+Benin	Agoue	625	168	Mono	44
+Benin	Adjarra	653	267	Ouémé	44
+Benin	Adjaouere	700	261	Plateau	44
+Benin	Abomey-Calavi	645	236	Atlantique	44
+Benin	Abomey	718	199	Zou	44
+Benin	Ouake	966	138	Donga	44
+Benin	Cobly	1049	100	Atakora	44
+Benin	Klouekanme	698	184	Kouffo	44
+Benin	Kpozoun	723	221	Zou	44
+Bermuda	Somerset	3230	-6487	Sandys	46
+Bermuda	Saint George	3238	-6468	Saint George	46
+Bermuda	Hamilton	3229	-6478	Hamilton city	46
+Bermuda	Pembroke Parish	3230	-6479	Pembroke	46
+Bermuda	Devonshire Parish	3231	-6476	Devonshire	46
+Bermuda	Smith's Parish	3231	-6474	Smithʼs	46
+Bermuda	Hamilton Parish	3234	-6473	Hamilton	46
+Bermuda	St George's Parish	3237	-6470	Saint Georgeʼs	46
+Bermuda	Paget Parish	3228	-6478	Paget	46
+Bermuda	Warwick Parish	3227	-6481	Warwick	46
+Bermuda	Southampton Parish	3225	-6485	Southampton	46
+Bermuda	Sandys Parish	3230	-6487	Sandys	46
+Bhutan	Wangdue Phodrang	2749	8990	Wangdi Phodrang	67
+Bhutan	Ura	2742	9092	Bumthang District	67
+Bhutan	Trongsa	2750	9051	Tongsa	67
+Bhutan	Thimphu	2747	8964	Thimphu District	67
+Bhutan	Trashi Yangtse	2761	9150	Trashi Yangste	67
+Bhutan	Trashigang	2733	9155	Trashigang District	67
+Bhutan	Tashi Chho Dzong	2748	8962		67
+Bhutan	Daga	2708	8988	Dagana	67
+Bhutan	Shemgang	2722	9066	Zhemgang District	67
+Bhutan	Sarpang	2686	9027	Sarpang District	67
+Bhutan	Punakha	2759	8988	Punakha	67
+Bhutan	Phuntsholing	2685	8939	Chukha	67
+Bhutan	Paro	2743	8941	Paro	67
+Bhutan	Pajo	2753	8988	Punakha	67
+Bhutan	Mongar	2727	9124	Mongar	67
+Bhutan	Lhuentse	2767	9118	Lhuntse	67
+Bhutan	Geylegphug	2687	9049	Sarpang District	67
+Bhutan	Ha	2739	8928	Haa	67
+Bhutan	Gasa	2790	8973	Gasa	67
+Bhutan	Daphu	2697	8938	Chukha	67
+Bhutan	Tsirang	2702	9012	Tsirang District	67
+Bhutan	Tsimasham	2710	8954	Chukha	67
+Bhutan	Jakar	2755	9075	Bumthang District	67
+Bhutan	Panbang	2687	9098	Zhemgang District	67
+Bhutan	Nganglam	2678	9125	Samdrup Jongkhar	68
+Bhutan	Samtse	2690	8910	Samtse District	67
+Bhutan	Pemagatshel	2704	9140	Pemagatshel	67
+Bhutan	Daifam	2690	9210	Samdrup Jongkhar	67
+Bhutan	Bhangtar	2682	9172	Samdrup Jongkhar	67
+Bhutan	Samdrup Jongkhar	2680	9151	Samdrup Jongkhar	67
+Bhutan	Laya	2806	8968	Gasa	67
+Bhutan	Autsho	2744	9117	Lhuntse	67
+Bhutan	Mebisa	2706	8956	Chukha	67
+Bolivia	San Pedro	-1829	-5982	Santa Cruz Department	48
+Bolivia	San Matias	-1636	-5840	Santa Cruz Department	48
+Bolivia	Robore	-1833	-5976	Santa Cruz Department	48
+Bolivia	Puerto Suarez	-1897	-5780	Santa Cruz Department	48
+Bolivia	Puerto Quijarro	-1778	-5777	Santa Cruz Department	48
+Bolivia	Yacuiba	-2202	-6368	Tarija Department	48
+Bolivia	Warnes	-1752	-6317	Santa Cruz Department	48
+Bolivia	Vinto	-1739	-6632	Cochabamba	48
+Bolivia	Viloco	-1695	-6755	La Paz Department	48
+Bolivia	Villazon	-2209	-6559	Potosí Department	48
+Bolivia	Villa Yapacani	-1740	-6383	Santa Cruz Department	48
+Bolivia	Villamontes	-2126	-6347	Tarija Department	48
+Bolivia	Viacha	-1665	-6830	La Paz Department	48
+Bolivia	Vallegrande	-1849	-6411	Santa Cruz Department	48
+Bolivia	Uyuni	-2046	-6683	Potosí Department	48
+Bolivia	Urubicha	-1539	-6295	Santa Cruz Department	48
+Bolivia	Uncia	-1847	-6657	Potosí Department	48
+Bolivia	Tupiza	-2144	-6572	Potosí Department	48
+Bolivia	Trinidad	-1483	-6490	Beni Department	48
+Bolivia	Totoral	-1850	-6687	Oruro	48
+Bolivia	Totora	-1773	-6519	Cochabamba	48
+Bolivia	Eucaliptus	-1758	-6752	La Paz Department	48
+Bolivia	Tiquipaya	-1734	-6622	Cochabamba	48
+Bolivia	Tiahuanaco	-1655	-6868	La Paz Department	48
+Bolivia	Tarija	-2154	-6473	Tarija Department	48
+Bolivia	Tarata	-1761	-6602	Cochabamba	48
+Bolivia	Tarabuco	-1918	-6492	Chuquisaca Department	48
+Bolivia	Sucre	-1903	-6526	Chuquisaca Department	48
+Bolivia	Sorata	-1577	-6865	La Paz Department	48
+Bolivia	Sipe Sipe	-1745	-6636	Cochabamba	48
+Bolivia	Santivanez	-1755	-6625	Cochabamba	48
+Bolivia	El Torno	-1800	-6339	Santa Cruz Department	48
+Bolivia	Santa Rosa del Sara	-1711	-6360	Santa Cruz Department	48
+Bolivia	Santa Rosa de Yacuma	-1408	-6679	Beni Department	48
+Bolivia	Santa Rita	-1798	-6337	Santa Cruz Department	48
+Bolivia	Santa Cruz de la Sierra	-1779	-6318	Santa Cruz Department	48
+Bolivia	Santa Barbara	-2092	-6605	Potosí Department	48
+Bolivia	Santa Ana de Yacuma	-1374	-6543	Beni Department	48
+Bolivia	San Ramon	-1327	-6462	Beni Department	48
+Bolivia	San Pedro	-1624	-6885	La Paz Department	48
+Bolivia	San Pablo de Tiquina	-1622	-6884	La Paz Department	48
+Bolivia	San Julian	-1778	-6287	Santa Cruz Department	48
+Bolivia	San Juan del Surutu	-1748	-6370	Santa Cruz Department	48
+Bolivia	San Ignacio de Velasco	-1638	-6096	Santa Cruz Department	48
+Bolivia	San Ignacio de Moxo	-1499	-6564	Beni Department	48
+Bolivia	San Carlos	-1740	-6373	Santa Cruz Department	48
+Bolivia	Samaipata	-1818	-6388	Santa Cruz Department	48
+Bolivia	Sacaba	-1740	-6604	Cochabamba	48
+Bolivia	Rurrenabaque	-1444	-6753	Beni Department	48
+Bolivia	Riberalta	-1101	-6605	Beni Department	48
+Bolivia	Reyes	-1430	-6734	Beni Department	48
+Bolivia	Quime	-1698	-6722	La Paz Department	48
+Bolivia	Quillacollo	-1739	-6628	Cochabamba	48
+Bolivia	Punata	-1754	-6583	Cochabamba	48
+Bolivia	Puerto Pailas	-1767	-6279	Santa Cruz Department	48
+Bolivia	Puerto Villarroel	-1684	-6480	Cochabamba	48
+Bolivia	Pucarani	-1640	-6848	La Paz Department	48
+Bolivia	Potosi	-1958	-6575	Potosí Department	48
+Bolivia	Portachuelo	-1735	-6340	Santa Cruz Department	48
+Bolivia	Porco	-2105	-6643	Potosí Department	48
+Bolivia	Poopo	-1838	-6697	Oruro	48
+Bolivia	Paurito	-1788	-6294	Santa Cruz Department	48
+Bolivia	Patacamaya	-1724	-6791	La Paz Department	48
+Bolivia	Pailon	-1766	-6272	Santa Cruz Department	48
+Bolivia	Padilla	-1931	-6430	Chuquisaca Department	48
+Bolivia	Oruro	-1797	-6709	Oruro	48
+Bolivia	Okinawa Numero Uno	-1723	-6282	Santa Cruz Department	48
+Bolivia	Morochata	-1723	-6653	Cochabamba	48
+Bolivia	Montero	-1734	-6325	Santa Cruz Department	48
+Bolivia	Monteagudo	-1980	-6396	Chuquisaca Department	48
+Bolivia	Mocomoco	-1546	-6900	La Paz Department	48
+Bolivia	Mizque	-1794	-6534	Cochabamba	48
+Bolivia	Mineros	-1712	-6323	Santa Cruz Department	48
+Bolivia	Mecapaca	-1667	-6802	La Paz Department	48
+Bolivia	Mapiri	-1525	-6817	La Paz Department	48
+Bolivia	Mairana	-1812	-6396	Santa Cruz Department	48
+Bolivia	Machacamarca	-1817	-6702	Oruro	48
+Bolivia	Los Negros	-1773	-6343	Santa Cruz Department	48
+Bolivia	Llallagua	-1842	-6658	Potosí Department	48
+Bolivia	Limoncito	-1803	-6340	Santa Cruz Department	48
+Bolivia	La Paz	-1650	-6815	La Paz Department	48
+Bolivia	Laja	-1653	-6838	La Paz Department	48
+Bolivia	Lahuachaca	-1738	-6767	La Paz Department	48
+Bolivia	La Belgica	-1755	-6322	Santa Cruz Department	48
+Bolivia	Jorochito	-1806	-6343	Santa Cruz Department	48
+Bolivia	Ixiamas	-1377	-6813	La Paz Department	48
+Bolivia	Yumani	-1604	-6915	La Paz Department	48
+Bolivia	Irpa Irpa	-1772	-6627	Cochabamba	48
+Bolivia	Huatajata	-1621	-6870	La Paz Department	48
+Bolivia	Huarina	-1619	-6860	La Paz Department	48
+Bolivia	Huanuni	-1829	-6684	Oruro	48
+Bolivia	Guayaramerin	-1083	-6536	Beni Department	48
+Bolivia	Entre Rios	-2153	-6417	Tarija Department	48
+Bolivia	Curahuara de Carangas	-1784	-6841	Oruro	48
+Bolivia	Cotoca	-1782	-6305	Santa Cruz Department	48
+Bolivia	Santiago de Cotagaita	-2082	-6566	Potosí Department	48
+Bolivia	Coroico	-1619	-6773	La Paz Department	48
+Bolivia	Coripata	-1630	-6760	La Paz Department	48
+Bolivia	Copacabana	-1617	-6908	La Paz Department	48
+Bolivia	Concepcion	-1643	-6090	Santa Cruz Department	48
+Bolivia	Comarapa	-1792	-6453	Santa Cruz Department	48
+Bolivia	Campamento Colquiri	-1739	-6713	La Paz Department	48
+Bolivia	Colquechaca	-1870	-6600	Potosí Department	48
+Bolivia	Colomi	-1735	-6587	Cochabamba	48
+Bolivia	Colchani	-2030	-6693	Potosí Department	48
+Bolivia	Calchani	-1732	-6669	Cochabamba	48
+Bolivia	Colcapirhua	-1739	-6624	Cochabamba	48
+Bolivia	Cochabamba	-1738	-6616	Cochabamba	48
+Bolivia	Cobija	-1103	-6877	Pando	48
+Bolivia	Cliza	-1759	-6593	Cochabamba	48
+Bolivia	Chulumani	-1641	-6753	La Paz Department	48
+Bolivia	Chimore	-1699	-6515	Cochabamba	48
+Bolivia	Charagua	-1979	-6320	Santa Cruz Department	48
+Bolivia	Challapata	-1890	-6677	Oruro	48
+Bolivia	Caranavi	-1583	-6757	La Paz Department	48
+Bolivia	Capinota	-1771	-6626	Cochabamba	48
+Bolivia	Camiri	-2004	-6352	Santa Cruz Department	48
+Bolivia	Camargo	-2064	-6521	Chuquisaca Department	48
+Bolivia	Buena Vista	-1746	-6367	Santa Cruz Department	48
+Bolivia	Boyuibe	-2043	-6328	Santa Cruz Department	48
+Bolivia	Betanzos	-1955	-6545	Potosí Department	48
+Bolivia	Bermejo	-2273	-6434	Tarija Department	48
+Bolivia	Belen	-1737	-6755	La Paz Department	48
+Bolivia	Batallas	-1630	-6853	La Paz Department	48
+Bolivia	Atocha	-2094	-6622	Potosí Department	48
+Bolivia	Ascension	-1570	-6308	Santa Cruz Department	48
+Bolivia	Arani	-1757	-6577	Cochabamba	48
+Bolivia	Amarete	-1524	-6899	La Paz Department	48
+Bolivia	Aiquile	-1820	-6518	Cochabamba	48
+Bolivia	Achocalla	-1657	-6815	La Paz Department	48
+Bolivia	Achacachi	-1605	-6869	La Paz Department	48
+Bolivia	Abapo Viejo	-1889	-6338	Santa Cruz Department	48
+Bolivia	Canada Hornillos	-1769	-6514	Cochabamba	48
+Bolivia	Ascencion de Guarayos	-1589	-6319	Santa Cruz Department	48
+Bolivia	San Borja	-1485	-6675	Beni Department	48
+Bolivia	Okinawa Uno	-1722	-6290	Santa Cruz Department	48
+Bonaire, Saint Eustatius and Saba 	Upper Hell's Gate	1764	-6323	Saba	49
+Bonaire, Saint Eustatius and Saba 	Oranjestad	1748	-6299	Sint Eustatius	49
+Bonaire, Saint Eustatius and Saba 	Kralendijk	1215	-6827	Bonaire	49
+Bonaire, Saint Eustatius and Saba 	Golden Rock	1749	-6298	Sint Eustatius	49
+Bonaire, Saint Eustatius and Saba 	Dorp Tera Kora	1214	-6826	Bonaire	49
+Bonaire, Saint Eustatius and Saba 	Dorp Rincon	1224	-6833	Bonaire	49
+Bonaire, Saint Eustatius and Saba 	Dorp Nikiboko	1214	-6826	Bonaire	49
+Bonaire, Saint Eustatius and Saba 	Dorp Antriol	1217	-6827	Bonaire	49
+Bonaire, Saint Eustatius and Saba 	Belnem	1212	-6829	Bonaire	49
+Bosnia and Herzegovina	Zvornik	4439	1910	Srpska	36
+Bosnia and Herzegovina	Zivinice	4455	1737	Srpska	36
+Bosnia and Herzegovina	Zivinice	4445	1865	Federation of B&H	36
+Bosnia and Herzegovina	Zivinice	4496	1794	Srpska	36
+Bosnia and Herzegovina	Zepce	4443	1804	Federation of B&H	36
+Bosnia and Herzegovina	Zenica	4420	1790	Federation of B&H	36
+Bosnia and Herzegovina	Zeljezno Polje	4440	1794	Federation of B&H	36
+Bosnia and Herzegovina	Zboriste	4515	1602	Federation of B&H	36
+Bosnia and Herzegovina	Zavidovici	4445	1815	Federation of B&H	36
+Bosnia and Herzegovina	Zabrisce	4379	1694	Federation of B&H	36
+Bosnia and Herzegovina	Vukovije Donje	4446	1875	Federation of B&H	36
+Bosnia and Herzegovina	Vrnograc	4516	1595	Federation of B&H	36
+Bosnia and Herzegovina	Vozuca	4436	1835		36
+Bosnia and Herzegovina	Voljevac	4388	1766	Federation of B&H	36
+Bosnia and Herzegovina	Vogosca	4390	1834	Federation of B&H	36
+Bosnia and Herzegovina	Vlasenica	4418	1894	Srpska	36
+Bosnia and Herzegovina	Vitina	4324	1748	Federation of B&H	36
+Bosnia and Herzegovina	Vitez	4415	1779	Federation of B&H	36
+Bosnia and Herzegovina	Visoko	4399	1818	Federation of B&H	36
+Bosnia and Herzegovina	Visegrad	4378	1929	Srpska	36
+Bosnia and Herzegovina	Vidosi	4377	1703	Federation of B&H	36
+Bosnia and Herzegovina	Velika Socanica	4488	1792	Srpska	36
+Bosnia and Herzegovina	Velika Obarska	4480	1916	Srpska	36
+Bosnia and Herzegovina	Velika Kladusa	4518	1581	Federation of B&H	36
+Bosnia and Herzegovina	Velagici	4456	1673	Federation of B&H	36
+Bosnia and Herzegovina	Varoska Rijeka	4509	1602	Federation of B&H	36
+Bosnia and Herzegovina	Vares	4416	1833	Federation of B&H	36
+Bosnia and Herzegovina	Ustikolina	4358	1879	Federation of B&H	36
+Bosnia and Herzegovina	Ugljevik	4468	1903	Srpska	36
+Bosnia and Herzegovina	Tuzla	4454	1867	Federation of B&H	36
+Bosnia and Herzegovina	Turbe	4424	1757	Federation of B&H	36
+Bosnia and Herzegovina	Trzacka Rastela	4498	1578	Federation of B&H	36
+Bosnia and Herzegovina	Trstenci	4505	1780	Srpska	36
+Bosnia and Herzegovina	Trn	4486	1724	Srpska	36
+Bosnia and Herzegovina	Trebinje	4271	1834	Srpska	36
+Bosnia and Herzegovina	Travnik	4423	1767	Federation of B&H	36
+Bosnia and Herzegovina	Tojsici	4450	1879	Federation of B&H	36
+Bosnia and Herzegovina	Teslic	4461	1786	Srpska	36
+Bosnia and Herzegovina	Tesanj	4461	1799	Federation of B&H	36
+Bosnia and Herzegovina	Tasovcici	4311	1772	Federation of B&H	36
+Bosnia and Herzegovina	Svodna	4504	1654	Srpska	36
+Bosnia and Herzegovina	Sumatac	4510	1586	Federation of B&H	36
+Bosnia and Herzegovina	Suho Polje	4469	1911	Srpska	36
+Bosnia and Herzegovina	Sturlic	4506	1578	Federation of B&H	36
+Bosnia and Herzegovina	Stupari	4431	1868		36
+Bosnia and Herzegovina	Stolac	4308	1796	Federation of B&H	36
+Bosnia and Herzegovina	Stjepan-Polje	4472	1826	Federation of B&H	36
+Bosnia and Herzegovina	Stijena	4494	1602	Federation of B&H	36
+Bosnia and Herzegovina	Srebrenik	4471	1849	Federation of B&H	36
+Bosnia and Herzegovina	Srebrenica	4411	1930	Srpska	36
+Bosnia and Herzegovina	Srbac	4510	1752	Srpska	36
+Bosnia and Herzegovina	Solina	4456	1869	Federation of B&H	36
+Bosnia and Herzegovina	Sokolac	4394	1880	Srpska	36
+Bosnia and Herzegovina	Sladna	4473	1843	Federation of B&H	36
+Bosnia and Herzegovina	Knezevo	4449	1738	Srpska	36
+Bosnia and Herzegovina	Sipovo	4428	1709	Srpska	36
+Bosnia and Herzegovina	Serici	4447	1856	Federation of B&H	36
+Bosnia and Herzegovina	Sekovici	4430	1886	Srpska	36
+Bosnia and Herzegovina	Sarajevo	4385	1836	Federation of B&H	36
+Bosnia and Herzegovina	Sanski Most	4477	1667	Federation of B&H	36
+Bosnia and Herzegovina	Sanica	4461	1664	Federation of B&H	36
+Bosnia and Herzegovina	Rumboci	4383	1750	Federation of B&H	36
+Bosnia and Herzegovina	Rudo	4362	1937	Srpska	36
+Bosnia and Herzegovina	Rogatica	4380	1900	Srpska	36
+Bosnia and Herzegovina	Rodoc	4331	1780	Federation of B&H	36
+Bosnia and Herzegovina	Rosko Polje	4358	1717	Federation of B&H	36
+Bosnia and Herzegovina	Radisici	4322	1754	Federation of B&H	36
+Bosnia and Herzegovina	Puracic	4455	1848	Federation of B&H	36
+Bosnia and Herzegovina	Novi Travnik	4417	1766	Federation of B&H	36
+Bosnia and Herzegovina	Prozor	4382	1761	Federation of B&H	36
+Bosnia and Herzegovina	Prnjavor	4487	1766	Srpska	36
+Bosnia and Herzegovina	Prijedor	4498	1671	Srpska	36
+Bosnia and Herzegovina	Priboj	4460	1893	Srpska	36
+Bosnia and Herzegovina	Pribinic	4461	1769	Srpska	36
+Bosnia and Herzegovina	Potoci	4341	1788	Federation of B&H	36
+Bosnia and Herzegovina	Posusje	4347	1733	Federation of B&H	36
+Bosnia and Herzegovina	Popovi	4477	1929	Srpska	36
+Bosnia and Herzegovina	Polje-Bijela	4363	1797	Federation of B&H	36
+Bosnia and Herzegovina	Polje	4499	1796	Srpska	36
+Bosnia and Herzegovina	Pojezna	4484	1784	Srpska	36
+Bosnia and Herzegovina	Podzvizd	4517	1587	Federation of B&H	36
+Bosnia and Herzegovina	Podnovlje	4495	1812	Srpska	36
+Bosnia and Herzegovina	Podhum	4372	1700	Federation of B&H	36
+Bosnia and Herzegovina	Pocitelj	4313	1773	Federation of B&H	36
+Bosnia and Herzegovina	Petkovci	4447	1907	Srpska	36
+Bosnia and Herzegovina	Pecigrad	4505	1590	Federation of B&H	36
+Bosnia and Herzegovina	Peci	4463	1678	Federation of B&H	36
+Bosnia and Herzegovina	Pazaric	4379	1816	Federation of B&H	36
+Bosnia and Herzegovina	Patkovaca	4473	1923	Srpska	36
+Bosnia and Herzegovina	Pale	4382	1857	Srpska	36
+Bosnia and Herzegovina	Otoka	4496	1618	Federation of B&H	36
+Bosnia and Herzegovina	Ostrozac	4491	1594	Federation of B&H	36
+Bosnia and Herzegovina	Ostra Luka	4500	1858	Srpska	36
+Bosnia and Herzegovina	Osinja	4485	1787	Srpska	36
+Bosnia and Herzegovina	Orguz	4377	1686	Federation of B&H	36
+Bosnia and Herzegovina	Orasje	4503	1869	Federation of B&H	36
+Bosnia and Herzegovina	Orasac	4463	1607	Federation of B&H	36
+Bosnia and Herzegovina	Orahovica Donja	4465	1837	Federation of B&H	36
+Bosnia and Herzegovina	Omarska	4489	1690	Srpska	36
+Bosnia and Herzegovina	Olovo	4413	1858	Federation of B&H	36
+Bosnia and Herzegovina	Odzak	4502	1832	Federation of B&H	36
+Bosnia and Herzegovina	Obudovac	4495	1860	Srpska	36
+Bosnia and Herzegovina	Novi Seher	4451	1803	Federation of B&H	36
+Bosnia and Herzegovina	Nevesinje	4326	1811	Srpska	36
+Bosnia and Herzegovina	Neum	4292	1762	Federation of B&H	36
+Bosnia and Herzegovina	Mrkonjic Grad	4442	1708	Srpska	36
+Bosnia and Herzegovina	Mramor	4459	1856	Federation of B&H	36
+Bosnia and Herzegovina	Mostar	4334	1781	Federation of B&H	36
+Bosnia and Herzegovina	Miskovci	4500	1780	Srpska	36
+Bosnia and Herzegovina	Mionica	4487	1847	Federation of B&H	36
+Bosnia and Herzegovina	Milici	4417	1909	Srpska	36
+Bosnia and Herzegovina	Megugorje	4320	1768	Federation of B&H	36
+Bosnia and Herzegovina	Maslovare	4457	1753	Srpska	36
+Bosnia and Herzegovina	Maricka	4487	1686	Srpska	36
+Bosnia and Herzegovina	Mala Kladusa	4513	1585	Federation of B&H	36
+Bosnia and Herzegovina	Mahala	4401	1826	Federation of B&H	36
+Bosnia and Herzegovina	Maglajani	4495	1735	Srpska	36
+Bosnia and Herzegovina	Maglaj	4455	1810	Federation of B&H	36
+Bosnia and Herzegovina	Luzani Bosanski	4502	1799	Srpska	36
+Bosnia and Herzegovina	Lukavica	4476	1817	Federation of B&H	36
+Bosnia and Herzegovina	Lukavac	4454	1853	Federation of B&H	36
+Bosnia and Herzegovina	Lug	4499	1787	Srpska	36
+Bosnia and Herzegovina	Lopare	4463	1884	Srpska	36
+Bosnia and Herzegovina	Loncari	4494	1868	Srpska	36
+Bosnia and Herzegovina	Lokvine	4420	1786	Federation of B&H	36
+Bosnia and Herzegovina	Ljubuski	4320	1755	Federation of B&H	36
+Bosnia and Herzegovina	Ljubinje	4295	1809	Srpska	36
+Bosnia and Herzegovina	Livno	4383	1701	Federation of B&H	36
+Bosnia and Herzegovina	Siroki Brijeg	4338	1759	Federation of B&H	36
+Bosnia and Herzegovina	Laktasi	4491	1730	Srpska	36
+Bosnia and Herzegovina	Krupa na Vrbasu	4462	1714	Srpska	36
+Bosnia and Herzegovina	Kotor Varos	4462	1737	Srpska	36
+Bosnia and Herzegovina	Korovi	4507	1777	Srpska	36
+Bosnia and Herzegovina	Korace	4507	1793	Srpska	36
+Bosnia and Herzegovina	Kojcinovac	4469	1924	Srpska	36
+Bosnia and Herzegovina	Kocerin	4339	1749	Federation of B&H	36
+Bosnia and Herzegovina	Kobilja Glava	4388	1839	Federation of B&H	36
+Bosnia and Herzegovina	Kljuc	4453	1678	Federation of B&H	36
+Bosnia and Herzegovina	Kladanj	4423	1869	Federation of B&H	36
+Bosnia and Herzegovina	Kiseljak	4449	1857	Federation of B&H	36
+Bosnia and Herzegovina	Kiseljak	4394	1808	Federation of B&H	36
+Bosnia and Herzegovina	Karadaglije	4457	1802	Federation of B&H	36
+Bosnia and Herzegovina	Kalinovik	4350	1845	Srpska	36
+Bosnia and Herzegovina	Kalesija	4444	1891	Federation of B&H	36
+Bosnia and Herzegovina	Kakanj	4413	1812	Federation of B&H	36
+Bosnia and Herzegovina	Jezerski	4498	1609	Federation of B&H	36
+Bosnia and Herzegovina	Jezero	4435	1717	Srpska	36
+Bosnia and Herzegovina	Janja	4467	1925	Srpska	36
+Bosnia and Herzegovina	Jajce	4434	1727	Federation of B&H	36
+Bosnia and Herzegovina	Izacic	4487	1578	Federation of B&H	36
+Bosnia and Herzegovina	Ilijas	4395	1827	Federation of B&H	36
+Bosnia and Herzegovina	Ilidza	4383	1831	Federation of B&H	36
+Bosnia and Herzegovina	Han Pijesak	4408	1895	Srpska	36
+Bosnia and Herzegovina	Hadzici	4382	1821	Federation of B&H	36
+Bosnia and Herzegovina	Grude	4337	1741	Federation of B&H	36
+Bosnia and Herzegovina	Gromiljak	4397	1806	Federation of B&H	36
+Bosnia and Herzegovina	Gradacac	4488	1843	Federation of B&H	36
+Bosnia and Herzegovina	Gracanica	4470	1831	Federation of B&H	36
+Bosnia and Herzegovina	Gracanica	4373	1828	Federation of B&H	36
+Bosnia and Herzegovina	Gostovici	4441	1817	Federation of B&H	36
+Bosnia and Herzegovina	Gornji Vakuf	4394	1759	Federation of B&H	36
+Bosnia and Herzegovina	Gornji Smrtici	4499	1774	Srpska	36
+Bosnia and Herzegovina	Gornji Detlak	4491	1782	Srpska	36
+Bosnia and Herzegovina	Gornje Zivinice	4443	1862	Federation of B&H	36
+Bosnia and Herzegovina	Gornje Mostre	4402	1815	Federation of B&H	36
+Bosnia and Herzegovina	Gornja Tuzla	4456	1876	Federation of B&H	36
+Bosnia and Herzegovina	Gornja Koprivna	4501	1595	Federation of B&H	36
+Bosnia and Herzegovina	Gorica	4342	1728	Federation of B&H	36
+Bosnia and Herzegovina	Gorazde	4367	1898	Federation of B&H	36
+Bosnia and Herzegovina	Gnojnica	4462	1845	Federation of B&H	36
+Bosnia and Herzegovina	Glamoc	4405	1685	Federation of B&H	36
+Bosnia and Herzegovina	Gacko	4317	1854	Srpska	36
+Bosnia and Herzegovina	Fojnica	4396	1790	Federation of B&H	36
+Bosnia and Herzegovina	Foca	4351	1878	Srpska	36
+Bosnia and Herzegovina	Tomislavgrad	4372	1723	Federation of B&H	36
+Bosnia and Herzegovina	Dubravica	4444	1812	Federation of B&H	36
+Bosnia and Herzegovina	Dubrave Gornje	4447	1873	Federation of B&H	36
+Bosnia and Herzegovina	Dubrave Donje	4448	1870	Federation of B&H	36
+Bosnia and Herzegovina	Drvar	4437	1638	Federation of B&H	36
+Bosnia and Herzegovina	Drinovci	4335	1733	Federation of B&H	36
+Bosnia and Herzegovina	Donji Zabar	4494	1865	Srpska	36
+Bosnia and Herzegovina	Donji Vakuf	4414	1740	Federation of B&H	36
+Bosnia and Herzegovina	Donji Smrtici	4497	1776	Srpska	36
+Bosnia and Herzegovina	Donja Medida	4480	1840	Federation of B&H	36
+Bosnia and Herzegovina	Donja Mahala	4504	1867	Federation of B&H	36
+Bosnia and Herzegovina	Donja Lupljanica	4491	1786	Srpska	36
+Bosnia and Herzegovina	Donja Dubica	4508	1841	Federation of B&H	36
+Bosnia and Herzegovina	Dobrljin	4515	1648	Srpska	36
+Bosnia and Herzegovina	Dobrinje	4405	1812	Federation of B&H	36
+Bosnia and Herzegovina	Doboj	4473	1809	Srpska	36
+Bosnia and Herzegovina	Divicani	4437	1733	Federation of B&H	36
+Bosnia and Herzegovina	Devetak	4455	1846	Federation of B&H	36
+Bosnia and Herzegovina	Derventa	4498	1791	Srpska	36
+Bosnia and Herzegovina	Crnca	4483	1791	Srpska	36
+Bosnia and Herzegovina	Citluk	4323	1770	Federation of B&H	36
+Bosnia and Herzegovina	Cim	4335	1778	Federation of B&H	36
+Bosnia and Herzegovina	Cerani	4488	1786	Srpska	36
+Bosnia and Herzegovina	Cecava	4468	1776	Srpska	36
+Bosnia and Herzegovina	Cazin	4497	1594	Federation of B&H	36
+Bosnia and Herzegovina	Capljina	4312	1768	Federation of B&H	36
+Bosnia and Herzegovina	Cajnice	4356	1907	Srpska	36
+Bosnia and Herzegovina	Buzim	4505	1603	Federation of B&H	36
+Bosnia and Herzegovina	Busovaca	4410	1788	Federation of B&H	36
+Bosnia and Herzegovina	Bugojno	4406	1745	Federation of B&H	36
+Bosnia and Herzegovina	Bronzani Majdan	4479	1694	Srpska	36
+Bosnia and Herzegovina	Brka	4483	1872	Brčko	36
+Bosnia and Herzegovina	Brcko	4487	1882	Brčko	36
+Bosnia and Herzegovina	Bratunac	4418	1933	Srpska	36
+Bosnia and Herzegovina	Bosansko Grahovo	4418	1636	Federation of B&H	36
+Bosnia and Herzegovina	Samac	4506	1847	Srpska	36
+Bosnia and Herzegovina	Novi Grad	4505	1638	Srpska	36
+Bosnia and Herzegovina	Bosanski Kobas	4510	1773	Srpska	36
+Bosnia and Herzegovina	Brod	4514	1799	Srpska	36
+Bosnia and Herzegovina	Bosanska Krupa	4488	1615	Federation of B&H	36
+Bosnia and Herzegovina	Kostajnica	4522	1654	Srpska	36
+Bosnia and Herzegovina	Gradiska	4514	1725	Srpska	36
+Bosnia and Herzegovina	Kozarska Dubica	4518	1681	Srpska	36
+Bosnia and Herzegovina	Blatnica	4449	1782	Srpska	36
+Bosnia and Herzegovina	Blagaj	4326	1789	Federation of B&H	36
+Bosnia and Herzegovina	Bileca	4288	1843	Srpska	36
+Bosnia and Herzegovina	Bila	4378	1693	Federation of B&H	36
+Bosnia and Herzegovina	Bijeljina	4476	1921	Srpska	36
+Bosnia and Herzegovina	Bihac	4482	1587	Federation of B&H	36
+Bosnia and Herzegovina	Banovici	4441	1853	Federation of B&H	36
+Bosnia and Herzegovina	Banja Luka	4478	1721	Srpska	36
+Bosnia and Herzegovina	Balatun	4486	1934	Srpska	36
+Bosnia and Herzegovina	Koran	4381	1857	Srpska	36
+Bosnia and Herzegovina	Jelah	4465	1796	Federation of B&H	36
+Bosnia and Herzegovina	Stanari	4474	1783	Srpska	36
+Bosnia and Herzegovina	Podbrdo	4444	1701	Srpska	36
+Bosnia and Herzegovina	Malesici	4474	1827	Federation of B&H	36
+Bosnia and Herzegovina	Svojat	4440	1874		36
+Bosnia and Herzegovina	Dvorovi	4481	1926	Srpska	36
+Bosnia and Herzegovina	Karakaj	4441	1912	Srpska	36
+Bosnia and Herzegovina	Knezica	4511	1668	Srpska	36
+Bosnia and Herzegovina	Pjanici	4499	1582	Federation of B&H	36
+Bosnia and Herzegovina	Polje	4388	1807	Federation of B&H	36
+Bosnia and Herzegovina	Ilici	4335	1777	Federation of B&H	36
+Bosnia and Herzegovina	Careva Cuprija	4427	1843		36
+Bosnia and Herzegovina	Starcevica	4476	1721	Srpska	36
+Bosnia and Herzegovina	Celinac	4472	1732	Srpska	36
+Bosnia and Herzegovina	Jezero	4486	1739	Srpska	36
+Bosnia and Herzegovina	Hiseti	4476	1718	Srpska	36
+Bosnia and Herzegovina	Piskavica	4487	1697	Srpska	36
+Bosnia and Herzegovina	Lamovita	4492	1690	Srpska	36
+Bosnia and Herzegovina	Tetima	4495	1792	Srpska	36
+Bosnia and Herzegovina	Susnjari	4497	1798	Srpska	36
+Bosnia and Herzegovina	Tesanjka	4467	1801	Federation of B&H	36
+Bosnia and Herzegovina	Kovaci	4445	1821	Federation of B&H	36
+Bosnia and Herzegovina	Lijesnica	4449	1808	Federation of B&H	36
+Bosnia and Herzegovina	Ostojicevo	4486	1923	Srpska	36
+Bosnia and Herzegovina	Coralici	4501	1587	Federation of B&H	36
+Bosnia and Herzegovina	Crnici	4313	1786	Federation of B&H	36
+Bosnia and Herzegovina	Barice	4454	1848	Federation of B&H	36
+Bosnia and Herzegovina	Hotonj	4389	1838	Federation of B&H	36
+Bosnia and Herzegovina	Skokovi	4503	1591	Federation of B&H	36
+Bosnia and Herzegovina	Kongora	4337	1735	Federation of B&H	36
+Bosnia and Herzegovina	Dreznica	4353	1728	Federation of B&H	36
+Bosnia and Herzegovina	Smricani	4377	1700	Federation of B&H	36
+Bosnia and Herzegovina	Kacuni	4406	1794	Federation of B&H	36
+Bosnia and Herzegovina	Pajic Polje	4398	1753	Federation of B&H	36
+Bosnia and Herzegovina	Gornja Breza	4404	1825	Federation of B&H	36
+Bosnia and Herzegovina	Todorovo	4509	1593	Federation of B&H	36
+Bosnia and Herzegovina	Brodac-Gornji	4486	1926	Srpska	36
+Bosnia and Herzegovina	Konjic	4365	1796	Federation of B&H	36
+Bosnia and Herzegovina	Jablanica	4366	1776	Federation of B&H	36
+Bosnia and Herzegovina	Bijela	4361	1795	Federation of B&H	36
+Bosnia and Herzegovina	Mejdan - Obilicevo	4476	1719	Srpska	36
+Bosnia and Herzegovina	Modrica	4496	1830	Srpska	36
+Bosnia and Herzegovina	Peceneg Ilova	4497	1770	Srpska	36
+Botswana	Werda	-2527	2328	Kgalagadi	69
+Botswana	Tshane	-2403	2190	Kgalagadi	69
+Botswana	Tshabong	-2605	2245	Kgalagadi	69
+Botswana	Tsau	-2016	2246	North-West	69
+Botswana	Toteng	-2038	2295		69
+Botswana	Tonota	-2144	2746	Central	69
+Botswana	Tlokweng	-2467	2597	South-East	69
+Botswana	Tlhareselele	-2551	2564	Ngwaketsi	69
+Botswana	Thamaga	-2467	2554	Kweneng	69
+Botswana	Tamasane	-2242	2740	Central	69
+Botswana	Sua	-2005	2620	Central	69
+Botswana	Shoshong	-2304	2651	Central	69
+Botswana	Shakgwe	-2311	2715	Central	69
+Botswana	Shakawe	-1837	2184	North-West	69
+Botswana	Serowe	-2239	2671	Central	69
+Botswana	Selebi-Phikwe	-2198	2784	Selibe Phikwe	69
+Botswana	Sehithwa	-2047	2272	North-West	69
+Botswana	Sefophe	-2218	2797	Central	69
+Botswana	Sebina	-2083	2722	North-East	69
+Botswana	Ratholo	-2272	2757	Central	69
+Botswana	Ramotswa	-2487	2587	South-East	69
+Botswana	Ramokgonami	-2286	2742	Central	69
+Botswana	Pilikwe	-2280	2719	Central	69
+Botswana	Pilane	-2440	2608	Kgatleng	69
+Botswana	Pandamatenga	-1853	2563	North-West	69
+Botswana	Palapye	-2255	2713	Central	69
+Botswana	Otse	-2502	2573	South-East	69
+Botswana	Orapa	-2131	2538	Central	69
+Botswana	Nokaneng	-1967	2227	North-West	69
+Botswana	Nata	-2022	2618	Central	69
+Botswana	Mosopa	-2477	2542	Ngwaketsi	69
+Botswana	Mosetse	-2075	2665	Central	69
+Botswana	Moremi	-2257	2745	Central	69
+Botswana	Mopipi	-2118	2488	Central	69
+Botswana	Mookane	-2369	2666	Central	69
+Botswana	Maunatlala	-2260	2763	Central	69
+Botswana	Molepolole	-2441	2550	Kweneng	69
+Botswana	Makobeng	-2300	2767	Central	69
+Botswana	Mogapinyana	-2237	2759	Central	69
+Botswana	Moijabana	-2263	2641	Central	69
+Botswana	Mogoditshane	-2463	2587	Kweneng	69
+Botswana	Mogapi	-2232	2783	Central	69
+Botswana	Mochudi	-2442	2615	Kgatleng	69
+Botswana	Mmathubudukwane	-2460	2643	Kgatleng	69
+Botswana	Maun	-1998	2342	North-West	69
+Botswana	Mathakola	-2272	2731	Central	69
+Botswana	Mathathane	-2227	2875	Central	69
+Botswana	Mathambgwane	-2099	2733	Central	69
+Botswana	Masunga	-2062	2745	North-East	69
+Botswana	Manyana	-2477	2559	Ngwaketsi	69
+Botswana	Malaka	-2262	2733	Central	69
+Botswana	Makwata	-2328	2730	Central	69
+Botswana	Makoba	-2348	2712		69
+Botswana	Makaleng	-2080	2727	North-East	69
+Botswana	Mahalapye	-2310	2681	Central	69
+Botswana	Magothla	-2357	2700		69
+Botswana	Machaneng	-2319	2749	Central	69
+Botswana	Mabuli	-2576	2456		69
+Botswana	Maapi	-2276	2735	Central	69
+Botswana	Lotlhakane	-2509	2546	Ngwaketsi	69
+Botswana	Lokwabe	-2417	2183		69
+Botswana	Lobatse	-2522	2568	Lobatse	69
+Botswana	Letlhakeng	-2409	2503	Kweneng	69
+Botswana	Letlhakane	-2141	2559	Central	69
+Botswana	Lenchwe Le Tau	-2438	2585	Kweneng	69
+Botswana	Lehututu	-2392	2183	Kgalagadi	69
+Botswana	Letsheng	-2266	2722	Central	69
+Botswana	Kurametsi	-2340	2707		69
+Botswana	Kuli	-2305	2007	Ghanzi	69
+Botswana	Kopong	-2448	2588	South-East	69
+Botswana	Khuis	-2665	2184		69
+Botswana	Khudumelapye	-2388	2475	Kweneng	69
+Botswana	Xumo	-2117	2458	Central	69
+Botswana	Khakhea	-2469	2349	Ngwaketsi	69
+Botswana	Kavimba	-1808	2458	Chobe	69
+Botswana	Kasane	-1780	2516	Chobe	69
+Botswana	Kanye	-2497	2533	Ngwaketsi	69
+Botswana	Kang	-2368	2279	Kgalagadi	69
+Botswana	Kalamare	-2293	2657	Central	69
+Botswana	Kalakamate	-2059	2731	North-East	69
+Botswana	Kachikau	-1816	2450	Chobe	69
+Botswana	Janeng	-2542	2555	South-East	69
+Botswana	Hukuntsi	-2400	2178	Kgalagadi	69
+Botswana	Gweta	-2018	2523	Central	69
+Botswana	Gobojango	-2183	2873	Central	69
+Botswana	Ghanzi	-2170	2165	Ghanzi	69
+Botswana	Gaborone	-2465	2591	Gaborone	69
+Botswana	Gabane	-2467	2578	Kweneng	69
+Botswana	Francistown	-2117	2751	City of Francistown	69
+Botswana	Dutlwe	-2398	2390	Kweneng	69
+Botswana	Dukwe	-2058	2642	North-East	69
+Botswana	Dekar	-2153	2193	Ghanzi	69
+Botswana	Botlhapatlou	-2403	2549	Kweneng	69
+Botswana	Bonwapitse	-2304	2664	Central	69
+Botswana	Bokspits	-2690	2070		70
+Botswana	Bokaa	-2445	2602	Kgatleng	69
+Botswana	Bobonong	-2197	2844	Central	69
+Botswana	Boatlaname	-2360	2583		69
+Botswana	Mmokolodi	-2470	2580	Kweneng	69
+Botswana	Gaphatshwe	-2457	2583	Kweneng	69
+Botswana	Mononyane	-2454	2577	Kweneng	69
+Botswana	Galekgatshwane	-2452	2581	Kweneng	69
+Botswana	Metsemotlhaba	-2455	2580	Kweneng	69
+Botswana	Kgaphamadi	-2454	2593	Kweneng	69
+Botswana	Mmopone	-2457	2587	Kweneng	69
+Botswana	Dumadumana	-2459	2587	Kweneng	69
+Botswana	Nkoyaphiri	-2463	2583	Kweneng	69
+Botswana	Maitengwe	-2013	2721	North-East	69
+Botswana	Tutume	-2049	2703	Central	69
+Botswana	Artesia	-2401	2632	Kgatleng	69
+Botswana	Mmathete	-2532	2527	Ngwaketsi	69
+Botswana	Good Hope	-2547	2544	Ngwaketsi	69
+Botswana	Kumakwane	-2466	2570	Kweneng	69
+Botswana	Mmankgodi	-2473	2565	Kweneng	69
+Botswana	Chadibe	-2107	2735	Central	69
+Botswana	Shashe Mooke	-2119	2738	Central	69
+Botswana	Tsetsebjwe	-2242	2840	Central	69
+Botswana	Sefhare	-2303	2747	Central	69
+Botswana	Lentsweletau	-2425	2585	Kweneng	69
+Botswana	Siviya	-2086	2767	North-East	69
+Botswana	Jwaneng	-2460	2473	Jwaneng	69
+Botswana	Charles Hill	-2228	2009	Ghanzi	69
+Botswana	Tati Siding	-2127	2749	North-East	69
+Botswana	Oodi	-2457	2603	South-East	69
+Botswana	Gumare	-1937	2216	North-West	69
+Botswana	Sese	-2466	2481	Ngwaketsi	69
+Botswana	Borolong	-2110	2734	Central	69
+Botswana	Ncojane	-2313	2030	Ghanzi	69
+Botswana	Salajwe	-2370	2472	Kweneng	69
+Botswana	Rasesa	-2437	2607	Kgatleng	69
+Botswana	Mathangwane	-2100	2733	Central	69
+Botswana	Morwa	-2444	2607	Kgatleng	69
+Botswana	Lerala	-2279	2777	Central	69
+Botswana	Sowa	-2056	2622	Sowa Town	69
+Botswana	Mmadinare	-2188	2775	Central	69
+Botswana	Ramotswa Station/Taung	-2498	2568	South-East	69
+Botswana	Kgomokasitwa	-2509	2562	Ngwaketsi	69
+Botswana	Lorolwana	-2533	2449	Ngwaketsi	69
+Botswana	Pitseng	-2469	2505	Ngwaketsi	69
+British Indian Ocean Territory	Downtown	-726	7238		185
+British Indian Ocean Territory	Seabreeze village	-729	7238		185
+British Virgin Islands	Spanish Town	1845	-6443		386
+British Virgin Islands	Road Town	1843	-6462		386
+Brunei	Tutong	480	11465	Tutong	47
+Brunei	Seria	461	11432	Belait	47
+Brunei	Kampung Panaga	461	11430	Belait	47
+Brunei	Muara	503	11507	Brunei-Muara District	47
+Brunei	Kampung Labi	439	11446	Belait	47
+Brunei	Kuala Belait	458	11423	Belait	47
+Brunei	Kampung Tanah Jambu	499	11500	Brunei-Muara District	47
+Brunei	Telisai	474	11456	Tutong	47
+Brunei	Telamba	473	11457	Tutong	47
+Brunei	Kampung Tanjong Nangka	488	11483	Brunei-Muara District	47
+Brunei	Liang	468	11450	Belait	47
+Brunei	Sungai Hanching	497	11498	Brunei-Muara District	47
+Brunei	Subok	489	11497	Brunei-Muara District	47
+Brunei	Kampong Sinaut	482	11475		47
+Brunei	Sinarubai	484	11487	Brunei-Muara District	47
+Brunei	Serasa	502	11506	Brunei-Muara District	47
+Brunei	Sengkurong	488	11483	Brunei-Muara District	47
+Brunei	Kampung Selayun	490	11485	Brunei-Muara District	47
+Brunei	Sengkarai	480	11465	Tutong	47
+Brunei	Salambigar	498	11499	Brunei-Muara District	47
+Brunei	Kampung Rimba	494	11491	Brunei-Muara District	47
+Brunei	Rambai	464	11465	Tutong	47
+Brunei	Kampong Meragang	493	11492		47
+Brunei	Kampung Peninjau	494	11484	Brunei-Muara District	47
+Brunei	Penanjong	484	11468	Tutong	47
+Brunei	Pengkalan Batu	478	11483		47
+Brunei	Kampong Pangkalan Mau	476	11474	Tutong	47
+Brunei	Perumahan Negara Panchor	497	11502		47
+Brunei	Pad Nunok	472	11473	Tutong	47
+Brunei	Kampong Mulaut	487	11483		47
+Brunei	Mentiri	497	11502	Brunei-Muara District	47
+Brunei	Kampung Mata-Mata	490	11490	Brunei-Muara District	47
+Brunei	Madewa	486	11490		47
+Brunei	Lumapas	485	11492		47
+Brunei	Kampung Lugu	487	11480	Brunei-Muara District	47
+Brunei	Kampong Luagan Dudok	482	11473	Tutong	47
+Brunei	Lamunin	468	11472	Tutong	47
+Brunei	Kampong Lambak A	497	11494	Brunei-Muara District	47
+Brunei	Kupang	484	11479	Tutong	47
+Brunei	Kota Batu	488	11495		47
+Brunei	Kiudang	475	11473	Tutong	47
+Brunei	Kampong Kiajong	489	11492	Brunei-Muara District	47
+Brunei	Keriam	482	11469	Tutong	47
+Brunei	Kampong Kebia	477	11475	Tutong	47
+Brunei	Katok	492	11489	Brunei-Muara District	47
+Brunei	Kapok	502	11505	Brunei-Muara District	47
+Brunei	Junjongan	481	11485	Brunei-Muara District	47
+Brunei	Kampung Jerudong	493	11483	Brunei-Muara District	47
+Brunei	Kampung Pangkalan Gadong	491	11491	Brunei-Muara District	47
+Brunei	Kampong Burong Pingai Berakas	493	11493	Brunei-Muara District	47
+Brunei	Bukit Panggal	483	11473	Tutong	47
+Brunei	Kampong Birau	478	11475	Tutong	47
+Brunei	Kampong Bintauran	488	11474		47
+Brunei	Kampung Beribi	488	11489	Brunei-Muara District	47
+Brunei	Batu Marang	498	11504		47
+Brunei	Bangar	471	11507	Temburong	47
+Brunei	Bandar Seri Begawan	489	11494	Brunei-Muara District	47
+Brunei	Kulapis	485	11482	Brunei-Muara District	47
+Brunei	Kampung Sungai Teraban	458	11418	Belait	47
+Brunei	Kampong Ayer	488	11494	Brunei-Muara District	47
+Brunei	Kampung Sungai Kelugos	481	11476	Brunei-Muara District	47
+Brunei	Bukit Bendera	481	11466	Tutong	47
+Brunei	Kampung Batang Mitus	475	11476	Brunei-Muara District	47
+Bulgaria	Beloslav	4319	2770	Varna	41
+Bulgaria	Zlatograd	4138	2510	Smolyan	41
+Bulgaria	Zlatitsa	4272	2413	Sofia	41
+Bulgaria	Zlataritsa	4305	2590	Veliko Tarnovo	41
+Bulgaria	Zemen	4248	2275	Pernik	41
+Bulgaria	Zavet	4376	2668	Razgrad	41
+Bulgaria	Yasenovo	4268	2525	Stara Zagora	41
+Bulgaria	Yambol	4248	2650	Yambol	41
+Bulgaria	Yakoruda	4203	2368	Blagoevgrad	41
+Bulgaria	Yakimovo	4363	2335	Montana	41
+Bulgaria	Yablanitsa	4303	2410	Lovech	41
+Bulgaria	Varshets	4319	2329	Montana	41
+Bulgaria	Varbitsa	4300	2663	Shumen	41
+Bulgaria	Valchidol	4340	2755	Varna	41
+Bulgaria	Valchedram	4369	2345	Montana	41
+Bulgaria	Vratsa	4321	2356	Vratsa	41
+Bulgaria	Voynegovtsi	4280	2342	Sofia-Capital	41
+Bulgaria	Sveti Vlas	4271	2776	Burgas	41
+Bulgaria	Vinograd	4333	2583	Veliko Tarnovo	41
+Bulgaria	Vidin	4399	2288	Vidin	41
+Bulgaria	Vetrino	4332	2743	Varna	41
+Bulgaria	Vetovo	4370	2627	Ruse	41
+Bulgaria	Venets	4355	2693	Shumen	41
+Bulgaria	Velingrad	4203	2399	Pazardzhik	41
+Bulgaria	Veliko Turnovo	4308	2563	Veliko Tarnovo	41
+Bulgaria	Varna	4322	2791	Varna	41
+Bulgaria	Ugarchin	4310	2442	Lovech	41
+Bulgaria	Tvarditsa	4270	2590	Sliven	41
+Bulgaria	Tutrakan	4405	2661	Silistra	41
+Bulgaria	Targovishte	4325	2657	Targovishte	41
+Bulgaria	Tuhovishta	4150	2404	Blagoevgrad	41
+Bulgaria	Tsenovo	4354	2566	Ruse	41
+Bulgaria	Tryavna	4287	2550	Gabrovo	41
+Bulgaria	Tran	4284	2265	Pernik	41
+Bulgaria	Troyan	4289	2472	Lovech	41
+Bulgaria	Topolovo	4190	2500	Plovdiv	41
+Bulgaria	Topolovgrad	4208	2633	Haskovo	41
+Bulgaria	Dobrich	4356	2783	Dobrich	41
+Bulgaria	Teteven	4292	2427	Lovech	41
+Bulgaria	Tervel	4375	2741	Dobrich	41
+Bulgaria	Batanovtsi	4260	2296	Pernik	41
+Bulgaria	Svoge	4297	2335	Sofia	41
+Bulgaria	Svishtov	4362	2535	Veliko Tarnovo	41
+Bulgaria	Svilengrad	4177	2620	Haskovo	41
+Bulgaria	Svetovrachane	4278	2339	Sofia-Capital	41
+Bulgaria	Suvorovo	4333	2760	Varna	41
+Bulgaria	Sarnitsa	4174	2402	Pazardzhik	41
+Bulgaria	Sungurlare	4277	2678	Burgas	41
+Bulgaria	Suhindol	4319	2518	Veliko Tarnovo	41
+Bulgaria	Saedinenie	4227	2455	Plovdiv	41
+Bulgaria	Strumyani	4163	2320	Blagoevgrad	41
+Bulgaria	Strelcha	4250	2432	Pazardzhik	41
+Bulgaria	Strazhitsa	4323	2597	Veliko Tarnovo	41
+Bulgaria	Straldzha	4260	2668	Yambol	41
+Bulgaria	Stara Zagora	4243	2564	Stara Zagora	41
+Bulgaria	Stara Kresna	4180	2318	Blagoevgrad	41
+Bulgaria	Dupnitsa	4226	2312	Kyustendil	41
+Bulgaria	Stambolovo	4177	2565	Haskovo	41
+Bulgaria	Stamboliyski	4213	2453	Plovdiv	41
+Bulgaria	Sozopol	4242	2770	Burgas	41
+Bulgaria	Sofia	4270	2332	Sofia-Capital	41
+Bulgaria	Smyadovo	4307	2702	Shumen	41
+Bulgaria	Smolyan	4157	2471	Smolyan	41
+Bulgaria	Slivo Pole	4394	2620	Ruse	41
+Bulgaria	Slivnitsa	4285	2304	Sofia	41
+Bulgaria	Sliven	4269	2633	Sliven	41
+Bulgaria	Slavyanovo	4347	2487	Pleven	41
+Bulgaria	Skobelevo	4268	2520	Stara Zagora	41
+Bulgaria	Sitovo	4403	2702	Silistra	41
+Bulgaria	Simitli	4188	2312	Blagoevgrad	41
+Bulgaria	Simeonovgrad	4203	2583	Haskovo	41
+Bulgaria	Silistra	4412	2726	Silistra	41
+Bulgaria	Shumen	4327	2692	Shumen	41
+Bulgaria	Shipka	4271	2534	Stara Zagora	41
+Bulgaria	Sheynovo	4268	2532	Stara Zagora	41
+Bulgaria	Shabla	4354	2853	Dobrich	41
+Bulgaria	Sevlievo	4302	2510	Gabrovo	41
+Bulgaria	Seslavtsi	4278	2352	Sofia-Capital	41
+Bulgaria	Septemvri	4222	2412	Pazardzhik	41
+Bulgaria	Senovo	4365	2637	Ruse	41
+Bulgaria	Satovcha	4162	2398	Blagoevgrad	41
+Bulgaria	Sarafovo	4256	2752	Burgas	41
+Bulgaria	Sapareva Banya	4229	2326	Kyustendil	41
+Bulgaria	Sandanski	4157	2328	Blagoevgrad	41
+Bulgaria	Samuil	4352	2675	Razgrad	41
+Bulgaria	Samokov	4234	2356	Sofia	41
+Bulgaria	Sadovo	4213	2494	Plovdiv	41
+Bulgaria	Ruzhintsi	4362	2283	Vidin	41
+Bulgaria	Ruse	4385	2595	Ruse	41
+Bulgaria	Ruen	4280	2728	Burgas	41
+Bulgaria	Rudozem	4149	2485	Smolyan	41
+Bulgaria	Roman	4315	2392	Vratsa	41
+Bulgaria	Rila	4213	2313	Kyustendil	41
+Bulgaria	Razlog	4189	2347	Blagoevgrad	41
+Bulgaria	Razgrad	4353	2652	Razgrad	41
+Bulgaria	Ravda	4264	2768	Burgas	41
+Bulgaria	Rakovski	4229	2497	Plovdiv	41
+Bulgaria	Rakitovo	4199	2409	Pazardzhik	41
+Bulgaria	Radomir	4255	2297	Pernik	41
+Bulgaria	Radnevo	4230	2593	Stara Zagora	41
+Bulgaria	Parvomaytsi	4315	2565	Veliko Tarnovo	41
+Bulgaria	Parvomay	4210	2522	Plovdiv	41
+Bulgaria	Provadia	4318	2743	Varna	41
+Bulgaria	Primorsko	4227	2776	Burgas	41
+Bulgaria	Veliki Preslav	4317	2682	Shumen	41
+Bulgaria	Pravets	4289	2392	Sofia	41
+Bulgaria	Porominovo	4208	2309	Kyustendil	41
+Bulgaria	Pordim	4338	2485	Pleven	41
+Bulgaria	Popovo	4335	2623	Targovishte	41
+Bulgaria	Pomorie	4256	2763	Burgas	41
+Bulgaria	Polski Trambesh	4337	2564	Veliko Tarnovo	41
+Bulgaria	Polkovnik Zhelyazovo	4146	2568	Kardzhali	41
+Bulgaria	Podgumer	4280	2340	Sofia-Capital	41
+Bulgaria	Plovdiv	4215	2475	Plovdiv	41
+Bulgaria	Pliska	4337	2712	Shumen	41
+Bulgaria	Pleven	4342	2462	Pleven	41
+Bulgaria	Pirdop	4270	2418	Sofia	41
+Bulgaria	Petrich	4140	2321	Blagoevgrad	41
+Bulgaria	Peshtera	4203	2430	Pazardzhik	41
+Bulgaria	Perushtitsa	4205	2455	Plovdiv	41
+Bulgaria	Pernik	4260	2303	Pernik	41
+Bulgaria	Iskar	4346	2426	Pleven	41
+Bulgaria	Pazardzhik	4220	2433	Pazardzhik	41
+Bulgaria	Pavlikeni	4324	2532	Veliko Tarnovo	41
+Bulgaria	Pavel Banya	4260	2520	Stara Zagora	41
+Bulgaria	Panagyurishte	4250	2419	Pazardzhik	41
+Bulgaria	Oryahovo	4374	2396	Vratsa	41
+Bulgaria	Opan	4222	2570	Stara Zagora	41
+Bulgaria	Opaka	4345	2617	Targovishte	41
+Bulgaria	Omurtag	4310	2642	Targovishte	41
+Bulgaria	Obzor	4282	2788	Burgas	41
+Bulgaria	Novo Selo	4416	2278	Vidin	41
+Bulgaria	Novi Pazar	4335	2720	Shumen	41
+Bulgaria	Nova Zagora	4248	2602	Sliven	41
+Bulgaria	Nikopol	4371	2490	Pleven	41
+Bulgaria	Nikola-Kozlevo	4357	2723	Shumen	41
+Bulgaria	Nikolaevo	4263	2580	Stara Zagora	41
+Bulgaria	Nevestino	4225	2285	Kyustendil	41
+Bulgaria	Nesebar	4266	2774	Burgas	41
+Bulgaria	Negovan	4277	2340	Sofia-Capital	41
+Bulgaria	Nedelino	4146	2508	Smolyan	41
+Bulgaria	Rupite	4144	2324	Blagoevgrad	41
+Bulgaria	Maglizh	4260	2555	Stara Zagora	41
+Bulgaria	Mizia	4369	2385	Vratsa	41
+Bulgaria	Mirkovo	4270	2398	Sofia	41
+Bulgaria	Mineralni Bani	4192	2535	Haskovo	41
+Bulgaria	Montana	4341	2322	Montana	41
+Bulgaria	Tsarevo	4217	2785	Burgas	41
+Bulgaria	Mezdra	4315	2370	Vratsa	41
+Bulgaria	Medkovets	4362	2317	Montana	41
+Bulgaria	Malko Tarnovo	4198	2752	Burgas	41
+Bulgaria	Makresh	4377	2266	Vidin	41
+Bulgaria	Madzharovo	4163	2586	Haskovo	41
+Bulgaria	Madara	4328	2710	Shumen	41
+Bulgaria	Madan	4150	2494	Smolyan	41
+Bulgaria	Lyubimets	4184	2608	Haskovo	41
+Bulgaria	Lyaskovets	4311	2573	Veliko Tarnovo	41
+Bulgaria	Lukovit	4320	2417	Lovech	41
+Bulgaria	Laki	4185	2482	Plovdiv	41
+Bulgaria	Loznitsa	4337	2660	Razgrad	41
+Bulgaria	Lozenets	4221	2781	Burgas	41
+Bulgaria	Lozen	4260	2348	Sofia-Capital	41
+Bulgaria	Lovech	4313	2472	Lovech	41
+Bulgaria	Lom	4383	2324	Montana	41
+Bulgaria	Lokorsko	4279	2345	Sofia-Capital	41
+Bulgaria	Levski	4337	2513	Pleven	41
+Bulgaria	Letnitsa	4331	2507	Lovech	41
+Bulgaria	Lesichovo	4236	2411	Pazardzhik	41
+Bulgaria	Kyustendil	4228	2269	Kyustendil	41
+Bulgaria	Kardzhali	4165	2537	Kardzhali	41
+Bulgaria	Kanchevo	4254	2545	Stara Zagora	41
+Bulgaria	Kula	4389	2252	Vidin	41
+Bulgaria	Kubratovo	4277	2336	Sofia-Capital	41
+Bulgaria	Kubrat	4380	2650	Razgrad	41
+Bulgaria	Krushovene	4364	2440	Pleven	41
+Bulgaria	Krushari	4382	2776	Dobrich	41
+Bulgaria	Kran	4267	2538	Stara Zagora	41
+Bulgaria	Krumovgrad	4147	2565	Kardzhali	41
+Bulgaria	Krivodol	4337	2348	Vratsa	41
+Bulgaria	Krichim	4205	2447	Plovdiv	41
+Bulgaria	Kresna	4173	2315	Blagoevgrad	41
+Bulgaria	Kremikovtsi	4278	2350	Sofia-Capital	41
+Bulgaria	Kranevo	4334	2806	Dobrich	41
+Bulgaria	Kozloduy	4378	2373	Vratsa	41
+Bulgaria	Koynare	4335	2413	Pleven	41
+Bulgaria	Kotel	4288	2645	Sliven	41
+Bulgaria	Kostinbrod	4282	2322	Sofia	41
+Bulgaria	Koprivshtitsa	4263	2435	Sofia	41
+Bulgaria	Koprinka	4263	2533	Stara Zagora	41
+Bulgaria	Komuniga	4180	2523	Kardzhali	41
+Bulgaria	Kolarovo	4136	2311	Blagoevgrad	41
+Bulgaria	Kocherinovo	4208	2306	Kyustendil	41
+Bulgaria	Knezha	4350	2408	Pleven	41
+Bulgaria	Klisura	4269	2445	Plovdiv	41
+Bulgaria	Klimentovo	4337	2560	Veliko Tarnovo	41
+Bulgaria	Kiten	4308	2732	Varna	41
+Bulgaria	Kiten	4223	2777	Burgas	41
+Bulgaria	Kirkovo	4133	2536	Kardzhali	41
+Bulgaria	Kilifarevo	4298	2563	Veliko Tarnovo	41
+Bulgaria	Tsar Kaloyan	4362	2625	Razgrad	41
+Bulgaria	Hisarya	4250	2470	Plovdiv	41
+Bulgaria	Hayredin	4360	2366	Vratsa	41
+Bulgaria	Haskovo	4193	2556	Haskovo	41
+Bulgaria	Harmanli	4193	2590	Haskovo	41
+Bulgaria	Hadzhidimovo	4152	2387	Blagoevgrad	41
+Bulgaria	Hadzhidimitrovo	4267	2535	Stara Zagora	41
+Bulgaria	Kermen	4250	2625	Sliven	41
+Bulgaria	Kazanlak	4262	2540	Stara Zagora	41
+Bulgaria	Kaynardzha	4399	2751	Silistra	41
+Bulgaria	Kavarna	4344	2834	Dobrich	41
+Bulgaria	Kaspichan	4332	2717	Shumen	41
+Bulgaria	Karnobat	4265	2698	Burgas	41
+Bulgaria	Karlovo	4263	2480	Plovdiv	41
+Bulgaria	Kaolinovo	4362	2712	Shumen	41
+Bulgaria	Kameno	4257	2730	Burgas	41
+Bulgaria	Kaloyanovo	4235	2473	Plovdiv	41
+Bulgaria	Kalofer	4262	2498	Plovdiv	41
+Bulgaria	Ivaylovgrad	4153	2612	Haskovo	41
+Bulgaria	Ivanovo	4369	2596	Ruse	41
+Bulgaria	Isperih	4372	2683	Razgrad	41
+Bulgaria	Ihtiman	4244	2382	Sofia	41
+Bulgaria	Garmen	4160	2382	Blagoevgrad	41
+Bulgaria	Gurkovo	4267	2580	Stara Zagora	41
+Bulgaria	Gulyantsi	4364	2469	Pleven	41
+Bulgaria	Gulubovo	4213	2585	Stara Zagora	41
+Bulgaria	Sredets	4235	2718	Burgas	41
+Bulgaria	Gramada	4384	2265	Vidin	41
+Bulgaria	Gyovren	4166	2438	Smolyan	41
+Bulgaria	Gotse Delchev	4157	2373	Blagoevgrad	41
+Bulgaria	Gorna Oryahovitsa	4313	2570	Veliko Tarnovo	41
+Bulgaria	Gorna Malina	4268	2370	Sofia	41
+Bulgaria	Godech	4302	2305	Sofia	41
+Bulgaria	Glavinitsa	4392	2683	Silistra	41
+Bulgaria	Dolni Chiflik	4299	2772	Varna	41
+Bulgaria	Georgi Damyanovo	4339	2303	Montana	41
+Bulgaria	General Toshevo	4370	2804	Dobrich	41
+Bulgaria	Gara Hitrino	4343	2692	Shumen	41
+Bulgaria	Gabrovo	4287	2532	Gabrovo	41
+Bulgaria	Etropole	4283	2400	Sofia	41
+Bulgaria	Enina	4267	2540	Stara Zagora	41
+Bulgaria	Elhovo	4217	2657	Yambol	41
+Bulgaria	Elin Pelin	4267	2360	Sofia	41
+Bulgaria	Elena	4293	2588	Veliko Tarnovo	41
+Bulgaria	Dzhebel	4150	2530	Kardzhali	41
+Bulgaria	Dve Mogili	4359	2587	Ruse	41
+Bulgaria	Dunavtsi	4392	2282	Vidin	41
+Bulgaria	Dunavtsi	4265	2530	Stara Zagora	41
+Bulgaria	Dulovo	4382	2715	Silistra	41
+Bulgaria	Dalgopol	4305	2735	Varna	41
+Bulgaria	Dryanovo	4298	2548	Gabrovo	41
+Bulgaria	Dragoman	4292	2293	Sofia	41
+Bulgaria	Dospat	4164	2416	Smolyan	41
+Bulgaria	Dolni Dabnik	4340	2443	Pleven	41
+Bulgaria	Dolna Mitropolia	4347	2453	Pleven	41
+Bulgaria	Dolna Banya	4231	2376	Sofia	41
+Bulgaria	Dimovo	4374	2273	Vidin	41
+Bulgaria	Dimitrovgrad	4205	2560	Haskovo	41
+Bulgaria	Devnya	4322	2757	Varna	41
+Bulgaria	Devin	4174	2440	Smolyan	41
+Bulgaria	Debelets	4303	2562	Veliko Tarnovo	41
+Bulgaria	Chuprene	4352	2267	Vidin	41
+Bulgaria	Chirpan	4220	2533	Stara Zagora	41
+Bulgaria	Chiprovtsi	4338	2288	Montana	41
+Bulgaria	Cherven Bryag	4328	2408	Pleven	41
+Bulgaria	Chernomorets	4244	2764	Burgas	41
+Bulgaria	Chepintsi	4276	2343	Sofia-Capital	41
+Bulgaria	Chepelare	4173	2468	Smolyan	41
+Bulgaria	Chelopech	4270	2408	Sofia	41
+Bulgaria	Chavdar	4265	2405	Sofia	41
+Bulgaria	Byala Slatina	4347	2393	Vratsa	41
+Bulgaria	Byala Cherkva	4320	2530	Veliko Tarnovo	41
+Bulgaria	Byala	4287	2789	Varna	41
+Bulgaria	Burgas	4251	2747	Burgas	41
+Bulgaria	Buhovo	4277	2357	Sofia-Capital	41
+Bulgaria	Brusartsi	4366	2307	Montana	41
+Bulgaria	Brezovo	4235	2508	Plovdiv	41
+Bulgaria	Breznik	4274	2291	Pernik	41
+Bulgaria	Bregovo	4415	2264	Vidin	41
+Bulgaria	Bratya Daskalovi	4230	2521	Stara Zagora	41
+Bulgaria	Bratsigovo	4202	2438	Pazardzhik	41
+Bulgaria	Bozhurishte	4276	2320	Sofia	41
+Bulgaria	Boynitsa	4396	2253	Vidin	41
+Bulgaria	Boychinovtsi	4347	2333	Montana	41
+Bulgaria	Botevgrad	4291	2379	Sofia	41
+Bulgaria	Borovo	4350	2581	Ruse	41
+Bulgaria	Borovets	4211	2302	Kyustendil	41
+Bulgaria	Borovan	4343	2375	Vratsa	41
+Bulgaria	Borino	4169	2429	Smolyan	41
+Bulgaria	Bolyarovo	4215	2681	Yambol	41
+Bulgaria	Bobov Dol	4236	2300	Kyustendil	41
+Bulgaria	Boboshevo	4215	2300	Kyustendil	41
+Bulgaria	Bliznatsi	4306	2787	Varna	41
+Bulgaria	Blagoevgrad	4201	2310	Blagoevgrad	41
+Bulgaria	Berkovitsa	4324	2313	Montana	41
+Bulgaria	Belovo	4221	2402	Pazardzhik	41
+Bulgaria	Belogradchik	4363	2268	Vidin	41
+Bulgaria	Belitsa	4195	2356	Blagoevgrad	41
+Bulgaria	Belene	4365	2513	Pleven	41
+Bulgaria	Batak	4194	2422	Pazardzhik	41
+Bulgaria	Bata	4274	2750	Burgas	41
+Bulgaria	Bansko	4184	2349	Blagoevgrad	41
+Bulgaria	Banite	4162	2502	Smolyan	41
+Bulgaria	Balchik	4342	2816	Dobrich	41
+Bulgaria	Aytos	4270	2725	Burgas	41
+Bulgaria	Avren	4312	2767	Varna	41
+Bulgaria	Asparuhovo	4318	2789	Varna	41
+Bulgaria	Asenovgrad	4202	2487	Plovdiv	41
+Bulgaria	Ardino	4158	2513	Kardzhali	41
+Bulgaria	Apriltsi	4284	2492	Lovech	41
+Bulgaria	Antonovo	4315	2616	Targovishte	41
+Bulgaria	Anton	4274	2426	Sofia	41
+Bulgaria	Alfatar	4395	2729	Silistra	41
+Bulgaria	Aksakovo	4326	2782	Varna	41
+Bulgaria	Ahtopol	4210	2794	Burgas	41
+Bulgaria	Zlatni Pyasatsi	4328	2804	Varna	41
+Bulgaria	Aheloy	4265	2765	Burgas	41
+Bulgaria	Balgarevo	4340	2841	Varna	41
+Burkina Faso	Zorgo	1225	-62	Plateau-Central	40
+Burkina Faso	Ziniare	1258	-130	Plateau-Central	40
+Burkina Faso	Zinguedesse	1225	-158	Centre	40
+Burkina Faso	Zabre	1118	-63	Centre-Est	40
+Burkina Faso	Yalgo	1293	-85	Centre-Nord	40
+Burkina Faso	Yako	1296	-226	Nord	40
+Burkina Faso	Tougan	1307	-307	Boucle du Mouhoun	40
+Burkina Faso	Toma	1276	-290	Boucle du Mouhoun	40
+Burkina Faso	To	1144	-223	Centre-Ouest	40
+Burkina Faso	Titao	1377	-207	Nord	40
+Burkina Faso	Tita	1192	-252	Centre-Ouest	40
+Burkina Faso	Tenkodogo	1178	-37	Centre-Est	40
+Burkina Faso	Solenzo	1217	-408	Boucle du Mouhoun	40
+Burkina Faso	Sindou	1067	-517	Cascades Region	40
+Burkina Faso	Sien	1269	-290	Boucle du Mouhoun	40
+Burkina Faso	Sebba	1344	53	Sahel	40
+Burkina Faso	Sapouy	1155	-177	Centre-Ouest	40
+Burkina Faso	Saonre	1228	-158	Centre	40
+Burkina Faso	Sam	1208	-200	Centre-Ouest	40
+Burkina Faso	Sabou	1207	-223	Centre-Ouest	40
+Burkina Faso	Saaba	1237	-141	Centre	40
+Burkina Faso	Reo	1232	-247	Centre-Ouest	40
+Burkina Faso	Pouytenga	1225	-43	Centre-Est	40
+Burkina Faso	Po	1117	-114	Centre-Sud	40
+Burkina Faso	Pitmoaga	1225	-188	Centre-Ouest	40
+Burkina Faso	Pissila	1316	-82	Centre-Nord	40
+Burkina Faso	Pama	1125	71	Est	40
+Burkina Faso	Pa	1267	-395	Boucle du Mouhoun	40
+Burkina Faso	Ouargaye	1150	6	Centre-Est	40
+Burkina Faso	Ouahigouya	1358	-242	Nord	40
+Burkina Faso	Ouagadougou	1237	-153	Centre	40
+Burkina Faso	Orodara	1098	-492	Hauts-Bassins	40
+Burkina Faso	Nioko I	1240	-144	Centre	40
+Burkina Faso	Nouna	1273	-386	Boucle du Mouhoun	40
+Burkina Faso	Niangoloko	1028	-492	Cascades Region	40
+Burkina Faso	Niaga	1170	-315	Boucle du Mouhoun	40
+Burkina Faso	Natiaboani	1170	51	Est	40
+Burkina Faso	Nanoro	1269	-219	Centre-Ouest	40
+Burkina Faso	Nanom	1210	-72	Plateau-Central	40
+Burkina Faso	Mogtedo	1228	-84	Plateau-Central	40
+Burkina Faso	Mangodara	990	-436	Cascades Region	40
+Burkina Faso	Manga	1166	-107	Centre-Sud	40
+Burkina Faso	Leo	1110	-211	Centre-Ouest	40
+Burkina Faso	Koupela	1218	-35	Centre-Est	40
+Burkina Faso	Kouka	1343	-161	Centre-Nord	40
+Burkina Faso	Koudougou	1225	-237	Centre-Ouest	40
+Burkina Faso	Korsimoro	1283	-107	Centre-Nord	40
+Burkina Faso	Kongoussi	1333	-153	Centre-Nord	40
+Burkina Faso	Kombissiri	1207	-134	Centre-Sud	40
+Burkina Faso	Kokologo	1219	-188	Centre-Ouest	40
+Burkina Faso	Kindi	1244	-203	Centre-Ouest	40
+Burkina Faso	Kaya	1309	-108	Centre-Nord	40
+Burkina Faso	Karankasso	1122	-464	Hauts-Bassins	40
+Burkina Faso	Hounde	1150	-352	Hauts-Bassins	40
+Burkina Faso	Gousi	1266	-280	Boucle du Mouhoun	40
+Burkina Faso	Gourcy	1321	-236	Nord	40
+Burkina Faso	Gouloure	1223	-193	Centre-Ouest	40
+Burkina Faso	Gorom-Gorom	1444	-23	Sahel	40
+Burkina Faso	Gonna	1361	-287	Nord	40
+Burkina Faso	Gayeri	1265	49	Est	40
+Burkina Faso	Garango	1180	-55	Centre-Est	40
+Burkina Faso	Gaoua	1033	-318	Sud-Ouest	40
+Burkina Faso	Gao	1165	-218	Centre-Ouest	40
+Burkina Faso	Fara Department	1153	-277	Boucle du Mouhoun	40
+Burkina Faso	Fada N'gourma	1206	36	Est	40
+Burkina Faso	Dori	1403	-3	Sahel	40
+Burkina Faso	Djibo	1410	-163	Sahel	40
+Burkina Faso	Diebougou	1096	-325	Sud-Ouest	40
+Burkina Faso	Diapaga	1207	179	Est	40
+Burkina Faso	Dedougou	1246	-346	Boucle du Mouhoun	40
+Burkina Faso	Dano	1115	-306	Sud-Ouest	40
+Burkina Faso	Gomboussougou	1143	-77	Centre-Sud	40
+Burkina Faso	Bousse	1266	-190	Plateau-Central	40
+Burkina Faso	Bourzanga	1368	-155	Centre-Nord	40
+Burkina Faso	Boulsa	1267	-57	Centre-Nord	40
+Burkina Faso	Boromo	1175	-293	Boucle du Mouhoun	40
+Burkina Faso	Bogande	1298	-15	Est	40
+Burkina Faso	Bobo-Dioulasso	1118	-429	Hauts-Bassins	40
+Burkina Faso	Bittou	1126	-31	Centre-Est	40
+Burkina Faso	Beguedo	1178	-73	Centre-Est	40
+Burkina Faso	Batie	988	-292	Sud-Ouest	40
+Burkina Faso	Barogo	1255	-97	Plateau-Central	40
+Burkina Faso	Barani	1317	-389	Boucle du Mouhoun	40
+Burkina Faso	Banfora	1064	-475	Cascades Region	40
+Burkina Faso	Bama	1204	-440	Boucle du Mouhoun	40
+Burkina Faso	Aribinda	1423	-87	Sahel	40
+Burkina Faso	Mani	1326	-21	Est	40
+Burkina Faso	Namponkore	1174	178	Est	40
+Burkina Faso	Cinkanse	1112	1	Centre-Est	40
+Burkina Faso	Kompienga	1108	72	Est	40
+Burkina Faso	Kiougou-Kandaga	1179	8	Est	40
+Burundi	Mabanda	-427	2977	Makamba	43
+Burundi	Vyanda	-410	2961	Bururi	43
+Burundi	Makamba	-413	2980	Makamba	43
+Burundi	Kayogoro	-423	2977	Makamba	43
+Burundi	Matana	-377	2968	Bururi	43
+Burundi	Bururi	-395	2962	Bururi	43
+Burundi	Rumonge	-397	2944	Rumonge	43
+Burundi	Manga	-351	2947	Bujumbura Rural	43
+Burundi	Mwaro	-351	2970	Gitega	43
+Burundi	Gatumba	-333	2925	Bujumbura Rural	43
+Burundi	Isale	-335	2948	Bujumbura Rural	43
+Burundi	Bujumbura	-338	2936	Bujumbura Mairie	43
+Burundi	Kanyosha	-341	2941	Bujumbura Rural	43
+Burundi	Muramvya	-327	2962	Gitega	43
+Burundi	Mugongomanga	-347	2955	Bujumbura Rural	43
+Burundi	Gitega	-343	2992	Gitega	43
+Burundi	Zanandore	-325	3011	Gitega	43
+Burundi	Ruyigi	-348	3025	Ruyigi	43
+Burundi	Cendajuru	-329	3060	Cankuzo	43
+Burundi	Cankuzo	-322	3055	Cankuzo	43
+Burundi	Karusi	-310	3016	Gitega	43
+Burundi	Bubanza	-308	2939	Bubanza	43
+Burundi	Mpanda	-317	2940	Bubanza	43
+Burundi	Cibitoke	-289	2912	Cibitoke	43
+Burundi	Ngozi	-291	2983	Ngozi	43
+Burundi	Kayanza	-292	2963	Kayanza	43
+Burundi	Bwambarangwe	-258	3033	Kirundo	43
+Burundi	Muyinga	-285	3034	Muyinga	43
+Burundi	Kirundo	-258	3010	Kirundo	43
+Burundi	Rutana	-393	2999	Rutana	43
+Burundi	Giteranyi	-248	3046	Muyinga	43
+Cabo Verde	Nova Sintra	1487	-2470	Brava	120
+Cabo Verde	Vila do Maio	1514	-2321	Maio	120
+Cabo Verde	Ribeira Brava	1662	-2430	Ribeira Brava	120
+Cabo Verde	Tarrafal de Sao Nicolau	1657	-2436	Tarrafal de São Nicolau	120
+Cabo Verde	Tarrafal	1528	-2375	Tarrafal	120
+Cabo Verde	Sao Filipe	1490	-2450	São Filipe	120
+Cabo Verde	Sao Domingos	1502	-2356	São Domingos	120
+Cabo Verde	Santa Maria	1660	-2291	Sal	120
+Cabo Verde	Santa Cruz	1513	-2356	Santa Cruz	120
+Cabo Verde	Sal Rei	1618	-2292	Boa Vista	120
+Cabo Verde	Ribeira Grande	1718	-2506	Ribeira Grande	120
+Cabo Verde	Praia	1493	-2351	Praia	120
+Cabo Verde	Porto Novo	1702	-2506	Porto Novo	120
+Cabo Verde	Ponta do Sol	1720	-2509	Ribeira Grande	120
+Cabo Verde	Pombas	1715	-2502	Paul	120
+Cabo Verde	Picos	1508	-2363	São Salvador do Mundo	120
+Cabo Verde	Mindelo	1689	-2498	São Vicente	120
+Cabo Verde	Igreja	1503	-2433	Mosteiros	120
+Cabo Verde	Cova Figueira	1489	-2429	Santa Catarina do Fogo	120
+Cabo Verde	Cidade Velha	1492	-2361	Ribeira Grande de Santiago	120
+Cabo Verde	Calheta	1519	-2359	São Miguel	120
+Cabo Verde	Assomada	1510	-2368	Santa Catarina	120
+Cabo Verde	Joao Teves	1507	-2359	São Lourenço dos Órgãos	120
+Cabo Verde	Pedra Badejo	1514	-2353	Santa Cruz	120
+Cabo Verde	Espargos	1676	-2294	Sal	120
+Cambodia	Phnom Penh	1156	10492	Phnom Penh	195
+Cambodia	Varin	1387	10383	Siem Reap	195
+Cambodia	Tuol Tumpung	1155	10491	Phnom Penh	195
+Cambodia	Boeng Kak Muoy	1158	10490	Phnom Penh	195
+Cambodia	Toek L'ak	1157	10490	Phnom Penh	195
+Cambodia	Tang Krasang	1257	10505	Kampong Thom	195
+Cambodia	Ta Khmau	1148	10495	Kandal	195
+Cambodia	Takeo	1099	10478	Takeo	195
+Cambodia	Svay Rieng	1109	10580	Svay Rieng	195
+Cambodia	Suong	1191	10566	Tboung Khmum	195
+Cambodia	Stung Treng	1353	10597	Stung Treng	195
+Cambodia	Snuol	1207	10642	Kratie	195
+Cambodia	Sisophon	1359	10297	Banteay Meanchey	195
+Cambodia	Siem Reap	1336	10386	Siem Reap	195
+Cambodia	Sen Monorom	1246	10719	Mondolkiri	195
+Cambodia	Damrei Slab	1290	10469	Kampong Thom	195
+Cambodia	Andoung Tuek	1118	10346	Koh Kong	195
+Cambodia	Rovieng Tboung	1335	10512	Preah Vihear	195
+Cambodia	Prey Veng	1149	10533	Prey Veng	195
+Cambodia	Pursat	1254	10392	Pursat	195
+Cambodia	Phumi Youl Toung	1288	10586	Kratie	195
+Cambodia	Phumi Youl Toung	1128	10474	Takeo	195
+Cambodia	Yaem	1366	10723	Ratanakiri	195
+Cambodia	Yeang Dangkum	1375	10276	Banteay Meanchey	195
+Cambodia	Yeang	1355	10361	Siem Reap	195
+Cambodia	Phumi Veal Tonsay	1170	10458	Kampong Speu Province	195
+Cambodia	Phumi Veal Sre	1098	10478	Takeo	195
+Cambodia	Phumi Trapeang Montrei	1070	10458	Kampot	195
+Cambodia	Trapeang Chan	1247	10441	Kampong Chhnang	195
+Cambodia	Tuek Kraham	1421	10495	Preah Vihear	195
+Cambodia	Phumi Tnaot Chum	1252	10506	Kampong Thom	195
+Cambodia	Phumi Tnaot	1295	10457	Kampong Thom	195
+Cambodia	Kampong Thkov	1360	10342	Siem Reap	195
+Cambodia	Phumi Ta Veng	1405	10711	Ratanakiri	195
+Cambodia	Reaksmei Sameakki	1160	10418	Kampong Speu Province	195
+Cambodia	Tang Se	1388	10735	Ratanakiri	195
+Cambodia	Stueng Chhay	1094	10380	Koh Kong	195
+Cambodia	Srae Pok Touch	1347	10687	Ratanakiri	195
+Cambodia	Phumi Sre Kan	1067	10461	Kampot	195
+Cambodia	Srae Chan	1198	10437	Kampong Chhnang	195
+Cambodia	Siem Reab	1140	10486	Siem Reap	195
+Cambodia	Sangkae	1378	10536	Preah Vihear	195
+Cambodia	Samraong	1418	10352	Ŏtâr Méanchey	195
+Cambodia	Samraong Kraom	1072	10457	Kampot	195
+Cambodia	Rumchek	1209	10551	Kampong Cham	195
+Cambodia	Phumi Ronteah	1294	10542	Kampong Thom	195
+Cambodia	Phumi Romeas	1207	10452	Kampong Chhnang	195
+Cambodia	Roluos	1144	10487	Phnom Penh	195
+Cambodia	Roka Kandal	1246	10603	Kratie	195
+Cambodia	Phumi Prey Chek	1065	10457	Kampot	195
+Cambodia	Preaek Saman	1228	10603	Kratie	195
+Cambodia	Preaek Prasab	1235	10604	Kratie	195
+Cambodia	Preaek Khsay Kha	1126	10529	Prey Veng	195
+Cambodia	Pongro	1226	10592	Kratie	195
+Cambodia	Pa Kalan	1395	10676	Ratanakiri	195
+Cambodia	Ou Krasar	1056	10429	Kep	195
+Cambodia	Ou Kanthor	1270	10484	Kampong Thom	195
+Cambodia	Phumi Nipech	1292	10478	Kampong Thom	195
+Cambodia	Neang Sav	1255	10449	Kampong Thom	195
+Cambodia	Mlu Prey Muoy	1381	10528	Preah Vihear	195
+Cambodia	Lvea	1348	10371	Siem Reap	195
+Cambodia	Lung Khung	1367	10715	Ratanakiri	195
+Cambodia	Krang Pongro	1145	10480	Phnom Penh	195
+Cambodia	Phum Krakor	1250	10602	Kratie	195
+Cambodia	Kou Loab	1254	10606	Kratie	195
+Cambodia	Phumi Kouk Kong	1173	10558	Prey Veng	195
+Cambodia	Koun Sat	1060	10428	Kampot	195
+Cambodia	Kong Thum	1368	10732	Ratanakiri	195
+Cambodia	Kong Noy	1144	10484	Phnom Penh	195
+Cambodia	Kokor	1194	10537	Kampong Cham	195
+Cambodia	Kien Chrey	1207	10550	Kampong Cham	195
+Cambodia	Khpob Ateav	1106	10519	Kandal	195
+Cambodia	Khnach Romeas	1326	10295	Battambang	195
+Cambodia	Phumi Khchau	1192	10514	Kampong Cham	195
+Cambodia	Kdol	1224	10428	Kampong Chhnang	195
+Cambodia	Phumi Kate Vat	1381	10725	Ratanakiri	195
+Cambodia	Phum Kaoh Trung	1250	10599	Kratie	195
+Cambodia	Kaoh Samraong	1206	10552	Tboung Khmum	195
+Cambodia	Kaoh Peak	1403	10691	Ratanakiri	195
+Cambodia	Kanhchor	1231	10604	Kratie	195
+Cambodia	Kandoeng	1129	10484	Takeo	195
+Cambodia	Roka Khnaor	1225	10576	Tboung Khmum	195
+Cambodia	Sakmut Kraom	1353	10721	Ratanakiri	195
+Cambodia	Ka Lan	1396	10679	Ratanakiri	195
+Cambodia	Han Chey	1226	10595	Kratie	195
+Cambodia	Han Chey	1214	10553	Kampong Cham	195
+Cambodia	Lam	1368	10749	Ratanakiri	195
+Cambodia	Lech	1242	10475	Kampong Chhnang	195
+Cambodia	Doun Yay	1078	10444	Kampot	195
+Cambodia	Andoung Khmaer	1061	10417	Kampot	195
+Cambodia	Damrei Phong	1217	10608	Kratie	195
+Cambodia	Dang Phlet	1390	10546	Preah Vihear	195
+Cambodia	Damnak Khchas	1350	10341	Siem Reap	195
+Cambodia	Dak Por	1145	10419	Kampong Speu Province	195
+Cambodia	Daeum Doung	1070	10465	Kampot	195
+Cambodia	Sdach Kong Khang Cheung	1061	10455	Kampot	195
+Cambodia	Chhloung	1226	10597	Kratie	195
+Cambodia	Chealea	1191	10493	Kampong Cham	195
+Cambodia	Saom Trak	1371	10741	Ratanakiri	195
+Cambodia	Boeng Mealea	1347	10423	Siem Reap	195
+Cambodia	Bavet	1106	10614	Svay Rieng	195
+Cambodia	Bet Trang	1061	10362	Preah Sihanouk	195
+Cambodia	Banteay Srei	1360	10396	Siem Reap	195
+Cambodia	Ban Hvang	1398	10682	Ratanakiri	195
+Cambodia	Ban Pong	1397	10684	Ratanakiri	195
+Cambodia	Phum Bah Ke	1399	10665	Stung Treng	195
+Cambodia	Phumi Au Loek	1352	10507	Kampong Thom	195
+Cambodia	Phumi Arang Khnay	1296	10549	Kampong Thom	195
+Cambodia	Areaks Tnaot	1237	10564	Kampong Cham	195
+Cambodia	Anlong Phe	1354	10561	Stung Treng	195
+Cambodia	Phum Anlung Vil	1308	10324	Battambang	195
+Cambodia	Anlong Run	1317	10303	Battambang	195
+Cambodia	Anlong Romiet	1142	10480	Kandal	195
+Cambodia	Anhchanh Rung	1235	10443	Kampong Chhnang	195
+Cambodia	Phumi Anhchaeum	1185	10571	Tboung Khmum	195
+Cambodia	Angkoul	1047	10439	Kep	195
+Cambodia	Angkor Sar	1125	10562	Prey Veng	195
+Cambodia	Angkor Chey	1083	10465	Kampot	195
+Cambodia	Phumi Angkor Borei	1099	10497	Takeo	195
+Cambodia	Angkor Angk	1116	10531	Prey Veng	195
+Cambodia	Andoung Trabaek	1158	10577	Svay Rieng	195
+Cambodia	Phumi Andong Snay	1217	10467	Kampong Chhnang	195
+Cambodia	Andoung Pou	1228	10512	Kampong Thom	195
+Cambodia	Phumi Andong Pouthi	1136	10581	Svay Rieng	195
+Cambodia	Ampov Prey	1139	10488	Kandal	195
+Cambodia	Ampil Pram Daeum	1326	10277	Battambang	195
+Cambodia	Phumi Ampil Leu	1201	10543	Kampong Cham	195
+Cambodia	Banteay Ampil	1424	10313	Ŏtâr Méanchey	195
+Cambodia	Ampil	1405	10355	Ŏtâr Méanchey	195
+Cambodia	Phumi Achen	1288	10594	Kratie	195
+Cambodia	Aachar Leak	1273	10489	Kampong Thom	195
+Cambodia	Tbeng Meanchey	1381	10498	Preah Vihear	195
+Cambodia	Ph'av	1203	10496	Kampong Cham	195
+Cambodia	Paoy Paet	1366	10256	Banteay Meanchey	195
+Cambodia	Pailin	1285	10261	Pailin	195
+Cambodia	Ou Reang	1233	10717	Mondolkiri	195
+Cambodia	Odongk	1182	10474	Kampong Thom	195
+Cambodia	Memot	1183	10618	Tboung Khmum	195
+Cambodia	Lumphat	1349	10698	Ratanakiri	195
+Cambodia	Kep	1048	10432	Kep	195
+Cambodia	Koh Kong	1162	10298	Koh Kong	195
+Cambodia	Kratie	1249	10602	Kratie	195
+Cambodia	Veal Sbov	1154	10498	Phnom Penh	195
+Cambodia	Rung	1173	10621	Tboung Khmum	195
+Cambodia	Dar	1179	10609	Tboung Khmum	195
+Cambodia	Dangkao	1151	10489	Phnom Penh	195
+Cambodia	Khum Ansaong	1113	10554	Prey Veng	195
+Cambodia	Khum Angkor Ban	1196	10521	Kampong Cham	195
+Cambodia	Kampot	1061	10418	Kampot	195
+Cambodia	Kampong Trabaek	1114	10548	Prey Veng	195
+Cambodia	Kampong Thom	1271	10489	Kampong Thom	195
+Cambodia	Kampong Speu	1145	10452	Kampong Speu Province	195
+Cambodia	Sihanoukville	1061	10353	Preah Sihanouk	195
+Cambodia	Kampong Chhnang	1225	10467	Kampong Chhnang	195
+Cambodia	Kampong Cham	1199	10546	Kampong Cham	195
+Cambodia	Hat Pak	1385	10670	Ratanakiri	195
+Cambodia	Chong Kal	1396	10357	Ŏtâr Méanchey	195
+Cambodia	Chhnok Tru	1252	10445	Kampong Chhnang	195
+Cambodia	Chbar	1277	10715	Mondolkiri	195
+Cambodia	Banlung	1374	10699	Ratanakiri	195
+Cambodia	Battambang	1310	10320	Battambang	195
+Cambodia	Anlong Veaeng	1423	10408	Ŏtâr Méanchey	195
+Cambodia	Angk Tasaom	1101	10467	Takeo	195
+Cambodia	Amleang	1180	10434	Kampong Chhnang	195
+Cambodia	Smach Mean Chey	1155	10304	Koh Kong	195
+Cambodia	Andaeuk Haeb	1286	10297	Battambang	195
+Cambodia	Ou Andoung	1294	10256	Pailin	195
+Cambodia	Ou Bei Choan	1377	10274	Banteay Meanchey	195
+Cambodia	Anlong Reab	1228	10302	Pursat	195
+Cambodia	Ou Char	1311	10319	Battambang	195
+Cambodia	Kantueu Pir	1293	10314	Battambang	195
+Cambodia	Ou Bak Roteh	1115	10398	Koh Kong	195
+Cambodia	Angkor Meas	1077	10438	Kampot	195
+Cambodia	Damnak Sokram	1074	10445	Kampot	195
+Cambodia	L'ang	1074	10435	Kampot	195
+Cambodia	Anlong Thnaot	1253	10420	Pursat	195
+Cambodia	Aekakpheap	1429	10412	Ŏtâr Méanchey	195
+Cambodia	Sdach Kong Khang Lech	1063	10454	Kampot	195
+Cambodia	Voat Angk Khang Cheung	1074	10452	Kampot	195
+Cambodia	Voat Angk Khang Tboung	1072	10453	Kampot	195
+Cambodia	Trapeang Sala Khang Lech	1072	10460	Kampot	195
+Cambodia	Trapeang Sala Khang Kaeut	1070	10462	Kampot	195
+Cambodia	Tuk Meas Khang Kaeut	1067	10461	Kampot	195
+Cambodia	Banteay Meas Khang Kaeut	1062	10465	Kampot	195
+Cambodia	Sak Sampov	1146	10486	Phnom Penh	195
+Cambodia	Spean Thma	1147	10489	Phnom Penh	195
+Cambodia	Kouk Trab	1140	10485	Kandal	195
+Cambodia	Svay Rumpea	1121	10458	Kampong Speu Province	195
+Cambodia	Otdam Souriya	1106	10471	Takeo	195
+Cambodia	Chrang Chamreh Muoy	1163	10489	Phnom Penh	195
+Cambodia	Ovlaok	1157	10475	Phnom Penh	195
+Cambodia	Boeng Kak Pir	1157	10489	Phnom Penh	195
+Cambodia	Damrei Choan Khla	1269	10490	Kampong Thom	195
+Cambodia	Chey Chouk	1069	10503	Takeo	195
+Cambodia	Kouk Thlok	1090	10503	Takeo	195
+Cambodia	Kaoh Tontuem	1193	10540	Kampong Cham	195
+Cambodia	Kaoh Mitt	1195	10544	Kampong Cham	195
+Cambodia	Lvea Leu	1234	10528	Kampong Cham	195
+Cambodia	Mlu Prey Pir	1378	10527	Preah Vihear	195
+Cambodia	Sangkae Pir	1376	10530	Preah Vihear	195
+Cambodia	Kampong Damrei	1211	10608	Kratie	195
+Cambodia	Ou Chum	1380	10699	Ratanakiri	195
+Cambodia	Tharang Chong	1379	10699	Ratanakiri	195
+Cambodia	Thmei	1346	10701	Ratanakiri	195
+Cambodia	Nang Khi Lik	1330	10715	Mondolkiri	195
+Cambodia	Un	1368	10734	Ratanakiri	195
+Cambodia	Ten Ngol	1367	10742	Ratanakiri	195
+Cambodia	Pak Thum	1374	10744	Ratanakiri	195
+Cambodia	Saom Klueng	1371	10738	Ratanakiri	195
+Cambodia	La Pou	1374	10701	Ratanakiri	195
+Cambodia	Pa Chon Thum	1375	10707	Ratanakiri	195
+Cambodia	Trom	1369	10718	Ratanakiri	195
+Cambodia	Sakmut Leu	1352	10719	Ratanakiri	195
+Cambodia	Aekapheap	1375	10710	Ratanakiri	195
+Cambodia	Lvea Sa	1146	10519	Kandal	195
+Cambodia	Kaoh Kaev	1144	10523	Kandal	195
+Cambodia	Khsach Andaet	1225	10587	Kratie	195
+Cambodia	Ou Ruessei	1250	10604	Kratie	195
+Cambodia	Ou Svay	1388	10600	Stung Treng	195
+Cambodia	Phum Muoy	1357	10674	Ratanakiri	195
+Cambodia	Ou Plong	1358	10678	Ratanakiri	195
+Cambodia	Phum Bei	1374	10696	Ratanakiri	195
+Cambodia	Phum Buon	1373	10697	Ratanakiri	195
+Cambodia	Pa Tang	1353	10698	Ratanakiri	195
+Cambodia	Phum Pir	1371	10699	Ratanakiri	195
+Cambodia	Phaknam	1401	10691	Ratanakiri	195
+Cambodia	Andoung Thma	1067	10380	Preah Sihanouk	195
+Cambodia	Chob Ta Trav	1363	10382	Siem Reap	195
+Cambodia	Ou Smach	1442	10370	Ŏtâr Méanchey	195
+Cambodia	Haong Samnam	1157	10423	Kampong Speu Province	195
+Cambodia	Ou Svay	1433	10432	Ŏtâr Méanchey	195
+Cambodia	Chrak Khley	1068	10453	Kampot	195
+Cambodia	Kuttasat	1359	10276	Banteay Meanchey	195
+Cambodia	Tien	1144	10485	Kandal	195
+Cambodia	Kak	1120	10454	Kampong Speu Province	195
+Cambodia	Dak Dam	1242	10731	Mondolkiri	195
+Cambodia	Nokor Pheas	1365	10373	Siem Reap	195
+Cameroon	Yoko	553	1232	Centre	110
+Cameroon	Yokadouma	352	1505	East	110
+Cameroon	Yaounde	387	1152	Centre	110
+Cameroon	Yagoua	1034	1523	Far North	110
+Cameroon	Yabassi	446	997	Littoral	110
+Cameroon	Wum	638	1007	North-West	110
+Cameroon	Touboro	777	1536	North	110
+Cameroon	Tonga	497	1070	West	110
+Cameroon	Tombel	475	967	South-West	110
+Cameroon	Tiko	408	936	South-West	110
+Cameroon	Tignere	737	1265	Adamaoua	110
+Cameroon	Tibati	647	1263	Adamaoua	110
+Cameroon	Tchollire	840	1417	North	110
+Cameroon	Tcheboa	903	1318	North	110
+Cameroon	Souza Gare	423	962	Littoral	110
+Cameroon	Sangmelima	293	1198	South	110
+Cameroon	Saa	437	1145	Centre	110
+Cameroon	Rey Bouba	867	1418	North	110
+Cameroon	Poli	848	1324	North	110
+Cameroon	Pitoa	938	1350	North	110
+Cameroon	Penja	464	968	Littoral	110
+Cameroon	Oshie	613	987	North-West	110
+Cameroon	Ombesa	460	1125	Centre	110
+Cameroon	Olamze	222	1108	South	110
+Cameroon	Oku	625	1043	North-West	110
+Cameroon	Okola	402	1138	Centre	110
+Cameroon	Okoa	398	1160	Centre	110
+Cameroon	Obala	417	1153	Centre	110
+Cameroon	Ntui	445	1163	Centre	110
+Cameroon	Nkoteng	452	1203	Centre	110
+Cameroon	Nkongsamba	495	994	Littoral	110
+Cameroon	Nkambe	663	1067	North-West	110
+Cameroon	Njombe	458	966	Littoral	110
+Cameroon	Njinikom	623	1028	North-West	110
+Cameroon	Nguti	533	942	South-West	110
+Cameroon	Ngoro	495	1138	Centre	110
+Cameroon	Ngomedzap	325	1120	Centre	110
+Cameroon	Ngaoundere	733	1358	Adamaoua	110
+Cameroon	Ngambe	423	1062	Littoral	110
+Cameroon	Ndikinimeki	477	1083	Centre	110
+Cameroon	Ndelele	404	1493	East	110
+Cameroon	Nanga Eboko	468	1237	Centre	110
+Cameroon	Mvangue	297	1152	South	110
+Cameroon	Muyuka	429	941	South-West	110
+Cameroon	Mutengene	409	931	South-West	110
+Cameroon	Mundemba	495	887	South-West	110
+Cameroon	Mouanko	364	978	Littoral	110
+Cameroon	Mora	1105	1414	Far North	110
+Cameroon	Mokolo	1074	1380	Far North	110
+Cameroon	Mme-Bafumen	633	1023	North-West	110
+Cameroon	Minta	458	1280	Centre	110
+Cameroon	Mindif	1040	1444	Far North	110
+Cameroon	Melong	512	996	Littoral	110
+Cameroon	Meiganga	652	1430	Adamaoua	110
+Cameroon	Mbouda	563	1025	West	110
+Cameroon	Mbengwi	602	1000	North-West	110
+Cameroon	Mbankomo	378	1138	Centre	110
+Cameroon	Mbanga	450	957	Littoral	110
+Cameroon	Mbang	458	1333	East	110
+Cameroon	Mbandjok	445	1190	Centre	110
+Cameroon	Mbalmayo	352	1150	Centre	110
+Cameroon	Maroua	1059	1432	Far North	110
+Cameroon	Manjo	484	982	Littoral	110
+Cameroon	Mamfe	575	931	South-West	110
+Cameroon	Makary	1258	1445	Far North	110
+Cameroon	Makak	355	1103	Centre	110
+Cameroon	Magba	595	1122	West	110
+Cameroon	Maga	1084	1494	Far North	110
+Cameroon	Mofako Balue	485	925	South-West	110
+Cameroon	Maan	235	1062	South	110
+Cameroon	Loum	472	974	Littoral	110
+Cameroon	Lolodorf	323	1073	South	110
+Cameroon	Limbe	402	921	South-West	110
+Cameroon	Lagdo	906	1367	North	110
+Cameroon	Kumbo	620	1067	North-West	110
+Cameroon	Kumba	464	945	South-West	110
+Cameroon	Kribi	294	991	South	110
+Cameroon	Koza	1087	1388	Far North	110
+Cameroon	Kousseri	1208	1503	Far North	110
+Cameroon	Kontcha	797	1223	Adamaoua	110
+Cameroon	Bankim	608	1149	Adamaoua	110
+Cameroon	Kekem	516	1002	West	110
+Cameroon	Kaele	1011	1445	Far North	110
+Cameroon	Jakiri	610	1065	North-West	110
+Cameroon	Guidiguis	1013	1471	Far North	110
+Cameroon	Guider	993	1395	North	110
+Cameroon	Garoua Boulai	588	1455	East	110
+Cameroon	Garoua	930	1340	North	110
+Cameroon	Fundong	628	1028	North-West	110
+Cameroon	Foumbot	551	1063	West	110
+Cameroon	Foumban	573	1090	West	110
+Cameroon	Fontem	547	988	South-West	110
+Cameroon	Figuil	976	1396	North	110
+Cameroon	Evodoula	408	1120	Centre	110
+Cameroon	Esse	410	1190	Centre	110
+Cameroon	Eseka	365	1077	Centre	110
+Cameroon	Ekondo Titi	460	904	South-West	110
+Cameroon	Edea	380	1013	Littoral	110
+Cameroon	Ebolowa	290	1115	South	110
+Cameroon	Dschang	544	1005	West	110
+Cameroon	Doume	423	1345	East	110
+Cameroon	Douala	405	970	Littoral	110
+Cameroon	Djohong	683	1470	Adamaoua	110
+Cameroon	Dizangue	377	998	Littoral	110
+Cameroon	Dimako	438	1357	East	110
+Cameroon	Dibombari	418	966	Littoral	110
+Cameroon	Diang	425	1002	Littoral	110
+Cameroon	Buea	415	924	South-West	110
+Cameroon	Bonaberi	407	968	Littoral	110
+Cameroon	Bogo	1073	1461	Far North	110
+Cameroon	Betare Oya	560	1408	East	110
+Cameroon	Bertoua	458	1368	East	110
+Cameroon	Belo	618	1035	North-West	110
+Cameroon	Belel	705	1443	Adamaoua	110
+Cameroon	Belabo	493	1330	East	110
+Cameroon	Bekondo	468	932	South-West	110
+Cameroon	Bazou	506	1047	West	110
+Cameroon	Batouri	443	1437	East	110
+Cameroon	Batibo	584	986	North-West	110
+Cameroon	Banyo	675	1182	Adamaoua	110
+Cameroon	Bansoa	545	1031	West	110
+Cameroon	Ngou	520	1039	West	110
+Cameroon	Bangangte	514	1053	West	110
+Cameroon	Bandjoun	538	1041	West	110
+Cameroon	Bana	515	1028	West	110
+Cameroon	Bamusso	446	890	South-West	110
+Cameroon	Ndop	599	1044	North-West	110
+Cameroon	Bamendjou	539	1033	West	110
+Cameroon	Bamenda	596	1015	North-West	110
+Cameroon	Bali	589	1001	North-West	110
+Cameroon	Bafut	608	1010	North-West	110
+Cameroon	Bafoussam	548	1042	West	110
+Cameroon	Bafia	475	1123	Centre	110
+Cameroon	Bafang	516	1018	West	110
+Cameroon	Babanki	612	1025	North-West	110
+Cameroon	Ambam	238	1128	South	110
+Cameroon	Akonolinga	377	1225	Centre	110
+Cameroon	Akono	350	1133	Centre	110
+Cameroon	Akom II	278	1057	South	110
+Cameroon	Abong Mbang	398	1318	East	110
+Cameroon	Abong Doum	398	1315	East	110
+Cameroon	Ngaoundal	650	1327	Adamaoua	110
+Cameroon	Ndom	450	956	Littoral	110
+Cameroon	Blangwa	1278	1455	Far North	110
+Cameroon	Somie	646	1143	Adamaoua	110
+Cayman Islands	Whitehall Estates	1931	-8138		203
+Cayman Islands	West Bay	1938	-8139	West Bay	203
+Cayman Islands	Watering Place	1974	-7978		203
+Cayman Islands	Water Ground	1938	-8140		203
+Cayman Islands	Vicksville	1938	-8142		203
+Cayman Islands	Upper Land	1936	-8139		203
+Cayman Islands	Tropical Gardens	1929	-8135		203
+Cayman Islands	Town Hall Crescent	1937	-8141		203
+Cayman Islands	Tibbetts Turn	1973	-7978		203
+Cayman Islands	The Mountain	1933	-8120		203
+Cayman Islands	The Moorings	1973	-7978	Sister Island	203
+Cayman Islands	The Common	1938	-8140		203
+Cayman Islands	Spotts	1927	-8131		203
+Cayman Islands	Spot Bay	1975	-7975		203
+Cayman Islands	Savannah Acres	1928	-8130		203
+Cayman Islands	Savannah	1928	-8130		203
+Cayman Islands	Sand Bluff	1932	-8109		203
+Cayman Islands	Saint James	1927	-8129		203
+Cayman Islands	Rock Hole	1930	-8138		203
+Cayman Islands	Red Bay Estate	1929	-8134		203
+Cayman Islands	Prospect Park	1928	-8133		203
+Cayman Islands	Prospect	1928	-8133		203
+Cayman Islands	Pedro	1928	-8127		203
+Cayman Islands	Pease Bay	1929	-8124		203
+Cayman Islands	Omega Gardens	1929	-8133		203
+Cayman Islands	Old Stores	1939	-8139		203
+Cayman Islands	Old Man Bay	1934	-8118		203
+Cayman Islands	North Ward	1928	-8127		203
+Cayman Islands	North Sound Estates	1929	-8130		203
+Cayman Islands	North Side	1935	-8121	North Side	203
+Cayman Islands	Newlands	1929	-8130		203
+Cayman Islands	Mount Pleasant	1938	-8139		203
+Cayman Islands	Molusca Heights	1973	-7979		203
+Cayman Islands	Midland Acres	1930	-8122		203
+Cayman Islands	Lower Valley	1928	-8128		203
+Cayman Islands	Hutland	1935	-8121		203
+Cayman Islands	High Rock Estates	1930	-8115		203
+Cayman Islands	High Rock	1929	-8113		203
+Cayman Islands	Hell	1938	-8141		203
+Cayman Islands	Half Way Pond	1929	-8137		203
+Cayman Islands	Half Way Ground	1972	-7982		203
+Cayman Islands	Half Moon Bay	1930	-8115		203
+Cayman Islands	Gun Bay	1931	-8109		203
+Cayman Islands	George Town	1929	-8137	George Town	203
+Cayman Islands	Further Ground	1934	-8120		203
+Cayman Islands	Frenchman's Fort	1969	-7988	Sister Island	203
+Cayman Islands	Frank Sound	1930	-8118		203
+Cayman Islands	Foster Land	1974	-7974		203
+Cayman Islands	East End	1930	-8112	East End	203
+Cayman Islands	Dusty Place	1938	-8140		203
+Cayman Islands	Driftwood Village	1935	-8125		203
+Cayman Islands	Dog City	1931	-8138		203
+Cayman Islands	Creek	1974	-7977		203
+Cayman Islands	Coral Gables	1937	-8141		203
+Cayman Islands	Colliers	1934	-8109		203
+Cayman Islands	Channel Land	1934	-8122		203
+Cayman Islands	Cayman Palms	1928	-8127		203
+Cayman Islands	Brinkleys	1935	-8124		203
+Cayman Islands	Breezy Castle	1930	-8136		203
+Cayman Islands	Breakers	1930	-8120		203
+Cayman Islands	Botabano	1938	-8138		203
+Cayman Islands	Bodden Town	1928	-8125	Bodden Town	203
+Cayman Islands	Blakes	1930	-8110		203
+Cayman Islands	Birch Tree Hill	1938	-8140		203
+Cayman Islands	Belford Estates	1928	-8125		203
+Cayman Islands	Battle Ground	1938	-8139		203
+Cayman Islands	Battle Ground	1974	-7976		203
+Cayman Islands	Banksville	1970	-7985	Sister Island	203
+Cayman Islands	Ally Land	1934	-8112		203
+Cayman Islands	Rum Point	1936	-8126		203
+Cayman Islands	Seven Miles	1933	-8138		203
+Central African Republic	Zemio	503	2514	Haut-Mbomou	99
+Central African Republic	Ouango	431	2256	Mbomou	99
+Central African Republic	Ouanda Djalle	890	2280	Vakaga	99
+Central African Republic	Ouadda	808	2240	Haute-Kotto	99
+Central African Republic	Obo	540	2649	Haut-Mbomou	99
+Central African Republic	Ndele	841	2065	Bamingui-Bangoran	99
+Central African Republic	Mobaye	432	2118	Basse-Kotto	99
+Central African Republic	Kembe	462	2189	Basse-Kotto	99
+Central African Republic	Ippy	627	2122	Ouaka	99
+Central African Republic	Grimari	574	2006	Ouaka	99
+Central African Republic	Gambo	465	2226	Mbomou	99
+Central African Republic	Bria	654	2199	Haute-Kotto	99
+Central African Republic	Birao	1028	2279	Vakaga	99
+Central African Republic	Bangassou	474	2282	Mbomou	99
+Central African Republic	Bamingui	756	2018	Bamingui-Bangoran	99
+Central African Republic	Bambari	577	2068	Ouaka	99
+Central African Republic	Alindao	503	2121	Basse-Kotto	99
+Central African Republic	Yaloke	532	1710	Ombella-M'Poko	99
+Central African Republic	Sibut	572	1907	Kémo	99
+Central African Republic	Paoua	724	1644	Lim-Pendé	99
+Central African Republic	Nola	352	1605	Sangha-Mbaéré	99
+Central African Republic	Mongoumba	364	1859	Lobaye	99
+Central African Republic	Mbres	667	1980	Nana-Grébizi	99
+Central African Republic	Mbaiki	387	1799	Lobaye	99
+Central African Republic	Kouango	499	1996	Ouaka	99
+Central African Republic	Kaga-Bandoro	699	1919	Nana-Grébizi	99
+Central African Republic	Kaboro	697	1753	Ouham	99
+Central African Republic	Kabo	770	1863	Ouham-Fafa	99
+Central African Republic	Gamboula	412	1514	Mambéré-Kadéï	99
+Central African Republic	Dekoa	632	1908	Kémo	99
+Central African Republic	Damara	496	1870	Ombella-M'Poko	99
+Central African Republic	Carnot	494	1588	Mambéré	99
+Central African Republic	Bozoum	632	1638	Ouham-Pendé	99
+Central African Republic	Bouca	651	1828	Ouham-Fafa	99
+Central African Republic	Bouar	593	1560	Nana-Mambéré	99
+Central African Republic	Bossemtele I	580	1652	Ouham-Pendé	99
+Central African Republic	Bossembele	527	1765	Ombella-M'Poko	99
+Central African Republic	Bossangoa	649	1746	Ouham	99
+Central African Republic	Boda	432	1747	Lobaye	99
+Central African Republic	Bocaranga	699	1564	Ouham-Pendé	99
+Central African Republic	Bobangui	405	1812	Lobaye	99
+Central African Republic	Boali	480	1813	Ombella-M'Poko	99
+Central African Republic	Bimbo	426	1842	Ombella-M'Poko	99
+Central African Republic	Berberati	426	1579	Mambéré-Kadéï	99
+Central African Republic	Begoua	445	1853	Ombella-M'Poko	99
+Central African Republic	Bayanga	290	1626	Sangha-Mbaéré	99
+Central African Republic	Batangafo	730	1828	Ouham-Fafa	99
+Central African Republic	Baoro	567	1597	Nana-Mambéré	99
+Central African Republic	Bangui	436	1855	Bangui	99
+Central African Republic	Baboua	580	1483	Nana-Mambéré	99
+Chad	Ounianga Kebir	1905	2049	Ennedi-Ouest	336
+Chad	Iriba	1512	2225	Wadi Fira	336
+Chad	Guereda	1452	2208	Wadi Fira	336
+Chad	Goz Beida	1395	2055	Ouadaï	336
+Chad	Goz Beida	1223	2141	Sila	336
+Chad	Fada	1719	2158	Ennedi-Ouest	336
+Chad	Biltine	1453	2093	Wadi Fira	336
+Chad	Am Timan	1104	2028	Salamat	336
+Chad	Am Dam	1277	2048	Sila	336
+Chad	Adre	1347	2220	Ouadaï	336
+Chad	Abeche	1383	2083	Ouadaï	336
+Chad	Abdi	1280	2130	Ouadaï	336
+Chad	Zouar	2046	1653	Tibesti	336
+Chad	Yao	1285	1756	Batha	336
+Chad	Sarh	915	1838	Moyen-Chari	336
+Chad	Salal	1484	1723	Barh el Gazel	336
+Chad	Rig-Rig	1426	1435	Kanem	336
+Chad	Pala	936	1491	Mayo-Kebbi Ouest	336
+Chad	Umm Hajar	1330	1970	Batha	336
+Chad	Nokou	1458	1478	Kanem	336
+Chad	Ngouri	851	1601	Logone Occidental	336
+Chad	Ngama	1179	1716	Hadjer-Lamis	336
+Chad	Ngama	1178	1717	Chari-Baguirmi	336
+Chad	N'Djamena	1211	1504	N’Djaména	336
+Chad	Moussoro	1364	1649	Barh el Gazel	336
+Chad	Moundou	857	1608	Logone Occidental	336
+Chad	Mongo	1219	1869	Guéra	336
+Chad	Mondo	1378	1554	Kanem	336
+Chad	Moissala	834	1777	Mandoul	336
+Chad	Melfi	1106	1794	Guéra	336
+Chad	Mboursou Lere	976	1415	Mayo-Kebbi Ouest	336
+Chad	Massenya	1140	1617	Chari-Baguirmi	336
+Chad	Massakory	1300	1573	Hadjer-Lamis	336
+Chad	Massaguet	1248	1544	Hadjer-Lamis	336
+Chad	Maro	922	1771	Mandoul	336
+Chad	Mao	1412	1531	Kanem	336
+Chad	Mangalme	1235	1961	Guéra	336
+Chad	Mandelia	1173	1524	Chari-Baguirmi	336
+Chad	Lere	964	1422	Mayo-Kebbi Ouest	336
+Chad	Lai	940	1630	Tandjilé	336
+Chad	Kyabe	945	1894	Moyen-Chari	336
+Chad	Krim Krim	897	1580	Logone Occidental	336
+Chad	Koumra	892	1755	Mandoul	336
+Chad	Kelo	931	1581	Tandjilé	336
+Chad	Guelendeng	1092	1555	Mayo-Kebbi Est	336
+Chad	Gounou Gaya	963	1551	Mayo-Kebbi Est	336
+Chad	Goundi	936	1737	Mandoul	336
+Chad	Gore	865	1652	Logone Oriental	336
+Chad	Fianga	991	1514	Mayo-Kebbi Est	336
+Chad	Faya-Largeau	1793	1910	Borkou	336
+Chad	Dourbali	1181	1587	Chari-Baguirmi	336
+Chad	Doba	866	1685	Logone Oriental	336
+Chad	Deressia	976	1627	Tandjilé	336
+Chad	Bousso	1048	1671	Chari-Baguirmi	336
+Chad	Bongor	1028	1537	Mayo-Kebbi Est	336
+Chad	Bol	1347	1471	Lac	336
+Chad	Bokoro	1238	1706	Hadjer-Lamis	336
+Chad	Bodo	1179	1571	Chari-Baguirmi	336
+Chad	Bitkine	1198	1821	Guéra	336
+Chad	Bere	932	1616	Tandjilé	336
+Chad	Benoy	898	1632	Logone Occidental	336
+Chad	Beinamar	867	1538	Logone Occidental	336
+Chad	Bediondo	863	1719	Mandoul	336
+Chad	Beboto	827	1694	Logone Oriental	336
+Chad	Bebedja	868	1657	Logone Oriental	336
+Chad	Bardai	2135	1700	Tibesti	336
+Chad	Baibokoum	774	1569	Logone Oriental	336
+Chad	Ati	1321	1834	Batha	336
+Chad	Aozou	2184	1743	Tibesti	336
+Chad	Abou Deia	1145	1928	Salamat	336
+Chad	Haraze	994	2091	Salamat	336
+Chad	Amdjarass	1607	2284	Ennedi-Est	336
+Chad	Vadanakallu	1418	1418	Lac	336
+Chad	Kirdimi	1815	1854	Borkou	336
+Chile	Yumbel	-3710	-7256	Biobio	106
+Chile	Vina del Mar	-3302	-7155	Valparaiso	106
+Chile	Villarrica	-3929	-7223	Araucania	106
+Chile	Villa Alemana	-3305	-7137	Valparaiso	106
+Chile	Villa Alegre	-3567	-7174	Maule Region	106
+Chile	Vilcun	-3867	-7223	Araucania	106
+Chile	Vicuna	-3004	-7071	Coquimbo Region	106
+Chile	Victoria	-3823	-7233	Araucania	106
+Chile	Valparaiso	-3304	-7163	Valparaiso	106
+Chile	Vallenar	-2858	-7076	Atacama	106
+Chile	Valdivia	-3981	-7325	Los Ríos Region	106
+Chile	Tucapel	-3729	-7195	Biobio	106
+Chile	Traiguen	-3825	-7267	Araucania	106
+Chile	Tome	-3662	-7296	Biobio	106
+Chile	Tocopilla	-2209	-7020	Antofagasta	106
+Chile	Tiltil	-3308	-7093	Santiago Metropolitan	106
+Chile	Tierra Amarilla	-2747	-7026	Atacama	106
+Chile	Teodoro Schmidt	-3899	-7309	Araucania	106
+Chile	Teno	-3487	-7116	Maule Region	106
+Chile	Temuco	-3874	-7260	Araucania	106
+Chile	Taltal	-2541	-7049	Antofagasta	106
+Chile	Talcahuano	-3672	-7312	Biobio	106
+Chile	Talca	-3542	-7165	Maule Region	106
+Chile	Talagante	-3366	-7093	Santiago Metropolitan	106
+Chile	Sierra Gorda	-2289	-6932	Antofagasta	106
+Chile	San Vicente de Tagua Tagua	-3444	-7108	O'Higgins Region	106
+Chile	San Vicente	-3443	-7108	O'Higgins Region	106
+Chile	Santiago	-3346	-7065	Santiago Metropolitan	106
+Chile	Santa Juana	-3718	-7294	Biobio	106
+Chile	Santa Cruz	-3464	-7137	O'Higgins Region	106
+Chile	Santa Barbara	-3767	-7202	Biobio	106
+Chile	San Rafael	-3531	-7152	Maule Region	106
+Chile	San Pedro de Atacama	-2291	-6820	Antofagasta	106
+Chile	San Jose de Maipo	-3364	-7035	Santiago Metropolitan	106
+Chile	San Javier	-3560	-7173	Maule Region	106
+Chile	San Francisco de Mostazal	-3398	-7071	O'Higgins Region	106
+Chile	San Felipe	-3275	-7073	Valparaiso	106
+Chile	San Esteban	-3280	-7058	Valparaiso	106
+Chile	San Clemente	-3554	-7149	Maule Region	106
+Chile	San Carlos	-3642	-7196	Ñuble	106
+Chile	San Bernardo	-3359	-7070	Santiago Metropolitan	106
+Chile	San Antonio	-3359	-7161	Valparaiso	106
+Chile	Salamanca	-3178	-7096	Coquimbo Region	106
+Chile	Sagrada Familia	-3500	-7138	Maule Region	106
+Chile	San Juan Bautista	-3364	-7883	Valparaiso	106
+Chile	Rio Bueno	-4033	-7296	Los Ríos Region	106
+Chile	Rengo	-3441	-7086	O'Higgins Region	106
+Chile	Renca	-3340	-7071	Santiago Metropolitan	106
+Chile	Rauco	-3493	-7132	Maule Region	106
+Chile	Rancagua	-3417	-7074	O'Higgins Region	106
+Chile	Quirihue	-3628	-7254	Ñuble	106
+Chile	Quintero	-3279	-7153	Valparaiso	106
+Chile	Quilpue	-3305	-7144	Valparaiso	106
+Chile	Quillota	-3288	-7125	Valparaiso	106
+Chile	Quillon	-3675	-7247	Ñuble	106
+Chile	Quilicura	-3337	-7071	Santiago Metropolitan	106
+Chile	Quilaco	-3768	-7200	Biobio	106
+Chile	Puyehue	-4066	-7260	Los Ríos Region	106
+Chile	Putre	-1820	-6956	Arica y Parinacota Region	106
+Chile	Putaendo	-3263	-7072	Valparaiso	106
+Chile	Purranque	-4091	-7316	Los Lagos Region	106
+Chile	Puren	-3803	-7307	Araucania	106
+Chile	Punta Arenas	-5316	-7091	Region of Magallanes	107
+Chile	Punitaqui	-3083	-7126	Coquimbo Region	106
+Chile	Puerto Williams	-5493	-6761	Region of Magallanes	107
+Chile	Puerto Varas	-4132	-7299	Los Lagos Region	106
+Chile	Saavedra	-3879	-7340	Araucania	106
+Chile	Quellon	-4312	-7362	Los Lagos Region	106
+Chile	Puerto Natales	-5173	-7251	Region of Magallanes	107
+Chile	Puerto Montt	-4147	-7294	Los Lagos Region	106
+Chile	Puerto Cisnes	-4475	-7270	Aysén	108
+Chile	Puerto Aysen	-4540	-7269	Aysén	108
+Chile	Puente Alto	-3361	-7058	Santiago Metropolitan	106
+Chile	Pucon	-3928	-7195	Araucania	106
+Chile	Pozo Almonte	-2026	-6979	Tarapacá	106
+Chile	Porvenir	-5330	-7037	Region of Magallanes	107
+Chile	Pitrufquen	-3899	-7264	Araucania	106
+Chile	Pirque	-3364	-7057	Santiago Metropolitan	106
+Chile	Pinto	-3670	-7189	Ñuble	106
+Chile	Pichilemu	-3438	-7200	O'Higgins Region	106
+Chile	Pica	-2049	-6933	Tarapacá	106
+Chile	Penco	-3674	-7300	Biobio	106
+Chile	Pencahue	-3539	-7180	Maule Region	106
+Chile	Penalolen	-3347	-7053	Santiago Metropolitan	106
+Chile	Penaflor	-3361	-7088	Santiago Metropolitan	106
+Chile	Pemuco	-3698	-7210	Ñuble	106
+Chile	Pelarco	-3538	-7145	Maule Region	106
+Chile	Parral	-3614	-7183	Maule Region	106
+Chile	Panquehue	-3277	-7084	Valparaiso	106
+Chile	Panguipulli	-3964	-7233	Los Ríos Region	106
+Chile	Palena	-4362	-7180	Los Lagos Region	106
+Chile	Paine	-3381	-7074	Santiago Metropolitan	106
+Chile	Paillaco	-4007	-7288	Los Ríos Region	106
+Chile	Paiguano	-3003	-7052	Coquimbo Region	106
+Chile	Padre Las Casas	-3876	-7260	Araucania	106
+Chile	Padre Hurtado	-3357	-7081	Santiago Metropolitan	106
+Chile	Ovalle	-3060	-7120	Coquimbo Region	106
+Chile	Osorno	-4057	-7313	Los Lagos Region	106
+Chile	Maria Elena	-2234	-6966	Antofagasta	106
+Chile	Nunoa	-3345	-7058	Santiago Metropolitan	106
+Chile	Nueva Imperial	-3874	-7295	Araucania	106
+Chile	Ninhue	-3639	-7240	Ñuble	106
+Chile	Negrete	-3759	-7253	Biobio	106
+Chile	Nancagua	-3465	-7120	O'Higgins Region	106
+Chile	Nacimiento	-3750	-7267	Biobio	106
+Chile	Mulchen	-3772	-7224	Biobio	106
+Chile	Monte Patria	-3069	-7096	Coquimbo Region	106
+Chile	Molina	-3511	-7128	Maule Region	106
+Chile	Melipilla	-3369	-7122	Santiago Metropolitan	106
+Chile	Mejillones	-2310	-7045	Antofagasta	106
+Chile	Maullin	-4162	-7360	Los Lagos Region	106
+Chile	Matilla	-2051	-6936	Tarapacá	106
+Chile	Maipu	-3351	-7077	Santiago Metropolitan	106
+Chile	Machali	-3418	-7065	O'Higgins Region	106
+Chile	Lumaco	-3816	-7291	Araucania	106
+Chile	Lota	-3709	-7316	Biobio	106
+Chile	Los Vilos	-3191	-7150	Coquimbo Region	106
+Chile	Los Sauces	-3798	-7283	Araucania	106
+Chile	Los Angeles	-3747	-7235	Biobio	106
+Chile	Los Andes	-3283	-7060	Valparaiso	106
+Chile	Los Alamos	-3763	-7346	Biobio	106
+Chile	Longavi	-3596	-7168	Maule Region	106
+Chile	Loncoche	-3937	-7263	Araucania	106
+Chile	Llanquihue	-4126	-7301	Los Lagos Region	106
+Chile	Llaillay	-3284	-7096	Valparaiso	106
+Chile	Linares	-3585	-7159	Maule Region	106
+Chile	Limache	-3301	-7126	Valparaiso	106
+Chile	Lebu	-3761	-7365	Biobio	106
+Chile	Lautaro	-3853	-7244	Araucania	106
+Chile	La Union	-4029	-7308	Los Ríos Region	106
+Chile	La Tirana	-2034	-6966	Tarapacá	106
+Chile	La Serena	-2991	-7125	Coquimbo Region	106
+Chile	Lampa	-3329	-7088	Santiago Metropolitan	106
+Chile	La Ligua	-3245	-7123	Valparaiso	106
+Chile	Laja	-3728	-7271	Biobio	106
+Chile	La Higuera	-2951	-7120	Coquimbo Region	106
+Chile	Lago Verde	-4424	-7185	Aysén	108
+Chile	Florida	-3682	-7266	Biobio	106
+Chile	La Ensenada	-4121	-7254	Los Lagos Region	106
+Chile	La Cruz	-3283	-7123	Valparaiso	106
+Chile	La Calera	-3279	-7120	Valparaiso	106
+Chile	Iquique	-2021	-7015	Tarapacá	106
+Chile	Illapel	-3163	-7117	Coquimbo Region	106
+Chile	Huentelauquen	-3158	-7153	Coquimbo Region	106
+Chile	Huasco	-2847	-7122	Atacama	106
+Chile	Huara	-2000	-6977	Tarapacá	106
+Chile	Hacienda La Calera	-3278	-7122	Valparaiso	106
+Chile	Hualqui	-3697	-7294	Biobio	106
+Chile	Graneros	-3407	-7073	O'Higgins Region	106
+Chile	Gorbea	-3910	-7268	Araucania	106
+Chile	General Lagos	-1765	-6963	Arica y Parinacota Region	106
+Chile	Galvarino	-3841	-7278	Araucania	106
+Chile	Futrono	-4013	-7239	Los Ríos Region	106
+Chile	Futaleufu	-4318	-7187	Los Lagos Region	106
+Chile	Fresia	-4115	-7342	Los Lagos Region	106
+Chile	Freirina	-2851	-7108	Atacama	106
+Chile	Freire	-3895	-7263	Araucania	106
+Chile	Ercilla	-3806	-7237	Araucania	106
+Chile	Empedrado	-3559	-7228	Maule Region	106
+Chile	El Monte	-3368	-7098	Santiago Metropolitan	106
+Chile	El Carmen	-3690	-7203	Ñuble	106
+Chile	Diego de Almagro	-2639	-7005	Atacama	106
+Chile	Dichato	-3655	-7294	Biobio	106
+Chile	Dalcahue	-4238	-7365	Los Lagos Region	106
+Chile	Curico	-3498	-7124	Maule Region	106
+Chile	Curarrehue	-3936	-7159	Araucania	106
+Chile	Curanilahue	-3748	-7334	Biobio	106
+Chile	Cunco	-3893	-7203	Araucania	106
+Chile	Corral	-3989	-7343	Los Ríos Region	106
+Chile	Coronel	-3703	-7314	Biobio	106
+Chile	Coquimbo	-2995	-7134	Coquimbo Region	106
+Chile	Copiapo	-2737	-7033	Atacama	106
+Chile	Contulmo	-3802	-7323	Biobio	106
+Chile	Constitucion	-3533	-7241	Maule Region	106
+Chile	Concon	-3292	-7152	Valparaiso	106
+Chile	Concepcion	-3683	-7305	Biobio	106
+Chile	Combarbala	-3118	-7100	Coquimbo Region	106
+Chile	Collipulli	-3795	-7243	Araucania	106
+Chile	Colina	-3320	-7067	Santiago Metropolitan	106
+Chile	Colchane	-1928	-6864	Tarapacá	106
+Chile	Colbun	-3569	-7141	Maule Region	106
+Chile	Coihueco	-3663	-7183	Ñuble	106
+Chile	Coyhaique	-4558	-7207	Aysén	108
+Chile	Coelemu	-3649	-7270	Ñuble	106
+Chile	Cochrane	-4726	-7257	Aysén	108
+Chile	Cochamo	-4150	-7231	Los Lagos Region	106
+Chile	Cobquecura	-3613	-7279	Ñuble	106
+Chile	Chonchi	-4262	-7378	Los Lagos Region	106
+Chile	Chimbarongo	-3471	-7104	O'Higgins Region	106
+Chile	Chillan Viejo	-3662	-7213	Ñuble	106
+Chile	Chillan	-3661	-7210	Ñuble	106
+Chile	Chile Chico	-4654	-7172	Aysén	108
+Chile	Chiguayante	-3693	-7303	Biobio	106
+Chile	Chicureo	-3328	-7065	Santiago Metropolitan	106
+Chile	Chanco	-3574	-7253	Maule Region	106
+Chile	Chanavayita	-2071	-7019	Tarapacá	106
+Chile	Chaiten	-4292	-7271	Los Lagos Region	106
+Chile	Cauquenes	-3597	-7232	Maule Region	106
+Chile	Catemu	-3263	-7103	Valparaiso	106
+Chile	Castro	-4247	-7377	Los Lagos Region	106
+Chile	Casablanca	-3332	-7140	Valparaiso	106
+Chile	Cartagena	-3355	-7161	Valparaiso	106
+Chile	Carahue	-3871	-7316	Araucania	106
+Chile	Capitan Pastene	-3819	-7299	Araucania	106
+Chile	Canete	-3780	-7340	Biobio	106
+Chile	Canela	-3158	-7085	Coquimbo Region	106
+Chile	Camina	-1931	-6943	Tarapacá	106
+Chile	Camarones	-1901	-6987	Arica y Parinacota Region	106
+Chile	Calle Larga	-3285	-7063	Valparaiso	106
+Chile	Caldera	-2707	-7082	Atacama	106
+Chile	Calbuco	-4177	-7313	Los Lagos Region	106
+Chile	Calama	-2246	-6892	Antofagasta	106
+Chile	Cabrero	-3703	-7240	Biobio	106
+Chile	Cabildo	-3243	-7107	Valparaiso	106
+Chile	Bulnes	-3674	-7230	Ñuble	106
+Chile	Buin	-3373	-7074	Santiago Metropolitan	106
+Chile	Batuco	-3323	-7081	Santiago Metropolitan	106
+Chile	Baquedano	-2333	-6984	Antofagasta	106
+Chile	Arica	-1848	-7030	Arica y Parinacota Region	106
+Chile	Arauco	-3725	-7332	Biobio	106
+Chile	Antuco	-3733	-7167	Biobio	106
+Chile	Antofagasta	-2365	-7040	Antofagasta	106
+Chile	Angol	-3780	-7272	Araucania	106
+Chile	Andacollo	-3023	-7109	Coquimbo Region	106
+Chile	Ancud	-4187	-7382	Los Lagos Region	106
+Chile	Alto Hospicio	-2027	-7010	Tarapacá	106
+Chile	Alto del Carmen	-2876	-7049	Atacama	106
+Chile	Algarrobo	-3337	-7168	Valparaiso	106
+Chile	Canete	-3780	-7338	Biobio	106
+Chile	Puerto Chacabuco	-4547	-7282	Aysén	108
+Chile	La Junta	-4397	-7241	Aysén	108
+Chile	Hanga Roa	-2715	-10942	Valparaiso	109
+Chile	Las Gaviotas	-3987	-7319	Los Ríos Region	106
+Chile	Las Animas	-3981	-7322	Los Ríos Region	106
+Chile	Villa Europa	-3984	-7324	Los Ríos Region	106
+Chile	Santa Rosa	-4018	-7256	Los Ríos Region	106
+Chile	San Pedro de la Paz	-3684	-7310	Biobio	106
+Chile	La Pintana	-3358	-7063	Santiago Metropolitan	106
+Chile	Lo Prado	-3344	-7073	Santiago Metropolitan	106
+Chile	Puyuhuapi	-4432	-7256	Aysén	108
+Chile	Villa Presidente Frei	-3346	-7058	Santiago Metropolitan	106
+Chile	Los Laureles	-3826	-7306	Araucania	106
+Chile	Villa Mercedes	-3740	-7198	Biobio	106
+Chile	El Carmen	-3629	-7204	Biobio	106
+Chile	Los Quinquelles	-3230	-7147	Valparaiso	106
+Chile	Baquedano	-2014	-6975	Tarapacá	106
+Christmas Island	Flying Fish Cove	-1042	10568		122
+Cocos Islands	Bantam Village	-1212	9689		96
+Colombia	Zipaquira	502	-7400	Cundinamarca	115
+Colombia	Zipacon	476	-7438	Cundinamarca	115
+Colombia	Zetaquira	528	-7317	Boyacá	115
+Colombia	Zarzal	439	-7607	Valle del Cauca Department	115
+Colombia	Zaragoza	749	-7487	Antioquia	115
+Colombia	Zapatoca	682	-7327	Santander Department	115
+Colombia	Zambrano	975	-7482	Bolívar	115
+Colombia	Yumbo	358	-7649	Valle del Cauca Department	115
+Colombia	Yotoco	386	-7638	Valle del Cauca Department	115
+Colombia	Yopal	534	-7239	Casanare Department	115
+Colombia	Yondo	701	-7391	Antioquia	115
+Colombia	Yolombo	660	-7501	Antioquia	115
+Colombia	Yarumal	696	-7542	Antioquia	115
+Colombia	Yali	667	-7483	Antioquia	115
+Colombia	Yaguara	266	-7552	Huila Department	115
+Colombia	Yacuanquer	112	-7740	Nariño	115
+Colombia	Yacopi	546	-7434	Cundinamarca	115
+Colombia	Viterbo	506	-7587	Caldas Department	115
+Colombia	Vistahermosa	312	-7375	Meta Department	115
+Colombia	Viracacha	544	-7330	Boyacá	115
+Colombia	Viota	444	-7452	Cundinamarca	115
+Colombia	Villeta	501	-7447	Cundinamarca	115
+Colombia	Villavieja	322	-7522	Huila Department	115
+Colombia	Villavicencio	413	-7363	Meta Department	115
+Colombia	Villarrica	394	-7460	Tolima Department	115
+Colombia	Villa del Rosario	783	-7247	Norte de Santander Department	115
+Colombia	Villapinzon	522	-7359	Cundinamarca	115
+Colombia	Villanueva	1061	-7298	La Guajira Department	115
+Colombia	Villanueva	1044	-7527	Bolívar	115
+Colombia	Villanueva	667	-7317	Santander Department	115
+Colombia	Villanueva	528	-7197	Casanare Department	115
+Colombia	Villamaria	505	-7551	Caldas Department	115
+Colombia	Villahermosa	503	-7512	Tolima Department	115
+Colombia	Villagomez	527	-7420	Cundinamarca	115
+Colombia	Villagarzon	104	-7663	Putumayo Department	115
+Colombia	Villa de Leyva	563	-7352	Boyacá	115
+Colombia	Vijes	370	-7644	Valle del Cauca Department	115
+Colombia	Vigia del Fuerte	659	-7690	Antioquia	115
+Colombia	Victoria	532	-7491	Caldas Department	115
+Colombia	Viani	487	-7456	Cundinamarca	115
+Colombia	Vetas	731	-7287	Santander Department	115
+Colombia	Versalles	458	-7620	Valle del Cauca Department	115
+Colombia	Vergara	512	-7435	Cundinamarca	115
+Colombia	Ventaquemada	537	-7352	Boyacá	115
+Colombia	Venecia	596	-7574	Antioquia	115
+Colombia	Venecia	409	-7448	Cundinamarca	115
+Colombia	Venadillo	472	-7493	Tolima Department	115
+Colombia	Velez	601	-7367	Santander Department	115
+Colombia	Valparaiso	562	-7562	Antioquia	115
+Colombia	Valparaiso	119	-7571	Caquetá	115
+Colombia	Valledupar	1047	-7325	Cesar Department	115
+Colombia	Valle de San Juan	420	-7512	Tolima Department	115
+Colombia	Valle de San Jose	645	-7314	Santander Department	115
+Colombia	Valencia	826	-7615	Córdoba	115
+Colombia	Valdivia	729	-7539	Antioquia	115
+Colombia	Utica	519	-7448	Cundinamarca	115
+Colombia	Usiacuri	1074	-7498	Atlántico	115
+Colombia	Urumita	1056	-7301	La Guajira Department	115
+Colombia	Urrao	632	-7613	Antioquia	115
+Colombia	Uribia	1172	-7227	La Guajira Department	115
+Colombia	Uramita	690	-7617	Antioquia	115
+Colombia	Unguia	804	-7709	Chocó	115
+Colombia	Une	440	-7403	Cundinamarca	115
+Colombia	Umbita	522	-7346	Boyacá	115
+Colombia	Ulloa	470	-7574	Valle del Cauca Department	115
+Colombia	Villa de San Diego de Ubate	531	-7382	Cundinamarca	115
+Colombia	Ubaque	449	-7394	Cundinamarca	115
+Colombia	Ubala	475	-7254	Cundinamarca	115
+Colombia	Tuta	569	-7323	Boyacá	115
+Colombia	Turmeque	532	-7349	Boyacá	115
+Colombia	Turbo	809	-7673	Antioquia	115
+Colombia	Turbana	1027	-7544	Bolívar	115
+Colombia	Turbaco	1033	-7541	Bolívar	115
+Colombia	Tuquerres	109	-7762	Nariño	115
+Colombia	Tunja	554	-7336	Boyacá	115
+Colombia	Tumaco	179	-7879	Nariño	115
+Colombia	Tulua	408	-7620	Valle del Cauca Department	115
+Colombia	Tubara	1088	-7498	Atlántico	115
+Colombia	Trujillo	421	-7632	Valle del Cauca Department	115
+Colombia	Trinidad	541	-7166	Casanare Department	115
+Colombia	Tres Esquinas	387	-7471	Tolima Department	115
+Colombia	Totoro	251	-7640	Cauca Department	115
+Colombia	Tota	556	-7299	Boyacá	115
+Colombia	Toro	461	-7608	Valle del Cauca Department	115
+Colombia	Toribio	295	-7627	Cauca Department	115
+Colombia	Topaipi	533	-7430	Cundinamarca	115
+Colombia	Topaga	576	-7283	Boyacá	115
+Colombia	Tona	720	-7297	Santander Department	115
+Colombia	Tolu Viejo	945	-7544	Sucre Department	115
+Colombia	Santiago de Tolu	952	-7558	Sucre Department	115
+Colombia	Toledo	731	-7248	Norte de Santander Department	115
+Colombia	Toguei	593	-7351	Boyacá	115
+Colombia	Tocancipa	497	-7391	Cundinamarca	115
+Colombia	Tocaima	446	-7463	Cundinamarca	115
+Colombia	Toca	556	-7318	Boyacá	115
+Colombia	Titiribi	606	-7579	Antioquia	115
+Colombia	Tipacoque	642	-7269	Boyacá	115
+Colombia	Timbiqui	277	-7767	Cauca Department	115
+Colombia	Timana	197	-7593	Huila Department	115
+Colombia	Tierralta	817	-7606	Córdoba	115
+Colombia	Tibu	864	-7274	Norte de Santander Department	115
+Colombia	Tibirita	505	-7350	Cundinamarca	115
+Colombia	Tibasosa	575	-7300	Boyacá	115
+Colombia	Tibana	532	-7340	Boyacá	115
+Colombia	Tesalia	249	-7573	Huila Department	115
+Colombia	Teruel	274	-7557	Huila Department	115
+Colombia	Tenza	508	-7342	Boyacá	115
+Colombia	Tenjo	487	-7414	Cundinamarca	115
+Colombia	Tena	466	-7439	Cundinamarca	115
+Colombia	Tello	307	-7514	Huila Department	115
+Colombia	Tausa	520	-7389	Cundinamarca	115
+Colombia	Tauramena	502	-7275	Casanare Department	115
+Colombia	Tasco	591	-7278	Boyacá	115
+Colombia	Tarso	586	-7582	Antioquia	115
+Colombia	Tarqui	211	-7582	Huila Department	115
+Colombia	Tarapaca	-289	-6974	Amazonas Department	115
+Colombia	Tangua	109	-7739	Nariño	115
+Colombia	Taminango	157	-7728	Nariño	115
+Colombia	Tamesis	566	-7571	Antioquia	115
+Colombia	Tame	646	-7174	Arauca Department	115
+Colombia	Tamara	583	-7216	Casanare Department	115
+Colombia	Tamalameque	885	-7381	Cesar Department	115
+Colombia	Talaigua Viejo	931	-7459	Bolívar	115
+Colombia	Tado	527	-7656	Chocó	115
+Colombia	Tabio	492	-7409	Cundinamarca	115
+Colombia	Sutatenza	502	-7345	Boyacá	115
+Colombia	Sutatausa	525	-7385	Cundinamarca	115
+Colombia	Sutamarchan	562	-7362	Boyacá	115
+Colombia	Susacon	623	-7269	Boyacá	115
+Colombia	Susa	545	-7381	Cundinamarca	115
+Colombia	Surata	737	-7298	Santander Department	115
+Colombia	Supia	545	-7565	Caldas Department	115
+Colombia	Supata	506	-7424	Cundinamarca	115
+Colombia	Suesca	510	-7380	Cundinamarca	115
+Colombia	Sucre	881	-7472	Sucre Department	115
+Colombia	Sucre	592	-7379	Santander Department	115
+Colombia	Sucre	204	-7692	Cauca Department	115
+Colombia	Subachoque	493	-7417	Cundinamarca	115
+Colombia	Suaza	198	-7579	Huila Department	115
+Colombia	Suarez	405	-7483	Tolima Department	115
+Colombia	Suarez	295	-7670	Cauca Department	115
+Colombia	Suan	1033	-7488	Atlántico	115
+Colombia	Suaita	610	-7344	Santander Department	115
+Colombia	Sotomayor	149	-7752	Nariño	115
+Colombia	Sotaquira	576	-7325	Boyacá	115
+Colombia	Soraca	550	-7333	Boyacá	115
+Colombia	Sora	557	-7345	Boyacá	115
+Colombia	Sopo	491	-7394	Cundinamarca	115
+Colombia	Soplaviento	1039	-7514	Bolívar	115
+Colombia	Sonson	571	-7531	Antioquia	115
+Colombia	Somondoco	498	-7343	Boyacá	115
+Colombia	Soledad	1092	-7476	Atlántico	115
+Colombia	Solano	70	-7525	Caquetá	115
+Colombia	Sogamoso	571	-7293	Boyacá	115
+Colombia	Socota	604	-7264	Boyacá	115
+Colombia	Socorro	647	-7326	Santander Department	115
+Colombia	Socha Viejo	598	-7272	Boyacá	115
+Colombia	Soata	633	-7268	Boyacá	115
+Colombia	Soacha	458	-7422	Cundinamarca	115
+Colombia	Sitionuevo	1078	-7472	Magdalena Department	115
+Colombia	Sincelejo	930	-7539	Sucre Department	115
+Colombia	San Luis de Since	924	-7515	Sucre Department	115
+Colombia	Simiti	796	-7394	Bolívar	115
+Colombia	Simijaca	550	-7385	Cundinamarca	115
+Colombia	Simacota	644	-7334	Santander Department	115
+Colombia	Silvia	262	-7638	Cauca Department	115
+Colombia	Silvania	440	-7439	Cundinamarca	115
+Colombia	Silos	721	-7276	Norte de Santander Department	115
+Colombia	Sibundoy	120	-7692	Putumayo Department	115
+Colombia	Sibate	449	-7426	Cundinamarca	115
+Colombia	Siachoque	551	-7324	Boyacá	115
+Colombia	Prado-Sevilla	1076	-7414	Magdalena Department	115
+Colombia	Sevilla	426	-7593	Valle del Cauca Department	115
+Colombia	Sesquile	504	-7380	Cundinamarca	115
+Colombia	Segovia	708	-7470	Antioquia	115
+Colombia	Sativasur	609	-7271	Boyacá	115
+Colombia	Sativanorte	613	-7271	Boyacá	115
+Colombia	Sasaima	497	-7444	Cundinamarca	115
+Colombia	Sardinata	808	-7280	Norte de Santander Department	115
+Colombia	Sapuyes	104	-7762	Nariño	115
+Colombia	San Zenon	924	-7450	Magdalena Department	115
+Colombia	San Vicente de Chucuri	688	-7341	Santander Department	115
+Colombia	San Vicente	629	-7533	Antioquia	115
+Colombia	Santuario	614	-7526	Antioquia	115
+Colombia	Santuario	507	-7596	Risaralda Department	115
+Colombia	Santo Tomas	1076	-7475	Atlántico	115
+Colombia	Santo Domingo	647	-7517	Antioquia	115
+Colombia	Santiago	786	-7272	Norte de Santander Department	115
+Colombia	Santiago	115	-7700	Putumayo Department	115
+Colombia	Santa Sofia	571	-7360	Boyacá	115
+Colombia	Santa Rosalia	513	-7086	Vichada Department	115
+Colombia	Santa Rosa de Viterbo	587	-7298	Boyacá	115
+Colombia	Santa Rosa de Osos	665	-7546	Antioquia	115
+Colombia	Santa Rosa de Cabal	487	-7562	Risaralda Department	115
+Colombia	Santa Rosa	1044	-7537	Bolívar	115
+Colombia	Santander de Quilichao	301	-7648	Cauca Department	115
+Colombia	Santana	606	-7348	Boyacá	115
+Colombia	Santa Marta	1124	-7419	Magdalena Department	115
+Colombia	Santa Maria	486	-7326	Boyacá	115
+Colombia	Santa Maria	295	-7565	Huila Department	115
+Colombia	Santa Lucia	1032	-7496	Atlántico	115
+Colombia	Santa Helena	630	-7358	Santander Department	115
+Colombia	Santa Catalina	1060	-7529	Bolívar	115
+Colombia	Santa Barbara	587	-7557	Antioquia	115
+Colombia	Santa Ana	932	-7457	Magdalena Department	115
+Colombia	San Sebastian	184	-7677	Cauca Department	115
+Colombia	San Roque	649	-7502	Antioquia	115
+Colombia	San Rafael	629	-7503	Antioquia	115
+Colombia	San Pelayo	896	-7584	Córdoba	115
+Colombia	San Pedro de Uraba	828	-7638	Antioquia	115
+Colombia	San Pedro	940	-7506	Sucre Department	115
+Colombia	San Pedro	646	-7556	Antioquia	115
+Colombia	San Pedro	399	-7623	Valle del Cauca Department	115
+Colombia	San Pablo de Borbur	565	-7407	Boyacá	115
+Colombia	San Pablo	1005	-7527	Bolívar	115
+Colombia	San Pablo	167	-7701	Nariño	115
+Colombia	San Onofre	974	-7553	Sucre Department	115
+Colombia	San Miguel de Sema	552	-7372	Boyacá	115
+Colombia	San Miguel	658	-7265	Santander Department	115
+Colombia	La Dorada	34	-7691	Putumayo Department	115
+Colombia	San Mateo	640	-7255	Boyacá	115
+Colombia	San Martin	370	-7370	Meta Department	115
+Colombia	San Marcos	866	-7513	Sucre Department	115
+Colombia	San Luis de Palenque	542	-7173	Casanare Department	115
+Colombia	San Luis de Gaceno	482	-7317	Boyacá	115
+Colombia	Cubarral	380	-7384	Meta Department	115
+Colombia	San Luis	413	-7509	Tolima Department	115
+Colombia	San Lorenzo	150	-7722	Nariño	115
+Colombia	San Juan Nepomuceno	995	-7508	Bolívar	115
+Colombia	San Juan de Uraba	876	-7653	Antioquia	115
+Colombia	San Juan del Cesar	1077	-7300	La Guajira Department	115
+Colombia	San Juan de Betulia	927	-7524	Sucre Department	115
+Colombia	San Juan de Arama	337	-7387	Meta Department	115
+Colombia	San Jose de Pare	602	-7355	Boyacá	115
+Colombia	San Jose de Miranda	666	-7273	Santander Department	115
+Colombia	San Jose del Palmar	490	-7623	Chocó	115
+Colombia	San Jose de la Montana	685	-7568	Antioquia	115
+Colombia	San Jose	508	-7579	Caldas Department	115
+Colombia	San Jose	170	-7824	Nariño	115
+Colombia	San Joaquin	643	-7287	Santander Department	115
+Colombia	San Jeronimo	644	-7573	Antioquia	115
+Colombia	San Jacinto	983	-7512	Bolívar	115
+Colombia	San Gil	656	-7314	Santander Department	115
+Colombia	San Francisco	612	-7598	Antioquia	115
+Colombia	San Francisco	498	-7429	Cundinamarca	115
+Colombia	San Francisco	118	-7688	Putumayo Department	115
+Colombia	San Fernando	928	-7453	Bolívar	115
+Colombia	San Felipe	191	-6707	Guainía Department	115
+Colombia	San Estanislao	1040	-7515	Bolívar	115
+Colombia	San Eduardo	522	-7308	Boyacá	115
+Colombia	Sandona	129	-7747	Nariño	115
+Colombia	San Diego	1033	-7318	Cesar Department	115
+Colombia	San Cristobal	988	-7525	Bolívar	115
+Colombia	San Cayetano	788	-7262	Norte de Santander Department	115
+Colombia	San Cayetano	530	-7407	Cundinamarca	115
+Colombia	San Carlos de Guaroa	371	-7324	Meta Department	115
+Colombia	San Carlos	880	-7570	Córdoba	115
+Colombia	San Carlos	779	-7477	Antioquia	115
+Colombia	San Carlos	619	-7499	Antioquia	115
+Colombia	San Calixto	840	-7321	Norte de Santander Department	115
+Colombia	San Bernardo del Viento	935	-7595	Córdoba	115
+Colombia	San Bernardo	152	-7705	Nariño	115
+Colombia	San Benito Abad	893	-7503	Sucre Department	115
+Colombia	San Antonio del Tequendama	462	-7435	Cundinamarca	115
+Colombia	San Antonio	993	-7469	Magdalena Department	115
+Colombia	San Antonio	391	-7548	Tolima Department	115
+Colombia	San Antero	937	-7576	Córdoba	115
+Colombia	San Andres	1258	-8170	San Andres y Providencia	115
+Colombia	San Andres	681	-7285	Santander Department	115
+Colombia	San Alberto	776	-7339	Cesar Department	115
+Colombia	San Agustin	188	-7627	Huila Department	115
+Colombia	Sampues	918	-7538	Sucre Department	115
+Colombia	Samaniego	134	-7760	Nariño	115
+Colombia	Samaca	549	-7349	Boyacá	115
+Colombia	Salgar	597	-7597	Antioquia	115
+Colombia	Salento	464	-7557	Quindío Department	115
+Colombia	Saldana	393	-7502	Tolima Department	115
+Colombia	Salamina	1049	-7479	Magdalena Department	115
+Colombia	Salamina	541	-7549	Caldas Department	115
+Colombia	Saladoblanco	199	-7604	Huila Department	115
+Colombia	Sahagun	895	-7544	Córdoba	115
+Colombia	Sachica	558	-7354	Boyacá	115
+Colombia	Sacama	610	-7225	Casanare Department	115
+Colombia	Saboya	570	-7377	Boyacá	115
+Colombia	Sabaneta	615	-7562	Antioquia	115
+Colombia	Sabanalarga	1063	-7492	Atlántico	115
+Colombia	Sabanalarga	685	-7582	Antioquia	115
+Colombia	Sabanagrande	1079	-7476	Atlántico	115
+Colombia	Sabana de Torres	739	-7350	Santander Department	115
+Colombia	Rovira	424	-7524	Tolima Department	115
+Colombia	Rosas	226	-7674	Cauca Department	115
+Colombia	Rondon	536	-7321	Boyacá	115
+Colombia	Roncesvalles	401	-7560	Tolima Department	115
+Colombia	Roldanillo	441	-7615	Valle del Cauca Department	115
+Colombia	Rivera	278	-7526	Huila Department	115
+Colombia	Risaralda	517	-7577	Caldas Department	115
+Colombia	Rio Viejo	859	-7384	Bolívar	115
+Colombia	Riosucio	744	-7712	Chocó	115
+Colombia	Riosucio	542	-7570	Caldas Department	115
+Colombia	Rionegro	616	-7537	Antioquia	115
+Colombia	Riohacha	1154	-7291	La Guajira Department	115
+Colombia	Riofrio	416	-7629	Valle del Cauca Department	115
+Colombia	Rio de Oro	829	-7338	Cesar Department	115
+Colombia	Rioblanco	353	-7565	Tolima Department	115
+Colombia	Ricaurte	428	-7476	Cundinamarca	115
+Colombia	Ricaurte	121	-7800	Nariño	115
+Colombia	Retiro	606	-7550	Antioquia	115
+Colombia	Restrepo	426	-7356	Meta Department	115
+Colombia	Restrepo	382	-7652	Valle del Cauca Department	115
+Colombia	Repelon	1050	-7512	Atlántico	115
+Colombia	Remolino	1070	-7472	Magdalena Department	115
+Colombia	Remedios	703	-7469	Antioquia	115
+Colombia	Regidor	867	-7382	Bolívar	115
+Colombia	Raquira	554	-7363	Boyacá	115
+Colombia	Ramiriqui	540	-7334	Boyacá	115
+Colombia	Ragonvalia	758	-7248	Norte de Santander Department	115
+Colombia	Apulo	452	-7459	Cundinamarca	115
+Colombia	Quipile	475	-7453	Cundinamarca	115
+Colombia	Quinchia	534	-7573	Risaralda Department	115
+Colombia	Quimbaya	462	-7576	Quindío Department	115
+Colombia	Quibdo	569	-7666	Chocó	115
+Colombia	Quetame	433	-7386	Cundinamarca	115
+Colombia	Quebradanegra	512	-7448	Cundinamarca	115
+Colombia	Purisima de la Concepcion	924	-7572	Córdoba	115
+Colombia	Purificacion	386	-7493	Tolima Department	115
+Colombia	Pupiales	87	-7764	Nariño	115
+Colombia	Puli	468	-7471	Cundinamarca	115
+Colombia	Puerto Wilches	735	-7390	Santander Department	115
+Colombia	Puerto Triunfo	587	-7464	Antioquia	115
+Colombia	Puerto Tejada	323	-7642	Cauca Department	115
+Colombia	Puerto Santander	836	-7241	Norte de Santander Department	115
+Colombia	Puerto Salgar	546	-7465	Cundinamarca	115
+Colombia	Puerto Rondon	628	-7110	Arauca Department	115
+Colombia	Puerto Yuca	294	-7321	Meta Department	115
+Colombia	Puerto Rico	191	-7516	Caquetá	115
+Colombia	Puerto Parra	665	-7406	Santander Department	115
+Colombia	Puerto Narino	-379	-7036	Amazonas Department	115
+Colombia	Puerto Lopez	410	-7296	Meta Department	115
+Colombia	Puerto Lleras	302	-7340	Meta Department	115
+Colombia	Puerto Leguizamo	-19	-7478	Putumayo Department	115
+Colombia	Inirida	387	-6792	Guainía Department	115
+Colombia	Puerto Escondido	902	-7626	Córdoba	115
+Colombia	Puerto Colombia	1099	-7495	Atlántico	115
+Colombia	Puerto Carreno	619	-6748	Vichada Department	115
+Colombia	Puerto Boyaca	598	-7459	Boyacá	115
+Colombia	Puerto Bogota	520	-7473	Cundinamarca	115
+Colombia	Puerto Berrio	649	-7440	Antioquia	115
+Colombia	Puerto Asis	51	-7650	Putumayo Department	115
+Colombia	Puerres	119	-7727	Nariño	115
+Colombia	Puente Nacional	588	-7368	Santander Department	115
+Colombia	Puebloviejo	1099	-7428	Magdalena Department	115
+Colombia	Pueblorrico	579	-7584	Antioquia	115
+Colombia	Pueblo Rico	522	-7603	Risaralda Department	115
+Colombia	Pueblo Nuevo	824	-7496	Córdoba	115
+Colombia	Providencia	157	-7746	Nariño	115
+Colombia	Prado	375	-7493	Tolima Department	115
+Colombia	Pradera	342	-7624	Valle del Cauca Department	115
+Colombia	Potosi	81	-7757	Nariño	115
+Colombia	Pore	573	-7199	Casanare Department	115
+Colombia	Popayan	244	-7661	Cauca Department	115
+Colombia	Ponedera	1064	-7475	Atlántico	115
+Colombia	Polonuevo	1078	-7485	Atlántico	115
+Colombia	Policarpa	163	-7746	Nariño	115
+Colombia	Playarrica	406	-7541	Tolima Department	115
+Colombia	Planeta Rica	841	-7559	Córdoba	115
+Colombia	Planadas	320	-7565	Tolima Department	115
+Colombia	Pizarro	495	-7737	Chocó	115
+Colombia	Salahonda	204	-7866	Nariño	115
+Colombia	Pivijay	1046	-7462	Magdalena Department	115
+Colombia	Pitalito	185	-7605	Huila Department	115
+Colombia	Pital	227	-7580	Huila Department	115
+Colombia	Piojo	1075	-7511	Atlántico	115
+Colombia	Pinillos	892	-7447	Bolívar	115
+Colombia	Pinchote	653	-7317	Santander Department	115
+Colombia	Pijino del Carmen	933	-7445	Magdalena Department	115
+Colombia	Pijao	433	-7570	Quindío Department	115
+Colombia	Piedras	454	-7488	Tolima Department	115
+Colombia	Piedrancha	114	-7786	Nariño	115
+Colombia	Pie de Pato	552	-7697	Chocó	115
+Colombia	Piedecuesta	699	-7305	Santander Department	115
+Colombia	Pesca	555	-7305	Boyacá	115
+Colombia	Pereira	481	-7569	Risaralda Department	115
+Colombia	Peque	702	-7591	Antioquia	115
+Colombia	Pensilvania	538	-7516	Caldas Department	115
+Colombia	Pelaya	869	-7366	Cesar Department	115
+Colombia	Pedraza	1019	-7492	Magdalena Department	115
+Colombia	Paz de Ariporo	588	-7189	Casanare Department	115
+Colombia	Payande	430	-7510	Tolima Department	115
+Colombia	Payan	177	-7818	Nariño	115
+Colombia	Pauna	566	-7398	Boyacá	115
+Colombia	Patia	207	-7705	Cauca Department	115
+Colombia	Pasto	121	-7728	Nariño	115
+Colombia	Pasca	431	-7430	Cundinamarca	115
+Colombia	Paramo	642	-7317	Santander Department	115
+Colombia	Panqueba	645	-7246	Boyacá	115
+Colombia	Pandi	419	-7449	Cundinamarca	115
+Colombia	Pamplonita	744	-7264	Norte de Santander Department	115
+Colombia	Pamplona	738	-7265	Norte de Santander Department	115
+Colombia	Palocabildo	512	-7502	Tolima Department	115
+Colombia	Palmito	933	-7554	Sucre Department	115
+Colombia	Palmira	354	-7630	Valle del Cauca Department	115
+Colombia	Palmas del Socorro	641	-7329	Santander Department	115
+Colombia	Palmar de Varela	1074	-7475	Atlántico	115
+Colombia	Palestina	502	-7563	Caldas Department	115
+Colombia	Palestina	172	-7613	Huila Department	115
+Colombia	Palermo	289	-7544	Huila Department	115
+Colombia	Pajarito	529	-7270	Boyacá	115
+Colombia	Paispamba	225	-7661	Cauca Department	115
+Colombia	Paipa	578	-7312	Boyacá	115
+Colombia	Paime	537	-7415	Cundinamarca	115
+Colombia	Pailitas	896	-7362	Cesar Department	115
+Colombia	Paicol	245	-7578	Huila Department	115
+Colombia	Paez	510	-7305	Boyacá	115
+Colombia	Belalcazar	265	-7597	Cauca Department	115
+Colombia	Padua	513	-7514	Tolima Department	115
+Colombia	Padilla	322	-7631	Cauca Department	115
+Colombia	Pacora	553	-7546	Caldas Department	115
+Colombia	Pacho	513	-7416	Cundinamarca	115
+Colombia	Pachavita	514	-7340	Boyacá	115
+Colombia	Ovejas	953	-7523	Sucre Department	115
+Colombia	Otanche	566	-7418	Boyacá	115
+Colombia	Ospina	106	-7757	Nariño	115
+Colombia	Ortega	394	-7522	Tolima Department	115
+Colombia	Orocue	479	-7134	Casanare Department	115
+Colombia	Oporapa	202	-7600	Huila Department	115
+Colombia	Onzaga	634	-7282	Santander Department	115
+Colombia	Olaya Herrera	125	-7749	Nariño	115
+Colombia	Olaya	663	-7581	Antioquia	115
+Colombia	Oiba	626	-7330	Santander Department	115
+Colombia	Ocana	824	-7336	Norte de Santander Department	115
+Colombia	Ocamonte	634	-7312	Santander Department	115
+Colombia	Obando	458	-7597	Valle del Cauca Department	115
+Colombia	Nuqui	571	-7727	Chocó	115
+Colombia	Nunchia	564	-7220	Casanare Department	115
+Colombia	Nuevo Colon	535	-7346	Boyacá	115
+Colombia	Nueva Granada	980	-7439	Magdalena Department	115
+Colombia	Novita	496	-7661	Chocó	115
+Colombia	Norcasia	558	-7489	Caldas Department	115
+Colombia	Nocaima	507	-7438	Cundinamarca	115
+Colombia	Nobsa	577	-7294	Boyacá	115
+Colombia	Nimaima	513	-7438	Cundinamarca	115
+Colombia	Nilo	431	-7462	Cundinamarca	115
+Colombia	Nemocon	507	-7388	Cundinamarca	115
+Colombia	Neiva	293	-7528	Huila Department	115
+Colombia	Neira	517	-7552	Caldas Department	115
+Colombia	Necocli	843	-7679	Antioquia	115
+Colombia	Nechi	809	-7478	Antioquia	115
+Colombia	Natagaima	362	-7509	Tolima Department	115
+Colombia	Nataga	254	-7581	Huila Department	115
+Colombia	Narino	561	-7518	Antioquia	115
+Colombia	Narino	440	-7483	Cundinamarca	115
+Colombia	Narino	129	-7736	Nariño	115
+Colombia	Muzo	554	-7411	Boyacá	115
+Colombia	Mutiscua	730	-7275	Norte de Santander Department	115
+Colombia	Mutata	724	-7644	Antioquia	115
+Colombia	Murindo	698	-7682	Antioquia	115
+Colombia	Murillo	487	-7517	Tolima Department	115
+Colombia	Mountain	1337	-8137	San Andres y Providencia	115
+Colombia	Mosquera	471	-7423	Cundinamarca	115
+Colombia	Mosquera	251	-7845	Nariño	115
+Colombia	Morroa	933	-7531	Sucre Department	115
+Colombia	Morelia	149	-7573	Caquetá	115
+Colombia	Morales	828	-7387	Bolívar	115
+Colombia	Monteria	875	-7588	Córdoba	115
+Colombia	Montenegro	457	-7575	Quindío Department	115
+Colombia	Montelibano	798	-7542	Córdoba	115
+Colombia	Montecristo	830	-7447	Bolívar	115
+Colombia	Montebello	595	-7553	Antioquia	115
+Colombia	Monitos	825	-7605	Córdoba	115
+Colombia	Moniquira	588	-7357	Boyacá	115
+Colombia	Mongui	572	-7285	Boyacá	115
+Colombia	Mongua	575	-7280	Boyacá	115
+Colombia	Mompos	924	-7443	Bolívar	115
+Colombia	Momil	924	-7567	Córdoba	115
+Colombia	Molagavita	667	-7281	Santander Department	115
+Colombia	Mogotes	648	-7297	Santander Department	115
+Colombia	Mocoa	115	-7665	Putumayo Department	115
+Colombia	Mitu	126	-7024	Vaupés	115
+Colombia	Mistrato	530	-7588	Risaralda Department	115
+Colombia	Miranda	325	-7623	Cauca Department	115
+Colombia	Miraflores	520	-7315	Boyacá	115
+Colombia	Miraflores	134	-7195	Guaviare Department	115
+Colombia	Milan	129	-7551	Caquetá	115
+Colombia	Mercaderes	180	-7717	Cauca Department	115
+Colombia	Melgar	420	-7464	Tolima Department	115
+Colombia	Medina	451	-7335	Cundinamarca	115
+Colombia	Medellin	624	-7557	Antioquia	115
+Colombia	Matanza	732	-7302	Santander Department	115
+Colombia	Marulanda	528	-7526	Caldas Department	115
+Colombia	Marsella	494	-7574	Risaralda Department	115
+Colombia	Marquetalia	530	-7505	Caldas Department	115
+Colombia	Marmato	548	-7560	Caldas Department	115
+Colombia	San Sebastian de Mariquita	520	-7489	Tolima Department	115
+Colombia	Maripi	555	-7401	Boyacá	115
+Colombia	Marinilla	617	-7534	Antioquia	115
+Colombia	Maria la Baja	998	-7530	Bolívar	115
+Colombia	Margarita	916	-7427	Bolívar	115
+Colombia	Manzanares	525	-7515	Caldas Department	115
+Colombia	Manta	501	-7354	Cundinamarca	115
+Colombia	Manizales	507	-7551	Caldas Department	115
+Colombia	Mani	482	-7228	Casanare Department	115
+Colombia	Manaure	1178	-7244	La Guajira Department	115
+Colombia	Manati	1045	-7496	Atlántico	115
+Colombia	Malambo	1086	-7477	Atlántico	115
+Colombia	Malaga	670	-7273	Santander Department	115
+Colombia	Majagual	854	-7463	Sucre Department	115
+Colombia	Maicao	1138	-7224	La Guajira Department	115
+Colombia	Mahates	1023	-7519	Bolívar	115
+Colombia	Magangue	924	-7475	Bolívar	115
+Colombia	Madrid	473	-7426	Cundinamarca	115
+Colombia	Macheta	508	-7361	Cundinamarca	115
+Colombia	Maceo	655	-7479	Antioquia	115
+Colombia	Macaravita	651	-7259	Santander Department	115
+Colombia	Macanal	497	-7332	Boyacá	115
+Colombia	Luruaco	1062	-7515	Atlántico	115
+Colombia	Lourdes	794	-7283	Norte de Santander Department	115
+Colombia	Los Patios	784	-7250	Norte de Santander Department	115
+Colombia	Los Palmitos	938	-7527	Sucre Department	115
+Colombia	Los Cordobas	889	-7635	Córdoba	115
+Colombia	Lorica	924	-7581	Córdoba	115
+Colombia	Lopez	243	-7680	Cauca Department	115
+Colombia	Lloro	550	-7655	Chocó	115
+Colombia	Linares	135	-7752	Nariño	115
+Colombia	Liborina	668	-7581	Antioquia	115
+Colombia	Libano	492	-7506	Tolima Department	115
+Colombia	Leticia	-421	-6994	Amazonas Department	115
+Colombia	Lerida	486	-7491	Tolima Department	115
+Colombia	Lenguazaque	531	-7371	Cundinamarca	115
+Colombia	Leiva	193	-7731	Nariño	115
+Colombia	Lebrija	711	-7322	Santander Department	115
+Colombia	La Virginia	490	-7588	Risaralda Department	115
+Colombia	La Victoria	452	-7604	Valle del Cauca Department	115
+Colombia	La Vega	500	-7434	Cundinamarca	115
+Colombia	La Vega	200	-7678	Cauca Department	115
+Colombia	La Uvita	632	-7256	Boyacá	115
+Colombia	La Union	885	-7528	Sucre Department	115
+Colombia	La Union	597	-7536	Antioquia	115
+Colombia	La Union	453	-7610	Valle del Cauca Department	115
+Colombia	La Union	160	-7713	Nariño	115
+Colombia	La Tebaida	445	-7579	Quindío Department	115
+Colombia	La Sierra	218	-7676	Cauca Department	115
+Colombia	La Primavera	549	-7041	Vichada Department	115
+Colombia	La Playa	821	-7324	Norte de Santander Department	115
+Colombia	La Plata	239	-7589	Huila Department	115
+Colombia	La Pintada	575	-7561	Antioquia	115
+Colombia	La Pena	520	-7439	Cundinamarca	115
+Colombia	La Pedrera	-132	-6957	Amazonas Department	115
+Colombia	La Paz	1038	-7317	Cesar Department	115
+Colombia	La Paz	618	-7359	Santander Department	115
+Colombia	Landazuri	622	-7381	Santander Department	115
+Colombia	La Montanita	148	-7544	Caquetá	115
+Colombia	La Mesa	527	-7392	Cundinamarca	115
+Colombia	La Merced	540	-7588	Risaralda Department	115
+Colombia	La Llanada	147	-7758	Nariño	115
+Colombia	La Jagua del Pilar	1051	-7307	La Guajira Department	115
+Colombia	La Jagua de Ibirico	956	-7333	Cesar Department	115
+Colombia	La Gloria	862	-7380	Cesar Department	115
+Colombia	La Florida	130	-7741	Nariño	115
+Colombia	La Estrella	616	-7564	Antioquia	115
+Colombia	La Esperanza	821	-7246	Norte de Santander Department	115
+Colombia	La Dorada	545	-7466	Caldas Department	115
+Colombia	La Cruz	160	-7697	Nariño	115
+Colombia	La Chorrera	-144	-7279	Amazonas Department	115
+Colombia	La Chamba	403	-7487	Tolima Department	115
+Colombia	La Celia	500	-7600	Risaralda Department	115
+Colombia	La Ceja	603	-7543	Antioquia	115
+Colombia	La Capilla	570	-7348	Boyacá	115
+Colombia	La Calera	472	-7397	Cundinamarca	115
+Colombia	Labranzagrande	556	-7257	Boyacá	115
+Colombia	La Belleza	586	-7396	Santander Department	115
+Colombia	La Argentina	220	-7598	Huila Department	115
+Colombia	Jurado	710	-7776	Chocó	115
+Colombia	Junin	478	-7502	Tolima Department	115
+Colombia	Junin	479	-7366	Cundinamarca	115
+Colombia	Juan de Acosta	1083	-7503	Atlántico	115
+Colombia	Jesus Maria	588	-7378	Santander Department	115
+Colombia	Jerusalen	456	-7470	Cundinamarca	115
+Colombia	Jerico	615	-7257	Boyacá	115
+Colombia	Jerico	579	-7579	Antioquia	115
+Colombia	Jenesano	539	-7336	Boyacá	115
+Colombia	Jardin	560	-7582	Antioquia	115
+Colombia	Jamundi	326	-7653	Valle del Cauca Department	115
+Colombia	Jambalo	278	-7632	Cauca Department	115
+Colombia	Iza	561	-7298	Boyacá	115
+Colombia	Ituango	717	-7576	Antioquia	115
+Colombia	Itaguei	618	-7560	Antioquia	115
+Colombia	Istmina	516	-7668	Chocó	115
+Colombia	Iscuande	245	-7798	Nariño	115
+Colombia	Iquira	265	-7563	Huila Department	115
+Colombia	Ipiales	83	-7764	Nariño	115
+Colombia	Inza	255	-7607	Cauca Department	115
+Colombia	Imues	106	-7750	Nariño	115
+Colombia	Iles	97	-7752	Nariño	115
+Colombia	Icononzo	418	-7453	Tolima Department	115
+Colombia	Ibague	444	-7520	Tolima Department	115
+Colombia	Honda	521	-7474	Tolima Department	115
+Colombia	Hobo	258	-7545	Huila Department	115
+Colombia	Hispania	580	-7591	Antioquia	115
+Colombia	Herveo	508	-7518	Tolima Department	115
+Colombia	Herran	751	-7248	Norte de Santander Department	115
+Colombia	Heliconia	621	-7574	Antioquia	115
+Colombia	Hatonuevo	1107	-7277	La Guajira Department	115
+Colombia	Municipio Hato Corozal	616	-7176	Casanare Department	115
+Colombia	Hato	654	-7331	Santander Department	115
+Colombia	Hatillo de Loba	896	-7408	Bolívar	115
+Colombia	Hacari	832	-7315	Norte de Santander Department	115
+Colombia	Gutierrez	425	-7400	Cundinamarca	115
+Colombia	Gueican	647	-7242	Boyacá	115
+Colombia	Gueepsa	603	-7357	Santander Department	115
+Colombia	Guayata	496	-7349	Boyacá	115
+Colombia	Guayabetal	421	-7382	Cundinamarca	115
+Colombia	Guayabal de Siquima	488	-7447	Cundinamarca	115
+Colombia	Guavata	596	-7370	Santander Department	115
+Colombia	Guatica	532	-7580	Risaralda Department	115
+Colombia	Guateque	501	-7347	Boyacá	115
+Colombia	Guatavita	494	-7383	Cundinamarca	115
+Colombia	Guataqui	452	-7479	Cundinamarca	115
+Colombia	Guatape	623	-7516	Antioquia	115
+Colombia	Guasca	487	-7388	Cundinamarca	115
+Colombia	Guarne	628	-7544	Antioquia	115
+Colombia	Guapota	631	-7332	Santander Department	115
+Colombia	Guapi	257	-7789	Cauca Department	115
+Colombia	Guamo	403	-7497	Tolima Department	115
+Colombia	Guamal	914	-7422	Magdalena Department	115
+Colombia	Guamal	388	-7377	Meta Department	115
+Colombia	Gualmatan	92	-7757	Nariño	115
+Colombia	Guaitarilla	113	-7755	Nariño	115
+Colombia	Guaduas	507	-7459	Cundinamarca	115
+Colombia	Guadalupe	681	-7524	Antioquia	115
+Colombia	Guadalupe	625	-7342	Santander Department	115
+Colombia	Guadalupe	202	-7576	Huila Department	115
+Colombia	Guachucal	96	-7773	Nariño	115
+Colombia	Guacheta	538	-7369	Cundinamarca	115
+Colombia	Guacari	376	-7633	Valle del Cauca Department	115
+Colombia	Guacamayas	646	-7250	Boyacá	115
+Colombia	Guaca	688	-7286	Santander Department	115
+Colombia	Granada	614	-7519	Antioquia	115
+Colombia	Granada	507	-7457	Cundinamarca	115
+Colombia	Granada	355	-7371	Meta Department	115
+Colombia	Gramalote	789	-7280	Norte de Santander Department	115
+Colombia	Gonzalez	839	-7338	Cesar Department	115
+Colombia	Gomez Plata	668	-7522	Antioquia	115
+Colombia	Giron	707	-7317	Santander Department	115
+Colombia	Girardot City	430	-7481	Cundinamarca	115
+Colombia	Giraldo	668	-7595	Antioquia	115
+Colombia	Ginebra	372	-7627	Valle del Cauca Department	115
+Colombia	Gigante	239	-7555	Huila Department	115
+Colombia	Genova	432	-7577	Quindío Department	115
+Colombia	Genova	164	-7702	Nariño	115
+Colombia	Garzon	220	-7563	Huila Department	115
+Colombia	Garagoa	508	-7336	Boyacá	115
+Colombia	Gameza	580	-7281	Boyacá	115
+Colombia	Gambita	595	-7334	Santander Department	115
+Colombia	Gamarra	832	-7374	Cesar Department	115
+Colombia	Gama	476	-7361	Cundinamarca	115
+Colombia	Galeras	916	-7505	Sucre Department	115
+Colombia	Galapa	1090	-7489	Atlántico	115
+Colombia	Galan	664	-7329	Santander Department	115
+Colombia	Gaitania	315	-7582	Tolima Department	115
+Colombia	Gachantiva	576	-7354	Boyacá	115
+Colombia	Gachancipa	499	-7387	Cundinamarca	115
+Colombia	Gachala	469	-7352	Cundinamarca	115
+Colombia	Fusagasuga	434	-7436	Cundinamarca	115
+Colombia	Fuquene	540	-7380	Cundinamarca	115
+Colombia	Funza	472	-7421	Cundinamarca	115
+Colombia	Funes	100	-7745	Nariño	115
+Colombia	Fundacion	1052	-7419	Magdalena Department	115
+Colombia	Fuente de Oro	346	-7362	Meta Department	115
+Colombia	Frontino	677	-7613	Antioquia	115
+Colombia	Frias	503	-7501	Tolima Department	115
+Colombia	Fresno	515	-7504	Tolima Department	115
+Colombia	Fosca	434	-7394	Cundinamarca	115
+Colombia	Fortul	679	-7178	Arauca Department	115
+Colombia	Fonseca	1089	-7285	La Guajira Department	115
+Colombia	Fomeque	449	-7390	Cundinamarca	115
+Colombia	Floridablanca	706	-7309	Santander Department	115
+Colombia	Florida	332	-7623	Valle del Cauca Department	115
+Colombia	Florian	580	-7397	Santander Department	115
+Colombia	Floresta	586	-7292	Boyacá	115
+Colombia	Florencia	168	-7707	Cauca Department	115
+Colombia	Florencia	162	-7560	Caquetá	115
+Colombia	Flandes	429	-7482	Tolima Department	115
+Colombia	Firavitoba	567	-7299	Boyacá	115
+Colombia	Filandia	467	-7566	Quindío Department	115
+Colombia	Filadelfia	530	-7556	Caldas Department	115
+Colombia	Falan	512	-7495	Tolima Department	115
+Colombia	Facatativa	481	-7435	Cundinamarca	115
+Colombia	Espinal	415	-7488	Tolima Department	115
+Colombia	Envigado	618	-7559	Antioquia	115
+Colombia	Entrerrios	657	-7552	Antioquia	115
+Colombia	Enciso	667	-7270	Santander Department	115
+Colombia	El Zulia	793	-7260	Norte de Santander Department	115
+Colombia	El Tambo	245	-7681	Cauca Department	115
+Colombia	El Tambo	141	-7739	Nariño	115
+Colombia	El Tablon	143	-7710	Nariño	115
+Colombia	El Rosario	174	-7733	Nariño	115
+Colombia	El Rosal	485	-7426	Cundinamarca	115
+Colombia	El Roble	910	-7520	Sucre Department	115
+Colombia	El Reten	1061	-7427	Magdalena Department	115
+Colombia	El Pinon	1040	-7482	Magdalena Department	115
+Colombia	El Penon	899	-7395	Bolívar	115
+Colombia	El Penon	655	-7283	Santander Department	115
+Colombia	El Penon	525	-7429	Cundinamarca	115
+Colombia	El Penol	145	-7744	Nariño	115
+Colombia	El Paujil	157	-7533	Caquetá	115
+Colombia	El Paso	966	-7375	Cesar Department	115
+Colombia	El Molino	1065	-7292	La Guajira Department	115
+Colombia	Elias	201	-7594	Huila Department	115
+Colombia	El Guamo	1003	-7498	Bolívar	115
+Colombia	El Espino	648	-7250	Boyacá	115
+Colombia	El Dovio	451	-7624	Valle del Cauca Department	115
+Colombia	El Doncello	168	-7528	Caquetá	115
+Colombia	El Copey	1015	-7396	Cesar Department	115
+Colombia	El Cocuy	641	-7245	Boyacá	115
+Colombia	El Charco	248	-7811	Nariño	115
+Colombia	El Cerrito	369	-7631	Valle del Cauca Department	115
+Colombia	El Castillo	356	-7379	Meta Department	115
+Colombia	El Carmen de Bolivar	972	-7512	Bolívar	115
+Colombia	El Carmen	851	-7345	Norte de Santander Department	115
+Colombia	El Carmen de Chucuri	670	-7351	Santander Department	115
+Colombia	El Carmen	589	-7516	Chocó	115
+Colombia	El Calvario	435	-7371	Meta Department	115
+Colombia	El Cairo	476	-7622	Valle del Cauca Department	115
+Colombia	El Bordo	212	-7698	Cauca Department	115
+Colombia	El Banco	900	-7398	Magdalena Department	115
+Colombia	El Bagre	760	-7481	Antioquia	115
+Colombia	El Aguila	491	-7604	Valle del Cauca Department	115
+Colombia	Ebejico	633	-7577	Antioquia	115
+Colombia	Durania	771	-7266	Norte de Santander Department	115
+Colombia	Duitama	582	-7303	Boyacá	115
+Colombia	Dosquebradas	484	-7567	Risaralda Department	115
+Colombia	Donmatias	649	-7539	Antioquia	115
+Colombia	Doima	443	-7498	Tolima Department	115
+Colombia	Distraccion	1090	-7289	La Guajira Department	115
+Colombia	Dibulla	1127	-7331	La Guajira Department	115
+Colombia	Darien	393	-7648	Valle del Cauca Department	115
+Colombia	Dagua	366	-7669	Valle del Cauca Department	115
+Colombia	Dabeiba	700	-7627	Antioquia	115
+Colombia	Curumani	920	-7354	Cesar Department	115
+Colombia	Curiti	661	-7307	Santander Department	115
+Colombia	Cunday	406	-7469	Tolima Department	115
+Colombia	Cumbitara	165	-7758	Nariño	115
+Colombia	Cumbal	91	-7779	Nariño	115
+Colombia	Cumaribo	445	-6980	Vichada Department	115
+Colombia	Cumaral	427	-7349	Meta Department	115
+Colombia	Cucutilla	754	-7277	Norte de Santander Department	115
+Colombia	Cucuta	791	-7250	Norte de Santander Department	115
+Colombia	Cucunuba	525	-7377	Cundinamarca	115
+Colombia	Cucaita	554	-7345	Boyacá	115
+Colombia	Cubara	701	-7211	Boyacá	115
+Colombia	Cruces de Anori	718	-7507	Antioquia	115
+Colombia	Cravo Norte	630	-7020	Arauca Department	115
+Colombia	Coyaima	380	-7519	Tolima Department	115
+Colombia	Cotorra	904	-7579	Córdoba	115
+Colombia	Cota	481	-7410	Cundinamarca	115
+Colombia	Corrales	583	-7284	Boyacá	115
+Colombia	Corozal	932	-7529	Sucre Department	115
+Colombia	Coromoro	629	-7304	Santander Department	115
+Colombia	Corinto	317	-7626	Cauca Department	115
+Colombia	Cordoba	959	-7483	Bolívar	115
+Colombia	Cordoba	439	-7569	Quindío Department	115
+Colombia	Cordoba	85	-7752	Nariño	115
+Colombia	Coper	548	-7404	Boyacá	115
+Colombia	Copacabana	635	-7551	Antioquia	115
+Colombia	Contratacion	629	-7347	Santander Department	115
+Colombia	Contadero	91	-7755	Nariño	115
+Colombia	Consaca	121	-7747	Nariño	115
+Colombia	Condoto	509	-7665	Chocó	115
+Colombia	Concordia	984	-7446	Magdalena Department	115
+Colombia	Concordia	605	-7591	Antioquia	115
+Colombia	Concepcion	677	-7269	Santander Department	115
+Colombia	Concepcion	639	-7526	Antioquia	115
+Colombia	Combita	563	-7332	Boyacá	115
+Colombia	Coloso	949	-7535	Sucre Department	115
+Colombia	Colon	119	-7697	Putumayo Department	115
+Colombia	Colombia	338	-7480	Huila Department	115
+Colombia	Cogua	506	-7398	Cundinamarca	115
+Colombia	Coello	440	-7529	Tolima Department	115
+Colombia	Coello	429	-7490	Tolima Department	115
+Colombia	Cocorna	606	-7519	Antioquia	115
+Colombia	Clemencia	1057	-7532	Bolívar	115
+Colombia	Cisneros	654	-7509	Antioquia	115
+Colombia	Circasia	462	-7564	Quindío Department	115
+Colombia	Cimitarra	631	-7395	Santander Department	115
+Colombia	Cienega	541	-7330	Boyacá	115
+Colombia	Cienaga de Oro	887	-7562	Córdoba	115
+Colombia	Cienaga	1101	-7425	Magdalena Department	115
+Colombia	Cicuco	928	-7464	Bolívar	115
+Colombia	Choconta	514	-7369	Cundinamarca	115
+Colombia	Choachi	453	-7392	Cundinamarca	115
+Colombia	Chivolo	1003	-7462	Magdalena Department	115
+Colombia	Chivata	556	-7328	Boyacá	115
+Colombia	Chitaga	714	-7266	Norte de Santander Department	115
+Colombia	Chita	619	-7248	Boyacá	115
+Colombia	Chiscas	656	-7250	Boyacá	115
+Colombia	Chiriguana	936	-7360	Cesar Department	115
+Colombia	Chiquiza	560	-7349	Boyacá	115
+Colombia	Chiquinquira	562	-7382	Boyacá	115
+Colombia	Chipata	606	-7364	Santander Department	115
+Colombia	Chipaque	444	-7404	Cundinamarca	115
+Colombia	Chinu	911	-7540	Córdoba	115
+Colombia	Chinchina	498	-7560	Caldas Department	115
+Colombia	Chinavita	517	-7337	Boyacá	115
+Colombia	Chinacota	761	-7260	Norte de Santander Department	115
+Colombia	Chimichagua	926	-7381	Cesar Department	115
+Colombia	Chima	915	-7563	Córdoba	115
+Colombia	Chima	634	-7337	Santander Department	115
+Colombia	Chigorodo	767	-7668	Antioquia	115
+Colombia	Chicoral	422	-7498	Tolima Department	115
+Colombia	Chia	486	-7406	Cundinamarca	115
+Colombia	Charta	728	-7297	Santander Department	115
+Colombia	Chaparral	372	-7548	Tolima Department	115
+Colombia	Chameza	521	-7287	Casanare Department	115
+Colombia	Chalan	955	-7531	Sucre Department	115
+Colombia	Chaguani	495	-7459	Cundinamarca	115
+Colombia	Chachaguei	136	-7728	Nariño	115
+Colombia	Certegui	537	-7660	Chocó	115
+Colombia	Cerro de San Antonio	1033	-7487	Magdalena Department	115
+Colombia	Cerrito	684	-7269	Santander Department	115
+Colombia	Cerinza	596	-7295	Boyacá	115
+Colombia	Cerete	888	-7579	Córdoba	115
+Colombia	Caucasia	799	-7519	Antioquia	115
+Colombia	Castilla La Nueva	383	-7369	Meta Department	115
+Colombia	Casabianca	508	-7512	Tolima Department	115
+Colombia	Cartago	475	-7591	Valle del Cauca Department	115
+Colombia	Cartago	155	-7712	Nariño	115
+Colombia	Cartagena	1040	-7549	Bolívar	115
+Colombia	Carolina	672	-7528	Antioquia	115
+Colombia	Carmen de Viboral	608	-7534	Antioquia	115
+Colombia	Carmen de Carupa	535	-7390	Cundinamarca	115
+Colombia	Carmen de Apicala	415	-7472	Tolima Department	115
+Colombia	Carlosama	86	-7773	Nariño	115
+Colombia	Carcasi	663	-7263	Santander Department	115
+Colombia	Caramanta	555	-7564	Antioquia	115
+Colombia	Caracoli	641	-7476	Antioquia	115
+Colombia	Caqueza	441	-7395	Cundinamarca	115
+Colombia	Capurgana	864	-7735	Chocó	115
+Colombia	Capitanejo	653	-7270	Santander Department	115
+Colombia	Caparrapi	535	-7449	Cundinamarca	115
+Colombia	Cantagallo	738	-7392	Bolívar	115
+Colombia	Candelaria	1046	-7488	Atlántico	115
+Colombia	Candelaria	341	-7635	Valle del Cauca Department	115
+Colombia	Canasgordas	675	-7603	Antioquia	115
+Colombia	Campohermoso	503	-7310	Boyacá	115
+Colombia	Campo de la Cruz	1038	-7488	Atlántico	115
+Colombia	Campoalegre	268	-7532	Huila Department	115
+Colombia	Campamento	698	-7530	Antioquia	115
+Colombia	Caloto	304	-7641	Cauca Department	115
+Colombia	California	735	-7295	Santander Department	115
+Colombia	Cali	343	-7652	Valle del Cauca Department	115
+Colombia	Caldono	280	-7648	Cauca Department	115
+Colombia	Caldas	609	-7564	Antioquia	115
+Colombia	Calarca	453	-7564	Quindío Department	115
+Colombia	Calamar	1025	-7492	Bolívar	115
+Colombia	Calamar	196	-7265	Guaviare Department	115
+Colombia	Cajica	492	-7403	Cundinamarca	115
+Colombia	Cajibio	262	-7657	Cauca Department	115
+Colombia	Cajamarca	444	-7543	Tolima Department	115
+Colombia	Caimito	879	-7512	Sucre Department	115
+Colombia	Caicedonia	433	-7583	Valle del Cauca Department	115
+Colombia	Caicedo	641	-7598	Antioquia	115
+Colombia	Cacota	727	-7264	Norte de Santander Department	115
+Colombia	Cachira	774	-7305	Norte de Santander Department	115
+Colombia	Cachipay	527	-7457	Cundinamarca	115
+Colombia	Caceres	758	-7535	Antioquia	115
+Colombia	Cabuyaro	428	-7279	Meta Department	115
+Colombia	Cabrera	399	-7448	Cundinamarca	115
+Colombia	Bugalagrande	421	-7616	Valle del Cauca Department	115
+Colombia	Guadalajara de Buga	390	-7630	Valle del Cauca Department	115
+Colombia	Buesaco	138	-7716	Nariño	115
+Colombia	Buenos Aires	301	-7665	Cauca Department	115
+Colombia	Buenavista	921	-7431	Magdalena Department	115
+Colombia	Buenavista	905	-7600	Córdoba	115
+Colombia	Buenavista	436	-7574	Quindío Department	115
+Colombia	Buenaventura	388	-7703	Valle del Cauca Department	115
+Colombia	Buenaventura	358	-7700	Valle del Cauca Department	115
+Colombia	Bucarasica	804	-7287	Norte de Santander Department	115
+Colombia	Bucaramanga	712	-7312	Santander Department	115
+Colombia	Briceno	711	-7555	Antioquia	115
+Colombia	Briceno	569	-7392	Boyacá	115
+Colombia	Boyaca	545	-7336	Boyacá	115
+Colombia	Bosconia	997	-7389	Cesar Department	115
+Colombia	Bolivar	599	-7377	Santander Department	115
+Colombia	Bolivar	434	-7618	Valle del Cauca Department	115
+Colombia	Bojaca	473	-7434	Cundinamarca	115
+Colombia	Bogota	461	-7408	Bogota D.C.	115
+Colombia	Bochalema	761	-7265	Norte de Santander Department	115
+Colombia	Boavita	633	-7259	Boyacá	115
+Colombia	Betulia	690	-7328	Santander Department	115
+Colombia	Betulia	611	-7598	Antioquia	115
+Colombia	Betania	575	-7598	Antioquia	115
+Colombia	Arboleda	150	-7714	Nariño	115
+Colombia	Belmira	661	-7567	Antioquia	115
+Colombia	Bello	634	-7556	Antioquia	115
+Colombia	Belen de Umbria	520	-7587	Risaralda Department	115
+Colombia	Belen de los Andaquies	142	-7588	Caquetá	115
+Colombia	Belen	599	-7291	Boyacá	115
+Colombia	Belen	159	-7705	Nariño	115
+Colombia	Belalcazar	500	-7581	Caldas Department	115
+Colombia	Becerril	970	-7328	Cesar Department	115
+Colombia	Barranquilla	1097	-7478	Atlántico	115
+Colombia	Barranco de Loba	895	-7411	Bolívar	115
+Colombia	Barrancas	1096	-7279	La Guajira Department	115
+Colombia	Barranca de Upia	457	-7297	Meta Department	115
+Colombia	Barrancabermeja	707	-7385	Santander Department	115
+Colombia	Barichara	664	-7322	Santander Department	115
+Colombia	Barbosa	644	-7533	Antioquia	115
+Colombia	Barbosa	593	-7362	Santander Department	115
+Colombia	Barbacoas	167	-7814	Nariño	115
+Colombia	Baraya	315	-7505	Huila Department	115
+Colombia	Baranoa	1079	-7492	Atlántico	115
+Colombia	Balboa	495	-7596	Risaralda Department	115
+Colombia	Balboa	204	-7722	Cauca Department	115
+Colombia	Bahia Solano	623	-7740	Chocó	115
+Colombia	Bagado	541	-7642	Chocó	115
+Colombia	Ayapel	831	-7514	Córdoba	115
+Colombia	Ataco	359	-7538	Tolima Department	115
+Colombia	Astrea	950	-7398	Cesar Department	115
+Colombia	Arroyohondo	1025	-7502	Bolívar	115
+Colombia	Guayabal	503	-7489	Tolima Department	115
+Colombia	Armenia	616	-7579	Antioquia	115
+Colombia	Armenia	454	-7567	Quindío Department	115
+Colombia	Arjona	1025	-7534	Bolívar	115
+Colombia	Ariguani	1025	-7400	Cesar Department	115
+Colombia	Argelia	573	-7514	Antioquia	115
+Colombia	Argelia	472	-7612	Valle del Cauca Department	115
+Colombia	Argelia	226	-7725	Cauca Department	115
+Colombia	Arenal	846	-7394	Bolívar	115
+Colombia	Arcabuco	575	-7344	Boyacá	115
+Colombia	Arboletes	885	-7643	Antioquia	115
+Colombia	Arboledas	764	-7280	Norte de Santander Department	115
+Colombia	Arbelaez	427	-7442	Cundinamarca	115
+Colombia	Arauquita	703	-7143	Arauca Department	115
+Colombia	Arauca	708	-7076	Arauca Department	115
+Colombia	Aratoca	669	-7302	Santander Department	115
+Colombia	Aranzazu	527	-7549	Caldas Department	115
+Colombia	Aracataca	1059	-7419	Magdalena Department	115
+Colombia	Aquitania	552	-7288	Boyacá	115
+Colombia	Apia	511	-7594	Risaralda Department	115
+Colombia	Apartado	788	-7663	Antioquia	115
+Colombia	Anzoategui	463	-7509	Tolima Department	115
+Colombia	Santa Fe de Antioquia	656	-7583	Antioquia	115
+Colombia	Ansermanuevo	480	-7600	Valle del Cauca Department	115
+Colombia	Anserma	533	-7579	Risaralda Department	115
+Colombia	Anolaima	476	-7446	Cundinamarca	115
+Colombia	Angostura	689	-7533	Antioquia	115
+Colombia	Angelopolis	611	-7571	Antioquia	115
+Colombia	Andes	566	-7588	Antioquia	115
+Colombia	Andalucia	417	-7617	Valle del Cauca Department	115
+Colombia	Ancuya	126	-7751	Nariño	115
+Colombia	Anapoima	455	-7454	Cundinamarca	115
+Colombia	Anaime	440	-7544	Tolima Department	115
+Colombia	Ambalema	478	-7476	Tolima Department	115
+Colombia	Amalfi	691	-7508	Antioquia	115
+Colombia	Amaga	604	-7570	Antioquia	115
+Colombia	Alvarado	457	-7495	Tolima Department	115
+Colombia	Altamira	206	-7579	Huila Department	115
+Colombia	Almeida	497	-7338	Boyacá	115
+Colombia	Almaguer	191	-7685	Cauca Department	115
+Colombia	Algeciras	252	-7532	Huila Department	115
+Colombia	Algarrobo	1019	-7458	Magdalena Department	115
+Colombia	Aldana	88	-7770	Nariño	115
+Colombia	Alcala	467	-7578	Valle del Cauca Department	115
+Colombia	Albania	1116	-7259	La Guajira Department	115
+Colombia	Albania	576	-7391	Santander Department	115
+Colombia	Albania	577	-7323	Boyacá	115
+Colombia	Albania	133	-7588	Caquetá	115
+Colombia	Alban	488	-7444	Cundinamarca	115
+Colombia	Aipe	322	-7524	Huila Department	115
+Colombia	Aguazul	517	-7255	Casanare Department	115
+Colombia	Agua de Dios	438	-7467	Cundinamarca	115
+Colombia	Aguadas	561	-7546	Caldas Department	115
+Colombia	Aguachica	831	-7362	Cesar Department	115
+Colombia	Agrado	226	-7577	Huila Department	115
+Colombia	Achi	857	-7456	Bolívar	115
+Colombia	Acevedo	180	-7589	Huila Department	115
+Colombia	Acandi	851	-7728	Chocó	115
+Colombia	Acacias	399	-7376	Meta Department	115
+Colombia	Abriaqui	663	-7606	Antioquia	115
+Colombia	Abrego	808	-7322	Norte de Santander Department	115
+Colombia	Abejorral	579	-7543	Antioquia	115
+Colombia	Los Santos	717	-7309	Santander Department	115
+Colombia	Lejanias	353	-7402	Meta Department	115
+Colombia	El Dorado	277	-7287	Meta Department	115
+Colombia	Curillo	103	-7592	Caquetá	115
+Colombia	Laureles	426	-7532	Tolima Department	115
+Colombia	Santacruz	152	-7726	Nariño	115
+Colombia	Campo Alegre	319	-7570	Tolima Department	115
+Colombia	Santiago Perez	340	-7560	Tolima Department	115
+Colombia	El Tarra	858	-7310	Norte de Santander Department	115
+Colombia	Pacoa	6	-7122	Amazonas Department	115
+Colombia	Mesetas	338	-7404	Meta Department	115
+Colombia	Bellavista	656	-7688	Chocó	115
+Colombia	Chivor	489	-7337	Boyacá	115
+Colombia	Monterrey	488	-7290	Casanare Department	115
+Colombia	Paratebueno	438	-7322	Cundinamarca	115
+Colombia	Puerto Gaitan	431	-7208	Meta Department	115
+Colombia	Sabanalarga	485	-7304	Casanare Department	115
+Colombia	Morales	275	-7663	Cauca Department	115
+Colombia	Villa Rica	251	-7685	Cauca Department	115
+Colombia	Quipama	552	-7418	Boyacá	115
+Colombia	La Cumbre	372	-7602	Valle del Cauca Department	115
+Colombia	Canalete	868	-7620	Córdoba	115
+Colombia	Fredonia	593	-7567	Antioquia	115
+Colombia	Bosconia	486	-7398	Cundinamarca	115
+Colombia	Gacheta	482	-7364	Cundinamarca	115
+Colombia	San Carlos	874	-7571	Córdoba	115
+Colombia	San Andres	690	-7568	Antioquia	115
+Colombia	Buritica	672	-7591	Antioquia	115
+Colombia	Carepa	776	-7665	Antioquia	115
+Colombia	Ciudad Bolivar	585	-7603	Antioquia	115
+Colombia	Vegachi	676	-7479	Antioquia	115
+Colombia	Altos del Rosario	879	-7417	Bolívar	115
+Colombia	Santa Rosa del Sur	796	-7405	Bolívar	115
+Colombia	Tiquisio	856	-7426	Bolívar	115
+Colombia	Covarachia	651	-7273	Boyacá	115
+Colombia	Cartagena del Chaira	133	-7484	Caquetá	115
+Colombia	Agustin Codazzi	1004	-7324	Cesar Department	115
+Colombia	Manaure Balcon del Cesar	1039	-7303	Cesar Department	115
+Colombia	San Martin	800	-7351	Cesar Department	115
+Colombia	El Canton de San Pablo	534	-7673	Chocó	115
+Colombia	El Retorno	233	-7263	Guaviare Department	115
+Colombia	Isnos	194	-7624	Huila Department	115
+Colombia	Plato	979	-7478	Magdalena Department	115
+Colombia	Mapiripan	289	-7213	Meta Department	115
+Colombia	Puerto Concordia	262	-7276	Meta Department	115
+Colombia	La Tola	240	-7819	Nariño	115
+Colombia	Puerto Guzman	97	-7659	Putumayo Department	115
+Colombia	El Playon	747	-7320	Santander Department	115
+Colombia	Tibacuy	435	-7246	Cundinamarca	115
+Colombia	Santa Genoveva de Docordo	426	-7737	Chocó	115
+Colombia	La Macarena	218	-7379	Meta Department	115
+Colombia	Valle del Guamuez	45	-7692	Putumayo Department	115
+Colombia	Santa Isabel	335	-7498	Tolima Department	115
+Colombia	San Jose del Guaviare	257	-7264	Guaviare Department	115
+Colombia	Orito	67	-7687	Putumayo Department	115
+Colombia	Piendamo	264	-7653	Cauca Department	115
+Colombia	Barrio San Luis	467	-7402	Bogota D.C.	115
+Colombia	Armero-Guyabal	497	-7490	Tolima Department	115
+Colombia	Santa Cruz del Islote	979	-7586	Bolívar	115
+Comoros	Ouanani	-1234	4380	Mohéli	198
+Comoros	Vouani	-1224	4437	Anjouan	198
+Comoros	Vassy	-1223	4434	Anjouan	198
+Comoros	Vanambouani	-1161	4325	Grande Comore	198
+Comoros	Tsimbeo	-1221	4446	Anjouan	198
+Comoros	Singani	-1185	4332	Grande Comore	198
+Comoros	Sima	-1220	4428	Anjouan	198
+Comoros	Salimani	-1181	4327	Grande Comore	198
+Comoros	Patsi	-1216	4444	Anjouan	198
+Comoros	Panda	-1187	4339	Grande Comore	198
+Comoros	Ouzini	-1227	4448	Anjouan	198
+Comoros	Oussivo	-1158	4327	Grande Comore	198
+Comoros	Ouroveni	-1191	4350	Grande Comore	198
+Comoros	Ouellah	-1139	4333	Grande Comore	198
+Comoros	Ouani	-1214	4442	Anjouan	198
+Comoros	Ongoni	-1217	4451	Anjouan	198
+Comoros	Ntsoudjini	-1166	4327	Grande Comore	198
+Comoros	Ntsaoueni	-1147	4326	Grande Comore	198
+Comoros	Nioumachoua	-1236	4372	Mohéli	198
+Comoros	Kyo	-1233	4452	Anjouan	198
+Comoros	Moutsamoudou	-1217	4440	Anjouan	198
+Comoros	Mtsamdou	-1161	4338	Grande Comore	198
+Comoros	Mremani	-1231	4450	Anjouan	198
+Comoros	Mramani	-1235	4453	Anjouan	198
+Comoros	Moya	-1231	4444	Anjouan	198
+Comoros	Moroni	-1170	4326	Grande Comore	198
+Comoros	Mohoro	-1183	4345	Grande Comore	198
+Comoros	Mjimandra	-1219	4437	Anjouan	198
+Comoros	Mjamaoue	-1219	4431	Anjouan	198
+Comoros	Mitsoudje	-1181	4328	Grande Comore	198
+Comoros	Mitsamiouli	-1138	4328	Grande Comore	198
+Comoros	Miringoni	-1230	4364	Mohéli	198
+Comoros	Milevani	-1155	4330	Grande Comore	198
+Comoros	Mdjoyezi	-1184	4331	Grande Comore	198
+Comoros	Mbeni	-1150	4338	Grande Comore	198
+Comoros	Marahare	-1223	4431	Anjouan	198
+Comoros	Koni-Djodjo	-1223	4448	Anjouan	198
+Comoros	Koni-Ngani	-1222	4448	Anjouan	198
+Comoros	Koki	-1217	4444	Anjouan	198
+Comoros	Koimbani	-1162	4336	Grande Comore	198
+Comoros	Kangani	-1234	4382	Mohéli	198
+Comoros	Kangani	-1232	4447	Anjouan	198
+Comoros	Ivouani	-1139	4339	Grande Comore	198
+Comoros	Itsandra	-1168	4326	Grande Comore	198
+Comoros	Itsamia	-1236	4387	Mohéli	198
+Comoros	Heroumbili	-1154	4338	Grande Comore	198
+Comoros	Hoani	-1225	4367	Mohéli	198
+Comoros	Hetsa	-1184	4332	Grande Comore	198
+Comoros	Foumbouni	-1187	4350	Grande Comore	198
+Comoros	Fomboni	-1229	4374	Mohéli	198
+Comoros	Dziani	-1218	4448	Anjouan	198
+Comoros	Dzahadjou	-1185	4335	Grande Comore	198
+Comoros	Domoni	-1226	4453	Anjouan	198
+Comoros	Djoyezi	-1231	4377	Mohéli	198
+Comoros	Dembeni	-1187	4340	Grande Comore	198
+Comoros	Chomoni	-1164	4339	Grande Comore	198
+Comoros	Chironkamba	-1219	4435	Anjouan	198
+Comoros	Chindini	-1192	4349	Grande Comore	198
+Comoros	Chezani	-1143	4340	Grande Comore	198
+Comoros	Chandra	-1220	4446	Anjouan	198
+Comoros	Chouani	-1182	4329	Grande Comore	198
+Comoros	Bouni	-1149	4339	Grande Comore	198
+Comoros	Boungoueni	-1221	4430	Anjouan	198
+Comoros	Bimbini	-1219	4424	Anjouan	198
+Comoros	Bandamadji-Domba	-1179	4345	Grande Comore	198
+Comoros	Bambao	-1220	4452	Anjouan	198
+Comoros	Assimpao	-1223	4432	Anjouan	198
+Comoros	Antsahe	-1236	4452	Anjouan	198
+Comoros	Hamba	-1227	4363	Mohéli	198
+Comoros	Mtakoudja	-1226	4370	Mohéli	198
+Comoros	Ziroudani	-1233	4378	Mohéli	198
+Comoros	Hamavouna	-1237	4384	Mohéli	198
+Comoros	Mirongani	-1219	4425	Anjouan	198
+Comoros	Milembeni	-1220	4426	Anjouan	198
+Comoros	Kavani	-1219	4427	Anjouan	198
+Comoros	Bandajou	-1219	4429	Anjouan	198
+Comoros	Chitrouni	-1219	4434	Anjouan	198
+Comoros	Dar Salam	-1225	4439	Anjouan	198
+Comoros	Hajoho	-1212	4449	Anjouan	198
+Comoros	Barakani	-1214	4443	Anjouan	198
+Comoros	Harembo	-1215	4450	Anjouan	198
+Comoros	Mirontsi	-1216	4441	Anjouan	198
+Comoros	Paje	-1217	4439	Anjouan	198
+Comoros	Limbi	-1224	4451	Anjouan	198
+Comoros	Lingoni	-1226	4442	Anjouan	198
+Comoros	Magnassini-Nindri	-1228	4442	Anjouan	198
+Comoros	Adda-Doueni	-1229	4450	Anjouan	198
+Comoros	Daji	-1233	4449	Anjouan	198
+Comoros	Nkourani	-1139	4329	Grande Comore	198
+Comoros	Ouhozi	-1140	4328	Grande Comore	198
+Comoros	Mandza	-1142	4330	Grande Comore	198
+Comoros	Douniani	-1142	4329	Grande Comore	198
+Comoros	Koua	-1141	4335	Grande Comore	198
+Comoros	Hantsindzi	-1143	4341	Grande Comore	198
+Comoros	Itsandzeni	-1147	4338	Grande Comore	198
+Comoros	Bambadjani	-1148	4338	Grande Comore	198
+Comoros	Batou	-1150	4336	Grande Comore	198
+Comoros	Sada-Chihoue	-1151	4338	Grande Comore	198
+Comoros	Mnoungou	-1152	4337	Grande Comore	198
+Comoros	Bibavou	-1158	4329	Grande Comore	198
+Comoros	Vanadjou	-1161	4328	Grande Comore	198
+Comoros	Batsa	-1163	4326	Grande Comore	198
+Comoros	Bahani	-1164	4328	Grande Comore	198
+Comoros	Zivandani	-1165	4327	Grande Comore	198
+Comoros	Milembeni	-1166	4327	Grande Comore	198
+Comoros	Dzahani	-1166	4328	Grande Comore	198
+Comoros	Wela	-1165	4328	Grande Comore	198
+Comoros	Sidjou	-1167	4340	Grande Comore	198
+Comoros	Tsidje	-1170	4327	Grande Comore	198
+Comoros	Mvouni	-1172	4328	Grande Comore	198
+Comoros	Mavingouni	-1172	4326	Grande Comore	198
+Comoros	Ikoni	-1174	4324	Grande Comore	198
+Comoros	Oungoni	-1175	4344	Grande Comore	198
+Comoros	Selea	-1179	4327	Grande Comore	198
+Comoros	Madjeoueni	-1182	4328	Grande Comore	198
+Comoros	Nioumamilima	-1185	4345	Grande Comore	198
+Comoros	Mbambani	-1185	4334	Grande Comore	198
+Comoros	Kove	-1188	4347	Grande Comore	198
+Comoros	Dima	-1189	4341	Grande Comore	198
+Cook Islands	Avarua	-2121	-15978	Rarotonga	105
+Cook Islands	Matavera	-2122	-15973	Rarotonga	105

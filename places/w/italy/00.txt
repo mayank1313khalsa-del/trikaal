@@ -1,0 +1,5200 @@
+Abbadia	4349	1354	The Marches	188
+Abbadia Lariana	4590	934	Lombardy	188
+Abbadia Alpina	4489	731	Piedmont	188
+Abbadia San Salvatore	4288	1167	Tuscany	188
+Abbazia	4575	984	Lombardy	188
+Abbazia Pisani	4561	1185	Veneto	188
+Abano Terme	4536	1179	Veneto	188
+Abbasanta	4013	882	Sardinia	188
+Abbiategrasso	4540	892	Lombardy	188
+Abriola	4051	1581	Basilicate	188
+Accadia	4116	1533	Apulia	188
+Acate	3702	1449	Sicily	188
+Acerra	4094	1437	Campania	188
+Acerenza	4079	1594	Basilicate	188
+Acerno	4074	1506	Campania	188
+Accettura	4049	1616	Basilicate	188
+Acciaroli	4018	1503	Campania	188
+Aci Bonaccorsi	3760	1511	Sicily	188
+Aci Castello	3756	1515	Sicily	188
+Aci Catena	3761	1514	Sicily	188
+Acilia-Castel Fusano-Ostia Antica	4176	1233	Lazio	188
+Acireale	3761	1517	Sicily	188
+Aci Sant'Antonio	3760	1512	Sicily	188
+Aci Trezza	3756	1516	Sicily	188
+Acitrezza	3756	1516	Sicily	188
+Acquaficara	3813	1521	Sicily	188
+Acquaformosa	3972	1609	Calabria	188
+Acquafredda	4531	1041	Lombardy	188
+Acqualagna	4363	1268	The Marches	188
+Acquanegra Cremonese	4517	989	Lombardy	188
+Acquanegra sul Chiese	4516	1043	Lombardy	188
+Acquapendente	4274	1187	Lazio	188
+Acquarica	4031	1832	Apulia	188
+Acquarica del Capo	3991	1825	Apulia	188
+Acquaro	3856	1619	Calabria	188
+Acquarola	4077	1473	Campania	188
+Acquasanta Terme	4277	1341	The Marches	188
+Acquasparta	4269	1254	Umbria	188
+Acquavella	4021	1512	Campania	188
+Acquavena	4008	1545	Campania	188
+Acquaviva	4312	1186	Tuscany	188
+Acquaviva	4216	1274	Lazio	188
+Acquaviva Collecroce	4187	1475	Molise	188
+Acquaviva delle Fonti	4090	1684	Apulia	188
+Acquaviva Picena	4294	1382	The Marches	188
+Acquaviva Platani	3757	1370	Sicily	188
+Acquedolci	3806	1459	Sicily	188
+Acqui Terme	4468	847	Piedmont	188
+Acconia	3884	1627	Calabria	188
+Acri	3950	1639	Calabria	188
+Acuto	4179	1317	Lazio	188
+Adelfia	4100	1687	Apulia	188
+Adrano	3766	1483	Sicily	188
+Adrara San Martino	4570	995	Lombardy	188
+Adrara San Rocco	4572	996	Lombardy	188
+Adria	4505	1206	Veneto	188
+Adriano	4551	925	Lombardy	188
+Adro	4562	996	Lombardy	188
+Affi	4555	1079	Veneto	188
+Affile	4188	1310	Lazio	188
+Afragola	4092	1431	Campania	188
+Africo Nuovo	3805	1613	Calabria	188
+Africo Vecchio	3807	1598	Calabria	188
+Agazzano	4495	952	Emilia-Romagna	188
+Agello	4307	1224	Umbria	188
+Agerola	4064	1454	Campania	188
+Agira	3766	1452	Sicily	188
+Aggius	4093	907	Sardinia	188
+Agliana	4390	1101	Tuscany	188
+Agliandroni-Paternella	3813	1307	Sicily	188
+Agliano	4479	825	Piedmont	188
+Agliano Terme	4479	825	Piedmont	188
+Agliate	4569	924	Lombardy	188
+Aglie	4537	777	Piedmont	188
+Aglientu	4108	911	Sardinia	188
+Agna	4517	1196	Veneto	188
+Agnadello	4545	955	Lombardy	188
+Agnana Calabra	3830	1623	Calabria	188
+Agnone	4181	1438	Molise	188
+Agnone	4022	1500	Campania	188
+Agnosine	4565	1035	Lombardy	188
+Agordo	4628	1204	Veneto	188
+Agosta	4198	1303	Lazio	188
+Agrano	4585	842	Piedmont	188
+Agrate	4568	856	Piedmont	188
+Agrate Brianza	4557	935	Lombardy	188
+Agrate Conturbia	4568	856	Piedmont	188
+Agrigento	3731	1358	Sicily	188
+Agropoli	4035	1499	Campania	188
+Agugliano	4354	1339	The Marches	188
+Agugliaro	4533	1158	Veneto	188
+Aguscello	4481	1166	Emilia-Romagna	188
+Aicurzio	4564	941	Lombardy	188
+Aidone	3741	1445	Sicily	188
+Aielli	4208	1359	Abruzzo	188
+Aielli Stazione	4206	1358	Abruzzo	188
+Aiello Calabro	3912	1617	Calabria	188
+Aiello del Friuli	4587	1336	Friuli Venezia Giulia	188
+Aiello del Sabato	4089	1482	Campania	188
+Aieta	3993	1582	Calabria	188
+Ailano	4139	1421	Campania	188
+Airali	4482	725	Piedmont	188
+Airasca	4492	748	Piedmont	188
+Airola	4106	1456	Campania	188
+Airuno	4575	943	Lombardy	188
+Azzanello	4531	992	Lombardy	188
+Azzano	4598	920	Lombardy	188
+Azzano Decimo	4591	1266	Friuli Venezia Giulia	188
+Azzano Mella	4545	1012	Lombardy	188
+Azzano San Paolo	4566	967	Lombardy	188
+Azzate	4578	879	Lombardy	188
+Azeglio	4542	799	Piedmont	188
+Azzio	4588	871	Lombardy	188
+Aquara	4044	1525	Campania	188
+Aquileia	4577	1337	Friuli Venezia Giulia	188
+Aquilonia	4099	1548	Campania	188
+Aquino	4149	1371	Lazio	188
+Ala	4576	1100	Trentino-Alto Adige	188
+Ala dei Sardi	4065	933	Sardinia	188
+Alagna	4517	889	Lombardy	188
+Alanno	4230	1397	Abruzzo	188
+Alano	4031	1497	Campania	188
+Alano di Piave	4591	1191	Veneto	188
+Alassio	4400	817	Liguria	188
+Alatri	4173	1334	Lazio	188
+Alba	4470	803	Piedmont	188
+Alba Adriatica	4283	1393	Abruzzo	188
+Albairate	4542	894	Lombardy	188
+Albanella	4048	1511	Campania	188
+Albano di Lucania	4059	1604	Basilicate	188
+Albano Laziale	4173	1266	Lazio	188
+Albano Sant'Alessandro	4569	977	Lombardy	188
+Alba-Penia	4646	1180	Trentino-Alto Adige	188
+Albaredo	4567	1201	Veneto	188
+Albaredo d'Adige	4532	1128	Veneto	188
+Albare Stazione	4557	1076	Veneto	188
+Albareto	4445	970	Emilia-Romagna	188
+Albareto	4469	1097	Emilia-Romagna	188
+Albaro	4535	1119	Veneto	188
+Albavilla	4580	919	Lombardy	188
+Albenga	4405	822	Liguria	188
+Alberi	4475	1033	Emilia-Romagna	188
+Alberobello	4078	1724	Apulia	188
+Alberona	4143	1512	Apulia	188
+Alberone	4569	1185	Veneto	188
+Alberone	4496	1183	Emilia-Romagna	188
+Alberoni	4535	1232	Veneto	188
+Alberoro	4337	1181	Tuscany	188
+Albes	4668	1163	Trentino-Alto Adige	188
+Albese Con Cassano	4579	916	Lombardy	188
+Albettone	4536	1158	Veneto	188
+Albi	3902	1660	Calabria	188
+Albiano	4614	1119	Trentino-Alto Adige	188
+Albiano d'Ivrea	4543	795	Piedmont	188
+Albiano Magra	4418	992	Tuscany	188
+Albiate	4566	925	Lombardy	188
+Albidona	3992	1647	Calabria	188
+Albignano	4550	949	Lombardy	188
+Albignasego	4535	1187	Veneto	188
+Albizzate	4573	880	Lombardy	188
+Albina	4588	1251	Veneto	188
+Albinea	4463	1061	Emilia-Romagna	188
+Albinia	4250	1121	Tuscany	188
+Albino	4576	980	Lombardy	188
+Albiolo	4581	894	Lombardy	188
+Albissola Marina	4433	851	Liguria	188
+Albisola Superiore	4434	851	Liguria	188
+Albonese	4529	871	Lombardy	188
+Albuccione	4195	1270	Lazio	188
+Albuzzano	4519	927	Lombardy	188
+Alcamo	3798	1296	Sicily	188
+Alcanterini	4087	1718	Apulia	188
+Alcara Li Fusi	3802	1470	Sicily	188
+Aldeno	4598	1109	Trentino-Alto Adige	188
+Aldino	4637	1136	Trentino-Alto Adige	188
+Alleghe	4641	1202	Veneto	188
+Alezio	4006	1806	Apulia	188
+Ales	3977	882	Sardinia	188
+Alessandria	4491	861	Piedmont	188
+Alessandria della Rocca	3757	1345	Sicily	188
+Alessandria del Carretto	3996	1638	Calabria	188
+Alessano	3989	1833	Apulia	188
+Alesso	4632	1305	Friuli Venezia Giulia	188
+Alfano	4018	1542	Campania	188
+Alfedena	4174	1404	Abruzzo	188
+Alfero	4385	1206	Emilia-Romagna	188
+Alfianello	4527	1015	Lombardy	188
+Alfonsine	4446	1208	Emilia-Romagna	188
+Alfonsine	4451	1204	Emilia-Romagna	188
+Alghero	4056	832	Sardinia	188
+Ali	3803	1542	Sicily	188
+Alia	3778	1371	Sicily	188
+Aliano	4031	1623	Basilicate	188
+Alice Castello	4537	807	Piedmont	188
+Alife	4133	1433	Campania	188
+Alimena	3769	1411	Sicily	188
+Aliminusa	3786	1378	Sicily	188
+Alliste	3995	1809	Apulia	188
+Ali Terme	3801	1542	Sicily	188
+Alzano Lombardo	4574	973	Lombardy	188
+Alzate Brianza	4577	918	Lombardy	188
+Alme	4574	962	Lombardy	188
+Almenno San Bartolomeo	4574	958	Lombardy	188
+Almenno San Salvatore	4575	960	Lombardy	188
+Almese-Rivera	4512	740	Piedmont	188
+Alonte	4537	1143	Veneto	188
+Alpignano	4509	752	Piedmont	188
+Alpo	4538	1092	Veneto	188
+Alseno	4490	996	Emilia-Romagna	188
+Alserio	4578	920	Lombardy	188
+Altamura	4083	1655	Apulia	188
+Altare	4434	833	Liguria	188
+Altavilla Irpina	4101	1478	Campania	188
+Altavilla Milicia	3804	1355	Sicily	188
+Altavilla Silentina	4053	1513	Campania	188
+Altavilla Vicentina	4551	1147	Veneto	188
+Altedo	4467	1149	Emilia-Romagna	188
+Altivole	4575	1196	Veneto	188
+Altofonte	3804	1329	Sicily	188
+Altomonte	3970	1613	Calabria	188
+Altopascio	4382	1068	Tuscany	188
+Allumiere	4216	1190	Lazio	188
+Alvanite	4091	1483	Campania	188
+Alvignano	4124	1434	Campania	188
+Alvito	4169	1375	Lazio	188
+Amalfi	4063	1460	Campania	188
+Amandola	4298	1335	The Marches	188
+Amantea	3913	1608	Calabria	188
+Amaro	4637	1309	Friuli Venezia Giulia	188
+Amaroni	3879	1645	Calabria	188
+Amaseno	4147	1333	Lazio	188
+Amato	3838	1613	Calabria	188
+Amato	3894	1646	Calabria	188
+Amato	3837	1596	Calabria	188
+Amatrice	4263	1330	Lazio	188
+Ambivere	4572	955	Lombardy	188
+Ambra	4341	1160	Tuscany	188
+Ambria-Spino	4581	968	Lombardy	188
+Ambrogio	4491	1191	Emilia-Romagna	188
+Ameglia	4407	997	Liguria	188
+Amelia	4255	1242	Umbria	188
+Amendola	3934	1614	Calabria	188
+Amendolara	3995	1658	Calabria	188
+Amica	3960	1667	Calabria	188
+Amodio-Massariola	4089	1409	Campania	188
+Amorosi	4120	1447	Campania	188
+Ampezzo	4641	1280	Friuli Venezia Giulia	188
+Anacapri	4055	1421	Campania	188
+Anagni	4174	1316	Lazio	188
+Ancarano	4284	1375	Abruzzo	188
+Ancignano	4566	1163	Veneto	188
+Anchione	4383	1076	Tuscany	188
+Ancona	4361	1351	The Marches	188
+Andali	3901	1677	Calabria	188
+Andalo	4617	1100	Trentino-Alto Adige	188
+Andalo Valtellino	4614	947	Lombardy	188
+Andezeno	4503	787	Piedmont	188
+Andora	4396	814	Liguria	188
+Andorno Cacciorna	4561	806	Piedmont	188
+Andrano	3999	1838	Apulia	188
+Andrate-Molinetto	4574	908	Lombardy	188
+Andreotta	3931	1622	Calabria	188
+Andretta-Mattinella	4094	1532	Campania	188
+Andreuzza	4201	1268	Lazio	188
+Andria	4123	1630	Apulia	188
+Andriano	4652	1123	Trentino-Alto Adige	188
+Anela	4044	906	Sardinia	188
+Angeli	4347	1307	The Marches	188
+Angeli di Mergo	4346	1305	The Marches	188
+Angeli Stazione	4348	1308	The Marches	188
+Angera	4578	858	Lombardy	188
+Anghiari	4354	1206	Tuscany	188
+Angiari	4522	1128	Veneto	188
+Angolo Terme	4589	1015	Lombardy	188
+Angri	4074	1457	Campania	188
+Anguillara Sabazia	4208	1228	Lazio	188
+Anguillara Veneta	4514	1188	Veneto	188
+Annicco	4524	988	Lombardy	188
+Anitrella-Chiaiamari	4164	1355	Lazio	188
+Anzano del Parco	4577	920	Lombardy	188
+Anzano di Puglia	4112	1529	Apulia	188
+Anzi	4052	1592	Basilicate	188
+Anzio	4145	1262	Lazio	188
+Anzola dell'Emilia	4454	1121	Emilia-Romagna	188
+Anzu	4601	1193	Veneto	188
+Anoia Inferiore	3844	1608	Calabria	188
+Anoia Superiore	3843	1610	Calabria	188
+Annone di Brianza	4580	933	Lombardy	188
+Annone Veneto	4579	1269	Veneto	188
+Antegnate	4549	979	Lombardy	188
+Antella	4373	1132	Tuscany	188
+Anterselva di Mezzo	4686	1210	Trentino-Alto Adige	188
+Antessano	4073	1478	Campania	188
+Antica Colle Piscioso	4166	1348	Lazio	188
+Anticoli Corrado	4201	1299	Lazio	188
+Antillo	3798	1524	Sicily	188
+Antonelli	4090	1723	Apulia	188
+Antonimina	3827	1615	Calabria	188
+Antrodoco	4241	1308	Lazio	188
+Antrona Schieranco	4606	811	Piedmont	188
+Antrosano	4206	1341	Abruzzo	188
+Annunziata	4112	1437	Campania	188
+Aosta	4574	732	Aosta Valley	188
+Apecchio	4356	1242	The Marches	188
+Appiano Gentile	4573	898	Lombardy	188
+Appignano	4336	1335	The Marches	188
+Appignano del Tronto	4290	1366	The Marches	188
+Apiro	4339	1313	The Marches	188
+Apollinara	3970	1642	Calabria	188
+Apollosa	4109	1470	Campania	188
+Aprica	4615	1015	Lombardy	188
+Apricena	4179	1544	Apulia	188
+Aprigliano	3924	1634	Calabria	188
+Aprilia	4159	1265	Lazio	188
+Apriliana	4162	1261	Lazio	188
+Aradeo	4013	1813	Apulia	188
+Aragona	3740	1362	Sicily	188
+Ara Nova	4193	1224	Lazio	188
+Arba	4615	1279	Friuli Venezia Giulia	188
+Arbatax	3993	971	Sardinia	188
+Arbia	4329	1141	Tuscany	188
+Arbizzano-Santa Maria	4549	1094	Veneto	188
+Arborea	3977	858	Sardinia	188
+Arborio	4550	839	Piedmont	188
+Arbus	3953	860	Sardinia	188
+Arcade	4578	1222	Veneto	188
+Arcavacata	3936	1621	Calabria	188
+Arce	4158	1359	Lazio	188
+Arcella	4542	1189	Veneto	188
+Arcene	4558	961	Lombardy	188
+Arceto	4462	1072	Emilia-Romagna	188
+Arcevia	4350	1294	The Marches	188
+Archi	4209	1438	Abruzzo	188
+Archi	3819	1527	Sicily	188
+Arcidosso	4287	1154	Tuscany	188
+Arci-Empolitana	4195	1283	Lazio	188
+Arcinazzo Romano	4188	1311	Lazio	188
+Arcisate	4586	887	Lombardy	188
+Arco	4592	1089	Trentino-Alto Adige	188
+Arcola	4412	991	Liguria	188
+Arcole	4536	1129	Veneto	188
+Arconate	4554	885	Lombardy	188
+Arcore	4563	932	Lombardy	188
+Arcugnano-Torri	4550	1155	Veneto	188
+Ardara	4062	881	Sardinia	188
+Ardauli	4008	891	Sardinia	188
+Ardea	4161	1254	Lazio	188
+Ardenno	4617	965	Lombardy	188
+Ardesio	4594	993	Lombardy	188
+Ardole San Marino	4516	1011	Lombardy	188
+Ardore Marina	3817	1620	Calabria	188
+Are	4529	789	Piedmont	188
+Arre	4522	1193	Veneto	188
+Area Produttiva	4168	1251	Lazio	188
+Arezzo	4346	1188	Tuscany	188
+Arena	3856	1621	Calabria	188
+Arenabianca	4030	1569	Campania	188
+Arena Po	4509	936	Lombardy	188
+Arenella	3700	1526	Sicily	188
+Arenella	4086	1422	Campania	188
+Arenzano	4441	868	Liguria	188
+Arente	3938	1626	Calabria	188
+Arese	4555	908	Lombardy	188
+Argegno	4594	913	Lombardy	188
+Argelato	4464	1134	Emilia-Romagna	188
+Argenta	4461	1184	Emilia-Romagna	188
+Argine	4477	1063	Emilia-Romagna	188
+Ariano	4495	1212	Veneto	188
+Ariano	4066	1502	Campania	188
+Ariano Ferrarese	4494	1212	Emilia-Romagna	188
+Ariano Irpino-Martiri	4116	1511	Campania	188
+Aria Sana	4033	1817	Apulia	188
+Ariccia	4172	1267	Lazio	188
+Arielli	4226	1431	Abruzzo	188
+Arienzo	4103	1450	Campania	188
+Arignano	4504	790	Piedmont	188
+Arizzano	4596	858	Piedmont	188
+Arillette	4167	1335	Lazio	188
+Arino	4544	1205	Veneto	188
+Arischia	4242	1334	Abruzzo	188
+Aritzo	3996	919	Sardinia	188
+Arzachena	4108	939	Sardinia	188
+Arzago d'Adda	4548	956	Lombardy	188
+Arzana	3992	953	Sardinia	188
+Arzano	4091	1427	Campania	188
+Arzene	4600	1285	Friuli Venezia Giulia	188
+Arzercavalli	4524	1194	Veneto	188
+Arzerello	4527	1203	Veneto	188
+Arzergrande	4527	1205	Veneto	188
+Arzignano	4552	1133	Veneto	188
+Arzona-Pizzinni	3862	1605	Calabria	188
+Arqua Petrarca	4527	1172	Veneto	188
+Arqua Polesine	4501	1174	Veneto	188
+Arquata Scrivia	4469	889	Piedmont	188
+Arlate	4572	944	Lombardy	188
+Arlena di Castro	4247	1182	Lazio	188
+Arlesega	4546	1172	Veneto	188
+Arluno	4550	894	Lombardy	188
+Armeno	4582	845	Piedmont	188
+Armento	4031	1607	Basilicate	188
+Armetta	4181	1269	Lazio	188
+Arnad	4565	772	Aosta Valley	188
+Arnasco	4408	811	Liguria	188
+Arnesano	4034	1809	Apulia	188
+Arola-Preazzano	4063	1443	Campania	188
+Arona	4576	856	Piedmont	188
+Arrone	4258	1277	Umbria	188
+Arosio	4572	921	Lombardy	188
+Arpaia	4104	1455	Campania	188
+Arpino	4165	1361	Lazio	188
+Arpino	4089	1432	Campania	188
+Arpiola-Pianfurcano	4432	991	Tuscany	188
+Arpuilles	4575	731	Aosta Valley	188
+Arsago Seprio	4569	874	Lombardy	188
+Arsie	4598	1176	Veneto	188
+Arsiero	4580	1136	Veneto	188
+Arsoli	4204	1302	Lazio	188
+Arta Terme	4648	1302	Friuli Venezia Giulia	188
+Artegna	4624	1315	Friuli Venezia Giulia	188
+Arten	4601	1183	Veneto	188
+Artena	4174	1291	Lazio	188
+Artogne	4585	1017	Lombardy	188
+Arvier	4570	716	Aosta Valley	188
+Assago	4541	913	Lombardy	188
+Ascea	4014	1519	Campania	188
+Asciano	4323	1157	Tuscany	188
+Asciano	4375	1047	Tuscany	188
+Ascoli Piceno	4285	1357	The Marches	188
+Ascoli Satriano	4120	1557	Apulia	188
+Assemini	3929	900	Sardinia	188
+Asiago	4588	1151	Veneto	188
+Asigliano Vercellese	4526	841	Piedmont	188
+Assisi	4307	1262	Umbria	188
+Asso	4586	927	Lombardy	188
+Asola	4522	1041	Lombardy	188
+Asolo	4579	1192	Veneto	188
+Assoro	3762	1442	Sicily	188
+Asparetto	4522	1118	Veneto	188
+Aspio	4353	1350	The Marches	188
+Asti	4490	821	Piedmont	188
+Atella	4088	1565	Basilicate	188
+Ateleta	4185	1420	Abruzzo	188
+Atena Lucana	4045	1556	Campania	188
+Atessa	4207	1445	Abruzzo	188
+Attigliano	4252	1229	Umbria	188
+Attimis	4619	1331	Friuli Venezia Giulia	188
+Atina	4162	1380	Lazio	188
+Atina Inferiore	4163	1379	Lazio	188
+Atzara	3999	908	Sardinia	188
+Atrani	4064	1461	Campania	188
+Atri	4258	1399	Abruzzo	188
+Atripalda	4092	1483	Campania	188
+Augusta	3724	1522	Sicily	188
+Aulla	4421	998	Tuscany	188
+Auletta	4056	1542	Campania	188
+Auna di Sotto	4651	1144	Trentino-Alto Adige	188
+Aurelia	4214	1179	Lazio	188
+Auricarro	4104	1668	Apulia	188
+Aurisina	4575	1367	Friuli Venezia Giulia	188
+Auronzo	4656	1242	Veneto	188
+Aurora	4508	769	Piedmont	188
+Ausonia	4136	1375	Lazio	188
+Austis	4007	909	Sardinia	188
+Avane	4379	1041	Tuscany	188
+Avegno	4438	916	Liguria	188
+Avegno Chiesa	4439	916	Liguria	188
+Avezzano	4203	1343	Abruzzo	188
+Avezzano-Sorbello	4122	1393	Campania	188
+Avella	4096	1460	Campania	188
+Avellino	4091	1479	Campania	188
+Aversa	4097	1421	Campania	188
+Avetrana	4035	1773	Apulia	188
+Aviano	4607	1259	Friuli Venezia Giulia	188
+Aviano-Castello	4607	1258	Friuli Venezia Giulia	188
+Avigliana	4508	740	Piedmont	188
+Avigliano	4073	1572	Basilicate	188
+Avigliano Umbro	4265	1243	Umbria	188
+Avio	4573	1094	Trentino-Alto Adige	188
+Avvocata	4085	1424	Campania	188
+Avola	3691	1514	Sicily	188
+Ayas	4582	769	Aosta Valley	188
+Aymavilles	4570	725	Aosta Valley	188
+Baccaiano	4367	1108	Tuscany	188
+Bacoli	4080	1407	Campania	188
+Bacu Abis	3924	846	Sardinia	188
+Badalasco	4554	955	Lombardy	188
+Badalucco	4392	785	Liguria	188
+Badesse	4338	1127	Tuscany	188
+Badesi	4096	888	Sardinia	188
+Badetto	4600	1034	Lombardy	188
+Badia	4661	1190	Trentino-Alto Adige	188
+Badia	4209	1392	Abruzzo	188
+Badia Calavena	4556	1115	Veneto	188
+Badia a Cerreto	4355	1103	Tuscany	188
+Badia A Elmi	4354	1103	Tuscany	188
+Badia Agnano	4344	1165	Tuscany	188
+Badia al Pino	4340	1177	Tuscany	188
+Badia Polesine	4510	1149	Veneto	188
+Badia Prataglia	4379	1188	Tuscany	188
+Badile	4535	913	Lombardy	188
+Badoere	4563	1209	Veneto	188
+Badolato Marina	3858	1657	Calabria	188
+Bafia	3807	1521	Sicily	188
+Bagaladi	3803	1582	Calabria	188
+Baganzola	4486	1031	Emilia-Romagna	188
+Bagaron	4548	1229	Veneto	188
+Bagheria	3808	1351	Sicily	188
+Baggiovara	4460	1086	Emilia-Romagna	188
+Bagnacavallo	4441	1198	Emilia-Romagna	188
+Bagnara Calabra	3829	1581	Calabria	188
+Bagnara di Romagna	4439	1183	Emilia-Romagna	188
+Bagnaria Arsa	4588	1329	Friuli Venezia Giulia	188
+Bagnarola	4587	1286	Friuli Venezia Giulia	188
+Bagnarola	4416	1234	Emilia-Romagna	188
+Bagnasco	4430	805	Piedmont	188
+Bagnatica	4566	978	Lombardy	188
+Bagni di Lucca	4401	1055	Tuscany	188
+Bagni di Tabiano	4481	1002	Emilia-Romagna	188
+Bagni di Tivoli	4195	1272	Lazio	188
+Bagno	4466	1076	Emilia-Romagna	188
+Bagno a Ripoli	4375	1132	Tuscany	188
+Bagno di Romagna	4384	1196	Emilia-Romagna	188
+Bagnoli	4108	1444	Campania	188
+Bagnoli	4081	1417	Campania	188
+Bagnoli del Trigno	4170	1446	Molise	188
+Bagnoli di Sopra	4519	1188	Veneto	188
+Bagnoli Irpino	4083	1507	Campania	188
+Bagnolo	4591	1227	Veneto	188
+Bagnolo	4527	1089	Veneto	188
+Bagnolo	4284	1162	Tuscany	188
+Bagnolo	4536	1137	Veneto	188
+Bagnolo Cremasco	4536	961	Lombardy	188
+Bagnolo del Salento	4015	1835	Apulia	188
+Bagnolo di Po	4502	1150	Veneto	188
+Bagnolo in Piano	4476	1067	Emilia-Romagna	188
+Bagnolo Mella	4543	1019	Lombardy	188
+Bagnolo Piemonte	4476	731	Piedmont	188
+Bagnolo San Vito	4509	1088	Lombardy	188
+Bagnone	4431	1000	Tuscany	188
+Bagnoregio	4263	1209	Lazio	188
+Bagno Roselle	4281	1114	Tuscany	188
+Bagolino	4583	1046	Lombardy	188
+Baia	4130	1425	Campania	188
+Baiano	4095	1462	Campania	188
+Bairo	4539	776	Piedmont	188
+Baiso	4450	1060	Emilia-Romagna	188
+Bazzano	4450	1109	Emilia-Romagna	188
+Ballabio	4590	942	Lombardy	188
+Balangero	4527	752	Piedmont	188
+Ballao	3955	936	Sardinia	188
+Balatro	4372	1132	Tuscany	188
+Balbiano	4538	936	Lombardy	188
+Baldichieri d'Asti	4491	809	Piedmont	188
+Baldissero Torinese	4507	781	Piedmont	188
+Balestrate	3805	1301	Sicily	188
+Balzola	4518	840	Piedmont	188
+Ballo	4546	1207	Veneto	188
+Balsorano	4181	1356	Abruzzo	188
+Balsorano Nuovo	4181	1356	Abruzzo	188
+Balvano	4065	1551	Basilicate	188
+Banari	4057	870	Sardinia	188
+Bancali	4074	846	Sardinia	188
+Banchette	4545	786	Piedmont	188
+Bandito	4472	782	Piedmont	188
+Banzano	4084	1480	Campania	188
+Banzi	4086	1601	Basilicate	188
+Baone	4524	1168	Veneto	188
+Barra	4084	1432	Campania	188
+Baraccone	4475	806	Piedmont	188
+Barrafranca	3738	1420	Sicily	188
+Baragazza	4413	1120	Emilia-Romagna	188
+Baraggia	4586	891	Lombardy	188
+Baraggia	4562	852	Piedmont	188
+Baragiano	4068	1559	Basilicate	188
+Baraggione	4565	850	Piedmont	188
+Barrali	3948	910	Sardinia	188
+Baranello	4153	1456	Molise	188
+Baranzate	4553	912	Lombardy	188
+Barano d'Ischia	4071	1393	Campania	188
+Barasso	4584	876	Lombardy	188
+Baratte	4511	724	Piedmont	188
+Baratili San Pietro	3999	856	Sardinia	188
+Barba	4388	1098	Tuscany	188
+Barbania	4529	763	Piedmont	188
+Barbara	4358	1303	The Marches	188
+Barbarano del Capo	3986	1833	Apulia	188
+Barbarano Romano	4225	1207	Lazio	188
+Barbarano Vicentino	4541	1154	Veneto	188
+Barbarasco	4424	995	Tuscany	188
+Barbaricina	4371	1038	Tuscany	188
+Barbariga	4541	1005	Lombardy	188
+Barbasso	4512	1091	Lombardy	188
+Barbata	4547	978	Lombardy	188
+Barbeano	4609	1287	Friuli Venezia Giulia	188
+Barberi	4244	1404	Abruzzo	188
+Barberino di Mugello	4400	1124	Tuscany	188
+Barberino Val d'Elsa	4354	1117	Tuscany	188
+Barbianello	4508	921	Lombardy	188
+Barbiano	4439	1189	Emilia-Romagna	188
+Barbiano	4660	1152	Trentino-Alto Adige	188
+Barbiano - Barbian	4660	1152	Trentino-Alto Adige	188
+Barbisano	4588	1219	Veneto	188
+Barbusi	3920	851	Sardinia	188
+Barcaccia	4466	1043	Emilia-Romagna	188
+Barcellona Pozzo di Gotto	3815	1521	Sicily	188
+Barchi	4367	1293	The Marches	188
+Barco	4469	1050	Emilia-Romagna	188
+Barco	4582	1267	Friuli Venezia Giulia	188
+Barco	4600	1134	Trentino-Alto Adige	188
+Barcon	4572	1201	Veneto	188
+Barcuzzi	4549	1050	Lombardy	188
+Bardello	4584	870	Lombardy	188
+Bardi	4463	973	Emilia-Romagna	188
+Bardineto	4419	814	Liguria	188
+Bardolino	4554	1073	Veneto	188
+Bardonecchia	4507	670	Piedmont	188
+Barrea	4176	1399	Abruzzo	188
+Bareggio	4548	900	Lombardy	188
+Barengo	4558	851	Piedmont	188
+Baressa	3971	887	Sardinia	188
+Barga	4407	1048	Tuscany	188
+Bargagli	4445	909	Liguria	188
+Bargano	4524	945	Lombardy	188
+Barge	4473	732	Piedmont	188
+Barghe	4568	1041	Lombardy	188
+Bargnano	4543	1004	Lombardy	188
+Bari	4112	1687	Apulia	188
+Bariano	4551	970	Lombardy	188
+Baricella	4465	1154	Emilia-Romagna	188
+Baricetta	4506	1200	Veneto	188
+Barriera di Lanzo	4511	765	Piedmont	188
+Barriera di Milano	4509	769	Piedmont	188
+Barile	4094	1567	Basilicate	188
+Bari Sardo	3984	965	Sardinia	188
+Barisciano	4232	1359	Abruzzo	188
+Barritteri	3833	1585	Calabria	188
+Barzago	4576	931	Lombardy	188
+Barzana	4573	957	Lombardy	188
+Barzano	4573	931	Lombardy	188
+Barzio	4594	947	Lombardy	188
+Barlassina	4566	913	Lombardy	188
+Barletta	4131	1628	Apulia	188
+Barni	4591	927	Lombardy	188
+Barone	3885	1664	Calabria	188
+Barone Canavese	4533	787	Piedmont	188
+Baronissi	4075	1477	Campania	188
+Baruchella	4507	1145	Veneto	188
+Barumini	3970	900	Sardinia	188
+Bassa	4372	1087	Tuscany	188
+Basaldella	4603	1322	Friuli Venezia Giulia	188
+Basaluzzo	4477	870	Piedmont	188
+Bassano Bresciano	4533	1013	Lombardy	188
+Bassano del Grappa	4577	1173	Veneto	188
+Bassano in Teverina	4246	1231	Lazio	188
+Bassano Romano	4222	1219	Lazio	188
+Bascape	4531	931	Lombardy	188
+Baschi	4267	1222	Umbria	188
+Basciano	4260	1374	Abruzzo	188
+Basciano	4170	1338	Lazio	188
+Basella	4561	973	Lombardy	188
+Baselga di Pine	4613	1125	Trentino-Alto Adige	188
+Baselice	4139	1497	Campania	188
+Basiano	4558	946	Lombardy	188
+Bassiano	4155	1303	Lazio	188
+Basiasco	4526	959	Lombardy	188
+Basico	3806	1506	Sicily	188
+Basiglio	4536	916	Lombardy	188
+Bassignana	4500	873	Piedmont	188
+Basiliano	4601	1307	Friuli Venezia Giulia	188
+Basiliano-Vissandone	4602	1309	Friuli Venezia Giulia	188
+Basilicagoiano	4471	1040	Emilia-Romagna	188
+Basilicanova	4470	1035	Emilia-Romagna	188
+Basson	4545	1089	Veneto	188
+Basovizza	4564	1386	Friuli Venezia Giulia	188
+Bastardo	4287	1256	Umbria	188
+Bastia	4539	1165	Veneto	188
+Bastia	4406	817	Liguria	188
+Bastia umbra	4306	1255	Umbria	188
+Bastida Pancarana	4509	909	Lombardy	188
+Bastiglia	4473	1100	Emilia-Romagna	188
+Battaglia Terme	4529	1178	Veneto	188
+Battaglione-Bagnara	4512	1007	Lombardy	188
+Battifolle-Ruscello-Poggiola	4345	1180	Tuscany	188
+Batignano	4287	1117	Tuscany	188
+Battipaglia	4061	1498	Campania	188
+Baucina	3793	1354	Sicily	188
+Bauladu	4002	867	Sardinia	188
+Baunei	4003	966	Sardinia	188
+Baura	4485	1172	Emilia-Romagna	188
+Baveno	4591	850	Piedmont	188
+Bee	4596	858	Piedmont	188
+Beccacivetta	4536	1096	Veneto	188
+Bedero	4598	872	Lombardy	188
+Bedero Valcuvia	4591	880	Lombardy	188
+Bedizzano	4408	1012	Tuscany	188
+Bedizzole	4551	1042	Lombardy	188
+Bedonia	4450	963	Emilia-Romagna	188
+Bedulita	4579	955	Lombardy	188
+Begliano	4582	1347	Friuli Venezia Giulia	188
+Beinasco	4502	759	Piedmont	188
+Beinette	4436	764	Piedmont	188
+Bezzecca	4590	1072	Trentino-Alto Adige	188
+Bella	4076	1554	Basilicate	188
+Bella Farnia	4137	1298	Lazio	188
+Bellagio	4599	926	Lombardy	188
+Bellano	4604	931	Lombardy	188
+Bellante	4274	1380	Abruzzo	188
+Bellante Stazione	4271	1384	Abruzzo	188
+Bellaria-Igea Marina	4414	1247	Emilia-Romagna	188
+Bellaria-Pole-Petriccio	4361	1263	The Marches	188
+Bellavista	4344	1116	Tuscany	188
+Bellavista	4162	1266	Lazio	188
+Belcastro	3902	1679	Calabria	188
+Bellegra	4188	1303	Lazio	188
+Belfiore	4538	1121	Veneto	188
+Belfiore	4578	1273	Veneto	188
+Belforte	4372	1238	The Marches	188
+Belforte	4508	1056	Lombardy	188
+Belforte del Chienti	4316	1324	The Marches	188
+Belgioioso	4516	931	Lombardy	188
+Bellizzi	4062	1495	Campania	188
+Bellizzi Irpino	4089	1480	Campania	188
+Bellinzago Lombardo	4554	945	Lombardy	188
+Bellinzago Novarese	4557	864	Piedmont	188
+Belmonte Mezzagno	3805	1339	Sicily	188
+Bellocchi	4380	1301	The Marches	188
+Bellolampo	3814	1327	Sicily	188
+Bellona	4116	1423	Campania	188
+Bellosguardo	4042	1531	Campania	188
+Belpasso	3759	1498	Sicily	188
+Beltiglio-San Giovanni	4106	1475	Campania	188
+Belluno	4614	1222	Veneto	188
+Bellusco	4562	942	Lombardy	188
+Belvedere	3709	1521	Sicily	188
+Belvedere	4569	1177	Veneto	188
+Belvedere	4397	1270	Emilia-Romagna	188
+Belvedere Lidia	4222	1231	Lazio	188
+Belvedere Marittimo	3962	1586	Calabria	188
+Belvedere Ostrense	4358	1317	The Marches	188
+Belvedere-Piano Tavola	3753	1499	Sicily	188
+Belvedere Spinello	3921	1689	Calabria	188
+Belverde	4335	1131	Tuscany	188
+Belvi	3996	918	Sardinia	188
+Benna	4552	812	Piedmont	188
+Benne	4529	755	Piedmont	188
+Benestare	3818	1614	Calabria	188
+Benetutti	4046	917	Sardinia	188
+Bene Vagienna	4454	783	Piedmont	188
+Benevento	4113	1478	Campania	188
+Bentivoglio	4464	1142	Emilia-Romagna	188
+Berra	4498	1198	Emilia-Romagna	188
+Berbenno	4581	957	Lombardy	188
+Berbenno di Valtellina	4617	975	Lombardy	188
+Berceto	4451	999	Emilia-Romagna	188
+Berchidda	4078	917	Sardinia	188
+Berchiddeddu	4082	946	Sardinia	188
+Beregazzo	4577	896	Lombardy	188
+Beregazzo con Figliaro	4578	894	Lombardy	188
+Bereguardo	4526	903	Lombardy	188
+Bergamasco	4483	845	Piedmont	188
+Bergamo	4570	967	Lombardy	188
+Bergantino	4506	1125	Veneto	188
+Bergeggi	4425	844	Liguria	188
+Berriat	4571	768	Aosta Valley	188
+Berzantina	4416	1098	Emilia-Romagna	188
+Berzo	4609	1033	Lombardy	188
+Berzo Inferiore	4593	1028	Lombardy	188
+Berzo San Fermo	4572	990	Lombardy	188
+Berlinghetto	4551	1004	Lombardy	188
+Berlingo	4550	1003	Lombardy	188
+Bernalda	4041	1669	Basilicate	188
+Bernareggio	4565	941	Lombardy	188
+Bernate Ticino	4548	882	Lombardy	188
+Bernezzo	4439	744	Piedmont	188
+Bertinoro	4415	1214	Emilia-Romagna	188
+Bertiolo	4594	1306	Friuli Venezia Giulia	188
+Bertipaglia	4532	1189	Veneto	188
+Bertonico	4523	967	Lombardy	188
+Besana in Brianza	4570	929	Lombardy	188
+Besano	4589	889	Lombardy	188
+Besate	4531	897	Lombardy	188
+Besenello	4594	1111	Trentino-Alto Adige	188
+Besnate	4570	877	Lombardy	188
+Besozzo	4585	867	Lombardy	188
+Betlemme	4067	1794	Apulia	188
+Bettola	4478	961	Emilia-Romagna	188
+Bettola	4533	902	Lombardy	188
+Bettola-Zeloforomagno	4543	931	Lombardy	188
+Bettole	4549	1027	Lombardy	188
+Bettolle	4321	1180	Tuscany	188
+Bettona	4301	1249	Umbria	188
+Beura	4608	830	Piedmont	188
+Bevadoro	4551	1174	Veneto	188
+Bevagna	4294	1261	Umbria	188
+Beverare	4513	1195	Veneto	188
+Bevilacqua	4523	1139	Veneto	188
+Biancade	4565	1236	Veneto	188
+Biancavilla	3764	1487	Sicily	188
+Bianco	3809	1615	Calabria	188
+Biandrate	4545	846	Piedmont	188
+Biandronno	4581	871	Lombardy	188
+Bianze	4531	812	Piedmont	188
+Bianzone	4619	1011	Lombardy	188
+Biassono	4563	927	Lombardy	188
+Biauzzo	4595	1293	Friuli Venezia Giulia	188
+Bibano	4591	1243	Veneto	188
+Bibiana	4480	729	Piedmont	188
+Bibbiano	4466	1047	Emilia-Romagna	188
+Bibbiena	4370	1181	Tuscany	188
+Bibione	4564	1304	Veneto	188
+Bibbona	4327	1060	Tuscany	188
+Biccari	4140	1520	Apulia	188
+Bicinicco	4593	1325	Friuli Venezia Giulia	188
+Bidasio	4581	1224	Veneto	188
+Biella	4556	806	Piedmont	188
+Bienno	4594	1029	Lombardy	188
+Bieno	4595	851	Piedmont	188
+Bientina	4371	1062	Tuscany	188
+Bigolino	4587	1202	Veneto	188
+Bizzarone	4583	894	Lombardy	188
+Binago	4578	892	Lombardy	188
+Binasco	4533	909	Lombardy	188
+Binetto	4102	1671	Apulia	188
+Bioglio-Portula-Andre	4562	814	Piedmont	188
+Bionde	4520	1110	Veneto	188
+Bione	4567	1034	Lombardy	188
+Birori	4027	882	Sardinia	188
+Bisaccia	4101	1538	Campania	188
+Bisaccia Nuova	4101	1536	Campania	188
+Bisacquino	3770	1326	Sicily	188
+Bisceglie	4124	1650	Apulia	188
+Bisenti	4253	1380	Abruzzo	188
+Bisignano	3951	1628	Calabria	188
+Bistagno	4466	837	Piedmont	188
+Bisuschio	4587	887	Lombardy	188
+Bitetto	4104	1675	Apulia	188
+Bitti	4048	938	Sardinia	188
+Bitonto	4111	1669	Apulia	188
+Bitritto	4104	1683	Apulia	188
+Bivigliano	4390	1132	Tuscany	188
+Bivio Acquavella-Ponte	4020	1514	Campania	188
+Bivio Cascinare	4328	1372	The Marches	188
+Bivio Cava Manara	4514	912	Lombardy	188
+Bivio di Capanelle	4212	1259	Lazio	188
+Bivio Mortola	4140	1390	Campania	188
+Bivio San Polo	4197	1283	Lazio	188
+Bivio Santa Cecilia	4052	1500	Campania	188
+Bivio Strada Vecchia	4325	1374	The Marches	188
+Bivona	3762	1344	Sicily	188
+Bivongi	3848	1645	Calabria	188
+Bleggio Superiore	4602	1084	Trentino-Alto Adige	188
+Blera	4227	1203	Lazio	188
+Blessano	4604	1310	Friuli Venezia Giulia	188
+Blevio	4584	911	Lombardy	188
+Blufi	3775	1407	Sicily	188
+Boara	4486	1169	Emilia-Romagna	188
+Boara Pisani	4511	1178	Veneto	188
+Bobbio	4477	938	Emilia-Romagna	188
+Boca	4568	841	Piedmont	188
+Bocca Callalta	4570	1244	Veneto	188
+Bocchigliero	3942	1675	Calabria	188
+Bodio	4579	875	Lombardy	188
+Bodio Lomnago	4579	875	Lombardy	188
+Boffalora d'Adda	4536	950	Lombardy	188
+Boffalora Sopra Ticino	4547	883	Lombardy	188
+Boffetto	4616	996	Lombardy	188
+Bogliasco	4438	907	Liguria	188
+Boglietto	4476	820	Piedmont	188
+Bogogno	4566	853	Piedmont	188
+Boissano	4414	822	Liguria	188
+Bojano	4149	1447	Molise	188
+Bozzolo	4510	1048	Lombardy	188
+Bojon-Lova	4534	1208	Veneto	188
+Bolladello-Peveranza	4569	885	Lombardy	188
+Bolano	4419	989	Liguria	188
+Bollate	4555	912	Lombardy	188
+Bollengo	4547	794	Piedmont	188
+Bolgare	4563	981	Lombardy	188
+Bolzano	4649	1134	Trentino-Alto Adige	188
+Bolzano Bellunese	4616	1219	Veneto	188
+Bolzano Novarese	4576	844	Piedmont	188
+Bolzano Vicentino	4560	1162	Veneto	188
+Bolzone	4533	966	Lombardy	188
+Bologna	4449	1134	Emilia-Romagna	188
+Bolognano-Vignole	4591	1090	Trentino-Alto Adige	188
+Bolognetta	3797	1346	Sicily	188
+Bolotana	4032	896	Sardinia	188
+Bolsena	4264	1199	Lazio	188
+Boltiere	4560	958	Lombardy	188
+Bomarzo	4248	1225	Lazio	188
+Bomba	4203	1437	Abruzzo	188
+Bompensiere	3747	1378	Sicily	188
+Bompietro	3774	1409	Sicily	188
+Bomporto	4473	1104	Emilia-Romagna	188
+Bonnanaro	4053	876	Sardinia	188
+Bonarcado	4010	866	Sardinia	188
+Bonassola	4418	958	Liguria	188
+Bonate Sopra	4568	956	Lombardy	188
+Bonate Sotto	4567	956	Lombardy	188
+Bonavicina	4524	1118	Veneto	188
+Bonavigo	4526	1128	Veneto	188
+Bondanello	4496	1095	Lombardy	188
+Bondeno	4494	1086	Lombardy	188
+Bondeno	4489	1142	Emilia-Romagna	188
+Bondione	4604	1001	Lombardy	188
+Bondo	4600	1069	Trentino-Alto Adige	188
+Bonea	4107	1462	Campania	188
+Bonefro	4171	1493	Molise	188
+Bonemerse	4511	1008	Lombardy	188
+Bonferraro	4518	1101	Veneto	188
+Bonifati	3959	1590	Calabria	188
+Bonisiolo	4558	1232	Veneto	188
+Bonito	4110	1500	Campania	188
+Bono	4041	903	Sardinia	188
+Bonorva	4042	877	Sardinia	188
+Bora Bassa	4405	1218	Emilia-Romagna	188
+Borbona	4251	1313	Lazio	188
+Borca	4643	1222	Veneto	188
+Bordano	4632	1311	Friuli Venezia Giulia	188
+Bordighera	4378	766	Liguria	188
+Bordolano	4529	999	Lombardy	188
+Borello	4406	1218	Emilia-Romagna	188
+Boretto	4490	1055	Emilia-Romagna	188
+Borgaccio	4374	1291	The Marches	188
+Borgagne	4024	1838	Apulia	188
+Borgarello	4524	914	Lombardy	188
+Borgaro Torinese	4515	766	Piedmont	188
+Borgata Lesna	4506	762	Piedmont	188
+Borgata Marina	3997	1662	Calabria	188
+Borgata Monginevro	4506	763	Piedmont	188
+Borgata Paradiso	4508	760	Piedmont	188
+Borgetto	3805	1314	Sicily	188
+Borghetto	4360	1329	The Marches	188
+Borghetto di Borbera	4473	894	Piedmont	188
+Borghetto di Vara	4422	972	Liguria	188
+Borghetto Lodigiano	4521	950	Lombardy	188
+Borghetto-Melara	4410	999	Tuscany	188
+Borghetto Santo Spirito	4411	824	Liguria	188
+Borgia	3883	1651	Calabria	188
+Borgio	4416	831	Liguria	188
+Borgo	4190	1246	Lazio	188
+Borgo	4084	1478	Campania	188
+Borgo	4471	796	Piedmont	188
+Borgo	4441	794	Piedmont	188
+Borgo a Buggiano	4388	1073	Tuscany	188
+Borgo a Mozzano	4398	1054	Tuscany	188
+Borgo Bainsizza	4148	1279	Lazio	188
+Borgo Carillia	4053	1506	Campania	188
+Borgo Carso	4153	1289	Lazio	188
+Borgo Celano	4170	1566	Apulia	188
+Borgo Crimea	4506	769	Piedmont	188
+Borgo d'Ale	4535	805	Piedmont	188
+Borgo di Terzo	4572	989	Lombardy	188
+Borgo Europa	3693	1447	Sicily	188
+Borgo Faiti	4147	1300	Lazio	188
+Borgo Flora	4155	1283	Lazio	188
+Borgo Fornari-Pieve	4459	894	Liguria	188
+Borgoforte	4505	1075	Lombardy	188
+Borgo Fra' Diavolo	4089	1673	Apulia	188
+Borgofranco d'Ivrea	4552	786	Piedmont	188
+Borgo Grappa	4140	1296	Lazio	188
+Borgo Hermada	4131	1317	Lazio	188
+Borgo Quinzio	4216	1271	Lazio	188
+Borgolavezzaro	4532	870	Piedmont	188
+Borgo Lotti	4176	1256	Lazio	188
+Borgomanero	4570	846	Piedmont	188
+Borgo Massano	4382	1268	The Marches	188
+Borgomasino	4536	799	Piedmont	188
+Borgo Melano	4502	758	Piedmont	188
+Borgo Montello	4151	1278	Lazio	188
+Borgonato	4562	1002	Lombardy	188
+Borgone Susa	4512	724	Piedmont	188
+Borgonovo Valtidone	4501	944	Emilia-Romagna	188
+Borgonuovo	4444	1127	Emilia-Romagna	188
+Borgonuovo	4633	944	Lombardy	188
+Borgo Piave	4148	1286	Lazio	188
+Borgo Pilonetto	4504	768	Piedmont	188
+Borgo Po	4505	770	Piedmont	188
+Borgo Podgora	4151	1285	Lazio	188
+Borgoratto Alessandrino	4484	854	Piedmont	188
+Borgo Revel	4519	802	Piedmont	188
+Borgoricco-San Michele delle Badesse-Sant'Eufemia	4554	1194	Veneto	188
+Borgorose	4219	1323	Lazio	188
+Borgo Sabotino-Foce Verde	4142	1283	Lazio	188
+Borgo San Dalmazzo	4434	749	Piedmont	188
+Borgo San Giacomo	4535	997	Lombardy	188
+Borgo San Giovanni	4528	943	Lombardy	188
+Borgo San Lorenzo	4396	1139	Tuscany	188
+Borgo San Martino	4509	852	Piedmont	188
+Borgo San Martino	4470	789	Piedmont	188
+Borgo San Michele	4144	1297	Lazio	188
+Borgo San Paolo	4506	764	Piedmont	188
+Borgo San Pietro	4249	1288	Lazio	188
+Borgo San Siro	4524	891	Lombardy	188
+Borgo Sant'Agata	4390	801	Liguria	188
+Borgo Santa Maria	4388	1280	The Marches	188
+Borgo Santa Maria	4146	1280	Lazio	188
+Borgo Santa Maria	4215	1268	Lazio	188
+Borgo Santa Maria Immacolata	4261	1405	Abruzzo	188
+Borgosatollo	4548	1024	Lombardy	188
+Borgosesia	4572	827	Piedmont	188
+Borgo Stazione	4328	1364	The Marches	188
+Borgo Ticino	4569	860	Piedmont	188
+Borgo Tossignano	4428	1160	Emilia-Romagna	188
+Borgo Val di Taro	4449	977	Emilia-Romagna	188
+Borgo Valsugana	4605	1146	Trentino-Alto Adige	188
+Borgo Velino	4241	1306	Lazio	188
+Borgo Vercelli	4536	846	Piedmont	188
+Borgo Verde	4560	1226	Veneto	188
+Borgo Vittoria	4510	768	Piedmont	188
+Borgo Vodice	4134	1310	Lazio	188
+Borriana	4551	804	Piedmont	188
+Borzano	4460	1064	Emilia-Romagna	188
+Borzonasca	4442	939	Liguria	188
+Bormida-Genepro	4439	820	Liguria	188
+Bormio	4647	1037	Lombardy	188
+Bornasco	4527	922	Lombardy	188
+Bornato	4559	1004	Lombardy	188
+Borno	4595	1020	Lombardy	188
+Borore	4022	880	Sardinia	188
+Borso del Grappa	4581	1177	Veneto	188
+Bortigali	4028	884	Sardinia	188
+Bosa	4030	850	Sardinia	188
+Bosaro	4500	1176	Veneto	188
+Boschetto	4517	1003	Lombardy	188
+Boschetto	4523	790	Piedmont	188
+Boschi	4469	1156	Emilia-Romagna	188
+Boschi Sant'Anna	4522	1136	Veneto	188
+Bosco	4544	1180	Veneto	188
+Bosco	4462	1067	Emilia-Romagna	188
+Bosco-Belloro	3814	1613	Calabria	188
+Boscochiaro	4514	1212	Veneto	188
+Bosco Chiesanuova	4562	1103	Veneto	188
+Bosco Ex Parmigiano	4511	1004	Lombardy	188
+Bosco Marengo	4482	868	Piedmont	188
+Bosco Mesola	4488	1223	Emilia-Romagna	188
+Bosconero	4527	777	Piedmont	188
+Boscoreale	4077	1448	Campania	188
+Bosco Sant'Ippolito	3814	1614	Calabria	188
+Bosco-Strisce	3846	1594	Calabria	188
+Boscotrecase	4077	1446	Campania	188
+Bosentino-Migazzone	4600	1122	Trentino-Alto Adige	188
+Bossico	4583	1005	Lombardy	188
+Bosio	4465	879	Piedmont	188
+Bosisio Parini	4580	929	Lombardy	188
+Bossolasco	4453	805	Piedmont	188
+Botta	4577	961	Lombardy	188
+Botta	4583	953	Lombardy	188
+Bottaiano	4542	974	Lombardy	188
+Bottanuco	4564	951	Lombardy	188
+Bottega	4385	1275	The Marches	188
+Botteghino	4474	1036	Emilia-Romagna	188
+Botticino	4553	1031	Lombardy	188
+Bottidda	4039	901	Sardinia	188
+Botricello	3893	1686	Calabria	188
+Bottrighe	4503	1208	Veneto	188
+Botrugno	4006	1832	Apulia	188
+Bovalino	3815	1617	Calabria	188
+Bovalino Superiore	3817	1616	Calabria	188
+Bova Marina	3794	1592	Calabria	188
+Bovegno	4579	1027	Lombardy	188
+Bovezzo	4559	1024	Lombardy	188
+Boves	4433	755	Piedmont	188
+Boville Ernica	4164	1347	Lazio	188
+Bovino	4125	1534	Apulia	188
+Bovisio-Masciago	4561	915	Lombardy	188
+Bovolenta	4527	1194	Veneto	188
+Bovolone	4526	1112	Veneto	188
+Bra	4470	785	Piedmont	188
+Braccagni	4287	1107	Tuscany	188
+Bracciano	4210	1217	Lazio	188
+Bracigliano	4082	1471	Campania	188
+Braglia	4498	1203	Veneto	188
+Braies	4672	1213	Trentino-Alto Adige	188
+Brazzacco	4612	1316	Friuli Venezia Giulia	188
+Brazzano	4598	1345	Friuli Venezia Giulia	188
+Branca	4327	1268	Umbria	188
+Brancaleone	3797	1610	Calabria	188
+Brancaleone-Marina	3797	1610	Calabria	188
+Brandico	4545	1005	Lombardy	188
+Brandizzo	4518	784	Piedmont	188
+Branzi	4600	976	Lombardy	188
+Brattiro	3865	1589	Calabria	188
+Brebbia	4583	865	Lombardy	188
+Brecciaro	4163	1347	Lazio	188
+Breda	4572	1233	Veneto	188
+Breda Cisoni	4501	1053	Lombardy	188
+Breganze	4570	1156	Veneto	188
+Bregano	4583	869	Lombardy	188
+Bregnano	4570	906	Lombardy	188
+Breguzzo	4601	1070	Trentino-Alto Adige	188
+Brezza	4111	1411	Campania	188
+Brezzo di Bedero	4598	872	Lombardy	188
+Brembate	4560	955	Lombardy	188
+Brembate di Sopra	4572	958	Lombardy	188
+Brembilla	4582	960	Lombardy	188
+Brembio	4521	957	Lombardy	188
+Breme	4513	863	Lombardy	188
+Brenna	4574	919	Lombardy	188
+Brendola	4548	1144	Veneto	188
+Brennero	4701	1151	Trentino-Alto Adige	188
+Brennero - Brenner	4694	1144	Trentino-Alto Adige	188
+Brenzone	4570	1076	Veneto	188
+Breno	4596	1031	Lombardy	188
+Brenno Useria	4586	888	Lombardy	188
+Brenta	4589	868	Lombardy	188
+Brentino Belluno	4566	1089	Veneto	188
+Brentonico	4582	1096	Trentino-Alto Adige	188
+Breo	4440	782	Piedmont	188
+Brera	4547	919	Lombardy	188
+Bressa	4603	1315	Friuli Venezia Giulia	188
+Bressana	4508	913	Lombardy	188
+Bressanone	4672	1166	Trentino-Alto Adige	188
+Bressanvido	4565	1163	Veneto	188
+Brescello	4490	1051	Emilia-Romagna	188
+Brescia	4554	1021	Lombardy	188
+Bresega	4521	1158	Veneto	188
+Bresso	4554	919	Lombardy	188
+Breuil-Cervinia	4593	763	Aosta Valley	188
+Briale	4570	1032	Lombardy	188
+Briatico	3872	1603	Calabria	188
+Bricherasio	4482	730	Piedmont	188
+Bricco Favole	4465	781	Piedmont	188
+Brienza	4048	1563	Basilicate	188
+Briga Novarese	4573	846	Piedmont	188
+Brignano Gera d'Adda	4554	964	Lombardy	188
+Brigo-Paluello	4541	1205	Veneto	188
+Brindisi	4063	1794	Apulia	188
+Brindisi Montagna	4061	1594	Basilicate	188
+Brinzio	4589	879	Lombardy	188
+Briona	4554	848	Piedmont	188
+Brione	4564	1015	Lombardy	188
+Briosco	4571	924	Lombardy	188
+Brisighella	4422	1177	Emilia-Romagna	188
+Brivio	4574	944	Lombardy	188
+Broccostella	4170	1364	Lazio	188
+Brogliano	4559	1137	Veneto	188
+Brognaturo	3860	1634	Calabria	188
+Brognoligo-Costalunga	4545	1129	Veneto	188
+Brozzo	4572	1023	Lombardy	188
+Brolo	3816	1483	Sicily	188
+Brongio	4577	931	Lombardy	188
+Broni	4506	926	Lombardy	188
+Bronzolo	4640	1132	Trentino-Alto Adige	188
+Bronte	3779	1483	Sicily	188
+Brossasco	4457	736	Piedmont	188
+Brovello-Carpugnino	4584	853	Piedmont	188
+Brucoli	3728	1519	Sicily	188
+Brufa	4306	1247	Umbria	188
+Brugherio	4555	930	Lombardy	188
+Brugine	4530	1199	Veneto	188
+Brugnato	4424	972	Liguria	188
+Brugnera	4590	1254	Friuli Venezia Giulia	188
+Brugneto	4492	1076	Emilia-Romagna	188
+Bruino	4502	748	Piedmont	188
+Bruzzano Zeffirio	3801	1608	Calabria	188
+Bruzolo	4514	719	Piedmont	188
+Bruna	4282	1269	Umbria	188
+Brunate	4582	910	Lombardy	188
+Brunello	4576	880	Lombardy	188
+Brunico	4680	1193	Trentino-Alto Adige	188
+Brusaporto	4567	976	Lombardy	188
+Brusasco	4515	806	Piedmont	188
+Brusciano	4092	1442	Campania	188
+Brusimpiano	4594	889	Lombardy	188
+Brusnengo	4559	825	Piedmont	188
+Bubano	4441	1178	Emilia-Romagna	188
+Bubbiano	4533	901	Lombardy	188
+Buccheri	3712	1485	Sicily	188
+Bucchianico	4230	1418	Abruzzo	188
+Bucciano	4108	1457	Campania	188
+Bucine	4348	1161	Tuscany	188
+Buccino	4064	1538	Campania	188
+Bucita	3935	1613	Calabria	188
+Buddittogliu Straulas	4074	965	Sardinia	188
+Budoia	4604	1253	Friuli Venezia Giulia	188
+Budoni	4070	970	Sardinia	188
+Budrie	4459	1118	Emilia-Romagna	188
+Budrio	4454	1153	Emilia-Romagna	188
+Budrio	4410	1234	Emilia-Romagna	188
+Budrio	4475	1074	Emilia-Romagna	188
+Budrione	4482	1086	Emilia-Romagna	188
+Budduso	4058	926	Sardinia	188
+Bueriis	4621	1318	Friuli Venezia Giulia	188
+Buffalora-Bettole	4550	1028	Lombardy	188
+Buggerru	3940	840	Sardinia	188
+Buglio in Monte	4618	968	Lombardy	188
+Bugnara	4202	1386	Abruzzo	188
+Buguggiate	4578	881	Lombardy	188
+Buia	4621	1312	Friuli Venezia Giulia	188
+Bulciago	4575	929	Lombardy	188
+Bulgarograsso	4575	901	Lombardy	188
+Bulgorello	4572	906	Lombardy	188
+Bulzi	4085	883	Sardinia	188
+Bultei	4046	906	Sardinia	188
+Buonabitacolo	4027	1562	Campania	188
+Buonalbergo	4122	1498	Campania	188
+Buonconvento	4313	1148	Tuscany	188
+Burago di Molgora	4560	938	Lombardy	188
+Burano	4549	1242	Veneto	188
+Burcei	3934	936	Sardinia	188
+Bure	4553	1087	Veneto	188
+Burgio	3760	1329	Sicily	188
+Burgos	4039	900	Sardinia	188
+Burgusio	4671	1053	Trentino-Alto Adige	188
+Buriasco	4487	741	Piedmont	188
+Burolo	4548	793	Piedmont	188
+Buronzo	4548	827	Piedmont	188
+Busachi	4003	889	Sardinia	188
+Busalla	4457	895	Liguria	188
+Busano	4533	766	Piedmont	188
+Busca	4452	748	Piedmont	188
+Buscate	4554	881	Lombardy	188
+Buscemi	3709	1488	Sicily	188
+Buscoldo	4509	1070	Lombardy	188
+Bussero	4553	937	Lombardy	188
+Busseto	4498	1004	Emilia-Romagna	188
+Buseto Palizzolo	3800	1271	Sicily	188
+Bussi sul Tirino	4221	1383	Abruzzo	188
+Busnago	4562	946	Lombardy	188
+Buso	4506	1185	Veneto	188
+Busso	4155	1456	Molise	188
+Bussolengo	4547	1085	Veneto	188
+Bussoleno	4514	714	Piedmont	188
+Busta	4575	1200	Veneto	188
+Bustighera	4540	934	Lombardy	188
+Busto Arsizio	4561	885	Lombardy	188
+Busto Garolfo	4555	888	Lombardy	188
+Buttapietra	4534	1100	Veneto	188
+Butera	3719	1418	Sicily	188
+Buti	4373	1058	Tuscany	188
+Buttigliera d'Asti	4502	795	Piedmont	188
+Buttigliera Alta	4507	743	Piedmont	188
+Buttrio	4601	1333	Friuli Venezia Giulia	188
+Ca' Ballarin	4547	1251	Veneto	188
+Cabanette	4488	858	Piedmont	188
+Cabiate	4567	917	Lombardy	188
+Cabras	3993	853	Sardinia	188
+Caccamo	3793	1367	Sicily	188
+Ca' Acquabuona	4403	1258	Emilia-Romagna	188
+Ca' Corner	4556	1243	Veneto	188
+Caccuri	3923	1678	Calabria	188
+Ca' de' Caroli	4459	1067	Emilia-Romagna	188
+Ca De Fabbri	4462	1146	Emilia-Romagna	188
+Cade-Gaida	4474	1052	Emilia-Romagna	188
+Cadegliano-Viconago	4596	884	Lombardy	188
+Ca' degli Oppi	4530	1113	Veneto	188
+Cadelbosco di Sopra	4477	1060	Emilia-Romagna	188
+Cadelbosco di Sotto	4480	1062	Emilia-Romagna	188
+Cadenabbia	4599	924	Lombardy	188
+Caderzone Terme	4613	1076	Trentino-Alto Adige	188
+Cadignano	4536	1006	Lombardy	188
+Cadilana	4533	954	Lombardy	188
+Cadine	4609	1107	Trentino-Alto Adige	188
+Cadiroggio	4455	1074	Emilia-Romagna	188
+Ca' di Sola	4453	1095	Emilia-Romagna	188
+Cadoneghe	4544	1193	Veneto	188
+Cadorago-Caslino al Piano	4573	904	Lombardy	188
+Cadrezzate	4580	864	Lombardy	188
+Cadriano	4455	1139	Emilia-Romagna	188
+Caerano di San Marco	4578	1200	Veneto	188
+Cafasse	4525	752	Piedmont	188
+Cafasso-Borgo Nuovo	4044	1501	Campania	188
+Ca' Fusino	4390	1229	Emilia-Romagna	188
+Ca' Gallo	4380	1262	The Marches	188
+Caggiano	4056	1550	Campania	188
+Cagli	4355	1265	The Marches	188
+Cagliari	3923	912	Sardinia	188
+Cagnano	4531	1150	Veneto	188
+Cagnano Varano	4183	1577	Apulia	188
+Cagno	4581	892	Lombardy	188
+Cagnola	4528	1187	Veneto	188
+Caiazzo	4118	1436	Campania	188
+Caianello	4131	1409	Campania	188
+Caino	4561	1031	Lombardy	188
+Caiolo	4615	981	Lombardy	188
+Caira	4153	1382	Lazio	188
+Cairate	4569	887	Lombardy	188
+Cairo Montenotte	4440	828	Liguria	188
+Caivano	4096	1431	Campania	188
+Cazzago Brabbia	4580	873	Lombardy	188
+Cazzago-Ex Polo	4544	1207	Veneto	188
+Cazzago San Martino-Calino	4558	1002	Lombardy	188
+Cazzano di Tramigna	4547	1120	Veneto	188
+Cazzano Sant'Andrea	4581	988	Lombardy	188
+Calabritto	4078	1522	Campania	188
+Cala Gonone	4028	963	Sardinia	188
+Calalzo di Cadore	4645	1238	Veneto	188
+Calalunga-Pietragrande	3874	1655	Calabria	188
+Calamandrana	4474	834	Piedmont	188
+Calamonaci	3753	1329	Sicily	188
+Challand-Saint-Anselme	4571	773	Aosta Valley	188
+Challand-Saint-Victor	4569	770	Aosta Valley	188
+Calangianus	4092	919	Sardinia	188
+Calarco	3806	1463	Sicily	188
+Calasca-Castiglione	4602	821	Piedmont	188
+Calascibetta	3759	1427	Sicily	188
+Calasetta	3911	837	Sardinia	188
+Calatabiano	3782	1523	Sicily	188
+Calatafimi	3791	1286	Sicily	188
+Calavino	4605	1098	Trentino-Alto Adige	188
+Calcara	4455	1113	Emilia-Romagna	188
+Calcarelli	3779	1404	Sicily	188
+Calcata Nuova	4222	1243	Lazio	188
+Calchera-Frontale	4583	951	Lombardy	188
+Calceranica al Lago	4600	1124	Trentino-Alto Adige	188
+Calci	4373	1052	Tuscany	188
+Calciano	4059	1619	Basilicate	188
+Calcinaia	4368	1062	Tuscany	188
+Calcinate	4562	980	Lombardy	188
+Calcinate del Pesce	4582	876	Lombardy	188
+Calcinato	4546	1041	Lombardy	188
+Calcinelli	4375	1292	The Marches	188
+Calcio	4551	985	Lombardy	188
+Calco	4572	941	Lombardy	188
+Caldana	4289	1093	Tuscany	188
+Caldana	4587	869	Lombardy	188
+Caldarola	4314	1322	The Marches	188
+Caldaro sulla Strada del Vino	4641	1125	Trentino-Alto Adige	188
+Calderara di Reno	4456	1127	Emilia-Romagna	188
+Calderino	4446	1120	Emilia-Romagna	188
+Caldes	4637	1094	Trentino-Alto Adige	188
+Caldierino-Rota	4542	1116	Veneto	188
+Caldiero	4541	1118	Veneto	188
+Caldine	4383	1130	Tuscany	188
+Caldogno-Rettorgole-Cresole	4561	1150	Veneto	188
+Caldonazzo	4599	1126	Trentino-Alto Adige	188
+Caleipo-Sossai	4612	1225	Veneto	188
+Calendasco	4509	960	Emilia-Romagna	188
+Calenzano	4385	1117	Tuscany	188
+Caleppio	4543	938	Lombardy	188
+Calerno	4475	1049	Emilia-Romagna	188
+Calestano	4460	1012	Emilia-Romagna	188
+Callianetto	4496	819	Piedmont	188
+Calliano	4593	1110	Trentino-Alto Adige	188
+Calliano	4501	826	Piedmont	188
+Calice Ligure	4420	830	Liguria	188
+Calignano	4521	928	Lombardy	188
+Calizzano	4424	812	Liguria	188
+Calimera	3855	1602	Calabria	188
+Calimera	4025	1828	Apulia	188
+Ca' Lino	4516	1230	Veneto	188
+Calitri	4093	1540	Campania	188
+Calmasino	4552	1075	Veneto	188
+Calnova-Fiorentina	4564	1261	Veneto	188
+Calo	4568	926	Lombardy	188
+Calozzo	4610	928	Lombardy	188
+Calolziocorte	4580	944	Lombardy	188
+Calopezzati	3956	1680	Calabria	188
+Caloveto	3951	1676	Calabria	188
+Caltabellotta	3758	1322	Sicily	188
+Caltagirone	3724	1452	Sicily	188
+Caltana	4548	1203	Veneto	188
+Caltanissetta	3749	1406	Sicily	188
+Caltavuturo	3782	1389	Sicily	188
+Caltignaga	4552	859	Piedmont	188
+Calto	4499	1136	Veneto	188
+Caltrano	4577	1146	Veneto	188
+Caluri	4538	1088	Veneto	188
+Calusco d'Adda	4569	947	Lombardy	188
+Caluso	4530	789	Piedmont	188
+Calvagese della Riviera	4554	1045	Lombardy	188
+Calvanese	4074	1452	Campania	188
+Calvanico	4078	1483	Campania	188
+Calvatone	4513	1044	Lombardy	188
+Calvello	4047	1585	Basilicate	188
+Calvene	4577	1151	Veneto	188
+Calvenzano	4550	960	Lombardy	188
+Calvenzano	4527	938	Lombardy	188
+Calvi	4107	1487	Campania	188
+Calvi dell'Umbria	4240	1257	Umbria	188
+Calvizzano	4091	1419	Campania	188
+Calvi Risorta	4122	1413	Campania	188
+Calvisano	4535	1034	Lombardy	188
+Calvisi	3913	1631	Calabria	188
+Camaiore	4394	1030	Tuscany	188
+Camairago	4521	973	Lombardy	188
+Camazzole	4565	1170	Veneto	188
+Camalo	4575	1217	Veneto	188
+Cammarata	3763	1363	Sicily	188
+Camarda	4240	1350	Abruzzo	188
+Camastra	3725	1379	Sicily	188
+Cambiago	4558	944	Lombardy	188
+Cambiano	4497	777	Piedmont	188
+Cambiano	4363	1096	Tuscany	188
+Cambiasca	4596	854	Piedmont	188
+Cambroso	4529	1208	Veneto	188
+Camerano	4353	1355	The Marches	188
+Camerata Cornello	4590	966	Lombardy	188
+Camerata Picena	4358	1335	The Marches	188
+Cameri	4550	866	Piedmont	188
+Cameriano	4540	854	Piedmont	188
+Camerino	4314	1307	The Marches	188
+Camerlona	4445	1212	Emilia-Romagna	188
+Camerota	4003	1537	Campania	188
+Camigliano	4118	1421	Campania	188
+Camigliano	3955	1685	Calabria	188
+Camigliatello Silano	3934	1644	Calabria	188
+Camilleri-Vallelata	4160	1262	Lazio	188
+Camino al Tagliamento	4593	1294	Friuli Venezia Giulia	188
+Camisano	4544	975	Lombardy	188
+Camisano Vicentino	4552	1171	Veneto	188
+Camisasca	4577	926	Lombardy	188
+Camnago-Boscone	4580	898	Lombardy	188
+Camogli	4435	915	Liguria	188
+Camoneone	4579	957	Lombardy	188
+Campagna	4067	1511	Campania	188
+Campagna	4615	1274	Friuli Venezia Giulia	188
+Campagna Lupia	4535	1210	Veneto	188
+Campagnano di Roma	4214	1237	Lazio	188
+Campagnatico	4288	1127	Tuscany	188
+Campagnola	4528	1200	Veneto	188
+Campagnola	4536	1105	Veneto	188
+Campagnola	4548	1041	Lombardy	188
+Campagnola Cremasca	4540	967	Lombardy	188
+Campagnola Emilia	4484	1077	Emilia-Romagna	188
+Campalto	4548	1229	Veneto	188
+Campana	3941	1682	Calabria	188
+Campanarello	4105	1491	Campania	188
+Campanella-Gianforma	3693	1483	Sicily	188
+Camparada	4565	932	Lombardy	188
+Campegine	4478	1053	Emilia-Romagna	188
+Campeglio	4613	1336	Friuli Venezia Giulia	188
+Campello sul Clitunno	4283	1277	Umbria	188
+Campese	4581	1171	Veneto	188
+Campiano	4430	1220	Emilia-Romagna	188
+Campi Bisenzio	4382	1113	Tuscany	188
+Campidoglio	4508	765	Piedmont	188
+Campiglia	4341	1108	Tuscany	188
+Campiglia dei Berici	4534	1154	Veneto	188
+Campiglia Marittima	4306	1061	Tuscany	188
+Campigliano	4068	1487	Campania	188
+Campiglione	4480	732	Piedmont	188
+Campiglione	4318	1367	The Marches	188
+Campinola	4070	1464	Campania	188
+Campione	4597	897	Lombardy	188
+Campi Salentina	4040	1802	Apulia	188
+Campitelli	4189	1249	Lazio	188
+Campitello	4509	1061	Lombardy	188
+Campitello di Fassa	4648	1174	Trentino-Alto Adige	188
+Campo	4371	1048	Tuscany	188
+Campobasso	4156	1467	Molise	188
+Campobello di Licata	3726	1392	Sicily	188
+Campobello di Mazara	3763	1275	Sicily	188
+Campobernardo	4569	1254	Veneto	188
+Campo Calabro	3822	1566	Calabria	188
+Campocavallo	4346	1350	The Marches	188
+Campochiaro	4145	1451	Molise	188
+Campochiesa	4407	820	Liguria	188
+Campocroce	4558	1222	Veneto	188
+Campocroce	4549	1205	Veneto	188
+Campodarsego	4550	1192	Veneto	188
+Campo di Carne	4155	1264	Lazio	188
+Campo di Giove	4201	1404	Abruzzo	188
+Campo di Marte	4378	1128	Tuscany	188
+Campodimele	4138	1303	Lazio	188
+Campo di Pietra	4570	1254	Veneto	188
+Campodipietra	4156	1474	Molise	188
+Campo di Trens	4687	1149	Trentino-Alto Adige	188
+Campodolcino	4640	935	Lombardy	188
+Campodoro	4549	1175	Veneto	188
+Campofelice di Fitalia	3783	1349	Sicily	188
+Campofelice di Roccella	3799	1388	Sicily	188
+Campofilone	4308	1382	The Marches	188
+Campofiorenzo-California	4567	932	Lombardy	188
+Campofiorito	3775	1327	Sicily	188
+Campoformido	4602	1316	Friuli Venezia Giulia	188
+Campofranco	3751	1371	Sicily	188
+Campogalliano	4469	1085	Emilia-Romagna	188
+Campo Jemini	4163	1251	Lazio	188
+Campolattaro	4129	1473	Campania	188
+Campoleone	4165	1265	Lazio	188
+Campoli Appennino	4174	1368	Lazio	188
+Campoli del Monte Taburno	4113	1465	Campania	188
+Campolieto	4163	1477	Molise	188
+Campo Ligure	4454	870	Liguria	188
+Campo Limpido-Favale	4197	1277	Lazio	188
+Campolongo	4656	1258	Veneto	188
+Campolongo al Torre	4586	1340	Friuli Venezia Giulia	188
+Campolongo al Torre-Cavenzano	4586	1339	Friuli Venezia Giulia	188
+Campolongo Maggiore Liettoli	4534	1202	Veneto	188
+Campolongo sul Brenta	4583	1170	Veneto	188
+Campolungo-Villa Sant'Antonio	4285	1368	The Marches	188
+Campomaggiore	4057	1607	Basilicate	188
+Campomarino	4196	1504	Molise	188
+Campo Marzio	4191	1247	Lazio	188
+Campomorone	4451	889	Liguria	188
+Campo nell'Elba	4275	1023	Tuscany	188
+Camponogara	4538	1209	Veneto	188
+Campopino	4143	1406	Molise	188
+Campora San Giovanni	3907	1610	Calabria	188
+Camporeale	3789	1310	Sicily	188
+Camporgiano	4416	1033	Tuscany	188
+Camporinaldo	4516	947	Lombardy	188
+Camporosso	4381	763	Liguria	188
+Camporosso in Valcanale	4651	1354	Friuli Venezia Giulia	188
+Camporotondo Etneo	3757	1500	Sicily	188
+Camposampiero	4556	1194	Veneto	188
+Campo San Martino	4555	1183	Veneto	188
+Camposano	4095	1453	Campania	188
+Camposanto	4479	1114	Emilia-Romagna	188
+Campospinoso	4509	925	Lombardy	188
+Campo Tizzoro	4404	1085	Tuscany	188
+Campo Tures	4691	1196	Trentino-Alto Adige	188
+Campoverde	4154	1274	Lazio	188
+Campovico	4615	959	Lombardy	188
+Camucia-Monsigliolo	4326	1197	Tuscany	188
+Canna	4009	1650	Calabria	188
+Cannaiola	4286	1271	Umbria	188
+Canazei	4648	1177	Trentino-Alto Adige	188
+Canale	4480	799	Piedmont	188
+Canale d'Agordo	4636	1191	Veneto	188
+Canalello	3802	1613	Calabria	188
+Canale Monterano	4214	1210	Lazio	188
+Canale Nuovo	4269	1213	Umbria	188
+Canale-San Cristoforo	4604	1123	Trentino-Alto Adige	188
+Canalicchio	3754	1510	Sicily	188
+Cannalonga	4024	1529	Campania	188
+Cannara	4300	1258	Umbria	188
+Canaro	4493	1168	Veneto	188
+Canavaccio	4369	1270	The Marches	188
+Cancellara	4073	1592	Basilicate	188
+Cancelli	4369	1151	Tuscany	188
+Cancelliera-Massimetta-Pantanelle	4170	1261	Lazio	188
+Cancello	3894	1643	Calabria	188
+Cancello-Arnone	4107	1403	Campania	188
+Canda	4504	1150	Veneto	188
+Candela	4114	1552	Apulia	188
+Candelara	4386	1289	The Marches	188
+Candelo	4554	811	Piedmont	188
+Candelu	4573	1237	Veneto	188
+Candia	4357	1349	The Marches	188
+Candia Canavese	4533	788	Piedmont	188
+Candia Lomellina	4518	860	Lombardy	188
+Candiana	4522	1199	Veneto	188
+Candida	4094	1487	Campania	188
+Candide	4659	1251	Veneto	188
+Candiolo	4496	760	Piedmont	188
+Canegrate	4557	893	Lombardy	188
+Canezza	4608	1128	Trentino-Alto Adige	188
+Canelli	4472	829	Piedmont	188
+Cannelli	4269	1370	Abruzzo	188
+Canepina	4238	1223	Lazio	188
+Cannero Riviera	4602	868	Piedmont	188
+Canneto	3850	1496	Sicily	188
+Canneto	4219	1274	Lazio	188
+Canneto Pavese	4505	928	Lombardy	188
+Canneto sull'Oglio	4515	1038	Lombardy	188
+Caneva	4597	1245	Friuli Venezia Giulia	188
+Caneva di Tolmezzo	4641	1300	Friuli Venezia Giulia	188
+Canicatti	3736	1385	Sicily	188
+Canicattini Bagni	3703	1506	Sicily	188
+Caniezza	4585	1190	Veneto	188
+Cannigione	4111	944	Sardinia	188
+Cannizzaro-Favara	3806	1327	Sicily	188
+Canino	4247	1175	Lazio	188
+Canistro Inferiore	4194	1341	Abruzzo	188
+Canzo	4585	927	Lombardy	188
+Cannobio	4606	870	Piedmont	188
+Cannole	4017	1836	Apulia	188
+Canolo	4480	1075	Emilia-Romagna	188
+Canonica	4566	929	Lombardy	188
+Canonica d'Adda	4558	954	Lombardy	188
+Canosa di Puglia	4122	1607	Apulia	188
+Canosa Sannita	4230	1431	Abruzzo	188
+Canova-San Zeno	4572	940	Lombardy	188
+Canove	4478	809	Piedmont	188
+Canove di Roana	4586	1147	Veneto	188
+Cantagrillo-Casalguidi	4387	1091	Tuscany	188
+Cantalupa	4495	733	Piedmont	188
+Cantalupo	4487	855	Piedmont	188
+Cantalupo	4558	898	Lombardy	188
+Cantalupo in Sabina	4231	1265	Lazio	188
+Cantello	4582	890	Lombardy	188
+Cantiano	4347	1263	The Marches	188
+Chantignan	4575	741	Aosta Valley	188
+Cantinella	3966	1645	Calabria	188
+Cantoira	4534	738	Piedmont	188
+Canton Madonna	4542	1177	Veneto	188
+Cantu	4574	913	Lombardy	188
+Cantu Asnago	4572	910	Lombardy	188
+Cannuzzo	4424	1224	Emilia-Romagna	188
+Ca' Onorai	4567	1180	Veneto	188
+Caorle	4560	1288	Veneto	188
+Caorso	4505	987	Emilia-Romagna	188
+Capaci	3817	1324	Sicily	188
+Capaccio	4042	1508	Campania	188
+Capaccio Scalo	4046	1501	Campania	188
+Capalbio	4245	1142	Tuscany	188
+Capalbio Scalo	4241	1137	Tuscany	188
+Capanne-Prato-Cinquale	4400	1016	Tuscany	188
+Capanni	4416	1243	Emilia-Romagna	188
+Capannoli	4359	1067	Tuscany	188
+Capannori	4384	1057	Tuscany	188
+Capparuccia	4313	1363	The Marches	188
+Capezzano-Cologna	4072	1477	Campania	188
+Capezzano Inferiore	4070	1477	Campania	188
+Cappella	4557	1214	Veneto	188
+Cappella Cantone	4525	984	Lombardy	188
+Cappella Maggiore	4597	1236	Veneto	188
+Cappella Morrone	4149	1387	Lazio	188
+Cappelle	4207	1338	Abruzzo	188
+Cappelle sul Tavo	4248	1411	Abruzzo	188
+Cappelletta	4511	1078	Lombardy	188
+Cappelletta	4557	1206	Veneto	188
+Cappelluccia	4075	1580	Basilicate	188
+Capena	4214	1255	Lazio	188
+Capergnanica	4534	964	Lombardy	188
+Capestrano	4227	1377	Abruzzo	188
+Capiago-Intimiano-Olmeda	4577	913	Lombardy	188
+Capizzi	3785	1448	Sicily	188
+Capirro	4125	1642	Apulia	188
+Capistrano	3869	1629	Calabria	188
+Capistrello	4197	1340	Abruzzo	188
+Capitan Loreto	4302	1265	Umbria	188
+Capitano	3936	1627	Calabria	188
+Capitello	4521	1114	Veneto	188
+Capitello	4008	1555	Campania	188
+Capitignano	4072	1490	Campania	188
+Capocolle	4416	1218	Emilia-Romagna	188
+Capodarco	4319	1376	The Marches	188
+Capodimonte	4255	1191	Lazio	188
+Capodimonte	4547	1027	Lombardy	188
+Capo di Ponte	4603	1034	Lombardy	188
+Capo d'Orlando	3814	1473	Sicily	188
+Capodrise	4104	1431	Campania	188
+Capolago	4579	881	Lombardy	188
+Capoliveri	4275	1038	Tuscany	188
+Capolona	4357	1186	Tuscany	188
+Capo Mazzo	4092	1435	Campania	188
+Caponago	4557	938	Lombardy	188
+Cappone	4383	1274	The Marches	188
+Caporiacco	4615	1309	Friuli Venezia Giulia	188
+Capo Rizzuto	3890	1710	Calabria	188
+Caposele	4082	1522	Campania	188
+Capoterra	3918	897	Sardinia	188
+Capovilla-Castello	4559	820	Piedmont	188
+Capracotta	4183	1427	Molise	188
+Capraia e Limite	4375	1098	Tuscany	188
+Capralba	4544	964	Lombardy	188
+Capranica	4226	1217	Lazio	188
+Caprara	4478	1051	Emilia-Romagna	188
+Caprara d'Abruzzo	4243	1411	Abruzzo	188
+Caprarica di Lecce	4026	1824	Apulia	188
+Caprarola	4232	1224	Lazio	188
+Caprecano	4074	1479	Campania	188
+Capri	4055	1424	Campania	188
+Capriano	4572	926	Lombardy	188
+Capriano del Colle	4547	1013	Lombardy	188
+Capriata d'Orba	4473	869	Piedmont	188
+Capriate San Gervasio	4561	953	Lombardy	188
+Capriati A Volturno	4147	1415	Campania	188
+Caprie	4512	733	Piedmont	188
+Capriglia	4073	1476	Campania	188
+Capriglia	4096	1478	Campania	188
+Capriglia Irpina	4096	1478	Campania	188
+Caprino	4575	949	Lombardy	188
+Caprino Veronese	4560	1080	Veneto	188
+Capriolo	4563	993	Lombardy	188
+Capriva del Friuli	4594	1351	Friuli Venezia Giulia	188
+Caprona	4371	1050	Tuscany	188
+Capua	4111	1421	Campania	188
+Capurso	4105	1692	Apulia	188
+Caraffa del Bianco	3809	1609	Calabria	188
+Caraffa di Catanzaro	3888	1649	Calabria	188
+Caraglio	4442	743	Piedmont	188
+Carraia	4390	1118	Tuscany	188
+Ca' Rainati	4576	1185	Veneto	188
+Caramagna Piemonte	4478	774	Piedmont	188
+Caramanico Terme	4216	1400	Abruzzo	188
+Carano	4121	1391	Campania	188
+Carano	4629	1144	Trentino-Alto Adige	188
+Carapelle	4136	1569	Apulia	188
+Carrara	4408	1010	Tuscany	188
+Carrara-Pontenuovo	4154	1295	Lazio	188
+Carrara San Giorgio	4529	1182	Veneto	188
+Carassai	4303	1369	The Marches	188
+Carasco	4435	935	Liguria	188
+Carate Brianza	4568	924	Lombardy	188
+Carate Urio	4587	912	Lombardy	188
+Caravaggio	4550	964	Lombardy	188
+Caravate	4588	865	Lombardy	188
+Caravino	4540	796	Piedmont	188
+Carbognano	4233	1226	Lazio	188
+Carbonara	4537	1164	Veneto	188
+Carbonara di Nola	4087	1458	Campania	188
+Carbonara di Po	4504	1123	Lombardy	188
+Carbonara al Ticino	4516	906	Lombardy	188
+Carbonara Scrivia	4485	887	Piedmont	188
+Carbonate	4569	894	Lombardy	188
+Carbone	4014	1609	Basilicate	188
+Carbonera	4569	1228	Veneto	188
+Carbonia	3916	852	Sardinia	188
+Carcare	4435	829	Liguria	188
+Carceri	4520	1162	Veneto	188
+Carchitti	4179	1283	Lazio	188
+Cardano al Campo	4565	877	Lombardy	188
+Carde	4474	748	Piedmont	188
+Cardedu	3980	963	Sardinia	188
+Cardile	4027	1524	Campania	188
+Cardinale	3865	1639	Calabria	188
+Cardito	4095	1430	Campania	188
+Carre	4575	1146	Veneto	188
+Caredia-Lacco	3796	1580	Calabria	188
+Carema	4558	781	Piedmont	188
+Carenno	4580	946	Lombardy	188
+Careri	3818	1612	Calabria	188
+Caresana	4522	850	Piedmont	188
+Caresanablot	4536	839	Piedmont	188
+Carfizzi	3931	1697	Calabria	188
+Cargeghe	4067	862	Sardinia	188
+Cargnacco	4600	1324	Friuli Venezia Giulia	188
+Caria	3865	1590	Calabria	188
+Cariati	3950	1695	Calabria	188
+Carife	4103	1521	Campania	188
+Carifi-Torello-Priscoli	4079	1473	Campania	188
+Carignano	4491	767	Piedmont	188
+Carignano	4473	1027	Emilia-Romagna	188
+Carimate	4571	911	Lombardy	188
+Carinaro	4098	1422	Campania	188
+Carini	3813	1318	Sicily	188
+Carinola	4119	1398	Campania	188
+Carisio	4541	820	Piedmont	188
+Carisolo	4617	1076	Trentino-Alto Adige	188
+Carzago Riviera	4552	1046	Lombardy	188
+Carlazzo	4604	916	Lombardy	188
+Carlantino	4159	1498	Apulia	188
+Carlentini	3728	1501	Sicily	188
+Carlentini Nord	3729	1501	Sicily	188
+Carlino	4580	1319	Friuli Venezia Giulia	188
+Carloforte	3914	830	Sardinia	188
+Carlopoli	3905	1645	Calabria	188
+Carmagnola	4485	772	Piedmont	188
+Carmiano	4034	1804	Apulia	188
+Carmignanello	4400	1114	Tuscany	188
+Carmignano	4515	1165	Veneto	188
+Carmignano	4381	1101	Tuscany	188
+Carmignano di Brenta	4563	1171	Veneto	188
+Carnago	4572	883	Lombardy	188
+Carnate	4565	938	Lombardy	188
+Carnello	4168	1361	Lazio	188
+Carobbio	4566	983	Lombardy	188
+Carobbio degli Angeli	4567	983	Lombardy	188
+Carrodano	4424	966	Liguria	188
+Carrozziere	3704	1527	Sicily	188
+Carolei	3925	1622	Calabria	188
+Caronia	3802	1444	Sicily	188
+Caronno Pertusella	4560	905	Lombardy	188
+Caronno Varesino	4574	883	Lombardy	188
+Caronti	4164	1254	Lazio	188
+Carosino	4047	1740	Apulia	188
+Carovigno	4071	1766	Apulia	188
+Carovilli	4171	1429	Molise	188
+Carpacco	4612	1296	Friuli Venezia Giulia	188
+Carpaneto Piacentino	4491	979	Emilia-Romagna	188
+Carpegna	4378	1234	The Marches	188
+Carpena	4419	1206	Emilia-Romagna	188
+Carpeneda	4565	1047	Lombardy	188
+Carpenedo	4568	1206	Veneto	188
+Carpenedolo	4536	1043	Lombardy	188
+Carpeneto	4600	1318	Friuli Venezia Giulia	188
+Carpesica	4595	1229	Veneto	188
+Carpi	4478	1088	Emilia-Romagna	188
+Carpi	4514	1139	Veneto	188
+Carpiano	4534	927	Lombardy	188
+Carpignano Salentino	4020	1834	Apulia	188
+Carpignano Sesia	4553	842	Piedmont	188
+Carpinello	4424	1212	Emilia-Romagna	188
+Carpineti	4446	1052	Emilia-Romagna	188
+Carpineto Romano	4160	1308	Lazio	188
+Carpineto Sinello	4201	1450	Abruzzo	188
+Carpino	4184	1586	Apulia	188
+Carpinone	4159	1432	Molise	188
+Carsoli	4210	1309	Abruzzo	188
+Cartiera-Stazione	4166	1324	Lazio	188
+Cartigliano	4571	1170	Veneto	188
+Cartura	4527	1186	Veneto	188
+Carru	4448	787	Piedmont	188
+Carruba	3769	1519	Sicily	188
+Carrubazza-Motta	3755	1511	Sicily	188
+Carrubbo	3749	1463	Sicily	188
+Carugate	4555	934	Lombardy	188
+Carugo	4571	920	Lombardy	188
+Carunchio	4192	1453	Abruzzo	188
+Charvensod	4572	732	Aosta Valley	188
+Carvico	4570	949	Lombardy	188
+Casabianca	4522	795	Piedmont	188
+Ca' Sabbioni	4546	1218	Veneto	188
+Casabona	3925	1695	Calabria	188
+Casaburi	4004	1530	Campania	188
+Casacalenda	4174	1485	Molise	188
+Casacanditella	4225	1420	Abruzzo	188
+Casacastalda	4320	1265	Umbria	188
+Cassacco	4617	1319	Friuli Venezia Giulia	188
+Casacorba	4566	1204	Veneto	188
+Casa del Diavolo	4319	1245	Umbria	188
+Casagiove	4107	1431	Campania	188
+Casaglia	4490	1154	Emilia-Romagna	188
+Cassago Brianza	4574	929	Lombardy	188
+Casazza	4575	991	Lombardy	188
+Casalazzara	4162	1258	Lazio	188
+Casalanguida	4204	1450	Abruzzo	188
+Casalbagliano	4490	857	Piedmont	188
+Casalbellotto	4496	1048	Lombardy	188
+Casalbeltrame	4544	847	Piedmont	188
+Casal Bertone	4190	1253	Lazio	188
+Casalbordino-Miracoli	4215	1460	Abruzzo	188
+Casalbore	4123	1501	Campania	188
+Casalborgone	4513	794	Piedmont	188
+Casalborsetti	4455	1228	Emilia-Romagna	188
+Casalbuono	4021	1569	Campania	188
+Casalbuttano	4525	996	Lombardy	188
+Casal Cermelli	4483	862	Piedmont	188
+Casal de' Pazzi	4193	1257	Lazio	188
+Casal di Principe	4101	1413	Campania	188
+Casalduni	4126	1470	Campania	188
+Casale	4122	1400	Campania	188
+Casale	4492	1043	Emilia-Romagna	188
+Casalecchio di Reno	4448	1127	Emilia-Romagna	188
+Casale Corte Cerro	4592	841	Piedmont	188
+Casale Cremasco	4543	971	Lombardy	188
+Casale della Madonna	4578	1317	Friuli Venezia Giulia	188
+Casale di Scodosia	4519	1147	Veneto	188
+Casaleggio Novara	4549	849	Piedmont	188
+Casale Litta	4577	874	Lombardy	188
+Casale Marittimo	4330	1062	Tuscany	188
+Casale Monferrato	4513	845	Piedmont	188
+Casaleone	4517	1119	Veneto	188
+Casale sul Sile	4560	1233	Veneto	188
+Casaletto Ceredano	4532	962	Lombardy	188
+Casaletto Spartano	4015	1562	Campania	188
+Casaletto Vaprio	4541	963	Lombardy	188
+Casalfiumanese	4430	1162	Emilia-Romagna	188
+Casalgrande	4458	1074	Emilia-Romagna	188
+Casalgrasso	4482	762	Piedmont	188
+Casali	4221	1280	Lazio	188
+Casalincontrada	4230	1414	Abruzzo	188
+Casalini	4074	1747	Apulia	188
+Casali-San Potito	4076	1468	Campania	188
+Casalzuigno	4591	871	Lombardy	188
+Casalmaggiore	4499	1042	Lombardy	188
+Casalmaiocco	4535	937	Lombardy	188
+Casalmorano	4529	990	Lombardy	188
+Casalmoro	4526	1041	Lombardy	188
+Casalnoceto	4491	898	Piedmont	188
+Casalnuovo di Napoli	4091	1434	Campania	188
+Casalnuovo Monterotaro	4162	1510	Apulia	188
+Casaloldo	4525	1048	Lombardy	188
+Casal Palocco	4175	1235	Lazio	188
+Casalpusterlengo	4518	965	Lombardy	188
+Casalromano	4520	1037	Lombardy	188
+Casalserugo	4532	1191	Veneto	188
+Casaluce	4100	1420	Campania	188
+Casalvecchio di Puglia	4159	1511	Apulia	188
+Casal Velino	4019	1511	Campania	188
+Casalvolone	4540	846	Piedmont	188
+Casamarciano	4093	1455	Campania	188
+Casamassella	4011	1845	Apulia	188
+Casamassima	4096	1692	Apulia	188
+Casamicciola Terme	4075	1391	Campania	188
+Casandrino	4093	1425	Campania	188
+Cassano	4103	1471	Campania	188
+Cassano All'Ionio	3978	1633	Calabria	188
+Cassano d'Adda	4553	952	Lombardy	188
+Cassano delle Murge	4089	1677	Apulia	188
+Casano-Dogana-Isola	4408	1003	Liguria	188
+Cassano Magnago	4567	883	Lombardy	188
+Cassano Spinola	4477	886	Piedmont	188
+Casanova	4119	1396	Campania	188
+Casanova	4608	1318	Friuli Venezia Giulia	188
+Casanova del Morbasco	4516	996	Lombardy	188
+Casanova di Torre	4329	1266	Umbria	188
+Casape	4191	1289	Lazio	188
+Casapesenna	4099	1414	Campania	188
+Casapulla	4108	1429	Campania	188
+Casarano	4001	1816	Apulia	188
+Casarea	4089	1436	Campania	188
+Casargo	4604	939	Lombardy	188
+Casarile	4532	910	Lombardy	188
+Casarza Ligure	4427	945	Liguria	188
+Cassaro	3711	1495	Sicily	188
+Casa Rocco d'Amato	4068	1483	Campania	188
+Casarsa della Delizia	4595	1284	Friuli Venezia Giulia	188
+Casa Santa	3803	1255	Sicily	188
+Casate	4549	883	Lombardy	188
+Casateia	4688	1141	Trentino-Alto Adige	188
+Casatenovo	4570	931	Lombardy	188
+Casatisma	4505	913	Lombardy	188
+Casavatore	4090	1428	Campania	188
+Ca' Savio	4545	1246	Veneto	188
+Casavitola	4165	1344	Lazio	188
+Cascano	4123	1397	Campania	188
+Cascia	4272	1302	Umbria	188
+Casciago	4583	878	Lombardy	188
+Casciana Terme	4353	1062	Tuscany	188
+Casciano	4316	1133	Tuscany	188
+Cascina	4368	1055	Tuscany	188
+Cascina Elisa	4560	880	Lombardy	188
+Cascinazza	4542	888	Lombardy	188
+Cascina Nuova	4565	906	Lombardy	188
+Cascinare	4326	1371	The Marches	188
+Cascina Restelli	4568	899	Lombardy	188
+Cascina Valle-Stazione di Carimate	4569	911	Lombardy	188
+Cascine Calderari	4523	913	Lombardy	188
+Cascine-La Croce	4373	1061	Tuscany	188
+Cascine Maggio	4576	881	Lombardy	188
+Cascine San Pietro	4551	953	Lombardy	188
+Cascinette d'Ivrea	4548	791	Piedmont	188
+Casco	4571	982	Lombardy	188
+Case Badioli	4395	1277	The Marches	188
+Case Bruciate	4390	1283	The Marches	188
+Case Campoli-Panetta	4167	1347	Lazio	188
+Case Cibba-Sciascia-Crocifisso-Tondarella-Virano	4171	1343	Lazio	188
+Case Cocconi	4479	1052	Emilia-Romagna	188
+Case del Molino	4399	1261	Emilia-Romagna	188
+Case Dosa	4550	1220	Veneto	188
+Casei	4501	893	Lombardy	188
+Casella	4454	900	Liguria	188
+Caselle	4575	1198	Veneto	188
+Caselle	4549	1201	Veneto	188
+Caselle	4541	1090	Veneto	188
+Caselle	4541	1182	Veneto	188
+Caselle	4284	1367	The Marches	188
+Caselle	4527	1136	Veneto	188
+Caselle in Pittari	4017	1554	Campania	188
+Caselle Landi	4510	980	Lombardy	188
+Caselle Lurani	4528	936	Lombardy	188
+Caselette	4511	749	Piedmont	188
+Caselle Torinese	4517	764	Piedmont	188
+Casello dei Morti	3960	1612	Calabria	188
+Case Manzoni-Pascolo-Coroldo	4579	931	Lombardy	188
+Case Nuove	4561	1039	Lombardy	188
+Case Nuove	4303	1264	Umbria	188
+Case Nuove	4358	1097	Tuscany	188
+Case Nuove Russo	3814	1499	Sicily	188
+Caserana	4386	1101	Tuscany	188
+Caserta	4107	1433	Campania	188
+Casette	4238	1291	Lazio	188
+Casette	4408	1017	Tuscany	188
+Casette	4585	1288	Friuli Venezia Giulia	188
+Casette d'Ete	4325	1368	The Marches	188
+Casette Verdini	4325	1340	The Marches	188
+Casi	4126	1404	Campania	188
+Cassibile	3698	1520	Sicily	188
+Casier	4564	1229	Veneto	188
+Casignana	3810	1609	Calabria	188
+Casina	4451	1050	Emilia-Romagna	188
+Cassina de' Pecchi	4552	936	Lombardy	188
+Cassina Fra Martino	4572	943	Lombardy	188
+Cassina Rizzardi	4575	902	Lombardy	188
+Casine	4363	1314	The Marches	188
+Cassine	4475	853	Piedmont	188
+Cassinetta di Lugagnano	4542	891	Lombardy	188
+Casini	4386	1100	Tuscany	188
+Casinina	4382	1258	The Marches	188
+Cassino	4149	1383	Lazio	188
+Cassino d'Alberi	4539	939	Lombardy	188
+Casino Vecchiarello	3952	1683	Calabria	188
+Casirate d'Adda	4550	957	Lombardy	188
+Caslino d'Erba	4584	923	Lombardy	188
+Casnate Con Bernate	4576	907	Lombardy	188
+Casnigo	4581	987	Lombardy	188
+Casola	4110	1438	Campania	188
+Cassola	4573	1180	Veneto	188
+Casola di Napoli	4070	1453	Campania	188
+Casola Valsenio	4422	1162	Emilia-Romagna	188
+Casole Bruzio	3928	1633	Calabria	188
+Casole d'Elsa	4334	1105	Tuscany	188
+Casoli	4262	1398	Abruzzo	188
+Casoli	4211	1429	Abruzzo	188
+Cassolnovo	4536	881	Lombardy	188
+Casone	4550	888	Lombardy	188
+Casoni	4576	1181	Veneto	188
+Casorate Primo	4531	902	Lombardy	188
+Casorate Sempione	4567	875	Lombardy	188
+Casorezzo	4552	890	Lombardy	188
+Casoria	4091	1429	Campania	188
+Casorzo	4502	834	Piedmont	188
+Casottole	4523	907	Lombardy	188
+Casperia	4234	1267	Lazio	188
+Caspoggio	4626	986	Lombardy	188
+Castagna	3906	1644	Calabria	188
+Castagnaro	4512	1141	Veneto	188
+Castagneto Carducci	4316	1061	Tuscany	188
+Castagneto Po	4516	789	Piedmont	188
+Castagnito	4475	803	Piedmont	188
+Castagnole	4569	1218	Veneto	188
+Castagnole delle Lanze	4475	815	Piedmont	188
+Castagnole Monferrato	4496	831	Piedmont	188
+Castagnole Piemonte	4490	757	Piedmont	188
+Castagnolo Minore	4461	1138	Emilia-Romagna	188
+Castanea delle Furie	3826	1552	Sicily	188
+Castano Primo	4555	878	Lombardy	188
+Casteggio	4501	913	Lombardy	188
+Castegnato	4556	1011	Lombardy	188
+Castegnero	4544	1158	Veneto	188
+Castellabate	4028	1496	Campania	188
+Castellace	3832	1594	Calabria	188
+Castellafiume	4199	1333	Abruzzo	188
+Castell'Azzara	4277	1170	Tuscany	188
+Castellazzo	4547	894	Lombardy	188
+Castellazzo Bormida	4484	858	Piedmont	188
+Castellazzo de' Barzi	4544	890	Lombardy	188
+Castell'Alfero	4499	822	Piedmont	188
+Castellammare del Golfo	3803	1288	Sicily	188
+Castellammare di Stabia	4070	1449	Campania	188
+Castellamonte	4538	771	Piedmont	188
+Castellana	4089	1717	Apulia	188
+Castellana	4240	1411	Abruzzo	188
+Castellana Sicula	3779	1404	Sicily	188
+Castellaneta	4063	1693	Apulia	188
+Castellaneta Marina	4047	1694	Apulia	188
+Castellanza	4561	890	Lombardy	188
+Castellano	4592	1101	Trentino-Alto Adige	188
+Castellano	4326	1372	The Marches	188
+Castellarano	4452	1074	Emilia-Romagna	188
+Castell'Arquato	4485	987	Emilia-Romagna	188
+Castelbaldo	4512	1146	Veneto	188
+Castel Baronia	4105	1519	Campania	188
+Castelbelforte	4521	1089	Lombardy	188
+Castelbello	4663	1091	Trentino-Alto Adige	188
+Castelbello-Ciardes - Kastelbell-Tschars	4663	1091	Trentino-Alto Adige	188
+Castel Bolognese	4432	1180	Emilia-Romagna	188
+Castelbuono	3793	1409	Sicily	188
+Castel Campagnano	4118	1445	Campania	188
+Castelceriolo	4492	869	Piedmont	188
+Castel Chiodato	4206	1270	Lazio	188
+Castelcivita	4049	1523	Campania	188
+Castelcovati	4550	995	Lombardy	188
+Castelcucco	4583	1188	Veneto	188
+Casteldaccia	3805	1353	Sicily	188
+Castel d'Aiano	4428	1100	Emilia-Romagna	188
+Castel d'Ario	4519	1097	Lombardy	188
+Casteldarne	4680	1184	Trentino-Alto Adige	188
+Castel dell'Aquila	4264	1241	Umbria	188
+Castel del Bosco	4367	1070	Tuscany	188
+Casteldelci	4379	1216	Emilia-Romagna	188
+Castel del Piano	4289	1154	Tuscany	188
+Castel del Rio	4421	1150	Emilia-Romagna	188
+Casteldidone	4507	1041	Lombardy	188
+Castel di Judica	3749	1465	Sicily	188
+Castel di Lama	4286	1372	The Marches	188
+Castel di Leva	4178	1255	Lazio	188
+Castel di Lucio	3789	1431	Sicily	188
+Castel di Sangro	4178	1411	Abruzzo	188
+Castel di Sasso	4119	1428	Campania	188
+Castel di Tusa	3801	1426	Sicily	188
+Castelleone	4530	976	Lombardy	188
+Castelleone di Suasa	4361	1298	The Marches	188
+Castelletto	4444	1106	Emilia-Romagna	188
+Castelletto	4533	1023	Lombardy	188
+Castelletto di Branduzzo	4507	910	Lombardy	188
+Castelletto d'Orba	4468	870	Piedmont	188
+Castelletto Monferrato	4498	856	Piedmont	188
+Castelletto Po	4507	910	Lombardy	188
+Castelletto Sopra Ticino	4572	863	Piedmont	188
+Castelletto Stura	4444	764	Piedmont	188
+Castelferrato	4238	1422	Abruzzo	188
+Castelfidardo	4346	1355	The Marches	188
+Castelfiorentino	4361	1097	Tuscany	188
+Castelforte	4129	1383	Lazio	188
+Castelfranci	4093	1504	Campania	188
+Castelfranco di Sopra	4362	1156	Tuscany	188
+Castelfranco di Sotto	4370	1075	Tuscany	188
+Castelfranco Emilia	4459	1105	Emilia-Romagna	188
+Castelfranco in Miscano	4130	1509	Campania	188
+Castelfranco Veneto	4567	1193	Veneto	188
+Castel Frentano	4220	1436	Abruzzo	188
+Castel Fusano	4175	1231	Lazio	188
+Castel Gandolfo	4175	1265	Lazio	188
+Castel Giorgio	4271	1198	Umbria	188
+Castel Goffredo	4529	1047	Lombardy	188
+Castelgomberto	4558	1139	Veneto	188
+Castelgrande	4079	1543	Basilicate	188
+Castel Guelfo di Bologna	4443	1168	Emilia-Romagna	188
+Castelguglielmo	4503	1154	Veneto	188
+Castelli Calepio	4561	989	Lombardy	188
+Castellina in Chianti	4346	1129	Tuscany	188
+Castellinaldo	4477	803	Piedmont	188
+Castellina Marittima	4341	1058	Tuscany	188
+Castellina Scalo	4340	1121	Tuscany	188
+Castellino del Biferno	4170	1473	Molise	188
+Castelliri	4168	1354	Lazio	188
+Castel Madama	4197	1287	Lazio	188
+Castel Maggiore	4458	1136	Emilia-Romagna	188
+Castelmarte	4583	923	Lombardy	188
+Castelmassa	4502	1132	Veneto	188
+Castelmassimo	4166	1338	Lazio	188
+Castelmauro	4183	1471	Molise	188
+Castelmezzano	4053	1605	Basilicate	188
+Castel Mella	4550	1015	Lombardy	188
+Castelminio	4564	1199	Veneto	188
+Castel Morrone	4112	1435	Campania	188
+Castelnovetto	4525	861	Lombardy	188
+Castelnovo	4562	1146	Veneto	188
+Castelnovo Bariano	4503	1129	Veneto	188
+Castelnovo di Sotto	4481	1057	Emilia-Romagna	188
+Castelnovo ne'Monti	4444	1040	Emilia-Romagna	188
+Castelnuovo	4605	1149	Trentino-Alto Adige	188
+Castelnuovo	4525	1046	Lombardy	188
+Castelnuovo	4303	1258	Umbria	188
+Castelnuovo	4273	1370	Abruzzo	188
+Castelnuovo Belbo	4480	841	Piedmont	188
+Castelnuovo Berardenga	4335	1150	Tuscany	188
+Castelnuovo Bocca d'Adda	4511	986	Lombardy	188
+Castelnuovo Bozzente	4576	894	Lombardy	188
+Castelnuovo Bormida	4474	855	Piedmont	188
+Castelnuovo dei Sabbioni	4354	1145	Tuscany	188
+Castelnuovo della Daunia	4158	1512	Apulia	188
+Castelnuovo del Garda	4544	1076	Veneto	188
+Castelnuovo d'Elsa	4364	1094	Tuscany	188
+Castelnuovo di Conza	4082	1532	Campania	188
+Castelnuovo di Farfa	4223	1274	Lazio	188
+Castelnuovo di Garfagnana	4411	1041	Tuscany	188
+Castelnuovo di Porto	4212	1251	Lazio	188
+Castelnuovo di Val di Cecina	4321	1090	Tuscany	188
+Castelnuovo Don Bosco	4504	796	Piedmont	188
+Castelnuovo Fogliani	4488	997	Emilia-Romagna	188
+Castelnuovo Misericordia	4344	1045	Tuscany	188
+Castelnuovo Parano	4138	1376	Lazio	188
+Castelnuovo Rangone	4455	1093	Emilia-Romagna	188
+Castelnuovo Scrivia	4498	888	Piedmont	188
+Castelnuovo Vomano	4263	1385	Abruzzo	188
+Castello	4557	1051	Lombardy	188
+Castello	4595	868	Lombardy	188
+Castello Cabiaglio	4589	876	Lombardy	188
+Castello d'Agogna	4523	869	Lombardy	188
+Castello d'Argile	4468	1130	Emilia-Romagna	188
+Castello del Matese	4137	1438	Campania	188
+Castello di Annone	4488	832	Piedmont	188
+Castello di Brianza	4576	935	Lombardy	188
+Castello di Cisterna	4092	1441	Campania	188
+Castello di Godego	4569	1188	Veneto	188
+Castello di Pratofontana	4474	1067	Emilia-Romagna	188
+Castello Lavazzo	4628	1231	Veneto	188
+Castello Molina di Fiemme	4628	1143	Trentino-Alto Adige	188
+Castello Monteleone	4090	1412	Campania	188
+Castello Tesino	4606	1163	Trentino-Alto Adige	188
+Castelpoto	4114	1470	Campania	188
+Castelraimondo	4321	1305	The Marches	188
+Castel Ritaldi	4282	1267	Umbria	188
+Castel Rozzone	4555	962	Lombardy	188
+Castelromano	4162	1420	Molise	188
+Castelrotto	4657	1156	Trentino-Alto Adige	188
+Castelrotto	4473	801	Piedmont	188
+Castel San Giorgio	4078	1470	Campania	188
+Castel San Giovanni	4506	944	Emilia-Romagna	188
+Castel San Niccolo	4374	1171	Tuscany	188
+Castel San Lorenzo	4042	1523	Campania	188
+Castel San Pietro Terme	4440	1159	Emilia-Romagna	188
+Castel Sant'Elia	4225	1237	Lazio	188
+Castelsaraceno	4016	1599	Basilicate	188
+Castelsardo	4091	871	Sardinia	188
+Castelseprio	4571	886	Lombardy	188
+Castelsilano	3927	1677	Calabria	188
+Casteltermini	3754	1365	Sicily	188
+Casteltodino	4267	1250	Umbria	188
+Castellucchio	4515	1065	Lombardy	188
+Castelluccio	4352	1183	Tuscany	188
+Castelluccio dei Sauri	4130	1548	Apulia	188
+Castelluccio Inferiore	4000	1598	Basilicate	188
+Castelluccio Superiore	4001	1597	Basilicate	188
+Castelluccio Valmaggiore	4134	1520	Apulia	188
+Castelluzzo	3810	1274	Sicily	188
+Castell'Umberto	3809	1481	Sicily	188
+Castelveccana	4595	867	Lombardy	188
+Castelvecchio	4370	1306	The Marches	188
+Castelvecchio Pascoli	4408	1046	Tuscany	188
+Castelvecchio Subequo	4213	1373	Abruzzo	188
+Castelvenere	4123	1455	Campania	188
+Castelverde	4519	1000	Lombardy	188
+Castelvetere in Val Fortore	4144	1494	Campania	188
+Castelvetere sul Calore	4093	1499	Campania	188
+Castelvetrano	3768	1279	Sicily	188
+Castelvetro di Modena	4450	1095	Emilia-Romagna	188
+Castelvetro Piacentino	4510	999	Emilia-Romagna	188
+Castel Viscardo	4275	1200	Umbria	188
+Castel Volturno	4103	1394	Campania	188
+Castenaso	4451	1147	Emilia-Romagna	188
+Castenedolo	4547	1029	Lombardy	188
+Casterno	4543	887	Lombardy	188
+Castiglione	3998	1835	Apulia	188
+Castiglione Cosentino	3935	1629	Calabria	188
+Castiglione d'Adda	4522	969	Lombardy	188
+Castiglione dei Pepoli	4414	1116	Emilia-Romagna	188
+Castiglione del Lago	4312	1204	Umbria	188
+Castiglione della Pescaia	4277	1088	Tuscany	188
+Castiglione della Valle	4302	1225	Umbria	188
+Castiglione delle Stiviere	4539	1049	Lombardy	188
+Castiglione del Genovesi	4072	1485	Campania	188
+Castiglione d'Intelvi	4596	909	Lombardy	188
+Castiglione di Sicilia	3788	1512	Sicily	188
+Castiglione d'Orcia	4300	1161	Tuscany	188
+Castiglione in Teverina	4265	1220	Lazio	188
+Castiglione Mantovano	4526	1081	Lombardy	188
+Castiglione Messer Marino	4187	1445	Abruzzo	188
+Castiglione Olona	4575	887	Lombardy	188
+Castiglione Torinese	4512	781	Piedmont	188
+Castiglion Fibocchi	4353	1176	Tuscany	188
+Castiglion Fiorentino	4334	1192	Tuscany	188
+Castignano	4294	1363	The Marches	188
+Castion	4612	1224	Veneto	188
+Castione	4617	980	Lombardy	188
+Castione Andevenno	4617	980	Lombardy	188
+Castione della Presolana	4591	1006	Lombardy	188
+Castionetto	4618	1000	Lombardy	188
+Castions	4597	1280	Friuli Venezia Giulia	188
+Castions delle Mura	4585	1330	Friuli Venezia Giulia	188
+Castions di Strada	4591	1318	Friuli Venezia Giulia	188
+Castiraga Vidardo	4526	940	Lombardy	188
+Casto	4569	1032	Lombardy	188
+Castorano	4290	1373	The Marches	188
+Castrezzato	4551	998	Lombardy	188
+Castri di Lecce	4027	1826	Apulia	188
+Castrignano De' Greci	4017	1830	Apulia	188
+Castrignano del Capo	3983	1835	Apulia	188
+Castro	4580	1007	Lombardy	188
+Castro	4001	1843	Apulia	188
+Castrocaro Terme e Terra del Sole	4419	1196	Emilia-Romagna	188
+Castrocielo	4153	1370	Lazio	188
+Castrofilippo	3735	1375	Sicily	188
+Castromediano	4033	1818	Apulia	188
+Castronno	4575	881	Lombardy	188
+Castronovo di Sicilia	3768	1360	Sicily	188
+Castronuovo di Sant'Andrea	4019	1619	Basilicate	188
+Castro Pretorio	4191	1250	Lazio	188
+Castroreale	3810	1521	Sicily	188
+Castrovillari	3982	1620	Calabria	188
+Cataeggio	4621	964	Lombardy	188
+Catania	3749	1507	Sicily	188
+Catanzaro	3888	1660	Calabria	188
+Catena	4384	1102	Tuscany	188
+Catenanuova	3757	1469	Sicily	188
+Ca' Tiepolo	4495	1234	Veneto	188
+Catignano	4235	1395	Abruzzo	188
+Chatillon	4575	762	Aosta Valley	188
+Cattolica	4396	1274	Emilia-Romagna	188
+Cattolica Eraclea	3744	1339	Sicily	188
+Caucana-Finaiti-Casuzze-Finaiti N.	3679	1452	Sicily	188
+Caulonia	3838	1641	Calabria	188
+Caulonia Marina	3835	1646	Calabria	188
+Cautano	4115	1464	Campania	188
+Cava-Cuculera Nobile	3889	1662	Calabria	188
+Cavacurta	4519	974	Lombardy	188
+Cava d'Aliga	3673	1469	Sicily	188
+Cava De Tirreni	4070	1471	Campania	188
+Cavaglia	4541	809	Piedmont	188
+Cavaglio D'Agogna	4561	849	Piedmont	188
+Cavagnano	4591	887	Lombardy	188
+Cavagnolo	4515	805	Piedmont	188
+Cavaione	4548	944	Lombardy	188
+Cavazzo Carnico	4637	1304	Friuli Venezia Giulia	188
+Cavazzona	4457	1112	Emilia-Romagna	188
+Cavajon Veronese	4554	1077	Veneto	188
+Cavallasca	4581	903	Lombardy	188
+Cavalcaselle	4544	1073	Veneto	188
+Cavalleri-Fumeri	4483	774	Piedmont	188
+Cavallermaggiore	4471	769	Piedmont	188
+Cavalese	4629	1146	Trentino-Alto Adige	188
+Cavallina	4398	1123	Tuscany	188
+Cavallino	4031	1820	Apulia	188
+Cavallino	4547	1255	Veneto	188
+Cavallirio	4566	840	Piedmont	188
+Cava Manara	4514	911	Lombardy	188
+Cavareno	4641	1114	Trentino-Alto Adige	188
+Cavaria Con Premezzo	4569	880	Lombardy	188
+Cavarzere	4514	1208	Veneto	188
+Cavasagra	4566	1205	Veneto	188
+Cavaso del Tomba	4586	1190	Veneto	188
+Cavasso Nuovo	4619	1277	Friuli Venezia Giulia	188
+Cave	4182	1294	Lazio	188
+Cavedine	4600	1097	Trentino-Alto Adige	188
+Cavezzo	4484	1103	Emilia-Romagna	188
+Cavenago d'Adda	4528	960	Lombardy	188
+Cavenago di Brianza	4558	941	Lombardy	188
+Cavernago	4563	977	Lombardy	188
+Cavi-Casalone	4348	1171	Tuscany	188
+Cavin-Botti	4550	1206	Veneto	188
+Cavino	4552	1188	Veneto	188
+Caviola	4636	1190	Veneto	188
+Cavo	4286	1042	Tuscany	188
+Cavola	4440	1053	Emilia-Romagna	188
+Cavolano-Schiavoi	4593	1250	Friuli Venezia Giulia	188
+Cavoni-Ginestreto	3945	1626	Calabria	188
+Cavora-Lenticchia	3895	1656	Calabria	188
+Cavoretto	4503	769	Piedmont	188
+Cavour	4479	737	Piedmont	188
+Cavriago	4469	1053	Emilia-Romagna	188
+Cavriana	4535	1060	Lombardy	188
+Cavrie	4570	1237	Veneto	188
+Cavriglia-Monastero	4352	1149	Tuscany	188
+C.da Ponticello	3797	1371	Sicily	188
+Ceccano	4157	1333	Lazio	188
+Cecchina	4170	1265	Lazio	188
+Cecina	4331	1052	Tuscany	188
+Cecchini	4587	1262	Friuli Venezia Giulia	188
+Cedegolo	4607	1035	Lombardy	188
+Cefala Diana	3792	1346	Sicily	188
+Cefalu	3804	1402	Sicily	188
+Chef-Lieu	4575	735	Aosta Valley	188
+Ceggia	4569	1264	Veneto	188
+Ceglie Messapica	4065	1752	Apulia	188
+Cellamare	4102	1693	Apulia	188
+Celano	4208	1352	Abruzzo	188
+Cellatica	4558	1018	Lombardy	188
+Celatica-Tolari	4566	990	Lombardy	188
+Celle di Bulgheria	4010	1540	Campania	188
+Celle Ligure	4435	855	Liguria	188
+Celenza sul Trigno	4187	1458	Abruzzo	188
+Celenza Valfortore	4156	1498	Apulia	188
+Celleno	4256	1212	Lazio	188
+Cellere	4251	1177	Lazio	188
+Celico	3931	1634	Calabria	188
+Cellino Attanasio	4259	1386	Abruzzo	188
+Cellino San Marco	4047	1796	Apulia	188
+Celio	4189	1250	Lazio	188
+Cellole	4120	1385	Campania	188
+Cellore	4549	1118	Veneto	188
+Cembra	4617	1122	Trentino-Alto Adige	188
+Cenadi	3872	1642	Calabria	188
+Cenaia	4361	1054	Tuscany	188
+Cenate di Sotto	4570	983	Lombardy	188
+Cenate Sopra	4571	982	Lombardy	188
+Cencenighe Agordino	4635	1197	Veneto	188
+Cendon	4564	1233	Veneto	188
+Cene	4578	983	Lombardy	188
+Ceneselli	4501	1137	Veneto	188
+Ceniga	4595	1090	Trentino-Alto Adige	188
+Cenisia	4507	765	Piedmont	188
+Centallo	4450	759	Piedmont	188
+Centinarola	4383	1299	The Marches	188
+Cento	4473	1129	Emilia-Romagna	188
+Centobuchi	4290	1385	The Marches	188
+Centola	4007	1531	Campania	188
+Centrale	4573	1148	Veneto	188
+Centro	4507	768	Piedmont	188
+Centro Tre Denari	4192	1220	Lazio	188
+Centro Urbano	4082	1532	Campania	188
+Centuripe	3762	1474	Sicily	188
+Ceolini	4599	1260	Friuli Venezia Giulia	188
+Cepagatti	4237	1407	Abruzzo	188
+Ceppagna	4146	1402	Molise	188
+Ceppaloni	4105	1476	Campania	188
+Ceparana-Carpena	4417	988	Liguria	188
+Cepina	4644	1036	Lombardy	188
+Ceprano	4155	1351	Lazio	188
+Cerami	3781	1451	Sicily	188
+Ceramida-Pellegrina	3830	1583	Calabria	188
+Ceranesi	4451	889	Liguria	188
+Cerano	4541	878	Piedmont	188
+Ceranova	4526	924	Lombardy	188
+Cherasco	4464	786	Piedmont	188
+Ceraso	4019	1526	Campania	188
+Cerasolo	4399	1253	Emilia-Romagna	188
+Cerratina	4239	1410	Abruzzo	188
+Cerbaia	4369	1113	Tuscany	188
+Cerbara	4350	1221	Umbria	188
+Cercemaggiore	4146	1472	Molise	188
+Cercenasco	4486	750	Piedmont	188
+Cerchiara	4250	1363	Abruzzo	188
+Cerchiara di Calabria	3986	1638	Calabria	188
+Cerchio	4206	1360	Abruzzo	188
+Cercivento	4653	1299	Friuli Venezia Giulia	188
+Cercola	4086	1436	Campania	188
+Cerda	3791	1381	Sicily	188
+Cerea	4519	1122	Veneto	188
+Cereda-Cozza Cornedo	4560	1137	Veneto	188
+Ceredello	4559	1078	Veneto	188
+Ceregnano	4505	1187	Veneto	188
+Cerrelli	4053	1511	Campania	188
+Cerello-Battuello	4545	893	Lombardy	188
+Cerenzia	3925	1679	Calabria	188
+Ceresane-Curanuova	4552	801	Piedmont	188
+Ceresara	4526	1057	Lombardy	188
+Cerese	4512	1079	Lombardy	188
+Ceresole Alba	4480	782	Piedmont	188
+Cereta	4531	1064	Lombardy	188
+Cerete Basso	4586	999	Lombardy	188
+Cerretti	4372	1070	Tuscany	188
+Cerreto Castello	4556	816	Piedmont	188
+Cerreto d'Esi	4332	1299	The Marches	188
+Cerreto Guidi	4376	1088	Tuscany	188
+Cerreto Laziale	4194	1298	Lazio	188
+Cerreto Sannita	4128	1456	Campania	188
+Cerfignano	4006	1844	Apulia	188
+Cergnago	4520	877	Lombardy	188
+Ceriale	4409	823	Liguria	188
+Ceriana	4388	777	Liguria	188
+Ceriano Laghetto	4563	908	Lombardy	188
+Cerri Aprano	4129	1378	Lazio	188
+Cerignola	4127	1590	Apulia	188
+Cerisano	3928	1618	Calabria	188
+Cerza	3754	1511	Sicily	188
+Cerzeto	3951	1612	Calabria	188
+Cerqueto	4295	1232	Umbria	188
+Cerqueto	4323	1275	Umbria	188
+Cerquotti-Madonna del Piano	4164	1321	Lazio	188
+Cerlongo	4528	1065	Lombardy	188
+Cermenate	4570	908	Lombardy	188
+Cermes	4663	1115	Trentino-Alto Adige	188
+Cermignano	4259	1380	Abruzzo	188
+Cerneglons	4605	1331	Friuli Venezia Giulia	188
+Cernobbio	4584	907	Lombardy	188
+Cernusco Lombardone	4569	940	Lombardy	188
+Cernusco sul Naviglio	4553	933	Lombardy	188
+Cerro al Lambro	4533	934	Lombardy	188
+Cerro Maggiore	4559	895	Lombardy	188
+Cerone	4540	789	Piedmont	188
+Cerro Tanaro	4487	836	Piedmont	188
+Cerro Veronese	4557	1104	Veneto	188
+Cersosimo	4005	1635	Basilicate	188
+Certaldo	4355	1104	Tuscany	188
+Certosa di Pavia	4525	913	Lombardy	188
+Cerva	3902	1675	Calabria	188
+Cervara	4486	1031	Emilia-Romagna	188
+Cervarezza	4439	1033	Emilia-Romagna	188
+Cervarese Santa Croce	4542	1169	Veneto	188
+Cervaro	4148	1390	Lazio	188
+Cervasca	4438	747	Piedmont	188
+Cerveno	4600	1033	Lombardy	188
+Cervere	4463	779	Piedmont	188
+Cervesina	4506	902	Lombardy	188
+Cerveteri	4199	1209	Lazio	188
+Cervia	4426	1235	Emilia-Romagna	188
+Cervignano d'Adda	4537	942	Lombardy	188
+Cervignano del Friuli	4582	1334	Friuli Venezia Giulia	188
+Cervinara	4102	1461	Campania	188
+Cervino	4104	1442	Campania	188
+Cervo	4393	812	Liguria	188
+Cesa	4332	1181	Tuscany	188
+Cesa	4096	1423	Campania	188
+Cessalto	4571	1261	Veneto	188
+Cesana Brianza	4582	930	Lombardy	188
+Cesana Torinese	4495	679	Piedmont	188
+Cessaniti	3866	1603	Calabria	188
+Cesano	4207	1234	Lazio	188
+Cesano Boscone	4544	909	Lombardy	188
+Cesano Maderno	4563	915	Lombardy	188
+Cesaro	3784	1471	Sicily	188
+Cesarolo	4572	1302	Veneto	188
+Cesate	4560	908	Lombardy	188
+Cese	4202	1339	Abruzzo	188
+Cesena	4414	1224	Emilia-Romagna	188
+Cesenatico	4420	1240	Emilia-Romagna	188
+Cesi	4261	1258	Umbria	188
+Cesinali	4090	1483	Campania	188
+Cesine	4108	1486	Campania	188
+Cesiomaggiore	4609	1199	Veneto	188
+Cesolo	4326	1319	The Marches	188
+Cesuna	4584	1146	Veneto	188
+Cessuta	4025	1578	Campania	188
+Cetara	4065	1470	Campania	188
+Cetona	4297	1190	Tuscany	188
+Cetraro	3952	1594	Calabria	188
+Cetraro Marina	3952	1593	Calabria	188
+Ceva	4439	803	Piedmont	188
+Cevo	4608	1037	Lombardy	188
+Ciaculli	3808	1341	Sicily	188
+Chiaia	4083	1423	Campania	188
+Chiaiano	4088	1421	Campania	188
+Ciampino	4180	1260	Lazio	188
+Chiampo	4555	1128	Veneto	188
+Cianciana	3752	1343	Sicily	188
+Chianciano Terme	4304	1181	Tuscany	188
+Chianchitta-Pallio	3782	1525	Sicily	188
+Chianchitta-Trappitello	3783	1525	Sicily	188
+Chianni	4348	1064	Tuscany	188
+Ciano	4582	1205	Veneto	188
+Ciano d'Enza	4460	1041	Emilia-Romagna	188
+Chiaramonte Gulfi	3703	1470	Sicily	188
+Chiaramonti	4075	882	Sardinia	188
+Chiarano	4573	1257	Veneto	188
+Chiaravalle	4360	1333	The Marches	188
+Chiaravalle	4542	924	Lombardy	188
+Chiaravalle Centrale	3868	1641	Calabria	188
+Ciardes	4664	1094	Trentino-Alto Adige	188
+Chiari	4554	993	Lombardy	188
+Chiaromonte	4012	1621	Basilicate	188
+Chiassa-Tregozzano	4351	1189	Tuscany	188
+Chiavari	4432	932	Liguria	188
+Chiavenna	4632	940	Lombardy	188
+Chiaverano	4550	790	Piedmont	188
+Ciavolo	3778	1254	Sicily	188
+Cicagna	4441	924	Liguria	188
+Cicala	3902	1649	Calabria	188
+Cicerale	4034	1513	Campania	188
+Cicciano	4096	1453	Campania	188
+Ciciliano	4196	1294	Lazio	188
+Cicognolo	4517	1019	Lombardy	188
+Ciconia	4273	1213	Umbria	188
+Chienes	4681	1184	Trentino-Alto Adige	188
+Chieri	4501	782	Piedmont	188
+Chiesa	4569	991	Lombardy	188
+Chiesa	4556	1046	Lombardy	188
+Chiesa in Valmalenco	4627	985	Lombardy	188
+Chiesanuova	3802	1265	Sicily	188
+Chiesanuova	4370	1119	Tuscany	188
+Chiesanuova	4009	1806	Apulia	188
+Chiesanuova	4560	1258	Veneto	188
+Chiesanuova	4334	1333	The Marches	188
+Chiesina Uzzanese	4384	1072	Tuscany	188
+Chiesino-Collodi	4368	1061	Tuscany	188
+Chiesuola	4150	1289	Lazio	188
+Chieti	4235	1416	Abruzzo	188
+Chieuti	4184	1517	Apulia	188
+Chieve	4534	962	Lombardy	188
+Ciggiano	4337	1171	Tuscany	188
+Cigliano	4531	802	Piedmont	188
+Cignano	4537	1010	Lombardy	188
+Chignolo d'Isola	4567	953	Lombardy	188
+Chignolo Po	4515	948	Lombardy	188
+Cignone	4527	998	Lombardy	188
+Cigole	4531	1019	Lombardy	188
+Cizzago-Comezzano	4547	996	Lombardy	188
+Chizzola	4581	1101	Trentino-Alto Adige	188
+Cizzolo	4501	1066	Lombardy	188
+Cilavegna	4531	874	Lombardy	188
+Ciliegi	4367	1146	Tuscany	188
+Cimadolmo	4579	1237	Veneto	188
+Cimbergo	4602	1037	Lombardy	188
+Cimbro	4574	872	Lombardy	188
+Chimento	3956	1646	Calabria	188
+Cimina	3825	1614	Calabria	188
+Ciminna	3790	1356	Sicily	188
+Cimitile	4094	1453	Campania	188
+Cimnago	4569	913	Lombardy	188
+Chinatown	4548	918	Lombardy	188
+Cineto Romano	4205	1296	Lazio	188
+Cingia de' Botti	4509	1028	Lombardy	188
+Cingoli	4338	1321	The Marches	188
+Cinigiano	4289	1139	Tuscany	188
+Cinisello Balsamo	4556	921	Lombardy	188
+Cinisi	3816	1310	Sicily	188
+Cinzano	4469	792	Piedmont	188
+Cinquefrondi	3842	1608	Calabria	188
+Cinquegrana	3747	1467	Sicily	188
+Cinque Strade-Cimpello	4592	1270	Friuli Venezia Giulia	188
+Cintello	4582	1286	Veneto	188
+Cinto Caomaggiore	4583	1278	Veneto	188
+Cintolese	4385	1083	Tuscany	188
+Chiocchio	4364	1131	Tuscany	188
+Chioggia	4522	1228	Veneto	188
+Chiomonte	4512	698	Piedmont	188
+Chions	4585	1271	Friuli Venezia Giulia	188
+Ciorani	4081	1473	Campania	188
+Cipolleto	4332	1258	Umbria	188
+Circello	4135	1481	Campania	188
+Circoiscrizione I	4507	769	Piedmont	188
+Circoiscrizione II	4505	764	Piedmont	188
+Circoiscrizione III	4506	763	Piedmont	188
+Circoiscrizione IV	4508	763	Piedmont	188
+Circoiscrizione V	4510	766	Piedmont	188
+Circoiscrizione VI	4510	770	Piedmont	188
+Circoiscrizione VII	4508	770	Piedmont	188
+Circoiscrizione VIII	4504	767	Piedmont	188
+Cireglio	4399	1086	Tuscany	188
+Cirella	3971	1581	Calabria	188
+Cirie	4523	760	Piedmont	188
+Cirignano	4108	1464	Campania	188
+Cirimido	4570	901	Lombardy	188
+Ciro	3938	1706	Calabria	188
+Ciro Marina	3937	1712	Calabria	188
+Cisano	4409	815	Liguria	188
+Cisano Bergamasco	4574	947	Lombardy	188
+Ciserano	4559	960	Lombardy	188
+Cislago	4566	897	Lombardy	188
+Cisliano	4544	899	Lombardy	188
+Cismon del Grappa	4592	1173	Veneto	188
+Cison di Valmarino	4597	1214	Veneto	188
+Cisterna	4609	1299	Friuli Venezia Giulia	188
+Cisterna d'Asti	4483	800	Piedmont	188
+Cisterna di Latina	4159	1283	Lazio	188
+Cisternino	4074	1743	Apulia	188
+Cittadella	4565	1178	Veneto	188
+Cittadella del Capo	3956	1588	Calabria	188
+Citta della Pieve	4296	1201	Umbria	188
+Citta di Castello	4347	1224	Umbria	188
+Cittaducale	4239	1295	Lazio	188
+Citta Giardino	3710	1521	Sicily	188
+Cittanova	3835	1608	Calabria	188
+Citta Sant'Angelo	4251	1406	Abruzzo	188
+Cittiglio	4590	867	Lombardy	188
+Chitignano	4366	1188	Tuscany	188
+Cit Turin	4507	766	Piedmont	188
+Chiuduno	4565	985	Lombardy	188
+Chiugiana-La Commenda	4310	1231	Umbria	188
+Chiuppano	4576	1146	Veneto	188
+Chiuro	4617	999	Lombardy	188
+Chiusa	4664	1157	Trentino-Alto Adige	188
+Chiusa di Pesio	4433	767	Piedmont	188
+Chiusa di San Michele	4510	733	Piedmont	188
+Chiusano di San Domenico	4093	1492	Campania	188
+Chiusa Sclafani	3768	1327	Sicily	188
+Chiusdino	4315	1108	Tuscany	188
+Chiusi	4301	1195	Tuscany	188
+Chiusi Scalo	4300	1195	Tuscany	188
+Chivasso	4519	789	Piedmont	188
+Civate	4583	934	Lombardy	188
+Cive	4521	1215	Veneto	188
+Civezzano	4609	1118	Trentino-Alto Adige	188
+Civenna	4594	927	Lombardy	188
+Civesio	4540	927	Lombardy	188
+Cividale del Friuli	4609	1343	Friuli Venezia Giulia	188
+Cividate al Piano	4555	983	Lombardy	188
+Cividate Camuno	4594	1027	Lombardy	188
+Civita	3983	1631	Calabria	188
+Civita Castellana	4229	1241	Lazio	188
+Civitanova del Sannio	4167	1440	Molise	188
+Civitanova Alta	4332	1368	The Marches	188
+Civitanova Marche	4330	1372	The Marches	188
+Civitavecchia	4209	1180	Lazio	188
+Civitella d'Agliano	4260	1219	Lazio	188
+Civitella del Tronto	4277	1368	Abruzzo	188
+Civitella di Romagna	4401	1194	Emilia-Romagna	188
+Civitella Marittima	4299	1128	Tuscany	188
+Civitella Roveto	4191	1342	Abruzzo	188
+Civitella San Paolo	4220	1257	Lazio	188
+Classe	4438	1224	Emilia-Romagna	188
+Claut	4627	1251	Friuli Venezia Giulia	188
+Cles	4636	1103	Trentino-Alto Adige	188
+Clivio	4586	893	Lombardy	188
+Cloz	4642	1109	Trentino-Alto Adige	188
+Clusane	4566	1000	Lombardy	188
+Clusone	4589	995	Lombardy	188
+Coazze	4505	730	Piedmont	188
+Coarezza	4568	864	Lombardy	188
+Coassolo Torinese	4530	746	Piedmont	188
+Coccaglio	4556	997	Lombardy	188
+Coccanile-Cesta	4492	1187	Emilia-Romagna	188
+Cocquio	4586	869	Lombardy	188
+Cocconato	4509	804	Piedmont	188
+Cocumola	4007	1843	Apulia	188
+Codaruina	4093	882	Sardinia	188
+Codemondo-Quaresimo	4469	1055	Emilia-Romagna	188
+Codena	4408	1011	Tuscany	188
+Codevigo	4527	1210	Veneto	188
+Codevilla	4496	906	Lombardy	188
+Codigoro	4483	1211	Emilia-Romagna	188
+Codissago	4628	1231	Veneto	188
+Codisotto	4498	1073	Emilia-Romagna	188
+Codiverno	4548	1195	Veneto	188
+Codogna-Cardano	4603	921	Lombardy	188
+Codogne	4586	1241	Veneto	188
+Codogno	4516	970	Lombardy	188
+Codroipo	4596	1298	Friuli Venezia Giulia	188
+Codrongianos	4066	868	Sardinia	188
+Coggiola	4569	818	Piedmont	188
+Cogliate	4565	908	Lombardy	188
+Cogne	4561	736	Aosta Valley	188
+Cogoleto	4439	865	Liguria	188
+Cogollo	4555	1116	Veneto	188
+Cogolo	4635	1069	Trentino-Alto Adige	188
+Cogollo del Cengio	4578	1143	Veneto	188
+Cogorno	4432	937	Liguria	188
+Cozzana	4092	1722	Apulia	188
+Cola	4547	1074	Veneto	188
+Collalbo	4654	1146	Trentino-Alto Adige	188
+Colla Maffone	3809	1497	Sicily	188
+Colla-Muggiasca	4598	962	Lombardy	188
+Collarmele	4206	1363	Abruzzo	188
+Coldragone	4155	1360	Lazio	188
+Coldrano	4662	1083	Trentino-Alto Adige	188
+Colleatterrato Alto	4268	1373	Abruzzo	188
+Collebeato	4558	1021	Lombardy	188
+Colleberardi	4169	1345	Lazio	188
+Colle Brianza	4576	936	Lombardy	188
+Collebrincioni	4240	1342	Abruzzo	188
+Colle Campano-Scrima	4162	1346	Lazio	188
+Collecchio	4475	1022	Emilia-Romagna	188
+Collecorvino	4246	1402	Abruzzo	188
+Colle d'Anchise	4151	1452	Molise	188
+Colledara	4254	1368	Abruzzo	188
+Colle della Torre	4201	1495	Molise	188
+Colle del Fagiano	4211	1255	Lazio	188
+Colle del Pino	4174	1250	Lazio	188
+Colle Diana	4226	1221	Lazio	188
+Colle di Fuori	4180	1281	Lazio	188
+Colledimezzo	4199	1439	Abruzzo	188
+Colle di Val d'Elsa	4342	1113	Tuscany	188
+Colle Farnese	4222	1231	Lazio	188
+Colleferro	4173	1300	Lazio	188
+Collefontana-Fontana Liri Inferiore	4161	1355	Lazio	188
+Collegno	4508	757	Piedmont	188
+Colle Isarco	4694	1144	Trentino-Alto Adige	188
+Collelavena	4176	1332	Lazio	188
+Colelli	3821	1572	Calabria	188
+Collelongo	4189	1358	Abruzzo	188
+Colle Mainello	4187	1279	Lazio	188
+Collemeto	4021	1810	Apulia	188
+Colle Monfortani	4189	1265	Lazio	188
+Collenocello	4197	1278	Lazio	188
+Collepardo	4176	1337	Lazio	188
+Collepasso	4007	1816	Apulia	188
+Collepepe	4292	1239	Umbria	188
+Collepietra	4649	1145	Trentino-Alto Adige	188
+Colleranesco	4272	1394	Abruzzo	188
+Colere	4598	1008	Lombardy	188
+Colleretto Giacosa	4543	780	Piedmont	188
+Collesalvetti	4359	1048	Tuscany	188
+Colle Sannita	4136	1483	Campania	188
+Colle San Magno	4155	1369	Lazio	188
+Collesano	3792	1394	Sicily	188
+Colle Santa Maria-Varano	4270	1372	Abruzzo	188
+Colle Sestriere	4496	688	Piedmont	188
+Colle Spina	4178	1285	Lazio	188
+Colletorto	4166	1497	Molise	188
+Colle Umberto	4594	1234	Veneto	188
+Collevecchio	4233	1255	Lazio	188
+Colle Verde	4198	1262	Lazio	188
+Colleverde II	4198	1263	Lazio	188
+Colli	4160	1353	Lazio	188
+Colliano	4072	1529	Campania	188
+Colli a Volturno	4160	1410	Molise	188
+Colico Piano	4613	938	Lombardy	188
+Colli del Tronto	4288	1375	The Marches	188
+Colli di Cicerone	4166	1273	Lazio	188
+Colli di Enea	4166	1249	Lazio	188
+Collinas	3964	884	Sardinia	188
+Collio	4581	1034	Lombardy	188
+Collio	4564	1051	Lombardy	188
+Colli sul Velino	4250	1278	Lazio	188
+Colzate	4582	986	Lombardy	188
+Colmegna	4603	876	Lombardy	188
+Colmirano	4591	1194	Veneto	188
+Colmurano	4316	1336	The Marches	188
+Colobraro	4019	1642	Basilicate	188
+Collofedo di Monte Albano	4616	1314	Friuli Venezia Giulia	188
+Cologna	4497	1190	Emilia-Romagna	188
+Cologna-Caraverio	4576	935	Lombardy	188
+Cologna-Gavazzo Nuova	4591	1084	Trentino-Alto Adige	188
+Cologna Paese	4269	1395	Abruzzo	188
+Cologna Spiaggia	4272	1398	Abruzzo	188
+Cologna Veneta	4531	1138	Veneto	188
+Cologne	4558	994	Lombardy	188
+Cologno al Serio	4558	971	Lombardy	188
+Colognola ai Colli	4543	1118	Veneto	188
+Cologno Monzese	4553	928	Lombardy	188
+Colombaro	4455	1090	Emilia-Romagna	188
+Colombarone	4395	1279	The Marches	188
+Colombaro-Timoline	4564	999	Lombardy	188
+Colombella	4315	1248	Umbria	188
+Colombiera-Molicciara	4409	1001	Liguria	188
+Colonna	4183	1275	Lazio	188
+Colonna	4191	1249	Lazio	188
+Colonnella	4287	1387	Abruzzo	188
+Colonno	4596	915	Lombardy	188
+Colloredo di Monte Albano-Lauzzana	4616	1312	Friuli Venezia Giulia	188
+Colloredo di Prato	4605	1314	Friuli Venezia Giulia	188
+Colorina	4615	973	Lombardy	188
+Colorno	4493	1037	Emilia-Romagna	188
+Col San Martino	4590	1212	Veneto	188
+Coltaro	4497	1032	Emilia-Romagna	188
+Colturano	4538	933	Lombardy	188
+Colubro	4174	1287	Lazio	188
+Colugna	4609	1320	Friuli Venezia Giulia	188
+Colvalenza	4275	1248	Umbria	188
+Comabbio	4577	868	Lombardy	188
+Comacchio	4469	1218	Emilia-Romagna	188
+Comazzo	4544	946	Lombardy	188
+Comeana	4379	1106	Tuscany	188
+Commezzadura	4632	1084	Trentino-Alto Adige	188
+Comerio	4584	874	Lombardy	188
+Commessaggio	4504	1055	Lombardy	188
+Comignago	4571	856	Piedmont	188
+Comiziano	4095	1455	Campania	188
+Cominio	4231	1343	Abruzzo	188
+Comiso	3695	1461	Sicily	188
+Comitini	3741	1365	Sicily	188
+Como	4581	908	Lombardy	188
+Comparati	4316	1232	Umbria	188
+Compiobbi	4378	1136	Tuscany	188
+Complesso Agave	4035	1820	Apulia	188
+Comunanza	4296	1341	The Marches	188
+Comun Nuovo	4562	966	Lombardy	188
+Cona	4481	1171	Emilia-Romagna	188
+Conca dei Marini	4062	1457	Campania	188
+Concadirame	4509	1173	Veneto	188
+Concagno	4580	891	Lombardy	188
+Conche	4524	1217	Veneto	188
+Concei	4591	1073	Trentino-Alto Adige	188
+Concesio	4561	1022	Lombardy	188
+Conco	4580	1161	Veneto	188
+Concordia Sagittaria	4576	1282	Veneto	188
+Concordia sulla Secchia	4491	1099	Emilia-Romagna	188
+Concorezzo	4559	933	Lombardy	188
+Condino	4588	1059	Trentino-Alto Adige	188
+Condove	4512	731	Piedmont	188
+Conegliano	4589	1230	Veneto	188
+Confienza	4533	856	Lombardy	188
+Conflenti	3907	1628	Calabria	188
+Congiunti	4247	1409	Abruzzo	188
+Coniolo	4538	998	Lombardy	188
+Consandolo	4466	1178	Emilia-Romagna	188
+Conscenti	4434	940	Liguria	188
+Conscio	4562	1228	Veneto	188
+Conselice	4451	1183	Emilia-Romagna	188
+Conselve	4523	1187	Veneto	188
+Consiglio di Rumo	4614	929	Lombardy	188
+Contessa	3944	1622	Calabria	188
+Contessa Entellina	3773	1318	Sicily	188
+Contigliano	4241	1277	Lazio	188
+Contrada	4087	1478	Campania	188
+Contrada Difesa II	3880	1622	Calabria	188
+Contrada Sant'Anna Iv	3900	1707	Calabria	188
+Controguerra	4285	1382	Abruzzo	188
+Controne	4051	1520	Campania	188
+Contursi Terme	4065	1524	Campania	188
+Conversano	4097	1711	Apulia	188
+Copparo	4489	1182	Emilia-Romagna	188
+Coop. Cento	3914	899	Sardinia	188
+Coperchia	4072	1477	Campania	188
+Copersito	4031	1506	Campania	188
+Copertino	4027	1805	Apulia	188
+Copiano	4520	932	Lombardy	188
+Coppito	4237	1334	Abruzzo	188
+Corato	4115	1641	Apulia	188
+Corbanese	4595	1224	Veneto	188
+Corbara	4072	1459	Campania	188
+Corbetta	4547	892	Lombardy	188
+Corbiglia	4505	749	Piedmont	188
+Corbiolo	4560	1103	Veneto	188
+Corbola	4500	1209	Veneto	188
+Corbolone	4575	1267	Veneto	188
+Corcagnano	4472	1030	Emilia-Romagna	188
+Corchiano	4234	1236	Lazio	188
+Corciano	4313	1229	Umbria	188
+Corciano-Pigge	4285	1275	Umbria	188
+Corcolle	4190	1274	Lazio	188
+Cordenons	4598	1270	Friuli Venezia Giulia	188
+Cordignano	4595	1242	Veneto	188
+Cordovado	4584	1289	Friuli Venezia Giulia	188
+Coredo	4635	1109	Trentino-Alto Adige	188
+Coreggia	4081	1726	Apulia	188
+Correggio	4477	1078	Emilia-Romagna	188
+Correggioli	4507	1117	Lombardy	188
+Coreglia Antelminelli	4406	1052	Tuscany	188
+Correzzana	4567	931	Lombardy	188
+Correzzola	4524	1207	Veneto	188
+Coreno Ausonio	4135	1378	Lazio	188
+Corese Terra	4217	1271	Lazio	188
+Corfinio	4212	1384	Abruzzo	188
+Corgeno	4575	869	Lombardy	188
+Cori	4164	1291	Lazio	188
+Coriano	4397	1260	Emilia-Romagna	188
+Coriano	4528	1129	Veneto	188
+Corica	3908	1609	Calabria	188
+Corrido	4605	914	Lombardy	188
+Corridonia	4325	1351	The Marches	188
+Corigliano	4091	1415	Campania	188
+Corigliano Calabro	3960	1652	Calabria	188
+Corigliano d'Otranto	4016	1826	Apulia	188
+Corigliano Scalo	3963	1651	Calabria	188
+Corinaldo	4364	1306	The Marches	188
+Chorio	3799	1581	Calabria	188
+Corio	4531	753	Piedmont	188
+Corzano	4544	1001	Lombardy	188
+Corleone	3781	1330	Sicily	188
+Corleto Monforte	4044	1538	Campania	188
+Corleto Perticara	4038	1604	Basilicate	188
+Cormano	4555	916	Lombardy	188
+Cormons	4596	1347	Friuli Venezia Giulia	188
+Cornaiano	4646	1128	Trentino-Alto Adige	188
+Cornale	4504	891	Lombardy	188
+Cornaredo	4550	903	Lombardy	188
+Cornate d'Adda	4563	947	Lombardy	188
+Cornedo Vicentino	4562	1133	Veneto	188
+Cornegliana	4530	1185	Veneto	188
+Cornei	4614	1238	Veneto	188
+Corneliano d'Alba	4474	796	Piedmont	188
+Corneno-Galliano-Carella Mariaga	4582	927	Lombardy	188
+Corno di Rosazzo	4599	1344	Friuli Venezia Giulia	188
+Corno Giovine	4513	976	Lombardy	188
+Cornuda	4583	1201	Veneto	188
+Coronella	4480	1152	Emilia-Romagna	188
+Corropoli	4283	1383	Abruzzo	188
+Corpo di Cava	4068	1469	Campania	188
+Corpolo	4402	1245	Emilia-Romagna	188
+Corpo Reno	4476	1131	Emilia-Romagna	188
+Corsagna	4398	1056	Tuscany	188
+Corsanico-Bargecchia	4391	1031	Tuscany	188
+Corsano	3989	1837	Apulia	188
+Corsico	4543	911	Lombardy	188
+Cortaccia sulla Strada del Vino	4631	1122	Trentino-Alto Adige	188
+Cortaccione	4276	1276	Umbria	188
+Cortale	3884	1641	Calabria	188
+Corte	4531	1207	Veneto	188
+Corte de' Cortesi con Cignone	4527	1001	Lombardy	188
+Corte de' Frati	4522	1010	Lombardy	188
+Corte Franca	4563	999	Lombardy	188
+Cortexandra	3929	907	Sardinia	188
+Cortemaggiore	4499	993	Emilia-Romagna	188
+Cortemilia	4458	819	Piedmont	188
+Cortenova	4600	938	Lombardy	188
+Cortenuova	4554	979	Lombardy	188
+Cortenuova	4572	930	Lombardy	188
+Cortenuova di Sopra	4554	978	Lombardy	188
+Corteolona	4516	937	Lombardy	188
+Corticella	4463	1075	Emilia-Romagna	188
+Corticelle Pieve	4542	1012	Lombardy	188
+Cortina d'Ampezzo	4654	1214	Veneto	188
+Cortina sulla Strada del Vino	4627	1122	Trentino-Alto Adige	188
+Cortoghiana	3921	847	Sardinia	188
+Cortona	4327	1199	Tuscany	188
+Corrubbio	4549	1090	Veneto	188
+Corvara in Badia	4655	1187	Trentino-Alto Adige	188
+Corvaro	4221	1326	Lazio	188
+Corvinia	4062	1491	Campania	188
+Corvino San Quirico	4501	916	Lombardy	188
+Cossato	4557	818	Piedmont	188
+Coseano	4610	1302	Friuli Venezia Giulia	188
+Cosenza	3930	1625	Calabria	188
+Cosio Valtellino	4614	955	Lombardy	188
+Cosniga-Zoppe	4589	1236	Veneto	188
+Cossoine	4043	872	Sardinia	188
+Costa-Barco	4558	1004	Lombardy	188
+Costabissara	4558	1149	Veneto	188
+Costacciaro	4336	1271	Umbria	188
+Costa di Mezzate	4566	980	Lombardy	188
+Costa di Rovigo	4505	1170	Veneto	188
+Costa Lambro	4569	925	Lombardy	188
+Costa Masnaga	4577	928	Lombardy	188
+Costanzana	4524	837	Piedmont	188
+Costano	4304	1253	Umbria	188
+Costaroni	4208	1254	Lazio	188
+Costa Sant'Abramo	4517	997	Lombardy	188
+Costa Valle Imagna	4580	950	Lombardy	188
+Costa Volpino	4583	1010	Lombardy	188
+Costermano	4559	1074	Veneto	188
+Costigliole d'Asti	4479	818	Piedmont	188
+Costigliole Saluzzo	4456	749	Piedmont	188
+Cotignola	4439	1194	Emilia-Romagna	188
+Cotronei	3916	1678	Calabria	188
+Country Park	4088	1408	Campania	188
+Courmayeur	4580	697	Aosta Valley	188
+Covelano	4662	1076	Trentino-Alto Adige	188
+Covo	4550	977	Lombardy	188
+Covolo-Levada	4585	1201	Veneto	188
+Craco Peschiera	4036	1650	Basilicate	188
+Crava	4443	774	Piedmont	188
+Creazzo	4553	1148	Veneto	188
+Crebbio	4591	933	Lombardy	188
+Crecchio	4230	1433	Abruzzo	188
+Credaro	4566	993	Lombardy	188
+Credera	4530	965	Lombardy	188
+Crema	4536	968	Lombardy	188
+Cremella	4574	930	Lombardy	188
+Cremenaga	4599	880	Lombardy	188
+Cremeno	4593	947	Lombardy	188
+Cremia	4609	927	Lombardy	188
+Cremignane	4565	1002	Lombardy	188
+Cremona	4513	1002	Lombardy	188
+Cremosano	4539	964	Lombardy	188
+Crepaldo	4559	1270	Veneto	188
+Cressa	4565	851	Piedmont	188
+Crescentino	4520	809	Piedmont	188
+Crespano del Grappa	4583	1183	Veneto	188
+Crespellano	4451	1113	Emilia-Romagna	188
+Crespiatica	4535	958	Lombardy	188
+Crespignaga	4579	1194	Veneto	188
+Crespina	4357	1056	Tuscany	188
+Crespino	4499	1189	Veneto	188
+Cresta	3813	1477	Sicily	188
+Cretarola	4323	1374	The Marches	188
+Creto	4594	1064	Trentino-Alto Adige	188
+Cretone	4207	1270	Lazio	188
+Crevacuore	4569	824	Piedmont	188
+Crevalcore	4472	1115	Emilia-Romagna	188
+Crevoladossola	4615	830	Piedmont	188
+Crichi	3895	1664	Calabria	188
+Crispano	4095	1429	Campania	188
+Crispiano	4060	1723	Apulia	188
+Crispi Cavour	4558	1150	Veneto	188
+Crist	4597	1032	Lombardy	188
+Croce	4563	1252	Veneto	188
+Croce	4392	1259	Emilia-Romagna	188
+Crocefisso	4147	1283	Lazio	188
+Crocemosso	4564	815	Piedmont	188
+Crocetta	4506	767	Piedmont	188
+Crocetta del Montello	4584	1203	Veneto	188
+Crocetta-Nogare	4583	1203	Veneto	188
+Crocevie	3804	1265	Sicily	188
+Crociate	3775	1440	Sicily	188
+Crodo	4622	832	Piedmont	188
+Crone	4574	1048	Lombardy	188
+Cropalati	3952	1673	Calabria	188
+Cropani	3897	1678	Calabria	188
+Cropani Marina	3892	1681	Calabria	188
+Croppo	4611	831	Piedmont	188
+Crosano	4582	1097	Trentino-Alto Adige	188
+Crosia	3957	1677	Calabria	188
+Crosio della Valle	4576	877	Lombardy	188
+Crotta d'Adda	4516	986	Lombardy	188
+Crotone	3908	1713	Calabria	188
+Croviana	4634	1090	Trentino-Alto Adige	188
+Cruci	4179	1295	Lazio	188
+Crucoli	3943	1700	Calabria	188
+Crugnola	4573	875	Lombardy	188
+Cuasso al Monte	4591	888	Lombardy	188
+Cuasso al Piano	4589	888	Lombardy	188
+Cuccaro Vetere	4016	1531	Campania	188
+Cuceglio	4536	782	Piedmont	188
+Cucciago	4574	909	Lombardy	188
+Cucco-Riviere	3970	1582	Calabria	188
+Cuccurano	4379	1296	The Marches	188
+Cuggiono	4551	882	Lombardy	188
+Cugliate-Fabiasco	4595	882	Lombardy	188
+Cuglieri	4019	857	Sardinia	188
+Cuzzego	4605	828	Piedmont	188
+Cumiana	4498	738	Piedmont	188
+Cunardo	4593	881	Lombardy	188
+Cuneo	4439	755	Piedmont	188
+Cunettone-Villa	4559	1052	Lombardy	188
+Cunevo	4629	1103	Trentino-Alto Adige	188
+Cuorgne	4539	765	Piedmont	188
+Cupello	4207	1467	Abruzzo	188
+Cupra Marittima	4302	1386	The Marches	188
+Cupramontana	4345	1311	The Marches	188
+Cura Carpignano	4521	926	Lombardy	188
+Curcuraci	3826	1557	Sicily	188
+Cureggio	4567	846	Piedmont	188
+Curinga	3883	1631	Calabria	188
+Curno	4569	961	Lombardy	188
+Cursi	4015	1832	Apulia	188
+Curtarolo	4552	1184	Veneto	188
+Curti	4108	1428	Campania	188
+Curti	4075	1492	Campania	188
+Cusago	4545	904	Lombardy	188
+Cusano	4555	918	Lombardy	188
+Cusano Mutri	4134	1451	Campania	188
+Cusercoli	4405	1201	Emilia-Romagna	188
+Custoza	4538	1080	Veneto	188
+Custonaci	3808	1269	Sicily	188
+Cutro	3903	1699	Calabria	188
+Cutrofiano	4013	1820	Apulia	188
+Cuveglio	4591	873	Lombardy	188
+Cuvio	4590	873	Lombardy	188
+Dagnente	4578	854	Piedmont	188
+Daiano	4630	1145	Trentino-Alto Adige	188
+Dairago	4557	886	Lombardy	188
+Dalmine	4565	961	Lombardy	188
+Dal Pozzo	4563	905	Lombardy	188
+Daone	4595	1062	Trentino-Alto Adige	188
+Darfo Boario Terme	4589	1019	Lombardy	188
+Dasa	3857	1620	Calabria	188
+Daverio	4578	877	Lombardy	188
+Davoli	3865	1649	Calabria	188
+Decima	4471	1123	Emilia-Romagna	188
+Decimomannu	3931	897	Sardinia	188
+Decimoputzu	3934	891	Sardinia	188
+Decollatura	3905	1636	Calabria	188
+Dego	4444	831	Liguria	188
+Deiva Marina	4422	952	Liguria	188
+Delebio	4614	946	Lombardy	188
+Delia	3736	1393	Sicily	188
+Delianuova	3824	1592	Calabria	188
+Deliceto	4122	1538	Apulia	188
+Dello	4542	1008	Lombardy	188
+Demo	4609	1034	Lombardy	188
+Demonte	4432	730	Piedmont	188
+Denno	4627	1105	Trentino-Alto Adige	188
+Depressa	3996	1836	Apulia	188
+Deruta	4298	1242	Umbria	188
+Dervio	4608	931	Lombardy	188
+Desana	4527	836	Piedmont	188
+Dese	4553	1230	Veneto	188
+Desenzano del Garda	4547	1054	Lombardy	188
+Deserto	4520	1169	Veneto	188
+Desio	4562	920	Lombardy	188
+Destro	3949	1669	Calabria	188
+Desulo	4001	923	Sardinia	188
+Diacceto	4378	1150	Tuscany	188
+Diamante	3968	1582	Calabria	188
+Diano Castello	4392	807	Liguria	188
+Diano d'Alba	4465	803	Piedmont	188
+Diano Marina	4391	808	Liguria	188
+Diano San Pietro	4393	807	Liguria	188
+Dicomano	4389	1152	Tuscany	188
+Diecimo	4396	1051	Tuscany	188
+Dignano	4608	1294	Friuli Venezia Giulia	188
+Dimaro	4633	1087	Trentino-Alto Adige	188
+Dinami	3853	1614	Calabria	188
+Dipignano	3924	1625	Calabria	188
+Diso	4001	1839	Apulia	188
+Divignano	4566	860	Piedmont	188
+Doberdo del Lago	4584	1354	Friuli Venezia Giulia	188
+Dobbiaco	4673	1222	Trentino-Alto Adige	188
+Dodici Morelli	4479	1129	Emilia-Romagna	188
+Dogaletto	4541	1219	Veneto	188
+Dogana	4362	1095	Tuscany	188
+Dogato	4475	1189	Emilia-Romagna	188
+Dogliani	4453	795	Piedmont	188
+Dozza	4436	1164	Emilia-Romagna	188
+Dolce	4560	1085	Veneto	188
+Dolceacqua	4385	762	Liguria	188
+Dolcedo	4391	795	Liguria	188
+Dolegnano	4598	1343	Friuli Venezia Giulia	188
+Dolianova	3938	918	Sardinia	188
+Dolina	4560	1386	Friuli Venezia Giulia	188
+Dolzago	4577	934	Lombardy	188
+Dolo	4543	1208	Veneto	188
+Domanico	3922	1621	Calabria	188
+Domaso	4615	933	Lombardy	188
+Domegge di Cadore	4646	1241	Veneto	188
+Domicella	4088	1459	Campania	188
+Domio	4561	1383	Friuli Venezia Giulia	188
+Domodossola	4612	829	Piedmont	188
+Domus de Maria	3894	886	Sardinia	188
+Domusnovas	3932	865	Sardinia	188
+Donnalucata	3676	1464	Sicily	188
+Donnas	4560	777	Aosta Valley	188
+Dongo	4613	928	Lombardy	188
+Donnici Inferiore	3925	1629	Calabria	188
+Donnici Superiore	3925	1630	Calabria	188
+Donigala Fenugheddu	3994	857	Sardinia	188
+Donnini	4373	1150	Tuscany	188
+Donzella	4493	1233	Veneto	188
+Donoratico	4317	1057	Tuscany	188
+Donori	3943	913	Sardinia	188
+Dorgali	4029	959	Sardinia	188
+Doria	3973	1636	Calabria	188
+Dormelletto	4574	857	Piedmont	188
+Dorno	4515	895	Lombardy	188
+Dossena	4588	970	Lombardy	188
+Dosimo	4518	1010	Lombardy	188
+Dosso	4477	1134	Emilia-Romagna	188
+Dossobuono	4539	1091	Veneto	188
+Dosolo	4495	1064	Lombardy	188
+Dosson	4564	1225	Veneto	188
+Dosso-Ville	4575	1027	Lombardy	188
+Dovadola	4412	1189	Emilia-Romagna	188
+Dovera	4536	954	Lombardy	188
+Dragonea	4068	1471	Campania	188
+Dragoni	4128	1430	Campania	188
+Drezzo	4582	899	Lombardy	188
+Dresano	4537	936	Lombardy	188
+Dro	4596	1091	Trentino-Alto Adige	188
+Dronero	4446	736	Piedmont	188
+Drosi	3843	1596	Calabria	188
+Drubiaglio-Grangia	4510	742	Piedmont	188
+Druento	4513	758	Piedmont	188
+Druogno	4613	843	Piedmont	188
+Dualchi	4023	890	Sardinia	188
+Dubino	4617	943	Lombardy	188
+Due Carrare	4529	1182	Veneto	188
+Dueville	4564	1155	Veneto	188
+Dugenta	4113	1445	Campania	188
+Duino	4577	1360	Friuli Venezia Giulia	188
+Dumenza	4602	879	Lombardy	188
+Duomo	4553	1002	Lombardy	188
+Durazzano	4106	1445	Campania	188
+Eboli	4062	1506	Campania	188
+Edolo	4618	1033	Lombardy	188
+Egna	4632	1127	Trentino-Alto Adige	188
+Eia	4483	1027	Emilia-Romagna	188
+Ellera	4436	847	Liguria	188
+Elmas	3927	905	Sardinia	188
+Ello	4579	937	Lombardy	188
+Empoli	4372	1095	Tuscany	188
+Enna	3757	1427	Sicily	188
+Endine	4579	998	Lombardy	188
+Enego	4594	1171	Veneto	188
+Enemonzo-Quinis	4641	1288	Friuli Venezia Giulia	188
+Entracque	4424	740	Piedmont	188
+Entratico	4571	987	Lombardy	188
+Envie	4468	737	Piedmont	188
+Eppan	4646	1126	Trentino-Alto Adige	188
+Episcopia	4007	1610	Basilicate	188
+Era	4624	940	Lombardy	188
+Eraclea	4558	1267	Veneto	188
+Erba	4581	923	Lombardy	188
+Erbe	4524	1097	Veneto	188
+Erbusco	4560	997	Lombardy	188
+Erchie	4044	1774	Apulia	188
+Ercolano	4081	1435	Campania	188
+Eremo	4513	1074	Lombardy	188
+Erice	3804	1259	Sicily	188
+Erula	4079	894	Sardinia	188
+Erve	4582	945	Lombardy	188
+Esanatoglia	4325	1295	The Marches	188
+Escalaplano	3963	935	Sardinia	188
+Escolca	3970	912	Sardinia	188
+Esenta	4542	1048	Lombardy	188
+Esine	4593	1025	Lombardy	188
+Esino Lario	4599	933	Lombardy	188
+Esquilino	4190	1251	Lazio	188
+Esperia	4138	1368	Lazio	188
+Este	4522	1166	Veneto	188
+Esterzili	3978	928	Sardinia	188
+Evangelisti-Rubino	3798	1517	Sicily	188
+Fabriano	4334	1290	The Marches	188
+Fabbrica	4351	1076	Tuscany	188
+Fabrica di Roma	4233	1230	Lazio	188
+Fabbrica Durini	4575	920	Lombardy	188
+Fabbrico	4487	1081	Emilia-Romagna	188
+Fabrizia	3849	1630	Calabria	188
+Fabrizio	3964	1656	Calabria	188
+Fabro	4287	1202	Umbria	188
+Fabro Scalo	4288	1205	Umbria	188
+Facen-Travagola	4603	1186	Veneto	188
+Fae	4576	1247	Veneto	188
+Faedis	4615	1334	Friuli Venezia Giulia	188
+Faedo Valtellino	4615	991	Lombardy	188
+Faella	4363	1152	Tuscany	188
+Faenza	4429	1188	Emilia-Romagna	188
+Faeto	4132	1516	Apulia	188
+Fagagna	4611	1309	Friuli Venezia Giulia	188
+Fagare	4571	1243	Veneto	188
+Faggeto Lario	4586	916	Lombardy	188
+Faggiano	4042	1739	Apulia	188
+Fagnano Castello	3957	1606	Calabria	188
+Fagnano Olona-Bergoro	4567	886	Lombardy	188
+Fagnigola	4585	1268	Friuli Venezia Giulia	188
+Faiano	4066	1490	Campania	188
+Faicchio	4128	1448	Campania	188
+Fai della Paganella	4618	1107	Trentino-Alto Adige	188
+Falchera	4512	770	Piedmont	188
+Falciano del Massico	4116	1395	Campania	188
+Falconara Marittima	4363	1340	The Marches	188
+Falcone	3812	1508	Sicily	188
+Falda	4390	1264	Emilia-Romagna	188
+Faleri	4231	1235	Lazio	188
+Faleria	4223	1245	Lazio	188
+Falerna	3900	1617	Calabria	188
+Falerna Scalo	3897	1615	Calabria	188
+Falerone	4310	1347	The Marches	188
+Falze di Piave	4587	1218	Veneto	188
+Falzes	4681	1188	Trentino-Alto Adige	188
+Falze-Signoressa	4575	1211	Veneto	188
+Faloppio	4581	896	Lombardy	188
+Fanna	4618	1275	Friuli Venezia Giulia	188
+Fanano	4421	1080	Emilia-Romagna	188
+Fanano	4394	1275	The Marches	188
+Fane	4558	1096	Veneto	188
+Fanzolo	4571	1199	Veneto	188
+Fano	4384	1302	The Marches	188
+Fantasina	4557	1018	Lombardy	188
+Fanusa	3702	1528	Sicily	188
+Farra d'Alpago	4612	1236	Veneto	188
+Farra di Soligo	4591	1212	Veneto	188
+Farra d'Isonzo	4591	1352	Friuli Venezia Giulia	188
+Fara Filiorum Petri	4224	1418	Abruzzo	188
+Fara Gera d'Adda	4556	954	Lombardy	188
+Faraldo-Nocelleto	4078	1476	Campania	188
+Fara Novarese	4555	846	Piedmont	188
+Fara San Martino	4209	1421	Abruzzo	188
+Fara Vicentino	4574	1155	Veneto	188
+Fardella	4011	1617	Basilicate	188
+Farfengo	4537	998	Lombardy	188
+Farigliano	4451	791	Piedmont	188
+Farina IV	3904	1711	Calabria	188
+Farnese	4255	1173	Lazio	188
+Farneta	4156	1336	Lazio	188
+Farneto	4146	1284	Lazio	188
+Faro Superiore	3827	1558	Sicily	188
+Fasana	4025	1514	Campania	188
+Fasano	4084	1736	Apulia	188
+Fasano-Ss.Trinita-Pianello	3778	1410	Sicily	188
+Fauglia	4357	1051	Tuscany	188
+Favaco	3836	1649	Calabria	188
+Favara	3732	1366	Sicily	188
+Favari-Avatanei	4491	780	Piedmont	188
+Favaro Veneto	4550	1228	Veneto	188
+Faver	4618	1124	Trentino-Alto Adige	188
+Favignana	3793	1233	Sicily	188
+Favirano	4578	945	Lombardy	188
+Favria	4533	769	Piedmont	188
+Feglino	4422	832	Liguria	188
+Fezzano	4408	983	Liguria	188
+Felegara	4472	1011	Emilia-Romagna	188
+Fellegara	4461	1070	Emilia-Romagna	188
+Felettis	4592	1326	Friuli Venezia Giulia	188
+Feletto	4530	774	Piedmont	188
+Felizzano	4490	844	Piedmont	188
+Felina	4445	1046	Emilia-Romagna	188
+Felline	3994	1812	Apulia	188
+Felino	4470	1024	Emilia-Romagna	188
+Felitto	4037	1524	Campania	188
+Felonica	4498	1135	Lombardy	188
+Feltre	4602	1190	Veneto	188
+Fenegro	4570	900	Lombardy	188
+Fengo	4518	989	Lombardy	188
+Fenile	4384	1297	The Marches	188
+Fenis	4573	750	Aosta Valley	188
+Ferrada	4442	921	Liguria	188
+Ferrazzano	4153	1467	Molise	188
+Ferrandina	4050	1645	Basilicate	188
+Ferrania	4436	832	Liguria	188
+Ferrara	4484	1162	Emilia-Romagna	188
+Ferentillo	4262	1279	Umbria	188
+Ferentino	4169	1326	Lazio	188
+Ferrera di Varese	4593	879	Lombardy	188
+Ferrera Erbognone	4511	886	Lombardy	188
+Ferrere	4488	799	Piedmont	188
+Ferriera	4508	743	Piedmont	188
+Ferriera-Pontasso	4451	888	Liguria	188
+Feriole	4538	1175	Veneto	188
+Feriolo	4593	848	Piedmont	188
+Ferla	3712	1494	Sicily	188
+Fermignano	4369	1265	The Marches	188
+Fermo	4316	1372	The Marches	188
+Ferno	4561	876	Lombardy	188
+Feroleto della Chiesa	3847	1607	Calabria	188
+Fertilia	4059	828	Sardinia	188
+Ferruti	4226	1269	Lazio	188
+Festinese	4089	1408	Campania	188
+Fiamenga	4295	1266	Umbria	188
+Fiano	4522	753	Piedmont	188
+Fiano Romano	4216	1259	Lazio	188
+Fiave	4600	1084	Trentino-Alto Adige	188
+Ficarra	3811	1483	Sicily	188
+Ficarazzelli-Bagni Italia	3809	1345	Sicily	188
+Ficarazzi	3809	1346	Sicily	188
+Ficarolo	4495	1144	Veneto	188
+Ficulle	4283	1207	Umbria	188
+Fidenza	4487	1006	Emilia-Romagna	188
+Fie Allo Sciliar	4652	1150	Trentino-Alto Adige	188
+Fiera di Primiero	4618	1183	Trentino-Alto Adige	188
+Fiesco	4534	978	Lombardy	188
+Fiesse	4523	1032	Lombardy	188
+Fiesso	4542	1203	Veneto	188
+Fiesso	4451	1148	Emilia-Romagna	188
+Fiesso d'Artico	4542	1203	Veneto	188
+Fiesole	4380	1129	Tuscany	188
+Fiesso Umbertiano	4496	1161	Veneto	188
+Fighille	4352	1211	Umbria	188
+Figino	4549	908	Lombardy	188
+Figino Serenza	4571	913	Lombardy	188
+Figliaro	4578	894	Lombardy	188
+Figline Valdarno	4362	1147	Tuscany	188
+Figline Vegliaturo	3923	1633	Calabria	188
+Fizzonasco	4537	919	Lombardy	188
+Filadelfia	3878	1629	Calabria	188
+Filadelfia	4502	764	Piedmont	188
+Filago	4564	956	Lombardy	188
+Filare-Boschetto-Miniera	4293	1090	Tuscany	188
+Filattiera	4433	993	Tuscany	188
+Filecchio	4405	1049	Tuscany	188
+Filettino	4189	1333	Lazio	188
+Filetto	4223	1425	Abruzzo	188
+Filettole	4381	1040	Tuscany	188
+Filiano	4081	1571	Basilicate	188
+Filighera	4517	932	Lombardy	188
+Filogaso	3868	1623	Calabria	188
+Filottrano	4344	1335	The Marches	188
+Finale	3802	1416	Sicily	188
+Finale Ligure	4417	834	Liguria	188
+Finale Emilia	4483	1129	Emilia-Romagna	188
+Fino del Monte	4589	999	Lombardy	188
+Fino Mornasco	4574	905	Lombardy	188
+Fiorano	4454	1081	Emilia-Romagna	188
+Fiorano al Serio	4580	984	Lombardy	188
+Fiorano Canavese	4547	783	Piedmont	188
+Fiorenzuola d'Arda	4492	991	Emilia-Romagna	188
+Fiorino	4332	1054	Tuscany	188
+Firenzuola	4412	1138	Tuscany	188
+Firmo	3972	1616	Calabria	188
+Fisciano	4077	1479	Campania	188
+Fiuggi	4180	1322	Lazio	188
+Fiumalbo-Dogana	4418	1065	Emilia-Romagna	188
+Fiumana	4414	1199	Emilia-Romagna	188
+Fiumara	3821	1569	Calabria	188
+Fiumara	3815	1485	Sicily	188
+Fiumaretta di Ameglia	4405	999	Liguria	188
+Fiumedinisi	3803	1538	Sicily	188
+Fiumefreddo Bruzio	3924	1607	Calabria	188
+Fiumefreddo Sicilia	3779	1521	Sicily	188
+Fiume Veneto	4593	1274	Friuli Venezia Giulia	188
+Fiumicello	4579	1341	Friuli Venezia Giulia	188
+Fiumicino	4177	1224	Lazio	188
+Fivizzano	4424	1013	Tuscany	188
+Flaibano	4606	1298	Friuli Venezia Giulia	188
+Flero	4548	1018	Lombardy	188
+Florence	4378	1125	Tuscany	188
+Floresta	3799	1491	Sicily	188
+Floridia	3708	1515	Sicily	188
+Florinas	4065	867	Sardinia	188
+Flumeri	4108	1515	Campania	188
+Fluminimaggiore	3944	850	Sardinia	188
+Focene	4181	1221	Lazio	188
+Foen	4604	1191	Veneto	188
+Foggia	4146	1555	Apulia	188
+Foglianise	4116	1467	Campania	188
+Fogliano	4587	1348	Friuli Venezia Giulia	188
+Fogliano	4465	1065	Emilia-Romagna	188
+Foglizzo	4527	782	Piedmont	188
+Fognano	4421	1174	Emilia-Romagna	188
+Fognano	4395	1104	Tuscany	188
+Foiana	4659	1115	Trentino-Alto Adige	188
+Foiano della Chiana	4325	1182	Tuscany	188
+Foiano di Val Fortore	4135	1498	Campania	188
+Folgaria	4592	1117	Trentino-Alto Adige	188
+Folignano	4282	1363	The Marches	188
+Foligno	4295	1270	Umbria	188
+Follina	4595	1212	Veneto	188
+Folzano	4550	1021	Lombardy	188
+Follonica	4293	1076	Tuscany	188
+Fombio	4514	968	Lombardy	188
+Fondachelli-Fantina	3798	1518	Sicily	188
+Fondachello	3822	1536	Sicily	188
+Fondaco-Margherito	3786	1481	Sicily	188
+Fondi	4136	1343	Lazio	188
+Fondo	4644	1114	Trentino-Alto Adige	188
+Fondotoce	4595	849	Piedmont	188
+Fonni	4012	925	Sardinia	188
+Fonzaso	4602	1180	Veneto	188
+Fontana	4562	1010	Lombardy	188
+Fontana	4438	1124	Emilia-Romagna	188
+Fontana	4468	1080	Emilia-Romagna	188
+Fontana Pradosa	4506	946	Emilia-Romagna	188
+Fontanarosa	4102	1502	Campania	188
+Fontana Scurano	4173	1337	Lazio	188
+Fontana Vaglio	4042	1549	Campania	188
+Fontane Bianche	3697	1521	Sicily	188
+Fontane-Zurane-Gresine	4563	1005	Lombardy	188
+Fontanella	4547	980	Lombardy	188
+Fontanellato	4488	1018	Emilia-Romagna	188
+Fontanelle	4583	1247	Veneto	188
+Fontanelle	4262	1393	Abruzzo	188
+Fontanelle	4497	1022	Emilia-Romagna	188
+Fontanelice	4426	1156	Emilia-Romagna	188
+Fontanesi-Santa Lucia	3930	1619	Calabria	188
+Fontaneto D'Agogna	4564	848	Piedmont	188
+Fontanetto Po	4519	819	Piedmont	188
+Fontaniva	4564	1175	Veneto	188
+Fonte Alto	4580	1186	Veneto	188
+Fonteblanda	4256	1117	Tuscany	188
+Fontegreca	4146	1418	Campania	188
+Fonteno	4576	1002	Lombardy	188
+Fonte Umano-San Martino Alta	4252	1411	Abruzzo	188
+Fontevivo	4486	1017	Emilia-Romagna	188
+Fontignano	4302	1219	Umbria	188
+Forano	4230	1259	Lazio	188
+Force	4296	1349	The Marches	188
+Forche	4464	1057	Emilia-Romagna	188
+Forchia	4103	1454	Campania	188
+Forcola	4616	966	Lombardy	188
+Forcoli	4360	1071	Tuscany	188
+Fordongianus	3999	881	Sardinia	188
+Forenza	4086	1585	Basilicate	188
+Foresta	3910	1681	Calabria	188
+Foresta	3956	1650	Calabria	188
+Foresto Sparso	4569	992	Lombardy	188
+Forette	4534	1094	Veneto	188
+Forgaria nel Friuli	4622	1297	Friuli Venezia Giulia	188
+Foria	4009	1532	Campania	188
+Forino	4086	1473	Campania	188
+Forio	4074	1386	Campania	188
+Forza d'Agro	3792	1533	Sicily	188
+Forli	4422	1204	Emilia-Romagna	188
+Forli del Sannio	4170	1418	Molise	188
+Forlimpopoli	4419	1213	Emilia-Romagna	188
+Forme di Suio-San Cataldo	4129	1386	Lazio	188
+Formello	4206	1239	Lazio	188
+Formia	4126	1361	Lazio	188
+Formica	4447	1101	Emilia-Romagna	188
+Formicola	4121	1423	Campania	188
+Formigara	4522	977	Lombardy	188
+Formigine	4457	1085	Emilia-Romagna	188
+Formignana	4484	1186	Emilia-Romagna	188
+Formigosa	4513	1086	Lombardy	188
+Fornace	4612	1121	Trentino-Alto Adige	188
+Fornace Zarattini	4442	1213	Emilia-Romagna	188
+Fornacelle	4392	1104	Tuscany	188
+Fornacette	4367	1059	Tuscany	188
+Fornace-Torribina	4376	1086	Tuscany	188
+Fornaci	4565	1244	Veneto	188
+Fornaci	4503	760	Piedmont	188
+Fornaci	4302	1242	Umbria	188
+Fornaci	4520	968	Lombardy	188
+Fornaci	4573	924	Lombardy	188
+Fornaci	4560	861	Piedmont	188
+Fornaci di Barga	4405	1047	Tuscany	188
+Fornase	4548	1216	Veneto	188
+Fornelli	4161	1414	Molise	188
+Forni di Sopra	4642	1258	Friuli Venezia Giulia	188
+Forni di Sotto	4639	1267	Friuli Venezia Giulia	188
+Fornillo	4080	1452	Campania	188
+Forno	4408	1018	Tuscany	188
+Forno Canavese	4534	759	Piedmont	188
+Forno Casale	4195	1264	Lazio	188
+Forno di Zoldo	4635	1218	Veneto	188
+Fornole	4254	1246	Umbria	188
+Fornovo di Taro	4469	1010	Emilia-Romagna	188
+Fornovo San Giovanni	4550	968	Lombardy	188
+Forone	4386	1072	Tuscany	188
+Forte dei Marmi	4396	1017	Tuscany	188
+Fortezza	4679	1161	Trentino-Alto Adige	188
+Fortogna	4623	1229	Veneto	188
+Fossa	4229	1349	Abruzzo	188
+Fossa	4492	1102	Emilia-Romagna	188
+Fossa	4549	1214	Veneto	188
+Fossacesia	4224	1448	Abruzzo	188
+Fossalta	4558	1200	Veneto	188
+Fossalta di Piave	4564	1251	Veneto	188
+Fossalta di Portogruaro	4579	1291	Veneto	188
+Fossalta Maggiore	4573	1255	Veneto	188
+Fossalunga	4569	1205	Veneto	188
+Fossano	4455	772	Piedmont	188
+Fossanova San Marco	4479	1163	Emilia-Romagna	188
+Fossarmato	4519	922	Lombardy	188
+Fossato Ionico-Fossatello-San Luca Marcelluzzo	3801	1576	Calabria	188
+Fosdondo	4477	1073	Emilia-Romagna	188
+Fossignano	4159	1256	Lazio	188
+Fosso	4539	1205	Veneto	188
+Fosso di San Giuliano	4191	1271	Lazio	188
+Fosso Ghiaia	4436	1225	Emilia-Romagna	188
+Fossoli	4482	1089	Emilia-Romagna	188
+Fossombrone	4369	1281	The Marches	188
+Fragagnano	4043	1748	Apulia	188
+Fragneto L'Abate	4126	1478	Campania	188
+Fragneto Monforte	4125	1476	Campania	188
+Frazzano	3807	1474	Sicily	188
+Framura	4421	955	Liguria	188
+Francavilla d'Ete	4319	1354	The Marches	188
+Francavilla di Sicilia	3790	1514	Sicily	188
+Francavilla Fontana	4053	1759	Apulia	188
+Francavilla in Sinni	4008	1620	Basilicate	188
+Francavilla al Mare	4242	1428	Abruzzo	188
+Francavilla Marittima	3982	1639	Calabria	188
+Francavilla Angitola	3878	1627	Calabria	188
+Franche	4067	1452	Campania	188
+Francenigo	4591	1250	Veneto	188
+Francica	3862	1610	Calabria	188
+Francofonte	3722	1487	Sicily	188
+Francolino	4490	1166	Emilia-Romagna	188
+Francolise	4119	1406	Campania	188
+Frascarolo	4505	868	Lombardy	188
+Frascati	4181	1268	Lazio	188
+Frascineto	3983	1626	Calabria	188
+Frassineto Po	4513	854	Piedmont	188
+Frassinoro	4429	1057	Emilia-Romagna	188
+Frasso Telesino	4116	1453	Campania	188
+Frattamaggiore	4094	1428	Campania	188
+Frattaminore	4096	1427	Campania	188
+Fratta Polesine	4503	1164	Veneto	188
+Fratta-Santa Caterina	4328	1193	Tuscany	188
+Fratta Terme	4414	1210	Emilia-Romagna	188
+Fratta Todina	4286	1236	Umbria	188
+Fratte	4558	1190	Veneto	188
+Fratte	4389	1253	Emilia-Romagna	188
+Fratte Rosa	4363	1290	The Marches	188
+Fratticiola Selvatica	4319	1255	Umbria	188
+Frattina	4581	1268	Friuli Venezia Giulia	188
+Fraviano	4630	1069	Trentino-Alto Adige	188
+Fregene	4185	1220	Lazio	188
+Fregona	4601	1234	Veneto	188
+Fresagrandinaria	4198	1466	Abruzzo	188
+Frescada	4563	1224	Veneto	188
+Fresine	4167	1325	Lazio	188
+Frigento	4101	1510	Campania	188
+Frignano	4100	1418	Campania	188
+Friola	4568	1168	Veneto	188
+Frisa	4227	1438	Abruzzo	188
+Front	4528	766	Piedmont	188
+Fronti	3898	1635	Calabria	188
+Frontone	4351	1274	The Marches	188
+Frossasco	4492	737	Piedmont	188
+Frosinone	4164	1334	Lazio	188
+Frosolone	4160	1445	Molise	188
+Frugarolo	4484	868	Piedmont	188
+Fubine	4496	843	Piedmont	188
+Fucecchio	4373	1080	Tuscany	188
+Fulgatore-Torretta	3795	1269	Sicily	188
+Fumane	4554	1089	Veneto	188
+Fumo	4502	915	Lombardy	188
+Fumone	4173	1327	Lazio	188
+Fundres	4689	1171	Trentino-Alto Adige	188
+Funes - Villnoess	4664	1168	Trentino-Alto Adige	188
+Fuorigrotta	4083	1420	Campania	188
+Fuorni	4064	1485	Campania	188
+Furato	4551	888	Lombardy	188
+Furci	4201	1459	Abruzzo	188
+Furci Siculo	3796	1538	Sicily	188
+Furnari	3810	1512	Sicily	188
+Furore	4062	1455	Campania	188
+Furtei	3956	895	Sardinia	188
+Fuscaldo	3941	1603	Calabria	188
+Fusignano	4447	1196	Emilia-Romagna	188
+Fusine	4615	975	Lombardy	188
+Futani	4015	1532	Campania	188
+Gabella	4372	1050	Tuscany	188
+Gabicce Mare	4396	1276	The Marches	188
+Gabbio-Cereda-Ramate	4591	842	Piedmont	188
+Gabbro	4348	1044	Tuscany	188
+Gadana	4375	1262	The Marches	188
+Gadesco-Pieve Delmona	4516	1012	Lombardy	188
+Gadoni	3991	919	Sardinia	188
+Gaeta	4121	1357	Lazio	188
+Gaggi	3786	1522	Sicily	188
+Gaggiano	4540	903	Lombardy	188
+Gaggino	4581	896	Lombardy	188
+Gaggio	4463	1101	Emilia-Romagna	188
+Gaggio	4575	926	Lombardy	188
+Gaggiolo	4584	891	Lombardy	188
+Gaggio Montano	4420	1094	Emilia-Romagna	188
+Gaglianico	4554	808	Piedmont	188
+Gagliano Castelferrato	3771	1454	Sicily	188
+Gagliano del Capo	3984	1837	Apulia	188
+Gaiazza	4450	887	Liguria	188
+Gaiano	4472	1017	Emilia-Romagna	188
+Gaiano	4075	1482	Campania	188
+Gaiarine	4588	1248	Veneto	188
+Gaiba	4495	1148	Veneto	188
+Gaibanella-Sant'Edigio	4477	1165	Emilia-Romagna	188
+Gaiofana	4401	1257	Emilia-Romagna	188
+Gaiole in Chianti	4347	1143	Tuscany	188
+Gaione	4476	1029	Emilia-Romagna	188
+Gairo Sant'Elena	3985	950	Sardinia	188
+Gais	4684	1195	Trentino-Alto Adige	188
+Gazzada Schianno	4578	883	Lombardy	188
+Gazzadina	4613	1113	Trentino-Alto Adige	188
+Gazzane	4566	1038	Lombardy	188
+Gazzaniga	4579	983	Lombardy	188
+Gazzo	4558	1171	Veneto	188
+Gazzo	4518	1090	Lombardy	188
+Gazoldo degli Ippoliti	4520	1058	Lombardy	188
+Gazzolo-Volpino	4538	1131	Veneto	188
+Gazzuolo	4506	1057	Lombardy	188
+Gallarate	4566	879	Lombardy	188
+Galati Mamertino	3803	1477	Sicily	188
+Galatina	4017	1817	Apulia	188
+Galatone	4015	1807	Apulia	188
+Galatro	3846	1611	Calabria	188
+Galbiate	4582	938	Lombardy	188
+Galeata	4400	1191	Emilia-Romagna	188
+Galleno	4377	1072	Tuscany	188
+Galleriano	4596	1312	Friuli Venezia Giulia	188
+Gallese	4237	1240	Lazio	188
+Gallese	4522	1133	Veneto	188
+Galgagnano	4536	945	Lombardy	188
+Galliano	4402	1129	Tuscany	188
+Galliate	4548	870	Piedmont	188
+Galliate Lombardo	4578	877	Lombardy	188
+Gallicano	4406	1044	Tuscany	188
+Gallicano nel Lazio	4186	1284	Lazio	188
+Gallicchio	4029	1614	Basilicate	188
+Galliera	4475	1139	Emilia-Romagna	188
+Galliera Veneta	4567	1182	Veneto	188
+Gallignano	4544	984	Lombardy	188
+Gallina	3693	1517	Sicily	188
+Gallio	4589	1153	Veneto	188
+Gallipoli	4006	1799	Apulia	188
+Galzignano	4531	1173	Veneto	188
+Gallo	4473	1155	Emilia-Romagna	188
+Gallo	4379	1271	The Marches	188
+Gallo	4094	1455	Campania	188
+Gallo Matese	4146	1423	Campania	188
+Gallo-Tre Re-Mezzana Corti	4513	912	Lombardy	188
+Galta	4539	1202	Veneto	188
+Galtelli	4038	961	Sardinia	188
+Galugnano	4026	1821	Apulia	188
+Gambara	4525	1029	Lombardy	188
+Gambassi Terme	4354	1095	Tuscany	188
+Gambatesa	4151	1491	Molise	188
+Gambellara	4546	1134	Veneto	188
+Gambettola	4412	1234	Emilia-Romagna	188
+Gambolo	4526	886	Lombardy	188
+Gambulaga	4474	1179	Emilia-Romagna	188
+Ganna	4590	883	Lombardy	188
+Gandino	4581	990	Lombardy	188
+Gangi	3780	1420	Sicily	188
+Ganzanigo	4448	1166	Emilia-Romagna	188
+Garaguso	4055	1623	Basilicate	188
+Garbagna Novarese	4539	866	Piedmont	188
+Garbagnate	4577	930	Lombardy	188
+Garbagnate Milanese	4557	908	Lombardy	188
+Garbagnate Monastero	4577	930	Lombardy	188
+Garda	4558	1072	Veneto	188
+Gardola	4574	1072	Lombardy	188
+Gardone Riviera	4562	1057	Lombardy	188
+Gardone Val Trompia	4569	1019	Lombardy	188
+Garessio	4421	802	Piedmont	188
+Gargazzone	4658	1120	Trentino-Alto Adige	188
+Gargallo	4573	843	Piedmont	188
+Gargallo	4474	1086	Emilia-Romagna	188
+Gargnano	4569	1066	Lombardy	188
+Garino	4497	762	Piedmont	188
+Garzeno	4613	925	Lombardy	188
+Garlasco	4520	892	Lombardy	188
+Garlate	4581	940	Lombardy	188
+Garlenda	4403	810	Liguria	188
+Garofano	4446	1100	Emilia-Romagna	188
+Gassino Torinese	4513	783	Piedmont	188
+Gasperina	3874	1651	Calabria	188
+Gatteo a Mare	4417	1244	Emilia-Romagna	188
+Gatteo-Sant'Angelo	4411	1239	Emilia-Romagna	188
+Gattico	4571	852	Piedmont	188
+Gattinara	4561	836	Piedmont	188
+Gattorna	4443	919	Liguria	188
+Gauro	4071	1496	Campania	188
+Gavardo-Sopraponte	4559	1044	Lombardy	188
+Gavarno Rinnovata	4572	976	Lombardy	188
+Gavarno-Tribulina	4572	978	Lombardy	188
+Gavasseto	4465	1068	Emilia-Romagna	188
+Gavello	4502	1191	Veneto	188
+Gavi	4469	881	Piedmont	188
+Gavignano	4170	1305	Lazio	188
+Gavignano Sabino	4227	1262	Lazio	188
+Gavinana	4405	1082	Tuscany	188
+Gavirate	4584	873	Lombardy	188
+Gavoi	4016	919	Sardinia	188
+Gavorrano	4293	1091	Tuscany	188
+Ghedi	4540	1028	Lombardy	188
+Gela	3707	1424	Sicily	188
+Gello	4375	1042	Tuscany	188
+Ghemme	4560	842	Piedmont	188
+Gemini	3991	1819	Apulia	188
+Gemona	4627	1312	Friuli Venezia Giulia	188
+Gemonio	4588	867	Lombardy	188
+Genazzano	4183	1297	Lazio	188
+Genio Civile	4155	1269	Lazio	188
+Genivolta	4533	988	Lombardy	188
+Genzano di Lucania	4085	1603	Basilicate	188
+Genzano di Roma	4171	1269	Lazio	188
+Genoa	4440	894	Liguria	188
+Genola	4459	766	Piedmont	188
+Genoni	3979	901	Sardinia	188
+Gerace	3827	1622	Calabria	188
+Geraci Siculo	3786	1415	Sicily	188
+Gera Lario	4617	937	Lombardy	188
+Gerano	4193	1299	Lazio	188
+Gerbido	4504	761	Piedmont	188
+Gerbole	4500	751	Piedmont	188
+Gerbole-Zucche	4499	752	Piedmont	188
+Gerenzago	4521	936	Lombardy	188
+Gerenzano	4564	900	Lombardy	188
+Gergei	3970	910	Sardinia	188
+Germagnano	4526	747	Piedmont	188
+Germaneto	3888	1658	Calabria	188
+Germignaga	4599	872	Lombardy	188
+Gerocarne	3859	1622	Calabria	188
+Geromina	4554	958	Lombardy	188
+Gessate	4555	944	Lombardy	188
+Gesico	3962	911	Sardinia	188
+Gesso	3824	1547	Sicily	188
+Gessopalena	4206	1427	Abruzzo	188
+Gesturi	3973	902	Sardinia	188
+Gesualdo	4101	1507	Campania	188
+Ghetto di Trebbiantico	4388	1295	The Marches	188
+Ghevio	4578	850	Piedmont	188
+Giacalone	3803	1324	Sicily	188
+Giacciano con Baruchella	4507	1145	Veneto	188
+Giaglione	4514	702	Piedmont	188
+Giai	4581	1282	Veneto	188
+Ghiaie	4568	958	Lombardy	188
+Giais	4612	1261	Friuli Venezia Giulia	188
+Giammoro	3820	1531	Sicily	188
+Giampilieri	3807	1547	Sicily	188
+Gianico	4587	1017	Lombardy	188
+Giano dell'Umbria	4283	1258	Umbria	188
+Giano Vetusto	4120	1419	Campania	188
+Giarratana	3705	1479	Sicily	188
+Giardina Gallotti	3735	1352	Sicily	188
+Giardinello	3809	1316	Sicily	188
+Giardinetti-Tor Vergata	4185	1262	Lazio	188
+Giardini-Naxos	3783	1527	Sicily	188
+Giardino-Botto	4565	816	Piedmont	188
+Ghiardo	4467	1051	Emilia-Romagna	188
+Giardoni	4112	1443	Campania	188
+Giarre	3772	1518	Sicily	188
+Ghiare-Madonna	4481	837	Piedmont	188
+Giarole	4506	857	Piedmont	188
+Giave	4045	875	Sardinia	188
+Giavenale	4570	1140	Veneto	188
+Giaveno	4504	735	Piedmont	188
+Giavera del Montello	4579	1217	Veneto	188
+Giba	3907	864	Sardinia	188
+Ghiffa	4595	860	Piedmont	188
+Giffone	3844	1615	Calabria	188
+Giffoni Valle Piana	4072	1494	Campania	188
+Giglio Castello	4236	1090	Tuscany	188
+Giglio Porto	4236	1092	Tuscany	188
+Gizzeria	3898	1621	Calabria	188
+Ghilarza	4012	884	Sardinia	188
+Gimigliano	3897	1653	Calabria	188
+Ginestra	4093	1573	Basilicate	188
+Ginestra Fiorentina	4371	1107	Tuscany	188
+Ginosa	4058	1676	Apulia	188
+Gioi	4029	1522	Campania	188
+Gioia dei Marsi	4196	1369	Abruzzo	188
+Gioia del Colle	4080	1692	Apulia	188
+Gioia Sannitica	4130	1444	Campania	188
+Gioia Tauro	3843	1590	Calabria	188
+Gioiosa Ionica	3833	1630	Calabria	188
+Gioiosa Marea	3817	1490	Sicily	188
+Giorgilorio	4039	1815	Apulia	188
+Giove	4251	1233	Umbria	188
+Giovenzano	4527	912	Lombardy	188
+Giovinazzo	4118	1667	Apulia	188
+Giovi-Ponte alla Chiassa	4353	1187	Tuscany	188
+Giovo	4616	1115	Trentino-Alto Adige	188
+Ghirano	4584	1256	Friuli Venezia Giulia	188
+Girardi-Bellavista-Terrazze	4210	1258	Lazio	188
+Girasole	3995	966	Sardinia	188
+Girate	4164	1354	Lazio	188
+Girifalco	3883	1643	Calabria	188
+Ghirla	4593	882	Lombardy	188
+Gironico al Piano	4580	900	Lombardy	188
+Ghisalba	4559	976	Lombardy	188
+Gissi	4202	1454	Abruzzo	188
+Ghislarengo	4553	839	Piedmont	188
+Giudecca	4542	1233	Veneto	188
+Giuggianello	4009	1837	Apulia	188
+Giugliano in Campania	4093	1420	Campania	188
+Giuliana	3767	1324	Sicily	188
+Giulianello	4169	1288	Lazio	188
+Giuliano	3985	1834	Apulia	188
+Giuliano di Roma	4154	1328	Lazio	188
+Giuliano Teatino	4231	1428	Abruzzo	188
+Giulianova	4275	1397	Abruzzo	188
+Giumarra	3748	1465	Sicily	188
+Giurdignano	4012	1843	Apulia	188
+Giussago	4528	914	Lombardy	188
+Giussano	4570	921	Lombardy	188
+Giustenice	4417	824	Liguria	188
+Giustino	4615	1077	Trentino-Alto Adige	188
+Givoletto	4516	750	Piedmont	188
+Gleris	4590	1287	Friuli Venezia Giulia	188
+Gliaca	3816	1485	Sicily	188
+Glorenza	4667	1056	Trentino-Alto Adige	188
+Glorie	4447	1208	Emilia-Romagna	188
+Godega	4593	1240	Veneto	188
+Godiasco	4490	906	Lombardy	188
+Godo	4439	1207	Emilia-Romagna	188
+Godrano	3790	1343	Sicily	188
+Goito	4525	1066	Lombardy	188
+Gozzano	4574	844	Piedmont	188
+Gozzolina	4536	1049	Lombardy	188
+Golasecca	4570	866	Lombardy	188
+Golfo Aranci	4098	963	Sardinia	188
+Golfo Aranci	4101	961	Sardinia	188
+Gombito	4526	973	Lombardy	188
+Gonars	4590	1324	Friuli Venezia Giulia	188
+Gonnesa	3927	847	Sardinia	188
+Gonzaga	4495	1082	Lombardy	188
+Gonnoscodina	3970	884	Sardinia	188
+Gonnosfanadiga	3949	866	Sardinia	188
+Gonnosno	3976	887	Sardinia	188
+Gonnostramatza	3968	883	Sardinia	188
+Gonte	4600	865	Piedmont	188
+Gorra	4418	830	Liguria	188
+Gordona	4629	937	Lombardy	188
+Gorfigliano	4415	1025	Tuscany	188
+Gorghetto	4477	1107	Emilia-Romagna	188
+Gorgo	4575	1302	Friuli Venezia Giulia	188
+Gorgo al Monticano	4579	1255	Veneto	188
+Gorgo della Chiesa	4579	1256	Veneto	188
+Gorgofreddo	4089	1726	Apulia	188
+Gorgoglione	4040	1614	Basilicate	188
+Gorgonzola	4553	941	Lombardy	188
+Goriano Sicoli	4208	1377	Abruzzo	188
+Gorizia	4594	1362	Friuli Venezia Giulia	188
+Gorino	4482	1235	Emilia-Romagna	188
+Gorzano	4452	1088	Emilia-Romagna	188
+Gorlago	4567	982	Lombardy	188
+Gorla Maggiore	4566	890	Lombardy	188
+Gorla Minore	4564	890	Lombardy	188
+Gorle	4570	971	Lombardy	188
+Gornate Olona	4574	886	Lombardy	188
+Gornate Superiore	4575	886	Lombardy	188
+Gorno	4586	984	Lombardy	188
+Goro	4485	1230	Emilia-Romagna	188
+Gosaldo	4622	1196	Veneto	188
+Gossolengo	4500	962	Emilia-Romagna	188
+Gottolengo	4529	1027	Lombardy	188
+Govone	4480	809	Piedmont	188
+Gracciano	4313	1183	Tuscany	188
+Gradara	4394	1277	The Marches	188
+Gradisca	4600	1296	Friuli Venezia Giulia	188
+Gradisca d'Isonzo	4589	1350	Friuli Venezia Giulia	188
+Grado	4568	1340	Friuli Venezia Giulia	188
+Gradoli	4265	1186	Lazio	188
+Grado-Pineta	4568	1343	Friuli Venezia Giulia	188
+Graffignana	4521	945	Lombardy	188
+Graffignano	4258	1220	Lazio	188
+Graglia	4556	798	Piedmont	188
+Gragnana	4410	1009	Tuscany	188
+Gragnano	4069	1452	Campania	188
+Gragnano Trebbiense	4501	957	Emilia-Romagna	188
+Gragnola	4419	1011	Tuscany	188
+Grazzanise	4109	1410	Campania	188
+Grazie	4515	1069	Lombardy	188
+Grammichele	3721	1463	Sicily	188
+Grana Monferrato	4500	830	Piedmont	188
+Granarolo	4436	1193	Emilia-Romagna	188
+Granarolo dell'Emilia e Viadagola	4455	1144	Emilia-Romagna	188
+Grandate	4577	905	Lombardy	188
+Grandola ed Uniti	4602	921	Lombardy	188
+Grangia	4514	716	Piedmont	188
+Graniti	3789	1522	Sicily	188
+Granze	4516	1171	Veneto	188
+Granozzo con Monticello	4536	857	Piedmont	188
+Grantola	4595	877	Lombardy	188
+Grantorto	4560	1173	Veneto	188
+Granvilla	4657	1269	Friuli Venezia Giulia	188
+Grassano	4063	1628	Basilicate	188
+Grassobbio	4566	973	Lombardy	188
+Gratacasolo	4583	1013	Lombardy	188
+Gratteri	3797	1397	Sicily	188
+Gravedona-San Gregorio	4615	930	Lombardy	188
+Gravellona	4533	876	Lombardy	188
+Gravellona Toce	4593	843	Piedmont	188
+Gravere	4513	702	Piedmont	188
+Gravina di Catania	3756	1506	Sicily	188
+Gravina in Puglia	4082	1642	Apulia	188
+Greci	4125	1517	Campania	188
+Grezzago	4559	950	Lombardy	188
+Grezzana	4552	1102	Veneto	188
+Grezzano	4532	1086	Veneto	188
+Gressan	4572	729	Aosta Valley	188
+Greve in Chianti	4359	1132	Tuscany	188
+Griante	4600	924	Lombardy	188
+Gricignano di Aversa	4098	1423	Campania	188
+Grignano	4562	954	Lombardy	188
+Grignano Polesine	4504	1175	Veneto	188
+Grignasco	4568	834	Piedmont	188
+Grigno	4602	1164	Trentino-Alto Adige	188
+Grizzana Morandi	4426	1115	Emilia-Romagna	188
+Grimaldi	3914	1624	Calabria	188
+Grinzane Cavour	4465	800	Piedmont	188
+Grisi	3795	1309	Sicily	188
+Grisignano di Zocco	4549	1171	Veneto	188
+Grisolia	3973	1586	Calabria	188
+Grole	4537	1053	Lombardy	188
+Gromlongo	4573	954	Lombardy	188
+Gromo	4596	993	Lombardy	188
+Grone	4573	991	Lombardy	188
+Grontardo	4520	1015	Lombardy	188
+Gropparello	4483	973	Emilia-Romagna	188
+Gropello Cairoli	4518	899	Lombardy	188
+Grossa	4556	1171	Veneto	188
+Grosseto	4276	1111	Tuscany	188
+Grosio	4630	1028	Lombardy	188
+Grosso	4526	756	Piedmont	188
+Grosotto	4628	1026	Lombardy	188
+Grottaccia	4335	1327	The Marches	188
+Grotta dell'Olmo I	4089	1409	Campania	188
+Grottaferrata	4179	1267	Lazio	188
+Grottaglie	4054	1744	Apulia	188
+Grottazzolina	4312	1361	The Marches	188
+Grottammare	4298	1387	The Marches	188
+Grottaminarda	4107	1506	Campania	188
+Grotte	3740	1370	Sicily	188
+Grotte di Castro	4268	1187	Lazio	188
+Grotteria	3837	1627	Calabria	188
+Grotte Santo Stefano	4252	1217	Lazio	188
+Grotti	4236	1295	Lazio	188
+Grottola	4132	1404	Campania	188
+Grottole	4060	1638	Basilicate	188
+Grottolella	4097	1479	Campania	188
+Gruaro	4583	1284	Veneto	188
+Gruaro-Bagnara	4584	1285	Veneto	188
+Grugliasco	4507	758	Piedmont	188
+Grumello Cremonese	4519	986	Lombardy	188
+Grumello del Monte	4564	988	Lombardy	188
+Grumento Nova	4028	1589	Basilicate	188
+Grumo Appula	4101	1671	Apulia	188
+Grumolo delle Abbadesse	4552	1167	Veneto	188
+Grumolo Pedemonte	4572	1149	Veneto	188
+Grumo Nevano	4094	1426	Campania	188
+Grunuovo-Campomaggiore San Luca	4127	1381	Lazio	188
+Grutti	4285	1248	Umbria	188
+Guagnano	4040	1795	Apulia	188
+Guazzino	4321	1178	Tuscany	188
+Gualdo	4402	1220	Emilia-Romagna	188
+Gualdo Tadino	4323	1278	Umbria	188
+Gualdrasco	4528	920	Lombardy	188
+Gualtieri	4490	1063	Emilia-Romagna	188
+Gualtieri Sicamino	3816	1532	Sicily	188
+Guamaggiore	3957	907	Sardinia	188
+Guanzate	4573	902	Lombardy	188
+Guarrato	3793	1255	Sicily	188
+Guarcino	4180	1331	Lazio	188
+Guardamiglio	4511	968	Lombardy	188
+Guardavalle	3851	1651	Calabria	188
+Guardavalle Marina	3848	1658	Calabria	188
+Guarda Veneta	4498	1180	Veneto	188
+Guardea	4262	1230	Umbria	188
+Guardiagrele	4219	1422	Abruzzo	188
+Guardialfiera	4180	1479	Molise	188
+Guardia Perticara	4036	1610	Basilicate	188
+Guardia Sanframondi	4126	1460	Campania	188
+Guardistallo	4331	1063	Tuscany	188
+Guarene	4474	804	Piedmont	188
+Guasila	3956	904	Sardinia	188
+Guastalla	4491	1066	Emilia-Romagna	188
+Guasticce	4360	1041	Tuscany	188
+Gubbio	4335	1257	Umbria	188
+Gudo Visconti	4537	900	Lombardy	188
+Guglionesi	4192	1492	Molise	188
+Guia	4591	1206	Veneto	188
+Guidizzolo	4532	1058	Lombardy	188
+Guidomandri Marina	3805	1546	Sicily	188
+Guidonia	4199	1272	Lazio	188
+Guidonia Montecelio	4199	1272	Lazio	188
+Guiglia	4442	1096	Emilia-Romagna	188
+Guinzano	4526	916	Lombardy	188
+Gussago	4558	1016	Lombardy	188
+Gussola	4501	1035	Lombardy	188
+Guspini	3954	864	Sardinia	188
+Hone	4561	774	Aosta Valley	188
+Ialmicco	4591	1335	Friuli Venezia Giulia	188
+Iannassi-Bosco Perrotta	4109	1483	Campania	188
+Idro	4574	1047	Lombardy	188
+Iesolo	4553	1264	Veneto	188
+I filipponi	4387	1156	Tuscany	188
+Iglesias	3931	854	Sardinia	188
+Igne	4627	1228	Veneto	188
+Izano	4536	975	Lombardy	188
+Illasi	4547	1118	Veneto	188
+Ilbono	3989	955	Sardinia	188
+Il Fabbro	4398	1113	Tuscany	188
+Illorai	4035	900	Sardinia	188
+Il Rigo	4310	1230	Umbria	188
+Il Romito	4365	1065	Tuscany	188
+Il Rosi	4386	1114	Tuscany	188
+Imbersago	4571	944	Lombardy	188
+Imer	4615	1179	Trentino-Alto Adige	188
+Imola	4436	1171	Emilia-Romagna	188
+Impalata	4087	1728	Apulia	188
+Imperia	4389	804	Liguria	188
+Impruneta	4368	1125	Tuscany	188
+Inarzo	4579	874	Lombardy	188
+Incisa in Val d'Arno	4365	1145	Tuscany	188
+Incisa Scapaccino	4481	838	Piedmont	188
+Indiprete	4155	1434	Molise	188
+Induno Olona	4585	884	Lombardy	188
+Infernetto	4173	1236	Lazio	188
+Inzago	4554	948	Lombardy	188
+Intignano	4173	1338	Lazio	188
+Introbio	4597	945	Lombardy	188
+Introd	4569	718	Aosta Valley	188
+Introdacqua	4201	1390	Abruzzo	188
+Inverigo	4574	922	Lombardy	188
+Inverno	4520	938	Lombardy	188
+Inverno e Monteleone	4520	939	Lombardy	188
+Inverso Pinasca	4495	722	Piedmont	188
+Inveruno	4551	885	Lombardy	188
+Invorio	4576	849	Piedmont	188
+Iontapede	4160	1466	Molise	188
+Ipplis	4604	1341	Friuli Venezia Giulia	188
+Irgoli	4041	963	Sardinia	188
+Irsina	4075	1624	Basilicate	188
+Isca Marina	3860	1656	Calabria	188
+Ischia	4074	1395	Campania	188
+Ischia	4603	1125	Trentino-Alto Adige	188
+Ischia di Castro	4254	1176	Lazio	188
+Ischia Porto	4074	1395	Campania	188
+Ischitella	4190	1590	Apulia	188
+Iseo	4566	1005	Lombardy	188
+Isera	4589	1101	Trentino-Alto Adige	188
+Isernia	4160	1423	Molise	188
+Isili	3974	911	Sardinia	188
+Isnello	3794	1401	Sicily	188
+Issogne	4565	769	Aosta Valley	188
+Isola	4371	1088	Tuscany	188
+Isolabona	4388	764	Liguria	188
+Isolaccia	4649	1029	Lombardy	188
+Isola D'Arbia	4326	1138	Tuscany	188
+Isola d'Asti	4483	818	Piedmont	188
+Isola della Scala	4527	1101	Veneto	188
+Isola del Cantone	4465	896	Liguria	188
+Isola delle Femmine	3819	1325	Sicily	188
+Isola del Giglio	4236	1091	Tuscany	188
+Isola del Gran Sasso d'Italia	4250	1366	Abruzzo	188
+Isola del Liri	4169	1360	Lazio	188
+Isola di Capo Rizzuto	3896	1709	Calabria	188
+Isola Dovarese	4517	1031	Lombardy	188
+Isolalta	4534	1092	Veneto	188
+Isola Rizza	4529	1120	Veneto	188
+Isola Vicentina	4563	1145	Veneto	188
+Isorella	4531	1032	Lombardy	188
+Isorelle	4457	896	Liguria	188
+Isoverde	4453	886	Liguria	188
+Ispica	3679	1491	Sicily	188
+Ispra	4581	861	Lombardy	188
+Istia D'Ombrone-Le Stiacciole	4278	1119	Tuscany	188
+Istrana	4568	1210	Veneto	188
+Is Urigus	3913	849	Sardinia	188
+Itala Marina	3804	1545	Sicily	188
+Ittireddu	4054	890	Sardinia	188
+Ittiri	4059	857	Sardinia	188
+Itri	4129	1353	Lazio	188
+Ivrea	4547	788	Piedmont	188
+Zaccanopoli	3867	1593	Calabria	188
+Jacurso	3885	1638	Calabria	188
+Zafferana Etnea	3768	1510	Sicily	188
+Zagarise	3900	1666	Calabria	188
+Zagarolo	4184	1282	Lazio	188
+Zambana	4615	1110	Trentino-Alto Adige	188
+Zambrone	3870	1599	Calabria	188
+Zandobbio	4569	986	Lombardy	188
+Zane	4572	1145	Veneto	188
+Zanica	4564	969	Lombardy	188
+Zappello	4533	967	Lombardy	188
+Zapponeta	4146	1596	Apulia	188
+Zavattarello	4487	927	Lombardy	188
+Zeccone	4526	920	Lombardy	188
+Zeddiani	3999	860	Sardinia	188
+Zelarino	4552	1221	Veneto	188
+Zelo Buon Persico	4541	943	Lombardy	188
+Zelo Surrigone	4539	899	Lombardy	188
+Jelsi	4152	1480	Molise	188
+Zeme	4520	867	Lombardy	188
+Zeminiana	4553	1202	Veneto	188
+Zenson di Piave	4568	1249	Veneto	188
+Zepponami	4253	1205	Lazio	188
+Jerago Con Orago	4570	880	Lombardy	188
+Zerbino	4549	1017	Lombardy	188
+Zerbolo	4521	901	Lombardy	188
+Zerfaliu	3996	871	Sardinia	188
+Zeri	4435	976	Tuscany	188
+Jerzu	3979	952	Sardinia	188
+Zerman	4558	1227	Veneto	188
+Zermeghedo	4548	1137	Veneto	188
+Zero Branco	4560	1216	Veneto	188
+Jesi	4352	1324	The Marches	188
+Zevio	4537	1113	Veneto	188
+Ziano di Fiemme	4629	1156	Trentino-Alto Adige	188
+Ziano Piacentino	4500	939	Emilia-Romagna	188
+Zibello	4502	1013	Emilia-Romagna	188
+Zibido al Lambro	4528	927	Lombardy	188
+Zibido San Giacomo	4536	911	Lombardy	188
+Zimella	4533	1138	Veneto	188
+Zinasco Nuovo	4512	900	Lombardy	188
+Zinasco Vecchio	4513	903	Lombardy	188
+Ziracco	4611	1334	Friuli Venezia Giulia	188
+Zoagli	4434	927	Liguria	188
+Zocca	4435	1099	Emilia-Romagna	188
+Zoccorino-Vergo	4570	925	Lombardy	188
+Zogno	4579	966	Lombardy	188
+Jolanda di Savoia	4488	1198	Emilia-Romagna	188
+Zola Predosa	4449	1122	Emilia-Romagna	188
+Zoldo Alto	4638	1213	Veneto	188
+Zollino	4021	1825	Apulia	188
+Zona 179	4100	1562	Basilicate	188
+Jonadi	3863	1606	Calabria	188
+Zona Industriale	4326	1349	The Marches	188
+Zona Industriale	4572	1141	Veneto	188
+Zona Industriale	4085	1428	Campania	188
+Zona Laurin	4668	1114	Trentino-Alto Adige	188
+Zona P.E.E.P.	4261	1406	Abruzzo	188
+Zona Artigianale Foroni	4534	1074	Veneto	188
+Zone	4576	1012	Lombardy	188
+Zoppola	4597	1277	Friuli Venezia Giulia	188
+Joppolo	3858	1590	Calabria	188
+Joppolo Giancaxio	3739	1356	Sicily	188
+Zorlesco	4520	962	Lombardy	188
+Jovencan	4571	727	Aosta Valley	188
+Zugliano	4573	1152	Veneto	188
+Zugliano-Terenzano-Cargnacco	4601	1322	Friuli Venezia Giulia	188
+Zumaglia	4559	809	Piedmont	188
+Zungoli	4113	1520	Campania	188
+Zungri	3866	1598	Calabria	188
+Zuni	4122	1413	Campania	188
+Kamma	3680	1204	Sicily	188
+Quaderni	4533	1079	Veneto	188
+Quadrelle	4095	1464	Campania	188
+Quadri	4192	1429	Abruzzo	188
+Quadrilatero	4508	767	Piedmont	188
+Quadrivio	4062	1510	Campania	188
+Quadroni-Fontolfi-Impicciaturo-Maligni	4211	1438	Abruzzo	188
+Qualiano	4092	1415	Campania	188
+Qualso	4618	1324	Friuli Venezia Giulia	188
+Quarantoli	4492	1110	Emilia-Romagna	188
+Quarata	4350	1183	Tuscany	188
+Quarrata	4385	1098	Tuscany	188
+Quaregna	4558	816	Piedmont	188
+Quargnento	4495	849	Piedmont	188
+Quarona	4576	827	Piedmont	188
+Quart	4574	742	Aosta Valley	188
+Quartesana	4480	1174	Emilia-Romagna	188
+Quartiano	4536	942	Lombardy	188
+Quartiere Otto	4549	914	Lombardy	188
+Quartiere Repubblica	4547	892	Lombardy	188
+Quartiere Sarmazzano	4537	934	Lombardy	188
+Quarto	4500	966	Emilia-Romagna	188
+Quarto	4088	1414	Campania	188
+Quarto d'Altino	4558	1237	Veneto	188
+Quarto Oggiaro	4551	914	Lombardy	188
+Quarto Inferiore	4453	1142	Emilia-Romagna	188
+Quartucciu	3925	918	Sardinia	188
+Quartu Sant'Elena	3923	925	Sardinia	188
+Quattordio	4490	840	Piedmont	188
+Quattro Castella	4463	1047	Emilia-Romagna	188
+Quattromiglia	3934	1624	Calabria	188
+Quattropani	3850	1492	Sicily	188
+Quattro Strade	4570	938	Lombardy	188
+Quattro Strade	4371	1066	Tuscany	188
+Quattro Strade	4374	1108	Tuscany	188
+Quattro Strade	4361	1057	Tuscany	188
+Quattro Strade	4159	1329	Lazio	188
+Querciagrossa	4431	1083	Emilia-Romagna	188
+Quercianella	4346	1037	Tuscany	188
+Quero	4592	1193	Veneto	188
+Quiliano	4429	841	Liguria	188
+Quincinetto	4556	781	Piedmont	188
+Quindici	4086	1465	Campania	188
+Quingentole	4504	1105	Lombardy	188
+Quinzanello	4542	1010	Lombardy	188
+Quinzano d'Oglio	4531	1001	Lombardy	188
+Quintano	4542	962	Lombardy	188
+Quinto di Treviso	4564	1217	Veneto	188
+Quinto Vicentino	4558	1163	Veneto	188
+Quistello	4501	1098	Lombardy	188
+Labico	4179	1287	Lazio	188
+La Borra	4364	1063	Tuscany	188
+La Botte	4198	1277	Lazio	188
+Labso	4084	1477	Campania	188
+La Caletta	4061	975	Sardinia	188
+La California	4327	1054	Tuscany	188
+La Cassa	4518	752	Piedmont	188
+Lacedonia	4105	1542	Campania	188
+Laces	4662	1086	Trentino-Alto Adige	188
+Lacchiarella	4532	914	Lombardy	188
+La Cinella	4326	1240	Umbria	188
+Lacco Ameno	4075	1389	Campania	188
+Laconi	3985	905	Sardinia	188
+La Cretaz-Roisan	4578	731	Aosta Valley	188
+Lacugnano	4309	1233	Umbria	188
+Ladispoli	4195	1208	Lazio	188
+Laerru	4082	884	Sardinia	188
+La Fiora	4133	1319	Lazio	188
+La Forma	4183	1309	Lazio	188
+La Gala	3812	1523	Sicily	188
+Lagaro	4422	1118	Emilia-Romagna	188
+Laghetti	4627	1124	Trentino-Alto Adige	188
+Laghetto	4197	1266	Lazio	188
+Laghetto	4186	1272	Lazio	188
+Laggio di Cadore	4650	1248	Veneto	188
+Laglio	4588	914	Lombardy	188
+Lagnasco	4463	755	Piedmont	188
+Lago	3917	1615	Calabria	188
+Lago	4599	1221	Veneto	188
+Lagonegro	4013	1576	Basilicate	188
+Lagopesole	4080	1573	Basilicate	188
+Lagosanto	4476	1214	Emilia-Romagna	188
+La Grancia	4186	1343	Abruzzo	188
+La Grande	4472	1106	Emilia-Romagna	188
+Lagundo	4668	1113	Trentino-Alto Adige	188
+Laigueglia	4398	816	Liguria	188
+Lainate	4557	903	Lombardy	188
+Laino	4598	908	Lombardy	188
+Laino Borgo	3995	1597	Calabria	188
+Laion	4661	1157	Trentino-Alto Adige	188
+Laise	3963	1587	Calabria	188
+Laives	4643	1134	Trentino-Alto Adige	188
+Lazzaro	3797	1567	Calabria	188
+Lazzate	4567	908	Lombardy	188
+Lajatico	4347	1073	Tuscany	188
+Lazzeretto	4378	1086	Tuscany	188
+Lazfons	4667	1155	Trentino-Alto Adige	188
+Lazise	4550	1074	Veneto	188
+Laxolo	4581	960	Lombardy	188
+L'Aquila	4235	1340	Abruzzo	188
+Lallio	4566	963	Lombardy	188
+La Loggia	4495	767	Piedmont	188
+La Lucca	4162	1351	Lazio	188
+La Luce	4321	1372	The Marches	188
+Lama	4431	1073	Emilia-Romagna	188
+La Maddalena	3914	901	Sardinia	188
+La Maddalena	4121	941	Sardinia	188
+Lama dei Peligni	4204	1419	Abruzzo	188
+Lama di Reno	4437	1122	Emilia-Romagna	188
+Lama Pezzoli	4504	1191	Veneto	188
+La Martella	4066	1654	Basilicate	188
+La Massimina-Casal Lumbroso	4187	1236	Lazio	188
+Lambrinia	4516	953	Lombardy	188
+Lambrugo	4576	924	Lombardy	188
+Lamezia Terme	3896	1631	Calabria	188
+Lamie	4103	1688	Apulia	188
+Lamie di Olimpie-Selva	4082	1733	Apulia	188
+Lamon	4605	1175	Veneto	188
+La Morra	4464	793	Piedmont	188
+Lampedusa	3550	1261	Sicily	188
+Lamporecchio	4381	1088	Tuscany	188
+Lamporo	4523	810	Piedmont	188
+La Muddizza	4091	880	Sardinia	188
+Lana	4661	1116	Trentino-Alto Adige	188
+Lancenigo-Villorba	4571	1226	Veneto	188
+Lanciano	4223	1439	Abruzzo	188
+Lancusi-Penta-Bolano	4076	1479	Campania	188
+Landiona	4550	842	Piedmont	188
+Landi-Pedica	4164	1272	Lazio	188
+Landriano	4531	926	Lombardy	188
+Langhirano	4462	1027	Emilia-Romagna	188
+Lanzada	4627	987	Lombardy	188
+Lanzara	4077	1468	Campania	188
+Lanze	4559	1166	Veneto	188
+Lanzo d'Intelvi	4598	902	Lombardy	188
+Lanzo Torinese	4528	748	Piedmont	188
+Lanusei	3988	954	Sardinia	188
+Lanuvio	4167	1269	Lazio	188
+Lapio	4098	1495	Campania	188
+La Place	4565	768	Aosta Valley	188
+Larderia	3814	1550	Sicily	188
+Lardirago	4524	923	Lombardy	188
+Largo Zullo-Sterparo	4152	1459	Molise	188
+Lari	4357	1059	Tuscany	188
+Lariano	4172	1283	Lazio	188
+Larino	4180	1492	Molise	188
+La Rosa	4061	1795	Apulia	188
+La Rotta	4366	1068	Tuscany	188
+Lasa	4662	1070	Trentino-Alto Adige	188
+La Salle	4574	707	Aosta Valley	188
+La Saletta-Tamara	4488	1177	Emilia-Romagna	188
+La Salute di Livenza	4565	1280	Veneto	188
+La Scala	4369	1087	Tuscany	188
+Lascari	3800	1394	Sicily	188
+La Serra	4365	1081	Tuscany	188
+Lases	4615	1122	Trentino-Alto Adige	188
+Lasino	4602	1098	Trentino-Alto Adige	188
+Lassolaz	4574	759	Aosta Valley	188
+La Spezia	4410	982	Liguria	188
+Lastra a Signa	4377	1111	Tuscany	188
+Lattarico	3945	1613	Calabria	188
+Latte	4379	757	Liguria	188
+Latera	4263	1183	Lazio	188
+Laterina	4350	1172	Tuscany	188
+Laterza	4063	1680	Apulia	188
+Latiano	4055	1772	Apulia	188
+Latignano	4365	1056	Tuscany	188
+Latina	4147	1290	Lazio	188
+Latina	4129	1427	Campania	188
+Latina Scalo	4153	1295	Lazio	188
+Latisana	4577	1301	Friuli Venezia Giulia	188
+Latronico	4009	1601	Basilicate	188
+La Thuile	4571	695	Aosta Valley	188
+Laudes	4668	1053	Trentino-Alto Adige	188
+Lauzacco	4598	1328	Friuli Venezia Giulia	188
+Laura	4043	1499	Campania	188
+Laureana di Borrello	3849	1608	Calabria	188
+Laurenzana	4046	1597	Basilicate	188
+Lauria	4005	1584	Basilicate	188
+Lauriano	4516	799	Piedmont	188
+Laurignano	3928	1624	Calabria	188
+Laurino	4034	1534	Campania	188
+Laurito	4017	1541	Campania	188
+Lauro	4126	1389	Campania	188
+Lauro	4088	1463	Campania	188
+Lavagna	4431	935	Liguria	188
+Lavagna	4546	944	Lombardy	188
+Lavagno	4544	1113	Veneto	188
+Lavaiano	4363	1058	Tuscany	188
+La Valle Agordina	4628	1207	Veneto	188
+La Valle - Wengen	4666	1192	Trentino-Alto Adige	188
+Lavariano	4596	1323	Friuli Venezia Giulia	188
+La Vecchia	4457	1053	Emilia-Romagna	188
+Lavezzola	4456	1188	Emilia-Romagna	188
+Lavello	4105	1579	Basilicate	188
+Lavena Ponte Tresa	4597	886	Lombardy	188
+Laveno	4591	862	Lombardy	188
+Lavenone	4574	1044	Lombardy	188
+Laviano	4079	1531	Campania	188
+La Villa	4659	1190	Trentino-Alto Adige	188
+Lavinaio-Monterosso	3764	1510	Sicily	188
+Lavinio	4150	1259	Lazio	188
+Lavis	4614	1111	Trentino-Alto Adige	188
+La Vittoria	4167	1343	Lazio	188
+Le Botteghe	4374	1082	Tuscany	188
+Le Casine-Perignano-Spinelli	4360	1058	Tuscany	188
+Le Castella	3891	1702	Calabria	188
+Lecce	4035	1817	Apulia	188
+Lecce Nei Marsi	4193	1368	Abruzzo	188
+Leccio	4370	1147	Tuscany	188
+Lecco	4586	940	Lombardy	188
+Le Cozze	4360	1331	The Marches	188
+Leffe	4580	988	Lombardy	188
+Le Forna	4092	1297	Lazio	188
+Leggiuno	4588	862	Lombardy	188
+Legnago	4519	1130	Veneto	188
+Legnano	4560	892	Lombardy	188
+Legnaro	4534	1196	Veneto	188
+Le Grazie	4407	983	Liguria	188
+Le Grazie di Ancona	4360	1352	The Marches	188
+Lei	4031	892	Sardinia	188
+Leini	4518	771	Piedmont	188
+Leivi	4435	931	Liguria	188
+Lezzeno	4594	918	Lombardy	188
+Lequile	4031	1814	Apulia	188
+Lemizzone	4473	1075	Emilia-Romagna	188
+Lenna	4594	968	Lombardy	188
+Lendinara	4508	1160	Veneto	188
+Lenno	4597	919	Lombardy	188
+Leno	4537	1022	Lombardy	188
+Lenola	4140	1346	Lazio	188
+Lenta	4556	838	Piedmont	188
+Lentate sul Seveso	4568	912	Lombardy	188
+Lentella	4200	1468	Abruzzo	188
+Lentiai	4605	1202	Veneto	188
+Lentigione-Sorbolo a Mane	4487	1048	Emilia-Romagna	188
+Lentini	3729	1500	Sicily	188
+Lentiscosa	4002	1538	Campania	188
+Leonessa	4257	1296	Lazio	188
+Leone-Santa Elisabetta	4673	1165	Trentino-Alto Adige	188
+Leonforte	3764	1440	Sicily	188
+Leporano	4038	1733	Apulia	188
+Leporano Marina	4038	1731	Apulia	188
+Lerca	4440	865	Liguria	188
+Lercara Friddi	3775	1360	Sicily	188
+Lerchi	4348	1220	Umbria	188
+Lerici	4408	991	Liguria	188
+Lerma	4464	871	Piedmont	188
+Le Rughe	4207	1238	Lazio	188
+Lesa	4582	856	Piedmont	188
+Le Selve	4077	1478	Campania	188
+Lesignana	4468	1089	Emilia-Romagna	188
+Lesignano de'Bagni	4464	1030	Emilia-Romagna	188
+Lesina	4186	1535	Apulia	188
+Lesmo	4565	931	Lombardy	188
+Lesna	4505	762	Piedmont	188
+Lessolo	4548	782	Piedmont	188
+Lessona	4559	819	Piedmont	188
+Lestans	4616	1289	Friuli Venezia Giulia	188
+Lestizza	4596	1314	Friuli Venezia Giulia	188
+Lettere	4070	1454	Campania	188
+Letino	4145	1426	Campania	188
+Letojanni	3788	1531	Sicily	188
+Lettomanoppello	4224	1404	Abruzzo	188
+Leuca	3980	1836	Apulia	188
+Leva	4567	1153	Veneto	188
+Levada	4573	1247	Veneto	188
+Levada	4562	1206	Veneto	188
+Levaldigi	4456	762	Piedmont	188
+Levanto	4417	962	Liguria	188
+Levata	4513	1077	Lombardy	188
+Levate	4563	962	Lombardy	188
+Levego	4616	1226	Veneto	188
+Leverano	4029	1800	Apulia	188
+Levico Terme	4601	1130	Trentino-Alto Adige	188
+Levizzano Rangone	4449	1091	Emilia-Romagna	188
+Libano	4615	1215	Veneto	188
+Libiola	4506	1106	Lombardy	188
+Licata	3710	1394	Sicily	188
+Licenza	4207	1290	Lazio	188
+Licciana Nardi	4426	1004	Tuscany	188
+Licinella-Torre di Paestum	4041	1500	Campania	188
+Licodia Eubea	3716	1471	Sicily	188
+Licusati	4005	1536	Campania	188
+Lido	4541	1237	Veneto	188
+Lido	4019	1671	Basilicate	188
+Lido Adriano	4442	1231	Emilia-Romagna	188
+Lido Azzurro	4052	1714	Apulia	188
+Lido Campomarino	4196	1505	Molise	188
+Lido degli Estensi	4467	1225	Emilia-Romagna	188
+Lido dei Pini	4154	1259	Lazio	188
+Lido delle Nazioni	4474	1224	Emilia-Romagna	188
+Lido di Castel Fusano	4172	1232	Lazio	188
+Lido di Classe	4433	1233	Emilia-Romagna	188
+Lido di Fermo	4321	1378	The Marches	188
+Lido di Jesolo	4551	1265	Veneto	188
+Lido di Noto	3686	1511	Sicily	188
+Lido di Ostia	4173	1228	Lazio	188
+Lido di Pomposa-Lido degli Scacchi	4471	1224	Emilia-Romagna	188
+Lido di Savio	4432	1234	Emilia-Romagna	188
+Lido di Spina	4465	1225	Emilia-Romagna	188
+Lido di Tarquinia	4222	1171	Lazio	188
+Lido Manfria	3710	1415	Sicily	188
+Liedolo	4579	1182	Veneto	188
+Lierna	4596	931	Lombardy	188
+Lignana	4529	834	Piedmont	188
+Lignano Sabbiadoro	4568	1312	Friuli Venezia Giulia	188
+Lizzanello	4030	1822	Apulia	188
+Lizzano	4039	1745	Apulia	188
+Lizzano in Belvedere	4416	1089	Emilia-Romagna	188
+Limana	4610	1219	Veneto	188
+Limatola	4114	1439	Campania	188
+Limbadi-Caroni	3856	1596	Calabria	188
+Limbiate	4560	913	Lombardy	188
+Limena	4547	1185	Veneto	188
+Limidi	4476	1092	Emilia-Romagna	188
+Limido Comasco	4569	898	Lombardy	188
+Limina	3794	1527	Sicily	188
+Limite	4374	1098	Tuscany	188
+Limiti di Greccio	4245	1277	Lazio	188
+Limone Piemonte	4420	758	Piedmont	188
+Limone sul Garda	4581	1079	Lombardy	188
+Limosano	4168	1462	Molise	188
+Linarolo	4516	927	Lombardy	188
+Linate	4545	927	Lombardy	188
+Linera	3766	1514	Sicily	188
+Lingotto	4503	765	Piedmont	188
+Linguaglossa	3784	1514	Sicily	188
+Lioni	4088	1518	Campania	188
+Lipari	3847	1495	Sicily	188
+Lipomo	4579	912	Lombardy	188
+Li Punti-San Giovanni	4076	849	Sardinia	188
+Lisanza	4574	860	Lombardy	188
+Lissaro	4546	1175	Veneto	188
+Liscate	4548	941	Lombardy	188
+Liscia	4196	1456	Abruzzo	188
+Lisiera	4558	1161	Veneto	188
+Lissone	4561	924	Lombardy	188
+Litta Parodi-Cascinagrossa	4487	871	Piedmont	188
+Livera	4561	811	Piedmont	188
+Liveri	4090	1457	Campania	188
+Livigno	4654	1013	Lombardy	188
+Livinallongo del Col di Lana	4648	1195	Veneto	188
+Livorno	4354	1033	Tuscany	188
+Livorno Ferraris	4528	808	Piedmont	188
+Livraga	4519	955	Lombardy	188
+Loano	4413	826	Liguria	188
+Lobbi	4493	872	Piedmont	188
+Locana	4541	746	Piedmont	188
+Locara	4541	1133	Veneto	188
+Locate di Triulzi	4536	923	Lombardy	188
+Locatello	4584	953	Lombardy	188
+Locate Varesino	4569	893	Lombardy	188
+Loceri	3986	958	Sardinia	188
+Locogrande	3793	1251	Sicily	188
+Locorotondo	4076	1732	Apulia	188
+Locri	3824	1626	Calabria	188
+Lode	4059	954	Sardinia	188
+Lodetto	4555	1003	Lombardy	188
+Lodi	4531	950	Lombardy	188
+Lodi Vecchio	4530	942	Lombardy	188
+Lodrino	4572	1028	Lombardy	188
+Lodrone-Darzo	4583	1054	Trentino-Alto Adige	188
+Lograto	4548	1006	Lombardy	188
+Loiano	4427	1133	Emilia-Romagna	188
+Loiri Porto San Paolo	4084	950	Sardinia	188
+Lozza	4578	886	Lombardy	188
+Lozzo Atestino	4529	1160	Veneto	188
+Lozzo di Cadore	4649	1244	Veneto	188
+Lozzolo	4562	832	Piedmont	188
+Lomagna	4567	938	Lombardy	188
+Lomazzo	4570	903	Lombardy	188
+Lomaniga	4570	936	Lombardy	188
+Lombardore	4524	774	Piedmont	188
+Lombriasco	4484	764	Piedmont	188
+Lomello	4512	880	Lombardy	188
+Lona-Lases	4614	1122	Trentino-Alto Adige	188
+Lonate Ceppino	4571	888	Lombardy	188
+Lonate Pozzolo	4559	875	Lombardy	188
+Lonato	4546	1048	Lombardy	188
+Londa	4386	1156	Tuscany	188
+Longa	4568	1164	Veneto	188
+Longara	4457	1130	Emilia-Romagna	188
+Longare	4548	1161	Veneto	188
+Longarone	4627	1230	Veneto	188
+Longastrino	4459	1201	Emilia-Romagna	188
+Longhena	4544	1006	Lombardy	188
+Longi	3803	1475	Sicily	188
+Longiano	4407	1233	Emilia-Romagna	188
+Longobardi	3870	1612	Calabria	188
+Longobucco	3945	1661	Calabria	188
+Longone al Segrino	4581	925	Lombardy	188
+Lonigo	4539	1138	Veneto	188
+Loranze	4544	781	Piedmont	188
+Loreggia	4560	1195	Veneto	188
+Loreggiola	4561	1192	Veneto	188
+Lorenzago di Cadore	4648	1246	Veneto	188
+Loreo	4506	1219	Veneto	188
+Loreto	4344	1361	The Marches	188
+Loreto Aprutino	4243	1398	Abruzzo	188
+Loreto Stazione	4345	1362	The Marches	188
+Loria Bessica	4573	1187	Veneto	188
+Loro Ciuffenna	4359	1163	Tuscany	188
+Loro Piceno	4316	1341	The Marches	188
+Loseto	4104	1685	Apulia	188
+Losine	4598	1032	Lombardy	188
+Losson della Battaglia	4563	1248	Veneto	188
+Lotzorai	3997	966	Sardinia	188
+Lova	4533	1213	Veneto	188
+Lovere	4581	1007	Lombardy	188
+Lovero	4623	1023	Lombardy	188
+Lovoleto	4459	1143	Emilia-Romagna	188
+Lu	4500	849	Piedmont	188
+Lu Bagnu	4090	869	Sardinia	188
+Lubriano	4264	1211	Lazio	188
+Lucca	4384	1050	Tuscany	188
+Lucca Sicula	3758	1331	Sicily	188
+Lucento	4511	766	Piedmont	188
+Lucera	4151	1534	Apulia	188
+Lucignano	4327	1175	Tuscany	188
+Lucino	4578	904	Lombardy	188
+Lucino-Rodano	4548	935	Lombardy	188
+Lucito	4173	1469	Molise	188
+Luco dei Marsi	4196	1347	Abruzzo	188
+Lucoli	4229	1334	Abruzzo	188
+Luco Mugello	4400	1140	Tuscany	188
+Lucrezia	4377	1294	The Marches	188
+Lucugnano	3993	1832	Apulia	188
+Ludovisi	4191	1249	Lazio	188
+Ludriano	4545	993	Lombardy	188
+Lugagnano	4543	1088	Veneto	188
+Lugagnano Val d'Arda	4482	983	Emilia-Romagna	188
+Lughetto	4539	1213	Veneto	188
+Lughignano	4563	1232	Veneto	188
+Lugnano in Teverina	4258	1233	Umbria	188
+Lugo	4442	1191	Emilia-Romagna	188
+Lugo di Vicenza	4575	1153	Veneto	188
+Lugugnana	4573	1296	Veneto	188
+Luino	4600	875	Lombardy	188
+Luisago	4576	904	Lombardy	188
+Luzzana	4572	988	Lombardy	188
+Luzzano	4107	1454	Campania	188
+Luzzara	4496	1069	Emilia-Romagna	188
+Luzzi	3945	1629	Calabria	188
+Lula	4047	949	Sardinia	188
+Lumezzane	4565	1026	Lombardy	188
+Lumellogno	4541	859	Piedmont	188
+Lumignacco	4600	1325	Friuli Venezia Giulia	188
+Lumignano	4546	1159	Veneto	188
+Lunamatrona	3965	890	Sardinia	188
+Lunano	4373	1244	The Marches	188
+Lunetta-Frassino	4516	1082	Lombardy	188
+Lungavilla	4504	908	Lombardy	188
+Lungro	3974	1613	Calabria	188
+Luni Mare	4406	1000	Liguria	188
+Luogosano	4099	1499	Campania	188
+Luogosanto	4105	921	Sardinia	188
+Lupara	4176	1473	Molise	188
+Lurago d'Erba	4575	922	Lombardy	188
+Lurago Marinone	4570	898	Lombardy	188
+Lurano	4557	964	Lombardy	188
+Luras	4094	917	Sardinia	188
+Lurate Caccivio	4577	900	Lombardy	188
+Lusciano	4097	1419	Campania	188
+Luserna	4481	725	Piedmont	188
+Lusia	4510	1167	Veneto	188
+Lusiana	4578	1157	Veneto	188
+Lusiglie	4532	776	Piedmont	188
+Luson	4675	1176	Trentino-Alto Adige	188
+Lusurasco	4489	991	Emilia-Romagna	188
+Lutago	4695	1192	Trentino-Alto Adige	188
+Lutrano	4581	1247	Veneto	188
+Luvinate	4584	877	Lombardy	188
+Maccacari	4514	1113	Veneto	188
+Maccagno	4604	873	Lombardy	188
+Maccarese	4188	1222	Lazio	188
+Maccarese-Stazione	4188	1224	Lazio	188
+Maccaretolo	4472	1143	Emilia-Romagna	188
+Macello	4485	740	Piedmont	188
+Macerata	4330	1345	The Marches	188
+Macerata Campania	4106	1428	Campania	188
+Macerata Feltria	4380	1244	The Marches	188
+Maceratola	4295	1267	Umbria	188
+Macere	4175	1286	Lazio	188
+Macherio	4564	927	Lombardy	188
+Macchia	4065	1498	Campania	188
+Macchia	3951	1642	Calabria	188
+Macchia d'Isernia	4156	1417	Molise	188
+Macchia Valfortore	4159	1491	Molise	188
+Macchie	4306	1207	Umbria	188
+Macine-Borgo Loreto	4349	1309	The Marches	188
+Maclodio	4548	1004	Lombardy	188
+Maccoli-Perrillo	4109	1481	Campania	188
+Macomer	4026	877	Sardinia	188
+Macugnaga	4597	797	Piedmont	188
+Maddalena	4566	868	Lombardy	188
+Maddaloni	4104	1438	Campania	188
+Madignano	4535	972	Lombardy	188
+Madonna	4515	912	Lombardy	188
+Madonna dell'Acqua	4374	1038	Tuscany	188
+Madonna Dell'Albero	4438	1220	Emilia-Romagna	188
+Madonna delle Grazie Iacp	4173	1315	Lazio	188
+Madonna del Pantano	4057	1577	Basilicate	188
+Madonna del Piano	4152	1340	Lazio	188
+Madonna del Pilone	4507	774	Piedmont	188
+Madonna di Campagna	4510	766	Piedmont	188
+Madonna di Campiglio	4623	1083	Trentino-Alto Adige	188
+Madonna di Dossobuono	4541	1093	Veneto	188
+Madonna Pozzo Guacito	4081	1745	Apulia	188
+Madone	4565	955	Lombardy	188
+Madonnina e Cologno	4536	936	Lombardy	188
+Madrano-Canzolino	4608	1122	Trentino-Alto Adige	188
+Madregolo	4479	1022	Emilia-Romagna	188
+Madrigale	4357	1155	Tuscany	188
+Madrisio	4612	1306	Friuli Venezia Giulia	188
+Maenza	4152	1318	Lazio	188
+Maerne	4552	1215	Veneto	188
+Mafalda	4194	1472	Molise	188
+Magazzeno	4061	1486	Campania	188
+Magenta	4546	888	Lombardy	188
+Magherno	4522	933	Lombardy	188
+Maggio	4593	946	Lombardy	188
+Maggio	4444	1150	Emilia-Romagna	188
+Magione	4314	1221	Umbria	188
+Maggiora	4569	842	Piedmont	188
+Magisano	3901	1663	Calabria	188
+Magliano	4034	1806	Apulia	188
+Magliano Alfieri	4477	807	Piedmont	188
+Magliano Alpi	4446	782	Piedmont	188
+Magliano De'Marsi	4209	1336	Abruzzo	188
+Magliano in Toscana	4260	1129	Tuscany	188
+Magliano Romano	4216	1244	Lazio	188
+Magliano Sabina	4237	1249	Lazio	188
+Maglie	4012	1830	Apulia	188
+Magliolo	4419	825	Liguria	188
+Magnacavallo	4501	1118	Lombardy	188
+Magnago	4558	880	Lombardy	188
+Magnano	4006	1605	Basilicate	188
+Magnano in Riviera	4622	1319	Friuli Venezia Giulia	188
+Magno	4571	1020	Lombardy	188
+Magola	3898	1633	Calabria	188
+Magorno	4028	1574	Campania	188
+Magreglio	4592	926	Lombardy	188
+Magre sulla Strada del Vino	4629	1121	Trentino-Alto Adige	188
+Magreta	4460	1080	Emilia-Romagna	188
+Magugnano	4570	1076	Veneto	188
+Maida	3886	1636	Calabria	188
+Maierato	3871	1618	Calabria	188
+Maiori	4065	1464	Campania	188
+Mairago	4525	958	Lombardy	188
+Mairano	4545	1008	Lombardy	188
+Mairano	4536	907	Lombardy	188
+Mairano	4531	936	Lombardy	188
+Majano	4619	1306	Friuli Venezia Giulia	188
+Mazzano	4552	1035	Lombardy	188
+Mazzano Romano	4221	1240	Lazio	188
+Mazara del Vallo	3766	1259	Sicily	188
+Mazara II	3768	1260	Sicily	188
+Mazzarra Sant'Andrea	3809	1514	Sicily	188
+Mazzarino	3730	1421	Sicily	188
+Mazzarrone	3709	1456	Sicily	188
+Mazze	4530	793	Piedmont	188
+Mazzeo	3787	1530	Sicily	188
+Mazzo di Valtellina	4626	1026	Lombardy	188
+Malagnino	4513	1011	Lombardy	188
+Malalbergo	4472	1153	Emilia-Romagna	188
+Malanghero	4520	766	Piedmont	188
+Mallare	4429	830	Liguria	188
+Malavicina	4530	1079	Lombardy	188
+Malche-Santa Croce-Serroni	4071	1491	Campania	188
+Malcesine	4576	1081	Veneto	188
+Male	4635	1091	Trentino-Alto Adige	188
+Malegno	4595	1027	Lombardy	188
+Maleo	4517	976	Lombardy	188
+Malesco	4613	850	Piedmont	188
+Malles Venosta	4669	1055	Trentino-Alto Adige	188
+Maletto	3783	1486	Sicily	188
+Malfa	3858	1484	Sicily	188
+Malgesso	4583	868	Lombardy	188
+Malgrate	4585	938	Lombardy	188
+Malito	3916	1625	Calabria	188
+Malmantile	4375	1107	Tuscany	188
+Malnate	4579	888	Lombardy	188
+Malo	4566	1142	Veneto	188
+Malonno	4612	1032	Lombardy	188
+Maltignano	4283	1369	The Marches	188
+Malvagna	3792	1506	Sicily	188
+Mamiano	4467	1034	Emilia-Romagna	188
+Mamoiada	4021	928	Sardinia	188
+Mammola	3836	1624	Calabria	188
+Manciano	4259	1152	Tuscany	188
+Mandanici	3800	1532	Sicily	188
+Mandas	3966	913	Sardinia	188
+Mandatoriccio	3947	1683	Calabria	188
+Mandela	4203	1292	Lazio	188
+Mandello del Lario	4592	932	Lombardy	188
+Mandorleto	3821	1624	Calabria	188
+Mandrio	4479	1081	Emilia-Romagna	188
+Mandriola-Sant'Agostino	4537	1185	Veneto	188
+Mandrogne	4486	875	Piedmont	188
+Manduria	4040	1764	Apulia	188
+Manera	4567	904	Lombardy	188
+Manerba del Garda	4555	1055	Lombardy	188
+Manerbio	4535	1014	Lombardy	188
+Manesseno	4448	893	Liguria	188
+Manfredonia	4163	1592	Apulia	188
+Mango	4469	815	Piedmont	188
+Mangone	3920	1633	Calabria	188
+Maniace	3788	1480	Sicily	188
+Maniago	4617	1271	Friuli Venezia Giulia	188
+Manzano	4599	1338	Friuli Venezia Giulia	188
+Manziana	4213	1213	Lazio	188
+Manzolino	4460	1110	Emilia-Romagna	188
+Manocalzati	4094	1485	Campania	188
+Manoppello	4226	1406	Abruzzo	188
+Manoppello Scalo	4231	1405	Abruzzo	188
+Mansue	4582	1254	Veneto	188
+Manta	4462	749	Piedmont	188
+Mantegazza	4551	897	Lombardy	188
+Mantello	4615	949	Lombardy	188
+Mantiglia di Ardea	4168	1261	Lazio	188
+Mantignana	4316	1229	Umbria	188
+Mantignano-Ugnano	4378	1117	Tuscany	188
+Mantua	4516	1080	Lombardy	188
+Mappano	4515	771	Piedmont	188
+Mapello	4571	955	Lombardy	188
+Mara	4041	864	Sardinia	188
+Maracalagonis	3929	923	Sardinia	188
+Marradi	4407	1161	Tuscany	188
+Maragnole	4569	1160	Veneto	188
+Marana	4250	1322	Abruzzo	188
+Marane	4206	1395	Abruzzo	188
+Maranello	4453	1087	Emilia-Romagna	188
+Maranza	4681	1166	Trentino-Alto Adige	188
+Marano	4423	1104	Emilia-Romagna	188
+Marano	4546	1212	Veneto	188
+Marano di Napoli	4090	1419	Campania	188
+Marano Equo	4200	1302	Lazio	188
+Marano Lagunare	4576	1317	Friuli Venezia Giulia	188
+Maranola-Trivio	4129	1363	Lazio	188
+Marano Marchesato	3931	1617	Calabria	188
+Marano Principato	3930	1617	Calabria	188
+Marano sul Panaro	4446	1097	Emilia-Romagna	188
+Marano Ticino	4563	863	Piedmont	188
+Marano Vicentino	4570	1143	Veneto	188
+Marrara	4472	1169	Emilia-Romagna	188
+Maratea	4000	1572	Basilicate	188
+Marausa	3794	1251	Sicily	188
+Marcallo	4548	887	Lombardy	188
+Marcaria	4512	1053	Lombardy	188
+Marcellano	4287	1252	Umbria	188
+Marcelli	4349	1363	The Marches	188
+Marcellina	4202	1280	Lazio	188
+Marcellina	3977	1582	Calabria	188
+Marcellinara	3893	1649	Calabria	188
+Marcellise	4546	1111	Veneto	188
+Marcheno	4571	1021	Lombardy	188
+Marchesino-Bovo	4537	1100	Veneto	188
+Marciana Marina	4280	1019	Tuscany	188
+Marcianise	4103	1430	Campania	188
+Marciano	4331	1179	Tuscany	188
+Marciano della Chiana	4330	1179	Tuscany	188
+Marcignago	4525	908	Lombardy	188
+Marcignana	4372	1088	Tuscany	188
+Marchirolo	4595	883	Lombardy	188
+Marco	4584	1101	Trentino-Alto Adige	188
+Marcon-Gaggio-Colmello	4556	1230	Veneto	188
+Marconia	4036	1669	Basilicate	188
+Marco Simone	4196	1265	Lazio	188
+Mardimago	4511	1184	Veneto	188
+Marene	4466	773	Piedmont	188
+Mareno di Piave	4585	1234	Veneto	188
+Marentino	4505	788	Piedmont	188
+Maresso	4569	936	Lombardy	188
+Mareta	4689	1135	Trentino-Alto Adige	188
+Marettimo	3797	1207	Sicily	188
+Margarita	4440	768	Piedmont	188
+Marghera	4545	1222	Veneto	188
+Margherita di Savoia	4137	1615	Apulia	188
+Margine Coperta-Traversagna	4388	1076	Tuscany	188
+Marginone	4384	1069	Tuscany	188
+Mariana Mantovana	4519	1049	Lombardy	188
+Mariano Comense	4570	918	Lombardy	188
+Mariano del Friuli	4592	1346	Friuli Venezia Giulia	188
+Marianopoli	3760	1392	Sicily	188
+Mariglianella	4093	1444	Campania	188
+Marigliano	4092	1446	Campania	188
+Marina	3994	1661	Calabria	188
+Marina	4003	1660	Calabria	188
+Marina	3916	1607	Calabria	188
+Marina	3946	1598	Calabria	188
+Marina di Altidona	4311	1383	The Marches	188
+Marina di Andora	4395	815	Liguria	188
+Marina di Ardea-Tor San Lorenzo	4155	1254	Lazio	188
+Marina di Camerota	4000	1537	Campania	188
+Marina di Campo	4274	1023	Tuscany	188
+Marina di Carrara	4404	1004	Tuscany	188
+Marina di Caronia	3804	1444	Sicily	188
+Marina di Casal Velino	4018	1512	Campania	188
+Marina di Cerveteri	4198	1205	Lazio	188
+Marina di Davoli	3866	1655	Calabria	188
+Marina di Fuscaldo	3942	1601	Calabria	188
+Marina di Ginosa	4043	1688	Apulia	188
+Marina di Gioiosa Ionica	3830	1633	Calabria	188
+Marina di Grosseto	4272	1098	Tuscany	188
+Marina di Mancaversa	3997	1802	Apulia	188
+Marina di Massa	4400	1011	Tuscany	188
+Marina di Modica	3672	1478	Sicily	188
+Marina di Montemarciano	4365	1334	The Marches	188
+Marina di Pisa	4367	1027	Tuscany	188
+Marina di Ragusa	3679	1455	Sicily	188
+Marina di Ravenna	4449	1228	Emilia-Romagna	188
+Marina di San Lorenzo	3792	1583	Calabria	188
+Marina di Santa Maria del Cedro	3975	1581	Calabria	188
+Marina di Sant'Ilario dello Ionio	3820	1623	Calabria	188
+Marina di San Vito	4231	1445	Abruzzo	188
+Marina di Schiavonea	3965	1653	Calabria	188
+Marina di Vasto	4209	1473	Abruzzo	188
+Marina Palmense	4315	1381	The Marches	188
+Marina Romea	4451	1227	Emilia-Romagna	188
+Marina San Nicola	4193	1212	Lazio	188
+Marinella	3759	1284	Sicily	188
+Marinella	3893	1622	Calabria	188
+Marineo	3795	1342	Sicily	188
+Marino	4177	1266	Lazio	188
+Mariotto	4105	1656	Apulia	188
+Marischio	4334	1287	The Marches	188
+Maristella	4515	1005	Lombardy	188
+Marittima	4000	1840	Apulia	188
+Marzabotto	4434	1121	Emilia-Romagna	188
+Marzanello	4131	1412	Campania	188
+Marzano	4132	1405	Campania	188
+Marzano	4525	930	Lombardy	188
+Marzano di Nola	4090	1458	Campania	188
+Marzi	3917	1631	Calabria	188
+Marzolara	4463	1017	Emilia-Romagna	188
+Marlengo	4665	1115	Trentino-Alto Adige	188
+Marmentino	4575	1028	Lombardy	188
+Marmirolo	4522	1076	Lombardy	188
+Marmore	4255	1271	Umbria	188
+Marmorta	4462	1172	Emilia-Romagna	188
+Marnate	4563	891	Lombardy	188
+Marne	4562	956	Lombardy	188
+Marocchi	4494	782	Piedmont	188
+Marocco	4554	1223	Veneto	188
+Marola	4554	1163	Veneto	188
+Marone	4574	1010	Lombardy	188
+Maropati	3844	1610	Calabria	188
+Marostica	4575	1166	Veneto	188
+Marotta	4376	1315	The Marches	188
+Marsala	3780	1244	Sicily	188
+Marsciano	4292	1235	Umbria	188
+Marsia	4286	1348	The Marches	188
+Marsico Nuovo	4042	1573	Basilicate	188
+Marsicovetere	4038	1583	Basilicate	188
+Marsure	4609	1260	Friuli Venezia Giulia	188
+Marta	4253	1192	Lazio	188
+Martano	4020	1830	Apulia	188
+Martellago	4554	1216	Veneto	188
+Martelletto	3889	1653	Calabria	188
+Martelli-Laganosa	3868	1654	Calabria	188
+Marter	4603	1139	Trentino-Alto Adige	188
+Marti	4365	1074	Tuscany	188
+Martignacco	4609	1314	Friuli Venezia Giulia	188
+Martignana di Po	4501	1038	Lombardy	188
+Martignano	4024	1826	Apulia	188
+Martina Franca	4070	1734	Apulia	188
+Martinengo	4557	977	Lombardy	188
+Martiniana Po	4463	736	Piedmont	188
+Martinsicuro	4288	1391	Abruzzo	188
+Martirano	3908	1625	Calabria	188
+Martirano Lombardo	3907	1623	Calabria	188
+Martiri di Pizzocalvo	4445	1140	Emilia-Romagna	188
+Martis	4078	881	Sardinia	188
+Martone	3835	1629	Calabria	188
+Marrubiu	3975	864	Sardinia	188
+Marudo	4525	938	Lombardy	188
+Maruggio	4032	1757	Apulia	188
+Mas	4615	1213	Veneto	188
+Massa	3998	1575	Basilicate	188
+Massa	4404	1014	Tuscany	188
+Massa	4319	1293	The Marches	188
+Massa d'Albe-Corona	4211	1339	Abruzzo	188
+Massa di Somma	4085	1438	Campania	188
+Massa Fermana	4315	1348	The Marches	188
+Massa Finalese	4485	1121	Emilia-Romagna	188
+Massa Fiscaglia	4481	1201	Emilia-Romagna	188
+Massafra	4059	1712	Apulia	188
+Masainas	3905	863	Sardinia	188
+Massalengo-Motta Vigana	4526	949	Lombardy	188
+Massa Lombarda	4445	1182	Emilia-Romagna	188
+Massa Lubrense	4061	1437	Campania	188
+Massa Marittima	4305	1089	Tuscany	188
+Massa Martana	4277	1253	Umbria	188
+Massanzago-Ca' Baglioni-San Dono	4556	1201	Veneto	188
+Masano	4551	968	Lombardy	188
+Massarosa	4387	1034	Tuscany	188
+Masate	4557	946	Lombardy	188
+Mascali	3776	1520	Sicily	188
+Mascalucia	3757	1505	Sicily	188
+Maschito	4091	1583	Basilicate	188
+Masella	3797	1575	Calabria	188
+Massenzatico	4473	1070	Emilia-Romagna	188
+Maser	4581	1198	Veneto	188
+Masera	4614	833	Piedmont	188
+Maserada sul Piave	4575	1232	Veneto	188
+Masera di Padova	4532	1187	Veneto	188
+Masserano	4560	822	Piedmont	188
+Masseria Seminario	4039	1817	Apulia	188
+Masseria Vecchia Ovest	4089	1407	Campania	188
+Masserini	4580	983	Lombardy	188
+Masero	4423	997	Tuscany	188
+Masi	4511	1149	Veneto	188
+Masi di Cavalese	4628	1148	Trentino-Alto Adige	188
+Masiera	4446	1197	Emilia-Romagna	188
+Massina	4564	897	Lombardy	188
+Massino Visconti	4582	854	Piedmont	188
+Masio	4487	841	Piedmont	188
+Masi-Torello	4479	1180	Emilia-Romagna	188
+Maslianico	4584	905	Lombardy	188
+Masone	4450	872	Liguria	188
+Mason Vicentino	4572	1161	Veneto	188
+Masullas	3970	878	Sardinia	188
+Mattarello	4601	1113	Trentino-Alto Adige	188
+Matelica	4326	1301	The Marches	188
+Matera	4067	1660	Basilicate	188
+Materdomini	4066	1796	Apulia	188
+Materdomini	4082	1524	Campania	188
+Mathi	4526	754	Piedmont	188
+Mattie	4512	712	Piedmont	188
+Mattinata	4171	1605	Apulia	188
+Mattine	4039	1502	Campania	188
+Matinella	4050	1507	Campania	188
+Matino	4003	1814	Apulia	188
+Matzaccara	3913	845	Sardinia	188
+Matraia	4391	1057	Tuscany	188
+Matrice	4162	1471	Molise	188
+Maugeri	3759	1512	Sicily	188
+Meana di Susa	4512	706	Piedmont	188
+Meana Sardo	3994	907	Sardinia	188
+Meano	4610	1206	Veneto	188
+Meano	4612	1112	Trentino-Alto Adige	188
+Meda	4566	915	Lombardy	188
+Mede	4510	874	Lombardy	188
+Medea	4592	1342	Friuli Venezia Giulia	188
+Medesano	4476	1014	Emilia-Romagna	188
+Medeuzza	4594	1340	Friuli Venezia Giulia	188
+Medicina-Buda	4448	1164	Emilia-Romagna	188
+Mediglia	4540	933	Lombardy	188
+Medolla	4485	1107	Emilia-Romagna	188
+Medolago	4567	950	Lombardy	188
+Medole	4533	1051	Lombardy	188
+Meduna di Livenza	4582	1263	Veneto	188
+Meduno	4622	1280	Friuli Venezia Giulia	188
+Megliadino San Fidenzio	4522	1152	Veneto	188
+Megliadino San Vitale	4520	1152	Veneto	188
+Meina	4579	854	Piedmont	188
+Mezzago	4563	944	Lombardy	188
+Mezzana	4632	1080	Trentino-Alto Adige	188
+Mezzana Bigli	4506	885	Lombardy	188
+Mezzana Mortigliengo	4563	819	Piedmont	188
+Mezzane	4535	1040	Lombardy	188
+Mezzane di Sotto	4548	1113	Veneto	188
+Mezzanego	4438	938	Liguria	188
+Mejaniga	4546	1191	Veneto	188
+Mezzanino	4512	920	Lombardy	188
+Mezzano	4615	1181	Trentino-Alto Adige	188
+Mezzano	4447	1209	Emilia-Romagna	188
+Mezzano Inferiore	4491	1046	Emilia-Romagna	188
+Mezzano Superiore	4493	1042	Emilia-Romagna	188
+Mezzate	4544	929	Lombardy	188
+Mezzavia	4532	1181	Veneto	188
+Mezzegra	4598	921	Lombardy	188
+Mezzenile	4529	740	Piedmont	188
+Mezzocorona	4621	1112	Trentino-Alto Adige	188
+Mezzogoro	4490	1210	Emilia-Romagna	188
+Mezzojuso	3787	1347	Sicily	188
+Mezzolara	4459	1156	Emilia-Romagna	188
+Mezzolombardo	4621	1110	Trentino-Alto Adige	188
+Mezzomerico	4562	861	Piedmont	188
+Mel	4606	1209	Veneto	188
+Melara	4506	1120	Veneto	188
+Meldola	4413	1206	Emilia-Romagna	188
+Mele	4445	875	Liguria	188
+Meledo	4544	1142	Veneto	188
+Melegnano	4536	932	Lombardy	188
+Melendugno	4027	1834	Apulia	188
+Meleto	4357	1147	Tuscany	188
+Meletole	4485	1058	Emilia-Romagna	188
+Melfi	4100	1566	Basilicate	188
+Melicucca	3854	1616	Calabria	188
+Melicucca	3830	1588	Calabria	188
+Melicucco	3843	1606	Calabria	188
+Melizzano	4116	1451	Campania	188
+Melilli	3718	1513	Sicily	188
+Melissa	3931	1703	Calabria	188
+Melissano	3997	1812	Apulia	188
+Melito di Napoli	4092	1423	Campania	188
+Melito di Porto Salvo	3793	1575	Calabria	188
+Melito Irpino	4110	1505	Campania	188
+Melzo	4550	942	Lombardy	188
+Mello	4615	955	Lombardy	188
+Melpignano	4016	1829	Apulia	188
+Mels	4618	1311	Friuli Venezia Giulia	188
+Mena	4509	1143	Veneto	188
+Menaggio	4602	924	Lombardy	188
+Mendicino	3926	1619	Calabria	188
+Menfi	3760	1297	Sicily	188
+Mentana	4204	1264	Lazio	188
+Meolo	4562	1245	Veneto	188
+Merano	4667	1116	Trentino-Alto Adige	188
+Merate	4569	942	Lombardy	188
+Mercallo	4575	867	Lombardy	188
+Mercatale	4378	1248	The Marches	188
+Mercatale	4364	1123	Tuscany	188
+Mercatale	4439	1143	Emilia-Romagna	188
+Mercatale-San Quirico	4404	1115	Tuscany	188
+Mercatello sul Metauro	4365	1234	The Marches	188
+Mercatino Conca	4387	1249	The Marches	188
+Mercato	4072	1494	Campania	188
+Mercato	4085	1427	Campania	188
+Mercato San Severino	4078	1475	Campania	188
+Mercato Saraceno	4396	1220	Emilia-Romagna	188
+Mercenasco	4536	788	Piedmont	188
+Mercogliano	4092	1474	Campania	188
+Mereto di Tomba	4605	1304	Friuli Venezia Giulia	188
+Mergozzo	4596	845	Piedmont	188
+Meri	3817	1525	Sicily	188
+Merine	4033	1822	Apulia	188
+Merlara	4517	1145	Veneto	188
+Merlino	4543	943	Lombardy	188
+Merone	4579	924	Lombardy	188
+Mesagne	4056	1781	Apulia	188
+Mescolino-Minelle	4596	1236	Veneto	188
+Mese	4630	938	Lombardy	188
+Mesenzana	4595	876	Lombardy	188
+Mesero	4550	886	Lombardy	188
+Messignadi	3830	1600	Calabria	188
+Messina	3819	1555	Sicily	188
+Mesola	4492	1223	Emilia-Romagna	188
+Mesoraca	3908	1679	Calabria	188
+Mestre	4549	1225	Veneto	188
+Mestrino	4544	1176	Veneto	188
+Meta	4064	1442	Campania	188
+Metaponto	4037	1681	Basilicate	188
+Metato	4377	1037	Tuscany	188
+Miagliano	4561	804	Piedmont	188
+Miane	4594	1209	Veneto	188
+Miano	4089	1425	Campania	188
+Michellorie	4529	1131	Veneto	188
+Miggiano	3996	1831	Apulia	188
+Miglianico	4236	1429	Abruzzo	188
+Migliarina	4481	1084	Emilia-Romagna	188
+Migliarino	4477	1193	Emilia-Romagna	188
+Migliarino	4377	1034	Tuscany	188
+Migliaro	4480	1197	Emilia-Romagna	188
+Miglierina	3895	1647	Calabria	188
+Miglionico	4057	1650	Basilicate	188
+Mignagola	4569	1232	Veneto	188
+Mignanego	4453	891	Liguria	188
+Mignano Monte Lungo	4141	1399	Campania	188
+Mignete	4539	943	Lombardy	188
+Mizzole	4548	1106	Veneto	188
+Milazzo	3822	1524	Sicily	188
+Milan	4546	919	Lombardy	188
+Milanere	4510	743	Piedmont	188
+Milano Due	4550	927	Lombardy	188
+Milano Marittima	4427	1235	Emilia-Romagna	188
+Milena	3747	1374	Sicily	188
+Millepini	4547	934	Lombardy	188
+Millesimo	4437	820	Liguria	188
+Mileto	3861	1607	Calabria	188
+Milis	4005	864	Sardinia	188
+Mili San Pietro	3813	1549	Sicily	188
+Militello in Val di Catania	3728	1479	Sicily	188
+Militello Rosmarino	3805	1468	Sicily	188
+Milzano	4527	1020	Lombardy	188
+Milo	3772	1512	Sicily	188
+Mimosa-Poggio Verde-Nuova Comunita	4154	1467	Molise	188
+Mineo	3726	1469	Sicily	188
+Minerbe	4523	1135	Veneto	188
+Minerbio	4462	1147	Emilia-Romagna	188
+Minervino di Lecce	4009	1842	Apulia	188
+Minervino Murge	4108	1608	Apulia	188
+Minori	4065	1463	Campania	188
+Minturno	4126	1375	Lazio	188
+Miola di Pine	4613	1125	Trentino-Alto Adige	188
+Mirabella	4569	1157	Veneto	188
+Mirabella Eclano	4104	1500	Campania	188
+Mirabella Imbaccari	3733	1445	Sicily	188
+Mirabello	4482	1146	Emilia-Romagna	188
+Mirabello	4515	961	Lombardy	188
+Mirabello Monferrato	4503	852	Piedmont	188
+Mirabello Sannitico	4152	1467	Molise	188
+Miradolo	4487	730	Piedmont	188
+Miradolo Terme	4517	944	Lombardy	188
+Mirafiori Nord	4504	763	Piedmont	188
+Mirafiori Sud	4502	762	Piedmont	188
+Miranda	4164	1425	Molise	188
+Mirandola	4489	1107	Emilia-Romagna	188
+Mirano	4549	1211	Veneto	188
+Mira Taglio	4543	1213	Veneto	188
+Mirto	3960	1677	Calabria	188
+Mirto	3808	1475	Sicily	188
+Mis	4615	1209	Veneto	188
+Missaglia	4571	933	Lombardy	188
+Missanello	4028	1617	Basilicate	188
+Misano Adriatico	4398	1270	Emilia-Romagna	188
+Misano di Gera d'Adda	4547	962	Lombardy	188
+Misano Monte	4396	1265	Emilia-Romagna	188
+Misciano	4082	1479	Campania	188
+Misilmeri	3803	1345	Sicily	188
+Misinto	4566	908	Lombardy	188
+Misterbianco	3752	1501	Sicily	188
+Mistretta	3793	1436	Sicily	188
+Moconesi	4442	921	Liguria	188
+Modena	4465	1093	Emilia-Romagna	188
+Modica	3686	1476	Sicily	188
+Modigliana	4416	1179	Emilia-Romagna	188
+Modugno	4108	1678	Apulia	188
+Moena	4638	1166	Trentino-Alto Adige	188
+Moggio di Sotto	4641	1320	Friuli Venezia Giulia	188
+Moggio Udinese	4641	1320	Friuli Venezia Giulia	188
+Moglia	4501	1127	Lombardy	188
+Moglia	4494	1091	Lombardy	188
+Mogliano	4319	1349	The Marches	188
+Mogliano Veneto	4556	1224	Veneto	188
+Mogoro	3968	878	Sardinia	188
+Moiano	4108	1454	Campania	188
+Moiano	4065	1447	Campania	188
+Moiano	4301	1202	Umbria	188
+Moie	4350	1313	The Marches	188
+Moimacco	4609	1337	Friuli Venezia Giulia	188
+Moio Alcantara	3790	1505	Sicily	188
+Moio della Civitella-Pellare	4025	1527	Campania	188
+Moirago	4537	914	Lombardy	188
+Mozzagrogna	4221	1444	Abruzzo	188
+Mozzanica	4548	969	Lombardy	188
+Mozzano	4283	1351	The Marches	188
+Mozzate	4567	896	Lombardy	188
+Mozzecane	4531	1082	Veneto	188
+Mozzo	4570	961	Lombardy	188
+Mola di Bari	4106	1709	Apulia	188
+Molare	4462	860	Piedmont	188
+Mole Bisleti	4168	1338	Lazio	188

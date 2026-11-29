@@ -1,0 +1,4193 @@
+Madavilagam	1257	7923	3869	7
+Madavilagam	1234	7939	2732	10
+Madavilagam	1220	7955	299	12
+Madavilagam	1285	7985	42	8
+Madavilai	840	7801	203	4
+Madavilavur	818	7735	6411	1
+Madayanaippatti	1064	7865	5458	8
+Madayanakovilpudur	1154	7751	3729	2
+Madayattur	1270	8015	272	5
+Madehalli	1221	7806	1168	1
+Mademangalam	1207	7815	5045	4
+Madepalli	1255	7834	3550	2
+Madesampalaiyam	1117	7800	1163	3
+Madevi	1129	7887	1091	7
+Madianallur	1044	7874	3789	5
+Madichakli	1238	7782	3014	16
+Madiga Agraharam	1267	7785	1611	6
+Madigai	1072	7921	5350	6
+Madigapalaiyam	1253	7779	3014	1
+Madigapalaiyam	1273	7782	2547	2
+Madigapalayam	1263	7779	2156	8
+Madigeraotottam	1081	7924	5348	5
+Maddigonapalaiyam	1215	7817	2956	2
+Madimaikandigai	1337	8022	1015	4
+Madimangalam	1243	7901	1021	15
+Madimangalamvada	1258	7919	3869	6
+Madinayanpalli	1260	7822	5043	8
+Madipakkam	1296	8020			t
+Madippakkam	1268	7961	5081	7
+madippakkama	1296	8020			aMadipakkam
+ma di pa ka mu	1296	8020			aMadipakkam
+Maddippanandal	974	7892	1424	9
+Maddippatti	1090	7834	6397	6
+Madireddipatti	1081	7802	3767	13
+Madirimangalam	1088	7967	1405	7
+Madirimangalam	1196	7954	71	6
+Madirimangalam	1106	7954	1887	2
+Madirvelur	1130	7967	5509	10
+Maditerai	1141	7677	27	5
+Madittur	1108	7688	5102	2
+Madivalam	1279	7798	5042	13
+Madivalam	1278	7783	5042	4
+Madiyampatti	1164	7798	5304	2
+Madiyampatti	1150	7805	1717	2
+Madiyani	1032	7861	1018	9
+Madiyanur	1168	7934	2049	6
+Madiyur	1327	8023	1569	3
+Madkhavaram	1315	8023			aMadhavaram
+Madnayakkampatti	1178	7794	1409	6
+Madras Chetput	1307	8024			aChetput
+Madttuppalaiyam	1077	7749	2964	6
+ma du ka lai	1091	7696			aMadukkarai
+Madukkampalaiyam	1079	7755	5445	5
+Madukarai	1247	7989	1785	5
+Madukkarai	1091	7696			t
+Madukkarai	1187	7961	122	6
+Madukarampatti	1048	7850	2520	14
+Madukkarampatti	1021	7819	1358	5
+Madukkur	1048	7940			t
+ma du la wo ye er	1307	8016			aMaduravoyal
+Madumarichchan	976	7858	1672	6
+Maddur	1324	7957	266	9
+Madur	1274	7985	42	6
+Madur	1243	7975	3935	8
+Madur	1036	7808	6466	8
+Madur	1174	7902	215	6
+Madura	992	7812			aMadurai
+madhuraboyala	1307	8016			aMaduravoyal
+Madurai	992	7812			t
+Madurai	1264	7948	257	7
+Madurai	1253	7982	1785	7
+Maduraipakkam	1200	7961	74	8
+Maduraiperumattur	1254	7930	2993	7
+Maduraivayal	1306	8017			t
+Maduraj	992	7812			aMadurai
+Maduramangalam	1295	7982	5082	7
+Madurampatti	1053	7764	3713	13
+Madurampattu	1206	7918	83	9
+Maduranatakanallur	1140	7959	4301	7
+Madurantakam	1251	7988			t
+Madurapuram	1315	7947	5061	4
+Madurapuri	920	7762	259	8
+Madurapuri	999	7758	3802	5
+Madurapuri	1113	7859	4173	2
+Maduravalli	1148	7921	1097	10
+Maduravasal	1329	8008	999	8
+Maduravoyal	1307	8016			t
+Madurpatti	1060	7856	67	1
+Maduvankarai	1146	7973	5534	4
+Madvinkovilpatti	938	7772	4947	9
+Magadi	1253	7783	3014	4
+Magadur	981	7869	1672	7
+Magalikavundanpatti	1051	7848	1702	13
+Magalippatti	1101	7828	4172	6
+Maganipattu	1294	7948	2165	4
+Maganiyam	1292	8000	4040	4
+Maganurpatti	1233	7859	1904	8
+Magaral	1320	8005	4057	5
+Magaral	1272	7976	5078	10
+Magarandai	972	7866	1672	6
+Magarur	1160	7903	215	16
+Maggikarai	1152	7646	2681	2
+Magilambadi	1093	7878	6434	5
+Magilampupuram	879	7796	5434	9
+Magilankottai	1034	7936	3736	2
+Magilippatti	1094	7832	4177	5
+Magitchaipuram	837	7763	139	2
+Mahabalipur	1262	8019			aMahabalipuram
+Mahabalipuram	1262	8019			t
+Mahadanam	1071	7978	6378	6
+Mahadanapuram	811	7754	2246	2
+Mahadanapuram	1095	7830	4177	2
+Mahadevagollahalli	1240	7834	5046	8
+Mahadevakudiyiruppu	824	7758	5427	4
+Mahadevapuram	1280	7800	5042	15
+Mahadevarayapuram	810	7755	2246	1
+Mahadeverpatti	925	7764	259	4
+Mahadevi	1115	7840	1578	6
+Mahadevimangalam	1253	7941	1090	5
+Mahadevimangalam	1231	7941	2732	6
+Mahadevimangalam	1297	7980	5065	7
+Mahadevpattanam	1060	7941	1645	9
+Mahadupatti	1053	7868	2520	6
+Mahajanakkudi	1099	7946	256	1
+Mahajanambakkam	1269	7965	2873	9
+Mahalingapuram	1117	7908	3763	3
+Mahalingaswami Kovil	973	7765	6441	11
+Mahalippatti	1050	7848	1702	13
+Mahamayipuram	1024	7877	2271	8
+Mahammayitirumani	1239	7945	2996	6
+Mahanandavayal	990	7877	2992	8
+Mahankalipuram	1315	7936	5060	4
+Mahapalipuram	1262	8019			aMahabalipuram
+Maharajagadai	1263	7825	5043	12
+Maharaja Kalattuppatti	1066	7866	5458	7
+Maharajanapura	1176	7702	3223	20
+Maharajapuram	1106	7940	5340	1
+Maharajapuram	1053	7946	1787	9
+Maharajapuram	1092	7918	3710	2
+Maharajapuram	1094	7966	5351	2
+Maharajapuram	966	7766	6441	4
+Maharajapuram	813	7754	5433	2
+Maharajapuram	1022	7829	1358	7
+Maharajapuram	1087	7900	285	6
+Maharajapuram	922	7814	1001	8
+Maharajapuram	1194	7952	71	3
+Maharajapuram	1105	7951	3925	5
+Maharajapuram	1111	7961	1593	5
+Maharajapuram	1129	7977	510	7
+Maharajapuram Kilpadi	1049	7971	265	10
+Mahendramangalam	1241	7806	1628	7
+Mahendramangalam	1097	7835	4172	3
+Mahendrapalli	1136	7979	3790	8
+Mahendravadi	1299	7954	1190	8
+Mahendravadi	912	7764	2289	8
+Mahimalai	1082	7932	3821	2
+Mahimandalam	1307	7923	893	6
+Mahipalanpatti	1018	7857	1320	6
+Maidanpatti	992	7817	5474	2
+Maikkudi	979	7802	280	6
+Mailadi	1091	7840	1927	3
+Mailadikudiyiruppu	1033	7895	3881	5
+Mailai	1271	8011	2200	2
+Mailam	1212	7963	299	13
+Mailampatti	1108	7706	5210	3
+Mailampatti	1153	7776	5309	1
+Mailampatti	1073	7824	5440	12
+Mailampatti	1007	7852	1320	16
+Mailampatti	1176	7801	1260	4
+Mailangudi	1071	7972	2055	6
+Mailanguppam	1174	7939	2049	13
+Mailankonpatti	1051	7912	2224	6
+Mailankonvidudi	1050	7912	2224	5
+Mailankundu	995	7820	5469	2
+Mailapatti	1039	7875	6415	5
+Mailappatti	1180	7823	9	3
+Mailappur	1029	7852	1018	2
+Mailappur	1038	7791	5499	5
+Mailapur	1325	7991	143	9
+Mailapur	1062	7834	1702	9
+Mailarapalli	1259	7848	5047	3
+Maileripalaiyam	1087	7702	5223	3
+Mailerippatti	1143	7786	4191	5
+Maili	956	7824	5490	15
+Mailore	1003	7834			aMelur
+Mailrangam	1087	7776	1514	10
+Mainalai	1140	7675	5093	3
+Maipparai	924	7773	259	6
+Maisettisattiram	1347	8012	4693	3
+Maivadi	1060	7732	5333	4
+Maiyanur	1162	7800	5304	1
+Maiyanur	1188	7901	3891	10
+Maiyanuttuppatti	977	7772	1092	8
+Maiyilampalaiyam	1128	7746	5256	1
+Maiyur	1267	7986	3178	13
+Maiyur	1267	7994	3178	5
+Maiyur	841	7799	203	4
+Majaiyappanallur	1095	7942	5345	2
+Majara	1260	7917	3869	7
+Majaragollappatti	1167	7807	5022	1
+Majaranallapillaipatti	901	7764	2158	16
+Mazith Gollapalli	1245	7831	2164	10
+Majnalai	1129	7667	5091	3
+Makhabalipuram	1262	8019			aMahabalipuram
+Makkakattanvalavu	1168	7791	5301	2
+Makalgannur	1253	7782	3014	4
+Makalikkudi	1092	7875	6434	1
+Makalippatti	1077	7837	5442	18
+Makkalpudur	1133	7814	5553	9
+Makkalpudur	1152	7757	5277	6
+Makkallur	1160	7764	5276	4
+Makamambapuram	1309	7936	567	7
+Makamapalaiyam	1174	7741	5248	26
+Makkampatti	1067	7781	1210	9
+Makkanankombai	1145	7729	5251	3
+Makkanur	1162	7781	5305	4
+Makarantanapalaiyam	1105	7762	2260	8
+Makkaykulam	1112	7903	3763	6
+Makkinampatti	1064	7703			aMakkinayakkinpatti
+Makkinayakkanpatti	1047	7786	5497	7
+Makkinayakkinpatti	1064	7703			t
+Malachchipudur	1093	7798	5436	10
+Malachchiyurnattam	1086	7785	3767	11
+Maladaipattu	1182	7872	4943	13
+Maladipalaiyam	1281	7890	1264	5
+Malagalakki	1283	7808	3597	21
+Malagere	1255	7793	2156	10
+Malagiri	1260	7776	3014	9
+Mallagunta	1263	7852	5047	5
+Mallahalli	1226	7763	1096	32
+Malai Erudikavundanpatti	1057	7841	1702	5
+Malaikkadal	1114	7879	5570	11
+Malaikadipatti	1045	7837	5443	9
+Malaikattuppudur	1093	7757	2260	9
+Malaikkovil	1109	7724	5267	4
+Malaikoviltottipalaiyam	1123	7748	78	3
+Malaikkudippatti	1055	7858	2520	6
+Malaikkudippatti	1021	7872	2271	7
+Malaikulanthampatti	1053	7847	1702	10
+Malailingapuram	1032	7871	6415	13
+Malaimachchampatti	1091	7700			t
+Malaimutti	1060	7867	2520	11
+Malaipalaiyam	1213	7962	299	12
+Malaipalaiyam	1253	7989	2198	1
+Malaipalaiyam	1098	7787	6408	9
+Malaippalaiyam	1102	7762	2260	6
+Malaippalaiyam	1094	7796	5436	12
+Malaipatti	953	7763	432	2
+Malaipatti	948	7801	6383	7
+Malaipatti	997	7775	152	5
+Malaippatti	894	7789	2158	13
+Malaippatti	1087	7800	5436	12
+Malaippatti	1092	7824	6397	5
+Malaippatti	1053	7811	2855	6
+Malaippatti	1072	7819	5440	6
+Malaippatti	1040	7810	137	5
+Malaippatti	1035	7801	6466	1
+Malaippatti	1005	7813	3883	4
+Malaippatti	1020	7812	1228	11
+Malaippatti	1065	7826	5440	17
+Malaippatti	1059	7833	1702	11
+Malaippatti	1001	7758	3802	4
+Malaippatti	959	7837	1146	9
+Mallaippatti	1066	7790	1210	7
+Malaipattu	1292	8001	4040	5
+Malaipperumalagaram	1182	7969	1329	5
+Malaitirupattur	1233	7869	3177	11
+Malaiuranipatti	947	7771	432	9
+Malaivaiyavur	1259	7989	2198	7
+Malaivapalaiyam	1129	7733	1425	7
+Malaiyadikurichi	920	7743	102	5
+Malaiyadipalaiyam	1083	7719	1082	12
+Malaiyadipatti	927	7759	3105	9
+Malaiyadipatti	927	7759	3105	9
+Malaiyadippatti	1177	7792	1409	4
+Malaiyadippatti	1058	7838	1702	6
+Malaiyadippatti	1028	7862	1018	9
+Malaiyadippatti	1065	7889	993	6
+Malaiyadi Pudugramam	860	7764	5426	9
+Malaiyadippudur	1151	7730	5248	3
+Malaiyadippudur	845	7756	283	2
+Malaiyadivaram	1088	7839	1927	7
+Malaiyakavundanpalaiyam	1074	7700	5325	4
+Mallaiyakavundanpatti	1049	7742	5334	5
+Malaiyakavundanpudur	1075	7797	3767	7
+Mallaiyakkayundankottai	1006	7771	3802	12
+Malaiyakottai	990	7887	2992	8
+Malaiyalangarapuram	1009	7830	5446	3
+Malaiyalappatti	1154	7833	5567	8
+Malaiyalappatti	1146	7840	365	10
+Malaiyambattu	1185	7938	258	2
+Malaiyampalaiyam	1102	7733	5273	5
+Malaiyampalaiyam	1134	7781	5315	6
+Malaiyampalaiyam	1078	7775	1514	4
+Malaiyampalaiyam	1095	7784	6408	13
+Malaiyampalaiyam	1106	7804	5559	2
+Malaiyampalaiyam	1084	7782	3767	12
+Malaiyampatti	1150	7826	5567	2
+Malaiyampattu	1265	7925	3770	4
+Malaiyampm	1169	7788	2463	1
+Malaiyanattam	1055	7907	2224	13
+Malaiyanattampatti	996	7821	5469	2
+Malaiyandahalli	1243	7823	2164	2
+Malaiyandipattanam	1053	7698	4190	1
+Malaiyandipattanam	1065	7713	5328	11
+Malaiyandipattanam	1062	7706	5328	4
+Malaiyandipattanam	1062	7734	1804	7
+Malaiyandipattanam	1055	7725	197	4
+Malaiyandipatti	1089	7785	3767	14
+Malaiyandippatti	1084	7837	1927	11
+Malaiyandippatti	1063	7835	1702	9
+Malaiyandipuram	1045	7778	5497	3
+Malaiyandipuram	999	7758	3802	5
+Malaiyandipuram	977	7770	2863	10
+Malaiyandivalasu	1055	7729	5333	5
+Malaiyankulam	915	7760	700	7
+Malaiyankulam	865	7749	2297	5
+Malaiyantavu	1006	7887	4226	5
+Malaiyanteru	1046	7914	2224	1
+Malaiyanur	1169	7921	2049	8
+Malaiyanur	1151	7899	5495	14
+Malaiyanurchekkadi	1209	7877	3177	25
+Malaiyapadi	1238	7924	2993	14
+Malaiyapalaiyam	1109	7724	5267	4
+Malaiyappatti	1067	7898	120	11
+Malaiyapattu	1302	7903	5054	9
+Malaiyapuram	1082	7929	3821	4
+Malaiyapuram	1091	7919	3710	1
+Mallaiyapuram	1001	7767	3802	6
+Malaiyattangudi	1014	7874	2271	6
+Malaiyattapalaiyam	1104	7775	1480	2
+Malaiyur	1249	7946	2996	7
+Malaiyur	1277	7936	2306	6
+Malaiyur	1255	7959	115	6
+Malaiyur	1031	7823	4275	8
+Malaiyur	1017	7816	1228	9
+Malaiyur	1098	7799	5436	9
+Mallakkalambadi	1182	7774	5310	3
+Malakkallipalaiyam	1117	7715	5204	4
+Malakandan	993	7867	1357	14
+Malakanpalli	1264	7796	2156	12
+Malakkanur	1171	7804	1260	3
+Malakatimmanahalli	1237	7817	2164	7
+Mallakottai	1005	7846	1583	14
+Malakkovil	1094	7787	6408	14
+Malakkudi	1026	7891	3764	3
+Mallakulam	863	7771	5426	10
+Mallakuppam	1266	7855	6409	7
+Mallal	933	7871	1	14
+Mallal	933	7871	895	14
+Malamanjanur	1213	7887	3177	22
+Malamanur	1182	7792	4224	3
+Malamarathur	1258	7891	3882	17
+Malamatti	1232	7792	1628	12
+Mallamooppampatti	1167	7809			aChittanur
+Mallampalaiyam	1103	7814	1555	3
+Mallampalaiyam	1107	7819	1555	6
+Malampatti	1037	7829	5443	12
+Malampatti	1019	7838	4169	4
+Malampatti	1007	7844	1583	12
+Malampatti	1050	7872	3789	5
+Malampatti	1029	7859	1018	6
+Malampatti	1032	7873	6415	12
+Malampatti	1022	7860	1320	6
+Malampatti	995	7841	1583	12
+Mallampatti	1227	7856	146	2
+Mallampatti	978	7800	280	5
+Mallampatti	948	7814	5490	2
+Mallanampatti	1041	7792	5496	5
+Mallanattam	1089	7787	3767	13
+Mallanayakkanpalaiyam	1138	7745	5255	2
+Mallanayakkanpatti	1041	7823	5019	12
+Mallanayakkanur	1113	7747	142	5
+Mallanayakkanur	1133	7753	5285	6
+Mallandi	1228	7932	1095	11
+Malandur	1327	7996	143	11
+Malangankudiyiruppu	1122	7938	2405	1
+Malangudi	1084	7860	5452	7
+Malangudi	935	7872	895	12
+Mallangudi	1034	7873	6415	10
+Mallankadu	1137	7860	5578	12
+Mallankattupudur	1120	7750	78	5
+Mallankinar	960	7806			t
+Mallankuli	1175	7692	3223	19
+Mallappadi	1253	7838	3550	3
+Mallappakavundanpudur	1083	7700	2054	3
+Malapalaiyam	1129	7753	5293	6
+Malappalaiyam	1102	7743	5271	8
+Malappalaiyam	1134	7762	5287	3
+Malappalaiyam	1146	7778	5313	4
+Malappalaiyam	1084	7719	1082	13
+Malapalli	1312	7933	5060	8
+Malapalli	1322	7946	5061	4
+Mallappalli	1255	7847	5047	7
+Malapambadi	1224	7912	260	5
+Mallappanayakanpalaiyam	1240	7914	1021	13
+Mallappanur	1179	7789	5312	4
+Malappudayanur	1077	7833	6397	16
+Mallapur	1270	7778	1611	3
+Malapuram	1092	7928	1171	2
+Mallapuram	1198	7825			t
+Mallapuram	1210	7789	1096	4
+Mallapuram	1235	7801	1628	4
+Mallapuram	1214	7804	1168	10
+Mallapuram	1097	7951	3925	6
+Mallapuram	1068	7804	5440	11
+Mallapuram	983	7767	2863	5
+Mallapuram	1194	7887	3891	7
+Mallapurattanpudur	1059	7770	4182	13
+Mallarapatti	1261	7846	5047	6
+Mallareddikhandrika	1324	7978	143	16
+Malariterkukkudi	970	7891	1424	10
+Malarivadakkukudi	970	7892	1424	10
+Mallarnattam	856	7786	434	9
+Mallarpatti	1103	7953	3925	6
+Mallasamudram	1149	7803			t
+Mallasamudram	1230	7810	1230	3
+Mallasamudram	1219	7830	4155	3
+Malasandiram	1257	7773	3014	8
+Malasandiram	1256	7764	3014	17
+Mallasandiram	1283	7790	5042	8
+Mallasandiram	1256	7782	3014	4
+Mallasandiram	1264	7810	5043	17
+Malatangi	1190	7861	2597	22
+Mallattankulam	1103	7905	5460	12
+Malavachcheri	1085	7950	1938	2
+Malavaliyur	1075	7845	1929	12
+Malavankarnai	1245	7964	115	7
+Malavantangal	1209	7928	83	4
+Malavanur	1089	7878	1855	5
+Malavaranpatti	1038	7893	3881	7
+Malavarayampatti	1049	7869	3789	3
+Malavarayanallur	1065	7953	1885	8
+Malavarayanallur	1129	7901	5495	11
+Malavarayanallur	1102	7922	1171	12
+Malavarayanallur	1142	7952	4301	3
+Malavarayanattam	860	7791	434	3
+Malavarayanendal	978	7836	270	12
+Malavarayanur	1165	7920	1671	9
+Malavarayanur	1188	7936	258	3
+Malavayal	1029	7869	2271	16
+Malaveppankuttai	1135	7827	5557	4
+Malavur	1223	7803	1168	4
+Malayadi	836	7718			t
+Mallayadi	1233	7908	5066	7
+Malayakavundanpatti	1053	7850	67	9
+Mallayakkavundanpatti	990	7746	5525	8
+Malayakkovil	1033	7871	6415	12
+Malayalanur	1167	7759	3801	11
+Malayambakkam	1313	7949	5061	7
+Malayampalaiyam	1119	7784	5317	1
+Malayamporavadai	1252	7924	2993	3
+Mallayanapuram	1165	7689	1980	26
+Mallayanayakkanpatti	941	7802	658	12
+Malayandahalli	1235	7840	1904	11
+Malayandapattu	1232	7868	3177	12
+Malayandapattu	1231	7868	3177	12
+Malayaneri	847	7758	283	4
+Malayankudiyiruppu	836	7778	254	10
+Malayankulam	1271	7981	42	9
+Malayanur	1302	7940	5071	6
+Mallayyapuram	1066	7791	1210	7
+Mallayyapuram	1032	7783	5501	5
+Malayerippatti	1065	7866	5458	8
+Malayidu	1036	7881	1004	3
+Malayur	1043	7902	3881	9
+Mallegaudinpalaiyam	1260	7770	3014	12
+Mallekavundanpalaiyam	1094	7720	5214	8
+Malepalli	1256	7788	2156	5
+Mallepalli	1272	7803	5042	19
+Maleyankottai	1237	7798	1628	3
+Malgiriyapanur	1231	7782	1096	21
+Malguttipuram	1172	7698	3223	23
+Malli	950	7769	432	7
+Malliankuppam	1327	8005	4053	9
+Malligai	1179	7933	258	9
+Maligaikuttan	1140	7926	1097	2
+Malligaimaduvu	1266	7902	4989	17
+Maligaimedu	1160	7909	215	16
+Malligaippatti	1042	7843	5443	7
+Maligaittidal	1087	7928	5348	4
+Maligamedu	1180	7958	5503	3
+Maligappattu	1261	7946	1090	5
+Malligudai	1254	7760	2270	19
+Mallikkallu	1233	7831	5046	3
+Mallikarcherinattam	1112	7959	1887	6
+Mallikare	1147	7672	5092	7
+Mallikarjunadurgam	1245	7775	3014	10
+Mallikorai	1138	7678	27	2
+Mallikkudi	975	7894	1424	8
+Mallikulam	950	7771	432	8
+Mallikkundam	1187	7792	4224	5
+Mallikuppam	1256	7824	5043	5
+Mallikuttai	1219	7817	2956	7
+Mallimodaga	1158	7828	5567	10
+Mallinayakkanpatti	1092	7809	5437	1
+Mallinayakkanpatti	1048	7779	4182	4
+Mallinayanipalli	1258	7828	1947	9
+Mallingapuram	987	7729	5518	1
+Mallipachchampatti	1111	7817	1555	6
+Mallipadi	1177	7877	4943	7
+Mallipalaiyam	1140	7739	5255	5
+Mallipalaiyam	1122	7743	5258	3
+Mallipatti	1078	7765	1514	7
+Mallipatnam	1028	7931	3736	10
+Mallirisankuppam	1211	7929	83	4
+Malliswarapuram	920	7827	73	14
+Malivakkam	1329	8019	1015	6
+Malivetti	1126	7800	5612	9
+Malliyakarai	1157	7849	5566	4
+Malliyakuttai	1174	7795	353	6
+Malliyammandurgam	1158	7734	5248	7
+Maliyamedu	1299	7950	2165	10
+Maliyamedu	1184	7939	258	4
+Malliyampatti	1218	7832	4155	3
+Malliyampatttu	1082	7864	288	6
+Maliyanattam	1076	7925	3821	8
+Malliyankaranai	1263	7979	144	4
+Malliyankuppam	1333	8009	999	6
+Malliyappattu	1198	7936	258	14
+Malliyapuram	1066	7795	1210	10
+Malliyapuram	1055	7779	4182	9
+Malliyaruppuntottam	1098	7940	5344	1
+Malkarkur	1288	7877	1089	8
+Malkodmund	1147	7663	5092	3
+Mal Kulam	873	7780	5422	7
+Malpalli	1143	7862	2788	9
+Malrajankuppam	1193	7960	122	2
+Malluchinnanahalli	1202	7786	1096	13
+Malumichampatti	1091	7700			aMalaimachchampatti
+Mallupalli	1239	7808	1628	8
+Malluppatti	1224	7861	146	8
+Malluppatti	1070	7869	5458	8
+Malluppatti	1021	7878	2271	4
+Mallur	1154	7814			t
+Mallur	1163	7758	3801	6
+Mallur	1108	7909	3763	7
+Malur	1175	7801	1260	3
+Malluttu	1202	7860	2597	13
+Mallutu	1204	7857	2597	10
+Maluvampattu	1210	7901	1704	13
+Maluvankaranai	1242	7986	3935	5
+Malvarendal	955	7817	5490	7
+Malvarpatti	1049	7798	97	5
+Malvay	1105	7896	5460	8
+Mamadimanappalli	1257	7847	5047	5
+Mammadupettai	1280	7927	4221	5
+Mamakkaranpatti	1036	7807	6466	8
+Mamakudi	1111	7981	350	10
+Mamallapuram City	1262	8020	1709	1
+Mamanainarkulam Pallakudi	907	7823	1930	8
+Mamanakkarankudikkadu	1129	7918	1610	4
+Mamanandal	1176	7895	2298	2
+Mamanandal	1175	7895	2298	1
+Mamandur	1275	7968	2873	2
+Mamandur	1328	7995	143	9
+Mamandur	1200	7900	1704	10
+Mamandur	1249	7971	115	11
+Mamandur	1264	7993	3178	7
+Mamandur	1182	7941	258	7
+Mamandur	1152	7890	3125	13
+Mamanduru	1267	7934	5072	3
+Mamanduru	1288	7950	2165	6
+Mamangalam	1133	7949	5507	8
+Mammanipatti	1010	7838	1583	9
+Mamanji	1180	7853	3471	16
+Mamapatti	1026	7873	2271	11
+Mamarappatti	1148	7804	1717	1
+Mamarattuppalaiyam	1132	7739	1905	6
+Mamarattuppalaiyam	1137	7768	5288	2
+Mamarattuppatti	1060	7709	730	8
+Mamarattuppatti	1082	7801	3767	12
+Mamarattuppatti	1090	7813	5438	3
+Mamarattuppatti	1091	7813	5438	3
+Mamarattuppatti	1055	7816	5019	7
+Mamarattuppatti	1035	7816	4275	4
+Mamarattuppatti	1024	7816	4275	8
+Mamarattuppatti	1076	7825	5440	13
+Mamarattuppatti	1065	7827	5440	17
+Mamarattuppatti	1058	7857	67	4
+Mamarattuppatti	1079	7785	3767	7
+Mamarattuppatti	1107	7817	1555	3
+Mamarattuppatti	1102	7825	2168	5
+Mamarattuppatti Pudur	1091	7813	5438	3
+Mamarathur	1261	7890	3882	16
+Mamarathur	1255	7892	3882	20
+Mamarattur	1256	7898	1021	17
+Mamarattur	1181	7810	2338	7
+Mamaruttuppatti	1031	7875	1004	12
+Mamavayal	1156	7650	2681	5
+Mamavettu	1264	8017	1709	3
+Mambadi	1205	7857	2597	9
+Mambadi	1086	7762	5445	12
+Mambakkam	1284	8017	4030	6
+Mambakkam	1258	8001	286	6
+Mambakkam	1238	7864	1904	15
+Mambakkam	1314	7955	5062	2
+Mambakkam	1330	7992	143	5
+Mambakkam	1268	7940	5072	9
+Mambakkam	1293	7958	1190	2
+Mambakkam	1293	7991	5082	3
+Mambakkam	1271	7991	3178	8
+Mambakkam	1266	7991	3178	8
+Mambakkam	1230	7988	5084	12
+Mambakkam	1250	7989	1785	2
+Mambakkam	1167	7932	2049	4
+Mambakkam	1184	7926	258	12
+Mambalappattu	1196	7937	258	11
+Mamballi	1085	7699	5223	4
+Mambarai	1067	7778	1210	12
+Mambarai	1187	7850	1204	13
+Mambattu	1327	8005	4053	9
+Mambattu	1251	7909	1021	4
+Mambattu	1260	7990	2198	8
+Mambattur	1068	7816	5440	6
+Mambedu	1332	8001	143	13
+Mambudur	1267	7985	144	12
+Mamidugampalli	1262	7817	5043	10
+Mampakkam	1236	7952	2996	10
+Mampalaiyam	1139	7775	5314	3
+Mampalaiyam	1139	7786	287	4
+Mamparagundam	1181	7866	4943	19
+Mampatti	1217	7854	146	11
+Mampatti	1005	7849	1583	17
+Mampatti	1045	7862	2520	7
+Mampattu	1251	7957	115	4
+Mampattu	1241	7956	2996	10
+Mamsapuram	950	7759			t
+Mamtampundi	1247	7959	115	4
+Mamundi	1150	7807	4176	3
+Mamundi	1150	7806	1717	3
+Mamur	1275	7970	2873	4
+Mamvayal	1153	7650	2681	2
+Manachchai	1013	7879	1209	2
+Mannachchampatti	1072	7839	1702	13
+Mannachanallur	1091	7870			t
+Mannachchanellur	1091	7870	4171	1
+Mannadampalaiyam	1126	7784	6391	6
+Mannadikkudi	1041	7965	265	14
+Mannadipalaiyam	1132	7802	5553	11
+Mannadippatti	1221	7848	146	9
+Mannadipattu	1198	7962	122	8
+Manadu	848	7802	203	6
+Manadutandupattu	846	7803	203	4
+Mannady	1309	8029	1790	1
+ma na er gu di	1067	7945			aMannargudi
+Managedi	1114	7924	206	8
+Managiri	1006	7872	5459	3
+Managiri	993	7815	5470	1
+Mannai	1232	7905	5066	7
+Manaikkanamkottai	1115	7944	275	6
+Mannainpettai	1206	7985	5597	5
+Manairuppu	1137	7977	3790	5
+Manaiyadipatti	1051	7892	2051	16
+Manaiyeripatti	1073	7892	5464	9
+Manakkadavu	1066	7689	5195	10
+Manakkadavu	1067	7754	2964	7
+Manakkadu	1045	7970	265	11
+Manakkadu	877	7779	5422	5
+Manakkadu	1167	7816	740	2
+Manakkal	1085	7931	3821	6
+Manakkal	1082	7958	1405	8
+Manakkal	1088	7883	1855	1
+Manakkal	1120	7908	3763	7
+Manakapalli	1272	7777	5041	5
+Manakkara	821	7734	5406	1
+Manakkarai	1122	7939	2405	3
+Manakkarai	867	7786	434	8
+Manakkarambai	1083	7916	316	6
+Manakkarambai	1084	7912	5346	5
+Manakattupudur	1187	7784	5311	3
+Manakkattur	1035	7824	4275	11
+Manakkodu	1091	7931	1171	4
+Manakkollai	1164	7938	1671	11
+Manakkollai	1089	7889	992	6
+Manakkollai	1040	7902	3881	6
+Manna Kottagam	1046	7956	1481	10
+Manakkudaiyan	1134	7923	1610	4
+Manakkudaiyaniruppu	1138	7959	4301	8
+Manakkudi	1083	7928	5348	5
+Manakkudi	1013	7855	1320	10
+Manakkudi	1008	7885	4226	3
+Manakkudi	980	7873	1672	11
+Manakkudi	973	7862	1672	4
+Manakkudi	963	7855	2523	8
+Manakkudi	992	7889	2992	8
+Manakkudi	967	7895	1424	9
+Manakkudi	954	7880	923	12
+Manakkudi	1115	7914	3763	7
+Manakkudi	1111	7968	1593	3
+Manakudi	987	7844	486	5
+Manakudi	976	7870	1672	7
+Mannakkudi	1058	7975	385	3
+Manakkudi Mukkuvartura	809	7748	5418	2
+Manakkudi Paracheri	814	7747	429	2
+Manakkudippatti	1061	7878	2051	4
+Manakkudiyiruppu	1006	7882	4225	5
+Manakkulam	971	7820	2210	12
+Manakkulam	979	7847	486	7
+Manakkulam	974	7849	1703	8
+Manakkulam	946	7851	3940	7
+Manakkuli	1114	7917	3763	10
+Manakkundu	1090	7928	1171	3
+Manakkunnu	1114	7947	275	5
+Manakkuppam	1187	7934	258	4
+Manalavadi	1262	7940	1090	7
+Manalcheri	1136	7677	5096	1
+Manali	1317	8027			t
+Manali	1058	7965	265	6
+Manali	1336	8005	2664	8
+Manali	1155	7649	2681	3
+Manali	1096	7975	5351	9
+Manali	1137	7807	5553	3
+Manalikara	829	7731	5402	1
+Manalippattu	1203	7974	6356	11
+Manalkundu	860	7795	3856	1
+Manalmedu	1120	7960			aManamodu
+Manalodai	1125	7870	5570	11
+Manalpadi	1221	7935	2732	9
+Manallur	1346	8002	2664	11
+Manalur	1201	7894	3891	14
+Manalur	1152	7931	52	1
+Manalur	1173	7943	1176	14
+Manalur	1104	7949	3925	3
+Manalur	1089	7929	1171	5
+Manalur	1079	7937	3821	5
+Manalur	1072	7970	2055	7
+Manalur	1069	7971	2055	10
+Manalur	1092	7917	3710	2
+Manalur	923	7755	700	6
+Manalur	1029	7846	1018	8
+Manalur	986	7821	5486	3
+Manalur	942	7847	3940	4
+Manalur	939	7854	1524	6
+Manalur	988	7900	244	16
+Manalur	864	7801	2859	2
+Manalur	1087	7778	1514	11
+Manalur	1030	7775	3711	9
+Manalur	1137	7957	4301	7
+Manalur	1199	7822	1718	4
+Manalurpet	1201	7909			aManalurpettai
+Manalurpettai	1201	7909			t
+Manalvayal	1155	7624	5089	13
+Manamadai	1055	7917	2224	11
+Manamadevi	1053	7985	385	9
+ma na ma du lai	967	7847			aManamadurai
+Manamadura	967	7847			aManamadurai
+Manamadurai	967	7847			t
+Manamadurai	1301	7960	5075	4
+manamaduraya	967	7847			aManamadurai
+Manamai	1259	8015	1709	6
+Manamalai	1109	7980	350	9
+Manamandaputtur	1181	7950	5503	7
+Manamathi	1266	8012	2200	6
+Manambadi	1148	7974	4179	3
+Manambadi	1148	7975	4179	2
+Manambakki	975	7844	1703	9
+Manambuchavadi	1078	7915	316	1
+Manamedu	1107	7941	5340	1
+Manamedu	1093	7924	1171	3
+Manamedu	1097	7839	1927	5
+Manamedu	1181	7968	1329	4
+Manamedu	1147	7969	3362	5
+Manamelkudi	1004	7923	3822	3
+Manamettuppatti	1061	7853	67	2
+Manamettuvalasu	1110	7766	5298	8
+Manamodu	1120	7960			t
+Manamodu	1107	7980	350	7
+Mannampadi	1150	7923	52	10
+Mannampalaiyam	1080	7721	1082	8
+Mannampandal	1110	7969	1593	4
+Manampatti	1263	7966	144	10
+Manampundi	1198	7920	284	1
+Mannampundi	1229	7956	299	12
+Manampuvayal	992	7882	2992	3
+Manamutti	1089	7976	249	4
+Mananallur	1082	7943	1313	5
+Manandal	1231	7929	1095	10
+Manandinattam	935	7760	3105	3
+Manangal	1259	7801	2156	17
+Manangattan	963	7842	1146	6
+Manangattan	923	7863	1	17
+Manangattankottagam	1053	7952	265	12
+Manangorai	1086	7916	3710	5
+Mannangorai	1135	7943	5339	1
+Manangundam	1047	7835	5443	13
+Mananjeri	1099	7941	5344	3
+Mannankadu	1042	7939	1787	6
+Manankattan	894	7774	2158	3
+Manankattan	894	7775	2158	3
+Mannanturai	1096	7938	1920	1
+Manappachcheri	1021	7835	4169	8
+Manappad	838	7806	203	6
+Manappadaividu	1094	7932	397	2
+Manappadaividu	878	7777	5422	3
+Manappadugai	1085	7929	5348	5
+Manapakkam	1302	8018			t
+Manapakkam	1277	7950	2306	9
+Manapakkam	1226	7988	1629	10
+Manappakkam	1301	8017			t
+Manappakkam	1253	7923	2993	5
+Manappakkam	1262	7995	5083	8
+Manappakkam	1178	7951	1176	5
+Manappalaiyam	1118	7717	5204	6
+Manappalaiyam	1092	7855	5454	4
+Manapalli	1255	7800	2156	17
+Manappalli	1108	7810	1555	5
+Manapparai	1061	7843			t
+Manaparanallur	872	7752	63	2
+Manapparavai	1086	7946	1938	2
+Manappatti	1052	7907	2224	11
+Manappatti	1031	7841	5443	7
+Manappatti	1011	7836	1583	9
+Manappatti	1018	7844	4169	2
+Manappatti	1030	7854	1018	2
+Manappatti	1024	7891	3764	3
+Manappatti	992	7801	5480	2
+Manappatti	991	7835	270	13
+Manappatti	997	7876	2992	7
+Manappattu	1180	7979	5514	4
+Manappattur	1131	7918	1610	2
+Manappingai	986	7889	2992	12
+Manapuram	1198	7825			aMallapuram
+Manapuram	837	7781	254	7
+Mannar	1122	7674	5091	11
+mannaraguri	1067	7945			aMannargudi
+Mannarai	1112	7737			t
+Mannarayantattu	866	7800	5435	2
+Mannargudi	1128	7955	4181	1
+Mannargudi	1067	7945			t
+Mannargudi	1126	7963	5510	8
+Mannarkottai	1049	7788	5496	8
+Mannarkovil	873	7743	3837	3
+Mannarkulakkudi	1129	7956	4181	1
+mannarkuti	1067	7945			aMannargudi
+Manarmangalam	871	7750	63	3
+Mannarpalaiyam	1169	7820	5546	2
+Mannarpalaiyam	1161	7840	5637	5
+Manarpatti	1077	7785	1210	6
+Manasipalaiyam	1091	7724	1212	10
+Manattal	1178	7796	4224	6
+Manattattai	1094	7841	1927	1
+Manatti	1129	7804	5553	13
+Mannatti Idakkudi	859	7801	2859	4
+Manattidal	1086	7901	285	6
+Manattittu	828	7744	3363	2
+Mannattiyappatti	1221	7876	3177	11
+Manavadi	1088	7810	5437	5
+Manavakkippatti	1009	7848	4169	13
+Manavalakurichi	815	7731			t
+Manavalampettai	1093	7931	397	4
+Manavalanallur	1151	7930	52	3
+Manavalanallur	1093	7955	1405	9
+Manavalanpatti	1042	7872	3789	4
+Manavalanvayal	989	7899	244	17
+Manavalli	1248	7850	5049	7
+Manavalli	856	7787	434	9
+Manavanakarai	1025	7876	2271	9
+Manavantangal	1299	7969	387	5
+Mannavanur	1022	7734	2032	16
+Manavaram	1220	7923	1095	5
+Manavarnapalli	1274	7816	1903	20
+Manavasi	1093	7822	2168	7
+Manavayal	1155	7647	2681	3
+Mannavayal	1039	7925	1112	8
+Mannavedu Devadanam	1263	8013	1709	8
+Manaveli	1088	7948	1938	2
+Manaveli	1188	7932	258	6
+Manaveli	1197	7977	6356	3
+Manavidudi	1045	7893	3881	12
+Manavila	820	7729	6450	2
+Manavur	1310	7980	2345	6
+Mannayakkanpatti	1167	7839	5637	2
+Manbarai	1102	7859	4173	14
+Mancad	830	7717	6410	1
+Manchagiri	1264	7784	2156	5
+Manchapattu	1242	7946	2996	3
+Manchinayakkanhalli	1210	7795	1096	8
+Manchugondapalli	1226	7754	2615	32
+Mandadurvasal	1119	7967	127	4
+Mandagamedu	1092	7936	5342	4
+Mandagamedu	1187	7933	258	4
+Mandagantoppu	1086	7866	5451	6
+Mandagappadi	1182	7913	215	10
+Mandagappattu	1211	7946	5074	9
+Mandagappattu	1188	7967	122	10
+Mandaikadu	816	7728			aMandakad
+Mandaipichanpatti	1010	7831	5446	6
+Mandaitoppur	1170	7793	5301	3
+Mandaiyur	1065	7872	2051	12
+Mandakad	816	7728			t
+Mandakkadu	1155	7833	5567	9
+Mandakarai	1160	7650	5088	9
+Mandakolattur	1252	7920	2993	6
+Mandakkudippatti	1029	7851	1018	3
+Mandakkudumbanpatti	1049	7803	2855	5
+Mandal	1099	7959	5351	8
+Mandalakkottai	1053	7942	1787	6
+Mandalakkottai	1062	7923	1256	3
+Mandalamanikkam	946	7834	2272	7
+Mandalanayanigunta	1252	7843	3550	8
+Mandalavadi	1246	7848	5049	9
+Mandalavadi	1261	7861	2365	5
+Mandali	984	7863	1357	9
+Mandaliganur	1246	7838	3550	10
+Mandalpuragundalakhandriga	1325	7950	5059	4
+Mandanarkovil	955	7891	276	1
+Mandanayakkanpatti	1028	7812	4275	5
+Mandandakadu	1000	7879	2992	6
+Mandangudi	1047	7891	1004	14
+Mandangudi	971	7885	923	8
+Mandapalaiyam	1137	7792	287	2
+Mandapam	928	7912			t
+Mandapam	1122	7977	510	5
+Mandapar	1269	7993	3178	5
+Mandaparai	1264	7895	1264	15
+Mandaparaiyur	1096	7801	5436	6
+Mandapasalai	942	7822	5490	13
+Mandapateru	1123	7949	4181	9
+Mandappattu	1223	7991	1629	5
+Mandaperumbakkam	1223	7978	299	14
+Mandapuram	1099	7773	94	5
+Mandarakkalvai	1034	7769	4183	10
+Mandarampudur	812	7751	5432	2
+Mandarkuttai	1261	7883	3882	9
+Mandavadi	1058	7771	4182	12
+Mandavilagam	1203	7930	83	10
+Mandavoy	1218	7994	1629	2
+Mandayapatti	1001	7871	5459	5
+Mandikkavundanpudur	1081	7708	2054	7
+Mandikolampatti	1209	7871	2597	25
+Mandikrishnapuram	1303	7918	1000	6
+Mandikulam	1002	7815	5466	5
+Mandikulam	908	7819	73	6
+Mandinattam	979	7866	1672	3
+Mandinayakkanpatti	1065	7851	67	7
+Mandipalaiyam	1130	7795	287	11
+Mandipalaiyam	1178	7953	1176	3
+Mandipalli	1241	7842	1904	12
+Mandipatti	1250	7837	3550	5
+Mandippatti	1022	7862	1320	9
+Mandiyankudisai	1112	7912	3763	5
+Mandiyur	969	7810	2210	2
+Mandiyur	1174	7874	4943	11
+Mandrampalaiyam	1083	7711	2054	9
+Mandrankudikkadu	1069	7929	1256	8
+Mandrikavundanvalasu	1090	7764	94	9
+Mandripalaiyam	1130	7746	5256	3
+Mandripalaiyam	1083	7723	1082	10
+Mandripalaiyam	1090	7727	1212	10
+Mandurai	1088	7879	1855	4
+Manejampalaiyan Purachere	1275	7915	4989	1
+Mangacholipalaiyam	1100	7804	6423	5
+Mangade	1185	7854	1204	18
+Mangadu	1286	7935	6407	5
+Mangadu	1288	7935	6407	4
+Mangadu	1032	7909	4993	4
+Mangaipallam	1074	7689	5217	11
+Mangaiyarkudi	1036	7715	1630	10
+Mangakavundanpatti	1073	7809	5440	5
+Mangal	1271	7967	2873	7
+Mangal	1040	7948	1481	1
+Mangalahalli	1224	7808	1168	3
+Mangalahalli	1242	7834	5046	9
+Mangalakkarai	1128	7694	1577	3
+Mangalakkaraipudur	1126	7693	2225	3
+Mangalakottai	1198	7817	1718	8
+Mangalakkudi	997	7817	5467	1
+Mangalakkudi	1000	7823	5468	4
+Mangalakkudi	986	7896	244	15
+Mangalakkurichchi	863	7800	5435	2
+Mangalam	1164	7928			t
+Mangalam	976	7864			t
+Mangalam	1260	8007	286	2
+Mangalam	1333	8008	999	7
+Mangalam	1259	7866	2365	9
+Mangalam	1286	7893	1206	5
+Mangalam	1202	7899	1704	11
+Mangalam	1312	7980	2345	7
+Mangalam	1233	7918	1095	11
+Mangalam	1299	7948	2165	10
+Mangalam	1271	7959	5081	6
+Mangalam	1248	7971	115	12
+Mangalam	1228	7972	299	9
+Mangalam	1262	7986	144	11
+Mangalam	1110	7727			t
+Mangalam	1154	7944	5338	5
+Mangalam	1090	7929	1171	4
+Mangalam	836	7731	1931	2
+Mangalam	1002	7885	4226	9
+Mangalam	924	7848	646	8
+Mangalam	979	7896	244	8
+Mangalam	1156	7901	3125	17
+Mangalam	1173	7916	215	10
+Mangalam	1118	7907	3763	5
+Mangalam	1188	7823	1718	12
+Mangalam	1136	7841	365	13
+Mangalam	1125	7833	641	11
+Mangalam	1105	7848	344	9
+Mangalam	1135	7896	5495	9
+Mangalampalaiyam	1121	7687	2225	10
+Mangalampalaiyam	1071	7755	2964	4
+Mangalampalaiyam	1098	7783	6408	11
+Mangalampalaiyam	1083	7777	1514	7
+Mangalampet	1164	7928			aMangalam
+Mangalampudur	1094	7680	3884	2
+Mangalanayakipuram	1043	7960	265	12
+Mangalankombu	1030	7767	4183	5
+Mangalapalaiyam	1093	7680	3884	3
+Mangalapalli	1253	7798	2156	16
+Mangalapatti	1240	7858	1904	10
+Mangalapatti	1101	7776	1480	5
+Mangalapatti	1058	7866	2520	8
+Mangalappatti	1159	7685	1980	19
+Mangalappatti	1036	7828	5443	12
+Mangalappatti	1012	7836	4169	9
+Mangalapuram	1157	7838	5637	10
+Mangalattuppatti	1050	7890	2051	14
+Mangalippatti	1065	7843	1702	4
+Mangalippatti	1036	7860	1018	11
+Mangalpadi	1285	7965	5076	3
+Mangalur	1152	7901	5495	14
+Mangamadam	1120	7980	279	6
+Mangammapettai	1337	8015	999	4
+Mangammapuram	1087	7888	5461	7
+Mangampatti	1077	7846	1929	13
+Manganallur	1251	7964	115	4
+Manganallur	1103	7963	5351	8
+Manganam	1078	7886	5464	3
+Manganambattu	1133	7973	5509	7
+Manganampatti	1039	7890	1004	8
+Manganampatti	1037	7887	1004	5
+Mangangudisai	1285	7925	5067	5
+Mangankadu	1036	7940	3736	3
+Manganur	1184	7788	5311	3
+Manganur	1039	7856	1018	13
+Manganur	1061	7897	993	14
+Manganur	1184	7806	2338	6
+Mangapatti	1218	7803	1168	5
+Mangappatti	1139	7850	5578	5
+Mangappattipudur	1139	7850	365	6
+Mangapuram	1323	7958	266	7
+Mangarai	1212	7793	1096	4
+Mangarai	1040	7787	5500	4
+Mangarai Ar	1045	7795	5496	1
+Mangaraippatti	1095	7847	1484	3
+Mangaraippattivadakkur	1095	7847	1484	3
+Mangaral	1087	7859	5452	5
+Mangaranai	1257	7969	144	9
+Mangaranganpalaiyam	1145	7779	5313	2
+Mangarankottai	1215	7822	2956	7
+Mangataigunta	1305	7997	4058	7
+Mangatevanpatti	1057	7883	2051	5
+Mangathottanattam	1110	7968	1593	2
+Mangattucheri	1303	7971	387	3
+Mangattuppatti	993	7858	1357	7
+Mangattuppattimelakkudi	994	7857	1357	8
+Mangattuvalasu	1129	7769	5294	4
+Mangavaram	1344	8016	4693	4
+Mangavila	830	7731	5402	1
+Mangavilai	812	7741	5413	2
+Manginappatti	1045	7831	5443	13
+Mangottai	1041	7898	3881	6
+Mangottainattam	1055	7947	1787	10
+Mangottaram	863	7798	5435	2
+Mangudi	1096	7936	5342	1
+Mangudi	1095	7934	397	1
+Mangudi	1077	7950	1996	1
+Mangudi	1097	7946	5345	3
+Mangudi	1052	7958	265	6
+Mangudi	1073	7963	308	5
+Mangudi	1095	7968	5351	3
+Mangudi	935	7752	5529	5
+Mangudi	1057	7869	2520	10
+Mangudi	1041	7872	3789	6
+Mangudi	1013	7856	1320	10
+Mangudi	981	7822	270	5
+Mangudi	953	7846	1146	6
+Mangudi	938	7846	3940	7
+Mangudi	964	7857	2523	7
+Mangudi	942	7858	1524	11
+Mangudi	978	7890	1424	14
+Mangudi	1107	7968	1593	5
+Mangudiandarkovil	1020	7880	2271	4
+Mangudiyanpatti	1007	7853	1320	17
+Mangulam	1003	7824	5446	6
+Mangulam	976	7812	2210	10
+Mangulam	950	7815	5490	3
+Mangulam	969	7849	1703	3
+Mangulam	957	7884	923	7
+Mangulam	961	7886	923	3
+Manguli	1117	7689	1084	7
+Manguppam	1193	7961	122	3
+Mangurichchi	1193	7784	5311	10
+Manguruchchippatti	1033	7871	6415	12
+Manguttaipalaiyam	1139	7788	287	1
+Manguttaipatti	1173	7795	353	5
+Manguttaipatti	1155	7793	2004	4
+Manhalli	1263	7765	3799	11
+Manhatti	1235	7771	3014	22
+Maniampalaiyam	1081	7709	1083	7
+Maniankud	830	7784	254	4
+Mannichchiyendal	949	7873	1164	16
+Manigramam	1116	7981	279	10
+Manihatti	1133	7666	5094	4
+Manikkal	1216	7872	3177	18
+Mannikal	1127	7665	5091	1
+Manikalhadu	1156	7646	5088	3
+Manikkamangalam	1250	7943	1090	8
+Manikkamangalam	1081	7944	1313	5
+Manikkampalaiyam	1114	7706	5203	5
+Manikkampalaiyam	1135	7770	5288	2
+Manikkampalaiyam	1131	7769	5294	1
+Manikkampalaiyam	1132	7801	5553	11
+Manikkampatti	1167	7788	2463	3
+Manikkampatti	1011	7813	1228	2
+Manikkampatti	1043	7877	6415	3
+Manikkampatti	997	7831	1583	7
+Manikkampatti	995	7833	1583	10
+Manikkamvayal	1021	7895	3769	6
+Manikkanathakottai	949	7834	2272	9
+Manikkanattam	1116	7800	1163	3
+Manikandam	1098	7881	5461	9
+Manikandapuram	1074	7863	5458	4
+Manikandi	977	7892	1424	11
+Manikkanendal	963	7829	1146	18
+Manikkanendal	999	7889	2992	9
+Manikkankottai	992	7891	2992	11
+Manikkankulam	849	7792	660	6
+Manikkanpalaiyam	1157	7771	3820	7
+Manikkanur	1142	7741	5253	3
+Manikkanur	1164	7784	2530	6
+Manikkappangu	1106	7985	350	4
+Manikkapuram	1102	7728			t
+Manikkapuram	1082	7816	5438	9
+Manikkapuram	1088	7812	5438	5
+Manikkapuram	1085	7821	5438	9
+Manikkapuram	1093	7875	6434	2
+Manikkapuram	1110	7846	344	3
+Manikkapurampudur	1112	7743	5266	3
+Manikarambai	997	7890	2992	9
+Manikaravila	812	7741	5413	2
+Manikattiendal	963	7835	1146	12
+Manikattipottal	813	7742	5413	3
+Manikattipudur	1126	7809	5562	7
+Manikattiyur	1232	7821	2214	2
+Manikattiyur	1066	7841	1702	6
+Manikkavalli	1252	7922	2993	4
+Manikkavasal	1132	7976	510	9
+Manikirayavidudi	1048	7916	2224	4
+Manikkudi	1107	7946	275	3
+Manimangalam	1292	8004	4040	4
+Manimangalam	1234	7918	1095	12
+Manimulai	1156	7648	2681	4
+Manimurtiswaram	874	7772	5422	3
+Manimuttarkulam	864	7761	5425	4
+Manimutharu	866	7741			t
+Maninagaram	1196	7936	258	11
+Maniorankottai	1232	7806	1230	1
+Mannipallam	1120	7966	127	5
+Mannivakkam	1289	8006	116	2
+Manivalai	920	7846	646	4
+Manivalanvayal	998	7884	2992	4
+Manivilan	1016	7894	3769	6
+Manivilundan	1160	7872	5580	12
+Maniyachchi	886	7789	5434	11
+Maniyachi	1294	7970	387	9
+Maniya Adur	1133	7956	5507	3
+Maniyagaranpudur	1119	7813	5561	3
+Maniyagaranur	1141	7755	5283	3
+Maniyakarampalaiyam	1105	7697	5103	2
+Maniyakarampalaiyam	1164	7787	2530	7
+Maniyakaranpalaiyam	1146	7734	5252	1
+Maniyakaranpalaiyam	1132	7747	5256	6
+Maniyakaranpatti	1032	7846	5443	9
+Maniyakaranpatti	1010	7887	4226	2
+Maniyakaranpatti	935	7815	1001	7
+Maniyakkaranpatti	1030	7814	4275	2
+Maniyakkaranpatti	1059	7829	1702	15
+Maniyakkaranpatti	1054	7831	1702	14
+Maniyakkaranpatti	1038	7785	5500	2
+Maniyakaranur	1125	7808	5562	7
+Maniyakkaranur	1185	7801	4224	7
+Maniyakkaratteruvu	1052	7908	2224	10
+Maniyakavundanpalaiyam	1131	7733	1425	5
+Maniyakavundanpatti	1081	7847	5452	10
+Maniyambadi	1245	7779	3014	9
+Maniyambadi	1212	7828	2344	4
+Maniyambalam	1032	7886	3764	8
+Maniyampalaiyam	1107	7744	5271	5
+Maniyampalaiyam	1120	7773	5296	4
+Maniyampalaiyam	1188	7867	4943	21
+Maniyampatti	944	7774	4947	6
+Maniyampatti	1100	7830	4172	4
+Maniyampatti	1077	7846	1929	12
+Maniyampatti	1011	7838	4169	9
+Maniyampatti	1099	7858	5454	12
+Maniyampatti	1100	7866	4171	11
+Maniyampatti	996	7733	5521	4
+Maniyampattu	1295	7929	5068	3
+Maniyampattu	1222	7951	2732	11
+Maniyandahalli	1259	7813	5043	10
+Maniyandal	1198	7905	1704	5
+Maniyandampattu	1236	7928	1095	14
+Maniyanji	1001	7810	3883	4
+Maniyankalipatti	1108	7814	1555	2
+Maniyankudi	980	7870	1672	8
+Maniyankurichchi	1044	7835	5443	9
+Maniyankurichchi	1107	7879	5570	18
+Maniyanpuram	1157	7670	1617	6
+Maniyanur	1129	7795	5612	11
+Maniyanur	1163	7814	4995	2
+Maniyapatti	1012	7862	1320	15
+Maniyarampatti	1052	7805	2855	1
+Maniyarampatti	1046	7815	5019	2
+Maniyaranpatti	1066	7807	5440	11
+Maniyaranpatti	1044	7801	5441	6
+Maniyaranpatti	997	7762	3802	3
+Maniyaranur	1061	7773	4182	15
+Manjakkalpatti	1151	7786	4191	3
+Manjakambai	1125	7670	5091	6
+Manjakambe	1128	7669	5091	5
+Manjakkampatti	1073	7777	1514	10
+Manjakkattuvalasu	1123	7778	5316	1
+Manjakkollai	1146	7957	4301	4
+Manjakollai	1076	7982			t
+Manjakkorai	1091	7856	5454	3
+Manjakkudi	1084	7950	1938	4
+Manjakkuli	1147	7970	3362	6
+Manjakkuppam	1176	7977	3081	1
+Manjakuppam	1315	7980	2345	9
+Manjakuppam	1207	7988	5597	2
+Manjakkuttai	1182	7823	9	5
+Manjalumoodu	837	7722			t
+Manjamalai	1144	7692	1980	7
+Manjamalli	1101	7950	3925	2
+Manjambadi	1301	7967	5075	6
+Manjambakkam	1316	8023	4019	2
+Manjamedu	1227	7831	4155	7
+Manjamedu	1284	7986	42	7
+Manjamedu	1094	7909	309	6
+Manjamedu	1098	7821	2168	2
+Manjamkuppai	1082	7861	5452	9
+Manjampatti	1027	7728	1630	12
+Manjampatti	1067	7904	120	6
+Manjampatti	1051	7907	2224	10
+Manjampatti	1004	7818	5468	5
+Manjampatti	1076	7846	1929	12
+Manjampatti	1060	7840	1702	3
+Manjampatti	1039	7836	5443	4
+Manjampatti	1068	7765	5445	11
+Manjampatti	951	7816	5490	4
+Manjamppatti	1161	7825	5549	7
+Manjampundi	1218	7902	260	7
+Manjamvidudi	1038	7892	3881	8
+Manjamvidudi	1042	7911	2224	5
+Manjanakorai	1139	7669	212	3
+Manjanavadi	1069	7952	1885	4
+Manjanavadi	1067	7952	1885	5
+Manjanayakkanpatti	1081	7820	5440	11
+Manjanayakkanpatti	1067	7814	5440	6
+Manjanayakkanpatti	1032	7809	4275	7
+Manjanayakkanpatti	1026	7829	1358	8
+Manjanayakkanpatti	1049	7762	3713	9
+Manjanayakkanur	1055	7702	4190	5
+Manjanayakkanur	1076	7833	6397	17
+Manjanayakkanur	1125	7808	5562	8
+Manjanayakkanvalasu	1103	7780	1480	8
+Manjani	990	7882	2992	5
+Manjani	1156	7863	3724	5
+Manjanippatti	1084	7803	5437	12
+Manjanirkayal	867	7809	645	7
+Manjankaranai	1327	8012	999	7
+Manjankottai	973	7884	923	10
+Manjankulam	848	7764	1407	2
+Manjanur	1243	7943	2996	6
+Manjanur	1144	7810	5554	4
+Manjapparappu	1029	7774	3711	7
+Manjappattanam	963	7879	923	6
+Manjappur	1096	7739	5331	10
+Manjaputtur	1186	7895	3891	5
+Manjathala	1136	7678			t
+Manjattidal	1080	7875	5462	1
+Manjavayal	1155	7636	5089	5
+Manjavayal	1037	7942	3736	5
+Manjavilai Sanarkudi	854	7754	2315	3
+Manjayanayakkanpatti	907	7802	2848	9
+Manjayanayakkanpatti	907	7801	2848	9
+Manjikkadu	1040	7913	2224	6
+Manjikeri	1245	7765	3014	18
+Manjinayakkanpatti	992	7759	3802	9
+Manjinayakkanur	1130	7813	5562	7
+Manjinayallanpatti	1036	7808	6466	8
+Manjinippatti	1015	7869	2271	10
+Manjiyur	973	7892	1424	10
+Manjoor	1127	7664	5091	2
+Manjur	1127	7664	5091	1
+Manjur	946	7865	1164	11
+Manjuthu	1261	7897	1021	20
+Mankombu	1016	7866	2271	13
+Mankombu	1196	7879	3891	16
+Mankulam	818	7748	5420	2
+Mankulam	845	7770	1407	7
+Mankulam	848	7775	1515	7
+Mankulamcheri	825	7743	3363	2
+Mankulhi	1152	7649	2681	1
+Mankuli	819	7730	1317	1
+Mankuppai	1170	7809	6384	1
+Mankuppam	1249	7848	5049	9
+Mankuppam	1242	7857	273	8
+Mankuppam	1302	7947	567	12
+Mankuppam	1205	7957	74	3
+Manmalai	1120	7946	2405	11
+Manmalai	1183	7885	4943	5
+Manmalai	1137	7852	5578	7
+Manmangalam	1103	7806	6423	4
+Manmari	1072	7791	1210	3
+Manojipatti	1077	7910	6440	1
+Manojipatti	1077	7910	6440	2
+Manopuram	1334	8025	1015	6
+Manpachchapalaiyam	1126	7787	6391	7
+Manpanjampatti	1032	7835	5443	7
+Manparchi	1165	7867	3724	10
+Manshola	847	7749	2315	8
+Mansurabad	1241	7922	2993	11
+Manthaiveli	1303	8027	2796	3
+Mantampalaiyam	1131	7759	5293	1
+Mantangal	1301	7926	263	4
+Mantangal	1275	7945	2306	4
+Mantangal	1238	7946	2996	7
+Manthangal	1294	7934	5069	2
+Mantapam	1196	7918	284	3
+Mantapam	1200	7954	74	5
+Mantapam	1144	7971	5508	3
+Mantasantakuppam	1272	8006	2200	4
+Mantippai	1319	7997	4055	7
+Mantittu	1113	7783	484	5
+Mantittupalaiyam	1086	7758	5445	10
+Mantoppu	1108	7762	3175	9
+Mantoppu	965	7803	5488	6
+Mantorai	1124	7687	1577	10
+Manukaranuru	1251	7852	5049	4
+Mannukattipalaiyam	1089	7781	94	12
+Mannukkumundan	1050	7952	1481	12
+Manuppatti	1049	7724	2980	6
+Mannur	1302	7996	437	6
+Mannur	1069	7691	5195	9
+Mannur	1172	7853	1103	9
+Mannur	1183	7851	1204	17
+Manur	1051	7748	5334	5
+Manur	885	7766	6395	11
+Manur	1222	7968	299	3
+Manur	1111	7745	5266	6
+Manur	1123	7780	5316	2
+Manur	961	7832	1146	15
+Manurpalaiyam	1081	7733	1082	9
+Manyavayal	1047	7911	2224	4
+Mappalaipperiyampalaiyam	1119	7769	5298	4
+Mappedu	1303	7986	5065	5
+Mappillaikavundanputhur	1072	7692	5195	11
+Mappillaikuppam	1087	7962	1405	2
+Mappilainayakkanpatti	1071	7909	120	4
+Mappilaiurani	884	7814			t
+Marachchippatti	1103	7828	4172	7
+Marachchi Reddippatti	1060	7837	1702	6
+Maradanapalli	1256	7776	3014	4
+Maradanapalli	1267	7800	2156	18
+Maradi	1124	7850	5568	2
+Maragulladoddi	1251	7766	3014	14
+Maragutta	1249	7778	3014	5
+Maraikattuvilai	826	7784	1252	6
+Maraikkulam	963	7825	2210	17
+Maraikkulam	944	7834	2272	5
+Maraimalainagar	1280	8003			t
+Maraiyur	960	7833	1146	13
+Maraiyur	1107	7962	1593	5
+Marakallu	1146	7674	212	7
+Marakanahalli	1193	7791	4224	11
+Marakkanam	1219	7994			t
+Marakkarai	1153	7645	5088	2
+Marakkarai	1154	7645	5088	1
+Marakkarpattanam	953	7861	1164	2
+Marakkavundanur	1184	7808	2338	4
+Marakayarpatnam	928	7913	1691	1
+Marakkonam	1242	7938	3170	6
+Marakkottai	1182	7801	4224	7
+Marakkottaimuniakavundakottayi	1182	7779	1576	4
+Marakottu	1147	7677	212	11
+Marakkudi	833	7757	1193	2
+Marakkudi	848	7757	2315	4
+Marakkudi	839	7782	254	7
+Marakkudi	837	7799	203	8
+Marakkudi	847	7798	203	7
+Marakkudi	849	7792	660	6
+Marakkudi	848	7790	660	5
+Marakkudi	857	7813	2160	1
+Marakkudipatti	997	7870	5459	10
+Marakkudi Rasta	891	7759	5421	9
+Marakkulam	975	7854	1672	11
+Marakunam	1255	7938	1090	6
+Marakkurichchi	1133	7921	1610	1
+Maralukambe	1144	7683	1980	4
+Maramadakki	1029	7900	3881	8
+Maramadakki	1029	7889	3764	4
+Maramala Kanikkudi	843	7736	5401	9
+Maramangalam	1176	7799	1260	7
+Maramangalam	865	7806	645	5
+Maramangalam	1184	7830	1169	11
+Maramangalathupatti	1168	7805			aBomminayakkanpatti
+Maramareddipalaiyam	1105	7878	6434	15
+Marambadi	1048	7800	4222	7
+Marampalaiyam	1142	7804	5553	6
+Marampatti	1228	7857	146	4
+Marampatti	1127	7811	5562	6
+Marampatti	1106	7820	1555	7
+Marampatti	1194	7839	1204	1
+Marampidungikavundanpudur	1067	7709	5327	7
+Maranavariyendal	1000	7816	5468	3
+Maranayakkanpalaiyam	1113	7746	142	4
+Maranayakkanur	1143	7759	5283	2
+Maranayakkanur	1130	7752	78	6
+Marandahalli	1239	7800			t
+Marandahally	1239	7800			aMarandahalli
+Marandai	882	7757	5421	8
+Marandai	969	7869	1672	10
+Marandai	925	7854	1524	10
+Marandapalli	1268	7803	5042	21
+Maraneri	943	7775	4947	4
+Marangiyur	1192	7937	258	6
+Marangudi	1067	7963	308	12
+Marani	1155	7637	5089	6
+Marani Usilangulam	988	7837	486	13
+Marankulam	820	7761	5018	6
+Maranodai	1177	7936	258	10
+Marappakavundanpalaiyam	1086	7732	5331	10
+Marappakavundanpudur	1109	7814	1555	4
+Marappakkavundanpudur	1092	7806	5436	3
+Marappakavundanur	1059	7687	5194	5
+Marappakavundanur	1163	7771	3820	3
+Marappakavundanvalasu	1052	7742	5334	7
+Marappakavundappudur	1100	7796	6408	9
+Marappalaiyam	1162	7763	5276	6
+Marapalam	1150	7645	5090	4
+Marappalam	1153	7643	5088	2
+Marappalam	1133	7682	3084	3
+Marappampalaiyam	1124	7728	5257	6
+Marappampalaiyam	1143	7765	5280	3
+Marappampalaiyam	1135	7803	5553	8
+Marappampatti	1073	7805	5440	10
+Marappanayakkampatti	1214	7834	4155	8
+Marappanayakkanpalaiyam	1123	7750	78	2
+Marappanayakkanpatti	1232	7845	1904	8
+Marappanhalli	1218	7806	1168	5
+Marappanpalaiyam	1118	7732	5257	2
+Marappanpalaiyam	1145	7753	6432	4
+Marappanpalaiyam	1123	7788	6391	4
+Marappanpalaiyam	1111	7778	484	1
+Marapparai	1141	7806	5553	3
+Marapet	1271	7865	5050	3
+Marasamudram	1265	7814	5043	14
+Marasandiram	1260	7761	3799	16
+Marasandiram	1280	7787	5042	3
+Marasandiram	1271	7790	2547	7
+Maratadu	1249	7967	115	7
+Maratandapalli	1269	7804	5042	22
+Maratti	1002	7898	3769	17
+Maratipalaiyam	1251	7766	3014	14
+Marattipalaiyam	1259	7766	3799	14
+Marattipalaiyam	1281	7889	1264	4
+Marattoni	926	7763	259	5
+Marattuendal	955	7873	2523	14
+Marattur	979	7869	1672	6
+Maratturai	1115	7953	5510	8
+Maravadi	1244	7808	1628	10
+Maravadi	1219	7820	2956	8
+Maravadi	1050	7950	1787	11
+Maravakkadu	1063	7947	1645	5
+Maravakkadu	1043	7944	1481	7
+Maravakkadu	1037	7944	1481	7
+Maravamadurai	1037	7855	1018	10
+Maravampalaiyam	1145	7793	4191	7
+Maravanattam	1166	7888	3125	3
+Maravanattam	1139	7891	5495	13
+Maravankadu	1042	7939	1787	7
+Maravankottai	1158	7761	3801	3
+Maravankudiyiruppu	815	7743	1459	3
+Maravankulam	983	7800	280	2
+Maravanpatti	1042	7906	2224	10
+Maravanur	1066	7849	1929	8
+Maravanur	1108	7904	3763	7
+Maravapalaiyam	1139	7769	5289	3
+Maravapalaiyam	1110	7757	3175	8
+Maravapalaiyam	1106	7794	5319	4
+Maravapalaiyam	1089	7740	5331	2
+Maravapalaiyam	1077	7735	1082	9
+Maravapalaiyam	1081	7759	5445	6
+Maravapalaiyam	1114	7802	1163	2
+Maravapalaiyam	1112	7805	1163	5
+Maravapatti	1053	7806	2855	2
+Maravapatti	1013	7811	1228	3
+Maravapatti	1040	7852	1018	13
+Maravapatti	1035	7880	1004	4
+Maravapatti	997	7762	3802	3
+Maravappatti	991	7729	327	2
+Maravar Perungudi	939	7818	1001	12
+Maravurkonam	827	7730	5396	1
+Marayam	1105	7942	5340	1
+Marayapatti	1040	7874	6415	6
+Marenahalli	1215	7805	1168	8
+Marganpalli	1255	7782	3014	5
+Mariammankovilur	1232	7819	2214	2
+maribakkama	1296	8020			aMadipakkam
+Marichettipadi	1083	7691	5224	6
+Marichchikatti	961	7845	1146	3
+Marichchilambu	1055	7756	2050	7
+Marichchukatti	978	7873	1672	10
+Marichuvatti	833	7784	254	3
+Marigampalli	1252	7814	5043	7
+Marikkandai	1071	7718	1083	9
+Marikavundampalaiyam	1104	7811	5565	4
+Marikavundanur	1172	7791	5301	4
+Marikodu	1136	7687	1980	7
+Marikkundu	997	7755	332	9
+Marimangalam	1222	7971	299	6
+Marimanikuppam	1257	7871	3882	8
+Marinaiyakkanapalli	1256	7771	3014	9
+Maringipatti	1001	7868	5459	9
+Maripparaippatti	1077	7835	6397	18
+Mariputtur	1248	7994	1785	7
+Marisettippalli	1239	7827	5046	3
+Mariyalam	1238	7772	3014	18
+Mariyammankovil	1079	7919	316	6
+Mariyammankovilpatti	1000	7745	5444	1
+Mariyampatti	1223	7831	4155	3
+Mariyampatti	1064	7799	97	13
+Mariyanallur	1272	7958	5081	6
+Mariyanathapuram	1035	7799	6466	2
+Mariyangudi	1091	7959	1405	4
+Mariyankuppam	1149	7970	4179	7
+Mariyappatti	997	7750	5524	5
+Mariyarayapuram	928	7869	1	11
+Markalampatti	1198	7839	1204	5
+Markkampatti	1034	7814	4275	3
+Markanampatti	993	7882	2992	2
+Markandanpatti	1019	7861	1320	9
+Markandapuram	1068	7769	1514	13
+Markandapuram	1056	7755	2050	6
+Markanum	1219	7994			aMarakkanam
+Markkanur	1261	7891	3882	17
+Markarampatti	1220	7796	1096	9
+Markkayankottai	985	7736			t
+Markiarpatti	1006	7823	5446	6
+Marnadu	974	7833	270	12
+Marneri	1081	7891	285	6
+Marnur	1242	7808	1628	9
+Marthandam	831	7722			t
+Martandampatti	907	7817	73	7
+Martandan Kanikkudi	842	7735	5401	8
+Martandapuram	816	7751	5431	1
+Marttandapuram	903	7734	5533	3
+Marudadu	1178	7971	5505	3
+Marudagam	931	7860	1524	10
+Marudai	1126	7864	217	13
+Marudakanmay	987	7866	1357	12
+Marudakkudi	1075	7899	120	8
+Marudakudumbachcheri	959	7885	923	5
+Marudakulam	860	7771	1515	8
+Marudalam	1300	7940	5071	5
+Marudam	1271	7944	2306	7
+Marudam	1286	7980	5080	7
+Marudam	1267	7978	144	6
+Marudambadi	1284	7931	4221	1
+Marudambakkam	1302	7929	263	5
+Marudampallam	1111	7984	350	9
+Marudampatti	1088	7812	5438	5
+Marudampatti	1032	7838	5443	6
+Marudampatti	1058	7869	2520	10
+Marudampatti	997	7775	152	4
+Marudampatti	1105	7822	2168	6
+Marudamputtur	883	7752	3880	4
+Marudamuddappa Reddikudi	840	7779	254	11
+Marudandai	989	7893	2992	14
+Marudandakurichchi	1084	7865	288	6
+Marudandanallur	1092	7940	125	4
+Marudanganallur	940	7842	2272	5
+Marudanganallur	965	7856	2523	8
+Marudangavayal	1031	7933	3736	6
+Marudangudi	1076	7935	3821	5
+Marudangudi	1011	7866	5459	12
+Marudangudi	1013	7882	4225	2
+Marudangudi	1122	7970	127	3
+Marudangulam	975	7819	270	11
+Marudangulam	1134	7842	5568	13
+Marudani	996	7877	2992	6
+Marudankinar	909	7764	2289	9
+Marudankonvidudi	1052	7912	2224	7
+Marudankudi	1008	7899	3769	10
+Marudankudi	969	7806	2210	5
+Marudankudi	978	7871	1672	8
+Marudankudi	976	7872	1672	9
+Marudankudi	973	7862	1672	4
+Marudankudi	974	7870	1672	7
+Marudankudi	979	7897	244	8
+Marudanpatti	1039	7860	1018	14
+Marudanpatti	1036	7862	1018	12
+Marudanpatti	1030	7884	3764	7
+Marudanpatti	1028	7882	3764	8
+Marudanpatnam	1077	7965	308	2
+Marudantalai	1044	7876	6415	5
+Marudanvalvu	887	7786	2795	9
+Marudappapuram	902	7754	408	14
+Marudappapuram	914	7757	700	5
+Marudappapuram	902	7775	2158	8
+Marudappapuram	891	7752	5421	4
+Marudappapuram	893	7763	5421	14
+Marudappapuram	830	7765	5429	6
+Marudapuram	1104	7690	5012	1
+Marudapuri	1021	7844	4169	4
+Marudattapuram	903	7758	700	16
+Marudati	1117	7884	1091	8
+Marudattur	1145	7921	1097	6
+Marudavallipuram	1309	7979	5065	6
+Marudavanam	1053	7958	265	5
+Marudavancheri	1094	7962	5351	6
+Marudavayal	982	7887	2992	14
+Marudavayal	969	7880	923	8
+Marudekavundanvalasu	1076	7761	5445	3
+Maruderi	1275	8008	2200	5
+Maruderi	1234	7828	5046	2
+Maruderi	1271	7929	5073	5
+Maruderi	1224	7952	2732	11
+Marudippatti	1215	7844	2597	11
+Marudippatti	1016	7850	1320	7
+Marudukurichi	827	7726	5395	2
+Marudupuram	893	7755	5421	8
+Marudur	1123	7691	2225	6
+Marudur	1120	7721	6398	4
+Marudur	1077	7738	5332	11
+Marudur	1175	7945	1176	12
+Marudur	1126	7927	206	9
+Marudur	876	7781	5422	8
+Marudur	1078	7840	5442	17
+Marudur	1092	7845			t
+Marudur	1091	7877	6434	3
+Marudur	1058	7882	2051	4
+Marudur	997	7827	5468	9
+Marudur	954	7870	1164	12
+Marudur	948	7858	1164	7
+Marudur	955	7882	923	9
+Marudur	1194	7927	5494	6
+Marudur	1194	7951	71	2
+Marudur	1149	7960	1897	6
+Marudurai	1111	7765	3175	7
+Maruduraiyanvalasu	1103	7750	2260	7
+Marudur Terkusetti	1041	7971	265	15
+Marudur Vadakkusetti	1043	7971	265	14
+Marugai	1077	7919	316	6
+Marugalkurichchi	851	7767	1407	2
+Marukkalankurichchi	1128	7936	2405	7
+Marukalpatti	1108	7857	4173	8
+Marukkampalaiyam	1132	7799	287	12
+Marukkampalaiyam	1130	7807	5562	11
+Marukampallam	1256	7829	3550	7
+Marukankudiyiruppu	963	7877	923	8
+Marulayyanpalaiyam	1153	7807	6381	1
+Maruldevarapalli	1256	7765	3014	16
+Maruldevarapalli	1271	7805	5042	22
+Marulpatti	1055	7730	5333	5
+Marungappallam	1028	7926	1088	7
+Marungapuri	1044	7841	5443	8
+Marungi Idaiyappatti	1036	7837	5443	2
+Marungulam	1068	7915	5349	6
+Marungupatti	1027	7874	2271	12
+Marungur	1145	7940	441	6
+Marungur	1085	7975	249	5
+Marungur	817	7750			t
+Marungur	977	7871	1672	8
+Marungur	1132	7924	1610	4
+Marunuttu	1030	7811	4275	5
+Marunuttupatti	1058	7784	97	13
+Marupatti	1127	7819	5563	3
+Marur	1217	7952	2732	14
+Marur	1176	7702	3223	20
+Marur	1169	7731	5248	17
+Marur	1193	7905	1704	10
+Marur	1162	7909	215	13
+Marusur	1260	7928	3770	7
+Marutadi	1098	7940	5344	1
+Maruthambadi	1235	7944	2732	11
+Maruttambadi	1250	7933	3170	4
+Maruthanachivilai	834	7789	254	2
+Maruthanapatti	1111	7684	5102	4
+Maruthancode	831	7720			aVilavancode
+Marutankulam	997	7816	5479	2
+Marutayanvalasunattam	1102	7750	2260	7
+Maruthipalli	1252	7828	1947	7
+Maruttukkudippatti	1028	7870	2271	15
+Maruttuppatti	1047	7858	2520	6
+Maruttur	1103	7958	1887	5
+Maruttuvakkudi	1100	7948	3925	1
+Maruttuvakkudi	1098	7932	397	2
+Maruttuvakkudippatti	1019	7857	1320	5
+Maruttuvambadi	1238	7908	5066	13
+Maruttuvambadi	1265	7977	144	4
+Maruvalam	1242	7995	3168	10
+Maruvanguppam	1166	7948	1319	6
+Maruvathur	1094	7960	1405	7
+Maruvattur	1085	7935	125	6
+Maruvattur	1126	7921	1610	7
+Maruvattur	1120	7861	217	5
+Maruvattur	1121	7895	1091	8
+Maruvur	1088	7902	5346	7
+Maruyattalai	881	7784	2795	8
+Marvadinattam	1220	7821	2956	10
+Masakkalanur	1186	7800	4224	7
+Masakkalipalaiyam	1101	7702	525	2
+Masakkalippatti	1148	7815	5552	3
+Masakkaliyur	1175	7786	5017	2
+Masakattaipalaiyam	1125	7740	1905	3
+Masakkavundanchettipalaiyam	1115	7708	5203	7
+Masakkavundanpudur	1119	7703	5203	4
+Masakkavundanpudur	1072	7727	1082	4
+Masakavundanur	1173	7769	1323	11
+Masakkumarampalaiyam	1157	7787	2530	3
+Masanallampalaiyam	1102	7742	5271	8
+Masanayakkanpudur	1078	7703	5325	4
+Masandipalaiyam	1120	7706	3787	7
+Masapettai	1290	7931	3765	1
+Mashar	1237	7901	5066	13
+Masarpatti	929	7804	1001	11
+Masavanattam	968	7803	2210	8
+Maseanatti	1224	7775	1096	20
+Masidevanur	962	7877	923	8
+Mashikavudanpudur	1084	7692	5224	4
+Masilapalaiyam	1181	7779	1576	3
+Masilapuram	830	7766	5429	6
+Masinagudi	1157	7665	1617	1
+Masinaickenpatty	1167	7823			aMasinayakkanpatti
+Masinayakkanpatti	1167	7823			t
+Masinigudi	1157	7664			t
+Masipatti	1157	7682	1980	17
+Maskavundanpudur	1104	7798	998	6
+Maslinanapalli	1251	7837	3550	4
+Masnigudi	1157	7664			aMasinigudi
+Mastantoppu	1197	7970	6356	9
+Masuramedu	1338	8023	1015	6
+Mattachinnanpoigai	903	7740	723	3
+Mattadahalli	1208	7830	2344	1
+Mattadi	1128	7840	5568	10
+Matagikadu	1030	7892	3764	7
+Mattagiri	1270	7781			aMattigiri
+Mattagiri	1245	7805	1628	9
+Mattagiri	1072	7829	5440	17
+Matagondapalli Jagir	1263	7773	3799	10
+Mattakandi	1127	7666	5091	1
+Mattakavundanhalli	1222	7819	2214	10
+Matakkottai	1074	7912	5349	3
+Mattakkulam	987	7845	486	5
+Mattal	827	7744	3363	1
+Matam	1274	7780	5041	2
+Matam	1212	7789	1096	1
+Matam	1097	7939	1920	1
+Matam	1093	7914	3710	5
+Matam	1172	7905	215	4
+Matam	1185	7957	5503	7
+Mattam	1229	7785	1096	18
+Mattam	1245	7944	2996	5
+Mattam	1173	7763	1323	17
+Matamattigiri	1247	7776	3014	7
+Matamchembarsanapalli	1270	7804	5042	21
+Mattampalli	1269	7807	5043	22
+Mattampatti	1157	7792	2004	3
+Mattampatti	1150	7785	4191	4
+Mattanampatti	1053	7805	2855	2
+Mattanayakkanpalaiyam	1093	7722	5214	9
+Matanayakkanpatti	1076	7812	5440	4
+Mattangal	1056	7905	2224	16
+Mattaparai	1215	7945	5074	8
+Mattaparai	1184	7880	4943	8
+Mattapparaippatti	1073	7864	5458	3
+Mattapparaipudur	1127	7813	5562	4
+Mattaparaiyur	1250	7920	2993	5
+Matappattu	1179	7941	258	8
+Matappuram	1137	7957	5507	7
+Matappuram	1126	7952	4181	4
+Matappuram	1125	7963	5510	8
+Matappuram	1138	7969	5509	1
+Matapuram	1126	7942	2405	8
+Mattar	831	7728	5392	2
+Mattarappalli	1242	7861	273	9
+Mataraspuram	926	7814	1001	3
+Mattar Pottai	832	7728	5392	2
+Mattathari	1271	7934	5072	5
+Matattuppatti	882	7780	2795	5
+Matattuppatti	906	7766	2289	12
+Mattayanpatti	1048	7895	3881	14
+Mattayantidal	1090	7927	1171	3
+Matayappanayakkanpatti	1080	7813	5440	8
+Matte Agraharam	1262	7768	3799	10
+Matepalli	1266	7817	5043	14
+Mattews Railway Colony	1309	8027	1790	1
+Mathicode	822	7726			aMidalam
+Mattigai	1169	7940	2049	12
+Mattigaikurichchi	1175	7891	2298	5
+Mattigiri	1270	7781			t
+Mattikkappatti	1019	7844	4169	3
+Mattikavundanur	1224	7774	1096	21
+Mattimadakki	1125	7925	206	8
+Mattimaradahalli	1219	7820	2956	8
+Matimpatti	1051	7800	97	6
+Mattimpatti	1049	7801	2855	7
+Mattingampatti	1002	7841	1583	8
+Mattipalaiyam	1131	7698	496	4
+Mattipalaiyam	1093	7684	5216	4
+Mattiyadi	1135	7839	365	15
+Mattiyampatti	1213	7849	2597	8
+Mattiyampatti	1216	7855	146	12
+Mattiyarendal	933	7867	1	17
+Mattiyur	1227	7762	1096	34
+Mattiyur	1103	7938	5340	5
+Matkottai	1239	7799	1628	2
+Mathorai	1138	7667	212	5
+Matrakulam	865	7750	2297	5
+Mathravedu	1335	8022	1015	3
+Matsayilasapuram	1319	7974	266	14
+Mattuhalli	1214	7820	2956	5
+Mattukkanmay	988	7868	1672	13
+matukkarai	1091	7696			aMadukkarai
+Mattukkaranhalli	1215	7815	2956	3
+Mattukkaranhalli	1219	7825	4155	8
+Mattukkaranpudur	1183	7809	2338	4
+Mattukarunur	1255	7891	3882	18
+Mattumadaipudur	1115	7773	6419	3
+Mattumuttuvadi	1300	7941	5071	6
+Mattupatti	985	7864	1672	9
+Mathur	1317	8025			t
+Mattur	1132	7920			t
+Mattur	1239	7841	1904	11
+Mattur	1240	7854	1904	7
+Mattur	1218	7909	260	5
+Mattur	1271	7968	2873	7
+Mattur	1287	7994	4040	9
+Mattur	1247	7981	3935	8
+Mattur	1205	7983	5597	8
+Mattur	1162	7762	3801	6
+Mattur	1161	7764	5276	5
+Mattur	1151	7761	5279	5
+Mattur	1145	7763	5279	3
+Mattur	1140	7756	5283	3
+Mattur	1161	7933	1671	7
+Mattur	1091	7945	4192	2
+Mattur	1084	7944	1938	5
+Mattur	1088	7916	3710	3
+Mattur	1097	7920	5347	8
+Mattur	965	7766	6441	3
+Mattur	833	7728	5392	2
+Mattur	1001	7820	5468	2
+Mattur	1011	7849	4169	12
+Mattur	1071	7859	5458	4
+Mattur	1070	7873	5465	8
+Mattur	1043	7893	3881	10
+Mattur	1006	7883	4225	4
+Mattur	983	7837	486	12
+Mattur	1197	7960	122	6
+Mattur	1108	7977	350	11
+Mattur	1166	7842	5637	2
+Mattur	1179	7886	4943	3
+Mathuracheri	1326	8027	4694	2
+Matturanpatti	1054	7862	2520	3
+maturavayal	1307	8016			aMaduravoyal
+Mattur Chattram	1071	7873	5465	7
+Matturpadi	1239	7841	1904	11
+Matturtirukkai	1213	7942	5074	5
+Matturutti	1155	7845	5566	5
+Mattuvelampatti	1149	7811	5552	3
+Ma Utti	968	7767	6441	6
+Mavadandal	1151	7937	4180	4
+Mavadandal	1163	7922	1671	7
+Mavadap	1043	7706	4190	15
+Mavadi	884	7767	6395	9
+Mavadi	847	7756	283	3
+Mavadi	843	7767	1407	7
+Mavadikal	908	7736	2347	2
+Mavadikudi	929	7755	3105	7
+Mavadikuppam	1165	7950	1319	5
+Mavadipatti	1221	7826	4155	6
+Mavadipatti	1220	7834	4155	2
+Mavadippatti	1015	7888	4226	7
+Mavadukurichchi	1030	7919	1088	2
+Mavalavadi	1237	7965	299	15
+Mavalikottai	981	7873	1672	11
+Mavalingai	1142	7882	3757	10
+Mavalingai	1112	7876	5570	13
+Mavalingampatti	1004	7825	5446	4
+Mavalippatti	1099	7821	2168	2
+Mavandal	1231	7940	2732	6
+Mavandal	1278	7963	2873	5
+Mavandal	1260	7953	257	7
+Mavar	1143	7844	365	5
+Mavattagudi	1067	7959	1885	10
+Mavattambadi	1219	7944	2732	8
+Mavattiruppu	1110	7944	275	2
+Mavattur	1278	7791	5042	5
+Mavattur	1229	7838	4155	11
+Mavattur	1069	7823	5440	11
+Mavelipalaiyam	1148	7790	4191	4
+Mavenduru	1322	7967	266	8
+Maverippatti	1206	7851	2597	3
+Mavidudikkottai	991	7884	2992	5
+Mavidupannai	861	7798	5435	4
+Mavilai	819	7730	1317	1
+Mavilangai	945	7867	1164	14
+Mavilangai	957	7890	276	3
+Mavilangal	983	7891	244	16
+Mavilar	823	7736	5013	2
+Mavilingai	974	7864	1672	3
+Mavilipatti	933	7805	1001	11
+Mavilippatti	1106	7847	344	7
+Mavilodai	923	7824	1001	13
+Maviluttu	906	7757	700	13
+Mavinhalla	1155	7668	1617	5
+Mavirippatti	1210	7848	2597	6
+Mavur	1068	7965	308	10
+Mavur	1021	7873	2271	7
+Mavur	978	7896	244	8
+Mavureddipalaiyam	1117	7802	1163	1
+Mavureddipatti	1133	7805	5553	8
+Mavuttu	1184	7833	1169	9
+Maya Devakavundanpatti	1047	7801	2855	7
+Mayakulam	923	7875	1	4
+Maya Alagampatti	1048	7803	2855	6
+Mayali	969	7853	1703	7
+Mayamankurichchi	891	7751	5421	4
+Mayamankurichchi	889	7750	5421	2
+Mayambadi	1137	7857	5578	9
+Mayampadi	1174	7879	4943	7
+Mayandipatti	995	7760	3802	6
+Mayaneri	960	7835	1146	12
+Mayanur	1095	7823	2168	5
+Mayanur	1253	7855	5048	1
+Mayanur	1028	7893	3764	6
+Mayanvayal	988	7879	2992	9
+Mayappampatti	1001	7813	5466	4
+Mayyapatti	1027	7875	2271	12
+Mayattevanpatti	947	7770	432	9
+Mayavalasa	920	7870	1	10
+Mayavaram	1110	7966			aMayiladuthurai
+Mayaveram	1110	7966			aMayiladuthurai
+Mayiladi	816	7751			t
+Mayiladipalaiyam	1120	7763	5295	3
+Mayiladuntangal	1181	7918	215	13
+Mayiladuthurai	1110	7966			t
+Mayilakkulam	1133	7859	162	11
+Mayilangulam	925	7845	646	8
+Mayilankattur	1139	7793	287	4
+Mayilappapuram	874	7753	5423	1
+Mayilappudur	843	7766	5428	7
+Mayilapuram	1051	7739	6427	4
+Mayilkalpalaiyam	1130	7785	287	10
+Mayilkkanpalaiyam	1105	7785	2025	5
+Mayilkinattupalaiyam	1133	7749	5256	8
+Mayilkinattuppalaiyam	1135	7749	5255	8
+Mayilpanankadu	1133	7743	5255	6
+Mayilrangam	1086	7879	1855	4
+Mayilurani	963	7890	923	6
+Mayinandal	1270	7932	5072	2
+Mayuram	1110	7966			aMayiladuthurai
+Mayuranathapuram	933	7801	658	10
+Mechcheri	1183	7794			t
+Mechcheri	1280	7946	2306	5
+Meddappakkam	1292	8019			t
+Medapalli	1268	7776	1611	5
+Medarajapuram	908	7829	1930	14
+Medhatti	1245	7778	3014	9
+Medavakkam	1292	8019			aMeddappakkam
+Medayakkollai	1051	7928	1112	11
+Medepalli	1263	7803	2156	20
+Medinaikanpalaiyam	1267	7809	5043	19
+Medipalaiyam	1349	8012	4693	6
+Medu	1204	7942	5074	10
+Medugampalli	1262	7833	3550	9
+Medugampalli	1262	7833	3550	10
+Meduhalli	1219	7826	4155	6
+Medukattanpatti	1059	7857	67	3
+Medukattanpatti	1056	7854	67	5
+Medumutukottai	1250	7770	3014	11
+Medunattam	1344	8011	4693	2
+Medur	1338	8022	1015	6
+Megalaiyur	1107	7805	5559	2
+Megnanapuram	847	7800	203	6
+Mehtanagar	1307	8023	3171	1
+Meikot	1218	7897	260	12
+Mekala Chennampatti	1188	7772	5310	5
+Mekalachinnampalli	1260	7826	5043	9
+Mekalanayakkanhalli	1228	7808	1230	3
+Mekalanayakkanhalli	1223	7815	2214	10
+Mekkalarpatti	997	7764	3802	4
+Mekalattur	1082	7891	285	6
+Mekkalnayakkanpatti	1107	7826	2852	9
+Mekalur	1230	7924	1095	6
+Mekkanikkadu	1137	7833	5557	11
+Mekarai Madam	906	7723	5530	5
+Mekkaraippatti	1062	7901	120	13
+Mekkarakkudi	981	7881	2992	16
+Mekkekulikkod	827	7727	5397	2
+Mekkemandapam	828	7730	5398	1
+Mekkinippatti	1031	7863	1018	11
+Mekkipillaiyur	1159	7856	5569	3
+Mekkirimangalam	1104	7955	1887	4
+Mekkod	831	7732	5402	2
+Mekkolpatti	1110	7935	5340	8
+Mekkudi	1085	7863	288	9
+Mekkudi	1071	7865	5458	4
+Mekkudippatti	1045	7883	6415	6
+Mekkulandai	1122	7833	2852	9
+Mel Achchakulam	933	7849	1524	3
+Melachchamangalam	1253	7853	5049	3
+Melachcheri	1246	7942	2996	7
+Melacheri	1228	7939	2732	4
+Melacheri	1278	7990	42	8
+Melacheri	1277	7990	42	8
+Melacheri	819	7744	6386	1
+Melacheval	867	7761			aMel Seval
+Melachinnampatti	1005	7804	3883	5
+Mela Chintamani	921	7737	994	5
+Melachiriyandur	859	7780	1515	6
+Melachokkanathapuram	999	7736			aChokkanathapuram
+Meladai	1087	7821	5438	7
+Meladanur	1233	7963	299	11
+Mel Adichchamangalam	1081	7948	1996	4
+Meladukuli	1187	7867	4943	20
+Melagaram	1317	7986	262	6
+Melai Citamparam	1098	7691			aPerur
+Melaipakkam	1109	7968	1593	3
+Mel Aiyur	964	7857	2523	6
+Melaiyur	1099	7950	3925	4
+Melaiyur	1105	7958	1887	4
+Melaiyur	1112	7972	1593	7
+Melaiyur	1115	7982	279	10
+Melakkalam	1347	8018	4693	7
+Mela Kallikulam	835	7766	5429	1
+Melakkalpatti	970	7809	2210	3
+Melakkarai	1138	7959	4301	8
+Melakkarambai	1003	7898	3769	16
+Melakkaravila	810	7753	3920	1
+Melakattalai	1110	7973	1593	9
+Melakattur	1139	7776	4174	3
+Melakkaveri	1097	7937	5343	1
+Melakkavundanpalaiyam	1119	7747	142	3
+Mela Korukkai	1054	7969	265	7
+Melakottagam	1056	7954	265	11
+Melakkottai	1035	7895	3881	4
+Melakkottai	990	7869	1357	15
+Melakkudikkadu	1108	7940	5340	3
+Melakuppam	1260	8013	1709	7
+Mel Alambadi	1071	7863	5458	2
+Mel Alatti	1184	7872	4943	14
+Melalattur	1291	7888	5053	4
+Melalavandaseri	1073	7946	1996	5
+Mel Amaravati	1085	7939	125	5
+Melamarudandanallur	1116	7965	1593	6
+Mela Mattur	834	7729	5400	2
+Melamayanur	1070	7956	1885	5
+Melamayyur	1267	7999	5083	1
+Melambi	1287	7964	5076	5
+Melambur	1171	7869	3724	16
+Mela Mettuppatti	1014	7814	1228	5
+Mellamkumaranvila	815	7743	1459	3
+Melamutti	1184	7865	4943	21
+Melanangarai	1076	7960	308	4
+Melandaikhandigai	1309	7963	5063	4
+Melandaikulam	980	7854	486	8
+Melandal	1205	7901	1704	10
+Melandaparai	1308	7936	567	8
+Melanikkuli	1127	7949	4181	7
+Melanilai	1030	7861	1018	8
+Melanilaipatti	1019	7885	1209	8
+Melanochikulam Sanarkudi	849	7789	660	6
+Melanturai	1304	7964	5063	3
+Melanur	1320	7995	4054	7
+Melanur	1260	7934	5072	9
+Mel Anuvambattu	1143	7970	5508	2
+Melaottayalvilakudiyiruppu	810	7755	2246	2
+Melappalaiyam	1117	7760	3175	1
+Melappalaiyam	1106	7767	1480	7
+Melappalaiyam	1095	7839	1927	3
+Melappalaiyam	1099	7798	998	10
+Melapalayam	870	7771	278	4
+Melappannaikkulam	941	7848	3940	6
+Melapandai	1266	7939	5072	9
+Melapandarapuram	841	7783	254	9
+Melaparthibanur	959	7845			aPartibanur
+Melappasar	1210	7874	3177	23
+Melapattai	1277	7941	2306	1
+Melappatti	1227	7836	4155	9
+Melappatti	1111	7933	206	9
+Melappatti	1087	7843	5442	6
+Melappatti	1079	7850	5452	10
+Melappatti	1012	7831	5446	7
+Melappatti	1008	7831	5446	4
+Melappatti	1015	7839	4169	5
+Melappatti	1075	7854	1929	6
+Melappatti	1078	7863	288	8
+Melappatti	1081	7863	288	7
+Melappatti	1052	7861	2520	2
+Melappatti	1040	7851	5443	13
+Melappatti	932	7812	1001	3
+Melappatti	999	7833	1583	4
+Melappatti	925	7831	646	18
+Melappatti	1076	7796	3767	5
+Melappatti	1034	7791	5499	7
+Melappatti	1111	7974	1593	9
+Melappatti	981	7750	5525	7
+Melappatti	1115	7819	1002	3
+Melappatti Rasimangalam	1037	7899	3881	2
+Melapattu	1273	7954	5081	6
+Melappattu	1264	8009	286	5
+Melapavaniseri	817	7759	5018	3
+Melaperuvila	818	7739	5411	1
+Melaperuvila Vaniyakudi	818	7739	5410	1
+Melappettai	1283	7956	1190	10
+Melapudur Saharkudi	812	7739	5412	1
+Melappuduvayal	1058	7876	2051	3
+Melapundi	1331	7947	5059	4
+Melaramanpudur	817	7742	1459	1
+Melaramasayapuram	845	7797	660	7
+Melarasampattu	1269	7888	1264	9
+Mel Arasur	1102	7896	5460	5
+Melarippattu	1198	7911	1704	4
+Mel Arumbur	973	7893	1424	8
+Mel Arunachalapuram	931	7817	1001	4
+Mel Arungunam	1180	7949	5503	7
+Melarungunam	1228	7931	1095	10
+Melasettikulam	847	7784	660	9
+Melatangal	1250	7941	3170	7
+Melathangal	1280	7929	4221	3
+Melatteruvu	1077	7888	5464	4
+Melattipakkam	1233	7954	2996	14
+Mel Attipali	1152	7648	2681	1
+Mela Tiruchendur	849	7807	289	6
+Melathiruppanthuruthi	1086	7908			aTiruppundurutti
+Mel Attukkurichchi	1103	7935	5340	7
+Melattur	1228	7952	2732	11
+Melattur	1086	7924			aMilattur
+Melattur	861	7807	2859	5
+Melattur	1036	7902	3881	3
+Melavallam	1139	7938	441	3
+Melavannam	1101	7907	5460	13
+Melavankudi	990	7892	2992	11
+Melavidudi	1043	7896	3881	8
+Melavur	848	7800	203	7
+Melbangaram	1290	7963	1190	7
+Mel Budanur	1085	7973	249	7
+Melbuderi	1277	7949	2306	8
+Mel Bhuvanagiri	1144	7963	3362	2
+Mel Chenbonmari	999	7882	2992	5
+Melchengam	1228	7872	3177	8
+Mel Chintamani	1110	7937	5340	7
+Mel Chintamani	1084	7869	288	2
+Melchippalli	1255	7898	1021	16
+Mel Chittakkadu	1080	7919	316	6
+Mel Chokkanathanpettai	1143	7968	3144	3
+Mellemuttukottai	1251	7771	3014	9
+Melenangudi	1088	7967	1405	7
+Mel Endal	956	7828	5490	18
+Mel Endal	960	7881	923	6
+Melendal	954	7867	1164	9
+Meleri	1302	7957	5075	7
+Meleri	1297	7979	5065	8
+Meleripakkam	1266	8001	5083	3
+Mel Farali	1123	7677	5097	10
+Mel Gopalapuram	961	7765	5382	2
+Mel Husain Nagaram	1114	7905	3763	3
+Mel Ilandaikkulam	894	7769	2158	10
+Mel Innambur	1099	7934	397	4
+Melkachirayampattu	1218	7906	260	6
+Mel Kadagam	1097	7971	5351	6
+Mel Kadambur	1124	7953	4181	6
+Melkadirpur	1284	7965	5076	3
+Melkadu	1304	7961	5063	5
+Mel Kadukaval	1080	7917	316	4
+Mel Kaduvetti	857	7762	1407	9
+Mel Kallakkari	932	7834	2272	11
+Mel Kalakkudi	1081	7921	5348	6
+Mel Kallankulam	973	7816	2210	9
+Melkalattur	1304	7957	5075	9
+Mel Kallikkulam	853	7761	1407	7
+Mel Kalingal	903	7750	408	11
+Mel Kalingam	1128	7838	5568	13
+Melkalpundi	1144	7894	5495	10
+Mel Kallur	871	7758	3174	4
+Melkallur	1224	7814	1168	9
+Mel Kallurani	924	7817	1001	7
+Mel Kamakshipuram	1074	7890	5464	7
+Melkanakkampattu	1265	8010	2200	6
+Melkanavayur	1264	7901	1021	19
+Melkandai	1245	7995	1785	9
+Mel Kandamangalam	951	7817	5490	5
+Melkandigai	1322	8001	4057	8
+Mel Kandikkollai	1177	7871	4943	13
+Mel Kandiyankuppam	1136	7942	5339	1
+Mel Kangayankuppam	1166	7948	1319	7
+Melkanjankuzhi	1282	7956	1190	12
+Mel Kanjirangulam	962	7818	2210	10
+Mel Kannukulam	1095	7859	5454	9
+Melkappur	1207	7877	3891	26
+Melkara	830	7744	3890	1
+Melkara	821	7726	5387	1
+Mel Karadandakudi	957	7873	2523	14
+Mel Karai	1079	7948	1996	2
+Mel Karai	1076	7947	1996	3
+Mel Karai	977	7881	923	15
+Melkaraipatti	1060	7747	2050	3
+Melkaranai	1239	7938	3170	9
+Melkaranai	1208	7943	5074	7
+Mel Karandai	930	7806	1001	8
+Mel Karisalkulam	985	7814	5484	5
+Mel Karnavur	1070	7946	1645	4
+Mel Karuvelangulam	853	7756	2315	2
+Mel Kattalai	1095	7817	4223	3
+Mel Kattur	1111	7948	275	4
+Melkavai	1139	7666	212	5
+Mel Kavanavayal	995	7879	2992	3
+Mel Kavanur	949	7857	1164	6
+Mel Kavaraippalaiyam	1135	7938	5339	4
+Mel Kavarappattu	1179	7960	5504	3
+Mel Kavattankurichchi	1096	7906	309	10
+Melkesavarajapeta	1313	7959	5062	3
+Mel Kidar	1168	7867	3724	12
+Mel Kidaram	920	7859	646	16
+Mel Kodangipatti	942	7766	5384	8
+Melkoderu	1132	7672	5094	3
+Melkodunkalur	1251	7969	115	9
+Melkolattur	1260	7949	1090	7
+Mel Komatteri	1086	7832	6397	6
+Melkombai	1141	7840	365	10
+Mel Konangudi	1139	7870	5579	3
+Melkondai	1207	7953	74	4
+Mel Kondur	1196	7927	5494	5
+Mel Konraikkulam	949	7817	5490	5
+Mel Korukkai	1093	7938	5341	3
+Mel Kottai	961	7871	2523	10
+Mel Kottai	988	7893	2992	14
+Mel Kottai	973	7897	1424	4
+Melkottakuppam	1285	7876	6420	5
+Mel Kovanur	982	7841	486	9
+Mel Kovilur	1187	7831	1169	8
+Mel Kudi	984	7881	2992	12
+Mel Kudi	976	7888	923	14
+Melkudi	1004	7866	5459	9
+Melkudimi	1110	7910	3763	5
+Mel Kudiyiruppu	1121	7935	2405	1
+Mel Kulasekharrankottai	929	7760	3105	8
+Mel Kumaramangalam	1183	7959	5503	6
+Melkundah	1125	7663	5091	3
+Mel Kunnupatti	1113	7864	4173	5
+Melkuppachchiyur	1272	7895	1264	9
+Mel Kuppam	1157	7944	5338	6
+Mel Kuppam	1187	7969	72	9
+Melkuppam	1273	7864	5051	4
+Melkuppam	1272	7913	4989	4
+Melkuppam	1299	7935	5071	2
+Melkuppam	1222	7930	1095	9
+Melkuppamchinnavur	1270	7900	1264	15
+Mel Kuppureddipatti	1091	7830	6397	2
+Melkurichchi	1158	7910	215	18
+Melkuyilkudi	992	7803	5480	1
+Melma	1259	7964	115	10
+Melma	1257	7989	2198	4
+Mel Madai	928	7874	1	7
+Mel Madai	968	7883	923	5
+Melmadai	993	7815			t
+Mel Madur	1176	7872	4943	13
+Melmaduramangalam	1294	7979	5082	10
+Mel Mahanam	1078	7923	5348	8
+Melmahanam	1005	7869	5459	6
+Melmakkolpatti	1111	7933	206	9
+Melmalaiyanur	1234	7933	2732	14
+Melmaligaipattu	1329	8000	143	13
+Melmampattu	1232	7933	2732	12
+Mel Manakkudi	1148	7965	3362	4
+Mel Manangarai	933	7852	1524	1
+Melmanapakkam	1278	7990	42	8
+Melmandai	907	7829	1930	13
+Mel Mangalam	896	7796	5434	11
+Mel Mangalam	994	7853	1357	8
+Mel Mangalam	1187	7941	258	5
+Melmangalam	1010	7758	5449	1
+Mel Maniyachichi	886	7788	2795	11
+Melmannur	1232	7938	2732	8
+Mel Marattoni	926	7761	259	7
+Mel Marikalankulam	903	7761	2289	17
+Mel Marudur	1046	7968	265	9
+Melmaruvattur	1243	7983	3935	3
+Melmattai	1261	7943	1090	5
+Mel Mattur	1119	7904	3763	7
+Mel Mattur	1091	7944	4192	2
+Mel Mattur	1126	7969	510	6
+Melmattur	997	7802	729	3
+Melmavilangai	1233	7960	299	12
+Melmayal	1299	7899	5054	4
+Mel Mayanur	1095	7821	2168	5
+Mel Medu	1190	7950	5502	1
+Mel Melkudi	970	7841	1703	7
+Mel Mettuppatti	1082	7841	5442	12
+Melmettuppatti	1020	7823	1358	3
+Melmodu	1291	7940	41	5
+Melmudalambedu	1336	8012	999	4
+Mel Mudiman	896	7799	5434	10
+Mel Mudimannorkottai	942	7823	5490	13
+Melmukasankudi	868	7746	2297	1
+Mel Mullakkudi	1083	7872	288	3
+Mel Mulipatti	1179	7867	4943	18
+Mel Mundal	913	7858	646	15
+Mel Mungiladi	1144	7967	3362	3
+Mel Munnirpallam	868	7768	278	5
+Mel Muniyanur	1089	7824	6397	4
+Melmurukkamandai	1265	7903	4989	17
+Melmurungi	1285	7877	6420	7
+Mel Muttukkadu	1049	7881	6415	9
+Melmuttukur	1292	7886	2677	3
+Mel Nagappadi	1088	7946	1938	3
+Melnagar	1270	7919	3869	8
+Melnagarambedu	1264	7941	1090	8
+Mel Nagore	1083	7982	5352	5
+Melnakkarai	1220	7907	260	3
+Mel Nalantila	909	7772	2289	6
+Melnallattur	1309	7991	4058	3
+Mel Nallur	1118	7965	5510	6
+Mel Nammankurichchi	1044	7945	1481	6
+Mel Nambipuram	920	7806	2848	10
+Melnambiyapattu	1268	7898	1264	14
+Melnandivambadi	1244	7939	3170	5
+Mel Nangavaram	1088	7853	5452	2
+Mel Nangur	1117	7977	127	7
+Melnarama	1257	7966	115	9
+Mel Narikkudi	903	7764	2289	15
+Mel Nariyan	948	7839	3940	7
+Melnariyappanur	1162	7881	3125	7
+Mel Nattam	1054	7943	1787	7
+Mel Nattam	1061	7946	1645	6
+Mel Nattam	871	7770	278	3
+Melnattam	1243	7974	3935	9
+Mel Nedumbur	1133	7959	5507	5
+Mel Nedungulam	979	7848	486	6
+Mel Neduvaynattam	1133	7935	5339	8
+Melnelli	1273	7945	2306	6
+Melnemali	1241	7935	3170	6
+Melnemali	1143	7922	1097	4
+Melnemmilli	1256	7948	1090	6
+Mel Nilaiyur	1190	7871	4943	19
+Mel Nilidanallur	911	7760	700	9
+Melninjamanthai	1274	7897	1264	10
+Melodayaratti	1136	7672	5093	3
+Mel Odiyattur	1077	7972	2055	2
+Mel Olaikkudi	1003	7856	1357	17
+Melolakkur	1234	7949	2996	11
+Melolukarai	1268	7974	144	7
+Melottivakkam	1286	7962	5076	6
+Mel Pachchakkudi	1065	7860	5458	6
+Melpachcheri	1170	7876	4943	12
+Mel Padi	1153	7949	5337	1
+Mel Padi	1196	7955	122	5
+Mel Padi	1176	7967	1329	2
+Melpadi	1306	7928	263	9
+Melpadi	1252	7951	2996	9
+Mel Pakkam	1318	8007	4057	4
+Melpakkam	1344	8006	2664	7
+Melpakkam	1307	7965	5063	1
+Melpakkam	1266	7970	144	8
+Melpakkam	1228	7966	299	5
+Mel Palaiyam	1096	7813	5439	2
+Melpalaiyam	1252	7941	1090	7
+Melpalaiyur	1147	7938	4180	8
+Melpallam	1034	7756	4183	9
+Mel Palangur	1185	7903	3891	13
+Mel Palinji	1037	7875	6415	6
+Melpallipattu	1226	7874	3177	7
+Melpallipattu	1274	7883	1264	7
+Mel Paluvur	1104	7904	3763	12
+Melpanaikkadu	1026	7912	4993	4
+Mel Panaiyur	931	7858	1524	8
+Mel Panaiyur	972	7889	923	10
+Melpanangadi	997	7812	5477	2
+Mel Panjatti	1013	7899	3769	4
+Mel Papanappattu	1153	7949	5337	1
+Mel Paralachchi	934	7827	2272	13
+Mel Parasalur	1109	7971	1593	6
+Mel Paravu	1007	7732	3289	7
+Mel Parigam	1180	7878	4943	6
+Mel Paruttigudi	1129	7963	4181	8
+Mel Paruttikkudi	1098	7955	3925	8
+Mel Paruttiyur	955	7837	1146	10
+Mel Pasalai	965	7844	1703	4
+Mel Pattai Sanarkudi	853	7754	2315	2
+Mel Pattam	876	7778	5422	4
+Mel Pattambakkam	1179	7963			t
+Mel Pattam Karisalkulam	948	7757	928	3
+Mel Patti	1024	7840	4169	6
+Melpatti	1286	7879	5030	7
+Melpatti	970	7774	1092	7
+Melpatti	1072	7856	1929	2
+Melpatti	1138	7823	5557	6
+Melpatti	1122	7801	5612	6
+Melpatti	1112	7808	1163	7
+Mel Pattu	1184	7895	3891	6
+Melpattu	1236	7866	3177	15
+Melpattu	872	7737	75	3
+Melpattu	1089	7865	4171	6
+Melpedu	1316	8004			t
+Mel Perrankarai	969	7854	1703	8
+Mel Perumalai	1044	7959	265	11
+Mel Perumpallam	1114	7981	279	11
+Mel Perungarai	957	7849	1146	4
+Mel Perungavur	1089	7877	6434	4
+Melpettai	1227	7969	299	5
+Mel Pettan	938	7869	895	16
+Mel Pidavur	971	7852	1703	7
+Mel Pillakkarai	979	7872	1672	9
+Mel Pudukkudi	996	7891	2992	9
+Melpudukuppam	1273	7894	1264	8
+Melpuduppakkam	1266	7937	5072	6
+Mel Puduppatti	1033	7843	5443	5
+Mel Puduppatti	1075	7852	1929	6
+Melpuduppattu	1229	7932	1095	11
+Mel Puduvetti	993	7868	5459	15
+Melpulam	1273	7941	2306	5
+Melpulam	1291	7954	1190	3
+Melpuligankuppam	1264	7902	1021	18
+Mel Puliyampatti	963	7807	5488	4
+Mel Puliyampettai	1098	7940	5344	1
+Mel Puliyandakottai	954	7833	1146	15
+Mel Puliyangudi	1141	7939	441	2
+Mel Puliyur	1127	7877	5570	5
+Mel Pundi	1173	7907	215	1
+Mel Pundi	1172	7861	5569	14
+Melpundi	1251	7937	3170	6
+Mel Pungudi	996	7847	486	13
+Mel Pungudi	995	7867	5459	14
+Melpuram	1246	7779	3014	8
+Melpuravadai	1248	7925	2993	2
+Mel Puttaneri	872	7782	5422	10
+Melputtiyandal	1219	7907	260	4
+Melputtur	1261	7937	1090	8
+Melputtur	1276	7978	42	6
+Mel Radhamur	1125	7957	4181	3
+Mel Ramanadi	941	7830	2272	9
+Mel Ramarayapuram	907	7833	1930	17
+Mel Rangiyan	978	7823	270	7
+Melravandavadi	1221	7871	3177	15
+Mel Sakkirvartti	992	7859	1357	7
+Mel Salai	1119	7976	510	6
+Mel Sambuodai	1121	7946	2405	10
+Melsanarkuppam	1267	7900	1264	17
+Melsattambur	1122	7799	5612	5
+Melsattanmangalam	1257	7939	1090	5
+Mel Seluvanur	921	7855	646	12
+Melsembedu	1323	7998	4057	11
+Melsembedu	1255	7951	1090	8
+Mel Sendani	1000	7883	2992	6
+Mel Sendattiyapuram	934	7758	3105	2
+Mel Sengalakkudi	1065	7868	5458	8
+Melsengampadi	1211	7862	2597	16
+Mel Sengulam	862	7767	5426	7
+Melserupakkam	1218	7901	260	9
+Melsettipattu	1219	7903	260	6
+Mel Settur	969	7868	1672	9
+Mel Seval	867	7761			t
+Melsevalambadi	1241	7930	3170	7
+Melsidevimangalam	1091	7870	4171	1
+Mel Sigangulam	957	7846	1146	2
+Melsilambadi	1251	7884	3882	16
+Mel Sirupodu	928	7858	1524	10
+Melsishamangalam	1263	7935	5072	6
+Melsittamur	1227	7951	2732	11
+Melsiviri	1236	7955	2996	12
+Mel Sorikkulam	977	7830	270	8
+Mel Taniyam	1041	7858	2520	12
+Mel Taraikkudi	916	7837	646	8
+Mel Tattiyappatti	955	7765	432	4
+Mel Tayanur	1193	7918	284	5
+Mel Temittanpatti	1034	7878	1004	7
+Mel Tenur	1187	7907	215	15
+Meltenur	1123	7966	127	6
+Melteruvu	1123	7950	4181	7
+Mel Tidiyur	862	7765	5426	6
+Meltikkan	1222	7908	260	1
+Mel Tirukkalippalai	1138	7975	3790	3
+Mel Tirumadikkunnam	1077	7955	1996	6
+Mel Tirumanikkam	985	7773	2863	4
+Mel Tiruvengadanathapuram	869	7767	5426	4
+Mel Tiruvilappatti	1074	7888	5464	5
+Mel Tombe	1151	7852	5566	4
+Mel Tottiyapatti	1101	7846	1484	7
+Meltuli	1255	7973	144	8
+Mel Tulukkankulam	962	7804	5488	3
+Mel Turuppatti	1175	7870	4943	16
+Mel Tuttakkudi	988	7891	2992	12
+Mel Tuval	941	7853	1524	8
+Melumalai	1261	7810	5043	14
+Mel Uppilikkundu	975	7806	2210	9
+Melur	1003	7834			t
+Melur	1274	8010	2200	4
+Melur	1265	8002	5083	4
+Melur	1224	7821	2214	8
+Melur	1299	7881	5052	6
+Melur	1238	7869	3177	13
+Melur	1277	7879	3834	8
+Melur	1298	7896	5054	4
+Melur	1147	7670	5092	5
+Melur	1130	7670	5094	4
+Melur	1125	7935	2405	5
+Melur	1093	7922	5347	5
+Melur	855	7759	2315	6
+Melur	1038	7835	5443	5
+Melur	1087	7867	5451	5
+Melur	1024	7873	2271	9
+Melur	1046	7877	6415	6
+Melur	1146	7920	1097	8
+Melur	1154	7821	5550	6
+Melur	1161	7820	5545	4
+Melur	1135	7821	5557	4
+Melur	1105	7817	1555	4
+Melur	1186	7826	9	11
+Melur	1168	7839	5637	3
+Melur	1125	7838	5568	11
+Melur	1109	7838	344	9
+Melur	1118	7841	1578	4
+Melur	1110	7865	4173	7
+Melur	1120	7860	217	6
+Melur	1166	7894	3125	7
+Melur	1121	7882	5570	4
+Melur	1126	7867	217	14
+Melur Ayyapatti	1012	7851	1320	11
+Melur Nattam	1096	7871	6434	5
+Melurtattanur	1115	7927	206	5
+Mel Vadippatti	1008	7769	2994	8
+Mel Vagaikkulam	874	7800	6436	6
+Mel Vakkaramari	1113	7941	275	6
+Melvakottai	980	7871	1672	9
+Melvalai	1202	7933	5074	12
+Melvalai	1086	7881	1855	2
+Melvalaikkarai	1064	7974	385	10
+Melvalaivu	1010	7832	5446	6
+Melvalam	1254	7991	2198	1
+Melvallamur	1241	7926	2993	10
+Mel Valappadi	1179	7873	4943	12
+Melvalasai	1202	7871	2597	25
+Melvalasai	1308	7933	5060	10
+Mel Valasam	1153	7815	1716	2
+Melvanakkambadi	1225	7875	3177	8
+Mel Vannippattu	1062	7931	1256	6
+Mel Vanniyanur	1246	7906	1021	9
+Mel Vanniyur	1132	7960	5507	6
+Mel Vanniyur	1142	7965	3362	2
+Mel Vasal	1067	7942	1645	4
+Melvasalai	1237	7993	3168	9
+Mel Vayal	973	7877	923	14
+Mel Vayal	981	7893	244	12
+Mel Vayal	961	7890	276	7
+Mel Vayali	925	7757	700	9
+Mel Vayalur	1083	7863	288	8
+Melvayattanankuppam	1285	7878	6420	7
+Mel Vellalur	999	7840	1583	8
+Melvellam	1173	7857	1103	11
+Mel Velampatti	1120	7844	1578	4
+Mel Vellanji	1000	7858	1357	14
+Mel Vellur	981	7821	270	6
+Mel Vembugudi	1116	7944	275	8
+Melvenbakkam	1291	7961	1190	5
+Mel Venniyur	1177	7868	4943	17
+Melvenkatapuram	1304	7940	567	8
+Melvenkatapuram	1310	7945	567	4
+Mel Venkateswarapuram	930	7817	1001	4
+Melvilagam	1313	7982	2345	6
+Melvillivalam	1245	7937	3170	3
+Melviranam	1298	7946	2165	8
+Mel Viraraghavapuram	872	7770	278	2
+Melvisharam	1292	7928			aVisharam
+Mel Visuvanur	968	7877	923	10
+Memalur	1186	7918	284	12
+Memanappatti	1039	7866	3789	9
+Memangalam	957	7871	2523	11
+Memattur	1156	7923	1671	10
+Memattur	1106	7974	1593	10
+Membatti	1115	7854	217	6
+Menalcher	1137	7675	3766	1
+Menallur	1275	7971	2873	5
+Menallur	1258	7974	144	4
+Meenambakkam	1298	8017			t
+Menambedu	1307	8004	4059	3
+Menampatti	1027	7883	3764	7
+Mennandi	945	7872	895	15
+Menandoddi	1279	7802	5042	18
+Menangudi	1095	7970	5351	5
+Menasandoddi	1276	7797	5042	12
+Mendarai	1137	7693	1577	8
+men du ku la tu er	934	7851			aMudukulathur
+Mengnanapuram	1040	7785	5500	4
+Menisi	1198	7836	1204	6
+Menmettuppatti	1021	7840	4169	3
+Menur	1139	7832	1427	10
+Meppal	987	7860	1357	6
+Meppatturai	1241	7903	1021	15
+Meppivayal	1042	7889	1004	8
+Meppudugudi	1063	7854	67	3
+Mepudur	1134	7763	5287	1
+Meppuliyur	1165	7932	1671	4
+Merankulam	848	7763	1407	3
+Merattur	1331	8026	1569	4
+Meriyampatti	1005	7805	3883	4
+Merkanam	1219	7994			aMarakkanam
+Merkandai	1253	8012	4668	4
+Merkathiyanur	1242	7862	273	10
+Merkiruppu	1162	7942	1319	9
+Merku Kullampalaiyam	1089	7728	1212	12
+Merku Ullaikkattuppatti	1040	7829	5443	12
+Merkuppadi	1127	7736	1905	6
+Merkupalaiyam	1115	7752	142	7
+Merkupalaiyam	1079	7775	1514	4
+Merkuppalaiyam	1095	7793	6408	13
+Merkuppatti	1035	7823	4275	10
+Merkkupudur	1120	7801	1163	5
+Merku Sadaiyapalaiyam	1080	7728	1082	5
+Merku Sevalpatti	1057	7847	1702	6
+Mestrigavunduru	1264	7846	5047	8
+Mettaippatti	1063	7814	5440	11
+Mettal	1109	7903	3763	7
+Mettamalai	940	7789			t
+Mettampalaiyam	1088	7749	5331	8
+Mettampatti	1036	7851	1018	9
+Mettanavilai	852	7807	5493	6
+Mettangadu	1086	7887	1855	6
+Mettangadupudur	1103	7770	1480	4
+Mettarai	1258	7797	2156	14
+Mettattur	1178	7940	258	9
+Mettattur	1180	7930	258	10
+Mettavadi	1312	7951	5062	6
+Mettilpatti	933	7809	1001	7
+Metlavadi	1177	7694	3223	17
+Metmarathur	1265	7895	1264	15
+Metratti	1066	7734	5333	10
+Mettu	1150	7894	5495	15
+Mettubavi	1084	7712	1083	11
+Mettucheri	1141	7670	212	1
+Mettugudisai	1279	7930	4221	4
+Mettukkadu	1151	7794	5308	7
+Mettukkadu	1146	7821	5555	2
+Mettukkadu	1186	7849	1204	13
+Mettukkadu	1139	7837	1427	13
+Mettukal	1142	7697	496	11
+Mettukkalingarayanallur	1138	7914	248	4
+Mettukkanakkanvettivayal	1017	7893	3769	6
+Mettukattampalaiyam	1144	7810	5554	4
+Mettukkattanpatti	1050	7859	2520	4
+Mettukattupudur	1111	7736	271	1
+Mettukudi	814	7758	5018	1
+Mettukkudiyiruppu	1005	7880	2226	4
+Methukummal	831	7715			t
+Mettukkuppam	1156	7950	5337	3
+Mettukkuppam	1148	7941	441	9
+Mettukkuppam	1136	7943	5339	1
+Mettukkuppam	1177	7905	215	4
+Mettukkuppam	1188	7931	258	6
+Mettukuppam	1263	8002	286	5
+Mettukuppam	1274	8018	272	2
+Mettukuppam	1348	8019	4693	8
+Mettukuppam	1319	7964	266	3
+Mettukuppam	1285	7964	5076	4
+Mettumadai	972	7839	1703	10
+Mettu Mahadanapuram	1094	7831	4177	3
+Mettumaranur	1172	7795	353	3
+Mettumarnattam	1115	7793	5612	5
+Mettu Marudur	1090	7845	5442	2
+Mettumullikkulam	951	7770	432	7
+Mettunagaram	1091	7820	5438	5
+Mettunariyan	950	7838	3940	9
+Mettunasuvanpalayam	1144	7768			aPudur
+Mettunattam	1213	7966	299	12
+Mettu Pacheri	889	7775	2795	5
+Mettupalaiyam	1130	7693			aMettupalayam
+Mettupalaiyam	1315	8030	255	1
+Mettupalaiyam	1316	8021	6469	1
+Mettupalaiyam	1274	8006	2200	5
+Mettupalaiyam	1347	8019	4693	8
+Mettupalaiyam	1329	8022	1569	5
+Mettupalaiyam	1330	8024	1569	3
+Mettupalaiyam	1269	7861	6409	1
+Mettupalaiyam	1322	7981	262	14
+Mettupalaiyam	1224	7924	1095	1
+Mettupalaiyam	1226	7927	1095	6
+Mettupalaiyam	1282	7964	5076	5
+Mettupalaiyam	1216	7975	299	13
+Mettupalaiyam	1287	7992	5082	9
+Mettupalaiyam	1256	7976	144	6
+Mettupalaiyam	1255	7992	2198	3
+Mettuppalaiyam	1117	7845			t
+Mettuppalaiyam	1318	8016	1242	3
+Mettuppalaiyam	1324	8024	1569	5
+Mettuppalaiyam	1323	8021	1242	5
+Mettuppalaiyam	1109	7698	6433	3
+Mettuppalaiyam	1121	7716	3787	7
+Mettuppalaiyam	1109	7725	5267	3
+Mettuppalaiyam	1138	7733	5254	3
+Mettuppalaiyam	1132	7736	1425	6
+Mettuppalaiyam	1120	7725	3716	2
+Mettuppalaiyam	1112	7734	271	2
+Mettuppalaiyam	1154	7775	5309	2
+Mettuppalaiyam	1151	7771	5309	5
+Mettuppalaiyam	1143	7750	6432	1
+Mettuppalaiyam	1145	7757			t
+Mettuppalaiyam	1127	7753	78	5
+Mettuppalaiyam	1128	7764	5294	6
+Mettuppalaiyam	1125	7766	5296	6
+Mettuppalaiyam	1126	7771	5296	3
+Mettuppalaiyam	1119	7770	5298	3
+Mettuppalaiyam	1122	7774	5296	3
+Mettuppalaiyam	1163	7794	5304	5
+Mettuppalaiyam	1140	7796	287	8
+Mettuppalaiyam	1137	7795	287	6
+Mettuppalaiyam	1121	7797	5612	3
+Mettuppalaiyam	1075	7701	5325	3
+Mettuppalaiyam	1074	7730	1082	3
+Mettuppalaiyam	1074	7747	5332	4
+Mettuppalaiyam	1168	7939	2049	11
+Mettuppalaiyam	1100	7773	1480	5
+Mettuppalaiyam	1120	7916	3763	11
+Mettuppalaiyam	1196	7949	71	3
+Mettuppalaiyam	1179	7946	1176	10
+Mettuppalaiyam	1185	7959	5503	7
+Mettuppalaiyam	1139	7806	5553	3
+Mettuppalaiyam	1140	7810	5553	2
+Mettuppalaiyam	1106	7806	5559	3
+Mettuppalaiyam	1177	7887	4943	4
+Mettuppalaiyam	1144	7876	68	6
+Mettuppalaiyam	1135	7892	5495	12
+Mettuppalaiyam	1158	7778	5305	2
+Mettuppalaiyam	1144	7799	1717	7
+Mettuppalaiyam	1119	7777	5316	4
+Mettuppalaiyam	1148	7804	1717	2
+Mettupalayam	1130	7693			t
+Mettupalayam	1117	7845			aMettuppalaiyam
+Mettupalayam	921	7871	1	9
+mettupalayama	1130	7693			aMettupalayam
+Mettupalayam-Coimbatore	1130	7693			aMettupalayam
+Mettuparai	1101	7750	2260	7
+Mettupatti	936	7767	5384	10
+Mettupatti	1011	7804	1228	8
+Mettupatti	1000	7822	5468	3
+Mettupatti	934	7801	658	10
+Mettupatti	928	7744	5527	3
+Mettupatti	941	7748	629	1
+Mettuppatti	1226	7859	146	6
+Mettuppatti	1169	7796	353	2
+Mettuppatti	1183	7796	4224	1
+Mettuppatti	1067	7909	120	6
+Mettuppatti	1070	7818	5440	6
+Mettuppatti	1026	7808	4275	10
+Mettuppatti	1032	7812	4275	3
+Mettuppatti	1045	7813	137	4
+Mettuppatti	1003	7813	3883	5
+Mettuppatti	1005	7811	3883	2
+Mettuppatti	1014	7814	1228	5
+Mettuppatti	1018	7821	1358	5
+Mettuppatti	1089	7836	1927	8
+Mettuppatti	1098	7844	1484	3
+Mettuppatti	1054	7834	1702	11
+Mettuppatti	1051	7839	1702	12
+Mettuppatti	1050	7841	1702	12
+Mettuppatti	1074	7841	1702	15
+Mettuppatti	1042	7837	5443	7
+Mettuppatti	1041	7836	5443	6
+Mettuppatti	1040	7826	5019	14
+Mettuppatti	1048	7847	1702	15
+Mettuppatti	1060	7758	2050	8
+Mettuppatti	1022	7847	4169	7
+Mettuppatti	1098	7855	5454	10
+Mettuppatti	1067	7853	1929	4
+Mettuppatti	1053	7855	67	8
+Mettuppatti	1054	7864	2520	3
+Mettuppatti	1059	7870	2051	10
+Mettuppatti	1035	7859	1018	10
+Mettuppatti	1044	7862	2520	8
+Mettuppatti	1033	7873	6415	11
+Mettuppatti	1046	7867	3789	3
+Mettuppatti	1006	7856	1320	18
+Mettuppatti	1089	7887	5461	5
+Mettuppatti	1068	7891	993	10
+Mettuppatti	1064	7881	993	4
+Mettuppatti	1050	7893	2051	17
+Mettuppatti	1036	7884	1004	3
+Mettuppatti	914	7815	73	2
+Mettuppatti	935	7843	2272	9
+Mettuppatti	1074	7792	3767	4
+Mettuppatti	1068	7794	1210	8
+Mettuppatti	1065	7800	97	14
+Mettuppatti	1061	7796	97	9
+Mettuppatti	1039	7798	5498	1
+Mettuppatti	1035	7797	6444	3
+Mettuppatti	1032	7798	6444	2
+Mettuppatti	1029	7791	4972	1
+Mettuppatti	988	7728	327	1
+Mettuppatti	1168	7824	5548	1
+Mettuppatti	1111	7823	1002	5
+Mettuppatti	1110	7824	1002	7
+Mettuppatti	1167	7831	5548	8
+Mettuppudur	1145	7728	5251	4
+Mettuppudur	1125	7750	78	1
+Mettuppudur	1118	7743	5258	2
+Mettuppudur	1118	7749	142	4
+Mettupudur	1150	7729	5251	3
+Mettupudur	1111	7786	5318	2
+Mettur	1179	7780			t
+Mettur	887	7737	2348	5
+Mettur	1253	7820	5043	1
+Mettur	1301	7952	1190	11
+Mettur	1322	7983	262	12
+Mettur	1289	7925	57	4
+Mettur	1290	7938	41	4
+Mettur	1243	7941	2996	8
+Mettur	1256	7958	115	6
+Mettur	1095	7699	5220	2
+Mettur	1139	7744	5255	2
+Mettur	1159	7758	3801	2
+Mettur	1159	7771	3820	5
+Mettur	1157	7757	3801	2
+Mettur	1152	7761	5277	6
+Mettur	1154	7770	5309	6
+Mettur	1131	7752	5285	7
+Mettur	1114	7766	5298	6
+Mettur	1172	7796	353	4
+Mettur	1151	7783	4191	5
+Mettur	1108	7793	5319	4
+Mettur	1067	7818	5440	8
+Mettur	1034	7801	6466	2
+Mettur	1075	7831	6397	18
+Mettur	1007	7758	5449	4
+Mettur	1099	7867	4171	9
+Mettur	1093	7882	5461	4
+Mettur	1184	7802	4224	9
+Mettur	1183	7805	2338	7
+Mettur	1154	7816	1716	2
+Mettur	1165	7810	5543	2
+Mettur	1121	7800	5612	5
+Mettur	1115	7818	1002	4
+Mettur	1105	7820	2168	6
+Mettur	1159	7842	5637	7
+Mettur	1125	7847	5568	2
+Mettur	1152	7866	2788	3
+Mettur	1158	7854	5569	5
+Mettur	1114	7862	4173	3
+Mettur	1108	7863	4173	9
+Mettur	1146	7890	5495	15
+Mettur	1125	7878	5570	3
+Mettur	1121	7883	5570	4
+Mettur	1137	7873	3757	1
+Mettur	1184	7776	5310	2
+Mettur	1183	7786	5312	2
+Mettur	1175	7786	5017	2
+Metur	1301	7923	263	5
+Mettu Rajakkapatti	1037	7798	2911	1
+Metturkottayi	1189	7778	5310	6
+Mettusakkaraikkuppam	1258	7859	2365	2
+Mettuttandavanpatti	1183	7788	5311	4
+Mettuttangal	1223	7842	4155	11
+Mettuteru	1102	7949	3925	2
+Mettutteru	1125	7940	2405	6
+Mettuteruvu	1271	8019	272	1
+Mettuteruvu	1253	7956	115	5
+Mettuteruvu	1252	7960	115	2
+Mettutteruvu	1092	7905	309	7
+Mettutteruvu	1091	7900	5460	9
+Mettutteruvu	1095	7882	5461	6
+Mettuteruvupudunattam	1299	7956	5075	7
+Mettutinnur	1186	7776	5310	1
+Mettuttottiyankulam	953	7812	5489	3
+Mettuvadakarai	935	7763	3105	6
+Mettuvailamur	1242	7927	2993	9
+Mettuvalasu	1077	7767	1514	5
+Mettuvalasu	1077	7757	5445	2
+Mettuvalasu	1062	7753	2050	4
+Mettuvalavu	1128	7738	1905	4
+Mettuvalavu	1130	7742	1905	3
+Mettuvalavu	1177	7855	1103	14
+Mettu Vanjarai	1136	7858	5578	11
+Mettuvayal	1040	7924	1112	9
+Mettuvettangulam	1296	7959	5075	3
+Mettuvilaram	1122	7838	1578	9
+Mevalurkuppam	1303	8000	4059	7
+Mevani	1150	7753	3729	3
+Meyyakavundanpatti	1052	7860	2520	3
+Meyyampalaiyam	1161	7788	2004	5
+Meyampatti	1046	7836	5443	11
+Meyampatti	1022	7825	1358	2
+Meyyampatti	995	7774	152	5
+Meyyandappatti	1218	7854	146	9
+Meyyanendal	961	7860	2523	3
+Meyyanendal	949	7870	1164	14
+Meyyanendal	987	7885	2992	9
+Meyanur	1000	7899	2992	19
+Meyyappatti	1015	7860	1320	11
+Meyyaputtur	1119	7947	275	11
+Meyyattur	1133	7962	5507	8
+Meykkoluppatti	1035	7893	3881	6
+Meylampatti	1235	7837	5046	9
+Meyyur	1324	7994	4054	12
+Meyyur	1253	8017	4668	3
+Meyyur	1217	7903	260	8
+Meyyur	1271	7928	3770	5
+Meyyur	1190	7909	1704	12
+Meyyur	1193	7929	5494	9
+Mianakshipuram	983	7837	270	12
+Michaelpattanam	980	7838	486	12
+Michaelpattanam	965	7894	1424	11
+Michaelpatti	1085	7897	285	2
+Michaelpatti	1033	7791	4972	5
+Midagarapalli	1271	7781	1611	1
+Midalam	822	7726			t
+Midappadi	1056	7740	1804	4
+Midikudi	1141	7972	5508	1
+Midithayapalli	1278	7796	5042	11
+Mikkalpatti	1007	7844	1583	11
+Mikkarpalaiyam	1159	7756	3801	4
+Mikkeru	1133	7667	5094	3
+Milaganur	968	7839	1703	9
+Milagunattam	901	7811	1930	10
+Milapuram	1085	7691	5224	4
+Milattur	1086	7924			t
+Milavittan	882	7809			t
+Milethenu	1145	7687	1980	3
+Militakki	1235	7768	3014	23
+Mimisal	992	7914	2491	7
+Minachipalaiyam	1108	7795	5319	2
+Minachipuram	842	7762	5428	3
+Minnaikkattuvalasu	1122	7772	5296	1
+Minnakkal	1153	7809	4176	2
+Minnakkattupalaiyam	1134	7728	1425	4
+Minakshaipuram	938	7802	658	11
+Minakshiammanpatti	1005	7752	3864	6
+Minakshi Ammanpet	1311	8029	1790	2
+Minakshinathapuram	844	7769	1407	7
+Minakshinathapuram	823	7761	5427	4
+Minakshinathapuram Sanarkudi	842	7776	5429	13
+Minakshinayakkanpatti	1038	7796			t
+Minakshipatti	869	7796	5435	7
+Minakshipatti	993	7800	5480	3
+Minakshippatti	1107	7853	344	11
+Minakshipuram	1083	7696	2054	6
+Minakshipuram	1183	7781	5311	5
+Minakshipuram	1072	7742	5332	4
+Minakshipuram	936	7752	5529	5
+Minakshipuram	961	7765	5383	2
+Minakshipuram	953	7767	432	5
+Minakshipuram	967	7772	5383	8
+Minakshipuram	926	7751	5527	8
+Minakshipuram	943	7759	5384	1
+Minakshipuram	938	7762	5384	5
+Minakshipuram	935	7771	259	10
+Minakshipuram	909	7763	2289	11
+Minakshipuram	873	7771	278	3
+Minakshipuram	882	7795	5434	7
+Minakshipuram	1049	7820	5019	5
+Minakshipuram	1007	7808	3883	3
+Minakshipuram	1003	7803	729	6
+Minakshipuram	1023	7823	1358	1
+Minakshipuram	1002	7825	5446	6
+Minakshipuram	1078	7828	6397	14
+Minakshipuram	1053	7832	1702	15
+Minakshipuram	1074	7754	2964	1
+Minakshipuram	1064	7759	2050	11
+Minakshipuram	1002	7838	1583	5
+Minakshipuram	1007	7838	1583	7
+Minakshipuram	1017	7772	5448	3
+Minakshipuram	1088	7856	5452	3
+Minakshipuram	1024	7889	3764	1
+Minakshipuram	987	7824	5485	6
+Minakshipuram	982	7819	5486	6
+Minakshipuram	948	7806	3755	5
+Minakshipuram	972	7810	2210	5
+Minakshipuram	941	7818	5490	11
+Minakshipuram	909	7817	73	4
+Minakshipuram	986	7850	486	2
+Minakshipuram	988	7840	486	10
+Minakshipuram	951	7827	5490	16
+Minakshipuram	998	7862	1357	14
+Minakshipuram	1099	7780	1480	9
+Minakshipuram	1074	7785	1210	4
+Minakshipuram	1085	7798	3767	11
+Minakshipuram	988	7727	327	2
+Minakshipuram	999	7737			t
+Minakshipuram	981	7740	3126	4
+Minakshipuram	997	7742	5444	5
+Minakshipuram	901	7726	5530	1
+Minakshipuram	910	7741	994	8
+Minakshipuram	994	7754	332	10
+Minakshipuram	983	7766	2863	6
+Minakshisundarapuram	981	7765	2863	8
+Minakshivalasu	1103	7750	2260	7
+Minakshivalasu	1115	7766	5298	4
+Minakshivalasu	1070	7770	1514	11
+Minakshivalasu	1094	7785	6408	14
+Minaksivalasu	1100	7761	2260	5
+Minakshiyur	1032	7840	5443	6
+Minnakkudiyendal	1006	7860	5459	17
+Minakkulam	952	7836	3940	12
+Minnal	1307	7956	5062	6
+Minnalkudi	1024	7862	1320	9
+Minamanallur	1054	7958	265	6
+Minamanallur	1062	7977	385	7
+Minambal	999	7815	5466	2
+Minnampalli	1142	7809	5553	3
+Minnampalli	1131	7818	641	6
+Minnampalli	1115	7808	1163	7
+Minnampalli	1100	7812			t
+Minnampalli	1168	7827	5548	3
+Minampatti	1049	7902	2224	14
+Minnampunjai	1040	7905	3881	9
+Minamur	1221	7942	2732	5
+Minangudi	922	7852	646	9
+Minnappalaiyam	1115	7781	484	5
+Minappur	994	7891	2992	10
+Minnaranjan Alurani	977	7852	486	9
+Minashipuram	1032	7812	4275	4
+Minnatammandrapalli	1273	7817	1903	18
+Minnattur	1069	7910	120	6
+Minnattur	1059	7896	993	14
+Minavankulam	855	7764	1407	6
+Minavayal	1003	7880	2226	5
+Minaveli	1049	7852	2520	12
+Minayanam	985	7816	5486	4
+Mindakuri	1237	7839	5046	11
+Minikkanda	1020	7889	3764	7
+Minikkiyur	1049	7849	67	14
+Minnittankudi	981	7875	1672	13
+Minjur	1328	8026			t
+Minsurutti	1123	7948	4181	10
+Minukkampatti	1057	7795	97	4
+Minnur	1274	7867	5050	6
+Minuru	1296	7883	5052	2
+Minnuttipalaiyam	1141	7757	5283	1
+Miralur	1146	7956	4301	3
+Mirangulam	854	7784	1515	8
+Mirattinilai	1029	7886	3764	5
+Mirdhanallur	1074	7954	1885	4
+Misal	938	7861	1524	11
+Misanallur	1241	7958	2996	11
+Misaragantapuram	1310	7939	567	3
+Mission Settlement	1128	7834	641	12
+Mittahalli	1242	7820	2164	2
+Mittakuppam	1334	8002	2664	12
+Mittanakuppam	1270	7859	6409	2
+Mittanpatti	1007	7851	4169	16
+Mittapalaiyam	1316	7973	3776	10
+Mittapalli	1253	7831	3550	5
+Mittapettai	1309	7958	5062	4
+Mittarai	1219	7769	1096	23
+Mittarkulam Kavundarkudi	837	7777	5429	11
+Mittarkulam Sanarkudi	835	7777	254	10
+Mittiravayal	1004	7890	4226	9
+Mittiravayal	998	7893	2992	12
+Mittuppatti	1082	7771	1514	3
+Mitturu	1331	7943	1205	4
+Mitturu	1303	7928	263	5
+Mitturu	1312	7939	5060	3
+Mitturu	1323	7949	5059	6
+Miyakalnayakkanpatti	1234	7839	5046	11
+Miyanpalli	871	7786	434	11
+Miyanteruvu	1165	7810	5542	2
+Mlampatti	1002	7835	1583	1
+Mobiripatti	1207	7848	2597	2
+Mochchaikkayanur	1071	7812	5440	2
+Mochchakkottampalaiyam	1096	7802	5436	5
+Mochchapalaiyam	1125	7747	5256	3
+Mochehivattur	978	7810	5487	10
+Mocheri	1251	7987	1785	2
+Mochiurani	927	7904	1691	9
+Mochchiyendal	971	7863	1672	6
+Mochchiyendal	955	7863	1164	4
+Modachchur	1144	7743	5253	2
+Modaiyur	1258	8002	286	5
+Modaiyur	1251	7923	2993	3
+Modaiyur	1223	7949	2732	8
+Modakkurichchi	1123	7778			t
+Modakkurichchiyanur	1159	7759	3801	1
+Modalcheri	1040	7933	1112	3
+Modalippatti	1234	7814	2214	8
+Modaliyareri	1300	7892	5053	8
+Modamangalam	1142	7782	5313	2
+Modamkottai	1010	7899	3769	8
+Modanapalaiyam	1255	7928	2993	6
+Modarahalli	1242	7840	5046	14
+Modavandipalaiyam	1140	7733	5254	3
+Modavandisatyamangalam	1126	7773	5296	4
+Modavankovil	1175	7864	5569	17
+Modichchiyam	992	7814	5470	2
+Modikkadavu	1168	7730	5248	17
+Modikuppam	1247	7829	2164	9
+Modipattu	1243	7939	3170	6
+Modiramala Kanikkudi	850	7731	5389	11
+Moduhalli	1220	7816	2956	8
+Modukulahalli	1225	7810	1168	6
+Modukulahalli	1232	7845	1904	7
+Modulur	1243	7960	115	8
+Modupatti	1174	7806	1260	2
+Moduppatti	1067	7766	5445	13
+Modur	1222	7816	2956	11
+Modur	1233	7913	5066	10
+Modur	1122	7688	2225	9
+Modur	1151	7734	5249	3
+Mogalar	1187	7922	284	11
+Mogalavadi	1245	7974	3935	10
+Mogandiri	1240	7987	3935	6
+Mogavanur	1061	7830	1702	14
+Mohamburikuppam	1164	7939	1671	12
+Mohamedsahibpuram	942	7771	4947	9
+Mohanakkaranpalaiyam	1144	7736	5252	3
+Mohanavaram	1282	7927	4221	4
+Mohanur	1106	7814			t
+Mohanur	1068	7974	2055	10
+Mohanur	1056	7908	2224	14
+Mohanur	1068	7975	95	9
+Mohinipuram	1318	7939	4934	2
+Mohinipuram	1317	7941	4934	1
+Mokkamkottai	962	7884	923	2
+Mokkatti	1137	7675	5093	1
+Mokkayampalaiyam	1135	7766	5287	3
+Mookondapalli	1275	7780			aMukondapalli
+Mokshakulam	1187	7958	122	6
+Mokur	1177	7894	2298	4
+Molachur	1294	7988			aMolasur
+Molagaranpatti	1246	7854	273	5
+Molaginimeni	1271	7991	3178	7
+Molaikarattur	1185	7814	2338	5
+Molaikkavundanur	1062	7798	97	11
+Molaikavundanvalasu	1098	7774	94	4
+Molainur	1251	7886	6429	17
+Molaippadiyur	1043	7804	5441	6
+Molaipalaiyam	1148	7693	1980	10
+Molaipalaiyam	1127	7699	2225	5
+Molaipalaiyam	1094	7682	5216	2
+Molaippalaiyam	1112	7775	6419	2
+Molaippatti	1069	7819	5440	7
+Molaitevanakavundanvalasu	1107	7757	2260	8
+Molaiyakkavundanur	1058	7803	2855	8
+Molaiyandipatti	1074	7789	1210	2
+Molaiyanur	1194	7834	1169	3
+Molaiyur	1114	7968	1593	5
+Moolakadai	1313	8025	4018	2
+Moolakaraipatti	855	7777			aMulaikkaraippatti
+Molakkavundanpalaiyam	1123	7760	5295	4
+Molakavundanpaalyam	1137	7743	5255	1
+Molakavundanpudur	1106	7775	1480	2
+Molakavundanpudur	1110	7815	1555	5
+Molakkavundanpudur	1080	7763	5445	6
+Molakkavundanur	1087	7818	5438	5
+Molakkavundanur	1067	7804	5440	12
+Molakavundanvalasu	1132	7773	2854	2
+Molakavundanvalasu	1082	7772	1514	4
+Molakkuttai	1129	7744	5256	3
+Molalai	1240	7868	3177	16
+Mollampatti	1049	7754	3713	5
+Molangadu	1097	7765	94	7
+Molangattupalaiyam	1101	7766	1480	9
+Molanur	1182	7867	4943	19
+Molappakkam	1188	7962	122	6
+Molapalaiyam	1112	7708	5207	5
+Molapalaiyam	1141	7735	5254	5
+Molapalaiyam	1147	7763	5279	2
+Molapalaiyam	1093	7760	2260	10
+Molappalaiyam	1097	7792	6408	10
+Molapanahalli	1225	7822	2214	7
+Molaparai	1179	7773	5310	6
+Molapattu	1242	7944	2996	5
+Molarappatti	1076	7740	5332	9
+Molasi	1126	7786	6391	6
+Molasur	1219	7969	299	6
+Molasur	1294	7988			t
+Molavalasu	1078	7736	1082	10
+Moolimangalam	1104	7800	998	5
+Molippalli	1132	7797	287	10
+Molkuttapakkam	1230	7954	2732	14
+Moludayanpatti	1048	7903	2224	13
+Molugampundi	1266	7932	5072	2
+Moluganur	1067	7830	1702	15
+Molumbur	1009	7898	3769	9
+Monagadikhandriga	1319	7948	5061	3
+Monnai	988	7882	2992	8
+Monnaiyankulappatti	1074	7903	120	4
+Monnakkottai	973	7875	1672	12
+Monnani	998	7893	2992	12
+Monavandi	961	7857	2523	7
+Monnavedu	1321	7994	4054	8
+Mondikalipudur	1123	7703	3787	8
+Mondippatti	1067	7845	1702	7
+Mondukuli	1210	7863	2597	18
+Monegavanur	1255	7792	2156	10
+Mongampalaiyam	1126	7700	2225	5
+Mongampatti	1053	7804	2855	3
+Moongilthuraipattu	1206	7897	1704	14
+Mongupettanpatti	1053	7803	2855	3
+Monico	1032	7692	119	4
+Moparipalaiyam	1113	7715			t
+Mopperipalayam	1113	7715			aMoparipalaiyam
+Morakkaniyanur	1249	7936	3170	3
+Moralkottai	1182	7789	5312	4
+Moramadugu	1248	7812	5044	10
+Moranahalli	1240	7815	2164	8
+Moranam	1276	7949	2306	7
+Morangam	1143	7807	5553	5
+Morappakkam	1250	7985	1785	4
+Morappampalaiyam	1120	7717	6398	8
+Morappanai	961	7893	276	7
+Morappankad	1164	7855	1103	4
+Morappantangal	1274	7929	5072	8
+Morappur	1213	7839	2344	12
+Morappur	1227	7791	1096	15
+Morasakkuttai	1136	7782	5315	6
+Morasapalli	1294	7879	5052	7
+Morasapatti	1174	7854	1103	10
+Morasappatti	1209	7840	2597	9
+Morasarahalli	1205	7789	1096	9
+Morasarahalli	1233	7817	2214	4
+Morasarahalli	1235	7828	5046	2
+Morattuppalaiyam	1116	7741			t
+Morattuppalaiyam	1138	7764	488	2
+Morikattu	1143	7677	27	7
+Morkkuli	988	7862	1357	7
+Mornapalli	1273	7787	2547	4
+Morppatti	1046	7812	137	3
+Moruppatti	1116	7845	1578	1
+Morur	1142	7787	287	5
+Morur	1195	7821	1718	6
+Mosakavundanpudur	1117	7780	5317	5
+Mosakavundanvalasu	1124	7741	1905	3
+Mosakkudi	1056	7882	2051	4
+Mosakkuttivalasu	1112	7758	3175	6
+Mosalamaduvu	1169	7733	5248	18
+Mosattai	1143	7930	1097	7
+Mosavadi	1252	7943	1090	5
+Mosavadi	1249	7931	3170	5
+Moseri	1286	7998	4040	5
+Mosivakkam	1263	7999	5083	5
+Mosukudi	955	7844	1146	4
+Mosur	1309	7971	3776	5
+Mosur	1278	7931	4221	6
+Mosurkhandigai	1307	7972	3776	6
+Mosuru	1321	7950	5061	6
+Mosuvampalaiyam	1092	7731	1212	9
+Mottai	1153	7649	2681	1
+Mottaikkamanayakkanur	1074	7832	1702	18
+Mottaipichankudiyiruppu	853	7766	1407	4
+Mottaippulittattu	851	7810	289	2
+Mottaiyakkavundanpatti	1024	7810	4275	10
+Mottaiyampalaiyam	1119	7802	1163	4
+Mottaiyandi	1015	7895	3769	5
+Mottaiyan Pacher	891	7757	5421	7
+Mottaiyanpatti	1052	7883	2051	7
+Mottaiyanur	1158	7786	2530	2
+Mottaiyanur	1149	7780	5313	5
+Mottaiyanur	1148	7780	5313	5
+Mottaiyanur	1185	7873	4943	14
+Mottaiyanvayal	1003	7884	4226	8
+Mottakal	1208	7873	3177	26
+Mottakalavanvalasa	920	7870	1	10
+Mottakkalivalasu	1088	7774	94	8
+Mottakaliyappakavundanpudur	1105	7752	2260	6
+Mottakambe	1148	7673	5092	8
+Mottakkattuppudur	1097	7767	94	5
+Moothakurichi	1047	7939	1787	2
+Mottalampatti	1051	7812	5019	5
+Mottamalaippatti	1032	7827	1358	12
+Mottamedu	1181	7953	5503	4
+Mottampatti	1122	7688	2225	9
+Mottampatti	1174	7868	4943	17
+Mottampatti	1192	7878	3891	16
+Mottanam	1133	7729	1425	4
+Mottanampatti	1033	7797	6444	2
+Mottandipalaiyam	1152	7797	5308	4
+Mottangal	1236	7934	3170	11
+Mottankurichchi	1203	7828	2344	6
+Mottanteruvu	1172	7802	1260	4
+Mottanuttu	997	7759	3802	5
+Mottapparayanur	1127	7737	1905	5
+Mottaperumapatti	1053	7841	1702	8
+Mottarapalaiyam	1107	7754	2260	7
+Mottattanvilai	865	7802	2859	2
+Mottayankudiyiruppu	814	7744	429	3
+Mottayanpatti	1051	7824	5019	9
+Mottayudayanpatti	1063	7888	993	5
+Motteyakavundanpatti	1042	7811	137	3
+Mothirapuram	1064	7700	5329	1
+Mottuagavalam	1295	7959	1190	4
+Mottudeviyampalaiyam	1167	7844	5637	4
+Mottugiedisai	1273	7919	4989	5
+Mottugudisai	1279	7926	4221	7
+Mottugudisai	1255	7926	2993	6
+Mottugudisai	1254	7945	1090	4
+Mottugudisai	1253	7956	115	6
+Mottugudisai	1222	7955	299	11
+Mottujogippatti	1233	7848	1904	4
+Mottukadachi	1266	7945	1090	10
+Mottukudisai	1264	7933	5072	5
+Mottukusidai	1251	7946	1090	7
+Mothukuttaikallupalli	1265	7859	114	5
+Mottupalaiyam	1299	7926	263	1
+Mottupalaiyam	1235	7965	299	12
+Mottuparatteruvu	1212	7839	2344	12
+Mottupatti	1187	7838	1169	6
+Mottuppatti	1217	7809	1168	7
+Mottuppatti	1233	7831	5046	4
+Mottuppatti	1221	7825	4155	7
+Mottuppatti	1065	7859	67	7
+Mottuppatti	1040	7875	6415	5
+Mottuppatti	1058	7886	993	7
+Mottuppatti	1049	7903	2224	12
+Mottuppatti	1161	7862	3724	2
+Mottuputtur	1286	7983	42	8
+Mottur	1256	7871	3882	8
+Mottur	1243	7818	2164	4
+Mottur	1229	7823	2214	3
+Mottur	1250	7823	1947	3
+Mottur	1236	7826	5046	3
+Mottur	1232	7836	5046	9
+Mottur	1244	7841	3550	13
+Mottur	1240	7840	1904	13
+Mottur	1234	7841	1904	11
+Mottur	1229	7849	146	6
+Mottur	1236	7850	1904	2
+Mottur	1247	7847	5049	11
+Mottur	1246	7846	5049	12
+Mottur	1222	7831	4155	2
+Mottur	1259	7856	2365	3
+Mottur	1240	7852	1904	5
+Mottur	1232	7854	1904	5
+Mottur	1244	7862	273	8
+Mottur	1290	7887	5030	2
+Mottur	1298	7885	5052	3
+Mottur	1289	7898	1206	4
+Mottur	1202	7899	1704	11
+Mottur	1213	7884	3177	20
+Mottur	1204	7866	2597	20
+Mottur	1302	7903	5054	8
+Mottur	1301	7931	263	5
+Mottur	1301	7941	5071	6
+Mottur	1312	7944	567	2
+Mottur	1311	7950	5062	7
+Mottur	1304	7951	5062	12
+Mottur	1251	7913	1021	1
+Mottur	1244	7906	1021	10
+Mottur	1246	7915	1021	6
+Mottur	1240	7914	1021	13
+Mottur	1291	7938	41	2
+Mottur	1276	7945	2306	4
+Mottur	1281	7943	2306	4
+Mottur	1258	7929	3770	9
+Mottur	1266	7932	5072	2
+Mottur	1275	7934	5072	8
+Mottur	1260	7949	1090	7
+Mottur	1266	7950	257	5
+Mottur	1233	7928	1095	10
+Mottur	1222	7935	2732	8
+Mottur	1291	7954	1190	3
+Mottur	1291	7970	5076	6
+Mottur	1289	7979	5080	9
+Mottur	1295	7984	5082	5
+Mottur	1184	7798	4224	4
+Mottur	1192	7939	258	7
+Mottur	1165	7807	5022	2
+Mottur	1188	7827	1718	12
+Mottur	1174	7856	1103	12
+Mottur	1299	7927	263	2
+Mottur	1294	7934	847	2
+Mottur	1296	7940	5071	5
+Mottur	1298	7947	2165	8
+Motur	1233	7815	2214	6
+Motur	1231	7823	2214	3
+Motur	1307	7971	3776	5
+Motturnattam	1254	7851	5047	5
+Motturu	1313	7957	5062	1
+Moturu	1304	7922	893	8
+Moturu	1188	7801	4224	9
+Mottusulakkarai	1227	7842	146	12
+Mottutaikkal	1146	7971	5508	6
+Mottuteruvu	1252	7944	1090	6
+Mottuteruvu	1241	7948	2996	3
+Mottuvepperi	1298	7958	5075	4
+Mount Zion	936	7755	3105	2
+Movur	1320	7990	262	6
+Movur	1051	7941	1787	3
+Movur	1123	7956	4181	5
+Movuthambedu	1328	8030	4694	2
+Moyyakavundanpadugai	1077	7755	2964	4
+Moyyalpatti	1192	7770	5310	10
+Moyyandampalaiyam	1122	7736	1080	2
+Moyyandampalaiyampudur	1121	7735	1080	1
+Moyyandikavundanpudur	1056	7781	4182	11
+Moyyur	1306	7999	297	7
+Mrukandipatti	1060	7845	1702	2
+Muchampadi	1137	7758	5286	2
+Muchchandiram	1241	7779	3014	13
+Muchchilikuttai	1234	7856	1904	5
+Mudachchikkadu	1026	7923	1088	5
+Mudachipudukkudi	866	7748	2297	3
+Mudakkappatti	1046	7841	5443	11
+Mudakkupatti	1050	7819	5019	4
+Mudakkuppatti	1053	7717	2980	3
+Mudakkur	1073	7783	1210	5
+Mudalaikkulam	856	7768	1407	8
+Mudalaikkulam	957	7826	5490	17
+Mudalaimadaiyur	1143	7780	5313	1
+Mudalaimadu	1135	7977	3790	7
+Mudalaipalaiyam	1127	7787	6391	8
+Mudalaipatti	1126	7817	5563	2
+Mudalaippatti	1064	7831	1702	13
+Mudalaippatti	1083	7857	5452	6
+Mudalaippatti	1025	7865	1018	13
+Mudalakkampatti	1005	7761	3802	6
+Mudalar	833	7729	5400	3
+Mudalaseri	1039	7932	1112	4
+Mudaliappankandiyur	1056	7981	385	4
+Mudaliarkudiyiruppu	824	7758	5427	3
+Mudaliarkuppam	1206	7988	5597	3
+Mudalikkavundanpalaiyam	1092	7780	94	10
+Mudalipalaiyam	1117	7704	5203	4
+Mudalipalaiyam	1108	7710	5207	2
+Mudalipalaiyam	1124	7727	3716	6
+Mudalipalaiyam	1111	7743	5266	3
+Mudalipalaiyam	1089	7755	2260	14
+Mudalipatti	920	7808	2848	12
+Mudalippatti	1058	7917	1256	10
+Mudalippatti	1040	7870	3789	7
+Mudalippatti	1102	7829	4172	6
+Mudaliyambatti	1012	7848	4169	10
+Mudaliyarchavadi	1198	7984	5515	2
+Mudaliyarkuppam	1196	7962	122	6
+Mudaliyarpatti	874	7739	6388	3
+Mudaliyarpatti	1055	7794	97	3
+Mudalmoli	856	7796	1333	1
+Mudalnadu	937	7835	2272	5
+Mudal Setti	1066	7948	1645	3
+Mudalur	842	7795	660	5
+Mudalur	1193	7925	5494	6
+Muddampalaiyam	1120	7696	2225	5
+Muddampatti	1246	7846	5049	12
+Mudanahalli	1234	7808	1230	4
+Mudanar	1157	7941	5338	8
+Muddanattam	1308	7921	893	4
+Mudaninmedu	1149	7952	4301	6
+Mudappuli	1166	7943	1319	9
+Mudavandisalai	1122	7729	5257	2
+Mudavankulam	829	7776	1884	8
+Mudavanur	1065	7805	5440	13
+Mudaveli	967	7859	2523	6
+Mudevandipalaiyam	1140	7799	287	10
+Mudichchur	1291	8007	4041	2
+Mudigerai	1244	7770	3014	14
+Mudikanam	1089	7795	3767	13
+Mudikandam	1070	7866	5458	5
+Mudikandam	987	7839	486	10
+Mudikandanallur	1141	7950	4301	5
+Mudikkarai	979	7860	1672	5
+Mudikkinarkottai	976	7875	1672	12
+Mudikondan	1090	7964	1405	4
+Mudikondan	1095	7909	309	7
+Mudikondanallur	1120	7957	5510	3
+Mudikondanallur	1112	7976	127	10
+Mudimannanpatti	994	7858	1357	9
+Mudimund	1141	7654	1468	7
+Mudittalai	930	7801	6394	11
+Mudittalainagalapuram	931	7801	6394	11
+Mudittanendal	872	7799	645	6
+Mudiyanerichchal	1099	7748	2260	9
+Mudiyanur	1213	7895	260	17
+Mudiyanur	1164	7699	6403	24
+Mudiyanur	960	7807	5488	1
+Mudiyanur	1196	7914	284	7
+Mudiyanur	1170	7904	215	6
+Mudiyappandu	937	7867	895	17
+Muduguli	1158	7648	5088	6
+Muduhullu	1134	7668	5094	2
+Mudukkankulam	966	7820	2210	11
+Mudukarai	1091	7696			aMadukkarai
+Muddukondapuram	1319	7976	266	15
+Muddukrishnapuram	912	7756	700	6
+Mudukudi	940	7756	5384	4
+Mudukulam	1136	7927	1097	6
+Mudukulam	1062	7908	120	11
+Mudukulatkhur	934	7851			aMudukulathur
+mu du ku la tu er	934	7851			aMudukulathur
+Mudukulathur	934	7851			t
+Mudukkuppatti	890	7757	5421	7
+Mudukkuppatti	1076	7873	5465	5
+Mudukkuppatti	1023	7881	2271	7
+Mudukur	1301	7988	5082	8
+Mudukur	1263	7775	1611	10
+Mudukkuvayal	1011	7896	3769	7
+Mudukkuvayal	1006	7897	3769	13
+Mudukkuvayal	1001	7881	2992	7
+Muddulingapuram	946	7759	5385	3
+Mudumalai	1158	7658	1617	6
+Mudumattamoli	831	7786	254	3
+Mudupali	1134	7837	5557	13
+Mudupinayanipalaiyam	1268	7809	5043	20
+Mudur	1315	7969	3776	8
+Mudur	1241	7965	115	12
+Mudduramalingapuram	946	7817	5490	6
+Muduvantidal	978	7830	270	7
+Muduvarpatti	1008	7813	1228	3
+Muduvattur	1098	7898	5460	3
+Mugaiyur	1198	7931	5494	9
+Mugaiyur	1136	7961	5507	9
+Mugalapalli	1283	7792	5042	9
+mughalibakkama	1302	8017			aMugalivakkam
+Mugalivakkam	1302	8017			t
+Mugalur	1262	7781	2156	5
+Mugalur	1254	7802	1628	17
+Mugalur	955	7875	923	14
+Mugasi	1135	7799	5553	11
+Mugavur	973	7832	270	13
+Mugiltagam	973	7898	1424	3
+Muhammadapuram	1298	7898	5054	2
+Muhammadpatnam	1134	7878	3757	7
+Muhamadpura	1257	7843	3550	9
+Muhammadupuram	1283	7890	1264	8
+Muhavanur	1080	7720	1082	9
+Muhavur	939	7749	5528	1
+Muzhucode	836	7723			t
+Mukkakalam	1139	7906	5495	4
+Mukkalapalli	1277	7797	5042	12
+Mukkampalaiyam	1154	7759	3801	4
+Mukampalli	1233	7843	1904	9
+Mukampatti	1240	7836	5046	9
+Mukampatti	1234	7844	1904	8
+Mukkampatti	1014	7846	4169	7
+Mukkampatti	995	7829	1583	10
+Mukkanahalli	1217	7805	1168	6
+Mukanakere	1239	7790	1628	11
+Mukkanamalaippatti	1046	7868	3789	2
+Mukkanankottai	1090	7754	2260	12
+Mukkani	939	7868	895	17
+Mukkani	864	7808	2859	6
+Mukkanippatti	1044	7888	1004	9
+Mukkanpatti	1043	7894	3881	9
+Mukanur	1232	7819	2214	2
+Mukkanur	1215	7826	2344	8
+Mukkanur	1253	7852	5049	4
+Mukkanur	1186	7805	2338	6
+Mukkanur	1155	7816	5550	1
+Mukkanur	1175	7828	9	8
+Mukkanur	1194	7892	3891	6
+Mukkanurpatti	1208	7839	2597	10
+Mukkappudaiyanpallam	1063	7909	120	11
+Mukkarambakkam	1333	8001	2664	13
+Mukkarampatti	1237	7850	1904	2
+Mukkarapalaiyam	1135	7874	3757	3
+Mukarayanur	1164	7783	2530	7
+Mukareddippatti	1195	7841	1204	2
+Mukkarnattam	931	7761	3105	7
+Mukkarumbur	1109	7977	1593	12
+Mukasi Anumampalli	1121	7768	5296	5
+Mukasimangalam	1093	7680	3884	3
+Mukasipallakavundanpalaiyam	1122	7747	78	4
+Mukasiparandur	1262	7779	2156	8
+Mukasi Pidariyur	1120	7760			t
+Mukasi Puluvanpalaiyam	1122	7765	5295	6
+Mukkatti	1156	7638	5088	7
+Mukkayakavundanpudur	1052	7773	4182	5
+Mukkayakkavundanpudur	1049	7802	2855	6
+Mukhdwaram	1324	8032	2169	2
+Mukkekavundanur	1047	7796	5496	3
+Mukkgavundanur	1238	7841	1904	12
+Mukkilinayakkanpatti	1209	7818	5045	4
+Mukkimalai	1129	7664	3335	2
+Mukkllavilanattam	813	7743	5416	4
+Mukondapalli	1275	7780			t
+Mukkudal	874	7752			t
+Mukkudi	1020	7898	3769	3
+Mukkudi	977	7817	5486	12
+Mukkudivelampalaiyam	1123	7786	6391	4
+Mukkulam	1233	7818	2214	3
+Mukkulam	1060	7939	1645	10
+Mukkulam	969	7823	2210	14
+Mukkulam	959	7832	1146	15
+Mukkunam	1234	7947	2732	11
+Mukundagam	1240	7763	3014	23
+Mukundanallur	1150	7927	52	6
+Mukundanur	1099	7972	5351	7
+Mukundanur	1099	7974	5351	9
+Mukundarayapuram	1297	7931	5070	2
+Mukkunram	1299	7886	5052	3
+Mukkupperikudiyiruppu	857	7798	1333	1
+Mukkur	1264	7946	1090	9
+Mukkur	1152	7646	2681	2
+Mukkur	1156	7648	2681	4
+Mukkureddippatti	1055	7830	1702	15
+Mukkurumbi	1260	7922	3869	4
+Mukkuttarichchampalaiyam	1075	7775	1514	7
+Mukkuttikkollai	1037	7912	4993	10
+Mukkuttippalaiyam	1156	7813	1716	2
+Mukkuttujellippatti	1064	7718	5330	9
+Mulachel	827	7732	6443	2
+Mulacheri	1286	8017	4032	5
+Mulagakuppam	1311	7928	893	11
+Mulagapottai	1170	7769	1323	9
+Mulagumudu	827	7729			aMulakumud
+Mulla Hosahalli	1240	7806	1628	7
+Mulaibellur	1200	7778	5310	18
+Mulaichcholai	1136	7836	5557	13
+Mulaikkadu	1134	7842	365	13
+Mulaikkadu Sanarkudi	837	7768	5429	3
+Mulaikkampatti	944	7831	2272	8
+Mulaikara	840	7778	254	12
+Mulaikkarai	857	7808	3756	2
+Mulaikkaraippatti	855	7777			t
+Mulaikattu Rajampalaiyam	1117	7812	5561	5
+Mullaikkulam	982	7839	486	11
+Mulaikkurichchi	1143	7839	365	10
+Mulaipallippatti	1150	7830	5567	4
+Mulaipogadi	1178	7858	1103	16
+Mulai Sittilingi	1191	7863	2597	23
+Mullaivasal	1075	7943	1313	3
+Mullaiyampatti	998	7761	3802	2
+Mulaiyampundi	1087	7770	1514	9
+Mulaiyur	1093	7935	5342	3
+Mulaiyur	1021	7816	1358	8
+Mulaiyur	1028	7760	4183	3
+Mullaiyur	1061	7859	67	5
+Mullaiyur	1135	7921	1610	3
+Mulakadambur	1163	7734	5248	12
+Mulakadu	1217	7823	2956	10
+Mulakkadu	1174	7784	5017	5
+Mulakkadu	1193	7796	4224	11
+Mulakkadu	1198	7884	3891	13
+Mulakkadu	1182	7778	1576	4
+Mullakkadu	873	7812	5491	2
+Mulakaikuppam	1179	7964	5504	1
+Mulakkanappadi	1126	7861	162	10
+Mulakarai	969	7868	2523	9
+Mulakkarai	1131	7763	5287	3
+Mulakkarai	1047	7969	265	8
+Mulakkaraipatti	955	7818	5490	9
+Mulakkaraippatti	921	7834	646	13
+Mulakaranai	998	7810	5477	2
+Mulakarippattu	1259	7952	257	9
+Mulakkattanur	1148	7780	5313	4
+Mulakkattanur	1146	7789	4191	3
+Mulakkattanur	1094	7812	5439	3
+Mulakavundanpalaiyam	1140	7775	5314	3
+Mulakudi	990	7873	2992	11
+Mulakkudiyiruppu	809	7751	3920	2
+Mulakkulli	1124	7832	641	11
+Mulakumud	827	7729			t
+Mulakunattam	1136	7903	5495	4
+Mulakkurichchi	1000	7805	729	3
+Mulakurumbapalaiyam	1124	7723	3716	7
+Mullal	1090	7892	992	4
+Mulalainattam	1102	7940	5340	4
+Mullalinattam	1267	8001	5083	1
+Mulalwanseri	1091	7930	1171	4
+Mullam	1310	8021	4018	3
+Mullampatti	1135	7761	5286	3
+Mullampatti	1051	7809	2855	3
+Mullampatti	1084	7786	3767	9
+Mullampattipudur	1212	7818	2956	3
+Mulandiyur	1255	7871	3882	9
+Mullandram	1279	7926	4221	7
+Mullangadu	1013	7888	4226	5
+Mullangivalasu	1064	7740	1804	10
+Mulangudi	1084	7949	1938	2
+Mulangudi	1083	7960	1405	5
+Mulangudi	1030	7858	1018	5
+Mullangudi	1115	7948	275	7
+Mullangudi	1131	7965	5509	9
+Mullangurichchi	1041	7907	2224	9
+Mulanui	1273	7897	1264	10
+Mulanur	1079	7771			t
+Mulanur	1080	7722	1082	8
+Mulanur	1073	7714	1083	4
+Mullanur	1225	7826	4155	8
+Mullapadukudi	1088	7878	1855	5
+Mulappalaiyam	1149	7734	5252	4
+Mulappalaiyam	1145	7767	3411	1
+Mulappalaiyam	1132	7773	5291	2
+Mulappalaiyam	1087	7774	1514	9
+Mulappalaiyam	1141	7823	5556	6
+Mullapalaiyam	1221	7955	299	12
+Mulllapalaiyam	1282	7971	2268	2
+Mulappalli	855	7806	3756	4
+Mullappankuttam	932	7854	1524	4
+Mulappatti	1087	7797	3767	12
+Mulapattu	1295	7971	387	8
+Mulappudur	1146	7854	5578	4
+Mulasamudram	1171	7927	2049	3
+Mulathangal	1330	8020	1015	5
+Mulatturai	1132	7700	496	1
+Mullavadi	1269	7890	1264	9
+Mulavalavu	1125	7838	5568	11
+Mulavayal	1152	7644	5088	2
+Mulavayal	976	7881	923	15
+Mulli	1251	7993	2198	4
+Muliandippatti	1001	7831	1583	4
+Mulligur	1128	7662	3335	1
+Mullikkad	1192	7854	1204	16
+Mullikkad	1188	7856	1204	19
+Mullikkadu	1191	7834	1169	4
+Mullikkarumbur	1083	7861	288	9
+Mullikirambattu	1179	7968	1329	2
+Mullikolattur	1258	8010	286	6
+Mullikkudi	1083	7895	285	2
+Mullikkudi	959	7841	1146	5
+Mullikkudi	955	7885	276	7
+Mullikkulam	950	7769	432	7
+Mullikkulam	969	7837	1703	11
+Mullikkulam	948	7835	2272	9
+Mullikkulam	918	7745	994	6
+Mullikkulam	1135	7857	5578	11
+Mullikundu	997	7880	2992	4
+Mullimunaikudi	966	7897	1424	9
+Mullippadi	1076	7703	5325	3
+Mullippadi	1040	7802	5441	1
+Mullippadi	1100	7840	1484	7
+Mullippadi	1064	7826	5440	17
+Mullippadi	1058	7837	1702	7
+Mullipakkam	1268	8008	2200	2
+Mullippallam	1079	7938	1313	4
+Mulippatti	1059	7872	2051	7
+Mullipatti	1253	7891	6429	20
+Mullippatti	1209	7834	2344	6
+Mullippatti	1040	7857	1018	14
+Mullippatti	1025	7870	2271	12
+Mullippattu	1267	7926	3770	3
+Mullipuram	1106	7764	2260	10
+Mullivadi	924	7877	1	2
+Mulliyanendal	959	7859	1164	5
+Mulliyanendalnattambadi	959	7858	1164	5
+Muliyanur	1161	7769	3820	6
+Muliyur	1185	7821	9	8
+Mulugakuppam	1312	7928	893	11
+Mulukalapalli	1265	7824	5043	14
+Mulukalpalli	1263	7806	5043	19
+Mullukkudi	1109	7953	1887	4
+Mullukkurichchi	1136	7925	1097	5
+Mullukurichchi	1145	7840	365	10
+Mullur	1215	7937	5074	3
+Mullur	1051	7934	1787	7
+Mullur	1042	7886	1004	6
+Mulluru	1318	7944	5061	2
+Mulluvadi	1213	7790	1096	1
+Mulluvadi	1282	7943	2306	5
+Mulluvadi	1160	7861	3724	1
+Mulluvadippalaiyam	1106	7766	1480	9
+Muluvanapalli	1264	7778	1611	7
+Muluvanapalli	1247	7773	3014	9
+Mulluvay	1314	7973	3776	8
+Mummadikuppam	1298	7988	5082	5
+Mummalapattu	1288	7982	5082	10
+Mummalarajukhandriga	1319	7948	5061	3
+Mumbarakkapatti	991	7844	486	8
+Mummireddipalaiyam	1157	7766	5276	2
+Mummudi Cholagan	1149	7947	5338	5
+Mummudicholamangalam	1087	7882	1855	1
+Mummuni	1252	7959	115	2
+Munnaimalaippatti	1028	7845	1018	9
+Munaisandai	1030	7881	1004	9
+Munakobipuram	826	7768	5427	8
+Munnakullam	1234	7972	3935	13
+Munnalkilmunnal	1237	7976	3935	8
+Munamnalli	1122	7752	78	4
+Munampalli	1140	7733	5254	3
+Munam Setti	1065	7948	1645	4
+Munandipatti	1006	7766	3802	8
+Munandipatti	1001	7754	332	6
+Munanji	851	7779	1515	4
+Munanjippatti	852	7780	1515	5
+Munanmulla	820	7731	5405	1
+Munnattam	1104	7830	4172	6
+Munnavalkottai	1076	7937	1313	6
+Munchavadi	1141	7816	5554	4
+Mundachchedu	1186	7823	9	10
+Mundagambadi	1178	7820	9	1
+Mundakkal	833	7729	5400	2
+Mundandai	951	7889	2987	3
+Mundapattu	1240	7871	3177	13
+Mundarampatti	1225	7859	146	6
+Mundavila	830	7730	5399	1
+Mundipalaiyam	1160	7772	3820	3
+Mundipalaiyam	1152	7765	5276	5
+Mundiyambakkam	1200	7952	74	5
+Munduvelampatti	1071	7733	1082	8
+Mungalum	976	7864			aMangalam
+Mungampatti	992	7846	486	8
+Mungappalaiyam	1163	7759	3801	6
+Mungappalaiyam	1166	7766	5276	10
+Mungapatti	1178	7864	1103	21
+Mungapattu	1296	7884	5052	1
+Mungikkudi	1084	7962	1405	5
+Mungiladi	852	7754	2315	2
+Mungilaripatti	1184	7802	4224	8
+Mungileri	1220	7851	146	8
+Mungileri	1302	7923	263	6
+Mungilpadi	1120	7900	3763	11
+Mungilpadi	1174	7811	5536	4
+Mungilpadi	1163	7885	3125	3
+Mungilpalaiyam	1125	7751	78	1
+Mungilpatti	1151	7753	3729	3
+Mungilpatti	1019	7824	1358	4
+Mungilpatti	1112	7815	1555	6
+Mungilpatti	1102	7820	2168	4
+Mungilpattu	1198	7961	122	7
+Mungilturaippattu	1206	7897	1704	15
+Mungitangal	1252	7929	2993	5
+Mungittapatti	1023	7872	2271	9
+Mungittoluvu	1077	7721	1082	6
+Mungitturai	1098	7827	4177	3
+Munniganur	1204	7864	2597	18
+Munnilaikkottai	1031	7792	4972	3
+Munnirpallam	868	7770	278	5
+Munisaminayakkan Kottayi	1272	7888	1264	6
+Munittirayanpatti	1120	7928	206	2
+Munivalai	1184	7911	215	12
+Munivanangudi	1102	7976	350	10
+Munivantangal	1261	7916	3869	6
+Muniyakavundan	1112	7797	5320	1
+Muniyakavundanpudur	1150	7770	5281	4
+Muniyamkovilpatti	1045	7818	5019	5
+Muniyampalaiyam	1142	7753	5283	4
+Muniyampalaiyam	1128	7755	1078	5
+Muniyampatti	1166	7794	5301	5
+Muniyampatti	1050	7801	2855	6
+Muniyampatti	1078	7836	6397	17
+Muniyandal	1229	7907	5066	3
+Muniyandipatti	992	7843	486	10
+Muniyankurichchi	1107	7917	3763	12
+Muniyanparachcheri	967	7884	923	4
+Muniyantangal	1248	7981	3935	8
+Muniyantangal	1187	7909	215	15
+Muniyanur	1256	7857	2365	1
+Muniyappampalaiyam	1135	7768	5288	1
+Muniyappanpalaiyam	1155	7755	3801	5
+Muniyappanpalaiyam	1151	7757	5277	4
+Muniyappanpalaiyam	1142	7782	5313	3
+Muniyappanpalaiyam	1139	7783	5313	6
+Muniyappanpalaiyam	1127	7785	6391	7
+Muniyappanpalaiyam	1121	7786	6391	2
+Muniyappanpm	1146	7785	4191	3
+Muniyappanur	1103	7814	5565	4
+Muniyapillaipatti	1044	7799	4222	4
+Muniyur	1083	7931	3821	4
+Munjan	933	7873	895	12
+Munjapattanam	956	7859	1164	1
+Munjikkal	1024	7750	2032	2
+Munjurpattu	1283	7948	2165	9
+Munmittukuppam	1251	7991	2198	3
+Munradaippu	859	7769	1515	10
+Munudappu	964	7812	2210	5
+Munudappu	956	7815	5489	6
+Munukapattu	1262	7937	5072	8
+Munukattampalaiyam	1148	7801	1717	3
+Munukattipalaiyam	1114	7723	5259	4
+Munumadai	1105	7728	5273	3
+Mununjavadi	1163	7772	3820	3
+Munnur	1218	7982	5597	13
+Munnur	1099	7791	6408	8
+Munur	1006	7821	5468	7
+Munnuttupalaiyam	1105	7803	5559	3
+Munuttuppalaiyam	1103	7796	5319	6
+Muppaduvetti	1290	7934	6407	3
+Muppaiyur	981	7883	2992	16
+Muppakkovil	1097	7937	5343	1
+Muppakunnu	1158	7628	5089	11
+Mupala	1153	7644	5088	2
+Muppandal	826	7755	3773	3
+Muppanur	1162	7783	2530	4
+Muppanur	1013	7774	101	4
+Muppapalaiyam	1133	7797	287	10
+Muppattanpalaiyam	1138	7785	287	5
+Muppateruvu	1133	7787	287	6
+Muppattikottagam	1065	7975	95	9
+Muppattukkarupananpalaiyam	1120	7784	6391	1
+Muppathuvallaputhur	1070	7693	5195	8
+Muppuri	1219	7959	299	9
+Muppuvayal	1152	7644	5088	2
+Muramban	890	7794	5434	7
+Murampatti	1057	7833	1702	11
+Murampatti	1053	7835	1702	12
+Murangali	1040	7692	119	9
+Murappanadu	872	7783	5422	11
+Murappanadu Pudugramam	871	7783	5422	12
+Murappanpatti	1176	7803	1260	2
+Murapparadu Kovilpattu	873	7783	5422	10
+Murarbad	1183	7895	3891	8
+Murasapatti	1163	7780	5303	5
+Murattandichavadi	1198	7979	5511	4
+Muravakilavanpatti	1013	7840	4169	7
+Muravikkadu	1031	7923	1088	4
+Murayur	1014	7850	1320	9
+Murgilmaduvu	1204	7783	1096	13
+Murichambedu	1330	8023	1569	4
+Murippankulam	921	7755	700	4
+Murivelikkottal	1051	7790	97	6
+Muriyappanjan	974	7842	1703	9
+Murkambattu	1321	7960	266	4
+Murli	1169	7766	1323	12
+Murtiapuram	836	7760	139	2
+Murtiganatinna	1282	7786	5042	5
+Murtikuppam	1179	7979	5514	3
+Murtinayakkanpatti	1130	7814	5562	7
+Murtinayakkanpatti	932	7773	259	9
+Murtinayakkanpatti	1032	7797	6444	2
+Murtinayakkanpatti	983	7743	5525	1
+Murtinayakkanvalasu	1091	7775	94	6
+Murtipalaiyam	1103	7802	5559	5
+Murtippatti	1122	7803	1163	7
+Murtipettai	1219	7965	299	5
+Murtireddipalaiyam	1101	7757	2260	1
+Murtireddiyur	1155	7769	5276	6
+Murtisvaram	900	7770	2158	11
+Murtiyambalpuram	1072	7929	3821	9
+Murtiyan	1112	7935	5340	9
+Murtiyur	1261	7859	2365	5
+Murugaiyapuram	959	7817	5489	10
+Murugakavundanpalaiyam	1122	7800	5612	5
+Murugakkonpatti	1056	7863	2520	6
+Murugali	1030	7686	119	10
+Murugam	1155	7855	5569	6
+Murugamangalam	1252	7928	2993	4
+Murugamangalam	1112	7956	1887	5
+Murugampalaiyam	1117	7719	6398	6
+Murugampalaiyam	1128	7750	78	4
+Murugampalaiyam	1113	7727	5267	3
+Murugampalaiyam	1108	7732			t
+Murugampalaiyam	1125	7752	78	3
+Murugampalaiyam	1119	7754	5297	4
+Murugampalaiyam	1118	7760	5295	1
+Murugampalaiyam	1105	7771	1480	3
+Murugampalaiyam	1104	7785	2025	6
+Murugampatti	1224	7824	4155	9
+Murugampatti	1233	7842	1904	10
+Murugampatti	1164	7804	5538	4
+Muruganayakkanur	1063	7801	97	13
+Muruganayakkanur	1068	7794	1210	8
+Muruganendal	980	7898	244	8
+Murugankudi	1142	7928	1097	4
+Murugankurichchi	873	7774	5422	3
+Muruganpalaiyam	1119	7766	5298	5
+Muruganpalaiyam	1107	7762	2260	10
+Muruganpatti	997	7842	1583	11
+Muruganpatti	1026	7791	4972	3
+Muruganvalasu	1063	7743	2050	9
+Murugappadi	1253	7916	1021	5
+Murukalanattam	1244	7811	2164	12
+Murukkam	1210	7970	299	16
+Murukkamandai	1265	7904	4989	16
+Murukkambadi	1205	7908	1704	5
+Murukkambakkam	1248	7997	2198	9
+Murukampadi	1154	7634	5089	5
+Murukampatti	1230	7820	2214	1
+Murukampatti	1232	7843	1904	9
+Murukampatti	1225	7834	4155	6
+Murukkampatti	1218	7831	4155	3
+Murukkampatti	1048	7852	2520	12
+Murukkampattu	1298	7897	5054	3
+Murukkandal	1254	7931	2993	8
+Murukkangudi	1095	7945	5345	3
+Murukkangudi	1085	7918	3710	6
+Murukkangudi	1132	7899	5495	9
+Murukkanjeri	1310	7998	4055	4
+Murukkanjeri	1251	7994	2198	5
+Murukkankadu	1095	7765	94	7
+Murukkankattuppudur	1094	7765	94	7
+Murukantangal	1235	7936	3170	12
+Murukkappatti	1027	7851	1018	3
+Murukkari	1259	7953	257	8
+Murukkattampundi	1269	7947	5081	9
+Murukeri	1265	7974	144	5
+Murukkeri	1255	7969	144	10
+Murukkeri	1220	7984	1629	11
+Murukkur	1082	7878	4997	3
+Murukur	1117	7857	217	4
+Murukkurani	987	7869	1672	13
+Murungai	1300	7972	387	2
+Murungai	1234	7973	3935	12
+Murungai	1104	7821	2168	6
+Murungaikalattur	1106	7824	2168	7
+Murungapalaiyam	1112	7733	271	3
+Murungapatti	1137	7849	365	8
+Murungappatti	1068	7727	1082	9
+Murungappatti	1143	7818	840	3
+Murungattoluvu	1117	7764	3175	4
+Muruttan	1146	7677	212	9
+Musakavundanur	1112	7778	484	1
+Musalanaidukuppam	1303	7935	5071	7
+Musalrajukandigai	1345	7997	143	16
+Musandripatti	998	7824	5468	6
+Musaravakkam	1286	7961	5076	8
+Musariyam	1076	7951	1996	3
+Musilinayakkanpalaiyam	1126	7795	5612	8
+Musiri	1095	7844			t
+Musiri	1294	7942	41	6
+Musiri	1049	7937	1787	3
+Musiri	1132	7810	5553	8
+Musivakkam	1259	7990	2198	7
+Mustakinattuppattipudur	1082	7805	5437	12
+Mustharasikuppam	1304	7920	1000	7
+Musukkampatti	1036	7825	4275	12
+Musundapatti	1039	7846	5443	8
+Musuttaikkurichchi	935	7834	2272	7
+Musuttaikurichchi	971	7815	2210	7
+Musuvampani	1119	7776	5316	5
+Muttadipuram	946	7845	3940	2
+Muttaganpatti	1075	7841	1702	16
+Mutagapatti	1125	7823	641	4
+Muttaiyampatti	1165	7789	5301	5
+Muttaiyanvalasu	1116	7777	484	5
+Muttaiyanvalasu	1111	7782	484	4
+Muttakkad	828	7732	5402	1
+Muttakkalpatti	1049	7797	97	5
+Muttakallur	1121	7683	5097	14
+Muttakkapatti	1086	7815	5438	5
+Muttakkattalai	1095	7947	5345	4
+Muttakavundanpatti	1063	7848	1702	6
+Muttakkavundanpatti	1052	7796	97	2
+Muthakavundanur	1254	7851	5049	6
+Muttakavundanur	1236	7850	1904	1
+Muttakavundanur	1163	7848	2847	3
+Muttakkavundanur	1065	7826	5440	16
+Muttakkaypalaiyam	1083	7817	5438	8
+Muttakkodangippatti	1066	7837	1702	9
+Muttakkudi	1107	7946	275	3
+Muttakurichchi	1047	7938	1787	2
+Muttal	1167	7870	3724	14
+Muttaladampatti	1093	7810	5437	1
+Muttalagupatti	1074	7809	5440	6
+Muthalaimaduru	1268	7901	1264	16
+Muttalakanpatti	1046	7835	5443	11
+Muttalam	1071	7966	308	8
+Muttalangulam	944	7839	2272	3
+Muttalangurich	868	7785	434	9
+Muttalappatti	1036	7796	5499	2
+Muttalavarpatti	1047	7843	5443	11
+Muttali	1276	7791	5042	5
+Mutaliyakkavundanvalasu	1123	7760	5295	4
+Muttam	1122	7958	5510	3
+Muttam	1107	7966	1593	4
+Muttammalpuram	895	7761	5421	14
+Muttampalaiyam	1119	7742	5258	1
+Muttampalaiyam	1129	7769	5294	3
+Muttampalaiyam	1101	7777	1480	5
+Muttampalaiyam	1073	7707	1083	3
+Muttampalaiyam	1197	7949	71	3
+Muttampalaiyampudur	1119	7741	5258	2
+Muthampatti	1227	7817	2214	6
+Muttampatti	1240	7854	1904	6
+Muttampatti	1177	7795	1409	6
+Muttampatti	1084	7825	6397	8
+Muttampatti	1067	7808	5440	9
+Muttampatti	1073	7814	5440	1
+Muttampatti	1066	7822	5440	12
+Muttampatti	1078	7833	6397	15
+Muttampatti	1099	7844	1484	4
+Muttampatti	1036	7830	5443	11
+Muttampatti	998	7845	1583	14
+Muttampatti	1027	7793	4972	2
+Muttampatti	1166	7837	5637	3
+Muttamtura	813	7732	1699	3
+Muttanadmund	1145	7667	5092	4
+Muttanahalli	1205	7808	5045	10
+Muttanakavundanpalaiyam	1115	7777	6419	3
+Muttanakavundanvalasu	1123	7769	5296	3
+Muttanakkottai	1042	7807	137	4
+Muttanakurichchi	1034	7886	1004	6
+Muttanampalaiyam	1108	7740			t
+Muttanampalaiyam	1093	7777	94	7
+Muttanampalaiyam	1139	7811	5553	3
+Muttanampatti	1084	7744	5331	5
+Muttanampatti	1001	7757	3802	6
+Muttanampatti	1040	7789	5496	7
+Muttanandipalaiyam	1119	7755	5297	3
+Muttanapatti	1188	7810	2338	1
+Muttanayinarkulam	851	7768	1407	3
+Muttanchetti	1113	7831	2852	3
+Muttandikuppam	1165	7948	1319	5
+Muttandipalaiyam	1097	7722	5214	5
+Muttandippatti	1010	7848	4169	12
+Muttandippatti	1073	7896	120	11
+Muttanendal	975	7839	1703	12
+Muttaneri	953	7830	2272	16
+Muttaneri	948	7846	3940	5
+Muttanippatti	1057	7916	1256	12
+Muttanippatti	1003	7844	1583	11
+Muttankarumanur	1067	7808	5440	9
+Muttankottai	976	7877	1672	14
+Muttankudikkadu	1062	7934	1256	9
+Muthankudisai	1275	7897	1264	10
+Muttankulam	878	7762	278	9
+Muttankulam	981	7819	5486	7
+Muttankulam	951	7838	3940	10
+Muttanpatti	1012	7840	4169	7
+Muttanpatti	1050	7886	2051	11
+Muthanur	1261	7863	2365	8
+Muttanur	1107	7797	5319	2
+Muttanur Pudur	1159	7823	5550	7
+Muttanvidudi	1054	7913	2224	9
+Muttapet	1040	7949			aMuthupet
+Muttappudaiyampalaiyam	1132	7816	5563	9
+Muttappudaiyanpatti	1064	7845	1702	4
+Muttarajapuram	1117	7840	1578	5
+Muttarasanallur	1086	7865	5451	6
+Muttarasanur	977	7843	486	10
+Muttarasapuram	1062	7969	385	11
+Muttaruppatti	938	7805	1001	14
+Muttattampatti	1026	7869	2271	14
+Muttattur	1211	7944	5074	6
+Muttavadi	1297	7942	5071	7
+Muttavakkam	1289	7962	1190	7
+Muttavedu	1284	7959	5076	9
+Muttayyampalaiyam	1111	7863	4173	5
+Muttayyanchettipatti	992	7731	327	4
+Muttayyapuram	932	7813	1001	4
+Muttayyapuram	913	7826	73	10
+Muttayyapuram	906	7833	1930	17
+Muttayyapuram	875	7813			t
+Muttayipalaiyam	1123	7780	5316	3
+Muttemahalli	1249	7837	3550	6
+Muttenattam	1261	7767	3799	11
+Mutfukkudiyiruppu	809	7751	3920	1
+Muthialnayakanchattram	1331	8006	999	9
+Muthialpet	1310	8029	1790	2
+Muthialpettai	1206	7944	5074	9
+Muttialpettai	1281	7975	5080	1
+Muttigainallankuppam	1259	8005	286	2
+Muttikkadu	1225	7999	5084	1
+Muttikalanpadi	1127	7737	1905	4
+Muttikarai	1233	7759	2270	31
+Muttinad	1134	7671	5094	1
+Muttinayakkanpatti	1053	7783	4182	10
+Muthirakolli	1157	7639	5088	6
+Muttirankudi	1010	7889	4226	4
+Muttirasampundi	1240	7905	1021	14
+Muthiriakandigai	1337	8011	2664	4
+Muttirulandippatti	1007	7835	1583	4
+Muttirulandipuram	925	7832	646	16
+Muttiyakavundanpatti	1070	7823	5440	10
+Muttiyalanayakkanpalaiyam	1135	7782	5315	6
+Muttiyaluppettai	1197	7949	71	3
+Muttiyaluppettai	1195	7983	5515	1
+Muttiyam	1182	7911	215	9
+Muttiyampatti	1080	7732	1082	7
+Muttiyanallur	1100	7851	1484	9
+Muttiyankinar	1120	7735	1080	1
+Muttiyur	1222	7960	299	6
+Muttiyur	1114	7682	5102	9
+Muttiyur	1086	7878	1855	4
+Mutlur	1146	7970	5508	5
+Mutlur	1144	7971	5508	4
+Mutlur	1147	7971	4179	6
+Muttuchellayyapuram	923	7828	73	17
+Muttuchelvapuram	951	7859	1164	4
+Muttuchettipalaiyam	1120	7727	3716	1
+Muttudaiyanpatti	1045	7880	6415	4
+Muttuganapalli	1285	7789	5042	9
+Muttuganapalli	1258	7776	3014	7
+Muthugoundam Pudur	1105	7712			aMuttukavundanpudur
+Mutuguriki	1280	7802	5042	17
+Muttuhalli	1217	7816	2956	5
+Muthukadu	1284	8023			aNavalur
+Muttukkalivalasu	1097	7753	2260	5
+Muttukalpatti	1146	7817	840	2
+Muttukkamadai	1146	7746	2701	2
+Muttukkaruppanpatti	1013	7832	5446	8
+Muttukavundanpalaiyam	1129	7735	1905	7
+Muttukavundanpalaiyam	1121	7749	78	4
+Muttukavundanpalaiyam	1137	7758	5286	2
+Muttukavundanpalaiyam	1100	7769	94	6
+Muttukkavundanpalaiyam	1101	7773	1480	4
+Muttukkavundanpalaiyam	1130	7776	5291	6
+Muttukkavundanpalaiyam	1122	7783	6391	2
+Muttukkavundanpalaiyam	1091	7742	5331	4
+Muttukkavundanpalaiyam	1082	7793	3767	5
+Muttukavundanpatti	1071	7849	1929	7
+Muttukavundanpudur	1119	7714	5204	6
+Muttukavundanpudur	1105	7712			t
+Muttukavundanpudur	1142	7758	5283	1
+Muttukavundanpudur	1092	7805	5436	4
+Muttukkavundanpudur	1116	7787	5317	4
+Muttukkavundanpudur	1086	7739	5331	3
+Muthukavundanur	1087	7688	5218	4
+Muttukavundanur	1079	7694	2054	9
+Muttukavundanur	1150	7763	5279	4
+Muttukavundanur	1083	7812	5438	9
+Muttukkavundanvalasu	1080	7773	1514	2
+Muttukkavundanvalasu	1078	7762	5445	5
+Muttukolam	1100	7684	4170	1

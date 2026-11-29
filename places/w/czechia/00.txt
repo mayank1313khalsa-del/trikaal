@@ -1,0 +1,2749 @@
+Abertamy	5037	1282	Carlsbad Region	125
+Adamov	4930	1665	South Moravian	125
+Adamov	4900	1454	South Bohemian Region	125
+Adrspach	5062	1611	Hradec Králové Region	125
+Albrechtice	4993	1664	Pardubice Region	125
+Albrechtice	4979	1852	Moravian-Silesian Region	125
+Albrechtice nad Orlici	5014	1606	Hradec Králové Region	125
+Albrechtice nad Vltavou	4925	1430	South Bohemian Region	125
+Albrechticky	4970	1810	Moravian-Silesian Region	125
+Archlebov	4904	1700	South Moravian	125
+As	5022	1219	Carlsbad Region	125
+Babice	4912	1748	Zlín	125
+Babice nad Svitavou	4928	1670	South Moravian	125
+Babice u Rosic	4917	1636	South Moravian	125
+Babicky	5001	1473	Central Bohemia	125
+Bakov nad Jizerou	5048	1494	Central Bohemia	125
+Banov	4899	1772	Zlín	125
+Bartosovice	4967	1805	Moravian-Silesian Region	125
+Baska	4965	1837	Moravian-Silesian Region	125
+Bast	5021	1448	Central Bohemia	125
+Batelov	4931	1539	Vysocina	125
+Batnovice	5051	1605	Hradec Králové Region	125
+Bavorov	4912	1408	South Bohemian Region	125
+Bechlin	5042	1434	Ústí nad Labem Region	125
+Becov	5045	1372	Ústí nad Labem Region	125
+Becov nad Teplou	5008	1284	Carlsbad Region	125
+Becvary	4996	1508	Central Bohemia	125
+Bechyne	4930	1447	South Bohemian Region	125
+Bedihost	4945	1717	Olomouc Region	125
+Bezdekov	4938	1323	Plzeň Region	125
+Bezdekov nad Metuji	5051	1623	Hradec Králové Region	125
+Bezdruzice	4991	1297	Plzeň Region	125
+Bezmerov	4933	1733	Zlín	125
+Bezno	5037	1480	Central Bohemia	125
+Bezverov	5000	1306	Plzeň Region	125
+Bela	4997	1814	Moravian-Silesian Region	125
+Bela nad Radbuzou	4959	1272	Plzeň Region	125
+Bela pod Bezdezem	5050	1480	Central Bohemia	125
+Bela pod Pradedem	5016	1720	Olomouc Region	125
+Belcice	4950	1388	South Bohemian Region	125
+Belkovice-Lastany	4967	1732	Olomouc Region	125
+Belotin	4959	1781	Olomouc Region	125
+Benatky nad Jizerou	5029	1482	Central Bohemia	125
+Benecko	5067	1555	Liberec Region	125
+Benesov	4978	1469	Central Bohemia	125
+Benesov	4951	1677	South Moravian	125
+Benesov nad Cernou	4873	1463	South Bohemian Region	125
+Benesov nad Ploucnici	5074	1431	Ústí nad Labem Region	125
+Benesov u Semil	5060	1537	Liberec Region	125
+Benov	4942	1750	Olomouc Region	125
+Bernartice	5064	1597	Hradec Králové Region	125
+Bernartice	5039	1708	Olomouc Region	125
+Bernartice	4937	1438	South Bohemian Region	125
+Bernartice nad Odrou	4961	1795	Moravian-Silesian Region	125
+Beroun	4996	1407	Central Bohemia	125
+Berunice	5019	1533	Central Bohemia	125
+Besednice	4879	1456	South Bohemian Region	125
+Besiny	4930	1331	Plzeň Region	125
+Bestvina	4984	1560	Pardubice Region	125
+Bila	5066	1504	Liberec Region	125
+Bila Lhota	4971	1698	Olomouc Region	125
+Bila Tremesna	5044	1574	Hradec Králové Region	125
+Bile Podoli	4996	1549	Central Bohemia	125
+Bilina	5055	1378	Ústí nad Labem Region	125
+Bilov	4973	1800	Moravian-Silesian Region	125
+Bilovec	4976	1802	Moravian-Silesian Region	125
+Bilovice	4910	1755	Zlín	125
+Bilovice-Lutotin	4951	1704	Olomouc Region	125
+Bilovice nad Svitavou	4925	1667	South Moravian	125
+Bily Kostel nad Nisou	5082	1492	Liberec Region	125
+Bily Potok	5087	1522	Liberec Region	125
+Bily Ujezd	5024	1623	Hradec Králové Region	125
+Biskupice	4908	1771	Zlín	125
+Bzany	5059	1388	Ústí nad Labem Region	125
+Bzenec	4897	1727	South Moravian	125
+Blazovice	4917	1679	South Moravian	125
+Blansko	4936	1664	South Moravian	125
+Blatec	4953	1724	Olomouc Region	125
+Blatna	4942	1388	South Bohemian Region	125
+Blatnice	4972	1316	Plzeň Region	125
+Blatnice pod Svatym Antoninkem	4895	1746	South Moravian	125
+Blatno	5010	1339	Ústí nad Labem Region	125
+Blizejov	4950	1299	Plzeň Region	125
+Blizevedly	5061	1440	Liberec Region	125
+Blizkovice	4900	1583	South Moravian	125
+Blovice	4958	1354	Plzeň Region	125
+Blsany	5022	1347	Ústí nad Labem Region	125
+Blucina	4905	1664	South Moravian	125
+Bludov	4994	1693	Olomouc Region	125
+Bobnice	5022	1505	Central Bohemia	125
+Bochor	4942	1743	Olomouc Region	125
+Bochov	5015	1305	Carlsbad Region	125
+Boharyne	5020	1563	Hradec Králové Region	125
+Bohdalice-Pavlovice	4922	1704	South Moravian	125
+Bohdalov	4948	1588	Vysocina	125
+Bohdikov	5001	1690	Olomouc Region	125
+Bohnice	5013	1442	Prague	125
+Bohumin	4990	1836	Moravian-Silesian Region	125
+Bohunice	4917	1658	South Moravian	125
+Bohunovice	4966	1729	Olomouc Region	125
+Bohuslavice	5031	1609	Hradec Králové Region	125
+Bohuslavice	4994	1813	Moravian-Silesian Region	125
+Bohuslavice u Zlina	4917	1764	Zlín	125
+Bohusovice nad Ohri	5049	1415	Ústí nad Labem Region	125
+Bohutice	4899	1636	South Moravian	125
+Bohutin	4995	1688	Olomouc Region	125
+Bohutin	4966	1394	Central Bohemia	125
+Bojanov	4984	1570	Pardubice Region	125
+Bozejov	4936	1516	Vysocina	125
+Bozicany	5026	1277	Carlsbad Region	125
+Bozice	4884	1629	South Moravian	125
+Bozkov	5064	1534	Liberec Region	125
+Bojkovice	4904	1781	Zlín	125
+Bolatice	4995	1808	Moravian-Silesian Region	125
+Bolehost	5021	1608	Hradec Králové Region	125
+Boleradice	4897	1681	South Moravian	125
+Bolesiny	4941	1336	Plzeň Region	125
+Bor	4971	1278	Plzeň Region	125
+Boranovice	5018	1448	Central Bohemia	125
+Bordovice	4955	1815	Moravian-Silesian Region	125
+Borek	4902	1450	South Bohemian Region	125
+Boretice	4891	1685	South Moravian	125
+Boritov	4943	1659	South Moravian	125
+Borkovany	4903	1681	South Moravian	125
+Borohradek	5010	1609	Hradec Králové Region	125
+Borotin	4951	1461	South Bohemian Region	125
+Borova	4974	1616	Pardubice Region	125
+Borovany	4890	1464	South Bohemian Region	125
+Borsice	4906	1735	Zlín	125
+Borsice u Blatnice	4893	1757	Zlín	125
+Borsov nad Vltavou	4892	1443	South Bohemian Region	125
+Boskovice	4949	1666	South Moravian	125
+Bosonohy	4918	1653	South Moravian	125
+Bosovice	4905	1684	South Moravian	125
+Bouzov	4970	1689	Olomouc Region	125
+Bradlec	5045	1491	Central Bohemia	125
+Branany	5054	1370	Ústí nad Labem Region	125
+Brandysek	5019	1416	Central Bohemia	125
+Brandys nad Labem-Stara Boleslav	5019	1466	Central Bohemia	125
+Brandys nad Orlici	5000	1629	Pardubice Region	125
+Branik	5003	1442	Prague	125
+Branisovice	4896	1643	South Moravian	125
+Branka u Opavy	4989	1788	Moravian-Silesian Region	125
+Brankovice	4916	1713	South Moravian	125
+Branky	4946	1789	Zlín	125
+Brantice	5006	1763	Moravian-Silesian Region	125
+Braskov	5010	1410	Central Bohemia	125
+Brasy	4984	1358	Plzeň Region	125
+Bratcice	4907	1652	South Moravian	125
+Bratrejov	4922	1791	Zlín	125
+Bratronice	5007	1401	Central Bohemia	125
+Bratrusov	5001	1695	Olomouc Region	125
+Bravantice	4976	1808	Moravian-Silesian Region	125
+Breclav	4876	1688	South Moravian	125
+Brehy	5005	1558	Pardubice Region	125
+Brezany	4887	1634	South Moravian	125
+Brezany II	5009	1481	Central Bohemia	125
+Brezi	5001	1470	Central Bohemia	125
+Brezi	4882	1657	South Moravian	125
+Brezina	4928	1675	South Moravian	125
+Breznice	4956	1395	Central Bohemia	125
+Breznice	4919	1766	Zlín	125
+Breznik	4917	1619	Vysocina	125
+Brezno	5041	1501	Central Bohemia	125
+Brezno	5040	1342	Ústí nad Labem Region	125
+Brezolupy	4912	1758	Zlín	125
+Brezova	5020	1287	Carlsbad Region	125
+Brezova	5015	1265	Carlsbad Region	125
+Brezova	4979	1787	Moravian-Silesian Region	125
+Brezova	4893	1774	Zlín	125
+Brezova nad Svitavou	4964	1652	Pardubice Region	125
+Brezova-Olesko	4991	1441	Central Bohemia	125
+Brezuvky	4915	1770	Zlín	125
+Brest	4935	1744	Zlín	125
+Brestek	4909	1736	Zlín	125
+Bridlicna	4991	1737	Moravian-Silesian Region	125
+Brloh	4893	1422	South Bohemian Region	125
+Brnenec	4963	1652	Pardubice Region	125
+Brnicko	4989	1697	Olomouc Region	125
+Brniste	5073	1470	Liberec Region	125
+Brno	4920	1661	South Moravian	125
+Brno-jih	4917	1662	South Moravian	125
+Brno stred	4919	1661	South Moravian	125
+Brodce	5033	1487	Central Bohemia	125
+Brodek u Konice	4955	1683	Olomouc Region	125
+Brodek u Prerova	4948	1734	Olomouc Region	125
+Brodek u Prostejova	4937	1709	Olomouc Region	125
+Brozany nad Ohri	5045	1415	Ústí nad Labem Region	125
+Broumov	5059	1633	Hradec Králové Region	125
+Broumy	4996	1385	Central Bohemia	125
+Brtnice	4931	1568	Vysocina	125
+Bruzovice	4972	1841	Moravian-Silesian Region	125
+Brumov-Bylnice	4909	1802	Zlín	125
+Brumovice	5002	1775	Moravian-Silesian Region	125
+Brumovice	4896	1690	South Moravian	125
+Bruntal	4999	1746	Moravian-Silesian Region	125
+Brusperk	4970	1822	Moravian-Silesian Region	125
+Bubovice	4997	1417	Central Bohemia	125
+Buchlovice	4909	1734	Zlín	125
+Bucovice	4915	1700	South Moravian	125
+Budimerice	5020	1510	Central Bohemia	125
+Budiskovice	4908	1553	South Bohemian Region	125
+Budisov	4927	1600	Vysocina	125
+Budisovice	4986	1804	Moravian-Silesian Region	125
+Budisov nad Budisovkou	4980	1763	Moravian-Silesian Region	125
+Budyne nad Ohri	5040	1413	Ústí nad Labem Region	125
+Bujanov	4870	1443	South Bohemian Region	125
+Bukovany	5017	1257	Carlsbad Region	125
+Bukovany	4982	1462	Central Bohemia	125
+Bukovany	4904	1710	South Moravian	125
+Bukovec	4955	1883	Moravian-Silesian Region	125
+Bukovinka	4930	1681	South Moravian	125
+Bukovno	5045	1484	Central Bohemia	125
+Bulhary	4883	1675	South Moravian	125
+Bulovka	5097	1512	Liberec Region	125
+Busovice	4980	1353	Plzeň Region	125
+Bustehrad	5016	1419	Central Bohemia	125
+Bychory	5007	1527	Central Bohemia	125
+Bysice	5031	1461	Central Bohemia	125
+Byst	5013	1591	Pardubice Region	125
+Bystrany	5063	1386	Ústí nad Labem Region	125
+Bystrc	4923	1653	South Moravian	125
+Bystre	4963	1635	Pardubice Region	125
+Bystrec	5001	1662	Pardubice Region	125
+Bystrice	4973	1467	Central Bohemia	125
+Bystrice	4964	1872	Moravian-Silesian Region	125
+Bystrice nad Pernstejnem	4952	1626	Vysocina	125
+Bystrice pod Lopenikem	4897	1776	Zlín	125
+Bystrice pod Hostynem	4940	1767	Zlín	125
+Bystricka	4942	1797	Zlín	125
+Bystrocice	4954	1719	Olomouc Region	125
+Bystrovany	4960	1732	Olomouc Region	125
+Chabarovice	5067	1394	Ústí nad Labem Region	125
+Cachovice	5028	1495	Central Bohemia	125
+Cachrov	4927	1330	Plzeň Region	125
+Cakovice	5015	1452	Prague	125
+Chanovice	4940	1372	Plzeň Region	125
+Charvaty	4952	1725	Olomouc Region	125
+Caslav	4991	1539	Central Bohemia	125
+Caslavice	4915	1577	Vysocina	125
+Castolovice	5013	1618	Hradec Králové Region	125
+Castrov	4931	1518	Vysocina	125
+Chbany	5033	1343	Ústí nad Labem Region	125
+Cheb	5008	1237	Carlsbad Region	125
+Cebin	4931	1648	South Moravian	125
+Cecelice	5029	1462	Central Bohemia	125
+Cechovice	4947	1708	Olomouc Region	125
+Cechtice	4962	1505	Central Bohemia	125
+Cechy pod Kosirem	4955	1704	Olomouc Region	125
+Cehovice	4943	1718	Olomouc Region	125
+Cejc	4895	1697	South Moravian	125
+Cejetice	4925	1402	South Bohemian Region	125
+Cejkovice	4891	1694	South Moravian	125
+Cheznovice	4978	1379	Plzeň Region	125
+Celadna	4955	1834	Moravian-Silesian Region	125
+Celakovice	5016	1475	Central Bohemia	125
+Celcice	4941	1719	Olomouc Region	125
+Celechovice na Hane	4952	1709	Olomouc Region	125
+Ceperka	5013	1577	Pardubice Region	125
+Cercany	4985	1470	Central Bohemia	125
+Cerekvice nad Bystrici	5033	1572	Hradec Králové Region	125
+Cerekvice nad Loucnou	4990	1622	Pardubice Region	125
+Cerhenice	5007	1507	Central Bohemia	125
+Cerna Hora	4941	1658	South Moravian	125
+Cerna Voda	5031	1715	Olomouc Region	125
+Cerna v Posumavi	4874	1411	South Bohemian Region	125
+Cerncice	5036	1385	Ústí nad Labem Region	125
+Cernikovice	5019	1621	Hradec Králové Region	125
+Cernilov	5026	1592	Hradec Králové Region	125
+Cernozice	5032	1587	Hradec Králové Region	125
+Cernosice	4996	1432	Central Bohemia	125
+Cernosin	4982	1288	Plzeň Region	125
+Cernotin	4953	1777	Olomouc Region	125
+Cernovice	4918	1664	South Moravian	125
+Cernovice	4937	1496	Vysocina	125
+Cernuc	5030	1420	Central Bohemia	125
+Cerny Dul	5063	1571	Hradec Králové Region	125
+Cerny Most	5010	1458	Prague	125
+Cerhovice	4985	1383	Central Bohemia	125
+Cervena Recice	4951	1518	Vysocina	125
+Cervena Voda	5004	1674	Pardubice Region	125
+Cervene Janovice	4983	1525	Central Bohemia	125
+Cervene Pecky	4998	1521	Central Bohemia	125
+Cervenka	4972	1708	Olomouc Region	125
+Cerveny Kostelec	5048	1609	Hradec Králové Region	125
+Cerveny Ujezd	5007	1417	Central Bohemia	125
+Ceska	4928	1657	South Moravian	125
+Ceska Bela	4964	1569	Vysocina	125
+Ceska Kamenice	5080	1442	Ústí nad Labem Region	125
+Ceska Kubice	4937	1286	Plzeň Region	125
+Ceska Lipa	5069	1454	Liberec Region	125
+Ceska Skalice	5039	1604	Hradec Králové Region	125
+Ceska Trebova	4990	1644	Pardubice Region	125
+Ceska Ves	5026	1723	Olomouc Region	125
+Ceske Budejovice	4897	1447	South Bohemian Region	125
+Ceske Hermanice	4993	1625	Pardubice Region	125
+Ceske Mezirici	5029	1604	Hradec Králové Region	125
+Ceske Velenice	4877	1496	South Bohemian Region	125
+Cesky Brod	5007	1486	Central Bohemia	125
+Cesky Dub	5066	1500	Liberec Region	125
+Cesky Krumlov	4881	1432	South Bohemian Region	125
+Cesky Rudolec	4907	1532	South Bohemian Region	125
+Cesky Tesin	4975	1863	Moravian-Silesian Region	125
+Cestice	5013	1615	Hradec Králové Region	125
+Cestice	4917	1380	South Bohemian Region	125
+Cestlice	5000	1458	Central Bohemia	125
+Cetkovice	4958	1672	South Moravian	125
+Cizkov	4954	1368	Plzeň Region	125
+Cizkovice	5048	1403	Ústí nad Labem Region	125
+Cizkrajov	4903	1539	South Bohemian Region	125
+Cizova	4936	1409	South Bohemian Region	125
+Cimelice	4947	1407	South Bohemian Region	125
+Cimer	4906	1507	South Bohemian Region	125
+Cimice	5014	1443	Prague	125
+Cirkvice	4995	1534	Central Bohemia	125
+Cisovice	4986	1431	Central Bohemia	125
+Cista	5047	1484	Central Bohemia	125
+Cista	5003	1357	Central Bohemia	125
+Cista	4983	1633	Pardubice Region	125
+Cista u Horek	5053	1561	Liberec Region	125
+Citice	5016	1261	Carlsbad Region	125
+Citoliby	5033	1381	Ústí nad Labem Region	125
+Citov	5037	1440	Central Bohemia	125
+Citov	4947	1733	Olomouc Region	125
+Ckyne	4912	1383	South Bohemian Region	125
+Chlebicov	4996	1797	Moravian-Silesian Region	125
+Chlistovice	4989	1520	Central Bohemia	125
+Chlumcany	4963	1331	Plzeň Region	125
+Chlumec	5070	1394	Ústí nad Labem Region	125
+Chlumec nad Cidlinou	5015	1546	Hradec Králové Region	125
+Chlum u Trebone	4896	1493	South Bohemian Region	125
+Chocen	5000	1622	Pardubice Region	125
+Chocenice	4955	1352	Plzeň Region	125
+Chocerady	4987	1480	Central Bohemia	125
+Chodoun	4990	1399	Central Bohemia	125
+Chodouny	5047	1425	Ústí nad Labem Region	125
+Chodov	5004	1450	Prague	125
+Chodov	5024	1275	Carlsbad Region	125
+Chodov	4942	1283	Plzeň Region	125
+Chodova Plana	4989	1273	Plzeň Region	125
+Chozov	5040	1386	Ústí nad Labem Region	125
+Cholina	4966	1705	Olomouc Region	125
+Choltice	4999	1562	Pardubice Region	125
+Cholupice	4999	1445	Prague	125
+Chomutice	5036	1550	Hradec Králové Region	125
+Chomutov	5046	1342	Ústí nad Labem Region	125
+Chornice	4967	1674	Pardubice Region	125
+Choryne	4950	1790	Zlín	125
+Chotebor	4972	1567	Vysocina	125
+Chotebuz	4977	1857	Moravian-Silesian Region	125
+Chotesov	4965	1320	Plzeň Region	125
+Chotetov	5034	1480	Central Bohemia	125
+Chotevice	5052	1577	Hradec Králové Region	125
+Chotikov	4979	1332	Plzeň Region	125
+Chotoviny	4948	1468	South Bohemian Region	125
+Chotusice	4995	1539	Central Bohemia	125
+Chotyne	5084	1487	Liberec Region	125
+Choustnik	4933	1484	South Bohemian Region	125
+Choustnikovo Hradiste	5043	1588	Hradec Králové Region	125
+Chrast	4990	1593	Pardubice Region	125
+Chrast	4979	1349	Plzeň Region	125
+Chrastany	5015	1367	Central Bohemia	125
+Chrastany	5007	1493	Central Bohemia	125
+Chrastany	5005	1426	Central Bohemia	125
+Chrastany	4930	1439	South Bohemian Region	125
+Chrastava	5082	1497	Liberec Region	125
+Chribska	5086	1448	Ústí nad Labem Region	125
+Chrlice	4913	1665	South Moravian	125
+Chromec	4993	1689	Olomouc Region	125
+Chropyne	4936	1736	Zlín	125
+Chroustovice	4996	1599	Pardubice Region	125
+Chrudim	4995	1580	Pardubice Region	125
+Chrustenice	5001	1415	Central Bohemia	125
+Chuchelna	5060	1530	Liberec Region	125
+Chuchelna	4999	1812	Moravian-Silesian Region	125
+Chudcice	4929	1646	South Moravian	125
+Chudenice	4947	1317	Plzeň Region	125
+Chudenin	4929	1310	Plzeň Region	125
+Chuderov	5069	1405	Ústí nad Labem Region	125
+Chvalcov	4939	1771	Zlín	125
+Chvalec	5060	1604	Hradec Králové Region	125
+Chvalenice	4964	1348	Plzeň Region	125
+Chvaletice	5003	1542	Pardubice Region	125
+Chvalikovice	4989	1791	Moravian-Silesian Region	125
+Chvalkovice	5041	1598	Hradec Králové Region	125
+Chvalsiny	4885	1421	South Bohemian Region	125
+Chvateruby	5023	1434	Central Bohemia	125
+Cvikov	5078	1463	Liberec Region	125
+Chvojenec	5011	1594	Pardubice Region	125
+Cvrcovice	5018	1415	Central Bohemia	125
+Cvrcovice	4899	1651	South Moravian	125
+Chynava	5003	1407	Central Bohemia	125
+Chyne	5006	1423	Central Bohemia	125
+Chynov	4941	1481	South Bohemian Region	125
+Chyse	5010	1325	Carlsbad Region	125
+Chysky	4952	1443	South Bohemian Region	125
+Dacice	4908	1544	South Bohemian Region	125
+Dalecin	4959	1624	Vysocina	125
+Dalesice	4913	1608	Vysocina	125
+Dalovice	5025	1290	Carlsbad Region	125
+Damborice	4904	1692	South Moravian	125
+Damnikov	4987	1656	Pardubice Region	125
+Darkovice	4994	1822	Moravian-Silesian Region	125
+Dasice	5003	1591	Pardubice Region	125
+Daskabat	4958	1745	Olomouc Region	125
+Davle	4989	1440	Central Bohemia	125
+Deblin	4932	1635	South Moravian	125
+Decin	5078	1421	Ústí nad Labem Region	125
+Dehylov	4987	1816	Moravian-Silesian Region	125
+Dejvice	5010	1439	Prague	125
+Desenice	4927	1317	Plzeň Region	125
+Desna	5076	1530	Liberec Region	125
+Desna	4896	1554	South Bohemian Region	125
+Destna	4927	1492	South Bohemian Region	125
+Destne v Orlickych horach	5030	1635	Hradec Králové Region	125
+Detenice	5037	1517	Hradec Králové Region	125
+Detkovice	4942	1708	Olomouc Region	125
+Detmarovice	4989	1846	Moravian-Silesian Region	125
+Detrichov	5089	1504	Liberec Region	125
+Divcice	4911	1431	South Bohemian Region	125
+Divisov	4979	1488	Central Bohemia	125
+Dlouha Loucka	4970	1664	Pardubice Region	125
+Dlouha Loucka	4982	1719	Olomouc Region	125
+Dlouha Trebova	4994	1642	Pardubice Region	125
+Dlouha Ves	4920	1351	Plzeň Region	125
+Dlouhonovice	5007	1644	Pardubice Region	125
+Dlouhy Most	5071	1508	Liberec Region	125
+Dnesice	4960	1326	Plzeň Region	125
+Dobkovice	5071	1419	Ústí nad Labem Region	125
+Dobra	4967	1841	Moravian-Silesian Region	125
+Dobrany	4965	1329	Plzeň Region	125
+Dobratice	4966	1849	Moravian-Silesian Region	125
+Dobra Voda u Ceskych Budejovic	4897	1453	South Bohemian Region	125
+Dobre	5027	1626	Hradec Králové Region	125
+Dobrejovice	4998	1458	Central Bohemia	125
+Dobrenice	5015	1564	Hradec Králové Region	125
+Dobrichov	5008	1503	Central Bohemia	125
+Dobrichovice	4993	1427	Central Bohemia	125
+Dobris	4978	1417	Central Bohemia	125
+Dobriv	4972	1369	Plzeň Region	125
+Dobromerice	5037	1379	Ústí nad Labem Region	125
+Dobromilice	4936	1714	Olomouc Region	125
+Dobronin	4948	1565	Vysocina	125
+Dobroslavice	4988	1814	Moravian-Silesian Region	125
+Dobrovice	5037	1496	Central Bohemia	125
+Dobroviz	5011	1422	Central Bohemia	125
+Dobruska	5029	1616	Hradec Králové Region	125
+Dobsice	4885	1608	South Moravian	125
+Doksy	5056	1466	Liberec Region	125
+Doksy	5012	1405	Central Bohemia	125
+Dolany	5038	1596	Hradec Králové Region	125
+Dolany	5022	1435	Central Bohemia	125
+Dolany	4965	1732	Olomouc Region	125
+Dolany	4944	1325	Plzeň Region	125
+Dolni Becva	4945	1819	Zlín	125
+Dolni Benesov	4992	1811	Moravian-Silesian Region	125
+Dolni Berkovice	5039	1445	Central Bohemia	125
+Dolni Bojanovice	4886	1703	South Moravian	125
+Dolni Bousov	5044	1513	Central Bohemia	125
+Dolni Branna	5059	1559	Hradec Králové Region	125
+Dolni Brezany	4996	1446	Central Bohemia	125
+Dolni Bukovsko	4917	1458	South Bohemian Region	125
+Dolni Chabry	5015	1445	Prague	125
+Dolni Cerekev	4934	1546	Vysocina	125
+Dolni Cermna	4998	1656	Pardubice Region	125
+Dolni Cernilov	5026	1596	Hradec Králové Region	125
+Dolni Dobrouc	4999	1650	Pardubice Region	125
+Dolni Domaslavice	4971	1848	Moravian-Silesian Region	125
+Dolni Dunajovice	4885	1659	South Moravian	125
+Dolni Dvoriste	4866	1445	South Bohemian Region	125
+Dolni Habartice	5075	1433	Ústí nad Labem Region	125
+Dolni Hbity	4966	1417	Central Bohemia	125
+Dolni Holetin	4980	1593	Pardubice Region	125
+Dolni Horice	4944	1485	South Bohemian Region	125
+Dolni Zahori	4935	1421	South Bohemian Region	125
+Dolni Zalezly	5060	1404	Ústí nad Labem Region	125
+Dolni Zandov	5002	1255	Carlsbad Region	125
+Dolni Zivotice	4990	1778	Moravian-Silesian Region	125
+Dolni Kalna	5054	1564	Hradec Králové Region	125
+Dolni Kounice	4907	1646	South Moravian	125
+Dolni Kralovice	4964	1518	Central Bohemia	125
+Dolni Lanov	5059	1566	Hradec Králové Region	125
+Dolni Lhota	4984	1809	Moravian-Silesian Region	125
+Dolni Lhota	4914	1781	Zlín	125
+Dolni Lomna	4955	1869	Moravian-Silesian Region	125
+Dolni Loucky	4936	1636	South Moravian	125
+Dolni Lukavice	4960	1334	Plzeň Region	125
+Dolni Lutyne	4990	1843	Moravian-Silesian Region	125
+Dolni Mesto	4963	1538	Vysocina	125
+Dolni Nemci	4897	1759	Zlín	125
+Dolni Pocernice	5009	1457	Prague	125
+Dolni Podluzi	5088	1460	Ústí nad Labem Region	125
+Dolni Poustevna	5098	1429	Ústí nad Labem Region	125
+Dolni Prim	5024	1571	Hradec Králové Region	125
+Dolni Radechova	5044	1615	Hradec Králové Region	125
+Dolni Rasnice	5095	1517	Liberec Region	125
+Dolni Redice	5008	1592	Pardubice Region	125
+Dolni Rozinka	4948	1621	Vysocina	125
+Dolni Roven	5003	1597	Pardubice Region	125
+Dolni Rychnov	5016	1265	Carlsbad Region	125
+Dolni Sloupnice	4993	1629	Pardubice Region	125
+Dolni Studenky	4994	1697	Olomouc Region	125
+Dolni Trebonin	4886	1441	South Bohemian Region	125
+Dolni Ujezd	4983	1625	Pardubice Region	125
+Dolni Ujezd	4955	1754	Olomouc Region	125
+Doloplazy	4957	1741	Olomouc Region	125
+Doloplazy	4935	1716	Olomouc Region	125
+Domazlice	4944	1293	Plzeň Region	125
+Domamyslice	4947	1707	Olomouc Region	125
+Domanin	4900	1728	South Moravian	125
+Domasov	4925	1634	South Moravian	125
+Domousice	5023	1373	Ústí nad Labem Region	125
+Doubrava	4986	1848	Moravian-Silesian Region	125
+Doubravice nad Svitavou	4944	1663	South Moravian	125
+Doubravnik	4942	1635	South Moravian	125
+Doudleby nad Orlici	5011	1626	Hradec Králové Region	125
+Drahanovice	4958	1708	Olomouc Region	125
+Drahany	4943	1690	Olomouc Region	125
+Drahlin	4973	1397	Central Bohemia	125
+Drazice	4943	1459	South Bohemian Region	125
+Drazovice	4919	1694	South Moravian	125
+Drasov	4933	1648	South Moravian	125
+Drevcice	5017	1463	Central Bohemia	125
+Drevohostice	4943	1759	Olomouc Region	125
+Drisy	5026	1464	Central Bohemia	125
+Driten	4914	1435	South Bohemian Region	125
+Drzkov	5069	1530	Liberec Region	125
+Drzovice	4949	1713	Olomouc Region	125
+Drmoul	4994	1267	Carlsbad Region	125
+Drnholec	4886	1649	South Moravian	125
+Drnovice	4947	1654	South Moravian	125
+Drnovice	4928	1695	South Moravian	125
+Drozdov	4986	1384	Central Bohemia	125
+Drouzkovice	5043	1343	Ústí nad Labem Region	125
+Drhovle	4933	1404	South Bohemian Region	125
+Druzec	5010	1405	Central Bohemia	125
+Druztova	4980	1345	Plzeň Region	125
+Drysice	4933	1706	South Moravian	125
+Duba	5054	1454	Liberec Region	125
+Dubenec	5038	1580	Hradec Králové Region	125
+Dubi	5069	1379	Ústí nad Labem Region	125
+Dubicko	4983	1696	Olomouc Region	125
+Dublovice	4967	1436	Central Bohemia	125
+Dub nad Moravou	4948	1728	Olomouc Region	125
+Dubnany	4892	1709	South Moravian	125
+Dubne	4898	1436	South Bohemian Region	125
+Dubnice	5073	1481	Liberec Region	125
+Duchcov	5060	1375	Ústí nad Labem Region	125
+Dukovany	4908	1619	Vysocina	125
+Dvorce	4983	1755	Moravian-Silesian Region	125
+Dvory	5021	1500	Central Bohemia	125
+Dvur Kralove nad Labem	5043	1581	Hradec Králové Region	125
+Dyjakovice	4877	1630	South Moravian	125
+Dyje	4885	1612	South Moravian	125
+Dymokury	5025	1520	Central Bohemia	125
+Dysina	4978	1349	Plzeň Region	125
+Ejpovice	4975	1351	Plzeň Region	125
+Francova Lhota	4920	1811	Zlín	125
+Frantiskovy Lazne	5012	1235	Carlsbad Region	125
+Frenstat pod Radhostem	4955	1821	Moravian-Silesian Region	125
+Frycovice	4967	1822	Moravian-Silesian Region	125
+Frydek-Mistek	4968	1835	Moravian-Silesian Region	125
+Frydlant	5092	1508	Liberec Region	125
+Frydlant nad Ostravici	4959	1836	Moravian-Silesian Region	125
+Frydstejn	5065	1516	Liberec Region	125
+Frymburk	4866	1417	South Bohemian Region	125
+Frystak	4929	1768	Zlín	125
+Fulnek	4971	1790	Moravian-Silesian Region	125
+Golcuv Jenikov	4982	1548	Vysocina	125
+Grygov	4954	1731	Olomouc Region	125
+Habartov	5018	1255	Carlsbad Region	125
+Habrovany	4923	1688	South Moravian	125
+Habry	4976	1548	Vysocina	125
+Haje	5004	1453	Prague	125
+Hazlov	5016	1227	Carlsbad Region	125
+Hajnice	5048	1591	Hradec Králové Region	125
+Haj u Duchcova	5063	1371	Ústí nad Labem Region	125
+Haj ve Slezsku	4990	1810	Moravian-Silesian Region	125
+Halenkov	4932	1815	Zlín	125
+Halenkovice	4917	1747	Zlín	125
+Halze	4983	1258	Plzeň Region	125
+Hamry nad Sazavou	4957	1590	Vysocina	125
+Hanusovice	5008	1694	Olomouc Region	125
+Harrachov	5077	1543	Liberec Region	125
+Hartmanice	4917	1345	Plzeň Region	125
+Hartvikovice	4917	1609	Vysocina	125
+Hat	4995	1824	Moravian-Silesian Region	125
+Havirov	4978	1844	Moravian-Silesian Region	125
+Havlickova Borova	4964	1578	Vysocina	125
+Havlickuv Brod	4961	1558	Vysocina	125
+Havlovice	5049	1603	Hradec Králové Region	125
+Havran	5045	1360	Ústí nad Labem Region	125
+Hejnice	5088	1518	Liberec Region	125
+Hejtmankovice	5060	1630	Hradec Králové Region	125
+Heralec	4969	1599	Vysocina	125
+Heralec	4953	1546	Vysocina	125
+Herink	4997	1457	Central Bohemia	125
+Hermanicky	4961	1458	Central Bohemia	125
+Hermanova Hut	4971	1310	Plzeň Region	125
+Hermanuv Mestec	4995	1566	Pardubice Region	125
+Herspice	4912	1691	South Moravian	125
+Hevlin	4875	1638	South Moravian	125
+Hladke Zivotice	4968	1796	Moravian-Silesian Region	125
+Hlasna Treban	4992	1420	Central Bohemia	125
+Hlavnice	4992	1773	Moravian-Silesian Region	125
+Hlinsko	4976	1591	Pardubice Region	125
+Hlohovec	4877	1676	South Moravian	125
+Hloubetin	5011	1454	Prague	125
+Hlubocec	4984	1797	Moravian-Silesian Region	125
+Hlubocepy	5004	1440	Prague	125
+Hlubocky	4962	1739	Olomouc Region	125
+Hluboka nad Vltavou	4905	1443	South Bohemian Region	125
+Hluboke Masuvky	4892	1603	South Moravian	125
+Hlubos	4975	1402	Central Bohemia	125
+Hlucin	4990	1819	Moravian-Silesian Region	125
+Hluk	4899	1753	Zlín	125
+Hlusice	5026	1540	Hradec Králové Region	125
+Hlusovice	4964	1728	Olomouc Region	125
+Hnatnice	5002	1644	Pardubice Region	125
+Hnevkovice	4968	1520	Vysocina	125
+Hnevosice	5000	1801	Moravian-Silesian Region	125
+Hnevotin	4957	1718	Olomouc Region	125
+Hnojice	4972	1722	Olomouc Region	125
+Hnojnik	4968	1854	Moravian-Silesian Region	125
+Hodejice	4914	1691	South Moravian	125
+Hodice	4927	1548	Vysocina	125
+Hodkovice nad Mohelkou	5067	1509	Liberec Region	125
+Hodkovicky	5002	1441	Prague	125
+Hodonice	4884	1616	South Moravian	125
+Hodonin	4885	1713	South Moravian	125
+Hodslavice	4954	1802	Moravian-Silesian Region	125
+Holasice	4908	1661	South Moravian	125
+Holasovice	5000	1781	Moravian-Silesian Region	125
+Holcovice	5016	1749	Moravian-Silesian Region	125
+Holesov	4933	1758	Zlín	125
+Holesovice	5010	1445	Prague	125
+Holice	5007	1599	Pardubice Region	125
+Holin	5045	1532	Hradec Králové Region	125
+Holohlavy	5031	1586	Hradec Králové Region	125
+Holoubkov	4978	1369	Plzeň Region	125
+Holubice	5020	1429	Central Bohemia	125
+Holubice	4918	1681	South Moravian	125
+Holubov	4889	1432	South Bohemian Region	125
+Holysov	4959	1310	Plzeň Region	125
+Homole	4894	1443	South Bohemian Region	125
+Horazgovice	4932	1370	Plzeň Region	125
+Horatev	5015	1504	Central Bohemia	125
+Horepnik	4951	1511	Vysocina	125
+Horice	5037	1563	Hradec Králové Region	125
+Horice na Sumave	4877	1418	South Bohemian Region	125
+Horin	5034	1446	Central Bohemia	125
+Horineves	5031	1577	Hradec Králové Region	125
+Horka nad Moravou	4964	1721	Olomouc Region	125
+Horni Becva	4943	1829	Zlín	125
+Horni Bela	4989	1326	Plzeň Region	125
+Horni Benesov	4997	1760	Moravian-Silesian Region	125
+Horni Berkovice	5036	1435	Ústí nad Labem Region	125
+Horni Blatna	5039	1277	Carlsbad Region	125
+Horni Bludovice	4975	1844	Moravian-Silesian Region	125
+Horni Bojanovice	4895	1680	South Moravian	125
+Horni Branna	5061	1557	Liberec Region	125
+Horni Briza	4984	1336	Plzeň Region	125
+Horni Cerekev	4932	1533	Vysocina	125
+Horni Cermna	4997	1661	Pardubice Region	125
+Horni Domaslavice	4970	1846	Moravian-Silesian Region	125
+Horni Dubenky	4926	1532	Vysocina	125
+Horni Dunajovice	4895	1616	South Moravian	125
+Horni Dvoriste	4860	1441	South Bohemian Region	125
+Horni Jeleni	5005	1608	Pardubice Region	125
+Horni Jiretin	5057	1355	Ústí nad Labem Region	125
+Horni Kruty	4992	1496	Central Bohemia	125
+Horni Lhota	4985	1807	Moravian-Silesian Region	125
+Horni Lhota	4915	1780	Zlín	125
+Horni Lidec	4918	1806	Zlín	125
+Horni Mecholupy	5005	1457	Prague	125
+Horni Mesto	4991	1721	Moravian-Silesian Region	125
+Horni Mostenice	4941	1746	Olomouc Region	125
+Horni Nemci	4893	1762	Zlín	125
+Horni Plana	4877	1403	South Bohemian Region	125
+Horni Pocaply	5042	1439	Central Bohemia	125
+Horni Pocernice	5011	1461	Prague	125
+Horni Podluzi	5088	1455	Ústí nad Labem Region	125
+Horni Police	5070	1440	Liberec Region	125
+Horni Redice	5008	1596	Pardubice Region	125
+Horni Slavkov	5014	1281	Carlsbad Region	125
+Horni Sloupnice	4992	1634	Pardubice Region	125
+Horni Stepanov	4955	1679	Olomouc Region	125
+Horni Stropnice	4876	1474	South Bohemian Region	125
+Horni Sucha	4980	1848	Moravian-Silesian Region	125
+Horni Terlicko	4975	1848	Moravian-Silesian Region	125
+Horni Tresnovec	4994	1660	Pardubice Region	125
+Horomerice	5013	1434	Central Bohemia	125
+Horovice	4984	1390	Central Bohemia	125
+Horsovsky Tyn	4953	1294	Plzeň Region	125
+Hosin	4904	1448	South Bohemian Region	125
+Hospozin	5031	1417	Central Bohemia	125
+Hostalkova	4935	1787	Zlín	125
+Hostalkovy	5011	1760	Moravian-Silesian Region	125
+Hostasovice	4953	1800	Moravian-Silesian Region	125
+Hostavice	5009	1456	Prague	125
+Hosteradice	4895	1626	South Moravian	125
+Hosteradky-Resov	4912	1678	South Moravian	125
+Hostice-Heroltice	4929	1706	South Moravian	125
+Hostinne	5054	1572	Hradec Králové Region	125
+Hostivar	5005	1452	Prague	125
+Hostivice	5008	1426	Central Bohemia	125
+Hostka	5049	1434	Ústí nad Labem Region	125
+Hostomice	5059	1381	Ústí nad Labem Region	125
+Hostomice	4983	1405	Central Bohemia	125
+Hostoun	5011	1420	Central Bohemia	125
+Hostoun	4956	1277	Plzeň Region	125
+Hovezi	4930	1806	Zlín	125
+Hovorany	4895	1699	South Moravian	125
+Hovorcovice	5018	1452	Central Bohemia	125
+Hrabetice	4880	1639	South Moravian	125
+Hrabisin	4991	1704	Olomouc Region	125
+Hrabova	4985	1695	Olomouc Region	125
+Hrabyne	4988	1805	Moravian-Silesian Region	125
+Hradcovice	4905	1758	Zlín	125
+Hradec Kralove	5021	1583	Hradec Králové Region	125
+Hradec nad Moravici	4987	1788	Moravian-Silesian Region	125
+Hradec nad Svitavou	4971	1648	Pardubice Region	125
+Hradek	4971	1365	Plzeň Region	125
+Hradek	4962	1874	Moravian-Silesian Region	125
+Hradek	4926	1350	Plzeň Region	125
+Hradek	4877	1627	South Moravian	125
+Hradek nad Nisou	5085	1484	Liberec Region	125
+Hradiste	5025	1320	Carlsbad Region	125
+Hradistko	4987	1441	Central Bohemia	125
+Hranice	5030	1218	Carlsbad Region	125
+Hranice	4955	1773	Olomouc Region	125
+Hrdejovice	4902	1448	South Bohemian Region	125
+Hrdlorezy	5045	1488	Central Bohemia	125
+Hrebec	5014	1416	Central Bohemia	125
+Hredle	5019	1375	Central Bohemia	125
+Hrivice	5029	1373	Ústí nad Labem Region	125
+Hrivinuv Ujezd	4912	1769	Zlín	125
+Hrob	5066	1373	Ústí nad Labem Region	125
+Hrobce	5046	1423	Ústí nad Labem Region	125
+Hrobcice	5052	1379	Ústí nad Labem Region	125
+Hrochuv Tynec	4996	1591	Pardubice Region	125
+Hroznetin	5031	1287	Carlsbad Region	125
+Hroznova Lhota	4891	1742	South Moravian	125
+Hromnice	4985	1344	Plzeň Region	125
+Hronov	5048	1618	Hradec Králové Region	125
+Hrotovice	4911	1606	Vysocina	125
+Hruba Skala	5055	1521	Liberec Region	125
+Hruba Vrbka	4887	1748	South Moravian	125
+Hrubcice	4945	1719	Olomouc Region	125
+Hruby Jesenik	5025	1509	Central Bohemia	125
+Hrusky	4913	1683	South Moravian	125
+Hrusky	4879	1697	South Moravian	125
+Hrusovany nad Jevisovkou	4883	1640	South Moravian	125
+Hrusovany u Brna	4904	1659	South Moravian	125
+Hudlice	4996	1397	Central Bohemia	125
+Huzova	4982	1730	Olomouc Region	125
+Hukvaldy	4962	1822	Moravian-Silesian Region	125
+Hulin	4932	1746	Zlín	125
+Humpolec	4954	1536	Vysocina	125
+Huntirov	5079	1430	Ústí nad Labem Region	125
+Husinec	5017	1438	Central Bohemia	125
+Husinec	4905	1399	South Bohemian Region	125
+Huslenky	4930	1809	Zlín	125
+Hustenovice	4911	1746	Zlín	125
+Hustopece	4894	1674	South Moravian	125
+Hustopece Nad Becvou	4953	1787	Olomouc Region	125
+Hutisko-Solanec	4943	1822	Zlín	125
+Hvezdlice	4919	1708	South Moravian	125
+Hvozd	4964	1691	Olomouc Region	125
+Hvozdna	4925	1775	Zlín	125
+Hvozgany	4953	1381	Central Bohemia	125
+Hyskov	4999	1405	Central Bohemia	125
+Ivan	4893	1658	South Moravian	125
+Ivancice	4910	1638	South Moravian	125
+Ivanovice	4926	1657	South Moravian	125
+Ivanovice na Hane	4931	1709	South Moravian	125
+Zabcice	4901	1660	South Moravian	125
+Zabehlice	5006	1450	Prague	125
+Zaben	4971	1830	Moravian-Silesian Region	125
+Jablonec nad Jizerou	5070	1543	Liberec Region	125
+Jablonec nad Nisou	5072	1517	Liberec Region	125
+Jablonne nad Orlici	5003	1660	Pardubice Region	125
+Jablonne v Podjestedi	5077	1476	Liberec Region	125
+Jablunka	4938	1795	Zlín	125
+Jablunkov	4958	1876	Moravian-Silesian Region	125
+Zabori	5003	1535	Central Bohemia	125
+Zabovresky	4921	1657	South Moravian	125
+Zabreh	4988	1687	Olomouc Region	125
+Zabrusany	5060	1379	Ústí nad Labem Region	125
+Zacler	5066	1591	Hradec Králové Region	125
+Zachlumi	5010	1638	Pardubice Region	125
+Jachymov	5036	1293	Carlsbad Region	125
+Zadni Mostek	5050	1570	Hradec Králové Region	125
+Zadni Treban	4992	1421	Central Bohemia	125
+Zadovice	4901	1720	South Moravian	125
+Zadverice-Rakova	4922	1780	Zlín	125
+Zahorany	4943	1300	Plzeň Region	125
+Zahori	5061	1527	Liberec Region	125
+Zahorovice	4902	1778	Zlín	125
+Zahradky	5063	1452	Liberec Region	125
+Zajeci	4887	1677	South Moravian	125
+Zajecice	4991	1588	Pardubice Region	125
+Zajecov	4977	1384	Central Bohemia	125
+Jakartovice	4992	1768	Moravian-Silesian Region	125
+Zakolany	5020	1425	Central Bohemia	125
+Zakrany	4917	1633	South Moravian	125
+Jakubcovice nad Odrou	4970	1779	Moravian-Silesian Region	125
+Jakubov u Moravskych Budejovic	4908	1576	Vysocina	125
+Zakupy	5068	1465	Liberec Region	125
+Zalhostice	5052	1409	Ústí nad Labem Region	125
+Zalkovice	4937	1744	Zlín	125
+Jalubi	4912	1743	Zlín	125
+Zamberk	5009	1647	Pardubice Region	125
+Zamel	5010	1630	Hradec Králové Region	125
+Jamne nad Orlici	5004	1663	Pardubice Region	125
+Zamrsk	4999	1613	Pardubice Region	125
+Jamy	4953	1601	Vysocina	125
+Zandov	5071	1440	Liberec Region	125
+Jankov	4965	1473	Central Bohemia	125
+Janov	4984	1639	Pardubice Region	125
+Janova	4931	1802	Zlín	125
+Janovice	4962	1841	Moravian-Silesian Region	125
+Janovice nad Uhlavou	4935	1322	Plzeň Region	125
+Janov nad Nisou	5077	1517	Liberec Region	125
+Janske Lazne	5063	1578	Hradec Králové Region	125
+Zapy	5016	1468	Central Bohemia	125
+Jarcova	4944	1797	Zlín	125
+Zarici	4938	1735	Zlín	125
+Jaromer	5036	1592	Hradec Králové Region	125
+Jaromerice	4963	1675	Pardubice Region	125
+Jaromerice nad Rokytnou	4909	1589	Vysocina	125
+Zarosice	4904	1697	South Moravian	125
+Jaroslavice	4876	1623	South Moravian	125
+Jarosov nad Nezarkou	4919	1507	South Bohemian Region	125
+Zaryby	5022	1463	Central Bohemia	125
+Zasada	5070	1527	Liberec Region	125
+Jasenna	5032	1599	Hradec Králové Region	125
+Jasenna	4925	1789	Zlín	125
+Zasmuky	4995	1503	Central Bohemia	125
+Zasova	4947	1804	Zlín	125
+Zastavka	4919	1636	South Moravian	125
+Zatcany	4909	1673	South Moravian	125
+Zatec	5033	1355	Ústí nad Labem Region	125
+Zator	5003	1759	Moravian-Silesian Region	125
+Zavada	4995	1817	Moravian-Silesian Region	125
+Zavisice	4961	1810	Moravian-Silesian Region	125
+Javornice	5017	1635	Hradec Králové Region	125
+Javornik	5039	1700	Olomouc Region	125
+Javornik	4886	1753	South Moravian	125
+Zbiroh	4986	1377	Plzeň Region	125
+Zborovice	4925	1728	Zlín	125
+Zbraslav	4998	1439	Prague	125
+Zbraslav	4922	1629	South Moravian	125
+Zbraslavice	4981	1518	Central Bohemia	125
+Zbuch	4968	1323	Plzeň Region	125
+Zbuzany	5002	1429	Central Bohemia	125
+Zbyslavice	4981	1808	Moravian-Silesian Region	125
+Zbysov	4981	1535	Central Bohemia	125
+Zbysov	4916	1635	South Moravian	125
+Zdanice	4907	1703	South Moravian	125
+Zdechov	4926	1808	Zlín	125
+Zdechovice	5001	1547	Pardubice Region	125
+Zdechovice	4991	1569	Pardubice Region	125
+Zdemyslice	4961	1352	Plzeň Region	125
+Zdiby	5017	1445	Central Bohemia	125
+Zdice	4991	1398	Central Bohemia	125
+Zdikov	4908	1370	South Bohemian Region	125
+Zdirec nad Doubravkou	4970	1581	Vysocina	125
+Zdislavice	4969	1497	Central Bohemia	125
+Zdounky	4923	1732	Zlín	125
+Zebetin	4921	1649	South Moravian	125
+Zebrak	4988	1390	Central Bohemia	125
+Jedli	4993	1679	Olomouc Region	125
+Jedlova	4966	1631	Pardubice Region	125
+Jedovnice	4934	1676	South Moravian	125
+Jehnice	4927	1660	South Moravian	125
+Zehusice	4997	1541	Central Bohemia	125
+Jezerany-Marsovice	4903	1643	South Moravian	125
+Jezernice	4955	1762	Olomouc Region	125
+Jezov	4903	1721	South Moravian	125
+Zelatovice	4944	1751	Olomouc Region	125
+Zelec	4935	1710	Olomouc Region	125
+Zelec	4932	1465	South Bohemian Region	125
+Zelechovice nad Drevnici	4922	1774	Zlín	125
+Zelezna Ruda	4914	1324	Plzeň Region	125
+Zeleznice	5047	1538	Hradec Králové Region	125
+Zelezny Brod	5064	1525	Liberec Region	125
+Zelenec	5013	1466	Central Bohemia	125
+Zelesice	4912	1658	South Moravian	125
+Zeletava	4914	1567	Vysocina	125
+Zeletice	4901	1701	South Moravian	125
+Zeliv	4953	1522	Vysocina	125
+Jemnice	4902	1557	Vysocina	125
+Jenec	5009	1421	Central Bohemia	125
+Jenikov	5063	1375	Ústí nad Labem Region	125
+Jenisovice	5063	1514	Liberec Region	125
+Zenklava	4956	1811	Moravian-Silesian Region	125
+Jenstejn	5015	1461	Central Bohemia	125
+Zeranovice	4929	1760	Zlín	125
+Zeravice	4902	1724	South Moravian	125
+Jesenice	5010	1347	Central Bohemia	125
+Jesenice	4997	1451	Central Bohemia	125
+Jesenice	4961	1448	Central Bohemia	125
+Jesenik	5023	1720	Olomouc Region	125
+Jesenik nad Odrou	4961	1791	Moravian-Silesian Region	125
+Jesenny	5066	1534	Liberec Region	125
+Jestrebi	5061	1458	Liberec Region	125
+Jestrebi	4985	1687	Olomouc Region	125
+Jevicko	4963	1671	Pardubice Region	125
+Jevisovice	4899	1599	South Moravian	125
+Jevisovka	4883	1647	South Moravian	125
+Zgar	5054	1508	Central Bohemia	125
+Zgarky	5047	1623	Hradec Králové Region	125
+Zgarna	4947	1676	South Moravian	125
+Zgar nad Metuji	5054	1621	Hradec Králové Region	125
+Zgar nad Sazavou	4956	1594	Vysocina	125
+Jicin	5044	1535	Hradec Králové Region	125
+Jicineves	5037	1534	Hradec Králové Region	125
+Zichlinek	4988	1664	Pardubice Region	125
+Zichovice	4927	1363	Plzeň Region	125
+Zidenice	4920	1665	South Moravian	125
+Zidlochovice	4904	1662	South Moravian	125
+Jihlava	4940	1559	Vysocina	125
+Zihle	5004	1338	Plzeň Region	125
+Zihobce	4922	1363	Plzeň Region	125
+Zizelice	5013	1539	Central Bohemia	125
+Zizice	5025	1415	Central Bohemia	125
+Zizkov	5008	1445	Prague	125
+Jilemnice	5061	1551	Liberec Region	125
+Zilina	5010	1401	Central Bohemia	125
+Jilove	5076	1410	Ústí nad Labem Region	125
+Jilove u Prahy	4990	1449	Central Bohemia	125
+Jilovice	4889	1473	South Bohemian Region	125
+Jiloviste	4993	1434	Central Bohemia	125
+Jimlin	5032	1375	Ústí nad Labem Region	125
+Jimramov	4964	1623	Vysocina	125
+Zimutice	4920	1451	South Bohemian Region	125
+Jinacovice	4927	1653	South Moravian	125
+Jince	4979	1398	Central Bohemia	125
+Jindrichov	5025	1752	Moravian-Silesian Region	125
+Jindrichov	5010	1699	Olomouc Region	125
+Jindrichovice pod Smrkem	5096	1525	Liberec Region	125
+Jindrichuv Hradec	4914	1500	South Bohemian Region	125
+Zinkovy	4948	1349	Plzeň Region	125
+Jinocany	5003	1427	Central Bohemia	125
+Jinonice	5005	1438	Prague	125
+Jiretin pod Bukovou	5076	1526	Liberec Region	125
+Jiretin pod Jedlovou	5087	1458	Ústí nad Labem Region	125
+Jirice	4955	1532	Vysocina	125
+Jirikov	5100	1457	Ústí nad Labem Region	125
+Jirikovice	4917	1676	South Moravian	125
+Jirkov	5050	1345	Ústí nad Labem Region	125
+Jirny	5012	1470	Central Bohemia	125
+Zirovnice	4925	1519	Vysocina	125
+Jistebnice	4949	1453	South Bohemian Region	125
+Jistebnik	4975	1813	Moravian-Silesian Region	125
+Zitenice	5056	1416	Ústí nad Labem Region	125
+Zivanice	5006	1565	Pardubice Region	125
+Jivka	5054	1611	Hradec Králové Region	125
+Zivotice u Noveho Jicina	4956	1805	Moravian-Silesian Region	125
+Jivova	4971	1739	Olomouc Region	125
+Zlata Koruna	4885	1437	South Bohemian Region	125
+Zlata Olesnice	5071	1535	Liberec Region	125
+Zlate Hory	5026	1740	Olomouc Region	125
+Zlatniky-Hodkovice	4997	1448	Central Bohemia	125
+Zleby	4989	1549	Central Bohemia	125
+Zlechov	4907	1738	Zlín	125
+Zlicin	5006	1429	Prague	125
+Zlin	4923	1767	Zlín	125
+Zliv	4907	1437	South Bohemian Region	125
+Zlobice	4930	1731	Zlín	125
+Zloncice	5023	1436	Central Bohemia	125
+Zlonice	5029	1409	Central Bohemia	125
+Zlutava	4920	1749	Zlín	125
+Zlutice	5009	1316	Carlsbad Region	125
+Znojmo	4886	1605	South Moravian	125
+Josefov	5009	1442	Prague	125
+Josefuv Dul	5078	1523	Liberec Region	125
+Zruc nad Sazavou	4974	1511	Central Bohemia	125
+Zruc-Senec	4980	1342	Plzeň Region	125
+Zubri	4947	1809	Zlín	125
+Zulova	5031	1710	Olomouc Region	125
+Jundrov	4921	1655	South Moravian	125
+Zvole	4993	1442	Central Bohemia	125
+Zvole	4984	1691	Olomouc Region	125
+Zvole	4949	1617	Vysocina	125
+Zvoleneves	5023	1418	Central Bohemia	125
+Kacice	5016	1399	Central Bohemia	125
+Kacov	4978	1503	Central Bohemia	125
+Kadan	5038	1327	Ústí nad Labem Region	125
+Kaznejov	4989	1338	Plzeň Region	125
+Kajov	4881	1426	South Bohemian Region	125
+Kamenna	4986	1703	Olomouc Region	125
+Kamenec u Policky	4971	1623	Pardubice Region	125
+Kamenne Zbozi	5019	1500	Central Bohemia	125
+Kamenne Zehrovice	5013	1402	Central Bohemia	125
+Kamenice	4990	1458	Central Bohemia	125
+Kamenice	4937	1578	Vysocina	125
+Kamenice nad Lipou	4930	1508	Vysocina	125
+Kamenicky	4974	1598	Pardubice Region	125
+Kamenicky Senov	5077	1447	Liberec Region	125
+Kamenny Privoz	4986	1450	Central Bohemia	125
+Kamenny Ujezd	4972	1362	Plzeň Region	125
+Kamenny Ujezd	4890	1445	South Bohemian Region	125
+Kamyk nad Vltavou	4964	1425	Central Bohemia	125
+Kanice	4926	1671	South Moravian	125
+Kaplice	4874	1449	South Bohemian Region	125
+Kardasova Recice	4918	1485	South Bohemian Region	125
+Karez	4982	1378	Plzeň Region	125
+Karlin	5009	1445	Prague	125
+Karlovice	5056	1521	Liberec Region	125
+Karlovice	5011	1745	Moravian-Silesian Region	125
+Karlovy Vary	5023	1287	Carlsbad Region	125
+Karlstejn	4994	1419	Central Bohemia	125
+Karolinka	4935	1824	Zlín	125
+Karvina	4985	1854	Moravian-Silesian Region	125
+Kasava	4930	1779	Zlín	125
+Kasejovice	4946	1374	Plzeň Region	125
+Kasperske Hory	4914	1356	Plzeň Region	125
+Katerinice	4967	1819	Moravian-Silesian Region	125
+Katerinice	4938	1789	Zlín	125
+Katovice	4927	1383	South Bohemian Region	125
+Katusice	5045	1478	Central Bohemia	125
+Kbely	5013	1455	Prague	125
+Kdyne	4939	1304	Plzeň Region	125
+Kelc	4948	1782	Zlín	125
+Ketkovice	4916	1626	South Moravian	125
+Kladno	5015	1410	Central Bohemia	125
+Kladruby	4971	1298	Plzeň Region	125
+Kladruby nad Labem	5006	1549	Pardubice Region	125
+Klapy	5043	1401	Ústí nad Labem Region	125
+Klaster	4997	1288	Carlsbad Region	125
+Klaster Hradiste nad Jizerou	5052	1494	Central Bohemia	125
+Klasterec nad Ohri	5039	1318	Ústí nad Labem Region	125
+Klasterec nad Orlici	5011	1655	Pardubice Region	125
+Klatovy	4940	1330	Plzeň Region	125
+Klecany	5018	1441	Central Bohemia	125
+Klenci pod Cerchovem	4943	1281	Plzeň Region	125
+Klenovice na Hane	4940	1721	Olomouc Region	125
+Klentnice	4884	1664	South Moravian	125
+Klimkovice	4979	1813	Moravian-Silesian Region	125
+Klobouky u Brna	4900	1686	South Moravian	125
+Klobuky	5029	1399	Central Bohemia	125
+Klopina	4982	1702	Olomouc Region	125
+Klucov	5010	1491	Central Bohemia	125
+Kluky	4932	1425	South Bohemian Region	125
+Kly	5031	1450	Central Bohemia	125
+Knezdub	4889	1740	South Moravian	125
+Knezeves	5015	1364	Central Bohemia	125
+Knezeves	5012	1426	Central Bohemia	125
+Knezice	4927	1567	Vysocina	125
+Knezmost	5049	1504	Central Bohemia	125
+Knezpole	4910	1752	Zlín	125
+Kninice	4954	1670	South Moravian	125
+Kninicky	4924	1653	South Moravian	125
+Knoviz	5021	1414	Central Bohemia	125
+Koberice	4999	1805	Moravian-Silesian Region	125
+Koberice u Brna	4909	1688	South Moravian	125
+Koberovy	5062	1523	Liberec Region	125
+Kobyli	4893	1689	South Moravian	125
+Kobylisy	5012	1445	Prague	125
+Kobylnice	4914	1673	South Moravian	125
+Kocbere	5045	1586	Hradec Králové Region	125
+Koci	4995	1586	Pardubice Region	125
+Koclirov	4977	1654	Pardubice Region	125
+Kohoutovice	4919	1654	South Moravian	125
+Kojetice	5024	1451	Central Bohemia	125
+Kojetin	4935	1730	Olomouc Region	125
+Kozlany	4999	1354	Plzeň Region	125
+Kozli	4967	1525	Vysocina	125
+Kozlovice	4959	1826	Moravian-Silesian Region	125
+Kozmice	4991	1816	Moravian-Silesian Region	125
+Kozojedy	5000	1481	Central Bohemia	125
+Kozojedy	4993	1354	Plzeň Region	125
+Kozolupy	4976	1325	Plzeň Region	125
+Kozusany-Tazaly	4954	1725	Olomouc Region	125
+Kokory	4949	1738	Olomouc Region	125
+Kolec	5020	1422	Central Bohemia	125
+Kolesovice	5014	1361	Central Bohemia	125
+Kolin	5003	1520	Central Bohemia	125
+Kolinec	4930	1344	Plzeň Region	125
+Kolodeje	5006	1464	Prague	125
+Kolova	5019	1290	Carlsbad Region	125
+Kolovec	4949	1311	Plzeň Region	125
+Kolsov	4990	1695	Olomouc Region	125
+Komarov	4981	1386	Central Bohemia	125
+Komin	4922	1655	South Moravian	125
+Komna	4899	1780	Zlín	125
+Komorany	4922	1691	South Moravian	125
+Komorni Lhotka	4966	1853	Moravian-Silesian Region	125
+Konarovice	5004	1528	Central Bohemia	125
+Konice	4959	1689	Olomouc Region	125
+Konopiste	4978	1466	Central Bohemia	125
+Konstantinovy Lazne	4988	1298	Plzeň Region	125
+Kopidlno	5033	1527	Hradec Králové Region	125
+Koprivnice	4960	1814	Moravian-Silesian Region	125
+Korenice	4998	1514	Central Bohemia	125
+Korenov	5076	1537	Liberec Region	125
+Korouhev	4967	1625	Pardubice Region	125
+Korycany	4911	1716	Zlín	125
+Korytna	4894	1767	Zlín	125
+Kosetice	4956	1512	Vysocina	125
+Kosice	4933	1475	South Bohemian Region	125
+Kosire	5007	1436	Prague	125
+Kosmonosy	5044	1493	Central Bohemia	125
+Kosor	4999	1433	Central Bohemia	125
+Kosova Hora	4965	1447	Central Bohemia	125
+Kostalov	5057	1540	Liberec Region	125
+Kostany	5066	1376	Ústí nad Labem Region	125
+Kostelany nad Moravou	4905	1741	Zlín	125
+Kostelec	4967	1303	Plzeň Region	125
+Kostelec	4936	1549	Vysocina	125
+Kostelec	4903	1715	South Moravian	125
+Kostelec nad Cernymi lesy	4999	1486	Central Bohemia	125
+Kostelec nad Labem	5023	1459	Central Bohemia	125
+Kostelec nad Orlici	5012	1621	Hradec Králové Region	125
+Kostelec na Hane	4951	1706	Olomouc Region	125
+Kostelec u Holesova	4937	1751	Zlín	125
+Kostelni Hlavno	5026	1470	Central Bohemia	125
+Kostelni Lhota	5013	1502	Central Bohemia	125
+Kostice	5040	1394	Ústí nad Labem Region	125
+Kostice	4875	1698	South Moravian	125
+Kostomlaty nad Labem	5019	1496	Central Bohemia	125
+Kostomlaty pod Milesovkou	5056	1387	Ústí nad Labem Region	125
+Kotvrdovice	4936	1678	South Moravian	125
+Kounice	5011	1486	Central Bohemia	125
+Kourim	5000	1498	Central Bohemia	125
+Kout na Sumave	4940	1300	Plzeň Region	125
+Kovalovice	4920	1682	South Moravian	125
+Kovanice	5017	1507	Central Bohemia	125
+Kovarov	4952	1428	South Bohemian Region	125
+Kovarska	5044	1305	Ústí nad Labem Region	125
+Krabcice	5041	1430	Ústí nad Labem Region	125
+Krahulci	4918	1541	Vysocina	125
+Krajkova	5022	1253	Carlsbad Region	125
+Krakovany	5007	1537	Central Bohemia	125
+Kralice nad Oslavou	4920	1620	Vysocina	125
+Kralice na Hane	4946	1718	Olomouc Region	125
+Kraliky	5008	1676	Pardubice Region	125
+Kralovice	4998	1349	Plzeň Region	125
+Kralovo Pole	4923	1659	South Moravian	125
+Kralovske Porici	5019	1268	Carlsbad Region	125
+Kralovske Vinohrady	5007	1444	Prague	125
+Kralupy nad Vltavou	5024	1431	Central Bohemia	125
+Kraluv Dvur	4995	1403	Central Bohemia	125
+Kramolna	5042	1614	Hradec Králové Region	125
+Krhanice	4986	1456	Central Bohemia	125
+Kraslice	5032	1252	Carlsbad Region	125
+Krasna	5023	1217	Carlsbad Region	125
+Krasna	4958	1848	Moravian-Silesian Region	125
+Krasna Hora	4960	1547	Vysocina	125
+Krasna Hora nad Vltavou	4960	1428	Central Bohemia	125
+Krasna Lipa	5091	1451	Ústí nad Labem Region	125
+Krasna Lipa	5048	1336	Ústí nad Labem Region	125
+Krasno	5011	1279	Carlsbad Region	125
+Krasny Dvur	5025	1337	Ústí nad Labem Region	125
+Kratonohy	5017	1561	Hradec Králové Region	125
+Kravare	5063	1439	Liberec Region	125
+Kravare	4993	1800	Moravian-Silesian Region	125
+Kravsko	4892	1599	South Moravian	125
+Krc	5004	1445	Prague	125
+Krchleby	5024	1502	Central Bohemia	125
+Krecovice	4972	1448	Central Bohemia	125
+Krelov-Bruchotin	4961	1719	Olomouc Region	125
+Kremze	4890	1431	South Bohemian Region	125
+Krenice	5003	1467	Central Bohemia	125
+Krenovice	4914	1683	South Moravian	125
+Krepice	4900	1672	South Moravian	125
+Kresetice	4991	1526	Central Bohemia	125
+Kresice	5052	1421	Ústí nad Labem Region	125
+Krizanov	4939	1611	Vysocina	125
+Krizanovice	4914	1694	South Moravian	125
+Krizany	5074	1491	Liberec Region	125
+Krinec	5026	1514	Central Bohemia	125
+Krivoklat	5004	1387	Central Bohemia	125
+Krmelin	4973	1824	Moravian-Silesian Region	125
+Krnov	5009	1770	Moravian-Silesian Region	125
+Krnsko	5037	1486	Central Bohemia	125
+Kromeriz	4930	1739	Zlín	125
+Kropacova Vrutice	5033	1472	Central Bohemia	125
+Krouna	4977	1603	Pardubice Region	125
+Krhova	4949	1800	Zlín	125
+Krovi	4931	1626	Vysocina	125
+Krtiny	4930	1674	South Moravian	125
+Krucemburk	4969	1585	Vysocina	125
+Krumsin	4945	1700	Olomouc Region	125
+Krumvir	4899	1691	South Moravian	125
+Krupka	5068	1386	Ústí nad Labem Region	125
+Krusovice	5017	1378	Central Bohemia	125
+Kryry	5017	1343	Ústí nad Labem Region	125
+Ktis	4892	1413	South Bohemian Region	125
+Kublov	4994	1388	Central Bohemia	125
+Kucharovice	4888	1608	South Moravian	125
+Kudlovice	4913	1746	Zlín	125
+Kujavy	4970	1797	Moravian-Silesian Region	125
+Kuncice nad Labem	5058	1562	Hradec Králové Region	125
+Kuncice pod Ondrejnikem	4955	1826	Moravian-Silesian Region	125
+Kuncina	4979	1663	Pardubice Region	125
+Kunice	4994	1467	Central Bohemia	125
+Kunin	4963	1799	Moravian-Silesian Region	125
+Kunzak	4912	1519	South Bohemian Region	125
+Kunovice	4944	1781	Zlín	125
+Kunovice	4904	1747	Zlín	125
+Kunratice	5001	1448	Prague	125
+Kunratice u Cvikova	5077	1468	Liberec Region	125
+Kunstat	4951	1652	South Moravian	125
+Kunvald	5013	1650	Pardubice Region	125
+Kurim	4930	1653	South Moravian	125
+Kutna Hora	4995	1527	Central Bohemia	125
+Kvasice	4924	1747	Zlín	125
+Kvasiny	5021	1626	Hradec Králové Region	125
+Kvetnice	5006	1468	Central Bohemia	125
+Kyje	5010	1455	Prague	125
+Kyjov	4901	1712	South Moravian	125
+Kyjovice	4983	1804	Moravian-Silesian Region	125
+Kynsperk nad Ohri	5012	1253	Carlsbad Region	125
+Kysice	5009	1411	Central Bohemia	125
+Kysice	4975	1349	Plzeň Region	125
+Lacnov	4918	1802	Zlín	125
+Ladna	4881	1687	South Moravian	125
+Lahost	5062	1377	Ústí nad Labem Region	125
+Lazanky	4935	1671	South Moravian	125
+Lazne Belohrad	5043	1558	Hradec Králové Region	125
+Lazne Bohdanec	5008	1568	Pardubice Region	125
+Lazne Kynzvart	5001	1262	Carlsbad Region	125
+Lazniky	4952	1746	Olomouc Region	125
+Lanzhot	4872	1697	South Moravian	125
+Lanov	5062	1566	Hradec Králové Region	125
+Lanskroun	4991	1661	Pardubice Region	125
+Lany	5012	1395	Central Bohemia	125
+Lasenice	4907	1497	South Bohemian Region	125
+Laskov	4958	1700	Olomouc Region	125
+Ledce	4982	1333	Plzeň Region	125
+Ledcice	5034	1429	Central Bohemia	125
+Ledec nad Sazavou	4970	1528	Vysocina	125
+Ledenice	4893	1462	South Bohemian Region	125
+Lednice	4880	1680	South Moravian	125
+Ledvice	5059	1377	Ústí nad Labem Region	125
+Lelekovice	4929	1658	South Moravian	125
+Lenesice	5038	1377	Ústí nad Labem Region	125
+Lenora	4892	1379	South Bohemian Region	125
+Lesany	4984	1452	Central Bohemia	125
+Leskovec	4928	1800	Zlín	125
+Lesna	4952	1793	Zlín	125
+Lesnice	4988	1694	Olomouc Region	125
+Lestina	4987	1693	Olomouc Region	125
+Lestina u Svetle	4977	1540	Vysocina	125
+Letiny	4954	1346	Plzeň Region	125
+Letkov	4973	1346	Plzeň Region	125
+Letnany	5013	1452	Prague	125
+Letohrad	5004	1650	Pardubice Region	125
+Letonice	4918	1696	South Moravian	125
+Letovice	4955	1657	South Moravian	125
+Lety	4992	1426	Central Bohemia	125
+Lhenice	5058	1387	Ústí nad Labem Region	125
+Lhenice	4899	1415	South Bohemian Region	125
+Lhota	5009	1401	Central Bohemia	125
+Lhota	4917	1760	Zlín	125
+Lhota pod Libcany	5017	1570	Hradec Králové Region	125
+Lhota u Vsetina	4930	1796	Zlín	125
+Liba	5013	1223	Carlsbad Region	125
+Liban	5038	1522	Hradec Králové Region	125
+Libavske Udoli	5013	1255	Carlsbad Region	125
+Libcany	5019	1569	Hradec Králové Region	125
+Libceves	5045	1384	Ústí nad Labem Region	125
+Libcice nad Vltavou	5020	1436	Central Bohemia	125
+Libechov	5041	1445	Central Bohemia	125
+Libeznice	5019	1449	Central Bohemia	125
+Liben	5011	1447	Prague	125
+Liber	4992	1448	Central Bohemia	125
+Liberec	5077	1506	Liberec Region	125
+Liberk	5020	1634	Hradec Králové Region	125
+Libesice	5057	1429	Ústí nad Labem Region	125
+Libesice	5029	1362	Ústí nad Labem Region	125
+Libice nad Cidlinou	5013	1518	Central Bohemia	125
+Libice nad Doubravou	4974	1570	Vysocina	125
+Libina	4988	1708	Olomouc Region	125
+Libis	5027	1450	Central Bohemia	125
+Libkovice pod Ripem	5039	1434	Ústí nad Labem Region	125
+Libocany	5033	1351	Ústí nad Labem Region	125
+Libochovany	5057	1404	Ústí nad Labem Region	125
+Libochovice	5041	1404	Ústí nad Labem Region	125
+Libos	4969	1723	Olomouc Region	125
+Libhost	4962	1807	Moravian-Silesian Region	125
+Libouchec	5076	1404	Ústí nad Labem Region	125
+Libstat	5056	1542	Liberec Region	125
+Libun	5050	1530	Hradec Králové Region	125
+Libus	5001	1446	Prague	125
+Libusin	5017	1405	Central Bohemia	125
+Licno	5018	1617	Hradec Králové Region	125
+Lichnov	5001	1763	Moravian-Silesian Region	125
+Lichnov	4956	1817	Moravian-Silesian Region	125
+Lidecko	4920	1805	Zlín	125
+Lidice	5014	1419	Central Bohemia	125
+Line	4969	1326	Plzeň Region	125
+Linhartice	4976	1670	Pardubice Region	125
+Lipa	4955	1554	Vysocina	125
+Lipa	4922	1777	Zlín	125
+Lipi	4895	1435	South Bohemian Region	125
+Lipnice nad Sazavou	4961	1541	Vysocina	125
+Lipnik nad Becvou	4953	1759	Olomouc Region	125
+Lipno	5030	1368	Ústí nad Labem Region	125
+Lipno nad Vltavou	4864	1423	South Bohemian Region	125
+Lipov	4890	1746	South Moravian	125
+Lipova	5101	1436	Ústí nad Labem Region	125
+Lipova	5004	1245	Carlsbad Region	125
+Lipova	4953	1686	Olomouc Region	125
+Lipova-lazne	5023	1714	Olomouc Region	125
+Lipovec	4938	1681	South Moravian	125
+Liptal	4929	1792	Zlín	125
+Lipuvka	4934	1655	South Moravian	125
+Lisany	5015	1374	Central Bohemia	125
+Lisen	4921	1669	South Moravian	125
+Lisnice	5008	1651	Pardubice Region	125
+Lisov	4902	1461	South Bohemian Region	125
+Liten	4990	1415	Central Bohemia	125
+Litobratrice	4889	1640	South Moravian	125
+Litomerice	5053	1413	Ústí nad Labem Region	125
+Litomysl	4987	1631	Pardubice Region	125
+Litovel	4970	1708	Olomouc Region	125
+Litultovice	4990	1775	Moravian-Silesian Region	125
+Litvinov	5060	1362	Ústí nad Labem Region	125
+Litvinovice	4896	1445	South Bohemian Region	125
+Lnare	4946	1378	South Bohemian Region	125
+Lobodice	4940	1729	Olomouc Region	125
+Locenice	4882	1453	South Bohemian Region	125
+Lochenice	5027	1582	Hradec Králové Region	125
+Lochovice	4985	1398	Central Bohemia	125
+Lodenice	4999	1416	Central Bohemia	125
+Lodherov	4922	1496	South Bohemian Region	125
+Loket	5019	1275	Carlsbad Region	125
+Loket	4966	1512	Central Bohemia	125
+Lom	5059	1366	Ústí nad Labem Region	125
+Lomnice	5021	1263	Carlsbad Region	125
+Lomnice	4987	1742	Moravian-Silesian Region	125
+Lomnice	4940	1641	South Moravian	125
+Lomnice nad Luznici	4908	1472	South Bohemian Region	125
+Lomnice nad Popelkou	5053	1537	Liberec Region	125
+Lom u Tachova	4982	1269	Plzeň Region	125
+Losina	4967	1345	Plzeň Region	125
+Lostice	4974	1693	Olomouc Region	125
+Loucany	4960	1708	Olomouc Region	125
+Loucen	5029	1502	Central Bohemia	125
+Loucka	4944	1783	Zlín	125
+Loucna nad Desnou	5007	1709	Olomouc Region	125
+Loucovice	4862	1426	South Bohemian Region	125
+Louka	4892	1749	South Moravian	125
+Louka u Litvinova	5059	1364	Ústí nad Labem Region	125
+Loukov	4942	1772	Zlín	125
+Lounovice	4998	1476	Central Bohemia	125
+Lounovice pod Blanikem	4964	1485	Central Bohemia	125
+Louny	5036	1380	Ústí nad Labem Region	125
+Lovcice	5017	1538	Hradec Králové Region	125
+Lovcice	4906	1705	South Moravian	125
+Lovcicky	4907	1685	South Moravian	125
+Lovosice	5052	1405	Ústí nad Labem Region	125
+Lubenec	5013	1331	Ústí nad Labem Region	125
+Lubenice	4958	1712	Olomouc Region	125
+Lubna	5008	1370	Central Bohemia	125
+Lubna	4977	1622	Pardubice Region	125
+Luby	5025	1241	Carlsbad Region	125
+Lucany nad Nisou	5074	1522	Liberec Region	125
+Lucice	4966	1550	Vysocina	125
+Lucina	4972	1845	Moravian-Silesian Region	125
+Ludgerovice	4989	1824	Moravian-Silesian Region	125
+Ludkovice	4911	1773	Zlín	125
+Ludmirov	4964	1687	Olomouc Region	125
+Ludvikovice	5079	1426	Ústí nad Labem Region	125
+Luhacovice	4910	1776	Zlín	125
+Luzany	5043	1547	Hradec Králové Region	125
+Luzany	4955	1332	Plzeň Region	125
+Luze	4989	1603	Pardubice Region	125
+Luzec nad Vltavou	5032	1440	Central Bohemia	125
+Luzice	4884	1707	South Moravian	125
+Luzna	5012	1377	Central Bohemia	125
+Luzna	4924	1802	Zlín	125
+Luka	4965	1695	Olomouc Region	125
+Luka nad Jihlavou	4937	1570	Vysocina	125
+Lukavec	4957	1499	Vysocina	125
+Lukavice	5020	1629	Hradec Králové Region	125
+Lukavice	5006	1648	Pardubice Region	125
+Lukavice	4989	1584	Pardubice Region	125
+Lukavice	4982	1692	Olomouc Region	125
+Lukov	4929	1773	Zlín	125
+Lukova	4988	1661	Pardubice Region	125
+Lukovany	4916	1630	South Moravian	125
+Lulec	4925	1692	South Moravian	125
+Lustenice	5032	1494	Central Bohemia	125
+Lutin	4956	1714	Olomouc Region	125
+Lutopecny	4930	1734	Zlín	125
+Lysa nad Labem	5020	1483	Central Bohemia	125
+Lysice	4945	1654	South Moravian	125
+Machov	5050	1628	Hradec Králové Region	125
+Machova	4925	1754	Zlín	125
+Majetin	4950	1733	Olomouc Region	125
+Mala Hrastice	4981	1428	Central Bohemia	125
+Mala Morava	5010	1683	Olomouc Region	125
+Mala Moravka	5002	1731	Moravian-Silesian Region	125
+Mala Skala	5065	1520	Liberec Region	125
+Mala Strana	5009	1440	Prague	125
+Male Brezno	5067	1417	Ústí nad Labem Region	125
+Malec	4977	1568	Vysocina	125
+Malecov	5063	1412	Ústí nad Labem Region	125
+Male Zernoseky	5053	1405	Ústí nad Labem Region	125
+Malenice	4913	1388	South Bohemian Region	125
+Malesice	5008	1451	Prague	125
+Malesov	4991	1522	Central Bohemia	125
+Male Svatonovice	5053	1605	Hradec Králové Region	125
+Malhostovice	4933	1650	South Moravian	125
+Malkov	5045	1333	Ústí nad Labem Region	125
+Malomerice	4922	1666	South Moravian	125
+Malonty	4869	1458	South Bohemian Region	125
+Malovice	4909	1423	South Bohemian Region	125
+Malsice	4936	1458	South Bohemian Region	125
+Malsovice	5074	1417	Ústí nad Labem Region	125
+Maly Beranov	4940	1564	Vysocina	125
+Maly Bor	4933	1365	Plzeň Region	125
+Maly Ujezd	5033	1453	Central Bohemia	125
+Manetin	4999	1323	Plzeň Region	125
+Mankovice	4964	1788	Moravian-Silesian Region	125
+Marianske Lazne	4996	1270	Carlsbad Region	125
+Markvartice	5078	1436	Ústí nad Labem Region	125
+Markvartovice	4991	1824	Moravian-Silesian Region	125
+Marsovice	4971	1456	Central Bohemia	125
+Martineves	5037	1415	Ústí nad Labem Region	125
+Martinice	4931	1760	Zlín	125
+Martinice v Krkonosich	5058	1553	Liberec Region	125
+Martinkovice	5055	1634	Hradec Králové Region	125
+Mastov	5026	1328	Ústí nad Labem Region	125
+Mechenice	4991	1439	Central Bohemia	125
+Mecin	4948	1340	Plzeň Region	125
+Meclov	4951	1288	Plzeň Region	125
+Mecholupy	5027	1354	Ústí nad Labem Region	125
+Medlanky	4924	1657	South Moravian	125
+Medlov	4979	1706	Olomouc Region	125
+Medlov	4904	1652	South Moravian	125
+Mezibori	5062	1360	Ústí nad Labem Region	125
+Mezimesti	5062	1624	Hradec Králové Region	125
+Mezoun	5000	1421	Central Bohemia	125
+Melc	4985	1776	Moravian-Silesian Region	125
+Melnicke Vtelno	5035	1470	Central Bohemia	125
+Melnik	5035	1447	Central Bohemia	125
+Menik	5022	1553	Hradec Králové Region	125
+Menin	4908	1669	South Moravian	125
+Merin	4939	1588	Vysocina	125
+Merklin	5033	1286	Carlsbad Region	125
+Merklin	4956	1320	Plzeň Region	125
+Merovice nad Hanou	4934	1725	Olomouc Region	125
+Mesice	5020	1452	Central Bohemia	125
+Mestecko Trnavka	4971	1673	Pardubice Region	125
+Mestec Kralove	5021	1530	Central Bohemia	125
+Mesto Albrechtice	5016	1757	Moravian-Silesian Region	125
+Mesto Libava	4972	1752	Olomouc Region	125
+Mesto Touskov	4978	1325	Plzeň Region	125
+Metylovice	4961	1834	Moravian-Silesian Region	125
+Michle	5005	1446	Prague	125
+Mikulasovice	5097	1436	Ústí nad Labem Region	125
+Mikulcice	4882	1705	South Moravian	125
+Mikulov	4881	1664	South Moravian	125
+Mikulovice	5030	1732	Olomouc Region	125
+Mikulovice	4999	1578	Pardubice Region	125
+Mikulovice	4896	1609	South Moravian	125
+Mikuluvka	4941	1793	Zlín	125
+Milavce	4947	1298	Plzeň Region	125
+Milesovice	4908	1685	South Moravian	125
+Miletin	5040	1568	Hradec Králové Region	125
+Milevsko	4945	1436	South Bohemian Region	125
+Milicin	4957	1466	Central Bohemia	125
+Milikov	4959	1872	Moravian-Silesian Region	125
+Milin	4963	1405	Central Bohemia	125
+Milotice	4896	1714	South Moravian	125
+Milovice	5023	1489	Central Bohemia	125
+Mimon	5066	1472	Liberec Region	125
+Miretice	4984	1588	Pardubice Region	125
+Miroslav	4895	1631	South Moravian	125
+Mirosov	4969	1366	Plzeň Region	125
+Mirosovice	4991	1471	Central Bohemia	125
+Mirotice	4943	1404	South Bohemian Region	125
+Mirovice	4952	1404	South Bohemian Region	125
+Miskovice	4995	1520	Central Bohemia	125
+Mistrice	4909	1754	Zlín	125
+Mistrovice	5002	1657	Pardubice Region	125
+Mlada Boleslav	5041	1490	Central Bohemia	125
+Mlada Vozice	4953	1481	South Bohemian Region	125
+Mlade Buky	5061	1583	Hradec Králové Region	125
+Mladec	4971	1702	Olomouc Region	125
+Mladejovice	4975	1723	Olomouc Region	125
+Mladkov	5010	1663	Pardubice Region	125
+Mladotice	4999	1336	Plzeň Region	125
+Mlady Smolivec	4951	1374	Plzeň Region	125
+Mlazovice	5041	1552	Hradec Králové Region	125
+Mnichovice	4994	1471	Central Bohemia	125
+Mnichovo Hradiste	5053	1497	Central Bohemia	125
+Mnisek	5083	1506	Liberec Region	125
+Mnisek pod Brdy	4987	1426	Central Bohemia	125
+Mochov	5014	1479	Central Bohemia	125
+Mochtin	4936	1336	Plzeň Region	125
+Modlany	5065	1390	Ústí nad Labem Region	125
+Modra	4911	1740	Zlín	125
+Modrany	5001	1441	Prague	125
+Modrice	4912	1660	South Moravian	125
+Mohelnice	4978	1692	Olomouc Region	125
+Mohelno	4911	1619	Vysocina	125
+Mokra Hora	4926	1659	South Moravian	125
+Mokra-Horakov	4923	1675	South Moravian	125
+Mokre Lazce	4990	1803	Moravian-Silesian Region	125
+Morasice	4993	1571	Pardubice Region	125
+Morasice	4987	1623	Pardubice Region	125
+Moravany	5000	1594	Pardubice Region	125
+Moravany	4915	1658	South Moravian	125
+Moravany	4904	1717	South Moravian	125
+Moravec	4944	1614	Vysocina	125
+Moravicany	4976	1696	Olomouc Region	125
+Moravka	4960	1852	Moravian-Silesian Region	125
+Moravska Nova Ves	4880	1701	South Moravian	125
+Moravska Trebova	4976	1666	Pardubice Region	125
+Moravske Branice	4908	1644	South Moravian	125
+Moravske Budejovice	4905	1581	Vysocina	125
+Moravske Kninice	4929	1650	South Moravian	125
+Moravske Malkovice	4926	1709	South Moravian	125
+Moravskoslezsky Kocov	4996	1744	Moravian-Silesian Region	125
+Moravsky Beroun	4979	1744	Olomouc Region	125
+Moravsky Zizkov	4883	1693	South Moravian	125
+Moravsky Krumlov	4905	1631	South Moravian	125
+Moravsky Pisek	4899	1733	South Moravian	125
+Morina	4995	1421	Central Bohemia	125
+Morkov	4954	1806	Moravian-Silesian Region	125
+Morkovice-Slizany	4925	1721	Zlín	125
+Mosnov	4969	1813	Moravian-Silesian Region	125
+Most	5050	1364	Ústí nad Labem Region	125
+Mostek	5049	1570	Hradec Králové Region	125
+Mostkovice	4947	1705	Olomouc Region	125
+Mosty u Jablunkova	4953	1875	Moravian-Silesian Region	125
+Moutnice	4905	1674	South Moravian	125
+Mrac	4983	1469	Central Bohemia	125
+Mrakotin	4919	1538	Vysocina	125
+Mrakov	4940	1295	Plzeň Region	125
+Mratin	5020	1455	Central Bohemia	125
+Mrsklesy	4960	1740	Olomouc Region	125
+Msec	5021	1390	Central Bohemia	125
+Msene-lazne	5036	1413	Ústí nad Labem Region	125
+Mseno	5044	1463	Central Bohemia	125
+Mukarov	4999	1474	Central Bohemia	125
+Mutejovice	5019	1371	Central Bohemia	125
+Mutenice	4890	1703	South Moravian	125
+Myslejovice	4941	1703	Olomouc Region	125
+Mysliborice	4910	1598	Vysocina	125
+Myslocovice	4926	1757	Zlín	125
+Myto	4979	1373	Plzeň Region	125
+Naceradec	4961	1491	Central Bohemia	125
+Nacesice	4994	1563	Pardubice Region	125
+Nachod	5042	1616	Hradec Králové Region	125
+Nadejkov	4950	1448	South Bohemian Region	125
+Naklo	4965	1713	Olomouc Region	125
+Nalzovice	4970	1437	Central Bohemia	125
+Nalzovske Hory	4933	1354	Plzeň Region	125
+Namest nad Oslavou	4921	1616	Vysocina	125
+Namest na Hane	4960	1707	Olomouc Region	125
+Napajedla	4917	1751	Zlín	125
+Nasavrky	4984	1580	Pardubice Region	125
+Nasedlovice	4901	1696	South Moravian	125
+Navojna	4911	1805	Zlín	125
+Navsi	4959	1876	Moravian-Silesian Region	125
+Nebovidy	4914	1655	South Moravian	125
+Nechanice	5024	1563	Hradec Králové Region	125
+Necin	4970	1423	Central Bohemia	125
+Nectiny	4997	1316	Plzeň Region	125
+Nechvalice	4958	1440	Central Bohemia	125
+Nedachlebice	4910	1759	Zlín	125
+Nedakonice	4903	1738	Zlín	125
+Nedasov	4911	1807	Zlín	125
+Nedasova Lhota	4912	1808	Zlín	125
+Nedvedice	4946	1633	South Moravian	125
+Nehvizdy	5013	1473	Central Bohemia	125
+Nezamyslice	4933	1717	Olomouc Region	125
+Nejdek	5032	1273	Carlsbad Region	125
+Nezdenice	4902	1775	Zlín	125
+Nezvestice	4964	1352	Plzeň Region	125
+Nekor	5006	1655	Pardubice Region	125
+Nelahozeves	5026	1430	Central Bohemia	125
+Nemcany	4916	1692	South Moravian	125
+Nemcice	4989	1634	Pardubice Region	125
+Nemcice nad Hanou	4934	1721	Olomouc Region	125
+Nemcicky	4894	1682	South Moravian	125
+Nemile	4987	1685	Olomouc Region	125
+Nemojany	4925	1691	South Moravian	125
+Nemojov	5047	1575	Hradec Králové Region	125
+Neplachovice	4999	1781	Moravian-Silesian Region	125
+Nepolisy	5019	1546	Hradec Králové Region	125
+Nepomuk	4949	1358	Plzeň Region	125
+Neratovice	5026	1452	Central Bohemia	125
+Neslovice	4914	1639	South Moravian	125
+Nesovice	4915	1708	South Moravian	125
+Netolice	4905	1420	South Bohemian Region	125
+Netvorice	4982	1452	Central Bohemia	125
+Neumetely	4985	1404	Central Bohemia	125
+Neurazy	4944	1352	Plzeň Region	125
+Neustupov	4962	1470	Central Bohemia	125
+Neveklov	4975	1453	Central Bohemia	125
+Nizbor	5000	1400	Central Bohemia	125
+Nizkov	4953	1581	Vysocina	125
+Nizkovice	4911	1690	South Moravian	125
+Nikolcice	4899	1675	South Moravian	125
+Nivnice	4897	1765	Zlín	125
+Nosislav	4901	1665	South Moravian	125
+Nosovice	4966	1843	Moravian-Silesian Region	125
+Nova Bystrice	4902	1510	South Bohemian Region	125
+Nova Cerekev	4942	1512	Vysocina	125
+Nova Hradecna	4984	1708	Olomouc Region	125
+Nova Lhota	4886	1759	South Moravian	125
+Nova Paka	5049	1552	Hradec Králové Region	125
+Nova Pec	4878	1393	South Bohemian Region	125
+Nova Rise	4914	1556	Vysocina	125
+Nova Role	5027	1278	Carlsbad Region	125
+Nova Vcelnice	4924	1507	South Bohemian Region	125
+Nova Ves	5084	1501	Liberec Region	125
+Nova Ves	5031	1431	Central Bohemia	125
+Nova Ves	5022	1454	Central Bohemia	125
+Nova Ves	4911	1631	South Moravian	125
+Nova Ves	4892	1453	South Bohemian Region	125
+Nova Ves I	5005	1514	Central Bohemia	125
+Nova Ves nad Nisou	5073	1521	Liberec Region	125
+Nova Ves nad Popelkou	5052	1541	Liberec Region	125
+Nova Ves pod Plesi	4983	1428	Central Bohemia	125
+Nova Ves u Chotebore	4975	1565	Vysocina	125
+Nova Ves u Noveho Mesta na Morave	4954	1608	Vysocina	125
+Nove Branice	4907	1644	South Moravian	125
+Nove Dvory	4997	1533	Central Bohemia	125
+Nove Hrady	4879	1478	South Bohemian Region	125
+Nove Mesto	5008	1442	Prague	125
+Nove Mesto nad Metuji	5034	1615	Hradec Králové Region	125
+Nove Mesto na Morave	4956	1607	Vysocina	125
+Nove Mesto pod Smrkem	5092	1523	Liberec Region	125
+Nove Sedlo	5034	1347	Ústí nad Labem Region	125
+Nove Sedlo	5021	1274	Carlsbad Region	125
+Nove Straseci	5015	1390	Central Bohemia	125
+Nove Syrovice	4902	1577	Vysocina	125
+Nove Veseli	4952	1591	Vysocina	125
+Novosedlice	5066	1382	Ústí nad Labem Region	125
+Novosedly	4884	1649	South Moravian	125
+Novosedly nad Nezarkou	4908	1482	South Bohemian Region	125
+Novy Bor	5076	1456	Liberec Region	125
+Novy Bydzov	5024	1549	Hradec Králové Region	125
+Novy Hradek	5036	1624	Hradec Králové Region	125
+Novy Hrozenkov	4934	1820	Zlín	125
+Novy Jachymov	4998	1394	Central Bohemia	125
+Novy Jicin	4959	1801	Moravian-Silesian Region	125
+Novy Knin	4979	1429	Central Bohemia	125
+Novy Kostel	5022	1245	Carlsbad Region	125
+Novy Liskovec	4918	1656	South Moravian	125
+Novy Malin	4994	1703	Olomouc Region	125
+Novy Oldrichov	5077	1444	Liberec Region	125
+Novy Rychnov	4938	1537	Vysocina	125
+Novy Saldorf-Sedlesovice	4883	1606	South Moravian	125
+Nucice	5002	1423	Central Bohemia	125
+Nupaky	4999	1460	Central Bohemia	125
+Nusle	5006	1444	Prague	125
+Nydek	4966	1876	Moravian-Silesian Region	125
+Nymburk	5019	1504	Central Bohemia	125
+Nyrany	4971	1321	Plzeň Region	125
+Nyrsko	4929	1314	Plzeň Region	125
+Obecnice	4972	1395	Central Bohemia	125
+Oboriste	4974	1415	Central Bohemia	125
+Obratan	4943	1494	Vysocina	125
+Obristvi	5030	1448	Central Bohemia	125
+Obrnice	5050	1370	Ústí nad Labem Region	125
+Ochoz u Brna	4925	1674	South Moravian	125
+Odolena Voda	5023	1441	Central Bohemia	125
+Odry	4966	1783	Moravian-Silesian Region	125
+Ohnic	5059	1385	Ústí nad Labem Region	125
+Ohrazenice	5060	1513	Liberec Region	125
+Ohrobec	4994	1443	Central Bohemia	125
+Okrisky	4925	1577	Vysocina	125
+Okrouhla	4951	1673	South Moravian	125
+Okrouhlice	4963	1549	Vysocina	125
+Okrouhlo	4992	1445	Central Bohemia	125
+Olbramice	4979	1809	Moravian-Silesian Region	125
+Olbramkostel	4892	1595	South Moravian	125
+Olbramovice	4898	1640	South Moravian	125
+Oldrichov v Hajich	5085	1508	Liberec Region	125
+Oldris	4978	1601	Pardubice Region	125
+Oldris	4973	1619	Pardubice Region	125
+Oldrisov	4999	1796	Moravian-Silesian Region	125
+Oleksovice	4890	1625	South Moravian	125
+Oleska	4997	1492	Central Bohemia	125
+Olesna	5013	1370	Central Bohemia	125
+Olesna	4945	1526	Vysocina	125
+Olesnice	4956	1642	South Moravian	125
+Olesnice	4884	1470	South Bohemian Region	125
+Olesnik	4911	1436	South Bohemian Region	125
+Olomouc	4960	1725	Olomouc Region	125
+Olomucany	4933	1667	South Moravian	125
+Olovi	5025	1256	Carlsbad Region	125
+Olsany	4997	1686	Olomouc Region	125
+Olsany u Prostejova	4954	1716	Olomouc Region	125
+Omice	4917	1645	South Moravian	125
+Ondrejov	4990	1478	Central Bohemia	125
+Oparany	4940	1448	South Bohemian Region	125
+Opatov	4982	1650	Pardubice Region	125
+Opatov	4922	1566	Vysocina	125
+Opatovec	4981	1648	Pardubice Region	125
+Opatovice	4950	1774	Olomouc Region	125
+Opatovice	4930	1695	South Moravian	125
+Opatovice	4908	1664	South Moravian	125
+Opatovice nad Labem	5015	1579	Pardubice Region	125
+Opava	4994	1790	Moravian-Silesian Region	125
+Opocno	5027	1611	Hradec Králové Region	125
+Opolany	5013	1522	Central Bohemia	125
+Orech	5002	1430	Central Bohemia	125
+Orechov	4911	1652	South Moravian	125
+Orechov	4903	1730	Zlín	125
+Orel	4992	1584	Pardubice Region	125
+Oresin	4928	1661	South Moravian	125
+Orlicke Podhuri	5000	1635	Pardubice Region	125
+Orlova	4985	1843	Moravian-Silesian Region	125
+Osecna	5069	1492	Liberec Region	125
+Osek	5062	1369	Ústí nad Labem Region	125
+Osek	4982	1386	Central Bohemia	125
+Osek	4978	1359	Plzeň Region	125
+Osek	4932	1396	South Bohemian Region	125
+Osek nad Becvou	4951	1753	Olomouc Region	125
+Osik	4984	1628	Pardubice Region	125
+Oskava	4990	1713	Olomouc Region	125
+Oskorinek	5024	1508	Central Bohemia	125
+Oslavany	4912	1634	South Moravian	125
+Oslavice	4934	1599	Vysocina	125
+Osoblaha	5028	1772	Moravian-Silesian Region	125
+Osova Bityska	4933	1617	Vysocina	125
+Ostopovice	4916	1655	South Moravian	125
+Ostrava	4983	1828	Moravian-Silesian Region	125
+Ostravice	4954	1839	Moravian-Silesian Region	125
+Ostresany	4999	1581	Pardubice Region	125
+Ostretin	5004	1603	Pardubice Region	125
+Ostrozska Lhota	4898	1747	Zlín	125
+Ostrozska Nova Ves	4900	1744	Zlín	125
+Ostromer	5037	1555	Hradec Králové Region	125
+Ostrov	5031	1294	Carlsbad Region	125
+Ostrov	4993	1654	Pardubice Region	125
+Ostrovacice	4921	1641	South Moravian	125
+Ostrov nad Oslavou	4949	1599	Vysocina	125
+Ostrov u Macochy	4938	1676	South Moravian	125
+Osvetimany	4906	1725	Zlín	125
+Osvracin	4951	1305	Plzeň Region	125
+Otaslavice	4939	1707	Olomouc Region	125
+Otice	4992	1787	Moravian-Silesian Region	125
+Otnice	4909	1681	South Moravian	125
+Otovice	5026	1287	Carlsbad Region	125
+Otrocin	5003	1289	Carlsbad Region	125
+Otrokovice	4921	1754	Zlín	125
+Otvice	5048	1345	Ústí nad Labem Region	125
+Otvovice	5021	1427	Central Bohemia	125
+Ovcary	5006	1524	Central Bohemia	125
+Pacejov	4939	1363	Plzeň Region	125
+Paclavice	4926	1717	Zlín	125
+Pacov	4947	1500	Vysocina	125
+Palkovice	4963	1832	Moravian-Silesian Region	125
+Panenske Brezany	5021	1444	Central Bohemia	125
+Pardubice	5004	1578	Pardubice Region	125
+Paseka	4980	1722	Olomouc Region	125
+Paskov	4973	1829	Moravian-Silesian Region	125
+Pasohlavky	4890	1654	South Moravian	125
+Pasovice	4908	1764	Zlín	125
+Patek	5017	1516	Central Bohemia	125
+Pavlice	4897	1590	South Moravian	125
+Pavlikov	5006	1374	Central Bohemia	125
+Pavlov	4974	1688	Olomouc Region	125
+Pavlov	4887	1667	South Moravian	125
+Pavlovice u Prerova	4947	1755	Olomouc Region	125
+Pchery	5019	1412	Central Bohemia	125
+Pecka	5048	1561	Hradec Králové Region	125
+Pecky	5009	1503	Central Bohemia	125
+Pec pod Snezkou	5069	1573	Hradec Králové Region	125
+Pelhrimov	4943	1522	Vysocina	125
+Pencin	5069	1524	Liberec Region	125
+Pencin	5059	1508	Liberec Region	125
+Pencin	4957	1701	Olomouc Region	125
+Perna	4885	1662	South Moravian	125
+Pernarec	4984	1310	Plzeň Region	125
+Pernink	5037	1278	Carlsbad Region	125
+Perstejn	5038	1311	Ústí nad Labem Region	125
+Peruc	5034	1396	Ústí nad Labem Region	125
+Petrohrad	5013	1345	Ústí nad Labem Region	125
+Petrov	4888	1728	South Moravian	125
+Petrovice	5079	1398	Ústí nad Labem Region	125
+Petrovice	5003	1455	Prague	125
+Petrovice	4955	1434	Central Bohemia	125
+Petrovice	4941	1670	South Moravian	125
+Petrovice u Karvine	4990	1855	Moravian-Silesian Region	125
+Petrovice u Susice	4922	1344	Plzeň Region	125
+Petrov nad Desnou	5001	1704	Olomouc Region	125
+Petrvald	4983	1839	Moravian-Silesian Region	125
+Petrvald	4971	1816	Moravian-Silesian Region	125
+Picin	4975	1406	Central Bohemia	125
+Pila	5018	1293	Carlsbad Region	125
+Pilnikov	5053	1582	Hradec Králové Region	125
+Pilsen	4975	1338	Plzeň Region	125
+Pisarov	5000	1680	Olomouc Region	125
+Pisecna	5027	1725	Olomouc Region	125
+Pisecna	4957	1879	Moravian-Silesian Region	125
+Pisecne	4896	1546	South Bohemian Region	125
+Pisek	4956	1880	Moravian-Silesian Region	125
+Pisek	4931	1415	South Bohemian Region	125
+Piskova Lhota	5037	1487	Central Bohemia	125
+Pist	4998	1819	Moravian-Silesian Region	125
+Pitin	4904	1785	Zlín	125
+Pivin	4938	1718	Olomouc Region	125
+Plana	4987	1274	Plzeň Region	125
+Plana nad Luznici	4935	1470	South Bohemian Region	125
+Planany	5005	1503	Central Bohemia	125
+Planice	4939	1347	Plzeň Region	125
+Plasy	4993	1339	Plzeň Region	125
+Plavy	5070	1532	Liberec Region	125
+Plesna	5022	1235	Carlsbad Region	125
+Pleteny Ujezd	5011	1412	Central Bohemia	125
+Pluhuv Zd'ar	4922	1490	South Bohemian Region	125
+Plumlov	4947	1702	Olomouc Region	125
+Pnovice	4972	1716	Olomouc Region	125
+Pnov-Predhradi	5009	1515	Central Bohemia	125
+Pobezovice	4951	1280	Plzeň Region	125
+Pocatky	4926	1524	Vysocina	125
+Pocenice-Tetetice	4927	1724	Zlín	125
+Pocepice	4960	1438	Central Bohemia	125
+Pocinovice	4934	1313	Plzeň Region	125
+Podborany	5023	1341	Ústí nad Labem Region	125
+Podebrady	5014	1512	Central Bohemia	125
+Podivin	4883	1685	South Moravian	125
+Podlesi	4969	1398	Central Bohemia	125
+Podluhy	4982	1391	Central Bohemia	125
+Podolanka	5016	1460	Central Bohemia	125
+Podoli	5006	1442	Prague	125
+Podoli	4919	1672	South Moravian	125
+Podoli	4905	1720	South Moravian	125
+Podoli	4904	1753	Zlín	125
+Podhorni Ujezd a Vojice	5039	1551	Hradec Králové Region	125
+Podhradni Lhota	4942	1780	Zlín	125
+Podsedice	5047	1395	Ústí nad Labem Region	125
+Pohled	4960	1565	Vysocina	125
+Pohorelice	4918	1754	Zlín	125
+Pohorelice	4898	1652	South Moravian	125
+Pohori	5029	1610	Hradec Králové Region	125
+Pozdechov	4923	1796	Zlín	125
+Pozlovice	4913	1777	Zlín	125
+Pozorice	4921	1679	South Moravian	125
+Polepy	5051	1426	Ústí nad Labem Region	125
+Polepy	5000	1521	Central Bohemia	125
+Polerady	5020	1459	Central Bohemia	125
+Polesovice	4903	1734	Zlín	125
+Police	4946	1787	Zlín	125
+Police nad Metuji	5054	1623	Hradec Králové Region	125
+Policka	4971	1627	Pardubice Region	125
+Policna	4947	1794	Zlín	125
+Polna	4949	1572	Vysocina	125
+Polnicka	4961	1592	Vysocina	125
+Pomezi	4971	1632	Pardubice Region	125
+Ponikla	5066	1546	Liberec Region	125
+Popice	4893	1667	South Moravian	125
+Popovice	4905	1753	Zlín	125
+Popuvky	4918	1649	South Moravian	125
+Poricany	5011	1492	Central Bohemia	125
+Porici nad Sazavou	4984	1467	Central Bohemia	125
+Porici u Litomysle	4980	1619	Pardubice Region	125
+Postoloprty	5036	1370	Ústí nad Labem Region	125
+Postrekov	4946	1281	Plzeň Region	125
+Postrelmov	4991	1691	Olomouc Region	125
+Postupice	4973	1478	Central Bohemia	125
+Potec	4915	1804	Zlín	125
+Potehy	4987	1542	Central Bohemia	125
+Potstat	4964	1765	Olomouc Region	125
+Potstejn	5008	1631	Hradec Králové Region	125
+Pouzdrany	4893	1662	South Moravian	125
+Povrly	5067	1416	Ústí nad Labem Region	125
+Prachatice	4901	1400	South Bohemian Region	125
+Prace	4914	1677	South Moravian	125
+Prace	4888	1620	South Moravian	125
+Prackovice nad Labem	5057	1403	Ústí nad Labem Region	125
+Prachovice	4989	1563	Pardubice Region	125
+Prague	5009	1442	Prague	125
+Prazmo	4961	1849	Moravian-Silesian Region	125
+Praksice	4907	1763	Zlín	125
+Prasek	5024	1555	Hradec Králové Region	125
+Praskacka	5017	1574	Hradec Králové Region	125
+Praskolesy	4987	1393	Central Bohemia	125
+Praslavice	4959	1738	Olomouc Region	125
+Pravcice	4932	1750	Zlín	125
+Pravlov	4906	1649	South Moravian	125
+Pravonin	4964	1494	Central Bohemia	125
+Predboj	5023	1448	Central Bohemia	125
+Predin	4920	1567	Vysocina	125
+Predklasteri	4935	1640	South Moravian	125
+Predmerice nad Jizerou	5026	1478	Central Bohemia	125
+Predmerice nad Labem	5026	1582	Hradec Králové Region	125
+Predslav	4945	1335	Plzeň Region	125
+Prehysov	4970	1313	Plzeň Region	125
+Prezletice	5016	1458	Central Bohemia	125
+Prelouc	5004	1556	Pardubice Region	125
+Premyslovice	4956	1696	Olomouc Region	125
+Prepere	5058	1511	Liberec Region	125
+Prepychy	5024	1611	Hradec Králové Region	125
+Prerov	4946	1745	Olomouc Region	125
+Prerov nad Labem	5016	1483	Central Bohemia	125
+Prestice	4957	1333	Plzeň Region	125
+Pribice	4896	1657	South Moravian	125
+Pribor	4964	1814	Moravian-Silesian Region	125
+Pribram	4969	1401	Central Bohemia	125
+Pribram na Morave	4920	1630	South Moravian	125
+Pribyslav	4958	1574	Vysocina	125
+Pribyslavice	4926	1578	Vysocina	125
+Prichovice	4956	1334	Plzeň Region	125
+Pridoli	4878	1435	South Bohemian Region	125
+Prikazy	4964	1714	Olomouc Region	125
+Prilepy	4932	1762	Zlín	125
+Primda	4967	1267	Plzeň Region	125
+Prisimasy	5005	1476	Central Bohemia	125
+Prisnotice	4900	1661	South Moravian	125
+Prisovice	5058	1508	Liberec Region	125
+Pritluky	4885	1677	South Moravian	125
+Przno	4939	1794	Zlín	125
+Przno	4961	1836	Moravian-Silesian Region	125
+Prlov	4925	1796	Zlín	125
+Probostov	5067	1384	Ústí nad Labem Region	125
+Prosec	4981	1612	Pardubice Region	125
+Prosecne	5056	1569	Hradec Králové Region	125
+Prosek	5012	1451	Prague	125
+Prosenice	4949	1748	Olomouc Region	125
+Prosetin	4983	1596	Pardubice Region	125
+Prosimerice	4890	1619	South Moravian	125
+Prostejov	4947	1711	Olomouc Region	125
+Prostredni Becva	4944	1825	Zlín	125
+Protivanov	4948	1684	Olomouc Region	125
+Protivin	4920	1422	South Bohemian Region	125
+Provodin	5062	1460	Liberec Region	125
+Provodov	4916	1774	Zlín	125
+Provodov-Sonov	5039	1611	Hradec Králové Region	125
+Prstice	4912	1647	South Moravian	125
+Pruhonice	5000	1455	Central Bohemia	125
+Prusanky	4883	1698	South Moravian	125
+Prusinovice	4938	1759	Zlín	125
+Prusy-Boskuvky	4926	1706	South Moravian	125
+Psary	4994	1451	Central Bohemia	125
+Psov	5005	1317	Carlsbad Region	125
+Pstruzi	4956	1835	Moravian-Silesian Region	125
+Pteni	4951	1696	Olomouc Region	125
+Puklice	4936	1565	Vysocina	125
+Pusta Polom	4985	1800	Moravian-Silesian Region	125
+Pustejov	4970	1800	Moravian-Silesian Region	125
+Pustimer	4932	1703	South Moravian	125
+Pysely	4988	1468	Central Bohemia	125
+Rabstejnska Lhota	4992	1577	Pardubice Region	125
+Raby	5007	1580	Pardubice Region	125
+Racice-Pistovice	4928	1688	South Moravian	125
+Rackova	4928	1762	Zlín	125
+Radejov	4886	1734	South Moravian	125
+Radejovice	4995	1456	Central Bohemia	125
+Radesinska Svratka	4951	1609	Vysocina	125
+Radim	5007	1501	Central Bohemia	125
+Radimer	4970	1644	Pardubice Region	125
+Radkov	4983	1777	Moravian-Silesian Region	125
+Radlo	5070	1512	Liberec Region	125
+Radnice	4986	1361	Plzeň Region	125
+Radomysl	4932	1393	South Bohemian Region	125
+Radonice	5030	1328	Ústí nad Labem Region	125
+Radonice	5014	1461	Central Bohemia	125
+Radosovice	4923	1390	South Bohemian Region	125
+Radostice	4913	1648	South Moravian	125
+Radostin nad Oslavou	4946	1596	Vysocina	125
+Radotin	4999	1437	Prague	125
+Radslavice	4948	1752	Olomouc Region	125
+Radun	4989	1794	Moravian-Silesian Region	125
+Radvanice	5057	1606	Hradec Králové Region	125
+Rajec-Jestrebi	4941	1664	South Moravian	125
+Rajecko	4939	1664	South Moravian	125
+Razova	4993	1753	Moravian-Silesian Region	125
+Rajhrad	4909	1660	South Moravian	125
+Rajhradice	4909	1663	South Moravian	125
+Rakovnik	5010	1373	Central Bohemia	125
+Rakvice	4886	1681	South Moravian	125
+Ralsko	5061	1479	Liberec Region	125
+Rapotin	5001	1703	Olomouc Region	125
+Rapsach	4888	1493	South Bohemian Region	125
+Raskovice	4962	1847	Moravian-Silesian Region	125
+Rasosky	5032	1591	Hradec Králové Region	125
+Rasovice	4912	1695	South Moravian	125
+Raspenava	5090	1511	Liberec Region	125
+Rataje	4927	1734	Zlín	125
+Rataje nad Sazavou	4984	1496	Central Bohemia	125
+Ratbor	4998	1516	Central Bohemia	125
+Ratenice	5009	1506	Central Bohemia	125
+Ratibor	4937	1791	Zlín	125
+Ratiborske Hory	4946	1477	South Bohemian Region	125
+Ratiskovice	4892	1717	South Moravian	125
+Rebesovice	4911	1664	South Moravian	125
+Recany nad Labem	5004	1548	Pardubice Region	125
+Reckovice	4925	1658	South Moravian	125
+Rehlovice	5061	1395	Ústí nad Labem Region	125
+Rez	5018	1436	Central Bohemia	125
+Rence	4958	1341	Plzeň Region	125
+Repin	5037	1463	Central Bohemia	125
+Repiste	4973	1832	Moravian-Silesian Region	125
+Reporyje	5003	1432	Prague	125
+Repov	5040	1496	Central Bohemia	125
+Repy	5007	1430	Prague	125
+Retova	4995	1638	Pardubice Region	125
+Revnice	4991	1424	Central Bohemia	125
+Revnicov	5018	1381	Central Bohemia	125
+Ricany	4999	1465	Central Bohemia	125
+Ricany	4921	1639	South Moravian	125
+Ricmanice	4926	1669	South Moravian	125
+Rimov	4886	1449	South Bohemian Region	125
+Ritka	4989	1430	Central Bohemia	125
+Rocov	5025	1377	Ústí nad Labem Region	125
+Rohatec	4888	1718	South Moravian	125
+Rohle	4986	1702	Olomouc Region	125
+Rohozna	4981	1581	Pardubice Region	125
+Rohozna	4965	1641	Pardubice Region	125
+Rohov	5002	1807	Moravian-Silesian Region	125
+Rozdrojovice	4925	1651	South Moravian	125
+Rozgalovice	5030	1517	Central Bohemia	125
+Rozmital pod Tremsinem	4960	1386	Central Bohemia	125
+Rozna	4948	1624	Vysocina	125
+Roznov pod Radhostem	4946	1814	Zlín	125
+Rozsec nad Kunstatem	4952	1646	South Moravian	125
+Rozsochatec	4967	1563	Vysocina	125
+Rozsochy	4952	1620	Vysocina	125
+Rozstani	4940	1684	Olomouc Region	125
+Roztoky	5016	1440	Central Bohemia	125
+Roztoky	5003	1387	Central Bohemia	125
+Roztoky u Jilemnice	5056	1550	Liberec Region	125
+Rozvadov	4967	1255	Plzeň Region	125
+Rokycany	4974	1359	Plzeň Region	125
+Rokytnice	4947	1739	Olomouc Region	125
+Rokytnice	4907	1791	Zlín	125
+Rokytnice nad Jizerou	5073	1543	Liberec Region	125
+Rokytnice nad Rokytnou	4918	1577	Vysocina	125
+Rokytnice v Orlickych Horach	5016	1647	Hradec Králové Region	125
+Rokytno	5010	1589	Pardubice Region	125
+Ronov nad Doubravou	4989	1553	Pardubice Region	125
+Ropice	4971	1861	Moravian-Silesian Region	125
+Rosice	4992	1595	Pardubice Region	125
+Rosice	4918	1639	South Moravian	125
+Rosovice	4976	1411	Central Bohemia	125
+Rosteni	4937	1754	Zlín	125
+Rostenice-Zvonovice	4924	1697	South Moravian	125
+Rostin	4919	1729	Zlín	125
+Rotava	5030	1257	Carlsbad Region	125
+Rouchovany	4907	1611	Vysocina	125
+Roudna	4930	1472	South Bohemian Region	125
+Roudne	4893	1449	South Bohemian Region	125
+Roudnice	5018	1565	Hradec Králové Region	125
+Roudnice nad Labem	5043	1426	Ústí nad Labem Region	125
+Rousinov	4920	1688	South Moravian	125
+Rovecne	4958	1636	Vysocina	125
+Rovensko	4991	1688	Olomouc Region	125
+Rovensko pod Troskami	5054	1526	Liberec Region	125
+Rovna	5010	1267	Carlsbad Region	125
+Rtyne nad Bilinou	5060	1391	Ústí nad Labem Region	125
+Rtyne v Podkrkonosi	5051	1607	Hradec Králové Region	125
+Ruda	5014	1388	Central Bohemia	125
+Ruda nad Moravou	4998	1688	Olomouc Region	125
+Rudice	4934	1673	South Moravian	125
+Rudikov	4929	1595	Vysocina	125
+Rudna	5004	1423	Central Bohemia	125
+Rudnik	5060	1573	Hradec Králové Region	125
+Rudolfov	4899	1454	South Bohemian Region	125
+Rudoltice	4990	1657	Pardubice Region	125
+Ruzgka	4939	1800	Zlín	125
+Ruzova	5084	1429	Ústí nad Labem Region	125
+Ruzyne	5009	1431	Prague	125
+Rumburk	5095	1456	Ústí nad Labem Region	125
+Ruprechtov	4933	1685	South Moravian	125
+Rusava	4935	1769	Zlín	125
+Rybi	4960	1808	Moravian-Silesian Region	125
+Rybitvi	5006	1570	Pardubice Region	125
+Rybnik	4989	1647	Pardubice Region	125
+Rybniste	5088	1452	Ústí nad Labem Region	125
+Rychnovek	5036	1597	Hradec Králové Region	125
+Rychnov nad Kneznou	5016	1627	Hradec Králové Region	125
+Rychnov na Morave	4983	1664	Pardubice Region	125
+Rychnov u Jablonce nad Nisou	5068	1515	Liberec Region	125
+Rychvald	4987	1838	Moravian-Silesian Region	125
+Ryzoviste	4988	1736	Moravian-Silesian Region	125
+Rymarov	4993	1727	Moravian-Silesian Region	125
+Rymice	4934	1753	Zlín	125
+Rynarec	4939	1523	Vysocina	125
+Rynholec	5014	1392	Central Bohemia	125
+Rynoltice	5079	1482	Liberec Region	125
+Sadov	5027	1290	Carlsbad Region	125
+Sadska	5014	1499	Central Bohemia	125
+Sazava	4991	1664	Pardubice Region	125
+Sazava	4987	1490	Central Bohemia	125
+Sazava	4956	1586	Vysocina	125
+Sazovice	4924	1757	Zlín	125
+Sakvice	4890	1671	South Moravian	125
+Samotisky	4963	1733	Olomouc Region	125
+Sanov	4905	1790	Zlín	125
+Sanov	4880	1638	South Moravian	125
+Saratice	4912	1680	South Moravian	125
+Sardice	4896	1703	South Moravian	125
+Satalice	5012	1457	Prague	125
+Satov	4879	1601	South Moravian	125
+Sebetov	4955	1671	South Moravian	125
+Sebranice	4977	1625	Pardubice Region	125
+Sebranice	4949	1659	South Moravian	125
+Sebrov-Katerina	4933	1660	South Moravian	125
+Sec	4985	1566	Pardubice Region	125
+Sedlcany	4966	1443	Central Bohemia	125
+Sedlec	4996	1529	Central Bohemia	125
+Sedlec	4878	1669	South Moravian	125
+Sedlec-Prcice	4957	1453	Central Bohemia	125
+Sedlice	4938	1394	South Bohemian Region	125
+Sedlice	4877	1439	South Bohemian Region	125
+Sedliste	4972	1837	Moravian-Silesian Region	125
+Sedlnice	4966	1809	Moravian-Silesian Region	125
+Sehradice	4914	1782	Zlín	125
+Sezemice	5007	1585	Pardubice Region	125
+Sezimovo Usti	4939	1468	South Bohemian Region	125
+Seloutky	4944	1706	Olomouc Region	125
+Semanin	4987	1645	Pardubice Region	125
+Semcice	5037	1501	Central Bohemia	125
+Semice	5016	1487	Central Bohemia	125
+Semily	5060	1534	Liberec Region	125
+Semin	5005	1552	Pardubice Region	125
+Semnice	5024	1298	Carlsbad Region	125
+Senetarov	4935	1680	South Moravian	125
+Senice na Hane	4962	1709	Olomouc Region	125
+Senohraby	4990	1472	Central Bohemia	125
+Senozaty	4957	1520	Vysocina	125
+Senomaty	5010	1365	Central Bohemia	125
+Senov	4979	1838	Moravian-Silesian Region	125
+Senov u Noveho Jicina	4961	1799	Moravian-Silesian Region	125
+Sepekov	4943	1442	South Bohemian Region	125
+Sestajovice	5011	1468	Central Bohemia	125
+Sevetin	4910	1457	South Bohemian Region	125
+Sibrina	5006	1467	Central Bohemia	125
+Silherovice	4993	1827	Moravian-Silesian Region	125
+Siluvky	4911	1647	South Moravian	125
+Siroka Niva	5006	1748	Moravian-Silesian Region	125
+Sitborice	4901	1678	South Moravian	125
+Sivice	4920	1678	South Moravian	125
+Skalice	5028	1587	Hradec Králové Region	125
+Skalice	4896	1622	South Moravian	125
+Skalice nad Svitavou	4948	1660	South Moravian	125
+Skalice u Ceske Lipy	5075	1453	Liberec Region	125
+Skalicka	4987	1685	Olomouc Region	125
+Skalicka	4952	1780	Olomouc Region	125
+Skalna	5017	1236	Carlsbad Region	125
+Skoronice	4898	1715	South Moravian	125
+Skorosice	5031	1708	Olomouc Region	125
+Skotnice	4966	1813	Moravian-Silesian Region	125
+Skrben	4964	1718	Olomouc Region	125
+Skrdlovice	4963	1593	Vysocina	125
+Skripov	4982	1791	Moravian-Silesian Region	125
+Skrivany	5027	1550	Hradec Králové Region	125
+Skuhrov	5068	1521	Liberec Region	125
+Skuhrov nad Belou	5023	1629	Hradec Králové Region	125
+Skutec	4984	1600	Pardubice Region	125
+Skvorec	5005	1473	Central Bohemia	125
+Slabce	5000	1371	Central Bohemia	125
+Slana	5058	1533	Liberec Region	125
+Slany	5023	1409	Central Bohemia	125
+Slapanice	4917	1673	South Moravian	125
+Slapanov	4954	1566	Vysocina	125
+Slapy	4982	1440	Central Bohemia	125
+Slatina	4918	1669	South Moravian	125
+Slatina	4979	1798	Moravian-Silesian Region	125
+Slatina nad Zdobnici	5014	1639	Hradec Králové Region	125
+Slatinany	4992	1581	Pardubice Region	125
+Slatinice	4956	1710	Olomouc Region	125
+Slatiny	5037	1538	Hradec Králové Region	125
+Slavce	4880	1461	South Bohemian Region	125
+Slavicin	4909	1787	Zlín	125
+Slavkov	4992	1784	Moravian-Silesian Region	125
+Slavkov	4895	1761	Zlín	125
+Slavkov pod Hostynem	4938	1767	Zlín	125
+Slavkov u Brna	4915	1688	South Moravian	125
+Slavonice	4900	1535	South Bohemian Region	125
+Slezske Rudoltice	5021	1769	Moravian-Silesian Region	125
+Slopne	4916	1785	Zlín	125
+Sloup	4941	1674	South Moravian	125
+Sloupnice	4992	1632	Pardubice Region	125
+Sloup v Cechach	5074	1459	Liberec Region	125
+Slovec	5023	1533	Central Bohemia	125
+Sluhy	5019	1456	Central Bohemia	125
+Sluzovice	4999	1799	Moravian-Silesian Region	125
+Sluknov	5100	1445	Ústí nad Labem Region	125
+Slusovice	4925	1780	Zlín	125
+Smecno	5019	1404	Central Bohemia	125
+Smichov	5007	1440	Prague	125
+Smidary	5029	1548	Hradec Králové Region	125
+Smilovice	5031	1496	Central Bohemia	125
+Smilovice	4966	1857	Moravian-Silesian Region	125
+Smirice	5030	1587	Hradec Králové Region	125
+Smrzice	4951	1711	Olomouc Region	125
+Smrzovka	5074	1525	Liberec Region	125
+Snedovice	5050	1439	Ústí nad Labem Region	125
+Snezne	4965	1612	Vysocina	125
+Sobechleby	4948	1765	Olomouc Region	125
+Sobekury	4958	1324	Plzeň Region	125
+Sobeslav	4926	1472	South Bohemian Region	125
+Sobesovice	4973	1846	Moravian-Silesian Region	125
+Sobetuchy	4993	1576	Pardubice Region	125
+Sobotin	5001	1709	Olomouc Region	125
+Sobotka	5047	1518	Hradec Králové Region	125
+Sobulky	4902	1708	South Moravian	125
+Sokolec	5010	1511	Central Bohemia	125
+Sokolnice	4911	1672	South Moravian	125
+Sokolov	5018	1264	Carlsbad Region	125
+Solan	4940	1825	Zlín	125
+Solnice	5020	1624	Hradec Králové Region	125
+Sopotnice	5006	1635	Pardubice Region	125
+Sosnova	5066	1453	Liberec Region	125
+Sosuvka	4941	1675	South Moravian	125
+Spalene Porici	4961	1361	Plzeň Region	125
+Spalov	4970	1772	Moravian-Silesian Region	125
+Spesov	4939	1663	South Moravian	125
+Spindleruv Mlyn	5073	1561	Hradec Králové Region	125
+Spojil	5004	1582	Pardubice Region	125
+Spomysl	5034	1436	Central Bohemia	125
+Sporice	5044	1339	Ústí nad Labem Region	125
+Spytihnev	4914	1750	Zlín	125
+Srbsko	4994	1414	Central Bohemia	125
+Srch	5008	1576	Pardubice Region	125
+Srnojedy	5004	1570	Pardubice Region	125
+Srubec	4895	1454	South Bohemian Region	125
+Sruby	5000	1617	Pardubice Region	125
+Stablovice	4988	1782	Moravian-Silesian Region	125
+Stachy	4910	1367	South Bohemian Region	125
+Stadlec	4938	1450	South Bohemian Region	125
+Stahlavy	4968	1350	Plzeň Region	125
+Stankov	4955	1307	Plzeň Region	125
+Stankovice	5035	1357	Ústí nad Labem Region	125
+Stara Cervena Voda	5033	1720	Olomouc Region	125
+Stara Hut	4978	1420	Central Bohemia	125
+Stara Paka	5051	1549	Hradec Králové Region	125
+Stara Rise	4918	1559	Vysocina	125
+Stara Ves	4996	1724	Moravian-Silesian Region	125
+Stara Ves	4938	1749	Olomouc Region	125
+Stara Ves nad Ondrejnici	4973	1819	Moravian-Silesian Region	125
+Starec	4920	1583	Vysocina	125
+Starechovice	4953	1705	Olomouc Region	125
+Stare Hamry	4947	1845	Moravian-Silesian Region	125
+Stare Hobzi	4901	1545	South Bohemian Region	125
+Stare Hradiste	5007	1578	Pardubice Region	125
+Stare Zdanice	5012	1572	Pardubice Region	125
+Stare Krecany	5095	1450	Ústí nad Labem Region	125
+Stare Mesto	5009	1442	Prague	125
+Stare Mesto	5016	1695	Olomouc Region	125
+Stare Mesto	5000	1743	Moravian-Silesian Region	125
+Stare Mesto	4979	1667	Pardubice Region	125
+Stare Mesto	4967	1836	Moravian-Silesian Region	125
+Stare Mesto	4908	1743	Zlín	125
+Stare Nechanice	5024	1562	Hradec Králové Region	125
+Stare Sedliste	4974	1269	Plzeň Region	125
+Stare Sedlo	5018	1272	Carlsbad Region	125
+Stare Strasnice	5008	1451	Prague	125
+Staric	4969	1827	Moravian-Silesian Region	125
+Starkov	5053	1616	Hradec Králové Region	125
+Starnov	4969	1727	Olomouc Region	125
+Starovice	4895	1671	South Moravian	125
+Starovicky	4891	1678	South Moravian	125
+Stary Bohumin	4992	1834	Moravian-Silesian Region	125
+Stary Hrozenkov	4897	1786	Zlín	125
+Stary Jicin	4958	1796	Moravian-Silesian Region	125
+Stary Kolin	5001	1529	Central Bohemia	125
+Stary Liskovec	4916	1656	South Moravian	125
+Stary Plzenec	4970	1347	Plzeň Region	125
+Stary Poddvorov	4887	1699	South Moravian	125
+Statenice	5014	1432	Central Bohemia	125
+Steborice	4994	1781	Moravian-Silesian Region	125
+Stechovice	4985	1441	Central Bohemia	125
+Stedra	5006	1311	Carlsbad Region	125
+Stehelceves	5017	1419	Central Bohemia	125
+Stezery	5022	1575	Hradec Králové Region	125
+Steken	4927	1401	South Bohemian Region	125
+Stenovice	4967	1340	Plzeň Region	125
+Stenovicky Borek	4965	1343	Plzeň Region	125
+Stepankovice	4996	1804	Moravian-Silesian Region	125
+Stepanov	5016	1692	Olomouc Region	125
+Stepanov	4968	1722	Olomouc Region	125
+Stepanovice	4900	1465	South Bohemian Region	125
+Stepanov nad Svratkou	4950	1634	Vysocina	125
+Sternberk	4973	1730	Olomouc Region	125
+Steti	5045	1437	Ústí nad Labem Region	125
+Stitary	4894	1584	South Moravian	125
+Stitina	4991	1801	Moravian-Silesian Region	125
+Stitna nad Vlari-Popov	4907	1798	Zlín	125
+Stity	4996	1677	Olomouc Region	125
+Stochov	5015	1396	Central Bohemia	125
+Stod	4964	1316	Plzeň Region	125
+Stodulky	5005	1432	Prague	125
+Stoky	4950	1559	Vysocina	125
+Stonarov	4928	1559	Vysocina	125
+Stonava	4982	1853	Moravian-Silesian Region	125
+Strachotice	4880	1617	South Moravian	125
+Strachotin	4891	1665	South Moravian	125
+Strahovice	5000	1809	Moravian-Silesian Region	125
+Straz	4967	1278	Plzeň Region	125
+Strazek	4944	1619	Vysocina	125
+Straz nad Nezarkou	4907	1491	South Bohemian Region	125
+Straz nad Nisou	5079	1503	Liberec Region	125
+Straz nad Ohri	5034	1305	Carlsbad Region	125
+Straznice	4890	1732	South Moravian	125
+Strazov	4930	1325	Plzeň Region	125
+Strazovice	4901	1705	South Moravian	125
+Straz pod Ralskem	5070	1480	Liberec Region	125
+Strakonice	4926	1390	South Bohemian Region	125
+Straky	5023	1496	Central Bohemia	125
+Stramberk	4959	1812	Moravian-Silesian Region	125
+Strancice	4995	1468	Central Bohemia	125
+Stranecka Zhor	4938	1593	Vysocina	125
+Strani	4890	1771	Zlín	125
+Strasice	4974	1376	Plzeň Region	125
+Straskov-Vodochody	5036	1425	Ústí nad Labem Region	125
+Stredokluky	5013	1423	Central Bohemia	125
+Strelice	4915	1650	South Moravian	125
+Strelna	4918	1810	Zlín	125
+Strelske Hostice	4930	1376	South Bohemian Region	125
+Stren	4969	1715	Olomouc Region	125
+Stresovice	5010	1438	Prague	125
+Stribrna Skalice	4990	1485	Central Bohemia	125
+Stribro	4976	1300	Plzeň Region	125
+Strizkov	5013	1449	Prague	125
+Strizovice	4914	1516	South Bohemian Region	125
+Strilky	4914	1722	Zlín	125
+Stritez	4968	1857	Moravian-Silesian Region	125
+Stritez nad Becvou	4946	1805	Zlín	125
+Stritez nad Ludinou	4961	1774	Olomouc Region	125
+Strmilov	4916	1520	South Bohemian Region	125
+Struharov	4977	1476	Central Bohemia	125
+Struzinec	5055	1536	Liberec Region	125
+Struzna	5018	1301	Carlsbad Region	125
+Struznice	5070	1445	Liberec Region	125
+Strunkovice nad Blanici	4908	1406	South Bohemian Region	125
+Strupcice	5047	1353	Ústí nad Labem Region	125
+Studena	4919	1529	South Bohemian Region	125
+Studenec	5055	1555	Liberec Region	125
+Studenec	4920	1606	Vysocina	125
+Studeneves	5022	1404	Central Bohemia	125
+Studenka	4972	1808	Moravian-Silesian Region	125
+Studlov	4916	1808	Zlín	125
+Studnice	5042	1609	Hradec Králové Region	125
+Studnice	4938	1688	South Moravian	125
+Sucha Loz	4897	1771	Zlín	125
+Suchdol	5014	1438	Prague	125
+Suchdol	4995	1517	Central Bohemia	125
+Suchdol	4955	1690	Olomouc Region	125
+Suchdol nad Luznici	4889	1488	South Bohemian Region	125
+Suchdol nad Odrou	4966	1793	Moravian-Silesian Region	125
+Suchohrdly	4887	1609	South Moravian	125
+Suchohrdly u Miroslavi	4894	1636	South Moravian	125
+Suchov	4891	1756	South Moravian	125
+Sudice	5003	1807	Moravian-Silesian Region	125
+Sudkov	4992	1695	Olomouc Region	125
+Sudomerice	4887	1726	South Moravian	125
+Sulejovice	5050	1404	Ústí nad Labem Region	125
+Sulice	4993	1456	Central Bohemia	125
+Sumice	4903	1772	Zlín	125
+Sumna	4892	1587	South Moravian	125
+Sumperk	4997	1697	Olomouc Region	125
+Sumvald	4983	1713	Olomouc Region	125
+Supikovice	5030	1726	Olomouc Region	125
+Susice	4923	1352	Plzeň Region	125
+Susice	4912	1745	Zlín	125
+Svabenice	4928	1712	South Moravian	125
+Svarov	5006	1415	Central Bohemia	125
+Svata Mari	4906	1383	South Bohemian Region	125
+Svatava	5019	1263	Carlsbad Region	125
+Svatoborice-Mistrin	4898	1709	South Moravian	125
+Svaty Jan	4964	1431	Central Bohemia	125
+Svaty Mikulas	4999	1535	Central Bohemia	125
+Svemyslice	5015	1465	Central Bohemia	125
+Svetec	5058	1381	Ústí nad Labem Region	125
+Svetice	4997	1467	Central Bohemia	125
+Svetla Hora	5005	1740	Moravian-Silesian Region	125
+Svetla nad Sazavou	4967	1540	Vysocina	125
+Svetla pod Jestedem	5071	1499	Liberec Region	125
+Sviadnov	4969	1833	Moravian-Silesian Region	125
+Svihov	4948	1328	Plzeň Region	125
+Svinarov	5018	1405	Central Bohemia	125
+Svitavka	4950	1660	South Moravian	125
+Svitavy	4976	1647	Pardubice Region	125
+Svoboda nad Upou	5063	1582	Hradec Králové Region	125
+Svobodne Hermanice	4995	1767	Moravian-Silesian Region	125
+Svojsice	5000	1504	Central Bohemia	125
+Svor	5079	1460	Liberec Region	125
+Svratka	4971	1603	Vysocina	125
+Svratouch	4972	1603	Pardubice Region	125
+Syrovice	4908	1655	South Moravian	125
+Tabor	4941	1466	South Bohemian Region	125
+Tachlovice	5001	1424	Central Bohemia	125
+Tachov	4980	1263	Plzeň Region	125
+Tanvald	5074	1531	Liberec Region	125
+Tasov	4929	1609	Vysocina	125
+Tasov	4891	1743	South Moravian	125
+Tasovice	4884	1616	South Moravian	125
+Tatce	5009	1498	Central Bohemia	125
+Tatenice	4987	1670	Pardubice Region	125
+Tatobity	5057	1527	Liberec Region	125
+Tavikovice	4903	1610	South Moravian	125
+Techonin	5006	1662	Pardubice Region	125
+Tecovice	4922	1759	Zlín	125
+Telc	4918	1545	Vysocina	125
+Telnice	5073	1396	Ústí nad Labem Region	125
+Telnice	4910	1672	South Moravian	125
+Temelin	4919	1435	South Bohemian Region	125
+Temice	4900	1726	South Moravian	125
+Tepla	4998	1286	Carlsbad Region	125
+Teplice	5064	1382	Ústí nad Labem Region	125
+Teplice nad Metuji	5059	1617	Hradec Králové Region	125
+Terezin	5051	1415	Ústí nad Labem Region	125
+Terlicko	4975	1849	Moravian-Silesian Region	125
+Tesany	4904	1677	South Moravian	125
+Tesetice	4959	1713	Olomouc Region	125
+Teskovice	4981	1802	Moravian-Silesian Region	125
+Tetcice	4917	1641	South Moravian	125
+Tetin	4995	1410	Central Bohemia	125
+Ticha	4957	1822	Moravian-Silesian Region	125
+Tisa	5078	1403	Ústí nad Labem Region	125
+Tisek	4979	1801	Moravian-Silesian Region	125
+Tisice	5027	1455	Central Bohemia	125
+Tisnov	4935	1642	South Moravian	125
+Tistin	4931	1717	Olomouc Region	125
+Tlucna	4972	1324	Plzeň Region	125
+Tlumacov	4925	1750	Zlín	125
+Tlustice	4985	1389	Central Bohemia	125
+Tman	4991	1403	Central Bohemia	125
+Tocna	4997	1443	Prague	125
+Tochovice	4960	1399	Central Bohemia	125
+Topolna	4912	1754	Zlín	125
+Touzim	5006	1299	Carlsbad Region	125
+Tovacov	4943	1729	Olomouc Region	125
+Tover	4964	1732	Olomouc Region	125
+Trhanov	4942	1285	Plzeň Region	125
+Tranovice	4971	1853	Moravian-Silesian Region	125
+Traplice	4913	1744	Zlín	125
+Travcice	5050	1419	Ústí nad Labem Region	125
+Trebarov	4983	1670	Pardubice Region	125
+Trebechovice pod Orebem	5020	1599	Hradec Králové Region	125
+Trebenice	5048	1399	Ústí nad Labem Region	125
+Trebestovice	5012	1496	Central Bohemia	125
+Trebic	4921	1588	Vysocina	125
+Trebichovice	5019	1408	Central Bohemia	125
+Trebivlice	5046	1390	Ústí nad Labem Region	125
+Trebon	4900	1477	South Bohemian Region	125
+Trebotov	4997	1429	Central Bohemia	125
+Trebovice	4986	1650	Pardubice Region	125
+Tremesna	5021	1757	Moravian-Silesian Region	125
+Tremosna	4982	1339	Plzeň Region	125
+Tremosnice	4987	1558	Pardubice Region	125
+Trest	4929	1548	Vysocina	125
+Tri Dvory	5003	1526	Central Bohemia	125
+Trinec	4968	1867	Moravian-Silesian Region	125
+Tri Sekery	4994	1262	Carlsbad Region	125
+Trmice	5064	1399	Ústí nad Labem Region	125
+Trnava	4930	1784	Zlín	125
+Trnava	4925	1593	Vysocina	125
+Trnavka	4968	1818	Moravian-Silesian Region	125
+Trnov	5024	1616	Hradec Králové Region	125
+Trnova	4986	1332	Plzeň Region	125
+Troja	5012	1442	Prague	125
+Trojanovice	4952	1824	Moravian-Silesian Region	125
+Troskotovice	4892	1644	South Moravian	125
+Troubelice	4982	1708	Olomouc Region	125
+Troubky	4943	1735	Olomouc Region	125
+Troubsko	4917	1651	South Moravian	125
+Trhova Kamenice	4979	1582	Pardubice Region	125
+Trhove Sviny	4884	1464	South Bohemian Region	125
+Trhovy Stepanov	4971	1501	Central Bohemia	125
+Trsice	4954	1742	Olomouc Region	125
+Trstenice	4899	1620	South Moravian	125
+Trutnov	5056	1591	Hradec Králové Region	125
+Tucapy	4929	1480	South Bohemian Region	125
+Tuchlovice	5014	1399	Central Bohemia	125
+Tuchomerice	5014	1428	Central Bohemia	125
+Tuchorice	5028	1366	Ústí nad Labem Region	125
+Tuhan	5030	1452	Central Bohemia	125
+Tuklaty	5008	1477	Central Bohemia	125
+Tunechody	4998	1584	Pardubice Region	125
+Tupadly	4987	1540	Central Bohemia	125
+Tupesy	4908	1737	Zlín	125
+Turany	4915	1667	South Moravian	125
+Turnov	5058	1515	Liberec Region	125
+Tursko	5019	1432	Central Bohemia	125
+Tvarozna	4919	1677	South Moravian	125
+Tvarozna Lhota	4888	1736	South Moravian	125
+Tvrdonice	4876	1699	South Moravian	125
+Tymakov	4972	1351	Plzeň Region	125
+Tyn nad Becvou	4952	1762	Olomouc Region	125
+Tyn nad Vltavou	4922	1442	South Bohemian Region	125
+Tynec	4878	1701	South Moravian	125
+Tynec nad Labem	5004	1536	Central Bohemia	125
+Tynec nad Sazavou	4983	1459	Central Bohemia	125
+Tyniste nad Orlici	5015	1608	Hradec Králové Region	125
+Udlice	5044	1346	Ústí nad Labem Region	125
+Uhelna Pribram	4977	1559	Vysocina	125
+Uhercice	4897	1665	South Moravian	125
+Uherske Hradiste	4907	1746	Zlín	125
+Uhersky Brod	4903	1765	Zlín	125
+Uhersky Ostroh	4899	1739	Zlín	125
+Uhlirske Janovice	4988	1506	Central Bohemia	125
+Uholicky	5016	1434	Central Bohemia	125
+Uhonice	5004	1419	Central Bohemia	125
+Uhrice	4905	1695	South Moravian	125
+Uhricice	4937	1729	Olomouc Region	125
+Uhrineves	5003	1460	Prague	125
+Ujezd	4983	1384	Central Bohemia	125
+Ujezd	4976	1718	Olomouc Region	125
+Ujezd	4917	1791	Zlín	125
+Ujezdecek	5065	1379	Ústí nad Labem Region	125
+Ujezd nad Lesy	5008	1466	Prague	125
+Ujezd u Brna	4910	1676	South Moravian	125
+Uzice	5025	1438	Central Bohemia	125
+Uzice	4987	1497	Central Bohemia	125
+Unanov	4890	1606	South Moravian	125
+Unesov	4988	1315	Plzeň Region	125
+Unetice	5015	1435	Central Bohemia	125
+Unhost	5009	1413	Central Bohemia	125
+Unicov	4977	1712	Olomouc Region	125
+Unkovice	4902	1660	South Moravian	125
+Upice	5051	1602	Hradec Králové Region	125
+Urcice	4943	1707	Olomouc Region	125
+Usobi	4951	1550	Vysocina	125
+Usov	4980	1701	Olomouc Region	125
+Ustek	5058	1434	Ústí nad Labem Region	125
+Usti	4952	1777	Olomouc Region	125
+Usti	4931	1800	Zlín	125
+Usti nad Labem	5066	1403	Ústí nad Labem Region	125
+Usti nad Orlici	4997	1639	Pardubice Region	125
+Utechov	4929	1663	South Moravian	125
+Utusice	4968	1338	Plzeň Region	125
+Utvina	5007	1295	Carlsbad Region	125
+Uvalno	5005	1774	Moravian-Silesian Region	125
+Uvaly	5007	1473	Central Bohemia	125
+Vacenovice	4895	1717	South Moravian	125
+Vaclavovice	4976	1837	Moravian-Silesian Region	125
+Vacov	4914	1373	South Bohemian Region	125
+Vazany nad Litavou	4913	1686	South Moravian	125
+Valasska Bystrice	4942	1811	Zlín	125
+Valasska Polanka	4926	1800	Zlín	125
+Valasske Klobouky	4914	1801	Zlín	125
+Valasske Mezirici	4947	1797	Zlín	125
+Valdice	5058	1541	Liberec Region	125
+Valdice	5046	1538	Hradec Králové Region	125
+Valec	4914	1604	Vysocina	125
+Valtice	4874	1675	South Moravian	125
+Vamberk	5012	1629	Hradec Králové Region	125
+Vanovice	4957	1667	South Moravian	125
+Vapenna	5028	1710	Olomouc Region	125
+Varnsdorf	5091	1462	Ústí nad Labem Region	125
+Vavrinec	4940	1672	South Moravian	125
+Vcelakov	4982	1588	Pardubice Region	125
+Vcelna	4892	1445	South Bohemian Region	125
+Vecov	4962	1617	Vysocina	125
+Vedomice	5043	1425	Ústí nad Labem Region	125
+Vedrovice	4902	1638	South Moravian	125
+Vez	4956	1546	Vysocina	125
+Vejprnice	4973	1328	Plzeň Region	125
+Vejprty	5049	1303	Ústí nad Labem Region	125
+Velatice	4920	1675	South Moravian	125
+Velehrad	4911	1739	Zlín	125
+Velemin	5054	1398	Ústí nad Labem Region	125
+Velen	5017	1455	Central Bohemia	125
+Velesin	4883	1446	South Bohemian Region	125
+Veleslavin	5009	1436	Prague	125
+Velesovice	4918	1685	South Moravian	125
+Veletiny	4904	1756	Zlín	125
+Velhartice	4927	1339	Plzeň Region	125
+Velichov	5028	1301	Carlsbad Region	125
+Velichovky	5036	1584	Hradec Králové Region	125
+Velim	5006	1511	Central Bohemia	125
+Velka Bites	4929	1623	Vysocina	125
+Velka Bystrice	4959	1737	Olomouc Region	125
+Velka Chuchle	5001	1439	Prague	125
+Velka Dobra	5011	1407	Central Bohemia	125
+Velka Hlegsebe	4996	1267	Carlsbad Region	125
+Velka Jesenice	5036	1604	Hradec Králové Region	125
+Velka Kras	5036	1715	Olomouc Region	125
+Velka Losenice	4958	1584	Vysocina	125
+Velka nad Velickou	4888	1752	South Moravian	125
+Velka Polom	4986	1809	Moravian-Silesian Region	125
+Velke Albrechtice	4975	1804	Moravian-Silesian Region	125
+Velke Bilovice	4885	1689	South Moravian	125
+Velke Brezno	5066	1414	Ústí nad Labem Region	125
+Velke Chvojno	5073	1404	Ústí nad Labem Region	125
+Velke Hamry	5071	1532	Liberec Region	125
+Velke Heraltice	4997	1773	Moravian-Silesian Region	125
+Velke Hostice	4994	1797	Moravian-Silesian Region	125
+Velke Karlovice	4936	1828	Zlín	125
+Velke Kunetice	5032	1726	Olomouc Region	125
+Velke Losiny	5003	1704	Olomouc Region	125
+Velke Mezirici	4936	1601	Vysocina	125
+Velke Nemcice	4899	1667	South Moravian	125
+Velke Opatovice	4961	1668	South Moravian	125
+Velke Pavlovice	4890	1682	South Moravian	125
+Velke Popovice	4992	1464	Central Bohemia	125
+Velke Porici	5046	1619	Hradec Králové Region	125
+Velke Prilepy	5016	1431	Central Bohemia	125
+Velke Pritocno	5012	1413	Central Bohemia	125
+Velke Svatonovice	5053	1603	Hradec Králové Region	125
+Velky Beranov	4941	1567	Vysocina	125
+Velky Bor	4936	1370	Plzeň Region	125
+Velky Borek	5035	1452	Central Bohemia	125
+Velky Orechov	4911	1767	Zlín	125
+Velky Osek	5010	1519	Central Bohemia	125
+Velky Senov	5099	1437	Ústí nad Labem Region	125
+Velky Tynec	4955	1733	Olomouc Region	125
+Velky Ujezd	4958	1748	Olomouc Region	125
+Veltruby	5007	1518	Central Bohemia	125
+Veltrusy	5027	1433	Central Bohemia	125
+Velvary	5028	1424	Central Bohemia	125
+Vemyslice	4902	1626	South Moravian	125
+Vendoli	4974	1641	Pardubice Region	125
+Vendryne	4967	1871	Moravian-Silesian Region	125
+Vermerovice	5001	1656	Pardubice Region	125
+Vernerice	5066	1430	Ústí nad Labem Region	125
+Verovany	4946	1729	Olomouc Region	125
+Verovice	4954	1811	Moravian-Silesian Region	125
+Vesela	4924	1778	Zlín	125
+Veselicko	4953	1750	Olomouc Region	125
+Veseli nad Luznici	4918	1470	South Bohemian Region	125
+Veseli nad Moravou	4895	1738	South Moravian	125
+Vesin	4962	1382	Central Bohemia	125
+Vestec	4998	1450	Central Bohemia	125
+Veterov	4903	1706	South Moravian	125
+Vetrkovice	4978	1782	Moravian-Silesian Region	125
+Vetrni	4877	1429	South Bohemian Region	125
+Vetrny Jenikov	4948	1548	Vysocina	125
+Veverska Bityska	4928	1644	South Moravian	125
+Veverske Kninice	4924	1640	South Moravian	125
+Vicemerice	4934	1717	Olomouc Region	125
+Vicov	4949	1696	Olomouc Region	125
+Vichova nad Jizerou	5063	1549	Liberec Region	125
+Vidce	4944	1809	Zlín	125
+Vidnava	5037	1719	Olomouc Region	125
+Vidov	4893	1449	South Bohemian Region	125
+Vigantice	4944	1818	Zlín	125
+Vizovice	4922	1785	Zlín	125
+Vikyrovice	4998	1701	Olomouc Region	125
+Vilemov	5099	1434	Ústí nad Labem Region	125
+Vilemov	5030	1331	Ústí nad Labem Region	125
+Vilemov	4982	1554	Vysocina	125
+Vilemov	4954	1538	Vysocina	125
+Vimperk	4906	1378	South Bohemian Region	125
+Vinarice	5018	1409	Central Bohemia	125
+Vinicne Sumice	4921	1683	South Moravian	125
+Vinohrady	4921	1666	South Moravian	125
+Vintirov	5023	1272	Carlsbad Region	125
+Vir	4956	1632	Vysocina	125
+Visnova	5097	1502	Liberec Region	125
+Visnova	4971	1415	Central Bohemia	125
+Visnove	4898	1615	South Moravian	125
+Vitezna	5049	1580	Hradec Králové Region	125
+Vitice	5003	1491	Central Bohemia	125
+Vitkov	4977	1775	Moravian-Silesian Region	125
+Vlachovice	4912	1794	Zlín	125
+Vlachovo Brezi	4908	1396	South Bohemian Region	125
+Vladislav	4921	1599	Vysocina	125
+Vlasatice	4893	1648	South Moravian	125
+Vlasim	4971	1490	Central Bohemia	125
+Vlastejovice	4973	1517	Central Bohemia	125
+Vlcnov	4958	1795	Moravian-Silesian Region	125
+Vlcnov	4901	1758	Zlín	125
+Vlkanec	4981	1540	Central Bohemia	125
+Vlkos	4940	1742	Olomouc Region	125
+Vlkos	4899	1716	South Moravian	125
+Vnorovy	4893	1735	South Moravian	125
+Vochov	4976	1328	Plzeň Region	125
+Voderady	5021	1615	Hradec Králové Region	125
+Voderady	4948	1656	South Moravian	125
+Vodnany	4915	1418	South Bohemian Region	125
+Vodochody	5021	1440	Central Bohemia	125
+Vojkovice	5030	1438	Central Bohemia	125
+Vojkovice	5030	1302	Carlsbad Region	125
+Vojkovice	4968	1847	Moravian-Silesian Region	125
+Vojkovice	4905	1661	South Moravian	125
+Vojnuv Mestec	4968	1588	Vysocina	125
+Vokovice	5010	1434	Prague	125
+Volary	4891	1389	South Bohemian Region	125
+Volduchy	4978	1362	Plzeň Region	125
+Volenice	4925	1375	South Bohemian Region	125
+Volfartice	5073	1445	Liberec Region	125
+Volfirov	4911	1537	South Bohemian Region	125
+Volyne	4917	1389	South Bohemian Region	125
+Vonoklasy	4995	1428	Central Bohemia	125
+Votice	4964	1464	Central Bohemia	125
+Vraclav	4997	1609	Pardubice Region	125
+Vracov	4898	1721	South Moravian	125
+Vrahovice	4949	1715	Olomouc Region	125
+Vraz	4998	1413	Central Bohemia	125
+Vrazne	4963	1787	Moravian-Silesian Region	125
+Vranany	5032	1436	Central Bohemia	125
+Vrane nad Vltavou	4994	1438	Central Bohemia	125
+Vranov	4931	1661	South Moravian	125
+Vranovice	4897	1661	South Moravian	125
+Vranovice-Kelcice	4940	1711	Olomouc Region	125
+Vranov nad Dyji	4889	1581	South Moravian	125
+Vrany	5033	1402	Central Bohemia	125
+Vratimov	4977	1831	Moravian-Silesian Region	125
+Vrhavec	4935	1330	Plzeň Region	125
+Vrbatky	4951	1720	Olomouc Region	125
+Vrbice	4988	1832	Moravian-Silesian Region	125
+Vrbice	4892	1690	South Moravian	125
+Vrbno pod Pradedem	5012	1738	Moravian-Silesian Region	125
+Vrbovec	4880	1610	South Moravian	125
+Vrchlabi	5063	1561	Hradec Králové Region	125
+Vrchoslav	5068	1385	Ústí nad Labem Region	125
+Vrchoslavice	4933	1722	Olomouc Region	125
+Vrchotovy Janovice	4967	1458	Central Bohemia	125
+Vrdy	4992	1547	Central Bohemia	125
+Vresina	4995	1819	Moravian-Silesian Region	125
+Vresina	4982	1813	Moravian-Silesian Region	125
+Vresova	5026	1270	Carlsbad Region	125
+Vresovice	4940	1714	Olomouc Region	125
+Vresovice	4906	1722	South Moravian	125
+Vroutek	5018	1338	Ústí nad Labem Region	125
+Vrsovice	5007	1446	Prague	125
+Vsechlapy	5022	1503	Central Bohemia	125
+Vsechovice	4946	1776	Olomouc Region	125
+Vsejany	5025	1495	Central Bohemia	125
+Vselibice	5065	1495	Liberec Region	125
+Vsemina	4928	1788	Zlín	125
+Vsemyslice	4922	1436	South Bohemian Region	125
+Vsenory	4993	1430	Central Bohemia	125
+Vseruby	4984	1323	Plzeň Region	125
+Vseruby	4934	1298	Plzeň Region	125
+Vsestary	5026	1576	Hradec Králové Region	125
+Vsetaty	5028	1459	Central Bohemia	125
+Vsetin	4934	1800	Zlín	125
+Vycapy	4914	1588	Vysocina	125
+Vyprachtice	4999	1666	Pardubice Region	125
+Vysehorovice	5012	1477	Central Bohemia	125
+Vysehrad	5007	1442	Prague	125
+Vyssi Brod	4862	1431	South Bohemian Region	125
+Vyskov	4928	1700	South Moravian	125
+Vyskytna	4943	1537	Vysocina	125
+Vyskytna nad Jihlavou	4942	1551	Vysocina	125
+Vysni Lhoty	4964	1846	Moravian-Silesian Region	125
+Vysocany	5011	1452	Prague	125
+Vysocany	4943	1681	South Moravian	125
+Vysoka	5041	1454	Central Bohemia	125
+Vysoka nad Labem	5015	1582	Hradec Králové Region	125
+Vysoka Pec	5052	1347	Ústí nad Labem Region	125
+Vysoke Myto	4995	1616	Pardubice Region	125
+Vysoke nad Jizerou	5069	1540	Liberec Region	125
+Vysoke Pole	4918	1794	Zlín	125
+Vysoke Popovice	4918	1628	South Moravian	125
+Vysoke Veseli	5033	1544	Hradec Králové Region	125
+Vysoky Chlumec	4962	1439	Central Bohemia	125
+Vysoky Ujezd	4999	1421	Central Bohemia	125
+Vysovice	4942	1714	Olomouc Region	125

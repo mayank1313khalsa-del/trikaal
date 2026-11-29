@@ -1,0 +1,2927 @@
+Ethiopia	Waal	689	4622	Somali	143
+Ethiopia	Fadhigaradle	618	4530	Somali	143
+Ethiopia	Ziway	793	3872	Oromiya	143
+Ethiopia	Yirga Ch'efe	617	3820	South Ethiopia Regional State	143
+Ethiopia	Yirga 'Alem	675	3842	Sidama Region	143
+Ethiopia	Yabelo	488	3808	Oromiya	143
+Ethiopia	Wik'ro	1380	3960	Tigray	143
+Ethiopia	Werota	1192	3770	Amhara	143
+Ethiopia	Were Ilu	1059	3944	Amhara	143
+Ethiopia	Warder	697	4534	Somali	143
+Ethiopia	Wenji	845	3928	Oromiya	143
+Ethiopia	Wendo	660	3842	Sidama Region	143
+Ethiopia	Wenago	632	3827	South Ethiopia Regional State	143
+Ethiopia	Welk'it'e	828	3778	Central Ethiopia Regional State	143
+Ethiopia	Welench'iti	867	3943	Oromiya	143
+Ethiopia	Weldiya	1183	3959	Amhara	143
+Ethiopia	Waka	707	3717	South West Ethiopia Peoples' Region	143
+Ethiopia	Turmi	497	3648	South Ethiopia Regional State	143
+Ethiopia	Tulu Bolo	867	3822	Oromiya	143
+Ethiopia	T'is Isat	1148	3758	Amhara	143
+Ethiopia	Tilili	1085	3702	Amhara	143
+Ethiopia	Tikil Dingay	1298	3704	Amhara	143
+Ethiopia	Tepi	720	3545	South West Ethiopia Peoples' Region	143
+Ethiopia	Tarch'a Sodo	715	3717	South West Ethiopia Peoples' Region	143
+Ethiopia	Suntu	810	3695	Oromiya	143
+Ethiopia	Sire	832	3948	Oromiya	143
+Ethiopia	Shone	713	3795	Central Ethiopia Regional State	143
+Ethiopia	Sheraro	1440	3793	Tigray	143
+Ethiopia	Sheno	933	3929	Oromiya	143
+Ethiopia	Shashamane	720	3860	Oromiya	143
+Ethiopia	Shambu	957	3710	Oromiya	143
+Ethiopia	Shakiso	576	3891	Oromiya	143
+Ethiopia	Sendafa	915	3902	Oromiya	143
+Ethiopia	Sek'ot'a	1263	3903	Amhara	143
+Ethiopia	Sebeta	892	3862	Oromiya	143
+Ethiopia	Sagure	775	3915	Oromiya	143
+Ethiopia	Robit	1202	3963	Amhara	143
+Ethiopia	Robit	999	3990	Amhara	143
+Ethiopia	Bale Robe	712	4000	Oromiya	143
+Ethiopia	Nek'emte	908	3655	Oromiya	143
+Ethiopia	Nejo	950	3550	Oromiya	143
+Ethiopia	Negele	532	3958	Oromiya	143
+Ethiopia	Nefas Mewch'a	1173	3847	Amhara	143
+Ethiopia	Nazret	855	3927	Oromiya	143
+Ethiopia	Mot'a	1108	3787	Amhara	143
+Ethiopia	Mojo	859	3912	Oromiya	143
+Ethiopia	Mizan Teferi	700	3559	South West Ethiopia Peoples' Region	143
+Ethiopia	Mile	1142	4076	Āfar	143
+Ethiopia	Mi'eso	923	4076	Oromiya	143
+Ethiopia	Metu	830	3558	Oromiya	143
+Ethiopia	Metemma	1295	3616	Amhara	143
+Ethiopia	Metahara	890	3992	Oromiya	143
+Ethiopia	Mertule Maryam	1083	3827	Amhara	143
+Ethiopia	Mersa	1167	3965	Amhara	143
+Ethiopia	Mer'awi	1142	3717	Amhara	143
+Ethiopia	Mendi	980	3510	Oromiya	143
+Ethiopia	Mena	642	3985	Oromiya	143
+Ethiopia	Mek'i	815	3882	Oromiya	143
+Ethiopia	Mek'ele	1350	3948	Tigray	143
+Ethiopia	Mehal Meda	1031	3966	Amhara	143
+Ethiopia	Mega	405	3830	Oromiya	143
+Ethiopia	Maych'ew	1279	3954	Tigray	143
+Ethiopia	Mambuk	1128	3622	Bīnshangul Gumuz	143
+Ethiopia	Maksenyit	1238	3755	Amhara	143
+Ethiopia	Lumame	1025	3793	Amhara	143
+Ethiopia	Logiya	1173	4098	Āfar	143
+Ethiopia	Lobuni	483	3610	South Ethiopia Regional State	143
+Ethiopia	Leku	687	3844	Sidama Region	143
+Ethiopia	Lalibela	1203	3905	Amhara	143
+Ethiopia	Kuyera	730	3865	Oromiya	143
+Ethiopia	Korem	1251	3952	Tigray	143
+Ethiopia	Konso	525	3748	South Ethiopia Regional State	143
+Ethiopia	K'olito	732	3808	Central Ethiopia Regional State	143
+Ethiopia	K'ola Diba	1242	3733	Amhara	143
+Ethiopia	Kofele	707	3878	Oromiya	143
+Ethiopia	Kibre Mengist	588	3898	Oromiya	143
+Ethiopia	Kemise	1072	3987	Amhara	143
+Ethiopia	Kombolcha	1108	3974	Amhara	143
+Ethiopia	Kele	608	3803	Oromiya	143
+Ethiopia	Kebri Dahar	674	4428	Somali	143
+Ethiopia	Kara K'ore	1042	3994	Amhara	143
+Ethiopia	Kachisi	960	3783	Oromiya	143
+Ethiopia	Jinka	565	3665	South Ethiopia Regional State	143
+Ethiopia	Jimma	767	3683	Oromiya	143
+Ethiopia	Jijiga	935	4280	Somali	143
+Ethiopia	Iteya	813	3923	Oromiya	143
+Ethiopia	Intich'o	1428	3915	Tigray	143
+Ethiopia	Inseno	807	3847	Central Ethiopia Regional State	143
+Ethiopia	Injibara	1100	3692	Amhara	143
+Ethiopia	Inda Silase	1410	3828	Tigray	143
+Ethiopia	Indabaguna	1395	3818	Tigray	143
+Ethiopia	Ijaji	900	3732	Oromiya	143
+Ethiopia	Idaga Hamus	1419	3956	Tigray	143
+Ethiopia	Ibnat	1213	3805	Amhara	143
+Ethiopia	Huruta	815	3935	Oromiya	143
+Ethiopia	Hosa'ina	755	3785	Central Ethiopia Regional State	143
+Ethiopia	Hirna	922	4110	Oromiya	143
+Ethiopia	Hayk'	1130	3968	Amhara	143
+Ethiopia	Hartishek	916	4335	Somali	143
+Ethiopia	Harar	931	4212	Harari	143
+Ethiopia	Harbu	1092	3979	Amhara	143
+Ethiopia	Hagere Selam	648	3852	Sidama Region	143
+Ethiopia	Hagere Hiywet	898	3785	Oromiya	143
+Ethiopia	Hadero	720	3767	Central Ethiopia Regional State	143
+Ethiopia	El Bahay	635	4548	Somali	143
+Ethiopia	Gurbete	1136	3695	Amhara	143
+Ethiopia	Komtikas	696	3556	South West Ethiopia Peoples' Region	143
+Ethiopia	Gore	815	3553	Oromiya	143
+Ethiopia	Gonder	1260	3747	Amhara	143
+Ethiopia	Gode	595	4355	Somali	143
+Ethiopia	Gobesa	762	3950	Oromiya	143
+Ethiopia	Goba	702	3998	Oromiya	143
+Ethiopia	Waliso	853	3797	Oromiya	143
+Ethiopia	Ghinnir	714	4071	Oromiya	143
+Ethiopia	Ginch'i	903	3815	Oromiya	143
+Ethiopia	Gimja Bet Maryam	1085	3688	Amhara	143
+Ethiopia	Gimbicho	745	3763	Central Ethiopia Regional State	143
+Ethiopia	Gimbi	917	3583	Oromiya	143
+Ethiopia	Raqo	642	4585	Somali	143
+Ethiopia	Gidole	565	3737	South Ethiopia Regional State	143
+Ethiopia	Gawane	1017	4065	Āfar	143
+Ethiopia	Gasuba	672	3757	South Ethiopia Regional State	143
+Ethiopia	Genet	907	3850	Oromiya	143
+Ethiopia	Gelemso	882	4052	Oromiya	143
+Ethiopia	Gedo	902	3745	Oromiya	143
+Ethiopia	Gedeb	957	4318	Somali	143
+Ethiopia	Gebre Guracha	980	3840	Oromiya	143
+Ethiopia	Gambela	825	3458	Gambela	143
+Ethiopia	Funyan Bira	940	4232	Oromiya	143
+Ethiopia	Finote Selam	1070	3727	Amhara	143
+Ethiopia	Filakit	1167	3880	Amhara	143
+Ethiopia	Fiche	980	3873	Oromiya	143
+Ethiopia	Felege Neway	630	3688	South Ethiopia Regional State	143
+Ethiopia	Felana	946	4218	Oromiya	143
+Ethiopia	Golwayn	651	4583	Somali	143
+Ethiopia	Durame	723	3788	Central Ethiopia Regional State	143
+Ethiopia	Dubti	1173	4108	Āfar	143
+Ethiopia	Dolo	1350	3964	Tigray	143
+Ethiopia	Dodola	698	3918	Oromiya	143
+Ethiopia	Dire Dawa	959	4187	Dire Dawa	143
+Ethiopia	Dila	642	3832	South Ethiopia Regional State	143
+Ethiopia	Dibate	1065	3622	Bīnshangul Gumuz	143
+Ethiopia	Dewele	1103	4263	Somali	143
+Ethiopia	Dessie	1113	3963	Amhara	143
+Ethiopia	Dera	840	3885	Oromiya	143
+Ethiopia	Dembi Dolo	853	3480	Oromiya	143
+Ethiopia	Dembech'a	1055	3748	Amhara	143
+Ethiopia	Dejen	1017	3813	Amhara	143
+Ethiopia	Degeh Bur	822	4356	Somali	143
+Ethiopia	Deder	931	4144	Oromiya	143
+Ethiopia	Bishoftu	875	3898	Oromiya	143
+Ethiopia	Debre Werk'	1067	3817	Amhara	143
+Ethiopia	Debre Tabor	1185	3802	Amhara	143
+Ethiopia	Debre Sina	985	3976	Amhara	143
+Ethiopia	Debre Mark'os	1035	3773	Amhara	143
+Ethiopia	Debre Birhan	968	3953	Amhara	143
+Ethiopia	Debark'	1316	3790	Amhara	143
+Ethiopia	Daye	988	3827	Oromiya	143
+Ethiopia	Dangila	1127	3683	Amhara	143
+Ethiopia	Dabat	1298	3776	Amhara	143
+Ethiopia	Ciro	783	3823	Central Ethiopia Regional State	143
+Ethiopia	Chinahsen	951	4261	Somali	143
+Ethiopia	Ch'iko	658	3833	Sidama Region	143
+Ethiopia	Sifra	1160	4002	Āfar	143
+Ethiopia	Ch'ench'a	625	3757	South Ethiopia Regional State	143
+Ethiopia	Chelenko	940	4156	Oromiya	143
+Ethiopia	Butajira	812	3837	Central Ethiopia Regional State	143
+Ethiopia	Bure	1070	3707	Amhara	143
+Ethiopia	Bonga	729	3624	South West Ethiopia Peoples' Region	143
+Ethiopia	Boditi	697	3787	South Ethiopia Regional State	143
+Ethiopia	Bichena	1045	3820	Amhara	143
+Ethiopia	Bale Hawassa	692	3753	South Ethiopia Regional State	143
+Ethiopia	Bek'oji	753	3925	Oromiya	143
+Ethiopia	Bedesa	683	3808	South Ethiopia Regional State	143
+Ethiopia	Bedesa	890	4078	Oromiya	143
+Ethiopia	Bedele	846	3635	Oromiya	143
+Ethiopia	Bati	1119	4002	Amhara	143
+Ethiopia	Bambesi	975	3473	Bīnshangul Gumuz	143
+Ethiopia	Bako	578	3657	South Ethiopia Regional State	143
+Ethiopia	Bahir Dar	1159	3739	Amhara	143
+Ethiopia	Babile	923	4233	Oromiya	143
+Ethiopia	Aykel	1255	3707	Amhara	143
+Ethiopia	Ayana	988	3662	Oromiya	143
+Ethiopia	Awash	899	4017	Āfar	143
+Ethiopia	Awasa	706	3848	Sidama Region	143
+Ethiopia	At'aye	1035	3994	Amhara	143
+Ethiopia	Asosa	1007	3453	Bīnshangul Gumuz	143
+Ethiopia	Asela	795	3913	Oromiya	143
+Ethiopia	Asbe Teferi	909	4087	Oromiya	143
+Ethiopia	Asaita	1157	4144	Āfar	143
+Ethiopia	Asasa	710	3920	Oromiya	143
+Ethiopia	Arerti	1395	4067	Āfar	143
+Ethiopia	Areka	707	3770	South Ethiopia Regional State	143
+Ethiopia	Arba Minch	603	3755	South Ethiopia Regional State	143
+Ethiopia	Arabi	996	4249	Somali	143
+Ethiopia	Ara Ali	597	4103	Oromiya	143
+Ethiopia	Amba Giorgis	1277	3762	Amhara	143
+Ethiopia	'Alem T'ena	830	3895	Oromiya	143
+Ethiopia	'Alem Ketema	1008	3903	Amhara	143
+Ethiopia	'Alemaya	939	4201	Oromiya	143
+Ethiopia	Alamata	1242	3956	Tigray	143
+Ethiopia	Aksum	1412	3872	Tigray	143
+Ethiopia	Hagere Maryam	563	3824	Oromiya	143
+Ethiopia	Agaro	785	3665	Oromiya	143
+Ethiopia	Adwa	1416	3890	Tigray	143
+Ethiopia	Adis Zemen	1212	3778	Amhara	143
+Ethiopia	Adis K'idame	1108	3688	Amhara	143
+Ethiopia	Adis 'Alem	903	3840	Oromiya	143
+Ethiopia	Addis Ababa	902	3875	Addis Ababa	143
+Ethiopia	Adigrat	1428	3946	Tigray	143
+Ethiopia	Adet	1127	3748	Amhara	143
+Ethiopia	Abomsa	998	3998	Amhara	143
+Ethiopia	Abiy Adi	1356	3897	Tigray	143
+Ethiopia	Abderafi	1373	3645	Amhara	143
+Ethiopia	Abala	1423	3700	Tigray	143
+Ethiopia	Qorof	658	4643	Somali	143
+Ethiopia	Kahandhale	575	4565	Somali	144
+Ethiopia	Lasoano	626	4539	Somali	143
+Ethiopia	Neefkuceliye	655	4539	Somali	143
+Ethiopia	Yamarugley	681	4608	Somali	143
+Ethiopia	Shaguby	1369	3989	Tigray	143
+Ethiopia	Duuban	668	4607	Somali	143
+Ethiopia	Samara	1179	4101	Āfar	143
+Ethiopia	Sodo	686	3776	South Ethiopia Regional State	143
+Ethiopia	Kobo	1003	3985	Amhara	143
+Ethiopia	Arsi Negele	735	3867	Oromiya	143
+Ethiopia	Digih Habar Es	644	4598	Somali	143
+Ethiopia	Chagni	1096	3650		143
+Ethiopia	Shendi	1064	3695		143
+Ethiopia	Burayu	904	3866	Oromiya	143
+Ethiopia	Guder	897	3776	Oromiya	143
+Ethiopia	May Cadera	1407	3657	Tigray	143
+Ethiopia	Mehoni	1280	3964	Āfar	143
+Ethiopia	Shinshicho	721	3778	Central Ethiopia Regional State	143
+Ethiopia	Wonji	845	3922	Oromiya	143
+Ethiopia	Worabe	785	3819	Central Ethiopia Regional State	143
+Ethiopia	Adebaye	1420	3676	Tigray	143
+Ethiopia	Damboya	735	3795	Central Ethiopia Regional State	143
+Ethiopia	Ginja Bet	1085	3689	Amhara	143
+Ethiopia	Gutin	957	3664	Oromiya	143
+Ethiopia	Kercha	578	3841	Oromiya	143
+Ethiopia	Wacha	715	3582	South West Ethiopia Peoples' Region	143
+Ethiopia	Wegeda	1122	3836	Amhara	143
+Ethiopia	Dimtu	693	3813	South Ethiopia Regional State	143
+Ethiopia	Badessa	688	3794	South Ethiopia Regional State	143
+Ethiopia	Bombe	714	3758	South Ethiopia Regional State	143
+Ethiopia	Gununo	692	3765	South Ethiopia Regional State	143
+Ethiopia	Tebela	671	3777	South Ethiopia Regional State	143
+Ethiopia	Shanto	702	3786	South Ethiopia Regional State	143
+Falkland Islands	Stanley	-5169	-5786		147
+Faroe Islands	Ytri Skali	6216	-678	Streymoy	151
+Faroe Islands	Vid Sjogv	6212	-675	Eysturoy	151
+Faroe Islands	Vestmanna	6215	-717	Streymoy	151
+Faroe Islands	Vagur	6147	-681	Suðuroy	151
+Faroe Islands	Tvoroyri	6156	-681	Suðuroy	151
+Faroe Islands	Trongisvagur	6156	-685	Suðuroy	151
+Faroe Islands	Torshavn	6201	-677	Streymoy	151
+Faroe Islands	Toftir	6209	-673	Eysturoy	151
+Faroe Islands	Strendur	6211	-676	Eysturoy	151
+Faroe Islands	Sorvagur	6207	-731	Vágar	151
+Faroe Islands	Skali	6216	-678	Eysturoy	151
+Faroe Islands	Sandur	6184	-681	Sandoy	151
+Faroe Islands	Sandavagur	6205	-715	Vágar	151
+Faroe Islands	Saltangara	6212	-672	Eysturoy	151
+Faroe Islands	Runavik	6211	-672	Eysturoy	151
+Faroe Islands	Nordragota	6220	-674	Eysturoy	151
+Faroe Islands	Midvagur	6205	-719	Vágar	151
+Faroe Islands	Leirvik	6221	-669	Eysturoy	151
+Faroe Islands	Kvivik	6212	-707	Streymoy	151
+Faroe Islands	Kollafjordur	6211	-691	Streymoy	151
+Faroe Islands	Klaksvik	6223	-659	Norðoyar	151
+Faroe Islands	Hvalba	6160	-696	Suðuroy	151
+Faroe Islands	Hoyvik	6203	-678	Streymoy	151
+Faroe Islands	Fuglafjordur	6224	-681	Eysturoy	151
+Faroe Islands	Eidi	6230	-709	Eysturoy	151
+Faroe Islands	Argir	6200	-677	Streymoy	151
+Fiji	Vatukoula	-1750	17785	Western	146
+Fiji	Vaileka	-1738	17815	Western	146
+Fiji	Tavua	-1744	17786	Western	146
+Fiji	Suva	-1814	17843	Central	146
+Fiji	Sigatoka	-1814	17751	Western	146
+Fiji	Savusavu	-1678	17934	Northern	146
+Fiji	Navua	-1822	17817	Central	146
+Fiji	Nadi	-1780	17742	Western	146
+Fiji	Levuka	-1807	17932	Eastern	146
+Fiji	Lautoka	-1762	17745	Western	146
+Fiji	Lami	-1811	17841	Central	146
+Fiji	Labasa	-1643	17936	Northern	146
+Fiji	Ba	-1753	17767	Western	146
+Fiji	Nasinu	-1807	17851	Central	146
+Finland	Herukka	6510	2540	North Ostrobothnia	145
+Finland	Linnanmaa	6506	2547	North Ostrobothnia	145
+Finland	Ytteresse	6362	2299	Ostrobothnia	145
+Finland	Ypaejae	6080	2328	Kanta-Häme	145
+Finland	Yloejaervi	6156	2360	Pirkanmaa	145
+Finland	Ylivieska	6408	2455	North Ostrobothnia	145
+Finland	Ylitornio	6631	2368	Lapland	145
+Finland	Ylikiiminki	6508	2625	North Ostrobothnia	145
+Finland	Yli-Ii	6537	2585	North Ostrobothnia	145
+Finland	Ylihaermae	6315	2278	South Ostrobothnia	145
+Finland	Myllytulli	6502	2548	North Ostrobothnia	145
+Finland	Ylaene	6088	2242	Southwest Finland	145
+Finland	Ylaemaa	6080	2800	South Karelia	145
+Finland	Vuosaari	6021	2514	Uusimaa	145
+Finland	Vuolijoki	6419	2700	Kainuu	145
+Finland	Vuokatti	6414	2828	Kainuu	145
+Finland	Voera	6314	2225	Ostrobothnia	145
+Finland	Voisalmi	6108	2815	South Karelia	145
+Finland	Virtasalmi	6213	2746	South Savo	145
+Finland	Virrat	6225	2378	Pirkanmaa	145
+Finland	Virolahti	6052	2768	Kymenlaakso	145
+Finland	Virojoki	6058	2770	Kymenlaakso	145
+Finland	Vimpeli	6316	2382	South Ostrobothnia	145
+Finland	Vilppula	6202	2450	Pirkanmaa	145
+Finland	Viljakkala	6171	2327	Pirkanmaa	145
+Finland	Viitasaari	6307	2587	Central Finland	145
+Finland	Viiala	6121	2377	Pirkanmaa	145
+Finland	Vihti	6042	2432	Uusimaa	145
+Finland	Vihanti	6448	2499	North Ostrobothnia	145
+Finland	Vieremae	6375	2702	North Savo	145
+Finland	Veteli	6348	2378	Central Ostrobothnia	145
+Finland	Vesilahti	6132	2362	Pirkanmaa	145
+Finland	Vesanto	6293	2642	North Savo	145
+Finland	Vehmersalmi	6276	2803	North Savo	145
+Finland	Vehmainen	6148	2392	Pirkanmaa	145
+Finland	Vehmaa	6068	2167	Southwest Finland	145
+Finland	Vaestanfjaerd	6005	2268	Southwest Finland	145
+Finland	Varpaisjaervi	6336	2776	North Savo	145
+Finland	Varkaus	6232	2787	North Savo	145
+Finland	Vantaa	6029	2504	Uusimaa	145
+Finland	Vanhakaupunki	6022	2498	Uusimaa	145
+Finland	Vampula	6102	2270	Satakunta	145
+Finland	Vammala	6133	2290	Pirkanmaa	145
+Finland	Valtimo	6367	2880	North Karelia	145
+Finland	Valkeakoski	6126	2403	Pirkanmaa	145
+Finland	Vahto	6060	2230	Southwest Finland	145
+Finland	Vaehaekyroe	6306	2211	Ostrobothnia	145
+Finland	Vaasa	6310	2162	Ostrobothnia	145
+Finland	Vaarala	6026	2509	Uusimaa	145
+Finland	Vaala	6457	2683	Kainuu	145
+Finland	Uus-Lavola	6104	2810	South Karelia	145
+Finland	Ruotula	6150	2384	Pirkanmaa	145
+Finland	Uusikaupunki	6080	2141	Southwest Finland	145
+Finland	Uurainen	6250	2545	Central Finland	145
+Finland	Uukuniemi	6179	3001	South Karelia	145
+Finland	Utsjoki	6991	2703	Lapland	145
+Finland	Utajaervi	6476	2642	North Ostrobothnia	145
+Finland	Urjala	6108	2353	Pirkanmaa	145
+Finland	Ulvila	6143	2187	Satakunta	145
+Finland	Ullava	6360	2408	Central Ostrobothnia	145
+Finland	Tyrnaevae	6476	2565	North Ostrobothnia	145
+Finland	Tuusula	6040	2503	Uusimaa	145
+Finland	Tuusniemi	6282	2850	North Savo	145
+Finland	Tuuri	6260	2374	South Ostrobothnia	145
+Finland	Tuupovaara	6248	3063	North Karelia	145
+Finland	Tuulos	6115	2480	Kanta-Häme	145
+Finland	Turku	6045	2227	Southwest Finland	145
+Finland	Tuomarinkylae	6026	2497	Uusimaa	145
+Finland	Tuira	6503	2547	North Ostrobothnia	145
+Finland	Jaervenperae	6024	2471	Uusimaa	145
+Finland	Toeysae	6263	2382	South Ostrobothnia	145
+Finland	Toukola	6021	2497	Uusimaa	145
+Finland	Tornio	6585	2415	Lapland	145
+Finland	Toppila	6504	2544	North Ostrobothnia	145
+Finland	Toivakka	6210	2608	Central Finland	145
+Finland	Akaa	6117	2387	Pirkanmaa	145
+Finland	Toholampi	6377	2425	Central Ostrobothnia	145
+Finland	Tohmajaervi	6218	3038	North Karelia	145
+Finland	Tirilae	6106	2824	South Karelia	145
+Finland	Tikkurila	6029	2504	Uusimaa	145
+Finland	Teuva	6248	2174	South Ostrobothnia	145
+Finland	Tervola	6608	2480	Lapland	145
+Finland	Tervo	6295	2675	North Savo	145
+Finland	Tervakoski	6081	2463	Kanta-Häme	145
+Finland	Tarvasjoki	6058	2273	Southwest Finland	145
+Finland	Tapiola	6018	2481	Uusimaa	145
+Finland	Tapanila	6026	2502	Uusimaa	145
+Finland	Tampere	6150	2379	Pirkanmaa	145
+Finland	Tampella	6150	2377	Pirkanmaa	145
+Finland	Tammisalo	6019	2507	Uusimaa	145
+Finland	Tammela	6081	2377	Kanta-Häme	145
+Finland	Taka-Toeoeloe	6018	2492	Uusimaa	145
+Finland	Taivassalo	6056	2162	Southwest Finland	145
+Finland	Taivalkoski	6557	2825	North Ostrobothnia	145
+Finland	Taipalsaari	6115	2805	South Karelia	145
+Finland	Sysmae	6150	2568	Paijat-Hame	145
+Finland	Suonenjoki	6262	2713	North Savo	145
+Finland	Suomussalmi	6489	2891	Kainuu	145
+Finland	Suomusjaervi	6035	2365	Southwest Finland	145
+Finland	Suomenniemi	6133	2745	South Savo	145
+Finland	Suolahti	6256	2585	Central Finland	145
+Finland	Suodenniemi	6156	2279	Pirkanmaa	145
+Finland	Sumiainen	6266	2605	Central Finland	145
+Finland	Sulkava	6179	2837	South Savo	145
+Finland	Kivenlahti	6015	2463	Uusimaa	145
+Finland	Sotkamo	6413	2842	Kainuu	145
+Finland	Soernaeinen	6019	2497	Uusimaa	145
+Finland	Sonkajaervi	6367	2752	North Savo	145
+Finland	Somero	6062	2353	Southwest Finland	145
+Finland	Soukka	6014	2467	Uusimaa	145
+Finland	Soini	6287	2422	South Ostrobothnia	145
+Finland	Sodankylae	6742	2660	Lapland	145
+Finland	Siuntio	6014	2423	Uusimaa	145
+Finland	Simo	6567	2505	Lapland	145
+Finland	Siilinjaervi	6308	2767	North Savo	145
+Finland	Siikajoki	6481	2476	North Ostrobothnia	145
+Finland	Siikainen	6188	2182	Satakunta	145
+Finland	Sievi	6390	2450	North Ostrobothnia	145
+Finland	Sibbo	6038	2527	Uusimaa	145
+Finland	Seinaejoki	6279	2283	South Ostrobothnia	145
+Finland	Saeynaetsalo	6214	2577	Central Finland	145
+Finland	Savukoski	6729	2816	Lapland	145
+Finland	Savonranta	6218	2920	South Savo	145
+Finland	Savonlinna	6187	2888	South Savo	145
+Finland	Savitaipale	6120	2770	South Karelia	145
+Finland	Sauvo	6034	2270	Southwest Finland	145
+Finland	Sandsund	6365	2273	Ostrobothnia	145
+Finland	Sammatti	6032	2382	Uusimaa	145
+Finland	Salo	6038	2313	Southwest Finland	145
+Finland	Salla	6683	2867	Lapland	145
+Finland	Saekylae	6103	2233	Satakunta	145
+Finland	Sahalahti	6147	2433	Pirkanmaa	145
+Finland	Saarijaervi	6270	2525	Central Finland	145
+Finland	Saarenkyla	6165	2975	South Karelia	145
+Finland	Saarenkylae	6652	2577	Lapland	145
+Finland	Rymaettylae	6038	2194	Southwest Finland	145
+Finland	Ruukki	6467	2510	North Ostrobothnia	145
+Finland	Rusko	6053	2222	Southwest Finland	145
+Finland	Ruskeasuo	6020	2491	Uusimaa	145
+Finland	Ruskeasanta	6031	2501	Uusimaa	145
+Finland	Ruovesi	6199	2406	Pirkanmaa	145
+Finland	Ruotsinpyhtaeae	6053	2646	Uusimaa	145
+Finland	Ruokolahti	6128	2883	South Karelia	145
+Finland	Roeykkae	6049	2465	Uusimaa	145
+Finland	Rovaniemi	6650	2569	Lapland	145
+Finland	Ristijaervi	6450	2822	Kainuu	145
+Finland	Ristiina	6151	2725	South Savo	145
+Finland	Riihimaeki	6074	2478	Kanta-Häme	145
+Finland	Replot	6323	2142	Ostrobothnia	145
+Finland	Renko	6090	2429	Kanta-Häme	145
+Finland	Rekola	6033	2507	Uusimaa	145
+Finland	Reisjaervi	6362	2490	North Ostrobothnia	145
+Finland	Rautjaervi	6143	2937	South Karelia	145
+Finland	Rautavaara	6348	2830	North Savo	145
+Finland	Rautalampi	6263	2683	North Savo	145
+Finland	Rauma	6113	2151	Satakunta	145
+Finland	Raseborg	5998	2344	Uusimaa	145
+Finland	Ranua	6592	2653	Lapland	145
+Finland	Rantsila	6451	2566	North Ostrobothnia	145
+Finland	Rantasalmi	6207	2830	South Savo	145
+Finland	Rajakylae	6025	2510	Uusimaa	145
+Finland	Raisio	6049	2217	Southwest Finland	145
+Finland	Rahola	6150	2364	Pirkanmaa	145
+Finland	Raeaekkylae	6232	2962	North Karelia	145
+Finland	Raahe	6468	2448	North Ostrobothnia	145
+Finland	Pylkoenmaeki	6267	2480	Central Finland	145
+Finland	Pyhtaeae	6049	2654	Kymenlaakso	145
+Finland	Pyhaeselkae	6243	2997	North Karelia	145
+Finland	Pyhaeranta	6095	2145	Southwest Finland	145
+Finland	Pyhaentae	6410	2632	North Ostrobothnia	145
+Finland	Pyhaejoki	6447	2423	North Ostrobothnia	145
+Finland	Pyhaejaervi	6707	2722	Lapland	145
+Finland	Pyhaejaervi	6368	2598	North Ostrobothnia	145
+Finland	Puumala	6153	2817	South Savo	145
+Finland	Purmo	6352	2296	Ostrobothnia	145
+Finland	Puolanka	6487	2767	Kainuu	145
+Finland	Punkalaidun	6112	2310	Pirkanmaa	145
+Finland	Punkaharju	6176	2939	South Savo	145
+Finland	Pulkkila	6427	2587	North Ostrobothnia	145
+Finland	Pukkila	6064	2558	Uusimaa	145
+Finland	Pukinmaeki	6024	2499	Uusimaa	145
+Finland	Puistola	6027	2505	Uusimaa	145
+Finland	Pudasjaervi	6538	2692	North Ostrobothnia	145
+Finland	Poeytyae	6077	2267	Southwest Finland	145
+Finland	Posio	6611	2817	Lapland	145
+Finland	Pornainen	6048	2537	Uusimaa	145
+Finland	Pori	6148	2179	Satakunta	145
+Finland	Pomarkku	6169	2201	Satakunta	145
+Finland	Polvijaervi	6285	2937	North Karelia	145
+Finland	Pojo	6010	2353	Uusimaa	145
+Finland	Pitaejaenmaeki	6022	2486	Uusimaa	145
+Finland	Pispala	6150	2371	Pirkanmaa	145
+Finland	Pirkkala	6146	2363	Pirkanmaa	145
+Finland	Piippola	6417	2597	North Ostrobothnia	145
+Finland	Piikkioe	6042	2252	Southwest Finland	145
+Finland	Pihtipudas	6338	2557	Central Finland	145
+Finland	Pielavesi	6323	2675	North Savo	145
+Finland	Pieksaemaeki	6230	2713	South Savo	145
+Finland	Petsamo	6151	2380	Pirkanmaa	145
+Finland	Petaejaevesi	6225	2520	Central Finland	145
+Finland	Pertunmaa	6150	2648	South Savo	145
+Finland	Pertteli	6043	2327	Southwest Finland	145
+Finland	Pernioe	6020	2313	Southwest Finland	145
+Finland	Perna	6045	2603	Uusimaa	145
+Finland	Perho	6322	2442	Central Ostrobothnia	145
+Finland	Pello	6677	2396	Lapland	145
+Finland	Pelkosenniemi	6711	2751	Lapland	145
+Finland	Pedersoere	6365	2268	Ostrobothnia	145
+Finland	Pateniemi	6508	2541	North Ostrobothnia	145
+Finland	Pasila	6020	2493	Uusimaa	145
+Finland	Parkano	6202	2302	Pirkanmaa	145
+Finland	Parikkala	6155	2950	South Karelia	145
+Finland	Pargas	6031	2230	Southwest Finland	145
+Finland	Paltamo	6442	2783	Kainuu	145
+Finland	Paelkaene	6133	2427	Pirkanmaa	145
+Finland	Pakila	6024	2495	Uusimaa	145
+Finland	Paimio	6046	2269	Southwest Finland	145
+Finland	Padasjoki	6135	2528	Paijat-Hame	145
+Finland	Outokumpu	6273	2902	North Karelia	145
+Finland	Oulunsuu	6501	2553	North Ostrobothnia	145
+Finland	Oulunsalo	6493	2541	North Ostrobothnia	145
+Finland	Oulunkylae	6023	2496	Uusimaa	145
+Finland	Oulu	6501	2547	North Ostrobothnia	145
+Finland	Oulainen	6427	2480	North Ostrobothnia	145
+Finland	Otaniemi	6018	2483	Uusimaa	145
+Finland	OEstersundom	6026	2519	Uusimaa	145
+Finland	Orivesi	6168	2436	Pirkanmaa	145
+Finland	Oripaeae	6085	2268	Southwest Finland	145
+Finland	Orimattila	6080	2573	Paijat-Hame	145
+Finland	Oravais	6330	2238	Ostrobothnia	145
+Finland	Oitti	6078	2503	Kanta-Häme	145
+Finland	Nykarleby	6352	2253	Ostrobothnia	145
+Finland	Nurmijaervi	6046	2481	Uusimaa	145
+Finland	Nurmes	6354	2914	North Karelia	145
+Finland	Nuijamaa	6096	2855	South Karelia	145
+Finland	Noeykkioe	6016	2467	Uusimaa	145
+Finland	Nousiainen	6060	2208	Southwest Finland	145
+Finland	Noormarkku	6159	2187	Satakunta	145
+Finland	Nokia	6147	2350	Pirkanmaa	145
+Finland	Nokela	6499	2548	North Ostrobothnia	145
+Finland	Nivala	6392	2497	North Ostrobothnia	145
+Finland	Nilsiae	6321	2808	North Savo	145
+Finland	Nastola	6095	2593	Paijat-Hame	145
+Finland	Naerpes	6247	2134	Ostrobothnia	145
+Finland	Nakkila	6137	2200	Satakunta	145
+Finland	Nagu	6019	2191	Southwest Finland	145
+Finland	Naantali	6047	2202	Southwest Finland	145
+Finland	Myrskylae	6067	2585	Uusimaa	145
+Finland	Mynaemaeki	6068	2199	Southwest Finland	145
+Finland	Nivavaara	6653	2583	Lapland	145
+Finland	Muurla	6035	2328	Southwest Finland	145
+Finland	Muurame	6213	2567	Central Finland	145
+Finland	Muonio	6796	2368	Lapland	145
+Finland	Munkkisaari	6016	2493	Uusimaa	145
+Finland	Munkkiniemi	6020	2488	Uusimaa	145
+Finland	Multia	6242	2478	Central Finland	145
+Finland	Muhos	6481	2599	North Ostrobothnia	145
+Finland	Mouhijaervi	6150	2302	Pirkanmaa	145
+Finland	Monninkylae	6050	2554	Uusimaa	145
+Finland	Mikkeli	6169	2727	South Savo	145
+Finland	Mietoinen	6063	2193	Southwest Finland	145
+Finland	Miehikkaelae	6067	2770	Kymenlaakso	145
+Finland	Messukylae	6149	2384	Pirkanmaa	145
+Finland	Merimasku	6048	2187	Southwest Finland	145
+Finland	Merikarvia	6186	2150	Satakunta	145
+Finland	Merijaervi	6430	2445	North Ostrobothnia	145
+Finland	Mellunkylae	6023	2510	Uusimaa	145
+Finland	Mellilae	6077	2295	Southwest Finland	145
+Finland	Meilahti	6019	2490	Uusimaa	145
+Finland	Maxmo	6321	2206	Ostrobothnia	145
+Finland	Maunula	6023	2493	Uusimaa	145
+Finland	Matinkylae	6016	2474	Uusimaa	145
+Finland	Masku	6057	2210	Southwest Finland	145
+Finland	Marttila	6058	2290	Southwest Finland	145
+Finland	Martinniemi	6521	2531	North Ostrobothnia	145
+Finland	Marjaniemi	6020	2508	Uusimaa	145
+Finland	Maentyharju	6142	2688	South Savo	145
+Finland	Maenttae	6203	2463	Pirkanmaa	145
+Finland	Maentsaelae	6063	2532	Uusimaa	145
+Finland	Mankkaa	6019	2477	Uusimaa	145
+Finland	Malax	6294	2157	Ostrobothnia	145
+Finland	Maaninka	6316	2730	North Savo	145
+Finland	Luvia	6136	2163	Satakunta	145
+Finland	Luumaeki	6093	2758	South Karelia	145
+Finland	Luopioinen	6136	2467	Pirkanmaa	145
+Finland	Lumijoki	6484	2519	North Ostrobothnia	145
+Finland	Luhanka	6180	2570	Central Finland	145
+Finland	Lovisa	6046	2623	Uusimaa	145
+Finland	Loppi	6072	2445	Kanta-Häme	145
+Finland	Loimaa	6085	2306	Southwest Finland	145
+Finland	Lohtaja	6402	2350	Central Ostrobothnia	145
+Finland	Lohja	6025	2407	Uusimaa	145
+Finland	Liperi	6253	2937	North Karelia	145
+Finland	Liminka	6481	2542	North Ostrobothnia	145
+Finland	Liljendal	6057	2605	Uusimaa	145
+Finland	Lieto	6051	2246	Southwest Finland	145
+Finland	Lielahti	6152	2367	Pirkanmaa	145
+Finland	Lieksa	6332	3002	North Karelia	145
+Finland	Lestijaervi	6353	2465	Central Ostrobothnia	145
+Finland	Leppaevirta	6249	2778	North Savo	145
+Finland	Leppaevaara	6021	2481	Uusimaa	145
+Finland	Lemu	6057	2197	Southwest Finland	145
+Finland	Lempaeaelae	6132	2375	Pirkanmaa	145
+Finland	Lemi	6106	2781	South Karelia	145
+Finland	Leivonmaeki	6191	2613	Central Finland	145
+Finland	Lehtisaari	6018	2485	Uusimaa	145
+Finland	Lavia	6160	2259	Satakunta	145
+Finland	Lauttasaari	6016	2487	Uusimaa	145
+Finland	Lautiosaari	6580	2458	Lapland	145
+Finland	Lauritsala	6107	2826	South Karelia	145
+Finland	Laukaa	6241	2595	Central Finland	145
+Finland	Larsmo	6375	2275	Ostrobothnia	145
+Finland	Lapua	6297	2301	South Ostrobothnia	145
+Finland	Lepplax	6367	2289	Ostrobothnia	145
+Finland	Lappi	6151	2378	Pirkanmaa	145
+Finland	Lappi	6110	2183	Satakunta	145
+Finland	Lappeenranta	6106	2819	South Karelia	145
+Finland	Lappajaervi	6320	2363	South Ostrobothnia	145
+Finland	Lapinlahti	6337	2740	North Savo	145
+Finland	Lapinjaervi	6062	2620	Uusimaa	145
+Finland	Laengelmaeki	6165	2210	Satakunta	145
+Finland	Lamminpaeae	6152	2363	Pirkanmaa	145
+Finland	Lammi	6108	2502	Kanta-Häme	145
+Finland	Laitila	6088	2170	Southwest Finland	145
+Finland	Laihia	6298	2201	Ostrobothnia	145
+Finland	Lahti	6098	2566	Paijat-Hame	145
+Finland	Laanila	6502	2551	North Ostrobothnia	145
+Finland	Laaksolahti	6024	2476	Uusimaa	145
+Finland	Laajalahti	6020	2480	Uusimaa	145
+Finland	Kyyjaervi	6303	2457	Central Finland	145
+Finland	Kirkkonummi	6012	2444	Uusimaa	145
+Finland	Kylmaekoski	6115	2369	Pirkanmaa	145
+Finland	Kuusjoki	6052	2320	Southwest Finland	145
+Finland	Kuusimaeki	6105	2814	South Karelia	145
+Finland	Kuusamo	6596	2919	North Ostrobothnia	145
+Finland	Kustavi	6055	2136	Southwest Finland	145
+Finland	Kuru	6188	2372	Pirkanmaa	145
+Finland	Kurikka	6262	2242	South Ostrobothnia	145
+Finland	Kuortane	6280	2350	South Ostrobothnia	145
+Finland	Kuopio	6289	2768	North Savo	145
+Finland	Kuninkaala	6028	2505	Uusimaa	145
+Finland	Kulosaari	6019	2501	Uusimaa	145
+Finland	Kullaa	6147	2216	Satakunta	145
+Finland	Pohtola	6154	2368	Pirkanmaa	145
+Finland	Kuivaniemi	6558	2519	North Ostrobothnia	145
+Finland	Kuhmoinen	6157	2518	Pirkanmaa	145
+Finland	Kuhmo	6413	2952	Kainuu	145
+Finland	Kuhmalahden Kirkonkyla	6150	2456	Pirkanmaa	145
+Finland	Kruununhaka	6017	2496	Uusimaa	145
+Finland	Kronoby	6373	2303	Ostrobothnia	145
+Finland	Kristinestad	6227	2138	Ostrobothnia	145
+Finland	Koeylioe	6112	2231	Satakunta	145
+Finland	Kouvola	6087	2670	Kymenlaakso	145
+Finland	Kotka	6047	2695	Kymenlaakso	145
+Finland	Haemeenkoski	6102	2515	Paijat-Hame	145
+Finland	Koski Tl	6065	2315	Southwest Finland	145
+Finland	Koskela	6022	2497	Uusimaa	145
+Finland	Koskela	6505	2545	North Ostrobothnia	145
+Finland	Korvensuora	6504	2558	North Ostrobothnia	145
+Finland	Kortesjaervi	6330	2317	South Ostrobothnia	145
+Finland	Korso	6035	2508	Uusimaa	145
+Finland	Korsnaes	6278	2120	Ostrobothnia	145
+Finland	Korsholm	6311	2168	Ostrobothnia	145
+Finland	Korpo	6016	2156	Southwest Finland	145
+Finland	Korpilahti	6202	2555	Central Finland	145
+Finland	Koria	6085	2661	Kymenlaakso	145
+Finland	Kontiolahti	6276	2985	North Karelia	145
+Finland	Konnevesi	6262	2632	Central Finland	145
+Finland	Kolari	6733	2378	Lapland	145
+Finland	Kokkola	6384	2313	Central Ostrobothnia	145
+Finland	Kokemaeki	6126	2236	Satakunta	145
+Finland	Koivistonkylae	6147	2379	Pirkanmaa	145
+Finland	Kodisjoki	6103	2170	Satakunta	145
+Finland	Kluuvi	6017	2495	Uusimaa	145
+Finland	Klaukkala	6038	2475	Uusimaa	145
+Finland	Kivijaervi	6312	2508	Central Finland	145
+Finland	Kiuruvesi	6365	2662	North Savo	145
+Finland	Kiukainen	6122	2208	Satakunta	145
+Finland	Kittilae	6766	2489	Lapland	145
+Finland	Kitee	6210	3015	North Karelia	145
+Finland	Kisko	6023	2348	Southwest Finland	145
+Finland	Kinnula	6338	2495	Central Finland	145
+Finland	Kimito	6016	2273	Southwest Finland	145
+Finland	Kiiminki	6513	2580	North Ostrobothnia	145
+Finland	Kiikoinen	6145	2258	Pirkanmaa	145
+Finland	Kiikala	6047	2357	Southwest Finland	145
+Finland	Kiihtelysvaara	6250	3025	North Karelia	145
+Finland	Kihnioe	6220	2318	Pirkanmaa	145
+Finland	Keuruu	6227	2470	Central Finland	145
+Finland	Kestilae	6435	2628	North Ostrobothnia	145
+Finland	Kesaelahti	6190	2983	North Karelia	145
+Finland	Kerimaeki	6191	2928	South Savo	145
+Finland	Kerava	6040	2510	Uusimaa	145
+Finland	Kempele	6491	2550	North Ostrobothnia	145
+Finland	Kemijaervi	6671	2743	Lapland	145
+Finland	Keminmaa	6580	2454	Lapland	145
+Finland	Kemi	6574	2456	Lapland	145
+Finland	Kellokoski	6053	2511	Uusimaa	145
+Finland	Kello	6513	2536	North Ostrobothnia	145
+Finland	Keitele	6318	2637	North Savo	145
+Finland	Keimola	6034	2482	Uusimaa	145
+Finland	Kaustinen	6355	2369	Central Ostrobothnia	145
+Finland	Kauniainen	6021	2473	Uusimaa	145
+Finland	Kauklahti	6019	2460	Uusimaa	145
+Finland	Kauhava	6310	2307	South Ostrobothnia	145
+Finland	Kauhajoki	6243	2218	South Ostrobothnia	145
+Finland	Katajanokka	6017	2497	Uusimaa	145
+Finland	Kaskinen	6238	2122	Ostrobothnia	145
+Finland	Karvia	6213	2257	Satakunta	145
+Finland	Karttula	6290	2697	North Savo	145
+Finland	Karstula	6287	2478	Central Finland	145
+Finland	Kaersaemaeki	6397	2577	North Ostrobothnia	145
+Finland	Kaerkoelae	6061	2394	Uusimaa	145
+Finland	Karkkila	6053	2421	Uusimaa	145
+Finland	Karjasilta	6500	2549	North Ostrobothnia	145
+Finland	Karjalohja	6024	2372	Uusimaa	145
+Finland	Karis	6007	2366	Uusimaa	145
+Finland	Karinaisten Kirkonkyla	6067	2277	Southwest Finland	145
+Finland	Karijoki	6231	2171	South Ostrobothnia	145
+Finland	Karhula	6052	2693	Kymenlaakso	145
+Finland	Kaepylae	6021	2495	Uusimaa	145
+Finland	Kannus	6390	2390	Central Ostrobothnia	145
+Finland	Kannonkoski	6297	2525	Central Finland	145
+Finland	Kankaanpaeae	6180	2242	Satakunta	145
+Finland	Kangasniemi	6199	2665	South Savo	145
+Finland	Kangaslampi	6230	2825	North Savo	145
+Finland	Kangasala	6146	2408	Pirkanmaa	145
+Finland	Kamppi	6017	2493	Uusimaa	145
+Finland	Kaemmenniemi	6163	2384	Pirkanmaa	145
+Finland	Kalvola	6110	2412	Kanta-Häme	145
+Finland	Kaelviae	6386	2345	Central Ostrobothnia	145
+Finland	Kallio	6018	2495	Uusimaa	145
+Finland	Kallby	6363	2290	Ostrobothnia	145
+Finland	Kalajoki	6425	2395	North Ostrobothnia	145
+Finland	Kajaani	6423	2773	Kainuu	145
+Finland	Kaipola	6182	2524	Central Finland	145
+Finland	Kaavi	6298	2850	North Savo	145
+Finland	Kaarina	6041	2237	Southwest Finland	145
+Finland	Kaarela	6025	2488	Uusimaa	145
+Finland	Jyvaeskylae	6224	2572	Central Finland	145
+Finland	Juva	6190	2785	South Savo	145
+Finland	Juupajoki	6180	2437	Pirkanmaa	145
+Finland	Juuka	6323	2925	North Karelia	145
+Finland	Jurva	6268	2198	South Ostrobothnia	145
+Finland	Juankoski	6306	2833	North Savo	145
+Finland	Joutseno	6112	2851	South Karelia	145
+Finland	Joutsa	6173	2612	Central Finland	145
+Finland	Joroinen	6218	2783	North Savo	145
+Finland	Jollas	6016	2507	Uusimaa	145
+Finland	Jokioinen	6080	2348	Kanta-Häme	145
+Finland	Jokiniemi	6057	2646	Uusimaa	145
+Finland	Jokela	6055	2496	Uusimaa	145
+Finland	Joensuu	6260	2976	North Karelia	145
+Finland	Jaervenpaeae	6047	2509	Uusimaa	145
+Finland	Jaeppilae	6238	2743	South Savo	145
+Finland	Janakkala	6090	2460	Kanta-Häme	145
+Finland	Jaemsaenkoski	6192	2517	Central Finland	145
+Finland	Jaemsae	6186	2519	Central Finland	145
+Finland	Jaemijaervi	6182	2270	Satakunta	145
+Finland	Jalasjaervi	6249	2276	South Ostrobothnia	145
+Finland	Jakobstad	6367	2270	Ostrobothnia	145
+Finland	Jaeaeli	6509	2569	North Ostrobothnia	145
+Finland	Jaala	6105	2648	Kymenlaakso	145
+Finland	Ivalo	6866	2754	Lapland	145
+Finland	Isokyroe	6301	2233	South Ostrobothnia	145
+Finland	Isojoki	6211	2196	South Ostrobothnia	145
+Finland	Inga	6005	2400	Uusimaa	145
+Finland	Inari	6891	2703	Lapland	145
+Finland	Imatra	6117	2875	South Karelia	145
+Finland	Ilomantsi	6267	3093	North Karelia	145
+Finland	Haukiluoma	6152	2360	Pirkanmaa	145
+Finland	Ilmajoki	6273	2257	South Ostrobothnia	145
+Finland	Ikuri	6151	2359	Pirkanmaa	145
+Finland	Ikaalinen	6177	2307	Pirkanmaa	145
+Finland	Iitti	6089	2634	Paijat-Hame	145
+Finland	Iisalmi	6356	2719	North Savo	145
+Finland	Ii	6532	2537	North Ostrobothnia	145
+Finland	Hyvinge	6063	2487	Uusimaa	145
+Finland	Hyrynsalmi	6467	2853	Kainuu	145
+Finland	Humppila	6093	2337	Kanta-Häme	145
+Finland	Huittinen	6118	2270	Satakunta	145
+Finland	Houtskaer	6022	2137	Southwest Finland	145
+Finland	Honkajoki	6198	2227	Satakunta	145
+Finland	Hollola	6105	2543	Paijat-Hame	145
+Finland	Hollola	6100	2550	Paijat-Hame	145
+Finland	Hirvensalmi	6163	2680	South Savo	145
+Finland	Himanka	6406	2365	North Ostrobothnia	145
+Finland	Hiekkaharju	6030	2504	Uusimaa	145
+Finland	Hervanta	6145	2385	Pirkanmaa	145
+Finland	Herttoniemi	6019	2504	Uusimaa	145
+Finland	Helsinki	6017	2494	Uusimaa	145
+Finland	Heinola	6121	2604	Paijat-Hame	145
+Finland	Heinaevesi	6243	2860	North Karelia	145
+Finland	Hausjaervi	6078	2493	Kanta-Häme	145
+Finland	Haukivuori	6202	2722	South Savo	145
+Finland	Haukipudas	6518	2535	North Ostrobothnia	145
+Finland	Hauho	6117	2456	Kanta-Häme	145
+Finland	Hartola	6158	2602	Paijat-Hame	145
+Finland	Harjavalta	6132	2213	Satakunta	145
+Finland	Hankasalmi	6238	2643	Central Finland	145
+Finland	Hanko	5983	2295	Uusimaa	145
+Finland	Hamina	6057	2720	Kymenlaakso	145
+Finland	Haemeenlinna	6100	2446	Kanta-Häme	145
+Finland	Haemeenkyroe	6164	2320	Pirkanmaa	145
+Finland	Haemeenkylae	6027	2480	Uusimaa	145
+Finland	Halsua	6347	2417	Central Ostrobothnia	145
+Finland	Halikko	6040	2308	Southwest Finland	145
+Finland	Hakkila	6029	2507	Uusimaa	145
+Finland	Hakunila	6028	2510	Uusimaa	145
+Finland	Hailuoto	6501	2471	North Ostrobothnia	145
+Finland	Haapavesi	6413	2537	North Ostrobothnia	145
+Finland	Haapajaervi	6375	2533	North Ostrobothnia	145
+Finland	Haaga	6022	2490	Uusimaa	145
+Finland	Gumboele	6022	2462	Uusimaa	145
+Finland	Vapaala	6026	2483	Uusimaa	145
+Finland	Forssa	6081	2362	Kanta-Häme	145
+Finland	Evijaervi	6337	2348	South Ostrobothnia	145
+Finland	Eurajoki	6120	2173	Satakunta	145
+Finland	Eura	6113	2213	Satakunta	145
+Finland	Etu-Toeoeloe	6017	2493	Uusimaa	145
+Finland	Esse	6359	2306	Ostrobothnia	145
+Finland	Espoo	6021	2465	Uusimaa	145
+Finland	Epilae	6151	2367	Pirkanmaa	145
+Finland	Enontekioe	6839	2363	Lapland	145
+Finland	Enonkoski	6208	2893	South Savo	145
+Finland	Eno	6281	3015	North Karelia	145
+Finland	Elimaeki	6072	2647	Kymenlaakso	145
+Finland	Ekenaes	5997	2343	Uusimaa	145
+Finland	Edsevoe	6364	2286	Ostrobothnia	145
+Finland	Dragsfjaerd	6007	2248	Southwest Finland	145
+Finland	Laajasalo	6018	2503	Uusimaa	145
+Finland	Box	6031	2540	Uusimaa	145
+Finland	Porvoo	6039	2567	Uusimaa	145
+Finland	Auttoinen	6130	2509	Paijat-Hame	145
+Finland	Aura	6065	2259	Southwest Finland	145
+Finland	Askola	6053	2560	Uusimaa	145
+Finland	Askainen	6057	2187	Southwest Finland	145
+Finland	Asikkala	6122	2550	Paijat-Hame	145
+Finland	Artjaervi	6075	2607	Paijat-Hame	145
+Finland	Anjala	6068	2683	Kymenlaakso	145
+Finland	Amuri	6150	2374	Pirkanmaa	145
+Finland	Alppikylae	6026	2507	Uusimaa	145
+Finland	Alavus	6258	2362	South Ostrobothnia	145
+Finland	Alavieska	6417	2430	North Ostrobothnia	145
+Finland	Alajaervi	6300	2382	South Ostrobothnia	145
+Finland	Alahaermae	6325	2285	South Ostrobothnia	145
+Finland	AEhtaeri	6255	2406	South Ostrobothnia	145
+Finland	AEaenekoski	6260	2573	Central Finland	145
+Finland	Westend	6016	2480	Uusimaa	145
+Finland	Haukilahti	6016	2477	Uusimaa	145
+Finland	Viikki	6022	2502	Uusimaa	145
+Finland	Kivikko	6023	2506	Uusimaa	145
+Finland	Rastila	6021	2512	Uusimaa	145
+Finland	Kaitaa	6015	2469	Uusimaa	145
+Finland	Latokaski	6018	2466	Uusimaa	145
+Finland	Kurttila	6018	2460	Uusimaa	145
+Finland	Muurala	6021	2464	Uusimaa	145
+Finland	Kaupunginkallio	6020	2465	Uusimaa	145
+Finland	Lapinkylae	6022	2445	Uusimaa	145
+Finland	Karhusuo	6023	2462	Uusimaa	145
+Finland	Niittykumpu	6017	2476	Uusimaa	145
+Finland	Olari	6017	2473	Uusimaa	145
+Finland	Henttaa	6019	2473	Uusimaa	145
+Finland	Sepaenkylae	6020	2473	Uusimaa	145
+Finland	Munkkivuori	6021	2488	Uusimaa	145
+Finland	Pohjois-Haaga	6023	2490	Uusimaa	145
+Finland	Etelae-Haaga	6021	2490	Uusimaa	145
+Finland	Metsaelae	6022	2494	Uusimaa	145
+Finland	Laensi-Pasila	6020	2492	Uusimaa	145
+Finland	Laakso	6019	2491	Uusimaa	145
+Finland	Kumpula	6021	2496	Uusimaa	145
+Finland	Vallila	6019	2496	Uusimaa	145
+Finland	Laensi-Herttoniemi	6021	2504	Uusimaa	145
+Finland	Tullisaari	6018	2504	Uusimaa	145
+Finland	Uppby	6018	2505	Uusimaa	145
+Finland	Roihuvuori	6020	2506	Uusimaa	145
+Finland	Puotinharju	6021	2508	Uusimaa	145
+Finland	Vartioharju	6022	2511	Uusimaa	145
+Finland	Puotila	6021	2511	Uusimaa	145
+Finland	Itaekeskus	6021	2508	Uusimaa	145
+Finland	Hoeyhtyae	6500	2550	North Ostrobothnia	145
+Finland	Alppila	6504	2546	North Ostrobothnia	145
+Finland	Puolivaelinkangas	6504	2548	North Ostrobothnia	145
+Finland	Vaelivainio	6503	2548	North Ostrobothnia	145
+Finland	Taskila	6505	2543	North Ostrobothnia	145
+Finland	Rajakylae	6507	2542	North Ostrobothnia	145
+Finland	Kuivasjaervi	6507	2550	North Ostrobothnia	145
+Finland	Kaijonharju	6506	2548	North Ostrobothnia	145
+Finland	AEetsae	6129	2270	Pirkanmaa	145
+Finland	Viherlaakso	6023	2474	Uusimaa	145
+Finland	Haemevaara	6025	2481	Uusimaa	145
+Finland	Vanhakartano	6026	2474	Uusimaa	145
+Finland	Askisto	6028	2478	Uusimaa	145
+Finland	Niipperi	6029	2474	Uusimaa	145
+Finland	Grundbacka	6029	2473	Uusimaa	145
+Finland	Kalajaervi	6030	2474	Uusimaa	145
+Finland	Kivistoe	6033	2484	Uusimaa	145
+Finland	Martinlaakso	6027	2485	Uusimaa	145
+Finland	Kaivoksela	6027	2487	Uusimaa	145
+Finland	Myyrmaeki	6027	2485	Uusimaa	145
+Finland	Varisto	6027	2482	Uusimaa	145
+Finland	Malminkartano	6025	2486	Uusimaa	145
+Finland	Hakuninmaa	6025	2489	Uusimaa	145
+Finland	Kannelmaeki	6024	2489	Uusimaa	145
+Finland	Lassila	6023	2488	Uusimaa	145
+Finland	Konala	6024	2484	Uusimaa	145
+Finland	Lintuvaara	6023	2481	Uusimaa	145
+Finland	Veraejaemaeki	6023	2497	Uusimaa	145
+Finland	Patola	6023	2495	Uusimaa	145
+Finland	Pihlajisto	6023	2500	Uusimaa	145
+Finland	Laensi-Pakila	6024	2493	Uusimaa	145
+Finland	Paloheinae	6025	2493	Uusimaa	145
+Finland	Torpparinmaeki	6026	2495	Uusimaa	145
+Finland	Tammisto	6027	2496	Uusimaa	145
+Finland	Siltamaeki	6028	2498	Uusimaa	145
+Finland	Ylaestoe	6028	2491	Uusimaa	145
+Finland	Vierumaeki	6036	2504	Uusimaa	145
+Finland	Asola	6033	2505	Uusimaa	145
+Finland	Ilola	6033	2501	Uusimaa	145
+Finland	Koivukylae	6032	2506	Uusimaa	145
+Finland	Havukoski	6032	2507	Uusimaa	145
+Finland	Simonkylae	6031	2503	Uusimaa	145
+Finland	Viertola	6029	2501	Uusimaa	145
+Finland	Suutarila	6028	2502	Uusimaa	145
+Finland	Suurmetsae	6027	2505	Uusimaa	145
+Finland	Heikinlaakso	6027	2507	Uusimaa	145
+Finland	Tapaninkylae	6026	2500	Uusimaa	145
+Finland	Ylae-Malmi	6025	2501	Uusimaa	145
+Finland	Ala-Malmi	6025	2501	Uusimaa	145
+Finland	Kontula	6024	2508	Uusimaa	145
+Finland	Pihlajamaeki	6024	2501	Uusimaa	145
+Finland	Kurkimaeki	6023	2507	Uusimaa	145
+Finland	Vesala	6024	2510	Uusimaa	145
+Finland	Mellunmaeki	6024	2512	Uusimaa	145
+Finland	Laensimaeki	6025	2512	Uusimaa	145
+Finland	Jakomaeki	6026	2508	Uusimaa	145
+Finland	Itae-Hakkila	6029	2511	Uusimaa	145
+Finland	Paeivaekumpu	6033	2510	Uusimaa	145
+Finland	Matari	6034	2509	Uusimaa	145
+Finland	Mikkola	6034	2510	Uusimaa	145
+Finland	Nikinmaeki	6034	2514	Uusimaa	145
+Finland	Metsola	6035	2509	Uusimaa	145
+Finland	Leppaekorpi	6036	2509	Uusimaa	145
+Finland	Kivisalmi	6109	2815	South Karelia	145
+Finland	Skinnarila	6106	2810	South Karelia	145
+Finland	Sammonlahti	6105	2812	South Karelia	145
+Finland	Pallo	6107	2817	South Karelia	145
+Finland	Kilo	6022	2478	Uusimaa	145
+Finland	Kaartinkaupunki	6017	2495	Uusimaa	145
+Finland	Alppiharju	6019	2495	Uusimaa	145
+Finland	Herttoniemenranta	6019	2504	Uusimaa	145
+Finland	Punavuori	6016	2494	Uusimaa	145
+Finland	Ullanlinna	6016	2495	Uusimaa	145
+Finland	Alppila	6019	2494	Uusimaa	145
+Finland	Ruoholahti	6016	2492	Uusimaa	145
+Finland	Peltola	6501	2551	North Ostrobothnia	145
+Finland	Raksila	6501	2549	North Ostrobothnia	145
+Finland	Aurinkolahti	6020	2515	Uusimaa	145
+Finland	Eira	6016	2494	Uusimaa	145
+Finland	Suomenlinna	6015	2499	Uusimaa	145
+Finland	Tammela	6150	2378	Pirkanmaa	145
+Finland	Kaleva	6150	2381	Pirkanmaa	145
+Finland	Kissanmaa	6150	2382	Pirkanmaa	145
+Finland	Lukonmaeki	6147	2385	Pirkanmaa	145
+Finland	Hallila	6146	2383	Pirkanmaa	145
+Finland	Kaukajaervi	6147	2388	Pirkanmaa	145
+Finland	Viiala	6148	2386	Pirkanmaa	145
+Finland	Nekala	6148	2379	Pirkanmaa	145
+Finland	Hakametsae	6149	2384	Pirkanmaa	145
+Finland	Hatanpaeae	6148	2376	Pirkanmaa	145
+Finland	Vuohenoja	6148	2382	Pirkanmaa	145
+Finland	Veisu	6147	2381	Pirkanmaa	145
+Finland	Korkinmaeki	6147	2383	Pirkanmaa	145
+Finland	Pyynikki	6149	2372	Pirkanmaa	145
+Finland	Tahmela	6150	2371	Pirkanmaa	145
+Finland	Hyhky	6151	2369	Pirkanmaa	145
+Finland	Kyttaelae	6150	2377	Pirkanmaa	145
+Finland	Takahuhti	6150	2385	Pirkanmaa	145
+Finland	Ristinarkku	6149	2385	Pirkanmaa	145
+Finland	Linnainmaa	6150	2389	Pirkanmaa	145
+Finland	Pappila	6150	2387	Pirkanmaa	145
+Finland	Atala	6150	2391	Pirkanmaa	145
+Finland	Muotiala	6148	2382	Pirkanmaa	145
+Finland	Peltolammi	6145	2375	Pirkanmaa	145
+Finland	Holvasti	6148	2393	Pirkanmaa	145
+Finland	Turtola	6148	2384	Pirkanmaa	145
+Finland	Jaervensivu	6149	2380	Pirkanmaa	145
+Finland	Lentaevaenniemi	6153	2371	Pirkanmaa	145
+Finland	Viinikka	6149	2378	Pirkanmaa	145
+Finland	Tesomajaervi	6151	2362	Pirkanmaa	145
+Finland	Kalkku	6150	2358	Pirkanmaa	145
+Finland	Multisilta	6144	2375	Pirkanmaa	145
+Finland	Rantaperkioe	6147	2376	Pirkanmaa	145
+Finland	Juhannuskylae	6150	2377	Pirkanmaa	145
+Finland	Ratina	6149	2377	Pirkanmaa	145
+Finland	Tasanne	6152	2393	Pirkanmaa	145
+Finland	Olkahinen	6153	2394	Pirkanmaa	145
+Finland	Pohjois-Hervanta	6145	2385	Pirkanmaa	145
+Finland	Etelae-Hervanta	6144	2386	Pirkanmaa	145
+Finland	Itae-Pakila	6025	2496	Uusimaa	145
+Finland	Tapaninvainio	6026	2498	Uusimaa	145
+Finland	Koivuhaka	6030	2500	Uusimaa	145
+Finland	Pakkala	6029	2496	Uusimaa	145
+Finland	Maununneva	6025	2491	Uusimaa	145
+Finland	Karakallio	6023	2476	Uusimaa	145
+Finland	Pikku-Huopalahti	6020	2490	Uusimaa	145
+Finland	Arabianranta	6021	2498	Uusimaa	145
+Finland	Myllypuro	6022	2507	Uusimaa	145
+Finland	Levi	6781	2480	Lapland	145
+Finland	Espoon Keskus	6020	2465	Uusimaa	145
+Finland	Vanttila	6019	2462	Uusimaa	145
+Finland	Saunalahti	6016	2462	Uusimaa	145
+Finland	Espoonlahti	6015	2465	Uusimaa	145
+Finland	Laurinlahti	6015	2464	Uusimaa	145
+Finland	Pohjois-Tapiola	6019	2480	Uusimaa	145
+Finland	Kuurinniitty	6020	2470	Uusimaa	145
+Finland	Lippajaervi	6023	2472	Uusimaa	145
+Finland	Vantaanlaakso	6029	2488	Uusimaa	145
+Finland	Itae-Pasila	6020	2494	Uusimaa	145
+Finland	Hermanni	6019	2497	Uusimaa	145
+Finland	Veromies	6030	2496	Uusimaa	145
+Finland	Meri-Rastila	6020	2512	Uusimaa	145
+Finland	Pyykoesjaervi	6504	2550	North Ostrobothnia	145
+Finland	Port Arthur	6045	2224	Southwest Finland	145
+Finland	Lintulampi	6153	2367	Pirkanmaa	145
+Finland	Niemi	6153	2369	Pirkanmaa	145
+Finland	Tohloppi	6151	2363	Pirkanmaa	145
+Finland	Ryydynpohja	6153	2366	Pirkanmaa	145
+Finland	Talvikangas	6504	2560	North Ostrobothnia	145
+Finland	Kynsilehto	6503	2554	North Ostrobothnia	145
+Finland	Vaerttoe	6502	2552	North Ostrobothnia	145
+Finland	Kiviniemi	6497	2550	North Ostrobothnia	145
+Finland	Kaakkuri	6496	2553	North Ostrobothnia	145
+Finland	Villilae	6149	2362	Pirkanmaa	145
+Finland	Korvenkylae	6118	2870	South Karelia	145
+Finland	Heikkilaenkangas	6497	2561	North Ostrobothnia	145
+Finland	Maikkula	6498	2557	North Ostrobothnia	145
+Finland	Lintula	6499	2549	North Ostrobothnia	145
+Finland	Kaukovainio	6499	2552	North Ostrobothnia	145
+Finland	Kontinkangas	6501	2552	North Ostrobothnia	145
+Finland	Hiukkavaara	6502	2558	North Ostrobothnia	145
+Finland	Kimpinen	6106	2820	South Karelia	145
+Finland	Harapainen	6105	2821	South Karelia	145
+Finland	Hakali	6107	2828	South Karelia	145
+Finland	Kaarila	6150	2366	Pirkanmaa	145
+Finland	Tapulikaupunki	6028	2502	Uusimaa	145
+Finland	Jokiniemi	6030	2506	Uusimaa	145
+Finland	Kuusisaari	6019	2486	Uusimaa	145
+Finland	Koukkuniemi	6015	2476	Uusimaa	145
+Finland	Turun satama	6044	2222	Southwest Finland	145
+Finland	Samppalinna	6044	2227	Southwest Finland	145
+Finland	Vartiovuori	6045	2228	Southwest Finland	145
+Finland	Martti	6044	2225	Southwest Finland	145
+Finland	Laensiranta	6044	2224	Southwest Finland	145
+Finland	Jaetkaesaari	6016	2492	Uusimaa	145
+Finland	Leinola	6149	2390	Pirkanmaa	145
+Finland	Huikas	6150	2384	Pirkanmaa	145
+Finland	Taatala	6147	2378	Pirkanmaa	145
+Finland	Linnoitus	6107	2818	South Karelia	145
+Finland	Leiri	6106	2818	South Karelia	145
+Finland	Kourula	6105	2813	South Karelia	145
+Finland	Ristimaeki	6150	2364	Pirkanmaa	145
+Finland	Hiironen	6498	2552	North Ostrobothnia	145
+Finland	Myllyoja	6502	2555	North Ostrobothnia	145
+Finland	Niemenmaeki	6020	2488	Uusimaa	145
+Finland	Pajamaeki	6022	2486	Uusimaa	145
+Finland	Ristinummi	6309	2172	Ostrobothnia	145
+Finland	Teeriniemi	6310	2170	Ostrobothnia	145
+Finland	Hietalahti	6308	2162	Ostrobothnia	145
+Finland	Kumpula	6151	2393	Pirkanmaa	145
+Finland	Toijala	6117	2384	Pirkanmaa	145
+Finland	Vaestaboland	6030	2230	Southwest Finland	145
+Finland	Sastamala	6135	2291	Pirkanmaa	145
+Finland	Katariina	6045	2694	Kymenlaakso	145
+Finland	Reimarla	6023	2485	Uusimaa	145
+Finland	Ojakkala	6037	2438	Uusimaa	145
+Finland	AElajaervi	6300	2382	South Ostrobothnia	145
+Finland	Vartiokylae	6022	2510	Uusimaa	145
+Finland	Laensisatama	6016	2491	Uusimaa	145
+Finland	Painiitty	6023	2483	Uusimaa	145
+Finland	Kalasatama	6019	2498	Uusimaa	145
+Finland	Vuores	6143	2381	Pirkanmaa	145
+Finland	Latokartano	6023	2503	Uusimaa	145
+Finland	Veikkari	6061	2481	Uusimaa	145
+Finland	Nurmijaerven kirkonkylae	6046	2481	Uusimaa	145
+Finland	Lidmalmen	6027	2500	Uusimaa	145
+Finland	Hevossalmi	6017	2505	Uusimaa	145
+Finland	Viikin Tiedepuisto	6022	2501	Uusimaa	145
+Finland	Kallahti	6019	2514	Uusimaa	145
+Finland	Kruunuvuorenranta	6017	2502	Uusimaa	145
+Finland	Vallinoja	6037	2507	Uusimaa	145
+Finland	Viikinranta	6022	2499	Uusimaa	145
+Finland	Grinddal	6023	2498	Uusimaa	145
+Finland	Talinranta	6021	2486	Uusimaa	145
+Finland	Peltola	6105	2819	South Karelia	145
+Finland	Kylpylae	6106	2819	South Karelia	145
+Finland	Karhuvuori	6104	2824	South Karelia	145
+Finland	Tykki	6105	2819	South Karelia	145
+Finland	Alakylae	6106	2821	South Karelia	145
+Finland	Myllymaeki	6096	2803	South Karelia	145
+Finland	Laihia	6109	2832	South Karelia	145
+Finland	East Helsinki	6021	2508	Uusimaa	145
+Finland	Kuninkaantammi	6026	2489	Uusimaa	145
+Finland	Kaakinmaa	6149	2375	Pirkanmaa	145
+Finland	Aakkula	6148	2384	Pirkanmaa	145
+Finland	Jokipohja	6148	2381	Pirkanmaa	145
+Finland	Nalkala	6150	2376	Pirkanmaa	145
+Finland	Hervantajaervi	6144	2387	Pirkanmaa	145
+Finland	Epilaenharju	6151	2366	Pirkanmaa	145
+Finland	Niemenranta	6152	2369	Pirkanmaa	145
+Finland	Ylae-Pispala	6150	2372	Pirkanmaa	145
+Finland	Santalahti	6151	2371	Pirkanmaa	145
+Finland	Finlayson	6150	2375	Pirkanmaa	145
+Finland	Lapinniemi	6151	2378	Pirkanmaa	145
+Finland	Konepaja	6019	2494	Uusimaa	145
+Finland	Linjat	6018	2495	Uusimaa	145
+Finland	Vattuniemi	6015	2488	Uusimaa	145
+Finland	Kotkavuori	6016	2488	Uusimaa	145
+Finland	Malmin lentokenttae	6025	2504	Uusimaa	145
+Finland	Herttoniemen yritysalue	6019	2504	Uusimaa	145
+Finland	Vanha munkkiniemi	6020	2488	Uusimaa	145
+Finland	Vanha Ruskeasuo	6020	2491	Uusimaa	145
+Finland	Tali	6021	2486	Uusimaa	145
+Finland	Pitaejaenmaeen yritysalue	6022	2487	Uusimaa	145
+Finland	Espoonlahden keskus	6015	2466	Uusimaa	145
+Finland	Vanha-Nuuksio-Nupuri	6024	2460	Uusimaa	145
+Finland	Vanha-Mankkaa	6019	2478	Uusimaa	145
+Finland	VII kaupunginosa	6045	2226	Southwest Finland	145
+Finland	VI kaupunginosa	6045	2227	Southwest Finland	145
+Finland	I kaupunginosa	6045	2228	Southwest Finland	145
+Finland	III kaupunginosa	6044	2227	Southwest Finland	145
+Finland	Urheilupuisto	6044	2226	Southwest Finland	145
+Finland	Yli-maaria	6055	2231	Southwest Finland	145
+Finland	Tammerkoski	6150	2376	Pirkanmaa	145
+Finland	Amuri A	6150	2374	Pirkanmaa	145
+Finland	Amuri B	6150	2375	Pirkanmaa	145
+Finland	Saerkaenniemi	6150	2374	Pirkanmaa	145
+Finland	Pyynikinrinne	6150	2374	Pirkanmaa	145
+Finland	Pohjois-Kyttaelae	6150	2377	Pirkanmaa	145
+Finland	Etelae-Kyttaelae	6150	2377	Pirkanmaa	145
+Finland	Osmonmaeki	6151	2378	Pirkanmaa	145
+Finland	Tammela A	6150	2378	Pirkanmaa	145
+Finland	Tammela B	6150	2378	Pirkanmaa	145
+Finland	Tulli	6150	2378	Pirkanmaa	145
+Finland	Ala-Pispala	6150	2370	Pirkanmaa	145
+Finland	Kalevanrinne	6149	2381	Pirkanmaa	145
+Finland	Liisankallio	6150	2379	Pirkanmaa	145
+Finland	Kalevanharju	6149	2378	Pirkanmaa	145
+Finland	Uusikylae	6150	2383	Pirkanmaa	145
+Finland	Hervanta luode	6145	2384	Pirkanmaa	145
+Finland	Hervanta koillinen	6146	2386	Pirkanmaa	145
+Finland	Hervanta lounas	6144	2384	Pirkanmaa	145
+Finland	Hervanta kaakko	6145	2387	Pirkanmaa	145
+Finland	Pokkinen	6501	2547	North Ostrobothnia	145
+Finland	Vaara	6501	2548	North Ostrobothnia	145
+Finland	Vanhatulli	6501	2547	North Ostrobothnia	145
+Finland	Hollihaka	6501	2546	North Ostrobothnia	145
+Finland	Leveri	6500	2546	North Ostrobothnia	145
+Finland	Intioe	6502	2550	North Ostrobothnia	145
+Finland	Maentylae	6498	2550	North Ostrobothnia	145
+Finland	Limingantulli	6500	2546	North Ostrobothnia	145
+French Guiana	Sinnamary	538	-5296	Guyane	157
+French Guiana	Saint-Laurent-du-Maroni	550	-5403	Guyane	157
+French Guiana	Saint-Georges	389	-5180	Guyane	157
+French Guiana	Roura	473	-5232	Guyane	157
+French Guiana	Regina	431	-5213	Guyane	157
+French Guiana	Remire-Montjoly	492	-5227	Guyane	157
+French Guiana	Matoury	485	-5232	Guyane	157
+French Guiana	Maripasoula	364	-5403	Guyane	157
+French Guiana	Mana	567	-5378	Guyane	157
+French Guiana	Macouria	491	-5237	Guyane	157
+French Guiana	Kourou	516	-5264	Guyane	157
+French Guiana	Iracoubo	548	-5321	Guyane	157
+French Guiana	Grand-Santi	427	-5438	Guyane	157
+French Guiana	Cayenne	494	-5233	Guyane	157
+French Guiana	Apatou	516	-5434	Guyane	157
+French Guiana	Awala-Yalimapo	574	-5391	Guyane	157
+French Polynesia	Atuona	-980	-13904	Marquesas Islands	270
+French Polynesia	Rikitea	-2312	-13497	Tuamotu-Gambier Islands	271
+French Polynesia	Vaitoare	-1668	-15146	Austral Islands	272
+French Polynesia	Vaitape	-1651	-15175	Leeward Islands	272
+French Polynesia	Vairao	-1778	-14928	Îles du Vent	272
+French Polynesia	Uturoa	-1673	-15144	Leeward Islands	272
+French Polynesia	Tukuhora	-1735	-14552	Tuamotu-Gambier Islands	272
+French Polynesia	Tohautu	-1776	-14932	Îles du Vent	272
+French Polynesia	Tiarei	-1753	-14933		272
+French Polynesia	Tevaitoa	-1679	-15149	Leeward Islands	272
+French Polynesia	Teavaro	-1750	-14977	Îles du Vent	272
+French Polynesia	Teahupoo	-1785	-14927	Îles du Vent	272
+French Polynesia	Tautira	-1775	-14916	Îles du Vent	272
+French Polynesia	Taunoa	-1775	-14936	Îles du Vent	272
+French Polynesia	Punaauia	-1763	-14960	Îles du Vent	272
+French Polynesia	Pueu	-1774	-14922	Îles du Vent	272
+French Polynesia	Pirae	-1753	-14955	Îles du Vent	272
+French Polynesia	Papetoai	-1750	-14987	Îles du Vent	272
+French Polynesia	Papeete	-1753	-14957	Îles du Vent	272
+French Polynesia	Papao	-1775	-14955	Îles du Vent	272
+French Polynesia	Paopao	-1752	-14982	Îles du Vent	272
+French Polynesia	Paea	-1768	-14958	Îles du Vent	272
+French Polynesia	Otutara	-1777	-14941	Îles du Vent	272
+French Polynesia	Otepa	-1811	-14091	Tuamotu-Gambier Islands	272
+French Polynesia	Moerai	-2245	-15134	Austral Islands	272
+French Polynesia	Mataura	-2335	-14948	Austral Islands	272
+French Polynesia	Mahina	-1751	-14949	Îles du Vent	272
+French Polynesia	Mahaena	-1757	-14932		272
+French Polynesia	Hitiaa	-1760	-14930		272
+French Polynesia	Haapu	-1679	-15101	Leeward Islands	272
+French Polynesia	Haapiti	-1756	-14987	Îles du Vent	272
+French Polynesia	Fitii	-1674	-15103	Leeward Islands	272
+French Polynesia	Fare	-1671	-15103	Leeward Islands	272
+French Polynesia	Faone	-1767	-14931	Îles du Vent	272
+French Polynesia	Faanui	-1649	-15174	Leeward Islands	272
+French Polynesia	Faaa	-1756	-14960	Îles du Vent	272
+French Polynesia	Avera	-2248	-15135	Austral Islands	272
+French Polynesia	Avatoru	-1494	-14770	Tuamotu-Gambier Islands	272
+French Polynesia	Arue	-1753	-14953	Îles du Vent	272
+French Polynesia	Anau	-1650	-15172	Leeward Islands	272
+French Polynesia	Afareaitu	-1755	-14978	Îles du Vent	272
+French Polynesia	Afaahiti	-1774	-14932	Îles du Vent	272
+French Polynesia	Taiohae	-891	-14010	Marquesas Islands	270
+French Polynesia	Vaiaau	-1686	-15148	Leeward Islands	272
+Gabon	Tsogni	-280	1016	Nyanga	153
+Gabon	Tchibanga	-293	1098	Nyanga	153
+Gabon	Port-Gentil	-72	878	Ogooué-Maritime	153
+Gabon	Pana	-167	1263	Ogooué-Lolo	153
+Gabon	Oyem	160	1158	Woleu-Ntem	153
+Gabon	Oyam	-20	1068	Moyen-Ogooué	153
+Gabon	Owendo	29	950	Estuaire	153
+Gabon	Ovan	31	1218	Ogooué-Ivindo	153
+Gabon	Omboue	-157	926	Ogooué-Maritime	153
+Gabon	Okondja	-65	1368	Haut-Ogooué	153
+Gabon	Ntoum	39	976	Estuaire	153
+Gabon	Ngwoni	-150	1379	Haut-Ogooué	153
+Gabon	Ndende	-240	1136	Ngouni	153
+Gabon	Ndjole	-18	1076	Moyen-Ogooué	153
+Gabon	Ndindi	-176	1202	Ngouni	153
+Gabon	Mounana	-141	1316	Haut-Ogooué	153
+Gabon	Mouila	-187	1106	Ngouni	153
+Gabon	Moanda	-157	1320	Haut-Ogooué	153
+Gabon	Moabi	-242	1100	Nyanga	153
+Gabon	Mitzic	78	1155	Woleu-Ntem	153
+Gabon	Minvoul	215	1213	Woleu-Ntem	153
+Gabon	Mimongo	-162	1161	Ngouni	153
+Gabon	Mekambo	101	1396	Ogooué-Ivindo	153
+Gabon	Medouneu	102	1080	Woleu-Ntem	153
+Gabon	Mbigou	-190	1191	Ngouni	153
+Gabon	Mayumba	-343	1066	Nyanga	153
+Gabon	Malinga	-242	1222	Ngouni	153
+Gabon	Makokou	57	1286	Ogooué-Ivindo	153
+Gabon	Makanda	-195	1098	Ngouni	153
+Gabon	Libreville	39	945	Estuaire	153
+Gabon	Lekoni	-158	1426	Haut-Ogooué	153
+Gabon	Lebamba	-221	1147	Ngouni	153
+Gabon	Lastoursville	-82	1271	Ogooué-Lolo	153
+Gabon	Lambarene	-70	1024	Moyen-Ogooué	153
+Gabon	Koulamoutou	-114	1246	Ogooué-Lolo	153
+Gabon	Kango	17	1011	Estuaire	153
+Gabon	Iboundji	87	959	Estuaire	153
+Gabon	Gamba	-265	1000	Ogooué-Maritime	153
+Gabon	Franceville	-163	1358	Haut-Ogooué	153
+Gabon	Fougamou	-122	1058	Ngouni	153
+Gabon	Cocobeach	100	958	Estuaire	153
+Gabon	Boumango	-223	1361	Haut-Ogooué	153
+Gabon	Booue	-9	1194	Ogooué-Ivindo	153
+Gabon	Bitam	208	1150	Woleu-Ntem	153
+Gabon	Akieni	-117	1388	Haut-Ogooué	153
+Gabon	Bakoumba	-183	1302	Haut-Ogooué	153
+Gabon	Akanda	61	933	Estuaire	153
+Gabon	Bongoville	-165	1386	Haut-Ogooué	153
+Gabon	Onga	-76	1431	Haut-Ogooué	153
+Gabon	Aboumi	-66	1414	Haut-Ogooué	153
+Gambia	Old Yundum	1336	-1669	Western	162
+Gambia	Yundum	1335	-1667	Western	162
+Gambia	Yallal	1355	-1570	North Bank	162
+Gambia	Wurokang	1338	-1582	Lower River	162
+Gambia	Wellingara Ba	1342	-1540	Lower River	162
+Gambia	Welingara	1340	-1667	Western	162
+Gambia	Wassu	1369	-1488	Central River	162
+Gambia	Walliba Kunda	1337	-1402	Upper River	162
+Gambia	Tujering	1332	-1679	Western	162
+Gambia	Tuba-Wuli	1343	-1425	Upper River	162
+Gambia	Tuba Koto	1363	-1490	Central River	162
+Gambia	Tuba	1347	-1468	Central River	162
+Gambia	Toniataba	1343	-1558	Lower River	162
+Gambia	Tankular	1342	-1604	Lower River	162
+Gambia	Tanji	1335	-1679	Western	162
+Gambia	Tambana	1351	-1617	North Bank	162
+Gambia	Sutukung	1347	-1527	Lower River	162
+Gambia	Sutukoba	1350	-1402	Upper River	162
+Gambia	Sun Kunda	1338	-1385	Upper River	162
+Gambia	Sulolor	1345	-1467	Central River	162
+Gambia	Sukuta	1362	-1492	Central River	162
+Gambia	Sukuta	1353	-1520	Lower River	162
+Gambia	Sukuta	1341	-1671	Western	162
+Gambia	Sudowol	1337	-1397	Upper River	162
+Gambia	Somita	1321	-1631	Western	162
+Gambia	Soma	1343	-1553	Lower River	162
+Gambia	Sintet	1323	-1582	Western	162
+Gambia	Sinchu Balla	1360	-1503	Central River	162
+Gambia	Si Kunda	1343	-1557	Lower River	162
+Gambia	Sifoe	1318	-1670	Western	162
+Gambia	Sibito	1338	-1573	Lower River	162
+Gambia	Serekunda	1344	-1668	Banjul	162
+Gambia	Saruja	1355	-1492	Central River	162
+Gambia	Sara Kunda	1353	-1542	North Bank	162
+Gambia	Sanyang	1327	-1676	Western	162
+Gambia	Sanunding	1328	-1412	Upper River	162
+Gambia	Sankwia	1347	-1552	Lower River	162
+Gambia	Sankandi	1330	-1583	Lower River	162
+Gambia	Sanchaba	1342	-1671	Western	162
+Gambia	Sami	1358	-1520	Central River	162
+Gambia	Sambang	1353	-1533	Central River	162
+Gambia	Salikene	1348	-1597	North Bank	162
+Gambia	Sabi	1323	-1420	Upper River	162
+Gambia	Saba	1352	-1605	North Bank	162
+Gambia	Perai	1338	-1403	Upper River	162
+Gambia	Pateh Sam	1362	-1507	Central River	162
+Gambia	Pakali Nding	1347	-1555	Lower River	162
+Gambia	Old Jeswang	1346	-1666	Banjul	162
+Gambia	Nyamanari	1333	-1387	Upper River	162
+Gambia	No Kunda	1357	-1583	North Bank	162
+Gambia	Nioro	1335	-1575	Lower River	163
+Gambia	Nema Kunku	1325	-1588	Western	162
+Gambia	Medina Kanuma	1349	-1652	North Bank	162
+Gambia	Mayork	1323	-1597	Western	162
+Gambia	Massembe	1342	-1563	Lower River	162
+Gambia	Mara Magai	1352	-1492	Central River	162
+Gambia	Mansa Konko	1344	-1554	Lower River	162
+Gambia	Manjai Kunda	1345	-1670	Banjul	162
+Gambia	Mandinari	1337	-1660	Western	162
+Gambia	Madina Tunjang	1343	-1475	Central River	162
+Gambia	Madina	1370	-1488	Central River	162
+Gambia	Madina	1350	-1525	Lower River	162
+Gambia	Madiana	1352	-1453	Central River	162
+Gambia	Latri Sabiji	1341	-1668	Western	162
+Gambia	Latri Kunda	1345	-1669	Banjul	162
+Gambia	Lamin	1335	-1643	North Bank	162
+Gambia	Kunting	1353	-1467	Central River	162
+Gambia	Kuntaur	1367	-1489	Central River	162
+Gambia	Kunkujang	1339	-1667	Western	162
+Gambia	Kumbijae	1353	-1543	North Bank	162
+Gambia	Kumbija	1327	-1418	Upper River	162
+Gambia	Kuli Kunda	1333	-1592	Lower River	162
+Gambia	Kulari	1340	-1408	Upper River	162
+Gambia	Kotu	1346	-1671	Banjul	162
+Gambia	Konti Kunda Niji	1357	-1578	North Bank	162
+Gambia	Kololi	1345	-1672	Western	162
+Gambia	Koina	1348	-1387	Upper River	162
+Gambia	Kinteh Kunda	1351	-1607	North Bank	162
+Gambia	Kerewan	1349	-1609	North Bank	162
+Gambia	Kerewan	1337	-1422	Upper River	162
+Gambia	Keneba	1333	-1602	Lower River	162
+Gambia	Katchang	1350	-1575	North Bank	162
+Gambia	Katamina	1355	-1528	Central River	162
+Gambia	Kass Wollof	1378	-1493	Central River	162
+Gambia	Kartung	1309	-1676	Western	162
+Gambia	Karantaba	1367	-1503	Central River	162
+Gambia	Karantaba	1343	-1552	Lower River	162
+Gambia	Kanifing	1345	-1667	Banjul	162
+Gambia	Kalagi	1325	-1584	Western	162
+Gambia	Kaimbujae NDing	1328	-1662	Western	162
+Gambia	Kaiaf	1340	-1562	Lower River	162
+Gambia	Jiroff	1342	-1570	Lower River	162
+Gambia	Jiffin	1342	-1558	Lower River	162
+Gambia	Jifarong	1330	-1587	Lower River	162
+Gambia	Jeriko	1358	-1567	North Bank	162
+Gambia	Jenoi	1348	-1557	Lower River	162
+Gambia	Jassong	1340	-1532	Lower River	162
+Gambia	Jarrol	1324	-1585	Western	162
+Gambia	Jarreng	1362	-1518	Central River	162
+Gambia	Janneh Kunda	1338	-1614	Lower River	162
+Gambia	Jamisa	1342	-1672	Western	162
+Gambia	Jambanjali	1328	-1673	Western	162
+Gambia	Jali	1335	-1597	Lower River	162
+Gambia	Jakhaly	1355	-1497	Central River	162
+Gambia	Jakaba	1365	-1488	Central River	162
+Gambia	Jababa	1337	-1437	Upper River	162
+Gambia	India	1357	-1575	North Bank	162
+Gambia	Ibo Town	1344	-1668	Banjul	162
+Gambia	Gunjur Kuta	1353	-1412	Upper River	162
+Gambia	Gunjur	1352	-1603	North Bank	162
+Gambia	Gunjur	1320	-1673	Western	162
+Gambia	Giroba Kunda	1330	-1420	Upper River	162
+Gambia	Ghana Town	1338	-1677	Western	162
+Gambia	Janjanbureh	1354	-1476	Central River	162
+Gambia	Garawol	1342	-1395	Upper River	162
+Gambia	Gambissar	1332	-1395	Upper River	163
+Gambia	Galleh Manda	1343	-1478	Central River	162
+Gambia	Fass	1380	-1507	Central River	162
+Gambia	Farato	1340	-1422	Upper River	162
+Gambia	Farafenni	1357	-1560	North Bank	162
+Gambia	Faji Kunda	1342	-1667	Western	162
+Gambia	Essau	1348	-1653	North Bank	162
+Gambia	Dumbutu	1335	-1583	Lower River	162
+Gambia	Dongoro Ba	1338	-1528	Lower River	162
+Gambia	Dobo	1355	-1597	North Bank	162
+Gambia	Dobbo	1347	-1463	Central River	162
+Gambia	Djalabango	1328	-1668	Western	162
+Gambia	Dippa Kunda	1344	-1669	Banjul	162
+Gambia	Dingirie	1377	-1492	Central River	162
+Gambia	Diganteh	1337	-1543	Lower River	163
+Gambia	Diabugu Basilla	1333	-1395	Upper River	162
+Gambia	Diabugu	1338	-1440	Upper River	162
+Gambia	Denton	1350	-1493	Central River	162
+Gambia	Demba Kunda	1325	-1427	Upper River	162
+Gambia	Daru Rilwan	1355	-1598	North Bank	162
+Gambia	Dankunku	1357	-1532	Central River	162
+Gambia	Daba Kunda	1332	-1430	Upper River	162
+Gambia	Chilla	1355	-1628	North Bank	162
+Gambia	Cha Kunda	1338	-1453	Central River	162
+Gambia	Bwiam	1324	-1609	Western	162
+Gambia	Busumbala	1334	-1669	Western	162
+Gambia	Bureng	1342	-1528	Lower River	162
+Gambia	Bununka Kunda	1343	-1669	Banjul	162
+Gambia	Buniadu	1355	-1533	Central River	162
+Gambia	Bulok	1318	-1642	Western	162
+Gambia	Buiba Mandinka	1343	-1545	Lower River	162
+Gambia	Brufut	1338	-1675	Western	162
+Gambia	Brikama Nding	1353	-1493	Central River	162
+Gambia	Brikama Ba	1353	-1493	Central River	162
+Gambia	Brikama	1327	-1665	Western	162
+Gambia	Brifu	1350	-1393	Upper River	162
+Gambia	Bijilo	1342	-1673	Western	162
+Gambia	Bati Ndar	1370	-1520	Central River	162
+Gambia	Basse Santa Su	1331	-1421	Upper River	162
+Gambia	Barra	1348	-1655	North Bank	162
+Gambia	Baro Kunda	1348	-1527	Lower River	162
+Gambia	Banto Nding	1347	-1408	Upper River	162
+Gambia	Bantang Killing	1358	-1570	North Bank	162
+Gambia	Bansang	1343	-1465	Central River	162
+Gambia	Banjul NDing	1337	-1666	Western	162
+Gambia	Banjul	1345	-1658	Banjul	162
+Gambia	Bani	1355	-1473	Central River	162
+Gambia	Bambali	1348	-1533	North Bank	162
+Gambia	Bakoti	1343	-1670	Western	162
+Gambia	Bakau	1348	-1668	Banjul	162
+Gambia	Bakadagy	1330	-1438	Upper River	162
+Gambia	Bajana	1332	-1588	Lower River	162
+Gambia	Badja Kunda	1347	-1405	Upper River	162
+Gambia	Badari	1333	-1410	Upper River	162
+Gambia	Amdalai	1343	-1672	Western	162
+Gambia	Alohungari	1332	-1423	Upper River	162
+Gambia	Albadarr	1333	-1639	North Bank	162
+Gambia	Abuko	1340	-1666	Western	162
+Gambia	Kerr Serign	1343	-1672	Western	162
+Gambia	Bakau New Town	1347	-1669	Banjul	162
+Gambia	Bakau Wasulun	1348	-1667		162
+Gambia	New Jeshwang	1345	-1666	Banjul	162
+Gambia	Talinding	1343	-1667	Banjul	162
+Gambia	Sinchu Alagi	1337	-1668	Western	162
+Gambia	Sinchu Sorry	1339	-1669	Western	162
+Georgia	Abastumani	4175	4283	Samtskhe-Javakheti	156
+Georgia	Zugdidi	4251	4187	Samegrelo and Zemo Svaneti	156
+Georgia	Zovreti	4219	4304	Imereti	156
+Georgia	Znaur	4219	4377		156
+Georgia	Zhinvali	4213	4477	Mtskheta-Mtianeti	156
+Georgia	Zestaponi	4211	4303	Imereti	156
+Georgia	Zemo P'shap'i	4289	4115	Abkhazia	156
+Georgia	Zemo Orozmani	4130	4418	Kvemo Kartli	156
+Georgia	Zemo Gulripshi	4295	4114	Abkhazia	156
+Georgia	Zemo-Barghebi	4257	4165	Abkhazia	156
+Georgia	Zeda Sakara	4214	4307	Imereti	156
+Georgia	Zahesi	4182	4475	Mtskheta-Mtianeti	156
+Georgia	Vladimirovka	4289	4123	Abkhazia	156
+Georgia	Zemo Eshera	4307	4088	Abkhazia	156
+Georgia	Varch'a	4284	4114	Abkhazia	156
+Georgia	Vani	4208	4251	Imereti	156
+Georgia	Vale	4162	4288	Samtskhe-Javakheti	156
+Georgia	Ureki	4200	4178	Guria	156
+Georgia	Uplistsikhe	4197	4417	Shida Kartli	156
+Georgia	Ch'iauri	4170	4615	Kakheti	156
+Georgia	Tsnori	4162	4598	Kakheti	156
+Georgia	Tsqnet'i	4169	4470	Kvemo Kartli	156
+Georgia	Ts'khinvali	4223	4397	Shida Kartli	156
+Georgia	Ts'inandali	4189	4557	Kakheti	156
+Georgia	Tsikhisdziri	4177	4176	Adjara	156
+Georgia	Tsalka	4160	4409	Kvemo Kartli	156
+Georgia	Tsalenjikha	4261	4207	Samegrelo and Zemo Svaneti	156
+Georgia	Tsaghveri	4180	4348	Samtskhe-Javakheti	156
+Georgia	Tsageri	4265	4277	Racha-Lechkhumi and Kvemo Svaneti	156
+Georgia	Trialeti	4154	4411	Kvemo Kartli	156
+Georgia	Tqvarch'eli	4284	4168	Abkhazia	156
+Georgia	Tqibuli	4235	4300	Imereti	156
+Georgia	Tianeti	4211	4497	Mtskheta-Mtianeti	156
+Georgia	Tetritsqaro	4154	4446	Kvemo Kartli	156
+Georgia	Terjola	4218	4298	Imereti	156
+Georgia	Telavi	4192	4547	Kakheti	156
+Georgia	Tbilisi	4169	4483	Tbilisi	156
+Georgia	Tbeti	4223	4391	Shida Kartli	156
+Georgia	Tamarisi	4144	4474	Kvemo Kartli	156
+Georgia	Surami	4202	4356	Shida Kartli	156
+Georgia	Sulevo	4348	4009	Abkhazia	156
+Georgia	Sokhumi	4301	4099	Abkhazia	156
+Georgia	Sioni	4261	4459	Mtskheta-Mtianeti	156
+Georgia	Sighnaghi	4162	4592	Kakheti	156
+Georgia	Shuakhevi	4163	4219	Adjara	156
+Georgia	Shorapani	4210	4308	Imereti	156
+Georgia	Shemokmedi	4191	4207	Guria	156
+Georgia	Shaumiani	4135	4476	Kvemo Kartli	156
+Georgia	Senaki	4227	4206	Samegrelo and Zemo Svaneti	156
+Georgia	Satkhe	4129	4366	Samtskhe-Javakheti	156
+Georgia	Sartich'ala	4172	4518	Kvemo Kartli	156
+Georgia	Sarpi	4152	4155	Adjara	156
+Georgia	Samtredia	4215	4234	Imereti	156
+Georgia	Samtavisi	4201	4441	Shida Kartli	156
+Georgia	Saq'ulia	4214	4255	Imereti	156
+Georgia	Sagarejo	4174	4533	Kakheti	156
+Georgia	Sajavakho	4210	4229	Imereti	156
+Georgia	Sadakhlo	4124	4479	Kvemo Kartli	156
+Georgia	Sachkhere	4234	4341	Imereti	156
+Georgia	Rustavi	4156	4498	Kvemo Kartli	156
+Georgia	Kvareli	4195	4582	Kakheti	156
+Georgia	Pskhu	4339	4081	Abkhazia	156
+Georgia	Poti	4214	4167	Samegrelo and Zemo Svaneti	156
+Georgia	P'irveli Ot'obaia	4249	4162	Abkhazia	156
+Georgia	Pasanauri	4235	4469	Mtskheta-Mtianeti	156
+Georgia	Parnauti	4294	4117	Abkhazia	156
+Georgia	Ozurgeti	4192	4201	Guria	156
+Georgia	Orsant'ia	4247	4167	Samegrelo and Zemo Svaneti	156
+Georgia	Orojalari	4130	4362	Samtskhe-Javakheti	156
+Georgia	Oni	4258	4344	Racha-Lechkhumi and Kvemo Svaneti	156
+Georgia	Ochkhamuri	4186	4183	Adjara	156
+Georgia	Ochamchire	4271	4147	Abkhazia	156
+Georgia	Akhali Atoni	4308	4082	Abkhazia	156
+Georgia	Beslakhuba	4276	4151	Abkhazia	156
+Georgia	Ninotsminda	4127	4359	Samtskhe-Javakheti	156
+Georgia	Mtskheta	4185	4472	Mtskheta-Mtianeti	156
+Georgia	Mokvi	4281	4148	Abkhazia	156
+Georgia	Mestia	4304	4272	Samegrelo and Zemo Svaneti	156
+Georgia	Mazeri	4307	4261	Samegrelo and Zemo Svaneti	156
+Georgia	Mat'ani	4208	4520	Kakheti	156
+Georgia	Martvili	4241	4238	Samegrelo and Zemo Svaneti	156
+Georgia	Mart'q'opi	4179	4502	Kvemo Kartli	156
+Georgia	Marneuli	4149	4480	Kvemo Kartli	156
+Georgia	Manglisi	4170	4438	Kvemo Kartli	156
+Georgia	Makhinjauri	4167	4169	Adjara	156
+Georgia	Mach'at'ia	4145	4352	Samtskhe-Javakheti	156
+Georgia	Machara	4294	4109	Abkhazia	156
+Georgia	Likhni	4315	4061	Abkhazia	156
+Georgia	Lidzava	4318	4036	Abkhazia	156
+Georgia	Leselidze	4339	4001	Abkhazia	156
+Georgia	Lentekhi	4279	4272	Racha-Lechkhumi and Kvemo Svaneti	156
+Georgia	Laituri	4191	4191	Guria	156
+Georgia	Lanchkhuti	4209	4204	Guria	156
+Georgia	Lagodekhi	4183	4627	Kakheti	156
+Georgia	Kveda Chkhorots'q'u	4249	4211	Samegrelo and Zemo Svaneti	156
+Georgia	Kutaisi	4227	4269	Imereti	156
+Georgia	K'urdghelauri	4193	4549	Kakheti	156
+Georgia	Kulashi	4221	4235	Imereti	156
+Georgia	K'olkhida	4326	4029	Abkhazia	156
+Georgia	Kojori	4166	4470	Kvemo Kartli	156
+Georgia	Kobuleti	4183	4178	Adjara	156
+Georgia	Khulo	4165	4231	Adjara	156
+Georgia	Khoni	4233	4242	Imereti	156
+Georgia	Kholodnaia-Rech'ka	4336	4015	Abkhazia	156
+Georgia	Khobi	4232	4190	Samegrelo and Zemo Svaneti	156
+Georgia	Khet'agurovi	4221	4389	Shida Kartli	156
+Georgia	Khertvisi	4148	4329	Samtskhe-Javakheti	156
+Georgia	Kheivani	4338	4004	Abkhazia	156
+Georgia	Khashuri	4200	4360	Shida Kartli	156
+Georgia	Keda	4160	4194	Adjara	156
+Georgia	Kazreti	4138	4442	Kvemo Kartli	156
+Georgia	Stepantsminda	4266	4464	Mtskheta-Mtianeti	156
+Georgia	K'atskhi	4228	4321	Imereti	156
+Georgia	Kaspi	4193	4442	Shida Kartli	156
+Georgia	K'ardenakhi	4167	4589	Kakheti	156
+Georgia	Gurjaani	4174	4580	Kakheti	156
+Georgia	Gulripshi	4293	4110	Abkhazia	156
+Georgia	Gudauta	4310	4062	Abkhazia	156
+Georgia	Gudauri	4248	4448	Mtskheta-Mtianeti	156
+Georgia	Gori	4199	4411	Shida Kartli	156
+Georgia	Gorelovk'a	4122	4369	Samtskhe-Javakheti	156
+Georgia	Gardabani	4146	4509	Kvemo Kartli	156
+Georgia	Gantiadi	4338	4008	Abkhazia	156
+Georgia	Ganakhleba	4293	4128	Abkhazia	156
+Georgia	Ganakhleba	4252	4165	Abkhazia	156
+Georgia	Gali	4263	4174	Abkhazia	156
+Georgia	Gagra	4328	4027	Abkhazia	156
+Georgia	Gagida	4249	4158	Abkhazia	156
+Georgia	Eshera	4304	4094	Abkhazia	156
+Georgia	Ergneti	4220	4399	Shida Kartli	156
+Georgia	Jvari	4272	4205	Samegrelo and Zemo Svaneti	156
+Georgia	Jigrasheni	4132	4354	Samtskhe-Javakheti	156
+Georgia	Dzegvi	4185	4460	Mtskheta-Mtianeti	156
+Georgia	Dusheti	4209	4470	Mtskheta-Mtianeti	156
+Georgia	Dranda	4287	4115	Abkhazia	156
+Georgia	Jvara	4153	4435	Kvemo Kartli	156
+Georgia	Dmanisi	4133	4420	Kvemo Kartli	156
+Georgia	Diok'nisi	4163	4239	Adjara	156
+Georgia	Dilisk'a	4143	4346	Samtskhe-Javakheti	156
+Georgia	Didi Lilo	4174	4496	Kvemo Kartli	156
+Georgia	Didi Arakali	4131	4366	Samtskhe-Javakheti	156
+Georgia	Dedoplistsqaro	4147	4610	Kakheti	156
+Georgia	Chokhatauri	4202	4224	Guria	156
+Georgia	Chkhorotsqu	4252	4213	Samegrelo and Zemo Svaneti	156
+Georgia	Ch'lou	4288	4149	Abkhazia	156
+Georgia	Chiatura	4230	4330	Imereti	156
+Georgia	Chakvi	4173	4173	Adjara	156
+Georgia	Bzipi	4323	4038	Abkhazia	156
+Georgia	Borjomi	4185	4340	Samtskhe-Javakheti	156
+Georgia	Bolnisi	4145	4454	Kvemo Kartli	156
+Georgia	Bich'vinta	4316	4034	Abkhazia	156
+Georgia	Batumi	4164	4163	Adjara	156
+Georgia	Besleti	4301	4105	Abkhazia	156
+Georgia	Bakuriani	4175	4353	Samtskhe-Javakheti	156
+Georgia	Baghdati	4207	4283	Imereti	156
+Georgia	Bagdadi	4182	4603		156
+Georgia	Babushara	4287	4112	Abkhazia	156
+Georgia	Atara	4287	4127	Abkhazia	156
+Georgia	Aspindza	4157	4325	Samtskhe-Javakheti	156
+Georgia	Arak'ichi	4284	4125	Abkhazia	156
+Georgia	Ananuri	4217	4470	Mtskheta-Mtianeti	156
+Georgia	Anaklia	4239	4156	Samegrelo and Zemo Svaneti	156
+Georgia	Ambrolauri	4252	4315	Racha-Lechkhumi and Kvemo Svaneti	156
+Georgia	Algiti	4312	4057	Abkhazia	156
+Georgia	Aleksandrovk'a	4304	4116	Abkhazia	156
+Georgia	Alakhadzi	4322	4029	Abkhazia	156
+Georgia	Akvaskia	4282	4157	Abkhazia	156
+Georgia	Akhmeta	4203	4521	Kakheti	156
+Georgia	Akhaltsikhe	4164	4299	Samtskhe-Javakheti	156
+Georgia	Akhalkalaki	4141	4349	Samtskhe-Javakheti	156
+Georgia	Stantsiya Novyy Afon	4308	4084	Abkhazia	156
+Georgia	Akhalgori	4212	4448	Mtskheta-Mtianeti	156
+Georgia	Akhaldaba	4193	4349	Samtskhe-Javakheti	156
+Georgia	Akhaldaba	4165	4215	Adjara	156
+Georgia	Agudzera	4292	4110	Abkhazia	156
+Georgia	Agubedia	4277	4167	Abkhazia	156
+Georgia	Aghaiani	4191	4454	Shida Kartli	156
+Georgia	Agarak'i	4320	4041	Abkhazia	156
+Georgia	Agara	4204	4382	Shida Kartli	156
+Georgia	Adzyubzha	4284	4118	Abkhazia	156
+Georgia	Adigeni	4168	4270	Samtskhe-Javakheti	156
+Georgia	Achigvara	4268	4164	Abkhazia	156
+Georgia	Ach'andara	4319	4072	Abkhazia	156
+Georgia	Abgharkhuki	4312	4070	Abkhazia	156
+Georgia	Abasha	4220	4220	Samegrelo and Zemo Svaneti	156
+Georgia	Aats'i	4314	4073	Abkhazia	156
+Georgia	Ingiri	4250	4181	Samegrelo and Zemo Svaneti	156
+Georgia	P'rimorsk'oe	4309	4070	Abkhazia	156
+Georgia	Bzibta	4325	4036	Abkhazia	156
+Georgia	Ipnari	4323	4033	Abkhazia	156
+Georgia	Akvara	4324	4039	Abkhazia	156
+Georgia	At'idzt'a	4322	4036	Abkhazia	156
+Georgia	K'ult'ubani	4341	4003	Abkhazia	156
+Georgia	Ts'alk'ot'i	4340	4005	Abkhazia	156
+Georgia	Otradnoe	4327	4028	Abkhazia	156
+Georgia	Tsqaltubo	4233	4260	Imereti	156
+Georgia	Naruja	4191	4195	Guria	156
+Georgia	Bak'urianis Andezit'i	4173	4347	Samtskhe-Javakheti	156
+Georgia	Vardzia	4138	4328	Samtskhe-Javakheti	156
+Georgia	Kelasuri	4298	4107	Abkhazia	156
+Georgia	Merkheuli	4298	4113		156
+Georgia	Zemo-Machara	4301	4119	Abkhazia	156
+Georgia	Labra	4288	4145	Abkhazia	156
+Georgia	Narazeni	4237	4191	Samegrelo and Zemo Svaneti	156
+Georgia	Gruzinskoye Ushchel'ye	4329	4028	Abkhazia	156
+Georgia	Meore Bighazhiashta	4291	4113	Abkhazia	156
+Georgia	Kharagauli	4202	4320	Imereti	156
+Georgia	Kareli	4202	4390	Shida Kartli	156
+Georgia	Nasakirali	4197	4207	Guria	156
+Georgia	Nafetvrebi	4173	4467		156
+Georgia	Kotekhi	4175	4578	Kakheti	156
+Ghana	Yendi	944	-1	Northern	104
+Ghana	Yegyi	823	-65	Bono East	104
+Ghana	Winneba	535	-62	Central	104
+Ghana	Wankyi	774	-210	Bono	104
+Ghana	Wa	1006	-250	Upper West	104
+Ghana	Twifu Praso	561	-155	Central	104
+Ghana	Teshi Old Town	558	-11	Greater Accra	104
+Ghana	Tepa	701	-217	Ashanti	104
+Ghana	Tema	567	-2	Greater Accra	104
+Ghana	Techiman	759	-194	Bono East	104
+Ghana	Tarkwa	530	-199	Western	104
+Ghana	Tamale	940	-84	Northern	104
+Ghana	Takoradi	490	-176	Western	104
+Ghana	Tafo	673	-161	Ashanti	104
+Ghana	Swedru	554	-70	Central	104
+Ghana	Sunyani	734	-233	Bono	104
+Ghana	Suhum	604	-45	Eastern	104
+Ghana	Shama Junction	502	-166	Western	104
+Ghana	Sekondi-Takoradi	493	-176	Western	104
+Ghana	Sefwi	652	-164	Ashanti	104
+Ghana	Savelugu	962	-83	Northern	104
+Ghana	Saman	632	-50	Eastern	104
+Ghana	Saltpond	521	-106	Central	104
+Ghana	Salaga	855	-52	Savannah	104
+Ghana	Sakumona	562	-5	Greater Accra	104
+Ghana	Prestea	543	-214	Western	104
+Ghana	Kasoa	553	-42	Central	104
+Ghana	Akim Oda	593	-99	Eastern	104
+Ghana	Obuase	620	-167	Ashanti	104
+Ghana	Nungua	560	-8	Greater Accra	104
+Ghana	Nsoatre	740	-247	Bono	104
+Ghana	Nsawam	581	-35	Eastern	104
+Ghana	Nkoranza	757	-171	Bono East	104
+Ghana	New Tafo	672	-161	Ashanti	104
+Ghana	Navrongo	1089	-109	Upper East	104
+Ghana	Nalerigu	1053	-37	North East	104
+Ghana	Mumford	526	-76	Central	104
+Ghana	Mpraeso	659	-73	Eastern	104
+Ghana	Mim	690	-256	Ahafo	104
+Ghana	Mankesim	527	-102	Central	104
+Ghana	Mampong	706	-140	Ashanti	104
+Ghana	Medina Estates	567	-16	Greater Accra	104
+Ghana	Larabanga	922	-186	Savannah	104
+Ghana	Kumasi	669	-162	Ashanti	104
+Ghana	Kpandu	700	29	Volta	104
+Ghana	Kpandae	847	-1	Northern	104
+Ghana	Konongo	662	-122	Ashanti	104
+Ghana	Koforidua	609	-26	Eastern	104
+Ghana	Kintampo	806	-173	Bono East	104
+Ghana	Kibi	616	-55	Eastern	104
+Ghana	Kete Krachi	779	-5	Oti	104
+Ghana	Keta	592	99	Volta	104
+Ghana	Kade	609	-84	Eastern	104
+Ghana	Jirapa	1054	-270	Upper West	104
+Ghana	Japekrom	758	-279	Bono	104
+Ghana	Hohoe	715	47	Volta	104
+Ghana	Ho	660	47	Volta	104
+Ghana	Gbawe	558	-31	Greater Accra	104
+Ghana	Goaso	680	-252	Ahafo	104
+Ghana	Foso	570	-129	Central	104
+Ghana	Elubo	529	-277	Western	104
+Ghana	Elmina	508	-135	Central	104
+Ghana	Ejura	739	-136	Ashanti	104
+Ghana	Ahwiaa	676	-159	Ashanti	104
+Ghana	Dzodze	624	100	Volta	104
+Ghana	Dunkwa	596	-178	Central	104
+Ghana	Dambai	807	18	Oti	104
+Ghana	Duayaw-Nkwanta	717	-210	Ahafo	104
+Ghana	Domaa-Ahenkro	727	-287	Bono	104
+Ghana	Dome	565	-24	Greater Accra	104
+Ghana	Damongo	908	-182	Savannah	104
+Ghana	Cape Coast	511	-125	Central	104
+Ghana	Buduburam	552	-48	Central	104
+Ghana	Bolgatanga	1079	-85	Upper East	104
+Ghana	Bimbila	885	6	Northern	104
+Ghana	Bibiani	645	-232	Western North	104
+Ghana	Berekum	745	-258	Bono	104
+Ghana	Bekwai	645	-158	Ashanti	104
+Ghana	Begoro	639	-38	Eastern	104
+Ghana	Bechem	709	-202	Ahafo	104
+Ghana	Bawku	1106	-24	Upper East	104
+Ghana	Esim	487	-224	Western	104
+Ghana	Atronie	715	-240	Bono	104
+Ghana	Atebubu	776	-98	Bono East	104
+Ghana	Ashaiman	570	-3	Greater Accra	104
+Ghana	Asamankese	586	-66	Eastern	104
+Ghana	Apam	528	-75	Central	104
+Ghana	Anyinam	638	-55	Eastern	104
+Ghana	Anloga	579	90	Volta	104
+Ghana	Amanfrom	554	-40	Greater Accra	104
+Ghana	Akwatia	604	-81	Eastern	104
+Ghana	Akropong	597	-9	Eastern	104
+Ghana	Akim Swedru	589	-102	Eastern	104
+Ghana	Akatsi	613	80	Volta	104
+Ghana	Agogo	680	-108	Ashanti	104
+Ghana	Aflao	612	119	Volta	104
+Ghana	Atsiaman	570	-33	Greater Accra	104
+Ghana	Accra	556	-20	Greater Accra	104
+Ghana	Aburi	585	-17	Eastern	104
+Ghana	Aboso	536	-195	Western	104
+Ghana	Effiduase	685	-140	Ashanti	104
+Ghana	Adenta	571	-15	Greater Accra	104
+Ghana	Osu	556	-19	Greater Accra	104
+Ghana	Awoshi	558	-28	Greater Accra	104
+Ghana	New Achimota	563	-26	Greater Accra	104
+Ghana	Tema New Town	565	3	Greater Accra	104
+Ghana	Lashibi	568	-4	Greater Accra	104
+Ghana	Assin Foso	570	-165	Central	104
+Ghana	Nyimbale	1016	-261	Upper West	104
+Ghana	Sekondi	493	-171	Western	104
+Ghana	Zonno	1078	-78	Upper East	104
+Ghana	Mandela	555	-34	Greater Accra	104
+Ghana	Nkawkaw	655	-76	Eastern	104
+Ghana	Taifa	566	-25	Greater Accra	104
+Ghana	Ahwiaa	690	-165	Ashanti	104
+Gibraltar	Gibraltar	3614	-535		159
+Gibraltar	Catalan Bay	3614	-534		159
+Gibraltar	Reclamation Areas	3614	-536		159
+Gibraltar	Town Area	3612	-535		159
+Gibraltar	Upper Town	3614	-535		159
+Gibraltar	Sandpits	3614	-536		159
+Gibraltar	South District	3611	-535		159
+Greenland	Upernavik	7278	-5615	Avannaata	160
+Greenland	Kangerlussuaq	6701	-5069	Qeqqata	160
+Greenland	Sisimiut	6694	-5367	Qeqqata	160
+Greenland	Qeqertarsuaq	6925	-5354	Qeqertalik	160
+Greenland	Qeqertarsuaq	6212	-4978	Sermersooq	160
+Greenland	Qasigiannguit	6882	-5119	Qeqertalik	160
+Greenland	Qaqortoq	6072	-4604	Kujalleq	160
+Greenland	Paamiut	6199	-4967	Sermersooq	160
+Greenland	Nuuk	6418	-5172	Sermersooq	160
+Greenland	Narsaq	6091	-4605	Kujalleq	160
+Greenland	Nanortalik	6014	-4524	Kujalleq	160
+Greenland	Maniitsoq	6542	-5290	Qeqqata	160
+Greenland	Kangaatsiaq	6831	-5346		160
+Greenland	Ilulissat	6922	-5110	Avannaata	160
+Greenland	Tasiilaq	6561	-3764	Sermersooq	160
+Greenland	Aasiaat	6871	-5286	Qeqertalik	160
+Greenland	Uummannaq	7067	-5213	Avannaata	160
+Greenland	Qaanaaq	7747	-6923	Avannaata	161
+Grenada	Willis	1209	-6172	Saint George Parish	155
+Grenada	Victoria	1219	-6171	Saint Mark Parish	155
+Grenada	Upper La Taste	1219	-6162	Saint Patrick Parish	155
+Grenada	Tivoli	1217	-6162	Saint Andrew Parish	155
+Grenada	Sauteurs	1222	-6164	Saint Patrick Parish	155
+Grenada	Saint George's	1205	-6175	Saint George Parish	155
+Grenada	Saint David's	1205	-6167	Saint David Parish	155
+Grenada	Hillsborough	1248	-6146	Carriacou and Petite Martinique	155
+Grenada	Grenville	1212	-6162	Saint Andrew Parish	155
+Grenada	Grand Roy	1213	-6175	Saint John Parish	155
+Grenada	Gouyave	1216	-6173	Saint John Parish	155
+Guadeloupe	Vieux-Habitants	1606	-6177	Guadeloupe	165
+Guadeloupe	Trois-Rivieres	1598	-6164	Guadeloupe	165
+Guadeloupe	Petites Anses	1585	-6164	Guadeloupe	165
+Guadeloupe	Saint-Francois	1625	-6127	Guadeloupe	165
+Guadeloupe	Sainte-Rose	1633	-6170	Guadeloupe	165
+Guadeloupe	Sainte-Anne	1623	-6138	Guadeloupe	165
+Guadeloupe	Saint-Claude	1603	-6170	Guadeloupe	165
+Guadeloupe	Port-Louis	1642	-6153	Guadeloupe	165
+Guadeloupe	Pointe-Noire	1623	-6179	Guadeloupe	165
+Guadeloupe	Pointe-a-Pitre	1624	-6153	Guadeloupe	165
+Guadeloupe	Petit-Canal	1638	-6149	Guadeloupe	165
+Guadeloupe	Petit-Bourg	1619	-6159	Guadeloupe	165
+Guadeloupe	Les Abymes	1627	-6151	Guadeloupe	165
+Guadeloupe	Le Moule	1633	-6135	Guadeloupe	165
+Guadeloupe	Le Gosier	1621	-6149	Guadeloupe	165
+Guadeloupe	Lamentin	1627	-6163	Guadeloupe	165
+Guadeloupe	Beausejour	1630	-6107	Guadeloupe	165
+Guadeloupe	Grand-Bourg	1588	-6131	Guadeloupe	165
+Guadeloupe	Gourbeyre	1599	-6169	Guadeloupe	165
+Guadeloupe	Deshaies	1631	-6179	Guadeloupe	165
+Guadeloupe	Capesterre-Belle-Eau	1604	-6156	Guadeloupe	165
+Guadeloupe	Basse-Terre	1600	-6173	Guadeloupe	165
+Guadeloupe	Baillif	1602	-6175	Guadeloupe	165
+Guadeloupe	Baie-Mahault	1627	-6159	Guadeloupe	165
+Guadeloupe	Anse-Bertrand	1647	-6151	Guadeloupe	165
+Guam	Piti Village	1346	14469	Piti	168
+Guam	Santa Rita Village	1339	14467	Santa Rita	168
+Guam	Sinajana Village	1346	14475	Sinajana	168
+Guam	Talofofo Village	1336	14476	Talofofo	168
+Guam	Tamuning-Tumon-Harmon Village	1349	14478	Tamuning	168
+Guam	Umatac Village	1330	14466	Umatac	168
+Guam	Yigo Village	1354	14489	Yigo	168
+Guam	Yona Village	1341	14478	Yona	168
+Guam	Merizo Village	1327	14467	Merizo	168
+Guam	Inarajan Village	1327	14475	Inarajan	168
+Guam	Agana Heights Village	1347	14475	Agana Heights	168
+Guam	Chalan Pago-Ordot Village	1345	14476	Chalan Pago-Ordot	168
+Guam	Barrigada Village	1347	14480	Barrigada	168
+Guam	Agat Village	1338	14466	Agat	168
+Guam	Asan-Maina Village	1347	14472	Asan	168
+Guam	Dededo Village	1352	14484	Dededo	168
+Guam	Hagatna	1348	14475	Hagatna	168
+Guam	Mangilao Village	1345	14480	Mangilao	168
+Guam	Mongmong-Toto-Maite Village	1347	14478	Mongmong-Toto-Maite	168
+Guam	Hagatna Village	1347	14476	Hagatna	168
+Guam	Apotgan	1349	14478	Tamuning	168
+Guam	Asan	1347	14472	Asan	168
+Guam	Tamuning	1349	14478	Tamuning	168
+Guam	Adacao	1349	14484	Mangilao	168
+Guam	Anao	1353	14492	Yigo	168
+Guam	Apra Harbor	1343	14465	Santa Rita	168
+Guam	Chaguian	1357	14488	Yigo	168
+Guam	Ipan	1335	14477	Talofofo	168
+Guatemala	Zunilito	1461	-9151	Suchitepeque	73
+Guatemala	Zunil	1478	-9148	Quetzaltenango	73
+Guatemala	Zaragoza	1465	-9089	Chimaltenango	73
+Guatemala	Zapotitlan	1414	-8983	Jutiapa	73
+Guatemala	Zacualpa	1503	-9088	Quiché	73
+Guatemala	Zacapa	1497	-8953	Zacapa	73
+Guatemala	Yupiltepeque	1420	-8979	Jutiapa	73
+Guatemala	Yepocapa	1450	-9095	Chimaltenango	73
+Guatemala	Villa Nueva	1453	-9059	Guatemala	73
+Guatemala	Villa Canales	1448	-9053	Guatemala	73
+Guatemala	Usumatlan	1495	-8978	Zacapa	73
+Guatemala	Uspantan	1535	-9087	Quiché	73
+Guatemala	Tucuru	1529	-9012	Alta Verapaz	73
+Guatemala	Totonicapan	1491	-9136	Totonicapán	73
+Guatemala	Todos Santos Cuchumatan	1551	-9160	Huehuetenango	73
+Guatemala	Tejutla	1512	-9181	San Marcos	73
+Guatemala	Teculutan	1499	-8972	Zacapa	73
+Guatemala	Tectitan	1531	-9206	Huehuetenango	73
+Guatemala	Tecpan Guatemala	1476	-9099	Chimaltenango	73
+Guatemala	Taxisco	1407	-9047	Santa Rosa Department	73
+Guatemala	Tamahu	1531	-9024	Alta Verapaz	73
+Guatemala	Tajumulco	1508	-9192	San Marcos	73
+Guatemala	Tactic	1532	-9035	Alta Verapaz	73
+Guatemala	Tacana	1524	-9207	San Marcos	73
+Guatemala	Sumpango	1465	-9073	Sacatepéquez	73
+Guatemala	Soloma	1566	-9143	Huehuetenango	73
+Guatemala	Solola	1477	-9118	Sololá	73
+Guatemala	Sipacapa	1521	-9163	San Marcos	73
+Guatemala	Sibinal	1515	-9205	San Marcos	73
+Guatemala	Sibilia	1499	-9162	Quetzaltenango	73
+Guatemala	Senahu	1542	-8982	Alta Verapaz	73
+Guatemala	Sayaxche	1652	-9019	Petén	73
+Guatemala	San Vicente Pacaya	1441	-9064	Escuintla	73
+Guatemala	Santo Tomas La Union	1463	-9141	Suchitepeque	73
+Guatemala	Santo Domingo Xenacoj	1468	-9070	Sacatepéquez	73
+Guatemala	Santo Domingo Suchitepequez	1448	-9148	Suchitepeque	73
+Guatemala	Santiago Sacatepequez	1464	-9068	Sacatepéquez	73
+Guatemala	Santiago Chimaltenango	1548	-9170	Huehuetenango	73
+Guatemala	Santiago Atitlan	1464	-9123	Sololá	73
+Guatemala	Santa Rosa de Lima	1439	-9030	Santa Rosa Department	73
+Guatemala	Santa Maria Visitacion	1472	-9131	Sololá	73
+Guatemala	Santa Maria Ixhuatan	1419	-9027	Santa Rosa Department	73
+Guatemala	Santa Maria de Jesus	1449	-9071	Sacatepéquez	73
+Guatemala	Santa Maria Chiquimula	1503	-9133	Totonicapán	73
+Guatemala	Santa Lucia Utatlan	1477	-9127	Sololá	73
+Guatemala	Santa Lucia Milpas Altas	1458	-9068	Sacatepéquez	73
+Guatemala	Santa Lucia La Reforma	1513	-9124	Totonicapán	73
+Guatemala	Santa Lucia Cotzumalguapa	1434	-9102	Escuintla	73
+Guatemala	Santa Eulalia	1573	-9146	Huehuetenango	73
+Guatemala	Santa Cruz Verapaz	1537	-9043	Alta Verapaz	73
+Guatemala	Santa Cruz Naranjo	1439	-9037	Santa Rosa Department	73
+Guatemala	Santa Cruz Mulua	1458	-9162	Retalhuleu	73
+Guatemala	Santa Cruz La Laguna	1474	-9121	Sololá	73
+Guatemala	Santa Cruz del Quiche	1503	-9115	Quiché	73
+Guatemala	Santa Cruz Balanya	1469	-9092	Chimaltenango	73
+Guatemala	Santa Clara La Laguna	1472	-9130	Sololá	73
+Guatemala	Santa Catarina Pinula	1457	-9050	Guatemala	73
+Guatemala	Santa Catarina Palopo	1472	-9113	Sololá	73
+Guatemala	Santa Catarina Mita	1445	-8974	Jutiapa	73
+Guatemala	Santa Catarina Ixtahuacan	1480	-9136	Sololá	73
+Guatemala	Santa Catarina Barahona	1455	-9079	Sacatepéquez	73
+Guatemala	Santa Barbara	1532	-9163	Huehuetenango	73
+Guatemala	Santa Barbara	1444	-9123	Suchitepeque	73
+Guatemala	Santa Apolonia	1479	-9097	Chimaltenango	73
+Guatemala	Santa Ana Huista	1568	-9182	Huehuetenango	73
+Guatemala	Santa Ana	1681	-8983	Petén	73
+Guatemala	San Sebastian Huehuetenango	1539	-9162	Huehuetenango	73
+Guatemala	San Sebastian Coatan	1574	-9156	Huehuetenango	73
+Guatemala	San Sebastian	1456	-9165	Retalhuleu	73
+Guatemala	Sansare	1475	-9012	El Progreso	73
+Guatemala	San Raimundo	1476	-9059	Guatemala	73
+Guatemala	San Rafael Pie de la Cuesta	1493	-9191	San Marcos	73
+Guatemala	San Rafael Petzal	1540	-9166	Huehuetenango	73
+Guatemala	San Rafael Las Flores	1448	-9018	Santa Rosa Department	73
+Guatemala	San Rafael La Independencia	1570	-9154	Huehuetenango	73
+Guatemala	San Pedro Sacatepequez	1497	-9176	San Marcos	73
+Guatemala	San Pedro Sacatepequez	1469	-9064	Guatemala	73
+Guatemala	San Pedro Pinula	1466	-8985	Jalapa	73
+Guatemala	San Pedro Necta	1549	-9177	Huehuetenango	73
+Guatemala	San Pedro La Laguna	1469	-9127	Sololá	73
+Guatemala	San Pedro Jocopilas	1510	-9115	Quiché	73
+Guatemala	San Pedro Carcha	1548	-9031	Alta Verapaz	73
+Guatemala	San Pedro Ayampuc	1478	-9045	Guatemala	73
+Guatemala	San Pablo La Laguna	1472	-9127	Sololá	73
+Guatemala	San Pablo Jocopilas	1459	-9145	Suchitepeque	73
+Guatemala	San Pablo	1493	-9200	San Marcos	73
+Guatemala	San Miguel Siguila	1490	-9161	Quetzaltenango	73
+Guatemala	San Miguel Panan	1453	-9137	Suchitepeque	73
+Guatemala	San Miguel Ixtahuacan	1527	-9175	San Marcos	73
+Guatemala	San Miguel Duenas	1452	-9080	Sacatepéquez	73
+Guatemala	San Miguel Chicaj	1509	-9039	Baja Verapaz	73
+Guatemala	San Miguel Acatan	1570	-9160	Huehuetenango	73
+Guatemala	San Mateo Ixtatan	1583	-9148	Huehuetenango	73
+Guatemala	San Mateo	1486	-9159	Quetzaltenango	73
+Guatemala	San Martin Zapotitlan	1461	-9161	Retalhuleu	73
+Guatemala	San Martin Sacatepequez	1482	-9164	Quetzaltenango	73
+Guatemala	San Martin Jilotepeque	1478	-9079	Chimaltenango	73
+Guatemala	San Marcos La Laguna	1473	-9126	Sololá	73
+Guatemala	San Marcos	1496	-9179	San Marcos	73
+Guatemala	San Manuel Chaparron	1452	-8977	Jalapa	73
+Guatemala	San Luis Jilotepeque	1465	-8972	Jalapa	73
+Guatemala	San Luis	1620	-8944	Petén	73
+Guatemala	San Lucas Toliman	1459	-9115	Sololá	73
+Guatemala	San Lucas Sacatepequez	1461	-9066	Sacatepéquez	73
+Guatemala	San Lorenzo	1503	-9174	San Marcos	73
+Guatemala	San Lorenzo	1449	-9151	Suchitepeque	73
+Guatemala	San Juan Tecuaco	1408	-9027	Santa Rosa Department	73
+Guatemala	San Juan Sacatepequez	1472	-9064	Guatemala	73
+Guatemala	San Juan La Laguna	1469	-9129	Sololá	73
+Guatemala	San Juan Ixcoy	1560	-9145	Huehuetenango	73
+Guatemala	San Juan Ermita	1476	-8943	Chiquimula	73
+Guatemala	San Juan Cotzal	1543	-9103	Quiché	73
+Guatemala	San Juan Chamelco	1542	-9033	Alta Verapaz	73
+Guatemala	San Juan Bautista	1442	-9118	Suchitepeque	73
+Guatemala	San Juan Atitan	1543	-9162	Huehuetenango	73
+Guatemala	San Jose Poaquil	1482	-9091	Chimaltenango	73
+Guatemala	San Jose Pinula	1455	-9041	Guatemala	73
+Guatemala	San Jose Ojetenan	1522	-9197	San Marcos	73
+Guatemala	San Jose La Arada	1472	-8959	Chiquimula	73
+Guatemala	San Jose El Idolo	1445	-9142	Suchitepeque	73
+Guatemala	San Jose del Golfo	1476	-9037	Guatemala	73
+Guatemala	San Jose Chacaya	1477	-9122	Sololá	73
+Guatemala	San Jose Acatempa	1427	-9013	Jutiapa	73
+Guatemala	San Jose	1698	-8990	Petén	73
+Guatemala	San Jeronimo	1506	-9024	Baja Verapaz	73
+Guatemala	San Jacinto	1468	-8950	Chiquimula	73
+Guatemala	San Gaspar Ixchil	1539	-9173	Huehuetenango	73
+Guatemala	San Gabriel	1451	-9151	Suchitepeque	73
+Guatemala	San Francisco Zapotitlan	1459	-9152	Suchitepeque	73
+Guatemala	San Francisco la Union	1492	-9154	Quetzaltenango	73
+Guatemala	San Francisco El Alto	1494	-9144	Totonicapán	73
+Guatemala	San Francisco	1680	-8994	Petén	73
+Guatemala	San Felipe	1462	-9160	Retalhuleu	73
+Guatemala	San Diego	1479	-8978	Zacapa	73
+Guatemala	San Cristobal Verapaz	1537	-9048	Alta Verapaz	73
+Guatemala	San Cristobal Totonicapan	1492	-9144	Totonicapán	73
+Guatemala	San Cristobal Cucho	1491	-9178	San Marcos	73
+Guatemala	San Cristobal Acasaguastlan	1492	-8987	El Progreso	73
+Guatemala	San Carlos Sija	1498	-9155	Quetzaltenango	73
+Guatemala	San Bernardino	1454	-9146	Suchitepeque	73
+Guatemala	San Benito	1692	-8992	Petén	73
+Guatemala	San Bartolome Milpas Altas	1461	-9068	Sacatepéquez	73
+Guatemala	San Bartolome Jocotenango	1519	-9108	Quiché	73
+Guatemala	San Bartolo	1508	-9146	Totonicapán	73
+Guatemala	Sanarate	1479	-9020	El Progreso	73
+Guatemala	San Antonio Suchitepequez	1454	-9141	Suchitepeque	73
+Guatemala	San Antonio Sacatepequez	1496	-9173	San Marcos	73
+Guatemala	San Antonio Palopo	1469	-9112	Sololá	73
+Guatemala	San Antonio La Paz	1476	-9028	El Progreso	73
+Guatemala	San Antonio Ilotenango	1505	-9123	Quiché	73
+Guatemala	San Antonio Huista	1565	-9177	Huehuetenango	73
+Guatemala	San Antonio Aguas Calientes	1455	-9078	Sacatepéquez	73
+Guatemala	San Andres Xecul	1490	-9148	Totonicapán	73
+Guatemala	San Andres Villa Seca	1458	-9159	Retalhuleu	73
+Guatemala	San Andres Semetabaj	1474	-9113	Sololá	73
+Guatemala	San Andres Sajcabaja	1518	-9094	Quiché	73
+Guatemala	San Andres Itzapa	1462	-9084	Chimaltenango	73
+Guatemala	San Andres	1697	-8991	Petén	73
+Guatemala	San Agustin Acasaguastlan	1494	-8997	El Progreso	73
+Guatemala	Samayac	1458	-9146	Quetzaltenango	73
+Guatemala	Salcaja	1488	-9146	Quetzaltenango	73
+Guatemala	Salama	1510	-9032	Baja Verapaz	73
+Guatemala	Sacapulas	1529	-9109	Quiché	73
+Guatemala	Rio Hondo	1505	-8959	Zacapa	73
+Guatemala	Rio Bravo	1440	-9132	Suchitepeque	73
+Guatemala	Rio Blanco	1504	-9168	San Marcos	73
+Guatemala	Retalhuleu	1454	-9168	Retalhuleu	73
+Guatemala	Rabinal	1509	-9049	Baja Verapaz	73
+Guatemala	Quezaltepeque	1464	-8944	Chiquimula	73
+Guatemala	Quetzaltenango	1484	-9152	Quetzaltenango	73
+Guatemala	Quesada	1427	-9004	Jutiapa	73
+Guatemala	Purulha	1524	-9024	Baja Verapaz	73
+Guatemala	Puerto San Jose	1392	-9082	Escuintla	73
+Guatemala	Puerto Barrios	1573	-8860	Izabal Department	73
+Guatemala	Pueblo Nuevo Vinas	1423	-9048	Santa Rosa Department	73
+Guatemala	Tiquisate	1428	-9136	Escuintla	73
+Guatemala	Pueblo Nuevo	1465	-9154	Suchitepeque	73
+Guatemala	Poptun	1633	-8942	Petén	73
+Guatemala	Pochuta	1454	-9109	Chimaltenango	73
+Guatemala	Petapa	1450	-9056	Guatemala	73
+Guatemala	Patzun	1468	-9101	Chimaltenango	73
+Guatemala	Patzite	1496	-9121	Quiché	73
+Guatemala	Patzicia	1463	-9093	Chimaltenango	73
+Guatemala	Patulul	1442	-9116	Suchitepeque	73
+Guatemala	Pastores	1459	-9075	Sacatepéquez	73
+Guatemala	Pasaco	1398	-9021	Jutiapa	73
+Guatemala	Parramos	1461	-9080	Chimaltenango	73
+Guatemala	Panzos	1540	-8964	Alta Verapaz	73
+Guatemala	Panajachel	1474	-9116	Sololá	73
+Guatemala	Palin	1440	-9070	Escuintla	73
+Guatemala	Palestina de los Altos	1493	-9169	Quetzaltenango	73
+Guatemala	Palencia	1467	-9036	Guatemala	73
+Guatemala	Pajapita	1472	-9204	San Marcos	73
+Guatemala	Pachalum	1492	-9066	Quiché	73
+Guatemala	Ostuncalco	1487	-9162	Quetzaltenango	73
+Guatemala	Oratorio	1423	-9018	Santa Rosa Department	73
+Guatemala	Olopa	1469	-8935	Chiquimula	73
+Guatemala	Ocos	1451	-9219	San Marcos	73
+Guatemala	Nuevo San Carlos	1459	-9169	Retalhuleu	73
+Guatemala	Nuevo Progreso	1479	-9192	San Marcos	73
+Guatemala	Nueva Santa Rosa	1438	-9028	Santa Rosa Department	73
+Guatemala	Nueva Concepcion	1420	-9130	Escuintla	73
+Guatemala	Nenton	1580	-9175	Huehuetenango	73
+Guatemala	Nebaj	1541	-9115	Quiché	73
+Guatemala	Nahuala	1484	-9132	Sololá	73
+Guatemala	Moyuta	1404	-9008	Jutiapa	73
+Guatemala	Morazan	1493	-9014	El Progreso	73
+Guatemala	Morales	1547	-8884	Izabal Department	73
+Guatemala	Monjas	1450	-8987	Jalapa	73
+Guatemala	Momostenango	1504	-9141	Totonicapán	73
+Guatemala	Mixco	1463	-9061	Guatemala	73
+Guatemala	Mazatenango	1453	-9150	Suchitepeque	73
+Guatemala	Mataquescuintla	1453	-9018	Jalapa	73
+Guatemala	Masagua	1420	-9085	Escuintla	73
+Guatemala	Malacatancito	1524	-9150	Huehuetenango	73
+Guatemala	Malacatan	1491	-9206	San Marcos	73
+Guatemala	Magdalena Milpas Altas	1455	-9067	Sacatepéquez	73
+Guatemala	Los Amates	1526	-8910	Izabal Department	73
+Guatemala	Livingston	1583	-8875	Izabal Department	73
+Guatemala	La Union	1497	-8929	Zacapa	73
+Guatemala	La Reforma	1480	-9182	San Marcos	73
+Guatemala	Lanquin	1558	-8998	Alta Verapaz	73
+Guatemala	La Libertad	1679	-9012	Petén	73
+Guatemala	La Libertad	1551	-9187	Huehuetenango	73
+Guatemala	La Gomera	1408	-9105	Escuintla	73
+Guatemala	La Esperanza	1487	-9156	Quetzaltenango	73
+Guatemala	La Democracia	1423	-9095	Escuintla	73
+Guatemala	Jutiapa	1428	-8989	Jutiapa	73
+Guatemala	Joyabaj	1499	-9080	Quiché	73
+Guatemala	Jocotenango	1458	-9074	Sacatepéquez	73
+Guatemala	Jocotan	1482	-8939	Chiquimula	73
+Guatemala	Jerez	1409	-8975	Jutiapa	73
+Guatemala	Jalpatagua	1414	-9001	Jutiapa	73
+Guatemala	Jalapa	1464	-8999	Jalapa	73
+Guatemala	Jacaltenango	1567	-9171	Huehuetenango	73
+Guatemala	Iztapa	1393	-9071	Escuintla	73
+Guatemala	Ixtahuacan	1542	-9177	Huehuetenango	73
+Guatemala	Ixchiguan	1516	-9193	San Marcos	73
+Guatemala	Ipala	1462	-8962	Chiquimula	73
+Guatemala	Huite	1493	-8972	Zacapa	73
+Guatemala	Huitan	1505	-9164	Quetzaltenango	73
+Guatemala	Huehuetenango	1532	-9147	Huehuetenango	73
+Guatemala	Guazacapan	1407	-9042	Santa Rosa Department	73
+Guatemala	Guanagazapa	1423	-9064	Escuintla	73
+Guatemala	Gualan	1512	-8936	Zacapa	73
+Guatemala	Granados	1492	-9052	Baja Verapaz	73
+Guatemala	Genova	1462	-9184	Quetzaltenango	73
+Guatemala	Fraijanes	1447	-9044	Guatemala	73
+Guatemala	Flores Costa Cuca	1463	-9186	Quetzaltenango	73
+Guatemala	Flores	1692	-8990	Petén	73
+Guatemala	Estanzuela	1500	-8957	Zacapa	73
+Guatemala	Esquipulas Palo Gordo	1494	-9183	San Marcos	73
+Guatemala	Esquipulas	1457	-8935	Chiquimula	73
+Guatemala	Escuintla	1430	-9079	Escuintla	73
+Guatemala	El Tumbador	1486	-9193	San Marcos	73
+Guatemala	El Tejar	1465	-9079	Chimaltenango	73
+Guatemala	El Rodeo	1491	-9198	San Marcos	73
+Guatemala	El Quetzal	1477	-9182	San Marcos	73
+Guatemala	Guastatoya	1485	-9007	El Progreso	73
+Guatemala	El Progreso	1436	-8985	Jutiapa	73
+Guatemala	El Palmar	1465	-9158	Quetzaltenango	73
+Guatemala	El Jicaro	1491	-8990	El Progreso	73
+Guatemala	El Estor	1553	-8933	Izabal Department	73
+Guatemala	El Chol	1496	-9049	Baja Verapaz	73
+Guatemala	El Asintal	1460	-9173	Retalhuleu	73
+Guatemala	El Adelanto	1417	-8983	Jutiapa	73
+Guatemala	Dolores	1651	-8942	Petén	73
+Guatemala	Cuyotenango	1454	-9157	Suchitepeque	73
+Guatemala	Cunen	1534	-9103	Quiché	73
+Guatemala	Cuilco	1541	-9195	Huehuetenango	73
+Guatemala	Cuilapa	1428	-9030	Santa Rosa Department	73
+Guatemala	Cubulco	1510	-9063	Baja Verapaz	73
+Guatemala	Conguaco	1404	-9003	Jutiapa	73
+Guatemala	Concepcion Tutuapa	1524	-9184	San Marcos	73
+Guatemala	Concepcion Las Minas	1452	-8946	Chiquimula	73
+Guatemala	Concepcion Chiquirichapa	1486	-9162	Quetzaltenango	73
+Guatemala	Concepcion Huista	1562	-9167	Huehuetenango	73
+Guatemala	Concepcion	1478	-9115	Sololá	73
+Guatemala	Comitancillo	1509	-9175	San Marcos	73
+Guatemala	Comapa	1411	-8991	Jutiapa	73
+Guatemala	Comalapa	1474	-9089	Chimaltenango	73
+Guatemala	Colotenango	1541	-9171	Huehuetenango	73
+Guatemala	Colomba	1471	-9173	Quetzaltenango	73
+Guatemala	Coban	1547	-9037	Alta Verapaz	73
+Guatemala	Coatepeque	1470	-9186	Quetzaltenango	73
+Guatemala	Ciudad Vieja	1452	-9076	Sacatepéquez	73
+Guatemala	Ciudad Tecun Uman	1468	-9214	San Marcos	73
+Guatemala	Melchor de Mencos	1707	-8915	Petén	73
+Guatemala	Guatemala City	1464	-9051	Guatemala	73
+Guatemala	Chuarrancho	1482	-9052	Guatemala	73
+Guatemala	Chisec	1581	-9029	Alta Verapaz	73
+Guatemala	Chiquimulilla	1408	-9039	Santa Rosa Department	73
+Guatemala	Chiquimula	1480	-8955	Chiquimula	73
+Guatemala	Chinique	1504	-9103	Quiché	73
+Guatemala	Chinautla	1470	-9050	Guatemala	73
+Guatemala	Chimaltenango	1466	-9082	Chimaltenango	73
+Guatemala	Chichicastenango	1494	-9111	Quiché	73
+Guatemala	Chiche	1501	-9106	Quiché	73
+Guatemala	Chicaman	1535	-9080	Quiché	73
+Guatemala	Chicacao	1454	-9133	Suchitepeque	73
+Guatemala	Chiantla	1535	-9146	Huehuetenango	73
+Guatemala	Champerico	1429	-9191	Retalhuleu	73
+Guatemala	Chajul	1549	-9104	Quiché	73
+Guatemala	Chahal	1579	-8961	Alta Verapaz	73
+Guatemala	Catarina	1485	-9208	San Marcos	73
+Guatemala	Casillas	1442	-9024	Santa Rosa Department	73
+Guatemala	Cantel	1481	-9146	Quetzaltenango	73
+Guatemala	Canilla	1517	-9085	Quiché	73
+Guatemala	Camotan	1482	-8937	Chiquimula	73
+Guatemala	Cajola	1492	-9161	Quetzaltenango	73
+Guatemala	Cahabon	1561	-8981	Alta Verapaz	73
+Guatemala	Cabrican	1507	-9165	Quetzaltenango	73
+Guatemala	Cabanas	1493	-8980	Zacapa	73
+Guatemala	Barillas	1580	-9132	Huehuetenango	73
+Guatemala	Barberena	1431	-9036	Santa Rosa Department	73
+Guatemala	Atescatempa	1418	-8974	Jutiapa	73
+Guatemala	Asuncion Mita	1433	-8971	Jutiapa	73
+Guatemala	Antigua Guatemala	1456	-9073	Sacatepéquez	73
+Guatemala	Amatitlan	1448	-9063	Guatemala	73
+Guatemala	Alotenango	1449	-9080	Sacatepéquez	73
+Guatemala	Almolonga	1482	-9149	Quetzaltenango	73
+Guatemala	Aguacatan	1534	-9131	Huehuetenango	73
+Guatemala	Agua Blanca	1450	-8965	Jutiapa	73
+Guatemala	Acatenango	1455	-9094	Chimaltenango	73
+Guatemala	Nuevo Leon	1579	-9109	Huehuetenango	73
+Guernsey	Saint Sampson	4948	-252	St Sampson	158
+Guernsey	Saint Peter Port	4946	-254	St Peter Port	158
+Guernsey	Sark	4943	-236		158
+Guernsey	Vale Parish	4949	-252		158
+Guernsey	Forest Parish	4943	-260	Forest	158
+Guernsey	Saint Pierre du Bois Parish	4945	-264		158
+Guinea	Youkounkoun	1253	-1312	Boké Region	164
+Guinea	Yomou	757	-926	Nzérékoré Region	164
+Guinea	Yende Millimou	889	-1017	Faranah	164
+Guinea	Wendou Borou	1143	-1388	Boké Region	164
+Guinea	Tougue	1145	-1166	Labé Region	164
+Guinea	Tondon	1037	-1335	Kindia	164
+Guinea	Tomba-kanssa	1172	-1019	Kankan Region	164
+Guinea	Tokonou	965	-978	Kankan Region	164
+Guinea	Timbo	1063	-1183	Mamou Region	164
+Guinea	Telimele	1090	-1303	Kindia	164
+Guinea	Siguirini	1183	-1005	Kankan Region	164
+Guinea	Siguiri	1142	-917	Kankan Region	164
+Guinea	Selouma	1112	-1098	Faranah	164
+Guinea	Sangueya	1070	-1437	Boké Region	164
+Guinea	Sangaredi	1110	-1377	Boké Region	164
+Guinea	Samoe	781	-887	Nzérékoré Region	164
+Guinea	Kamsar	1065	-1462	Boké Region	164
+Guinea	Pita	1106	-1239	Mamou Region	164
+Guinea	Nzerekore	776	-882	Nzérékoré Region	164
+Guinea	Norassouba	1092	-948	Kankan Region	164
+Guinea	Nongoa	998	-1015	Kankan Region	164
+Guinea	Moussadou	877	-862	Nzérékoré Region	164
+Guinea	Maneah	973	-1342	Kindia	164
+Guinea	Mandiana	1063	-869	Kankan Region	164
+Guinea	Mamou	1038	-1209	Mamou Region	164
+Guinea	Mali	1208	-1230	Labé Region	164
+Guinea	Macenta	854	-947	Nzérékoré Region	164
+Guinea	Lola	780	-853	Nzérékoré Region	164
+Guinea	Labe	1132	-1228	Labé Region	164
+Guinea	Kouroussa	1065	-988	Kankan Region	164
+Guinea	Koundara	1248	-1330	Boké Region	164
+Guinea	Koumbia	1180	-1350	Boké Region	164
+Guinea	Koubia	1159	-1189	Labé Region	164
+Guinea	Kissidougou	918	-1010	Faranah	164
+Guinea	Kintinian	1160	-938	Kankan Region	164
+Guinea	Kindia	1006	-1287	Kindia	164
+Guinea	Kimbo	1040	-1355	Boké Region	164
+Guinea	Kerouane	927	-902	Kankan Region	164
+Guinea	Kankan	1039	-931	Kankan Region	164
+Guinea	Kamabi	1240	-1342	Boké Region	164
+Guinea	Gueckedou	857	-1013	Nzérékoré Region	164
+Guinea	Gaoual	1175	-1320	Boké Region	164
+Guinea	Fria	1037	-1358	Boké Region	164
+Guinea	Forecariah	943	-1309	Kindia	164
+Guinea	Faranah	1004	-1074	Faranah	164
+Guinea	Dubreka	979	-1352	Kindia	164
+Guinea	Douako	973	-1018	Kankan Region	164
+Guinea	Dixinn	955	-1367	Conakry	164
+Guinea	Dinguiraye	1129	-1071	Faranah	164
+Guinea	Dalaba	1069	-1225	Mamou Region	164
+Guinea	Dabola	1074	-1111	Faranah	164
+Guinea	Coyah	971	-1338	Kindia	164
+Guinea	Conakry	954	-1368	Conakry	164
+Guinea	Camayenne	954	-1369	Conakry	164
+Guinea	Boke	1093	-1429	Boké Region	164
+Guinea	Boffa	1017	-1403	Boké Region	164
+Guinea	Bissikrima	1085	-1093	Faranah	164
+Guinea	Beyla	869	-865	Nzérékoré Region	164
+Guinea	Banko	1072	-1072	Faranah	164
+Guinea	Arfa Moussaia	1077	-1137	Faranah	164
+Guinea	Albaderia	955	-1010	Faranah	164
+Guinea	Lelouma	1142	-1268	Labé Region	164
+Guinea	Donghol-Sigon	1180	-1222	Labé Region	164
+Guinea	Kolente	1029	-1244	Kindia	164
+Guinea	Kolaboui	1080	-1440	Boké Region	164
+Guinea	Dogomet	1059	-1118	Faranah	164
+Guinea-Bissau	Xitole	1173	-1482	Bafatá	169
+Guinea-Bissau	Tite	1178	-1540		169
+Guinea-Bissau	Sonaco	1240	-1448	Gabú	169
+Guinea-Bissau	Sao Domingos	1240	-1620	Cacheu	169
+Guinea-Bissau	Safim	1195	-1565	Biombo	169
+Guinea-Bissau	Quinhamel	1189	-1586	Biombo	169
+Guinea-Bissau	Quebo	1133	-1493	Tombali	169
+Guinea-Bissau	Prabis	1180	-1574	Biombo	169
+Guinea-Bissau	Pirada	1266	-1415	Gabú	169
+Guinea-Bissau	Pitche	1232	-1395	Gabú	169
+Guinea-Bissau	Nhacra	1197	-1555	Oio	169
+Guinea-Bissau	Mansoa	1207	-1532	Oio	169
+Guinea-Bissau	Mansaba	1229	-1518	Oio	169
+Guinea-Bissau	Madina do Boe	1175	-1421	Gabú	169
+Guinea-Bissau	Jabicunda	1232	-1455		169
+Guinea-Bissau	Ingore	1241	-1580	Cacheu	169
+Guinea-Bissau	Gabu	1228	-1422	Gabú	169
+Guinea-Bissau	Fulacunda	1178	-1517	Quinara	169
+Guinea-Bissau	Farim	1248	-1522	Oio	169
+Guinea-Bissau	Empada	1155	-1523		169
+Guinea-Bissau	Cumere	1190	-1553		169
+Guinea-Bissau	Contuboel	1239	-1457	Bafatá	169
+Guinea-Bissau	Catio	1128	-1525	Tombali	169
+Guinea-Bissau	Canchungo	1243	-1608	Cacheu	169
+Guinea-Bissau	Canchungo	1207	-1603	Cacheu	169
+Guinea-Bissau	Caio	1193	-1620	Cacheu	169
+Guinea-Bissau	Cacine	1112	-1502	Tombali	169
+Guinea-Bissau	Cacheu	1227	-1617	Cacheu	169
+Guinea-Bissau	Bula	1210	-1571	Cacheu	169
+Guinea-Bissau	Bubaque	1128	-1583	Bolama	169
+Guinea-Bissau	Buba	1159	-1500	Quinara	169
+Guinea-Bissau	Bolama	1158	-1548	Bolama	169
+Guinea-Bissau	Bissora	1222	-1545	Oio	169
+Guinea-Bissau	Bissora	1204	-1543	Oio	169
+Guinea-Bissau	Bissau	1186	-1560	Bissau	169
+Guinea-Bissau	Bedanda	1135	-1512		169
+Guinea-Bissau	Bambadinca	1202	-1486	Bafatá	169
+Guinea-Bissau	Bafata	1217	-1466	Bafatá	169
+Guyana	Windsor Forest	685	-5824	Essequibo Islands-West Demerara	170
+Guyana	Vreed-en-Hoop	681	-5819	Essequibo Islands-West Demerara	170
+Guyana	Tuschen	688	-5834	Essequibo Islands-West Demerara	170
+Guyana	Skeldon	587	-5715	East Berbice-Corentyne	170
+Guyana	Rosignol	627	-5754	Mahaica-Berbice	170
+Guyana	Rose Hall	626	-5736	East Berbice-Corentyne	170
+Guyana	Parika	684	-5843	Essequibo Islands-West Demerara	170
+Guyana	Paradise	676	-5800	Demerara-Mahaica	170
+Guyana	New Amsterdam	625	-5752	East Berbice-Corentyne	170
+Guyana	Mahdia	528	-5915	Potaro-Siparuni	170
+Guyana	Mahaicony Village	657	-5781	Mahaica-Berbice	170
+Guyana	Mahaica Village	668	-5792	Demerara-Mahaica	170
+Guyana	Mabaruma	820	-5978	Barima-Waini	170
+Guyana	Linden	601	-5831	Upper Demerara-Berbice	170
+Guyana	Lethem	337	-5980	Upper Takutu-Upper Essequibo	170
+Guyana	Ituni	554	-5826	Upper Demerara-Berbice	170
+Guyana	Helena Number One	667	-5792	Demerara-Mahaica	170
+Guyana	Georgetown	680	-5816	Demerara-Mahaica	170
+Guyana	Bartica	641	-5862	Cuyuni-Mazaruni	170
+Guyana	Anna Regina	727	-5848	Pomeroon-Supenaam	170
+Guyana	Corriverton	593	-5715	East Berbice-Corentyne	170
+Haiti	Verrettes	1905	-7247	Artibonite	175
+Haiti	Trou du Nord	1962	-7202	Nord-Est	175
+Haiti	Torbeck	1816	-7381	Sud	175
+Haiti	Tiburon	1833	-7440	Sud	175
+Haiti	Thomonde	1902	-7196	Centre	175
+Haiti	Thomazeau	1865	-7209	Ouest	175
+Haiti	Thomassique	1908	-7184	Centre	175
+Haiti	Thiotte	1824	-7184	Sud-Est	175
+Haiti	Terrier Rouge	1964	-7195	Nord-Est	175
+Haiti	Terre Neuve	1960	-7278	Artibonite	175
+Haiti	Sources Chaudes	1848	-7429	Grand'Anse	175
+Haiti	Saint-Raphael	1944	-7220	Nord	175
+Haiti	Saint-Michel de l'Atalaye	1937	-7233	Artibonite	175
+Haiti	Saint-Marc	1911	-7270	Artibonite	175
+Haiti	Saint-Louis du Sud	1826	-7355	Sud	175
+Haiti	Saint-Louis du Nord	1993	-7272	Nord-Ouest	175
+Haiti	Saint-Jean du Sud	1808	-7381	Sud	175
+Haiti	Roche-a-Bateau	1818	-7400	Sud	175
+Haiti	Ranquitte	1941	-7208	Nord	175
+Haiti	Quartier Morin	1970	-7216	Nord	175
+Haiti	Port-Margot	1975	-7243	Nord	175
+Haiti	Port-de-Paix	1994	-7283	Nord-Ouest	175
+Haiti	Port-au-Prince	1854	-7234	Ouest	175
+Haiti	Port-a-Piment	1825	-7410	Sud	175
+Haiti	Plaisance	1960	-7247	Nord	175
+Haiti	Plaine du Nord	1968	-7227	Nord	175
+Haiti	Pilate	1967	-7255	Nord	175
+Haiti	Pignon	1934	-7212	Nord	175
+Haiti	Phaeton	1968	-7190	Nord-Est	175
+Haiti	Petit Trou de Nippes	1853	-7351	Nippes	175
+Haiti	Tigwav	1843	-7287	Ouest	175
+Haiti	Petite Riviere de Nippes	1848	-7323	Nippes	175
+Haiti	Petite Anse	1963	-7315	Nord-Ouest	175
+Haiti	Petionville	1851	-7229	Ouest	175
+Haiti	Perches	1952	-7192	Nord-Est	175
+Haiti	Ouanaminthe	1955	-7172	Nord-Est	175
+Haiti	Moron	1856	-7426	Grand'Anse	175
+Haiti	Montorganize	1941	-7178	Nord-Est	175
+Haiti	Mole Saint-Nicolas	1981	-7338	Nord-Ouest	175
+Haiti	Mirebalais	1883	-7210	Centre	175
+Haiti	Miragoane	1845	-7309	Nippes	175
+Haiti	Milot	1961	-7221	Nord	175
+Haiti	Marmelade	1952	-7236	Artibonite	175
+Haiti	Marigot	1823	-7232	Sud-Est	175
+Haiti	Mayisad	1918	-7214	Centre	175
+Haiti	Limonade	1967	-7212	Nord	175
+Haiti	Lenbe	1971	-7240	Nord	175
+Haiti	Les Irois	1840	-7445	Grand'Anse	175
+Haiti	Les Anglais	1831	-7422	Sud	175
+Haiti	Leogane	1851	-7263	Ouest	175
+Haiti	Borgne	1985	-7252	Nord	175
+Haiti	L'Asile	1838	-7341	Nippes	175
+Haiti	Lascahobas	1883	-7194	Centre	175
+Haiti	Kenscoff	1845	-7228	Ouest	175
+Haiti	Jeremie	1865	-7412	Grand'Anse	175
+Haiti	Jean-Rabel	1985	-7319	Nord-Ouest	175
+Haiti	Jacmel	1824	-7254	Sud-Est	175
+Haiti	Hinche	1914	-7201	Centre	175
+Haiti	Gros Morne	1967	-7268	Artibonite	175
+Haiti	Gressier	1854	-7253	Ouest	175
+Haiti	Grand Gosier	1819	-7192	Sud-Est	175
+Haiti	Grangwav	1843	-7277	Ouest	175
+Haiti	Grande Saline	1927	-7277	Artibonite	175
+Haiti	Grande Riviere du Nord	1958	-7217	Nord	175
+Haiti	Gonaives	1945	-7269	Artibonite	175
+Haiti	Fort Liberte	1966	-7184	Nord-Est	175
+Haiti	Fonds Verrettes	1840	-7186	Ouest	175
+Haiti	Fond Parisien	1851	-7198	Ouest	175
+Haiti	Fond des Blancs	1828	-7313	Sud	175
+Haiti	Fond Bassin Bleu	1979	-7280	Nord-Ouest	175
+Haiti	Ferrier	1962	-7178	Nord-Est	175
+Haiti	Ennery	1948	-7249	Artibonite	175
+Haiti	Dondon	1953	-7224	Nord	175
+Haiti	Dessalines	1926	-7252	Artibonite	175
+Haiti	Desarmes	1899	-7239	Artibonite	175
+Haiti	Derac	1965	-7181	Nord-Est	175
+Haiti	Delmas	1854	-7230	Ouest	175
+Haiti	Dame-Marie	1856	-7442	Grand'Anse	175
+Haiti	Croix-des-Bouquets	1858	-7223	Ouest	175
+Haiti	Kotdefe	1819	-7300	Sud-Est	175
+Haiti	Koto	1821	-7404	Sud	175
+Haiti	Cornillon	1868	-7195	Ouest	175
+Haiti	Corail	1857	-7389	Grand'Anse	175
+Haiti	Chardonniere	1827	-7417	Sud	175
+Haiti	Chantal	1820	-7389	Sud	175
+Haiti	Chambellan	1855	-7431	Grand'Anse	175
+Haiti	Cerca la Source	1917	-7179	Centre	175
+Haiti	Cayes-Jacmel	1823	-7240	Sud-Est	175
+Haiti	Les Cayes	1819	-7375	Sud	175
+Haiti	Cavaillon	1830	-7365	Sud	175
+Haiti	Carrefour	1854	-7240	Ouest	175
+Haiti	Carice	1938	-7183	Nord-Est	175
+Haiti	Caracol	1969	-7202	Nord-Est	175
+Haiti	Cap-Haitien	1976	-7220	Nord	175
+Haiti	Camp Perrin	1833	-7387	Sud	175
+Haiti	Cabaret	1874	-7242	Ouest	175
+Haiti	Bombardopolis	1969	-7334	Nord-Ouest	175
+Haiti	Belle-Anse	1824	-7207	Sud-Est	175
+Haiti	Baraderes	1848	-7364	Nippes	175
+Haiti	Baie de Henne	1966	-7321	Nord-Ouest	175
+Haiti	Bahon	1947	-7211	Nord	175
+Haiti	Arcahaie	1982	-7292	Nord-Ouest	175
+Haiti	Arcahaie	1877	-7251	Ouest	175
+Haiti	Aquin	1828	-7339	Sud	175
+Haiti	Anse Rouge	1963	-7306	Artibonite	175
+Haiti	Anse-a-Veau	1850	-7334	Grand'Anse	175
+Haiti	Anse-a-Pitre	1805	-7175	Sud-Est	175
+Haiti	Anse a Galets	1883	-7287	Ouest	175
+Haiti	Acul Samedi	1952	-7188	Nord-Est	175
+Haiti	Acul du Nord	1968	-7232	Nord	175
+Haiti	Les Abricots	1865	-7431	Grand'Anse	175
+Haiti	Ti Port-de-Paix	1993	-7283	Nord-Ouest	175
+Haiti	Sassier	1858	-7412	Grand'Anse	175
+Honduras	Puerto Cortez	1583	-8793	Cortés Department	172
+Honduras	Zopilotepe	1460	-8627	Olancho Department	172
+Honduras	Zamora	1563	-8607	Colón Department	172
+Honduras	Zambrano	1427	-8740	Francisco Morazán Department	172
+Honduras	Yuscaran	1394	-8685	El Paraíso Department	172
+Honduras	Yoro	1514	-8713	Yoro Department	172
+Honduras	Yorito	1507	-8728	Yoro Department	172
+Honduras	Yarumela	1434	-8765	La Paz Department	172
+Honduras	Yaruchel	1453	-8882	Ocotepeque Department	172
+Honduras	Yamaranguila	1428	-8824	Intibucá Department	172
+Honduras	Yaguacire	1402	-8722	Francisco Morazán Department	172
+Honduras	Wawina	1542	-8443	Gracias a Dios Department	172
+Honduras	Wasma	1543	-8440	Gracias a Dios Department	172
+Honduras	Vivistorio	1490	-8873	Copán Department	172
+Honduras	Villanueva	1531	-8799	Cortés Department	172
+Honduras	Villa Nueva	1403	-8714	Francisco Morazán Department	172
+Honduras	Villa de San Francisco	1417	-8697	Francisco Morazán Department	172
+Honduras	Villa de San Antonio	1433	-8761	Comayagua Department	172
+Honduras	Victoria	1550	-8783	Yoro Department	172
+Honduras	Veracruz	1492	-8878	Copán Department	172
+Honduras	Valle de Angeles	1450	-8764	Comayagua Department	172
+Honduras	Valle de Angeles	1416	-8704	Francisco Morazán Department	172
+Honduras	Vallecillo	1452	-8740	Francisco Morazán Department	172
+Honduras	Urrutia	1475	-8703	Francisco Morazán Department	172
+Honduras	Trujillo	1592	-8595	Colón Department	172
+Honduras	Trojas	1535	-8670	Yoro Department	172
+Honduras	Trinidad de Copan	1495	-8874	Copán Department	172
+Honduras	Trinidad	1514	-8823	Santa Bárbara Department	172
+Honduras	Travesia	1586	-8790	Cortés Department	172
+Honduras	Tras Cerros	1530	-8867	Santa Bárbara Department	172
+Honduras	Toyos	1555	-8765	Yoro Department	172
+Honduras	Tornabe	1575	-8755	Atlántida Department	172
+Honduras	Tocoa	1568	-8600	Colón Department	172
+Honduras	Tikiraya	1502	-8363	Gracias a Dios Department	172
+Honduras	Teupasenti	1422	-8670	El Paraíso Department	172
+Honduras	Tepusteca	1542	-8632	Yoro Department	172
+Honduras	Tepanguare	1433	-8775	La Paz Department	172
+Honduras	Tela	1577	-8747	Atlántida Department	172
+Honduras	Tegucigalpa	1408	-8721	Francisco Morazán Department	172
+Honduras	Teguajinal	1537	-8660	Yoro Department	172
+Honduras	Taulabe	1469	-8797	Comayagua Department	172
+Honduras	Taujica	1570	-8592	Colón Department	172
+Honduras	Taragual	1475	-8848	Lempira Department	172
+Honduras	Tamara	1417	-8734	Francisco Morazán Department	172
+Honduras	Talanga	1440	-8708	Francisco Morazán Department	172
+Honduras	Sulaco	1492	-8727	Yoro Department	172
+Honduras	Sula	1525	-8856	Santa Bárbara Department	172
+Honduras	Subirana	1520	-8745	Yoro Department	172
+Honduras	Sinuapa	1444	-8919	Ocotepeque Department	172
+Honduras	Silca	1483	-8653	Olancho Department	172
+Honduras	Siguatepeque	1460	-8783	Comayagua Department	172
+Honduras	Sensenti	1449	-8894	Ocotepeque Department	172
+Honduras	Savannah Bight	1648	-8584	Bay Islands	172
+Honduras	Saba	1547	-8625	Colón Department	172
+Honduras	San Vicente Centenario	1489	-8829	Santa Bárbara Department	172
+Honduras	Santiago de Puringla	1436	-8790	La Paz Department	172
+Honduras	Santa Teresa	1438	-8900	Ocotepeque Department	172
+Honduras	Santa Rosa de Copan	1477	-8878	Copán Department	172
+Honduras	Santa Rosa de Aguan	1595	-8572	Colón Department	172
+Honduras	Santa Rita	1517	-8728	Yoro Department	172
+Honduras	Santa Rita	1492	-8822	Santa Bárbara Department	172
+Honduras	Santa Rita, Copan	1487	-8910	Copán Department	172
+Honduras	Santa Maria del Real	1477	-8595	Olancho Department	172
+Honduras	Santa Lucia	1442	-8920	Ocotepeque Department	172
+Honduras	Santa Lucia	1412	-8711	Francisco Morazán Department	172
+Honduras	Santa Fe	1452	-8923	Ocotepeque Department	172
+Honduras	Santa Elena	1538	-8813	Cortés Department	172
+Honduras	Santa Cruz Minas	1537	-8830	Santa Bárbara Department	172
+Honduras	Santa Cruz de Yojoa	1498	-8789	Cortés Department	172
+Honduras	Santa Cruz	1475	-8898	Copán Department	172
+Honduras	Santa Cruz	1387	-8663	El Paraíso Department	172
+Honduras	Santa Cruz	1326	-8735	Choluteca Department	172
+Honduras	Santa Barbara	1492	-8824	Santa Bárbara Department	172
+Honduras	Santa Ana de Yusguare	1330	-8711	Choluteca Department	172
+Honduras	Santa Ana	1565	-8707	Atlántida Department	172
+Honduras	Santa Ana	1393	-8727	Francisco Morazán Department	172
+Honduras	San Sebastian	1425	-8764	Comayagua Department	172
+Honduras	San Pedro Zacapa	1476	-8811	Santa Bárbara Department	172
+Honduras	San Pedro Sula	1551	-8803	Cortés Department	172
+Honduras	San Pedro de Tutule	1425	-8785	La Paz Department	172
+Honduras	San Nicolas	1500	-8875	Copán Department	172
+Honduras	San Nicolas	1494	-8833	Santa Bárbara Department	172
+Honduras	San Nicolas	1472	-8735	Comayagua Department	172
+Honduras	San Nicolas	1455	-8625	Olancho Department	172
+Honduras	San Matias	1398	-8663	El Paraíso Department	172
+Honduras	San Marcos de Colon	1343	-8680	Choluteca Department	172
+Honduras	San Marcos	1530	-8842	Santa Bárbara Department	172
+Honduras	San Marcos	1441	-8896	Ocotepeque Department	172
+Honduras	San Manuel	1533	-8792	Cortés Department	172
+Honduras	San Luis de Planes	1498	-8813	Santa Bárbara Department	172
+Honduras	San Luis	1513	-8844	Santa Bárbara Department	172
+Honduras	San Luis	1475	-8741	Comayagua Department	172
+Honduras	San Lucas	1373	-8695	El Paraíso Department	172
+Honduras	San Lorenzo	1342	-8745	Valle Department	172
+Honduras	San Juan Pueblo	1558	-8723	Atlántida Department	172
+Honduras	San Juan de Planes	1493	-8878	Copán Department	172
+Honduras	San Juan de Opoa	1478	-8870	Copán Department	172
+Honduras	San Juan de Flores	1427	-8703	Francisco Morazán Department	172
+Honduras	San Juancito	1422	-8707	Francisco Morazán Department	172
+Honduras	San Jose de Tarros	1530	-8870	Santa Bárbara Department	172
+Honduras	San Jose de Rio Tinto	1493	-8570	Olancho Department	172
+Honduras	San Jose de Pane	1448	-8783	Comayagua Department	172
+Honduras	San Jose de Oriente	1503	-8812	Santa Bárbara Department	172
+Honduras	San Jose del Potrero	1484	-8728	Comayagua Department	172
+Honduras	San Jose del Boqueron	1552	-8790	Cortés Department	172
+Honduras	San Jose	1490	-8872	Copán Department	172
+Honduras	San Jose de Comayagua	1473	-8803	Comayagua Department	172
+Honduras	San Jose de Colinas	1504	-8830	Santa Bárbara Department	172
+Honduras	San Jose	1532	-8717	Yoro Department	172
+Honduras	San Jose	1425	-8796	La Paz Department	172
+Honduras	San Joaquin	1506	-8891	Copán Department	172
+Honduras	San Jeronimo	1497	-8887	Copán Department	172
+Honduras	San Jeronimo	1463	-8761	Comayagua Department	172
+Honduras	San Jeronimo	1318	-8714	Choluteca Department	172
+Honduras	San Ignacio	1465	-8703	Francisco Morazán Department	172
+Honduras	San Francisco de Yojoa	1501	-8797	Cortés Department	172
+Honduras	San Francisco de Ojuera	1475	-8818	Santa Bárbara Department	172
+Honduras	San Francisco del Valle	1444	-8896	Ocotepeque Department	172
+Honduras	San Francisco de la Paz	1490	-8620	Olancho Department	172
+Honduras	San Francisco de Coray	1366	-8753	Valle Department	172
+Honduras	San Francisco de Cones	1452	-8890	Ocotepeque Department	172
+Honduras	San Francisco de Becerra	1463	-8610	Olancho Department	172
+Honduras	San Francisco	1565	-8705	Atlántida Department	172
+Honduras	San Francisco	1337	-8690	Choluteca Department	172
+Honduras	San Fernando	1468	-8912	Ocotepeque Department	172
+Honduras	San Esteban	1521	-8577	Olancho Department	172
+Honduras	Sandy Bay	1633	-8656	Bay Islands	172
+Honduras	San Diego	1405	-8647	El Paraíso Department	172
+Honduras	San Buenaventura	1502	-8799	Cortés Department	172
+Honduras	San Antonio del Norte	1388	-8770	La Paz Department	172
+Honduras	San Antonio de la Cuesta	1464	-8760	Comayagua Department	172
+Honduras	San Antonio de Cortes	1512	-8804	Cortés Department	172
+Honduras	San Antonio	1560	-8715	Atlántida Department	172
+Honduras	San Antonio	1533	-8715	Yoro Department	172
+Honduras	San Antonio	1452	-8897	Ocotepeque Department	172
+Honduras	San Agustin	1482	-8894	Copán Department	172
+Honduras	San Agustin	1320	-8712	Choluteca Department	172
+Honduras	Sambo Creek	1582	-8668	Atlántida Department	172
+Honduras	Salama	1575	-8597	Colón Department	172
+Honduras	Salama	1483	-8658	Olancho Department	172
+Honduras	Sabanagrande	1381	-8726	Francisco Morazán Department	172
+Honduras	Sabana Abajo	1460	-8658	Olancho Department	172
+Honduras	Coxen Hole	1632	-8654	Bay Islands	172
+Honduras	Rio Lindo	1505	-8799	Cortés Department	172
+Honduras	Rio Esteban	1583	-8630	Colón Department	172
+Honduras	Rio Chiquito	1563	-8824	Cortés Department	172
+Honduras	Rio Bonito	1477	-8788	Comayagua Department	172
+Honduras	Rio Blanquito	1573	-8790	Cortés Department	172
+Honduras	Rio Amarillo	1497	-8913	Copán Department	172
+Honduras	Rio Abajo	1417	-8721	Francisco Morazán Department	172
+Honduras	Reitoca	1383	-8747	Francisco Morazán Department	172
+Honduras	Quimistan	1535	-8841	Santa Bárbara Department	172
+Honduras	Quezailica	1488	-8873	Copán Department	172
+Honduras	Quebrada Seca	1566	-8795	Cortés Department	172
+Honduras	Quebradas	1450	-8735	Francisco Morazán Department	172
+Honduras	Quebrada Larga	1410	-8637	El Paraíso Department	172
+Honduras	Quebrada de Yoro	1543	-8778	Yoro Department	172
+Honduras	Quebrada de Arena	1577	-8592	Colón Department	172
+Honduras	Punuare	1473	-8597	Olancho Department	172
+Honduras	Punta Piedra	1590	-8528	Colón Department	172
+Honduras	Punta Ocote	1520	-8728	Yoro Department	172
+Honduras	Puerto Lempira	1527	-8377	Gracias a Dios Department	172
+Honduras	Puerto Castilla	1602	-8597	Colón Department	172
+Honduras	Puerto Alto	1570	-8787	Cortés Department	172
+Honduras	Pueblo Nuevo	1535	-8799	Cortés Department	172
+Honduras	Pueblo Nuevo	1500	-8875	Copán Department	172
+Honduras	Pueblo Nuevo	1438	-8728	Francisco Morazán Department	172
+Honduras	Proteccion	1503	-8865	Santa Bárbara Department	172
+Honduras	Prieta	1558	-8614	Colón Department	172
+Honduras	Potrerillos	1563	-8830	Cortés Department	172
+Honduras	Potrerillos	1527	-8843	Santa Bárbara Department	172
+Honduras	Potrerillos	1523	-8796	Cortés Department	172
+Honduras	Potrerillos	1455	-8788	Comayagua Department	172
+Honduras	Pinalejo	1539	-8839	Santa Bárbara Department	172
+Honduras	Pimienta Vieja	1523	-8797	Cortés Department	172
+Honduras	Piedras Amarillas	1568	-8657	Atlántida Department	172
+Honduras	Petoa	1527	-8829	Santa Bárbara Department	172
+Honduras	Pespire	1359	-8736	Choluteca Department	172
+Honduras	Pena Blanca	1553	-8805	Cortés Department	172
+Honduras	Paujiles	1510	-8735	Yoro Department	172
+Honduras	Paptalaya	1550	-8432	Gracias a Dios Department	172
+Honduras	Palo Pintado	1452	-8768	Comayagua Department	172
+Honduras	Palkaka	1532	-8387	Gracias a Dios Department	172
+Honduras	Ostuman	1483	-8917	Copán Department	172
+Honduras	Oropoli	1382	-8682	El Paraíso Department	172
+Honduras	Oropendolas	1502	-8793	Cortés Department	172
+Honduras	Orocuina	1348	-8710	Choluteca Department	172
+Honduras	Orica	1470	-8695	Francisco Morazán Department	172
+Honduras	Omoa	1578	-8804	Cortés Department	172
+Honduras	Olanchito	1548	-8657	Yoro Department	172
+Honduras	Ojos de Agua	1471	-8882	Copán Department	172
+Honduras	Ojos de Agua	1460	-8793	Comayagua Department	172
+Honduras	Ojojona	1393	-8730	Francisco Morazán Department	172
+Honduras	Ojo de Agua	1402	-8635	El Paraíso Department	172
+Honduras	Ocote Paulino	1542	-8760	Yoro Department	172
+Honduras	Nuevo Chamelecon	1538	-8802	Cortés Department	172
+Honduras	Nuevo Celilac	1498	-8833	Santa Bárbara Department	172
+Honduras	Nueva Ocotepeque	1443	-8918	Ocotepeque Department	172
+Honduras	Nueva Jalapa	1492	-8833	Santa Bárbara Department	172
+Honduras	Nueva Granada	1512	-8810	Cortés Department	172
+Honduras	Nueva Florida	1547	-8750	Yoro Department	172
+Honduras	Nueva Esperanza	1527	-8760	Yoro Department	172
+Honduras	Nueva Armenia	1580	-8650	Atlántida Department	172
+Honduras	Nueva Armenia	1503	-8910	Copán Department	172
+Honduras	Nombre de Jesus	1535	-8668	Yoro Department	172
+Honduras	Naranjito	1495	-8868	Santa Bárbara Department	172
+Honduras	Namasiguee	1320	-8714	Choluteca Department	172
+Honduras	Naco	1539	-8818	Cortés Department	172
+Honduras	Nacaome	1354	-8749	Valle Department	172
+Honduras	Morolica	1357	-8690	Choluteca Department	172
+Honduras	Moroceli	1412	-8687	El Paraíso Department	172
+Honduras	Morazan	1532	-8760	Yoro Department	172
+Honduras	Monterrey	1559	-8788	Cortés Department	172
+Honduras	Monjaras	1320	-8737	Choluteca Department	172
+Honduras	Mojiman	1528	-8759	Yoro Department	172
+Honduras	Minas de Oro	1480	-8735	Comayagua Department	172
+Honduras	Mezapa	1558	-8765	Atlántida Department	172
+Honduras	Mezapa	1555	-8738	Atlántida Department	172
+Honduras	Mercedes	1443	-8915	Ocotepeque Department	172
+Honduras	Meambar	1478	-8777	Comayagua Department	172
+Honduras	Mateo	1408	-8732	Francisco Morazán Department	172
+Honduras	Matarras	1552	-8740	Atlántida Department	172
+Honduras	Mata de Platano	1460	-8728	Francisco Morazán Department	172
+Honduras	Marcovia	1329	-8731	Choluteca Department	172
+Honduras	Marcala	1416	-8803	La Paz Department	172
+Honduras	Marale	1488	-8715	Francisco Morazán Department	172
+Honduras	Manto	1492	-8638	Olancho Department	172
+Honduras	Mangulile	1507	-8680	Olancho Department	172
+Honduras	Mangrove Bight	1647	-8588	Bay Islands	172
+Honduras	Mandasta	1373	-8692	El Paraíso Department	172
+Honduras	Magdalena	1387	-8830	Intibucá Department	173
+Honduras	Macholoa	1492	-8830	Santa Bárbara Department	172
+Honduras	Lucerna	1456	-8893	Ocotepeque Department	172
+Honduras	Los Tangos	1515	-8868	Copán Department	172
+Honduras	Los Planes	1405	-8802	La Paz Department	172
+Honduras	Los Naranjos	1494	-8804	Cortés Department	172
+Honduras	Los Llanitos	1329	-8733	Choluteca Department	172
+Honduras	Los Caminos	1495	-8798	Cortés Department	172
+Honduras	Los Arroyos	1465	-8888	Copán Department	172
+Honduras	Lomitas	1510	-8722	Yoro Department	172
+Honduras	Loma Alta	1540	-8856	Santa Bárbara Department	172
+Honduras	Llano Largo	1447	-8902	Ocotepeque Department	172
+Honduras	Liure	1354	-8709	El Paraíso Department	172
+Honduras	Lepaterique	1407	-8747	Francisco Morazán Department	172
+Honduras	Lepaera	1478	-8859	Lempira Department	172
+Honduras	Lejamani	1437	-8771	Comayagua Department	172
+Honduras	La Zumbadora	1501	-8890	Copán Department	172
+Honduras	La Virtud	1406	-8869	Lempira Department	172
+Honduras	La Union	1572	-8700	Atlántida Department	172
+Honduras	La Union	1513	-8855	Santa Bárbara Department	172
+Honduras	La Union	1481	-8841	Lempira Department	172
+Honduras	La Trinidad	1510	-8720	Yoro Department	172
+Honduras	La Trinidad	1472	-8767	Comayagua Department	172
+Honduras	Las Vegas	1502	-8745	Yoro Department	172
+Honduras	Las Vegas, Santa Barbara	1488	-8807	Santa Bárbara Department	172
+Honduras	Las Trojes	1407	-8598	El Paraíso Department	172
+Honduras	Las Tejeras	1480	-8860	Lempira Department	172
+Honduras	Las Tapias	1407	-8728	Francisco Morazán Department	172
+Honduras	Las Mercedes	1428	-8757	Comayagua Department	172
+Honduras	Las Lajas	1478	-8775	Comayagua Department	172
+Honduras	San Jose de Las Conchas	1333	-8740	Choluteca Department	172
+Honduras	La Sarrosa	1523	-8783	Yoro Department	172
+Honduras	Las Animas	1425	-8657	El Paraíso Department	172
+Honduras	La Sabana	1537	-8793	Cortés Department	172
+Honduras	La Rosa	1535	-8707	Yoro Department	172
+Honduras	La Reina	1512	-8863	Santa Bárbara Department	172
+Honduras	La Playona	1512	-8898	Copán Department	172
+Honduras	La Paz	1432	-8768	La Paz Department	172
+Honduras	Langue	1362	-8765	Valle Department	172
+Honduras	La Mina	1532	-8783	Yoro Department	172
+Honduras	La Masica	1562	-8712	Atlántida Department	172
+Honduras	Lamani	1420	-8762	Comayagua Department	172
+Honduras	La Lima	1543	-8792	Cortés Department	172
+Honduras	La Libertad	1481	-8859	Lempira Department	172
+Honduras	La Libertad	1476	-8761	Comayagua Department	172
+Honduras	La Laguna del Pedernal	1482	-8857	Lempira Department	172
+Honduras	La Labor	1449	-8900	Ocotepeque Department	172
+Honduras	La Jutosa	1564	-8799	Cortés Department	172
+Honduras	La Jigua	1503	-8880	Copán Department	172
+Honduras	La Bueso	1562	-8786	Cortés Department	172
+Honduras	Laguna Verde	1520	-8817	Santa Bárbara Department	172
+Honduras	Laguna Seca	1470	-8610	Olancho Department	172
+Honduras	Lagunas	1462	-8848	Lempira Department	172
+Honduras	La Guata	1508	-8638	Olancho Department	172
+Honduras	La Guama	1489	-8794	Cortés Department	172
+Honduras	La Guacamaya	1525	-8780	Yoro Department	172
+Honduras	La Florida	1407	-8798	La Paz Department	172
+Honduras	La Flecha	1529	-8849	Santa Bárbara Department	172
+Honduras	La Estancia	1528	-8755	Yoro Department	172
+Honduras	La Estancia	1505	-8635	Olancho Department	172
+Honduras	La Esperanza	1563	-8577	Colón Department	172
+Honduras	La Esperanza	1542	-8818	Cortés Department	172
+Honduras	La Esperanza	1505	-8910	Copán Department	172
+Honduras	La Esperanza	1430	-8817	Intibucá Department	172
+Honduras	La Ermita	1447	-8707	Francisco Morazán Department	172
+Honduras	La Entrada	1506	-8875	Copán Department	172
+Honduras	La Encarnacion	1467	-8909	Ocotepeque Department	172
+Honduras	La Empalizada	1465	-8613	Olancho Department	172
+Honduras	La Curva	1580	-8577	Colón Department	172
+Honduras	La Criba	1345	-8741	Valle Department	172
+Honduras	La Concepcion	1470	-8623	Olancho Department	172
+Honduras	La Colorada	1562	-8682	Atlántida Department	172
+Honduras	La Ceiba	1576	-8678	Atlántida Department	172
+Honduras	La Brea	1580	-8597	Colón Department	172
+Honduras	Jutiquile	1472	-8608	Olancho Department	172
+Honduras	Juticalpa	1466	-8622	Olancho Department	172
+Honduras	Jutiapa	1577	-8652	Atlántida Department	172
+Honduras	Jutiapa	1398	-8640	El Paraíso Department	172
+Honduras	Joconal	1536	-8863	Santa Bárbara Department	172
+Honduras	Jocon	1528	-8697	Yoro Department	172
+Honduras	Jiquinlaca	1401	-8835	Intibucá Department	172
+Honduras	Jicaro Galan	1353	-8744	Valle Department	172
+Honduras	Jesus de Otoro	1449	-8798	Intibucá Department	172
+Honduras	Jerico	1595	-8597	Colón Department	172
+Honduras	Jardines	1470	-8798	Comayagua Department	172
+Honduras	Jamalteca	1470	-8758	Comayagua Department	172
+Honduras	Jacaleapa	1402	-8667	El Paraíso Department	172
+Honduras	Iralaya	1500	-8323	Gracias a Dios Department	172
+Honduras	Intibuca	1431	-8818	Intibucá Department	172
+Honduras	Ilama	1507	-8822	Santa Bárbara Department	172
+Honduras	Hicaque	1572	-8737	Atlántida Department	172
+Honduras	Gueinope	1388	-8693	El Paraíso Department	172
+Honduras	Guayape	1472	-8683	Olancho Department	172
+Honduras	Guatemalita	1412	-8862	Lempira Department	172
+Honduras	Guarizama	1492	-8633	Olancho Department	172
+Honduras	Guanaja	1644	-8589	Bay Islands	172
+Honduras	Gualjoco	1496	-8824	Santa Bárbara Department	172
+Honduras	Gualaco	1503	-8607	Olancho Department	172
+Honduras	Guaimitas	1550	-8772	Yoro Department	172
+Honduras	Guaimaca	1453	-8682	Francisco Morazán Department	172
+Honduras	Guacamaya	1502	-8815	Santa Bárbara Department	172
+Honduras	Gracias	1459	-8859	Lempira Department	172
+Honduras	Goascoran	1358	-8762	Valle Department	172
+Honduras	French Harbor	1635	-8643	Bay Islands	172
+Honduras	Francia	1585	-8558	Colón Department	172
+Honduras	Florida	1503	-8884	Copán Department	172
+Honduras	Flores	1429	-8757	Comayagua Department	172
+Honduras	Esquias	1474	-8737	Comayagua Department	172
+Honduras	Erandique	1424	-8846	Lempira Department	172
+Honduras	El Zapote	1502	-8785	Cortés Department	172
+Honduras	El Zapotal del Norte	1552	-8805	Cortés Department	172
+Honduras	El Tular	1347	-8752	Valle Department	172
+Honduras	El Triunfo de la Cruz	1577	-8743	Atlántida Department	172
+Honduras	El Triunfo	1312	-8700	Choluteca Department	172
+Honduras	El Transito	1438	-8892	Ocotepeque Department	172
+Honduras	El Tizatillo	1400	-8720	Francisco Morazán Department	172
+Honduras	El Tigre	1493	-8798	Cortés Department	172
+Honduras	El Terrero	1406	-8707	Francisco Morazán Department	172
+Honduras	El Tablon	1403	-8717	Francisco Morazán Department	172
+Honduras	El Suyatal	1452	-8722	Francisco Morazán Department	172
+Honduras	El Socorro	1463	-8791	Comayagua Department	172
+Honduras	El Sauce	1453	-8767	Comayagua Department	172
+Honduras	El Rusio	1447	-8637	Olancho Department	172
+Honduras	El Rosario	1490	-8668	Olancho Department	172
+Honduras	El Rosario	1480	-8777	Comayagua Department	172
+Honduras	El Rodeo	1428	-8660	El Paraíso Department	172
+Honduras	El Rincon	1458	-8793	Comayagua Department	172
+Honduras	El Rancho	1567	-8795	Cortés Department	172
+Honduras	Rancho Grande	1469	-8750	Comayagua Department	172
+Honduras	El Puente	1328	-8712	Choluteca Department	172
+Honduras	El Progreso	1540	-8780	Yoro Department	172
+Honduras	El Porvenir	1583	-8793	Cortés Department	172
+Honduras	El Porvenir	1575	-8693	Atlántida Department	172
+Honduras	El Porvenir	1459	-8789	Comayagua Department	172
+Honduras	El Porvenir	1376	-8735	Francisco Morazán Department	172
+Honduras	El Portillo de Gonzalez	1528	-8760	Yoro Department	172
+Honduras	El Plan	1533	-8795	Cortés Department	172
+Honduras	El Pino	1570	-8693	Atlántida Department	172
+Honduras	El Pescadero	1393	-8655	El Paraíso Department	172
+Honduras	El Perico	1508	-8810	Cortés Department	172
+Honduras	El Perico	1314	-8703	Choluteca Department	172
+Honduras	El Pedernal	1470	-8712	Francisco Morazán Department	172
+Honduras	El Paraiso	1387	-8655	El Paraíso Department	172
+Honduras	El Olivar	1508	-8788	Cortés Department	172
+Honduras	El Ocoton	1503	-8888	Copán Department	172
+Honduras	El Ocote	1542	-8657	Yoro Department	172
+Honduras	El Obraje	1400	-8643	El Paraíso Department	172
+Honduras	El Obraje	1315	-8713	Choluteca Department	172
+Honduras	El Nispero	1477	-8833	Santa Bárbara Department	172
+Honduras	El Negrito	1532	-8770	Yoro Department	172
+Honduras	El Mochito	1487	-8808	Santa Bárbara Department	172
+Honduras	El Milagro	1540	-8797	Cortés Department	172
+Honduras	El Maranon	1540	-8805	Cortés Department	172
+Honduras	El Lolo	1413	-8725	Francisco Morazán Department	172
+Honduras	El Llano	1518	-8788	Cortés Department	172
+Honduras	El Juncal	1545	-8643	Yoro Department	172
+Honduras	Elixir	1548	-8630	Colón Department	172
+Honduras	El Guayabo	1349	-8744	Valle Department	172
+Honduras	El Guayabito	1483	-8603	Olancho Department	172
+Honduras	El Guapinol	1377	-8747	Francisco Morazán Department	172
+Honduras	El Guantillo	1460	-8730	Francisco Morazán Department	172
+Honduras	El Guante	1455	-8710	Francisco Morazán Department	172
+Honduras	El Granzal	1440	-8887	Ocotepeque Department	172
+Honduras	El Escano de Tepale	1475	-8707	Francisco Morazán Department	172
+Honduras	El Escanito	1467	-8710	Francisco Morazán Department	172
+Honduras	El Ermitano	1525	-8868	Santa Bárbara Department	172
+Honduras	El Eden	1495	-8802	Cortés Department	172
+Honduras	El Durazno	1414	-8726	Francisco Morazán Department	172
+Honduras	El Derrumbo	1475	-8878	Copán Department	172
+Honduras	El Cubolero	1347	-8767	Valle Department	172
+Honduras	El Corpus	1470	-8891	Copán Department	172
+Honduras	Corpus	1329	-8703	Choluteca Department	172
+Honduras	El Corozal	1507	-8862	Santa Bárbara Department	172
+Honduras	El Ciruelo	1529	-8851	Santa Bárbara Department	172
+Honduras	El Chimbo	1414	-8712	Francisco Morazán Department	172
+Honduras	El Chichicaste	1407	-8630	El Paraíso Department	172
+Honduras	El Buen Pastor	1487	-8778	Comayagua Department	172
+Honduras	El Benque	1403	-8647	El Paraíso Department	172
+Honduras	El Balsamo	1507	-8747	Yoro Department	172
+Honduras	El Agua Dulcita	1470	-8775	Comayagua Department	172
+Honduras	El Achiotal	1408	-8875	Lempira Department	173
+Honduras	Duyure	1363	-8682	Choluteca Department	172
+Honduras	Dulce Nombre de Culmi	1510	-8553	Olancho Department	172
+Honduras	Dulce Nombre	1485	-8883	Copán Department	172
+Honduras	Dolores	1487	-8882	Copán Department	172
+Honduras	Danli	1403	-8658	El Paraíso Department	172
+Honduras	Cuyamel	1567	-8819	Cortés Department	172
+Honduras	Cuyali	1388	-8655	El Paraíso Department	172
+Honduras	Cusuna	1585	-8523	Colón Department	172
+Honduras	Cucuyagua	1465	-8887	Copán Department	172
+Honduras	Coyoles Central	1540	-8667	Yoro Department	172
+Honduras	Coyoles	1547	-8668	Yoro Department	172
+Honduras	Correderos	1542	-8846	Santa Bárbara Department	172
+Honduras	Corquin	1457	-8887	Copán Department	172
+Honduras	Corozal	1580	-8672	Atlántida Department	172
+Honduras	Corocito	1575	-8578	Colón Department	172
+Honduras	Corinto	1558	-8837	Cortés Department	172
+Honduras	Copan Ruinas	1484	-8916	Copán Department	172
+Honduras	Concordia	1462	-8665	Olancho Department	172
+Honduras	Concepcion de Maria	1322	-8700	Choluteca Department	172
+Honduras	Concepcion del Sur	1480	-8817	Santa Bárbara Department	172
+Honduras	Concepcion del Norte	1517	-8813	Santa Bárbara Department	172
+Honduras	Concepcion de la Barranca	1517	-8872	Copán Department	172
+Honduras	Concepcion de Guasistagua	1461	-8765	Comayagua Department	172
+Honduras	Comayagua	1446	-8764	Comayagua Department	172
+Honduras	Cololaca	1430	-8888	Lempira Department	172
+Honduras	Cofradia	1540	-8815	Cortés Department	172
+Honduras	Cofradia	1422	-8718	Francisco Morazán Department	172
+Honduras	Chotepe	1542	-8798	Cortés Department	172
+Honduras	Ciudad Choluteca	1331	-8718	Choluteca Department	172
+Honduras	Choloma	1561	-8795	Cortés Department	172
+Honduras	Chivana	1575	-8798	Cortés Department	172
+Honduras	Chirinos	1540	-8658	Yoro Department	172
+Honduras	Chiquila	1523	-8858	Santa Bárbara Department	172
+Honduras	Chalmeca	1510	-8868	Copán Department	172
+Honduras	Cerro Grande	1382	-8725	Francisco Morazán Department	172
+Honduras	Cerro Blanco	1466	-8779	Comayagua Department	172
+Honduras	Ceguaca	1480	-8820	Santa Bárbara Department	172
+Honduras	Cedros	1460	-8712	Francisco Morazán Department	172
+Honduras	Casa Quemada	1527	-8855	Santa Bárbara Department	172
+Honduras	Casa Quemada	1512	-8808	Cortés Department	172
+Honduras	Carbajales	1552	-8635	Yoro Department	172
+Honduras	Cane	1428	-8766	La Paz Department	172
+Honduras	Canaveral	1498	-8802	Cortés Department	172
+Honduras	Campamento	1455	-8665	Olancho Department	172
+Honduras	Camasca	1400	-8838	Intibucá Department	172
+Honduras	Camalote	1533	-8833	Santa Bárbara Department	172
+Honduras	Callejones	1517	-8865	Santa Bárbara Department	172
+Honduras	Buenos Aires	1548	-8818	Cortés Department	172
+Honduras	Buenos Aires	1547	-8640	Yoro Department	172
+Honduras	Buenos Aires	1503	-8897	Copán Department	172
+Honduras	Brus Laguna	1575	-8448	Gracias a Dios Department	172
+Honduras	Bonito Oriental	1575	-8574	Colón Department	172
+Honduras	Berlin	1484	-8849	Santa Bárbara Department	172
+Honduras	Belen Gualcho	1448	-8880	Ocotepeque Department	172
+Honduras	Bejuco	1513	-8793	Cortés Department	172
+Honduras	Barra Patuca	1580	-8428	Gracias a Dios Department	172
+Honduras	Baracoa	1578	-8785	Cortés Department	172
+Honduras	Balsamo Oriental	1548	-8633	Yoro Department	172
+Honduras	Baja Mar	1589	-8786	Cortés Department	172
+Honduras	Azacualpa	1534	-8855	Santa Bárbara Department	172
+Honduras	Azacualpa	1471	-8809	Santa Bárbara Department	172
+Honduras	Azacualpa	1427	-8838	Intibucá Department	172
+Honduras	Ayapa	1511	-8718	Yoro Department	172
+Honduras	Auka	1494	-8383	Gracias a Dios Department	172
+Honduras	Auas	1548	-8433	Gracias a Dios Department	172
+Honduras	Atima	1493	-8849	Santa Bárbara Department	172
+Honduras	Atenas de San Cristobal	1568	-8732	Atlántida Department	172
+Honduras	Armenta	1550	-8805	Cortés Department	172
+Honduras	Armenia	1547	-8637	Yoro Department	172
+Honduras	Arizona	1563	-8732	Atlántida Department	172
+Honduras	Arimis	1478	-8600	Olancho Department	172
+Honduras	Arenal	1535	-8683	Yoro Department	172
+Honduras	Arauli	1397	-8654	El Paraíso Department	172
+Honduras	Aramecina	1374	-8771	Valle Department	172
+Honduras	Arada	1485	-8830	Santa Bárbara Department	172
+Honduras	Antigua Ocotepeque	1440	-8920	Ocotepeque Department	172
+Honduras	Amapala	1329	-8765	Valle Department	172
+Honduras	Alubaren	1380	-8747	Francisco Morazán Department	172
+Honduras	La Alianza	1351	-8772	Valle Department	172
+Honduras	Ajuterique	1438	-8771	Comayagua Department	172
+Honduras	Aguas del Padre	1458	-8788	Comayagua Department	172
+Honduras	Agualote	1534	-8855	Santa Bárbara Department	172
+Honduras	Agua Fria	1347	-8755	Valle Department	172
+Honduras	Agua Caliente de Linaca	1344	-8723	Choluteca Department	172
+Honduras	Agua Caliente	1488	-8882	Copán Department	172
+Honduras	Agua Blanca Sur	1525	-8788	Yoro Department	172
+Honduras	Agua Azul Rancho	1490	-8795	Cortés Department	172
+Honduras	Agua Azul	1492	-8797	Cortés Department	172
+Honduras	Agalteca	1445	-8727	Francisco Morazán Department	172
+Honduras	Texiguat	1365	-8702	El Paraíso Department	172
+Honduras	La Ruidosa	1524	-8875	Copán Department	172

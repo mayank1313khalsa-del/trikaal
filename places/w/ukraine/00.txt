@@ -1,0 +1,5037 @@
+Abazivka	4960	3435	Poltava	350
+Abakumova	4800	3760	Donetsk	350
+Abranka	4873	2310	Zakarpattia	350
+Abrikosovka	4527	3319	Crimea	349
+Abrikosovka	4511	3510	Crimea	349
+Abrikosovo	4569	3410	Crimea	349
+Adamivka	4832	3421	Dnipropetrovsk	350
+Adamivka	4783	3067	Mykolaiv	350
+Adzhamka	4854	3254	Kirovohrad	350
+Aeroflotskyi	4502	3400	Crimea	349
+Afanasiyivka	4702	3282	Mykolaiv	350
+Afiny	4730	3761	Donetsk	350
+Afrykanivka	4889	3681	Kharkivs’ka Oblast’	350
+Ahrarne	4502	3406	Crimea	349
+Ahrobaza	4709	3745	Donetsk	350
+Ahronomiya	4777	3131	Mykolaiv	350
+Aidar-Mykolaivka	4897	3897	Luhansk	350
+Aikavan	4501	3415	Crimea	349
+Azov	4745	3712	Zaporizhzhia	350
+Azovs'ke	4680	3668	Zaporizhzhia	350
+Azovske	4626	3486	Kherson	350
+Azovske	4559	3457	Crimea	349
+Akademmistechko	5047	3036	Kyiv City	350
+Akimovka	4552	3482	Crimea	349
+Aktove	4771	3146	Mykolaiv	350
+Alchevsk	4847	3882	Luhansk	350
+Aleksandrovka	4558	3410	Crimea	349
+Aleksandrovka	4503	3453	Crimea	349
+Alekseyevka	4558	3363	Crimea	349
+Almazna	4852	3858	Luhansk	350
+Alupka	4442	3404	Crimea	349
+Alushta	4468	3441	Crimea	349
+Ambariv	4739	3072	Odesa	350
+Amurskoye	4528	3413	Crimea	349
+Amvrosiivka	4779	3848	Donetsk	350
+Anadoly	4848	2653	Chernivtsi	350
+Ananyiv	4772	2996	Odesa	350
+Anatolivka	4722	3054	Odesa	350
+Anatolivka	4681	3121	Mykolaiv	350
+Andriiashivka	4792	2970	Odesa	350
+Andriievychi	5073	2789	Zhytomyr	350
+Andriivka	4955	3425	Poltava	350
+Andriivka	4937	3488	Poltava	350
+Andriivka	4919	3459	Poltava	350
+Andriivka	4622	3008	Odesa	350
+Andrivka	4690	3662	Zaporizhzhia	350
+Andriyevo-Ivanivka	4750	3046	Odesa	350
+Andriyivka	4746	3766	Donetsk	350
+Andriyivka	4709	3659	Zaporizhzhia	350
+Andriyivka	4482	3356	Sevastopol City	349
+Andriyivka-Klevtsove	4805	3659	Donetsk	350
+Andrushivka	5002	2902	Zhytomyr	350
+Andrusovo	4489	3418	Crimea	349
+Anhelivka	4955	2583	Ternopil	350
+Antalovtsi	4863	2252	Zakarpattia	350
+Antoniny	4981	2687	Khmelnytskyi	350
+Antonivka	4614	3295	Kherson	350
+Antonivka	4755	2962	Odesa	350
+Antonivka	4752	3209	Mykolaiv	350
+Antonivka	4668	3273	Kherson	350
+Antonyuky	4744	3071	Odesa	350
+Antratsyt	4812	3909	Luhansk	350
+Antyfiyivka	5049	3047	Kyiv City	350
+Antypivka	4972	3207	Cherkasy	350
+Apostolove	4766	3372	Dnipropetrovsk	350
+Arbuzynka	4791	3132	Mykolaiv	350
+Ardanovo	4833	2295	Zakarpattia	350
+Arkadyevka	4504	3391	Crimea	349
+Arkhanhelska Sloboda	4664	3370	Kherson	350
+Arkhanhelske	4743	3341	Kherson	350
+Armashivka	4725	3020	Odesa	350
+Armyansk	4611	3369	Crimea	349
+Aromatnoye	4504	3440	Crimea	349
+Aromatnoye	4480	3387	Crimea	349
+Arshytsya	4801	2572	Chernivtsi	350
+Artek	4455	3430	Crimea	349
+Artemivka	4787	3864	Donetsk	350
+Artsyz	4599	2943	Odesa	350
+Askaniya-Nova	4645	3387	Kherson	350
+Astei	4817	2259	Zakarpattia	350
+Astrakhanka	4695	3565	Zaporizhzhia	350
+Ataky	4854	2648	Chernivtsi	350
+Atmanai	4638	3518	Zaporizhzhia	350
+Auly	4855	3446	Dnipropetrovsk	350
+Avanhard	4647	3062	Odesa	350
+Avdiyivka	5178	3280	Chernihiv	350
+Avdiyivka	5148	3167	Chernihiv	350
+Avdiyivka	4814	3775	Donetsk	350
+Avdiyivske	4810	3760	Donetsk	350
+Avdotyine	4792	3785	Donetsk	350
+Avhustivka	4664	3065	Odesa	350
+Aviamistechko	5046	3038	Kyiv City	350
+Aviatorske	4837	3508	Dnipropetrovsk	350
+Aviatsiyne	4692	3532	Zaporizhzhia	350
+Avtozavodskyi	4910	3343	Poltava	350
+Aydar	4953	3912	Luhansk	350
+Babanka	4871	3044	Cherkasy	350
+Babayi	4990	3619	Kharkivs’ka Oblast’	350
+Babchyntsi	4842	2816	Vinnytsia	350
+Babenkovo	4510	3513	Crimea	349
+Babychi	4844	2290	Zakarpattia	350
+Babychivka	4929	3324	Poltava	350
+Babyn	4864	2563	Chernivtsi	350
+Babyn	4852	2686	Chernivtsi	350
+Babyne	4833	2548	Chernivtsi	350
+Badalovo	4811	2264	Zakarpattia	350
+Badiv	4835	2236	Zakarpattia	350
+Bahacheve	4901	3105	Cherkasy	350
+Bahachivka	4905	3110	Cherkasy	350
+Bahachivka	4798	3055	Mykolaiv	350
+Bahate	4541	2894	Odesa	350
+Bahatyr	4800	3694	Donetsk	350
+Baherove	4537	3630	Crimea	349
+Bahna	4822	2523	Chernivtsi	350
+Bahrynivka	4798	2595	Chernivtsi	350
+Bahrynova Hora	5039	3054	Kyiv City	350
+Bairachky	4839	3860	Luhansk	350
+Baitaly	4781	2982	Odesa	350
+Bazaliivka	4983	3699	Kharkivs’ka Oblast’	350
+Bazaliya	4971	2647	Khmelnytskyi	350
+Bazaryanka	4589	3015	Odesa	350
+Bazylivshchyna	4948	3488	Poltava	350
+Bakaieve	4969	3248	Cherkasy	350
+Bakhchysaray	4476	3386	Crimea	349
+Bakhmach	5118	3283	Chernihiv	350
+Bakhmut	4859	3800	Donetsk	350
+Bakosh	4838	2235	Zakarpattia	350
+Baksha	4801	2998	Odesa	350
+Balabyne	4774	3521	Zaporizhzhia	350
+Balazher	4825	2261	Zakarpattia	350
+Balakhivka	4846	3318	Kirovohrad	350
+Balaklava	4451	3360	Sevastopol City	349
+Balakliia	4961	3375	Poltava	350
+Balakliya	4946	3684	Kharkivs’ka Oblast’	350
+Balamutivka	4853	2606	Chernivtsi	350
+Baliasne	4982	3433	Poltava	350
+Balivka	4939	3443	Poltava	350
+Balki	4499	3446	Crimea	349
+Balkivtsi	4835	2657	Chernivtsi	350
+Balky	4739	3493	Zaporizhzhia	350
+Balovne	4705	3189	Mykolaiv	350
+Balta	4794	2962	Odesa	350
+Baltazarivka	4642	3341	Kherson	350
+Balynivka	4891	2663	Khmelnytskyi	350
+Bancheny	4820	2620	Chernivtsi	350
+Bandurivka	4874	3295	Kirovohrad	350
+Bandurka	4812	3103	Mykolaiv	350
+Bannivka	4569	2892	Odesa	350
+Banyliv	4837	2535	Chernivtsi	350
+Banyliv-Pidhirnyi	4808	2548	Chernivtsi	350
+Bar	4907	2767	Vinnytsia	350
+Baraboi	4629	3051	Odesa	350
+Baranivka	5030	2766	Zhytomyr	350
+Baranivka	4995	3400	Poltava	350
+Baranove	4694	3041	Odesa	350
+Baranyntsi	4858	2233	Zakarpattia	350
+Barativka	4759	3236	Mykolaiv	350
+Barativka	4695	3278	Mykolaiv	350
+Barbovo	4834	2277	Zakarpattia	350
+Barkasovo	4836	2249	Zakarpattia	350
+Barmaky	5064	2630	Rivne	350
+Barvinkove	4891	3702	Kharkivs’ka Oblast’	350
+Barvinok	4857	2235	Zakarpattia	350
+Baryshivka	5036	3132	Kyiv	350
+Basivka	4978	2392	Lviv	350
+Basivka	5119	3509	Sumy	350
+Bashtanivka	4577	2948	Odesa	350
+Bashtanka	4741	3243	Mykolaiv	350
+Bashtankiv	4811	2900	Odesa	350
+Bashtyne	4821	3318	Kirovohrad	350
+Batal'noye	4519	3562	Crimea	349
+Batiovo	4836	2240	Zakarpattia	350
+Batky	5003	3457	Poltava	350
+Batrad	4832	2241	Zakarpattia	350
+Baturyn	5134	3288	Chernihiv	350
+Baybuzivka	4811	2990	Odesa	350
+Bayraky	4812	2613	Chernivtsi	350
+Bedevlya	4801	2366	Zakarpattia	350
+Bezborodky	4989	3198	Cherkasy	350
+Bezimenne	4711	3794	Donetsk	350
+Bezliudivka	4987	3628	Kharkivs’ka Oblast’	350
+Bezpalche	4994	3193	Cherkasy	350
+Bezruky	5017	3612	Kharkivs’ka Oblast’	350
+Bezsaly	5036	3315	Poltava	350
+Bekhtery	4625	3229	Kherson	350
+Belaya	4903	2577	Ternopil	350
+Belaya Skala	4509	3462	Crimea	349
+Belz	5038	2401	Lviv	350
+Beloglinka	4499	3404	Crimea	349
+Belozyorskoye	4853	3706	Donetsk	350
+Bendzary	4793	2968	Odesa	350
+Bene	4817	2276	Zakarpattia	350
+Benedykivtsi	4848	2258	Zakarpattia	350
+Berbenytsi	5045	3300	Poltava	350
+Berdyansk	4676	3679	Zaporizhzhia	350
+Berdyanske	4711	3745	Donetsk	350
+Berdychiv	4989	2858	Zhytomyr	350
+Beregovoye	4490	3362	Crimea	349
+Berehomet	4836	2569	Chernivtsi	350
+Berehomet	4817	2533	Chernivtsi	350
+Berehove	4821	2264	Zakarpattia	350
+Berehove	4980	2330	Lviv	350
+Berehove	4510	3544	Crimea	349
+Berehuifalu	4828	2282	Zakarpattia	350
+Berezan	5031	3147	Kyiv	350
+Berezan	4657	3043	Odesa	350
+Berezanka	4685	3139	Mykolaiv	350
+Berezhany	4945	2494	Ternopil	350
+Berezhnivka	4922	3411	Poltava	350
+Berezhnytsya	4830	2536	Chernivtsi	350
+Berezhonka	4830	2541	Chernivtsi	350
+Berezivka	5007	3247	Poltava	350
+Berezivka	4992	3318	Poltava	350
+Berezivka	4991	3607	Kharkivs’ka Oblast’	350
+Berezivka	4944	3570	Kharkivs’ka Oblast’	350
+Berezivka	4875	3310	Kirovohrad	350
+Berezivka	4720	3091	Odesa	350
+Berezivske	5001	3596	Kharkivs’ka Oblast’	350
+Berezna	5158	3179	Chernihiv	350
+Berezne	5100	2675	Rivne	350
+Bereznehuvate	4731	3285	Mykolaiv	350
+Bereznehuvatske	4775	3228	Mykolaiv	350
+Berezniaky	4986	3301	Poltava	350
+Berezniaky	5043	3060	Kyiv City	350
+Bereznyky	4851	2322	Zakarpattia	350
+Berezotocha	5007	3314	Poltava	350
+Berezova Balka	4828	3077	Kirovohrad	350
+Berezova Luka	5027	3373	Poltava	350
+Berezova Rudka	5032	3223	Poltava	350
+Berezove	4787	3650	Dnipropetrovsk	350
+Berezovka	4557	3334	Crimea	349
+Berezovo	4830	2348	Zakarpattia	350
+Berezychi	5170	2546	Volyn	350
+Berezynka	4842	2279	Zakarpattia	350
+Berestechko	5036	2511	Volyn	350
+Berestovskyi	4804	3788	Donetsk	350
+Berestya	4833	2636	Chernivtsi	350
+Berestyahy	4841	3002	Kirovohrad	350
+Berestyn	4938	3544	Kharkivs’ka Oblast’	350
+Berizky	4790	3055	Mykolaiv	350
+Berizky-Chechelnytski	4814	2964	Vinnytsia	350
+Berkovets	5049	3037	Kyiv City	350
+Berlohy	4896	2425	Ivano-Frankivsk	350
+Bernove	4850	2664	Chernivtsi	350
+Bershad	4836	2951	Vinnytsia	350
+Berhtal	4725	3720	Donetsk	350
+Beryslav	4684	3343	Kherson	350
+Bessarabske	4619	2915	Odesa	350
+Bibrka	4964	2429	Lviv	350
+Bila	4832	2588	Chernivtsi	350
+Bila	4959	2558	Ternopil	350
+Bila Krynytsia	5064	2947	Zhytomyr	350
+Bila Krynytsya	4735	3320	Kherson	350
+Bilasovytsia	4883	2305	Zakarpattia	350
+Bila Tserkva	4980	3013	Kyiv	350
+Bila Tserkva	4795	2390	Zakarpattia	350
+Bile	4850	3905	Luhansk	350
+Bilenchenkivka	5036	3393	Poltava	350
+Bilenke	4877	3763	Donetsk	350
+Bilenke	4763	3503	Zaporizhzhia	350
+Bilenke	4605	3038	Odesa	350
+Biletskivka	4899	3335	Poltava	350
+Bilhorod-Dnistrovskyi	4619	3035	Odesa	350
+Biliaky	4958	3343	Poltava	350
+Bili Oslavy	4848	2470	Ivano-Frankivsk	350
+Bilivtsi	4835	2648	Chernivtsi	350
+Bilka	4689	3042	Odesa	350
+Bilky	4895	2930	Vinnytsia	350
+Bilky	4831	2313	Zakarpattia	350
+Bilmak	4736	3665	Zaporizhzhia	350
+Bilohirsk	4506	3460	Crimea	349
+Bilohirya	5000	2641	Khmelnytskyi	350
+Bilohorilka	5052	3325	Poltava	350
+Bilohorivka	4893	3825	Luhansk	350
+Bilohorodka	5039	3023	Kyiv	350
+Biloiarivka	4780	3860	Donetsk	350
+Bilozerka	4663	3244	Kherson	350
+Bilozirka	4709	3245	Mykolaiv	350
+Bilozirya	4930	3189	Cherkasy	350
+Bilokorovychi	5111	2802	Zhytomyr	350
+Bilokurakyne	4953	3873	Luhansk	350
+Bilolissya	4589	2970	Odesa	350
+Bilolutsk	4970	3903	Luhansk	350
+Bilopillia	5115	3431	Sumy	350
+Bilorichenskyi	4845	3910	Luhansk	350
+Bilosarayska Kosa	4690	3735	Donetsk	350
+Bilotserkivka	4967	3379	Poltava	350
+Bilousivka	4994	3238	Cherkasy	350
+Bilousivka	4854	2734	Chernivtsi	350
+Bilousivka	4742	3153	Mykolaiv	350
+Bilovartsi	4803	2369	Zakarpattia	350
+Bilovod	5067	3346	Sumy	350
+Bilovods'k	4921	3959	Luhansk	350
+Bilshivtsi	4918	2474	Ivano-Frankivsk	350
+Bilsk	5009	3464	Poltava	350
+Bilukhivka	4959	3529	Poltava	350
+Bilyayivka	4648	3021	Odesa	350
+Bilychi	5047	3035	Kyiv City	350
+Bilyi Kolodiaz	5020	3711	Kharkivs’ka Oblast’	350
+Bilyky	4999	3367	Poltava	350
+Bilyky	4925	3427	Poltava	350
+Bilyn	4811	2426	Zakarpattia	350
+Bilyne	4787	2963	Odesa	350
+Bilytske	4841	3718	Donetsk	350
+Biolohichne	4962	3441	Poltava	350
+Birky	5181	2520	Volyn	350
+Birky	5125	2408	Volyn	350
+Birky	5012	3417	Poltava	350
+Birky	4992	2392	Lviv	350
+Birky	4969	3604	Kharkivs’ka Oblast’	350
+Birky	4964	3381	Poltava	350
+Birky	4972	3606	Kharkivs’ka Oblast’	350
+Biuiten	4530	3471	Crimea	349
+Biyuk-Onlar	4529	3414	Crimea	349
+Bziv	5032	3121	Kyiv	350
+Blahodarivka	4697	3171	Mykolaiv	350
+Blahodatne	5066	2425	Volyn	350
+Blahodatne	4956	3210	Cherkasy	350
+Blahodatne	4799	3115	Mykolaiv	350
+Blahodatne	4788	3848	Donetsk	350
+Blahodatne	4770	3742	Donetsk	350
+Blahodatne	4624	3315	Kherson	350
+Blahovishchenka	4745	3483	Zaporizhzhia	350
+Blahovishchenske	4833	3024	Kirovohrad	350
+Blizhnegorodskoye	4564	3438	Crimea	349
+Blizhneye	4552	3430	Crimea	349
+Blizhnye	4506	3533	Crimea	349
+Blyzniuky	4886	3655	Kharkivs’ka Oblast’	350
+Blystova	5189	3292	Chernihiv	350
+Bobivtsi	4826	2569	Chernivtsi	350
+Bobovo	4807	2290	Zakarpattia	350
+Bobovyshche	4853	2267	Zakarpattia	350
+Bobrivnyk	5024	3431	Poltava	350
+Bobrovytsia	5075	3138	Chernihiv	350
+Bobryk	5041	3424	Poltava	350
+Bobryk Druhyy	4790	3015	Odesa	350
+Bobryk Pershyy	4792	3018	Odesa	350
+Bobrynets	4806	3217	Kirovohrad	350
+Bobrytsia	5035	3019	Kyiv	350
+Bochkivtsi	4843	2617	Chernivtsi	350
+Bochmanivka	4766	2957	Odesa	350
+Bodakva	5030	3342	Poltava	350
+Bogatovka	4487	3506	Crimea	349
+Bogatoye	4503	3477	Crimea	349
+Bogdanivka	5022	3201	Kyiv	350
+Boharevytsia	4829	2292	Zakarpattia	350
+Bohdan	4804	2434	Zakarpattia	350
+Bohdanivka	5063	3091	Kyiv	350
+Bohdanivka	4967	3308	Poltava	350
+Bohdanivka	4850	3612	Dnipropetrovsk	350
+Bohdanivka	4782	3113	Mykolaiv	350
+Bohdanivka	4674	3592	Zaporizhzhia	350
+Bohdanove	4821	3025	Kirovohrad	350
+Bohdany	4993	3188	Cherkasy	350
+Bohodarivka	4861	3426	Dnipropetrovsk	350
+Bohodukhiv	5016	3552	Kharkivs’ka Oblast’	350
+Bohodukhivka	4975	3236	Cherkasy	350
+Bohodukhivskyi	4797	3786	Donetsk	350
+Bohorodchany	4881	2454	Ivano-Frankivsk	350
+Bohorodychne	4902	3751	Donetsk	350
+Bohuniya	5028	2861	Zhytomyr	350
+Bohunove	4703	3046	Odesa	350
+Bohuslav	4955	3087	Kyiv	350
+Bohuslavets	4971	3215	Cherkasy	350
+Boianchuk	4849	2595	Chernivtsi	350
+Boiany	4826	2613	Chernivtsi	350
+Boikivshchyna	4991	3225	Cherkasy	350
+Bozhedarivka	4836	3411	Dnipropetrovsk	350
+Bozhkivske	4967	3476	Poltava	350
+Bokove	4773	3019	Odesa	350
+Bolekhiv	4906	2386	Ivano-Frankivsk	350
+Boleslavchyk	4809	3079	Mykolaiv	350
+Bolhan	4814	2873	Vinnytsia	350
+Bolharka	4669	3046	Odesa	350
+Bolhrad	4568	2862	Odesa	350
+Bondarenkovo	4540	3649	Crimea	349
+Bondarevske	4785	3829	Donetsk	350
+Borivske	4887	3857	Luhansk	350
+Borivtsi	4859	2564	Chernivtsi	350
+Borzhava	4816	2272	Zakarpattia	350
+Borzhavske	4826	2303	Zakarpattia	350
+Borzna	5125	3243	Chernihiv	350
+Borodaivka	4875	3412	Dnipropetrovsk	350
+Borodianka	5064	2992	Kyiv	350
+Borodino	4564	3468	Crimea	349
+Boromlia	5062	3497	Sumy	350
+Boroniava	4816	2339	Zakarpattia	350
+Borova	5018	3010	Kyiv	350
+Borova	4938	3762	Kharkivs’ka Oblast’	350
+Borove	5112	2730	Rivne	350
+Borovkivka	4855	3421	Dnipropetrovsk	350
+Borovne	5152	2529	Volyn	350
+Borshchahivka	5043	3039	Kyiv City	350
+Borshchi	4783	2949	Odesa	350
+Borshchi	4787	2949	Odesa	350
+Borshchiv	4880	2603	Ternopil	350
+Borshchivka	4950	3697	Kharkivs’ka Oblast’	350
+Borsuky	4804	2942	Odesa	350
+Bortnychi	5038	3070	Kyiv City	350
+Borynia	4907	2301	Lviv	350
+Borysivka	4579	2964	Odesa	350
+Boryslav	4929	2343	Lviv	350
+Boryspil	5035	3096	Kyiv	350
+Bosse	4796	3780	Donetsk	350
+Botanicheskoye	4579	3355	Crimea	349
+Botar	4803	2297	Zakarpattia	350
+Botfalva	4858	2221	Zakarpattia	350
+Botiieve	4668	3584	Zaporizhzhia	350
+Bouzke	4760	3121	Mykolaiv	350
+Boyarka	5032	3030	Kyiv	350
+Boykivske	4741	3802	Donetsk	350
+Bratanivka	4853	2706	Chernivtsi	350
+Bratske	4787	3158	Mykolaiv	350
+Bratske	4636	3217	Mykolaiv	350
+Bratskoye	4583	3392	Crimea	349
+Bratslav	4882	2894	Vinnytsia	350
+Brayiliv	4911	2816	Vinnytsia	350
+Breboia	4805	2439	Zakarpattia	350
+Breusivka	4915	3401	Poltava	350
+Brid	4835	2300	Zakarpattia	350
+Brodetske	4976	2862	Vinnytsia	350
+Brody	5009	2515	Lviv	350
+Bronka	4841	2327	Zakarpattia	350
+Bronnytsia	4840	2789	Vinnytsia	350
+Bronytsia	5165	2516	Volyn	350
+Broska	4537	2879	Odesa	350
+Broshniv-Osada	4900	2419	Ivano-Frankivsk	350
+Brovarky	4937	3297	Poltava	350
+Brovary	5052	3081	Kyiv	350
+Brovky Pershi	4993	2920	Zhytomyr	350
+Brusenky	4826	2553	Chernivtsi	350
+Brusnytsia	4836	2561	Chernivtsi	350
+Brusove	4952	3334	Poltava	350
+Brusyliv	5028	2952	Zhytomyr	350
+Bryanka	4851	3867	Luhansk	350
+Bryanskoye	4487	3380	Crimea	349
+Brychkivka	4971	3452	Poltava	350
+Brylivka	4642	3314	Kherson	350
+Brytivka	4617	3028	Odesa	350
+Bryukhovychi	4990	2396	Lviv	350
+Bubnivska Slobidka	4970	3171	Cherkasy	350
+Bucha	5054	3021	Kyiv	350
+Buchach	4906	2539	Ternopil	350
+Buchmany	5107	2804	Zhytomyr	350
+Buda	4831	2603	Chernivtsi	350
+Budenets	4808	2565	Chernivtsi	350
+Budey	4805	2928	Odesa	350
+Budzhak	4630	2924	Odesa	350
+Budky	5122	2574	Volyn	350
+Budy	4989	3602	Kharkivs’ka Oblast’	350
+Buhayivka	4943	3294	Poltava	350
+Buhayivka	4842	3886	Luhansk	350
+Buzaky	5164	2482	Volyn	350
+Buzhanka	5075	2413	Volyn	350
+Buzhanka	4924	3074	Cherkasy	350
+Buzinove	4699	3049	Odesa	350
+Buzke	4743	3200	Mykolaiv	350
+Buznykuvate	4835	3075	Kirovohrad	350
+Buzovytsya	4850	2693	Chernivtsi	350
+Bukachivtsi	4925	2450	Ivano-Frankivsk	350
+Bukivka	4805	2609	Chernivtsi	350
+Bukove	4819	2309	Zakarpattia	350
+Bukovets	4886	2294	Zakarpattia	350
+Bukovynka	4846	2282	Zakarpattia	350
+Buky	4984	2965	Kyiv	350
+Buky	4909	3041	Cherkasy	350
+Bunhe	4822	3828	Donetsk	350
+Buran	4830	3962	Luhansk	350
+Burchak	4738	3531	Zaporizhzhia	350
+Burdivka	4681	3044	Odesa	350
+Burdyuh	4848	2689	Chernivtsi	350
+Burlacha Balka	4634	3066	Odesa	350
+Burshtyn	4925	2463	Ivano-Frankivsk	350
+Burylove	4802	3038	Mykolaiv	350
+Buryn	5120	3383	Sumy	350
+Busheve	4964	3060	Kyiv	350
+Busk	4997	2461	Lviv	350
+Bushtyno	4805	2349	Zakarpattia	350
+Butenky	4923	3411	Poltava	350
+Butivske	4887	3312	Kirovohrad	350
+Butivtsi	4981	3337	Poltava	350
+Butsynivka	4676	3022	Odesa	350
+Bykhiv	5175	2528	Volyn	350
+Bykivka	5029	2798	Zhytomyr	350
+Bykivnia	5047	3067	Kyiv City	350
+Bylbasivka	4884	3750	Donetsk	350
+Byriuky	4786	3808	Donetsk	350
+Byrlivka	5008	3208	Cherkasy	350
+Bystriivka	4984	2927	Zhytomyr	350
+Bystrytsia	4847	2283	Zakarpattia	350
+Bystrytsia	4846	2425	Ivano-Frankivsk	350
+Bytkiv	4863	2447	Ivano-Frankivsk	350
+Chabany	5034	3042	Kyiv	350
+Chahor	4824	2599	Chernivtsi	350
+Chaikivshchyna	4978	3257	Poltava	350
+Chaiky	5043	3028	Kyiv	350
+Chapayevka	4528	3489	Crimea	349
+Chapli	4842	3516	Dnipropetrovsk	350
+Chaplyne	4813	3623	Dnipropetrovsk	350
+Chaplynka	4636	3354	Kherson	350
+Chasiv Yar	4859	3783	Donetsk	350
+Chaslivtsi	4854	2231	Zakarpattia	350
+Chausove	4806	3072	Mykolaiv	350
+Chausove Druhe	4806	3071	Mykolaiv	350
+Chaykino	4581	3460	Crimea	349
+Chaykyne	4508	3409	Crimea	349
+Checheleve	4902	3339	Poltava	350
+Checheliivka	4842	3319	Kirovohrad	350
+Chechelnyk	4822	2936	Vinnytsia	350
+Chekhivka	4951	3220	Cherkasy	350
+Chekhohrad	4683	3512	Zaporizhzhia	350
+Cheliuskinets	4843	3920	Luhansk	350
+Chelyadinovo	4521	3638	Crimea	349
+Chemerivtsi	4901	2634	Khmelnytskyi	350
+Chepa	4807	2302	Zakarpattia	350
+Cheponosy	4848	2635	Chernivtsi	350
+Cherche	5174	2488	Volyn	350
+Cherednyky	4909	3345	Poltava	350
+Cheremushky	4643	3071	Odesa	350
+Cherepanova Hora	5043	3052	Kyiv City	350
+Cherepkivtsi	4802	2596	Chernivtsi	350
+Cheresh	4810	2562	Chernivtsi	350
+Chereshenka	4822	2527	Chernivtsi	350
+Cherevakha	5128	2545	Volyn	350
+Cherevky	5013	3372	Poltava	350
+Cherkaska Lozova	5011	3622	Kharkivs’ka Oblast’	350
+Cherkaske	4883	3739	Donetsk	350
+Cherkaske	4871	3538	Dnipropetrovsk	350
+Cherkaski Tyshky	5012	3640	Kharkivs’ka Oblast’	350
+Cherkasy	4944	3206	Cherkasy	350
+Cherlenivka	4829	2640	Chernivtsi	350
+Chermalyk	4731	3781	Donetsk	350
+Cherna	4814	2319	Zakarpattia	350
+Cherneche	4807	2959	Odesa	350
+Chernechchyna	5031	3481	Sumy	350
+Chernechchyna	4912	3477	Dnipropetrovsk	350
+Chernelytsia	4881	2543	Ivano-Frankivsk	350
+Cherniakhiv	5045	2867	Zhytomyr	350
+Cherniakivka	4976	3515	Poltava	350
+Cherniatyn	4866	2545	Ivano-Frankivsk	350
+Chernihiv	5151	3129	Chernihiv	350
+Chernihivka	4719	3622	Zaporizhzhia	350
+Cherniiv	4886	2472	Ivano-Frankivsk	350
+Chernivtsi	4829	2593	Chernivtsi	350
+Chernivtsi	4854	2812	Vinnytsia	350
+Chernozemnoye	4541	3482	Crimea	349
+Chernopolye	4504	3464	Crimea	349
+Chernovo	4551	3393	Crimea	349
+Chernyakhivka	5022	3193	Kyiv	350
+Chernyk	4853	2301	Zakarpattia	350
+Chernyshevo	4578	3343	Crimea	349
+Chertizh	4855	2249	Zakarpattia	350
+Chertizh	4819	2324	Zakarpattia	350
+Chervenovo	4847	2253	Zakarpattia	350
+Chervona Dibrova	4813	2593	Chernivtsi	350
+Chervona Dolyna	4715	3266	Mykolaiv	350
+Chervona Kamianka	4865	3345	Kirovohrad	350
+Chervone	4642	2923	Odesa	350
+Chervone	4706	3238	Mykolaiv	350
+Chervone	4996	2887	Zhytomyr	350
+Chervone	4843	2227	Zakarpattia	350
+Chervone	5036	3195	Kyiv	350
+Chervonohryhorivka	4762	3454	Dnipropetrovsk	350
+Chervonoivanivka	4838	3429	Dnipropetrovsk	350
+Chervonoye	4512	3369	Crimea	349
+Chervonyi Tik	4766	3390	Dnipropetrovsk	350
+Chervonyi Yar	4558	2921	Odesa	350
+Chesnyky	4939	2472	Ivano-Frankivsk	350
+Chetfalva	4813	2279	Zakarpattia	350
+Chetvertynivka	4859	2929	Vinnytsia	350
+Chevelcha	4984	3248	Poltava	350
+Chisten'koye	4488	3405	Crimea	349
+Chistopolye	4537	3618	Crimea	349
+Chkalovo	4560	3483	Crimea	349
+Chohodarivka	4737	3007	Odesa	350
+Chokolivka	5042	3045	Kyiv City	350
+Choma	4814	2263	Zakarpattia	350
+Chomonyn	4840	2246	Zakarpattia	350
+Chonhar	4603	3455	Kherson	350
+Chop	4843	2220	Zakarpattia	350
+Chopovychi	5083	2895	Zhytomyr	350
+Chorbivka	4921	3433	Poltava	350
+Chorna	4762	2934	Odesa	350
+Chorna Hora	5041	3055	Kyiv City	350
+Chorna Tysa	4831	2433	Zakarpattia	350
+Chornianka	4665	3336	Kherson	350
+Chornivka	4842	2601	Chernivtsi	350
+Chornobaivka	4670	3255	Kherson	350
+Chornobay	4967	3232	Cherkasy	350
+Chornobyl	5127	3022	Kyiv	350
+Chornohirka	4704	3087	Odesa	350
+Chornoholova	4885	2260	Zakarpattia	350
+Chornohuzy	4827	2523	Chernivtsi	350
+Chornozemne	4678	3483	Zaporizhzhia	350
+Chornoliztsi	4883	2490	Ivano-Frankivsk	350
+Chornomorka	4664	3150	Mykolaiv	350
+Chornomors'k	4630	3066	Odesa	350
+Chornomorske	4551	3270	Crimea	349
+Chornomorske	4658	3093	Odesa	350
+Chornorudka	4984	2906	Zhytomyr	350
+Chornotysiv	4808	2305	Zakarpattia	350
+Chornukhy	5027	3294	Poltava	350
+Chornukhyne	4832	3852	Luhansk	350
+Chornyi Potik	4840	2300	Zakarpattia	350
+Chornyi Potik	4818	2290	Zakarpattia	350
+Chornyy Ostriv	4951	2676	Khmelnytskyi	350
+Chortkiv	4902	2580	Ternopil	350
+Chortomlyk	4762	3414	Dnipropetrovsk	350
+Chortoryya	4837	2557	Chernivtsi	350
+Chotnyy Potik	4856	2604	Chernivtsi	350
+Chovno-Fedorivka	5000	3443	Poltava	350
+Chubivka	4765	2958	Odesa	350
+Chudei	4805	2562	Chernivtsi	350
+Chudniv	5005	2812	Zhytomyr	350
+Chuhuyiv	4984	3669	Kharkivs’ka Oblast’	350
+Chuhynka	4892	3967	Luhansk	350
+Chuikivka	5203	3400	Sumy	350
+Chulakivka	4636	3235	Kherson	350
+Chumakivskyi	4796	3794	Donetsk	350
+Chumaky	4629	3218	Kherson	350
+Chumalovo	4819	2355	Zakarpattia	350
+Chumatskyi Shlyakh	4664	3404	Kherson	350
+Chunkiv	4859	2582	Chernivtsi	350
+Chutivka	4970	3269	Poltava	350
+Chutove	4971	3516	Poltava	350
+Chyhyryn	4908	3266	Cherkasy	350
+Chynadiyovo	4849	2283	Zakarpattia	350
+Chyshky	4999	2495	Lviv	350
+Chystovodne	4644	2976	Odesa	350
+Chystyakove	4804	3860	Donetsk	350
+Dachne	4658	3055	Odesa	350
+Dachne	4488	3498	Crimea	349
+Dalekoye	4566	3308	Crimea	349
+Dalnyk	4622	3053	Odesa	350
+Dankivtsi	4843	2651	Chernivtsi	350
+Danylivka	5025	3022	Kyiv	350
+Danylo-Ivanivka	4675	3528	Zaporizhzhia	350
+Danylova Balka	4826	3025	Kirovohrad	350
+Danylovo	4815	2346	Zakarpattia	350
+Darnytskyi Masyv	5044	3063	Kyiv City	350
+Darnytsya	5042	3070	Kyiv City	350
+Darnytsya Car Repair Plant Microdistrict	5045	3068	Kyiv City	350
+Dashava	4926	2402	Lviv	350
+Dashiv	4900	2944	Vinnytsia	350
+Davydiv	4975	2414	Lviv	350
+Davydiv Brid	4724	3319	Kherson	350
+Davydivka	5036	3240	Poltava	350
+Davydivka	4651	3514	Zaporizhzhia	350
+Davydivka	4814	2555	Chernivtsi	350
+Davydivtsi	4849	2571	Chernivtsi	350
+Debaltseve	4834	3840	Donetsk	350
+Debaltseve	4811	3606	Dnipropetrovsk	350
+Debal'tsivs'ke	4833	3837	Donetsk	350
+Deikalivka	5012	3429	Poltava	350
+Deimanivka	5021	3263	Poltava	350
+Dekhtyari	5046	3042	Kyiv City	350
+Delen	4592	2920	Odesa	350
+Deliatyn	4852	2463	Ivano-Frankivsk	350
+Delzhyler	4584	2949	Odesa	350
+Demenky	4895	3425	Poltava	350
+Demianivka	4954	3278	Poltava	350
+Demiantsi	4969	3403	Poltava	350
+Demiyivka	5040	3052	Kyiv City	350
+Demky	5008	3193	Cherkasy	350
+Demnya	4957	2395	Lviv	350
+Demuryne	4818	3648	Dnipropetrovsk	350
+Demyanivka	4703	3714	Donetsk	350
+Demydivka	5043	2534	Rivne	350
+Demydove	4726	3067	Odesa	350
+Denhy	4960	3216	Cherkasy	350
+Denisovka	4492	3423	Crimea	349
+Denyshi	5021	2840	Zhytomyr	350
+Denysivka	4988	3258	Poltava	350
+Derhachi	5011	3612	Kharkivs’ka Oblast’	350
+Derazhnya	4927	2743	Khmelnytskyi	350
+Derhanivka	4969	2906	Zhytomyr	350
+Derevky	4999	3471	Poltava	350
+Derevok	5175	2535	Volyn	350
+Deriivka	4891	3379	Kirovohrad	350
+Dertsen	4834	2268	Zakarpattia	350
+Desantne	4557	2954	Odesa	350
+Deshkovytsia	4836	2299	Zakarpattia	350
+Desna	4928	2854	Vinnytsia	350
+Desna	5093	3077	Chernihiv	350
+Desna	5052	3068	Kyiv City	350
+Desnyanskyi	5151	3132	Chernihiv	350
+Dianivka	4742	3740	Donetsk	350
+Dibrivka	4825	2556	Chernivtsi	350
+Dibrivka	5004	3352	Poltava	350
+Dibrivka	5047	3359	Poltava	350
+Dibrova	4980	3426	Poltava	350
+Didenkove	4857	3411	Dnipropetrovsk	350
+Didivshchyna	5015	2976	Kyiv	350
+Dihtiari	5058	3277	Chernihiv	350
+Dilnyche	4742	3187	Mykolaiv	350
+Dilove	4794	2417	Zakarpattia	350
+Diula	4803	2308	Zakarpattia	350
+Divnynske	4666	3556	Zaporizhzhia	350
+Dzendzelivka	4896	3025	Cherkasy	350
+Dzhankoy	4571	3439	Crimea	349
+Dmitriyevka	4570	3436	Crimea	349
+Dmitrovka	4548	3506	Crimea	349
+Dmytrivka	4967	3185	Cherkasy	350
+Dmytrivka	4939	3496	Poltava	350
+Dmytrivka	4911	3361	Poltava	350
+Dmytrivka	4879	3272	Kirovohrad	350
+Dmytrivka	4679	3103	Odesa	350
+Dmytrivka	4663	3174	Mykolaiv	350
+Dmytrivka	4564	2937	Odesa	350
+Dmytrivka	4794	3894	Donetsk	350
+Dmytrivka	4743	3148	Mykolaiv	350
+Dmytrivka	4695	3133	Mykolaiv	350
+Dmytrivka	4597	2899	Odesa	350
+Dneprovka	4571	3436	Crimea	349
+Dnipro	4847	3504	Dnipropetrovsk	350
+Dniprorudne	4739	3500	Zaporizhzhia	350
+Dniprovka	4743	3462	Zaporizhzhia	350
+Dniprovokamianka	4879	3402	Dnipropetrovsk	350
+Dniprovske	4859	3441	Dnipropetrovsk	350
+Dniprovskyi	5045	3060	Kyiv City	350
+Dnipryany	4675	3327	Kherson	350
+Dnistrivka	4854	2693	Chernivtsi	350
+Dobra Krynytsia	4724	3232	Mykolaiv	350
+Dobra Nadiya	4759	3470	Dnipropetrovsk	350
+Dobra Prystan	4813	3062	Mykolaiv	350
+Dobre	5169	2478	Volyn	350
+Dobre	4731	3245	Mykolaiv	350
+Dobrianka	5206	3118	Chernihiv	350
+Dobrianske	4807	2371	Zakarpattia	350
+Dobrik	4801	2390	Zakarpattia	350
+Dobrivliany	4944	2357	Lviv	350
+Dobrooleksandrivka	4634	3049	Odesa	350
+Dobromyl	4957	2279	Lviv	350
+Dobronadiivka	4859	3339	Kirovohrad	350
+Dobropillia	4847	3709	Donetsk	350
+Dobropillia	4842	3705	Donetsk	350
+Dobropillia	4623	3258	Kherson	350
+Dobroslav	4682	3095	Odesa	350
+Dobrotvir	5021	2438	Lviv	350
+Dobrovelychkivka	4839	3118	Kirovohrad	350
+Dobrovody	4877	3039	Cherkasy	350
+Dobroye	4487	3423	Crimea	349
+Dobrushino	4537	3337	Crimea	349
+Dobrynivtsi	4848	2602	Chernivtsi	350
+Dokuchayeve	4783	3263	Kirovohrad	350
+Dokuchayevsk	4775	3768	Donetsk	350
+Dokuchayevske	4989	3645	Kharkivs’ka Oblast’	350
+Dolinka	4524	3366	Crimea	349
+Dolinka	4586	3394	Crimea	349
+Dolinnoye	4475	3378	Crimea	349
+Dolishniy Shepit	4800	2528	Chernivtsi	350
+Dolmativka	4621	3247	Kherson	350
+Dolossy	4453	3419	Crimea	349
+Dolsk	5190	2551	Volyn	350
+Dolyna	4897	2397	Ivano-Frankivsk	350
+Dolynivka	4604	3012	Odesa	350
+Dolynivka	4599	2952	Odesa	350
+Dolynivka	4514	3438	Crimea	349
+Dolynivka	4838	2992	Kirovohrad	350
+Dolynka	4593	2965	Odesa	350
+Dolynska	4812	3278	Kirovohrad	350
+Dolyns'ke	4547	2833	Odesa	350
+Dolynske	4679	3521	Zaporizhzhia	350
+Dolynske	4753	2993	Odesa	350
+Dolynyany	4841	2643	Chernivtsi	350
+Domakha	4886	3630	Kharkivs’ka Oblast’	350
+Domanivka	4763	3099	Mykolaiv	350
+Domantove	4967	3191	Cherkasy	350
+Domashyn	4897	2255	Zakarpattia	350
+Donets	4951	3657	Kharkivs’ka Oblast’	350
+Donetsk	4802	3780	Donetsk	350
+Donetskyi	4870	3868	Luhansk	350
+Donskoye	4505	3421	Crimea	349
+Dorobratovo	4835	2290	Zakarpattia	350
+Dorozhynka	4829	3075	Kirovohrad	350
+Doroshivka	4748	3146	Mykolaiv	350
+Doroshivtsi	4859	2589	Chernivtsi	350
+Doslidne	4659	3040	Odesa	350
+Dovbysh	5037	2799	Zhytomyr	350
+Dovhe	4837	2328	Zakarpattia	350
+Dovhe-Kaluske	4899	2431	Ivano-Frankivsk	350
+Dovhe Pole	4852	2234	Zakarpattia	350
+Dovhopillya	4807	2498	Chernivtsi	350
+Dovzhanka	4748	2940	Odesa	350
+Dovzhansk	4809	3965	Luhansk	350
+Dovzhanskyi	4786	3975	Luhansk	350
+Dovzhok	4834	2633	Chernivtsi	350
+Drabiv	4996	3215	Cherkasy	350
+Drabivtsi	4978	3203	Cherkasy	350
+Drabove-Bariatynske	4994	3229	Cherkasy	350
+Drabynivka	4927	3460	Poltava	350
+Drachyno	4854	2294	Zakarpattia	350
+Drachyntsi	4832	2570	Chernivtsi	350
+Drahovo	4824	2355	Zakarpattia	350
+Drahynia	4846	2244	Zakarpattia	350
+Dranytsya	4823	2653	Chernivtsi	350
+Drobysheve	4904	3773	Donetsk	350
+Drofino	4529	3462	Crimea	349
+Drohobych	4935	2351	Lviv	350
+Dronivka	4892	3804	Donetsk	350
+Drotyntsi	4811	2299	Zakarpattia	350
+Druhyi Zanasyp	4907	3344	Poltava	350
+Druzhba	4937	2564	Ternopil	350
+Druzhba	5119	2797	Zhytomyr	350
+Druzhba	5080	3236	Chernihiv	350
+Druzhkivka	4862	3753	Donetsk	350
+Druzhkivske	4863	3759	Donetsk	350
+Druzhne	4968	2699	Khmelnytskyi	350
+Druzhne	4820	3828	Donetsk	350
+Dryzhyna Hreblia	4929	3414	Poltava	350
+Duba	4885	2416	Ivano-Frankivsk	350
+Dubivtsi	4835	2571	Chernivtsi	350
+Dubky	4494	3402	Crimea	349
+Dubliany	4990	2409	Lviv	350
+Dubliany	4950	2340	Lviv	350
+Dublyanshchyna	4960	3461	Poltava	350
+Dubno	5041	2576	Rivne	350
+Dubove	4817	2389	Zakarpattia	350
+Dubove	4827	2583	Chernivtsi	350
+Dubrivka	4850	2250	Zakarpattia	350
+Dubrivka	4830	2309	Zakarpattia	350
+Dubrovskoye	4539	3412	Crimea	349
+Dubrovytsia	5157	2656	Rivne	350
+Dubrynychi	4880	2249	Zakarpattia	350
+Dubyna	4935	3439	Poltava	350
+Dubyno	4854	2279	Zakarpattia	350
+Dubynove	4813	3029	Odesa	350
+Dudarkiv	5045	3095	Kyiv	350
+Dudchany	4719	3376	Kherson	350
+Duliby	4923	2382	Lviv	350
+Dulovo	4814	2359	Zakarpattia	350
+Dumeny	4822	2650	Chernivtsi	350
+Dunaiv	4962	2482	Lviv	350
+Dunaivka	4657	3542	Zaporizhzhia	350
+Dunayivtsi	4902	2684	Khmelnytskyi	350
+Dunayivtsi	4889	2685	Khmelnytskyi	350
+Dunkovytsia	4832	2291	Zakarpattia	350
+Dusyno	4851	2310	Zakarpattia	350
+Dvorichna	4985	3768	Kharkivs’ka Oblast’	350
+Dyakivtsi	4810	2625	Chernivtsi	350
+Dyida	4822	2257	Zakarpattia	350
+Dykanka	4983	3452	Poltava	350
+Dykivka	4878	3285	Kirovohrad	350
+Dykhtynets	4806	2504	Chernivtsi	350
+Dymer	5079	3030	Kyiv	350
+Dymivske	4749	3189	Mykolaiv	350
+Dymka	4809	2597	Chernivtsi	350
+Dynivtsy	4832	2629	Chernivtsi	350
+Dyviziya	4594	2997	Odesa	350
+Elitne	5001	3658	Kharkivs’ka Oblast’	350
+Enerhodar	4749	3466	Zaporizhzhia	350
+Esen	4839	2227	Zakarpattia	350
+Eskhar	4980	3659	Kharkivs’ka Oblast’	350
+Esman	5177	3407	Sumy	350
+Fabrychne	4848	3932	Luhansk	350
+Fanchykovo	4811	2294	Zakarpattia	350
+Faraonivka	4632	2962	Odesa	350
+Farynky	5167	2527	Volyn	350
+Fashchivka	4827	3862	Luhansk	350
+Fastiv	5008	2992	Kyiv	350
+Fastivets	5006	3004	Kyiv	350
+Fediivka	4968	3420	Poltava	350
+Fedorivka	4948	3372	Poltava	350
+Fedorivka	4939	3512	Poltava	350
+Fedorivka	4679	3579	Zaporizhzhia	350
+Fedorivka	4755	3655	Zaporizhzhia	350
+Fedunka	4976	3391	Poltava	350
+Fenevychi	5085	3007	Kyiv	350
+Feodosiya	4503	3538	Crimea	349
+Feofaniya	5035	3048	Kyiv City	350
+Fertesholmash	4798	2293	Zakarpattia	350
+Filatovka	4608	3379	Crimea	349
+Flora	4759	2948	Odesa	350
+Fontanka	4657	3085	Odesa	350
+Fontany	4490	3407	Crimea	349
+Fontyniasy	4824	2375	Zakarpattia	350
+Fornosh	4836	2274	Zakarpattia	350
+Forholan	4805	2296	Zakarpattia	350
+Foros	4439	3379	Crimea	349
+Forosna	4832	2644	Chernivtsi	350
+Fortechnyi	4850	3225	Kirovohrad	350
+Franivka	5057	2667	Rivne	350
+Frankivka	4972	3244	Cherkasy	350
+Frontovoye	4467	3374	Sevastopol City	349
+Fruktove	4468	3360	Sevastopol City	349
+Fruktove	4673	3520	Zaporizhzhia	350
+Frunze	4503	3363	Crimea	349
+Furmanivka	4564	2923	Odesa	350
+Furmanovka	4476	3374	Crimea	349
+Fursy	4981	3000	Kyiv	350
+Fylenkove	4983	3500	Poltava	350
+Galagany	5046	3040	Kyiv City	350
+Geroyskoye	4514	3375	Crimea	349
+Glazovka	4539	3658	Crimea	349
+Glinka	4528	3353	Crimea	349
+Golovanovka	4498	3463	Crimea	349
+Golubinka	4459	3392	Crimea	349
+Golubivka	4968	2916	Zhytomyr	350
+Goluboy Zaliv	4441	3399	Crimea	349
+Gornostayevka	4528	3619	Crimea	349
+Grishino	4564	3383	Crimea	349
+Hadzynka	5030	2883	Zhytomyr	350
+Hadyach	5037	3400	Poltava	350
+Hai	5004	2519	Lviv	350
+Haivka	4691	2993	Odesa	350
+Halabor	4810	2268	Zakarpattia	350
+Haliave	5024	3290	Poltava	350
+Haluziia	5140	2560	Volyn	350
+Haluzyntsi	4917	2755	Khmelnytskyi	350
+Halych	4912	2473	Ivano-Frankivsk	350
+Halytsivka	4790	2521	Chernivtsi	350
+Halytske	4981	2477	Lviv	350
+Halytsynove	4680	3195	Mykolaiv	350
+Handrabury	4772	2987	Odesa	350
+Hannivka	4873	3398	Dnipropetrovsk	350
+Hannivka	4824	3346	Kirovohrad	350
+Hannivka	4684	3604	Zaporizhzhia	350
+Hannivka	4641	2934	Odesa	350
+Hannivka	4860	3095	Kirovohrad	350
+Hankovytsia	4864	2305	Zakarpattia	350
+Hanno-Pokrovka	4714	3048	Odesa	350
+Hanychi	4813	2382	Zakarpattia	350
+Harkushyntsi	4993	3357	Poltava	350
+Harshyne	4522	3359	Crimea	349
+Haspra	4444	3411	Crimea	349
+Hat	4832	2264	Zakarpattia	350
+Hatne	5035	3037	Kyiv	350
+Havrylivka	4707	3471	Zaporizhzhia	350
+Havrylivka Druha	4618	3347	Kherson	350
+Havynosy	4766	2930	Odesa	350
+Haysyn	4881	2938	Vinnytsia	350
+Hayvoron	5098	3292	Chernihiv	350
+Hayvoron	4834	2987	Kirovohrad	350
+Hecha	4814	2266	Zakarpattia	350
+Helmiaziv	4982	3184	Cherkasy	350
+Henichesk	4617	3481	Kherson	350
+Heorhiivka	4842	3925	Luhansk	350
+Herbyne	4818	2974	Odesa	350
+Hermanivka	4999	3056	Kyiv	350
+Heroiske	4651	3189	Kherson	350
+Heroyiv Mariupolya	4909	3342	Poltava	350
+Hertsa	4815	2626	Chernivtsi	350
+Heten	4828	2238	Zakarpattia	350
+Hetynia	4808	2301	Zakarpattia	350
+Hiltsi	5033	3295	Poltava	350
+Hirky	5189	2528	Volyn	350
+Hirne	4806	3820	Donetsk	350
+Hirnyk	5033	2420	Lviv	350
+Hirnyk	4806	3737	Donetsk	350
+Hirnytskyi	4802	3797	Donetsk	350
+Hirsivka	4664	3539	Zaporizhzhia	350
+Hirsk	5202	3185	Chernihiv	350
+Hirske	4875	3850	Luhansk	350
+Hiunivka	4722	3455	Zaporizhzhia	350
+Hladkivka	4641	3264	Kherson	350
+Hladkivka	4804	3781	Donetsk	350
+Hladkivshchyna	4977	3174	Cherkasy	350
+Hlavani	4584	2919	Odesa	350
+Hlevakha	5027	3033	Kyiv	350
+Hlobyne	4938	3328	Poltava	350
+Hlukhiv	5168	3392	Sumy	350
+Hlukhivtsi	4977	2873	Vinnytsia	350
+Hlybochok	4773	2949	Odesa	350
+Hlybochytsya	5028	2878	Zhytomyr	350
+Hlyboka	4809	2593	Chernivtsi	350
+Hlyboke	4855	2242	Zakarpattia	350
+Hlyboke	4573	2961	Odesa	350
+Hlybokyi Potik	4806	2390	Zakarpattia	350
+Hlybokyi Yar	4479	3392	Crimea	349
+Hlynne	5153	2741	Rivne	350
+Hlyns'k	5006	2390	Lviv	350
+Hlynsk	4895	3290	Kirovohrad	350
+Hlynytsya	4833	2571	Chernivtsi	350
+Hnativka	4827	3119	Kirovohrad	350
+Hnidyn	5033	3071	Kyiv	350
+Hnizdychiv	4934	2411	Lviv	350
+Hnizdychne	4981	2565	Ternopil	350
+Hnivan	4909	2834	Vinnytsia	350
+Hnutove	4721	3775	Donetsk	350
+Hodovytsya	4977	2392	Lviv	350
+Hody-Dobrovidka	4860	2508	Ivano-Frankivsk	350
+Hodyliv	4825	2593	Chernivtsi	350
+Hodynivka	4818	2613	Chernivtsi	350
+Hoholeve	4992	3382	Poltava	350
+Hoholeve	4982	3418	Poltava	350
+Hoholiv	5052	3102	Kyiv	350
+Hozhuly	4961	3445	Poltava	350
+Hola Prystan	4653	3252	Kherson	350
+Holiatyn	4864	2343	Zakarpattia	350
+Holma	4793	2985	Odesa	350
+Holmivskyi	4840	3808	Donetsk	350
+Holoborodka	5025	3258	Poltava	350
+Holoborodkivske	4949	3509	Poltava	350
+Holoby	5109	2501	Volyn	350
+Holosiyiv	5034	3055	Kyiv City	350
+Holovach	4947	3460	Poltava	350
+Holovanivsk	4839	3046	Kirovohrad	350
+Holovanivsk	4836	3039	Kirovohrad	350
+Holovkivka	4858	3307	Kirovohrad	350
+Holovne	5134	2408	Volyn	350
+Holovyne	5047	2883	Zhytomyr	350
+Holubivka	4839	3851	Luhansk	350
+Holubivka	4864	3864	Luhansk	350
+Holubyne	4857	2297	Zakarpattia	350
+Holytsya	4575	2899	Odesa	350
+Honcharivske	5130	3092	Chernihiv	350
+Honcharne	4447	3370	Sevastopol City	349
+Honorata	4782	2943	Odesa	350
+Hontiv Yar	4982	3558	Kharkivs’ka Oblast’	350
+Hoptivka	5028	3627	Kharkivs’ka Oblast’	350
+Hora	5037	3086	Kyiv	350
+Hora	4954	3457	Poltava	350
+Horb	4845	2370	Zakarpattia	350
+Horbachevo-Mykhailivka	4785	3801	Donetsk	350
+Horbachi	4959	2391	Lviv	350
+Horbanivka	4955	3449	Poltava	350
+Horbivtsi	4799	2610	Chernivtsi	350
+Horbky	4815	2319	Zakarpattia	350
+Horbok	4831	2288	Zakarpattia	350
+Horbova	4820	2617	Chernivtsi	350
+Horby	4943	3306	Poltava	350
+Horenka	5056	3033	Kyiv	350
+Horinchovo	4827	2343	Zakarpattia	350
+Horishni Plavni	4901	3363	Poltava	350
+Horishni Sherivtsi	4840	2595	Chernivtsi	350
+Horlivka	4830	3802	Donetsk	350
+Hornostayivka	4701	3373	Kherson	350
+Horodenka	4867	2550	Ivano-Frankivsk	350
+Horodnia	5189	3160	Chernihiv	350
+Horodnye	5011	3524	Kharkivs’ka Oblast’	350
+Horodnye	4589	2885	Odesa	350
+Horodnytsia	5081	2731	Zhytomyr	350
+Horodok	4917	2656	Khmelnytskyi	350
+Horodok	5137	2547	Volyn	350
+Horodok	4978	2365	Lviv	350
+Horodok	5059	2946	Zhytomyr	350
+Horodyshche	5064	2637	Rivne	350
+Horodyshche	4929	3144	Cherkasy	350
+Horodyshche	4832	3864	Luhansk	350
+Horodyshche	4905	3965	Luhansk	350
+Horokhiv	5050	2476	Volyn	350
+Horokhivske	4696	3270	Mykolaiv	350
+Horonda	4838	2257	Zakarpattia	350
+Horonhlab	4831	2236	Zakarpattia	350
+Horoshivtsi	4848	2598	Chernivtsi	350
+Horoshova	4855	2610	Ternopil	350
+Horoshyne	4966	3275	Poltava	350
+Horshchyk	5090	2830	Zhytomyr	350
+Horyslavtsi	4920	3333	Poltava	350
+Hoshcha	5060	2668	Rivne	350
+Hostomel	5057	3027	Kyiv	350
+Hostre	4799	3740	Donetsk	350
+Hoyday	4798	3045	Mykolaiv	350
+Hrabarivka	5038	3235	Poltava	350
+Hrabove	4802	2904	Odesa	350
+Hrabove	4815	3865	Donetsk	350
+Hrabske	4790	3816	Donetsk	350
+Hradenytsi	4660	3000	Odesa	350
+Hraddia	5117	2556	Volyn	350
+Hradivka	4739	3108	Mykolaiv	350
+Hradyzk	4924	3314	Poltava	350
+Hrebeniv	4896	2348	Lviv	350
+Hrebenyky	4689	2981	Odesa	350
+Hrebinka	5012	3243	Poltava	350
+Hreblia	4828	2305	Zakarpattia	350
+Hrechani Pody	4779	3346	Dnipropetrovsk	350
+Hremiach	5234	3328	Chernihiv	350
+Hresivskyi	4501	3403	Crimea	349
+Hreyhove	4711	3230	Mykolaiv	350
+Hriakove	4962	3539	Poltava	350
+Hrodivka	4826	3738	Donetsk	350
+Hrozyntsi	4843	2615	Chernivtsi	350
+Hromivka	4631	3410	Kherson	350
+Hromy	4866	3019	Cherkasy	350
+Hrubna	4846	2707	Chernivtsi	350
+Hrudky	5168	2494	Volyn	350
+Hruzko-Zorianske	4794	3809	Donetsk	350
+Hruzko-Lomivka	4790	3811	Donetsk	350
+Hruzkyi	4807	3794	Donetsk	350
+Hrunyky	4814	2366	Zakarpattia	350
+Hrushivka	4758	3402	Dnipropetrovsk	350
+Hrushivka	4818	2597	Chernivtsi	350
+Hrushivka	4502	3497	Crimea	349
+Hrushivka	4802	3093	Mykolaiv	350
+Hrushky	5045	3043	Kyiv City	350
+Hrushovo	4801	2377	Zakarpattia	350
+Hrushuvatka	4836	3378	Dnipropetrovsk	350
+Hrybivtsi	4854	2269	Zakarpattia	350
+Hryhorivka	4896	3298	Kirovohrad	350
+Hryhorivka	4769	3536	Zaporizhzhia	350
+Hryhorivka	4629	3373	Kherson	350
+Hryhorivka	4733	3628	Zaporizhzhia	350
+Hryhorivka	4855	3298	Kirovohrad	350
+Hryhoro-Bryhadyrivka	4897	3389	Poltava	350
+Hrymailiv	4933	2601	Ternopil	350
+Hrynky	4946	3303	Poltava	350
+Hryshkivtsi	4993	2861	Zhytomyr	350
+Hryshyne	4833	3708	Donetsk	350
+Hrytsiv	4997	2722	Khmelnytskyi	350
+Hubkiv	5083	2705	Rivne	350
+Hubske	5010	3283	Poltava	350
+Hubynykha	4881	3526	Dnipropetrovsk	350
+Hudevycheve	4699	3067	Odesa	350
+Hudia	4811	2313	Zakarpattia	350
+Huziyivka	4913	3861	Luhansk	350
+Huklyvyi	4871	2325	Zakarpattia	350
+Hulianka	4740	2939	Odesa	350
+Hulyaypole	4812	3415	Dnipropetrovsk	350
+Hulyaypole	4767	3626	Zaporizhzhia	350
+Hupalivka	4911	3474	Dnipropetrovsk	350
+Hurzuf	4455	3429	Crimea	349
+Huryivka	4712	3186	Mykolaiv	350
+Husarivka	4936	3682	Kharkivs’ka Oblast’	350
+Husarivka	4888	3715	Kharkivs’ka Oblast’	350
+Husarka	4736	3652	Zaporizhzhia	350
+Husiatyn	4907	2620	Ternopil	350
+Husiatyn	4907	2622	Ternopil	350
+Hut	4831	2259	Zakarpattia	350
+Huta	5163	2413	Volyn	350
+Huta	4865	2422	Ivano-Frankivsk	350
+Huta-Borovenska	5158	2522	Volyn	350
+Huta-Kaminska	5159	2504	Volyn	350
+Huty	5013	3534	Kharkivs’ka Oblast’	350
+Hvardiiske	4559	3398	Crimea	349
+Hvardiyske	4512	3402	Crimea	349
+Hvardiyske	4661	3096	Odesa	350
+Hvizd	4868	2455	Ivano-Frankivsk	350
+Hvizdets	4858	2528	Ivano-Frankivsk	350
+Hvizdivtsi	4844	2730	Chernivtsi	350
+Hvozdavka Druha	4789	3009	Odesa	350
+Hvozdavka Persha	4790	3008	Odesa	350
+Hyderym	4782	2957	Odesa	350
+Hyriavi Iskivtsi	5043	3331	Poltava	350
+Hyunivka	4705	3635	Zaporizhzhia	350
+Ichki	4534	3492	Crimea	349
+Ichnia	5086	3239	Chernihiv	350
+Ihren	4848	3516	Dnipropetrovsk	350
+Iza	4822	2333	Zakarpattia	350
+Iziaslav	5012	2682	Khmelnytskyi	350
+Iziumske	4927	3781	Kharkivs’ka Oblast’	350
+Izky	4865	2336	Zakarpattia	350
+Izmayil	4535	2884	Odesa	350
+Izobilne	4557	3494	Crimea	349
+Izobilne	4470	3435	Crimea	349
+Izumrudne	4574	3441	Crimea	349
+Izvaryne	4829	3989	Luhansk	350
+Izyum	4921	3728	Kharkivs’ka Oblast’	350
+Izyumovka	4504	3514	Crimea	349
+Ilichanka	4661	3081	Odesa	350
+Illinka	4582	3379	Crimea	349
+Illinka	4537	3378	Crimea	349
+Illinka	4668	3064	Odesa	350
+Illintsi	4911	2921	Vinnytsia	350
+Illiriia	4840	3899	Luhansk	350
+Ilnytsia	4836	2308	Zakarpattia	350
+Ilovays'k	4792	3820	Donetsk	350
+Ilychyovo	4528	3574	Crimea	349
+Ilyichevo	4525	3507	Crimea	349
+Imeni Stepana Bandery	4805	3801	Donetsk	350
+Imstychovo	4830	2319	Zakarpattia	350
+Inhulets	4773	3325	Dnipropetrovsk	350
+Inhulka	4720	3223	Mykolaiv	350
+Inkerman	4461	3361	Sevastopol City	349
+Irade	4555	3422	Crimea	349
+Irdyn	4937	3169	Cherkasy	350
+Irkliiv	4952	3233	Cherkasy	350
+Irmino	4860	3859	Luhansk	350
+Irpin	5052	3025	Kyiv	350
+Irshansk	5075	2872	Zhytomyr	350
+Irshava	4831	2304	Zakarpattia	350
+Isayeve	4748	3050	Odesa	350
+Iskivtsi	5026	3321	Poltava	350
+Iskivtsi	4994	3281	Poltava	350
+Iskrivka	4982	3518	Poltava	350
+Iskrivka	4819	3338	Kirovohrad	350
+Islyam-Terek	4523	3520	Crimea	349
+Ispas	4830	2527	Chernivtsi	350
+Istochnoye	4591	3403	Crimea	349
+Ishun'	4592	3382	Crimea	349
+Ivanchanka	4634	2913	Odesa	350
+Ivanivka	4665	3166	Mykolaiv	350
+Ivanivka	5138	3129	Chernihiv	350
+Ivanivka	4953	3285	Poltava	350
+Ivanivka	4914	3437	Poltava	350
+Ivanivka	4887	3290	Kirovohrad	350
+Ivanivka	4824	3894	Luhansk	350
+Ivanivka	4810	3663	Dnipropetrovsk	350
+Ivanivka	4789	3113	Mykolaiv	350
+Ivanivka	4780	3167	Mykolaiv	350
+Ivanivka	4748	3476	Zaporizhzhia	350
+Ivanivka	4697	3047	Odesa	350
+Ivanivka	4671	3455	Kherson	350
+Ivanivka	4690	3163	Mykolaiv	350
+Ivanivka	4872	3458	Dnipropetrovsk	350
+Ivanivs'ke	4857	3792	Donetsk	350
+Ivanivske	4853	3892	Luhansk	350
+Ivanivtsi	4849	2703	Chernivtsi	350
+Ivanivtsi	4847	2265	Zakarpattia	350
+Ivankiv	5094	2989	Kyiv	350
+Ivankivtsi	4845	2567	Chernivtsi	350
+Ivano-Frankivsk	4892	2471	Ivano-Frankivsk	350
+Ivano-Frankove	4992	2372	Lviv	350
+Ivano-Kepyne	4704	3285	Mykolaiv	350
+Ivanopil	4986	2822	Zhytomyr	350
+Ivanopil	4948	2820	Vinnytsia	350
+Ivanopil	5092	2821	Zhytomyr	350
+Ivanopillia	4847	3776	Donetsk	350
+Ivanove	4668	3088	Odesa	350
+Ivanove Selyshche	4952	3355	Poltava	350
+Ivanovka	4494	3425	Crimea	349
+Ivanovka	4507	3366	Crimea	349
+Ivashkiv	4813	2920	Odesa	350
+Ivashky	4959	3441	Poltava	350
+Iverske	4864	3696	Donetsk	350
+Ivot	5198	3349	Sumy	350
+Zabary	4630	2975	Odesa	350
+Zaberezh	4822	2352	Zakarpattia	350
+Zabolotiv	4847	2529	Ivano-Frankivsk	350
+Zabolotne	4824	2310	Zakarpattia	350
+Zabrid	4829	2357	Zakarpattia	350
+Zabrod'	4893	2246	Zakarpattia	350
+Zachepylivka	4931	3434	Poltava	350
+Zachepylivka	4920	3524	Kharkivs’ka Oblast’	350
+Zadubrivka	4839	2593	Chernivtsi	350
+Zadunayivka	4583	2911	Odesa	350
+Zahattia	4840	2295	Zakarpattia	350
+Zahnitkiv	4805	2889	Odesa	350
+Zahorb	4902	2267	Zakarpattia	350
+Zahryzove	4950	3771	Kharkivs’ka Oblast’	350
+Zahvizdia	4892	2466	Ivano-Frankivsk	350
+Zaichyntsi	4959	3337	Poltava	350
+Zaitseve	4853	3807	Donetsk	350
+Zaitseve	4843	3567	Dnipropetrovsk	350
+Zaitseve	4839	3803	Donetsk	350
+Zazdrist	4935	2551	Ternopil	350
+Zakharivka	4714	3698	Donetsk	350
+Zakharivka	4885	3298	Kirovohrad	350
+Zakharivka	4733	2975	Odesa	350
+Zakupne	4912	2633	Khmelnytskyi	350
+Zalazzia	5173	2517	Volyn	350
+Zalesye	4489	3410	Crimea	349
+Zalizne	4837	3789	Donetsk	350
+Zaliznychne	4765	3617	Zaporizhzhia	350
+Zaliznychne	4575	2861	Odesa	350
+Zaliznychne	4975	2879	Vinnytsia	350
+Zaliznychne	4963	3471	Poltava	350
+Zaliznychne	4957	3460	Poltava	350
+Zaliznyy Port	4612	3230	Kherson	350
+Zaliznytsia	5170	2557	Volyn	350
+Zaliztsi	4980	2538	Ternopil	350
+Zalishchyky	4864	2573	Ternopil	350
+Zalissia	5155	2495	Volyn	350
+Zalisne	4803	3881	Luhansk	350
+Zalom	4825	2332	Zakarpattia	350
+Zaluzhzhia	4836	2285	Zakarpattia	350
+Zamozhne	4940	3372	Poltava	350
+Zamostia	4835	2542	Chernivtsi	350
+Zaozerne	4516	3328	Crimea	349
+Zaperedillia	4848	2351	Zakarpattia	350
+Zaporizhzhia	4696	3504	Zaporizhzhia	350
+Zaporizhzhia	4715	3574	Zaporizhzhia	350
+Zaporizhzhya	4785	3512	Zaporizhzhia	350
+Zaporizke	4765	3381	Dnipropetrovsk	350
+Zaprudnoye	4459	3432	Crimea	349
+Zapsillya	5103	3522	Sumy	350
+Zapsillya	4921	3358	Poltava	350
+Zapson	4828	2247	Zakarpattia	350
+Zarechnoye	4574	3448	Crimea	349
+Zarechnoye	4485	3426	Crimea	349
+Zarech'ye	4536	3471	Crimea	349
+Zarichchia	4852	2465	Ivano-Frankivsk	350
+Zarichchia	4828	2299	Zakarpattia	350
+Zarichne	5181	2613	Rivne	350
+Zarichne	5130	3379	Sumy	350
+Zarichne	4690	3191	Mykolaiv	350
+Zarichne	4902	3793	Donetsk	350
+Zarichne	4873	3531	Dnipropetrovsk	350
+Zarichnyi	5090	3481	Sumy	350
+Zarichovo	4877	2252	Zakarpattia	350
+Zarichchya	4816	2532	Chernivtsi	350
+Zarih	4981	3266	Poltava	350
+Zarozhany	4842	2630	Chernivtsi	350
+Zarudchi	5177	2553	Volyn	350
+Zarudne	5052	3346	Sumy	350
+Zarudyntsi	4965	2919	Zhytomyr	350
+Zasillya	4702	3243	Mykolaiv	350
+Zashkiv	4995	2399	Lviv	350
+Zastavna	4852	2584	Chernivtsi	350
+Zasullia	4999	3303	Poltava	350
+Zatoka	4607	3046	Odesa	350
+Zatyshne	4824	2264	Zakarpattia	350
+Zatyshshya	4733	2988	Odesa	350
+Zavadka	4879	2313	Zakarpattia	350
+Zavallya	4822	3002	Kirovohrad	350
+Zavet-Leninskiy	4586	3439	Crimea	349
+Zavetnoye	4533	3481	Crimea	349
+Zavetnoye	4512	3640	Crimea	349
+Zavodivka	4723	3081	Odesa	350
+Zavodske	4900	2585	Ternopil	350
+Zavodske	5040	3340	Poltava	350
+Zavoloka	4826	2589	Chernivtsi	350
+Zavorsklo	4946	3463	Poltava	350
+Zavorychi	5071	3114	Kyiv	350
+Zavydovo	4839	2290	Zakarpattia	350
+Zbarazh	4966	2578	Ternopil	350
+Zboriv	4966	2514	Ternopil	350
+Zdolbuniv	5052	2625	Rivne	350
+Zdorivka	5020	3025	Kyiv	350
+Zdovbytsia	5050	2625	Rivne	350
+Zelena	4836	2673	Chernivtsi	350
+Zelene	4846	3342	Kirovohrad	350
+Zelene	4795	3817	Donetsk	350
+Zelene	4805	2475	Ivano-Frankivsk	350
+Zelene	4547	3473	Crimea	349
+Zelene Pole	4783	3662	Donetsk	350
+Zeleni Koshary	4788	3084	Mykolaiv	350
+Zeleniv	4836	2564	Chernivtsi	350
+Zelenivka	4672	3266	Kherson	350
+Zelenodolsk	4755	3366	Dnipropetrovsk	350
+Zelenogorskoye	4501	3447	Crimea	349
+Zelenohirske	4788	3010	Odesa	350
+Zelenotropynske	4627	3245	Kherson	350
+Zelenyy Yar	4769	3100	Mykolaiv	350
+Zelenyy Hay	4724	3157	Mykolaiv	350
+Zelenyy Hay	4823	2621	Chernivtsi	350
+Zelenyi Hai	4702	3471	Zaporizhzhia	350
+Zelenyi Hai	4807	3665	Donetsk	350
+Zelenyi Hai	4694	3224	Mykolaiv	350
+Zelenyi Yar	4701	3175	Mykolaiv	350
+Zelyonaya Niva	4594	3389	Crimea	349
+Zemlianky	4813	3791	Donetsk	350
+Zemlyanichnoye	4497	3484	Crimea	349
+Zernovoye	4532	3448	Crimea	349
+Zernovoye	4563	3414	Crimea	349
+Zernovoye	4529	3386	Crimea	349
+Zhabky	5045	3307	Poltava	350
+Zhabyanka	4921	3074	Cherkasy	350
+Zhadove	5205	3269	Chernihiv	350
+Zhar	4965	3210	Cherkasy	350
+Zhashkiv	4925	3010	Cherkasy	350
+Zhdanivka	4815	3826	Donetsk	350
+Zhdany	5020	3321	Poltava	350
+Zhdeniyevo	4877	2297	Zakarpattia	350
+Zheleznodorozhnoye	4472	3380	Crimea	349
+Zhelyabovka	4540	3476	Crimea	349
+Zhemchuzhina	4527	3466	Crimea	349
+Zherebkove	4784	2987	Odesa	350
+Zhmerynka	4904	2811	Vinnytsia	350
+Zhniatyno	4835	2259	Zakarpattia	350
+Zhorzhivka	4993	3422	Poltava	350
+Zhornava	4899	2264	Zakarpattia	350
+Zhovkva	5006	2397	Lviv	350
+Zhovnyne	4938	3268	Cherkasy	350
+Zhovtantsi	4999	2424	Lviv	350
+Zhovte	4865	3911	Luhansk	350
+Zhovte	4850	3354	Dnipropetrovsk	350
+Zhovti Vody	4835	3350	Dnipropetrovsk	350
+Zhovtyi Yar	4587	2993	Odesa	350
+Zhukiv	4951	2494	Ternopil	350
+Zhukovo	4850	2264	Zakarpattia	350
+Zhuky	4967	3450	Poltava	350
+Zhuky	4942	3317	Poltava	350
+Zhuky	4929	3425	Poltava	350
+Zhulyany	5039	3044	Kyiv City	350
+Zhuravka	5048	3259	Chernihiv	350
+Zhuravka	4928	3118	Cherkasy	350
+Zhuravki	4513	3522	Crimea	349
+Zhuravli	4525	3364	Crimea	349
+Zhuravlivka	4864	2872	Vinnytsia	350
+Zhuravlivka	5001	3627	Kharkivs’ka Oblast’	350
+Zhuravlykha	4942	3035	Kyiv	350
+Zhuravlynka	4839	3071	Kirovohrad	350
+Zhuravlyovka	4518	3400	Crimea	349
+Zhuravno	4926	2428	Lviv	350
+Zhuravnyky	5043	2469	Volyn	350
+Zhuravychi	5098	2572	Volyn	350
+Zhurivka	5050	3178	Kyiv	350
+Zhvan	4862	2748	Vinnytsia	350
+Zhvanets	4855	2649	Khmelnytskyi	350
+Zhvyrka	5047	2427	Lviv	350
+Zhydachiv	4938	2414	Lviv	350
+Zhylivka	4834	2643	Chernivtsi	350
+Zhytomyr	5026	2868	Zhytomyr	350
+Zimino	4551	3351	Crimea	349
+Zinkiv	5021	3436	Poltava	350
+Zintsi	4954	3462	Poltava	350
+Zlazne	5093	2622	Rivne	350
+Zlatopil	4938	3622	Kharkivs’ka Oblast’	350
+Zlatoustove	4699	3102	Odesa	350
+Zlynka	4848	3154	Kirovohrad	350
+Zmiiv	4970	3636	Kharkivs’ka Oblast’	350
+Znamyanka	4872	3266	Kirovohrad	350
+Znamyanka	4702	3029	Odesa	350
+Znamyanka Druha	4871	3260	Kirovohrad	350
+Znob Novhorodske	5226	3360	Sumy	350
+Znyats'ovo	4848	2251	Zakarpattia	350
+Zoziv	4932	2901	Vinnytsia	350
+Zolochiv	5027	3598	Kharkivs’ka Oblast’	350
+Zolochiv	4981	2490	Lviv	350
+Zolotarivka	4800	3819	Donetsk	350
+Zolotarivka	4899	3309	Kirovohrad	350
+Zolotarivka	4888	3827	Luhansk	350
+Zolotarovo	4818	2350	Zakarpattia	350
+Zolote	4870	3852	Luhansk	350
+Zoloti Prudy	4873	3702	Donetsk	350
+Zolotnyky	4929	2538	Ternopil	350
+Zolotonosha	4967	3204	Cherkasy	350
+Zolotoye Pole	4513	3499	Crimea	349
+Zolotyi Potik	4891	2534	Ternopil	350
+Zorivka	4982	3224	Cherkasy	350
+Zorkino	4555	3471	Crimea	349
+Zorya	4599	2969	Odesa	350
+Zorykivka	4940	3984	Luhansk	350
+Zorynsk	4841	3862	Luhansk	350
+Zrazkove	4856	3922	Luhansk	350
+Zrub-Komarivskyy	4816	2557	Chernivtsi	350
+Zubivka	5002	3370	Poltava	350
+Zubra	4976	2405	Lviv	350
+Zubrets	4899	2529	Ternopil	350
+Zubrynka	5061	2830	Zhytomyr	350
+Zuhres	4801	3827	Donetsk	350
+Zuhres-2	4802	3830	Donetsk	350
+Zuivtsi	5018	3375	Poltava	350
+Zuya	4505	3432	Crimea	349
+Zuyivka	4806	3825	Donetsk	350
+Zvenyachyn	4863	2573	Chernivtsi	350
+Zvenyhorod	4974	2425	Lviv	350
+Zvenyhorodka	4908	3096	Cherkasy	350
+Zviriv	5078	2557	Volyn	350
+Zvirove	4825	3713	Donetsk	350
+Zvirynets	5042	3055	Kyiv City	350
+Zvyahel	5059	2761	Zhytomyr	350
+Zvyzhen	4986	2524	Lviv	350
+Zybiny	4524	3465	Crimea	349
+Zybkove	4877	3347	Kirovohrad	350
+Zymna Voda	4983	2388	Lviv	350
+Zymohiria	4859	3894	Luhansk	350
+Kacha	4478	3354	Sevastopol City	349
+Kachanove	5043	3365	Poltava	350
+Kachurivka	4763	2978	Odesa	350
+Kachyn	5150	2480	Volyn	350
+Kadiyivka	4857	3864	Luhansk	350
+Kadubivtsi	4858	2577	Chernivtsi	350
+Kahamlyk	4929	3307	Poltava	350
+Kaharlyk	4986	3082	Kyiv	350
+Kaharlyk	4660	3020	Odesa	350
+Kaidanovo	4847	2257	Zakarpattia	350
+Kairy	4695	3371	Kherson	350
+Kazanka	4788	3276	Mykolaiv	350
+Kazanka	4783	3283	Mykolaiv	350
+Kakhovka	4682	3348	Kherson	350
+Kalachivka	4639	2899	Odesa	350
+Kalahliia	4629	3037	Odesa	350
+Kalaidyntsi	5010	3296	Poltava	350
+Kalanchak	4625	3329	Kherson	350
+Kalanchak	4554	2879	Odesa	350
+Kalantaiv	4906	3289	Kirovohrad	350
+Kalantaivka	4672	3028	Odesa	350
+Kalcheva	4574	2881	Odesa	350
+Kalchyk	4731	3760	Donetsk	350
+Kalenyky	4987	3184	Cherkasy	350
+Kalenyky	4953	3385	Poltava	350
+Khaliavyn	5160	3130	Chernihiv	350
+Kalinino	4574	3378	Crimea	349
+Kalinino	4560	3422	Crimea	349
+Kalinovka	4549	3269	Crimea	349
+Kalinovka	4532	3575	Crimea	349
+Kalinovka	4575	3433	Crimea	349
+Kal'mius'ke	4766	3808	Donetsk	350
+Kalmiuskyi	4711	3754	Donetsk	350
+Kalnivtsi	4834	2558	Chernivtsi	350
+Kalnybolota	4875	3099	Kirovohrad	350
+Kalnyk	4852	2260	Zakarpattia	350
+Kaluha	4736	3294	Mykolaiv	350
+Kalush	4902	2437	Ivano-Frankivsk	350
+Kalynivka	4701	3264	Mykolaiv	350
+Kalynivka	4946	2852	Vinnytsia	350
+Kalynivka	4763	3191	Mykolaiv	350
+Kalynivka	4705	3218	Mykolaiv	350
+Kalynivka	4692	3153	Mykolaiv	350
+Kalynivka	4715	3767	Donetsk	350
+Kalynivske	4712	3298	Kherson	350
+Kalynivskyi	4801	3785	Donetsk	350
+Kalynove	4857	3852	Luhansk	350
+Kalynove	4746	3747	Donetsk	350
+Kalynove	4938	3044	Kyiv	350
+Kalyny	4814	2387	Zakarpattia	350
+Kamburliivka	4887	3340	Kirovohrad	350
+Kamenolomnia	4525	3342	Crimea	349
+Kamiani Potoky	4898	3353	Poltava	350
+Kamianyi Plast	4845	3906	Luhansk	350
+Kamianytsia	4869	2240	Zakarpattia	350
+Kamin-Kashyrskyi	5163	2496	Volyn	350
+Kamyana	4823	2585	Chernivtsi	350
+Kamyana Balka	4803	3071	Mykolaiv	350
+Kamyane	5046	3429	Sumy	350
+Kamyane	4819	2993	Odesa	350
+Kamyane	4817	3917	Luhansk	350
+Kamyane	4788	3540	Zaporizhzhia	350
+Kamyanets-Podilskyi	4868	2659	Khmelnytskyi	350
+Kam'yanka	4556	2888	Odesa	350
+Kamyanka	4904	3210	Cherkasy	350
+Kamyanka	4803	2590	Chernivtsi	350
+Kamyanka	4682	3167	Mykolaiv	350
+Kamyanka	4664	3024	Odesa	350
+Kamyanka	4680	3011	Odesa	350
+Kamyanka-Buzka	5011	2434	Lviv	350
+Kamyanka-Dniprovska	4750	3441	Zaporizhzhia	350
+Kamyanobridskyi	4859	3928	Luhansk	350
+Kamyanske	4582	2926	Odesa	350
+Kamyanske	4828	2294	Zakarpattia	350
+Kamyanske	4762	3443	Dnipropetrovsk	350
+Kamyanske	4754	3537	Zaporizhzhia	350
+Kamyanske	4852	3461	Dnipropetrovsk	350
+Kamyanyi Brid	5048	2895	Zhytomyr	350
+Kamyanyi Brid	5042	2784	Zhytomyr	350
+Kamyanyi Brid	4926	3068	Cherkasy	350
+Kamyanyi Brid	4826	3016	Kirovohrad	350
+Kamyanyy Mist	4791	3079	Mykolaiv	350
+Kamyanyy Mist	4796	3082	Mykolaiv	350
+Kanavy	4909	3447	Poltava	350
+Kanizh	4872	3193	Kirovohrad	350
+Kaniv	4975	3147	Cherkasy	350
+Khanzhonkivskyi	4810	3804	Donetsk	350
+Khanzhonkove	4809	3808	Donetsk	350
+Kanora	4873	2321	Zakarpattia	350
+Kapitanivka	4892	3172	Kirovohrad	350
+Kaplivka	4845	2651	Chernivtsi	350
+Kapustyne	4707	3204	Mykolaiv	350
+Karakurt	4564	2871	Odesa	350
+Karapchiv	4808	2584	Chernivtsi	350
+Karapchiv	4832	2545	Chernivtsi	350
+Karapyshi	4964	3080	Kyiv	350
+Karasyn	5145	2550	Volyn	350
+Karasyn	5140	2501	Volyn	350
+Karavelove	4701	3206	Mykolaiv	350
+Kardashynka	4655	3262	Kherson	350
+Kharkiv	4998	3625	Kharkivs’ka Oblast’	350
+Kharkivka	4902	3031	Cherkasy	350
+Kharkivskyi Masyv	5041	3066	Kyiv City	350
+Kharkivtsi	5035	3318	Poltava	350
+Kharkivtsi	5028	3386	Poltava	350
+Kharkivtsi	5027	3258	Poltava	350
+Karlivka	4844	3206	Kirovohrad	350
+Karlivka	4946	3513	Poltava	350
+Karmalyukivka	4795	2943	Odesa	350
+Karnaliyivka	4622	3003	Odesa	350
+Karnaukhivka	4848	3474	Dnipropetrovsk	350
+Karolino-Buhaz	4615	3054	Odesa	350
+Karpaty	4851	3886	Luhansk	350
+Karpovka	4552	3408	Crimea	349
+Karpovo-Nadezhdynka	4783	3858	Donetsk	350
+Karpylivka	5139	2503	Volyn	350
+Kharsiky	5027	3291	Poltava	350
+Khartsyzk	4804	3814	Donetsk	350
+Kar'yernoye	4529	3361	Crimea	349
+Karylske	5151	3300	Chernihiv	350
+Khashchevoye	4870	3534	Dnipropetrovsk	350
+Kashpero-Mykolayivka	4738	3219	Mykolaiv	350
+Kashtanovoye	4483	3406	Crimea	349
+Kashtany	4487	3379	Crimea	349
+Kashubivka	4953	3471	Poltava	350
+Kasyanivka	4730	3753	Donetsk	350
+Katerynivka	4856	3918	Luhansk	350
+Katerynivka	4842	3776	Donetsk	350
+Katerynivka	4723	3150	Mykolaiv	350
+Katerynka	4792	3078	Mykolaiv	350
+Katerynopil	4895	3097	Cherkasy	350
+Katiuzhanka	5081	3014	Kyiv	350
+Katlabuh	4558	2898	Odesa	350
+Katsiveli	4440	3397	Crimea	349
+Kayhador	4496	3536	Crimea	349
+Kayiry	4694	3097	Odesa	350
+Kehychivka	4929	3576	Kharkivs’ka Oblast’	350
+Kelechyn	4863	2339	Zakarpattia	350
+Kelmentsi	4847	2683	Chernivtsi	350
+Kerch	4536	3648	Crimea	349
+Keretsky	4848	2322	Zakarpattia	350
+Kermenchyk	4771	3694	Donetsk	350
+Kherson	4664	3261	Kherson	350
+Kerstentsi	4837	2635	Chernivtsi	350
+Kicherely	4825	2358	Zakarpattia	350
+Kidosh	4822	2270	Zakarpattia	350
+Kizilovoye	4482	3404	Crimea	349
+Kizlivka	5026	3292	Poltava	350
+Kizomys	4656	3235	Kherson	350
+Kiliya	4544	2926	Odesa	350
+Kimlychka	5069	3387	Sumy	350
+Kindrashivka	4977	3758	Kharkivs’ka Oblast’	350
+Kindrativka	5114	3477	Sumy	350
+Kindrativskyi	4830	3805	Donetsk	350
+Kinetspil	4800	3079	Mykolaiv	350
+Kinski Rozdory	4741	3642	Zaporizhzhia	350
+Kireshi	4818	2334	Zakarpattia	350
+Kirove	5037	3112	Kyiv	350
+Kirovo	4522	3584	Crimea	349
+Kitsman	4844	2576	Chernivtsi	350
+Kivertsi	5084	2546	Volyn	350
+Kivsharivka	4963	3768	Kharkivs’ka Oblast’	350
+Klavdiievo-Tarasove	5058	3001	Kyiv	350
+Klembivka	4839	2841	Vinnytsia	350
+Klenivka	4776	3823	Donetsk	350
+Klenovets'	4851	2276	Zakarpattia	350
+Klenovyi	4812	3946	Luhansk	350
+Klepachi	4987	3331	Poltava	350
+Klepachi	5007	3297	Poltava	350
+Klepinino	4553	3418	Crimea	349
+Klesiv	5131	2689	Rivne	350
+Klevan	5075	2601	Rivne	350
+Kliachanovo	4847	2267	Zakarpattia	350
+Khlibodarske	4648	3059	Odesa	350
+Klimovo	4550	3448	Crimea	349
+Klishchyntsi	4943	3263	Cherkasy	350
+Klishkivtsi	4842	2625	Chernivtsi	350
+Kliucharky	4842	2264	Zakarpattia	350
+Kliusivka	4934	3436	Poltava	350
+Kliushnykivka	5013	3343	Poltava	350
+Klivodyn	4848	2575	Chernivtsi	350
+Klov	5043	3054	Kyiv City	350
+Klyachanovo	4848	2250	Zakarpattia	350
+Klymivka	4932	3513	Poltava	350
+Klyonovka	4512	3419	Crimea	349
+Khmeliv	5089	3348	Sumy	350
+Khmelnytske	4455	3365	Sevastopol City	349
+Khmelnytskyi	4942	2698	Khmelnytskyi	350
+Khmilnyk	4956	2796	Vinnytsia	350
+Khmilnyk	4828	2289	Zakarpattia	350
+Kniazhychi	5033	3014	Kyiv	350
+Knyahynyn	4894	2471	Ivano-Frankivsk	350
+Knyazhdvir	4856	2492	Ivano-Frankivsk	350
+Knyazhichi	5046	3078	Kyiv	350
+Knyshivka	5041	3412	Poltava	350
+Kobeliachok	4907	3380	Poltava	350
+Kobelyaky	4915	3420	Poltava	350
+Kobzartsi	4714	3277	Mykolaiv	350
+Kobleve	4666	3121	Mykolaiv	350
+Kobolchyn	4850	2737	Chernivtsi	350
+Kobyzhcha	5083	3150	Chernihiv	350
+Kobyletska Polyana	4806	2407	Zakarpattia	350
+Kochetok	4988	3674	Kharkivs’ka Oblast’	350
+Kochkuvate	4580	2988	Odesa	350
+Kochubeivka	4975	3512	Poltava	350
+Kochubeivka	4923	3449	Poltava	350
+Kodaky	5010	3027	Kyiv	350
+Khodoriv	4941	2431	Lviv	350
+Khodosivka	5027	3052	Kyiv	350
+Kodra	5059	2956	Kyiv	350
+Kodyma	4810	2913	Odesa	350
+Kozacha Lopan	5033	3620	Kharkivs’ka Oblast’	350
+Kozachi Laheri	4671	3298	Kherson	350
+Kozatska Sloboda	4712	3386	Kherson	350
+Kozatske	4910	3114	Cherkasy	350
+Kozatske	4799	2965	Odesa	350
+Kozatske	4679	3335	Kherson	350
+Kozatske	4635	3005	Odesa	350
+Kozatske	4834	3346	Kirovohrad	350
+Kozelets	5091	3112	Chernihiv	350
+Kozelshchyna	4922	3385	Poltava	350
+Kozhanka	4997	2976	Kyiv	350
+Koziatyn	4972	2884	Vinnytsia	350
+Koziyivka	5015	3522	Kharkivs’ka Oblast’	350
+Kozliv	4955	2535	Ternopil	350
+Kozlivshchyna	4978	3475	Poltava	350
+Kozova	4943	2515	Ternopil	350
+Kozubivka	4754	3115	Mykolaiv	350
+Kozubivka	4972	3318	Poltava	350
+Kozyn	5022	3065	Kyiv	350
+Kozyrka	4681	3188	Mykolaiv	350
+Kozyrshchyna	4903	3530	Dnipropetrovsk	350
+Kozyryany	4837	2665	Chernivtsi	350
+Kokhanivka	4761	3002	Odesa	350
+Koktebel	4496	3525	Crimea	349
+Kol'chugino	4494	3379	Crimea	349
+Kolchyno	4847	2276	Zakarpattia	350
+Koliadivka	4908	3919	Luhansk	350
+Kolinkivtsy	4841	2612	Chernivtsi	350
+Kholmets	4852	2239	Zakarpattia	350
+Kholmok	4857	2227	Zakarpattia	350
+Kholmovets	4806	2309	Zakarpattia	350
+Kholmovka	4466	3375	Crimea	349
+Kholmske	4576	2923	Odesa	350
+Kholmy	5187	3260	Chernihiv	350
+Kolochava	4843	2370	Zakarpattia	350
+Kolodeznoye	4502	3383	Crimea	349
+Kolodeznoye	4523	3434	Crimea	349
+Kolodenka	5059	2632	Rivne	350
+Kholodna Balka	4661	3058	Odesa	350
+Kholodne	4803	3806	Donetsk	350
+Kolodne	4816	2360	Zakarpattia	350
+Kholodovka	4505	3499	Crimea	349
+Kolomak	4984	3530	Kharkivs’ka Oblast’	350
+Kolomatske	4961	3477	Poltava	350
+Kolomiytsi	4797	3634	Dnipropetrovsk	350
+Kolomyia	4852	2504	Ivano-Frankivsk	350
+Kolomytsi	5007	3218	Cherkasy	350
+Koloniya Zastav'ye	5082	2703	Rivne	350
+Kolonshchyna	5045	2995	Kyiv	350
+Kolontayiv	4998	3496	Kharkivs’ka Oblast’	350
+Kolosky	4527	3330	Crimea	349
+Kolosnykove	4805	3806	Donetsk	350
+Kol'tsovo	4533	3345	Crimea	349
+Kolychivka	5142	3130	Chernihiv	350
+Komar	4798	3675	Donetsk	350
+Komariv	4856	2699	Chernivtsi	350
+Komarivtsi	4820	2558	Chernivtsi	350
+Komarno	4963	2370	Lviv	350
+Komarove	5117	2576	Volyn	350
+Komarovka	4536	3416	Crimea	349
+Komendantivka	4907	3387	Poltava	350
+Komisarivka	4846	3380	Dnipropetrovsk	350
+Komisarivka	4702	3131	Mykolaiv	350
+Kompaniyivka	4825	3220	Kirovohrad	350
+Komsomol'skoye	4502	3403	Crimea	349
+Komsomol'skoye	4578	3439	Crimea	349
+Khomutets	5006	3372	Poltava	350
+Komyshany	4664	3250	Kherson	350
+Komyshivka	4552	2912	Odesa	350
+Komysh-Zorya	4733	3670	Zaporizhzhia	350
+Komyshnya	5019	3368	Poltava	350
+Komyshova Bukhta	4458	3344	Sevastopol City	349
+Komyshuvakha	4864	3745	Donetsk	350
+Komyshuvakha	4771	3552	Zaporizhzhia	350
+Komyshuvate	4709	3717	Donetsk	350
+Kondratyevo	4563	3447	Crimea	349
+Kononivka	5019	3209	Cherkasy	350
+Konoplivtsi	4844	2276	Zakarpattia	350
+Konoplyane	4705	3048	Odesa	350
+Konotop	5124	3320	Sumy	350
+Konovalivka	4920	3480	Poltava	350
+Konovka	4851	2672	Chernivtsi	350
+Konstantinovka	4486	3412	Crimea	349
+Kontsovo	4857	2225	Zakarpattia	350
+Konyatyn	4804	2494	Chernivtsi	350
+Kopaihorod	4885	2780	Vinnytsia	350
+Kopani	4776	3834	Donetsk	350
+Kopashnovo	4822	2348	Zakarpattia	350
+Kopychyntsi	4910	2591	Ternopil	350
+Kopynivtsi	4854	2264	Zakarpattia	350
+Korchivtsi	4801	2577	Chernivtsi	350
+Korchuvate	5036	3056	Kyiv City	350
+Korets	5062	2716	Rivne	350
+Koreyiz	4443	3408	Crimea	349
+Khorishki	4937	3395	Poltava	350
+Khorishky	4937	3382	Poltava	350
+Koriukivka	5177	3225	Chernihiv	350
+Khorly	4608	3330	Kherson	350
+Korman	4856	2717	Chernivtsi	350
+Kormovoye	4550	3361	Crimea	349
+Korniivka	5009	3245	Poltava	350
+Korniivka	4708	3462	Zaporizhzhia	350
+Korniyivka	5042	3146	Kyiv	350
+Kornyn	5010	2954	Zhytomyr	350
+Korobchyne	4877	3149	Kirovohrad	350
+Korobivka	4962	3196	Cherkasy	350
+Khorol	4978	3327	Poltava	350
+Korolevo	4816	2314	Zakarpattia	350
+Korolyov	5024	2870	Zhytomyr	350
+Korop	5157	3295	Chernihiv	350
+Koropets	4893	2518	Ternopil	350
+Khoroshe	4862	3885	Luhansk	350
+Khoroshe	4855	3647	Dnipropetrovsk	350
+Khoroshe Ozero	5110	3224	Chernihiv	350
+Khorosheve	4985	3623	Kharkivs’ka Oblast’	350
+Khoroshiv	5059	2844	Zhytomyr	350
+Khoroshky	5015	3328	Poltava	350
+Khoroshky	4998	3278	Poltava	350
+Khorosnytsia	4983	2327	Lviv	350
+Korosten	5095	2864	Zhytomyr	350
+Khorostkiv	4921	2592	Ternopil	350
+Korostyshiv	5032	2906	Zhytomyr	350
+Korotych	4995	3604	Kharkivs’ka Oblast’	350
+Korovai	5016	3235	Poltava	350
+Koroviia	4822	2597	Chernivtsi	350
+Koroviy Yar	4915	3763	Donetsk	350
+Korsun	4820	3808	Donetsk	350
+Korsunivka	5025	3350	Poltava	350
+Korsun-Shevchenkivskyy	4942	3125	Cherkasy	350
+Korsuntsi	4659	3076	Odesa	350
+Koryst	5060	2700	Rivne	350
+Korytne	4833	2539	Chernivtsi	350
+Korytne	4799	2969	Odesa	350
+Korytniany	4855	2230	Zakarpattia	350
+Koshary	4697	3017	Odesa	350
+Koshelovo	4824	2333	Zakarpattia	350
+Kosiv	4832	2509	Ivano-Frankivsk	350
+Kosivka	4881	3303	Kirovohrad	350
+Kosivska Poliana	4800	2411	Zakarpattia	350
+Kosmach	4875	2437	Ivano-Frankivsk	350
+Kosmach	4833	2481	Ivano-Frankivsk	350
+Koshmanivka	4953	3498	Poltava	350
+Koson	4825	2246	Zakarpattia	350
+Koshove	4672	3480	Zaporizhzhia	350
+Kostiantynopil	4800	3704	Donetsk	350
+Kostochkovka	4532	3467	Crimea	349
+Kostohryzove	4650	3286	Kherson	350
+Kostopil	5088	2645	Rivne	350
+Kostroma	4904	3344	Poltava	350
+Kostryzhivka	4865	2571	Chernivtsi	350
+Kostryna	4894	2259	Zakarpattia	350
+Kostrynska Roztoka	4893	2263	Zakarpattia	350
+Kostyantynivka	4783	3115	Mykolaiv	350
+Kostyantynivka	4853	3771	Donetsk	350
+Kostyantynivka	4709	3192	Mykolaiv	350
+Kostyantynivka	4682	3542	Zaporizhzhia	350
+Kostychany	4823	2652	Chernivtsi	350
+Kostychi	4729	3222	Mykolaiv	350
+Kostylivka	4799	2420	Zakarpattia	350
+Kostyntsi	4828	2564	Chernivtsi	350
+Koshulyany	4825	2656	Chernivtsi	350
+Kosy	4768	2950	Odesa	350
+Kosyno	4851	2279	Zakarpattia	350
+Koteleve	4828	2636	Chernivtsi	350
+Kotel'nikovo	4537	3403	Crimea	349
+Kotelva	5007	3475	Poltava	350
+Khoteshiv	5172	2480	Volyn	350
+Khotianivka	5060	3057	Kyiv	350
+Khotin	5108	3477	Sumy	350
+Khotiv	5033	3047	Kyiv	350
+Kotlovyna	4551	2857	Odesa	350
+Kotlyareve	4689	3222	Mykolaiv	350
+Kotsyubynske	5049	3033	Kyiv	350
+Koty	5153	3127	Chernihiv	350
+Khotyn	4851	2649	Chernivtsi	350
+Kovali	5026	3295	Poltava	350
+Kovali	4982	3345	Poltava	350
+Kovalivka	5017	3206	Cherkasy	350
+Kovalivka	5002	3406	Poltava	350
+Kovalivka	4961	3471	Poltava	350
+Kovalivka	4727	3174	Mykolaiv	350
+Kovel	5122	2470	Volyn	350
+Koverdyna Balka	4995	3410	Poltava	350
+Kovpakivskyi	5093	3479	Sumy	350
+Kovrai	4981	3193	Cherkasy	350
+Kovtuny	4976	3207	Cherkasy	350
+Kovyl'noye	4569	3353	Crimea	349
+Krainia Martynka	4842	2301	Zakarpattia	350
+Krainykovo	4812	2345	Zakarpattia	350
+Krakovets	4996	2316	Lviv	350
+Kramatorsk	4873	3757	Donetsk	350
+Krasenivka	4982	3240	Cherkasy	350
+Krasiatychi	5108	2965	Kyiv	350
+Krasna	4857	2470	Ivano-Frankivsk	350
+Krasna	4823	2394	Zakarpattia	350
+Krasna Hora	4866	3802	Donetsk	350
+Krasna Zor'ka	4513	3404	Crimea	349
+Krasna Kosa	4633	3010	Odesa	350
+Krasna Luka	5044	3398	Poltava	350
+Krasna Talivka	4886	3985	Luhansk	350
+Krasnaya Polyana	4548	3294	Crimea	349
+Krasnaya Polyana	4547	3413	Crimea	349
+Krasne	4991	2461	Lviv	350
+Krasne	4908	3426	Poltava	350
+Krasne	4837	3950	Luhansk	350
+Krasne	4682	3140	Mykolaiv	350
+Krasne	4613	3277	Kherson	350
+Krasne	4612	2925	Odesa	350
+Krasne	4514	3409	Crimea	349
+Krasne	4951	3541	Poltava	350
+Krasnen'koye	4813	3033	Mykolaiv	350
+Krasnoarmeyskoye	4599	3403	Crimea	349
+Krasnoflotskoye	4532	3495	Crimea	349
+Krasnogorka	4525	3581	Crimea	349
+Krasnogvardeyskoye	4518	3495	Crimea	349
+Krasnohirka	4832	3045	Kirovohrad	350
+Krasnohorivka	4968	3374	Poltava	350
+Krasnohorivka	4800	3751	Donetsk	350
+Krasnoznamenka	4529	3400	Crimea	349
+Krasnokamyanka	4456	3429	Crimea	349
+Krasnokamyanka	4492	3508	Crimea	349
+Krasnokutsk	5007	3516	Kharkivs’ka Oblast’	350
+Krasnolissya	4483	3423	Crimea	349
+Krasnopavlivka	4914	3632	Kharkivs’ka Oblast’	350
+Krasnopillia	5077	3526	Sumy	350
+Krasnopillya	4686	3125	Mykolaiv	350
+Krasnorichenske	4921	3821	Luhansk	350
+Krasnosel'skoye	4541	3268	Crimea	349
+Krasnosilka	4662	3077	Odesa	350
+Krasnotorka	4869	3753	Donetsk	350
+Krasnovka	4498	3425	Crimea	349
+Krasnoyarskoye	4551	3327	Crimea	349
+Krasnoyilsk	4802	2556	Chernivtsi	350
+Krasnyi Kut	4820	3880	Luhansk	350
+Krasnyi Lyman	4834	3724	Donetsk	350
+Krasnyi Mak	4464	3378	Crimea	349
+Krasnyi Yar	4865	3940	Luhansk	350
+Krasnyy Oktyabr'	4825	3820	Donetsk	350
+Krasny Partizan	4540	3422	Crimea	349
+Krasyliv	4965	2697	Khmelnytskyi	350
+Krayneye	4523	3383	Crimea	349
+Krekhiv	5005	2382	Lviv	350
+Kremenchuk	4906	3340	Poltava	350
+Kremenchuky	4981	2698	Khmelnytskyi	350
+Kremenets	5010	2573	Ternopil	350
+Kremenivka	4733	3748	Donetsk	350
+Kremidivka	4673	3078	Odesa	350
+Kreminna	4905	3822	Luhansk	350
+Kremnevka	4547	3409	Crimea	349
+Khreshchatyi Yar	5045	3053	Kyiv City	350
+Khreshchatyk	4863	2574	Chernivtsi	350
+Khreshchatytske	4723	3793	Donetsk	350
+Khrestivka	4640	3372	Kherson	350
+Khrestivka	4815	3836	Donetsk	350
+Krest'yanovka	4572	3394	Crimea	349
+Khrestyteleve	4973	3252	Cherkasy	350
+Khriashchuvate	4852	3943	Luhansk	350
+Khriask	5129	2589	Volyn	350
+Khriatska	4817	2619	Chernivtsi	350
+Krinichnoye	4502	3461	Crimea	349
+Kripenskyi	4808	3906	Luhansk	350
+Krivaya Ruda	4920	3372	Poltava	350
+Krivopol'ye	4820	2470	Ivano-Frankivsk	350
+Krolevets	5155	3338	Sumy	350
+Khromove	4860	3795	Donetsk	350
+Kropotkino	4580	3348	Crimea	349
+Kropyvna	4964	3216	Cherkasy	350
+Kropyvnytske	4815	3174	Kirovohrad	350
+Kropyvnytskyi	4851	3227	Kirovohrad	350
+Krotivshchyna	4977	3361	Poltava	350
+Krotoshyn	4975	2408	Lviv	350
+Kruhliakivka	4953	3771	Kharkivs’ka Oblast’	350
+Kruhloozerka	4613	3239	Kherson	350
+Kruhlyk	4837	2645	Chernivtsi	350
+Kruhlyk	4831	3914	Luhansk	350
+Krukenychi	4969	2316	Lviv	350
+Krupoderyntsi	4992	3250	Poltava	350
+Krupske	4946	2403	Lviv	350
+Krupske	4970	3221	Cherkasy	350
+Krupyanske	4816	2607	Chernivtsi	350
+Khrushchivka	4977	3224	Cherkasy	350
+Khrustalnyi	4814	3894	Luhansk	350
+Kruta Balka	4932	3469	Poltava	350
+Krutenky	4837	2655	Chernivtsi	350
+Kruti	4796	2920	Odesa	350
+Krutky	4956	3222	Cherkasy	350
+Krutoiarivka	4636	2982	Odesa	350
+Kruty	5106	3211	Chernihiv	350
+Krutyi Bereh	4962	3460	Poltava	350
+Krychovo	4819	2357	Zakarpattia	350
+Krychunove	4800	3018	Odesa	350
+Kryzhanivka	4656	3079	Odesa	350
+Kryzhopil	4838	2887	Vinnytsia	350
+Krymka	4794	3076	Mykolaiv	350
+Krymka	4570	3419	Crimea	349
+Krymne	5166	2518	Volyn	350
+Krymskaya Roza	4506	3436	Crimea	349
+Krymske	4875	3879	Luhansk	350
+Krymskoye	4519	3380	Crimea	349
+Krynky	4673	3308	Kherson	350
+Krynychanske	4859	3875	Luhansk	350
+Krynychky	4837	3446	Dnipropetrovsk	350
+Krynychky	4707	3173	Mykolaiv	350
+Krynychna	4813	3803	Donetsk	350
+Krynychne	4554	2867	Odesa	350
+Krynychne	4796	3974	Luhansk	350
+Khrystoforivka	4798	3309	Dnipropetrovsk	350
+Khrystoforivka	4727	3226	Mykolaiv	350
+Khrystynivka	4881	2997	Cherkasy	350
+Kryukiv	4903	3344	Poltava	350
+Kryukivschina	5037	3037	Kyiv	350
+Kryva	4817	2324	Zakarpattia	350
+Kryva	4803	2371	Zakarpattia	350
+Kryva Balka	4696	3181	Mykolaiv	350
+Kryva Balka	4619	2989	Odesa	350
+Kryva Ruda	4951	3298	Poltava	350
+Kryvbas	4793	3306	Dnipropetrovsk	350
+Kryve Ozero	4795	3035	Mykolaiv	350
+Kryve Ozero Druhe	4793	3035	Mykolaiv	350
+Kryvonosivka	4978	3229	Cherkasy	350
+Kryvushi	4909	3335	Poltava	350
+Kryvyy Rih	4791	3339	Dnipropetrovsk	350
+Kubanka	4670	3073	Odesa	350
+Kubey	4579	2874	Odesa	350
+Kuchurhan	4672	2998	Odesa	350
+Kudashivka	4827	3404	Dnipropetrovsk	350
+Khudlovo	4859	2248	Zakarpattia	350
+Kuibyshevo	4463	3387	Crimea	349
+Kuzemyn	5014	3465	Sumy	350
+Kuznetsove	4775	3097	Mykolaiv	350
+Kuznetsovo-Mykhailivka	4746	3821	Donetsk	350
+Kukhari	5082	2959	Kyiv	350
+Kukly	5122	2564	Volyn	350
+Kukolivka	4864	3329	Kirovohrad	350
+Kukushkino	4572	3339	Crimea	349
+Kulazhyntsi	5020	3227	Poltava	350
+Kulbakyne	4691	3208	Mykolaiv	350
+Kulevcha	4603	2994	Odesa	350
+Kulishivka	4855	2720	Chernivtsi	350
+Kulivtsi	4863	2583	Chernivtsi	350
+Kulykiv	5031	2482	Lviv	350
+Kulykiv	4998	2408	Lviv	350
+Kulykivka	5137	3165	Chernihiv	350
+Kulykivka	4809	2617	Chernivtsi	350
+Kulykivske	4811	3854	Donetsk	350
+Kulykove	5049	3062	Kyiv City	350
+Kulynychi	4998	3638	Kharkivs’ka Oblast’	350
+Kumari	4794	3067	Mykolaiv	350
+Kumari	4791	3065	Mykolaiv	350
+Kumovo	4584	3362	Crimea	349
+Kumy	4934	3525	Poltava	350
+Kunashevka	5104	3201	Chernihiv	350
+Kuntseve	4938	3438	Poltava	350
+Kupiansk-Vuzlovyi	4967	3764	Kharkivs’ka Oblast’	350
+Kupil	4961	2651	Khmelnytskyi	350
+Kupka	4805	2578	Chernivtsi	350
+Kupyansk	4971	3762	Kharkivs’ka Oblast’	350
+Kupychiv	5099	2472	Volyn	350
+Kurakhivka	4803	3737	Donetsk	350
+Kurakhove	4798	3728	Donetsk	350
+Kurakhovo	4799	3728	Donetsk	350
+Kurdyumivka	4847	3796	Donetsk	350
+Kurenivka	5049	3047	Kyiv City	350
+Kurgannoye	4507	3394	Crimea	349
+Kuriachi Lozy	4808	3035	Mykolaiv	350
+Kurisove	4697	3096	Odesa	350
+Kurman	4550	3430	Crimea	349
+Kurortne	4594	3030	Odesa	350
+Kurskoye	4503	3494	Crimea	349
+Kurylivka	4966	3770	Kharkivs’ka Oblast’	350
+Kurylivka	4858	3461	Dnipropetrovsk	350
+Kushnytsia	4845	2326	Zakarpattia	350
+Khust	4817	2330	Zakarpattia	350
+Kushtanovytsia	4845	2278	Zakarpattia	350
+Khustets	4824	2348	Zakarpattia	350
+Kustolovi Kushchi	4924	3430	Poltava	350
+Kustolovo-Sukhodilka	4938	3473	Poltava	350
+Kushuhum	4771	3522	Zaporizhzhia	350
+Kut	4820	2603	Chernivtsi	350
+Khutir-Mykhailivskyi	5205	3395	Sumy	350
+Kutkivtsi	4913	2637	Khmelnytskyi	350
+Kutsevolivka	4887	3382	Kirovohrad	350
+Kutsurub	4665	3162	Mykolaiv	350
+Kuty	4826	2518	Ivano-Frankivsk	350
+Kuyalnyk	4773	2956	Odesa	350
+Kvartsytne	5139	2887	Zhytomyr	350
+Kvasovo	4819	2277	Zakarpattia	350
+Kvasy	4816	2428	Zakarpattia	350
+Kvasyliv	5056	2626	Rivne	350
+Kvitneve	4999	2952	Zhytomyr	350
+Khvoshchivka	4974	3329	Poltava	350
+Kybaky	4831	2532	Chernivtsi	350
+Kybalchych	5049	3060	Kyiv City	350
+Kybliari	4860	2255	Zakarpattia	350
+Kybyntsi	4996	3346	Poltava	350
+Kyiashky	4913	3363	Poltava	350
+Kyinka	5145	3119	Chernihiv	350
+Kyiv	5045	3052	Kyiv City	350
+Kyivskyi	4805	3778	Donetsk	350
+Kyivskyi	4961	3453	Poltava	350
+Khyzha	4811	2321	Zakarpattia	350
+Khylkivka	4978	3306	Poltava	350
+Khymchyn	4838	2515	Ivano-Frankivsk	350
+Kypuche	4844	3873	Luhansk	350
+Khyriv	4953	2285	Lviv	350
+Kyrnasivka	4859	2898	Vinnytsia	350
+Kyrnychky	4571	2907	Odesa	350
+Kyryakivka	4706	3185	Mykolaiv	350
+Kyrykivka	5036	3511	Sumy	350
+Kyrylivka	4637	3537	Zaporizhzhia	350
+Kyseliv	4858	2566	Chernivtsi	350
+Kyselivka	4700	3247	Mykolaiv	350
+Kyselivka	5154	3145	Chernihiv	350
+Kyselytsi	4804	2505	Chernivtsi	350
+Kyslytsya	4541	2904	Odesa	350
+Kytaiv	5037	3054	Kyiv City	350
+Kytayhorod	4890	3445	Dnipropetrovsk	350
+Khyttsi	5040	3400	Poltava	350
+Labushne	4802	2914	Odesa	350
+Ladan	5052	3258	Chernihiv	350
+Ladyzhyn	4868	2924	Vinnytsia	350
+Lazeshchyna	4827	2442	Zakarpattia	350
+Lazi	4807	2423	Zakarpattia	350
+Lazirky	5009	3265	Poltava	350
+Lazurne	4608	3253	Kherson	350
+Lazy	4877	2317	Zakarpattia	350
+Lazy	4806	2362	Zakarpattia	350
+Lalovo	4840	2281	Zakarpattia	350
+Lambrivka	4633	2929	Odesa	350
+Lanna	4935	3526	Poltava	350
+Lanchyn	4855	2475	Ivano-Frankivsk	350
+Lanivtsi	4986	2609	Ternopil	350
+Larzhanka	4535	2871	Odesa	350
+Laryne	4789	3793	Donetsk	350
+Lashkivka	4842	2578	Chernivtsi	350
+Lashky	4911	3347	Poltava	350
+Latirka	4884	2310	Zakarpattia	350
+Lativka	4657	3072	Odesa	350
+Lavky	4848	2270	Zakarpattia	350
+Lebedyn	5059	3448	Sumy	350
+Lebedyn	4896	3153	Cherkasy	350
+Lebedynske	4713	3775	Donetsk	350
+Lebiazhe	4980	3690	Kharkivs’ka Oblast’	350
+Lechebnoye	4505	3475	Crimea	349
+Leliukhivka	4935	3430	Poltava	350
+Leninskoye	4527	3405	Crimea	349
+Leninskoye	4525	3592	Crimea	349
+Lenkivtsi	4851	2676	Chernivtsi	350
+Leontovychi	4826	3714	Donetsk	350
+Lepetykha	4733	3305	Mykolaiv	350
+Lesnovka	4515	3362	Crimea	349
+Lesnoye	4494	3495	Crimea	349
+Letsovytsia	4847	2288	Zakarpattia	350
+Letychiv	4938	2762	Khmelnytskyi	350
+Levada	4957	3458	Poltava	350
+Levadivka	4755	3042	Odesa	350
+Levadki	4487	3404	Crimea	349
+Levko-Romodan	4988	3322	Poltava	350
+L'govskoye	4510	3496	Crimea	349
+Lidiyivka	4799	3768	Donetsk	350
+Likarivka	4881	3317	Kirovohrad	350
+Likarstvenne	4494	3382	Crimea	349
+Limna	4926	2283	Lviv	350
+Lintsi	4857	2255	Zakarpattia	350
+Lishchynivka	4920	3423	Poltava	350
+Liskovets	4871	2343	Zakarpattia	350
+Lisky	4546	2949	Odesa	350
+Lisky	4656	3081	Odesa	350
+Lisne	4647	2935	Odesa	350
+Lisnychivka	4801	2953	Odesa	350
+Lisnyky	5030	3052	Kyiv	350
+Lisok	4959	3460	Poltava	350
+Lisove	4884	3233	Kirovohrad	350
+Lisovi Hrynivtsi	4948	2702	Khmelnytskyi	350
+Lisovi Sorochyntsi	5069	3233	Chernihiv	350
+Lisovyi Masyv	5047	3063	Kyiv City	350
+Listvennoye	4548	3481	Crimea	349
+Litky	5071	3075	Kyiv	350
+Lityn	4933	2809	Vinnytsia	350
+Liubar	4992	2775	Zhytomyr	350
+Liubech	5170	3066	Chernihiv	350
+Liubeshiv	5177	2551	Volyn	350
+Liubeshivska Volia	5173	2544	Volyn	350
+Liubiaz	5184	2547	Volyn	350
+Liuboml	5123	2403	Volyn	350
+Liubomyrivka	4719	3288	Mykolaiv	350
+Liubomyrka	4776	2948	Odesa	350
+Liubotyn	4995	3593	Kharkivs’ka Oblast’	350
+Liuta	4890	2277	Zakarpattia	350
+Liutenka	5021	3403	Poltava	350
+Liutenski Budyshcha	5018	3424	Poltava	350
+Liutizh	5068	3039	Kyiv	350
+Livadiya	4447	3414	Crimea	349
+Livenske	4912	3453	Poltava	350
+Livoberezhnyi	4711	3764	Donetsk	350
+Livoberezhnyi Masyv	5046	3059	Kyiv City	350
+Livyntsi	4841	2661	Chernivtsi	350
+Lobachiv	4943	2989	Kyiv	350
+Lobanovo	4578	3424	Crimea	349
+Lobna	5165	2558	Volyn	350
+Loza	4829	2304	Zakarpattia	350
+Lozianskyi	4855	2347	Zakarpattia	350
+Lozivskyi	4856	3888	Luhansk	350
+Lozivskyi	4802	3772	Donetsk	350
+Lozno-Oleksandrivka	4984	3874	Luhansk	350
+Lozova	4889	3631	Kharkivs’ka Oblast’	350
+Lozove	4929	2730	Khmelnytskyi	350
+Lozove	4490	3416	Crimea	349
+Lozovyi Yar	5032	3200	Kyiv	350
+Lozuvatka	4847	3388	Dnipropetrovsk	350
+Lozuvatka	4806	3328	Dnipropetrovsk	350
+Lozy	4991	2578	Ternopil	350
+Lokachi	5074	2465	Volyn	350
+Lokhovo	4851	2268	Zakarpattia	350
+Lokhvytsya	5036	3327	Poltava	350
+Lomachyntsi	4858	2738	Chernivtsi	350
+Lomonosovo	4540	3468	Crimea	349
+Lomuvatka	4845	3857	Luhansk	350
+Lopatyn	5022	2485	Lviv	350
+Lopukhiv	4837	2397	Zakarpattia	350
+Lopushna	4809	2529	Chernivtsi	350
+Lopushne	4866	2357	Zakarpattia	350
+Loshchynivka	4547	2882	Odesa	350
+Losynivka	5084	3192	Chernihiv	350
+Lotskyne	4721	3239	Mykolaiv	350
+Lubny	5001	3300	Poltava	350
+Lubyanka	5065	3017	Kyiv	350
+Luch	4682	3222	Mykolaiv	350
+Luchanky	5155	2846	Zhytomyr	350
+Luchky	4899	3411	Poltava	350
+Luchynske	4686	2995	Odesa	350
+Luchyste	4474	3440	Crimea	349
+Luganskoye	4580	3424	Crimea	349
+Lugovoye	4523	3572	Crimea	349
+Luh	4796	2406	Zakarpattia	350
+Luhanka	4819	3329	Kirovohrad	350
+Luhansk	4857	3931	Luhansk	350
+Luhanske	4844	3826	Donetsk	350
+Luhy	4806	2444	Zakarpattia	350
+Luhyny	5108	2840	Zhytomyr	350
+Luzhany	4836	2578	Chernivtsi	350
+Luka	5046	3329	Poltava	350
+Luka	4948	3067	Kyiv	350
+Lukachivka	4838	2695	Chernivtsi	350
+Lukanivka	4791	3047	Mykolaiv	350
+Lukashivka	4962	3248	Cherkasy	350
+Lukashivka	4817	3069	Mykolaiv	350
+Lukavtsi	4820	2541	Chernivtsi	350
+Lukiantsi	5025	3651	Kharkivs’ka Oblast’	350
+Lukimia	4982	3290	Poltava	350
+Lukiv	5123	2434	Volyn	350
+Lukiv	5105	2540	Volyn	350
+Lukovo	4832	2321	Zakarpattia	350
+Lukovytsya	4820	2609	Chernivtsi	350
+Lukovytsya	4820	2608	Chernivtsi	350
+Lukyanivka	4748	3214	Mykolaiv	350
+Lukyanivka	5047	3048	Kyiv City	350
+Lunka	4818	2629	Chernivtsi	350
+Lunka	4823	2347	Zakarpattia	350
+Lupareve	4669	3198	Mykolaiv	350
+Lupolove	4815	3031	Kirovohrad	350
+Lutovynivka	4924	3390	Poltava	350
+Lutsk	5076	2535	Volyn	350
+Lutuhyne	4841	3923	Luhansk	350
+Lviv	4984	2402	Lviv	350
+Lvove	4679	3315	Kherson	350
+Lyashchivka	4954	3268	Cherkasy	350
+Lychyny	5145	2478	Volyn	350
+Lyzyne	4953	3884	Luhansk	350
+Lykhivka	4868	3393	Dnipropetrovsk	350
+Lykholity	4956	3239	Cherkasy	350
+Lyman	4959	3647	Kharkivs’ka Oblast’	350
+Lyman	4567	2974	Odesa	350
+Lyman	4899	3781	Donetsk	350
+Lyman Druhyi	4969	3398	Poltava	350
+Lymanivka	4894	3628	Kharkivs’ka Oblast’	350
+Lymanka	4639	3068	Odesa	350
+Lymans'ke	4543	2841	Odesa	350
+Lymanske	4668	2997	Odesa	350
+Lymany	4673	3197	Mykolaiv	350
+Lymany	4670	3147	Mykolaiv	350
+Lypcha	4826	2338	Zakarpattia	350
+Lypetska Poliana	4833	2336	Zakarpattia	350
+Lypetske	4774	2972	Odesa	350
+Lypianka	4938	3501	Poltava	350
+Lypky	5044	3053	Kyiv City	350
+Lypnyazhka	4845	3108	Kirovohrad	350
+Lypova Dolyna	5056	3380	Sumy	350
+Lypove	4948	3272	Poltava	350
+Lypovenke	4823	3058	Kirovohrad	350
+Lypovets	4923	2906	Vinnytsia	350
+Lypovets	4828	2330	Zakarpattia	350
+Lyps'ke	4808	3815	Donetsk	350
+Lyptsi	5021	3642	Kharkivs’ka Oblast’	350
+Lypyny	5076	2541	Volyn	350
+Lysa Hora	4817	3111	Mykolaiv	350
+Lysets	4887	2461	Ivano-Frankivsk	350
+Lysivka	5019	3393	Poltava	350
+Lysivka	5015	2953	Zhytomyr	350
+Lysohirka	4807	2915	Odesa	350
+Lysovychi	4912	2389	Lviv	350
+Lysyanka	4925	3083	Cherkasy	350
+Lysychansk	4890	3844	Luhansk	350
+Lysychanskyi	4889	3841	Luhansk	350
+Lysyche	4773	3859	Donetsk	350
+Lysychovo	4850	2328	Zakarpattia	350
+Lytovezh	5064	2419	Volyn	350
+Lytviaky	5008	3325	Poltava	350
+Lytvynenkove	4509	3431	Crimea	349
+Lytvynovychi	5141	3368	Sumy	350
+Lyubashivka	4783	3025	Odesa	350
+Lyubokhyny	5148	2421	Volyn	350
+Lyubomyrivka	4689	3238	Mykolaiv	350
+Lyubomyrivka	4879	3931	Luhansk	350
+Lyubopil	4672	3110	Odesa	350
+Lyubymivka	4681	3357	Kherson	350
+Lyubymivka	4805	3944	Luhansk	350
+Lyudmylivka	4804	3145	Mykolaiv	350
+Machukhy	4952	3443	Poltava	350
+Magazinka	4586	3405	Crimea	349
+Mahala	4829	2604	Chernivtsi	350
+Mahdalynivka	4891	3491	Dnipropetrovsk	350
+Maiachka	4911	3452	Poltava	350
+Maiak	4797	3803	Donetsk	350
+Maiaky	4895	3762	Donetsk	350
+Maiaky	4744	2956	Odesa	350
+Maiborodivka	4925	3339	Poltava	350
+Maidan	4860	2347	Zakarpattia	350
+Maiorshchyna	5020	3241	Poltava	350
+Maiory	4654	3028	Odesa	350
+Mazanka	4501	3426	Crimea	349
+Mazurove	4800	3029	Mykolaiv	350
+Makariv	5046	2981	Kyiv	350
+Makarivka	4624	3353	Kherson	350
+Makariv Yar	4858	3972	Luhansk	350
+Makarove	4733	3013	Odesa	350
+Makarovo	4833	2280	Zakarpattia	350
+Makedonivka	4724	3756	Donetsk	350
+Makedonivka	4823	3929	Luhansk	350
+Makiv	4879	2668	Khmelnytskyi	350
+Makiivka	5067	3183	Chernihiv	350
+Makiyivka	4805	3793	Donetsk	350
+Maksymivka	4958	3510	Poltava	350
+Maksymivka	4918	3317	Poltava	350
+Makukhivka	4959	3463	Poltava	350
+Mala Bilozerka	4725	3493	Zaporizhzhia	350
+Mala Buda	4817	2612	Chernivtsi	350
+Mala Burimka	4965	3260	Cherkasy	350
+Mala Byihan	4827	2258	Zakarpattia	350
+Mala Danylivka	5006	3617	Kharkivs’ka Oblast’	350
+Mala Dobron	4844	2236	Zakarpattia	350
+Mala Hlusha	5179	2499	Volyn	350
+Malaivtsi	4748	2942	Odesa	350
+Mala Zubivshchyna	5094	2884	Zhytomyr	350
+Mala Kardashynka	4650	3259	Kherson	350
+Mala Kokhnivka	4908	3348	Poltava	350
+Mala Kopania	4817	2309	Zakarpattia	350
+Mala Martynka	4853	2307	Zakarpattia	350
+Mala Mechetnya	4813	3043	Mykolaiv	350
+Mala Mykhailivka	4690	3486	Zaporizhzhia	350
+Mala Nekhvoroshcha	4922	3473	Poltava	350
+Mala Pereshchepyna	4939	3458	Poltava	350
+Mala Rohan	4994	3649	Kharkivs’ka Oblast’	350
+Mala Slobidka	4790	2929	Odesa	350
+Mala Stratiyivka	4843	2919	Vinnytsia	350
+Mala Tokmachka	4754	3590	Zaporizhzhia	350
+Mala Uholka	4818	2366	Zakarpattia	350
+Mala Verhunka	4858	3938	Luhansk	350
+Mala Vyska	4865	3163	Kirovohrad	350
+Malekhiv	4988	2407	Lviv	350
+Malen'koye	4508	3400	Crimea	349
+Mali Budyshcha	4999	3460	Poltava	350
+Mali Heivtsi	4850	2230	Zakarpattia	350
+Mali Kanivtsi	4963	3234	Cherkasy	350
+Mali Kopani	4644	3272	Kherson	350
+Mali Sorochyntsi	5003	3367	Poltava	350
+Maliutyntsi	5025	3220	Poltava	350
+Maliyivka	4749	3273	Mykolaiv	350
+Malodolynske	4636	3063	Odesa	350
+Maloianysol	4738	3733	Donetsk	350
+Malozhenivka	4760	3182	Mykolaiv	350
+Malokakhovka	4678	3345	Kherson	350
+Malokaterynivka	4766	3526	Zaporizhzhia	350
+Malomykhaylivka	4809	3641	Dnipropetrovsk	350
+Malomykhaylivka	4826	3444	Dnipropetrovsk	350
+Malomykolayivka	4831	3903	Luhansk	350
+Malorichenske	4476	3456	Crimea	349
+Malotaranivka	4866	3751	Donetsk	350
+Malovidnoye	4480	3381	Crimea	349
+Maloyaroslavets Pershyy	4609	2900	Odesa	350
+Maltsi	4912	3404	Poltava	350
+Malyatyntsi	4851	2565	Chernivtsi	350
+Malyy Bereznyy	4886	2244	Zakarpattia	350
+Malyi Fontan	4780	2952	Odesa	350
+Malyi Kobeliachok	4934	3422	Poltava	350
+Malyi Mayak	4461	3436	Crimea	349
+Malyi Rakovets	4826	2321	Zakarpattia	350
+Malyi Sambir	5110	3305	Sumy	350
+Malyy Kuchuriv	4846	2591	Chernivtsi	350
+Malyy Kuyalnyk	4773	2959	Odesa	350
+Malyn	5077	2924	Zhytomyr	350
+Malynivka	4832	2633	Chernivtsi	350
+Malynivka	4982	3673	Kharkivs’ka Oblast’	350
+Malynivka	4717	3723	Donetsk	350
+Malyntsi	4843	2623	Chernivtsi	350
+Mamalyha	4826	2658	Chernivtsi	350
+Mamayvtsi	4835	2583	Chernivtsi	350
+Mamornytsya	4822	2610	Chernivtsi	350
+Manchenky	4998	3586	Kharkivs’ka Oblast’	350
+Manevychi	5129	2553	Volyn	350
+Manhush	4706	3731	Donetsk	350
+Maniava	4865	2437	Ivano-Frankivsk	350
+Manzheliia	4932	3364	Poltava	350
+Mankivka	4896	3034	Cherkasy	350
+Marazliyivka	4610	3005	Odesa	350
+Marhanets	4763	3462	Dnipropetrovsk	350
+Mardarivka	4754	2974	Odesa	350
+Marfovka	4520	3609	Crimea	349
+Mariia	4843	3915	Luhansk	350
+Marianivka	5016	3229	Poltava	350
+Marianivka	4947	3528	Poltava	350
+Marianivka	4712	3529	Zaporizhzhia	350
+Mar'ino	4573	3427	Crimea	349
+Mariupol	4710	3754	Donetsk	350
+Mariyampil	4904	2486	Ivano-Frankivsk	350
+Markevycheve	4716	3053	Odesa	350
+Markivka	4952	3957	Luhansk	350
+Markivka	4956	3466	Poltava	350
+Markova	4868	2443	Ivano-Frankivsk	350
+Marshyntsi	4821	2630	Chernivtsi	350
+Marto-Ivanivka	4864	3310	Kirovohrad	350
+Martonosha	4876	3179	Kirovohrad	350
+Martynivka	5037	3433	Poltava	350
+Martynivka	4952	3529	Poltava	350
+Martynivske	4747	3128	Mykolaiv	350
+Martynovka	4587	3433	Crimea	349
+Maryanivka	4785	3134	Mykolaiv	350
+Maryanivka	4744	3015	Odesa	350
+Maryanivka	4639	3047	Odesa	350
+Mar'yanovka	4545	3429	Crimea	349
+Maryevka	4511	3624	Crimea	349
+Mar'yinka	4795	3751	Donetsk	350
+Maryivka	4717	3225	Mykolaiv	350
+Marynivka	4778	3089	Mykolaiv	350
+Marynivka	4676	3053	Odesa	350
+Marynove	4710	3077	Odesa	350
+Marynychi	4813	2505	Chernivtsi	350
+Masandra	4452	3418	Crimea	349
+Masany	5153	3123	Chernihiv	350
+Mashivka	4944	3487	Poltava	350
+Maslovo	4579	3436	Crimea	349
+Matiashivka	4987	3389	Poltava	350
+Matiiovo	4813	2291	Zakarpattia	350
+Matroska	4534	2878	Odesa	350
+Matskivtsi	4989	3296	Poltava	350
+Matviivka	4707	3514	Zaporizhzhia	350
+Mayaky	4641	3027	Odesa	350
+Maydanetske	4882	3070	Cherkasy	350
+Mayskoye	4560	3455	Crimea	349
+Mechyslavka	4837	3017	Kirovohrad	350
+Medenychi	4943	2375	Lviv	350
+Medzhybizh	4944	2741	Khmelnytskyi	350
+Medvedevka	4588	3456	Crimea	349
+Medvedevo	4539	3300	Crimea	349
+Medvedivtsi	4855	2260	Zakarpattia	350
+Mezenivka	5063	3531	Sumy	350
+Mezhdurech'e	4488	3485	Crimea	349
+Mezhova	4825	3673	Dnipropetrovsk	350
+Mezhvodnoye	4559	3285	Crimea	349
+Mezhyrich	5070	3449	Sumy	350
+Mezhyrich	5031	2648	Rivne	350
+Mezhyrich	4856	3577	Dnipropetrovsk	350
+Melekyne	4696	3739	Donetsk	350
+Melesivka	4967	3199	Cherkasy	350
+Melioratyvne	4862	3540	Dnipropetrovsk	350
+Melitopol	4685	3538	Zaporizhzhia	350
+Mel'nichnoye	4520	3442	Crimea	349
+Melnyky	4955	3224	Cherkasy	350
+Melnyky-Mostyshche	5169	2483	Volyn	350
+Melnytsya-Podilska	4861	2617	Ternopil	350
+Mena	5152	3221	Chernihiv	350
+Menchykury	4707	3480	Zaporizhzhia	350
+Merefa	4982	3606	Kharkivs’ka Oblast’	350
+Mereshor	4840	2367	Zakarpattia	350
+Mervychi	5000	2402	Lviv	350
+Metalist	4782	3829	Donetsk	350
+Metalist	4862	3928	Luhansk	350
+Metolkine	4893	3856	Luhansk	350
+Miakenkivka	4952	3400	Poltava	350
+Michurinskoye	4507	3471	Crimea	349
+Midianytsia	4831	2296	Zakarpattia	350
+Mizhhirya	4852	2350	Zakarpattia	350
+Mizhlisne	4817	2286	Zakarpattia	350
+Mizoch	5040	2614	Rivne	350
+Mikhalkove	4857	2730	Chernivtsi	350
+Mikhayilopil	4709	3043	Odesa	350
+Mikhaylivka	4732	3103	Mykolaiv	350
+Mikhaylovka	4553	3464	Crimea	349
+Mikrorayon Fabryky Banknotnoho Paperu	5076	2923	Zhytomyr	350
+Miliyeve	4833	2529	Chernivtsi	350
+Milove	4937	4015	Luhansk	350
+Miluvatka	4934	3817	Luhansk	350
+Minkivka	4870	3785	Donetsk	350
+Minskyi Masyv	5052	3046	Kyiv City	350
+Minyaylivka	4638	2952	Odesa	350
+Mirnovka	4569	3431	Crimea	349
+Mirnoye	4498	3406	Crimea	349
+Mirolyubovka	4547	3422	Crimea	349
+Mishkovo-Pohorilove	4699	3211	Mykolaiv	350
+Mitrofanovka	4545	3468	Crimea	349
+Mityayevo	4523	3370	Crimea	349
+Miusynsk	4808	3890	Luhansk	350
+Mliiv	4934	3152	Cherkasy	350
+Mlyniv	5051	2562	Rivne	350
+Mlynok	4887	3366	Kirovohrad	350
+Mlyny	5039	3331	Poltava	350
+Mochola	4816	2263	Zakarpattia	350
+Mohrytsia	5103	3511	Sumy	350
+Mohyliv	4887	3449	Dnipropetrovsk	350
+Mohylivka	4815	2627	Chernivtsi	350
+Mohyliv-Podilskyy	4844	2780	Vinnytsia	350
+Moisivka	5011	3215	Cherkasy	350
+Mozoliivka	4931	3297	Poltava	350
+Mokiivka	5024	3277	Poltava	350
+Mokroielanchyk	4770	3849	Donetsk	350
+Moldove	4622	2965	Odesa	350
+Moldovka	4823	3045	Kirovohrad	350
+Molnytsya	4820	2623	Chernivtsi	350
+Molochansk	4720	3560	Zaporizhzhia	350
+Molochne	4641	3388	Kherson	350
+Molochne	4520	3322	Crimea	349
+Molochne	4539	3435	Crimea	349
+Molodiia	4822	2602	Chernivtsi	350
+Molodizhne	4818	3266	Kirovohrad	350
+Molodizhne	4631	3062	Odesa	350
+Molodizhnyi	4915	3343	Poltava	350
+Molodyozhnoye	4500	3406	Crimea	349
+Moloha	4622	3023	Odesa	350
+Monakhy	4798	3789	Donetsk	350
+Monashi	4616	3006	Odesa	350
+Monastyrets	4829	2343	Zakarpattia	350
+Monastyryshche	4899	2981	Cherkasy	350
+Monastyryska	4909	2517	Ternopil	350
+Mordvynivka	4674	3537	Zaporizhzhia	350
+Moroziv	4897	2707	Khmelnytskyi	350
+Morske	4483	3480	Crimea	349
+Morshyn	4916	2387	Lviv	350
+Moshanets	4847	2669	Chernivtsi	350
+Moshchena	5126	2461	Volyn	350
+Moshchene	4835	3000	Kirovohrad	350
+Moshchun	5060	3032	Kyiv	350
+Moskalenky	4945	3251	Cherkasy	350
+Moshny	4953	3174	Cherkasy	350
+Moshoryne	4862	3272	Kirovohrad	350
+Mospyne	4789	3806	Donetsk	350
+Mostove	4742	3099	Mykolaiv	350
+Mostyshche	5166	2483	Volyn	350
+Mostyska	4979	2315	Lviv	350
+Mostytskyi Masyv	5050	3044	Kyiv City	350
+Motovylivka	5016	3007	Kyiv	350
+Motyzhyn	5039	2992	Kyiv	350
+Muzhiievo	4818	2270	Zakarpattia	350
+Muzhyliv	4931	2510	Ternopil	350
+Muzykivka	4675	3256	Kherson	350
+Mukachevo	4844	2272	Zakarpattia	350
+Muksha Kytaihorodska	4867	2662	Khmelnytskyi	350
+Murafa	4877	2821	Vinnytsia	350
+Murafa	5005	3533	Kharkivs’ka Oblast’	350
+Murakhivka	4725	3302	Mykolaiv	350
+Muravlivka	4556	2916	Odesa	350
+Muromskoye	4509	3485	Crimea	349
+Murovane	4952	2294	Lviv	350
+Murovani Kurylivtsi	4872	2753	Vinnytsia	350
+Muskatnoye	4547	3454	Crimea	349
+Mushketove	4797	3787	Donetsk	350
+Myhai	4701	3000	Odesa	350
+Myhiia	4804	3095	Mykolaiv	350
+Myhove	4816	2538	Chernivtsi	350
+Mykhailivka	4994	3217	Cherkasy	350
+Mykhailivka	4930	3486	Poltava	350
+Mykhailivka	4850	3890	Luhansk	350
+Mykhailivka	4628	3265	Kherson	350
+Mykhailivka	4784	3814	Donetsk	350
+Mykhailivka	4991	3376	Poltava	350
+Mykhailo-Kotsiubynske	5145	3108	Chernihiv	350
+Mykhailo-Oleksandrivka	4727	3071	Odesa	350
+Mykhailyky	4997	3415	Poltava	350
+Mykhalcha	4825	2585	Chernivtsi	350
+Mykhaylivka	4714	3163	Mykolaiv	350
+Mykhaylivka	4812	2597	Chernivtsi	350
+Mykhaylivka	4838	2661	Chernivtsi	350
+Mykhaylivka	4786	3301	Mykolaiv	350
+Mykhaylivka	4727	3522	Zaporizhzhia	350
+Mykhaylivka	4595	2970	Odesa	350
+Mykhaylivka	4511	3361	Crimea	349
+Mykhaylo-Laryne	4711	3220	Mykolaiv	350
+Mykilska Borshchahivka	5043	3037	Kyiv City	350
+Mykilske	4897	3305	Kirovohrad	350
+Mykilske	4954	3466	Poltava	350
+Mykhnivtsi	4993	3287	Poltava	350
+Mykolaivka	4886	3777	Donetsk	350
+Mykolaivka	4877	3362	Dnipropetrovsk	350
+Mykolaivka	4859	3952	Luhansk	350
+Mykolaivka	4775	3285	Mykolaiv	350
+Mykolaivka	4687	3605	Zaporizhzhia	350
+Mykolaivka	4631	3033	Odesa	350
+Mykolayiv	4953	2398	Lviv	350
+Mykolayiv	4698	3199	Mykolaiv	350
+Mykolayivka	4754	3076	Odesa	350
+Mykolayivka	4754	3025	Odesa	350
+Mykolayivka	4737	3126	Mykolaiv	350
+Mykolayivka	4637	2941	Odesa	350
+Mykolayivka	4591	3022	Odesa	350
+Mykolayivka-Novorosiyska	4613	2990	Odesa	350
+Mykolayivske	4693	3213	Mykolaiv	350
+Mykolo-Hulak	4794	3289	Mykolaiv	350
+Mykulyntsi	4939	2561	Ternopil	350
+Mykytivskyi	4831	3800	Donetsk	350
+Myloradove	4982	3475	Poltava	350
+Mylove	4707	3363	Kherson	350
+Myltsi	4956	3445	Poltava	350
+Mynai	4859	2228	Zakarpattia	350
+Myrcha	4883	2246	Zakarpattia	350
+Myrivka	4993	3062	Kyiv	350
+Myrne	4672	3526	Zaporizhzhia	350
+Myrne	4743	3773	Donetsk	350
+Myrne	4647	3037	Odesa	350
+Myrne	4625	3347	Kherson	350
+Myrne	5061	3392	Sumy	350
+Myrne	4886	3754	Donetsk	350
+Myrne	4681	3231	Mykolaiv	350
+Myrne	4558	2946	Odesa	350
+Myrne	4695	3544	Zaporizhzhia	350
+Myrnohrad	4831	3727	Donetsk	350
+Myrnopillia	4606	2939	Odesa	350
+Myrnyi	4531	3304	Crimea	349
+Myrnyi	4839	3500	Dnipropetrovsk	350
+Myronivka	4966	3098	Kyiv	350
+Myronivka	4890	3312	Kirovohrad	350
+Myrony	4795	2957	Odesa	350
+Myropillia	5102	3526	Sumy	350
+Myrhorod	4996	3361	Poltava	350
+Myrove	4973	3756	Kharkivs’ka Oblast’	350
+Myrove	4777	3473	Dnipropetrovsk	350
+Myrovychi	5009	3214	Cherkasy	350
+Mysholovka	5037	3053	Kyiv City	350
+Myshuryn Rih	4883	3395	Dnipropetrovsk	350
+Mytlashivka	4997	3231	Cherkasy	350
+Naberezhne	4658	3069	Odesa	350
+Nadbuzke	4700	3186	Mykolaiv	350
+Nadezhdivka	4580	2944	Odesa	350
+Nadiya	4623	2965	Odesa	350
+Nadlak	4873	3113	Kirovohrad	350
+Nadlymanske	4637	3033	Odesa	350
+Naddnipryanske	4674	3271	Kherson	350
+Nadrichne	4637	2911	Odesa	350
+Nadrichne	4953	2496	Ternopil	350
+Nadvirna	4864	2457	Ivano-Frankivsk	350
+Nahirne	4543	2845	Odesa	350
+Naholno-Tarasivka	4800	3948	Luhansk	350
+Nahoryany	4854	2680	Chernivtsi	350
+Nalyvayka	4840	3056	Kirovohrad	350
+Nankovo	4820	2343	Zakarpattia	350
+Narkevychi	4952	2664	Khmelnytskyi	350
+Narodychi	5120	2908	Zhytomyr	350
+Nastasiyivka	4755	3040	Odesa	350
+Nasypne	4505	3529	Crimea	349
+Natalivka	4784	3534	Zaporizhzhia	350
+Natalivka	5061	2759	Zhytomyr	350
+Natashino	4541	3327	Crimea	349
+Nauchnyi	4473	3401	Crimea	349
+Navariia	4975	2393	Lviv	350
+Naydenovka	4527	3445	Crimea	349
+Nebyliv	4882	2422	Ivano-Frankivsk	350
+Nechayane	4694	3155	Mykolaiv	350
+Nedilkove	4804	3007	Odesa	350
+Nedoboyvtsi	4843	2637	Chernivtsi	350
+Nedoharky	4917	3326	Poltava	350
+Nedra	5036	3151	Kyiv	350
+Nedryhailiv	5083	3388	Sumy	350
+Nehrovets	4845	2365	Zakarpattia	350
+Nehrovo	4837	2291	Zakarpattia	350
+Nehryntsi	4823	2655	Chernivtsi	350
+Nekhaiky	5000	3195	Cherkasy	350
+Nekrasovka	4544	3499	Crimea	349
+Nekrasovo	4542	3429	Crimea	349
+Nekhvoroshcha	4915	3472	Poltava	350
+Nelipyno	4856	2303	Zakarpattia	350
+Nelypivtsi	4842	2692	Chernivtsi	350
+Nemishaieve	5056	3009	Kyiv	350
+Nemyriv	5010	2344	Lviv	350
+Nemyriv	4897	2884	Vinnytsia	350
+Nemyrivske	4792	2975	Odesa	350
+Nepolokivtsi	4839	2564	Chernivtsi	350
+Neresnytsia	4812	2377	Zakarpattia	350
+Nerubayske	4654	3063	Odesa	350
+Nerushay	4566	2952	Odesa	350
+Nestoita	4777	2935	Odesa	350
+Nesvoya	4834	2658	Chernivtsi	350
+Netishyn	5033	2665	Khmelnytskyi	350
+Nevetlenfolu	4802	2300	Zakarpattia	350
+Nevir	5187	2499	Volyn	350
+Nevytske	4867	2239	Zakarpattia	350
+Nizhnegorskiy	4545	3474	Crimea	349
+Nizhniye Oreshniki	4504	3430	Crimea	349
+Nizhnyaya Kutuzovka	4471	3438	Crimea	349
+Nizhyn	5105	3189	Chernihiv	350
+Nikita	4451	3424	Crimea	349
+Nikolayevka	4496	3361	Crimea	349
+Nikol's'ke	4721	3732	Donetsk	350
+Nikopol	4757	3439	Dnipropetrovsk	350
+Nikopol	4889	3712	Kharkivs’ka Oblast’	350
+Nimetska Mokra	4837	2385	Zakarpattia	350
+Niu-York	4833	3784	Donetsk	350
+Niva	4558	3327	Crimea	349
+Nosivka	5094	3158	Chernihiv	350
+Nova Basan	5057	3151	Chernihiv	350
+Nova Berezivka	4989	3610	Kharkivs’ka Oblast’	350
+Nova Borova	5069	2863	Zhytomyr	350
+Novachykha	4993	3335	Poltava	350
+Nova Dacha	4856	3622	Dnipropetrovsk	350
+Nova Darnytsya	5042	3066	Kyiv City	350
+Nova Dmytrivka	4969	3201	Cherkasy	350
+Nova Dofinivka	4658	3091	Odesa	350
+Nova Dolyna	4640	3058	Odesa	350
+Nova Haleshchyna	4917	3376	Poltava	350
+Nova Ivanivka	4592	2908	Odesa	350
+Nova Zburivka	4645	3245	Kherson	350
+Nova Zhuchka	4834	2596	Chernivtsi	350
+Nova Znamianka	4915	3341	Poltava	350
+Nova Kakhovka	4676	3336	Kherson	350
+Nova Karakuba	4756	3707	Donetsk	350
+Nova Kochubeyivka	4976	3495	Poltava	350
+Novaky	5093	2878	Zhytomyr	350
+Novaky	5007	3292	Poltava	350
+Nova Mayachka	4660	3322	Kherson	350
+Nova Nekrasivka	4536	2870	Odesa	350
+Nova Odesa	4731	3177	Mykolaiv	350
+Nova Pokrovka	4564	2908	Odesa	350
+Nova Praha	4857	3290	Kirovohrad	350
+Nova Pryluka	4937	2870	Vinnytsia	350
+Nova Sloboda	5138	3413	Sumy	350
+Nova Tsarychanka	4626	2988	Odesa	350
+Nova Ushytsya	4884	2727	Khmelnytskyi	350
+Nova Vodolaha	4972	3586	Kharkivs’ka Oblast’	350
+Novaya Zhizn'	4566	3450	Crimea	349
+Nove	4643	3508	Zaporizhzhia	350
+Nove	4853	3212	Kirovohrad	350
+Nove Davydkovo	4844	2262	Zakarpattia	350
+Nove Zaporizhzhya	4783	3493	Zaporizhzhia	350
+Nove Misto	4962	2286	Lviv	350
+Nove Misto	4898	2983	Cherkasy	350
+Noven'koye	4474	3380	Crimea	349
+Nove Selo	4918	2680	Khmelnytskyi	350
+Nove Selo	4812	2289	Zakarpattia	350
+Nove Tarutyne	4647	2912	Odesa	350
+Novhorodka	4836	3265	Kirovohrad	350
+Novhorod-Siverskyi	5201	3326	Chernihiv	350
+Novi Basy	5086	3488	Sumy	350
+Novi Bilokorovychi	5112	2805	Zhytomyr	350
+Novi Borovychi	5193	3186	Chernihiv	350
+Novi Broskivtsi	4822	2570	Chernivtsi	350
+Novi Chervyshcha	5159	2540	Volyn	350
+Novi Chobruchi	4687	3007	Odesa	350
+Novi Drachyntsi	4830	2571	Chernivtsi	350
+Novi Kaplany	4618	2943	Odesa	350
+Novi Kodaky	4849	3496	Dnipropetrovsk	350
+Novi Martynovychi	5038	3244	Poltava	350
+Novi Petrivtsi	5063	3044	Kyiv	350
+Novi Sanzhary	4933	3431	Poltava	350
+Novi Shompoly	4685	3073	Odesa	350
+Novi Strilyscha	4952	2440	Lviv	350
+Novi Strilyshcha	4952	2440	Lviv	350
+Novi Troyany	4594	2886	Odesa	350
+Novi Yarylovychi	5203	3101	Chernihiv	350
+Novoaidar	4896	3901	Luhansk	350
+Novoazovs'k	4711	3809	Donetsk	350
+Novoalekseyevka	4529	3411	Crimea	349
+Novoamvrosiivske	4783	3850	Donetsk	350
+Novoandreyevka	4520	3409	Crimea	349
+Novoarkhanhelsk	4866	3081	Kirovohrad	350
+Novoavramivka	4979	3342	Poltava	350
+Novobakhmutivka	4823	3762	Donetsk	350
+Novobarovo	4810	2350	Zakarpattia	350
+Novobohdanivka	4665	3502	Zaporizhzhia	350
+Novobohdanivka	4687	3196	Mykolaiv	350
+Novoborysivka	4710	2999	Odesa	350
+Novobudova	4960	3461	Poltava	350
+Novodanylivka	4665	3502	Zaporizhzhia	350
+Novodanylivka	4798	3279	Mykolaiv	350
+Novodmytrivka	4736	3335	Kherson	350
+Novodmytrivka	4621	3452	Kherson	350
+Novodmytrivka Druha	4660	3432	Kherson	350
+Novodniprovka	4741	3477	Zaporizhzhia	350
+Novodnistrovsk	4858	2744	Chernivtsi	350
+Novodonetske	4864	3698	Donetsk	350
+Novodruzhesk	4896	3835	Luhansk	350
+Novoestoniya	4550	3424	Crimea	349
+Novofastiv	4958	2945	Vinnytsia	350
+Novofedorivka	4617	3232	Kherson	350
+Novofedorivka	4677	3131	Mykolaiv	350
+Novofedorovka	4509	3357	Crimea	349
+Novogrigoryevka	4545	3460	Crimea	349
+Novohannivka	4844	3953	Luhansk	350
+Novoheorhiivka	4777	2999	Odesa	350
+Novohorivka	4737	3555	Zaporizhzhia	350
+Novohradkivka	4636	3048	Odesa	350
+Novohrodivka	4820	3734	Donetsk	350
+Novohryhorivka	4750	3143	Mykolaiv	350
+Novohuivynske	5021	2869	Zhytomyr	350
+Novoinhulka	4724	3202	Mykolaiv	350
+Novoivanivka	4973	3346	Poltava	350
+Novoivanivka	4768	3839	Donetsk	350
+Novoivanivka	4737	3259	Mykolaiv	350
+Novoivanivka	4706	3507	Zaporizhzhia	350
+Novoivanivka	4910	3342	Poltava	350
+Novoivankivtsi	4822	2649	Chernivtsi	350
+Novoivanovka	4584	3404	Crimea	349
+Novoivanovka	4545	3310	Crimea	349
+Novoivanovka	4546	3480	Crimea	349
+Novozavodskyi	5149	3126	Chernihiv	350
+Novoozerne	4538	3312	Crimea	349
+Novozhilovka	4516	3423	Crimea	349
+Novozhukiv	5066	2595	Rivne	350
+Novozlatopil	4751	3683	Zaporizhzhia	350
+Novozlatopil	4766	3657	Zaporizhzhia	350
+Novozuyevka	4524	3415	Crimea	349
+Novokairy	4701	3360	Kherson	350
+Novokalcheve	4720	3103	Odesa	350
+Novokaterynivka	4729	3146	Mykolaiv	350
+Novoklyonovo	4501	3450	Crimea	349
+Novokondakove	4700	3284	Mykolaiv	350
+Novokonstyantynivka	4781	3177	Mykolaiv	350
+Novokostiantynivka	4660	3569	Zaporizhzhia	350
+Novokrasne	4802	3136	Mykolaiv	350
+Novokrasne	4679	2997	Odesa	350
+Novokrasnivka	4731	3716	Donetsk	350
+Novokrymskoye	4578	3416	Crimea	349
+Novokhrystoforivka	4756	3278	Mykolaiv	350
+Novokyivka	4636	3324	Kherson	350
+Novokyyivka	4686	3250	Mykolaiv	350
+Novolazarivka	4778	3298	Mykolaiv	350
+Novooleksandrivka	4826	3964	Luhansk	350
+Novooleksandrivka	4785	3168	Mykolaiv	350
+Novooleksandrivka	4753	3005	Odesa	350
+Novooleksandrivka	4717	3245	Mykolaiv	350
+Novooleksandrivka	4711	3491	Zaporizhzhia	350
+Novooleksandrivka	4627	3341	Kherson	350
+Novooleksiyivka	4623	3465	Kherson	350
+Novoluhanske	4843	3818	Donetsk	350
+Novomaryivka	4801	3150	Mykolaiv	350
+Novomykhaylivske	4780	3074	Mykolaiv	350
+Novomykolaivka	4712	3526	Zaporizhzhia	350
+Novomykolaivka	4697	3236	Mykolaiv	350
+Novomykolaivka	4689	3521	Zaporizhzhia	350
+Novomykolaivka	4623	3273	Kherson	350
+Novomykolaivka	4561	2950	Odesa	350
+Novomykolayivka	4856	3438	Dnipropetrovsk	350
+Novomykolayivka	4797	3590	Zaporizhzhia	350
+Novomykolayivka	4766	3221	Mykolaiv	350
+Novomykolayivka	4696	3082	Odesa	350
+Novomyrhorod	4882	3165	Kirovohrad	350
+Novonikolayevka	4531	3606	Crimea	349
+Novopavlivka	4814	3679	Dnipropetrovsk	350
+Novopavlivka	4766	3055	Mykolaiv	350
+Novopavlivka	4743	3260	Mykolaiv	350
+Novopavlivka	4632	3340	Kherson	350
+Novopavlovka	4587	3389	Crimea	349
+Novopavlovka	4482	3396	Crimea	349
+Novopetrivka	4703	2989	Odesa	350
+Novopetrivka	4706	3267	Mykolaiv	350
+Novopetrivka	4747	3072	Odesa	350
+Novopetrivske	4721	3181	Mykolaiv	350
+Novopidhorodnye	4825	3690	Dnipropetrovsk	350
+Novopokrovka	4984	3655	Kharkivs’ka Oblast’	350
+Novopokrovka	4806	3461	Dnipropetrovsk	350
+Novopokrovka	4627	3407	Kherson	350
+Novopokrovka	4542	3445	Crimea	349
+Novopokrovka	4516	3525	Crimea	349
+Novopoltavka	4755	3250	Mykolaiv	350
+Novopylypivka	4695	3549	Zaporizhzhia	350
+Novoorikhivka	4995	3328	Poltava	350
+Novoorzhytske	5003	3273	Poltava	350
+Novosamarka	4751	2953	Odesa	350
+Novosavytske	4698	2976	Odesa	350
+Novoselivka	4963	3469	Poltava	350
+Novoselivka	4907	3770	Donetsk	350
+Novoselivka	4845	3446	Dnipropetrovsk	350
+Novoselivka	4765	2961	Odesa	350
+Novoselivka	4716	3083	Odesa	350
+Novoselivka	4600	2961	Odesa	350
+Novoselivka	4595	2924	Odesa	350
+Novoselivka	4568	2927	Odesa	350
+Novoselivka	4781	3019	Odesa	350
+Novoselivka	4882	3747	Donetsk	350
+Novoselivka	5004	3425	Poltava	350
+Novoselivka	4902	3332	Poltava	350
+Novoselivka	4869	3296	Kirovohrad	350
+Novoselovskoye	4544	3360	Crimea	349
+Novosel'skoye	4550	3272	Crimea	349
+Novoselytsia	5007	2752	Khmelnytskyi	350
+Novoselytsia	4870	2348	Zakarpattia	350
+Novoselytsia	4817	2376	Zakarpattia	350
+Novoselytsia	4813	2323	Zakarpattia	350
+Novoselytsya	4843	2699	Chernivtsi	350
+Novoselytsya	4822	2627	Chernivtsi	350
+Novoselytsya	4831	3029	Kirovohrad	350
+Novosevastopol	4741	3275	Mykolaiv	350
+Novosilka	4746	3119	Mykolaiv	350
+Novosilky	5031	3008	Kyiv	350
+Novosilky	5036	3046	Kyiv	350
+Novosilske	4533	2857	Odesa	350
+Novosimeikyne	4834	3962	Luhansk	350
+Novosofiivka	4616	3251	Kherson	350
+Novosofiivka	4689	3282	Mykolaiv	350
+Novospaske	4839	3778	Donetsk	350
+Novospaske	4693	3599	Zaporizhzhia	350
+Novostepnoye	4566	3439	Crimea	349
+Novosvitivka	4720	3023	Odesa	350
+Novosvitlivka	4849	3951	Luhansk	350
+Novosvitlivka	4720	3118	Mykolaiv	350
+Novosyolovka	4499	3384	Crimea	349
+Novotavriyske	4782	3546	Zaporizhzhia	350
+Novotoshkivske	4872	3863	Luhansk	350
+Novotroyitske	4635	3433	Kherson	350
+Novotymofiivka	4685	3279	Mykolaiv	350
+Novoukrainka	4959	3247	Cherkasy	350
+Novoukrainka	4682	3029	Odesa	350
+Novoukrainka	4745	3285	Mykolaiv	350
+Novoukrayinka	4832	3152	Kirovohrad	350
+Novouspenivka	4705	3503	Zaporizhzhia	350
+Novovasilyevka	4485	3392	Crimea	349
+Novovasylivka	4769	3065	Mykolaiv	350
+Novovasylivka	4683	3576	Zaporizhzhia	350
+Novovasylivka	4700	3281	Mykolaiv	350
+Novovodyane	4927	3802	Luhansk	350
+Novovodyane	4743	3469	Zaporizhzhia	350
+Novovolodymyrivka	4744	3273	Mykolaiv	350
+Novovolodymyrivka	4625	3240	Kherson	350
+Novovolynsk	5073	2416	Volyn	350
+Novovorontsovka	4750	3392	Kherson	350
+Novoyavorivs'k	4993	2357	Lviv	350
+Novoyehorivka	4820	3158	Kirovohrad	350
+Novoyehorivka	4984	3797	Kharkivs’ka Oblast’	350
+Novoyehorivka	4732	3249	Mykolaiv	350
+Novoyelizavetivka	4715	3040	Odesa	350
+Novoyelyzavetivka	4814	3704	Donetsk	350
+Novoyurivka	4763	3268	Mykolaiv	350
+Novyi Bilous	5154	3119	Chernihiv	350
+Novyi Buh	4769	3251	Mykolaiv	350
+Novyi Bykiv	5060	3167	Chernihiv	350
+Novyi Donbas	4845	3718	Donetsk	350
+Novyi Kalyniv	4956	2331	Lviv	350
+Novyi Komar	4788	3684	Donetsk	350
+Novyi Korets	5061	2714	Rivne	350
+Novyi Korotych	4996	3601	Kharkivs’ka Oblast’	350
+Novyi Lviv	4982	2403	Lviv	350
+Novyi Rozdil	4947	2413	Lviv	350
+Novyi Starodub	4851	3317	Kirovohrad	350
+Novyi Svit	4781	3802	Donetsk	350
+Novyi Svit	4483	3491	Crimea	349
+Novyi Yarychiv	4990	2430	Lviv	350
+Novy Mir	4528	3487	Crimea	349
+Novytsia	4896	2433	Ivano-Frankivsk	350
+Nuino	5155	2491	Volyn	350
+Nyzhankovychi	4968	2281	Lviv	350
+Nyzhnia Duvanka	4958	3817	Luhansk	350
+Nyzhnia Lanna	4938	3521	Poltava	350
+Nyzhnia Apsha	4800	2383	Zakarpattia	350
+Nyzhnii Bulatets	5002	3294	Poltava	350
+Nyzhni Byriuky	4787	3807	Donetsk	350
+Nyzhnii Bystryi	4836	2353	Zakarpattia	350
+Nyzhnii Dubovets	4816	2390	Zakarpattia	350
+Nyzhnie Bolotne	4827	2309	Zakarpattia	350
+Nyzhnie Solotvyno	4855	2244	Zakarpattia	350
+Nyzhnii Koropets	4836	2267	Zakarpattia	350
+Nyzhni Mlyny	4955	3458	Poltava	350
+Nyzhni Petrivtsi	4803	2573	Chernivtsi	350
+Nyzhni Remety	4826	2283	Zakarpattia	350
+Nyzhni Sirohozy	4685	3437	Kherson	350
+Nyzhni Stanivtsi	4832	2557	Chernivtsi	350
+Nyzhnii Studenyi	4870	2336	Zakarpattia	350
+Nyzhni Synivtsi	4801	2613	Chernivtsi	350
+Nyzhnii Turiv	4909	2294	Lviv	350
+Nyzhnii Verbizh	4851	2500	Ivano-Frankivsk	350
+Nyzhni Vorota	4877	2310	Zakarpattia	350
+Nyzhnodniprovsk	4848	3512	Dnipropetrovsk	350
+Nyzhnokrynske	4778	3863	Donetsk	350
+Nyzhnya Krynka	4811	3816	Donetsk	350
+Nyzhnya Syrovatka	5077	3483	Sumy	350
+Nyzhnya Telychka	5039	3057	Kyiv City	350
+Nyzhnye	4878	3862	Luhansk	350
+Nyzhnye Selyshche	4820	2345	Zakarpattia	350
+Nyzy	4905	3358	Poltava	350
+Nyzy	5078	3478	Sumy	350
+Nykyforivka	4877	3790	Donetsk	350
+Nyrkiv	4881	2560	Ternopil	350
+Nyva Trudova	4773	3362	Dnipropetrovsk	350
+Nyvky	5046	3041	Kyiv City	350
+Obava	4852	2281	Zakarpattia	350
+Obertyn	4870	2517	Ivano-Frankivsk	350
+Obzhyle	4799	2937	Odesa	350
+Obodivka	4841	2925	Vinnytsia	350
+Obolon	4960	3287	Poltava	350
+Obolon	5051	3051	Kyiv City	350
+Obroshyne	4978	2387	Lviv	350
+Obukhiv	5011	3062	Kyiv	350
+Obukhivka	4855	3485	Dnipropetrovsk	350
+Ochakiv	4661	3155	Mykolaiv	350
+Ocheretnya	4807	3027	Mykolaiv	350
+Ocheretuvate	4957	3315	Poltava	350
+Odesa	4649	3074	Odesa	350
+Odradivka	4638	3445	Kherson	350
+Ogni	4577	3339	Crimea	349
+Ozera	4899	3395	Poltava	350
+Ozera	4888	3318	Kirovohrad	350
+Ozerna	4963	2533	Ternopil	350
+Ozerne	5018	2873	Zhytomyr	350
+Ozerne	4541	2867	Odesa	350
+Ozerne	4751	3194	Mykolaiv	350
+Ozeryanivka	4827	3797	Donetsk	350
+Ozheve	4856	2746	Chernivtsi	350
+Ozhydiv	4996	2481	Lviv	350
+Okip	5016	3320	Poltava	350
+Okli Hed	4801	2305	Zakarpattia	350
+Okny	4754	2946	Odesa	350
+Okonsk	5125	2555	Volyn	350
+Okhotnikovo	4524	3359	Crimea	349
+Okhotskoye	4549	3486	Crimea	349
+Okhrimivka	4651	3529	Zaporizhzhia	350
+Okruhla	4809	2366	Zakarpattia	350
+Oksamytne	4564	2863	Odesa	350
+Oktyabr'	4563	3455	Crimea	349
+Oktyabr'skoye	4566	3395	Crimea	349
+Oktyabr'skoye	4540	3491	Crimea	349
+Oktyabr'skoye	4536	3637	Crimea	349
+Okhtyrka	5031	3490	Sumy	350
+Okunevka	4537	3276	Crimea	349
+Olefirivka	4843	3610	Dnipropetrovsk	350
+Oleksandrivka	4629	3309	Kherson	350
+Oleksandrivka	4897	3224	Kirovohrad	350
+Oleksandrivka	4630	3202	Kherson	350
+Oleksandrivka	5025	3239	Poltava	350
+Oleksandrivka	4993	3290	Poltava	350
+Oleksandrivka	4871	3691	Donetsk	350
+Oleksandrivka	4872	3330	Kirovohrad	350
+Oleksandrivka	4813	2351	Zakarpattia	350
+Oleksandrivka	4792	3758	Donetsk	350
+Oleksandrivka	4769	3128	Mykolaiv	350
+Oleksandrivka	4684	3276	Mykolaiv	350
+Oleksandrivka	4661	3086	Odesa	350
+Oleksandrivka	4654	3549	Zaporizhzhia	350
+Oleksandrivka	4644	2945	Odesa	350
+Oleksandrivka	4633	3064	Odesa	350
+Oleksandrivka	4612	3348	Kherson	350
+Oleksandrivka	4589	2895	Odesa	350
+Oleksandrivsk	4859	3919	Luhansk	350
+Oleksandrivska Slobidka	5042	3048	Kyiv City	350
+Oleksandrivske	4721	3811	Donetsk	350
+Oleksandrivskyi	4797	3780	Donetsk	350
+Oleksandriya	4867	3312	Kirovohrad	350
+Oleksandriya	5073	2635	Rivne	350
+Oleksandriyske	4860	3299	Kirovohrad	350
+Oleksiivka	4799	2893	Odesa	350
+Oleksiivka	4629	3224	Kherson	350
+Oleksiivka	4612	3006	Odesa	350
+Oleksiivka	4607	3345	Kherson	350
+Oleksiivka	5165	2497	Volyn	350
+Oleksiyevo-Druzhkivka	4858	3761	Donetsk	350
+Oleksiyivka	4761	3057	Odesa	350
+Oleksiyivka	5005	3619	Kharkivs’ka Oblast’	350
+Oleksiyvka	4841	2726	Chernivtsi	350
+Olenevka	4538	3253	Crimea	349
+Olenivka	4795	2951	Odesa	350
+Olenivka	4924	3399	Poltava	350
+Olenivka	4783	3766	Donetsk	350
+Olenyne	5154	2531	Volyn	350
+Olesk	5111	2419	Volyn	350
+Olesko	4996	2489	Lviv	350
+Oleshky	4663	3272	Kherson	350
+Oleshnyk	4817	2296	Zakarpattia	350
+Oleshyn	4947	2694	Khmelnytskyi	350
+Olevsk	5122	2765	Zhytomyr	350
+Olhivka	4679	3320	Kherson	350
+Olhopil	4773	3214	Mykolaiv	350
+Olhynka	4770	3751	Donetsk	350
+Olshanske	4717	3176	Mykolaiv	350
+Olyka	5072	2581	Volyn	350
+Olyshivka	5122	3134	Chernihiv	350
+Omelnyk	4921	3355	Poltava	350
+Omelnyk	4886	3334	Kirovohrad	350
+Onok	4822	2300	Zakarpattia	350
+Onokivtsi	4866	2234	Zakarpattia	350
+Onufriyivka	4890	3345	Kirovohrad	350
+Onut	4857	2605	Chernivtsi	350
+Onylove	4745	2989	Odesa	350
+Onyskove	4692	3083	Odesa	350
+Onyskove	4816	3042	Mykolaiv	350
+Onyshky	4982	3273	Poltava	350
+Opishnya	4996	3461	Poltava	350
+Oprysheny	4805	2603	Chernivtsi	350
+Opryshky	4937	3316	Poltava	350
+Opytne	4856	3802	Donetsk	350
+Opytne	4810	3772	Donetsk	350
+Orativ	4919	2953	Vinnytsia	350
+Ordanivka	4990	3434	Poltava	350
+Oreanda	4446	3414	Crimea	349
+Orestivka	4851	2638	Chernivtsi	350
+Orestopil	4796	3646	Dnipropetrovsk	350
+Orikhiv	4758	3578	Zaporizhzhia	350
+Orikhivka	4997	3327	Poltava	350
+Orikhivka	4829	3920	Luhansk	350
+Orikhivka	4581	2890	Odesa	350
+Orikhove	4513	3363	Crimea	349
+Orikhovytsia	4865	2240	Zakarpattia	350
+Orilske	4859	3481	Dnipropetrovsk	350
+Orzhiv	5075	2612	Rivne	350
+Orzhytsya	4979	3270	Poltava	350
+Orlianka	4524	3357	Crimea	349
+Orlianske	4733	3510	Zaporizhzhia	350
+Orlivka	4532	2844	Odesa	350
+Orlivka	4473	3358	Sevastopol City	349
+Orlove	4707	3558	Zaporizhzhia	350
+Orlovka	4567	3337	Crimea	349
+Orlovskoye	4581	3397	Crimea	349
+Orlyk	4886	3423	Poltava	350
+Orlyne	4445	3378	Sevastopol City	349
+Orosiievo	4816	2282	Zakarpattia	350
+Orshivtsi	4842	2563	Chernivtsi	350
+Oselivka	4844	2662	Chernivtsi	350
+Osii	4836	2311	Zakarpattia	350
+Osivtsi	5168	2490	Volyn	350
+Oskil	4918	3742	Kharkivs’ka Oblast’	350
+Osokorky	5038	3060	Kyiv City	350
+Ostanino	4533	3591	Crimea	349
+Ostapie	4955	3376	Poltava	350
+Ostapivka	5024	3367	Poltava	350
+Oster	5095	3088	Chernihiv	350
+Ostrivne	4576	2915	Odesa	350
+Ostroh	5033	2652	Rivne	350
+Ostrovskoye	4574	3407	Crimea	349
+Ostrytsya	4826	2605	Chernivtsi	350
+Ostrytsya	4828	2605	Chernivtsi	350
+Osychky	4813	3003	Odesa	350
+Oshykhliby	4842	2570	Chernivtsi	350
+Osynivka	4734	3022	Odesa	350
+Osypenko	4692	3682	Zaporizhzhia	350
+Otamanivka	4835	3965	Luhansk	350
+Otradnoye	4486	3373	Crimea	349
+Otradnoye	4450	3421	Crimea	349
+Otyniia	4874	2486	Ivano-Frankivsk	350
+Ovidiopol	4625	3044	Odesa	350
+Ovoshchnoye	4576	3434	Crimea	349
+Ovruch	5133	2880	Zhytomyr	350
+Ovsiuky	5002	3249	Poltava	350
+Pakharevka	4583	3416	Crimea	349
+Palad-Komarivtsi	4853	2218	Zakarpattia	350
+Palchykivka	4962	3426	Poltava	350
+Palmira	4977	3217	Cherkasy	350
+Pamiatne	4637	3222	Kherson	350
+Pancheve	4874	3185	Kirovohrad	350
+Panivanivka	4959	3323	Poltava	350
+Panka	4817	2565	Chernivtsi	350
+Pantaziivka	4865	3282	Kirovohrad	350
+Pantayivka	4868	3290	Kirovohrad	350
+Panteleymonivka	4820	3797	Donetsk	350
+Parafiivka	5088	3265	Chernihiv	350
+Parkhomivka	5012	3501	Kharkivs’ka Oblast’	350
+Parkulyna	4799	2511	Chernivtsi	350
+Partenit	4458	3434	Crimea	349
+Partizanskoye	4483	3408	Crimea	349
+Partizany	4514	3516	Crimea	349
+Partyzanske	4707	3253	Mykolaiv	350
+Parutyne	4671	3190	Mykolaiv	350
+Pasat	4797	2980	Odesa	350
+Pasichna	4857	2442	Ivano-Frankivsk	350
+Pasika	4853	2291	Zakarpattia	350
+Pashkivka	5031	2988	Kyiv	350
+Pashkivtsi	4839	2648	Chernivtsi	350
+Pasytsely	4783	2968	Odesa	350
+Patskanovo	4859	2261	Zakarpattia	350
+Patskanyovo	4859	2261	Zakarpattia	350
+Pavlivka	4724	2957	Odesa	350
+Pavlivka	4961	3870	Luhansk	350
+Pavlivka	4944	2846	Vinnytsia	350
+Pavlivka	4899	3327	Kirovohrad	350
+Pavlivka	4706	3285	Mykolaiv	350
+Pavlivka	4596	2949	Odesa	350
+Pavlivka	4676	2999	Odesa	350
+Pavlivka	5063	2446	Volyn	350
+Pavlohrad	4853	3587	Dnipropetrovsk	350
+Pavlo-Maryanivka	4710	3289	Mykolaiv	350
+Pavlopil	4726	3778	Donetsk	350
+Pavlovka	4518	3472	Crimea	349
+Pavlovo	4865	2291	Zakarpattia	350
+Pavlynka	4681	3068	Odesa	350
+Pavlysh	4892	3336	Kirovohrad	350
+Pavoloch	4987	2946	Zhytomyr	350
+Pavshyno	4841	2269	Zakarpattia	350
+Pchel'niki	4530	3478	Crimea	349
+Pechenihy	4987	3694	Kharkivs’ka Oblast’	350
+Pechenizhyn	4852	2488	Ivano-Frankivsk	350
+Pechersk	5044	3052	Kyiv City	350
+Pelageivka	4815	3280	Kirovohrad	350
+Pelahiivka	4811	3861	Donetsk	350
+Perebykivtsi	4859	2614	Chernivtsi	350
+Perechyn	4873	2248	Zakarpattia	350
+Peredove	4451	3383	Sevastopol City	349
+Perehinske	4881	2419	Ivano-Frankivsk	350
+Perehonivka	4853	3052	Kirovohrad	350
+Pereiaslav	5007	3145	Kyiv	350
+Pereima	4807	2950	Odesa	350
+Perekip	4988	3550	Kharkivs’ka Oblast’	350
+Perekop	4616	3369	Crimea	349
+Perekhrestia	4814	2284	Zakarpattia	350
+Perekhrestove	4744	2980	Odesa	350
+Pereloty	4791	2976	Odesa	350
+Peremoha	4619	2934	Odesa	350
+Peremozhne	4668	3479	Zaporizhzhia	350
+Peremozhne	4840	3939	Luhansk	350
+Peremyl	5039	2516	Volyn	350
+Peremyliv	4926	2593	Ternopil	350
+Peremyshel	5035	2692	Khmelnytskyi	350
+Peremyshliany	4967	2456	Lviv	350
+Perervyntsi	5000	3230	Cherkasy	350
+Peresadivka	4711	3219	Mykolaiv	350
+Pereshchepyne	4903	3537	Dnipropetrovsk	350
+Peresichna	5002	3598	Kharkivs’ka Oblast’	350
+Peresyp	4653	3073	Odesa	350
+Perevalne	4485	3431	Crimea	349
+Perevalovka	4498	3498	Crimea	349
+Perevalsk	4844	3884	Luhansk	350
+Perkivtsi	4845	2665	Chernivtsi	350
+Perovo	4493	3406	Crimea	349
+Pershe viddilennya Zolotoyi Balky	4453	3359	Sevastopol City	349
+Pershozvanivka	4834	3943	Luhansk	350
+Pershotravneve	4695	3261	Mykolaiv	350
+Pershotravneve	4548	2905	Odesa	350
+Pershotravneve	4674	3092	Odesa	350
+Pershyi Zanasyp	4907	3343	Poltava	350
+Pervomaysk	4804	3085	Mykolaiv	350
+Pervomayske	4572	3386	Crimea	349
+Pervomayske	4454	3362	Sevastopol City	349
+Pervomayske	4704	3244	Mykolaiv	350
+Pervomayskoye	4511	3406	Crimea	349
+Pervomayskoye	4506	3516	Crimea	349
+Peschanoye	4484	3361	Crimea	349
+Petranka	4891	2431	Ivano-Frankivsk	350
+Petrashivka	4810	2610	Chernivtsi	350
+Petrichanka	4805	2588	Chernivtsi	350
+Petrivka	4948	3356	Poltava	350
+Petrivka	4799	2926	Odesa	350
+Petrivka	4700	3114	Odesa	350
+Petrivka	4691	3072	Odesa	350
+Petrivka	4650	2917	Odesa	350
+Petrivka	4631	2995	Odesa	350
+Petrivka	4700	3176	Mykolaiv	350
+Petrivka	4974	3498	Poltava	350
+Petrivka-Romenska	5037	3375	Poltava	350
+Petrivsk	4645	2897	Odesa	350
+Petrivske	4917	3690	Kharkivs’ka Oblast’	350
+Petrivtsi	4988	3352	Poltava	350
+Petrodolynske	4643	3040	Odesa	350
+Petropavlivka	4846	3643	Dnipropetrovsk	350
+Petropavlivka	4773	3150	Mykolaiv	350
+Petropavlivka	4634	2956	Odesa	350
+Petropavlivka	4768	3091	Mykolaiv	350
+Petropavlivska Borshchahivka	5044	3034	Kyiv	350
+Petroostriv	4875	3130	Kirovohrad	350
+Petrove	4659	3037	Odesa	350
+Petrove	4834	3327	Kirovohrad	350
+Petrovirivka	4723	3033	Odesa	350
+Petrovka	4550	3429	Crimea	349
+Petrovo-Solonykha	4707	3186	Mykolaiv	350
+Petrovske	4830	3888	Luhansk	350
+Petrushiv	4808	2378	Zakarpattia	350
+Petrykiv	4953	2558	Ternopil	350
+Petrykivka	4873	3462	Dnipropetrovsk	350
+Pidhaytsi	5071	2540	Volyn	350
+Pidhaytsi	4998	2587	Ternopil	350
+Pidhaytsi	4927	2513	Ternopil	350
+Pidhaytsi	5049	2570	Rivne	350
+Pidhaytsi	4859	3225	Kirovohrad	350
+Pidborochchia	5176	2494	Volyn	350
+Pidbuzh	4933	2325	Lviv	350
+Pidhirne	4840	2303	Zakarpattia	350
+Pidhirne	4744	3535	Zaporizhzhia	350
+Pidhirne	4626	3002	Odesa	350
+Pidhirne	4625	2904	Odesa	350
+Pidhirtsi	4995	2498	Lviv	350
+Pidkamin	4995	2532	Lviv	350
+Pidkormillia	5180	2552	Volyn	350
+Pidlisne	4878	3225	Kirovohrad	350
+Pidlisne	4747	3174	Mykolaiv	350
+Pidlyman	4934	3760	Kharkivs’ka Oblast’	350
+Pidlypne	5120	3321	Sumy	350
+Pidhora	4913	3416	Poltava	350
+Pidhorodna	4811	3089	Mykolaiv	350
+Pidhorodne	4857	3510	Dnipropetrovsk	350
+Pidplesha	4813	2380	Zakarpattia	350
+Pidpolozzia	4874	2302	Zakarpattia	350
+Pidrichchia	5158	2480	Volyn	350
+Pidtsyria	5159	2496	Volyn	350
+Piddubne	4801	3669	Donetsk	350
+Pidvalne	4813	2615	Chernivtsi	350
+Pidvolochysk	4953	2614	Ternopil	350
+Pidvynohradiv	4814	2297	Zakarpattia	350
+Pikuzy	4718	3782	Donetsk	350
+Pikuzy	4717	3781	Donetsk	350
+Pionerskoye	4488	3420	Crimea	349
+Pirky	5027	3444	Poltava	350
+Pishcha	5161	2382	Volyn	350
+Pischchana	4813	2973	Odesa	350
+Pishchane	5151	2517	Volyn	350
+Pishchane	4974	3415	Poltava	350
+Pishchane	4975	3184	Cherkasy	350
+Pishchane	4912	3340	Poltava	350
+Pishchane	5095	3407	Sumy	350
+Pishchanka	4821	2888	Vinnytsia	350
+Pischchanyy Brid	4721	3141	Mykolaiv	350
+Piskivka	5069	2962	Kyiv	350
+Piskoshyne	4714	3479	Zaporizhzhia	350
+Pisky	5037	3345	Poltava	350
+Pisky	5002	3309	Poltava	350
+Pisky	4735	3225	Mykolaiv	350
+Pisky	4714	3185	Mykolaiv	350
+Pisky-Radkivski	4927	3761	Kharkivs’ka Oblast’	350
+Pisochyn	4995	3610	Kharkivs’ka Oblast’	350
+Pistrialovo	4837	2280	Zakarpattia	350
+Pivdenne	4662	3110	Odesa	350
+Pivdenne	4988	3607	Kharkivs’ka Oblast’	350
+Pivdenne	4836	3793	Donetsk	350
+Pivdennoukrainsk	4783	3118	Mykolaiv	350
+Pivnichna Saltivka	5005	3636	Kharkivs’ka Oblast’	350
+Pivnichne	4840	3791	Donetsk	350
+Pivnichni Osokorky	5039	3061	Kyiv City	350
+Pivnichno-Brovarskyi Masyv	5046	3062	Kyiv City	350
+Piyi	4988	3113	Kyiv	350
+Plaiuts	4810	2395	Zakarpattia	350
+Plakhtiyivka	4610	2972	Odesa	350
+Plavia	4850	2311	Zakarpattia	350
+Plavni	4540	2858	Odesa	350
+Plekhiv	4977	3276	Poltava	350
+Pleshkani	4985	3187	Cherkasy	350
+Plishyvets	5044	3420	Poltava	350
+Plodovoye	4487	3386	Crimea	349
+Plodovoye	4545	3472	Crimea	349
+Ploska	4791	2513	Chernivtsi	350
+Ploske	4949	3423	Poltava	350
+Ploske	4866	2290	Zakarpattia	350
+Ploske	4799	2987	Odesa	350
+Plotinnoye	4459	3397	Crimea	349
+Plotsk	4588	2939	Odesa	350
+Plotycha	4962	2556	Ternopil	350
+Plyushchivka	4740	3231	Mykolaiv	350
+Pnikut	4971	2313	Lviv	350
+Pniv	4861	2453	Ivano-Frankivsk	350
+Pnivne	5168	2527	Volyn	350
+Pobednoye	4570	3445	Crimea	349
+Pobuzke	4816	3059	Kirovohrad	350
+Pobyeda	4798	3881	Donetsk	350
+Pochaivka	5013	3256	Poltava	350
+Pochayiv	5000	2551	Ternopil	350
+Pochetnoye	4599	3377	Crimea	349
+Podil	5047	3052	Kyiv City	350
+Podil	4967	3388	Poltava	350
+Podil	4960	3459	Poltava	350
+Podilsk	4775	2953	Odesa	350
+Podilske	4974	3197	Cherkasy	350
+Podilskyi	4850	3228	Kirovohrad	350
+Podillya	4730	3113	Mykolaiv	350
+Podishor	4804	2387	Zakarpattia	350
+Podivka	4666	3382	Kherson	350
+Podoly	4969	3768	Kharkivs’ka Oblast’	350
+Podorozhnie	4905	3307	Kirovohrad	350
+Podvirky	4998	3609	Kharkivs’ka Oblast’	350
+Podvirne	4830	2662	Chernivtsi	350
+Podviryvka	4832	2679	Chernivtsi	350
+Poharshchyna	5045	3358	Poltava	350
+Pohorilivka	4855	2596	Chernivtsi	350
+Pohrebniaky	4958	3280	Poltava	350
+Pohreby	4925	3332	Poltava	350
+Pohreby	5055	3064	Kyiv	350
+Pohreby	5009	3219	Cherkasy	350
+Pohrebyshche	4949	2926	Vinnytsia	350
+Pohulianka	5182	2512	Volyn	350
+Pozharskoye	4494	3387	Crimea	349
+Poznan	5159	2747	Rivne	350
+Poznanka Persha	4792	2994	Odesa	350
+Pozniaky	5040	3062	Kyiv City	350
+Pokotylivka	4991	3618	Kharkivs’ka Oblast’	350
+Pokrov	4765	3411	Dnipropetrovsk	350
+Pokrovka	5080	3538	Sumy	350
+Pokrovka	4824	3407	Dnipropetrovsk	350
+Pokrovka	4758	3037	Odesa	350
+Pokrovka	4735	3152	Mykolaiv	350
+Pokrovsk	4828	3718	Donetsk	350
+Pokrovska Bahachka	4986	3315	Poltava	350
+Pokrovske	4964	3413	Poltava	350
+Pokrovske	5005	3438	Poltava	350
+Pokrovske	4862	3814	Donetsk	350
+Pokrovske	4798	3623	Dnipropetrovsk	350
+Pokrovske	4755	3415	Dnipropetrovsk	350
+Pokrovske	4998	3404	Poltava	350
+Pokrovske	4828	2982	Kirovohrad	350
+Pokrovske	4705	3747	Donetsk	350
+Polezne	4710	2984	Odesa	350
+Poliana	4849	2624	Chernivtsi	350
+Polianivka	4674	3508	Zaporizhzhia	350
+Polianka	5026	2769	Zhytomyr	350
+Polianytsia	4835	2443	Ivano-Frankivsk	350
+Polihon	4698	3213	Mykolaiv	350
+Poliske	5090	2854	Zhytomyr	350
+Polohy	4748	3625	Zaporizhzhia	350
+Polohy	4940	3462	Poltava	350
+Polonne	5012	2751	Khmelnytskyi	350
+Poltava	4959	3455	Poltava	350
+Poltavka	4788	3076	Mykolaiv	350
+Poltavka	4772	3648	Zaporizhzhia	350
+Poltavka	4753	3251	Mykolaiv	350
+Poltavka	4535	3418	Crimea	349
+Poltva	4987	2450	Lviv	350
+Polyanetske	4807	3012	Odesa	350
+Polytsi	5157	2513	Volyn	350
+Polyushko	4474	3359	Sevastopol City	349
+Pomichna	4824	3141	Kirovohrad	350
+Pomichna	4822	3144	Kirovohrad	350
+Pomoriany	4964	2494	Lviv	350
+Poniativka	4690	3017	Odesa	350
+Poninka	5018	2753	Khmelnytskyi	350
+Popasna	4863	3838	Luhansk	350
+Popelnaste	4866	3371	Kirovohrad	350
+Popilnia	4995	2945	Zhytomyr	350
+Popivka	5122	3312	Sumy	350
+Popivka	5010	3363	Poltava	350
+Popivka	4997	3458	Poltava	350
+Popivka	4945	3518	Poltava	350
+Popivka	4891	3352	Kirovohrad	350
+Popova Balka	4781	3829	Donetsk	350
+Popovo	4827	2242	Zakarpattia	350
+Porichchya	4739	3112	Mykolaiv	350
+Porohy	4868	2425	Ivano-Frankivsk	350
+Poroshkovo	4867	2275	Zakarpattia	350
+Poshtove	4484	3396	Crimea	349
+Post-Volynskyi	5042	3043	Kyiv City	350
+Potelych	5021	2355	Lviv	350
+Potochok	4830	2342	Zakarpattia	350
+Potoky	4910	3358	Poltava	350
+Povcha	5037	2551	Rivne	350
+Povstyn	5017	3263	Poltava	350
+Pravda	4578	3385	Crimea	349
+Pravyi Bereh	4711	3759	Donetsk	350
+Predushchel'noye	4471	3387	Crimea	349
+Preobrazhenka	4757	3582	Zaporizhzhia	350
+Preobrazhenka	4619	3360	Kherson	350
+Pribrezhnoye	4515	3352	Crimea	349
+Pridorozhnoye	4579	3444	Crimea	349
+Primorskyi	4511	3548	Crimea	349
+Priozyornoye	4527	3633	Crimea	349
+Priorka	5051	3046	Kyiv City	350
+Privetnoye	4512	3506	Crimea	349
+Privetnoye	4482	3468	Crimea	349
+Prokhladnoye	4476	3399	Crimea	349
+Prokovske	4774	3057	Mykolaiv	350
+Prolisky	5039	3078	Kyiv	350
+Promin	4690	3274	Mykolaiv	350
+Pronozivka	4929	3301	Poltava	350
+Prosika	4808	2585	Chernivtsi	350
+Prostornoye	4566	3470	Crimea	349
+Prosyana	4811	3637	Dnipropetrovsk	350
+Protopopivka	4875	3304	Kirovohrad	350
+Protsenky	5018	3446	Poltava	350
+Protyven	4836	2357	Zakarpattia	350
+Prudianka	5024	3617	Kharkivs’ka Oblast’	350
+Prudovoye	4490	3378	Crimea	349
+Prudy	4524	3470	Crimea	349
+Pryazovske	4673	3564	Zaporizhzhia	350
+Pryazovske	4715	3737	Donetsk	350
+Pryamobalka	4589	2930	Odesa	350
+Pryborzhavske	4834	2323	Zakarpattia	350
+Prybuzhany	4753	3133	Mykolaiv	350
+Prybuzhzhya	4767	3123	Mykolaiv	350
+Prybuzske	4678	3210	Mykolaiv	350
+Prydniprovsk	4841	3513	Dnipropetrovsk	350
+Prydniprovske	4950	3237	Cherkasy	350
+Prydniprovske	4762	3446	Dnipropetrovsk	350
+Prydnipryanske	4878	3429	Poltava	350
+Prydorozhnye	4785	3797	Donetsk	350
+Pryhid	4826	2374	Zakarpattia	350
+Pryhorodok	4853	2641	Chernivtsi	350
+Prykolotne	5016	3735	Kharkivs’ka Oblast’	350
+Prylisne	5138	2552	Volyn	350
+Prylisne	4883	3730	Donetsk	350
+Pryluky	5060	3238	Chernihiv	350
+Prylymanske	4642	3061	Odesa	350
+Prylypche	4865	2568	Chernivtsi	350
+Prymiske	4761	3434	Dnipropetrovsk	350
+Prymorsk	4673	3635	Zaporizhzhia	350
+Prymors'ke	4552	2961	Odesa	350
+Prymorske	4764	3529	Zaporizhzhia	350
+Prymorske	4731	3794	Donetsk	350
+Prymorske	4618	3303	Kherson	350
+Prymorske	4569	2980	Odesa	350
+Prymorskyi	4707	3750	Donetsk	350
+Pryozerne	4561	2916	Odesa	350
+Prypiat	5150	2412	Volyn	350
+Prypruttya	4826	2617	Chernivtsi	350
+Pryslip	4869	2354	Zakarpattia	350
+Prystantsiine	4939	3449	Poltava	350
+Pryshyb	4987	3414	Poltava	350
+Pryshyb	4905	3373	Poltava	350
+Pryshyb	4726	3532	Zaporizhzhia	350
+Pryyut	4871	3106	Kirovohrad	350
+Pryyutivka	4873	3307	Kirovohrad	350
+Pryvillia	4901	3830	Luhansk	350
+Pryvilne	4749	3230	Mykolaiv	350
+Pryvitne	4980	3217	Cherkasy	350
+Pryvitne	4980	3242	Cherkasy	350
+Pryvoroky	4811	2604	Chernivtsi	350
+Pshenichnoye	4565	3484	Crimea	349
+Puzhaykovo	4811	2983	Odesa	350
+Puzniakivtsi	4862	2272	Zakarpattia	350
+Puzykove	4934	3343	Poltava	350
+Pukiv	4940	2470	Ivano-Frankivsk	350
+Pukhivka	5061	3072	Kyiv	350
+Pulyny	5047	2827	Zhytomyr	350
+Pushcha-Vodytsya	5054	3036	Kyiv City	350
+Pushkino	4554	3431	Crimea	349
+Pushkino	4520	3498	Crimea	349
+Pustomyty	4972	2391	Lviv	350
+Pustoviitove	4934	3338	Poltava	350
+Putyla	4799	2509	Chernivtsi	350
+Putylivka	4806	3779	Donetsk	350
+Putyvl	5134	3387	Sumy	350
+Pyadykivtsi	4838	2565	Chernivtsi	350
+Pyatikhatka	4532	3426	Crimea	349
+Pyatykhatky	4841	3371	Dnipropetrovsk	350
+P'yatypill'ya	4802	3810	Donetsk	350
+Pyiterfolvo	4807	2292	Zakarpattia	350
+Pylypets	4866	2328	Zakarpattia	350
+Pyrizhna	4816	2910	Odesa	350
+Pyrohiv	5035	3051	Kyiv City	350
+Pyrohy	4935	3317	Poltava	350
+Pyryatyn	5024	3252	Poltava	350
+Pysarivka	4942	3461	Poltava	350
+Pysarivka	4805	2905	Odesa	350
+Pyshnenky	5007	3448	Poltava	350
+Radalivka	4956	3348	Poltava	350
+Radcha	4885	2466	Ivano-Frankivsk	350
+Radekhiv	5028	2464	Lviv	350
+Radens'k	4655	3293	Kherson	350
+Radisne	4700	3034	Odesa	350
+Radisne	4649	3057	Odesa	350
+Radisnyy Sad	4690	3199	Mykolaiv	350
+Radomyshl	5050	2923	Zhytomyr	350
+Radushne	4782	3351	Dnipropetrovsk	350
+Radyvonivka	4964	3355	Poltava	350
+Radyvonivka	4666	3525	Zaporizhzhia	350
+Radyvyliv	5013	2525	Rivne	350
+Rafainovo	4832	2249	Zakarpattia	350
+Rafalivka	5131	2599	Rivne	350
+Raihorodok	4890	3772	Donetsk	350
+Raikhenfeld	4717	3531	Zaporizhzhia	350
+Raiozero	4990	3275	Poltava	350
+Razdolye	4497	3369	Crimea	349
+Razlivy	4546	3472	Crimea	349
+Rakhiv	4805	2420	Zakarpattia	350
+Rakivka	4902	3346	Poltava	350
+Rakiv Lis	5162	2492	Volyn	350
+Rakosh	4804	2338	Zakarpattia	350
+Rakoshyno	4847	2260	Zakarpattia	350
+Rakove	4754	3140	Mykolaiv	350
+Rakove	4812	2368	Zakarpattia	350
+Rakove	4940	2706	Khmelnytskyi	350
+Rakovo	4869	2264	Zakarpattia	350
+Ralivka	4950	2323	Lviv	350
+Rashivka	5023	3389	Poltava	350
+Rashkiv	4851	2627	Chernivtsi	350
+Rativtsi	4852	2227	Zakarpattia	350
+Ratne	5167	2453	Volyn	350
+Raukhivka	4717	3082	Odesa	350
+Rava-Ruska	5023	2362	Lviv	350
+Ravnopolye	4493	3372	Crimea	349
+Ray	4943	2491	Ternopil	350
+Rayduzhnyi Masyv	5049	3059	Kyiv City	350
+Rayon KTZ	4994	3637	Kharkivs’ka Oblast’	350
+Raypole	4826	3684	Dnipropetrovsk	350
+Rechka	4828	2493	Ivano-Frankivsk	350
+Remeniv	4995	2421	Lviv	350
+Reni	4545	2828	Odesa	350
+Repuzhyntsi	4866	2579	Chernivtsi	350
+Repynne	4858	2344	Zakarpattia	350
+Reshetylivka	4956	3408	Poltava	350
+Revakivtsi	4837	2568	Chernivtsi	350
+Revbyntsi	4958	3239	Cherkasy	350
+Revivka	4909	3339	Poltava	350
+Revkivtsi	4828	2621	Chernivtsi	350
+Revne	5029	3083	Kyiv	350
+Revne	4834	2580	Chernivtsi	350
+Riadove	4823	3353	Kirovohrad	350
+Riaske	4918	3491	Poltava	350
+Richka	4859	2338	Zakarpattia	350
+Richky	5112	3448	Sumy	350
+Richky	5028	2365	Lviv	350
+Ridkivtsi	4834	2607	Chernivtsi	350
+Ridne	4455	3374	Sevastopol City	349
+Rizdvyanka	4780	3605	Zaporizhzhia	350
+Riznykivka	4884	3799	Donetsk	350
+Ripky	5180	3109	Chernihiv	350
+Risovoye	4603	3369	Crimea	349
+Riv	4908	2806	Vinnytsia	350
+Rivne	4824	3176	Kirovohrad	350
+Rivne	4677	3158	Mykolaiv	350
+Rivne	4602	2914	Odesa	350
+Rivne	5062	2624	Rivne	350
+Rzhavyntsi	4851	2608	Chernivtsi	350
+Rzhyshchiv	4997	3104	Kyiv	350
+Rodakove	4856	3903	Luhansk	350
+Rodatychi	4980	2353	Lviv	350
+Rodnikovo	4504	3395	Crimea	349
+Rodnykivka	4875	3208	Kirovohrad	350
+Rodnykivka	4870	2290	Zakarpattia	350
+Rodnykove	4446	3385	Sevastopol City	349
+Rodnyky	4784	3842	Donetsk	350
+Rodynske	4835	3721	Donetsk	350
+Rohan	4990	3648	Kharkivs’ka Oblast’	350
+Rohatyn	4941	2461	Ivano-Frankivsk	350
+Rozbyshivka	5045	3373	Poltava	350
+Rozdil	4946	2406	Lviv	350
+Rozdilna	4685	3007	Odesa	350
+Rozdol	4728	3539	Zaporizhzhia	350
+Rozdol	4723	3091	Odesa	350
+Rozdol	4826	3043	Kirovohrad	350
+Rozdolne	4616	3323	Kherson	350
+Rozdolne	4577	3349	Crimea	349
+Rozdolne	4536	3485	Crimea	349
+Rozdory	4833	3571	Dnipropetrovsk	350
+Rozgirche	4912	2369	Ivano-Frankivsk	350
+Rozhniativ	4894	2416	Ivano-Frankivsk	350
+Rozhniv	4837	2523	Ivano-Frankivsk	350
+Rozhyshche	5092	2527	Volyn	350
+Rozivka	4651	3496	Zaporizhzhia	350
+Rozivka	4740	3707	Zaporizhzhia	350
+Rozivka	4694	3578	Zaporizhzhia	350
+Rozivka	4604	2990	Odesa	350
+Rozivka	4858	2228	Zakarpattia	350
+Rozkishna	4937	3019	Kyiv	350
+Rozkishne	4849	3928	Luhansk	350
+Rozkvit	4712	3062	Odesa	350
+Rozselenets	4646	3044	Odesa	350
+Rozsishky	4878	3004	Cherkasy	350
+Rozsoshentsi	4954	3451	Poltava	350
+Rozsoshi	5034	3544	Sumy	350
+Rozsypne	4815	3858	Donetsk	350
+Roztoka	4889	2288	Zakarpattia	350
+Roztoky	4817	2513	Chernivtsi	350
+Roztoky	4807	2429	Zakarpattia	350
+Rozumivka	4883	3215	Kirovohrad	350
+Rozumivka	4775	3514	Zaporizhzhia	350
+Rozvadiv	4950	2396	Lviv	350
+Rokosovo	4821	2318	Zakarpattia	350
+Roksolany	4618	3046	Odesa	350
+Rokyta	4959	3364	Poltava	350
+Rokytne	5128	2722	Rivne	350
+Rokytne	4914	3353	Poltava	350
+Rokytne	4833	2619	Chernivtsi	350
+Romaniv	5015	2793	Zhytomyr	350
+Romanivka	4999	2963	Zhytomyr	350
+Romanivka	4756	3020	Odesa	350
+Romankivtsi	4848	2721	Chernivtsi	350
+Romanova Balka	4793	3101	Mykolaiv	350
+Romashkino	4526	3326	Crimea	349
+Romny	5075	3347	Sumy	350
+Romochevytsia	4835	2283	Zakarpattia	350
+Romodan	4999	3333	Poltava	350
+Ropcha	4811	2577	Chernivtsi	350
+Roshchino	4561	3438	Crimea	349
+Rosiianivka	4723	2970	Odesa	350
+Rosishka	4799	2407	Zakarpattia	350
+Roskoshnoye	4565	3412	Crimea	349
+Rososh	4850	2314	Zakarpattia	350
+Rososhany	4840	2700	Chernivtsi	350
+Rovenky	4808	3938	Luhansk	350
+Rovnoye	4535	3435	Crimea	349
+Roylyanka	4629	2979	Odesa	350
+Rubanivka	4700	3417	Kherson	350
+Rubanyi Mist	4878	3149	Kirovohrad	350
+Rubizhne	4901	3838	Luhansk	350
+Ruch'i	4579	3366	Crimea	349
+Ruchky	5032	3375	Poltava	350
+Rudenkivka	4933	3440	Poltava	350
+Rudka	5001	3253	Poltava	350
+Rudka-Chervynska	5157	2535	Volyn	350
+Rudky	4965	2349	Lviv	350
+Rudne	4983	2390	Lviv	350
+Rudnytsya	4826	2893	Vinnytsia	350
+Ruzhyn	4972	2922	Zhytomyr	350
+Rukshyn	4849	2640	Chernivtsi	350
+Runia	4804	2364	Zakarpattia	350
+Runivshchyna	4970	3476	Poltava	350
+Rusakovka	4512	3447	Crimea	349
+Rusanivka	5044	3060	Kyiv City	350
+Ruska Lozova	5014	3629	Kharkivs’ka Oblast’	350
+Ruska Mokra	4835	2390	Zakarpattia	350
+Ruska Poliana	4942	3192	Cherkasy	350
+Ruska Slobidka	4684	3060	Odesa	350
+Ruske	4847	2262	Zakarpattia	350
+Ruske Pole	4806	2354	Zakarpattia	350
+Ruski Komarivtsi	4852	2244	Zakarpattia	350
+Ruski Tyshky	5014	3640	Kharkivs’ka Oblast’	350
+Ruskoivanivka	4637	2977	Odesa	350
+Rutchenkivskyi	4798	3770	Donetsk	350
+Ryasnopil	4707	3119	Odesa	350
+Rybach'e	4477	3460	Crimea	349
+Rybachyi	4614	3331	Kherson	350
+Rybakivka	4662	3136	Mykolaiv	350
+Rybalche	4648	3224	Kherson	350
+Rybalske	4578	2983	Odesa	350
+Ryzha	4798	2505	Chernivtsi	350
+Rykove	4633	3475	Kherson	350
+Rykhtychi	4939	2356	Lviv	350
+Rymarivka	5045	3398	Poltava	350
+Rynhach	4831	2624	Chernivtsi	350
+Rysakovo	4565	3433	Crimea	349
+Sabatynivka	4818	3018	Kirovohrad	350
+Shabelnyky	4969	3177	Cherkasy	350
+Sabivka	4858	3914	Luhansk	350
+Shabo	4613	3039	Odesa	350
+Sad	5088	3471	Sumy	350
+Sadzhavka	4857	2480	Ivano-Frankivsk	350
+Sadky	4901	3347	Poltava	350
+Sadove	4796	3126	Mykolaiv	350
+Sadove	4636	3219	Kherson	350
+Sadove	4602	2928	Odesa	350
+Sadove	4678	3537	Zaporizhzhia	350
+Sadove	4623	3021	Odesa	350
+Sadove	4695	3275	Mykolaiv	350
+Sadovoye	4531	3465	Crimea	349
+Safyany	4540	2888	Odesa	350
+Sahaidak	4973	3398	Poltava	350
+Sai	5067	3407	Sumy	350
+Shaian	4806	2334	Zakarpattia	350
+Sazonivka	4986	3245	Poltava	350
+Sakhanske	4727	3003	Odesa	350
+Sakharna Holovka	4458	3364	Sevastopol City	349
+Saki	4513	3360	Crimea	349
+Sakhnivshchyna	4945	3497	Poltava	350
+Sakhnovshchyna	4915	3587	Kharkivs’ka Oblast’	350
+Shakhove	4980	3849	Luhansk	350
+Saksahan	4834	3384	Dnipropetrovsk	350
+Shakhtarsk	4806	3844	Donetsk	350
+Shakhtarske	4835	3640	Dnipropetrovsk	350
+Shakhtne	4798	3828	Donetsk	350
+Shakhvorostivka	5000	3350	Poltava	350
+Shalanky	4823	2288	Zakarpattia	350
+Salhany	4615	3034	Odesa	350
+Salivka	4900	3378	Poltava	350
+Salkove	4826	2998	Kirovohrad	350
+Saltivka	5002	3635	Kharkivs’ka Oblast’	350
+Shalyhyne	5157	3412	Sumy	350
+Samakova	4801	2497	Chernivtsi	350
+Samar	4863	3526	Dnipropetrovsk	350
+Samary	5186	2462	Volyn	350
+Samary-Orikhovi	5185	2468	Volyn	350
+Sambir	4952	2320	Lviv	350
+Samchyky	4976	2739	Khmelnytskyi	350
+Samiilove	4726	3825	Donetsk	350
+Samokhvalovo	4482	3392	Crimea	349
+Shamrayeve	4830	3022	Kirovohrad	350
+Samsonivka	4837	3962	Luhansk	350
+Shandryholove	4909	3772	Donetsk	350
+Sanzhiika	4623	3061	Odesa	350
+Sankivtsi	4836	2623	Chernivtsi	350
+Saperna Slobidka	5040	3053	Kyiv City	350
+Sarabash	4776	3779	Donetsk	350
+Sarazhinka	4809	2945	Odesa	350
+Sarata	4602	2966	Odesa	350
+Sharivka	5002	3545	Kharkivs’ka Oblast’	350
+Sharivka	4850	3279	Kirovohrad	350
+Sharkivshchyna	5000	3341	Poltava	350
+Sarny	5134	2661	Rivne	350
+Sharhorod	4874	2808	Vinnytsia	350
+Sharovechka	4942	2692	Khmelnytskyi	350
+Sartana	4718	3769	Donetsk	350
+Sary	5031	3393	Poltava	350
+Sary-Bash	4557	3379	Crimea	349
+Sasivka	4857	2307	Zakarpattia	350
+Sasovo	4809	2307	Zakarpattia	350
+Sasynivka	5031	3242	Poltava	350
+Sataniv	4925	2625	Khmelnytskyi	350
+Shatsk	5150	2394	Volyn	350
+Savran	4813	3008	Odesa	350
+Savyntsi	5009	3394	Poltava	350
+Savyntsi	4992	3256	Poltava	350
+Savyntsi	4940	3705	Kharkivs’ka Oblast’	350
+Shchaslyve	4857	3333	Kirovohrad	350
+Shchaslyve	4613	3329	Kherson	350
+Shchaslyve	4691	3147	Mykolaiv	350
+Shchaslyve	5038	3080	Kyiv	350
+Shchaslyvka	4781	3094	Mykolaiv	350
+Shchaslyvtseve	4603	3483	Kherson	350
+Shchastya	4874	3923	Luhansk	350
+Shchebetovka	4494	3516	Crimea	349
+Shchemylivka	4908	3340	Poltava	350
+Shcherbakovo	4548	3435	Crimea	349
+Shcherbani	4953	3454	Poltava	350
+Shcherbani	4752	3175	Mykolaiv	350
+Shcherbanka	4670	3019	Odesa	350
+Shcherbynivka	4839	3779	Donetsk	350
+Shcherbyntsi	4831	2643	Chernivtsi	350
+Shcholkine	4543	3582	Crimea	349
+Shchyrets	4965	2386	Lviv	350
+Shchytyn	5178	2486	Volyn	350
+Shebutyntsi	4852	2717	Chernivtsi	350
+Sebyne	4720	3186	Mykolaiv	350
+Sedlyshche	5167	2537	Volyn	350
+Sedniv	5164	3156	Chernihiv	350
+Shehyni	4980	2297	Lviv	350
+Sekretarivka	4666	3028	Odesa	350
+Sekretarka	4805	3053	Mykolaiv	350
+Seleznivka	4839	3879	Luhansk	350
+Shelekhove	4768	3014	Odesa	350
+Seleshchyna	4946	3483	Poltava	350
+Shelestove	4848	2275	Zakarpattia	350
+Seliatyn	4787	2520	Chernivtsi	350
+Sheliuhy	4656	3524	Zaporizhzhia	350
+Shelkovichnoye	4519	3369	Crimea	349
+Selydove	4815	3730	Donetsk	350
+Selyshche	4821	2567	Chernivtsi	350
+Selyshche	4933	3115	Cherkasy	350
+Selyshche	4850	2709	Chernivtsi	350
+Semenivka	5218	3258	Chernihiv	350
+Semenivka	4960	3318	Poltava	350
+Semenivka	4795	3106	Mykolaiv	350
+Semenivka	4689	3541	Zaporizhzhia	350
+Semenivka	4661	3360	Kherson	350
+Semenivka	4627	3013	Odesa	350
+Semianivka	4966	3459	Poltava	350
+Semisotka	4525	3556	Crimea	349
+Semykhatka	4617	3473	Kherson	350
+Semykozivka	4924	3957	Luhansk	350
+Semypolky	5073	3093	Kyiv	350
+Sencha	5025	3335	Poltava	350
+Shenhury	4906	3407	Poltava	350
+Senkivka	5044	3109	Kyiv	350
+Senokosnoye	4573	3352	Crimea	349
+Sentianivka	4867	3875	Luhansk	350
+Shepelivka	4933	3328	Poltava	350
+Shepetivka	5018	2707	Khmelnytskyi	350
+Shepit	4780	2514	Chernivtsi	350
+Sheptytskyi	5039	2424	Lviv	350
+Shepylove	4837	3052	Kirovohrad	350
+Serbine	4787	3805	Donetsk	350
+Serbka	4701	3076	Odesa	350
+Serby	4810	2906	Odesa	350
+Serbychany	4850	2729	Chernivtsi	350
+Serdyte	4804	3839	Donetsk	350
+Serebriia	4846	2772	Vinnytsia	350
+Serebrianka	4892	3814	Donetsk	350
+Serebryanka	4564	3350	Crimea	349
+Seredniaky	5036	3365	Poltava	350
+Serednie Vodiane	4798	2391	Zakarpattia	350
+Serednye	4854	2250	Zakarpattia	350
+Seredyna-Buda	5219	3404	Sumy	350
+Serhiivka	4747	3294	Mykolaiv	350
+Serhiivka	4630	3417	Kherson	350
+Serhiivka	4600	2996	Odesa	350
+Serhiivka	5040	3375	Poltava	350
+Serhiivka	5072	2630	Rivne	350
+Serhiyi	4799	2516	Chernivtsi	350
+Serhiyivka	4867	3737	Donetsk	350
+Serhiyivka	4793	3151	Mykolaiv	350
+Serhiyivka	4603	3037	Odesa	350
+Serne	4836	2245	Zakarpattia	350
+Serpneve	4630	2902	Odesa	350
+Shershentsi	4799	2901	Odesa	350
+Shershnivka	4993	3302	Poltava	350
+Sheshory	4832	2497	Ivano-Frankivsk	350
+Sevastopol	4461	3352	Sevastopol City	349
+Sevastyanovka	4482	3393	Crimea	349
+Shevchenka	4620	3285	Kherson	350
+Shevchenka	5052	3044	Kyiv City	350
+Shevchenka	4675	3484	Zaporizhzhia	350
+Shevchenkivskyi	5046	3047	Kyiv City	350
+Shevchenkivskyi	4856	3933	Luhansk	350
+Shevchenko	4822	3714	Donetsk	350
+Shevchenko	4838	3711	Donetsk	350
+Shevchenko	4956	3454	Poltava	350
+Shevchenkove	4691	3221	Mykolaiv	350
+Shevchenkove	4754	3253	Mykolaiv	350
+Shevchenkove	4970	3718	Kharkivs’ka Oblast’	350
+Shevchenkove	4919	3109	Cherkasy	350
+Shevchenkove	4686	3220	Mykolaiv	350
+Shevchenkove	4555	2933	Odesa	350
+Shevchenkove	4715	3076	Odesa	350
+Shevchenkovo	4486	3376	Crimea	349
+Severynivka	4683	3058	Odesa	350
+Siabry	4611	3263	Kherson	350
+Siedove	4708	3815	Donetsk	350
+Sizovka	4535	3388	Crimea	349
+Sil	4872	3803	Donetsk	350
+Sil'	4895	2252	Zakarpattia	350
+Silets	5030	2420	Lviv	350
+Siltse	4829	2299	Zakarpattia	350
+Simer	4873	2252	Zakarpattia	350
+Simerky	4876	2258	Zakarpattia	350
+Simeychyne	4833	3953	Luhansk	350
+Simeyiz	4441	3401	Crimea	349
+Simferopol	4496	3411	Crimea	349
+Simiane	4546	3477	Crimea	349
+Sinne	4792	2957	Odesa	350
+Sinitsyno	4524	3525	Crimea	349
+Shirokoye	4520	3405	Crimea	349
+Shishkino	4531	3321	Crimea	349
+Siurte	4850	2223	Zakarpattia	350
+Siversk	4886	3810	Donetsk	350
+Siverskodonetsk	4895	3849	Luhansk	350
+Skadovsk	4611	3291	Kherson	350
+Skala-Podilska	4885	2620	Ternopil	350
+Skalat	4943	2598	Ternopil	350
+Skalistoye	4482	3398	Crimea	349
+Skalivski Khutory	4866	3095	Kirovohrad	350
+Skelivka	4954	2297	Lviv	350
+Skelky	4744	3512	Zaporizhzhia	350
+Skhidnytsia	4922	2335	Lviv	350
+Shkilne	4506	3390	Crimea	349
+Shklo	4996	2354	Lviv	350
+Sknyliv	4980	2395	Lviv	350
+Skole	4904	2351	Lviv	350
+Skorodystyk	4954	3231	Cherkasy	350
+Skorokhodove	4977	3507	Poltava	350
+Skorykivka	4982	3209	Cherkasy	350
+Skosarivka	4744	3053	Odesa	350
+Skotarske	4873	2327	Zakarpattia	350
+Skvortsovo	4508	3382	Crimea	349
+Skvyra	4973	2966	Kyiv	350
+Slatyne	5021	3615	Kharkivs’ka Oblast’	350
+Slavhorod	4810	3552	Dnipropetrovsk	350
+Slavnoye	4572	3324	Crimea	349
+Slavske	4885	2345	Lviv	350
+Slavuta	5030	2687	Khmelnytskyi	350
+Slavutych	5152	3072	Kyiv	350
+Slavyanskoye	4573	3332	Crimea	349
+Sliporid-Ivanivka	5021	3238	Poltava	350
+Slobidka	5045	2890	Zhytomyr	350
+Slobidka	4987	3345	Poltava	350
+Slobidka	4788	2934	Odesa	350
+Slobidka	5045	3352	Poltava	350
+Sloboda	5120	3361	Sumy	350
+Sloboda	4828	2620	Chernivtsi	350
+Sloboda	4937	3216	Cherkasy	350
+Sloboda-Banyliv	4839	2542	Chernivtsi	350
+Sloboda-Komarivtsi	4823	2563	Chernivtsi	350
+Sloboda-Selets	5022	2874	Zhytomyr	350
+Slobodo-Petrivka	5012	3238	Poltava	350
+Slobodyshche	5002	2848	Zhytomyr	350
+Slobozhanske	5018	3642	Kharkivs’ka Oblast’	350
+Slobozhanske	4959	3652	Kharkivs’ka Oblast’	350
+Slobozhanske	4937	3587	Kharkivs’ka Oblast’	350
+Slobozhanske	4937	3658	Kharkivs’ka Oblast’	350
+Slobozhanske	4960	3569	Kharkivs’ka Oblast’	350
+Slobozhanske	4853	3507	Dnipropetrovsk	350
+Slout	5176	3379	Sumy	350
+Slovechne	5138	2835	Zhytomyr	350
+Slovyanka	4840	3672	Dnipropetrovsk	350
+Slovyanoserbka	4696	2970	Odesa	350
+Slov`yanoserbsk	4870	3898	Luhansk	350
+Slovyansk	4885	3760	Donetsk	350
+Shlyakh	4992	3576	Kharkivs’ka Oblast’	350
+Shlyakhove	4808	2975	Odesa	350
+Slyvyne	4701	3185	Mykolaiv	350
+Smiach	5177	3175	Chernihiv	350
+Smila	4923	3188	Cherkasy	350
+Smile	4868	3892	Luhansk	350
+Smile	5093	3358	Sumy	350
+Smoline	4860	3131	Kirovohrad	350
+Smolyanskyi	4801	3774	Donetsk	350
+Smorodshchyna	4961	3504	Poltava	350
+Smotrych	4895	2656	Khmelnytskyi	350
+Smotrych	4866	2656	Khmelnytskyi	350
+Smotryky	5028	3214	Poltava	350
+Smyha	5024	2576	Rivne	350
+Sniatyn	4845	2556	Ivano-Frankivsk	350
+Snihurivka	4708	3282	Mykolaiv	350
+Snizhne	4802	3876	Donetsk	350
+Snityn	5011	3325	Poltava	350
+Snovsk	5182	3194	Chernihiv	350
+Snyachiv	4819	2584	Chernivtsi	350
+Sobatyn	4832	2300	Zakarpattia	350
+Sobolivka	4862	2949	Vinnytsia	350
+Sobolivka	4769	2957	Odesa	350
+Soborne	4623	2920	Odesa	350
+Sofiivka	4605	3029	Odesa	350
+Sofiivka	4509	3400	Crimea	349
+Sofiivka	4808	3107	Mykolaiv	350
+Sofiivska Borschahivka	5041	3036	Kyiv	350
+Sofiyivka	4801	3311	Donetsk	350
+Sofiyivka	4805	3387	Dnipropetrovsk	350
+Sofiyivka	4768	3236	Mykolaiv	350
+Sofiyivka	4691	3633	Zaporizhzhia	350
+Sofiyivka	4826	3816	Donetsk	350
+Sofiyivka	4849	3738	Donetsk	350
+Sofiyivka	4981	3178	Cherkasy	350
+Sofiyivska Borschagivka	5041	3037	Kyiv	350
+Soimy	4857	2347	Zakarpattia	350
+Sokal	5047	2428	Lviv	350
+Sokilnyky	4978	2398	Lviv	350
+Sokolinoye	4455	3396	Crimea	349
+Sokolivka	4829	2500	Ivano-Frankivsk	350
+Sokolohirsk	4863	3856	Luhansk	350
+Sokolova Balka	4920	3462	Poltava	350
+Sokyrnytsia	4812	2340	Zakarpattia	350
+Sokyryany	4845	2741	Chernivtsi	350
+Soledar	4869	3807	Donetsk	350
+Solnechnogorskoye	4475	3454	Crimea	349
+Solnechnoye	4505	3408	Crimea	349
+Solnechnoye	4505	3535	Crimea	349
+Solochyn	4860	2296	Zakarpattia	350
+Solodke	4779	3749	Donetsk	350
+Sholokhove	4769	3399	Dnipropetrovsk	350
+Solomonovo	4843	2216	Zakarpattia	350
+Solomyansk	5043	3045	Kyiv City	350
+Solonchaky	4664	3182	Mykolaiv	350
+Solone	4821	3488	Dnipropetrovsk	350
+Solone	4813	2388	Zakarpattia	350
+Solonka	4976	2401	Lviv	350
+Solonytsia	4997	3304	Poltava	350
+Solonytsia	4915	3374	Poltava	350
+Solonytsivka	5000	3603	Kharkivs’ka Oblast’	350
+Soloshyne	4895	3395	Poltava	350
+Solotvyn	4871	2442	Ivano-Frankivsk	350
+Solotvyno	4795	2387	Zakarpattia	350
+Solovka	4837	2227	Zakarpattia	350
+Soltanivka	4786	3011	Odesa	350
+Solyonoye Ozero	4588	3445	Crimea	349
+Shom	4829	2244	Zakarpattia	350
+Sontsivka	4805	3719	Donetsk	350
+Sonyachna Dolyna	4487	3511	Crimea	349
+Sonyachnyi	4479	3362	Sevastopol City	349
+Sonyachnyi	4851	3768	Donetsk	350
+Sorokyne	4829	3974	Luhansk	350
+Soshe-Ostrivske	4719	2975	Odesa	350
+Sosnivka	5029	3401	Poltava	350
+Sosnivka	5029	2425	Lviv	350
+Sosnove	5082	2700	Rivne	350
+Sosnove	4958	3165	Cherkasy	350
+Sosnytsia	5152	3250	Chernihiv	350
+Shostakove	4722	3172	Mykolaiv	350
+Shostka	5186	3347	Sumy	350
+Soshychne	5147	2488	Volyn	350
+Sotsmisto	4874	3759	Donetsk	350
+Sovkhoznoye	4596	3377	Crimea	349
+Sovkhoznoye	4503	3401	Crimea	349
+Spartak	4808	3777	Donetsk	350
+Spas	4889	2406	Ivano-Frankivsk	350
+Spaska	4829	2580	Chernivtsi	350
+Spaske	4866	3505	Dnipropetrovsk	350
+Spaske	4702	3539	Zaporizhzhia	350
+Spaske	4576	2944	Odesa	350
+Shpola	4901	3139	Cherkasy	350
+Shpykiv	4878	2856	Vinnytsia	350
+Shpyl'chyna	4966	2428	Lviv	350
+Shramkivka	5014	3213	Cherkasy	350
+Sribne	4811	3701	Donetsk	350
+Sribne	5066	3292	Chernihiv	350
+Stakhanovka	4537	3395	Crimea	349
+Stalnivtsi	4830	2655	Chernivtsi	350
+Stal'noye	4571	3456	Crimea	349
+Stanislav	4657	3215	Kherson	350
+Stanislavchyk	4814	3079	Mykolaiv	350
+Stanislavka	4773	2925	Odesa	350
+Stanivtsi	4808	2607	Chernivtsi	350
+Stanovo	4842	2286	Zakarpattia	350
+Stantsiyne	4769	3257	Mykolaiv	350
+Stanytsya-Luhanska	4866	3948	Luhansk	350
+Stara Bohdanivka	4684	3191	Mykolaiv	350
+Stara Darnytsya	5043	3063	Kyiv City	350
+Stara Zburivka	4647	3242	Kherson	350
+Stara Zhadova	4820	2552	Chernivtsi	350
+Stara Krasnoshora	4804	2553	Chernivtsi	350
+Stara Kulna	4769	2931	Odesa	350
+Stara Mykolayivka	5022	2577	Rivne	350
+Stara Nekrasivka	4534	2892	Odesa	350
+Stara Sil	4949	2297	Lviv	350
+Stara Synyava	4960	2762	Khmelnytskyi	350
+Stara Tsarychanka	4629	2987	Odesa	350
+Stara Ushytsya	4859	2707	Khmelnytskyi	350
+Stara Vyzhivka	5144	2444	Volyn	350
+Stara Yahilnytsia	4898	2571	Ternopil	350
+Stare Davydkovo	4846	2263	Zakarpattia	350
+Stare Misto	5045	3053	Kyiv City	350
+Stare Selo	5161	2713	Rivne	350
+Stare Selo	4971	2419	Lviv	350
+Stare Selo	4938	2351	Lviv	350
+Stare Selo	5083	3481	Sumy	350
+Stare Selo	4922	2436	Lviv	350
+Stari Bohorodchany	4883	2453	Ivano-Frankivsk	350
+Stari Broskivtsi	4824	2575	Chernivtsi	350
+Stari Kodaky	4838	3512	Dnipropetrovsk	350
+Stari Kuty	4828	2516	Ivano-Frankivsk	350
+Stari Mayaky	4735	3031	Odesa	350
+Stari Sanzhary	4942	3445	Poltava	350
+Stari Shompoly	4684	3078	Odesa	350
+Stari Troyany	4567	2918	Odesa	350
+Staroavramivka	4982	3339	Poltava	350
+Starobesheve	4775	3803	Donetsk	350
+Starobilsk	4928	3892	Luhansk	350
+Starobohdanivka	4712	3549	Zaporizhzhia	350
+Starodubivka	4710	3704	Donetsk	350
+Starohorozhene	4750	3234	Mykolaiv	350
+Starokozache	4634	2999	Odesa	350
+Starokostyantyniv	4976	2721	Khmelnytskyi	350
+Staromaiorske	4775	3679	Donetsk	350
+Staromykhailivka	4799	3759	Donetsk	350
+Starosillya	4633	2947	Odesa	350
+Starostyne	4689	3009	Odesa	350
+Starychi	4998	2356	Lviv	350
+Staryi Bilous	5149	3121	Chernihiv	350
+Staryi Chortoryisk	5123	2588	Volyn	350
+Staryi Dobrotvir	5023	2438	Lviv	350
+Staryi Kovrai	4954	3245	Cherkasy	350
+Staryi Krym	4716	3749	Donetsk	350
+Staryi Liubar	4993	2774	Zhytomyr	350
+Staryi Irzhavets	4975	3261	Poltava	350
+Staryi Saltiv	5007	3679	Kharkivs’ka Oblast’	350
+Staryi Sambir	4944	2300	Lviv	350
+Staryi Uhryniv	4895	2437	Ivano-Frankivsk	350
+Stary Krym	4503	3509	Crimea	349
+Staryy Merchyk	4998	3576	Kharkivs’ka Oblast’	350
+Staryy Vovchynets	4800	2593	Chernivtsi	350
+Stasi	4975	3457	Poltava	350
+Stavchany	4851	2568	Chernivtsi	350
+Stavchany	4839	2640	Chernivtsi	350
+Stavkove	4718	3064	Odesa	350
+Stavkove	4997	3433	Poltava	350
+Stavkove	4998	3432	Poltava	350
+Stavky	4726	3132	Mykolaiv	350
+Stavky	5042	2922	Zhytomyr	350
+Stavky	4905	3783	Donetsk	350
+Stavne	4899	2270	Zakarpattia	350
+Stavrove	4762	2956	Odesa	350
+Stavyshche	5040	2953	Zhytomyr	350
+Stavyshche	4939	3019	Kyiv	350
+Stayky	5008	3090	Kyiv	350
+Stebliv	4940	3110	Cherkasy	350
+Steblivka	4809	2342	Zakarpattia	350
+Stebni	4809	2502	Chernivtsi	350
+Stebnyi	4831	2439	Zakarpattia	350
+Stebnyk	4930	2355	Lviv	350
+Stepan	5113	2631	Rivne	350
+Stepanivka	5096	3461	Sumy	350
+Stepanivka	4679	2999	Odesa	350
+Stepanivka	5012	3225	Cherkasy	350
+Stepanivka	4953	3293	Poltava	350
+Stepanivka	4805	3246	Kirovohrad	350
+Stepanivka Druha	4677	3594	Zaporizhzhia	350
+Stepanivka Persha	4648	3555	Zaporizhzhia	350
+Stepano-Krynka	4792	3834	Donetsk	350
+Stepkivka	4789	3091	Mykolaiv	350
+Stepne	4957	3481	Poltava	350
+Stepnohirsk	4759	3536	Zaporizhzhia	350
+Stepnoye	4565	3377	Crimea	349
+Stepok	5012	2911	Zhytomyr	350
+Stepove	4719	3152	Mykolaiv	350
+Stepove	4670	3008	Odesa	350
+Stepove	4954	3256	Cherkasy	350
+Sterche	4803	2604	Chernivtsi	350
+Stetseva	4853	2557	Ivano-Frankivsk	350
+Stizhkivske	4812	3847	Donetsk	350
+Stiyke	4707	3321	Kherson	350
+Stobykhivka	5137	2498	Volyn	350
+Stolbovoye	4536	3350	Crimea	349
+Shtompelivka	4980	3319	Poltava	350
+Shtormovoye	4527	3309	Crimea	349
+Storozhnytsia	4860	2223	Zakarpattia	350
+Storozhove	4966	3495	Poltava	350
+Storozhynets	4816	2572	Chernivtsi	350
+Strabychovo	4839	2255	Zakarpattia	350
+Strilecha	5030	3640	Kharkivs’ka Oblast’	350
+Striletskyy Kut	4833	2582	Chernivtsi	350
+Strilkove	4590	3488	Kherson	350
+Striukove	4738	3058	Odesa	350
+Strogonovka	4495	3418	Crimea	349
+Strohanivka	4668	3586	Zaporizhzhia	350
+Stroine	4852	2304	Zakarpattia	350
+Stroyntsi	4825	2626	Chernivtsi	350
+Strumok	4572	2944	Odesa	350
+Stryhalnia	4857	2358	Zakarpattia	350
+Stryi	4926	2385	Lviv	350
+Stryzhavka	4931	2847	Vinnytsia	350
+Strymba	4804	2392	Zakarpattia	350
+Studenok	4909	3749	Kharkivs’ka Oblast’	350
+Shturmove	4457	3362	Sevastopol City	349
+Styla	4770	3785	Donetsk	350
+Shubino	4527	3521	Crimea	349
+Subotiv	4909	3255	Cherkasy	350
+Subottsi	4865	3252	Kirovohrad	350
+Shubranets	4840	2589	Chernivtsi	350
+Sucheveny	4806	2584	Chernivtsi	350
+Sudak	4485	3497	Crimea	349
+Sudche	5174	2559	Volyn	350
+Sudiivka	4950	3442	Poltava	350
+Sudova Vyshnia	4979	2337	Lviv	350
+Sukha	4843	2330	Zakarpattia	350
+Sukha Balka	4751	3101	Mykolaiv	350
+Sukhanivka	4882	3755	Donetsk	350
+Sukhanivka	4853	3377	Dnipropetrovsk	350
+Sukhodilsk	4835	3973	Luhansk	350
+Sukholuzhzhia	4622	3026	Odesa	350
+Sukhorabivka	4949	3383	Poltava	350
+Sukhoverkhiv	4846	2575	Chernivtsi	350
+Sukhovolya	4982	2384	Lviv	350
+Sukhyi Lyman	4639	3065	Odesa	350
+Sukhyi Tashlyk	4823	3068	Kirovohrad	350
+Sukhyi Yelanets	4737	3199	Mykolaiv	350
+Shulyavka	5045	3045	Kyiv City	350
+Shumsk	5012	2612	Ternopil	350
+Sumy	5092	3480	Sumy	350
+Suprunivka	4958	3444	Poltava	350
+Sursko-Mykhailivka	4827	3473	Dnipropetrovsk	350
+Susanino	4550	3370	Crimea	349
+Suskovo	4854	2291	Zakarpattia	350
+Sushky	4911	3393	Poltava	350
+Suslivtsi	4944	2765	Khmelnytskyi	350
+Sutysky	4904	2842	Vinnytsia	350
+Suvore	4687	3269	Mykolaiv	350
+Suvorove	4609	3369	Crimea	349
+Suvorovo	4473	3363	Crimea	349
+Suvorovskoye	4525	3337	Crimea	349
+Svalyava	4855	2299	Zakarpattia	350
+Svarychiv	4896	2419	Ivano-Frankivsk	350
+Svatove	4941	3815	Luhansk	350
+Svesa	5195	3394	Sumy	350
+Svetlodarsk	4843	3822	Donetsk	350
+Svetloye	4563	3466	Crimea	349
+Sviatylivka	4946	3282	Poltava	350
+Svichkareve	4933	3402	Poltava	350
+Svirzh	4965	2444	Lviv	350
+Svitiaz	5148	2386	Volyn	350
+Svitle	4840	3712	Donetsk	350
+Svitle	4831	3723	Donetsk	350
+Svitle	4664	3083	Odesa	350
+Svitlodolynske	4708	3551	Zaporizhzhia	350
+Svitlodolynske	4609	2959	Odesa	350
+Svitlohirske	4889	3407	Poltava	350
+Svitlovodsk	4906	3325	Kirovohrad	350
+Svyatohirsk	4904	3757	Donetsk	350
+Svyatomykolayivka	4703	3211	Mykolaiv	350
+Svyatopetrivske	5038	3032	Kyiv	350
+Svyato-Pokrovske	4717	3717	Donetsk	350
+Svyatoshyn	5046	3035	Kyiv City	350
+Svyatotroyitske	4655	3565	Zaporizhzhia	350
+Svyrydivka	5048	3322	Poltava	350
+Sychavka	4664	3110	Odesa	350
+Sykhiv	4921	2403	Lviv	350
+Sykhiv	4979	2406	Lviv	350
+Shylivka	5014	3439	Poltava	350
+Shylivtsi	4843	2620	Chernivtsi	350
+Symoniv	5057	2663	Rivne	350
+Synelnykove	4832	3553	Dnipropetrovsk	350
+Synevyr	4849	2362	Zakarpattia	350
+Synevyrska Poliana	4858	2369	Zakarpattia	350
+Syniukhyn Brid	4814	3082	Mykolaiv	350
+Synookivka	4973	3222	Cherkasy	350
+Shypyntsi	4838	2575	Chernivtsi	350
+Syrets	5048	3044	Kyiv City	350
+Shyrivtsi	4842	2630	Chernivtsi	350
+Shyroka Balka	4654	3035	Odesa	350
+Shyroke	4810	3565	Zaporizhzhia	350
+Shyroke	4710	3267	Mykolaiv	350
+Shyroke	4822	2311	Zakarpattia	350
+Shyroke	4796	3823	Donetsk	350
+Shyroke	4769	3326	Dnipropetrovsk	350
+Shyroke	4742	3541	Zaporizhzhia	350
+Shyroke	4620	3290	Kherson	350
+Shyroke	4596	3009	Odesa	350
+Shyroke	4448	3377	Sevastopol City	349
+Shyroke	4694	3493	Zaporizhzhia	350
+Shyrokolanivka	4717	3143	Mykolaiv	350
+Shyrokyi Luh	4822	2375	Zakarpattia	350
+Shyrokyne	4710	3782	Donetsk	350
+Syrove	4790	3046	Mykolaiv	350
+Shyryayeve	4738	3019	Odesa	350
+Shyshaky	4988	3401	Poltava	350
+Shyshaky	4985	3329	Poltava	350
+Shyshkivtsi	4855	2563	Chernivtsi	350
+Shyshkivtsi	4844	2715	Chernivtsi	350
+Shyshkyne	4815	3192	Kirovohrad	350
+Sytkivtsi	4891	2920	Vinnytsia	350
+Syvaske	4639	3455	Kherson	350
+Tabachnoye	4561	3461	Crimea	349
+Tabachnoye	4490	3368	Crimea	349
+Tabaky	4573	2861	Odesa	350
+Taborivka	4761	3138	Mykolaiv	350
+Takhtaulove	4966	3453	Poltava	350
+Talakivka	4718	3772	Donetsk	350
+Talalaivka	5096	3192	Chernihiv	350
+Talalaivka	5084	3314	Chernihiv	350
+Talne	4889	3070	Cherkasy	350
+Talove	4831	3967	Luhansk	350
+Tamaryne	4702	3300	Mykolaiv	350
+Tankovoye	4466	3381	Crimea	349
+Tanske	4879	3039	Cherkasy	350
+Tarakaniv	5038	2571	Rivne	350
+Tarandyntsi	5008	3284	Poltava	350
+Tarashany	4811	2601	Chernivtsi	350
+Tarashcha	4956	3050	Kyiv	350
+Tarasenkove	4991	3268	Poltava	350
+Tarasivka	5025	3435	Poltava	350
+Tarasivka	5019	3249	Poltava	350
+Tarasivka	4990	3305	Poltava	350
+Tarasivka	4821	2381	Zakarpattia	350
+Tarasivka	4614	3312	Kherson	350
+Tarasivtsi	4821	2636	Chernivtsi	350
+Tarkhankut	4555	3308	Crimea	349
+Tarnivtsi	4859	2222	Zakarpattia	350
+Taromske	4844	3479	Dnipropetrovsk	350
+Tashlyk	4907	3173	Cherkasy	350
+Tatarbunary	4584	2961	Odesa	350
+Tatariv	4834	2458	Ivano-Frankivsk	350
+Tatarka	5047	3049	Kyiv City	350
+Taverivka	4968	3523	Poltava	350
+Tavilzhanka	4984	3778	Kharkivs’ka Oblast’	350
+Tavriia	4633	3303	Kherson	350
+Tavriia	4694	3508	Zaporizhzhia	350
+Tavricheskoye	4598	3375	Crimea	349
+Tavriiske	4669	3561	Zaporizhzhia	350
+Tavriiske	4637	3256	Kherson	350
+Tavriysk	4675	3342	Kherson	350
+Tavrychanka	4655	3382	Kherson	350
+Tavryiske	4765	3570	Zaporizhzhia	350
+Tayirove	4636	3065	Odesa	350
+Teklyne	5163	2479	Volyn	350
+Tekovo	4812	2310	Zakarpattia	350
+Tekstylnyk	4795	3770	Donetsk	350
+Telychka	5040	3057	Kyiv City	350
+Temriuk	4727	3698	Donetsk	350
+Temyrivka	4783	3657	Zaporizhzhia	350
+Tenistoye	4474	3367	Crimea	349
+Teofipol	4984	2642	Khmelnytskyi	350
+Teple	4831	3956	Luhansk	350
+Teplivka	5026	3215	Poltava	350
+Teplodar	4650	3032	Odesa	350
+Teplovka	4503	3370	Crimea	349
+Teplychne	4858	3923	Luhansk	350
+Teplyk	4867	2974	Vinnytsia	350
+Teplytsia	4599	2934	Odesa	350
+Terebleche	4802	2605	Chernivtsi	350
+Tereblia	4811	2360	Zakarpattia	350
+Terebovlia	4930	2569	Ternopil	350
+Teremky	5037	3046	Kyiv City	350
+Teremky-I	5037	3046	Kyiv City	350
+Teremky-II	5038	3045	Kyiv City	350
+Teremky-III	5037	3044	Kyiv City	350
+Terentiivka	4963	3466	Poltava	350
+Tereshky	4955	3461	Poltava	350
+Teresva	4800	2370	Zakarpattia	350
+Ternavka	4812	2622	Chernivtsi	350
+Ternivka	4853	3607	Dnipropetrovsk	350
+Ternivka	4458	3375	Sevastopol City	349
+Ternopil	4955	2559	Ternopil	350
+Ternova	5019	3667	Kharkivs’ka Oblast’	350
+Ternovo	4808	2374	Zakarpattia	350
+Ternuvate	4783	3613	Zaporizhzhia	350
+Ternuvate	4719	3178	Mykolaiv	350
+Terny	4815	3356	Dnipropetrovsk	350
+Terny	5099	3397	Sumy	350
+Terny	4909	3796	Donetsk	350
+Terpinnia	4698	3542	Zaporizhzhia	350
+Teterivka	5024	2857	Zhytomyr	350
+Tetiiv	4937	2968	Kyiv	350
+Tetyanivka	4904	3759	Donetsk	350
+Tiachivka	4804	2359	Zakarpattia	350
+Timiryazyevka	4742	3132	Mykolaiv	350
+Timoshenko	4529	3397	Crimea	349
+Tinky	4919	3263	Cherkasy	350
+Tiushka	4857	2339	Zakarpattia	350
+Tlumach	4887	2500	Ivano-Frankivsk	350
+Toboly	5160	2534	Volyn	350
+Tochylove	4777	2975	Odesa	350
+Tokarevo	4528	3515	Crimea	349
+Tokari	5092	3490	Sumy	350
+Tokari	5041	3342	Poltava	350
+Tokarivka	4731	3102	Mykolaiv	350
+Tokmak	4726	3571	Zaporizhzhia	350
+Tomakivka	4781	3474	Dnipropetrovsk	350
+Tomashhorod	5137	2707	Rivne	350
+Tomashpil	4854	2851	Vinnytsia	350
+Tomyna Balka	4662	3231	Kherson	350
+Topaly	4760	2930	Odesa	350
+Topchyno	4804	2383	Zakarpattia	350
+Topoli	4484	3400	Crimea	349
+Topolyne	4728	3501	Zaporizhzhia	350
+Topolyne	4724	3739	Donetsk	350
+Toporivtsi	4839	2609	Chernivtsi	350
+Topory	4965	2932	Zhytomyr	350
+Torchyn	5077	2500	Volyn	350
+Toretsk	4839	3785	Donetsk	350
+Torkanivka	4832	2916	Vinnytsia	350
+Torosove	4723	2997	Odesa	350
+Torske	4902	3796	Donetsk	350
+Torun	4867	2360	Zakarpattia	350
+Toshkivka	4878	3856	Luhansk	350
+Tovste	4885	2573	Ternopil	350
+Tovtry	4857	2587	Chernivtsi	350
+Trapivka	4579	2970	Odesa	350
+Trebukhiv	5048	3090	Kyiv	350
+Trekhprudnoye	4490	3403	Crimea	349
+Tretiy Zanasyp	4908	3346	Poltava	350
+Troiandove	4689	3086	Odesa	350
+Troianivka	5134	2529	Volyn	350
+Troitske	4991	3829	Luhansk	350
+Troitske	4937	3353	Poltava	350
+Troitsko-Khartsyzk	4797	3827	Donetsk	350
+Trosnyk	4810	2295	Zakarpattia	350
+Trostyanets	5048	3497	Sumy	350
+Trostyanets	4851	2923	Vinnytsia	350
+Troyeshchyna	5052	3059	Kyiv City	350
+Troyitske	4764	3029	Odesa	350
+Troyitske	4733	3174	Mykolaiv	350
+Troyitske	4654	3002	Odesa	350
+Troyitske	4706	3687	Zaporizhzhia	350
+Troyitsko-Safonove	4768	3287	Mykolaiv	350
+Trubaitsi	4970	3333	Poltava	350
+Trudoliub	4999	3354	Poltava	350
+Trudolyubovka	4522	3515	Crimea	349
+Trudolyubovka	4479	3399	Crimea	349
+Trudove	4562	2940	Odesa	350
+Trudove	4696	3517	Zaporizhzhia	350
+Trudovoye	4524	3376	Crimea	349
+Trudovoye	4499	3420	Crimea	349
+Truskavets	4928	2350	Lviv	350
+Trybukhivtsi	4905	2545	Ternopil	350
+Tryduby	4808	3041	Mykolaiv	350
+Tryfonivka	4726	3351	Kherson	350
+Trykhaty	4714	3182	Mykolaiv	350
+Trykratne	4770	3131	Mykolaiv	350
+Trykraty	4772	3141	Mykolaiv	350
+Tryokhizbenka	4876	3897	Luhansk	350
+Trypillia	5012	3078	Kyiv	350
+Tsaredarivka	4772	3084	Mykolaiv	350
+Tsarychanka	4894	3449	Dnipropetrovsk	350
+Tsebrykove	4715	3011	Odesa	350
+Tselinnoye	4591	3418	Crimea	349
+Tsentralne	5148	3069	Chernihiv	350
+Tsentralne	4691	3247	Mykolaiv	350
+Tsentralno-Miskyi	4806	3797	Donetsk	350
+Tsentralno-Miskyi	4830	3803	Donetsk	350
+Tsentralnyi	4835	3857	Luhansk	350
+Tsentralnyi	4710	3755	Donetsk	350
+Tsipky	5045	3406	Poltava	350
+Tsminy	5130	2585	Volyn	350
+Tsukuryne	4808	3731	Donetsk	350
+Tsuren	4824	2610	Chernivtsi	350
+Tsvetochnoye	4509	3439	Crimea	349
+Tsvitkove	4915	3153	Cherkasy	350
+Tsvitkove	4763	3118	Mykolaiv	350
+Tsvitokha	5025	2694	Khmelnytskyi	350
+Tsybli	4999	3156	Kyiv	350
+Tsybuleve	4881	3249	Kirovohrad	350
+Tsybuliv	4907	2984	Cherkasy	350
+Tsybulivka	4839	2912	Vinnytsia	350
+Tsymbaliv Yar	5040	3052	Kyiv City	350
+Tsyr	5182	2529	Volyn	350
+Tsyrkuny	5008	3639	Kharkivs’ka Oblast’	350
+Tuzly	4670	3138	Mykolaiv	350
+Tuzly	4587	3010	Odesa	350
+Tukhlia	4892	2347	Lviv	350
+Tulchyn	4867	2887	Vinnytsia	350
+Tupychiv	5177	3143	Chernihiv	350
+Turbiv	4934	2872	Vinnytsia	350
+Turgenevka	4470	3383	Crimea	349
+Turgenevo	4589	3458	Crimea	349
+Turia-Bystra	4866	2281	Zakarpattia	350
+Turia Poliana	4870	2280	Zakarpattia	350
+Turiatka	4804	2614	Chernivtsi	350
+Tur'i Remety	4872	2259	Zakarpattia	350
+Turiisk	5109	2453	Volyn	350
+Turka	4915	2303	Lviv	350
+Tur'ya Pasika	4869	2268	Zakarpattia	350
+Turytsia	4873	2264	Zakarpattia	350
+Tvirzha	4980	2324	Lviv	350
+Tyachiv	4801	2357	Zakarpattia	350
+Tybava	4854	2309	Zakarpattia	350
+Tykhyi	4892	2283	Zakarpattia	350
+Tylove	4444	3373	Sevastopol City	349
+Tymanivka	4857	2884	Vinnytsia	350
+Tymchenky	4922	3614	Kharkivs’ka Oblast’	350
+Tymchenky	4946	3257	Cherkasy	350
+Tymkove	4787	2928	Odesa	350
+Tymoshivka	4718	3511	Zaporizhzhia	350
+Tynne	5060	2618	Rivne	350
+Tysaahtelek	4844	2233	Zakarpattia	350
+Tysalovo	4818	2375	Zakarpattia	350
+Tysaashvan	4842	2225	Zakarpattia	350
+Tyshiv	4881	2307	Zakarpattia	350
+Tyshkivka	4850	3094	Kirovohrad	350
+Tysmenychany	4877	2466	Ivano-Frankivsk	350
+Tysmenytsia	4890	2485	Ivano-Frankivsk	350
+Tysovets	4817	2590	Chernivtsi	350
+Tyvriv	4901	2850	Vinnytsia	350
+Udachne	4824	3699	Donetsk	350
+Udachnoye	4539	3428	Crimea	349
+Udobne	4638	3005	Odesa	350
+Udovychenky	5033	3437	Poltava	350
+Udy	5039	3606	Kharkivs’ka Oblast’	350
+Uglovoye	4482	3360	Crimea	349
+Uhlia	4815	2363	Zakarpattia	350
+Uhniv	5037	2375	Lviv	350
+Uhroidy	5086	3528	Sumy	350
+Uhryniv	4896	2469	Ivano-Frankivsk	350
+Uhrynychi	5168	2540	Volyn	350
+Uzhok	4899	2287	Zakarpattia	350
+Uzhhorod	4862	2229	Zakarpattia	350
+Uzyn	4982	3043	Kyiv	350
+Ukrainka	4489	3414	Crimea	349
+Ukrayinka	5014	3075	Kyiv	350
+Ukrayinka	4683	3214	Mykolaiv	350
+Ukrayinka	4673	3119	Mykolaiv	350
+Ukrayinsk	4810	3737	Donetsk	350
+Ukromnoye	4504	3400	Crimea	349
+Ulaniv	4970	2813	Vinnytsia	350
+Ulianivka	4621	3295	Kherson	350
+Ulianivka	4859	3347	Kirovohrad	350
+Ulianivske	4764	3840	Donetsk	350
+Ulyanivka	4787	3184	Mykolaiv	350
+Ulyanovka	4747	3084	Odesa	350
+Ulychne	4923	2365	Lviv	350
+Uman	4875	3022	Cherkasy	350
+Uralo-Kavkaz	4832	3980	Luhansk	350
+Urzuf	4691	3710	Donetsk	350
+Urozhaine	4775	3682	Donetsk	350
+Urozhaynoye	4534	3507	Crimea	349
+Urozhaynoye	4505	3414	Crimea	349
+Usatove	4653	3065	Odesa	350
+Usatove	4652	3061	Odesa	350
+Ushkovychi	4964	2455	Lviv	350
+Ushomyr	5086	2847	Zhytomyr	350
+Uspenivka	4778	3641	Zaporizhzhia	350
+Uspenivka	4706	3661	Zaporizhzhia	350
+Uspenivka	4618	2986	Odesa	350
+Uspenivka	4820	3702	Donetsk	350
+Uspenka	4893	3365	Kirovohrad	350
+Uspenka	4839	3916	Luhansk	350
+Uspenka	4773	3871	Donetsk	350
+Ust-Chorna	4832	2393	Zakarpattia	350
+Ust-Putila	4809	2511	Chernivtsi	350
+Ustya-Zelene	4903	2497	Ternopil	350
+Ustyluh	5086	2415	Volyn	350
+Ustymivka	4952	3319	Poltava	350
+Ustymivka	4930	3323	Poltava	350
+Ustynivka	4796	3254	Kirovohrad	350
+Ustyvytsia	4986	3380	Poltava	350
+Utkivka	4979	3602	Kharkivs’ka Oblast’	350
+Utkonosivka	4550	2896	Odesa	350
+Uvarovka	4545	3479	Crimea	349
+Uvarovo	4526	3567	Crimea	349
+Uyutnoye	4520	3330	Crimea	349
+Vakhrusheve	4815	3878	Luhansk	350
+Vakulivka	4670	3032	Odesa	350
+Vakulyntsi	4963	3461	Poltava	350
+Valeryanivka	4764	3738	Donetsk	350
+Valky	4984	3561	Kharkivs’ka Oblast’	350
+Valy	4828	2545	Chernivtsi	350
+Valya Kuzmyna	4818	2602	Chernivtsi	350
+Valyanivske	4807	3955	Luhansk	350
+Valyava	4843	2584	Chernivtsi	350
+Vanchikivtsi	4822	2645	Chernivtsi	350
+Vapniarka	4657	3089	Odesa	350
+Vapnyarka	4853	2875	Vinnytsia	350
+Varash	5134	2586	Rivne	350
+Variazh	5051	2409	Lviv	350
+Varshavskyi Masyv	5050	3042	Kyiv City	350
+Vartykivtsi	4843	2679	Chernivtsi	350
+Varva	5050	3272	Chernihiv	350
+Varvarivka	4954	3520	Poltava	350
+Varvarovka	4532	3490	Crimea	349
+Vary	4812	2271	Zakarpattia	350
+Varyushyne	4735	3162	Mykolaiv	350
+Vasilyevka	4514	3472	Crimea	349
+Vasiutyntsi	4945	3246	Cherkasy	350
+Vashkivtsi	4841	2713	Chernivtsi	350
+Vashkivtsi	4838	2552	Chernivtsi	350
+Vasyliv	4861	2584	Chernivtsi	350
+Vasylivka	4744	3528	Zaporizhzhia	350
+Vasylivka	4964	3519	Poltava	350
+Vasylivka	4964	3490	Poltava	350
+Vasylivka	4956	3332	Poltava	350
+Vasylivka	4884	3328	Kirovohrad	350
+Vasylivka	4853	2747	Chernivtsi	350
+Vasylivka	4767	3852	Donetsk	350
+Vasylivka	4757	3062	Odesa	350
+Vasylivka	4707	3286	Mykolaiv	350
+Vasylivka	4680	3142	Mykolaiv	350
+Vasylivka	4661	3031	Odesa	350
+Vasylivka	4617	2939	Odesa	350
+Vasylivka	4564	2883	Odesa	350
+Vasylivka	4552	2916	Odesa	350
+Vasylkiv	5019	3031	Kyiv	350
+Vasyshcheve	4983	3633	Kharkivs’ka Oblast’	350
+Vatutine	4978	3597	Kharkivs’ka Oblast’	350
+Vavylove	4692	3247	Mykolaiv	350
+Vvedenka	4982	3650	Kharkivs’ka Oblast’	350
+Vvedenka	4617	2953	Odesa	350
+Vedmezhe	4812	3959	Luhansk	350
+Velbivka	5035	3403	Poltava	350
+Velyatyno	4811	2332	Zakarpattia	350
+Velyka Bahachka	4980	3372	Poltava	350
+Velyka Bakta	4816	2266	Zakarpattia	350
+Velyka Balka	4656	3061	Odesa	350
+Velyka Berezovytsya	4950	2561	Ternopil	350
+Velyka Bilozerka	4728	3468	Zaporizhzhia	350
+Velyka Buda	4815	2610	Chernivtsi	350
+Velyka Buzova	4978	3402	Poltava	350
+Velyka Burimka	4961	3264	Cherkasy	350
+Velyka Byihan	4825	2258	Zakarpattia	350
+Velyka Chernihivka	4896	3942	Luhansk	350
+Velyka Danylivka	5004	3633	Kharkivs’ka Oblast’	350
+Velyka Dobron	4842	2239	Zakarpattia	350
+Velyka Dolyna	4753	3372	Dnipropetrovsk	350
+Velyka Dymerka	5059	3090	Kyiv	350
+Velyka Hlusha	5182	2505	Volyn	350
+Velyka Znamianka	4745	3435	Zaporizhzhia	350
+Velyka Kardashynka	4651	3266	Kherson	350
+Velyka Kokhnivka	4912	3348	Poltava	350
+Velyka Kopanya	4819	2313	Zakarpattia	350
+Velyka Krucha	5019	3256	Poltava	350
+Velyka Lepetykha	4717	3393	Kherson	350
+Velyka Luka	4945	2559	Ternopil	350
+Velyka Mechetnya	4809	3059	Mykolaiv	350
+Velyka Mykhaylivka	4708	2985	Odesa	350
+Velyka Andrusivka	4906	3295	Kirovohrad	350
+Velyka Novosilka	4784	3684	Donetsk	350
+Velyka Obukhivka	5014	3394	Poltava	350
+Velyka Ofirna	5013	2996	Kyiv	350
+Velyka Oleksandrivka	4732	3329	Kherson	350
+Velyka Palad	4800	2288	Zakarpattia	350
+Velyka Pavlivka	5024	3427	Poltava	350
+Velyka Pysarivka	5042	3548	Sumy	350
+Velyka Roztoka	4829	2308	Zakarpattia	350
+Velyka Rublivka	4990	3480	Poltava	350
+Velyka Rudka	4975	3446	Poltava	350
+Velyka Skelova	4896	3320	Kirovohrad	350
+Velyka Solona	4764	3171	Mykolaiv	350
+Velyka Ternivka	4668	3500	Zaporizhzhia	350
+Velyka Uholka	4820	2366	Zakarpattia	350
+Velyka Verhunka	4861	3938	Luhansk	350
+Velyka Yablunka	5122	2554	Volyn	350
+Velyke	4816	2541	Chernivtsi	350
+Velyke Mishkove	4787	3856	Donetsk	350
+Velyke Orikhove	4809	3813	Donetsk	350
+Velyki Berehy	4823	2275	Zakarpattia	350
+Velyki Birky	4952	2575	Ternopil	350
+Velyki Budyshcha	5046	3415	Poltava	350
+Velyki Budyshcha	4986	3458	Poltava	350
+Velyki Heivtsi	4851	2233	Zakarpattia	350
+Velyki Kanivtsi	4960	3235	Cherkasy	350
+Velyki Komiaty	4824	2298	Zakarpattia	350
+Velyki Kopani	4649	3297	Kherson	350
+Velyki Korovyntsi	4998	2830	Zhytomyr	350
+Velyki Krynky	4946	3349	Poltava	350
+Velyki Lazy	4856	2239	Zakarpattia	350
+Velyki Luchky	4842	2257	Zakarpattia	350
+Velyki Mezhyrichi	5065	2687	Rivne	350
+Velyki Mosty	5024	2414	Lviv	350
+Velyki Nyzghirtsi	4989	2869	Zhytomyr	350
+Velyki Prokhody	5020	3633	Kharkivs’ka Oblast’	350
+Velyki Sorochyntsi	5002	3394	Poltava	350
+Velykodolynske	4635	3058	Odesa	350
+Velykokomarivka	4709	2965	Odesa	350
+Velykooleksandrivka	4778	3268	Mykolaiv	350
+Velykomaryanivka	4603	3006	Odesa	350
+Velykomykhailivka	4815	3562	Dnipropetrovsk	350
+Velykoploske	4701	2967	Odesa	350
+Velykoseletske	4981	3280	Poltava	350
+Velykoserbulivka	4770	3168	Mykolaiv	350
+Velykosillya	4816	2630	Chernivtsi	350
+Velykotsk	4935	4003	Luhansk	350
+Velykyy Bereznyy	4889	2246	Zakarpattia	350
+Velykyy Bychkiv	4797	2401	Zakarpattia	350
+Velykyi Bairak	5005	3385	Poltava	350
+Velykyi Buialyk	4694	3065	Odesa	350
+Velykyi Burluk	5006	3738	Kharkivs’ka Oblast’	350
+Velykyi Dalnyk	4647	3056	Odesa	350
+Velykyi Kliuchiv	4846	2494	Ivano-Frankivsk	350
+Velykyi Kobeliachok	4937	3412	Poltava	350
+Velykyi Kurin	5179	2542	Volyn	350
+Velykyi Khutir	4986	3210	Cherkasy	350
+Velykyi Liubin	4972	2373	Lviv	350
+Velykyi Loh	4826	3955	Luhansk	350
+Velykyi Obzyr	5145	2522	Volyn	350
+Velykyi Pereviz	4991	3401	Poltava	350
+Velykyi Rakovets	4827	2315	Zakarpattia	350
+Velykyi Trostianets	4950	3454	Poltava	350
+Velykyy Kuchuriv	4819	2590	Chernivtsi	350
+Vendychany	4862	2779	Vinnytsia	350
+Vepryk	5037	3418	Poltava	350
+Verbiazh	4880	2314	Zakarpattia	350
+Verbivka	4942	3553	Kharkivs’ka Oblast’	350
+Verbivtsi	4849	2592	Chernivtsi	350
+Verbky	4947	3323	Poltava	350
+Verbky	4859	3590	Dnipropetrovsk	350
+Verblyany	5005	2342	Lviv	350
+Verbove	4743	3599	Zaporizhzhia	350
+Verbovets	4817	2290	Zakarpattia	350
+Verchnia Rozhanka	4878	2352	Lviv	350
+Veremiivka	4964	3325	Poltava	350
+Verenchanka	4855	2574	Chernivtsi	350
+Veresayevo	4531	3350	Crimea	349
+Vereshitsa	4999	2363	Lviv	350
+Veriatsia	4817	2316	Zakarpattia	350
+Verkhivtseve	4848	3424	Dnipropetrovsk	350
+Verkhnekurgannoye	4509	3424	Crimea	349
+Verkhnia Bilka	4982	2430	Lviv	350
+Verkhnia Krasnianka	4827	3951	Luhansk	350
+Verkhnia Krynka	4816	3815	Donetsk	350
+Verkhnia Krynytsia	4748	3528	Zaporizhzhia	350
+Verkhnia Lanna	4941	3529	Poltava	350
+Verkhnia Manuilivka	4935	3373	Poltava	350
+Verkhnia Vyznytsia	4854	2275	Zakarpattia	350
+Verkhnii Bystryi	4863	2352	Zakarpattia	350
+Verkhnie Synevydne	4910	2359	Lviv	350
+Verkhnii Koropets	4843	2279	Zakarpattia	350
+Verkhni Petrivtsi	4807	2570	Chernivtsi	350
+Verkhni Stanivtsi	4829	2559	Chernivtsi	350
+Verkhnii Tokmak	4720	3637	Zaporizhzhia	350
+Verkhni Vorota	4875	2314	Zakarpattia	350
+Verkhniy Yasenov	4816	2495	Ivano-Frankivsk	350
+Verkhniy Rohachyk	4725	3434	Kherson	350
+Verkhniy Studenyi	4873	2336	Zakarpattia	350
+Verkhnodniprovsk	4866	3433	Dnipropetrovsk	350
+Verkhnosadove	4469	3370	Sevastopol City	349
+Verkhnotoretske	4822	3787	Donetsk	350
+Verkhnyachka	4883	3004	Cherkasy	350
+Verkhnya Syrovatka	5083	3496	Sumy	350
+Verkhnya Telychka	5040	3057	Kyiv City	350
+Verkhnyaya Kutuzovka	4472	3437	Crimea	349
+Verkhnye Vodyane	4800	2396	Zakarpattia	350
+Verkhorechye	4470	3399	Crimea	349
+Verkhovyna	4816	2483	Ivano-Frankivsk	350
+Verkhovyna-Bystra	4901	2278	Zakarpattia	350
+Verkhy	5146	2510	Volyn	350
+Vershatsi	4901	3261	Cherkasy	350
+Vertiyivka	5117	3186	Chernihiv	350
+Verhulivka	4840	3849	Luhansk	350
+Verhunskyi	4859	3937	Luhansk	350
+Verhunskyi Rozyizd	4864	3940	Luhansk	350
+Verhuny	4986	3335	Poltava	350
+Vesela Dolyna	4940	3348	Poltava	350
+Vesela Dolyna	4623	2932	Odesa	350
+Vesela Hora	4871	3926	Luhansk	350
+Vesela Tarasivka	4851	3908	Luhansk	350
+Vesela Tarasivka	4853	3909	Luhansk	350
+Vesele	4698	3511	Zaporizhzhia	350
+Vesele	4870	3760	Donetsk	350
+Vesele	4701	3492	Zaporizhzhia	350
+Vesele	4486	3488	Crimea	349
+Vesele	4806	3773	Donetsk	350
+Veselianka	4768	3537	Zaporizhzhia	350
+Veseli Terny	4810	3356	Dnipropetrovsk	350
+Veselovka	4538	3321	Crimea	349
+Veselyi Khutir	4966	3247	Cherkasy	350
+Veselyi Podil	4960	3326	Poltava	350
+Veselyy Kut	4605	2929	Odesa	350
+Veselynove	4736	3123	Mykolaiv	350
+Vesnyane	4698	3189	Mykolaiv	350
+Vesternychany	4772	2954	Odesa	350
+Veterynarne	5039	3619	Kharkivs’ka Oblast’	350
+Vetly	5189	2513	Volyn	350
+Viazivok	4995	3294	Poltava	350
+Vidnozhyne	4733	3503	Zaporizhzhia	350
+Vidnoye	4550	3434	Crimea	349
+Vidradnyi	5043	3042	Kyiv City	350
+Vidrodzhennia	4708	3524	Zaporizhzhia	350
+Vikno	4857	2597	Chernivtsi	350
+Viktoriia	5024	3228	Poltava	350
+Viktorivka	4748	3030	Odesa	350
+Viktorivka	4716	3096	Odesa	350
+Viktorovka	4479	3380	Crimea	349
+Vilcha	5025	3694	Kharkivs’ka Oblast’	350
+Vilino	4485	3367	Crimea	349
+Vilkhivchyk	4813	2374	Zakarpattia	350
+Vilkhivka	4827	2307	Zakarpattia	350
+Vilkhivskyi	4854	3928	Luhansk	350
+Vilkhivtsi	4811	2375	Zakarpattia	350
+Vilkhivtsi-Lazy	4813	2369	Zakarpattia	350
+Vilkhovatyi	4801	2417	Zakarpattia	350
+Vilkhovets	4904	3089	Cherkasy	350
+Vilkhovytsia	4848	2285	Zakarpattia	350
+Vilkhuvatka	5019	3752	Kharkivs’ka Oblast’	350
+Vilkhuvatka	4962	3533	Poltava	350
+Vilkhuvatka	4895	3419	Poltava	350
+Vilkhy	4964	3198	Cherkasy	350
+Vilna Tereshkivka	4918	3340	Poltava	350
+Vilne	4764	3482	Dnipropetrovsk	350
+Vilne	4598	2905	Odesa	350
+Vilne Zaporizhzhya	4757	3262	Mykolaiv	350
+Vilnohirsk	4848	3402	Dnipropetrovsk	350
+Vilnyansk	4795	3544	Zaporizhzhia	350
+Vilshana	4922	3122	Cherkasy	350
+Vilshanka	5004	3302	Poltava	350
+Vilshanka	4823	3087	Kirovohrad	350
+Vilshanka	4814	3016	Odesa	350
+Vilshany	5005	3588	Kharkivs’ka Oblast’	350
+Vilshany	4834	2361	Zakarpattia	350
+Vilshynky	4878	2265	Zakarpattia	350
+Vinnitskoye	4498	3374	Crimea	349
+Vinkivtsi	4903	2723	Khmelnytskyi	350
+Vinogradnoye	4448	3413	Crimea	349
+Vinnytski Khutory	4921	2855	Vinnytsia	350
+Vinnytski Stavy	5001	3012	Kyiv	350
+Vinnytsya	4923	2847	Vinnytsia	350
+Vishennoye	4515	3460	Crimea	349
+Vishnyovka	4596	3395	Crimea	349
+Vita-Lytovska	5033	3055	Kyiv City	350
+Vita-Poshtova	5032	3038	Kyiv	350
+Vitino	4522	3316	Crimea	349
+Viitivka	4842	2954	Vinnytsia	350
+Vitka	4804	3779	Donetsk	350
+Vitove	4911	3275	Cherkasy	350
+Vitrianka	4854	2725	Chernivtsi	350
+Viytivtsi	4949	2644	Khmelnytskyi	350
+Vladimirovka	4515	3358	Crimea	349
+Vladislavovka	4547	3459	Crimea	349
+Vladislavovka	4517	3537	Crimea	349
+Vladychen	4556	2861	Odesa	350
+Vladychna	4843	2634	Chernivtsi	350
+Vlasivka	5017	3432	Poltava	350
+Vlasivka	4912	3328	Kirovohrad	350
+Vodiana Balka	4990	3448	Poltava	350
+Vodiane	4749	3450	Zaporizhzhia	350
+Vodnoye	4494	3385	Crimea	349
+Vodyano-Loryne	4757	3210	Mykolaiv	350
+Vodytsia	4807	2395	Zakarpattia	350
+Voiehoshcha	5166	2509	Volyn	350
+Voinivka	4871	3306	Kirovohrad	350
+Voinka	4587	3399	Crimea	349
+Voinykha	4996	3307	Poltava	350
+Voinyliv	4913	2449	Ivano-Frankivsk	350
+Voitove	5047	3157	Kyiv	350
+Vozdvyzhivka	4775	3608	Zaporizhzhia	350
+Voznesenivka	4808	3980	Luhansk	350
+Voznesenka	4687	3546	Zaporizhzhia	350
+Voznesenka Persha	4613	2948	Odesa	350
+Voznesensk	4756	3134	Mykolaiv	350
+Voznesenske	4762	3153	Mykolaiv	350
+Voznesenske	4976	3216	Cherkasy	350
+Voznesenskyi	4793	3763	Donetsk	350
+Vozrozhdeniye	4517	3503	Crimea	349
+Vozsiyatske	4766	3211	Mykolaiv	350
+Vokzal-Horodnia	5191	3164	Chernihiv	350
+Voleykiv	5047	3043	Kyiv City	350
+Volnovakha	4760	3749	Donetsk	350
+Vol'noye	4557	3430	Crimea	349
+Volochysk	4954	2621	Khmelnytskyi	350
+Volodarka	4953	2991	Kyiv	350
+Volodymyrets	5142	2614	Rivne	350
+Volodymyrivka	4844	3735	Donetsk	350
+Volodymyrivka	4773	3739	Donetsk	350
+Volodymyrivka	4759	3087	Mykolaiv	350
+Volodymyrivka	4752	3293	Mykolaiv	350
+Volodymyrivka	4673	3586	Zaporizhzhia	350
+Volodymyrivka	4666	3516	Zaporizhzhia	350
+Volodymyrivka	4612	3265	Kherson	350
+Volodymyrivka	4829	3344	Kirovohrad	350
+Volodymyr-Volynskyi	5085	2432	Volyn	350
+Voloka	4820	2594	Chernivtsi	350
+Volokhiv Yar	4960	3698	Kharkivs’ka Oblast’	350
+Voloska Balakliya	4962	3733	Kharkivs’ka Oblast’	350
+Voloske	4831	3514	Dnipropetrovsk	350
+Voloske	4921	2748	Khmelnytskyi	350
+Voloshkove	4848	2750	Chernivtsi	350
+Volovets	4871	2319	Zakarpattia	350
+Volya-Baranetska	4962	2313	Lviv	350
+Volytsia	5168	2528	Volyn	350
+Vonihove	4807	2352	Zakarpattia	350
+Vorzel	5054	3015	Kyiv	350
+Vornychany	4842	2648	Chernivtsi	350
+Vorobyovo	4533	3325	Crimea	349
+Vorochovo	4871	2245	Zakarpattia	350
+Vorozhba	5117	3422	Sumy	350
+Vorokomle	5171	2507	Volyn	350
+Vorokhta	4829	2456	Ivano-Frankivsk	350
+Voronizh	5178	3346	Sumy	350
+Voronivka	4766	3141	Mykolaiv	350
+Voronkiv	5022	3090	Kyiv	350
+Voronky	5021	3303	Poltava	350
+Voronove	4890	3857	Luhansk	350
+Voronovytsya	4911	2869	Vinnytsia	350
+Voronovytsya	4855	2667	Chernivtsi	350
+Voskobiynyky	5003	3416	Poltava	350
+Voskhod	4551	3439	Crimea	349
+Voskresenka	4681	3588	Zaporizhzhia	350
+Voskresenka	4632	3416	Kherson	350
+Voskresenka	4747	3636	Zaporizhzhia	350
+Voskresenka	5048	3060	Kyiv City	350
+Voskresenske	4701	3215	Mykolaiv	350
+Vostochnoye	4522	3503	Crimea	349
+Vovchansk	5029	3694	Kharkivs’ka Oblast’	350
+Vovchanske	4658	3510	Zaporizhzhia	350
+Vovchanski Khutori	5030	3703	Kharkivs’ka Oblast’	350
+Vovchyk	5008	3319	Poltava	350
+Vovchynets	4846	2692	Chernivtsi	350
+Vovchynets	4818	2543	Chernivtsi	350
+Vovkivske	4682	3088	Odesa	350
+Vovkove	4852	2247	Zakarpattia	350
+Vovkovyntsi	4921	2766	Khmelnytskyi	350
+Voyevodske	4807	3123	Mykolaiv	350
+Voykovo	4551	3387	Crimea	349
+Voykovo	4538	3644	Crimea	349
+Voyutychi	4956	2309	Lviv	350
+Vradiyivka	4786	3059	Mykolaiv	350
+Vrubivka	4876	3838	Luhansk	350
+Vrubivskyi	4844	3911	Luhansk	350
+Vuchkove	4844	2355	Zakarpattia	350
+Vuhledar	4778	3725	Donetsk	350
+Vuhlehirsk	4831	3827	Donetsk	350
+Vuhliar	4802	3806	Donetsk	350
+Vyderta	5173	2502	Volyn	350
+Vydrychi	5164	2477	Volyn	350
+Vydrychka	4805	2431	Zakarpattia	350
+Vyhoda	4893	2391	Ivano-Frankivsk	350
+Vyhoda	4662	3040	Odesa	350
+Vyhon	4614	3030	Odesa	350
+Vyhurivshchyna-Troyeshchyna	5051	3060	Kyiv City	350
+Vyzhenka	4821	2518	Chernivtsi	350
+Vyzhnytsya	4824	2518	Chernivtsi	350
+Vyzyrka	4669	3100	Odesa	350
+Vylkove	4540	2959	Odesa	350
+Vylok	4811	2284	Zakarpattia	350
+Vynohrad	4924	3055	Cherkasy	350
+Vynohradar	4668	3034	Odesa	350
+Vynohradar	5051	3042	Kyiv City	350
+Vynohradiv	4814	2304	Zakarpattia	350
+Vynohradivka	4719	3226	Mykolaiv	350
+Vynohradivka	4608	2912	Odesa	350
+Vynohradivka	4583	2938	Odesa	350
+Vynohradivka	4568	2858	Odesa	350
+Vynohradivka	4673	3007	Odesa	350
+Vynohradne	4722	3110	Odesa	350
+Vynohradne	4709	3769	Donetsk	350
+Vynohradne	4581	2899	Odesa	350
+Vynohradne	4529	3584	Crimea	349
+Vynohradne	4670	3123	Mykolaiv	350
+Vynohradne	4792	3823	Donetsk	350
+Vynohradove	4637	3294	Kherson	350
+Vynohradove	4539	3365	Crimea	349
+Vynnychky	4977	2416	Lviv	350
+Vynnyky	4982	2414	Lviv	350
+Vypasne	4619	3026	Odesa	350
+Vyrishalne	5019	3345	Poltava	350
+Vyshchetarasivka	4757	3488	Dnipropetrovsk	350
+Vyshchyi Bulatets	5003	3290	Poltava	350
+Vyshenky	5030	3072	Kyiv	350
+Vyshevychi	5063	2940	Zhytomyr	350
+Vyshhorod	5058	3049	Kyiv	350
+Vyshhorodskyi Masyv	5051	3045	Kyiv City	350
+Vyshka	4894	2269	Zakarpattia	350
+Vyshkovo	4805	2342	Zakarpattia	350
+Vyshneve	5039	3037	Kyiv	350
+Vyshneve	4844	3391	Dnipropetrovsk	350
+Vyshneve	4581	2977	Odesa	350
+Vyshneve	4971	3321	Poltava	350
+Vyshneve	5000	3263	Poltava	350
+Vyshneve	4719	3009	Odesa	350
+Vyshneve	4473	3360	Sevastopol City	349
+Vyshneve	5032	3265	Poltava	350
+Vyshniaky	4976	3331	Poltava	350
+Vyshniaky	4608	2950	Odesa	350
+Vyshnii Dubovets	4818	2390	Zakarpattia	350
+Vyshnivchyk	4970	2475	Lviv	350
+Vyshnivchyk	4923	2537	Ternopil	350
+Vyshnivets	4990	2574	Ternopil	350
+Vyshnivtsi	4882	3347	Kirovohrad	350
+Vysochanske	4649	2904	Odesa	350
+Vysochynivka	4970	3629	Kharkivs’ka Oblast’	350
+Vysoka Vakulivka	4935	3394	Poltava	350
+Vysoke	5033	3427	Poltava	350
+Vysoke	4795	3806	Donetsk	350
+Vysoke	4723	3541	Zaporizhzhia	350
+Vysoke	4692	3310	Kherson	350
+Vysoke	4681	3498	Zaporizhzhia	350
+Vysokopillya	4749	3353	Kherson	350
+Vysokyi	4989	3612	Kharkivs’ka Oblast’	350
+Vyshovatyi	4810	2377	Zakarpattia	350
+Vysunsk	4726	3282	Mykolaiv	350
+Vytachiv	5011	3087	Kyiv	350
+Vytylivka	4840	2580	Chernivtsi	350
+Yabluniv	4840	2494	Ivano-Frankivsk	350
+Yabluniv	4839	2286	Zakarpattia	350
+Yablunivka	4801	2351	Zakarpattia	350
+Yablunytsia	4831	2448	Ivano-Frankivsk	350
+Yablunytsya	4803	2492	Chernivtsi	350
+Yahilnytsia	4894	2575	Ternopil	350
+Yahotyn	5028	3176	Kyiv	350
+Yazlovets	4897	2544	Ternopil	350
+Yakivtsi	4963	3457	Poltava	350
+Yakhnyky	5042	3325	Poltava	350
+Yakovlivka	4871	3815	Donetsk	350
+Yakovlivka	4809	3783	Donetsk	350
+Yakovlivka	4686	2996	Odesa	350
+Yakymivka	4670	3516	Zaporizhzhia	350
+Yakymove	4976	3368	Poltava	350
+Yalosovetske	4968	3342	Poltava	350
+Yalta	4696	3727	Donetsk	350
+Yalta	4450	3417	Crimea	349
+Yalyntsi	4916	3331	Poltava	350
+Yamnytsia	4899	2471	Ivano-Frankivsk	350
+Yampil	4996	2624	Khmelnytskyi	350
+Yampil	4824	2828	Vinnytsia	350
+Yampil'	5195	3379	Sumy	350
+Yampil'	4894	3796	Donetsk	350
+Yanoshi	4825	2263	Zakarpattia	350
+Yantarnoye	4543	3422	Crimea	349
+Yany Kapu	4596	3379	Crimea	349
+Yanyshivka	4792	3025	Odesa	350
+Yaremche	4845	2455	Ivano-Frankivsk	350
+Yaresky	4984	3391	Poltava	350
+Yarivka	4836	2653	Chernivtsi	350
+Yarkoye	4516	3381	Crimea	349
+Yarkoye	4569	3426	Crimea	349
+Yarkoye Pole	4561	3432	Crimea	349
+Yarkoye Pole	4521	3520	Crimea	349
+Yarmolyntsi	4919	2683	Khmelnytskyi	350
+Yarok	4864	2244	Zakarpattia	350
+Yaroslavka	4608	2987	Odesa	350
+Yaroslavove	4616	2908	Odesa	350
+Yarova	4906	3763	Donetsk	350
+Yarove	4604	2910	Odesa	350
+Yashchykove	4840	3874	Luhansk	350
+Yasenove Druhe	4790	3001	Odesa	350
+Yasenove Pershe	4791	3001	Odesa	350
+Yaseny	4828	2567	Chernivtsi	350
+Yasinya	4827	2436	Zakarpattia	350
+Yasky	4651	3008	Odesa	350
+Yasna Poliana	4874	3753	Donetsk	350
+Yasne	4703	3565	Zaporizhzhia	350
+Yasnohirka	4877	3755	Donetsk	350
+Yasnohorodka	5036	3002	Kyiv	350
+Yasnopolyanskoye	4594	3435	Crimea	349
+Yastrubynove	4751	3139	Mykolaiv	350
+Yasynivka	4813	3794	Donetsk	350
+Yasynuvata	4813	3786	Donetsk	350
+Yasynuvatka	4874	3290	Kirovohrad	350
+Yatsyny	5030	3276	Poltava	350
+Yavkyne	4727	3261	Mykolaiv	350
+Yavoriv	4994	2338	Lviv	350
+Yavorivka	5013	3206	Cherkasy	350
+Yavornytske	4840	3528	Dnipropetrovsk	350
+Yedy-Kuyu	4530	3578	Crimea	349
+Yehorivka	4771	3723	Donetsk	350
+Yehorivka	4672	3040	Odesa	350
+Yezupil	4904	2478	Ivano-Frankivsk	350
+Yelanets	4770	3185	Mykolaiv	350
+Yelizavetovo	4545	3336	Crimea	349
+Yelyzavetivka	4862	3465	Dnipropetrovsk	350
+Yelyzaveto-Mykolaivka	4783	3834	Donetsk	350
+Yelyzavethradka	4880	3240	Kirovohrad	350
+Yemelyanovka	4553	3490	Crimea	349
+Yemilchyne	5087	2780	Zhytomyr	350
+Yenakiyeve	4824	3820	Donetsk	350
+Yeremiivka	4680	3037	Odesa	350
+Yerky	4899	3100	Cherkasy	350
+Yermakovo	4585	3449	Crimea	349
+Yevhenivka	4639	2920	Odesa	350
+Yevhenivka	4709	3290	Mykolaiv	350
+Yevhenivka	4767	3709	Donetsk	350
+Yevpatoriya	4520	3337	Crimea	349
+Yevsuh	4921	3931	Luhansk	350
+Yizhivtsi	4803	2565	Chernivtsi	350
+Yordaneshty	4810	2581	Chernivtsi	350
+Yosypivka	4804	2992	Odesa	350
+Yosypivka	4733	2960	Odesa	350
+Yosypivka	4836	3021	Kirovohrad	350
+Yosypivka	4825	3080	Kirovohrad	350
+Yosypivka	4641	3044	Odesa	350
+Yuzhna Lomuvatka	4844	3853	Luhansk	350
+Yuzhynets	4854	2566	Chernivtsi	350
+Yuzivskyi	4800	3780	Donetsk	350
+Yuliyivka	4770	3544	Zaporizhzhia	350
+Yunakivka	5112	3504	Sumy	350
+Yurivka	4850	3898	Luhansk	350
+Yurivka	4994	2778	Zhytomyr	350
+Yurkivka	4901	3109	Cherkasy	350
+Yurkivtsi	4850	2593	Chernivtsi	350
+Yurove	5136	2783	Zhytomyr	350
+Yuryivka	4874	3602	Dnipropetrovsk	350
+Yuryivka	4703	3284	Mykolaiv	350
+Yuvileyne	4649	3322	Kherson	350

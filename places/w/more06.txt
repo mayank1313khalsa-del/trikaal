@@ -1,0 +1,3197 @@
+Kazakhstan	Zhumysker	4933	4940		204
+Kazakhstan	Zhetybay	4359	5210	Mangystau	205
+Kazakhstan	Zhanaozen	4334	5286	Mangystau	205
+Kazakhstan	Temir	4914	5713	Aktobe	206
+Kazakhstan	Taushyq	4435	5135	Mangystau	205
+Kazakhstan	Shubarshi	4858	5718	Aktobe	206
+Kazakhstan	Shubarkuduk	4914	5648	Aktobe	206
+Kazakhstan	Shetpe	4414	5215	Mangystau	205
+Kazakhstan	Shalqar	4783	5962	Aktobe	206
+Kazakhstan	Shalkar	4803	4890	Atyrau Oblisi	207
+Kazakhstan	Say-Otes	4433	5353	Mangystau	205
+Kazakhstan	Saykhin	4886	4683	West Kazakhstan	204
+Kazakhstan	Peremetnoe	5120	5085	West Kazakhstan	204
+Kazakhstan	Oyyl	4907	5466	Aktobe	206
+Kazakhstan	Oral	5125	5143	West Kazakhstan	204
+Kazakhstan	Kandyagash	4947	5742	Aktobe	206
+Kazakhstan	Zhana-Omir	5106	5157	West Kazakhstan	204
+Kazakhstan	Munayshy	4350	5210	Mangystau	205
+Kazakhstan	Miyaly	4889	5379	Atyrau Oblisi	207
+Kazakhstan	Martuk	5075	5651	Aktobe	206
+Kazakhstan	Maqat	4765	5334	Atyrau Oblisi	207
+Kazakhstan	Mangistau	4369	5132	Mangystau	205
+Kazakhstan	Maloye Ganyushkino	4660	4927	Atyrau Oblisi	207
+Kazakhstan	Makhambet	4767	5159	Atyrau Oblisi	207
+Kazakhstan	Qulsary	4695	5402	Atyrau Oblisi	207
+Kazakhstan	Krugloozernoye	5108	5129	West Kazakhstan	204
+Kazakhstan	Khromtau	5025	5844	Aktobe	206
+Kazakhstan	Kaztalovka	4977	4869	West Kazakhstan	204
+Kazakhstan	Karaton	4644	5349	Atyrau Oblisi	207
+Kazakhstan	Karagandy	4980	7310	Karaganda	208
+Kazakhstan	Tasqala	5111	5029	West Kazakhstan	204
+Kazakhstan	Inderbor	4855	5178	Atyrau Oblisi	207
+Kazakhstan	Fort-Shevchenko	4451	5026	Mangystau	205
+Kazakhstan	Terekti	5122	5196	West Kazakhstan	204
+Kazakhstan	Kuryk	4318	5168	Mangystau	205
+Kazakhstan	Embi	4883	5815	Aktobe	206
+Kazakhstan	Zhanibek	4942	4685	West Kazakhstan	204
+Kazakhstan	Zhangaqala	4922	5029	West Kazakhstan	204
+Kazakhstan	Zhympity	5026	5260	West Kazakhstan	204
+Kazakhstan	Dossor	4753	5297	Atyrau Oblisi	207
+Kazakhstan	Shyngyrlau	5110	5408	West Kazakhstan	204
+Kazakhstan	Chapayev	5019	5117	West Kazakhstan	204
+Kazakhstan	Burlin	5143	5271	West Kazakhstan	204
+Kazakhstan	Beyneu	4532	5520	Mangystau	205
+Kazakhstan	Bayganin	4869	5588	Aktobe	206
+Kazakhstan	Baychunas	4724	5294	Atyrau Oblisi	207
+Kazakhstan	Bautino	4454	5025	Mangystau	205
+Kazakhstan	Badamsha	5056	5828	Aktobe	206
+Kazakhstan	Balykshi	4707	5187	Atyrau Oblisi	207
+Kazakhstan	Atyrau	4710	5188	Atyrau Oblisi	207
+Kazakhstan	Aktobe	5028	5721	Aktobe	206
+Kazakhstan	Aktau	4366	5117	Mangystau	205
+Kazakhstan	Aqsay	5117	5300	West Kazakhstan	204
+Kazakhstan	Akkistau	4722	5101	Atyrau Oblisi	207
+Kazakhstan	Akkol'	4877	5318	Atyrau Oblisi	207
+Kazakhstan	Umirzak	4360	5124	Mangystau	205
+Kazakhstan	Biikzhal	4679	5472	Atyrau Oblisi	207
+Kazakhstan	Altay	4974	8425	East Kazakhstan	208
+Kazakhstan	Zhosaly	4549	6408	Kyzylorda	209
+Kazakhstan	Zholymbet	5174	7171	Aqmola	208
+Kazakhstan	Zhezqazghan	4779	6771	Ulytau Region	208
+Kazakhstan	Zhezkent	5093	8136	Abai Region	208
+Kazakhstan	Zhitikara	5219	6120	Kostanay	210
+Kazakhstan	Zhelezinka	5354	7531	Pavlodar Region	208
+Kazakhstan	Zharyk	4886	7284	Karaganda	208
+Kazakhstan	Zhangatas	4356	6973	Zhambyl	208
+Kazakhstan	Novokazalinsk	4585	6215	Kyzylorda	209
+Kazakhstan	Taraz	4290	7137	Zhambyl	208
+Kazakhstan	Zhalghyztobe	4921	8122	East Kazakhstan	208
+Kazakhstan	Zhaksy	5191	6732	Aqmola	208
+Kazakhstan	Zaysan	4747	8487	East Kazakhstan	208
+Kazakhstan	Zaporozhye	5161	6742	Aqmola	208
+Kazakhstan	Yrghyz	4862	6126	Aktobe	206
+Kazakhstan	Yavlenka	5435	6846	North Kazakhstan	208
+Kazakhstan	Zhangaqorghan	4391	6725	Kyzylorda	209
+Kazakhstan	Saumalkol'	5329	6810	North Kazakhstan	208
+Kazakhstan	Volodarskoye	5266	6660	North Kazakhstan	208
+Kazakhstan	Verkhniye Kayrakty	4868	7328	Karaganda	208
+Kazakhstan	Turar Ryskulov	4253	7035	Turkistan	208
+Kazakhstan	Ust'-Talovka	5055	8185	East Kazakhstan	208
+Kazakhstan	Ushtobe	4525	7798	Zhetysu Region	208
+Kazakhstan	Urzhar	4709	8163	East Kazakhstan	208
+Kazakhstan	Ulytau	4866	6701	Ulytau Region	208
+Kazakhstan	Ul'ba	5027	8338	East Kazakhstan	208
+Kazakhstan	Tyul'kubas	4249	7030	Turkistan	208
+Kazakhstan	Turkestan	4329	6826	Turkistan	208
+Kazakhstan	Turgen	4340	7759	Almaty Region	208
+Kazakhstan	Timiryazevo	5375	6649	North Kazakhstan	208
+Kazakhstan	Troyebratskiy	5444	6608	Kostanay	210
+Kazakhstan	Torghay	4963	6349	Kostanay	210
+Kazakhstan	Tokarevka	5012	7316	Karaganda	208
+Kazakhstan	Tobol	5269	6259	Kostanay	210
+Kazakhstan	Terenozek	4505	6498	Kyzylorda	209
+Kazakhstan	Temirtau	5005	7295	Karaganda	208
+Kazakhstan	Temirlanovka	4260	6926	Turkistan	208
+Kazakhstan	Tekeli	4487	7873	Zhetysu Region	208
+Kazakhstan	Tasty	5046	6597	Kostanay	210
+Kazakhstan	Tasbuget	4477	6555	Kyzylorda	209
+Kazakhstan	Ayat	5284	6252	Kostanay	210
+Kazakhstan	Talshik	5364	7187	North Kazakhstan	208
+Kazakhstan	Talghar	4330	7724	Almaty Region	208
+Kazakhstan	Taldykorgan	4502	7837	Zhetysu Region	208
+Kazakhstan	Suykbulak	4971	8105	Abai Region	208
+Kazakhstan	Stepnyak	5283	7079	Aqmola	208
+Kazakhstan	Smirnovo	5451	6943	North Kazakhstan	208
+Kazakhstan	Myrzakent	4066	6855	Turkistan	208
+Kazakhstan	Shymkent	4231	6960	Shymkent	208
+Kazakhstan	Shu	4361	7376	Zhambyl	208
+Kazakhstan	Shortandy	5170	7099	Aqmola	208
+Kazakhstan	Shemonaikha	5063	8191	East Kazakhstan	208
+Kazakhstan	Shchuchinsk	5294	7019	Aqmola	208
+Kazakhstan	Shar	4959	8105	Abai Region	208
+Kazakhstan	Shantobe	5245	6817	Aqmola	208
+Kazakhstan	Shakhtinsk	4971	7259	Karaganda	208
+Kazakhstan	Shakhan	4982	7265	Karaganda	208
+Kazakhstan	Sevastopol'	5313	6579	Kostanay	210
+Kazakhstan	Sergeyevka	5388	6741	North Kazakhstan	208
+Kazakhstan	Semey	5042	8025	Abai Region	208
+Kazakhstan	Sayaq	4700	7727	Karaganda	208
+Kazakhstan	Sastobe	4255	7000	Turkistan	208
+Kazakhstan	Saryshaghan	4612	7361	Karaganda	208
+Kazakhstan	Saryozek	4436	7797	Zhetysu Region	208
+Kazakhstan	Sarykamys	4778	7872		208
+Kazakhstan	Saryaghash	4146	6917	Turkistan	208
+Kazakhstan	Sarqant	4541	7992	Zhetysu Region	208
+Kazakhstan	Saran	4980	7283	Karaganda	208
+Kazakhstan	Saksaul'skiy	4708	6115	Kyzylorda	209
+Kazakhstan	Rudnyy	5297	6311	Kostanay	210
+Kazakhstan	Kyzylorda	4485	6551	Kyzylorda	209
+Kazakhstan	Qusmuryn	5245	6462	Kostanay	210
+Kazakhstan	Kostanay	5321	6362	Kostanay	210
+Kazakhstan	Qashar	5337	6287	Kostanay	210
+Kazakhstan	Qarsaqbay	4784	6673	Ulytau Region	208
+Kazakhstan	Qarqaraly	4941	7547	Karaganda	208
+Kazakhstan	Qarazhal	4801	7080	Ulytau Region	208
+Kazakhstan	Karaaul	4895	7926	Abai Region	208
+Kazakhstan	Karatau	4318	7046	Zhambyl	208
+Kazakhstan	Konayev	4387	7706	Almaty Region	208
+Kazakhstan	Tughyl	4772	8421	East Kazakhstan	208
+Kazakhstan	Petropavl	5487	6915	North Kazakhstan	208
+Kazakhstan	Pervorossiyskoye	4972	8385	East Kazakhstan	208
+Kazakhstan	Pervomayka	4337	7694	Almaty	208
+Kazakhstan	Pavlodar	5228	7697	Pavlodar Region	208
+Kazakhstan	Zharkent	4417	8001	Zhetysu Region	208
+Kazakhstan	Oytal	4291	7327	Zhambyl	208
+Kazakhstan	Ust-Kamenogorsk	4997	8261	East Kazakhstan	208
+Kazakhstan	Osakarovka	5056	7257	Karaganda	208
+Kazakhstan	Denisovka	5245	6175	Kostanay	210
+Kazakhstan	Ognyovka	4968	8302	East Kazakhstan	208
+Kazakhstan	Zhabagly	4244	7048	Turkistan	208
+Kazakhstan	Novodolinskiy	4971	7271	Karaganda	208
+Kazakhstan	Novaya Bukhtarma	4963	8352	East Kazakhstan	208
+Kazakhstan	Satpayev	4790	6754	Ulytau Region	208
+Kazakhstan	Narynkol	4273	8017	Almaty Region	208
+Kazakhstan	Mynaral	4544	7365	Zhambyl	208
+Kazakhstan	Mulaly	4545	7831	Zhetysu Region	208
+Kazakhstan	Moyynty	4722	7335	Karaganda	208
+Kazakhstan	Kurchatov	5076	7854	Abai Region	208
+Kazakhstan	Sarykemer	4301	7151	Zhambyl	208
+Kazakhstan	Merke	4287	7320	Zhambyl	208
+Kazakhstan	Mayqayyng	5146	7580	Pavlodar Region	208
+Kazakhstan	Matay	4590	7872	Zhetysu Region	208
+Kazakhstan	Maqanshy	4678	8202	Abai Region	208
+Kazakhstan	Makinsk	5263	7042	Aqmola	208
+Kazakhstan	Kulan	4291	7272	Zhambyl	208
+Kazakhstan	Lugovoy	4294	7276	Zhambyl	208
+Kazakhstan	Lugansk	5264	7733	Pavlodar Region	208
+Kazakhstan	Lisakovsk	5254	6250	Kostanay	210
+Kazakhstan	Lepsy	4623	7894	Zhetysu Region	208
+Kazakhstan	Kazygurt	4176	6938	Turkistan	208
+Kazakhstan	Leninskiy	5225	7678	Pavlodar Region	208
+Kazakhstan	Baikonur	4562	6332	Baikonur	209
+Kazakhstan	Ridder	5035	8352	East Kazakhstan	208
+Kazakhstan	Lenger	4218	6989	Turkistan	208
+Kazakhstan	Akkuly	5147	7778	Pavlodar Region	208
+Kazakhstan	Kishkenekol'	5364	7234	North Kazakhstan	208
+Kazakhstan	Kyzylzhar	4998	7261	Karaganda	208
+Kazakhstan	Kushoky	5023	7340	Karaganda	208
+Kazakhstan	Kurchum	4857	8366	East Kazakhstan	208
+Kazakhstan	Egindikol	5105	6948	Aqmola	208
+Kazakhstan	Krasnogorskiy	5225	6652	Aqmola	208
+Kazakhstan	Taiynsha	5385	6977	North Kazakhstan	208
+Kazakhstan	Kokshetau	5328	6939	Aqmola	208
+Kazakhstan	Qarabalyq	5375	6206	Kostanay	210
+Kazakhstan	Kokterek	4249	7025	Turkistan	208
+Kazakhstan	Koktal	4965	7352	Karaganda	208
+Kazakhstan	Kokpekty	4875	8240		208
+Kazakhstan	Kokpekty	4876	8239	Abai Region	208
+Kazakhstan	Nura	5026	7155	Karaganda	208
+Kazakhstan	Balpyk Bi	4490	7823	Zhetysu Region	208
+Kazakhstan	Asyqata	4089	6836	Turkistan	208
+Kazakhstan	Khorgos	4422	8039	Zhetysu Region	208
+Kazakhstan	Khantau	4423	7379	Zhambyl	208
+Kazakhstan	Kentau	4352	6850	Turkistan	208
+Kazakhstan	Kegen	4301	7923	Almaty Region	208
+Kazakhstan	Kazalinsk	4576	6210	Kyzylorda	209
+Kazakhstan	Karasu	5266	6548	Kostanay	210
+Kazakhstan	Karabas	4653	7620		208
+Kazakhstan	Kantagi	4353	6858	Turkistan	208
+Kazakhstan	Kalkaman	5195	7603	Pavlodar Region	208
+Kazakhstan	Terengkol	5307	7610	Pavlodar Region	208
+Kazakhstan	Esik	4336	7745	Almaty Region	208
+Kazakhstan	Irtyshsk	5333	7546	Pavlodar Region	208
+Kazakhstan	Altynemel	4434	7845	Zhetysu Region	208
+Kazakhstan	Atakent	4085	6851	Turkistan	208
+Kazakhstan	Gulshat	4663	7436	Karaganda	208
+Kazakhstan	Granitogorsk	4274	7347	Zhambyl	208
+Kazakhstan	Glubokoye	5014	8231	East Kazakhstan	208
+Kazakhstan	Korday	4304	7471	Zhambyl	208
+Kazakhstan	Kalbatau	4933	8157	Abai Region	208
+Kazakhstan	Moyynkum	4428	7294	Zhambyl	208
+Kazakhstan	Fyodorov	5364	6270	Kostanay	210
+Kazakhstan	Esil	5195	6641	Aqmola	208
+Kazakhstan	Aksu	5204	7693	Pavlodar Region	208
+Kazakhstan	Yereymentau	5162	7310	Aqmola	208
+Kazakhstan	Otegen Batyra	4342	7702	Almaty Region	208
+Kazakhstan	Ekibastuz	5172	7532	Pavlodar Region	208
+Kazakhstan	Zhetysay	4078	6833	Turkistan	208
+Kazakhstan	Dzhambul	4721	7139	Karaganda	208
+Kazakhstan	Zhalagash	4508	6468	Kyzylorda	209
+Kazakhstan	Dzerzhinskoye	4582	8108	Zhetysu Region	208
+Kazakhstan	Druzhba	4525	8248	Zhetysu Region	208
+Kazakhstan	Dolinka	4968	7268	Karaganda	208
+Kazakhstan	Derzhavinsk	5110	6632	Aqmola	208
+Kazakhstan	Sholakkorgan	4376	6918	Turkistan	208
+Kazakhstan	Shiyeli	4417	6673	Kyzylorda	209
+Kazakhstan	Zhibek Zholy	4148	6936	Turkistan	208
+Kazakhstan	Shayan	4303	6938	Turkistan	208
+Kazakhstan	Shardara	4126	6797	Turkistan	208
+Kazakhstan	Burunday	4336	7685	Almaty Region	208
+Kazakhstan	Bulayevo	5491	7044	North Kazakhstan	208
+Kazakhstan	Borovskoy	5379	6418	Kostanay	210
+Kazakhstan	Burabay	5308	7031	Aqmola	208
+Kazakhstan	Borodulikha	5072	8093	Abai Region	208
+Kazakhstan	Ulken Naryn	4921	8451	East Kazakhstan	208
+Kazakhstan	Besqaraghay	5089	7948	Abai Region	208
+Kazakhstan	Boko	4906	8164	Abai Region	208
+Kazakhstan	Bishkul	5478	6910	North Kazakhstan	208
+Kazakhstan	Bestobe	5250	7310	Aqmola	208
+Kazakhstan	Aksu	4242	6983	Turkistan	208
+Kazakhstan	Belousovka	5013	8252	East Kazakhstan	208
+Kazakhstan	Koktobe	5153	7747	Pavlodar Region	208
+Kazakhstan	Belogorskiy	4948	8314	East Kazakhstan	208
+Kazakhstan	Bayzhansay	4317	6991	Turkistan	208
+Kazakhstan	Bayanaul	5079	7570	Pavlodar Region	208
+Kazakhstan	Qogham	4283	6828	Turkistan	208
+Kazakhstan	Balqash	4685	7498	Karaganda	208
+Kazakhstan	Balkashino	5252	6875	Aqmola	208
+Kazakhstan	Bakanas	4481	7627	Almaty Region	208
+Kazakhstan	Ayatskiy	5286	6153	Kostanay	210
+Kazakhstan	Ayagoz	4796	8043	Abai Region	208
+Kazakhstan	Auezov	4971	8158	Abai Region	208
+Kazakhstan	Atbasar	5181	6836	Aqmola	208
+Kazakhstan	Zhangaarqa	4869	7164	Ulytau Region	208
+Kazakhstan	Asubulak	4954	8299	East Kazakhstan	208
+Kazakhstan	Astrakhanka	5153	6980	Aqmola	208
+Kazakhstan	Ashchysay	4355	6890	Turkistan	208
+Kazakhstan	Arys	4243	6881	Turkistan	208
+Kazakhstan	Arkalyk	5025	6690	Kostanay	210
+Kazakhstan	Aral	4680	6166	Kyzylorda	209
+Kazakhstan	Aqtoghay	4695	7968	Abai Region	208
+Kazakhstan	Aktau	5023	7307	Karaganda	208
+Kazakhstan	Aksu	5244	7196	Aqmola	208
+Kazakhstan	Aqshatau	4799	7406	Karaganda	208
+Kazakhstan	Astana	5118	7145	Astana	208
+Kazakhstan	Aqadyr	4826	7286	Karaganda	208
+Kazakhstan	Almaty	4325	7691	Almaty	208
+Kazakhstan	Akkol	5199	7095	Aqmola	208
+Kazakhstan	Prigorodnoye	4969	7558	Karaganda	208
+Kazakhstan	Aktogay	4817	7530	Karaganda	208
+Kazakhstan	Aktau	4803	7283	Karaganda	208
+Kazakhstan	Aktas	4978	7296	Karaganda	208
+Kazakhstan	Aksu-Ayuly	4877	7367	Karaganda	208
+Kazakhstan	Aksuat	4872	8370		208
+Kazakhstan	Aksuat	4776	8281	Abai Region	208
+Kazakhstan	Akkol'	5330	6960	Aqmola	208
+Kazakhstan	Akbakay	4513	7267	Zhambyl	208
+Kazakhstan	Abay	4964	7287	Karaganda	208
+Kazakhstan	Abay	4135	6895	Turkistan	208
+Kazakhstan	Shalqiya	4401	6741	Kyzylorda	209
+Kazakhstan	Birlestik	5358	6835	North Kazakhstan	208
+Kazakhstan	Maleyevsk	4981	8429	East Kazakhstan	208
+Kazakhstan	Belkoel	4481	6559	Kyzylorda	209
+Kazakhstan	Novoishimskiy	5320	6677	North Kazakhstan	208
+Kazakhstan	Ozernyy	4681	7504	Karaganda	208
+Kazakhstan	Chiganak	4483	7000	Zhambyl	208
+Kazakhstan	Shubarkol	4888	6881	Karaganda	208
+Kazakhstan	Stepnogorsk	5235	7188	Aqmola	208
+Kazakhstan	Zavodskoy	5247	7202	Aqmola	208
+Kazakhstan	Ulken	4521	7395	Almaty Region	208
+Kazakhstan	Altayskiy	5025	8236	East Kazakhstan	208
+Kazakhstan	Jibek joly	4337	7662	Almaty Region	208
+Kazakhstan	Priozersk	4603	7370	Karaganda	208
+Kazakhstan	Tyuratam	4565	6331	Baikonur	209
+Kazakhstan	Kengir	4784	6761	Ulytau Region	208
+Kazakhstan	Tasty-Taldy	5073	6662	Aqmola	208
+Kazakhstan	Qabilanbek	4149	6928	Turkistan	208
+Kenya	Yala	9	3454	Siaya County	193
+Kenya	Wundanyi	-340	3836	Taita Taveta	193
+Kenya	Wote	-178	3763	Makueni County	193
+Kenya	Witu	-239	4044	Lamu	193
+Kenya	Webuye	60	3477	Bungoma County	193
+Kenya	Watamu	-335	4002	Kilifi County	193
+Kenya	Wanguru	-68	3736	Kirinyaga County	193
+Kenya	Wamunyu	-141	3756	Machakos County	193
+Kenya	Wamba	98	3732	Samburu County	193
+Kenya	Wajir	175	4006	Wajir County	193
+Kenya	Voi	-340	3856	Taita Taveta	193
+Kenya	Vipingo	-381	3981	Kilifi County	193
+Kenya	Ukunda	-429	3956	Kwale County	193
+Kenya	Ogunja	19	3430	Siaya County	193
+Kenya	Turbo	63	3505	Uasin Gishu County	193
+Kenya	Tinganga	-113	3681	Kiambu County	193
+Kenya	Timau	8	3724	Meru County	193
+Kenya	Thika	-103	3707	Nairobi County	193
+Kenya	Tetu	-43	3692	Nyeri County	193
+Kenya	Taveta	-340	3768	Taita Taveta	193
+Kenya	Tarbaj	221	4012	Wajir County	193
+Kenya	Tala	-127	3732	Machakos County	193
+Kenya	Takaungu	-368	3986	Kilifi County	193
+Kenya	Tabaka	-75	3467	Kisii County	193
+Kenya	Sultan Hamud	-202	3737	Makueni County	193
+Kenya	Subukia	-2	3621	Nakuru County	193
+Kenya	South Kinangop	-73	3665	Nyandarua County	193
+Kenya	Sotik	-69	3511	Bomet County	193
+Kenya	Sondu	-39	3501	Kericho County	193
+Kenya	Sololo	356	3864		193
+Kenya	Sirisia	75	3450	Bungoma County	193
+Kenya	Sirisia	12	3400	Busia County	193
+Kenya	Sindo	-54	3417	Homa Bay County	193
+Kenya	Simba	-216	3759	Kajiado County	193
+Kenya	Siakago	-58	3764	Embu County	193
+Kenya	Shimoni	-465	3938	Kwale County	193
+Kenya	Shianda	32	3457	Kakamega County	193
+Kenya	Serem	8	3485	Vihiga County	193
+Kenya	Sega	25	3423	Siaya County	193
+Kenya	Sawa Sawa	-447	3948	Kwale County	193
+Kenya	Sagana	-67	3721	Kirinyaga County	193
+Kenya	Saba Saba	-88	3714	Murang'A	193
+Kenya	Runyenjes	-42	3757	Embu County	193
+Kenya	Rumuruti	27	3654	Laikipia	193
+Kenya	Ruiru	-115	3696	Kiambu County	193
+Kenya	Rongo	-76	3460	Migori County	193
+Kenya	Rongai	-17	3586	Nakuru County	193
+Kenya	Rombo	-305	3770	Kajiado County	193
+Kenya	Rironi	-115	3664	Kiambu County	193
+Kenya	Ramu	393	4122	Mandera County	193
+Kenya	Rabuor	-15	3483	Kisumu County	193
+Kenya	Pumwani	-128	3685	Nairobi County	193
+Kenya	Oyugis	-51	3473	Homa Bay County	193
+Kenya	Othaya	-55	3693	Nyeri County	193
+Kenya	Ortum	144	3536	West Pokot County	193
+Kenya	Olulung'a	-100	3566	Narok County	193
+Kenya	Oloitokitok	-293	3751	Kajiado County	193
+Kenya	Ol Joro Orok	-7	3636	Nyandarua County	193
+Kenya	Olenguruone	-59	3569	Nakuru County	193
+Kenya	Ogembo	-80	3473	Kisii County	193
+Kenya	Nyeri	-42	3695	Nyeri County	193
+Kenya	Nyangusu	-93	3484	Kisii County	193
+Kenya	Nyandiwa	-72	3406	Homa Bay County	193
+Kenya	Nyamira	-56	3494	Nyamira county	193
+Kenya	Nyambunwa	-68	3471	Kisii County	193
+Kenya	Nyahururu	4	3636	Laikipia	193
+Kenya	Nunguni	-179	3736	Makueni County	193
+Kenya	North Horr	332	3707	Marsabit County	193
+Kenya	Nkubu	-7	3767	Meru County	193
+Kenya	Njoro	-33	3594	Nakuru County	193
+Kenya	Ngong	-135	3667	Kajiado County	193
+Kenya	Ngewa	-109	3687	Kiambu County	193
+Kenya	Ntulelei	-110	3609	Narok County	193
+Kenya	Ndori	-8	3436	Siaya County	193
+Kenya	Ndhiwa	-73	3437	Homa Bay County	193
+Kenya	Naro Moru	-16	3702	Nyeri County	193
+Kenya	Narok	-108	3587	Narok County	193
+Kenya	Nanyuki	1	3707	Laikipia	193
+Kenya	Nandi Hills	10	3518	Nandi	193
+Kenya	Nambare	46	3425	Busia County	193
+Kenya	Nakuru	-31	3607	Nakuru County	193
+Kenya	Naivasha	-71	3643	Nakuru County	193
+Kenya	Nairobi	-128	3682	Nairobi County	193
+Kenya	Nairagi Enkare	-104	3616	Narok County	193
+Kenya	Mwingi	-94	3806	Kitui County	193
+Kenya	Mweiga	-32	3690	Nyeri County	193
+Kenya	Mwatate	-350	3838	Taita Taveta	193
+Kenya	Mwala	-135	3745	Machakos County	193
+Kenya	Murang'a	-72	3715	Murang'A	193
+Kenya	Mumias	33	3449	Kakamega County	193
+Kenya	Mulot	-94	3542	Bomet County	193
+Kenya	Muhoroni	-16	3520	Kisumu County	193
+Kenya	Mtito Andei	-269	3817	Makueni County	193
+Kenya	Msambweni	-446	3948	Kwale County	193
+Kenya	Moyale	353	3906	Marsabit County	143
+Kenya	Mosoriot	32	3518	Nandi	193
+Kenya	Mosocho	-59	3473	Kisii County	193
+Kenya	Mombasa	-405	3966	Mombasa County	193
+Kenya	Molo	-25	3573	Nakuru County	193
+Kenya	Mokowe	-224	4085	Lamu	193
+Kenya	Mogonga	-86	3476	Kisii County	193
+Kenya	Mogotio	-2	3596	Baringo	193
+Kenya	Keringet	-47	3568	Nakuru County	193
+Kenya	Mitunguu	-11	3778	Meru County	193
+Kenya	Migori	-106	3447	Migori County	193
+Kenya	Meru	5	3766	Meru County	193
+Kenya	Merti	107	3867	Isiolo County	193
+Kenya	Mbita	-42	3421	Homa Bay County	193
+Kenya	Mbale	8	3472	Vihiga County	193
+Kenya	Mazeras	-396	3955	Kwale County	193
+Kenya	Mau Narok	-61	3601	Nakuru County	193
+Kenya	Maua	23	3794	Meru County	193
+Kenya	Matuu	-115	3755	Machakos County	193
+Kenya	Matunda	84	3514	Uasin Gishu County	193
+Kenya	Matuga	-417	3957	Kwale County	193
+Kenya	Masii	-146	3744	Machakos County	193
+Kenya	Maseno	-1	3460	Kisumu County	193
+Kenya	Masalani	-169	4017	Tana River County	193
+Kenya	Marsabit	233	3799	Marsabit County	193
+Kenya	Marigat	47	3599	Baringo	193
+Kenya	Mariakani	-386	3947	Kilifi County	193
+Kenya	Marereni	-286	4015	Kilifi County	193
+Kenya	Maralal	110	3670	Samburu County	193
+Kenya	Maragua	-80	3713	Murang'A	193
+Kenya	Mandera	394	4186	Mandera County	193
+Kenya	Malindi	-322	4012	Kilifi County	193
+Kenya	Malikisi	68	3442	Bungoma County	193
+Kenya	Malava	45	3485	Kakamega County	193
+Kenya	Malaba	64	3428	Busia County	193
+Kenya	Makutano	126	3510	West Pokot County	193
+Kenya	Makutano	-141	3747	Machakos County	193
+Kenya	Makueni Boma	-180	3762	Makueni County	193
+Kenya	Makindu	-228	3782	Makueni County	193
+Kenya	Majengo	5	3472	Vihiga County	193
+Kenya	Magena Marabu	-91	3480	Kisii County	193
+Kenya	Magadi	-190	3629	Kajiado County	193
+Kenya	Mado Gashi	73	3917	Garissa County	193
+Kenya	Mackinnon Road	-372	3903	Kwale County	193
+Kenya	Machakos	-152	3727	Machakos County	193
+Kenya	Lunga-Lunga	-455	3912	Kwale County	193
+Kenya	Kipkelion	-20	3547	Kericho County	193
+Kenya	Lugulu	39	3430	Busia County	193
+Kenya	Luanda	31	3407	Busia County	193
+Kenya	Luanda	2	3459	Vihiga County	193
+Kenya	Londiani	-17	3559	Kericho County	193
+Kenya	Lolgorien	-123	3481	Narok County	193
+Kenya	Lokichokio	421	3435	Turkana County	193
+Kenya	Lokichar	238	3565	Turkana County	193
+Kenya	Lodwar	312	3560	Turkana County	193
+Kenya	Litein	-58	3519	Kericho County	193
+Kenya	Limuru	-111	3664	Kiambu County	193
+Kenya	Lare	34	3794	Meru County	193
+Kenya	Ongata Rongai	-140	3676	Kajiado County	193
+Kenya	Lamu	-227	4090	Lamu	193
+Kenya	Laisamis	159	3781	Marsabit County	193
+Kenya	Kwale	-417	3945	Kwale County	193
+Kenya	Kutus	-58	3733	Kirinyaga County	193
+Kenya	Konza	-174	3713	Machakos County	193
+Kenya	Kitui	-137	3801	Kitui County	193
+Kenya	Kithimani	-118	3745	Machakos County	193
+Kenya	Kithii	-140	3731	Machakos County	193
+Kenya	Kitale	102	3501	Trans Nzoia	193
+Kenya	Kisumu	-10	3476	Kisumu County	193
+Kenya	Kisii	-68	3477	Kisii County	193
+Kenya	Kiserian	-143	3669	Kajiado County	193
+Kenya	Kiriaini	-88	3689	Murang'A	193
+Kenya	Kipini	-253	4053	Tana River County	193
+Kenya	Kinoi	-166	3737	Machakos County	193
+Kenya	Kinna	32	3820	Isiolo County	193
+Kenya	Kinango	-414	3932	Kwale County	193
+Kenya	Kihancha	-119	3462	Migori County	193
+Kenya	Kiminini	89	3492	Trans Nzoia	193
+Kenya	Kimilili	79	3472	Bungoma County	193
+Kenya	Kimende	-98	3663	Kiambu County	193
+Kenya	Kimbimbi	-62	3736	Kirinyaga County	193
+Kenya	Kimana	-280	3754	Kajiado County	193
+Kenya	Kilifi	-363	3985	Kilifi County	193
+Kenya	Kilgoris	-101	3488	Narok County	193
+Kenya	Kikuyu	-125	3666	Kiambu County	193
+Kenya	Kikima	-166	3745	Makueni County	193
+Kenya	Kijabe	-95	3660	Nakuru County	193
+Kenya	Kiirua	12	3756	Meru County	193
+Kenya	Kiganjo	-40	3700	Nyeri County	193
+Kenya	Kibwezi	-241	3797	Makueni County	193
+Kenya	Kianyaga	-50	3735	Kirinyaga County	193
+Kenya	Kiambu	-117	3684	Kiambu County	193
+Kenya	Khwisero	17	3459	Kakamega County	193
+Kenya	Kerugoya	-50	3728	Kirinyaga County	193
+Kenya	Keroka	-78	3495	Nyamira county	193
+Kenya	Kericho	-37	3528	Kericho County	193
+Kenya	Kenyenya	-89	3473	Kisii County	193
+Kenya	Kendu Bay	-36	3465	Homa Bay County	193
+Kenya	Kebirigo	-60	3496	Nyamira county	193
+Kenya	Karuri	-118	3676	Kiambu County	193
+Kenya	Karuri	-70	3718	Murang'A	193
+Kenya	Karatina	-48	3713	Nyeri County	193
+Kenya	Kapsowar	98	3556	Elegeyo-Marakwet	193
+Kenya	Kapsoit	-32	3522	Kericho County	193
+Kenya	Kapsabet	20	3510	Nandi	193
+Kenya	Kapkatet	-63	3519	Kericho County	193
+Kenya	Kapenguria	124	3511	West Pokot County	193
+Kenya	Kapcherop	104	3532	Trans Nzoia	193
+Kenya	Kangundo	-130	3735	Machakos County	193
+Kenya	Kangema	-69	3696	Murang'A	193
+Kenya	Kangare	-80	3688	Murang'A	193
+Kenya	Kandara	-90	3700	Murang'A	193
+Kenya	Kaloleni	-381	3963	Kilifi County	193
+Kenya	Kakuma	371	3486	Turkana County	193
+Kenya	Kakamega	28	3475	Kakamega County	193
+Kenya	Kajiado	-185	3678	Kajiado County	193
+Kenya	Kagumo	-47	3724	Kirinyaga County	193
+Kenya	Kagio	-62	3726	Kirinyaga County	193
+Kenya	Kavati	-123	3792	Kitui County	193
+Kenya	Kabarnet	49	3574	Baringo	193
+Kenya	Jomvu	-399	3961	Mombasa County	193
+Kenya	Jebilat	-69	3507	Nyamira county	193
+Kenya	Iten	67	3551	Elegeyo-Marakwet	193
+Kenya	Isiolo	35	3758	Isiolo County	193
+Kenya	Isinya	-168	3685	Kajiado County	193
+Kenya	Isebania	-123	3446	Migori County	193
+Kenya	Ikinu	-111	3679	Kiambu County	193
+Kenya	Ijara	-160	4051	Garissa County	193
+Kenya	Homa Bay	-53	3446	Homa Bay County	193
+Kenya	Hola	-148	4003	Tana River County	193
+Kenya	Moi's Bridge	87	3512	Uasin Gishu County	193
+Kenya	Habaswein	102	3949	Wajir County	193
+Kenya	Gongoni	-304	4014	Kilifi County	193
+Kenya	Githunguri	-106	3678	Kiambu County	193
+Kenya	Githiga A	-109	3673	Kiambu County	193
+Kenya	Giriftu	200	3975	Wajir County	193
+Kenya	Gilgil	-50	3632	Nakuru County	193
+Kenya	Upper Gilgil	-21	3627	Nyandarua County	193
+Kenya	Gazi	-442	3951	Kwale County	193
+Kenya	Gatundu	-105	3690	Kiambu County	193
+Kenya	Garsen	-227	4011	Tana River County	193
+Kenya	Garissa	-45	3965	Garissa County	193
+Kenya	Garba Tula	53	3852	Isiolo County	193
+Kenya	Funzi	-458	3944	Kwale County	193
+Kenya	Faza	-206	4111	Lamu	193
+Kenya	Embu	-54	3746	Embu County	193
+Kenya	Emali	-208	3747	Makueni County	193
+Kenya	El Wak	281	4093	Mandera County	193
+Kenya	Eldoret	52	3527	Uasin Gishu County	193
+Kenya	Eldama Ravine	5	3573	Baringo	193
+Kenya	Elburgon	-30	3581	Nakuru County	193
+Kenya	Dundori	-25	3624	Nakuru County	193
+Kenya	Dadaab	5	4031	Garissa County	193
+Kenya	Chwele	76	3455	Bungoma County	193
+Kenya	Chuka	-33	3765	Tharaka - Nithi	193
+Kenya	Chogoria	-23	3763	Tharaka - Nithi	193
+Kenya	Cheptai	80	3448	Bungoma County	193
+Kenya	Chepareria	131	3520	West Pokot County	193
+Kenya	Chavakali	12	3473	Vihiga County	193
+Kenya	Butere	21	3449	Kakamega County	193
+Kenya	Busia	46	3411	Busia County	193
+Kenya	Burnt Forest	22	3543	Uasin Gishu County	193
+Kenya	Bura	-109	3994	Garissa County	193
+Kenya	Port Victoria	10	3397	Busia County	193
+Kenya	Bungoma	56	3456	Bungoma County	193
+Kenya	Bondo	24	3428	Siaya County	193
+Kenya	Bondo	-10	3427	Siaya County	193
+Kenya	Bomet	-78	3534	Bomet County	193
+Kenya	Baringo	47	3597	Baringo	193
+Kenya	Baraton	26	3508	Nandi	193
+Kenya	Baragoi	178	3679	Samburu County	193
+Kenya	Bamba	-354	3952	Kilifi County	193
+Kenya	Bahati	-15	3615	Nakuru County	193
+Kenya	Awendo	-91	3453	Migori County	193
+Kenya	Awasi	-17	3508	Kisumu County	193
+Kenya	Athi River	-146	3698	Machakos County	193
+Kenya	Archers Post	64	3767	Samburu County	193
+Kenya	Amagoru	63	3433	Busia County	193
+Kenya	Ahero	-17	3492	Kisumu County	193
+Kenya	Siaya	6	3429	Siaya County	193
+Kenya	Takaba	336	4022	Mandera County	193
+Kenya	Maji Mazuri	-2	3569	Baringo	193
+Kenya	Timboroa	9	3553		193
+Kenya	Mukurwe-ini	-56	3705	Nyeri County	193
+Kenya	Ol Kalou	-27	3638	Nyandarua County	193
+Kenya	Kitengela	-148	3696	Kajiado County	193
+Kenya	Juja	-110	3701	Kiambu County	193
+Kenya	Lang'ata	-137	3673	Nairobi County	193
+Kenya	Imara Daima Estate	-132	3688	Nairobi County	193
+Kenya	Usenge	-7	3406	Siaya County	193
+Kenya	Endarasha	-31	3680	Nyeri County	193
+Kenya	Ndunyu Njeru	-55	3656	Nyandarua County	193
+Kenya	Mlolongo	-140	3694	Machakos County	193
+Kenya	Lafey	315	4119	Mandera County	193
+Kenya	Banissa	394	4034	Mandera County	193
+Kenya	Loiyangalani	274	3671	Marsabit County	193
+Kenya	Mpeketoni	-239	4070	Lamu	193
+Kenya	Funyula	28	3412	Busia County	193
+Kenya	Marimanti	-15	3798	Tharaka - Nithi	193
+Kenya	Kapsokwony	85	3470	Bungoma County	193
+Kenya	Mtwapa	-394	3975	Kilifi County	193
+Kenya	Awendo	-50	3440	Homa Bay County	193
+Kenya	Sori	-84	3416	Migori County	193
+Kenya	Kawaida	-115	3676	Kiambu County	193
+Kenya	Kesses	30	3531	Uasin Gishu County	193
+Kenya	Ol Kalau South Settlement	-27	3634	Nyandarua County	193
+Kenya	Maai Mahiu	-99	3659	Nakuru County	193
+Kenya	Kiboko	-221	3772	Makueni County	193
+Kenya	Maungu	-356	3875	Taita Taveta	193
+Kenya	Kiambur	41	3630	Laikipia	193
+Kenya	Katito	-27	3497	Kisumu County	193
+Kenya	Kampi Ya Moto	-12	3594	Nakuru County	193
+Kenya	Mairo Inya	3	3641	Nyandarua County	193
+Kenya	Kasuku	-13	3638	Nyandarua County	193
+Kenya	Engineer	-61	3658	Nyandarua County	193
+Kenya	Chaka	-36	3700	Nyeri County	193
+Kenya	Kenol	-94	3712	Murang'A	193
+Kenya	Samburu	-379	3926	Kwale County	193
+Kenya	Bura Tana	-119	3984	Tana River County	193
+Kenya	Ol Donyo	-108	3725	Machakos County	193
+Kenya	Githunguri	-130	3699	Machakos County	193
+Kenya	Eldas	249	3957	Wajir County	193
+Kenya	Bute	336	3942	Wajir County	193
+Kenya	Muhuru	-100	3410	Migori County	193
+Kenya	Nyansiongo	-76	3501	Nyamira county	193
+Kenya	Rodi	-62	3450	Homa Bay County	193
+Kenya	Ewuaso	-115	3650	Kajiado County	193
+Kenya	Muchorwi	-33	3569	Nakuru County	193
+Kenya	Karuga	4	3629	Laikipia	193
+Kenya	Suguta	82	3669	Samburu County	193
+Kenya	Wiyumiririe	-8	3658	Laikipia	193
+Kenya	Kinungi	-80	3653	Nakuru County	193
+Kenya	Isineti	-274	3751	Kajiado County	193
+Kenya	Illasit	-296	3757	Kajiado County	193
+Kenya	Il	-210	3679	Kajiado County	193
+Kenya	Brooke	-33	3533	Kericho County	193
+Kenya	Kainuk	177	3551	Turkana County	193
+Kenya	Mai	-98	3659	Nakuru County	193
+Kenya	Khayega	21	3477	Kakamega County	193
+Kiribati	Utiroa	-121	17476	Gilbert Islands	196
+Kiribati	Toboiaki Village	-74	17445	Gilbert Islands	196
+Kiribati	Matang Village	-67	17445	Gilbert Islands	196
+Kiribati	Teaoraereke Village	133	17301	Gilbert Islands	196
+Kiribati	Tanaeang Village	-114	17468	Gilbert Islands	196
+Kiribati	Taborio Village	152	17300	Gilbert Islands	196
+Kiribati	Tabiang Village	49	17383	Gilbert Islands	196
+Kiribati	Rungata	-134	17644	Gilbert Islands	196
+Kiribati	Rotuma Village	-63	17441	Gilbert Islands	196
+Kiribati	Roreti Village	-266	17683	Gilbert Islands	196
+Kiribati	Rawannawi Village	205	17326	Gilbert Islands	196
+Kiribati	Kuma Village	317	17296	Gilbert Islands	196
+Kiribati	Eita Village	-118	17473	Gilbert Islands	196
+Kiribati	Buota Village	139	17313	Gilbert Islands	196
+Kiribati	Buariki Village	161	17296	Gilbert Islands	196
+Kiribati	Betio Village	136	17292	Gilbert Islands	196
+Kiribati	Banraeaba Village	135	17303	Gilbert Islands	196
+Kiribati	Tarawa	133	17298	Gilbert Islands	196
+Kiribati	London Village	198	-15748	Line Islands	197
+Kiribati	Tabwakea Village	202	-15749	Line Islands	197
+Kiribati	Banana Village	198	-15737	Line Islands	197
+Kiribati	Bakaka Village	-250	17598	Gilbert Islands	196
+Kiribati	Buariki Village	18	17364	Gilbert Islands	196
+Kiribati	Makin Village	336	17298	Gilbert Islands	196
+Kiribati	Kiebu Village	332	17297	Gilbert Islands	196
+Kiribati	Bairiki Village	133	17298	Gilbert Islands	196
+Kiribati	Nanikai Village	133	17300	Gilbert Islands	196
+Kiribati	Ambo Village	135	17304	Gilbert Islands	196
+Kiribati	Taborio Village	136	17305	Gilbert Islands	196
+Kiribati	Bonriki Village	138	17314	Gilbert Islands	196
+Kiribati	Temaiku Village	136	17316	Gilbert Islands	196
+Kiribati	Nawerewere Village	136	17314	Gilbert Islands	196
+Kiribati	Bikenibeu Village	137	17312	Gilbert Islands	196
+Kiribati	Eita Village	136	17308	Gilbert Islands	196
+Kiribati	Abarao Village	136	17311	Gilbert Islands	196
+Kiribati	Banana	197	-15739	Line Islands	197
+Kosovo	Zvecan	4291	2084	Mitrovica	289
+Kosovo	Zubin Potok	4291	2069	Mitrovica	289
+Kosovo	Vushtrri	4282	2097	Mitrovica	289
+Kosovo	Vitina	4232	2136	Gjilan	289
+Kosovo	Ferizaj	4237	2116	Ferizaj	289
+Kosovo	Suva Reka	4236	2082	Prizren	289
+Kosovo	Strpce	4224	2103	Ferizaj	289
+Kosovo	Shtime	4243	2104	Ferizaj	289
+Kosovo	Srbica	4275	2079	Mitrovica	289
+Kosovo	Slup	4251	2028	Gjakova	289
+Kosovo	Shaptej	4250	2038	Gjakova	289
+Kosovo	Irzniq	4252	2035	Gjakova	289
+Kosovo	Ranilug	4249	2160	Gjilan	289
+Kosovo	Prizren	4221	2074	Prizren	289
+Kosovo	Pristina	4267	2117	Pristina	289
+Kosovo	Prilep	4251	2032	Gjakova	289
+Kosovo	Pozhar	4254	2035	Gjakova	289
+Kosovo	Podujeva	4291	2119	Pristina	289
+Kosovo	Peqan	4238	2082	Prizren	289
+Kosovo	Peje	4266	2029	Pec	289
+Kosovo	Pasjane	4241	2150	Gjilan	289
+Kosovo	Partesh	4240	2143	Gjilan	289
+Kosovo	Pagarusa	4242	2074	Prizren	289
+Kosovo	Orahovac	4240	2065	Gjakova	289
+Kosovo	Obiliq	4269	2107	Pristina	289
+Kosovo	Novo Brdo	4262	2143	Pristina	289
+Kosovo	Nishor	4242	2080	Prizren	289
+Kosovo	Mamusa	4233	2073	Prizren	289
+Kosovo	Malisevo	4248	2075	Prizren	289
+Kosovo	Llazice	4256	2076	Prizren	289
+Kosovo	Lumbardhi	4255	2035	Gjakova	289
+Kosovo	Lebushe	4256	2029	Gjakova	289
+Kosovo	Lybeniq	4260	2029	Pec	289
+Kosovo	Lipljan	4252	2113	Pristina	289
+Kosovo	Leshan	4233	2078	Prizren	289
+Kosovo	Leposaviq	4310	2080	Mitrovica	289
+Kosovo	Laplje Selo	4260	2114	Pristina	289
+Kosovo	Kosuriq	4257	2046	Pec	289
+Kosovo	Mitrovice	4288	2087	Mitrovica	289
+Kosovo	Kamenica	4258	2158	Gjilan	289
+Kosovo	Kosovo Polje	4266	2110	Pristina	289
+Kosovo	Klokot	4237	2137	Gjilan	289
+Kosovo	Klina	4262	2058	Pec	289
+Kosovo	Kacanik	4223	2126	Ferizaj	289
+Kosovo	Istok	4278	2049	Pec	289
+Kosovo	Isniq	4256	2030	Gjakova	289
+Kosovo	Gracanica	4260	2120	Pristina	289
+Kosovo	Strellc i Eperm	4258	2029	Gjakova	289
+Kosovo	Lluka e Eperme	4254	2031	Gjakova	289
+Kosovo	Gjilan	4246	2147	Gjilan	289
+Kosovo	Glogovac	4263	2089	Pristina	289
+Kosovo	Gllogjan	4251	2036	Gjakova	289
+Kosovo	Dubova (Driloni)	4271	2037	Pec	289
+Kosovo	Dranoc	4252	2029	Gjakova	289
+Kosovo	Dragash	4203	2065	Prizren	289
+Kosovo	Strellc i Ulet	4258	2032	Gjakova	289
+Kosovo	Donja Budriga	4241	2146	Gjilan	289
+Kosovo	Gjinoc	4232	2082	Prizren	289
+Kosovo	Hani i Elezit	4215	2130	Ferizaj	289
+Kosovo	Decan	4254	2029	Gjakova	289
+Kosovo	Gjakove	4238	2043	Gjakova	289
+Kosovo	Budakovo	4236	2092	Prizren	289
+Kosovo	Buqan	4256	2045	Pec	289
+Kosovo	Bradash	4294	2114	Pristina	289
+Kosovo	Hade	4267	2103	Pristina	289
+Kosovo	Papraqan	4255	2033	Gjakova	289
+Kosovo	Lluka e Poshtme	4255	2034	Gjakova	289
+Kosovo	Lloqan	4252	2028	Gjakova	289
+Kuwait	Janub as Surrah	2927	4798	Al Farwaniyah	202
+Kuwait	Hawalli	2933	4803	Hawalli	202
+Kuwait	Bayan	2930	4805	Hawalli	202
+Kuwait	Az Zawr	2944	4827	Al Asimah	202
+Kuwait	As Salimiyah	2933	4808	Hawalli	202
+Kuwait	Ash Shamiyah	2935	4796	Al Asimah	202
+Kuwait	Ar Rumaythiyah	2931	4807	Hawalli	202
+Kuwait	Ar Riqqah	2915	4809	Al Aḩmadī	202
+Kuwait	Al Wafrah	2864	4793	Al Aḩmadī	202
+Kuwait	Al Manqaf	2910	4813	Al Aḩmadī	202
+Kuwait	Al Mahbulah	2914	4813	Al Aḩmadī	202
+Kuwait	Kuwait City	2937	4797	Al Asimah	202
+Kuwait	Al Jahra'	2934	4766	Al Jahra Governorate	202
+Kuwait	Al Funaytis	2923	4810	Mubārak al Kabīr	202
+Kuwait	Al Fahahil	2908	4813	Al Aḩmadī	202
+Kuwait	Al Fintas	2917	4812	Al Aḩmadī	202
+Kuwait	Al Farwaniyah	2928	4796	Al Farwaniyah	202
+Kuwait	Al Ahmadi	2908	4808	Al Aḩmadī	202
+Kuwait	Ad Dasmah	2936	4800	Al Asimah	202
+Kuwait	Salwa	2930	4808	Hawalli	202
+Kuwait	Al Murqab	2937	4798	Al Asimah	202
+Kuwait	Ar Rabiyah	2930	4793	Al Asimah	202
+Kuwait	Sabah as Salim	2926	4806	Mubārak al Kabīr	202
+Kuwait	Mazari' al 'Abdali	3004	4772	Al Jahra Governorate	202
+Kuwait	Al-Masayel	2924	4809	Mubārak al Kabīr	202
+Kuwait	Abu Fatira	2920	4810	Mubārak al Kabīr	202
+Kuwait	Abu Al Hasaniya	2919	4811	Mubārak al Kabīr	202
+Kyrgyzstan	Tayan	3990	7111	Batken	194
+Kyrgyzstan	Suluktu	3994	6957	Batken	194
+Kyrgyzstan	Kyzyl-Eshme	3957	7227	Osh Region	194
+Kyrgyzstan	Korgon	3989	6994	Batken	194
+Kyrgyzstan	Aydarken	3994	7134	Batken	194
+Kyrgyzstan	Katran	3984	7001	Batken	194
+Kyrgyzstan	Razzakov	3984	6953	Batken	194
+Kyrgyzstan	Daroot-Korgon	3955	7221	Osh Region	194
+Kyrgyzstan	Andarak	3977	6946	Batken	194
+Kyrgyzstan	Balykchy	4246	7619	Issyk-Kul	194
+Kyrgyzstan	Uch-Korgon	4023	7206	Batken	194
+Kyrgyzstan	Tyup	4273	7836	Issyk-Kul	194
+Kyrgyzstan	Tossor	4217	7744	Issyk-Kul	194
+Kyrgyzstan	Tortkel'	4175	7287	Jalal-Abad Region	194
+Kyrgyzstan	Tokmok	4284	7530	Chuy Region	194
+Kyrgyzstan	Ak-Suu	4250	7853	Issyk-Kul	194
+Kyrgyzstan	Tegizchil	4257	7842	Issyk-Kul	194
+Kyrgyzstan	Tash-Kumyr	4135	7222	Jalal-Abad Region	194
+Kyrgyzstan	Talas	4252	7224	Talas Region	194
+Kyrgyzstan	Suzak	4090	7290	Jalal-Abad Region	194
+Kyrgyzstan	Sovetskoye	4105	7274	Jalal-Abad Region	194
+Kyrgyzstan	Sosnovka	4264	7390	Chuy Region	194
+Kyrgyzstan	Pokrovka	4274	7161	Talas Region	194
+Kyrgyzstan	Kyzyl-Suu	4234	7801	Issyk-Kul	194
+Kyrgyzstan	Uzgen	4077	7330	Osh Region	194
+Kyrgyzstan	Osh	4053	7280	Osh Region	194
+Kyrgyzstan	Orozbekovo	4006	7167	Batken	194
+Kyrgyzstan	Naryn	4143	7600	Naryn Region	194
+Kyrgyzstan	Massy	4106	7263	Jalal-Abad Region	194
+Kyrgyzstan	Lebedinovka	4288	7468	Chuy Region	194
+Kyrgyzstan	Kyzyl-Tuu	4219	7667	Issyk-Kul	194
+Kyrgyzstan	Kyzyl-Kyya	4026	7213	Batken	194
+Kyrgyzstan	Kochkor-Ata	4104	7248	Jalal-Abad Region	194
+Kyrgyzstan	Kyzyl-Adyr	4262	7159	Talas Region	194
+Kyrgyzstan	Khalmion	4021	7163	Batken	194
+Kyrgyzstan	Kazarman	4140	7403	Jalal-Abad Region	194
+Kyrgyzstan	Kayirma	4185	7283	Jalal-Abad Region	194
+Kyrgyzstan	Kerben	4149	7176	Jalal-Abad Region	194
+Kyrgyzstan	Karavan	4030	7219	Batken	194
+Kyrgyzstan	Kara Suu	4070	7287	Osh Region	194
+Kyrgyzstan	Karakol	4249	7839	Issyk-Kul	194
+Kyrgyzstan	Kara-Kul'	4163	7267	Jalal-Abad Region	194
+Kyrgyzstan	Karacha	4109	7281	Jalal-Abad Region	194
+Kyrgyzstan	Kara-Balta	4281	7385	Chuy Region	194
+Kyrgyzstan	Kanysh-Kyya	4177	7109	Jalal-Abad Region	194
+Kyrgyzstan	Kant	4289	7485	Chuy Region	194
+Kyrgyzstan	Kaindy	4282	7368	Chuy Region	194
+Kyrgyzstan	Kadzhi-Say	4214	7718	Issyk-Kul	194
+Kyrgyzstan	Manas	4094	7299	Jalal-Abad Region	194
+Kyrgyzstan	Ivanovka	4289	7508	Chuy Region	194
+Kyrgyzstan	Iradan	4027	7210	Batken	194
+Kyrgyzstan	Kolkhoz Imeni Kirova	4184	7290	Jalal-Abad Region	194
+Kyrgyzstan	Gul'cha	4031	7344	Osh Region	194
+Kyrgyzstan	Nookat	4027	7262	Osh Region	194
+Kyrgyzstan	Cholpon-Ata	4265	7708	Issyk-Kul	194
+Kyrgyzstan	Chayek	4193	7452	Naryn Region	194
+Kyrgyzstan	Kemin	4279	7569	Chuy Region	194
+Kyrgyzstan	Birbash	4253	7836	Issyk-Kul	194
+Kyrgyzstan	Boz-Beshik	4243	7795	Issyk-Kul	194
+Kyrgyzstan	Bokombayevskoye	4212	7699	Issyk-Kul	194
+Kyrgyzstan	Bishkek	4287	7459	Bishkek	194
+Kyrgyzstan	Besh-Badam	4114	7289	Jalal-Abad Region	194
+Kyrgyzstan	Belovodskoye	4283	7411	Chuy Region	194
+Kyrgyzstan	Bazar-Korgon	4104	7275	Jalal-Abad Region	194
+Kyrgyzstan	Batken	4006	7082	Batken	194
+Kyrgyzstan	Baetovo	4127	7496	Naryn Region	194
+Kyrgyzstan	At-Bashi	4117	7580	Naryn Region	194
+Kyrgyzstan	Ala-Buka	4141	7149	Jalal-Abad Region	194
+Kyrgyzstan	Ak-Dzhar	4117	7579	Naryn Region	194
+Kyrgyzstan	Akbulun	4263	7882	Issyk-Kul	194
+Kyrgyzstan	Ak-Bulung	4277	7823	Issyk-Kul	194
+Kyrgyzstan	Toktogul	4187	7294	Jalal-Abad Region	194
+Kyrgyzstan	Nizhnyaya Ala-Archa	4292	7457	Chuy Region	194
+Kyrgyzstan	Mayevka	4291	7457	Chuy Region	194
+Kyrgyzstan	Pulgon	4015	7173	Batken	194
+Kyrgyzstan	Kyzyl-Oktyabr'	4110	7279	Jalal-Abad Region	194
+Kyrgyzstan	Kara-Kulja	4063	7359	Osh Region	194
+Kyrgyzstan	Ak-Jol	4157	7219	Jalal-Abad Region	194
+Kyrgyzstan	Kyzyl-Asker	4274	7533	Chuy Region	194
+Kyrgyzstan	Rot-Front	4272	7510	Chuy Region	194
+Kyrgyzstan	Bozbulun	4258	7837	Issyk-Kul	194
+Kyrgyzstan	Akbulek	4262	7882	Issyk-Kul	194
+Kyrgyzstan	Zyndan	4264	7887	Issyk-Kul	194
+Kyrgyzstan	Kyzyl-Jol	4004	7081	Batken	194
+Kyrgyzstan	Samarkandyk	4000	7055	Batken	194
+Kyrgyzstan	Kyzyl-Bel'	4010	7074	Batken	194
+Kyrgyzstan	Kyzyl-Korgon	4015	7108	Batken	194
+Kyrgyzstan	Kyzyl-Bulak	4005	7174	Batken	194
+Kyrgyzstan	Kulundu	4011	6964	Batken	194
+Laos	Vientiane	1797	10260	Vientiane Prefecture	211
+Laos	Ban Xamtai	1999	10463	Houaphan	211
+Laos	Xam Nua	2042	10404	Houaphan	211
+Laos	Ban Sop-Hao	2056	10445	Houaphan	211
+Laos	Savannakhet	1657	10476	Savannakhet Province	211
+Laos	Salavan	1572	10642	Salavan Province	211
+Laos	Phongsali	2168	10210	Phôngsali	211
+Laos	Pakse	1512	10580	Champasak Province	211
+Laos	Ban Lixingxo	2137	10220	Phôngsali	211
+Laos	Ban Khangviang	1959	10330	Xiangkhoang	211
+Laos	Ban Muang-Et	2081	10400	Houaphan	211
+Laos	Ban Muanggnut	2040	10375	Houaphan	211
+Laos	Muang Xon	2046	10335	Houaphan	211
+Laos	Ban Xepon	1668	10624	Savannakhet Province	211
+Laos	Muang Xay	2069	10198	Oudômxai	211
+Laos	Sainyabuli	1926	10171	Xiagnabouli	211
+Laos	Vang Vieng	1892	10245	Vientiane	211
+Laos	Ban Thateng	1543	10638	Xékong	211
+Laos	Muang Sing	2119	10115	Loungnamtha	211
+Laos	Muang Phonsavan	1945	10319	Xiangkhoang	211
+Laos	Muang Phon-Hong	1850	10242	Vientiane	211
+Laos	Pakxong	1518	10623	Champasak Province	211
+Laos	Pakxan	1839	10366	Bolikhamsai	211
+Laos	Muang Pakbeng	1989	10114	Oudômxai	211
+Laos	Ban Muang-Nan	1950	10188	Luang Prabang Province	211
+Laos	Muang Khong	1412	10585	Champasak Province	211
+Laos	Thakhek	1741	10483	Khammouane Province	211
+Laos	Muang Hongsa	1970	10134	Xiagnabouli	211
+Laos	Ban Mahaxai	1742	10520	Khammouane Province	211
+Laos	Luang Prabang	1989	10215	Luang Prabang Province	211
+Laos	Luang Namtha	2095	10140	Loungnamtha	211
+Laos	Houay Nga Na Song	2115	10272	Phôngsali	211
+Laos	Ban Hatxao	2057	10261	Luang Prabang Province	211
+Laos	Champasak	1489	10588	Champasak Province	211
+Laos	Ban Boun-Nua	2164	10190	Phôngsali	211
+Laos	Borikhan	1856	10373	Bolikhamsai	211
+Laos	Ban Xeno	1668	10499	Savannakhet Province	211
+Laos	Ban Thakho	1688	10476	Savannakhet Province	211
+Laos	Ban Thakham	1690	10479	Savannakhet Province	211
+Laos	Ban Pong	1694	10475	Savannakhet Province	211
+Laos	Lamam	1542	10669	Xékong	211
+Laos	Ban Pahang	2072	10449	Houaphan	211
+Laos	Ban Nongdeun	1662	10478	Savannakhet Province	211
+Laos	Ban Nasang	1690	10477	Savannakhet Province	211
+Laos	Ban Nape	1831	10507	Bolikhamsai	211
+Laos	Ban Namuang	1823	10517	Bolikhamsai	211
+Laos	Ban Nambak	2063	10245	Luang Prabang Province	211
+Laos	Ban Nalaotay	1657	10477	Savannakhet Province	211
+Laos	Ban Nakay-Tai	1775	10513	Khammouane Province	211
+Laos	Ban Nahin	1824	10421	Bolikhamsai	211
+Laos	Ban Laongam	1547	10617	Salavan Province	211
+Laos	Ban Lak Xao	1819	10497	Bolikhamsai	211
+Laos	Ban Kengkok	1644	10520	Savannakhet Province	211
+Laos	Ban Inthi	1475	10669	Attapu	211
+Laos	Ban Houayxay	2027	10042	Bokeo	211
+Laos	Ban Bouakhai	1692	10475	Savannakhet Province	211
+Laos	Ban Boten	2118	10167	Loungnamtha	211
+Laos	Attapeu	1481	10683	Attapu	211
+Laos	Ban Adon	1591	10695	Xékong	211
+Laos	Ban Acholaosa	2132	10216	Phôngsali	211
+Laos	Ban Achung	1628	10689	Salavan Province	211
+Laos	Achiang (1)	1628	10692	Salavan Province	211
+Laos	Ban Simuangngam	2031	10017	Bokeo	211
+Laos	Ban Donsavan	2027	10010	Bokeo	211
+Laos	Ban Houakhoua	2025	10045	Bokeo	211
+Laos	Ban Siphom	1956	10077	Xiagnabouli	211
+Laos	Ban Vangtat-Kang	1504	10739	Attapu	211
+Laos	Dak Cheung	1547	10727	Xékong	211
+Laos	Nam Soi	2030	10461	Houaphan	211
+Laos	Sekong	1535	10672	Xékong	211
+Laos	Ban Antoum	1475	10727	Attapu	211
+Laos	Ban Bachiang	1525	10593	Champasak Province	211
+Laos	Ban Dansavan	1844	10256	Vientiane	211
+Laos	Ban Phonsavang-Nua	1659	10476	Savannakhet Province	211
+Laos	Ban Simuang	2036	10009	Bokeo	211
+Laos	Ban Khoan	2035	10009	Bokeo	211
+Laos	Ban Dansavan	1662	10658	Savannakhet Province	211
+Laos	Donethat	2026	10016	Bokeo	211
+Laos	Homyen	2025	10014	Bokeo	211
+Laos	Dark Man	1545	10737	Xékong	211
+Laos	Mai	1848	10268	Vientiane	211
+Laos	Donesayoudoom	1862	10264	Vientiane	211
+Laos	Oudomsouk	1771	10515	Khammouane Province	211
+Latvia	Valmiera	5754	2543	Valmiera	218
+Latvia	Zilupe	5639	2812	Ludza Municipality	218
+Latvia	Zakumuiza	5697	2448	Ropaži Municipality	218
+Latvia	Vilaka	5718	2767	Balvi Municipality	218
+Latvia	Vilce	5642	2355	Jelgava Municipality	218
+Latvia	Vilani	5655	2692	Rēzekne Municipality	218
+Latvia	Viesite	5635	2556	Jēkabpils Municipality	218
+Latvia	Vecumnieki	5661	2452	Bauska Municipality	218
+Latvia	Ventspils	5739	2156	Ventspils	218
+Latvia	Vecpiebalga	5706	2582	Cēsis Municipality	218
+Latvia	Varaklani	5661	2675	Varakļāni Municipality	218
+Latvia	Vangazi	5709	2454	Ropaži Municipality	218
+Latvia	Valka	5778	2601	Valka	218
+Latvia	Valdemarpils	5737	2259	Talsu novads	218
+Latvia	Ulbroka	5694	2430	Ropaži Municipality	218
+Latvia	Ugale	5727	2203	Ventspils Municipality	218
+Latvia	Tukums	5697	2316	Tukums Municipality	218
+Latvia	Tireli	5684	2359	Jelgava Municipality	218
+Latvia	Tervete	5648	2339	Dobele Municipality	218
+Latvia	Talsi	5725	2258	Talsu novads	218
+Latvia	Subate	5601	2591	Augšdaugava Municipality	218
+Latvia	Strenci	5763	2569	Valmiera	218
+Latvia	Stende	5714	2253	Talsu novads	218
+Latvia	Staicele	5784	2475	Limbaži Municipality	218
+Latvia	Smiltene	5742	2590	Smiltene Municipality	218
+Latvia	Smarde	5695	2334	Tukums Municipality	218
+Latvia	Skrunda	5668	2202	Kuldīga Municipality	218
+Latvia	Skriveri	5664	2512	Aizkraukle Municipality	218
+Latvia	Silene	5575	2679	Augšdaugava Municipality	218
+Latvia	Sigulda	5715	2486	Sigulda Municipality	218
+Latvia	Seda	5765	2575	Valmiera	218
+Latvia	Saulkrasti	5726	2441	Saulkrasti Municipality	218
+Latvia	Saldus	5666	2249	Saldus Rajons	218
+Latvia	Salaspils	5686	2437	Salaspils Municipality	218
+Latvia	Salacgriva	5775	2436	Limbaži Municipality	218
+Latvia	Sabile	5705	2257	Talsu novads	218
+Latvia	Pilsrundale	5643	2399	Bauska Municipality	218
+Latvia	Rujiena	5790	2533	Valmiera	218
+Latvia	Roja	5750	2281	Talsu novads	218
+Latvia	Riga	5695	2411	Riga	218
+Latvia	Rezekne	5651	2734	Rēzekne	218
+Latvia	Ragaciems	5702	2350	Tukums Municipality	218
+Latvia	Priekuli	5732	2536	Cēsis Municipality	218
+Latvia	Priekule	5645	2159	South Kurzeme Municipality	218
+Latvia	Preili	5629	2672	Preiļu novads	218
+Latvia	Pope	5740	2185	Ventspils Municipality	218
+Latvia	Plavinas	5662	2573	Aizkraukle Municipality	218
+Latvia	Pinki	5694	2391	Mārupe	218
+Latvia	Piltene	5722	2167	Ventspils Municipality	218
+Latvia	Pavilosta	5689	2119	South Kurzeme Municipality	218
+Latvia	Ozolnieki	5669	2378	Jelgava Municipality	218
+Latvia	Osupe	5685	2674	Madonas novads	218
+Latvia	Olaine	5680	2394	Olaine	218
+Latvia	Ogre	5682	2461	Ogre	218
+Latvia	Nica	5635	2106	South Kurzeme Municipality	218
+Latvia	Nereta	5620	2531	Aizkraukle Municipality	218
+Latvia	Milzkalne	5698	2323	Tukums Municipality	218
+Latvia	Mezaparks	5700	2416	Riga	218
+Latvia	Mersrags	5734	2312	Talsu novads	218
+Latvia	Mazsalaca	5786	2505	Valmiera	218
+Latvia	Madona	5685	2622	Madonas novads	218
+Latvia	Ludza	5653	2772	Ludza Municipality	218
+Latvia	Lubana	5690	2672	Madonas novads	218
+Latvia	Livani	5635	2618	Līvāni	218
+Latvia	Limbazi	5751	2472	Limbaži Municipality	218
+Latvia	Ligatne	5723	2504	Cēsis Municipality	218
+Latvia	Liezere	5702	2606	Madonas novads	218
+Latvia	Liepaja	5650	2101	Liepaja	218
+Latvia	Lielvarde	5672	2481	Ogre	218
+Latvia	Kuldiga	5697	2196	Kuldīga Municipality	218
+Latvia	Krustpils	5651	2586	Jēkabpils Municipality	218
+Latvia	Kraslava	5590	2717	Krāslava Municipality	218
+Latvia	Koknese	5665	2544	Aizkraukle Municipality	218
+Latvia	Kekava	5683	2423	Ķekava	218
+Latvia	Kegums	5675	2472	Ogre	218
+Latvia	Karsava	5678	2769	Ludza Municipality	218
+Latvia	Karosta	5655	2101	Liepaja	218
+Latvia	Kandava	5704	2277	Tukums Municipality	218
+Latvia	Kalngale	5708	2416	Ādaži	218
+Latvia	Kalnciems	5680	2362	Jelgava Municipality	218
+Latvia	Jurmala	5697	2377	Jūrmala	218
+Latvia	Jumprava	5668	2497	Ogre	218
+Latvia	Jelgava	5665	2371	Jelgava	218
+Latvia	Jekabpils	5650	2586	Jēkabpils Municipality	218
+Latvia	Jaunpils	5673	2301	Tukums Municipality	218
+Latvia	Jaunmarupe	5687	2394	Mārupe	218
+Latvia	Jaunjelgava	5661	2508	Aizkraukle Municipality	218
+Latvia	Jaunciems	5704	2417	Riga	218
+Latvia	Jaunaglona	5616	2701	Preiļu novads	218
+Latvia	Incukalns	5710	2469	Sigulda Municipality	218
+Latvia	Ilukste	5598	2630	Augšdaugava Municipality	218
+Latvia	Ikskile	5683	2450	Ogre	218
+Latvia	Iecava	5660	2421	Bauska Municipality	218
+Latvia	Gulbene	5718	2675	Gulbene Municipality	218
+Latvia	Grobina	5654	2117	South Kurzeme Municipality	218
+Latvia	Mezciems	5697	2423	Riga	218
+Latvia	Ergli	5690	2564	Madonas novads	218
+Latvia	Engure	5716	2323	Tukums Municipality	218
+Latvia	Edole	5702	2169	Kuldīga Municipality	218
+Latvia	Durbe	5659	2137	South Kurzeme Municipality	218
+Latvia	Dundaga	5750	2235	Talsu novads	218
+Latvia	Dreilini	5694	2424	Riga	218
+Latvia	Drabesi	5724	2528	Cēsis Municipality	218
+Latvia	Dobele	5662	2328	Dobele Municipality	218
+Latvia	Daugavpils	5588	2653	Daugavpils	218
+Latvia	Daugavgriva	5704	2404	Riga	218
+Latvia	Dagda	5610	2754	Krāslava Municipality	218
+Latvia	Ciekurkalns	5698	2417	Riga	218
+Latvia	Cesvaine	5697	2631	Madonas novads	218
+Latvia	Cesis	5731	2527	Cēsis Municipality	218
+Latvia	Bukulti	5702	2426	Riga	218
+Latvia	Broceni	5668	2257	Saldus Rajons	218
+Latvia	Bolderaja	5703	2406	Riga	218
+Latvia	Bergi	5699	2430	Riga	218
+Latvia	Bauska	5641	2419	Bauska Municipality	218
+Latvia	Balvi	5713	2727	Balvi Municipality	218
+Latvia	Baldone	5674	2440	Ķekava	218
+Latvia	Auce	5646	2290	Dobele Municipality	218
+Latvia	Ape	5754	2669	Smiltene Municipality	218
+Latvia	Aluksne	5742	2705	Alūksne Municipality	218
+Latvia	Alsunga	5698	2156	Kuldīga Municipality	218
+Latvia	Aloja	5777	2488	Limbaži Municipality	218
+Latvia	Akniste	5616	2575	Jēkabpils Municipality	218
+Latvia	Aizpute	5672	2160	South Kurzeme Municipality	218
+Latvia	Aizkraukle	5660	2526	Aizkraukle Municipality	218
+Latvia	Ainazi	5786	2436	Limbaži Municipality	218
+Latvia	Aglona	5613	2701	Preiļu novads	218
+Latvia	Adazi	5707	2434	Ādaži	218
+Latvia	Beberbeki	5694	2396	Riga	218
+Latvia	Balozi	5688	2412	Ķekava	218
+Latvia	Marupe	5691	2405	Mārupe	218
+Latvia	Vecriga	5695	2410	Riga	218
+Latvia	Darzciems	5695	2417	Riga	218
+Lebanon	Zahle	3385	3590	Bekaa	212
+Lebanon	Tripoli	3443	3584	North Lebanon	212
+Lebanon	Tyre	3327	3519	South Governorate	212
+Lebanon	Srifa	3328	3540	South Governorate	212
+Lebanon	Chmistar	3396	3602	Baalbek-Hermel Governorate	212
+Lebanon	Cheikhlar	3462	3627	Akkar	212
+Lebanon	Chaat	3414	3623	Baalbek-Hermel Governorate	212
+Lebanon	Sidon	3356	3537	South Governorate	212
+Lebanon	Ra's Bayrut	3390	3548	Beirut	212
+Lebanon	Qana	3321	3530	South Governorate	212
+Lebanon	Kfar Shouba	3333	3569	Nabatieh	212
+Lebanon	Kfar Kila	3328	3555	Nabatieh	212
+Lebanon	Jounieh	3398	3562	Mount Lebanon	212
+Lebanon	Byblos	3412	3565	Mount Lebanon	212
+Lebanon	Aarsal	3418	3642	Baalbek-Hermel Governorate	212
+Lebanon	Hrajel	3402	3579	Mount Lebanon	212
+Lebanon	Halba	3454	3608	Akkar	212
+Lebanon	Habbouch	3341	3548	Nabatieh	212
+Lebanon	Fadous	3423	3566	North Lebanon	212
+Lebanon	Deir el Ahmar	3413	3613	Baalbek-Hermel Governorate	212
+Lebanon	Boudai	3406	3606	Baalbek-Hermel Governorate	212
+Lebanon	Bsharri	3425	3601	North Lebanon	212
+Lebanon	Britel	3393	3615	Baalbek-Hermel Governorate	212
+Lebanon	Bhamdoun el Mhatta	3381	3566	Mount Lebanon	212
+Lebanon	Bhamdoun	3380	3565	Mount Lebanon	212
+Lebanon	Beirut	3389	3550	Beirut	212
+Lebanon	Baalbek	3401	3622	Baalbek-Hermel Governorate	212
+Lebanon	Baabda	3383	3554	Mount Lebanon	212
+Lebanon	Aaitanit	3356	3567	Bekaa	212
+Lebanon	Ain Ebel	3311	3540	Nabatieh	212
+Lebanon	Ainata	3419	3608	Baalbek-Hermel Governorate	212
+Lebanon	Sarafand	3345	3530	South Governorate	212
+Lebanon	En Naqoura	3312	3514	South Governorate	212
+Lebanon	Nabatiye et Tahta	3338	3548	Nabatieh	212
+Lebanon	Aanjar	3373	3593	Bekaa	212
+Lebanon	Aalma ech Chaab	3310	3518	South Governorate	212
+Lebanon	El Hermel	3439	3638	Baalbek-Hermel Governorate	212
+Lebanon	Ghazieh	3352	3537	South Governorate	212
+Lebanon	Batroun	3426	3566	North Lebanon	212
+Lebanon	Aley	3381	3560	Mount Lebanon	212
+Lebanon	Aajaltoun	3397	3568	Mount Lebanon	212
+Lebanon	Tebnine	3319	3541	Nabatieh	212
+Lesotho	Tsa Kholo	-2967	2715		216
+Lesotho	Thabana Morena	-2996	2742		216
+Lesotho	Teyateyaneng	-2915	2775	Berea	216
+Lesotho	Sekake	-3000	2835		216
+Lesotho	Sehonghong	-2978	2880	Thaba-Tseka	216
+Lesotho	Sehlabathebe	-2988	2905		216
+Lesotho	Sefikeng	-2928	2781	Berea	216
+Lesotho	Roma	-2945	2771	Maseru District	216
+Lesotho	Quthing	-3040	2770	Quthing	216
+Lesotho	Qacha's Nek	-3012	2869	Qacha's Nek District	216
+Lesotho	Pitseng	-2901	2821	Leribe	216
+Lesotho	Phamong	-3025	2780	Mohale's Hoek District	216
+Lesotho	Peka	-2897	2776	Leribe	216
+Lesotho	Nako	-2962	2777	Maseru District	216
+Lesotho	Mpharane	-3002	2755		216
+Lesotho	Mount Moorosi	-3027	2787	Quthing	216
+Lesotho	Morunyaneng	-2983	2753		216
+Lesotho	Morija	-2963	2751	Maseru District	216
+Lesotho	Mokhotlong	-2929	2907	Mokhotlong District	216
+Lesotho	Mohale's Hoek	-3015	2748	Mohale's Hoek District	216
+Lesotho	Mazenod	-2942	2757	Maseru District	216
+Lesotho	Matsieng	-2962	2757		216
+Lesotho	Maseru	-2932	2748	Maseru District	216
+Lesotho	Marakabeis	-2954	2814	Thaba-Tseka	216
+Lesotho	Maputsoe	-2889	2790	Leribe	216
+Lesotho	Mapoteng	-2911	2797	Berea	216
+Lesotho	Mantsebo	-2948	2752		216
+Lesotho	Mamathes	-2913	2783		216
+Lesotho	Mafeteng	-2982	2724	Mafeteng District	216
+Lesotho	Hlotse	-2887	2805	Leribe	216
+Lesotho	Lejone	-2911	2849		216
+Lesotho	Kolonyama	-2907	2773		216
+Lesotho	Butha-Buthe	-2877	2825	Butha-Buthe	216
+Lesotho	Thaba-Tseka	-2952	2861	Thaba-Tseka	216
+Lesotho	Ramabanta	-2967	2779	Maseru District	216
+Lesotho	Mantsonyane	-2953	2827	Thaba-Tseka	216
+Lesotho	Mabote	-2928	2752	Berea	216
+Lesotho	Mohale	-2948	2806	Thaba-Tseka	216
+Lesotho	Mphaki	-3019	2813	Quthing	216
+Lesotho	Semonkong	-2984	2805	Maseru District	216
+Lesotho	Seshote	-2927	2855	Leribe	216
+Lesotho	Katse	-2934	2848	Thaba-Tseka	216
+Lesotho	Ketane	-3007	2786	Mohale's Hoek District	216
+Lesotho	Kolo	-2969	2769	Maseru District	216
+Lesotho	Makhakhe	-2976	2754	Mafeteng District	216
+Lesotho	Mapholaneng	-2920	2887	Mokhotlong District	216
+Lesotho	Rothe	-2957	2746	Maseru District	216
+Liberia	Zwedru	607	-814	Grand Gedeh County	103
+Liberia	Zorzor	778	-943	Lofa County	103
+Liberia	New Yekepa	758	-854	Nimba	103
+Liberia	Voinjama	842	-975	Lofa County	103
+Liberia	Tubmanburg	687	-1082	Bomi County	103
+Liberia	Fish Town	520	-788	River Gee County	103
+Liberia	Sanniquellie	736	-871	Nimba	103
+Liberia	Saclepea	696	-884	Nimba	103
+Liberia	Robertsport	675	-1137	Grand Cape Mount County	103
+Liberia	River Gbeh	521	-767	River Gee County	103
+Liberia	River Cess	546	-958	River Cess County	103
+Liberia	Pleebo City	459	-767	Maryland County	103
+Liberia	Monrovia	630	-1080	Montserrado County	103
+Liberia	Kakata	653	-1035	Margibi County	103
+Liberia	Karnplay	727	-850	Nimba	103
+Liberia	Harper	438	-771	Maryland County	103
+Liberia	Harbel	625	-1036	Margibi County	103
+Liberia	Greenville	501	-904	Sinoe County	103
+Liberia	Gbarnga	700	-947	Bong County	103
+Liberia	Ganta	730	-853	Nimba	103
+Liberia	Ganta	724	-898	Nimba	103
+Liberia	Foya Kamara	836	-1021	Lofa County	103
+Liberia	Buchanan	588	-1005	Grand Bassa County	103
+Liberia	Bopolu	707	-1049	Gbarpolu County	103
+Liberia	Bensonville	645	-1061	Montserrado County	103
+Liberia	Barclayville	467	-823	Grand Kru County	103
+Libya	Al Bardiyah	3176	2509	Al Butnan	219
+Libya	Mukhayla	3216	2228	Darnah	219
+Libya	Umm ar Rizam	3253	2301	Darnah	219
+Libya	Tobruk	3209	2395	Al Butnan	219
+Libya	Susah	3290	2197	Al Jabal al Akhdar	219
+Libya	Qaryat Suluq	3167	2025	Banghazi	219
+Libya	Sultan	3109	2022	Banghazi	219
+Libya	Qirnadah	3273	2190	Al Jabal al Akhdar	219
+Libya	Qasr Libiya	3263	2142	Al Jabal al Akhdar	219
+Libya	Qaryat 'Umar al Mukhtar	3263	2168	Al Jabal al Akhdar	219
+Libya	Qandulah	3254	2158	Al Jabal al Akhdar	219
+Libya	Qaminis	3166	2002	Banghazi	219
+Libya	Massah	3275	2163	Al Jabal al Akhdar	219
+Libya	Martubah	3257	2276	Darnah	219
+Libya	Kambut	3190	2448	Al Butnan	219
+Libya	Jardas al 'Abid	3230	2099	Al Marj	219
+Libya	Jalu	2903	2155	Al Wahat	219
+Libya	Daryanah	3235	2031	Banghazi	219
+Libya	Darnah	3277	2264	Darnah	219
+Libya	Benghazi	3211	2007	Banghazi	219
+Libya	Az Zuwaytinah	3095	2012	Al Wahat	219
+Libya	Awjilah	2911	2129	Al Wahat	219
+Libya	At Taj	2420	2329	Al Kufrah	219
+Libya	Tukrah	3253	2058	Al Marj	219
+Libya	Al Qubbah	3276	2224	Darnah	219
+Libya	Al Marj	3249	2083	Al Marj	219
+Libya	Al Jawf	2420	2329	Al Kufrah	219
+Libya	Al Jaghbub	2974	2452	Al Butnan	219
+Libya	Qaryat al Bayyadah	3257	2125	Al Marj	219
+Libya	Al Bayda'	3276	2176	Al Jabal al Akhdar	219
+Libya	Al Abyar	3219	2060	Al Marj	219
+Libya	Al Abraq	3279	2200	Al Jabal al Akhdar	219
+Libya	Ajdabiya	3076	2023	Al Wahat	219
+Libya	Zuwarah	3293	1208	An Nuqat al Khams	219
+Libya	Zliten	3247	1457	Misratah	219
+Libya	Zillah	2855	1754	Al Jufrah	219
+Libya	Zawilah	2616	1513	Murzuq District	219
+Libya	Zaltan	3295	1187	An Nuqat al Khams	219
+Libya	Yafran	3206	1253	Jabal al Gharbi	219
+Libya	Wazin	3194	1067	Nalut	219
+Libya	Waddan	2916	1614	Al Jufrah	219
+Libya	Umm al Aranib	2613	1474	Murzuq District	219
+Libya	Tiji	3201	1135	Nalut	219
+Libya	Tarhuna	3244	1363	Al Marqab	219
+Libya	Taraghin	2592	1442	Murzuq District	219
+Libya	Tripoli	3289	1319	Tripoli	219
+Libya	Tamzawah	2757	1420	Wadi ash Shati'	219
+Libya	Tajura'	3288	1335	Tripoli	219
+Libya	Sirte	3121	1659	Surt	219
+Libya	Surman	3276	1257	Az Zawiyah	219
+Libya	Suknah	2907	1578	Al Jufrah	219
+Libya	Sinawin	3103	1060	Nalut	219
+Libya	Sidi as Sayd	3233	1348	Tripoli	219
+Libya	Samnu	2727	1488	Sabha District	219
+Libya	Sabratah	3279	1249	Az Zawiyah	219
+Libya	Sabha	2704	1443	Sabha District	219
+Libya	Sidi Bin Zinah	3289	1199	An Nuqat al Khams	219
+Libya	Qirah	2759	1435	Wadi ash Shati'	219
+Libya	Qasr Khiyar	3270	1385	Tripoli	219
+Libya	Qasr Bin Ghashir	3268	1318	Tripoli	219
+Libya	Qasr al Qarabulli	3275	1371	Tripoli	219
+Libya	Nalut	3187	1098	Nalut	219
+Libya	Murzuk	2592	1392	Murzuq District	219
+Libya	Mizdah	3145	1299	Jabal al Gharbi	219
+Libya	Misratah	3238	1509	Misratah	219
+Libya	Al Burayqah	3041	1957	Al Wahat	219
+Libya	Maradah	2922	1920	Al Wahat	219
+Libya	Kiklah	3208	1270	Jabal al Gharbi	219
+Libya	Kabaw	3185	1133	Nalut	219
+Libya	Janzur	3282	1302	Al Jafarah	219
+Libya	Jadu	3196	1203	Jabal al Gharbi	219
+Libya	Hun	2913	1595	Al Jufrah	219
+Libya	Zawiya	3275	1273	Az Zawiyah	219
+Libya	Ghat	2496	1018	Ghat	219
+Libya	Gharyan	3217	1302	Jabal al Gharbi	219
+Libya	Ghadames	3013	950	Nalut	219
+Libya	Daraj	3017	1046	Nalut	219
+Libya	Bi'r al Ghanam	3231	1257	Az Zawiyah	219
+Libya	Brak	2755	1427	Wadi ash Shati'	219
+Libya	Bin Jawwad	3080	1808	Surt	219
+Libya	Barqin	2755	1363	Wadi ash Shati'	219
+Libya	Bani Walid	3175	1398	Misratah	219
+Libya	Qaryat al Qi'an	3206	1154	Nalut	219
+Libya	Zintan	3193	1225	Jabal al Gharbi	219
+Libya	Az Zawiyah	3276	1273	Az Zawiyah	219
+Libya	Az Zahra'	3268	1287	Al Jafarah	219
+Libya	Ubari	2659	1278	Wadi al Hayat	219
+Libya	As Sawani	3272	1307	Al Jafarah	219
+Libya	Ar Rujban	3195	1217	Jabal al Gharbi	219
+Libya	Ar Rayayinah	3203	1236	Jabal al Gharbi	219
+Libya	Aqar	2754	1416	Wadi ash Shati'	219
+Libya	An Nasiriyah	3263	1287	Al Jafarah	219
+Libya	Al 'Awinat	2578	1056	Ghat	219
+Libya	Al Ajaylat	3276	1238	An Nuqat al Khams	219
+Libya	Al Qawasim	3218	1306	Jabal al Gharbi	219
+Libya	Al Qatrun	2495	1465	Murzuq District	219
+Libya	Al Mayah	3280	1288	Al Jafarah	219
+Libya	Al Khums	3265	1426	Al Marqab	219
+Libya	Al Khadra'	3244	1377	Al Marqab	219
+Libya	Al Jumayl	3285	1206	An Nuqat al Khams	219
+Libya	Al Jadid	2705	1440	Sabha District	219
+Libya	Al Hurshah	3276	1267	Az Zawiyah	219
+Libya	Al Hawamid	3198	1116	Nalut	219
+Libya	Al Ghurayfah	2652	1301	Wadi al Hayat	219
+Libya	Al Barakat	2489	1018	Ghat	219
+Libya	Al 'Aziziyah	3253	1302	Al Jafarah	219
+Libya	Al Asabi'ah	3203	1287	Jabal al Gharbi	219
+Libya	Idri	2745	1305	Wadi ash Shati'	219
+Libya	Abu Zayyan	3210	1298	Jabal al Gharbi	219
+Libya	Shahhat	3280	2187	Al Jabal al Akhdar	219
+Libya	Qasr Abu Hadi	3106	1666	Surt	219
+Libya	Al-'Aluas	3271	1397	Al Marqab	219
+Libya	Qarquzah	3275	1284	Az Zawiyah	219
+Libya	Tazirbu	2567	2107	Al Kufrah	219
+Libya	Umm Sa'ad	3161	2505	Al Butnan	219
+Libya	Wadi 'Utbah	2610	1356	Murzuq District	219
+Libya	Wardamah	3280	2179	Al Jabal al Akhdar	219
+Libya	Ar-Rahaibat	3185	1184	Jabal al Gharbi	219
+Libya	Msalatah	3258	1404	Al Marqab	219
+Liechtenstein	Vaduz	4714	952	Vaduz	214
+Liechtenstein	Triesenberg	4712	954	Triesenberg	214
+Liechtenstein	Triesen	4711	953	Triesen	214
+Liechtenstein	Schellenberg	4723	955	Schellenberg	214
+Liechtenstein	Schaan	4716	951	Schaan	214
+Liechtenstein	Ruggell	4724	953	Ruggell	214
+Liechtenstein	Nendeln	4720	954	Eschen	214
+Liechtenstein	Mauren	4722	954	Mauren	214
+Liechtenstein	Gamprin	4722	951	Gamprin	214
+Liechtenstein	Eschen	4721	952	Eschen	214
+Liechtenstein	Bendern	4721	951	Gamprin	214
+Liechtenstein	Balzers	4707	950	Balzers	214
+Lithuania	Ziezmariai	5481	2444	Kaunas	217
+Lithuania	Zemaiciu Naumiestis	5536	2170	Klaipėda County	217
+Lithuania	Zarasai	5573	2625	Utena	217
+Lithuania	Zagare	5636	2325	Siauliai	217
+Lithuania	Visaginas	5560	2644	Utena	217
+Lithuania	Virbalis	5463	2282	Marijampolė County	217
+Lithuania	Vilnius	5469	2528	Vilnius	217
+Lithuania	Vilkija	5505	2359	Kaunas	217
+Lithuania	Vilkaviskis	5465	2303	Marijampolė County	217
+Lithuania	Vievis	5477	2481	Vilnius	217
+Lithuania	Vieksniai	5624	2252	Telsiai	217
+Lithuania	Vieciunai	5406	2406	Alytus	217
+Lithuania	Vepriai	5515	2457	Vilnius	217
+Lithuania	Venta	5619	2270	Siauliai	217
+Lithuania	Veisiejai	5410	2370	Alytus	217
+Lithuania	Varniai	5574	2237	Telsiai	217
+Lithuania	Senoji Varena	5425	2455	Alytus	217
+Lithuania	Varena	5422	2458	Alytus	217
+Lithuania	Vabalninkas	5598	2475	Panevėžys	217
+Lithuania	Uzventis	5578	2265	Siauliai	217
+Lithuania	Utena	5550	2560	Utena	217
+Lithuania	Ukmerge	5525	2475	Vilnius	217
+Lithuania	Tytuveneliai	5562	2317	Siauliai	217
+Lithuania	Tytuvenai	5560	2320	Siauliai	217
+Lithuania	Trakai	5464	2493	Vilnius	217
+Lithuania	Telsiai	5598	2225	Telsiai	217
+Lithuania	Taurage	5525	2229	Tauragė County	217
+Lithuania	Sventoji	5603	2108	Klaipėda County	217
+Lithuania	Svencionys	5514	2616	Vilnius	217
+Lithuania	Svencioneliai	5516	2600	Vilnius	217
+Lithuania	Sveicarija	5505	2426	Kaunas	217
+Lithuania	Smalininkai	5508	2258	Tauragė County	217
+Lithuania	Skuodas	5627	2153	Klaipėda County	217
+Lithuania	Bugai	5541	2261	Tauragė County	217
+Lithuania	Skaidiskes	5461	2540	Vilnius	217
+Lithuania	Sirvintos	5504	2495	Vilnius	217
+Lithuania	Simnas	5438	2365	Alytus	217
+Lithuania	Silute	5535	2148	Klaipėda County	217
+Lithuania	Silale	5549	2219	Tauragė County	217
+Lithuania	Siauliai	5593	2332	Siauliai	217
+Lithuania	Siaulenai	5568	2340	Siauliai	217
+Lithuania	Seta	5528	2425	Kaunas	217
+Lithuania	Sestokai	5436	2345	Alytus	217
+Lithuania	Senieji Trakai	5461	2498	Vilnius	217
+Lithuania	Seirijai	5423	2382	Alytus	217
+Lithuania	Seduva	5575	2376	Siauliai	217
+Lithuania	Seda	5617	2209	Telsiai	217
+Lithuania	Sargenai	5495	2388	Kaunas	217
+Lithuania	Salcininkai	5431	2539	Vilnius	217
+Lithuania	Salantai	5606	2157	Klaipėda County	217
+Lithuania	Sakiai	5495	2305	Marijampolė County	217
+Lithuania	Rusne	5530	2137	Klaipėda County	217
+Lithuania	Rudiskes	5452	2483	Vilnius	217
+Lithuania	Rudamina	5459	2535	Vilnius	217
+Lithuania	Rokiskis	5596	2559	Panevėžys	217
+Lithuania	Rietavas	5573	2192	Telsiai	217
+Lithuania	Raudondvaris	5494	2377	Kaunas	217
+Lithuania	Raseiniai	5538	2312	Kaunas	217
+Lithuania	Ramygala	5551	2430	Panevėžys	217
+Lithuania	Ramuciai	5495	2403	Kaunas	217
+Lithuania	Radviliskis	5582	2353	Siauliai	217
+Lithuania	Prienai	5464	2395	Kaunas	217
+Lithuania	Priekule	5555	2132	Klaipėda County	217
+Lithuania	Plunge	5591	2184	Telsiai	217
+Lithuania	Plateliai	5605	2182	Telsiai	217
+Lithuania	Pervalka	5541	2110	Klaipėda County	217
+Lithuania	Pasvalys	5606	2440	Panevėžys	217
+Lithuania	Papile	5615	2280	Siauliai	217
+Lithuania	Panevezys	5573	2436	Panevėžys	217
+Lithuania	Pandelys	5603	2523	Panevėžys	217
+Lithuania	Paluknys	5450	2499	Vilnius	217
+Lithuania	Palanga	5592	2107	Klaipėda County	217
+Lithuania	Pakruojis	5598	2386	Siauliai	217
+Lithuania	Pagegiai	5514	2191	Tauragė County	217
+Lithuania	Pabrade	5498	2576	Vilnius	217
+Lithuania	Fabijoniskes	5473	2524	Vilnius	217
+Lithuania	Obeliai	5597	2516	Panevėžys	217
+Lithuania	Nida	5531	2100	Klaipėda County	217
+Lithuania	Neringa	5537	2106	Klaipėda County	217
+Lithuania	Nemezis	5464	2535	Vilnius	217
+Lithuania	Nemencine	5485	2547	Vilnius	217
+Lithuania	Naujoji Vilnia	5470	2542	Vilnius	217
+Lithuania	Naujoji Akmene	5632	2290	Siauliai	217
+Lithuania	Naujamiestis	5569	2415	Panevėžys	217
+Lithuania	Moletai	5522	2542	Utena	217
+Lithuania	Merkine	5416	2419	Alytus	217
+Lithuania	Mazeikiai	5632	2233	Telsiai	217
+Lithuania	Matuizos	5428	2468	Alytus	217
+Lithuania	Marijampole	5456	2335	Marijampolė County	217
+Lithuania	Linkuva	5609	2397	Siauliai	217
+Lithuania	Lentvaris	5464	2505	Vilnius	217
+Lithuania	Leipalingis	5409	2386	Alytus	217
+Lithuania	Lazdijai	5423	2351	Alytus	217
+Lithuania	Lavoriskes	5471	2564	Vilnius	217
+Lithuania	Kybartai	5464	2276	Marijampolė County	217
+Lithuania	Kursenai	5600	2294	Siauliai	217
+Lithuania	Kupiskis	5584	2498	Panevėžys	217
+Lithuania	Kulautuva	5494	2364	Kaunas	217
+Lithuania	Kudirkos Naumiestis	5477	2286	Marijampolė County	217
+Lithuania	Kretinga	5589	2124	Klaipėda County	217
+Lithuania	Klaipeda	5571	2114	Klaipėda County	217
+Lithuania	Kelme	5563	2293	Siauliai	217
+Lithuania	Kedainiai	5529	2397	Kaunas	217
+Lithuania	Kazlu Ruda	5475	2349	Marijampolė County	217
+Lithuania	Kavarskas	5543	2493	Utena	217
+Lithuania	Kaunas	5490	2391	Kaunas	217
+Lithuania	Karmelava	5497	2406	Kaunas	217
+Lithuania	Kalvarija	5442	2322	Marijampolė County	217
+Lithuania	Kaisiadorys	5487	2447	Kaunas	217
+Lithuania	Kacergine	5493	2372	Kaunas	217
+Lithuania	Jurbarkas	5508	2276	Tauragė County	217
+Lithuania	Juragiai	5479	2380	Kaunas	217
+Lithuania	Juodupe	5609	2561	Panevėžys	217
+Lithuania	Juodkrante	5554	2112	Klaipėda County	217
+Lithuania	Joniskis	5624	2362	Siauliai	217
+Lithuania	Jonava	5508	2428	Kaunas	217
+Lithuania	Jieznas	5460	2418	Kaunas	217
+Lithuania	Ignalina	5534	2616	Utena	217
+Lithuania	Grinkiskis	5556	2364	Siauliai	217
+Lithuania	Grigiskes	5468	2508	Vilnius	217
+Lithuania	Gelgaudiskis	5508	2298	Marijampolė County	217
+Lithuania	Garliava	5482	2387	Kaunas	217
+Lithuania	Gargzdai	5571	2139	Klaipėda County	217
+Lithuania	Ezerelis	5488	2360	Kaunas	217
+Lithuania	Elektrenai	5479	2466	Vilnius	217
+Lithuania	Eisiskes	5417	2500	Vilnius	217
+Lithuania	Eigirdziai	5601	2238	Telsiai	217
+Lithuania	Dusetos	5575	2585	Utena	217
+Lithuania	Dukstas	5552	2632	Utena	217
+Lithuania	Druskininkai	5402	2399	Alytus	217
+Lithuania	Dotnuva	5537	2388	Kaunas	217
+Lithuania	Domeikava	5497	2392	Kaunas	217
+Lithuania	Daugai	5437	2433	Alytus	217
+Lithuania	Butrimonys	5450	2426	Alytus	217
+Lithuania	Birzai	5620	2475	Panevėžys	217
+Lithuania	Birstonas	5461	2403	Kaunas	217
+Lithuania	Baltoji Voke	5460	2519	Vilnius	217
+Lithuania	Baisogala	5564	2373	Siauliai	217
+Lithuania	Aukstelkai	5585	2363	Siauliai	217
+Lithuania	Aukstadvaris	5458	2453	Vilnius	217
+Lithuania	Ariogala	5526	2348	Kaunas	217
+Lithuania	Anyksciai	5553	2510	Utena	217
+Lithuania	Antakalnis	5471	2532	Vilnius	217
+Lithuania	Alytus	5440	2404	Alytus	217
+Lithuania	Alksniupiai	5581	2378	Siauliai	217
+Lithuania	Aleksotas	5488	2391	Kaunas	217
+Lithuania	Akmene	5625	2275	Siauliai	217
+Lithuania	Dainava (Kaunas)	5492	2397	Kaunas	217
+Lithuania	Naujininkai	5466	2528	Vilnius	217
+Lithuania	Linksmakalnis	5476	2393	Kaunas	217
+Lithuania	Karoliniskes	5469	2522	Vilnius	217
+Lithuania	Silainiai	5493	2389	Kaunas	217
+Lithuania	Eiguliai	5493	2393	Kaunas	217
+Lithuania	Akademija (Kaunas)	5490	2382	Kaunas	217
+Lithuania	Noreikiskes	5489	2385	Kaunas	217
+Lithuania	Mastaiciai	5482	2384	Kaunas	217
+Lithuania	Pasilaiciai	5473	2522	Vilnius	217
+Lithuania	Pilaite	5470	2518	Vilnius	217
+Lithuania	Justiniskes	5472	2522	Vilnius	217
+Lithuania	Seskine	5471	2525	Vilnius	217
+Lithuania	Lazdynai	5467	2521	Vilnius	217
+Lithuania	Vilkpede	5467	2525	Vilnius	217
+Lithuania	Naujamiestis	5468	2527	Vilnius	217
+Lithuania	Rasos	5468	2531	Vilnius	217
+Luxembourg	Wormeldange	4961	641	Grevenmacher	127
+Luxembourg	Wolwelange	4983	576	Redange	127
+Luxembourg	Wiltz	4997	593	Wiltz	127
+Luxembourg	Wellenstein	4952	634	Remich	127
+Luxembourg	Weiswampach	5014	608	Clervaux	127
+Luxembourg	Weimerskirch	4962	614	Luxembourg	127
+Luxembourg	Weidingen	4997	594	Wiltz	127
+Luxembourg	Wecker	4969	639	Grevenmacher	127
+Luxembourg	Wasserbillig	4972	650	Grevenmacher	127
+Luxembourg	Warken	4986	608	Diekirch	127
+Luxembourg	Walferdange	4966	613	Luxembourg	127
+Luxembourg	Vichten	4980	600	Redange	127
+Luxembourg	Vianden	4994	621	Vianden	127
+Luxembourg	Useldange	4977	598	Redange	127
+Luxembourg	Uebersyren	4963	628	Luxembourg	127
+Luxembourg	Tuntange	4972	601	Mersch	127
+Luxembourg	Troisvierges	5012	600	Clervaux	127
+Luxembourg	Tetange	4948	604	Esch-sur-Alzette	127
+Luxembourg	Syren	4956	622	Luxembourg	127
+Luxembourg	Strassen	4962	607	Luxembourg	127
+Luxembourg	Steinsel	4968	612	Luxembourg	127
+Luxembourg	Steinheim	4982	648	Echternach	127
+Luxembourg	Steinfort	4966	592	Capellen	127
+Luxembourg	Stadtbredimus	4956	636	Remich	127
+Luxembourg	Sprinkange	4958	596	Capellen	127
+Luxembourg	Soleuvre	4952	594	Esch-sur-Alzette	127
+Luxembourg	Senningen	4965	624	Luxembourg	127
+Luxembourg	Schuttrange	4962	627	Luxembourg	127
+Luxembourg	Schrassig	4961	626	Luxembourg	127
+Luxembourg	Schouweiler	4958	596	Capellen	127
+Luxembourg	Schifflange	4951	601	Esch-sur-Alzette	127
+Luxembourg	Schieren	4983	610	Diekirch	127
+Luxembourg	Schengen	4947	636	Remich	127
+Luxembourg	Scheidgen	4978	636	Echternach	127
+Luxembourg	Sanem	4955	593	Esch-sur-Alzette	127
+Luxembourg	Sandweiler	4961	622	Luxembourg	127
+Luxembourg	Rosport	4980	651	Echternach	127
+Luxembourg	Roodt-sur-Syre	4967	630	Grevenmacher	127
+Luxembourg	Rollingen	4974	611	Mersch	127
+Luxembourg	Roeser	4954	615	Esch-sur-Alzette	127
+Luxembourg	Rodange	4955	584	Esch-sur-Alzette	127
+Luxembourg	Remich	4954	637	Remich	127
+Luxembourg	Remerschen	4949	635	Remich	127
+Luxembourg	Redange-sur-Attert	4976	589	Redange	127
+Luxembourg	Reckange-sur-Mess	4956	601	Esch-sur-Alzette	127
+Luxembourg	Reckange	4975	608	Mersch	127
+Luxembourg	Rameldange	4966	623	Luxembourg	127
+Luxembourg	Pratz	4980	594	Redange	127
+Luxembourg	Pontpierre	4954	603	Esch-sur-Alzette	127
+Luxembourg	Platen	4979	593	Redange	127
+Luxembourg	Pfaffenthal	4962	613	Luxembourg	127
+Luxembourg	Petange	4956	588	Esch-sur-Alzette	127
+Luxembourg	Perle	4981	577	Redange	127
+Luxembourg	Peppange	4952	613	Esch-sur-Alzette	127
+Luxembourg	Olm	4966	600	Luxembourg	127
+Luxembourg	Olingen	4968	631	Grevenmacher	127
+Luxembourg	Oetrange	4960	626	Luxembourg	127
+Luxembourg	Obercorn	4951	590	Esch-sur-Alzette	127
+Luxembourg	Oberanven	4966	624	Luxembourg	127
+Luxembourg	Nospelt	4968	601	Capellen	127
+Luxembourg	Noertzange	4951	606	Esch-sur-Alzette	127
+Luxembourg	Noerdange	4974	593	Redange	127
+Luxembourg	Niedercorn	4954	589	Esch-sur-Alzette	127
+Luxembourg	Niederanven	4965	626	Luxembourg	127
+Luxembourg	Muensbach	4963	626	Luxembourg	127
+Luxembourg	Muellendorf	4968	613	Luxembourg	127
+Luxembourg	Muhlenbach	4963	612	Luxembourg	127
+Luxembourg	Moutfort	4959	626	Luxembourg	127
+Luxembourg	Mondorf-les-Bains	4950	628	Remich	127
+Luxembourg	Mondercange	4953	599	Esch-sur-Alzette	127
+Luxembourg	Moestroff	4987	624	Diekirch	127
+Luxembourg	Mertzig	4983	601	Diekirch	127
+Luxembourg	Mertert	4970	648	Grevenmacher	127
+Luxembourg	Mersch	4975	611	Mersch	127
+Luxembourg	Merl	4960	610	Luxembourg	127
+Luxembourg	Mensdorf	4965	630	Grevenmacher	127
+Luxembourg	Medernach	4981	622	Diekirch	127
+Luxembourg	Marnach	5005	606	Clervaux	127
+Luxembourg	Mamer	4963	602	Capellen	127
+Luxembourg	Machtum	4966	644	Grevenmacher	127
+Luxembourg	Luxembourg	4961	613	Luxembourg	127
+Luxembourg	Lorentzweiler	4970	614	Mersch	127
+Luxembourg	Lintgen	4972	613	Mersch	127
+Luxembourg	Linger	4957	589	Capellen	127
+Luxembourg	Limpertsberg	4962	612	Luxembourg	127
+Luxembourg	Leudelange	4957	607	Esch-sur-Alzette	127
+Luxembourg	Larochette	4978	622	Mersch	127
+Luxembourg	Lamadelaine	4955	586	Esch-sur-Alzette	127
+Luxembourg	Kopstal	4966	607	Capellen	127
+Luxembourg	Koerich	4967	595	Capellen	127
+Luxembourg	Kleinbettingen	4965	592	Capellen	127
+Luxembourg	Kirchberg	4962	615	Luxembourg	127
+Luxembourg	Keispelt	4969	607	Capellen	127
+Luxembourg	Kehlen	4967	604	Capellen	127
+Luxembourg	Kayl	4949	604	Esch-sur-Alzette	127
+Luxembourg	Junglinster	4971	625	Grevenmacher	127
+Luxembourg	Itzig	4959	617	Luxembourg	127
+Luxembourg	Ingeldorf	4985	613	Diekirch	127
+Luxembourg	Hunsdorf	4970	613	Mersch	127
+Luxembourg	Huncherange	4952	606	Esch-sur-Alzette	127
+Luxembourg	Hostert	4966	623	Luxembourg	127
+Luxembourg	Hosingen	5001	609	Clervaux	127
+Luxembourg	Holzem	4962	599	Capellen	127
+Luxembourg	Hollerich	4960	611	Luxembourg	127
+Luxembourg	Hollenfels	4971	605	Mersch	127
+Luxembourg	Hobscheid	4969	591	Capellen	127
+Luxembourg	Hesperange	4957	615	Luxembourg	127
+Luxembourg	Helmsange	4965	614	Luxembourg	127
+Luxembourg	Helmdange	4969	614	Mersch	127
+Luxembourg	Hellange	4951	615	Esch-sur-Alzette	127
+Luxembourg	Heisdorf	4967	614	Luxembourg	127
+Luxembourg	Heinerscheid	5010	609	Clervaux	127
+Luxembourg	Heiderscheid	4989	598	Wiltz	127
+Luxembourg	Heffingen	4977	624	Mersch	127
+Luxembourg	Hautcharage	4957	591	Capellen	127
+Luxembourg	Hassel	4955	621	Luxembourg	127
+Luxembourg	Harlange	4993	579	Wiltz	127
+Luxembourg	Hamm	4961	617	Luxembourg	127
+Luxembourg	Hagen	4965	593	Capellen	127
+Luxembourg	Grund	4961	614	Luxembourg	127
+Luxembourg	Grosbous	4983	597	Redange	127
+Luxembourg	Grevenmacher	4968	644	Grevenmacher	127
+Luxembourg	Greiveldange	4958	636	Remich	127
+Luxembourg	Gostingen	4962	635	Grevenmacher	127
+Luxembourg	Gosseldange	4973	612	Mersch	127
+Luxembourg	Gonderange	4970	625	Grevenmacher	127
+Luxembourg	Goetzingen	4966	598	Capellen	127
+Luxembourg	Goeblange	4967	597	Capellen	127
+Luxembourg	Godbrange	4973	623	Grevenmacher	127
+Luxembourg	Gilsdorf	4986	618	Diekirch	127
+Luxembourg	Gasperich	4959	612	Luxembourg	127
+Luxembourg	Garnich	4962	595	Capellen	127
+Luxembourg	Frisange	4952	619	Esch-sur-Alzette	127
+Luxembourg	Fingig	4960	590	Capellen	127
+Luxembourg	Filsdorf	4953	625	Remich	127
+Luxembourg	Niederfeulen	4986	605	Diekirch	127
+Luxembourg	Fentange	4956	615	Luxembourg	127
+Luxembourg	Ettelbruck	4985	610	Diekirch	127
+Luxembourg	Eselborn	5006	600	Clervaux	127
+Luxembourg	Esch-sur-Alzette	4950	598	Esch-sur-Alzette	127
+Luxembourg	Eschdorf	4989	593	Wiltz	127
+Luxembourg	Erpeldange	4986	611	Diekirch	127
+Luxembourg	Erpeldange	4954	633	Remich	127
+Luxembourg	Elvange	4951	632	Remich	127
+Luxembourg	Eischen	4969	588	Capellen	127
+Luxembourg	Eich	4963	613	Luxembourg	127
+Luxembourg	Ehnen	4960	639	Grevenmacher	127
+Luxembourg	Ehlerange	4952	597	Esch-sur-Alzette	127
+Luxembourg	Echternach	4981	642	Echternach	127
+Luxembourg	Dudelange	4948	609	Esch-sur-Alzette	127
+Luxembourg	Dommeldange	4963	614	Luxembourg	127
+Luxembourg	Dippach	4959	598	Capellen	127
+Luxembourg	Differdange	4952	589	Esch-sur-Alzette	127
+Luxembourg	Diekirch	4987	615	Diekirch	127
+Luxembourg	Dalheim	4954	626	Remich	127
+Luxembourg	Crauthem	4954	615	Esch-sur-Alzette	127
+Luxembourg	Contern	4958	623	Luxembourg	127
+Luxembourg	Consdorf	4978	634	Echternach	127
+Luxembourg	Colmar	4981	610	Mersch	127
+Luxembourg	Clervaux	5005	603	Clervaux	127
+Luxembourg	Clemency	4960	588	Capellen	127
+Luxembourg	Clausen	4961	614	Luxembourg	127
+Luxembourg	Cessange	4959	611	Luxembourg	127
+Luxembourg	Capellen	4964	599	Capellen	127
+Luxembourg	Canach	4961	633	Remich	127
+Luxembourg	Buschdorf	4975	601	Mersch	127
+Luxembourg	Brouch	4974	602	Mersch	127
+Luxembourg	Bridel	4966	608	Capellen	127
+Luxembourg	Bous	4955	633	Remich	127
+Luxembourg	Bourglinster	4970	622	Grevenmacher	127
+Luxembourg	Bofferdange	4969	614	Mersch	127
+Luxembourg	Boevange-sur-Attert	4977	602	Mersch	127
+Luxembourg	Blaschette	4970	617	Mersch	127
+Luxembourg	Biwer	4971	637	Grevenmacher	127
+Luxembourg	Bissen	4979	607	Mersch	127
+Luxembourg	Bivange	4954	614	Esch-sur-Alzette	127
+Luxembourg	Bettendorf	4988	622	Diekirch	127
+Luxembourg	Bettembourg	4952	610	Esch-sur-Alzette	127
+Luxembourg	Bettange-sur-Mess	4958	598	Capellen	127
+Luxembourg	Bertrange	4961	605	Luxembourg	127
+Luxembourg	Beringen	4976	612	Mersch	127
+Luxembourg	Bergem	4952	604	Esch-sur-Alzette	127
+Luxembourg	Bereldange	4966	612	Luxembourg	127
+Luxembourg	Berdorf	4982	635	Echternach	127
+Luxembourg	Berchem	4954	613	Esch-sur-Alzette	127
+Luxembourg	Berbourg	4973	639	Grevenmacher	127
+Luxembourg	Belvaux	4951	592	Esch-sur-Alzette	127
+Luxembourg	Beggen	4965	613	Luxembourg	127
+Luxembourg	Beckerich	4973	588	Redange	127
+Luxembourg	Beaufort	4984	629	Echternach	127
+Luxembourg	Bastendorf	4989	617	Vianden	127
+Luxembourg	Bascharage	4957	591	Capellen	127
+Luxembourg	Aspelt	4952	622	Esch-sur-Alzette	127
+Luxembourg	Alzingen	4956	616	Luxembourg	127
+Luxembourg	Altwies	4951	626	Remich	127
+Luxembourg	Bech-Kleinmacher	4953	636	Remich	127
+Luxembourg	Senningerberg	4965	623	Luxembourg	127
+Luxembourg	Howald	4958	614	Luxembourg	127
+Luxembourg	Rollingergrund-Belair-Nord	4963	609	Luxembourg	127
+Luxembourg	Ville Haute	4961	613	Luxembourg	127
+Luxembourg	Neudorf-Weimershof	4963	617	Luxembourg	127
+Luxembourg	Belair	4961	611	Luxembourg	127
+Luxembourg	Gare	4960	613	Luxembourg	127
+Luxembourg	Bonnevoie-Sud	4960	615	Luxembourg	127
+Luxembourg	Bonnevoie-Nord-Verlorenkost	4960	614	Luxembourg	127
+Luxembourg	Cents	4962	616	Luxembourg	127
+Macao	Taipa	2216	11356	Our Lady of Carmo	114
+Macao	Macau	2220	11355		114
+Macao	Lai Chi Van	2212	11355	Saint Francis Xavier	114
+Macao	Luhuan	2212	11355	Saint Francis Xavier	114
+Macao	Zhuojiacun	2216	11356	Our Lady of Carmo	114
+Macao	Jiu'ao	2213	11358	Saint Francis Xavier	114
+Macao	Se	2219	11355		114
+Madagascar	Toamasina	-1815	4940	Atsinanana	225
+Madagascar	Vondrozo	-2282	4728	Atsimo-Atsinanana	225
+Madagascar	Vohipeno	-2235	4783	Fitovinany Region	225
+Madagascar	Vohipaho	-2355	4750	Atsimo-Atsinanana	225
+Madagascar	Vohimanitra	-2170	4770	Fitovinany Region	225
+Madagascar	Vohibinany	-1735	4903	Atsinanana	225
+Madagascar	Vavatenina	-1747	4920	Analanjirofo	225
+Madagascar	Vatomandry	-1933	4898	Atsinanana	225
+Madagascar	Vangaindrano	-2335	4760	Atsimo-Atsinanana	225
+Madagascar	Tsiroanomandidy	-1877	4605	Bongolava	225
+Madagascar	Tsiombe	-2530	4548	Androy	225
+Madagascar	Tsaratanana	-1680	4765	Betsiboka	225
+Madagascar	Tranovaho	-2530	4497	Androy	225
+Madagascar	Toliara	-2335	4367	Atsimo-Andrefana	225
+Madagascar	Tolanaro	-2503	4698	Anosy	225
+Madagascar	Soavinandriana	-1917	4673	Itasy	225
+Madagascar	Soanindrariny	-1990	4723	Vakinankaratra	225
+Madagascar	Soanierana Ivongo	-1692	4958	Analanjirofo	225
+Madagascar	Soalala	-1610	4532	Boeny	225
+Madagascar	Sitampiky	-1667	4610	Boeny	225
+Madagascar	Savana	-2238	4790	Fitovinany Region	225
+Madagascar	Sambava	-1427	5017	Sava	225
+Madagascar	Sambaina	-1890	4778	Analamanga	225
+Madagascar	Sakaraha	-2290	4453	Atsimo-Andrefana	225
+Madagascar	Sahavato	-2060	4833	Vatovavy Region	225
+Madagascar	Sahatavy	-1745	4900	Analanjirofo	225
+Madagascar	Sadjoavato	-1262	4935	Diana	225
+Madagascar	Sadabe	-1863	4770	Analamanga	225
+Madagascar	Ranohira	-2248	4540	Ihorombe	225
+Madagascar	Boriziny	-1555	4767	Sofia	225
+Madagascar	Nosy Varika	-2058	4853	Vatovavy Region	225
+Madagascar	Nandihizana	-1890	4772	Analamanga	225
+Madagascar	Morondava	-2029	4432	Menabe	225
+Madagascar	Morombe	-2174	4336	Atsimo-Andrefana	225
+Madagascar	Moramanga	-1895	4823	Alaotra Mangoro	225
+Madagascar	Miarinarivo	-1896	4691	Itasy	225
+Madagascar	Miandrivazo	-1953	4546	Menabe	225
+Madagascar	Miandrarivo	-1943	4675	Vakinankaratra	225
+Madagascar	Miadanandriana	-1903	4778	Analamanga	225
+Madagascar	Merikanjaka	-1913	4785	Analamanga	225
+Madagascar	Marovoay	-1611	4664	Boeny	225
+Madagascar	Marovatolena	-1518	4765	Sofia	225
+Madagascar	Marovantaza	-1538	4767	Sofia	225
+Madagascar	Maromandia	-1422	4808	Sofia	225
+Madagascar	Marolambo	-2005	4812	Atsinanana	225
+Madagascar	Maroantsetra	-1544	4974	Analanjirofo	225
+Madagascar	Mantasoa	-1902	4783	Analamanga	225
+Madagascar	Manjakandriana	-1892	4780	Analamanga	225
+Madagascar	Manato	-2240	4748	Atsimo-Atsinanana	225
+Madagascar	Mananjary	-2123	4834	Vatovavy Region	225
+Madagascar	Mananara	-1617	4977	Analanjirofo	225
+Madagascar	Manakara	-2215	4801	Fitovinany Region	225
+Madagascar	Mampikony	-1609	4765	Sofia	225
+Madagascar	Maintirano	-1806	4403	Melaky	225
+Madagascar	Mahavelona	-1768	4951	Atsinanana	225
+Madagascar	Mahanoro	-1990	4880	Atsinanana	225
+Madagascar	Mahalina	-1253	4882	Diana	225
+Madagascar	Mahajanga	-1572	4632	Boeny	225
+Madagascar	Mahabe	-1708	4533	Melaky	225
+Madagascar	Maevatanana	-1695	4683	Betsiboka	225
+Madagascar	Kopoky	-2520	4520	Androy	225
+Madagascar	Jafaro	-2492	4552	Androy	225
+Madagascar	Ivohibe	-2248	4688	Ihorombe	225
+Madagascar	Ivato	-2242	4727	Atsimo-Atsinanana	225
+Madagascar	Ivato	-1880	4748	Analamanga	225
+Madagascar	Itampolo	-2468	4395	Atsimo-Andrefana	225
+Madagascar	Imerintsiatosika	-1898	4732	Itasy	225
+Madagascar	Imerimandroso	-1743	4858	Alaotra Mangoro	225
+Madagascar	Ikongo	-2188	4743	Fitovinany Region	225
+Madagascar	Ikalamavony	-2115	4658	Upper Matsiatra	225
+Madagascar	Ihosy	-2240	4613	Ihorombe	225
+Madagascar	Iharana	-1335	5000	Sava	225
+Madagascar	Ifatsy	-2240	4775	Fitovinany Region	225
+Madagascar	Ifanadiana	-2130	4763	Vatovavy Region	225
+Madagascar	Fianarantsoa	-2145	4709	Upper Matsiatra	225
+Madagascar	Fenoarivo Be	-1843	4657	Bongolava	225
+Madagascar	Fenoarivo Atsinanana	-1738	4941	Analanjirofo	225
+Madagascar	Faratsiho	-1940	4695	Vakinankaratra	225
+Madagascar	Farafangana	-2282	4783	Atsimo-Atsinanana	225
+Madagascar	Fandriana	-2023	4738	Amoron'i Mania	225
+Madagascar	Fandrandava	-2152	4725	Upper Matsiatra	225
+Madagascar	Didy	-1812	4853	Alaotra Mangoro	225
+Madagascar	Betroka	-2327	4608	Anosy	225
+Madagascar	Betioky	-2372	4438	Atsimo-Andrefana	225
+Madagascar	Beteza	-2445	4512	Androy	225
+Madagascar	Betafo	-1983	4685	Vakinankaratra	225
+Madagascar	Besalampy	-1675	4448	Melaky	225
+Madagascar	Beroroha	-2167	4517	Atsimo-Andrefana	225
+Madagascar	Bemaitso	-1707	4850	Alaotra Mangoro	225
+Madagascar	Belo sur Tsiribihina	-1970	4455	Menabe	225
+Madagascar	Beloha	-2517	4505	Androy	225
+Madagascar	Bekily	-2422	4532	Androy	225
+Madagascar	Behompy	-2325	4385	Atsimo-Andrefana	225
+Madagascar	Befandriana	-1526	4854	Sofia	225
+Madagascar	Bealanana	-1454	4875	Sofia	225
+Madagascar	Arivonimamo	-1902	4718	Itasy	225
+Madagascar	Antsohimbondrona	-1308	4885	Diana	225
+Madagascar	Antsohihy	-1488	4799	Sofia	225
+Madagascar	Antsiranana	-1232	4929	Diana	225
+Madagascar	Antsirabe Afovoany	-1595	4897	Sofia	225
+Madagascar	Antsirabe	-1987	4703	Vakinankaratra	225
+Madagascar	Antsalova	-1867	4462	Melaky	225
+Madagascar	Antanimena	-2355	4410	Atsimo-Andrefana	225
+Madagascar	Antanifotsy	-1965	4732	Vakinankaratra	225
+Madagascar	Antanandava	-1908	4795	Alaotra Mangoro	225
+Madagascar	Antananarivo	-1891	4754	Analamanga	225
+Madagascar	Antalaha	-1490	5028	Sava	225
+Madagascar	Antakotako	-1532	4980	Analanjirofo	225
+Madagascar	Ankazondandy	-1870	4778	Analamanga	225
+Madagascar	Ankazobe	-1832	4712	Analamanga	225
+Madagascar	Ankazoabo	-2228	4452	Atsimo-Andrefana	225
+Madagascar	Anjozorobe	-1840	4787	Analamanga	225
+Madagascar	Anjepy	-1885	4772	Analamanga	225
+Madagascar	Hell-Ville	-1340	4827	Diana	225
+Madagascar	Andilamena	-1701	4857	Alaotra Mangoro	225
+Madagascar	Andovoranto	-1895	4911	Atsinanana	225
+Madagascar	Andapa	-1465	4965	Sava	225
+Madagascar	Anandravy	-2290	4737	Upper Matsiatra	225
+Madagascar	Analalava	-1463	4775	Sofia	225
+Madagascar	Anakao	-2367	4365	Atsimo-Andrefana	225
+Madagascar	Ampasimanolotra	-1882	4907	Atsinanana	225
+Madagascar	Amparafaravola	-1759	4822	Alaotra Mangoro	225
+Madagascar	Ampanihy	-2469	4475	Atsimo-Andrefana	225
+Madagascar	Ampahana	-1475	5022	Sava	225
+Madagascar	Ambovombe	-2518	4609	Androy	225
+Madagascar	Ambositra	-2053	4724	Amoron'i Mania	225
+Madagascar	Ambohitseheno	-1878	4780	Analamanga	225
+Madagascar	Ambohitrolomahitsy	-1870	4768	Analamanga	225
+Madagascar	Ambohitrandriamanitra	-1908	4778	Analamanga	225
+Madagascar	Ambohimahasoa	-2112	4722	Upper Matsiatra	225
+Madagascar	Ambohidratrimo	-1882	4743	Analamanga	225
+Madagascar	Ambodivoara	-1433	4998	Sava	225
+Madagascar	Ambodimanga II	-1727	4917	Analanjirofo	225
+Madagascar	Ambodifotatra	-1698	4985	Analanjirofo	225
+Madagascar	Amboasary	-2503	4638	Anosy	225
+Madagascar	Amboanjo	-2200	4785	Fitovinany Region	225
+Madagascar	Ambilobe	-1320	4905	Diana	225
+Madagascar	Ambatondrazaka	-1783	4842	Alaotra Mangoro	225
+Madagascar	Ambatolaona	-1893	4790	Analamanga	225
+Madagascar	Ambatolampy	-1938	4742	Vakinankaratra	225
+Madagascar	Ambatofinandrahana	-2055	4680	Amoron'i Mania	225
+Madagascar	Ambato Boeny	-1647	4672	Boeny	225
+Madagascar	Ambarakaraka	-1350	4887	Diana	225
+Madagascar	Ambanja	-1367	4845	Diana	225
+Madagascar	Ambalavao	-2183	4693	Upper Matsiatra	225
+Madagascar	Ambalasoa	-2312	4600	Anosy	225
+Madagascar	Alarobia	-1897	4773	Analamanga	225
+Malawi	Karonga	-993	3393	Northern Region	240
+Malawi	Chitipa	-970	3327	Northern Region	240
+Malawi	Zomba	-1539	3532	Southern Region	240
+Malawi	Thyolo	-1607	3514	Southern Region	240
+Malawi	Salima	-1378	3446	Central Region	240
+Malawi	Rumphi	-1102	3386	Northern Region	240
+Malawi	Phalombe	-1581	3565	Southern Region	240
+Malawi	Ntchisi	-1353	3391	Central Region	240
+Malawi	Ntcheu	-1482	3464	Central Region	240
+Malawi	Nsanje	-1692	3526	Southern Region	240
+Malawi	Nkhotakota	-1293	3430	Central Region	240
+Malawi	Nkhata Bay	-1161	3429	Northern Region	240
+Malawi	Likoma	-1207	3473	Northern Region	240
+Malawi	Ngabu	-1649	3491	Southern Region	240
+Malawi	Mzuzu	-1147	3402	Northern Region	240
+Malawi	Mzimba	-1190	3360	Northern Region	240
+Malawi	Mwanza	-1560	3452	Southern Region	240
+Malawi	Mulanje	-1603	3550	Southern Region	240
+Malawi	Mponela	-1353	3374	Central Region	240
+Malawi	Monkey Bay	-1408	3492	Southern Region	240
+Malawi	Mchinji	-1380	3288	Central Region	240
+Malawi	Mangochi	-1448	3526	Southern Region	240
+Malawi	Machinga	-1517	3530	Southern Region	240
+Malawi	Luchenza	-1601	3531	Southern Region	240
+Malawi	Liwonde	-1507	3523	Southern Region	240
+Malawi	Livingstonia	-1061	3411	Northern Region	240
+Malawi	Lilongwe	-1397	3379	Central Region	240
+Malawi	Kasungu	-1303	3348	Central Region	240
+Malawi	Dowa	-1365	3394	Central Region	240
+Malawi	Dedza	-1438	3433	Central Region	240
+Malawi	Chisumulu	-1203	3462	Northern Region	240
+Malawi	Chiradzulu	-1567	3514	Southern Region	240
+Malawi	Chipoka	-1399	3452	Central Region	240
+Malawi	Chikwawa	-1603	3480	Southern Region	240
+Malawi	Blantyre	-1578	3501	Southern Region	240
+Malawi	Balaka	-1498	3496	Southern Region	240
+Malawi	Chipeni	-1340	3391	Central Region	240
+Malaysia	Padang Mat Sirat	635	9973	Kedah	253
+Malaysia	Ayer Hangat	642	9982	Kedah	253
+Malaysia	Kuah	633	9984	Kedah	253
+Malaysia	Jerantut	394	10236	Pahang	253
+Malaysia	Maran	359	10277	Pahang	253
+Malaysia	Ceruh	390	10181	Pahang	253
+Malaysia	Kampung Dong	390	10189	Pahang	253
+Malaysia	Raub	379	10186	Pahang	253
+Malaysia	Teras	374	10181	Pahang	253
+Malaysia	Bentung	353	10190	Pahang	253
+Malaysia	Bukit Fraser	371	10174	Pahang	253
+Malaysia	Tanjong Malim	368	10152	Perak	253
+Malaysia	Kerling	359	10160	Selangor	253
+Malaysia	Kuala Kubu Baharu	356	10166	Selangor	253
+Malaysia	Parit Sulung	198	10288	Johor	253
+Malaysia	Parit Jawa	196	10264	Johor	253
+Malaysia	Tongkang Pechah	192	10296	Johor	253
+Malaysia	Batu Pahat	185	10293	Johor	253
+Malaysia	Semerah	188	10278	Johor	253
+Malaysia	Ayer Hitam	192	10318	Johor	253
+Malaysia	Parit Raja	187	10311	Johor	253
+Malaysia	Layang Layang	182	10348	Johor	253
+Malaysia	Simpang Renggam	182	10331	Johor	253
+Malaysia	Senggarang	175	10305	Johor	253
+Malaysia	Rengit	168	10315	Johor	253
+Malaysia	Pekan Nenas	151	10351	Johor	253
+Malaysia	Ayer Baloi	159	10333	Johor	253
+Malaysia	Pontian Besar	151	10338	Johor	253
+Malaysia	Pontian Kechil	149	10339	Johor	253
+Malaysia	Kukup	132	10344	Johor	253
+Malaysia	Kampung Pasir Gudang Baru	147	10388	Johor	253
+Malaysia	Pasir Gudang	146	10391	Johor	253
+Malaysia	Kampung Larkin Lama	150	10374	Johor	253
+Malaysia	Mawai	187	10396	Johor	253
+Malaysia	Kampung Sedenak	171	10353	Johor	253
+Malaysia	Kota Tinggi	174	10390	Johor	253
+Malaysia	Kampung Seelong	163	10370	Johor	253
+Malaysia	Taman Senai	160	10364	Johor	253
+Malaysia	Kulai	166	10360	Johor	253
+Malaysia	Kampung Kangkar Pulai	156	10359	Johor	253
+Malaysia	Skudai	154	10366	Johor	253
+Malaysia	Kempas	155	10370	Johor	253
+Malaysia	Pelentong	152	10382	Johor	253
+Malaysia	Masai	149	10388	Johor	253
+Malaysia	Johor Bahru	147	10376	Johor	253
+Malaysia	Tampoi	150	10370	Johor	253
+Malaysia	Gelang Patah	145	10359	Johor	253
+Malaysia	Kangkar Sedili Kecil	175	10415	Johor	253
+Malaysia	Pengerang	137	10411	Johor	253
+Malaysia	Paloh	219	10320	Johor	253
+Malaysia	Kluang	203	10332	Johor	253
+Malaysia	Niyor	209	10328	Johor	253
+Malaysia	Yong Peng	201	10307	Johor	253
+Malaysia	Mersing	243	10384	Johor	253
+Malaysia	Segamat	251	10282	Johor	253
+Malaysia	Tangkak	227	10255	Johor	253
+Malaysia	Gerisek	221	10271	Johor	253
+Malaysia	Pagoh	215	10277	Johor	253
+Malaysia	Bandar Sungai Mati	215	10257	Johor	253
+Malaysia	Muar	204	10257	Johor	253
+Malaysia	Bakri	204	10265	Johor	253
+Malaysia	Labis	238	10302	Johor	253
+Malaysia	Bekok	230	10313	Johor	253
+Malaysia	Chaah	225	10305	Johor	253
+Malaysia	Kuala Selangor	335	10125	Selangor	253
+Malaysia	Batang Berjuntai	338	10142	Selangor	253
+Malaysia	Batu Arang	332	10147	Selangor	253
+Malaysia	Kapar	313	10138	Selangor	253
+Malaysia	Meru	314	10144	Selangor	253
+Malaysia	Shah Alam	309	10153	Selangor	253
+Malaysia	Klang	304	10144	Selangor	253
+Malaysia	Gedangsa	373	10140	Selangor	253
+Malaysia	Cangkat Jong	399	10112	Perak	253
+Malaysia	Sungkai	400	10132	Perak	253
+Malaysia	Slim River	383	10140	Perak	253
+Malaysia	Sekinchan	351	10110	Selangor	253
+Malaysia	Cukai	425	10342	Terengganu	253
+Malaysia	Kemasik	443	10345	Terengganu	253
+Malaysia	Kuala Lipis	418	10205	Pahang	253
+Malaysia	Val Dor	525	10049	Penang	253
+Malaysia	Papar	573	11593	Sabah	254
+Malaysia	Bongawan	553	11585	Sabah	254
+Malaysia	Kuala Penyu	557	11560	Sabah	254
+Malaysia	Kota Kinabalu	597	11607	Sabah	254
+Malaysia	Donggongon	591	11610	Sabah	254
+Malaysia	Putatan	593	11606	Sabah	254
+Malaysia	Kinarut	582	11605	Sabah	254
+Malaysia	Tambunan	572	11640	Sabah	254
+Malaysia	Ranau	595	11666	Sabah	254
+Malaysia	Kampung Kunak	469	11825	Sabah	254
+Malaysia	Semporna	448	11861	Sabah	254
+Malaysia	Kampong Indarasabak	430	11817	Sabah	254
+Malaysia	Labuan	528	11525	Labuan	254
+Malaysia	Sipitang	508	11555	Sabah	254
+Malaysia	Beaufort	535	11575	Sabah	254
+Malaysia	Tenom	512	11594	Sabah	254
+Malaysia	Lahad Datu	502	11833	Sabah	254
+Malaysia	Beluran	590	11756	Sabah	254
+Malaysia	Sandakan	584	11812	Sabah	254
+Malaysia	Keningau	534	11616	Sabah	254
+Malaysia	Bandar Nabawan	504	11643	Sabah	254
+Malaysia	Wallace Bay	426	11767	Sabah	254
+Malaysia	Tawau	424	11789	Sabah	254
+Malaysia	Dungun	478	10342	Terengganu	253
+Malaysia	Paka	464	10344	Terengganu	253
+Malaysia	Kertih	451	10345	Terengganu	253
+Malaysia	Kampung Kuala Balah	542	10192	Kelantan	253
+Malaysia	Gerik	542	10113	Perak	253
+Malaysia	Lunas	543	10053	Kedah	253
+Malaysia	Kulim	536	10056	Kedah	253
+Malaysia	Mahang	533	10075	Kedah	253
+Malaysia	Selama	522	10069	Perak	253
+Malaysia	Redang Panjang	512	10078	Perak	253
+Malaysia	Bandar Baharu	513	10050	Kedah	253
+Malaysia	Alur Pongsu	503	10058	Perak	253
+Malaysia	Bagan Serai	501	10054	Perak	253
+Malaysia	Padang Serai	551	10055	Kedah	253
+Malaysia	Bedong	573	10051	Kedah	253
+Malaysia	Kampung Kupang	564	10085	Kedah	253
+Malaysia	Pulai	565	10090	Kedah	253
+Malaysia	Kampung Air Lanas	578	10189	Kelantan	253
+Malaysia	Kampung Jeli	570	10183	Kelantan	253
+Malaysia	Siburan	137	11040	Sarawak	254
+Malaysia	Tebedu	103	11036	Sarawak	254
+Malaysia	Bau	142	11015	Sarawak	254
+Malaysia	Sebuyau	152	11093	Sarawak	254
+Malaysia	Kampung Cangkat Jering	478	10072	Perak	253
+Malaysia	Simpang Empat	495	10063	Perak	253
+Malaysia	Kamunting	488	10073	Perak	253
+Malaysia	Batu Kurau	497	10080	Perak	253
+Malaysia	Kampung Enggor	483	10097	Perak	253
+Malaysia	Taiping	485	10073	Perak	253
+Malaysia	Padang Rengas	477	10085	Perak	253
+Malaysia	Terung	472	10073	Perak	253
+Malaysia	Kuala Kangsar	477	10093	Perak	253
+Malaysia	Beruas	450	10078	Perak	253
+Malaysia	Berincang	449	10139	Pahang	253
+Malaysia	Chemor	472	10112	Perak	253
+Malaysia	Tanjung Rambutan	467	10115	Perak	253
+Malaysia	Ipoh	458	10108	Perak	253
+Malaysia	Lahat	454	10104	Perak	253
+Malaysia	Menglembu	456	10105	Perak	253
+Malaysia	Gua Musang	488	10197	Kelantan	253
+Malaysia	Kuala Terengganu	533	10314	Terengganu	253
+Malaysia	Marang	521	10321	Terengganu	253
+Malaysia	Ajil	508	10309	Terengganu	253
+Malaysia	Kampung Teluk Kemang	246	10186	Negeri Sembilan	253
+Malaysia	Pasir Panjang	243	10194	Negeri Sembilan	253
+Malaysia	Kampung Kuala Linggi	239	10197	Melaka	253
+Malaysia	Lubok China	245	10207	Melaka	253
+Malaysia	Tampin	247	10223	Negeri Sembilan	253
+Malaysia	Kampung Tebong	244	10233	Melaka	253
+Malaysia	Nyalas	243	10247	Melaka	253
+Malaysia	Alor Gajah	238	10221	Melaka	253
+Malaysia	Durian Tunggal	231	10228	Melaka	253
+Malaysia	Rembia	233	10221	Melaka	253
+Malaysia	Kampung Ayer Keroh	227	10228	Melaka	253
+Malaysia	Ayer Molek	220	10232	Melaka	253
+Malaysia	Sungai Udang	227	10214	Melaka	253
+Malaysia	Malacca	220	10224	Melaka	253
+Malaysia	Teluk Mas	217	10232	Melaka	253
+Malaysia	Kampung Umbai	216	10235	Melaka	253
+Malaysia	Merlimau	214	10243	Melaka	253
+Malaysia	Teluk Panglima Garang	291	10147	Selangor	253
+Malaysia	Pelabuhan Klang	300	10139	Selangor	253
+Malaysia	Banting	281	10150	Selangor	253
+Malaysia	Morib	275	10144	Selangor	253
+Malaysia	Jenjarum	287	10149	Selangor	253
+Malaysia	Bangi	290	10178	Selangor	253
+Malaysia	Semenyih	295	10184	Selangor	253
+Malaysia	Kuala Klawang	294	10207	Negeri Sembilan	253
+Malaysia	Lenggeng	286	10194	Negeri Sembilan	253
+Malaysia	Mantin	282	10189	Negeri Sembilan	253
+Malaysia	Seremban	273	10194	Negeri Sembilan	253
+Malaysia	Rantau	259	10196	Negeri Sembilan	253
+Malaysia	Port Dickson	252	10180	Negeri Sembilan	253
+Malaysia	Sepang	269	10175	Selangor	253
+Malaysia	Taman Senawang Indah	269	10199	Negeri Sembilan	253
+Malaysia	Simpang Pertang	294	10226	Negeri Sembilan	253
+Malaysia	Titi	300	10208	Negeri Sembilan	253
+Malaysia	Bahau	281	10240	Negeri Sembilan	253
+Malaysia	Kuala Pilah	274	10225	Negeri Sembilan	253
+Malaysia	Rembau	259	10209	Negeri Sembilan	253
+Malaysia	Gemencheh	253	10240	Negeri Sembilan	253
+Malaysia	Buloh Kasap	255	10276	Johor	253
+Malaysia	Batu Anam	258	10271	Johor	253
+Malaysia	Rompin	271	10250	Negeri Sembilan	253
+Malaysia	Gemas	258	10261	Negeri Sembilan	253
+Malaysia	Padang Endau	266	10362	Johor	253
+Malaysia	Kuala Rompin	282	10348	Pahang	253
+Malaysia	Kampung Tekek	281	10416	Pahang	253
+Malaysia	Pekan	348	10340	Pahang	253
+Malaysia	Nenasi	314	10344	Pahang	253
+Malaysia	Bukit Ibam	316	10298	Pahang	253
+Malaysia	Karak	340	10203	Pahang	253
+Malaysia	Mentakab	349	10235	Pahang	253
+Malaysia	Temerluh	345	10242	Pahang	253
+Malaysia	Kampung Teluk Air Tawar	548	10038	Penang	253
+Malaysia	Batu Feringgi	547	10025	Penang	253
+Malaysia	Butterworth	540	10036	Penang	253
+Malaysia	Perai	538	10038	Penang	253
+Malaysia	Bukit Mertajam	536	10047	Penang	253
+Malaysia	Simpang Empat	528	10048	Penang	253
+Malaysia	Sungai Bakap	522	10050	Penang	253
+Malaysia	Nibong Tebal	517	10048	Penang	253
+Malaysia	Kampung Sungai Acheh	515	10042	Penang	253
+Malaysia	Parit Buntar	513	10049	Perak	253
+Malaysia	Bagan Tiang	512	10042	Perak	253
+Malaysia	Tanjung Piandang	507	10038	Perak	253
+Malaysia	Kuala Kurau	502	10043	Perak	253
+Malaysia	Tasek Glugor	548	10050	Penang	253
+Malaysia	Kampung Pantai Aceh	542	10020	Penang	253
+Malaysia	Balik Pulau	535	10024	Penang	253
+Malaysia	Bayan Lepas	530	10026	Penang	253
+Malaysia	George Town	541	10034	Penang	253
+Malaysia	Kuala Geris	538	10207	Kelantan	253
+Malaysia	Dabong	538	10201	Kelantan	253
+Malaysia	Kampung Bukit Tinggi, Bentong	335	10183	Pahang	253
+Malaysia	Rasa	350	10163	Selangor	253
+Malaysia	Hulu Yam Lama	345	10164	Selangor	253
+Malaysia	Serendah	336	10160	Selangor	253
+Malaysia	Rawang	332	10158	Selangor	253
+Malaysia	Sungai Buloh	321	10156	Selangor	253
+Malaysia	Batu Tiga	308	10155	Selangor	253
+Malaysia	Petaling Jaya	311	10161	Selangor	253
+Malaysia	Kuala Lumpur	314	10169	Kuala Lumpur	253
+Malaysia	Setapak	321	10173	Selangor	253
+Malaysia	Batu Caves	324	10168	Selangor	253
+Malaysia	Ampang	315	10177	Kuala Lumpur	253
+Malaysia	Hulu Langat	311	10181	Selangor	253
+Malaysia	Bagan Datuk	399	10078	Perak	253
+Malaysia	Hutan Melintang	388	10093	Perak	253
+Malaysia	Sabak Bernam	377	10099	Selangor	253
+Malaysia	Sungai Besar	367	10099	Selangor	253
+Malaysia	Sungai Lembing	392	10304	Pahang	253
+Malaysia	Kuantan	381	10333	Pahang	253
+Malaysia	Kuala Pahang	353	10346	Pahang	253
+Malaysia	Gambang	371	10310	Pahang	253
+Malaysia	Mambang Di Awan	427	10115	Perak	253
+Malaysia	Tanah Rata	446	10138	Pahang	253
+Malaysia	Ringlet	442	10138	Pahang	253
+Malaysia	Sungai Siput	439	10119	Perak	253
+Malaysia	Gopeng	447	10117	Perak	253
+Malaysia	Batu Gajah	447	10104	Perak	253
+Malaysia	Malim Nawar	435	10112	Perak	253
+Malaysia	Kampar	430	10115	Perak	253
+Malaysia	Cenderiang	427	10123	Perak	253
+Malaysia	Tapah Road	417	10120	Perak	253
+Malaysia	Bidur	412	10128	Perak	253
+Malaysia	Mukah	289	11209	Sarawak	254
+Malaysia	Tatau	288	11285	Sarawak	254
+Malaysia	Balingian	293	11254	Sarawak	254
+Malaysia	Kampung Gula	493	10047	Perak	253
+Malaysia	Parit	448	10092	Perak	253
+Malaysia	Pusing	449	10101	Perak	253
+Malaysia	Kampung Lambor Kanan	427	10090	Perak	253
+Malaysia	Pangkor	421	10057	Perak	253
+Malaysia	Lumut	423	10063	Perak	253
+Malaysia	Sitiawan	422	10070	Perak	253
+Malaysia	Teluk Intan	402	10102	Perak	253
+Malaysia	Kampung Kuala Muda	557	10034	Penang	253
+Malaysia	Taman Kota Sarang Semut	598	10040	Kedah	253
+Malaysia	Kampung Kobah	597	10043	Kedah	253
+Malaysia	Gurun	582	10047	Kedah	253
+Malaysia	Yan Besar	580	10037	Kedah	253
+Malaysia	Sungai Petani	565	10049	Kedah	253
+Malaysia	Kepala Batas	552	10043	Penang	253
+Malaysia	Keruh	572	10100	Perak	253
+Malaysia	Melor	597	10229	Kelantan	253
+Malaysia	Pasir Puteh	583	10240	Kelantan	253
+Malaysia	Cherang Ruku	587	10249	Kelantan	253
+Malaysia	Tanah Merah	580	10215	Kelantan	253
+Malaysia	Kuala Krai	553	10220	Kelantan	253
+Malaysia	Kuching	155	11033	Sarawak	254
+Malaysia	Simunjan	138	11075	Sarawak	254
+Malaysia	Pantu	114	11112	Sarawak	254
+Malaysia	Lingga	135	11117	Sarawak	254
+Malaysia	Sri Aman	125	11145	Sarawak	254
+Malaysia	Belawai	223	11122	Sarawak	254
+Malaysia	Sarikei	212	11152	Sarawak	254
+Malaysia	Maradong	208	11162	Sarawak	254
+Malaysia	Binatang	217	11163	Sarawak	254
+Malaysia	Julau	202	11192	Sarawak	254
+Malaysia	Sibu	230	11182	Sarawak	254
+Malaysia	Pakan	188	11168	Sarawak	254
+Malaysia	Kampung Oran	647	10025	Perlis	253
+Malaysia	Kampung Titi Tinggi	664	10026	Perlis	253
+Malaysia	Kampung Chuping	650	10026	Perlis	253
+Malaysia	Alor Janggus	617	10031	Kedah	253
+Malaysia	Kampung Asun	633	10033	Kedah	253
+Malaysia	Kangar	644	10020	Perlis	253
+Malaysia	Bukit Kayu Hitam	652	10042	Kedah	253
+Malaysia	Changloon	643	10043	Kedah	253
+Malaysia	Kodiang	640	10031	Kedah	253
+Malaysia	Kuala Perlis	640	10013	Perlis	253
+Malaysia	Padang Sira	636	10034	Kedah	253
+Malaysia	Kuala Sanglang	626	10020	Kedah	253
+Malaysia	Jitra	627	10042	Kedah	253
+Malaysia	Kepala Batas	620	10041	Kedah	253
+Malaysia	Kuala Kedah	610	10030	Kedah	253
+Malaysia	Langgar	615	10043	Kedah	253
+Malaysia	Alor Setar	612	10036	Kedah	253
+Malaysia	Tokai	603	10041	Kedah	253
+Malaysia	Kangkong	600	10034	Kedah	253
+Malaysia	Sintok	644	10052	Kedah	253
+Malaysia	Kuala Nerang	626	10061	Kedah	253
+Malaysia	Pokok Sena	617	10052	Kedah	253
+Malaysia	Tumpat	620	10217	Kelantan	253
+Malaysia	Pengkalan Chepa	617	10229	Kelantan	253
+Malaysia	Wakaf Baharu	612	10220	Kelantan	253
+Malaysia	Rantau Panjang	602	10198	Kelantan	253
+Malaysia	Pasir Mas	605	10214	Kelantan	253
+Malaysia	Kota Bharu	612	10224	Kelantan	253
+Malaysia	Kuala Besut	583	10256	Terengganu	253
+Malaysia	Jertih	573	10249	Terengganu	253
+Malaysia	Kudat	689	11682	Sabah	254
+Malaysia	Bandau	652	11675	Sabah	254
+Malaysia	Kampung Kundassang	598	11657	Sabah	254
+Malaysia	Kota Belud	635	11643	Sabah	254
+Malaysia	Spaoh	150	11150	Sarawak	254
+Malaysia	Roban	192	11133	Sarawak	254
+Malaysia	Pusa	158	11125	Sarawak	254
+Malaysia	Debak	157	11142	Sarawak	254
+Malaysia	Budu	177	11150	Sarawak	254
+Malaysia	Maludam	165	11103	Sarawak	254
+Malaysia	Saratok	173	11133	Sarawak	254
+Malaysia	Kampung Kuala Matu	272	11147	Sarawak	254
+Malaysia	Daro	252	11143	Sarawak	254
+Malaysia	Oya	287	11188	Sarawak	254
+Malaysia	Igan	282	11171	Sarawak	254
+Malaysia	Matu	268	11153	Sarawak	254
+Malaysia	Lubok Antu	104	11183	Sarawak	254
+Malaysia	Engkilili	114	11167	Sarawak	254
+Malaysia	Betong	140	11152	Sarawak	254
+Malaysia	Dalat	267	11208	Sarawak	254
+Malaysia	Kanowit	210	11215	Sarawak	254
+Malaysia	Lundu	167	10985	Sarawak	254
+Malaysia	Sematan	180	10977	Sarawak	254
+Malaysia	Song	202	11255	Sarawak	254
+Malaysia	Kapit	200	11293	Sarawak	254
+Malaysia	Batu Niah	380	11375	Sarawak	254
+Malaysia	Niah	386	11372	Sarawak	254
+Malaysia	Belaga	270	11378	Sarawak	254
+Malaysia	Bintulu	317	11303	Sarawak	254
+Malaysia	Sebauh	312	11327	Sarawak	254
+Malaysia	Trusan	478	11527	Sarawak	254
+Malaysia	Lawas	486	11541	Sarawak	254
+Malaysia	Sundar	489	11521	Sarawak	254
+Malaysia	Nanga Medamit	447	11492	Sarawak	254
+Malaysia	Limbang	475	11501	Sarawak	254
+Malaysia	Long Bedian	380	11473	Sarawak	254
+Malaysia	Marudi	418	11432	Sarawak	254
+Malaysia	Beluru	398	11410	Sarawak	254
+Malaysia	Long Lama	377	11440	Sarawak	254
+Malaysia	Bekenu	405	11384	Sarawak	254
+Malaysia	Miri	440	11399	Sarawak	254
+Malaysia	Kuala Baram	459	11399	Sarawak	254
+Malaysia	Ulu Tiram	160	10382	Johor	253
+Malaysia	Ulu Kinta	467	10122	Perak	253
+Malaysia	Ulu Kelang	318	10177	Selangor	253
+Malaysia	Teluk Bahang	546	10022	Penang	253
+Malaysia	Telaga Batu	547	10023	Penang	253
+Malaysia	Tanjung Tokong	546	10031	Penang	253
+Malaysia	Tanjung Sepat	266	10156	Selangor	253
+Malaysia	Sungai Pelek New Village	265	10170	Selangor	253
+Malaysia	Sungai Lalang	570	10051	Kedah	253
+Malaysia	Sungai Kob	543	10064	Kedah	253
+Malaysia	Sungai Durian	432	10105	Perak	253
+Malaysia	Sungai Dua	544	10043	Penang	253
+Malaysia	Sungai Sumun	389	10085	Perak	253
+Malaysia	Simpang	482	10070	Perak	253
+Malaysia	Seri Kembangan	303	10172	Selangor	253
+Malaysia	Serian	117	11057	Sarawak	254
+Malaysia	Serdang	520	10062	Perak	253
+Malaysia	Seputeh	312	10168	Kuala Lumpur	253
+Malaysia	Sentul	318	10168	Kuala Lumpur	253
+Malaysia	Mulu	168	11138	Sarawak	254
+Malaysia	Relau	533	10028	Penang	253
+Malaysia	Pulau Sebang	246	10223	Melaka	253
+Malaysia	Pudu	313	10172	Kuala Lumpur	253
+Malaysia	Puchong	300	10162	Selangor	253
+Malaysia	Permatang Pasir	542	10044	Penang	253
+Malaysia	Permatang Kuching	546	10038	Penang	253
+Malaysia	Peringat	603	10228	Kelantan	253
+Malaysia	Ladang Seri Kundang	329	10152	Selangor	253
+Malaysia	Pantai Remis	446	10063	Perak	253
+Malaysia	Padang Besar	638	10030	Kedah	253
+Malaysia	Kampung On Lok	247	10238	Melaka	253
+Malaysia	Nanga Merit	228	11313	Sarawak	254
+Malaysia	Lukut	257	10183	Negeri Sembilan	253
+Malaysia	Lubok Buntar	514	10059	Kedah	253
+Malaysia	Kubang Semang	540	10046	Penang	253
+Malaysia	Kuang	326	10155	Selangor	253
+Malaysia	Kuala Sungai Baru	236	10204	Melaka	253
+Malaysia	Kuala Pegang	564	10081	Kedah	253
+Malaysia	Kuala Ketil	560	10065	Kedah	253
+Malaysia	Kepong	321	10164	Kuala Lumpur	253
+Malaysia	Klebang Besar	222	10220	Melaka	253
+Malaysia	Kelapa Sawit	167	10353	Johor	253
+Malaysia	Kampung Kangkar Teberau	153	10375	Johor	253
+Malaysia	Kampong Wang Tepus	625	10048	Kedah	253
+Malaysia	Kampung Ulu Tris	267	10167	Selangor	253
+Malaysia	Kampong Tok Bali	589	10248	Kelantan	253
+Malaysia	Titi Gajah	620	10039	Kedah	253
+Malaysia	Kampung Telaga Papan	576	10264	Terengganu	253
+Malaysia	Telaga Mas	617	10047	Kedah	253
+Malaysia	Tebengau	605	10033	Kedah	253
+Malaysia	Kampung Tawar Besar	556	10081	Kedah	253
+Malaysia	Kampung Tanjung Minyak	227	10220	Melaka	253
+Malaysia	Kampung Tanjung Keling	223	10217	Melaka	253
+Malaysia	Kampung Tanjung Karang	342	10118	Selangor	253
+Malaysia	Kampong Tanjong Chat	615	10225	Kelantan	253
+Malaysia	Kampong Tajar	610	10042	Kedah	253
+Malaysia	Kampung Sungai Udang Besar	516	10043	Penang	253
+Malaysia	Kampung Sungai Terap	529	10063	Kedah	253
+Malaysia	Kampong Sungai Rusa	538	10022	Penang	253
+Malaysia	Kampung Sungai Penchala	316	10163	Kuala Lumpur	253
+Malaysia	Kampong Sungai Kechil Ulu	511	10054	Kedah	253
+Malaysia	Kampung Sungai Kajang	342	10117	Selangor	253
+Malaysia	Kampung Sungai Glugur	537	10031	Penang	253
+Malaysia	Kampong Sungai Batu	532	10070	Kedah	253
+Malaysia	Sungai Baharu	616	10033	Kedah	253
+Malaysia	Kampung Sungai Ara	533	10027	Penang	253
+Malaysia	Kampung Sirusa	250	10184	Negeri Sembilan	253
+Malaysia	Kampung Siong	579	10091	Kedah	253
+Malaysia	Kampung Simpang Renggam	183	10330	Johor	253
+Malaysia	Kampung Simpang Pulai	571	10100	Perak	253
+Malaysia	Kampong Sijangkang	294	10146	Selangor	253
+Malaysia	Kampong Sidam	553	10057	Kedah	253
+Malaysia	Kampung Selang	235	10288	Johor	253
+Malaysia	Sala Kechik	598	10035	Kedah	253
+Malaysia	Kampung Relau	523	10056	Kedah	253
+Malaysia	Kampung Rantau Panjang	602	10197	Kelantan	253
+Malaysia	Kampung Ramuan China Kechil	243	10208	Melaka	253
+Malaysia	Kampung Pulai	566	10089	Kedah	253
+Malaysia	Kampung Pondok Upih	534	10023	Penang	253
+Malaysia	Lepai	608	10037	Kedah	253
+Malaysia	Kampung Permatang Pasir	537	10021	Penang	253
+Malaysia	Kampung Pering	638	10034	Kedah	253
+Malaysia	Pengkalan Kundor	608	10036	Kedah	253
+Malaysia	Kampung Pengkalan Gelong	619	10038	Kedah	253
+Malaysia	Pendang	600	10048	Kedah	253
+Malaysia	Kampung Parit Panjang	571	10075	Kedah	253
+Malaysia	Kampong Pangkal Kalong	592	10222	Kelantan	253
+Malaysia	Kampung Padang Lalang	616	10031	Kedah	253
+Malaysia	Padang Hang	621	10030	Kedah	253
+Malaysia	Kampung Padang Cina	544	10058	Kedah	253
+Malaysia	Kampung Naga Lilit	548	10055	Kedah	253
+Malaysia	Kampung Minyak Beku	180	10290	Johor	253
+Malaysia	Kampong Merbok	572	10042	Kedah	253
+Malaysia	Kampong Menumbok	530	11537	Sabah	254
+Malaysia	Kampong Masjid Tanah	235	10212	Melaka	253
+Malaysia	Kampung Machap Baru	238	10233	Melaka	253
+Malaysia	Kampung Lubok Merbau	602	10073	Kedah	253
+Malaysia	Limbong	613	10042	Kedah	253
+Malaysia	Lenggong	511	10097	Perak	253
+Malaysia	Kampung Lalang	579	10090	Kedah	253
+Malaysia	Kampung Labohan Dagang	280	10162	Selangor	253
+Malaysia	Kampung Kuala Selama	524	10068	Kedah	253
+Malaysia	Kobang	444	11869	Sabah	254
+Malaysia	Kampung Kerubong	230	10225	Melaka	253
+Malaysia	Kampong Datuk Keramat	317	10173	Kuala Lumpur	253
+Malaysia	Kampong Kadok	600	10225	Kelantan	253
+Malaysia	Kampung Jerlun	621	10027	Kedah	253
+Malaysia	Ijok	332	10140	Selangor	253
+Malaysia	Kampong Gunong	572	10175	Kelantan	253
+Malaysia	Kampong Dungun	322	10132	Perak	253
+Malaysia	Derga	612	10039	Kedah	253
+Malaysia	Kampung Chui Chak	405	10117	Perak	253
+Malaysia	Kampong Cherang Hangus	603	10235	Kelantan	253
+Malaysia	Kampung Cheng	226	10222	Melaka	253
+Malaysia	Kampong Chenderong Balai	413	10108	Perak	253
+Malaysia	Kampong Chap	605	10235	Kelantan	253
+Malaysia	Kampung Cangkat Keruing	438	10069	Perak	253
+Malaysia	Kampong Bukit Tinggi	620	10043	Kedah	253
+Malaysia	Bukit Pinang	593	10045	Kedah	253
+Malaysia	Kampung Bukit Jering	548	10191	Kelantan	253
+Malaysia	Kampung Bukit Bunga	583	10190	Kelantan	253
+Malaysia	Kampung Bukit Beruang	224	10228	Melaka	253
+Malaysia	Kampung Bukit Baharu	222	10229	Melaka	253
+Malaysia	Kampung Batu Feringgi	547	10024	Penang	253
+Malaysia	Kampung Batang Melaka Ulu	246	10241	Melaka	253
+Malaysia	Kampung Baru Subang	315	10153	Selangor	253
+Malaysia	Kampong Bakai	553	10073	Kedah	253
+Malaysia	Kampung Baharu Paroi	272	10200	Negeri Sembilan	253
+Malaysia	Kampung Baharu Nilai	280	10180	Negeri Sembilan	253
+Malaysia	Kampong Baharu Cheras Batu Sebelas	305	10177	Selangor	253
+Malaysia	Kampung Baru Balakong	303	10175	Selangor	253
+Malaysia	Kampung Bagan	185	10286	Johor	253
+Malaysia	Kampung Ayer Puteh	518	10060	Kedah	253
+Malaysia	Kampung Ayer Molek	221	10233	Melaka	253
+Malaysia	Anak Bukit	618	10038	Kedah	253
+Malaysia	Alor Merah	617	10038	Kedah	253
+Malaysia	Juru	531	10044	Penang	253
+Malaysia	Jinjang	321	10166	Kuala Lumpur	253
+Malaysia	Jelutong	539	10032	Penang	253
+Malaysia	Jawi	522	10049	Penang	253
+Malaysia	Inanam	599	11613	Sabah	254
+Malaysia	Guar Chempedak	586	10046	Kedah	253
+Malaysia	Glenmarie Estate	308	10158	Selangor	253
+Malaysia	Empaong	142	11153	Sarawak	254
+Malaysia	Cheras	311	10173	Selangor	253
+Malaysia	Chenderong	441	10105	Perak	253
+Malaysia	Bukit Tengah	535	10044	Penang	253
+Malaysia	Bukit Tambun	527	10046	Penang	253
+Malaysia	Bukit Rambai	226	10218	Melaka	253
+Malaysia	Bukit Gambir	221	10265	Johor	253
+Malaysia	Machap	239	10229	Melaka	253
+Malaysia	Kampung Bertam Ulu	229	10219	Melaka	253
+Malaysia	Bentong Town	352	10191	Pahang	253
+Malaysia	Bemban	227	10237	Melaka	253
+Malaysia	Pantai Belimbing	234	10226	Melaka	253
+Malaysia	Batu Kawan	526	10043	Penang	253
+Malaysia	Kampung Batu Empat	178	10387	Johor	253
+Malaysia	Batu Berendam	225	10225	Melaka	253
+Malaysia	Batang Kali	347	10164	Selangor	253
+Malaysia	Bagan Pulau Ketam	302	10127	Selangor	253
+Malaysia	Bagan Datoh	398	10078	Perak	253
+Malaysia	Ayer Tawar	431	10076	Perak	253
+Malaysia	Ayer Itam	540	10028	Penang	253
+Malaysia	Au Long	485	10072	Perak	253
+Malaysia	Penaga	553	10038	Penang	253
+Malaysia	Kampung Teluk Kumbar	529	10025	Penang	253
+Malaysia	Kg Ramayah	588	11609	Sabah	254
+Malaysia	Templer Bestari	329	10164	Selangor	253
+Malaysia	Putrajaya	294	10169	Putrajaya	253
+Malaysia	Kampung Kilim	641	9985	Kedah	253
+Malaysia	Kampung Bukit Hantu	636	9978	Kedah	253
+Malaysia	Kampung Baru Ulu Melaka	635	9979	Kedah	253
+Malaysia	Kampung Kok	637	9968	Kedah	253
+Malaysia	Kuala Teriang	636	9972	Kedah	253
+Malaysia	Kampung Batu Lima	579	10069	Kedah	253
+Malaysia	Kampung Bongor	570	10091	Kedah	253
+Malaysia	Sik	583	10075	Kedah	253
+Malaysia	Kampung Sok	577	10073	Kedah	253
+Malaysia	Lengkuas	603	10038	Kedah	253
+Malaysia	Kampung Alor Mengkudu	609	10039	Kedah	253
+Malaysia	Gunong	619	10034	Kedah	253
+Malaysia	Simpang Empat	603	10040	Kedah	253
+Malaysia	Kampung Hutan Arau	643	10028	Perlis	253
+Malaysia	Kampung Sungai Rusa	538	10022	Penang	253
+Malaysia	Batu Hitam	539	10023	Penang	253
+Malaysia	Tanjung Bungah	546	10028	Penang	253
+Malaysia	Glugor	537	10031	Penang	253
+Malaysia	Teloi Kanan	572	10066	Kedah	253
+Malaysia	Tikam Batu	559	10044	Kedah	253
+Malaysia	Kota Kuala Muda	559	10037	Kedah	253
+Malaysia	Selama Kedah	523	10068	Kedah	253
+Malaysia	Bandar Permaisuri	552	10275	Terengganu	253
+Malaysia	Bagan Samak	509	10056	Kedah	253
+Malaysia	Kampung Kuala Besut	583	10255	Terengganu	253
+Malaysia	Cyberjaya	292	10166	Selangor	253
+Malaysia	Bandar Labuan	528	11525	Sabah	254
+Malaysia	Bercham	464	10114	Perak	253
+Malaysia	Kampung Manjoi	462	10107	Perak	253
+Malaysia	Kampung Perak	387	10259	Pahang	253
+Malaysia	Bandar Tenggara	187	10362	Johor	253
+Malaysia	Kemajuan Tanah Inas Utara dan Selatan	177	10361	Johor	253
+Malaysia	Taman Mount Austin	156	10378	Johor	253
+Malaysia	Johor Jaya	154	10381	Johor	253
+Malaysia	Taman Permas Jaya	151	10382	Johor	253
+Malaysia	Kampung Parit Belahan Tampok	166	10319	Johor	253
+Malaysia	Kawasan Penempatan Ulu Sungai Benut	175	10328	Johor	253
+Malaysia	Kawasan Penempatan Ulu Benut Tiga	175	10328	Johor	253
+Malaysia	Kawasan Penempatan Ulu Benut Lima	174	10332	Johor	253
+Malaysia	Kemajuan Tanah Bukit Besar	177	10371	Johor	253
+Malaysia	Kemajuan Tanah Pasir Raja	176	10367	Johor	253
+Malaysia	Kemajuan Tanah Bukit Ramon	175	10373	Johor	253
+Malaysia	Kemajuan Tanah Ulu Tebrau	164	10376	Johor	253
+Malaysia	Bandar Al-Muktafi Billah Shah	461	10321	Terengganu	253
+Malaysia	Kampung Batu Sembilan Luar	435	10339	Terengganu	253
+Malaysia	Kampung Sri Jaya	383	10193	Pahang	253
+Malaysia	Neram Satu	401	10328	Terengganu	253
+Malaysia	Kemajuan Tanah Bukit Goh	391	10326	Pahang	253
+Malaysia	Kemajuan Tanah Sungai Pancing Timur	382	10320	Pahang	253
+Malaysia	FELDA Bukit Damar	354	10212	Pahang	253
+Malaysia	Kemajuan Tanah Sungai Pancing Selatan	379	10317	Pahang	253
+Malaysia	Kampung Simpang Durian	310	10222	Negeri Sembilan	253
+Malaysia	Kemajuan Tanah Tembangau	303	10252	Pahang	253
+Malaysia	Muadzam Shah	306	10309	Pahang	253
+Malaysia	Dengkil	286	10168	Selangor	253
+Malaysia	Bandar Tun Razak	290	10289	Pahang	253
+Malaysia	Taman Sepang Putra	262	10170	Selangor	253
+Malaysia	Bandar Penawar	155	10423	Johor	253
+Malaysia	Sri Petaling	307	10169	Kuala Lumpur	253
+Malaysia	Kampung Kuala Sepetang	454	10066	Perak	253
+Malaysia	Seri Manjung	420	10067	Perak	253
+Malaysia	Kampung Teh	396	10235	Pahang	253
+Malaysia	Lurah Bilut	366	10189	Pahang	253
+Malaysia	Kampung Gedung Siam	369	10296	Pahang	253
+Malaysia	Kampung Ladang Sawit Lepar	358	10310	Pahang	253
+Malaysia	Selayang Baru Utara	325	10167	Selangor	253
+Malaysia	Kemajuan Tanah Bukit Kepayang	332	10258	Pahang	253
+Malaysia	Kemajuan Tanah Sebertak	326	10260	Pahang	253
+Malaysia	Kemajuan Tanah Tementi	327	10261	Pahang	253
+Malaysia	Kemajuan Tanah Rentam	327	10262	Pahang	253
+Malaysia	Taman Dusun Setia	271	10196	Negeri Sembilan	253
+Malaysia	Taman Seremban Jaya	268	10197	Negeri Sembilan	253
+Malaysia	Kawasan Perindustrian Cheng	226	10223	Melaka	253
+Malaysia	Taman Pelangi	243	10268	Johor	253
+Malaysia	Kemajuan Tanah Chemplak	238	10294	Johor	253
+Malaysia	Kemajuan Tanah Chemplak Barat	239	10293	Johor	253
+Malaysia	Kangkar Baru	199	10308	Johor	253
+Malaysia	Kemajuan Tanah Bukit Aping Barat	183	10399	Johor	253
+Malaysia	Kemajuan Tanah Bukit Aping Timur	183	10402	Johor	253
+Malaysia	Kemajuan Tanah Simpang Waha	176	10407	Johor	253
+Malaysia	Kemajuan Tanah Bukit Easter	175	10408	Johor	253
+Malaysia	Kemajuan Tanah Lok Heng Barat	172	10409	Johor	253
+Malaysia	Pekan Serkat	130	10349	Johor	253
+Malaysia	Taman Universiti	153	10362	Johor	253
+Malaysia	Kampung Jelutong Tengah	147	10357	Johor	253
+Malaysia	Kemayan	314	10236	Pahang	253
+Malaysia	Linggi	249	10201	Negeri Sembilan	253
+Malaysia	Data Kakus	265	11362	Sarawak	254
+Malaysia	Subang Jaya	304	10158	Selangor	253
+Malaysia	Kemajuan Tanah Sungai Pancing Utara	384	10316	Pahang	253
+Malaysia	Taman Rajawali	589	11805	Sabah	254
+Malaysia	Iskandar Puteri	139	10362	Johor	253
+Malaysia	Lidung Jelo	265	11479	Sarawak	254
+Malaysia	Long Ampan Aing or Abanang	266	11474	Sarawak	254
+Malaysia	Ka Laeh	265	11477	Sarawak	254
+Malaysia	Putra Heights	299	10157	Selangor	253
+Malaysia	Kajang	299	10179	Selangor	253
+Malaysia	Pantai Cenang	629	9973	Kedah	253
+Malaysia	Bukit Bintang	315	10171	Kuala Lumpur	253
+Malaysia	Bandar Sunway	307	10161	Selangor	253
+Malaysia	Tanjung Rhu	645	9982	Kedah	253
+Malaysia	Seri Iskandar	436	10098	Perak	253
+Malaysia	Bandar Puncak Alam	324	10143	Selangor	253
+Malaysia	Kota Damansara	315	10158	Selangor	253
+Malaysia	Damansara Damai	320	10159	Selangor	253
+Malaysia	Kampung Haji Kudong	558	10036	Kedah	253
+Malaysia	Bandar 16 Sierra	297	10165	Selangor	253
+Malaysia	Kuala Nerus	537	10302	Terengganu	253
+Malaysia	Bandar Sri Damansara	319	10161	Selangor	253
+Malaysia	Selangau	252	11233	Sarawak	254
+Malaysia	Taman Petaling	320	10165	Kuala Lumpur	253
+Malaysia	Elmina	319	10152	Selangor	253
+Malaysia	Denai Alam	316	10152	Selangor	253
+Malaysia	Tropicana Indah	314	10159	Selangor	253
+Malaysia	Laman Permai	317	10154	Selangor	253
+Malaysia	Taman Greenwood	323	10170	Selangor	253
+Malaysia	Taman Melati	322	10172	Kuala Lumpur	253
+Malaysia	Ara Damansara	312	10159	Selangor	253
+Malaysia	Desa Parkcity	319	10163	Kuala Lumpur	253
+Malaysia	Kampung Setia	324	10153	Selangor	253
+Malaysia	Assam Jawa	330	10129	Selangor	253
+Malaysia	Kota Sarang Samut	595	10036	Kedah	253
+Malaysia	Mont Kiara	317	10165	Kuala Lumpur	253
+Malaysia	Taman OUG	307	10168	Kuala Lumpur	253
+Malaysia	Taman Ikan Emas	312	10172	Kuala Lumpur	253
+Malaysia	Taman Tun Dr Ismail	315	10163	Kuala Lumpur	253
+Malaysia	Bangsar	313	10167	Kuala Lumpur	253
+Malaysia	Bukit Damansara	315	10165	Kuala Lumpur	253
+Malaysia	Seremban 2	269	10191	Negeri Sembilan	253
+Malaysia	Bukit Indah	148	10366	Johor	253
+Malaysia	Eco Sanctuary	294	10154	Selangor	253
+Malaysia	Batu Itam	540	10022	Penang	253
+Malaysia	Wangsa Maju	320	10174	Kuala Lumpur	253
+Malaysia	Seminyih	295	10185	Selangor	253
+Malaysia	Kuchai Lama	308	10169	Kuala Lumpur	253
+Malaysia	Taman Naga Emas	308	10170	Kuala Lumpur	253
+Malaysia	Bukit Gemuroh	530	10021	Penang	253
+Malaysia	Forest City	134	10359	Johor	253
+Malaysia	Taman Melawati	321	10175	Selangor	253
+Malaysia	Perling	148	10368	Johor	253
+Malaysia	Chaah Bahru	210	10302	Johor	253
+Malaysia	Mukim Pulai	153	10367	Johor	253
+Malaysia	Penyabong	163	10415	Johor	253
+Malaysia	Seremban 3	267	10193	Negeri Sembilan	253
+Malaysia	Hendrop	472	10155	Kelantan	253
+Malaysia	Bandar Mahkota Cheras	305	10180	Selangor	253
+Malaysia	Mukim Tioman	278	10417	Johor	253
+Malaysia	Paya Terubong	537	10028	Penang	253
+Malaysia	Bukit Jambul	533	10029	Penang	253
+Malaysia	Kampung Wakaf Sku	612	10224	Kelantan	253
+Malaysia	Kampung Wakaf Stan	608	10229	Kelantan	253
+Malaysia	Ujong Pasir	219	10227	Melaka	253
+Malaysia	Behrang Stesen	374	10145	Perak	253
+Malaysia	Bandar Tun Hussein Onn	305	10176	Selangor	253
+Malaysia	FELDA Kemansul	329	10223	Pahang	253
+Malaysia	Bandar Baru Enstek	275	10177	Negeri Sembilan	253
+Malaysia	Bandar Baru Ayer Itam	539	10028	Penang	253
+Malaysia	Sungai Chenaam	515	10041	Penang	253
+Malaysia	Gelung Pepuyu	437	10082	Perak	253
+Malaysia	Kota Samarahan	146	11049	Sarawak	254
+Malaysia	Bukit Beruntung	342	10156	Selangor	253
+Malaysia	Felda Gugusan Adela	148	10418	Johor	253
+Malaysia	Sibu Jaya	224	11197	Sarawak	254
+Malaysia	Petagas	591	11605	Sabah	254
+Malaysia	Kinabatangan	559	11785	Sabah	254
+Malaysia	Kampung Olak Lempit	284	10159	Selangor	253
+Malaysia	Setia Alam	310	10146	Selangor	253
+Malaysia	Brinchang	449	10139	Pahang	253
+Malaysia	Blue Valley	458	10141	Pahang	253
+Malaysia	Ketengah Jaya	457	10332	Terengganu	253
+Malaysia	Taman Sri Sinar	319	10165	Kuala Lumpur	253
+Malaysia	Bandar Kinrara	305	10164	Selangor	253
+Malaysia	Bandar Bukit Raja	309	10143	Selangor	253
+Malaysia	Pandamaran	301	10142	Selangor	253
+Malaysia	Bandar Parklands	297	10146	Selangor	253
+Malaysia	Bandar Botanic	299	10144	Selangor	253
+Malaysia	Bandar Sri Sendayan	267	10187	Negeri Sembilan	253
+Malaysia	Bandar Springhill	260	10186	Negeri Sembilan	253
+Malaysia	Bandar Country Homes	333	10153	Selangor	253
+Malaysia	Proton City	374	10154	Perak	253
+Malaysia	FELDA Soeharto	368	10139	Selangor	253
+Malaysia	FELCRA Lubek Sireh	665	10022	Perlis	253
+Malaysia	Alam Damai	306	10174	Kuala Lumpur	253
+Malaysia	SS2	312	10162	Kuala Lumpur	253
+Malaysia	Sungai Koyan	422	10180	Pahang	253
+Malaysia	Padang Tengku	423	10199	Pahang	253
+Malaysia	Sungai Jawi	520	10049	Penang	253
+Malaysia	Bandar Saujana Utama	321	10148	Selangor	253
+Malaysia	Bukit Rahman Putra	322	10156	Selangor	253
+Malaysia	FELDA Maokil	230	10297	Johor	253
+Malaysia	Setia Tropika	155	10372	Johor	253
+Malaysia	Bandar Tasik Puteri	329	10147	Selangor	253
+Malaysia	Desa Petaling	308	10171	Kuala Lumpur	253
+Malaysia	Bukit Kerinchi	311	10167	Kuala Lumpur	253
+Malaysia	Kampung Baru	317	10170	Kuala Lumpur	253
+Malaysia	Titiwangsa	318	10170	Kuala Lumpur	253
+Malaysia	Metro City New Township	157	11031	Sarawak	254
+Malaysia	Bandar Laguna Merbok	569	10050	Kedah	253
+Malaysia	Horizon Hills	146	10365	Johor	253
+Malaysia	Bandar Putra Kulai	165	10363	Johor	253
+Malaysia	Taman Scientex	151	10392	Johor	253
+Malaysia	Bandar Seri Alam	150	10388	Johor	253
+Malaysia	FELDA Semenchu	157	10410	Johor	253
+Malaysia	FELDA Chini	337	10294	Pahang	253
+Malaysia	Kota Warisan	282	10169	Selangor	253
+Malaysia	Bandar Baru Salak Tinggi	281	10174	Selangor	253
+Malaysia	Bandar Utama	315	10161	Kuala Lumpur	253
+Malaysia	Brickfields	313	10168	Kuala Lumpur	253
+Malaysia	Bukit Jalil	305	10168	Kuala Lumpur	253
+Malaysia	Mutiara Damansara	316	10161	Kuala Lumpur	253
+Malaysia	Taman Desa	311	10169	Kuala Lumpur	253
+Malaysia	FELDA Taib Andak	173	10365	Johor	253
+Maldives	Meedhoo	-58	7323	Seenu	239
+Maldives	Male	418	7351	Kaafu Atoll	239
+Maldives	Hithadhoo	-60	7308	Seenu	239
+Maldives	Mahibadhoo	376	7297	Southern Ari Atoll	239
+Maldives	Eydhafushi	510	7307	Baa Atholhu	239
+Maldives	Kudahuvadhoo	267	7289	Dhaalu Atholhu	239
+Maldives	Viligili	76	7343	Gaafu Alif Atoll	239
+Maldives	Thinadhoo	53	7300	Gaafu Dhaalu Atoll	239
+Maldives	Fuvahmulah	-30	7342	Gnyaviyani Atoll	239
+Maldives	Dhihdhoo	689	7311	Haa Alifu Atholhu	239
+Maldives	Kulhudhuffushi	662	7307	Haa Dhaalu Atholhu	239
+Maldives	Hithadhoo	180	7339	Laamu	239
+Maldives	Naifaru	544	7337	Faadhippolhu Atoll	239
+Maldives	Muli	292	7358	Meemu Atholhu	239
+Maldives	Manadhoo	577	7341	Noonu Atoll	239
+Maldives	Un'goofaaru	567	7303	Raa Atoll	239
+Maldives	Funadhoo	615	7329	Shaviyani Atholhu	239
+Maldives	Veymandoo	219	7310	Thaa Atholhu	239
+Maldives	Felidhoo	347	7355	Vaavu Atholhu	239
+Maldives	Kuramathi	426	7298	Northern Ari Atoll	239
+Maldives	Hulhumale	421	7354	Kaafu Atoll	239
+Maldives	Fonadhoo	183	7350	Laamu	239
+Maldives	Buruni	256	7311	Dhaalu Atholhu	239
+Maldives	Vilufushi	250	7331	Thaa Atholhu	239
+Maldives	Madifushi	236	7335	Thaa Atholhu	239
+Maldives	Diyamigili	234	7334	Thaa Atholhu	239
+Maldives	Guraidhoo	232	7332	Thaa Atholhu	239
+Maldives	Open Stage	511	7307	Baa Atholhu	239
+Maldives	Guraidhoo	390	7347	Kaafu Atoll	239
+Maldives	Thulusdhoo	437	7365	Kaafu Atoll	239
+Maldives	Maafushi	394	7349	Kaafu Atoll	239
+Maldives	Maafaru	583	7348	Noonu Atoll	239
+Maldives	Vaadhoo	23	7327	Gaafu Dhaalu Atoll	239
+Mali	Zegoua	1049	-565	Sikasso	229
+Mali	Yorosso	1236	-478	Sikasso	229
+Mali	Yanfolila	1118	-815	Sikasso	229
+Mali	Toubakoura	1346	-738	Koulikoro	229
+Mali	Timbuktu	1677	-301	Tombouctou	229
+Mali	Tenenkou	1446	-492	Mopti	229
+Mali	Taoudenni	2268	-398	Taoudénit	229
+Mali	Sokolo	1473	-612	Ségou	229
+Mali	Siribala Coro	1404	-611	Ségou	229
+Mali	Sirakoro Meguetana	1256	-792	Koulikoro	229
+Mali	Sikasso	1132	-567	Sikasso	229
+Mali	Sibi	1238	-833	Koulikoro	229
+Mali	Segou	1344	-626	Ségou	229
+Mali	San	1330	-490	Ségou	229
+Mali	Sagalo	1220	-1070	Kayes	229
+Mali	Ntossoni	1253	-577	Sikasso	229
+Mali	Nioro	1523	-959	Kayes	229
+Mali	Niono	1425	-599	Ségou	229
+Mali	Niafunke	1593	-399	Tombouctou	229
+Mali	Nara	1517	-729	Koulikoro	229
+Mali	Mopti	1448	-418	Mopti	229
+Mali	Menaka	1592	240	Ménaka	229
+Mali	Markala	1368	-607	Ségou	229
+Mali	Moribabougou	1269	-786	Koulikoro	229
+Mali	Moninnpebougou	1415	-552	Ségou	229
+Mali	Mahina	1390	-1010	Kayes	229
+Mali	Koutiala	1239	-547	Sikasso	229
+Mali	Kouri	1218	-480	Sikasso	229
+Mali	Koulikoro	1286	-756	Koulikoro	229
+Mali	Koro	1406	-308	Mopti	229
+Mali	Kolondieba	1109	-689	Sikasso	229
+Mali	Kolokani	1357	-803	Koulikoro	229
+Mali	Kokofata	1288	-995	Kayes	229
+Mali	Kita	1304	-949	Kayes	229
+Mali	Kidal	1844	141	Kidal	229
+Mali	Kinmparana	1284	-492	Ségou	229
+Mali	Ke-Macina	1396	-536	Ségou	229
+Mali	Kayes	1445	-1144	Kayes	229
+Mali	Kati	1274	-807	Koulikoro	229
+Mali	Kangaba	1193	-842	Koulikoro	229
+Mali	Kalaban Koro	1257	-803	Koulikoro	229
+Mali	Kadiolo	1055	-577	Sikasso	229
+Mali	Kabala	1253	-804	Koulikoro	229
+Mali	Goundam	1641	-367	Tombouctou	229
+Mali	Gao	1627	-4	Gao	229
+Mali	Pelengana	1343	-622	Ségou	229
+Mali	Finnkolo	1127	-551	Sikasso	229
+Mali	Fana	1278	-696	Koulikoro	229
+Mali	Faladie	1313	-834	Koulikoro	229
+Mali	Douentza	1501	-295	Mopti	229
+Mali	Dougabougou	1382	-612	Ségou	229
+Mali	Djenne	1391	-455	Mopti	229
+Mali	Dire	1626	-340	Tombouctou	229
+Mali	Diourou	1369	-583	Ségou	229
+Mali	Dioila	1249	-680	Koulikoro	229
+Mali	Diema	1454	-919	Kayes	229
+Mali	Bourem	1695	-35	Gao	229
+Mali	Bougouni	1142	-748	Sikasso	229
+Mali	Bla	1295	-576	Ségou	229
+Mali	Bankass	1408	-352	Mopti	229
+Mali	Bandiagara	1435	-361	Mopti	229
+Mali	Banamba	1355	-745	Koulikoro	229
+Mali	Bamba	1038	-715	Gao	229
+Mali	Bamako	1261	-798	Bamako	229
+Mali	Bafoulabe	1381	-1083	Kayes	229
+Mali	Araouane	1890	-353	Taoudénit	229
+Mali	Ansongo	1566	50	Gao	229
+Mali	Anderanboukan	1543	302	Ménaka	229
+Mali	Dialakorodji	1270	-796	Koulikoro	229
+Mali	Inekar	1596	314	Ménaka	229
+Mali	I-n-Tillit	1555	-46	Gao	229
+Mali	Abdel Begrou	1550	-695	Bamako	229
+Mali	Tessit	1522	-30	Gao	229
+Mali	Zambla	1024	-699	Sikasso	102
+Mali	Massiogo	1031	-611	Sikasso	229
+Mali	Sangarebougou	1271	-790	Koulikoro	229
+Malta	Marsaxlokk	3584	1454	Marsaxlokk	237
+Malta	Zurrieq	3583	1448	Iż-Żurrieq	237
+Malta	Zejtun	3586	1453	Iż-Żejtun	237
+Malta	Zebbug	3607	1424	Iż-Żebbuġ	237
+Malta	Haz-Zebbug	3587	1444	Ħaż-Żebbuġ	237
+Malta	Zabbar	3588	1454	Ħaż-Żabbar	237
+Malta	Xghajra	3589	1455	Ix-Xgħajra	237
+Malta	Xewkija	3603	1426	Ix-Xewkija	237
+Malta	Xaghra	3605	1426	Ix-Xagħra	237
+Malta	Valletta	3590	1451	Valletta	237
+Malta	Ta' Xbiex	3590	1449	Tarxien	237
+Malta	Tarxien	3587	1452	Ta’ Xbiex	237
+Malta	Sliema	3591	1450	Tas-Sliema	237
+Malta	Siggiewi	3586	1444	Is-Siġġiewi	237
+Malta	Santa Venera	3589	1447	Saint Venera	237
+Malta	Santa Lucija	3586	1451	Saint Lucia	237
+Malta	San Pawl il-Bahar	3595	1442	Saint Paul’s Bay	237
+Malta	Sannat	3602	1424	Sannat	237
+Malta	San Lawrenz	3606	1420	Saint Lawrence	237
+Malta	San Giljan	3592	1449	Saint Julian	237
+Malta	Safi	3583	1448	Safi	237
+Malta	Paola	3587	1450	Paola	237
+Malta	Victoria	3604	1424	Victoria	237
+Malta	Rabat	3588	1440	Ir-Rabat	237
+Malta	Qrendi	3583	1446	Il-Qrendi	237
+Malta	Qormi	3588	1447	Qormi	237
+Malta	Qala	3604	1431	Il-Qala	237
+Malta	Pieta	3589	1449	Tal-Pietà	237
+Malta	Naxxar	3591	1444	In-Naxxar	237
+Malta	Nadur	3604	1429	In-Nadur	237
+Malta	Munxar	3603	1423	Il-Munxar	237
+Malta	Imtarfa	3589	1440	Mtarfa	237
+Malta	Imsida	3589	1448	L-Imsida	237
+Malta	Mqabba	3585	1447	L-Imqabba	237
+Malta	Mosta	3591	1443	Il-Mosta	237
+Malta	Mgarr	3603	1430	L-Imġarr	237
+Malta	Imgarr	3592	1436	L-Imġarr	237
+Malta	Mellieha	3596	1436	Il-Mellieħa	237
+Malta	Marsaskala	3586	1457	Marsaskala	237
+Malta	Marsa	3588	1449	Il-Marsa	237
+Malta	Manikata	3594	1435	Il-Mellieħa	237
+Malta	Luqa	3586	1449	Luqa	237
+Malta	Senglea	3589	1452	Senglea	237
+Malta	L-Iklin	3590	1445	L-Iklin	237
+Malta	Lija	3590	1445	Lija	237
+Malta	Kirkop	3584	1449	Kirkop	237
+Malta	Kercem	3604	1423	Ta’ Kerċem	237
+Malta	Kalkara	3589	1453	Il-Kalkara	237
+Malta	Swieqi	3592	1448	Is-Swieqi	237
+Malta	Gzira	3591	1449	Il-Gżira	237
+Malta	Floriana	3590	1451	Floriana	237
+Malta	Vittoriosa	3589	1452	Il-Birgu	237
+Malta	Hamrun	3588	1448	Il-Ħamrun	237
+Malta	Gudja	3585	1451	Il-Gudja	237
+Malta	Ghaxaq	3585	1452	Ħal Għaxaq	237
+Malta	Ghasri	3606	1423	L-Għasri	237
+Malta	Hal Gharghur	3592	1445	Ħal Għargħur	237
+Malta	Gharb	3606	1421	L-Għarb	237
+Malta	Ghajnsielem	3603	1429	Ghajnsielem	237
+Malta	Fgura	3587	1451	Il-Fgura	237
+Malta	Dingli	3586	1438	Dingli	237
+Malta	Cospicua	3589	1453	Bormla	237
+Malta	Birzebbuga	3583	1453	Birżebbuġa	237
+Malta	Birkirkara	3590	1446	Birkirkara	237
+Malta	Balzan	3590	1445	Balzan	237
+Malta	Attard	3589	1444	Attard	237
+Malta	San Gwann	3591	1448	Saint John	237
+Malta	Fontana	3604	1424	Il-Fontana	237
+Malta	Pembroke	3593	1448	Pembroke	237
+Marshall Islands	Jabor	592	16964	Jaluit Atoll	226
+Marshall Islands	Majuro	709	17138	Majuro Atoll	226
+Marshall Islands	Laura	715	17104	Majuro Atoll	226
+Marshall Islands	Ebaye	877	16774	Kwajalein Atoll	227
+Marshall Islands	Ebon	458	16870	Ebon Atoll	226
+Marshall Islands	Arno	707	17155	Arno Atoll	226
+Marshall Islands	Mili	608	17174	Mili Atoll	226
+Marshall Islands	Namdrik	560	16810	Namdrik Atoll	226
+Marshall Islands	Kili	564	16912	Kili Island	226
+Marshall Islands	Wotje	945	17024	Wotje Atoll	226
+Martinique	Saint-Pierre	1474	-6118	Martinique	234
+Martinique	Saint-Joseph	1467	-6104	Martinique	234
+Martinique	Sainte-Marie	1478	-6099	Martinique	234
+Martinique	Sainte-Luce	1447	-6092	Martinique	234
+Martinique	Riviere-Pilote	1449	-6090	Martinique	234
+Martinique	Le Vauclin	1455	-6084	Martinique	234
+Martinique	Les Trois-Ilets	1454	-6103	Martinique	234
+Martinique	Saint-Esprit	1455	-6093	Martinique	234
+Martinique	Le Robert	1468	-6094	Martinique	234
+Martinique	Le Morne-Rouge	1478	-6114	Martinique	234
+Martinique	Le Marin	1447	-6087	Martinique	234
+Martinique	Le Lorrain	1483	-6106	Martinique	234
+Martinique	Le Lamentin	1461	-6100	Martinique	234
+Martinique	Le Francois	1462	-6090	Martinique	234
+Martinique	La Trinite	1474	-6096	Martinique	234
+Martinique	L'Ajoupa-Bouillon	1482	-6112	Martinique	234
+Martinique	Le Gros-Morne	1470	-6100	Martinique	234
+Martinique	Grand'Riviere	1487	-6118	Martinique	234
+Martinique	Fort-de-France	1460	-6107	Martinique	234
+Martinique	Ducos	1458	-6097	Martinique	234
+Martinique	Basse-Pointe	1487	-6112	Martinique	234
+Mauritania	Zouerat	2274	-1247	Tiris Zemmour	235
+Mauritania	Woumpou	1513	-1273	Guidimaka	235
+Mauritania	Tembedgha	1624	-817	Hodh Ech Chargi	235
+Mauritania	Tekane	1660	-1535	Trarza	235
+Mauritania	Tidjikja	1856	-1143	Tagant	235
+Mauritania	Tichit	1844	-949	Tagant	235
+Mauritania	Tachott Brana	1543	-1227	Guidimaka	235
+Mauritania	Tenaha	1512	-1090	Assaba	235
+Mauritania	Tamchekett	1724	-1067	Hodh El Gharbi	235
+Mauritania	Selibaby	1516	-1218	Guidimaka	235
+Mauritania	Sagne	1520	-1279	Gorgol	235
+Mauritania	Rosso	1651	-1581	Trarza	235
+Mauritania	Elghabra	1665	-1267	Assaba	235
+Mauritania	Ould Yenje	1554	-1171	Guidimaka	235
+Mauritania	Oujeft	1996	-1306	Adrar	235
+Mauritania	Oualata	1730	-702	Hodh Ech Chargi	235
+Mauritania	Ouadane	2093	-1162	Adrar	235
+Mauritania	Nouamghar	1936	-1651	Dakhlet Nouadhibou	235
+Mauritania	Nouakchott	1809	-1598		235
+Mauritania	Nouadhibou	2094	-1704	Dakhlet Nouadhibou	235
+Mauritania	Nema	1662	-726	Hodh Ech Chargi	235
+Mauritania	Ndiago	1617	-1651	Trarza	235
+Mauritania	Moudjeria	1788	-1233	Tagant	235
+Mauritania	Monguel	1642	-1314	Gorgol	235
+Mauritania	Mederdra	1692	-1566	Trarza	235
+Mauritania	Mboutt	1602	-1258	Gorgol	235
+Mauritania	Mbagne	1614	-1379	Brakna	235
+Mauritania	Magta' Lahjar	1751	-1309	Brakna	235
+Mauritania	Maghama	1551	-1285	Gorgol	235
+Mauritania	Kiffa	1662	-1140	Assaba	235
+Mauritania	KeurMassene	1654	-1621	Trarza	235
+Mauritania	Kankossa	1594	-1153	Assaba	235
+Mauritania	Kaedi	1615	-1351	Gorgol	235
+Mauritania	'Elb el Jmel	1701	-1397	Brakna	235
+Mauritania	HassiChegar	1537	-1209	Guidimaka	235
+Mauritania	Hamoud	1564	-1152	Assaba	235
+Mauritania	Ganki Un	1621	-1324	Gorgol	235
+Mauritania	Fderick	2268	-1271	Tiris Zemmour	235
+Mauritania	Vassala	1556	-552	Hodh Ech Chargi	235
+Mauritania	El Medda	1992	-1332	Adrar	235
+Mauritania	LexeibaUn	1623	-1314	Gorgol	235
+Mauritania	El 'Ayoun	1556	-1118	Assaba	235
+Mauritania	Djowol	1606	-1337	Gorgol	235
+Mauritania	Djiguenni	1573	-867	Hodh Ech Chargi	235
+Mauritania	Diogountourou	1477	-1225	Guidimaka	235
+Mauritania	Diaguily	1485	-1239	Guidimaka	235
+Mauritania	Dar el Barka	1668	-1470	Brakna	235
+Mauritania	Chkata	1529	-1101	Assaba	235
+Mauritania	Chinguetti	2046	-1236	Adrar	235
+Mauritania	Boutilimitt	1755	-1470	Trarza	235
+Mauritania	Bousteila	1558	-809	Hodh Ech Chargi	235
+Mauritania	Bouly	1532	-1180	Guidimaka	235
+Mauritania	Bougadoum	1587	-737	Hodh Ech Chargi	235
+Mauritania	Bouanze	1582	-1223	Guidimaka	235
+Mauritania	Bogue	1659	-1426	Brakna	235
+Mauritania	Bir Mogrein	2522	-1158	Tiris Zemmour	235
+Mauritania	Basseknou	1587	-595	Hodh Ech Chargi	235
+Mauritania	Barkewol	1664	-1250	Assaba	235
+Mauritania	Bagodine	1624	-1372	Brakna	235
+Mauritania	Bababe	1634	-1395	Brakna	235
+Mauritania	Ayoun El Atrous	1666	-961	Hodh El Gharbi	235
+Mauritania	Atar	2052	-1305	Adrar	235
+Mauritania	Aleg	1705	-1391	Brakna	235
+Mauritania	Akjoujt	1974	-1439	Inchiri	235
+Mauritania	Ksar	1810	-1596	Nouakchott West	235
+Mauritania	Boulenouar	2129	-1652	Dakhlet Nouadhibou	235
+Mauritania	Choum	2130	-1307	Adrar	235
+Mauritania	Kobenni	1582	-937	Hodh El Gharbi	235
+Mauritania	Ouad Naga	1795	-1570	Trarza	235
+Mauritania	Nbeika	1798	-1225	Tagant	235
+Mauritania	ElGhediya	1783	-1158	Tagant	235
+Mauritania	Amourj	1611	-721	Hodh Ech Chargi	235
+Mauritania	Cangarafa	1759	-1284	Brakna	235
+Mauritania	Tintane	1639	-1017	Hodh El Gharbi	235
+Mauritania	R'kiz	1692	-1524	Trarza	235
+Mauritania	El Ghayra	1720	-1224	Tagant	235
+Mauritania	Tevragh Zeina	1810	-1599	Nouakchott West	235
+Mauritania	Dar Naim	1811	-1593	Nouakchott North	235
+Mauritania	Hovratt ehl Cheikh Sid'Elemine	1682	-1176	Assaba	235
+Mauritania	Bir Mogran	2523	-1158	Tiris Zemmour	235
+Mauritania	Ghouba	1663	-1596	Trarza	235
+Mauritania	Taguilalett	1704	-1552	Trarza	235
+Mauritania	Bouhdida	1693	-1400	Brakna	235
+Mauritania	Guerou	1708	-1204	Assaba	235
+Mauritania	Mbera	1586	-579	Hodh Ech Chargi	235
+Mauritania	Ouad Naga	1797	-1552	Trarza	235
+Mauritania	Wali Djantang	1533	-1287	Gorgol	235
+Mauritania	Fonde Elimane	1632	-1392	Brakna	235
+Mauritius	Verdun	-2023	5755	Moka	238
+Mauritius	Vacoas	-2030	5748	Plaines Wilhems	238
+Mauritius	Trou aux Biches	-2003	5755	Pamplemousses	238
+Mauritius	Triolet	-2006	5755	Pamplemousses	238
+Mauritius	The Vale	-2003	5760	Rivière du Rempart	238
+Mauritius	Terre Rouge	-2013	5753	Pamplemousses	238
+Mauritius	Tamarin	-2033	5737	Black River	238
+Mauritius	Surinam	-2051	5751	Savanne	238
+Mauritius	Souillac	-2052	5752	Savanne	238
+Mauritius	Sebastopol	-2029	5769	Flacq	238
+Mauritius	Saint Pierre	-2022	5753	Moka	238
+Mauritius	Saint Julien	-2021	5768	Flacq	238
+Mauritius	Saint Hubert	-2036	5764	Grand Port	238
+Mauritius	Saint Aubin	-2050	5755	Savanne	238
+Mauritius	Morcellement Saint Andre	-2007	5757	Pamplemousses	238
+Mauritius	Rouge Terre	-2004	5757	Pamplemousses	238
+Mauritius	Rose Belle	-2040	5760	Grand Port	238
+Mauritius	Roche Terre	-2002	5764	Rivière du Rempart	238
+Mauritius	Roches Noire	-2011	5771	Rivière du Rempart	238
+Mauritius	Grande Riviere Noire	-2036	5737	Black River	238
+Mauritius	Riviere du Rempart	-2010	5768	Rivière du Rempart	238
+Mauritius	Riviere du Poste	-2042	5757	Savanne	238
+Mauritius	Riviere des Anguilles	-2049	5756	Savanne	238
+Mauritius	Queen Victoria	-2022	5771	Flacq	238
+Mauritius	Quatre Soeurs	-2030	5777	Flacq	238
+Mauritius	Quatre Bornes	-2026	5748	Plaines Wilhems	238
+Mauritius	Quartier Militaire	-2025	5760	Moka	238
+Mauritius	Providence	-2024	5761	Moka	238
+Mauritius	Poudre d'Or	-2006	5768	Rivière du Rempart	238
+Mauritius	Poste de Flacq	-2016	5773	Flacq	238
+Mauritius	Port Louis	-2016	5750	Port Louis	238
+Mauritius	Plaine Magnien	-2043	5767	Grand Port	238
+Mauritius	Plaine des Papayes	-2007	5757	Pamplemousses	238
+Mauritius	Petit Raffray	-2002	5762	Rivière du Rempart	238
+Mauritius	Petite Riviere	-2020	5745	Black River	238
+Mauritius	Petite Case Noyale	-2040	5737	Black River	238
+Mauritius	Pamplemousses	-2010	5757	Pamplemousses	238
+Mauritius	Pailles	-2019	5749	Moka	238
+Mauritius	Olivia	-2029	5773	Flacq	238
+Mauritius	Nouvelle France	-2037	5756	Grand Port	238
+Mauritius	Notre Dame	-2014	5756	Pamplemousses	238
+Mauritius	New Grove	-2041	5761	Grand Port	238
+Mauritius	Piton	-2009	5763	Rivière du Rempart	238
+Mauritius	Montagne Blanche	-2029	5766		238
+Mauritius	Moka	-2022	5751	Moka	238
+Mauritius	Midlands	-2034	5757	Plaines Wilhems	238
+Mauritius	Melrose	-2027	5763	Moka	238
+Mauritius	Mahebourg	-2041	5770	Grand Port	238
+Mauritius	Long Mountain	-2015	5757	Pamplemousses	238
+Mauritius	L'Escalier	-2047	5761	Grand Port	238
+Mauritius	Lalmatie	-2019	5766	Flacq	238
+Mauritius	Dagotiere	-2024	5756	Moka	238
+Mauritius	Grand Sable	-2031	5776	Grand Port	238
+Mauritius	Grande Riviere Sud Est	-2029	5778	Flacq	238
+Mauritius	Grand Gaube	-2001	5766	Rivière du Rempart	238
+Mauritius	Grand Baie	-2002	5758	Rivière du Rempart	238
+Mauritius	Grand Bois	-2042	5754	Savanne	238
+Mauritius	Goodlands	-2004	5765	Rivière du Rempart	238
+Mauritius	Fond du Sac	-2005	5758	Pamplemousses	238
+Mauritius	Flic en Flac	-2028	5737	Black River	238
+Mauritius	Esperance Trebuchet	-2007	5764	Rivière du Rempart	238
+Mauritius	Curepipe	-2032	5753	Plaines Wilhems	238
+Mauritius	Creve Coeur	-2019	5756	Pamplemousses	238
+Mauritius	Clemencia	-2026	5771	Flacq	238
+Mauritius	Chemin Grenier	-2049	5747	Savanne	238
+Mauritius	Chamouny	-2048	5747	Savanne	238
+Mauritius	Chamarel	-2042	5738	Black River	238
+Mauritius	Centre de Flacq	-2019	5771	Flacq	238
+Mauritius	Cascavelle	-2029	5741	Black River	238
+Mauritius	Cap Malheureux	-1998	5761	Rivière du Rempart	238
+Mauritius	Camp Thorel	-2021	5762	Moka	238
+Mauritius	Camp Diable	-2046	5758	Savanne	238
+Mauritius	Camp de Masque	-2024	5768	Flacq	238
+Mauritius	Brisee Verdiere	-2016	5765	Flacq	238
+Mauritius	Bon Accueil	-2018	5767	Flacq	238
+Mauritius	Bois des Amourettes	-2036	5773	Grand Port	238
+Mauritius	Bel Ombre	-2050	5741	Savanne	238
+Mauritius	Belle Vue Pilot	-2005	5758	Pamplemousses	238
+Mauritius	Belle Vue Harel	-2007	5759	Pamplemousses	238
+Mauritius	Belle Vue Maurel	-2012	5766	Rivière du Rempart	238
+Mauritius	Bel Air Riviere Seche	-2026	5775	Flacq	238
+Mauritius	Beau Vallon	-2042	5770	Grand Port	238
+Mauritius	Beau Bassin-Rose Hill	-2023	5747	Plaines Wilhems	238
+Mauritius	Bambous	-2026	5741	Black River	238
+Mauritius	Albion	-2021	5741	Black River	238
+Mauritius	Laventure	-2015	5768	Flacq	238
+Mauritius	Cluny	-2037	5760	Grand Port	238
+Mauritius	Cottage	-2006	5763	Rivière du Rempart	238
+Mauritius	Pereybere	-2000	5759	Rivière du Rempart	238
+Mauritius	Pointe aux Piments	-2006	5752	Pamplemousses	238
+Mauritius	Baie du Tombeau	-2012	5749	Pamplemousses	238
+Mauritius	Congomah	-2015	5759	Pamplemousses	238
+Mauritius	Amaury	-2013	5766	Rivière du Rempart	238
+Mauritius	Plaines des Roches	-2011	5769	Rivière du Rempart	238
+Mauritius	Mare La Chaux	-2020	5775	Flacq	238
+Mauritius	Quatre Cocos	-2020	5777	Flacq	238
+Mauritius	Camp Ithier	-2022	5775	Flacq	238
+Mauritius	Ecroignard	-2023	5774	Flacq	238
+Mauritius	Bambous Virieux	-2034	5776	Grand Port	238
+Mauritius	Petit Bel Air	-2040	5770	Grand Port	238
+Mauritius	Bananes	-2035	5759	Grand Port	238
+Mauritius	Ebene	-2024	5749	Plaines Wilhems	238
+Mauritius	Gros Cailloux	-2021	5743	Black River	238
+Mauritius	Mapou	-2008	5760	Rivière du Rempart	238
+Mauritius	Dubreuil	-2030	5760	Moka	238
+Mauritius	Le Hochet	-2014	5753	Pamplemousses	238
+Mauritius	Calebasses	-2011	5755	Pamplemousses	238
+Mauritius	Arsenal	-2011	5754	Pamplemousses	238
+Mauritius	Port Mathurin	-1968	6342	Rodrigues	238
+Mauritius	Baie aux Huitres	-1969	6341	Rodrigues	238
+Mauritius	Calodyne	-2000	5764	Rivière du Rempart	238
+Mauritius	Anse La Raye	-1999	5763		238
+Mauritius	Lallmatie	-2002	5758		238
+Mauritius	Richelieu	-2019	5746	Black River	238
+Mayotte	Passamainty	-1280	4521	Mamoudzou	393
+Mayotte	Pamandzi	-1280	4528	Pamandzi	393
+Mayotte	Mamoudzou	-1278	4523	Mamoudzou	393
+Mayotte	Dzumogne	-1272	4512	Bandraboua	393
+Mayotte	Dzaoudzi	-1278	4526	Dzaoudzi	393
+Mayotte	Dembeni	-1284	4518	Dembeni	393
+Mayotte	Combani	-1280	4517	Mamoudzou	393
+Mayotte	Acoua	-1272	4506	Acoua	393
+Mayotte	Mtsahara	-1268	4508	Mtsamboro	393
+Mayotte	Handrema	-1268	4510	Bandraboua	393
+Mayotte	Mtsangamboua	-1269	4511	Bandraboua	393
+Mayotte	Bandraboua	-1270	4512	Bandraboua	393
+Mayotte	Hamjago	-1269	4507	Mtsamboro	393
+Mayotte	Mtsamboro	-1270	4507	Mtsamboro	393
+Mayotte	Mtsangadoua	-1271	4505	Acoua	393
+Mayotte	Chembenyoumba	-1276	4508	M'Tsangamouji	393
+Mayotte	M'Tsangamouji	-1276	4508	M'Tsangamouji	393
+Mayotte	Tsingoni	-1279	4510	Tsingoni	393
+Mayotte	Mrowale	-1279	4513	Tsingoni	393
+Mayotte	Mirereni	-1279	4514	Tsingoni	393
+Mayotte	Bouyouni	-1273	4514	Bandraboua	393
+Mayotte	Longoni	-1273	4516	Koungou	393
+Mayotte	Kangani	-1273	4519	Koungou	393
+Mayotte	Trevani	-1273	4520	Koungou	393
+Mayotte	Koungou	-1273	4520	Koungou	393
+Mayotte	Majikavo Koropa	-1275	4522	Koungou	393
+Mayotte	Majikavo Lamir	-1276	4523	Mamoudzou	393
+Mayotte	Kaoueni	-1277	4522	Mamoudzou	393
+Mayotte	Kavani	-1278	4522	Mamoudzou	393
+Mayotte	Mtsapere	-1279	4522	Mamoudzou	393
+Mayotte	Tsoundzou 1	-1281	4520	Mamoudzou	393
+Mayotte	Tsoundzou 2	-1282	4520	Mamoudzou	393
+Mayotte	Vahibe	-1279	4518	Mamoudzou	393
+Mayotte	Sohoa	-1282	4511	Chiconi	393
+Mayotte	Labattoir	-1278	4528	Dzaoudzi	393
+Mayotte	Tsararano	-1284	4517	Dembeni	393
+Mayotte	Ongojou	-1284	4516	Dembeni	393
+Mayotte	Barakani	-1284	4513	Ouangani	393
+Mayotte	Ouangani	-1285	4514	Ouangani	393
+Mayotte	Kahani	-1282	4513	Ouangani	393
+Mayotte	Mangajou	-1284	4512	Sada	393
+Mayotte	Chiconi	-1283	4511	Chiconi	393
+Mayotte	Sada	-1285	4510	Sada	393
+Mayotte	Iloni	-1285	4519	Dembeni	393
+Mayotte	Hajangoua	-1287	4520	Dembeni	393
+Mayotte	Poroani	-1289	4514	Chirongui	393
+Mayotte	Mirereni	-1291	4515	Chirongui	393
+Mayotte	Hamouro	-1288	4521	Bandrele	393
+Mayotte	Bandrele	-1291	4519	Bandrele	393
+Mayotte	Nyambadao	-1289	4520	Bandrele	393
+Mayotte	Bambo Est	-1293	4518	Bandrele	393
+Mayotte	Malamani	-1292	4516	Chirongui	393
+Mayotte	Mramadoudou	-1293	4515	Chirongui	393
+Mayotte	Chirongui	-1293	4515	Chirongui	393
+Mayotte	Mtsamoudou	-1296	4517	Bandrele	393
+Mayotte	Dapani	-1297	4516	Bandrele	393
+Mayotte	Mbouini	-1299	4514	Kani-Kéli	393
+Mayotte	Mronabeja	-1298	4512	Kani-Kéli	393
+Mayotte	Choungui	-1296	4513	Kani-Kéli	393
+Mayotte	Tsimkoura	-1294	4514	Chirongui	393
+Mayotte	Mzouazia	-1293	4510	Bouéni	393
+Mayotte	Hanyoundrou	-1290	4510	Bouéni	393
+Mayotte	Mouanatrindri	-1290	4510	Bouéni	393
+Mayotte	Boueni	-1290	4508	Bouéni	393
+Mayotte	Kani-Keli	-1295	4510	Kani-Kéli	393
+Mayotte	Kani Be	-1296	4511	Kani-Kéli	393
+Micronesia	Weno	745	15184	Chuuk	148
+Micronesia	Tofol	532	16301	Kosrae	149
+Micronesia	Palikir	692	15816	Pohnpei State	150
+Micronesia	Kolonia Town	696	15821	Pohnpei State	150
+Micronesia	Ifalik Village	725	14445	Yap State	148
+Micronesia	Kolonia	696	15821	Pohnpei State	150
+Micronesia	Ngatik	579	15716	Pohnpei State	150
+Micronesia	Pulap Village	764	14943	Chuuk	148
+Micronesia	Onoun	858	14968	Chuuk	148
+Micronesia	Nomwin Village	843	15175	Chuuk	148
+Micronesia	Murilo	869	15234	Chuuk	148
+Micronesia	Nema	699	15257	Chuuk	148
+Micronesia	Lukunor Village	551	15382	Chuuk	148
+Micronesia	Oneop Village	551	15371	Chuuk	148
+Micronesia	Moch Village	549	15354	Chuuk	148
+Micronesia	Kuttu Village	546	15346	Chuuk	148
+Micronesia	Satowan Village	533	15374	Chuuk	148
+Micronesia	Satawal Village	738	14703	Yap State	148
+Micronesia	Colonia	952	13812	Yap State	148
+Micronesia	Lelu	533	16302	Kosrae	149
+Moldova	Tiraspolul Nou	4683	2956	Transnistria	222
+Moldova	Edinet	4817	2730	Raionul Edineţ	222
+Moldova	Iargara	4643	2843	Cantemir	222
+Moldova	Vulcanesti	4568	2841	Gagauzia	222
+Moldova	Visniovca	4633	2845	Cantemir	222
+Moldova	Varnita	4687	2947	Anenii Noi	222
+Moldova	Vadul lui Voda	4709	2908	Chișinău Municipality	222
+Moldova	Ustia	4726	2912	Dubăsari District	222
+Moldova	Ungheni	4721	2780	Ungheni	222
+Moldova	Ucrainca	4643	2928	Căuşeni	222
+Moldova	Tvardita	4615	2896	Taraclia	222
+Moldova	Tiraspol	4684	2963	Transnistria	222
+Moldova	Telenesti	4750	2836	Teleneşti	222
+Moldova	Taraclia	4590	2867	Taraclia	222
+Moldova	Singera	4692	2897	Chișinău Municipality	222
+Moldova	Stefan Voda	4651	2966	Stefan-Voda	222
+Moldova	Straseni	4714	2861	Strășeni	222
+Moldova	Stauceni	4710	2887	Chișinău Municipality	222
+Moldova	Bilicenii Vechi	4766	2805	Sîngerei	222
+Moldova	Soroca	4816	2828	Soroca District	222
+Moldova	Soldanesti	4782	2880	Şoldăneşti	222
+Moldova	Slobozia	4673	2970	Transnistria	222
+Moldova	Satul-Nou	4662	2891	Cimişlia	222
+Moldova	Saharna	4769	2897	Rezina	222
+Moldova	Riscani	4795	2757	Rîşcani	222
+Moldova	Ribnita	4777	2901	Transnistria	222
+Moldova	Rezina	4775	2897	Rezina	222
+Moldova	Dolna	4712	2827	Strășeni	222
+Moldova	Popestii de Sus	4809	2803	Drochia	222
+Moldova	Poganesti	4669	2823	Hînceşti	222
+Moldova	Pervomaisc	4673	2996	Transnistria	222
+Moldova	Pervomaisc	4670	2909	Căuşeni	222
+Moldova	Palanca	4641	3010	Stefan-Voda	222
+Moldova	Orhei	4739	2883	Orhei	222
+Moldova	Ocnita	4838	2744	Raionul Ocniţa	222
+Moldova	Ocnita	4813	2864	Transnistria	222
+Moldova	Anenii Noi	4688	2924	Anenii Noi	222
+Moldova	Nisporeni	4708	2817	Nisporeni	222
+Moldova	Nezavertailovca	4660	2994	Transnistria	222
+Moldova	Mindresti	4751	2828	Teleneşti	222
+Moldova	Merenii Noi	4693	2906	Anenii Noi	222
+Moldova	Maiac	4724	2938	Transnistria	222
+Moldova	Marculesti	4787	2824	Floreşti	222
+Moldova	Leova	4648	2825	Leova	222
+Moldova	Singerei	4764	2814	Sîngerei	222
+Moldova	Cislita-Prut	4554	2817	Cahul	222
+Moldova	Cricova	4714	2886	Chișinău Municipality	222
+Moldova	Crasnoe	4664	2982	Transnistria	222
+Moldova	Hincesti	4683	2859	Hînceşti	222
+Moldova	Codru	4698	2882	Chișinău Municipality	222
+Moldova	Cocieri	4730	2912	Dubăsari District	222
+Moldova	Chitcani	4678	2962	Căuşeni	222
+Moldova	Causeni	4664	2941	Căuşeni	222
+Moldova	Ialoveni	4694	2878	Ialoveni	222
+Moldova	Hryhoriopol	4715	2930	Transnistria	222
+Moldova	Glodeni	4777	2752	Glodeni	222
+Moldova	Tarigrad	4805	2776	Drochia	222
+Moldova	Ghindesti	4785	2838	Floreşti	222
+Moldova	Floresti	4789	2829	Floreşti	222
+Moldova	Falesti	4758	2771	Fălești	222
+Moldova	Giurgiulesti	4548	2820	Cahul	222
+Moldova	Durlesti	4702	2876	Chișinău Municipality	222
+Moldova	Dubasari	4727	2917	Transnistria	222
+Moldova	Drochia	4804	2781	Drochia	222
+Moldova	Donduseni	4824	2761	Donduşeni	222
+Moldova	Dnestrovsc	4662	2991	Transnistria	222
+Moldova	Dancu	4676	2821	Hînceşti	222
+Moldova	Criuleni	4721	2916	Criuleni	222
+Moldova	Congaz	4611	2859	Gagauzia	222
+Moldova	Comrat	4629	2866	Gagauzia	222
+Moldova	Cimislia	4653	2876	Cimişlia	222
+Moldova	Chisinau	4701	2886	Chișinău Municipality	222
+Moldova	Ceadir-Lunga	4606	2883	Gagauzia	222
+Moldova	Cantemir	4628	2820	Cantemir	222
+Moldova	Camenca	4803	2870	Transnistria	222
+Moldova	Calarasi	4726	2831	Călăraşi	222
+Moldova	Cahul	4590	2820	Cahul	222
+Moldova	Bucovat	4719	2846	Strășeni	222
+Moldova	Bugeac	4637	2866	Gagauzia	222
+Moldova	Briceni	4836	2708	Briceni	222
+Moldova	Briceni	4836	2770	Donduşeni	222
+Moldova	Blijnii Hutor	4689	2965	Transnistria	222
+Moldova	Bender	4683	2948	Bender Municipality	222
+Moldova	Basarabeasca	4633	2896	Basarabeasca	222
+Moldova	Balti	4776	2793	Bălţi	222
+Moldova	Otaci	4843	2780	Raionul Ocniţa	222
+Moldova	Vatra	4707	2874	Chișinău Municipality	222
+Moldova	Ciorescu	4713	2889	Chișinău Municipality	222
+Moldova	Biruinta	4781	2807	Sîngerei	222

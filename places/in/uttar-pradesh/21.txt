@@ -1,0 +1,4189 @@
+Mithnepur	2593	8260	620	16
+Mithnipur	2638	8191	1486	11
+Mithnua	2601	8370	2000	14
+Mito	2506	8050	1400	15
+Mitholia	2704	8302	1585	11
+Mithouli	2862	7865	499	3
+Mithpur	2711	8144	876	5
+Mithpura	2702	7833	2833	3
+Mitpura	2720	7959	2282	8
+Mitpura	2731	7850	1068	3
+Mitragarh	2973	7742	1420	1
+Mitraul	2757	7842	541	14
+Mitrauli	2835	7883	2504	11
+Mitripur	2721	8151	2421	6
+Mitrsenpur	2670	8221	2845	10
+Mitrsenpur	2604	8313	3709	6
+Mithu	2698	8244	2612	21
+Mithu Ahir Pura	2682	8215	2845	5
+Mithu Ahir Pura	2682	8215	1345	5
+Mithu Dih	2742	8235	148	13
+Mithui	2553	8230	403	13
+Mithupur	2948	7852	1457	9
+Mitthupur	2544	8223	2621	10
+Mittupur	2599	8368	2000	12
+Mittupur	2595	8324	3709	14
+Mittupur	2625	8272	2457	7
+Mittupur	2613	8260	620	12
+Mitupur	2619	8376	3313	15
+Mithurara	2721	8121	2827	5
+Mitwapur	2554	8156	3420	8
+Mithwar	2578	8406	3586	19
+Miyan	2662	8427	5834	19
+Miyana	2823	7763	962	4
+Miyana	2583	8344	1609	18
+Miyan Nagla	2773	7948	2462	17
+Miyan Barauli	2561	8072	3705	7
+Miyanganj	2629	8200	423	8
+Miyanganj	2691	8154	305	5
+Miyan ka Purwa	2578	8155	1913	8
+Miyanmani ke Purwa	2572	8112	2138	6
+Miyanpatti	2551	8209	1062	4
+Miyanpur	2555	7877	1156	5
+Miyanpur	2596	8128	738	19
+MZS	2884	7878			aMoradabad
+Moazzam Nagka Khalsa	2861	7952	3006	5
+Moazzam Nagla Jagir	2861	7952	3006	5
+Moazzampur	2681	7994	3319	13
+Moamid Chak	2567	8356	2744	10
+Mobai	2665	8284	3502	19
+Mochara	2566	8134	513	2
+Mochia	2674	8288	3502	18
+Mochibagh	2708	8091	2497	2
+Mochipur	2697	7996	2248	11
+Mochipur	2677	8253	2612	7
+Mochipura	2540	8000	2351	1
+Modhanpur	2599	8088	2828	9
+Modan Purwa	2613	7990	997	12
+Modauhan	2522	8103	2195	11
+Modiapur	2626	7988	997	6
+Modikuan	2543	8023	1615	7
+Modipur	2755	8006	626	16
+Modipur	2707	8016	1800	6
+Modipuram	2906	7770	3028	6
+Modhpur	2590	8236	1115	16
+Modra	2668	8221	2845	12
+Modu Purwa	2670	8124	1451	13
+Mogalpur	2568	8166	1913	16
+Moghalpur	2698	8125	1344	8
+Mogalpura	2670	8409	5834	15
+Moghal Purwa	2714	8252	148	23
+Moghal Sarai	2528	8312			aMughal Sarai
+Mogaria	2751	7796	1491	8
+Moghata	2791	7952	3035	17
+Moghatia	2790	7951	3035	17
+Mogi Bagh	2575	8099	2138	12
+Moghpur	2936	7777	2424	8
+Mogra Mahnagar	2770	7932	2275	11
+Moghulserdai	2528	8312			aMughal Sarai
+Moha	2655	7985	786	9
+Mohabbat Ali	2818	7991	3315	8
+Mohabbatganj Kuandanda	2804	7958	1567	9
+Mohabatnagar	2673	8165	305	26
+Mohabbatnagar	2634	8133	1771	7
+Mohabbatnagar	2907	7900	431	7
+Mohabbatnagar	2903	7907	431	1
+Mohabatpur	2646	8167	1486	16
+Mohabbatpur	2556	8109	2040	11
+Mohabbatpur	2573	8385	839	14
+Mohabbatpur	2807	7979	2066	11
+Mohaddiapur	2712	8057	711	7
+Mohadi-ki-mandaiyan	2902	7916	431	10
+Mohaddinagar	2598	8147	738	5
+Mohaddipur	2723	7992	712	8
+Mohaiya Kesaria	2624	8140	4205	11
+Mohajipur	2704	8061	711	10
+Mohal Chahan Jot	2705	8238	1649	15
+Mohali	2639	8218	423	19
+Mohalia	2657	8203	3336	11
+Mohammadganj	2867	7986	1053	7
+Mohammadgarh	2694	7777	2130	5
+Mohammadipur	2599	8089	2828	10
+Mohammadnagar	2718	8250	148	17
+Mohammadpur	2582	8054	3661	9
+Mohammadpur	2587	8074	2828	10
+Mohammadpur	2489	8265	2739	20
+Mohammadpur	2720	8242	148	14
+Mohammadpur	2718	8244	148	15
+Mohammadpur	2650	8232	2692	10
+Mohammadpur	2869	7962	801	10
+Mohammadpur	2851	7972	1343	9
+Mohammadpur Azampur	2778	7984	2240	6
+Mohammadpur Kalan	2590	8095	2828	14
+Mohammadpur Newada	2590	8091	2828	10
+Mohammad Raja Dih	2720	8246	148	14
+Mohamad Usman	2585	8097	2138	16
+Mohamdabad	2649	8239	2692	9
+Mohamdabad	2667	7936	1069	13
+Mohammda Purwa	2520	8065	3740	12
+Mohamdi	2810	7818	3732	13
+Mohamdi Mafi	2904	7851	2236	12
+Mohan	2678	8067			t
+Mohan	2724	7881	2743	6
+Mohan	2753	7900	3874	17
+Mohan	2754	7920	3874	5
+Mohan	2766	7918	2275	11
+Mohan	2750	8106	3294	6
+Mohan	2754	8157	3663	4
+Mohan	2726	8189	2708	16
+Mohana	2582	7945	1966	14
+Mohana	2514	8289	3096	2
+Mohana	2700	8184	2708	18
+Mohannagar	2858	7799	757	9
+Mohan Nagla	2783	7909	2320	13
+Mohan Nagla	2786	7906	2320	14
+Mohan Nagla	2789	7925	2320	5
+Mohan Nagla	2768	7810	667	3
+Mohan Nagla	2829	7886	3301	8
+Mohan Ahir	2777	8130	1404	22
+Mohanal Khera	2648	8107	3699	5
+Mohanandi Purwa	2707	7999	2248	7
+Mohan Basdila	2663	8426	5834	19
+Mohandaspur	2556	8303	2052	14
+Mohan Dih	2711	8240	1649	18
+Mohandih	2724	8305	3584	13
+Mohanganj	2638	8148	2472	14
+Mohanganj	2667	8000	3319	20
+Mohanganj	2646	8126	1771	9
+Mohanganj	2647	8233	2692	12
+Mohanganj	2589	8190	1007	4
+Mohanganj	2555	8185	3868	12
+Mohanganjpur	2746	8109	3294	10
+Mohangarh	2723	8322	3807	15
+Mohangarhi	2679	7748	2482	15
+Mohani	2690	8377	878	6
+Mohania	2746	7801	779	4
+Mohania	2634	8347	3131	8
+Mohani Mamurganj	2779	7853	1631	7
+Mohanipur	2918	7774	3028	8
+Mohanipur	2714	7860	581	4
+Mohanipur	2646	8129	1771	8
+Mohan Jot	2733	8245	148	4
+Mohan ka Nagla	2790	7908	2320	11
+Mohan Khera	2659	8089	1602	18
+Mohan Khera	2710	8070	711	19
+Mohankhera	2598	8067	3311	11
+Mohankhera	2669	8088	1816	17
+Mohanlai Purwa	2600	8149	738	5
+Mohanlalganj	2668	8098	2691	16
+Mohan Lal Khera	2644	8082	975	5
+Mohan Lal Khera	2646	8088	1602	4
+Mohan Lal Khera	2647	8088	1602	5
+Mohanlal Khera	2666	8095	1451	20
+Mohanlal Khera	2651	8100	3699	12
+Mohanlal Tola	2701	8256	2612	26
+Mohan Math	2665	8371	2590	11
+Mohan Mathura	2590	8144	738	15
+Mohan Misir	2647	8370	788	9
+Mohanpal	2697	7870	501	10
+Mohan Pande	2666	8430	4709	24
+Mohanpar	2768	7831	541	7
+Mohanpar	2586	8072	3661	10
+Mohanpatti	2689	8401	1238	3
+Mohanpoharia	2632	8362	3131	11
+Mohanpur	2825	8024			t
+Mohanpur	2989	7746	867	9
+Mohanpur	2873	7741	2745	8
+Mohanpur	2888	7904	868	8
+Mohanpur	2883	7912	2154	8
+Mohanpur	2857	7798	757	8
+Mohanpur	2743	7768	1779	7
+Mohanpur	2747	7844	2455	14
+Mohanpur	2745	7850	1068	14
+Mohanpur	2746	7832	2455	2
+Mohanpur	2737	7839	1068	10
+Mohanpur	2771	7784	3460	9
+Mohanpur	2769	7794	2526	3
+Mohanpur	2758	7855	2851	10
+Mohanpur	2795	7816	2609	1
+Mohanpur	2782	7806	3872	7
+Mohanpur	2708	7887	2215	12
+Mohanpur	2744	7782	3639	3
+Mohanpur	2772	7886	2879	8
+Mohanpur	2781	7959	2462	11
+Mohanpur	2695	7800	599	15
+Mohanpur	2796	7980	301	6
+Mohanpur	2734	7896	1746	14
+Mohanpur	2767	7819	667	11
+Mohanpur	2756	7801	2589	6
+Mohanpur	2780	7831	2459	10
+Mohanpur	2760	7842	541	11
+Mohanpur	2704	7830	2833	1
+Mohanpur	2656	7961	2382	12
+Mohanpur	2738	7863	748	16
+Mohanpur	2566	8340	776	9
+Mohanpur	2564	8347	2744	13
+Mohanpur	2723	7909	1746	6
+Mohanpur	2588	8086	2828	7
+Mohanpur	2597	8098	3057	12
+Mohanpur	2766	7945	598	13
+Mohanpur	2538	8232	2621	14
+Mohanpur	2516	8231	503	25
+Mohanpur	2548	8263	3443	10
+Mohanpur	2511	8268	2350	11
+Mohanpur	2540	8291	3573	10
+Mohanpur	2548	8296	3573	15
+Mohanpur	2558	8228	1808	18
+Mohanpur	2632	8089	1602	12
+Mohanpur	2935	7829	2388	7
+Mohanpur	2923	7829	2635	7
+Mohanpur	2903	7847	3815	14
+Mohanpur	2888	7847	3815	3
+Mohanpur	2717	8098	2497	12
+Mohanpur	2802	7977	301	7
+Mohanpur	2823	7995	3315	2
+Mohanpur	2609	8189	3782	4
+Mohanpur	2749	8239	224	5
+Mohanpur	2697	8205	1345	15
+Mohanpur	2696	8215	1345	10
+Mohanpur	2611	8203	3782	14
+Mohanpur	2519	8128	1955	18
+Mohanpur	2689	8242	2612	12
+Mohanpur	2628	8235	2890	12
+Mohanpur	2690	8266	3502	14
+Mohanpur	2652	8252	3899	11
+Mohanpur	2625	8269	2457	9
+Mohanpur	2644	8273	363	14
+Mohanpur	2606	8298	685	7
+Mohanpur	2714	8319	3807	9
+Mohanpur	2705	8332	3807	7
+Mohanpur	2716	8363	1770	7
+Mohanpur	2594	8155	738	13
+Mohanpur	2643	8322	2713	16
+Mohanpur	2699	8326	3807	12
+Mohanpur	2677	8341	2698	4
+Mohanpur	2664	8337	3585	10
+Mohanpur	2636	8336	2713	2
+Mohanpur	2676	8354	1038	8
+Mohanpur	2676	8366	2590	9
+Mohanpur	2599	8199	3481	8
+Mohanpur	2720	8066	552	20
+Mohanpur	2738	8078	552	12
+Mohanpur	2711	8113	2984	9
+Mohanpur	2895	7824	2973	2
+Mohanpur	2899	7896	362	2
+Mohanpur	2626	8166	2472	12
+Mohanpur	2865	7927	588	10
+Mohanpur	2868	7949	801	4
+Mohanpur	2846	7950	3557	12
+Mohanpur	2833	7946	3557	5
+Mohanpur	2816	7949	2837	8
+Mohanpur	2839	7967	3535	15
+Mohanpur	2864	7987	1053	7
+Mohan Pura	2555	8239	403	10
+Mohanpura	2984	7726	2786	6
+Mohanpura	2897	7908	431	7
+Mohanpura	2899	7915	431	10
+Mohanpura	2776	7852	1631	5
+Mohanpura	2697	7816	599	6
+Mohanpur Rahan	2692	7911	2850	18
+Mohanpur Asdaha	2729	8208	2098	13
+Mohanpur Ratanpur	2717	7975	2652	7
+Mohanpur Champaha	2537	8136	2220	11
+Mohanpur Dinarpur	2725	7963	2282	1
+Mohanpur Grant	2780	8008	617	19
+Mohanpuri	2917	7880	324	6
+Mohanpur Janubi	2886	7846	3815	5
+Mohanpur Katra	2681	7947	3355	4
+Mohanpur Kudari	2623	7936	2456	9
+Mohanpur Mafi	2741	8170	3663	21
+Mohanpur Mamrezpur	2785	7973	2240	7
+Mohanpur Manak	2676	7905	2850	3
+Mohanpur Patwans	2579	8297	5618	3
+Mohanpur Sahrai	2882	7977	489	14
+Mohanpur Simali	2903	7847	3815	14
+Mohan Purwa	2710	7999	2248	8
+Mohan Purwa	2539	8322	3218	15
+Mohan Purwa	2550	8025	3608	9
+Mohan Purwa	2755	8117	3294	18
+Mohan Purwa	2750	8152	3663	11
+Mohan Purwa	2771	8173	3663	20
+Mohan Purwa	2746	8160	3663	13
+Mohan Purwa	2656	8114	1451	6
+Mohan Purwa	2687	8209	1345	5
+Mohan Purwa	2738	8130	1759	20
+Mohan Purwa	2744	8017	2610	6
+Mohan Purwa	2750	8022	2702	7
+Mohan Sarai	2597	8375	839	16
+Mohan Sarai	2528	8288	111	14
+Mohan Sati	2774	7855	1631	2
+Mohansingh ka Purwa	2516	8054	1400	7
+Mohan Tapra	2729	8177	3088	19
+Mohan Tara	2691	8185	2708	26
+Mohaon	2546	8300	111	16
+Mohaon	2559	8352	2744	7
+Moharab	2561	8168	3420	19
+Moharabe	2561	8168	3420	19
+Mohara Mohkampur	2768	7856	1631	6
+Moharbapur	2585	8337	776	21
+Mohardevi	2592	7973	2343	13
+Moharganj	2543	8326	758	12
+Mohari	2765	7815	667	9
+Mohari	2607	7986	2343	9
+Mohari	2688	8210	1345	5
+Mohari	2712	8129	2827	9
+Moharia	2508	8170	4261	5
+Mohari Kalan	2672	8105	2691	7
+Mohari Khurd	2673	8104	2691	8
+Mohari Purwa	2688	8205	1345	10
+Moharka	2881	7818	2805	7
+Mohar ka Pur	2734	7952	2836	8
+Moharna	2754	8169	3663	10
+Moharnia	2767	8203	3387	10
+Moharpur	2504	8302	3912	3
+Moharsa	2780	8085	1874	12
+Moharwa	2768	8166	3663	14
+Moharwan	2536	8110	926	5
+Mohauddinpur	2587	8331	1586	19
+Mohaulikhera	2724	7917	3377	3
+Mohbalpur	2547	8350	4	8
+Mohendarnagar	2927	7873	2416	10
+Mohendarnagar	2737	8177	2098	22
+Mohia Dannu	2732	8024	2610	14
+Mohiapur	2848	7744	4077	10
+Mohib Alinagar	2829	7902	3301	9
+Mohibalipur	2954	7757	3192	3
+Mohibi Alipur	2591	8117	2138	16
+Mohiddinpur	2654	8168	1486	22
+Mohiddinpur	2636	8274	2457	5
+Mohi Mohmidpur	2577	8145	1913	8
+Mohip Chak	2661	8255	363	13
+Mohiuddinnagar	2818	7922	3778	12
+Mohiuddinnagar	2815	7916	28	12
+Mohiuddin Chak	2712	8261	148	29
+Mohi-ud-dinpur	2767	7854	1631	8
+Mohi-ud-dinpur	2705	8342	3807	16
+Mohiuddinpur	3029	7762	3483	13
+Mohiuddinpur	2953	7807	1686	7
+Mohiuddinpur	2991	7740	3841	8
+Mohiuddinpur	2973	7773	3013	7
+Mohiuddinpur	2926	7776	2088	3
+Mohiuddinpur	2888	7761	1295	8
+Mohiuddinpur	2856	7758	3064	2
+Mohiuddinpur	2869	7786	3701	4
+Mohiuddinpur	2862	7790	757	1
+Mohiuddinpur	2843	7797	3258	12
+Mohiuddinpur	2761	7886	550	3
+Mohiuddinpur	2775	7988	2240	11
+Mohiuddinpur	2570	8337	776	7
+Mohiuddinpur	2582	8364	1609	16
+Mohiuddinpur	2599	8093	2828	13
+Mohiuddinpur	2755	7926	2275	7
+Mohiuddinpur	2673	8099	2691	12
+Mohiuddinpur	2638	8085	1602	6
+Mohiuddinpur	2571	8278	7	5
+Mohiuddinpur	2567	8277	7	5
+Mohiuddinpur	2949	7848	1457	7
+Mohiuddinpur	2722	8081	552	7
+Mohiuddinpur	2725	8079	552	5
+Mohiuddinpur	2808	7874	762	1
+Mohiuddinpur	2671	8201	2845	16
+Mohiuddinpur	2656	8257	363	9
+Mohiuddinpur	2640	8264	3899	11
+Mohiuddinpur	2646	8266	363	10
+Mohiuddinpur	2631	8270	2457	4
+Mohiuddinpur	2646	8259	3899	6
+Mohiuddinpur	2648	8267	363	8
+Mohiuddinpur	2607	8292	1061	5
+Mohiuddinpur	2601	8293	685	2
+Mohiuddinpur	2678	8309	2126	2
+Mohiuddinpur	2674	8313	1781	1
+Mohiuddinpur	2675	8340	2698	4
+Mohiuddinpur	2691	8361	2230	11
+Mohiuddinpur	2611	8371	2738	17
+Mohiuddinpur	2717	8062	711	15
+Mohiuddinpur	2786	8088	2076	9
+Mohiuddinpur	2771	8085	1874	6
+Mohiuddinpur	2648	8168	1486	16
+Mohiuddinpur	2865	7940	588	4
+Mohiuddinpur	2780	8010	617	21
+Mohiuddinpur	2781	8013	1058	22
+Mohiuddinpur	2705	8015	1800	8
+Mohiuddinpur Hisali	2874	7750	1498	5
+Mohiuddinpur Mafi	2912	7877	324	12
+Mohiuddin Sarai	2665	8153	5	28
+Mohiuiddinpur	2690	8345	1038	11
+Mohkamganj	2636	8076	3354	10
+Mohkamganj	2765	8080	1874	12
+Mohkamganj	2731	8063	1562	16
+Mohkampur	2717	7932	3453	5
+Mohkampur	2760	7953	598	12
+Mohkampur	2765	7791	3460	3
+Mohkampur	2768	7856	1631	7
+Mohkampur	2788	7837	3159	6
+Mohkampur	2628	8077	3435	6
+Mohkampur	2625	8077	3435	4
+Mohkampur	2838	7857	3664	6
+Mohkampur	2802	7854	3159	17
+Mohkampur	2837	7891	3301	8
+Mohkampur	2749	8082	2132	8
+Mohkampur	2745	8056	1562	4
+Mohkampur	2726	8008	3320	10
+Mohkam Purwa	2718	7994	3320	9
+Mohkam Purwa	2709	8168	3088	5
+Mohkam Purwa	2749	8066	490	8
+Mohkamsingh ka Pura	2527	8295	877	8
+Mohlia	2605	8322	3709	4
+Mohna	2682	8124	661	6
+Mohna Dih	2764	8164	3663	8
+Mohna Khera	2707	8065	711	14
+Mohnakhor	2671	8287	3502	17
+Mohnan	2630	8149	2472	7
+Mohnapar	2644	8344	2713	13
+Mohnapur	2714	7965	2652	9
+Mohnapur	2563	8118	513	14
+Mohnapur	2767	8167	3663	13
+Mohnapur	2767	8183	3387	11
+Mohnapur	2689	8128	5	9
+Mohnapur	2723	8336	3807	17
+Mohnapur	2662	8346	3585	14
+Mohnapur	2692	8351	1038	11
+Mohnapur	2554	8163	3238	13
+Mohnath	2605	8302	1292	4
+Mohnauli	2692	8373	2230	2
+Mohni	2524	8129	926	23
+Mohni Dih	2648	8374	3003	4
+Mohnik Dih	2554	8297	2052	12
+Mohnipur	2713	7852	581	7
+Mohnipur	2502	8304	3912	1
+Mohnipur	2752	8195	2525	3
+Mohnipura	2532	8178	3868	15
+Mohoi	2715	8098	2497	11
+Mohona	2710	8092	2497	2
+Mohra	2975	7723	2786	4
+Mohra	2928	7852	2977	3
+Mohra	2887	7865	1547	12
+Mohra	2634	8363	788	12
+Mohra	2633	8363	788	13
+Mohraiya	2792	8020	1106	19
+Mohranian	2765	8174	3663	16
+Mohri	2643	8109	3699	5
+Mohri	2695	7929	2039	9
+Mohria	2771	7803	667	6
+Mohria	2545	8298	111	15
+Mohri Hazratpur	2906	7865	2236	2
+Mohriwa	2671	8282	3502	13
+Mohruddinpur	2649	8225	2692	16
+Mohshampur	2793	7900	195	8
+Mohshampur	2868	7881	1912	2
+Mohshampur	2809	7931	3035	12
+Mohshampur Anandpur	2786	7947	3035	19
+Mohsand	2711	8105	2984	14
+Mohsani	2547	8152	2220	9
+Mohsanpur	2572	8382	1522	13
+Mohsanpur	2764	8016	1058	5
+Mohsanpur	2783	8044	1757	19
+Mohsan Purwa	2769	8017	1058	8
+Mohsinabad	2735	7817	2496	13
+Mohsinabad	2800	7826	3732	4
+Mohsin Patti	2643	8325	2713	13
+Mohsinpur	2932	7868	3924	8
+Mohsinpur	2798	7774	3651	11
+Mohsinpur Mansurpur	2643	8255	3899	1
+Mohta	2697	8333	3807	15
+Mohta	2598	8014	2625	3
+Mohtramnagar	2675	8222	3712	6
+Mohtshampur	2792	7942	3035	12
+Mohtshampur	2668	8218	2845	11
+Mohuddinpur	2858	7862	726	4
+Mohui	2612	8371	2738	17
+Mohwamau	2696	8123	1344	4
+Mohwari Purwa	2632	8117	957	11
+Moia	2629	8046	3354	21
+Moiapur	2692	8231	1649	17
+Moinpur	2640	8271	2457	11
+Moinuddinpur	2597	8266	620	9
+Moinuddinpur	2671	8125	1451	15
+Moinuddinpur	2649	8263	363	7
+Moinuddinpur	2637	8270	2457	7
+Moinuddinpur	2588	8329	1586	17
+Moiya	2682	7976	2514	15
+Moiya Mahalra	2760	8017	1058	4
+Mojanpur	2655	8264	363	2
+Mojibabad	2646	8152	2472	22
+Mojibganj Bazar	2645	8151	2472	21
+Mozizabad Nanqa	2918	7733	302	6
+Mojipur	2937	7821	2388	4
+Mojipur	2747	8096	3294	5
+Mojipura	2917	7784	1072	2
+Mojpur	2665	8255	363	16
+Mojra	2559	8272	1625	12
+Mojra	2559	8273	7	12
+Mojra	2505	8195	4261	22
+Mojra	2508	8195	4261	22
+Mokaddarpur	2765	8013	1058	8
+Mokalpur	2567	8314	776	16
+Mokalpur	2573	8320	776	12
+Mokalpur	2538	8317	1523	12
+Mokalpur	2584	8261	2410	12
+Mokalpur	2567	8259	1625	8
+Mokalpur	2589	8382	839	5
+Mokalpur	2711	8189	2708	7
+Mokalpur	2704	8241	1649	18
+Mokalpur	2706	8251	1649	28
+Mokalpur	2670	8205	2845	13
+Mokam	2748	8166	3663	13
+Mokampur	2757	7904	1123	14
+Mokampur	2725	7930	3453	4
+Mokampur	2648	8270	363	9
+Mokhampur	2895	7767	1589	5
+Mokand Khera	2635	8106	3699	15
+Mokandpur	2803	7820	3732	9
+Mokarba	2534	8270	3443	14
+Mokarsim	2477	8293	2739	15
+Mokimpur	2886	7808	2773	8
+Moqimpur	2546	8144	2220	1
+Moqimpur	2726	8085	552	3
+Mokla	2735	8162	2421	23
+Mokla	2705	8207	2708	15
+Mokhlispur	2661	8303	2126	19
+Mokram	2471	8309	796	4
+Mokhri	2577	7997	1606	17
+Mokhri	2597	7946	1258	3
+Molai ka Pura	2524	8177	597	16
+Molainsot	2426	8290	811	14
+Molainsot	2426	8289	811	15
+Molanapur	2565	8295	2052	3
+Molanpur	2841	7833	2762	3
+Molanpur	2841	7833	2762	2
+Molarwala	2953	7844	1457	10
+Mollawala	2947	7844	1457	3
+Molhanpur	2740	7975	2830	12
+Molharpur	2931	7814	3340	6
+Molhepur	2733	8102	1759	11
+Molhepur	2729	8108	1759	4
+Molhwa	2513	8266	1563	9
+Molhwa	2514	8266	2350	9
+Moli	2551	8148	3420	6
+Molihatal	2592	8024	2625	10
+Molnan Chak	2652	8302	3731	22
+Molnanpur	2665	8312	1781	12
+Molnapur	2598	8276	620	11
+Molnapur	2548	8313	758	12
+Molnapur	2573	8335	776	8
+Molnapur	2594	8365	1609	9
+Molnapur	2590	8261	2410	18
+Molnapur	2580	8264	2410	7
+Molnapur	2575	8262	2410	7
+Molnapur	2557	8232	1808	15
+Molnapur	2646	8244	3899	10
+Molnapur	2596	8307	1292	10
+Molnapur	2647	8268	363	9
+Molnapur	2601	8270	620	4
+Molnapur	2620	8299	1772	14
+Molnapur	2605	8300	1292	6
+Molnapur	2626	8303	1772	9
+Molnapur	2619	8374	3313	17
+Molnapur	2603	8275	620	7
+Molnapur	2601	8299	685	8
+Molnapur	2603	8310	1292	5
+Molnapur Madar Bakhsh	2603	8275	620	7
+Molnapur Mafi	2600	8314	3709	8
+Molnapur Pirthipal Singh	2623	8318	3329	6
+Molu Nagla	2777	7934	154	10
+Molwi ka Pura	2568	8190	1607	3
+Moman	2925	7758	3261	11
+Momarkha	2613	8237	2340	4
+Momarkha	2613	8238	2340	4
+Mominabad	2773	7814	667	7
+Momin Dhekulia	2666	8404	5834	11
+Mominganj	2866	7983	1053	4
+Mominpur	2879	7910	868	7
+Mominpur	2576	8251	1808	13
+Mominpur	2580	8263	2410	8
+Mominpur	2574	8261	2410	8
+Mominpur	2632	8247	2890	5
+Mominpur	2653	8277	363	11
+Mominpur Durga	2938	7818	3340	4
+Mominpur Lalkunwar	2938	7837	1312	7
+Momin Purwa	2774	8181	3387	12
+Momna Thal	2842	7750	4077	9
+Mon	2641	8130	1771	4
+Monai	2519	8218	503	12
+Monawari	2470	7827	3215	13
+Monawarpur Bilhaur	2682	7992	3319	15
+Monch Kalan	2746	8102	3294	5
+Monch Khurd	2747	8101	3294	3
+Mondh	2543	8249	403	8
+Mondadiha	2676	8229	3712	10
+Mondalia Ghausu	2884	7972	489	10
+Mondalia Ilahi Bakhsh	2876	7972	2478	15
+Mondela Kalan	2855	7990	1053	13
+Mondela Khurd	2855	7989	1053	12
+Mondia	2662	7962	2382	13
+Mond Kalan	2561	7883	3117	4
+Mond Khurd	2560	7883	3117	4
+Mongara	2809	7928	3035	14
+Mongra	2731	7871	2415	10
+Mongri	2708	8172	3088	7
+Mongrihapur	2572	8102	2040	9
+Moniapur	2624	8179	3832	10
+Monipur	2601	8234	1115	17
+Monkampur	2591	8052	3661	13
+Monla	2761	7786	3460	3
+Monu Purwa	2769	8110	1874	20
+Mora	2968	7749	1420	8
+Mora	2752	7759	1613	9
+Mora	2889	7874	1547	7
+Moradabad	2884	7878			t
+Moradabad	2598	8305	1292	8
+Moradgarhi	2846	7802	2110	9
+Morahi	2471	8289	2739	12
+Morahni	2776	7799	2526	7
+Moraina	2806	7799	1236	15
+Morairi	2716	8369	493	7
+Morhaiya	2722	8141	2421	14
+Mora Kandar	2588	7999	1900	12
+Moraki	2788	7766	3651	2
+Moraon	2589	8098	2828	18
+Morari Khera	2645	8097	1602	9
+Morauni	2829	7794	582	8
+Moraun Purwa	2798	8118	2946	9
+Morawan Purwa	2715	8186	2708	9
+Morawan Purwa	2722	8171	3088	10
+Morcha	2756	7910	3874	10
+Morcha	2751	7910	3874	7
+Morcha	2740	7863	748	15
+Morchua	2678	7978	2514	20
+Mori	2861	7779	2669	2
+Mori	2832	7794	582	8
+Mori	2712	7780	2048	2
+Moriapur	2631	8183	1486	8
+Morjhari	2944	7867	3924	5
+Mor Katia	2739	8127	1759	19
+Mor Katwa	2720	8186	2708	12
+Morkhuka	2931	7765	2088	9
+Morla	2909	7844	1274	7
+Mor Makhdumpur	2908	7843	1274	8
+Morna	2946	7794	2424	18
+Morna	2858	7736	4100	3
+Morna	2900	7784	1155	10
+Morna	2921	7845	392	6
+Morna	2909	7799	1598	7
+Morpur	2865	7778	2669	7
+Mor Purwa	2714	8216	1649	12
+Morta	2872	7746	2745	7
+Morthal	2795	7815	2609	1
+Morthala	2873	7850	499	17
+Morti	2871	7741	2745	6
+Morwan	2723	8365	1315	12
+Morwan	2693	8383	878	3
+Morwan	2667	8422	5834	18
+Morwan Gopala	2677	8362	1038	11
+Morvan Ki Marhi	2778	7793	2526	8
+Mosahi	2570	7957	2718	2
+Mosaipur	2587	8100	2138	15
+Mosandi	2717	8133	876	12
+Mosepur	2604	8244	2340	16
+Moslahpur	2572	8367	1522	14
+Moth	2573	7895			t
+Mota	2536	7851	2135	3
+Mota	2499	7855	382	13
+Motha	2493	8212	4207	17
+Motadhak	2974	7845	1975	7
+Mothaha	2570	8276	7	3
+Mota Jot	2714	8204	2708	8
+Motapuri	2934	7801	1568	8
+Mota Purwa	2630	8134	1771	11
+Mothi	2696	7905	2215	11
+Moti	2557	7939	2780	9
+Moti Ahir Purwa	2745	8139	3663	24
+Mothiapur Bhair Patti	2893	7896	362	6
+Moti Chak	2722	8324	3807	13
+Moti Chak	2681	8372	2590	8
+Moti Chhapra	2687	8396	1238	5
+Moti Das Purwa	2751	8154	3663	9
+Moti Dih	2720	8251	148	16
+Motiganj	2643	8135	1771	10
+Motiganj	2632	8216	423	11
+Motiganj	2644	8152	2472	20
+Moti Jagatpur	2750	8102	3294	2
+Moti ka Nagla	2677	7912	687	3
+Moti ka Pura	2561	8180	1607	16
+Moti ka Purwa	2563	8178	1607	17
+Moti Khera	2653	8086	1602	11
+Motikhera	2486	7860	304	26
+Moti Kewat	2720	8220	1649	17
+Motikpur	2668	8143	5	20
+Moti Lal	2665	8414	5834	10
+Moti Lal Khera	2655	8110	1451	8
+Moti Lal Purwa	2719	8153	2421	3
+Motin	2589	8162	1857	10
+Motinagar	2750	8266	1248	3
+Moti Nagla	2763	7948	598	11
+Motipakar	2683	8360	1038	7
+Motipakar	2663	8358	2590	20
+Motipakar	2672	8371	2590	5
+Motipakar	2688	8383	878	3
+Motipakar Sirkant	2671	8371	2590	5
+Motipur	2836	8092	1216	34
+Motipur	2803	8137	1404	23
+Motipur	2639	7936	3722	17
+Motipur	2838	7904	3301	13
+Motipur	2768	7855	1631	6
+Motipur	2760	8112	3294	16
+Motipur	2729	8113	1759	1
+Motipur	2657	8134	1451	20
+Motipur	2723	8077	552	9
+Motipur	2722	8098	552	15
+Motipur	2613	8186	3832	6
+Motipur	2757	8215	2173	14
+Motipur	2762	8220	3625	22
+Motipur	2771	8222	224	28
+Motipur	2718	8243	148	16
+Motipur	2700	8300	1585	12
+Motipur	2596	8301	1292	11
+Motipur	2717	8321	3807	10
+Motipur	2718	8365	1770	9
+Motipur	2626	8314	1772	2
+Motipur	2697	8388	878	9
+Motipur	2785	8076	2076	7
+Motipur	2711	8144	876	4
+Motipur	2699	7944	654	6
+Motipur	2795	8037	2711	17
+Motipura	2675	7978	2382	21
+Motipura	2698	7799	599	14
+Motipura	2694	7811	931	7
+Motipura	2842	7898	681	13
+Motipura	2908	7908	431	6
+Motipura	2824	7923	3778	8
+Motipur Badrahwa	2767	8209	3387	16
+Motipur Balu	2786	8202	3387	20
+Motipur Bhual	2637	8401	1848	19
+Motipur Kalan	2786	8202	3387	20
+Motipur Kirat	2944	7838	1457	6
+Motipur Kunroha	2746	8248	224	10
+Motipur Khurd	2772	8222	224	28
+Motipur Tikait	2637	8401	1848	19
+Moti Purwa	2703	7985	2248	7
+Moti Purwa	2705	7974	2652	8
+Moti Purwa	2772	8108	1874	18
+Moti Purwa	2701	8186	2708	16
+Moti Purwa	2671	8122	2691	13
+Moti Purwa	2645	8149	2472	22
+Moti Purwa	2719	8174	3088	8
+Moti Purwa	2601	8214	1115	12
+Moti Purwa	2616	8228	2340	9
+Moti Purwa	2798	8148	1404	13
+Moti Purwa	2737	8024	2610	11
+Motipurwa	2797	8128	2946	19
+Motipurwa	2783	8135	1404	16
+Motipurwa	2797	8141	1404	15
+Motipurwa	2793	8148	1404	7
+Motira	2583	8389	839	5
+Moti Rai	2665	8422	5834	16
+Motiram ka Purwa	2553	8172	3238	14
+Motiram Purwa	2732	8194	2098	8
+Moti Singh Purwa	2603	8127	738	18
+Moti Wazir Dih	2719	8247	148	15
+Motiyari	2519	8051	1400	3
+Motiyari ka Purwa	2521	8052	1400	5
+Motla	2971	7836	1439	11
+Moto Lal Purwa	2683	8135	5	2
+Mothri	2688	8116	661	4
+Mothri	2686	8133	5	3
+Mothri	2577	8200	1607	11
+Motuwa	2499	8087	1743	11
+Moudha	2728	7947	1520	5
+Mowa Tika	2678	8151	5	19
+mrad ngr	2878	7750			aMuradnagar
+Muadandi	2768	7965	2462	5
+Muafi	2548	8259	3443	9
+Muafi	2709	8196	2708	5
+Muafia	2703	8326	3807	8
+Muafikpur	2755	8153	3663	7
+Muainuddinpur	2669	8214	2845	9
+Muazzamnagar	2678	8106	2691	5
+Muazzam Nagla Thakur Das	2845	7971	3535	9
+Muazzampur	2714	7987	2248	10
+Muazzampur	2744	7833	2455	5
+Muazzampur	2789	7884	448	9
+Muazzampur	2786	7987	617	4
+Muazzampur	2680	7985	3319	22
+Muazzampur	2773	7932	154	11
+Muazzampur	2959	7843	1439	9
+Muazzampur	2864	7842	2595	16
+Muazzampur	2834	7891	3301	4
+Muazzampur	2545	8144	2220	1
+Muazzampur	2713	8111	2827	11
+Muazzampur	2657	7938	1069	9
+Muazzampur Rasulabad	2674	7970	2382	20
+Muazzampur Jaitra	2930	7850	2977	1
+Muazzampur Narayan	2959	7821	2047	9
+Muazzampur Sujan	2947	7810	1686	3
+Muazzam Purwa	2751	8092	3294	8
+Muammadpur	2713	8249	148	22
+Muawan	2662	8228	2692	11
+Mubarak Ali Purwa	2768	8152	3663	14
+Mubarak Chak	2554	8353	2744	7
+Mubarakganj	2666	8142	5	21
+Mubarakganj	2678	8191	2845	24
+Mubaraknagar	2847	7865	1392	7
+Mubarak Patti	2641	8249	3899	5
+Mubarakhpur	2733	8235	148	7
+Mubarakpur	2609	8329			t
+Mubarakpur	2933	7814	3340	5
+Mubarakpur	2977	7729	2786	3
+Mubarakpur	2848	7747	4077	7
+Mubarakpur	2870	7756	3038	5
+Mubarakpur	2931	7862	586	4
+Mubarakpur	2876	7918	2154	6
+Mubarakpur	2896	7784	1155	9
+Mubarakpur	2827	7781	2060	5
+Mubarakpur	2756	7885	550	8
+Mubarakpur	2742	7979	2830	17
+Mubarakpur	2778	7874	3851	7
+Mubarakpur	2775	7867	2190	7
+Mubarakpur	2634	7969	542	7
+Mubarakpur	2750	7875	748	8
+Mubarakpur	2738	7874	748	8
+Mubarakpur	2565	8208	1062	12
+Mubarakpur	2568	8312	776	18
+Mubarakpur	2560	8325	758	8
+Mubarakpur	2698	7854	3669	13
+Mubarakpur	2504	8307	3912	5
+Mubarakpur	2570	8328	776	4
+Mubarakpur	2562	8327	776	7
+Mubarakpur	2567	8337	776	7
+Mubarakpur	2591	8361	1609	7
+Mubarakpur	2580	8375	839	13
+Mubarakpur	2580	8366	1609	19
+Mubarakpur	2567	8380	1522	7
+Mubarakpur	2486	8303	3912	18
+Mubarakpur	2499	8326	3236	8
+Mubarakpur	2598	8249	620	21
+Mubarakpur	2592	8258	620	18
+Mubarakpur	2572	8142	1913	10
+Mubarakpur	2558	8237	1808	12
+Mubarakpur	2652	8084	975	10
+Mubarakpur	2619	8094	3057	17
+Mubarakpur	2728	8116	1759	5
+Mubarakpur	2591	8375	839	12
+Mubarakpur	2580	8381	839	8
+Mubarakpur	2580	8394	839	11
+Mubarakpur	2692	8114	1344	6
+Mubarakpur	2694	8127	1344	7
+Mubarakpur	2686	8132	5	3
+Mubarakpur	2678	8128	5	8
+Mubarakpur	2668	8129	1451	16
+Mubarakpur	2628	8120	957	6
+Mubarakpur	2538	8119	926	4
+Mubarakpur	2845	7827	2762	9
+Mubarakpur	2846	7842	2762	8
+Mubarakpur	2713	8231	1649	11
+Mubarakpur	2729	8255	148	13
+Mubarakpur	2654	8269	363	3
+Mubarakpur	2634	8254	3899	10
+Mubarakpur	2635	8268	2457	7
+Mubarakpur	2645	8269	363	12
+Mubarakpur	2648	8265	363	7
+Mubarakpur	2622	8268	2457	12
+Mubarakpur	2588	8330	1586	18
+Mubarakpur	2588	8335	1521	18
+Mubarakpur	2629	8299	3731	7
+Mubarakpur	2618	8291	1061	12
+Mubarakpur	2552	8173	3238	14
+Mubarakpur	2609	8367	2738	13
+Mubarakpur	2614	8385	3313	5
+Mubarakpur	2752	8078	2132	2
+Mubarakpur	2749	8076	2132	5
+Mubarakpur	2748	8087	3294	12
+Mubarakpur	2740	8100	3294	11
+Mubarakpur	2721	8109	1759	9
+Mubarakpur	2716	8115	2827	6
+Mubarakpur	2845	7812	2477	5
+Mubarakpur	2685	8153	305	12
+Mubarakpur	2645	8161	1486	20
+Mubarakpur	2612	8158	1149	11
+Mubarakpur	2887	7928	3325	1
+Mubarakpur	2853	7934	618	3
+Mubarakpur	2843	7959	1343	13
+Mubarakpur	2783	8022	1058	23
+Mubarakpur	2575	8369	1522	16
+Mubarakpur Anjan	2638	8304	3731	11
+Mubarakpur Asna	2612	8356	2738	3
+Mubarakpur Band	2877	7859	499	15
+Mubarakpur Bareli	2764	8089	1874	8
+Mubarakpur Chak	2803	7982	301	11
+Mubarakpur Daiyadih	2645	8258	3899	5
+Mubarakpur Giria	2567	8119	513	13
+Mubarakpur Gudha	2700	7861	501	10
+Mubarakpur Joya	2882	7847	3815	9
+Mubarakpur Qazi	2568	8349	2744	14
+Mubarakpur Kalan	2922	7825	2635	9
+Mubarakpur Kalan	2899	7847	3815	9
+Mubarakpur Khas	2628	8292	3731	7
+Mubarakpur Khedu	2580	8367	1609	19
+Mubarakpur Kotwa	2544	8176	3868	8
+Mubarakpur Maraila	2638	8257	3899	7
+Mubarakpur Muafi	2782	7855	1631	9
+Mubarakpur Mukhtiar	2627	8151	2472	4
+Mubarakpur Net	2571	8370	1522	12
+Mubarakpur Nibrua	2744	7875	748	3
+Mubarakpur Nuri	2879	7856	3815	16
+Mubarakpurpatti	2723	7952	3154	10
+Mubarakpur Pikar	2636	8309	1772	12
+Mubarakpur Saharn	2946	7834	1457	9
+Mubarakpur Salamatpur	2877	7793	3701	9
+Mubarakpur Sanpo	2643	8104	3699	8
+Mubarakpur Sarai	2742	7875	748	4
+Mubarakpur Sujiram	2620	8358	2900	10
+Mubarakpur Unchauri	2569	8336	776	6
+Mubarizpur	2845	7833	2762	4
+Mubariknagar	2757	7932	2330	2
+Mubarikpur	2778	7923	154	2
+Mubarikpur	2885	7732	2079	4
+Mubarikpur	2785	7767	3651	5
+Mubarikpur	2777	7842	541	10
+Mubarikpur	2661	7968	2382	8
+Mubarikpur	2751	7945	598	3
+Mubarikpur	2634	8182	1486	5
+Mubarikpur	2872	7830	2595	2
+Mubarikpur	2858	7871	499	9
+Mubarikpur	2826	7896	3301	6
+Mubarikpur	2677	8204	2845	11
+Mubarikpur	2619	8201	423	9
+Mubarikpur	2619	8247	2340	10
+Mubarikpur	2642	8325	2713	13
+Mubarikpur	2933	7762	608	7
+Mubarikpur	2926	7773	2088	3
+Mubarikpur	2671	7910	687	4
+Mubarikpura	2685	7925	3422	11
+Mubarikpur Bangar	2919	7819	3210	10
+Mubarikpur Nawada	2907	7851	392	10
+Mubarikpur Nidauli	2735	7827	2455	14
+Mubarikpur Pauta Gaonri	2923	7830	2635	7
+Mubarikpur Umarni	2663	8202	3336	12
+Mubarkpur	2887	7903	868	7
+Mubarkpur	2603	8266	620	3
+Mucha	2639	7909	864	10
+Muchaha	2655	7960	2382	13
+Muchera	2696	7896	2215	5
+Muchkahi	2573	8247	1808	8
+Muchnapur	2780	8125	1404	25
+Muchuwapur	2593	8069	2828	12
+Muchwa	2618	8200	423	12
+Muchwa Mafi	2614	8175	3832	5
+Muchwar	2699	7932	2039	7
+Muda	2527	8347	884	19
+Mudha	2814	7945	2837	12
+Mudha Chak	2763	8151	3663	11
+Mudadand Manihar	2616	8375	3313	15
+Mudai Pahladnagar	2751	7832	2455	4
+Muda Khera	2646	8100	3699	11
+Mudha Nauzarpur	2782	7846	3159	13
+Mudha Nauzarpur	2781	7845	3159	14
+Mudan Chak	2587	8331	1586	19
+Mudaria Pande	2691	8237	2612	16
+Mudbara	2680	8242	2612	5
+Mudbara	2688	8275	3502	10
+Mudbara Chinta	2688	8275	3502	10
+Mudel	2485	8220	4207	13
+Mudelwa	2686	8263	3502	12
+Mudena	2828	7854	2660	11
+Mudena Ramdatt	2662	7939	1069	8
+Mudena Rup Shah	2662	7927	3649	11
+Muder	2694	8253	2612	18
+Mudhera	2735	8115	1759	7
+Mudhi	2655	7947	1069	5
+Mudia Misr	2799	8003	1106	11
+Mudia Ramkishan	2857	7984	1053	7
+Mudila	2767	8114	1874	23
+Mudiyan	2835	7762	3326	4
+Mudli	2540	8307	111	11
+Mudorawa	2733	8186	2098	13
+Mudd Purwa	2727	7990	712	5
+Mudratola	2393	8304	4235	25
+Mudsena	2802	7931	3035	10
+Mudwa Khera	2633	8098	1602	15
+Muftiganj	2570	8282	7	9
+Muftipur	2588	8287	5618	15
+Mughalana	2608	8298	1292	8
+Mughalan Sirsia	2685	8343	1038	10
+Mughal Bera	2953	7822	2047	3
+Mughal Chak	2528	8314	1523	2
+Mughalha	2753	8153	3663	8
+Mughal Jot	2708	8202	2708	9
+Mughal Jot	2708	8324	3807	4
+Mughal Mazra	2996	7726	1435	6
+Mughal Mazra	2987	7750	867	8
+Mughal Mazra	3002	7763	765	10
+Mughalpatti	2517	8258	1563	3
+Mughalpur	2691	7917	2039	16
+Mughalpur	2841	7919	2831	13
+Mughalpur	2841	7920	2831	12
+Mughalpur	2721	7877	2743	3
+Mughalpur	2707	7880	501	11
+Mughalpur	2776	8101	1874	12
+Mughalpur	2741	8109	3294	13
+Mughalpur	2850	7926	2831	6
+Mugalpura	2632	7962	542	6
+Mughalpura	2941	7821	3340	8
+Mughalpura	2837	7784	3258	4
+Mughalpura	2946	7832	1457	11
+Mughalpura	2682	8348	1038	5
+Mughalpur Naraini	2677	7912	687	4
+Mughal Purwa	2507	8321	3236	2
+Mughal Purwa	2755	8124	3294	25
+Mughal Purwa	2612	8129	4205	13
+Mughal Sarai	2528	8312			t
+Mughal Sarai	2525	8325	3218	2
+Mughalwala	2948	7841	1457	5
+Mugha Purwa	2713	8199	2708	4
+Mugarra	2736	7756	3423	17
+Mugarra	2843	7886	3217	8
+Mugarrabpur	2886	7877	1547	3
+Mugarra Jarasi	2796	7914	3262	9
+Mugarra Tatehi	2785	7903	2879	16
+Mugdarpur	2539	8302	111	8
+Mugehri	2476	8283	2739	5
+Mughlabir	2527	8274	2350	7
+Mughlabir	2527	8276	2350	8
+Mughlaha	2747	8162	3663	12
+Mughlaha	2719	8312	3807	18
+Mughlaha	2706	8315	1585	10
+Mughlaha	2681	8340	2698	5
+Mughlaha	2662	8345	3585	14
+Mughla Khera	2877	7969	2478	16
+Muglani Chak	2558	8355	2744	3
+Mughlapur	2747	7989	626	20
+Mughlapur	2776	8114	1874	24
+Mugholgarhi	2767	7842	541	4
+Mugpur	2675	7945	3355	8
+Mughtimpur	2689	8108	661	12
+Mugwar	2524	8283	2350	12
+Muhababtpur	2692	7983	2514	16
+Muhabbatganj	2539	8181	3868	7
+Muhabatpur	2680	8130	5	5
+Muhabatpur	2673	8129	5	12
+Muhabbatpur	2748	7802	779	5
+Muhabbatpur	2731	7815	2496	9
+Muhabbatpur	2688	7892	2413	2
+Muhabbatpur	2685	7889	2413	4
+Muhabbatpur	2755	7823	2455	11
+Muhabbatpur	2751	7849	2851	18
+Muhabbatpur	2745	7855	1068	16
+Muhabbatpur	2567	8343	776	13
+Muhabbatpur	2730	8101	1759	10
+Muhabbatpur	2605	8324	3709	6
+Muhabbatpur	2606	8324	3709	6
+Muhabbatpur	2713	8113	2827	9
+Muhabbatpur	2724	8108	1759	7
+Muhabbatpura	2639	7918	864	5
+Muhabbatpura	2752	7829	2455	6
+Muhabbatpur Ahir	2709	7855	581	5
+Muhabbatpur Bhagwantpur	2894	7875	1547	12
+Muhabbatpur Juta	2575	8134	513	13
+Muhabbatpur Labhaua	2696	7902	2215	9
+Muhabbatpur Labhaua	2702	7882	2215	12
+Muhabbatpur Lodhpura	2684	7909	2850	9
+Muhabbatpur Painsa	2562	8125	513	7
+Muhabbatput	2701	8007	2782	12
+Muhabbe Alipur Chacheta	2833	7879	2504	7
+Muhabra	2661	8307	1781	17
+Muhabri	2661	8306	1781	18
+Muhazzabpur	2603	8297	685	6
+Muhalla	2578	7923	1966	9
+Muhalia Khera	2767	8020	1058	6
+Muhammada	2695	8355	1038	13
+Muhammada	2738	8067	1562	15
+Muhammadabad	2731	7943			t
+Muhammadabad	2603	8338			t
+Muhammadabad	2562	8376			t
+Muhammadabad	2941	7855	586	10
+Muhammadabad	2852	7784	2669	8
+Muhammadabad	2723	7823	220	2
+Muhammadabad	2731	7867	2415	9
+Muhammadabad	2593	7945	1258	7
+Muhammadabad	2568	8201	1607	9
+Muhammadabad	2513	8302	3912	13
+Muhammadabad	2505	8323	3236	1
+Muhammadabad	2557	8329	758	7
+Muhammadabad	2595	8265	620	11
+Muhammadabad	2545	8218	2621	10
+Muhammadabad	2925	7834	2635	7
+Muhammadabad	2677	8116	2691	5
+Muhammadabad	2688	8122	661	3
+Muhammadabad	2589	8119	2138	15
+Muhammadabad	2831	7829	3779	6
+Muhammadabad	2599	8145	738	4
+Muhammadabad	2615	8236	2340	3
+Muhammadabad	2687	8339	2698	12
+Muhammadabad	2529	8153	688	10
+Muhammadabad	2877	7817	2773	7
+Muhammadabad	2863	7822	2595	12
+Muhammadabad	2828	7815	582	13
+Muhammadabad	2796	8042	2711	14
+Muhammadabadkhera	2826	7756	962	4
+Muhammad Abbaspur	2760	8017	1058	3
+Muhammada Zamin Sikatia	2681	8380	2590	9
+Muhammad Ala	2604	8313	3709	6
+Muhammad Alipur	2972	7766	3013	3
+Muhammad Alipur	2932	7853	2977	2
+Muhammad Alipur	2860	7790	757	1
+Muhammad Alipur	2963	7827	1439	7
+Muhammad Alipur	2956	7840	1439	8
+Muhammad Alipur	2953	7838	1439	10
+Muhammad Alipur	2941	7880	2318	8
+Muhammad Alipur Chohar	2941	7867	3924	2
+Muhammad Ali Purwa	2774	8180	3387	14
+Muhammad Aminpur	3010	7760	3483	8
+Muhammadapur	2783	8106	2946	19
+Muhammadapur	2599	8190	3782	7
+Muhammadapur	2754	8091	3294	10
+Muhammad Dar Kuti	2711	8227	1649	7
+Muhammad Dar Purwa	2710	8227	1649	6
+Muhammad Hayatpur	2860	7875	3330	6
+Muhammad Barwa	2691	8343	1038	13
+Muhammad Barwa	2690	8346	1038	11
+Muhammad Barwa Jungle	2690	8345	1038	11
+Muhammad Chak	2707	8258	2612	32
+Muhammad Chak	2604	8411	543	6
+Muhammadganj	2790	7917	2320	3
+Muhammadganj	2729	7970	2282	7
+Muhammadganj	2680	8132	5	3
+Muhammadganj	2861	7897	625	6
+Muhammadganj	2861	7897	625	6
+Muhammadganj	2848	7876	3217	4
+Muhammadganj	2809	7892	3314	5
+Muhammadganj	2680	8373	2590	7
+Muhammadganj	2844	7925	2831	6
+Muhammadganj	2827	7927	3778	10
+Muhammadganj	2844	7981	3535	1
+Muhammadganj	2741	8063	1562	10
+Muhammadganj Gobra	2823	7872	2504	11
+Muhammadgarh	2688	8298	2126	15
+Muhammadi	2890	7831	3700	8
+Muhammadiapur	2769	7936	2275	12
+Muhammad Ibrahimpur	2858	7881	3330	5
+Muhammad Dih	2730	8227	148	15
+Muhammadi ki Madaiyan	2889	7830	3700	7
+Muhammadi ki Madaiyan	2888	7845	3815	4
+Muhammadi Milak	2887	7844	3815	5
+Muhammadinagar	2884	7896	868	7
+Muhammadipur	2718	8125	2827	4
+Muhammadipur	2685	8168	305	15
+Muhammad Jiwan	2711	8145	876	5
+Muhammad Khan	2709	8177	3088	9
+Muhammad Khan Purwa	2767	8154	3663	12
+Muhammad Khan Purwa	2711	8228	1649	8
+Muhammad Khan Purwa	2772	8150	1404	17
+Muhammad Khera	2640	8086	1602	4
+Muhammad Khera	2677	8101	2691	10
+Muhammad Khera	2639	8121	1771	6
+Muhammad Qulipur	2886	7892	868	12
+Muhammadmau	2616	8099	3057	11
+Muhammadmau	2632	8120	1771	10
+Muhammad Mirganj	2639	8125	1771	2
+Muhammad Muradpur	2886	7802	2037	8
+Muhammadnagar	2891	7914	2154	13
+Muhammadnagar	2747	7828	2455	2
+Muhammadnagar	2772	7861	1631	4
+Muhammadnagar	2770	7855	1631	4
+Muhammadnagar	2767	7868	3851	7
+Muhammadnagar	2756	7940	598	4
+Muhammadnagar	2725	8114	1759	5
+Muhammadnagar	2759	8156	3663	3
+Muhammadnagar	2652	8152	1771	29
+Muhammadnagar	2662	8172	1486	28
+Muhammadnagar	2865	7894	625	12
+Muhammadnagar	2724	8233	148	12
+Muhammadnagar	2710	8266	3584	29
+Muhammadnagar	2706	8337	3807	11
+Muhammadnagar	2726	8093	552	10
+Muhammadnagar	2749	8088	3294	12
+Muhammadnagar	2734	8097	1759	15
+Muhammadnagar	2676	8154	305	21
+Muhammadnagar	2816	7924	3778	15
+Muhammadnagar Bajhera	2750	7924	3874	7
+Muhammadnagar Kasba	2847	7881	3217	4
+Muhammadnagar Nankar	2879	7917	2154	4
+Muhammadnagar Sulhra	2807	7921	3262	9
+Muhammad Nasrat Khera	2707	8053	711	1
+Muhammadpur	2629	7991	997	10
+Muhammadpur	2791	8005	617	14
+Muhammadpur	2597	8303	1292	10
+Muhammadpur	3012	7779	3983	10
+Muhammadpur	2971	7730	250	5
+Muhammadpur	2705	7936	2039	10
+Muhammadpur	2708	7984	2248	8
+Muhammadpur	2935	7746	494	7
+Muhammadpur	2902	7767	1589	5
+Muhammadpur	2897	7749	1295	12
+Muhammadpur	2874	7761	2838	3
+Muhammadpur	2828	7774	2476	11
+Muhammadpur	2709	7758	2824	8
+Muhammadpur	2773	7867	3851	7
+Muhammadpur	2787	7885	761	9
+Muhammadpur	2720	7793	3919	9
+Muhammadpur	2693	7894	2413	6
+Muhammadpur	2683	7896	2413	8
+Muhammadpur	2740	7918	3874	10
+Muhammadpur	2740	7932	1520	15
+Muhammadpur	2730	7944	1520	1
+Muhammadpur	2790	7963	301	13
+Muhammadpur	2775	7952	2462	13
+Muhammadpur	2788	7971	301	9
+Muhammadpur	2734	7970	2830	7
+Muhammadpur	2747	7886	748	9
+Muhammadpur	2723	7827	220	4
+Muhammadpur	2720	7845	2817	7
+Muhammadpur	2716	7841	2817	1
+Muhammadpur	2712	7839	2817	3
+Muhammadpur	2705	7845	2817	12
+Muhammadpur	2791	7854	3159	14
+Muhammadpur	2784	7855	2190	10
+Muhammadpur	2729	7866	2415	6
+Muhammadpur	2573	8215	1115	21
+Muhammadpur	2563	8205	1062	10
+Muhammadpur	2577	8299	5618	3
+Muhammadpur	2552	8319	758	4
+Muhammadpur	2530	8308	1523	4
+Muhammadpur	2546	8323	758	8
+Muhammadpur	2571	8348	2744	17
+Muhammadpur	2523	8338	3218	12
+Muhammadpur	2598	8356	1609	4
+Muhammadpur	2596	8372	1609	16
+Muhammadpur	2584	8371	839	15
+Muhammadpur	2600	8363	2000	7
+Muhammadpur	2540	8361	4	6
+Muhammadpur	2569	8379	1522	8
+Muhammadpur	2569	8383	1522	11
+Muhammadpur	2581	8073	3661	11
+Muhammadpur	2725	7910	1746	7
+Muhammadpur	2770	7933	2275	11
+Muhammadpur	2596	8260	620	13
+Muhammadpur	2582	8254	2410	16
+Muhammadpur	2581	8254	2410	16
+Muhammadpur	2569	8259	1625	10
+Muhammadpur	2559	8256	1625	4
+Muhammadpur	2523	8233	2645	17
+Muhammadpur	2547	8254	3443	9
+Muhammadpur	2530	8252	2645	7
+Muhammadpur	2532	8283	3573	12
+Muhammadpur	2543	8214	2621	8
+Muhammadpur	2514	8296	3096	8
+Muhammadpur	2512	8290	3096	2
+Muhammadpur	2668	8075	1558	13
+Muhammadpur	2651	8079	975	6
+Muhammadpur	2772	8112	1874	22
+Muhammadpur	2737	8103	1759	12
+Muhammadpur	2733	8107	1759	7
+Muhammadpur	2728	8104	1759	8
+Muhammadpur	2737	8117	1759	10
+Muhammadpur	2768	8159	3663	11
+Muhammadpur	2769	8159	3663	13
+Muhammadpur	2742	8151	3663	19
+Muhammadpur	2589	8384	839	4
+Muhammadpur	2596	8393	839	14
+Muhammadpur	2716	8177	3088	8
+Muhammadpur	2709	8178	3088	9
+Muhammadpur	2693	8102	1816	14
+Muhammadpur	2690	8111	1344	10
+Muhammadpur	2682	8117	661	5
+Muhammadpur	2684	8122	661	4
+Muhammadpur	2694	8117	1344	3
+Muhammadpur	2681	8143	5	10
+Muhammadpur	2698	8145	305	12
+Muhammadpur	2668	8130	5	17
+Muhammadpur	2662	8144	5	26
+Muhammadpur	2906	7859	2236	3
+Muhammadpur	2629	8132	957	11
+Muhammadpur	2632	8139	1771	13
+Muhammadpur	2628	8138	4205	15
+Muhammadpur	2903	7899	431	7
+Muhammadpur	2648	8197	1486	21
+Muhammadpur	2629	8199	423	9
+Muhammadpur	2894	7836	2973	10
+Muhammadpur	2883	7838	3815	12
+Muhammadpur	2703	8093	2497	7
+Muhammadpur	2716	8098	2497	12
+Muhammadpur	2713	8096	2497	8
+Muhammadpur	2710	8158	2421	8
+Muhammadpur	2721	8167	3088	9
+Muhammadpur	2873	7834	2595	6
+Muhammadpur	2862	7842	726	15
+Muhammadpur	2744	8194	2098	9
+Muhammadpur	2844	7827	2762	9
+Muhammadpur	2831	7826	3779	5
+Muhammadpur	2826	7828	2925	6
+Muhammadpur	2890	7869	1547	10
+Muhammadpur	2804	7984	301	13
+Muhammadpur	2866	7860	499	5
+Muhammadpur	2589	8132	738	21
+Muhammadpur	2590	8144	738	15
+Muhammadpur	2661	8157	1486	34
+Muhammadpur	2671	8163	305	27
+Muhammadpur	2663	8173	1486	29
+Muhammadpur	2674	8174	305	28
+Muhammadpur	2686	8176	305	21
+Muhammadpur	2678	8184	2845	31
+Muhammadpur	2867	7877	1912	2
+Muhammadpur	2872	7886	1912	9
+Muhammadpur	2750	8210	2173	7
+Muhammadpur	2745	8220	3625	3
+Muhammadpur	2740	8225	3625	7
+Muhammadpur	2732	8235	148	7
+Muhammadpur	2727	8245	148	6
+Muhammadpur	2723	8243	148	10
+Muhammadpur	2709	8237	1649	14
+Muhammadpur	2731	8253	148	11
+Muhammadpur	2655	8213	3336	5
+Muhammadpur	2671	8223	3712	10
+Muhammadpur	2618	8207	423	9
+Muhammadpur	2690	8240	2612	13
+Muhammadpur	2653	8225	2692	14
+Muhammadpur	2657	8237	2692	1
+Muhammadpur	2655	8243	2692	5
+Muhammadpur	2597	8321	3709	11
+Muhammadpur	2591	8314	1586	4
+Muhammadpur	2579	8314	1586	10
+Muhammadpur	2576	8308	5618	10
+Muhammadpur	2614	8243	2340	7
+Muhammadpur	2690	8272	3502	12
+Muhammadpur	2681	8267	3502	5
+Muhammadpur	2665	8256	363	15
+Muhammadpur	2658	8257	363	10
+Muhammadpur	2657	8251	2692	13
+Muhammadpur	2666	8269	363	13
+Muhammadpur	2647	8253	3899	5
+Muhammadpur	2645	8255	3899	3
+Muhammadpur	2626	8268	2457	8
+Muhammadpur	2646	8270	363	11
+Muhammadpur	2647	8264	363	9
+Muhammadpur	2650	8275	363	10
+Muhammadpur	2644	8273	363	14
+Muhammadpur	2640	8272	2457	10
+Muhammadpur	2614	8256	620	16
+Muhammadpur	2605	8254	620	14
+Muhammadpur	2606	8266	620	2
+Muhammadpur	2657	8291	363	25
+Muhammadpur	2644	8284	3731	16
+Muhammadpur	2632	8285	3731	10
+Muhammadpur	2648	8291	3731	17
+Muhammadpur	2634	8293	3731	2
+Muhammadpur	2607	8299	1292	7
+Muhammadpur	2702	8334	3807	11
+Muhammadpur	2702	8342	3807	17
+Muhammadpur	2724	8354	1770	10
+Muhammadpur	2701	8356	1770	15
+Muhammadpur	2677	8311	1781	2
+Muhammadpur	2674	8312	1781	2
+Muhammadpur	2618	8324	3329	3
+Muhammadpur	2697	8329	3807	15
+Muhammadpur	2677	8325	2698	12
+Muhammadpur	2684	8340	2698	9
+Muhammadpur	2686	8342	1038	11
+Muhammadpur	2693	8343	1038	15
+Muhammadpur	2688	8329	2698	15
+Muhammadpur	2694	8356	1038	13
+Muhammadpur	2574	8152	1913	3
+Muhammadpur	2668	8361	2590	15
+Muhammadpur	2572	8174	1607	18
+Muhammadpur	2621	8350	2900	7
+Muhammadpur	2616	8358	2738	8
+Muhammadpur	2608	8376	3313	14
+Muhammadpur	2575	8365	1522	18
+Muhammadpur	2560	8359	2744	2
+Muhammadpur	2546	8164	3238	3
+Muhammadpur	2544	8174	3868	10
+Muhammadpur	2584	8191	1007	7
+Muhammadpur	2552	8180	3868	10
+Muhammadpur	2554	8196	2379	13
+Muhammadpur	2574	8199	1607	8
+Muhammadpur	2780	8082	2076	12
+Muhammadpur	2790	8082	2076	2
+Muhammadpur	2774	8091	1874	4
+Muhammadpur	2760	8088	1874	13
+Muhammadpur	2709	8117	2984	5
+Muhammadpur	2703	8122	2984	6
+Muhammadpur	3023	7761	3483	6
+Muhammadpur	3002	7765	3983	10
+Muhammadpur	2878	7822	2805	8
+Muhammadpur	2871	7812	2773	9
+Muhammadpur	2813	7836	1391	9
+Muhammadpur	2721	8127	2827	8
+Muhammadpur	2643	8160	2472	19
+Muhammadpur	2646	8169	1486	14
+Muhammadpur	2608	8171	3832	13
+Muhammadpur	2814	7922	3262	14
+Muhammadpur	2877	7949	3665	1
+Muhammadpur	2879	7938	571	9
+Muhammadpur	2869	7937	588	4
+Muhammadpur	2884	7952	3665	8
+Muhammadpur	2590	8409	3586	13
+Muhammadpur	2576	8419	3586	14
+Muhammadpur	2841	7993	3535	13
+Muhammadpur	2750	8066	490	7
+Muhammadpur	2731	8059	3467	14
+Muhammadpur	2774	8015	1058	14
+Muhammadpur	2744	8000	2610	13
+Muhammadpur	2795	8033	2711	20
+Muhammadpur	2825	7782	2060	4
+Muhammadpur	2638	7989	3900	6
+Muhammadpur	2595	8299	685	11
+Muhammadpur	2623	8276	2457	10
+Muhammadpur	2589	8152	738	17
+Muhammadpur	2603	8302	1292	5
+Muhammadpur	2560	8151	3420	5
+Muhammadpur	2601	8386	3313	14
+Muhammadpur	2551	8356	2744	9
+Muhammadpur	2747	8127	1759	24
+Muhammadpura	2701	7823	2833	8
+Muhammadpura	2612	7907	1470	5
+Muhammadpur Achla	2723	7960	2282	4
+Muhammadpur Ahmed Baghpat	2891	7744	1295	10
+Muhammadpur Rain	2943	7716	2327	6
+Muhammadpur Raja	2753	8200	2525	3
+Muhammadpur Hajjam	2813	7879	762	8
+Muhammadpur Azampur	2877	7790	3701	7
+Muhammadpur Rajauri	2929	7873	2416	10
+Muhammadpur Amilia	2727	7956	2282	7
+Muhammadpur Hamza	2631	8273	2457	1
+Muhammadpur Anetha	2561	8127	513	5
+Muhammadpur Hara	2796	7968	301	5
+Muhammadpur Hasanpur	2619	8358	2738	10
+Muhammadpur Hasanpur Nimdand	2610	8371	2000	17
+Muhammadpur Aswan	2554	8149	3420	2
+Muhammadpur Hayak	2912	7772	3028	2
+Muhammadpur Babai	2849	7867	1392	4
+Muhammadpur Bagh	2701	7997	2248	7
+Muhammadpur Bhagat	2776	8018	1058	16
+Muhammadpur Bahun	2699	8139	876	10
+Muhammadpur Bhand	2856	7844	726	13
+Muhammadpur Banjarha	2719	8254	148	19
+Muhammadpur Baragaon	2819	7791	2060	9
+Muhammadpur Barai	2706	7856	581	6
+Muhammadpur Bastaur	2877	7876	1547	8
+Muhammadpur Bhau	2570	8170	1913	19
+Muhammadpur Bhau	2571	8169	1913	18
+Muhammadpur Bija	2701	7997	2248	7
+Muhammadpur Bilwaran	2711	8058	711	8
+Muhammadpur Bhoja	2942	7873	3924	6
+Muhammadpur Bhoja	2827	7975	3302	6
+Muhammadpur Chandau	2587	8130	2138	23
+Muhammadpur Chandi Singh	2678	8141	5	10
+Muhammadpur Chhadhara	3025	7766	3483	10
+Muhammadpur Dhani	2747	7943	598	7
+Muhammadpur Daudpur	2676	8162	305	21
+Muhammadpur Dheda	2875	7751	1498	4
+Muhammadpur Deomal	2947	7811	1686	3
+Muhammadpur Dighaura	2634	8108	3699	15
+Muhammadpur Dinan	2791	8025	1106	23
+Muhammadpur Dorsa	2730	7846	1068	3
+Muhammadpur Ganauri	2832	7801	582	4
+Muhammadpur Gara	2974	7750	1420	9
+Muhammadpur Garhi	2954	7848	1457	12
+Muhammadpur Garhi	2674	8116	2691	6
+Muhammadpur Garhia	2744	7967	2830	9
+Muhammadpur Gaunti	2580	8128	513	18
+Muhammadpur Gherwar	2752	7835	2455	7
+Muhammadpur Ghiror	2718	7878	2743	2
+Muhammadpur Gujar	2834	7758	3049	2
+Muhammadpur Gularia	2765	7957	2462	12
+Muhammadpur Gumi	2892	7770	1589	7
+Muhammadpur Jhabra	2729	8066	552	17
+Muhammadpur Jhabra	2728	8064	552	19
+Muhammadpur Jadon	2826	7764	962	3
+Muhammadpur Jagir	2718	7948	3154	4
+Muhammadpur Jhamjham	2706	7857	581	6
+Muhammadpur Jatan	2857	7947	3006	7
+Muhammadpur Khadar	2915	7816	3210	11
+Muhammadpur Qadim	2881	7753	1498	5
+Muhammadpur Qadim	2731	8120	1759	9
+Muhammadpur Kazi	2640	8190	1486	10
+Muhammadpur Kakraha	2743	8172	3663	20
+Muhammadpur Kalan	2846	7780	3258	8
+Muhammadpur Kalan	2523	8044	1400	5
+Muhammadpur Kalan	2725	8102	1759	11
+Muhammadpur Kalan	2748	8155	3663	11
+Muhammadpur Kalan	2766	8189	3387	7
+Muhammadpur Kalan	2793	8016	1106	16
+Muhammadpur Khalsa	2893	7826	3700	2
+Muhammadpur Kandh	2571	8274	7	2
+Muhammadpur Kandhela	3010	7769	3983	10
+Muhammadpur Kapuri	2644	8274	2457	14
+Muhammadpur Karshan	2739	7948	2836	10
+Muhammadpur Khas	2713	7947	3154	4
+Muhammadpur Khas	2587	8158	1857	14
+Muhammadpur Khas	2569	8189	1607	3
+Muhammadpur Kasba	2664	8238	2692	8
+Muhammadpur Kashi	2849	7875	1392	4
+Muhammadpurkheri	2834	7767	3326	7
+Muhammadpur Kirat	2717	7944	3154	6
+Muhammadpur Kirat	2682	8149	305	16
+Muhammadpur Korhwa	2748	8168	3663	14
+Muhammadpur Kucharia	2616	8126	957	8
+Muhammadpur Kundai	2815	7861	762	17
+Muhammadpur Kunj	2860	7849	726	8
+Muhammadpur Khunti	2916	7743	302	11
+Muhammadpur Khurd	2524	8043	1400	6
+Muhammadpur Khurd	2731	8119	1759	7
+Muhammadpur Khurd	2822	7819	2925	7
+Muhammadpur Kusum	2583	8373	839	13
+Muhammadpur Labhaua	2715	7856	581	6
+Muhammadpur Lal	2679	8171	305	22
+Muhammadpur Mafi	2925	7769	2088	5
+Muhammadpur Mahpal	2782	7973	2240	6
+Muhammadpur Mahua Jungle	2680	8338	2698	4
+Muhammadpur Mai	2826	7897	3301	6
+Muhammadpur Mazra	2900	7843	3815	11
+Muhammadpur Malni	2861	7864	499	4
+Muhammadpur Mandai	2713	7867	501	9
+Muhammadpur Mandaiyan	2876	7914	2154	9
+Muhammadpur Mandan	2944	7747	494	3
+Muhammadpur Mandauli	2943	7809	1686	7
+Muhammadpur Math	2593	8365	1609	9
+Muhammadpur Mot Khara	2573	8377	1522	12
+Muhammadpur Musalman	2648	8279	363	15
+Muhammadpur Nagaria	2699	7895	2215	1
+Muhammadpur Nar	2820	7772	2476	3
+Muhammadpur Nawada	2713	7849	581	10
+Muhammadpur Nayabad	2750	8154	3663	10
+Muhammadpur Nimaksar	2622	8148	2472	9
+Muhammadpur Nirhi	2787	8010	617	18
+Muhammadpur Niwada	2631	7965	542	7
+Muhammadpur Ror	2978	7731	2786	4
+Muhammadpur Padarathpur	2648	8277	363	13
+Muhammadpur Painth	2705	7989	2248	3
+Muhammadpur Patti	2734	7923	3377	11
+Muhammadpur Patti	2894	7826	3700	2
+Muhammadpur Patti Beri	2552	8249	403	9
+Muhammadpurpatti Hulas	2551	8250	403	10
+Muhammadpur Pathra	2824	7923	3778	7
+Muhammadpur Pheti	2592	8293	685	12
+Muhammadpur Sarai Javai	2709	7862	581	4
+Muhammadpur Saraiyan	2733	8156	2421	19
+Muhammadpur Shikast	2923	7798	3662	4
+Muhammadpur Sohag	2582	8158	1913	13
+Muhammadpur Sultan	2935	7850	2977	5
+Muhammadpur Taki	2940	7839	1457	6
+Muhammadpur Thakuran	2847	7941	2831	10
+Muhammadpur Thal	2714	8007	3320	6
+Muhammadpur Taluka Kareli	2814	7997	3315	12
+Muhammadpur Taluka Rampur Amirt	2824	7991	3315	4
+Muhammadpur Tanda	2855	7867	1392	8
+Muhammadpur Tarai	2743	7954	2836	6
+Muhammadpur Uda	2810	7874	762	3
+Muhammadpur Upadhia	2676	8150	5	19
+Muhammadpur Husain Bakhsh	2670	8135	5	14
+Muhammadpur Husainpur Baijua	2711	7870	501	6
+Muhammadpur Usia	2770	8111	1874	20
+Muhammadpur Utrara	2718	7863	2415	6
+Muhammad Purwa	2768	8151	3663	14
+Muhammad Purwa	2742	8013	2610	3
+Muhammadpur Wari	2560	8122	513	11
+Muhammad Rau Khera	2707	8053	711	1
+Muhammad Sadikpur	2774	8165	3663	20
+Muhammad Shakarpur	2883	7810	2773	5
+Muhammad Sarai Badaria	2789	7874	448	1
+Muhammad Taharpur	2969	7842	1439	11
+Muhammad Taharpur	2969	7841	1439	10
+Muhammad Taki Purwa	2600	8118	3057	17
+Muhammad Husain Khera	2678	8102	2691	9
+Muhamdapur	2751	7988	626	16
+Muhamdapur	2753	7993	626	13
+Muhamdapur	2754	8182	2525	15
+Muhamdapur	2717	8067	711	19
+Muhamdi	2795	8021	1106	16
+Muhamdi	2729	7832	220	12
+Muhamdi	2650	8262	363	7
+Muhamdipur	2760	7936	2330	6
+Muhamdipur	2728	8110	1759	3
+Muhamdipur	2644	8207	3336	18
+Muhamdi Sarai	2797	8023	1106	17
+Muhammdpur	2888	7912	2154	12
+Muhammdpur	2876	7913	2154	9
+Muhammdpur Kaimi	2800	8015	1106	9
+Muhana	2851	7777	544	9
+Muhannadpur Kamraj	2742	7947	2836	11
+Muhanand Purwa	2698	7987	2248	10
+Muharakpur	2730	8104	1759	8
+Muhari	2762	8109	3294	17
+Muhari	2757	8171	3663	11
+Muhari	2757	8170	3663	11
+Muhari	2722	8124	2827	6
+Muhari	2658	7928	3649	13
+Muharia	2774	7888	2879	6
+Muharia	2626	8309	1772	3
+Muharo	2486	7843	1854	19
+Muharsa	2846	7821	2477	12
+Muhawan	2523	8286	3096	12
+Muhd Yusuf Dih	2727	8243	148	5
+Muhedipur	2685	8160	305	11
+Muhibalipur	2815	7766	2476	5
+Muhibalipur	2591	8321	1586	10
+Muhibullahpur Kairauli	2708	7874	501	6
+Muhimnagar	2787	7881	448	7
+Muhiuddinnagar	2749	7964	3867	8
+Muhiuddinnagar	2565	8153	1913	8
+Muhiuddinpur	2933	7871	3924	7
+Muhiuddinpur	2733	7763	2842	13
+Muhiuddinpur	2550	8218	1062	10
+Muhiuddinpur	2504	8302	3912	3
+Muhiuddinpur	2547	8210	1062	9
+Muhiuddinpur	2549	8218	1062	11
+Muhiuddinpur	2676	8122	2691	11
+Muhiuddinpur	2700	8123	2984	7
+Muhiuddinpur	2688	8133	5	5
+Muhiuddinpur	2699	8149	305	9
+Muhiuddinpur	2672	8129	5	13
+Muhiuddinpur	2640	8185	1486	6
+Muhiuddinpur	2579	8109	2138	3
+Muhiuddinpur	2598	8302	1292	8
+Muhiuddinpur	2625	8269	2457	9
+Muhiuddinpur	2612	8317	3709	6
+Muhiuddinpur	2615	8322	3329	5
+Muhiuddinpur	2644	8328	2713	13
+Muhiuddinpur	2558	8167	3420	18
+Muhiuddinpur	2538	8167	3238	7
+Muhiuddinpur	2547	8163	3238	5
+Muhiuddinpur	2537	8182	3868	9
+Muhiuddinpur	2758	8090	3294	14
+Muhiuddinpur	2713	8118	2827	6
+Muhiuddinpur	2811	7821	3732	11
+Muhiuddinpur	2610	8128	4205	14
+Muhiuddinpur	2741	8068	2132	15
+Muhiuddinpur	2658	7935	1069	11
+Muhiuddinpur	2756	8004	626	14
+Muhiuddinpur	2794	8034	2711	20
+Muhiuddinpur Baretha	2546	8170	3238	7
+Muhiuddinpur Bela	2555	8132	1652	6
+Muhiuddinpur Chandarsen	2537	8162	3238	6
+Muhiuddinpur Gaus	2555	8163	3420	14
+Muhiuddinpur Kiraon	2538	8144	688	7
+Muhlik Purwa	2707	8326	3807	3
+Muhmmadnagar Hanna Tali	2736	8050	1562	8
+Muhmadpur	3025	7756	3483	11
+Muhmmadpur Sadiqpur	2853	7872	1392	5
+Muhsanpur	2830	7868	2504	5
+Muhsanpur	2802	7831	3732	3
+Muhuddinpur	2502	8330	3236	9
+Muhummadpur	2574	8217	1115	20
+Muia Ali	2606	8298	1292	7
+Muizuddinpur	2752	8093	3294	7
+Muili	2678	8249	2612	3
+Muili	2685	8255	2612	11
+Muili Purwa	2690	8197	1345	17
+Muinan	2609	8400	543	8
+Muinapur	2567	8243	1808	2
+Muini	2779	7901	2879	9
+Muinuddinpur	2784	7777	3651	12
+Muinuddinpur	2721	7840	2817	7
+Muinuddinpur	2543	8208	2621	13
+Muinuddinpur	2631	8301	3731	7
+Muinuddinpur	2678	8171	305	24
+Muinuddipur	2621	8274	2457	11
+Muirabad	2548	8185	3868	4
+Muirpur	2413	8305	811	10
+Mujha	2754	7962	3867	7
+Mujadpur Khirka	2917	7863	763	5
+Muzaffara	2792	7849	3159	9
+Muzaffara	2804	7820	3732	9
+Muzaffarabad	3012	7771	3983	11
+Muzaffara Bagarpur	2884	7788	4450	6
+Muzaffari	3013	7771	3483	11
+Muzaffarmau	2694	8106	1344	14
+Muzaffarnagar	2947	7770			t
+Muzaffarnagar	2787	7888	761	9
+Muzaffarnagar	2759	7919	2275	9
+Muzaffarnagar	2950	7850	1457	9
+Muzaffarnagar	2651	8152	2472	28
+Muzaffarnagar	2812	7830	3732	10
+Muzaffarnagar	2766	8021	1058	5
+Muzaffarnagar Ghuswal	2678	8100	2691	10
+Muzaffarnagar Saini	2904	7779	1840	8
+Muzaffar Patti	2750	7945	598	4
+Muzaffarpur	3012	7776	3983	10
+Muzaffarpur	2701	7813	599	1
+Muzaffarpur	2700	7868	501	6
+Muzaffarpur	2744	7779	1779	4
+Muzaffarpur	2782	7964	2462	10
+Muzaffarpur	2641	7962	542	5
+Muzaffarpur	2523	8303	877	5
+Muzaffarpur	2501	8318	3236	6
+Muzaffarpur	2500	8318	3236	7
+Muzaffarpur	2912	7813	2592	13
+Muzaffarpur	2727	8106	1759	6
+Muzaffarpur	2699	8124	1344	8
+Muzaffarpur	2668	8135	5	17
+Muzaffarpur	2633	8136	1771	10
+Muzaffarpur	2723	8085	552	6
+Muzaffarpur	2643	8040	2241	7
+Muzaffarpur	2804	7997	1106	13
+Muzaffarpur	2853	7858	726	6
+Muzaffarpur	2617	8118	957	9
+Muzaffarpur	2678	8179	305	29
+Muzaffarpur	2595	8324	3709	15
+Muzaffarpur	2591	8303	1586	10
+Muzaffarpur	2613	8265	620	9
+Muzaffarpur	2686	8367	2230	9
+Muzaffarpur	2557	8172	3238	18
+Muzaffarpur	2741	8081	2132	14
+Muzaffarpur	2734	8097	552	15
+Muzaffarpur	2850	7977	3535	6
+Muzaffarpur	2781	8019	1058	22
+Muzaffarpur Chakia	2609	8314	3709	5
+Muzaffarpur Devidas	2938	7836	1312	7
+Muzaffarpur Hiraudi	2744	7883	748	6
+Muzaffarpur Kamala	2904	7740	3561	15
+Muzaffarpur Kanwar	2918	7743	302	9
+Muzaffarpur Khunti	2898	7802	1155	9
+Muzaffarpur Patti	2885	7862	1547	15
+Muzaffarpur Pois	2905	7735	3561	10
+Muzaffar Husain	2715	8154	2421	2
+Mujahadpur	2916	7847	392	2
+Mujahi Bazar	2599	8224	1115	9
+Mujahidpur	2734	7917	3377	9
+Mujahidpur	2516	8293	3096	5
+Mujahidpur	2846	7847	2762	12
+Mujahidpur	2879	7850	3815	13
+Mujahidpur	2652	8255	3899	10
+Mujahidpur	2648	8274	363	11
+Mujahidpur	2631	8307	1772	7
+Mujahidpur	2556	8154	3420	5
+Mujahidpur	2800	7913	3262	4
+Mujahidpur	2741	8002	2610	11
+Mujahna	2718	8317	3807	13
+Mujahna	2711	8338	3807	11
+Mujahna	2718	8367	493	10
+Mujahna	2700	8368	2230	9
+Mujahna Khurd	2713	8357	1770	2
+Mujahna Rahin	2675	8374	2590	1
+Mujahni	2721	8215	1649	19
+Mujahra Kalan	2521	8255	1563	8
+Mujahri Sain	2703	8249	1649	26
+Mujhai	2775	7947	2462	18
+Mujhainan	2771	8174	3387	19
+Mujhainan	2771	8174	3387	19
+Mujhainan	2770	8174	3387	19
+Mujhaina Santokh	2858	7951	3006	6
+Muzakkarpur	2593	8259	620	16
+Muzakkipur	2892	7754	1295	5
+Mujali	2631	8224	423	18
+Muja Makhdumpur	2604	8303	1292	3
+Muzammilpur	2625	7975	997	9
+mujapharanagara	2947	7770			aMuzaffarnagar
+mujaphpharanagaram	2947	7770			aMuzaffarnagar
+Mujhari	2770	7983	2240	12
+Mujaria	2805	7890	3314	9
+Mujauna	2629	8357	3131	7
+Mujawarpur	2644	8275	2457	14
+Mujbharia	2662	8231	2692	9
+Mujehna	2721	8214	1649	19
+Mujheni	2730	8231	148	11
+Mujher	2698	8192	2708	17
+Mujhera	2930	7793	1568	2
+Mujheri	2568	8168	1913	17
+Mujhgawan	2473	8247	2739	31
+mu zha fa er na jia er	2947	7770			aMuzaffarnagar
+Mujis	2639	8212	423	15
+Mujkhuri	2769	7890	2879	6
+Mujhnan	2729	8231	148	11
+Mujra	2522	8151	597	11
+Mujra Mawaiya	2507	8177	4261	5
+Mujtaba	2606	8358	2000	5
+Mujtababad	2607	8296	685	6
+Mujhua	2638	8199	423	16
+Mujhwa	2644	8210	3336	17
+Mukha	2474	8271	2739	8
+Mukaddarnagar	2793	8038	2711	19
+Mukaddarpur	2780	8016	1058	20
+Mukaddarpur	2782	8019	1058	23
+Mukalpur	2623	8258	2890	12
+Mukam	2769	8164	3663	13
+Mukam	2912	7854	392	7
+Mukam	2662	8254	363	14
+Mukham Khera	2652	8110	3699	5
+Mukandgarhi	2785	7774	3651	8
+Mukandi ka Nagla	2681	7901	2850	4
+Mukandipur	2577	8247	1808	11
+Mukandipur	2641	8236	3899	17
+Mukandkhera	2770	7803	667	6
+Mukandpur	2697	7917	2039	11
+Mukandpur	2982	7743	867	3
+Mukandpur	2745	7763	1613	7
+Mukandpur	2763	7786	3460	2
+Mukandpur	2782	7809	3872	6
+Mukandpur	2790	7975	301	7
+Mukandpur	2747	7857	2851	13
+Mukandpur	2949	7715	2381	7
+Mukandpur	2712	8090	2497	4
+Mukandpur	2693	8182	2708	25
+Mukandpur	2654	8204	3336	11
+Mukandpur	2658	8247	2692	9
+Mukandpur	2627	8268	2457	7
+Mukandpur	2943	7754	494	7
+Mukandpura	2687	7869	3669	10
+Mukandpurgarhi	2843	7771	544	3
+Mukand Rae	2703	8166	3088	12
+Mukandwan	2468	8291	796	16
+Mukanspur	2920	7723	3160	5
+Mukarrabpur	2887	7925	3325	3
+Mukarrabpur	2866	7862	499	3
+Muqarrabpur	2853	7877	1392	7
+Muqarabpur Kandera	2916	7732	302	8
+Mukarampur	2903	7812	2973	16
+Mukarrampur	2790	8002	617	11
+Mukarrampur Lalwala	3013	7744	3251	9
+Mukarbur Gadai	2927	7824	2635	5
+Mukari	2891	7742	1295	12
+Mukari	2892	7834	2973	9
+Mukaria	2765	8147	3663	15
+Mukharna	2757	7858	2851	8
+Mukarpur	2920	7842	1274	6
+Mukarpur Gujar	2924	7819	2635	11
+Mukatgarhi	2780	7806	3872	9
+Mukatpur	2795	7795	2134	11
+Mukatpur	2741	7823	2455	10
+Mukatpur	2839	7847	2762	12
+Mukatpur	2900	7902	431	5
+Mukatpur	2882	7948	3665	5
+Mukatpur	2689	7941	3355	14
+Mukatpur	2663	7925	3649	8
+Mukatpura	2681	7873	3669	15
+Muqbilpur	2641	7970	542	8
+Mukhdumpur	2909	7806	2592	9
+Mukehra	2832	7797	582	6
+Mukeripur	2658	8236	2692	3
+Mukhiani	2708	7907	2215	16
+Mukimpur	2663	8204	3336	10
+Mukimpur	2836	7792	3258	8
+Muqimpur	2873	7767	1052	3
+Muqimpur	2816	7758	2396	5
+Mukimpura	2907	7742	3561	15
+Mukimpura	2898	7818	2973	7
+Muqimpur Dharu	2943	7810	1686	7
+Mukhipur	2680	8132	5	3
+Muklampura	2928	7795	1568	1
+Muklapur	2618	8256	2890	13
+Muklapur	2726	8128	2827	12
+Mukhlispur	2998	7749	765	6
+Mukhlispur	2783	8121	2946	22
+Mukhlispur	2622	8304	1772	9
+Mukhlispur	2629	8330	2713	8
+Mukhra	2590	8135	738	17
+Mukhra	2695	7945	654	10
+Mukrrababad	2604	8307	1292	2
+Mukrabpur	2931	7840	1312	2
+Mukhrai	2751	7750	959	2
+Mukhrai	2693	7797	2130	16
+Mukrampur	2900	7907	431	3
+Mukranda	2876	7743	1498	7
+Mukrandpur	2654	8232	2692	7
+Muqri Chak	2574	8372	1522	14
+Muktapur	2642	7993	3900	5
+Muktapur	2527	8260	2350	13
+Muktarpur Nagla	2905	7777	1840	7
+Mukhtarpur Nawada	2906	7861	2236	2
+Mukhtarpur Nawadari	2906	7862	2236	1
+Muktaura	2501	7839	382	5
+Muktemau	2657	8089	1602	16
+Muktesra	2882	7791	2037	6
+Mukteshwar	2947	7965	3863	14
+Mukundpatti	2524	8252	1563	11
+Mukundpur	2510	8262	1563	8
+Mukundpur	2570	8174	1607	18
+Mukundpur	2570	8176	1607	16
+Mukundpur	2569	8176	1607	17
+Mukundpura	2590	8244	1115	24
+Mukunipur	2566	8170	1913	20
+Mukutpura Ahraula	2874	7892	868	13
+Mukkhuwala	2949	7844	1457	5
+Mukhwar	2731	7818	2496	8
+Mullabahan	2904	7874	2236	11
+mu la de na jia er	2878	7750			aMuradnagar
+Mullagaon	2768	8159	3663	12
+Mulagarh	2883	7886	1547	8
+Mullah Nagla	2772	7926	154	9
+Mullah Purwa	2729	8001	712	6
+Mulaim Nagla	2792	7956	1567	16
+Mulaimpur	2532	8146	688	9
+Mulaimpur	2758	8084	2132	10
+Mullaka	2762	7731	2279	7
+Mulla Khera	2887	7922	3325	5
+Mulan	3011	7769	3483	10
+Mulanapur	2606	8388	3313	7
+Mulani	2592	8210	1115	10
+Mullani	2845	7807	2477	6
+Mulanipur	2621	8275	2457	11
+Mulanpur	2641	8260	3899	7
+Mulanpur	2625	8328	3329	8
+Mullanpur	2781	8021	1058	22
+Mullanpur Faridpur	2813	7930	3035	16
+Mulapur	2523	8246	2645	11
+Mullapur	2958	7743	320	2
+Mullapur	2586	8204	3481	8
+Mullapur	2590	8254	2410	22
+Mullapur	2617	8266	620	13
+Mullapur Qadim	3004	7757	765	8
+Mule Ka Purwa	2674	7952	3355	7
+Mulempur	2645	8295	3731	13
+Mulganwan	2687	8231	3712	13
+Mulhai Purwa	2746	8154	3663	14
+Mulhapur	2567	8194	1607	3
+Mulhau Purwa	2769	8224	224	24
+Mulhiamau	2620	8131	957	9
+Mulhipur	2724	8176	3088	14
+Muli	2645	8198	1486	20
+Mulia	2740	8263	1248	12
+Muli Purwa	2649	8189	1486	16
+Mulka	2557	8289	2052	8
+Mulkanpur	2597	8122	3057	21
+Mulna	2679	8303	2126	5
+Mulna Chak	2586	8333	1521	19
+Mulnan Khizr Chak	2566	8367	1522	9
+Mulnanpur	2628	8210	423	3
+Mulnanpur	2641	8278	2457	11
+Mulnapur	2545	8317	758	11
+Mulnapur	2583	8217	1115	11
+Mulnapur	2590	8230	1115	11
+Mulnapur	2581	8226	1115	14
+Mulnapur	2545	8265	3443	10
+Mulnapur	2591	8334	1521	14
+Mulnapur	2616	8284	1061	10
+Mulnapur	2640	8305	3731	13
+Mulnapur	2606	8308	1292	2
+Mulnuddinpur	2513	8287	3096	2
+Mulrajpur	2604	8300	1292	6
+Multannagar	2897	7767	1589	4
+Multanipur	2593	8182	1857	12
+Multanpur Grant	2790	8044	2711	20
+Mullu	2759	7906	1123	13
+Mulu ka Nagla	2684	7916	3422	12
+Mumarakpur	2574	8412	3586	19
+Mumariznagar	2654	8207	3336	9
+Mumarizpur	2822	7774	2476	6
+Mumarizupr	2724	7775	3933	7
+Mumarpur	2740	8011	2610	3
+Mumfordganj	2548	8185	3868	4
+Mumreznagar	2679	8178	305	27
+Mumtazabad	2605	7980	2343	8
+Mumtaz Ali	2699	8114	2984	6
+Mumtazali Khan Purwa	2635	8134	1771	7
+Mumtaznagar	2676	8208	2845	7
+Mumtaz Nagla	2783	7907	2320	14
+Mumtazpur	2737	8100	3294	14
+Mumtazpur	2798	8039	2711	13
+Mumuksh Ashram	2786	7989	617	3
+Munai Purwa	2498	8206	4207	22
+Munajat Purwa	2648	8196	1486	19
+Munna ka Purwa	2584	8150	1913	14
+Munna Khera	2652	8116	3699	7
+Munnapur	2768	7847	541	9
+Munna Purwa	2708	7980	2652	8
+Munna Purwa	2737	8014	2610	3
+Munna Purwa	2739	8015	2610	2
+Munna Purwa	2721	8008	3320	6
+Munarikpur	2914	7792	1598	4
+Muna Singh Purwa	2633	8114	1771	14
+Munaurapur	2687	7989	3319	18
+Munauwar Khan	2709	8178	3088	9
+Munauwarpur	2634	8294	3731	1
+Munawar Ali ka Purwa	2564	8162	1913	14
+Munawarpu	2932	7824	2388	3
+Munawarpur	2896	7841	3815	9
+Munawarpur	2896	7852	3815	9
+Munawwarpur	2780	7871	2190	6
+Munawwarpur	2776	7857	1631	2
+Munawwarpur	2558	8169	3238	18
+Munawwarpur	2706	8012	1800	6
+Munawarpur Rasulabad	2670	7988	2382	21
+Muncha	2559	8389	3249	9
+Mun Chhapra	2581	8442	809	6
+Munda	2587	8211	1115	11
+Munda	2803	7992	617	16
+Munda	2707	8238	1649	15
+Munda	2606	8315	3709	3
+Mundha	2765	7898	1123	5
+Mundha	2713	7843	2817	4
+Mundha	2626	8237	2890	10
+Mundabhari	2723	8126	2827	8
+Munda Basahi	2780	8034	1757	20
+Munda Dih	2748	8223	3625	7
+Mundadih	2582	8433	809	6
+Munda Diha	2695	8246	2612	17
+Mundadiha	2715	8207	2708	12
+Mundadiha	2708	8217	1649	6
+Mundadiha	2712	8274	3584	20
+Mundadiha	2687	8288	3502	19
+Mundadiha	2687	8288	3502	19
+Mundadiha	2679	8288	3502	16
+Mundadiha	2658	8299	2126	22
+Mundadiha Beg	2689	8293	2126	19
+Mundadiha Bhupalpur	2697	8282	3502	22
+Mundadiha Kalan	2693	8283	3502	20
+Mundadiha Kalan	2691	8284	3502	19
+Mundadiha Kalu Singh	2691	8284	3502	18
+Mundadiha Khurd	2691	8284	3502	18
+Munda Dikchhit	2797	8048	2711	13
+Mundahar	2586	8296	5618	7
+Munda Hardas	2786	8036	1757	25
+Mundahra	2626	8283	2457	11
+Mundha Imma	2883	7856	3815	12
+Mundait	2965	7728	250	5
+Munda Khalsa	2794	8035	2711	20
+Munda Khera	2894	7818	3700	5
+Munda Khera	2810	7837	1391	11
+Mundakhera	2828	7789	2060	4
+Mundhakhera	2892	7835	2973	10
+Mundakheri	2912	7853	392	6
+Mundakheri	2898	7859	2236	10
+Munda Kundra	2678	8318	1781	6
+Mundal	2683	7957	3355	7
+Mundhal	2920	7820	3210	10
+Mundhala	2948	7818	2047	4
+Mundala Muhammad Zamanpur	2891	7866	1547	14
+Mundali	2887	7783			t
+Mundalia	2795	7859	2190	16
+Mundalwa	2696	8284	3502	23
+Munda Mafi	2793	8037	2711	19
+Munda Mahua	2461	8328	796	23
+Munda Nazirpur	2877	7886	1547	11
+Mundaon	2559	8229	1808	16
+Mundha Pande	2881	7894	868	9
+Mundapura	2944	7809	1686	7
+Mundarbha	2561	8342	776	14
+Mundari	2545	8304	111	15
+Mundari	2805	7877	762	3
+Mundhari	2527	7962	1925	6
+Mundaria	2871	7986	1053	11
+Mundarwa	2697	7978	2514	12
+Mundarwa	2744	8098	3294	6
+Mundaul	2757	7933	2330	2
+Mundauli	2736	8072	552	15
+Mundawanganj	2764	7975	3867	13
+Mundayan Nazirpur	2876	7886	1912	11
+Mundbhar	2942	7744	494	3
+Mundehra	2525	7986	1758	5
+Mundehra	2706	8288	3584	14
+Mundela	2749	8279	1248	15
+Mundela	2739	8242	148	8
+Mundela	2736	8263	1248	17
+Mundela	2739	8275	1248	17
+Mundela	2699	8271	3502	23
+Mundela Bakhshi	2738	8263	1248	14
+Mundela Nankar	2728	8273	3584	23
+Mundela Shiudat	2730	8268	1248	24
+Mundela Sonbarsa	2732	8266	1248	22
+Mundelipur	2539	8206	2621	13
+Munder	2750	7978	3867	10
+Munder	2691	8301	1585	13
+Mundher	2789	7834	3159	7
+Mundera	2632	7982	997	10
+Mundera	2573	8023	1606	13
+Mundera	2582	8381	839	6
+Mundera	2715	8201	2708	6
+Mundera	2653	8278	363	12
+Mundera	2633	8289	3731	6
+Mundera	2648	8309	3731	22
+Mundera	2683	8357	1038	4
+Mundera	2681	8362	1038	9
+Mundera	2692	8364	2230	8
+Mundera	2676	8368	2590	7
+Mundera	2651	8353	788	11
+Mundera	2665	8365	2590	14
+Mundera	2670	8375	2590	5
+Mundera	2633	8356	3131	7
+Mundera	2644	8356	788	6
+Mundera	2632	8359	3131	10
+Mundera	2634	8371	788	15
+Mundera	2620	8390	1848	7
+Mundera	2603	8399	543	6
+Mundera	2545	8176	3868	8
+Mundera	2526	8175	597	16
+Mundera	2715	8115	2827	6
+Mundera	2661	8405	5834	6
+Mundhera	2708	7795	3919	13
+Mundhera	2759	8140	3663	19
+Mundera Buzurg	2563	8390	3249	10
+Mundera Fard	2681	8375	2590	8
+Mundera ka Dera	2571	8023	1606	12
+Mundera Kalan	2717	8359	1770	4
+Mundera Khurd	2633	8289	3731	6
+Mundera Khurd	2717	8367	493	9
+Mundera Mohan	2688	8366	2230	7
+Mundera Nanun	2682	8376	2590	9
+Munder Durbasa	2689	7938	3355	16
+Munderi	2552	8304	758	18
+Munderi	2707	8373	493	9
+Munderi	2662	8325	3585	12
+Munderi	2641	8341	2713	9
+Munderi	2751	8087	2132	12
+Munderi	2715	8114	2827	7
+Munderipur	2682	8227	3712	7
+Munderwa	2721	8195	2708	8
+Munderwa	2709	8167	3088	6
+Munderwa	2685	8240	2612	9
+Munderwa	2678	8274	3502	3
+Munderwa Mafi	2722	8194	2708	10
+Munderwa Sarhaddi	2739	8193	2098	6
+Munderwa Thakurain	2737	8183	2098	16
+Mundeth	2947	7730	601	2
+Mundeth	2946	7729	601	2
+Mundgaon	2731	7952	1520	8
+Mundgaon	2779	7986	2240	7
+Mund Ghat	2680	8271	3502	1
+Mundgawan	2825	7987	3315	8
+Mundhia	2798	8044	2711	12
+Mundia	2898	7920	3325	12
+Mundia	2891	7905	868	12
+Mundia	2886	7919	2154	6
+Mundia	2833	7905	3301	11
+Mundia	2707	7957	377	8
+Mundia	2732	7999	712	5
+Mundia	2788	8114	2946	14
+Mundia	2820	7992	3315	6
+Mundia	2835	7888	3301	7
+Mundia	2895	7892	362	4
+Mundia	2884	7893	868	10
+Mundia	2815	7923	3778	15
+Mundia	2830	7961	2837	12
+Mundia	2804	7963	1567	4
+Mundia	2866	7986	1053	6
+Mundia Bhagwantpur	2834	7991	3302	12
+Mundia Bhikam	2864	7879	3330	3
+Mundia Bhikampur	2849	7961	1343	6
+Mundia Bishan Sahai	2857	7954	3006	9
+Mundia Chaudhri	2839	7966	3535	16
+Mundia Chetram	2847	7938	2831	7
+Mundia Churaman	2788	8013	1106	21
+Mundia Dih	2712	8152	2421	6
+Mundia Dih	2702	8155	305	8
+Mundia Gangpur	2764	7911	1123	13
+Mundia Hafiz	2859	7943	3006	6
+Mundia Haris	2799	7997	617	14
+Mundia Ahban	2793	8009	1106	15
+Mundia Ahmadnagar	2842	7948	3557	8
+Mundia Hulas	2841	7979	3535	5
+Mundia Jagir	2862	7949	3006	1
+Mundia Jagrup	2837	7964	3535	18
+Mundia Zaman Khan	2812	7993	3315	13
+Mundia Kail	2730	8066	552	17
+Mundia Kalan	2769	7971	2462	7
+Mundia Kalan	2878	7924	2154	4
+Mundia Karor	2827	7978	3302	4
+Mundia Khera	2791	8077	2076	3
+Mundia Khera	2795	8010	1106	13
+Mundia Khera	2709	8007	1800	7
+Mundiakhera	2789	7851	3159	12
+Mundiakhera	2765	7949	598	13
+Mundiakhera	2921	7873	2416	12
+Mundiakhera Gyan	2763	7950	598	12
+Mundia Kundri	2843	7977	3535	4
+Mundia Khurd	2769	7971	2462	7
+Mundia Khurd	2890	7923	3325	5
+Mundia Malukpur	2877	7891	868	12
+Mundia Malukpur	2844	7974	3535	7
+Mundia Muhiuddinpur	2897	7877	1547	15
+Mundia Mukarrabpur	2886	7951	2056	6
+Mundia Munhtor	2600	8301	1292	8
+Mundia Nabi Bakhsh	2873	7959	801	7
+Mundia Nanda	2809	7887	3314	6
+Mundia Narayanpur	2790	7977	301	8
+Mundia Nasir	2872	7960	801	8
+Mundia Panwar	2797	8002	1106	14
+Mundiapura	2899	7877	2236	16
+Mundiar	2701	8280	3584	22
+Mundiara	2743	8050	1562	3
+Mundia Raja	2864	7880	3330	2
+Mundia Rasulpur	2906	7895	362	9
+Mundia Ratanpuri	2866	7987	1053	7
+Mundiari	2573	8336	776	9
+Mundiari	2671	8259	3502	15
+Mundiari	2663	8278	363	15
+Mundiari	2660	8295	2126	22
+Mundiari	2634	8309	1772	9
+Mundiari	2595	8420	1659	5
+Mundiari Buzurg	2677	8351	1038	6
+Mundiari Khurd	2676	8352	1038	7
+Mundia Sabha	2813	7980	2066	9
+Mundia Taluka Pasgawan	2831	7992	3315	8
+Mundia Teli	2858	7966	1343	5
+Mundia Udra	2863	7943	3006	4
+Mundia Aus	2776	7970	2462	6
+Mundi Baqapur	2852	7796	2110	11
+Mundigarhi	2953	7709	2752	12
+Mundi Jahangirpur	2729	7809	2496	12
+Mundi Khera	2774	8102	1874	12
+Mundi Kheri	2981	7750	867	4
+Mundila	2749	8229	3625	12
+Mundila	2735	8253	148	11
+Mundila	2706	8251	1649	27
+Mundila	2702	8272	3502	26
+Mundila	2710	8298	3584	10
+Mundila	2683	8377	878	10
+Mundila	2684	8377	878	10
+Mundila Khurd	2692	8300	1585	12
+Mundila Misr	2711	8294	3584	8
+Mundila Raja	2721	8299	3584	7
+Mundilpur	2626	8313	1772	2
+Mundilpur	2622	8314	1772	5
+Mundi Mai Chak	2788	8117	2946	15
+Mundi Milak	2874	7867	499	11
+Mundiya	2950	7814	1686	2
+Mundiya Dehri	2857	7875	3330	8
+Mundiyari	2700	8066	1724	10
+Mundkatia	2614	8270	620	10
+Mundla	2640	8301	3731	10
+Mundlakhera	2847	7890	3217	11
+Mundpela	2514	8200	503	16
+Mund Purwa	2773	8187	3387	7
+Mundpurwa	2774	8187	3387	7
+Mundra Mau	2758	7983	626	13
+Mundra Sahi	2643	7991	786	6
+Mundrasan	2775	8082	1874	9
+Mundri	2590	7919	2009	11
+Mund Sainan Bakhsh	2867	7965	2478	8
+Mund Sainan Madari	2868	7965	2478	9
+Mundsaras	2753	7736	2921	7
+Mundsela Misr	2738	8259	1248	16
+Mundwa	2640	8201	423	17
+Mundwa	2722	8140	876	15
+Mundwan	2515	8229	503	24
+Mundwa Nawada	2504	8248	1563	15
+Mundwar	2607	8283	1061	5
+Mundwara	2564	8094	2040	8
+Mundwi	2629	8196	423	11
+Munera	2688	8119	661	3
+Munera	2678	8301	2126	6
+Mungadih	2457	8305	3103	6
+Mungadih	2396	8317	4235	21
+Mungapur	2684	7904	2850	8
+Mungar	2632	8221	423	15
+Mungar	2810	7912	3262	7
+Mungarha	2702	8274	3502	25
+Mungarha	2698	8276	3502	21
+Mungarra	2778	7920	154	4
+Mungarhan ka Purwa	2564	8173	1607	20
+Mungarhar	2750	7921	3874	4
+Mungar Dih	2566	8221	1062	17
+Mungari	2536	8233	2621	14
+Mungari	2627	8266	2457	9
+Mungari	2531	8194	2379	15
+Mungauna	2543	8265	3443	9
+Mungaura	2520	8055	1400	8
+Mungheria	2771	8149	1404	18
+Mungesar	2589	8360	1609	7
+Mungesar	2607	8362	2000	8
+Mungeshpur	2730	8153	2421	16
+Munghi	2637	8170	1486	9
+Mungisapur	2635	7978	997	15
+Mung Mas	2606	8361	2000	6
+Mungra	2685	7975	2514	13
+Mungra	2557	8210	1062	2
+Mungra Badshahpur	2566	8219	1062	16
+Mungraon	2535	8216	2621	3
+Mungrari	2714	8299	3584	8
+Mungrari Chhapia	2713	8300	3584	8
+Mungrari Khurd	2714	8299	3584	7
+Mungraura	2599	8214	1115	10
+Mungrejpur	2878	7849	3815	14
+Mungri	2635	8255	3899	9
+Mungri Amad Hathgaon	2573	8128	513	10
+Mungri Kara	2556	8126	513	11
+Mungsa	2764	7800	2589	7
+Mungus	2530	8043	1400	14
+Mungus	2560	8051	298	3
+Mungwar	2639	8329	2713	8
+Munhakapur	2702	8143	876	8
+Munhkucha	2583	8233	1115	17
+Munhkuchwa	2513	8259	1563	3
+Munhwan	2595	8372	1609	16
+Muni	2811	7794	1236	14
+Munia Khera	2730	7844	1068	4
+Muniamau	2672	7912	687	4
+Muniampur Bartara	2708	8106	2984	11
+Muniaon	2694	8280	3502	19
+Munia Purwa	2705	8116	2984	2
+Muniawan Kalan	2684	8228	3712	9
+Muniawan Khurd	2684	8229	3712	10
+Muni Bakhsh Khera	2634	8112	3699	15
+Munihna	2725	8197	2708	14
+Munni ka Adda	2680	7901	2850	3
+Munilal Purwa	2749	8141	3663	21
+Munnimabad	2696	8125	1344	6
+Munimpur	2927	7842	1312	7
+Munimpur	2922	7875	2416	10
+Munimpur	2896	7837	3815	11
+Munimpur	2887	7893	362	11
+Munimpur Kalan	2774	8140	1404	17
+Munipatti	2666	8423	5834	18
+Munipur	2773	8186	3387	8
+Munnipur	2714	8223	1649	10
+Munipura	2580	8201	1007	12
+Munni Purwa	2728	8229	148	13
+Munirganj	2675	8143	5	13
+Munirnagar	2770	7872	3851	2
+Munirpur	2728	8170	3088	16
+Munirpur Kuiyan	2727	8170	3088	15
+Munishnagar	2784	7906	2320	15
+Munj	2690	7916	3422	17
+Munja	2699	8134	876	13
+Munjha	2797	8029	1106	21
+Munjahna	2770	8163	3663	14
+Munjahna	2692	8288	3502	22
+Munjahna	2682	8286	3502	15
+Munjahna	2685	8359	1038	6
+Munjahni	2748	8217	3625	6
+Munjahni	2692	8288	3502	23
+Munjai	2604	8372	2000	15
+Munjar	2564	8246	1808	7
+Munj Dand	2608	8351	2738	4
+Munj Dih	2506	8303	3912	5
+Munjdih	2709	8294	3584	9
+Munjdiha	2689	8357	1038	8
+Munjehnan	2761	8198	2525	9
+Munjehnian	2766	8188	3387	7
+Munjehnian	2765	8188	3387	8
+Munjhena	2692	8146	305	11
+Munjhena	2619	8234	2340	4
+Munjhena	2752	8130	3294	30
+Munj Khain	2628	8205	423	3
+Munjkhera	2831	7753	3049	5
+Munjkhera	2774	7933	154	11
+Munjur	2728	8184	2098	18
+Munor Chak	2649	8240	2692	9
+Munphar	2836	7758	3049	2
+Munradih	2576	8434	809	11
+Munrera	2658	8302	2126	22
+Munrera	2651	8316	3585	19
+Munri	2508	8059	1400	17
+Munriar	2609	8290	1061	2
+Munria Rasu	2787	7964	301	14
+Munri Khera	2774	8080	1874	10
+Munri Khera	2769	8085	1874	5
+Munrila Kalan	2700	8300	1585	11
+Munrilal Ka Nagal	2796	7787	2134	3
+Munsa	2739	8267	1248	13
+Munsakhand	2498	8329	3236	11
+Munsepur	2603	8232	2340	16
+Munsia Kalan	2742	7800	779	4
+Munsia Khurd	2743	7800	779	4
+Munshi Buzurg	2553	8205	1062	5
+Munsifabad	2718	8115	2827	6
+Munshiganj	2675	8115	2691	5
+Munshiganj	2671	8136	5	14
+Munshiganj	2707	8091	2497	2
+Munshiganj	2579	8126	2138	16
+Munshiganj	2621	8181	3832	6
+Munshiganj	2632	8211	423	8
+Munshiganj	2705	8108	2984	9
+Munshiganj	2907	7904	431	5
+Munshi Ka Nagla	2785	7903	2879	16
+Munshi Khurd	2552	8204	1062	6
+Munshipur	2555	8265	1625	8
+Munshipur	2704	8145	876	7
+Munsipur	2503	8244	1563	17
+Munshi Purwa	2769	8122	3294	31
+Munshi Purwa	2762	8153	3663	8
+Munshi Purwa	2689	8126	1344	7
+Munshi Purwa	2722	8172	3088	10
+Munshi Purwa	2745	8141	3663	23
+Munshi Purwa	2620	8138	4205	7
+Munshi Purwa	2524	8066	3740	11
+Munsiyari	3060	8015	2362	56
+Munsiyari	3009	8024	2962	38
+Muntajibpur	2543	8205	1062	14
+Muntejipur	2682	8136	5	4
+Munnu Khan	2767	8153	3663	13
+Munnu Khera	2708	8069	711	17
+Munnu Khera	2706	8057	711	6
+Munnunagar	2842	7893	3301	12
+Munnu Pande	2690	8234	2612	17
+Munnupur	2754	7876	2851	10
+Munwa Singh	2772	8136	1404	21
+Muoarak Chak	2604	8405	543	1
+Mura	2718	7972	2652	7
+Murha	2772	8223	224	28
+Murra	2714	7977	2652	5
+Murra	2674	7992	3319	18
+Murra	2648	7974	2382	9
+Murra	2695	7944	654	10
+Muradabad	2884	7878			aMoradabad
+Muradabad	2851	7769	544	6
+Muradabad	2694	8106	1344	13
+Muradabad	2643	8254	3899	1
+Muradabad	2624	8267	2457	10
+Muradabad	2607	8301	1292	5
+Muradabad	2684	8170	305	18
+Muradabad Patti	2696	8018			aGanj Muradabad
+Muradand	2409	8307	811	15
+Muradev	2636	7967	542	4
+Muradev	2522	8297	877	8
+Muradgampur	2894	7739	2079	14
+Muradgampur	2893	7791	1155	5
+Muradgampur Pursi	2874	7751	1498	4
+Muradganj	2711	7974	2652	1
+Muradganj	2574	8267	2410	3
+Muradganj	2653	8144	1771	23
+Muradganji	2652	7938	1069	12
+Muradgarhi	2823	7761	962	3
+Muradiapur	2771	8016	1058	11
+Murha Dih	2726	8080	552	4
+Murha Dih	2728	8072	552	12
+Muradiha	2683	8233	3712	13
+Muradiha	2675	8282	3502	11
+Muradipur	2680	8247	2612	1
+Murad ka Pura	2514	8233	1563	24
+Murad Kheri	2984	7736	3841	3
+Muradnagar	2878	7750			t
+Muradnagar	2873	7782	3701	3
+Muradnagar	2774	7878	3851	6
+Muradnagar	3008	7772	3983	7
+Muradnagar	2830	7818	3779	11
+Muradnagar	2875	7752	1498	4
+Muradnagar Rajauri	2930	7870	3924	11
+Muradnagar Tanda	2929	7870	3924	12
+Muradpur	2880	7785	3701	8
+Muradpur	2873	7797	3701	12
+Muradpur	2800	7824	3732	6
+Muradpur	2759	7990	626	7
+Muradpur	2718	7959	3154	9
+Muradpur	2644	7965	542	8
+Muradpur	2629	7989	997	9
+Muradpur	2553	8107	2040	13
+Muradpur	2531	8034	1400	19
+Muradpur	2568	8273	7	2
+Muradpur	2568	8273	7	2
+Muradpur	2566	8228	1808	13
+Muradpur	2739	8121	1759	14
+Muradpur	2867	7878	1912	2
+Muradpur	2685	8207	1345	8
+Muradpur	2693	8269	3502	16
+Muradpur	2662	8270	363	9
+Muradpur	2647	8260	3899	8
+Muradpur	2639	8259	3899	8
+Muradpur	2672	8282	3502	13
+Muradpur	2668	8295	2126	16
+Muradpur	2661	8295	2126	22
+Muradpur	2718	8324	3807	10
+Muradpur	2624	8310	1772	3
+Muradpur	2556	8151	3420	1
+Muradpur	2622	8352	2900	5
+Muradpur	2542	8164	3238	1
+Muradpur	2557	8192	1607	14
+Muradpur	2532	8185	3868	14
+Muradpur	2705	8119	2984	3
+Muradpur	2888	7817	2805	8
+Muradpur	2822	7817	2925	9
+Muradpur	2680	7941	3355	10
+Muradpur	2786	8012	617	21
+Muradpur	2783	8038	1757	20
+Muradpur	2667	8303	2126	12
+Muradpura	2947	7759	3192	9
+Muradpur Kotila	2587	8248	1808	22
+Muradpur Kotila	2588	8248	1808	23
+Muradpur Kotila	2587	8251	2410	22
+Muradpur Nagaria	2731	7921	3377	6
+Murad Purwa	2771	8121	1874	30
+Muradpurwa	2783	8144	1404	7
+Murahra	2637	8280	2457	9
+Murahua	2501	8314	3236	9
+Murahua	2513	8316	3236	11
+Murai	2715	7934	3453	9
+Murai	2696	8148	305	8
+Murai Ahir Purwa	2618	8129	957	8
+Muraia Purwa	2699	8212	1649	13
+Muraicha	2607	8404	543	3
+Murai ka Purwa	2561	8167	3420	19
+Murai ka Purwa	2563	8166	1913	18
+Muraila	2589	8266	2410	16
+Muraila	2773	8203	3387	9
+Murailapur	2582	8249	1808	17
+Murain	2730	8190	2098	12
+Muraina	2668	7922	3649	5
+Muraina	2655	7932	1069	16
+Muraini	2641	8134	1771	8
+Muraini	2608	8164	1149	14
+Murainpur	2617	8177	3832	4
+Murainpur	2778	8099	1874	12
+Murain Purwa	2693	8209	1345	9
+Murain Purwa	2604	8132	738	14
+Muraipura	2713	7778	2048	1
+Murai Purwa	2634	8131	1771	6
+Murai Purwa	2623	8140	4205	10
+Murai Purwa	2609	8145	1149	5
+Muraitha	2673	7915	687	6
+Muraithi	2590	8142	738	14
+Murhaiyan	2734	7975	2830	12
+Muraiyan Buzurg	2702	7985	2248	8
+Murak Purwa	2623	8132	957	8
+Muran	2733	7934	1520	9
+Murani	2525	7976	1758	13
+Murao	2754	8147	3663	13
+Murao Dih	2744	8231	3625	12
+Murao Dih	2735	8229	148	13
+Murao Dih	2735	8244	148	4
+Murao Dih	2730	8249	148	7
+Murao Dih	2706	8249	1649	26
+Murao Dih	2720	8250	148	15
+Murao Dih	2715	8251	148	21
+Murao Khera	2715	8069	711	19
+Murao Lunian Purwa	2698	8196	2708	16
+Muraon Purwa	2769	8152	3663	15
+Muraon Purwa	2767	8156	3663	11
+Murao Purwa	2755	8114	3294	15
+Murao Purwa	2768	8151	3663	14
+Murao Purwa	2766	8157	3663	10
+Murao Purwa	2775	8182	3387	13
+Murao Purwa	2758	8185	2525	13
+Murao Purwa	2757	8186	2525	12
+Murao Purwa	2755	8187	2525	10
+Murao Purwa	2755	8184	2525	13
+Murao Purwa	2754	8188	2525	9
+Murao Purwa	2722	8181	3088	15
+Murao Purwa	2715	8175	3088	6
+Murao Purwa	2714	8178	3088	8
+Murao Purwa	2706	8189	2708	10
+Murao Purwa	2708	8196	2708	6
+Murao Purwa	2710	8189	2708	7
+Murao Purwa	2711	8194	2708	3
+Murao Purwa	2718	8195	2708	6
+Murao Purwa	2720	8188	2708	10
+Murao Purwa	2718	8198	2708	6
+Murao Purwa	2717	8167	3088	5
+Murao Purwa	2747	8178	2525	20
+Murao Purwa	2747	8178	2525	20
+Murao Purwa	2685	8181	305	26
+Murao Purwa	2700	8191	2708	15
+Murao Purwa	2733	8228	148	13
+Murao Purwa	2714	8257	148	25
+Murao Purwa	2686	8235	2612	14
+Murao Purwa	2692	8241	2612	15
+Murao Purwa	2692	8242	2612	15
+Murao Purwa	2622	8133	957	10
+Murao Purwa	2611	8144	4205	5
+Muraopurwa	2767	8151	3663	13
+Murara	2570	8287	2052	8
+Murar Bari	2619	8389	3313	7
+Murar Chak	2615	8232	2340	5
+Murari	2536	7843	2135	11
+Murari	2437	7838	1218	14
+Murar Khera	2632	8075	3354	10
+Murarmau	2692	7895	2413	6
+Murarmau	2617	8079	3435	7
+Murarmau	2593	8136	738	15
+Murarpatti	2538	8196	2379	8
+Murarpatti	2572	8448	609	15
+Murarpur	2503	8320	3236	3
+Murarpur	2610	8182	3832	6
+Murarpur	2619	8212	423	9
+Murarpur	2619	8231	2340	6
+Murarpur	2579	8320	1586	13
+Murarpur	2600	8328	1534	10
+Murarpur	2593	8334	1521	13
+Murarpur	2645	8321	3585	17
+Murarpur	2641	8327	2713	11
+Murarpur	2614	8366	2738	13
+Murarpur	2620	8369	2738	18
+Murarpur	2759	8076	2132	7
+Murarpur	2681	8156	305	15
+Murarpur	2854	7940	618	9
+Murarpur	2874	7951	3665	3
+Murarpur	2859	7961	1343	6
+Murarpur	2846	7961	1343	10
+Murarpur	2610	8172	3832	11
+Murhas	2734	7954	2836	7
+Murasan	2587	8382	839	3
+Murassapur	2582	8136	1913	19
+Murat	2559	7875	3117	7
+Murata	2553	7881	3117	5
+Murat Bankat	2725	8214	2098	20
+Muratganj	2555	8154	3420	5
+Murat Misr	2700	8177	3088	16
+Muratpur	2754	8119	3294	19
+Muratpur	2722	8110	1759	8
+Murauli	2457	8287	3103	17
+Muraupura	2835	7934	3557	9
+Murau Purwa	2765	8149	3663	14
+Murausi	2708	7923	2039	7
+Murawa	2751	8135	3663	25
+Murawa Bazar	2750	8137	3663	24
+Murawal	2706	7835	2833	6
+Murhawan	2512	8309	3912	13
+Murawan Gauntia	2793	7949	3035	13
+Murawan Purwa	2724	8177	3088	14
+Murawan Purwa	2713	8193	2708	2
+Murawan Purwa	2709	8206	2708	11
+Murawan Tola	2701	8191	2708	14
+Muravnagar	2878	7750			aMuradnagar
+Murbara	2697	8274	3502	21
+Murcha	2723	7977	2652	13
+Murcha	2677	7951	3355	3
+Murcha	2739	7972	2830	9
+Murcha	2737	7968	2830	5
+Murcha	2697	7929	2039	7
+Murchha	2796	7995	617	10
+Murchhi	2796	7995	617	10
+Murchia	2723	7978	2652	14
+Murdaha	2541	8296	111	12
+Murdaha	2542	8296	111	13
+Murdaha Bazar	2542	8296	111	13
+Murdhauwa	2423	8304	811	2
+Murdawa	2695	8344	1038	16
+Murdewa	2662	8313	1781	15
+Murdewa Chak	2659	8318	3585	17
+Murdi	2549	8293	3573	13
+Murdila Dih	2473	8288	2739	11
+Murehra	2677	8291	2126	16
+Murenda	2722	7784	3933	10
+Mureni	2604	8221	1115	13
+Mureni	2582	8153	1913	11
+Murera	2673	8360	1038	13
+Murera	2665	8359	2590	19
+Murera Bikramsingh	2653	7981	2382	8
+Murera Dih	2518	8316	1523	12
+Murera Kenhersingh	2654	7972	2382	2
+Mureri	2543	8020	1615	4
+Murerwa	2682	8250	2612	5
+Murhesi	2741	7764	1779	11
+Mureta	2638	8077	975	9
+Mureta	2643	8085	1602	3
+Murethi	2751	7944	598	2
+Murethi	2602	8118	3057	16
+Murghia Chak	2760	8156	3663	5
+Murgiapur	2625	8158	2472	3
+Murgidand	2454	8288	3103	14
+Murghipur	2655	8258	363	8
+Murghipur Rahim Patti	2649	8265	363	7
+Murghi Purwa	2699	8171	305	15
+Murgiya	2705	7934	2039	8
+Murghora	2505	8229	1563	30
+Murgura	2499	8239	1563	25
+Murhi	2648	7941	3722	10
+Murhi	2672	7921	3422	4
+Murri	2674	7991	3319	19
+Muria	2459	7872	1756	1
+Muria	2444	7867	1756	17
+Muria	2740	8158	3663	19
+Muria	2700	8214	1649	11
+Muria	2709	8102	2497	12
+Murhia Gannu	2900	7875	2236	14
+Muria Khera	2797	7951	3035	11
+Muria Khera	2717	8067	711	19
+Muriala	2717	8018	1800	7
+Muriar	2555	8327	758	5
+Muridpur	2655	7999	786	11
+Muridpur	2633	7996	3900	6
+Muridpur	2544	8312	758	15
+Muridpur	2589	8253	2410	22
+Muridpur	2883	7830	2805	6
+Muridpur	2655	8240	2692	4
+Murihwa	2761	8207	2173	12
+Murihwa	2757	8214	2173	14
+Murila	2723	8307	3584	15
+Murila	2724	8316	3807	19
+Murila	2718	8332	3807	10
+Murila	2682	8340	2698	7
+Murila Chaudhri	2709	8355	1770	7
+Murila Chaudhri	2707	8359	1770	9
+Murila Purwa	2679	8284	3502	12
+Muri Patti	2632	8309	1772	7
+Muriya	2448	7877	1756	12
+Muriyapura	2687	7853	3669	6
+Murka	2520	8150	597	12
+Murka	2739	8149	3663	23
+Murkha	2567	8299	2052	8
+Murkapur	2534	8339	3218	16
+Murkata	2506	8123	1955	9
+Murkatia	2542	8267	3443	11
+Murkatia	2697	8355	1038	16
+Murkatia	2769	8142	1404	21
+Murke Dih	2634	8230	2890	19
+Murki	2570	8293	2052	7
+Murki	2740	8149	3663	22
+Murki Agadh	2563	8381	1522	5
+Murkidhar	2754	8143	3663	16
+Murki Khurd	2562	8379	1522	3
+Murkhiya	2705	7793	2130	16
+Murkuti	2779	7779	3651	16
+Murhla	2780	7785	2526	14
+Murla Dih	2618	8246	2340	9
+Murhla Kathar	2674	8261	3502	12
+Murli	2757	7866	2851	2
+Murli	2462	8313	796	10
+Murli	2550	8299	2052	17
+Murli	2713	8223	1649	9
+Murli	2616	8221	2340	16
+Murli	2824	7940	3557	14
+Murlia	2721	8253	148	17
+Murlibari	2720	8367	493	11
+Murli Bari Tola	2642	8340	2713	9
+Murli Chak	2577	8260	2410	9
+Murli Chapra	2572	8450	806	15
+Murli Chhapra	2696	8374	2230	4
+Murlidhar	2704	7872	501	4
+Murlidharpur	2732	7818	2496	10
+Murliganj	2681	8134	5	2
+Murliganj	2741	8019	2610	6
+Murli Jot	2699	8234	1649	13
+Murli Jot	2680	8276	3502	4
+Murli ka Purwa	2598	8170	1857	6
+Murlikot	2537	8182	3868	8
+Murli Nagla	2784	7939	154	15
+Murli Nagla	2754	7947	598	3
+Murli Nagla	2833	7802	582	6
+Murlipur	2638	7935	864	18
+Murlipur	2658	7989	786	10
+Murlipur	2638	7968	542	6
+Murlipur	2629	7988	997	8
+Murlipur	2612	7989	997	13
+Murlipur	2565	8291	2052	2
+Murlipur	2647	8270	363	10
+Murlipur Gulab	2900	7764	1589	7
+Murlipur Phul	2893	7779	4450	8
+Murli Purwa	2717	8179	3088	10
+Murliwala	2925	7880	2416	4
+Murmar	2431	8325	2887	10
+Murong	2677	7880	4015	16
+Murpali	2468	8231	4207	24
+Mur Pela	2514	8200	503	16
+Murphora	2544	8251	3443	8
+Murphori	2760	7783	3460	6
+Murphurwa	2746	8163	3663	13
+Murshadpur	2862	7774	2669	6
+Murshadpur	2862	7774	2669	6
+Murshadpur	2926	7838	1312	7
+Mursaidpur	2840	7752	3049	6
+Mursaina	2890	7906	868	10
+Mursaina	2731	7828	2496	12
+Mursainiya	2751	7782	823	6
+Mursan	2758	7794			t
+Mursana	2841	7797	3258	11
+Mursawan	2740	7838	2455	11
+Murshidabad	2607	8106	3057	4
+Murshidabad	2839	7932	2831	8
+Murshidpur	2864	7779	2669	6
+Mursilganj	2732	7846	1068	1
+Murta	2411	8316	2887	14
+Murtazabad	2877	7739	1820	10
+Murtazabad	2569	8284	2052	10
+Murtazabad	2630	8269	2457	5
+Murtaza Alinagar	2787	8019	1106	24
+Murtazanagar	2763	7980	626	14
+Murtazanagar	2617	7999	997	16
+Murtazanagar	2697	8114	1344	8
+Murtazanagar	2842	7962	1343	14
+Murtazanagar	2704	8111	2984	6
+Murtaza Patti	2637	8261	3899	10
+Murtazapur	2504	8038	3212	19
+Murtazapur	2564	8381	1522	6
+Murtazapur	2661	8117	1451	3
+Murtazapur	2645	8260	3899	7
+Murtazapur	2637	8153	2472	12
+Murtazapur	2782	8026	1058	23
+Murtazapur Mazra	3016	7763	3483	2
+Murtazenagar	2731	8118	1759	6
+Murtazenagar	2730	8117	1759	5
+Murthanan	2764	8101	1874	13
+Murthar Alipur	2737	7827	2455	12
+Murtia	2479	8260	2739	19
+Murtiha	2774	8173	3387	20
+Murtiha	2667	8129	1451	16
+Murtiha	2696	8166	305	9
+Murtiha Kalan	2763	8196	3387	8
+Murtiha Khurd	2764	8196	3387	8
+Murtihwa	2782	8207	3387	19
+Murua	2636	8207	423	11
+Murwa	2724	7977	2282	14
+Murwa	2693	8103	1816	15
+Murwa	2634	8268	2457	7
+Murwaka	2791	7761	3651	7
+Murwal	2552	8056	298	11
+Murwal	2557	8348	2744	11
+Murwan	2530	8040	1400	14
+Murwan	2752	8022	2702	7
+Murhwapar	2555	8318	758	5
+Muryari	2591	8417	3586	6
+Musa	2945	7774	1478	5
+Musabar	2704	8321	3807	9
+Musadeo	2629	8363	2900	13
+Musadhpur	2596	8058	3311	9
+Musafir-Khana	2638	8180			t
+Musafirpur	2706	7962	377	3
+Musafirpur	2698	7998	2248	10
+Musafir Purwa	2720	8016	1800	10
+Musaha	2471	8275	2739	6
+Musaha	2678	8236	2612	10
+Musaha	2683	8253	2612	8
+Musaha Jalalpur	2607	8294	685	5
+Musahar	2643	8217	3336	19
+Musahar	2673	8429	4709	20
+Musahar	2671	8430	4709	21
+Musaharpura	2548	8301	111	18
+Musahi	2465	8309	796	5
+Musahi	2684	8256	2612	10
+Musahibganj	2723	8238	148	10
+Musahibganj	2715	8100	2497	13
+Musahib Khera	2649	8120	3699	9
+Musahibpur	2501	8321	3236	4
+Musahibpur	2500	8321	3236	6
+Musahibpur	2645	8101	3699	11
+Musahib Purwa	2773	8159	3663	17
+Musahra	2633	8256	2890	10
+Musahra	2706	8312	1585	10
+Musahri	2684	8380	878	8
+Musahwa	2761	8217	2173	18
+Musai	2604	8233	2340	15
+Musaidpur	2582	8098	2138	13
+Mushaidpur	2631	8251	2890	5
+Musaipur	2818	7899	28	8
+Musai Purwa	2546	8257	3443	7
+Mushairpura	2564	8356	2744	7
+Mushaiyadabad	2740	8105	3294	12
+Musajag	2803	7928	3035	13
+Musa Jot	2694	8235	1649	17
+Musa Koni	2883	7976	489	12
+Musallam Patti	2609	8300	1292	7
+Musallampur	2768	8144	3663	19
+Musalmanabad	2508	8035	3212	16
+Musalman Purwa	2695	8257	2612	21
+Musalman Tola	2649	8338	3585	8
+Musalpura	2686	7752	2482	9
+Musaltahpur	2894	7827	2973	2
+Musanagar	2617	7997	997	15
+Musanagar Hathema	2580	8070	3661	9
+Musannapur	2574	8153	1913	3
+Musandgarhi	2786	7780	2134	10
+Musandi	2654	8093	1602	13
+Musapatti	2744	8152	3663	16
+Musapur	2896	7913	431	11
+Musapur	2608	8089	3057	14
+Musapur	2589	8113	2138	13
+Musapur	2854	7854	726	6
+Musapur	2716	8212	1649	16
+Musapur	2623	8205	423	4
+Musapur	2646	8247	3899	7
+Musapur	2604	8317	3709	3
+Musapur	2771	8099	1874	8
+Musapur	3017	7774	3483	12
+Musapur	2852	7949	3006	12
+Musapur	2874	7960	801	10
+Musapura	2759	7899	1123	11
+Musapur Jaisingh	2841	7983	3535	5
+Musapur Kalan	2847	7990	3535	10
+Musapur Khurd	2846	7991	3535	10
+Musar	2711	7980	2652	7
+Musar	2697	8277	3502	20
+Musarha	2822	7918	3778	7
+Musharrafganj	2886	7931	3325	6
+Musharrafpur	2829	7932	3557	13
+Musharatpur Jhandapur	2864	7782	2669	6
+Musardah	2595	8359	1609	3
+Musardhara	2468	8289	2739	14
+Musardewa	2566	8388	1522	13
+Mushari	2681	8408	1238	15
+Musaria Nagla	2768	7944	598	16
+Musaria Purwa	2616	7992	997	10
+Musariha	2842	7983	3535	5
+Musariya	2763	7783	3460	5
+Musauli	2711	8190	2708	6
+Musauli	2744	8060	1562	7
+Musauli Khurd	2711	8190	2708	6
+Musawali	2561	7888	3117	8
+Museganj Bazar	2703	8221	1649	3
+Muse Khera	2656	8113	1451	7
+Musekhiria	2725	7953	2282	10
+Musel	3009	7768	3983	10
+Musela	2788	7954	2462	20
+Musela	2646	8340	3585	11
+Museli	2646	8340	3585	11
+Museli	2829	7974	3302	7
+Musepur	2792	7798	3872	10
+Musepur	2727	7928	3453	6
+Musepur	2701	7825	2833	6
+Musepur	2513	8303	3912	13
+Musepur	2573	8379	1522	13
+Musepur	2596	8081	2828	3
+Musepur	2757	7941	598	4
+Musepur	2520	8282	3096	10
+Musepur	2957	7825	2047	8
+Musepur	2944	7832	1457	11
+Musepur	2928	7842	1312	6
+Musepur	2789	8111	2946	12
+Musepur	2732	8151	2421	18
+Musepur	2681	8148	5	16
+Musepur	2915	7847	392	2
+Musepur	2802	7883	762	10
+Musepur	2665	8213	3336	6
+Musepur	2650	8285	363	20
+Musepur	2584	8337	776	20
+Musepur	2642	8302	3731	11
+Musepur	2553	8178	3868	11
+Musepur	2744	8079	2132	10
+Musepur	2748	8001	2610	15
+Musepur	2701	8016	2782	7
+Mussepur	2964	7827	1439	8
+Musepur Jalal	2781	7811	3872	9
+Musepur Kalan	2785	8079	2076	6
+Musepur Khurd	2788	8078	2076	3
+Musepur Muafi	2759	8077	2132	7
+Muse Purwa	2688	8243	2612	10
+Mushera Purwa	2529	8297	111	5
+Museron	2681	7944	3355	7
+Musgara	2762	8170	3663	11
+Musiana	2778	8100	1874	13
+Musia Nagla	2837	7903	3301	11
+Musia Nagla	2828	7876	2504	7
+Musi Banapur	2536	8253	3443	5
+Musi Baniapuryahi	2536	8254	3443	5
+Musi Banpurwa	2536	8254	3443	5
+Musi Bhaunpur	2537	8255	3443	4
+Musi Chamraut	2537	8254	3443	4
+Musi Jaipura	2536	8254	3443	5
+Musi Jot	2720	8236	148	14
+Musi Ladpur	2537	8253	3443	4
+Musipur	2773	8124	1404	30
+Musiwan	2557	8095	2040	11
+Mushkabad	2625	8080	3435	5
+Mushkabad	2693	8141	5	14
+Mushkabad	2753	8201	2173	3
+Mushkabad	2612	8229	2340	10
+Mushkabad	2718	8102	2497	16
+Muskapur	2652	8275	363	10
+Muskara	2792	7896	195	11
+Muskara Khurd	2555	7949	834	9
+Mushkinagar	2692	8134	5	10
+Mushkipur	2964	7755	2461	11
+Mushkipur	2694	8144	305	13
+Muskira	2567	7980	2101	14
+Muskira	2493	8256	1563	24
+Muskrai	2626	8277	2457	7
+Muslaha	2642	8278	2457	13
+Muslam Patti	2647	8246	3899	9
+Muslepur	2727	8096	552	13
+Muslia	2708	7778	2048	6
+Muslimpur	2629	8250	2890	3
+Musmana	2787	7758	3651	10
+Musmana	2788	7759	3651	9
+Musmaria	2612	7953	1258	16
+Muspari	2713	8099	2497	10
+Musra	2644	8281	2457	16
+Musrad	2684	8298	2126	11
+Musrad	2658	8321	3585	13
+Mushrafabad	2716	8009	3320	6
+Musrahijhor	2614	7985	997	10
+Mushraulia	2543	8376	884	19
+Musri	2627	8218	423	11
+Mustafa-abad	2703	8012	1800	10
+Mustafaabad	2736	8111	1759	7
+Mustafaabad	2614	8306	1292	9
+Mustafaabad	2784	8015	617	24
+Mustafabad	2731	7858	1068	10
+Mustafabad	2591	8129	738	21
+Mustafabad	2941	7812	3340	4
+Mustafabad	2965	7714	175	13
+Mustafabad	2948	7775	1478	5
+Mustafabad	2928	7784	2424	5
+Mustafabad	2893	7916	3325	12
+Mustafabad	2894	7909	431	10
+Mustafabad	2829	7777	2060	9
+Mustafabad	2797	7971	301	3
+Mustafabad	2713	7840	2817	3
+Mustafabad	2636	7993	3900	3
+Mustafabad	2594	8275	620	14
+Mustafabad	2551	8322	758	3
+Mustafabad	2536	8312	1523	8
+Mustafabad	2557	8333	758	11
+Mustafabad	2570	8336	776	6
+Mustafabad	2591	8371	1609	15
+Mustafabad	2584	8353	1609	12
+Mustafabad	2575	8373	1522	15
+Mustafabad	2574	8392	839	14
+Mustafabad	2577	8263	2410	6
+Mustafabad	2569	8274	7	1
+Mustafabad	2545	8202	2379	12
+Mustafabad	2575	8234	1808	10
+Mustafabad	2926	7835	2635	8
+Mustafabad	2586	8378	839	8
+Mustafabad	2576	8398	839	17
+Mustafabad	2696	8114	1344	6
+Mustafabad	2905	7833	3210	11
+Mustafabad	2909	7868	2236	6
+Mustafabad	2714	8152	2421	3
+Mustafabad	2613	8102	3057	7
+Mustafabad	2664	8155	5	30
+Mustafabad	2680	8175	305	24
+Mustafabad	2676	8184	2845	30
+Mustafabad	2803	7894	195	7
+Mustafabad	2536	8138	2220	11
+Mustafabad	2650	8237	2692	8
+Mustafabad	2629	8241	2890	6
+Mustafabad	2594	8313	1586	7
+Mustafabad	2621	8239	2340	6
+Mustafabad	2651	8255	3899	9
+Mustafabad	2668	8267	3502	13
+Mustafabad	2636	8268	2457	8
+Mustafabad	2650	8262	363	7
+Mustafabad	2606	8254	620	14
+Mustafabad	2611	8263	620	9
+Mustafabad	2691	8276	3502	14
+Mustafabad	2680	8298	2126	9
+Mustafabad	2595	8327	1521	14
+Mustafabad	2579	8345	1609	20
+Mustafabad	2630	8277	2457	3
+Mustafabad	2646	8282	2457	18
+Mustafabad	2609	8281	1061	7
+Mustafabad	2619	8283	1061	13
+Mustafabad	2603	8297	685	5
+Mustafabad	2680	8318	1781	7
+Mustafabad	2602	8304	1292	4
+Mustafabad	2609	8357	2738	4
+Mustafabad	2611	8375	3313	14
+Mustafabad	2535	8152	688	4
+Mustafabad	2558	8197	1062	12
+Mustafabad	2776	8095	1874	7
+Mustafabad	2722	8122	2827	5
+Mustafabad	2874	7807	2773	6
+Mustafabad	2603	8154	1149	7
+Mustafabad	2603	8410	543	5
+Mustafabad Chak	2556	8262	1625	5
+Mustafabad Chhota	2667	8267	3502	13
+Mustafabad Gangela	2640	8266	2457	12
+Mustafabad Jiretha	2813	7869	762	9
+Mustafabad Jiretha	2813	7870	762	8
+Mustafabad Manpur	2831	7806	582	5
+Mustafabad Saraiyan	2621	8241	2340	6
+Mustafa Chak	2566	8355	2744	9
+Mustafanagar	2764	7949	598	13
+Mustafapur	2739	7869	748	10
+Mustafapur	2529	8316	1523	4
+Mustafapur	2520	8317	1523	11
+Mustafapur	2520	8329	3218	6
+Mustafapur	2582	8088	2828	14
+Mustafapur	2602	8094	3057	10
+Mustafapur	2589	8112	2138	13
+Mustafapur	3012	7769	3483	9
+Mustafapur Mazra Bhur	2897	7870	2236	12
+Mustafapur Mazra Khandsal	2899	7870	2236	11
+Mustafapur Mazra Shekhuwala	2899	7870	2236	11
+Mustafapur Tajwala	2898	7874	2236	14
+Mustajabad	2576	8273	2410	5
+Mustakil	2640	8314	1772	16
+Mustaqimganj	2633	8087	1602	11
+Mushtaqnagar	2607	7993	1900	12
+Mustara	2549	7862	2386	5
+Mustipur	2698	7814	599	5
+Muswa	2584	8333	776	19
+Muswa Chak	2724	8336	3807	18
+Muswa Khera	2619	8085	3435	10
+Mutahrapur	2625	7990	997	7
+Muthai Kalan	2657	8298	2126	25
+Muthai Khurd	2657	8299	2126	24
+Mutaina	2830	7762	962	6
+Mutaina	2842	7838	2762	3
+Mutalia	2601	8304	1292	5
+Mutalika Alampur	2609	8279	1061	8
+Mutalika Nurpur	2605	8285	1061	4
+Mutamai	2709	7846	2817	9
+Muthanpur Hadi Ali	2604	8306	1292	2
+Mutaulipur	2608	8315	3709	4
+Muttaur	2579	8063	3661	6
+Mutawai	2705	7823	2833	7
+Mute Purwa	2690	7958	2514	10
+Muther	2469	8302	796	5
+Mutgarpur	2646	8277	363	14
+Mutia Deh Ehtmali	2808	7973	2066	7
+Mutiapura	2883	7915	2154	6
+Mutiasa	2780	7984	2240	5
+Mutthiganj	2543	8184	3868	1
+Mutiha	2543	8210	2621	11
+Muti Khera	2639	8082	1602	8
+Mutkalirpur	2620	8275	2457	12
+Mutlakpur	2834	7909	3778	11
+Mutnai	2710	7820	599	11
+Mutnawan	2688	8335	2698	13
+Mutnawan	2696	8341	1038	19
+Mutni	2568	7999	1606	13
+Mutsan	2809	7882	762	7
+Mutsan	2809	7883	762	8
+Muturjipur	2560	8332	776	9
+Mutwalipur	2603	8111	3057	8
+Mutwar	2472	8247	2739	32
+Muthyani	2857	7762	3064	7
+Muwai	2644	8175	1486	8
+Muwai Dol	2868	7854	499	11
+Muwaiya	2517	8253	1563	4
+mwana	2910	7792			aMawana
+Myohar	2542	8151	688	5
+Myohariya	2540	8150	688	2
+Myohar Khas	2541	8151	688	4
+myw ayma	2570	8192			aMau Aimma
+Nabhaiya	2681	8362	1038	9
+Nabalpur	2707	7940	654	10
+Nabhapur	2655	8206	3336	9
+Nabhapur	2574	8192	1607	5
+Nabauli	2747	7852	2851	17
+Nabhia	2724	8188	2708	14
+Nabiapar	2695	8356	1038	14
+Nabiapur	2802	7981	301	9
+Nabi Bakhsh	2695	8239	2612	19
+Nabi Chak	2526	8288	111	14
+Nabiganj	2786	7936	154	13
+Nabiganj	2719	7939	3453	9
+Nabiganj	2899	7909	431	6
+Nabiganj	2888	7901	868	8
+Nabiganj	2876	7902	868	6
+Nabiganj	2777	7968	2462	6
+Nabiganj	2742	8114	1759	15
+Nabiganj	2636	8122	1771	6
+Nabiganj	2706	8344	1770	16
+Nabiganj	2680	8344	2698	8
+Nabiganj	2713	8129	2827	9
+Nabiganj	2901	7919	431	14
+Nabiganj Qadim	2862	7898	625	6
+Nabihwa	2709	8215	1649	9
+Nabihwa	2632	8327	2713	9
+Nabi Jot	2738	8204	2098	5
+Nabi Khera	2673	8104	2691	8
+Nabi Mohan	2665	7968	2382	12
+Nabinagar	2763	7862	2851	8
+Nabinagar	2778	7893	2879	6
+Nabinagar	2771	8116	1874	25
+Nabinagar	2663	8114	1451	1
+Nabinagar	2758	8217	2173	17
+Nabinagar	2733	8229	148	13
+Nabinagar	2731	8233	148	8
+Nabinagar	2725	8231	148	13
+Nabinagar	2722	8235	148	13
+Nabinagar	2709	8247	1649	25
+Nabinagar	2774	8088	1874	4
+Nabinagar	2725	8103	1759	10
+Nabinagar	2841	7804	2477	6
+Nabinagar	2828	7944	3557	10
+Nabinagar	2832	7988	3302	8
+Nabhipur	2597	8237	1115	17
+Nabipur	2624	7932	2456	11
+Nabipur	2876	7747	1498	3
+Nabipur	2782	7741	1985	4
+Nabipur	2793	7767	3651	4
+Nabipur	2743	7761	1613	10
+Nabipur	2746	7836	2455	6
+Nabipur	2758	7791	1491	3
+Nabipur	2740	7777	1779	5
+Nabipur	2768	7997	626	6
+Nabipur	2782	7980	2240	1
+Nabipur	2800	7986	301	12
+Nabipur	2758	7805	2589	1
+Nabipur	2757	7827	2455	12
+Nabipur	2800	7859	762	18
+Nabipur	2625	7971	997	13
+Nabipur	2635	7998	3900	5
+Nabipur	2596	8090	2828	10
+Nabipur	2660	8124	1451	10
+Nabipur	2667	8138	5	19
+Nabipur	2625	8207	423	1
+Nabipur	2686	8292	2126	18
+Nabipur	2713	8319	3807	9
+Nabipur	2556	8152	3420	3
+Nabipur	2705	8103	2984	14
+Nabipur	2713	8124	2827	5
+Nabipur	2641	8162	1486	18
+Nabipur	2717	8008	3320	5
+Nabipur Amanatnagar	2901	7784	1155	10
+Nabipur Bibi	2684	8349	1038	4
+Nabipur Kheria	2819	7832	2925	6
+Nabi Purwa	2729	8229	148	13
+Nabi Purwa	2703	8240	1649	17
+Nabi Sheikh Purwa	2770	8151	3663	16
+Nabka	2937	7871	3924	5
+Nabtauli	2781	7773	3651	11
+Nachal	2465	8236	4207	30
+Nachalpur	2781	7957	2462	12
+Nachani	2710	7782	2048	5
+Nachant Singh	2690	8181	305	25
+Nachaura	2746	8244	224	8
+Nachauri	2748	8244	224	6
+Nachna	2675	8266	3502	6
+Nachna Khera	2705	8063	711	12
+Nachnan	2643	8215	3336	19
+Nachnan	2710	8142	876	2
+Nachnapura	2538	8307	111	9
+Nachni	2712	8171	3088	2
+Nachni	2712	8170	3088	1
+Nachni	2845	7854	3664	10
+Nachni	2710	8287	3584	11
+Nachni	2702	8309	1585	5
+Nachni	2684	8313	1781	9
+Nachni	2683	8314	1781	9
+Nachraula	2601	8231	1115	15
+Nachuna	2523	8192	503	18
+Nad	2735	7945	1520	5
+Nada	2773	7907	1123	9
+Nada	2685	8392	1238	9
+Naddha	2705	7953	654	5
+Nadha	2821	7870	2504	13
+Nadha	2853	8000	2302	12
+Nadahara	2436	8278	4105	20
+Nadahari	2436	8279	1268	21
+Nadai	2616	7953	2456	19
+Nadai Pande Purwa	2700	8207	1345	16
+Nadaiya Rampur	2804	7959	1567	7
+Nadan	2572	8229	1808	13
+Nadhan Lal	2709	8227	1649	5
+Nadanmau	2534	8072	1257	4
+Nadanwara	2480	7846	1854	13
+Nadar	2760	7847	541	14
+Nadara	2543	8346	4	10
+Nadarmai	2765	7875	3851	8
+Nadarmai	2774	7905	1123	8
+Nadarpal	2778	7991	617	12
+Nadau	2727	7807	3919	11
+Nadaukan ka Pura	2570	8155	1913	4
+Nadauli	2593	8262	620	15
+Nadauli	2489	8220	4207	16
+Nadauli	2494	8235	4207	31
+Nadauli	2567	8292	2052	3
+Nadauli	2589	8377	839	9
+Nadauli	2589	8399	839	14
+Nadauli	2538	8148	688	3
+Nadauli	2615	8400	1848	7
+Nadaulia	2812	7927	3262	16
+Nadauna	2776	7814	667	9
+Nadaura	2734	7937	1520	7
+Nadaura	2781	8115	2946	22
+Nadhaus	2840	7857	3664	6
+Nadhausi	2842	7936	2831	7
+Nadauta	2712	7816	599	12
+Nadauwa	2777	8039	1757	14
+Nadawan	2725	8186	2708	16
+Nadawar	2724	8220	3625	21
+Nadayaka	2707	7840	2817	9
+Nadayal	2808	7865	762	10
+Nadayal	2808	7865	762	10
+Nadea	2709	8282	3584	15
+Nadehra	2582	8007	1606	16
+Nadehri	2634	8089	1602	10
+Nadeli	2885	7961	2056	11
+Nademau	2698	7960	2514	8
+Nadepur	2573	8325	776	8
+Naderi	2831	7871	2504	2
+Nadesar	2550	8322	758	4
+Nadesar	2533	8299	111	3
+Nadesar	2534	8298	111	4
+Nadesar	2626	8275	2457	6
+Nadgahna	2510	8264	1563	8
+Nadgahna	2492	8235	4207	30
+Nadgawan	2661	7909	1867	7
+Nadia	2696	7874	501	12
+Nadia	2751	8105	3294	6
+Nadia Hata	2777	7854	1631	5
+Nadia Mai	2563	8133	513	2
+Nadiaon	2564	8251	1625	10
+Nadiapar	2579	8264	2410	6
+Nadigaon	2611	7902			t
+Nadihar	2486	8287	2739	14
+Nadi ka Purwa	2551	8325	758	5
+Nadim	2697	7798	599	15
+Nadi Nidhaura	2549	8326	758	6
+Nadipana	2714	8108	2827	14
+Nadirampur	2567	8265	1625	8
+Nadirana	3018	7758	3483	3
+Nadirganj	2844	7896	681	14
+Nadirpur	2741	8086	552	15
+Nadirpur	2897	7896	362	2
+Nadiwan	2631	8349	3131	3
+Nadla Sada	2694	7871	501	13
+Nadmuhr	2633	8175	1486	8
+Nadna	2567	7962	2718	9
+Nadnan	2634	7964	542	3
+Nadnan	2534	8049	3740	10
+Nadneghi	2534	8050	3740	9
+Nadnganj	2646	8128	1771	9
+Nadoi	2554	8287	2052	12
+Nadpar	2701	8347	1770	18
+Nadhra	2401	8303	811	23
+Nadra	2531	8334	3218	9
+Nadrai	2778	7862	2190	4
+Nadrala	2742	7915	3874	9
+Nadhrauli	2824	7850	2660	6
+Nadrela	2702	7899	2215	6
+Nadroi	2793	7796	2134	11
+Nadsa	2728	7939	1520	5
+Nadsia	2705	7976	2652	7
+Nadua	2720	8355	1770	6
+Nadua	2611	8394	3313	5
+Nadua Gaianpar	2653	8357	788	11
+Nadula	2580	8376	839	11
+Nadupur	2666	7933	1069	15
+Nadwa	2505	8307	3912	5
+Nadwa	2668	8340	2698	10
+Nadwa Bishanpura	2666	8401	5834	13
+Nadwaniyan	2503	8105	1657	6
+Nadwari	2822	7904	28	3
+Naeghar	2463	7868	1756	7
+Nafrapur	2578	8391	839	10
+Naga	2535	8213	2621	6
+Naga Bharauli	2621	8205	423	6
+Nagabari	2694	8349	1038	13
+Nagahar	2584	8380	839	6
+Nagahra	2657	8236	2692	2
+Nagahra	2607	8258	620	11
+Nagahra	2676	8283	3502	12
+Nagahra	2691	8286	3502	19
+Nagahri	2690	8286	3502	19
+Nagahta	2739	8014	2610	1
+Nagai	2517	8318	3218	13
+Nagai	2603	8171	1857	11
+Nagaipur	2533	8337	3218	13
+Nagaipur	2588	8231	1115	12
+Nagaipur	2534	8283	3573	10
+Nagaipur	2642	8223	3336	22
+Nagaipur	2635	8223	423	19
+Nagaipur	2637	8229	2890	20
+Nagaipur	2565	8198	1607	8
+Nagaiya	2714	8255	148	24
+Nagaja	2563	8167	1913	18
+Nag a Jat	2726	7824	2496	5
+Nagal	2984	7763	765	17
+Nagal	2966	7819	422	13
+Nagal	2962	7747	2461	3
+Nagal	2980	7736	3841	6
+Nagal	2990	7735	3841	5
+Nagal	2809	7799	1236	11
+Nagalla Jat	2879	7839	2595	13
+Nagalde	3024	7774	3483	14
+Nagalia	2892	7900	362	9
+Nagalia	2819	7769	2476	2
+Nagalia	2820	7796	582	11
+Nagalia	2797	7827	3732	7
+Nagalia	2817	7859	2660	16
+Nagalia	2809	7814	1236	12
+Nagalia Ballu	2848	7866	1392	5
+Nagalia Bhur	2835	7864	3664	5
+Nagalia Jat	2864	7882	3330	2
+Nagalia Kamgar	2868	7844	2595	15
+Nagalia Akil	2889	7910	868	11
+Nagalia Lachmanpur	2816	7807	1236	2
+Nagalia Munshi	2873	7836	2595	8
+Nagalia Narainpur	2810	7798	1236	12
+Nagalia Udaibhan	2817	7794	1236	12
+Nagali Muni	2812	7794	1236	13
+Nagaliya Muhammadpur	2868	7867	499	5
+Nagaliya Shahpur	2862	7873	3330	8
+Nagaliya Shahpur	2862	7873	3330	7
+Nagal Jat	2933	7828	2635	4
+Nagal Kalan	2805	7765	2396	12
+Nagal ki Madaiyan	2849	7847	726	14
+Nagal Khurd	2804	7765	2396	13
+Nagal Pithaura	2963	7830	1439	4
+Nagal Rajput	2983	7721	2786	7
+Nagal Rajput	2982	7720	2786	7
+Nagalyana	2510	7858	4529	8
+Nagamau	2742	7991	712	15
+Naganpur	2533	8334	3218	11
+Naganpur	2533	8165	3238	11
+Nagaon	2473	8323	796	17
+Nagapar	2724	8279	3584	16
+Nagapur	2596	8209	3481	10
+Nagapur	2576	8258	2410	11
+Nagapur	2550	8279	3573	8
+Nagapur	2691	8209	1345	7
+Nagapur	2594	8178	1857	8
+Nagapur	2576	8179	1607	15
+Naghapur	2695	8154	305	3
+Nagar	2797	7906	195	7
+Nagar	2760	7961	3867	10
+Nagar	2562	7925	2651	7
+Nagar	2784	7779	2134	12
+Nagar	2797	7769	3651	8
+Nagar	2814	7794	1236	12
+Nagar	2711	7767	2824	2
+Nagar	2719	7786	2048	9
+Nagar	2792	7855	3159	15
+Nagar	2598	8239	1115	20
+Nagar	2671	8097	1816	15
+Nagar	2413	8285	4105	20
+Nagar	2756	8162	3663	3
+Nagar	2696	8112	1344	9
+Nagar	2697	8243	2612	19
+Nagar	2673	8268	3502	8
+Nagar	2499	8107	1657	8
+Nagar	2805	7842	3732	13
+Nagar	2792	8007	617	16
+Nagara	2682	7860	3669	6
+Nagara	2478	7861	1854	22
+Nagara Dong	2512	7949	1282	8
+Nagaraghat	2545	7937	2780	16
+Nagar Bahera	2690	8239	2612	14
+Nagar Belwa	2679	8375	2590	5
+Nagarchand	2706	7828	2833	4
+Nagarda	2525	8232	2645	17
+Nagar Dih	2613	8198	3782	11
+Nagari	2579	8412	3586	14
+Nagarhia	2714	8098	2497	11
+Nagaria	2790	7933	2320	13
+Nagaria	2786	7950	3035	20
+Nagaria	2719	7931	3453	3
+Nagaria	2722	7947	3154	9
+Nagaria	2706	7931	2039	6
+Nagaria	2706	7928	2039	4
+Nagaria	2702	7942	654	7
+Nagaria	2755	7953	598	9
+Nagaria	2700	7918	2039	9
+Nagaria	2686	7919	3422	12
+Nagaria	2690	7952	3355	11
+Nagaria	2792	7797	3872	11
+Nagaria	2772	7744	1416	6
+Nagaria	2714	7771	3933	6
+Nagaria	2749	7818	2455	12
+Nagaria	2741	7813	779	9
+Nagaria	2734	7801	779	11
+Nagaria	2708	7815	599	8
+Nagaria	2735	7832	2455	14
+Nagaria	2762	7854	2851	14
+Nagaria	2791	7883	448	8
+Nagaria	2724	7883	2743	6
+Nagaria	2769	7883	550	7
+Nagaria	2754	7895	550	13
+Nagaria	2696	7878	501	15
+Nagaria	2744	7920	3874	6
+Nagaria	2796	7969	301	4
+Nagaria	2728	7958	2282	6
+Nagaria	2746	7963	2836	9
+Nagaria	2729	7972	2282	9
+Nagaria	2717	7956	3154	7
+Nagaria	2702	7955	654	6
+Nagaria	2791	7984	617	8
+Nagaria	2750	7980	3867	12
+Nagaria	2746	7977	3867	12
+Nagaria	2738	7982	712	17
+Nagaria	2731	7977	2282	15
+Nagaria	2749	7891	748	14
+Nagaria	2729	7899	1746	8
+Nagaria	2785	7833	2459	8
+Nagaria	2708	7847	2817	11
+Nagaria	2706	7835	2833	7
+Nagaria	2799	7851	3159	13
+Nagaria	2734	7863	2415	12
+Nagaria	2698	7821	599	9
+Nagaria	2699	7845	1050	14
+Nagaria	2691	7848	1050	11
+Nagaria	2717	7921	3377	10
+Nagaria	2750	7933	2330	6
+Nagaria	2794	8119	2946	12
+Nagaria	2906	7896	362	9
+Nagaria	2669	8156	5	28
+Nagaria	2817	7866	762	14
+Nagaria	2770	8206	3387	12
+Nagaria	2729	8246	148	5
+Nagaria	2674	8205	2845	11
+Nagaria	2699	8255	2612	23
+Nagaria	2814	7907	28	8
+Nagaria	2865	7942	588	5
+Nagaria	2866	7934	588	3
+Nagaria	2812	7936	3035	12
+Nagaria	2867	7971	2478	5
+Nagaria	2871	7977	1053	9
+Nagaria	2685	7929	3422	13
+Nagaria	2668	7940	1069	11
+Nagaria	2775	8010	1058	18
+Nagaria	2701	7905	2215	11
+Nagaria	2707	7918	2039	9
+Nagaria	2804	7951	3035	11
+Nagaria	2800	7964	1567	4
+Nagaria Abi	2784	7937	154	14
+Nagaria Bikram	2820	7958	2837	4
+Nagaria Buzurg	2812	7999	1106	12
+Nagaria Buzurg	2665	7924	3649	7
+Nagaria Bhuri	2784	7930	154	8
+Nagaria Chakan	2789	7931	2320	11
+Nagaria Dhar	2708	7822	2833	10
+Nagaria Dehzabti	2824	7921	3778	5
+Nagaria Dugani	2780	7930	154	6
+Nagaria Fatehpur	2831	7977	3302	3
+Nagaria Gahilwaran	2722	7963	2282	5
+Nagaria Garhi Chandraman	2717	7773	3933	3
+Nagaria Girdhar	2739	7968	2830	6
+Nagaria Hardas	2792	7928	2320	9
+Nagaria Ahiran	2771	7966	2462	2
+Nagaria Ahmadpur	2732	7874	2415	12
+Nagaria Jasohan	2687	7888	2413	3
+Nagaria Kahnau	2708	7820	599	10
+Nagaria Kahnau	2706	7818	599	8
+Nagaria Kalan	2809	7952	3035	13
+Nagaria Kalan	2724	7902	1746	2
+Nagaria Kalan	2888	7926	3325	2
+Nagaria Kalan	2843	7944	3557	7
+Nagaria Khanu	2796	7943	3035	8
+Nagaria Khanu	2794	7944	3035	10
+Nagaria Khanu	2794	7945	3035	10
+Nagaria Kat	2739	7970	2830	7
+Nagaria Kukpur	2699	7910	2215	16
+Nagaria Khurd	2724	7902	1746	1
+Nagaria Lalshah	2693	7946	654	11
+Nagaria Alampur	2779	7983	2240	4
+Nagaria Mazra Kuhera	2826	7851	2660	7
+Nagariamau	2581	8150	1913	10
+Nagaria Mutalik Fatanpur	2821	7863	2504	16
+Nagaria Nandi	2704	7943	654	6
+Nagaria Narain	2920	7885	324	1
+Nagaria Naubaramad	2804	7952	3035	11
+Nagaria Anup	2830	7950	3557	10
+Nagaria Patti Deori	2765	7833	541	7
+Nagaria Ragunath	2826	7968	3302	13
+Nagaria Ramkaran	2708	7822	2833	10
+Nagaria Rasa	2784	7940	154	17
+Nagaria Ratanpur	2793	7964	301	10
+Nagaria Sarawa	2682	7930	3422	11
+Nagaria Satan	2829	7918	3778	2
+Nagaria Subarni	2861	7935	588	5
+Nagaria Taluka Bilhaua	2819	7964	2066	9
+Nagaria Tilagir	2823	7991	3315	4
+Nagariya	2798	7777	2134	8
+Nagariya	2788	7779	2134	9
+Nagariya	2800	7798	2134	15
+Nagariya Birji	2772	7779	3460	13
+Nagariya Jharana	2797	7770	3651	8
+Nagariyapar	2571	8157	1913	6
+Nagar Jhuna	2817	7899	28	8
+Nagar Kanchanpur	2780	7891	761	8
+Nagar ki Garhi	2719	7786	2048	10
+Nagar Pokhra	2826	7880	2504	10
+Nagarpur	2512	8288	3096	1
+Nagar Purwa	2511	8054	1400	11
+Nagar Purwa	2518	8067	3740	15
+Nagaruwa	2555	8123	513	14
+Nagarwar	2535	8173	3238	13
+Nagasia	2614	7979	2290	6
+Nagat	2696	7832	2833	8
+Naghat	2504	8271	2350	19
+Naghati	2590	8260	2410	19
+Nagau	2719	7833	2817	8
+Nagaula	2794	7782	2134	3
+Nagaula	2802	7796	2134	15
+Nagauli	2577	8229	1808	15
+Nagaur	2549	8266	3443	14
+Nagaur	2645	8372	3003	8
+Nagaur	2851	7808	2110	2
+Nagaura	2752	7785	823	8
+Nagaura	2568	8319	776	11
+Nagauri	2792	7916	2320	5
+Nagauri	2921	7788	1072	6
+Nagbir	2674	8252	2612	8
+Nagchaura ka Purwa	2541	8134	2220	9
+Nagda	2524	7840	3704	7
+Nagdaha	2644	8291	3731	12
+Nagdahi	2698	8194	2708	17
+Nagdaiyapur	2624	8156	2472	3
+Naghdal Purwa	2748	8149	3663	15
+Nagdapur	2684	8237	2612	11
+Nagdarpur	2656	8280	363	14
+Naghdiha	2676	8365	2590	10
+Nagdilpur	2557	8116	2040	16
+Nagdilpur	2623	8117	957	6
+Nagdilpur	2561	8194	1607	10
+Nage Khera	2724	8076	552	9
+Nagepur	2535	8325	3218	10
+Nagepur	2529	8282	2350	15
+Nagepura	2601	7914	2009	3
+Nagesara	2549	8265	3443	13
+Nagesarganj	2638	8179	1486	1
+Nageshar Jot	2733	8221	3625	11
+Nagesar Kurmi	2703	8244	1649	21
+Nagesar Misr	2689	8242	2612	11
+Nagesarpur	2724	8331	3807	16
+Nagesharpur	2710	8324	3807	4
+Nagesar Pura	2682	8209	1345	7
+Nagesar Purwa	2706	8185	2708	12
+Nagesar Purwa	2703	8184	2708	16
+Nagesar Purwa	2705	8193	2708	9
+Nagesar Purwa	2720	8192	2708	8
+Nagesar Purwa	2722	8181	3088	14
+Nageshar Purwa	2739	8181	2098	18
+Nageshar Purwa	2743	8181	2098	19
+Nagesar Umrao	2684	8207	1345	7
+Nagia	2703	8192	2708	12
+Nagia Bharat	2785	7890	761	9
+Nagia Bhopatpur	2829	7828	3779	8
+Nagia Dewa	2739	7807	779	6
+Nagia Honuman	2685	7923	3422	11
+Nagia Kishoripur	2694	7900	2215	9
+Nagiamau	2658	8139	1771	25
+Nagia Nande	2714	7865	581	7
+Nagina	2944	7844			t
+Nagina	2614	7992	997	12
+Nagina Gaonri	2943	7846	1457	3
+Nagipur	2601	8188	3782	6
+Nagipur	2663	8235	2692	7
+Nagipur	2836	7955	3557	11
+Nagipur Bhandria	2824	7976	3302	8
+Nagi Rampur	2832	7958	2837	13
+Nagla	2998	7724	1435	9
+Nagla	3007	7743	3251	12
+Nagla	2945	7821	2047	7
+Nagla	2994	7737	1435	7
+Nagla	2906	7732	3561	8
+Nagla	2928	7854	2977	5
+Nagla	2881	7911	868	8
+Nagla	2795	7791	2134	7
+Nagla	2781	7751	1985	7
+Nagla	2729	7768	2842	8
+Nagla	2798	7876	762	10
+Nagla	2799	7814	2609	6
+Nagla	2795	7828	3732	9
+Nagla	2719	7825	220	3
+Nagla	2907	7818	3210	11
+Nagla	2922	7839	1274	8
+Nagla	2922	7839	1274	8
+Nagla	2904	7887	362	10
+Nagla	2866	7854	726	8
+Nagla	2747	7968	3867	8
+Nagla	2943	7752	494	6
+Nagla	2824	7820	2925	7
+Nagla	2869	7933	571	5
+Nagla	2861	7943	3006	5
+Nagla	2820	7932	3778	17
+Nagla	2802	7926	3262	13
+Nagla	2806	7942	3035	4
+Nagla	2900	7888	362	7
+Nagla	2919	7776	1072	7
+Nagla	2722	7805	3919	5
+Nagla	2714	7804	3919	5
+Nagla	2715	7796	3919	6
+Nagla	2714	7796	3919	7
+Nagla	2715	7796	3919	7
+Nagla	2714	7795	3919	8
+Nagla	2956	7832	1439	6
+Nagla	2925	7846	2977	8
+Nagla Baba	2695	7901	2215	9
+Nagla Baba	2691	7900	2413	11
+Nagla Babail Khurd	3013	7763	3483	5
+Nagla Babal	2718	7860	2415	8
+Nagla Baban	2749	7860	2851	9
+Nagla Babapur	2684	7909	2850	10
+Nagla Babu	2756	7795	1491	2
+Nagla Babu	2791	7871	448	4
+Nagla Babul	2749	7828	2455	3
+Nagla Babhuti	2784	7870	2190	6
+Nagla Bhabuti	2715	7912	1746	13
+Nagla Bacha	2746	7865	2851	11
+Nagla Bachhgaiyan	2685	7871	3669	12
+Nagla Bachhlan	2686	7922	3422	11
+Nagla Bad	2792	7816	2609	3
+Nagla Bada	2701	7888	2215	6
+Nagla Bhadain	2722	7938	3453	8
+Nagla Badam	2805	7755	2396	8
+Nagla Badam	2805	7781	2134	13
+Nagla Badam	2788	7896	195	14
+Nagla Badam	2750	7777	823	7
+Nagla Badam	2762	7895	550	9
+Nagla Badam	2736	7863	2415	14
+Nagla Badan	2786	7887	761	8
+Nagla Badan	2749	7899	3874	18
+Nagla Badanpur	2785	7884	761	6
+Nagla Badanpura	2720	7895	1746	8
+Nagla Badhari	2779	7860	2190	4
+Nagla Bhadau	2709	7914	2039	14
+Nagla Bhadauria	2700	7878	501	11
+Nagla Bhadauria	2665	7931	3649	13
+Nagla Bhadauria	2665	7942	1069	7
+Nagla Bhadaurian	2698	7891	2215	4
+Nagla Bhadauriya	2761	7895	550	9
+Nagla Bhadaya	2729	7784	2842	8
+Nagla Bade	2716	7896	1746	10
+Nagla Bade	2749	7897	550	18
+Nagla Badi	2763	7892	550	5
+Nagla Badila	2728	7869	2415	6
+Nagla Badiu	2766	7826	541	12
+Nagla Badkan	2721	7875	2743	5
+Nagla Badle	2766	7942	598	14
+Nagla Badman	2745	7813	779	9
+Nagla Badhna	2733	7786	2842	9
+Nagla Bhadolpur	2707	7884	2215	12
+Nagla Bhadon	2718	7873	2743	7
+Nagla Bhadon	2730	7855	1068	8
+Nagla Bag	2701	7884	2215	10
+Nagla Bag	2776	7859	1631	3
+Nagla Bagh	2717	7975	2652	6
+Nagla Bagh	2680	7922	3422	5
+Nagla Bagh	2679	7915	687	8
+Nagla Bagh	2723	7805	3919	6
+Nagla Bagh	2713	7866	581	8
+Nagla Bagh	2718	7883	2743	4
+Nagla Bagh	2708	7876	501	8
+Nagla Bagh	2731	7786	2842	10
+Nagla Bagh	2743	7799	779	5
+Nagla Bagh	2750	7939	598	7
+Nagla Bagh	2731	7894	1746	13
+Nagla Bagh	2710	7915	2039	14
+Nagla Bhag	2708	7940	654	10
+Nagla Bhag	2768	7997	626	5
+Nagla Bhag	2681	7926	3422	8
+Nagla Bagha	2703	7781	2130	10
+Nagla Bhaga	2717	7940	3154	10
+Nagla Bhagai	2694	7926	2039	9
+Nagla Bhagat	2702	7937	2039	11
+Nagla Bhagat	2690	7919	2039	16
+Nagla Bhagat	2762	7868	2851	7
+Nagla Bhagat	2707	7782	2048	8
+Nagla Bhagat	2688	7892	2413	2
+Nagla Bhagat	2737	7908	3874	16
+Nagla Bhagat	2691	7945	3355	13
+Nagla Bhagauli	2757	7921	2275	8
+Nagla Bhagauti	2698	7934	2039	9
+Nagla Bagaya	2739	7912	3874	12
+Nagla Bhage	2766	7842	541	5
+Nagla Bhagi	2711	7903	1746	13
+Nagla Bhagi	2765	7941	598	13
+Nagla Bagia	2724	7859	2415	7
+Nagla Bagia	2800	7857	3159	18
+Nagla Bagia	2787	7867	2190	7
+Nagla Bhagia	2721	7889	2743	10
+Nagla Bhagia	2717	7881	2743	2
+Nagla Bhagirath	2723	7813	2496	6
+Nagla Bhagirath	2703	7785	2130	10
+Nagla Bhagirat Pachola	2729	7875	2415	11
+Nagla Bhagna	2771	7894	2879	2
+Nagla Bhagola	2729	7899	1746	8
+Nagla Baghrai	2767	7912	1123	12
+Nagla Bagh Rithaura	2730	7937	1520	6
+Nagla Baghshah	2726	7826	220	6
+Nagla Bagshah	2793	7839	3159	2
+Nagla Bagsara	2831	7821	3779	7
+Nagla Bhagta	2725	7817	2496	3
+Nagla Bhagtan	2722	7945	3154	9
+Nagla Bhaggu	2786	7823	2459	2
+Nagla Bhagu	2742	7917	3874	9
+Nagla Baghwala	2868	7795	757	8
+Nagla Bhagwan	2700	7889	2215	5
+Nagla Bhagwan	2763	7999	626	5
+Nagla Bhagwanpur	2671	8351	1038	13
+Nagla Bhagwant	2756	7886	550	8
+Nagla Bhagwant	2751	7843	2455	13
+Nagla Bhagwantpur	2709	7949	654	7
+Nagla Bhagwantpur	2753	7883	550	12
+Nagla Bhagwant Singh	2822	7800	582	7
+Nagla Bhagwaasingh	2693	7767	2482	10
+Nagla Bahadur	2738	7828	2455	11
+Nagla Bahadur	2717	7893	1746	11
+Nagla Bahadur	2732	7783	2842	7
+Nagla Bahadur	2747	7909	3874	8
+Nagla Bahadur	2733	7940	1520	4
+Nagla Bahadur	2744	7891	748	13
+Nagla Bahadur Gadaria	2712	7850	581	9
+Nagla Bahadurpur	2769	7854	1631	6
+Nagla Bahadurpur	2683	7925	3422	9
+Nagla Bahapur	2775	7883	761	5
+Nagla Bahauti	2730	7860	2415	9
+Nagla Bahelian	2699	7893	2215	2
+Nagla Bahelian	2735	7932	1520	12
+Nagla Bahelian	2728	7938	1520	6
+Nagla Bahera	2708	7887	2215	11
+Nagla Bahlolpur	2889	7724	2079	5
+Nagla Bahori	2719	7934	3453	5
+Nagla Bai	2761	7862	2851	6
+Nagla Bhai Beg	2793	7810	2609	6
+Nagla Baid	2702	7848	581	14
+Nagla Baij	2695	7870	501	12
+Nagla Baiju	2701	7939	654	10
+Nagla Bhai Khan	2709	7882	2743	11
+Nagla Bail	2763	7859	2851	10
+Nagla Baile	2709	7954	3154	7
+Nagla Baini	2678	7913	687	5
+Nagla Baini	2783	7864	2190	2
+Nagla Bhainslot	2680	7947	3355	4
+Nagla Bhainsrauli	2729	7925	3377	8
+Nagla Baira	2778	7849	1631	9
+Nagla Bairagi	2739	7820	2455	14
+Nagla Bairagi	2766	7844	541	7
+Nagla Bairagpur	2699	7928	2039	4
+Nagla Bairi	2757	7881	550	9
+Nagla Bairu	2748	7809	779	7
+Nagla Bais	2688	7939	3355	15
+Nagla Bhaj	2709	7932	2039	10
+Nagla Bhaj	2709	7930	2039	9
+Nagla Bhaja	2744	7886	748	8
+Nagla Bhajja	2929	7855	2977	4
+Nagla Bhajan	2711	7937	3154	14
+Nagla Bhajan	2710	7934	2039	11
+Nagla Bhajan	2744	7823	2455	8
+Nagla Bhajan	2710	7863	581	5
+Nagla Bhajan	2738	7912	3874	13
+Nagla Bhajan	2729	7885	2743	12
+Nagla Bhajan	2716	7833	2817	7
+Nagla Bhajan	2761	7932	2275	4
+Nagla Bhajansingh	2677	7923	3422	2
+Nagla Bajat	2708	7892	2215	8
+Nagla Bazdar	2708	7853	581	6
+Nagla Abaji	2717	7860	581	7
+Nagla Bhaji	2760	7934	2330	5
+Nagla Bhajka	2704	7950	654	2
+Nagla Bhajna	2763	7860	2851	10
+Nagla Baju	2674	7914	687	5
+Nagla Bhajju	2787	7810	3872	3
+Nagla Bhaju	2725	7936	3453	7
+Nagla Bhaju	2702	7946	654	3
+Nagla Bhaju	2742	7949	2836	10
+Nagla Bhajua	2775	7884	761	5
+Nagla Bhajua	2749	7868	2851	8
+Nagla Bakhar	2688	7915	687	16
+Nagla Bakhat	2715	7894	1746	12
+Nagla Bakhi	2730	7935	1520	9
+Nagla Bakhi	2746	7938	598	10
+Nagla Bakrai	2765	7896	1123	6
+Nagla Bakhri	2722	7868	2415	3
+Nagla Bakhsh	2694	7954	654	11
+Nagla Bakshi	2777	7831	541	11
+Nagla Bakhshish Ali Khan	2790	7824	2459	3
+Nagla Bakht	2739	7806	779	5
+Nagla Bakht	2740	7832	2455	8
+Nagla Bakhta	2777	7763	3158	13
+Nagla Bakhti	2707	7932	2039	7
+Nagla Bakhti	2737	7898	1746	17
+Nagla Bakhti	2711	7908	1746	14
+Nagla Bakhti	2700	7922	2039	5
+Nagla Bhakti	2749	7844	2455	14
+Nagla Bhakti	2762	7931	2275	3
+Nagla Bal	2718	7925	3453	7
+Nagla Bal	2701	7872	501	6
+Nagla Bala	2746	7786	3639	7
+Nagla Balla	2736	7889	748	13
+Nagla Balai	2687	7931	3422	16
+Nagla Ballam	2724	7883	2743	7
+Nagla Ballam	2748	7922	3874	5
+Nagla Ballam	2734	7931	1520	13
+Nagla Balarpur	2763	7891	550	4
+Nagla Balchand	2720	7805	3919	3
+Nagla Baldeo	2759	7864	2851	4
+Nagla Baldeo	2713	7887	2743	10
+Nagla Baldeo	2755	7895	550	12
+Nagla Baldeosingh	2794	7828	2459	9
+Nagla Baldev	2686	7902	2850	9
+Nagla Bale	2707	7758	2824	9
+Nagla Bale	2722	7856	2415	9
+Nagla Bale	2714	7871	2743	9
+Nagla Bale	2732	7936	1520	8
+Nagla Bale	2780	7866	2190	1
+Nagla Bale	2696	7933	2039	9
+Nagla Bale Ahir	2726	7920	3377	2
+Nagla Balheta	2719	7887	2743	8
+Nagla Bali	2684	7924	3422	10
+Nagla Bali	2765	7885	550	3
+Nagla Bali	2740	7853	1068	10
+Nagla Balia	2719	7825	220	3
+Nagla Baljit	2726	7768	2842	11
+Nagla Baljit	2744	7822	2455	9
+Nagla Baljit	2751	7865	2851	6
+Nagla Balkishan	2786	7853	2190	13
+Nagla Balodia	2707	7861	581	5
+Nagla Balram	2777	7788	2526	9
+Nagla Balram	2769	7799	2526	5
+Nagla Balsingh	2698	7925	2039	5
+Nagla Balsingh	2714	7921	3453	12
+Nagla Ballu	2732	7782	2842	6
+Nagla Ballu	2699	7797	2130	16
+Nagla Ballu	2717	7829	220	7
+Nagla Balu	2735	7803	779	10
+Nagla Balu	2714	7866	581	8
+Nagla Balu	2746	7908	3874	10
+Nagla Balu	2719	7911	1746	9
+Nagla Balua	2734	7847	1068	2
+Nagla Balua	2715	7855	581	6
+Nagla Balwanta	2768	7773	51	11
+Nagla Bhama	2763	7781	3460	7
+Nagla Bamani	2688	7759	2482	2
+Nagla Bamba	2723	7920	3377	3
+Nagla Bhambu	2746	7779	1779	6
+Nagla Bamhia	2730	7930	3453	9
+Nagla Bhami	2720	7891	2743	11
+Nagla Bhammi	2791	7873	448	2
+Nagla Bamihahar	2718	7931	3453	5
+Nagla Bamiyan	2764	7898	1123	6
+Nagla Bamora	2732	7786	2842	9
+Nagla Bhamra	2715	7761	2824	8
+Nagla Bhammu	2727	7918	3377	1
+Nagla Bamul	2739	7821	2455	13
+Nagla Ban	2705	7882	2215	12
+Nagla Ban	2730	7915	3377	6
+Nagla Ban	2748	7895	748	18
+Nagla Ban	2715	7909	1746	11
+Nagla Banaras	2646	7926	864	15
+Nagla Banarsi	2760	7800	2589	5
+Nagla Banarsi	2736	7799	779	10
+Nagla Banbir	2881	7866	1547	12
+Nagla Band	2708	7857	581	3
+Nagla Band	2709	7922	2039	8
+Nagla Bandha	2678	7909	687	4
+Nagla Bandha	2676	7916	3422	6
+Nagla Bandha	2721	7853	2415	12
+Nagla Bandha	2691	7937	2039	17
+Nagla Bhandari	2779	7855	1631	6
+Nagla Bandi	2752	7853	2851	13
+Nagla Bane	2702	7929	2039	3
+Nagla Bane	2699	7912	2039	15
+Nagla Banga	2703	7869	501	3
+Nagla Bangarh	2724	7889	2743	11
+Nagla Banhar	2727	7914	3377	4
+Nagla Banian	2739	7853	1068	10
+Nagla Banjani	2742	7861	2851	17
+Nagla Banjara	2805	7779	2134	13
+Nagla Banjara	2816	7799	1236	7
+Nagla Banjara	2706	7768	2824	4
+Nagla Banjara	2746	7812	779	8
+Nagla Banjara	2737	7810	779	10
+Nagla Banjara	2719	7868	2415	6
+Nagla Banjara	2706	7876	501	8
+Nagla Banjara	2735	7911	3377	13
+Nagla Banjara	2737	7888	748	13
+Nagla Banjara	2799	7845	3159	8
+Nagla Banjara	2800	7846	3159	10
+Nagla Banjara	2798	7847	3159	10
+Nagla Banjara	2791	7847	3159	7
+Nagla Banjara	2782	7834	2459	10
+Nagla Banjara	2784	7848	3159	13
+Nagla Banjara	2763	7827	541	13
+Nagla Banjara	2753	7845	2455	16
+Nagla Banjara	2750	7836	2455	6
+Nagla Banjara	2794	7857	2190	16
+Nagla Banjara	2793	7863	448	12
+Nagla Banjara	2788	7853	3159	13
+Nagla Banjara	2788	7855	2190	12
+Nagla Banjara	2785	7851	3159	14
+Nagla Banjara	2817	7818	2925	9
+Nagla Banjara	2806	7845	3159	15
+Nagla Banjaran	2719	7945	3154	7
+Nagla Banjaran	2705	7757	2824	10
+Nagla Banjaran	2744	7846	1068	13
+Nagla Banjaran	2738	7841	1068	10
+Nagla Banjaran	2763	7866	2851	8
+Nagla Banjaran	2722	7869	2415	4
+Nagla Banjaran	2722	7868	2415	4
+Nagla Banjaran	2791	7879	448	4
+Nagla Banjaran	2780	7875	761	8
+Nagla Banjaran	2791	7820	2609	5
+Nagla Banjaran	2708	7890	2215	10
+Nagla Banjaran	2773	7884	761	7
+Nagla Banjaran	2770	7891	2879	5
+Nagla Banjaran	2770	7884	550	8
+Nagla Banjaran	2755	7898	550	15
+Nagla Banjaran	2752	7893	550	14
+Nagla Banjaran	2741	7906	3874	15
+Nagla Banjaran	2729	7917	3377	4
+Nagla Banjaran	2747	7895	748	17
+Nagla Banjaran	2747	7895	748	18
+Nagla Banjaran	2784	7868	2190	5
+Nagla Banjaran	2742	7852	1068	12
+Nagla Banjaran	2668	8352	1038	16
+Nagla Banjaran	2820	7810	1236	5
+Nagla Banjarar	2785	7867	2190	5
+Nagla Banjari	2773	7884	761	7
+Nagla Banjarin	2662	7950	1069	5
+Nagla Banjarin	2663	7956	1069	10
+Nagla Banjarin	2661	7957	1069	11
+Nagla Banjarin	2659	7951	1069	5
+Nagla Banjarin	2659	7951	1069	4
+Nagla Banjarin	2656	7961	2382	12
+Nagla Banjarin	2655	7960	3722	13
+Nagla Banjarin	2652	7961	3722	12
+Nagla Bank	2714	7898	1746	11
+Nagla Banke	2718	7825	220	4
+Nagla Banpura	2719	7893	1746	11
+Nagla Bans	2771	7870	3851	4
+Nagla Bans	2734	7924	3377	11
+Nagla Bans	2755	7803	2589	5
+Nagla Bansa	2779	7894	2879	6
+Nagla Bansi	2668	7991	786	21
+Nagla Bansi	2829	7775	2060	11
+Nagla Bansi	2745	7828	2455	3
+Nagla Bansi	2730	7847	1068	2
+Nagla Bansi	2772	7882	3851	8
+Nagla Bansi	2731	7876	2415	13
+Nagla Bhant	2726	7897	1746	6
+Nagla Bhant	2684	7937	3355	15
+Nagla Bhanwar	2690	7920	2039	15
+Nagla Banwari	2769	7866	3851	8
+Nagla Banwari	2779	7973	2240	7
+Nagla Bhao	2785	7945	3035	20
+Nagla Bhao	2701	7872	501	6
+Nagla Bhao	2717	7838	2817	3
+Nagla Bhaosingh	2711	7847	2817	8
+Nagla Bar	2671	7898	2850	9
+Nagla Barh	2738	7753	2688	15
+Naglabar	2875	7805	2773	7
+Nagla Bara	2723	7872	2415	7
+Nagla Bara	2777	7896	2879	5
+Nagla Bara	2734	7860	2415	12
+Nagla Bhara	2706	7945	654	5
+Nagla Bhara	2680	7923	3422	5
+Nagla Bhara	2715	7851	581	9
+Nagla Bhara	2714	7890	2743	12
+Nagla Bhara	2749	7904	3874	13
+Nagla Bhara	2741	7865	748	13
+Nagla Barag	2745	7942	598	10
+Nagla Barah	2701	7929	2039	3
+Nagla Barah	2834	7877	2504	4
+Nagla Barai	2766	7878	3851	7
+Nagla Barai	2737	7934	1520	12
+Nagla Barhai	2749	7887	748	11
+Nagla Baraila	2702	7898	2215	5
+Nagla Barhaiyan	2710	7943	3154	9
+Nagla Bharamai	2690	7941	3355	15
+Nagla Baran	2799	7877	762	9
+Nagla Bharat	2684	7950	3355	4
+Nagla Bharatpur	2712	7912	1746	15
+Nagla Barauda	2836	7774	544	11
+Nagla Bardani	2733	7915	3377	9
+Nagla Barreli	2726	7858	2415	8
+Nagla Barepur	2699	7937	2039	11
+Nagla Bari	2725	7928	3453	3
+Nagla Bari	2719	7943	3154	9
+Nagla Bari	2711	7947	3154	5
+Nagla Bari	2710	7940	3154	11
+Nagla Bari	2693	7913	2039	17
+Nagla Bari	2677	7913	687	4
+Nagla Bari	2882	7732	2079	6
+Nagla Bari	2776	7772	3651	16
+Nagla Bari	2743	7828	2455	6
+Nagla Bari	2764	7777	823	10
+Nagla Bari	2775	7791	2526	5
+Nagla Bari	2763	7855	1631	12
+Nagla Bari	2755	7854	2851	12
+Nagla Bari	2724	7864	2415	2
+Nagla Bari	2722	7874	2743	7
+Nagla Bari	2721	7871	2415	6
+Nagla Bari	2703	7853	581	10
+Nagla Bari	2798	7898	195	4
+Nagla Bari	2789	7896	195	13
+Nagla Bari	2716	7879	2743	3
+Nagla Bari	2715	7896	1746	11
+Nagla Bari	2705	7882	501	13
+Nagla Bari	2704	7900	2215	7
+Nagla Bari	2769	7891	2879	6
+Nagla Bari	2762	7883	550	4
+Nagla Bari	2737	7924	3377	14
+Nagla Bari	2744	7946	598	11
+Nagla Bari	2732	7894	1746	13
+Nagla Bari	2775	7821	667	14
+Nagla Bari	2764	7802	2589	5
+Nagla Bari	2765	7834	541	6
+Nagla Bari	2788	7872	448	3
+Nagla Bari	2726	7866	2415	3
+Nagla Bari	2706	7915	2039	12
+Nagla Bari	2719	7917	3377	7
+Nagla Bari	2687	7948	3355	8
+Nagla Bhari	2775	7766	3158	15
+Nagla Barhia	2707	7887	2215	10
+Nagla Barhiari	2753	7890	550	12
+Nagla Barihar	2729	7909	1746	9
+Nagla Barikhan	2738	7825	2455	11
+Nagla Bari Pipra	2715	7886	2743	8
+Nagla Bari Sani	2733	7824	2496	12
+Nagla Barisani	2723	7833	220	10
+Nagla Bariyarpur	2742	7854	1068	13
+Nagla Barkala	2794	7819	2609	3
+Nagla Barkula	2746	7851	1068	16
+Nagla Bharkundi	2750	7786	823	9
+Nagla Barma	2714	7926	3453	10
+Nagla Barhoi	2767	7862	1631	9
+Nagla Bharpur	2701	7867	501	6
+Nagla Barhpura	2747	7888	748	11
+Nagla Bhartamau	2726	7950	1520	8
+Nagla Bartara	2738	7925	3377	15
+Nagla Barti	2731	7912	3377	9
+Nagla Bhartpur	2748	7861	2851	10
+Nagla Barhu	2703	7935	2039	9
+Nagla Baru	2790	7967	301	10
+Nagla Bharu	2747	7788	3639	9
+Nagla Barua	2706	7921	2039	6
+Nagla Barua	2699	7934	2039	9
+Nagla Barua Chamarj	2699	7938	2039	12
+Nagla Barwahar	2743	7925	3874	11
+Nagla Barwari	2709	7945	654	8
+Nagla Baryar	2730	7892	1746	14
+Nagla Bas	2715	7818	220	10
+Nagla Bas	2769	7802	667	6
+Naglabas	2732	7782	2842	6
+Nagla Basa	2750	7899	3874	18
+Nagla Basai	2788	7871	448	4
+Nagla Bassai	2705	7822	2833	9
+Nagla Basant	2712	7930	3453	11
+Nagla Basant	2710	7932	2039	10
+Nagla Basant	2685	7921	3422	11
+Nagla Basant	2710	7890	2215	11
+Nagla Basant	2715	7912	1746	13
+Nagla Basantpur	2740	7896	748	18
+Nagla Bhasaura	2721	7933	3453	3
+Nagla Basi	2770	7867	3851	7
+Nagla Basi	2717	7799	3919	3
+Nagla Basi	2669	7928	3422	9
+Nagla Basolia	2796	7869	448	9
+Nagla Basu	2717	7937	3453	9
+Nagla Basu	2752	7844	2455	15
+Nagla Bhasu	2705	7898	2215	7
+Nagla Basua	2715	7792	3919	10
+Nagla Basudev	2767	7773	51	11
+Nagla Bhat	2711	7854	581	5
+Nagla Bhat	2733	7884	748	13
+Nagla Bhat	2739	7852	1068	9
+Nagla Bhat	2736	7869	748	12
+Nagla Bhata	2704	7890	2215	6
+Nagla Bhatta	2777	7866	2190	4
+Nagla Bhatahar	2720	7883	2743	4
+Nagla Bhatan	2741	7929	3874	14
+Nagla Bhatara	2701	7922	2039	4
+Nagla Bathawa	2748	7853	2851	15
+Nagla Bhati	2724	7872	2415	6
+Nagla Bhatiar	2751	7852	2851	15
+Nagla Bhatmai	2760	7869	2851	6
+Nagla Bhatmaj	2749	7875	748	7
+Nagla Bhaton	2716	7781	2048	4
+Nagla Batrauli	2721	7892	1746	11
+Nagla Bhau	2753	7792	1491	6
+Nagla Bhau	2718	7880	2743	2
+Nagla Bhau	2782	7962	2462	11
+Nagla Bhaukara	2734	7858	1068	11
+Nagla Bhauliya	2764	7786	3460	2
+Nagla Bhauna	2691	7754	2482	8
+Nagla Bauni	2698	7932	2039	8
+Nagla Bhauni	2713	7897	1746	13
+Nagla Bhaupura	2761	7892	550	6
+Nagla Bauri	2676	7916	3422	6
+Nagla Bhau Singh	2747	7807	779	5
+Nagla Bhawan	2841	7785	3258	1
+Nagla Bhawan	2773	7856	1631	1
+Nagla Bhawan	2745	7869	748	9
+Nagla Bhawan	2726	7857	2415	9
+Nagla Bhawani	2757	7777	823	2
+Nagla Bhawani	2717	7851	581	11
+Nagla Bhawani	2717	7864	2415	8
+Nagla Bhawani	2788	7880	448	5
+Nagla Bhawani	2775	7899	2879	6
+Nagla Bhawani	2706	7899	2215	8
+Nagla Bhawani	2743	7791	3639	9
+Nagla Bhawani	2727	7797	3919	11
+Nagla Bhawani	2767	7880	3851	8
+Nagla Bhawani	2726	7920	3377	1
+Nagla Bhawani	2715	7850	2817	10
+Nagla Bhawani	2786	7868	2190	7
+Nagla Bhawani	2724	7917	3377	2
+Nagla Bhawani Chamar	2702	7882	2215	12
+Nagla Bhawani Das	2671	7896	2850	10
+Nagla Bhawra	2765	7948	598	13
+Nagla Beda	2746	7909	3874	9
+Nagla Bedha	2785	7862	2190	5
+Nagla Bedi	2792	7846	3159	6
+Nagla Bedram	2757	7887	550	7
+Nagla Behar	2708	7821	2833	11
+Nagla Behari	2705	7941	654	8
+Nagla Behari	2739	7924	3874	13
+Nagla Behsowahar	2728	7910	3377	8
+Nagla Bel	2734	7817	2496	12
+Nagla Belahar	2711	7885	2743	10
+Nagla Beli	2701	7874	501	8
+Nagla Beni	2747	7819	2455	11
+Nagla Beni	2692	7895	2413	6
+Nagla Bhensamai	2713	7886	2743	9
+Nagla Ber	2879	7759	2838	4
+Nagla Beri	2683	7913	687	10
+Nagla Beri	2719	7882	2743	3
+Nagla Beri	2753	7896	550	15
+Nagla Beria	2758	7805	2589	2
+Nagla Beriyan	2780	7865	2190	1
+Nagla Berka	2732	7785	2842	9
+Nagla Bet	2706	7891	2215	7
+Nagla Beta	2725	7887	2743	10
+Nagla Beta	2703	7909	2215	15
+Nagla Bhi	2741	7855	1068	13
+Nagla Bibiana	2832	7817	3779	10

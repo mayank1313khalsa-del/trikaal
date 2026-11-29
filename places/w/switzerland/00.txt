@@ -1,0 +1,1820 @@
+Abtwil	4742	932	Saint Gallen	101
+Acquarossa	4645	894	Ticino	101
+Adelboden	4649	756	Bern	101
+Adetswil	4734	884	Zurich	101
+Adligenswil	4707	836	Lucerne	101
+Adlikon	4745	847	Zurich	101
+Adliswil	4731	852	Zurich	101
+Adliswil / Adliswil (Stadtkern)	4731	853	Zurich	101
+Adliswil / Buechel	4730	852	Zurich	101
+Adliswil / Buttenau	4730	853	Zurich	101
+Adliswil / Lebern	4732	853	Zurich	101
+Adliswil / Huendli-Zopf	4732	852	Zurich	101
+Adliswil / Oberleimbach	4732	852	Zurich	101
+Adliswil / Sihlau	4730	853	Zurich	101
+Adliswil / Sihlhof	4732	852	Zurich	101
+Adliswil / Sood	4732	852	Zurich	101
+Adliswil / Sonnenberg	4731	852	Zurich	101
+Adliswil / Tal	4731	853	Zurich	101
+Adliswil / Wacht	4731	853	Zurich	101
+Adliswil / Wanneten	4730	852	Zurich	101
+Aadorf	4749	890	Thurgau	101
+Aedermannsdorf	4730	761	Solothurn	101
+Aesch	4747	760	Basel-Landschaft	101
+Aesch	4726	824	Lucerne	101
+Aesch	4733	865	Zurich	101
+Aesch	4734	844	Zurich	101
+Aeschi b. Spiez	4666	770	Bern	101
+Aeugst / Aeugst (Dorf)	4727	849	Zurich	101
+Affeltrangen	4753	903	Thurgau	101
+Affoltern am Albis	4728	845	Zurich	101
+Affoltern / Butzen	4728	846	Zurich	101
+Affoltern / Goldiger Berg	4728	845	Zurich	101
+Affoltern / Hasenbueel	4727	845	Zurich	101
+Affoltern / Oberdorf	4728	846	Zurich	101
+Affoltern / Sonnenberg	4728	846	Zurich	101
+Affoltern / Unterdorf	4728	845	Zurich	101
+Agarn	4630	766	Valais	101
+Agno	4600	890	Ticino	101
+Aigle	4632	696	Vaud	101
+Aire-la-Ville	4619	604	Geneva	101
+Airolo	4653	861	Ticino	101
+Alberswil	4715	800	Lucerne	101
+Albeuve	4652	706	Fribourg	101
+Alchenstorf	4712	764	Bern	101
+Alle	4743	713	Jura	101
+Alpnach	4694	827	Obwalden	101
+Alpthal	4707	872	Schwyz	101
+Allschwil	4755	754	Basel-Landschaft	101
+Altdorf	4688	864	Uri	101
+Altenburg (Brugg)	4748	820	Aargau	101
+Altendorf	4719	884	Schwyz	101
+Alterswil	4680	726	Fribourg	101
+Altishofen	4720	797	Lucerne	101
+Altlandenberg	4737	887	Zurich	101
+Altnau	4761	926	Thurgau	101
+Altstatten	4738	955	Saint Gallen	101
+Amden	4715	914	Saint Gallen	101
+Amriswil	4755	930	Thurgau	101
+Amsoldingen	4673	758	Bern	101
+Andelfingen	4759	868	Zurich	101
+Andeer	4660	943	Grisons	101
+Andermatt	4664	859	Uri	101
+Andwil	4744	927	Saint Gallen	101
+Anieres	4628	622	Geneva	101
+Appenzell	4733	941	Appenzell Innerrhoden	101
+Apples	4655	643	Vaud	101
+Aarau	4739	804	Aargau	101
+Arbaz	4628	739	Valais	101
+Aarberg	4704	728	Bern	101
+Arboldswil	4741	772	Basel-Landschaft	101
+Arbon	4752	943	Thurgau	101
+Aarburg	4732	790	Aargau	101
+Arch	4717	743	Bern	101
+Arconciel	4675	712	Fribourg	101
+Ardon	4621	726	Valais	101
+Arisdorf	4751	777	Basel-Landschaft	101
+Aristau	4729	836	Aargau	101
+Arzier	4646	621	Vaud	101
+Arzo	4588	894	Ticino	101
+Arlesheim	4749	762	Basel-Landschaft	101
+Arni	4694	766	Bern	101
+Arogno	4596	898	Ticino	101
+Arosa	4678	968	Grisons	101
+Arth	4706	852	Schwyz	101
+Aarwangen	4724	777	Bern	101
+Ascona	4615	877	Ticino	101
+Assens	4661	662	Vaud	101
+Attalens	4651	685	Fribourg	101
+Attinghausen	4686	863	Uri	101
+Attiswil	4725	761	Bern	101
+Au	4743	963	Saint Gallen	101
+Au	4724	864	Zurich	101
+Aubonne	4650	639	Vaud	101
+Augst	4754	771	Basel-Landschaft	101
+Au / Mittel-Dorf	4724	865	Zurich	101
+Au / Unter-Dorf	4725	863	Zurich	101
+Au / Ober-Ort/Gwad	4724	866	Zurich	101
+Autigny	4674	702	Fribourg	101
+Auw	4721	837	Aargau	101
+Auvernier	4698	688	Neuchâtel	101
+Avegno	4621	875	Ticino	101
+Avenches	4688	704	Vaud	101
+Avry-sur-Matran	4679	707	Fribourg	101
+Ayent	4628	741	Valais	101
+Ayer	4618	760	Valais	101
+Bachenbulach	4750	855	Zurich	101
+Baden	4747	831	Aargau	101
+Bad Zurzach	4759	829	Aargau	101
+Bad Ragaz	4701	950	Saint Gallen	101
+Baech	4720	873	Schwyz	101
+Bagnes	4608	722	Valais	101
+Ballaigues	4673	641	Vaud	101
+Balerna	4585	901	Ticino	101
+Balgach	4741	961	Saint Gallen	101
+Balsthal	4732	769	Solothurn	101
+Baltschieder	4631	787	Valais	101
+Ballwil	4715	832	Lucerne	101
+Bannwil	4724	774	Bern	101
+Baar	4720	853	Zug	101
+Barbereche	4686	716	Fribourg	101
+Baretswil	4734	886	Zurich	101
+Bariswil	4702	753	Bern	101
+Barschwil	4738	747	Solothurn	101
+Bassecourt	4734	724	Jura	101
+Basel	4756	757	Basel-City	101
+Basse-Nendaz	4619	731	Valais	101
+Bassersdorf	4744	863	Zurich	101
+Bas-Vully	4696	711	Fribourg	101
+Batterkinden	4713	754	Bern	101
+Baulmes	4679	652	Vaud	101
+Bauma	4737	888	Zurich	101
+Bavois	4668	657	Vaud	101
+Beatenberg	4670	779	Bern	101
+Beckenried	4697	848	Nidwalden	101
+Beggingen	4777	854	Schaffhausen	101
+Begnins	4644	625	Vaud	101
+Beinwil	4726	821	Aargau	101
+Bex	4625	701	Vaud	101
+Bellerive	4692	702	Vaud	101
+Bellevue	4626	615	Geneva	101
+Belfaux	4682	711	Fribourg	101
+Bellinzona	4619	902	Ticino	101
+Belmont-sur-Lausanne	4652	668	Vaud	101
+Bellmund	4711	725	Bern	101
+Belp	4689	750	Bern	101
+Benglen	4736	864	Zurich	101
+Benken	4765	865	Zurich	101
+Benken	4720	901	Saint Gallen	101
+Bercher	4669	671	Vaud	101
+Berg	4758	917	Thurgau	101
+Berguen	4663	975	Grisons	101
+Berikon	4735	837	Aargau	101
+Beringen	4770	857	Schaffhausen	101
+Bern	4695	745	Bern	101
+Bernex	4618	608	Geneva	101
+Beromuenster	4721	819	Lucerne	101
+Bertschikon	4732	876	Zurich	101
+Bettingen	4757	766	Basel-City	101
+Bettlach	4720	742	Solothurn	101
+Bevaix	4693	681	Neuchâtel	101
+Bevilard	4724	728	Bern	101
+Biasca	4636	897	Ticino	101
+Biberist	4718	756	Solothurn	101
+Biel/Bienne	4714	725	Bern	101
+Biere	4654	633	Vaud	101
+Biglen	4693	763	Bern	101
+Bilten	4715	903	Glarus	101
+Binningen	4754	757	Basel-Landschaft	101
+Binz	4736	863	Zurich	101
+Binzikon	4728	876	Zurich	101
+Bioggio	4601	891	Ticino	101
+Birr	4743	821	Aargau	101
+Birchwil	4745	863	Zurich	101
+Birmensdorf	4736	844	Zurich	101
+Birmensdorf / Haslen	4736	846	Zurich	101
+Birmenstorf	4746	825	Aargau	101
+Bironico	4611	893	Ticino	101
+Birsfelden	4755	762	Basel-Landschaft	101
+Birrwil	4729	820	Aargau	101
+Bitsch	4634	801	Valais	101
+Blauen	4745	752	Basel-Landschaft	101
+Blecherette	4654	662	Vaud	101
+Blonay	4647	690	Vaud	101
+Blumenstein	4674	752	Bern	101
+Bodio	4638	891	Ticino	101
+Bogis-Bossey	4635	617	Vaud	101
+Bozen	4750	808	Aargau	101
+Bolligen	4698	750	Bern	101
+Boltigen	4663	739	Bern	101
+Bonaduz	4681	940	Grisons	101
+Boncourt	4749	701	Jura	101
+Bonfol	4748	715	Jura	101
+Bonigen	4669	789	Bern	101
+Boniswil	4732	819	Aargau	101
+Bonstetten	4732	847	Zurich	101
+Boppelsen	4747	841	Zurich	101
+Borex	4638	618	Vaud	101
+Bosingen	4689	723	Fribourg	101
+Bottens	4662	666	Vaud	101
+Bottenwil	4728	801	Aargau	101
+Bottighofen	4764	921	Thurgau	101
+Bottmingen	4752	757	Basel-Landschaft	101
+Boudevilliers	4703	689	Neuchâtel	101
+Boudry	4695	684	Neuchâtel	101
+Bowil	4689	770	Bern	101
+Breil	4677	906	Grisons	101
+Breitenbach	4741	755	Solothurn	101
+Breitenmatt	4728	888	Zurich	101
+Bremgarten	4735	834	Aargau	101
+Bretzwil	4740	765	Basel-Landschaft	101
+Brienz	4675	804	Bern	101
+Brienzwiler	4675	810	Bern	101
+Brig	4632	798	Valais	101
+Brissago	4612	871	Ticino	101
+Brislach	4742	754	Basel-Landschaft	101
+Brittnau	4726	795	Aargau	101
+Broc	4661	710	Fribourg	101
+Bronschhofen	4748	903	Saint Gallen	101
+Brugg	4748	821	Aargau	101
+Brugg	4712	728	Bern	101
+Brunnadern	4734	913	Saint Gallen	101
+Brusio	4626	1012	Grisons	101
+Bruttelen	4702	715	Bern	101
+Brutten	4747	868	Zurich	101
+Bruttisellen	4742	863	Zurich	101
+Bubendorf	4745	774	Basel-Landschaft	101
+Bubikon	4727	882	Zurich	101
+Bubikon / Station	4727	882	Zurich	101
+Buchberg	4757	856	Schaffhausen	101
+Buchholterberg	4681	767	Bern	101
+Buckten	4741	784	Basel-Landschaft	101
+Buchrain	4710	835	Lucerne	101
+Buchs	4739	808	Aargau	101
+Buchs	4717	948	Saint Gallen	101
+Buchs / Buchs (Nord)	4746	844	Zurich	101
+Buchs / Zuercherstrasse	4746	844	Zurich	101
+Buchs / Ringstrasse	4745	844	Zurich	101
+Bueckler-Doernler	4751	852	Zurich	101
+Buelach	4752	854	Zurich	101
+Buelach / Altstadt	4752	854	Zurich	101
+Buelach / Grossstein	4752	853	Zurich	101
+Buelach / Gstueckt	4752	855	Zurich	101
+Buelach / Herti	4752	854	Zurich	101
+Buelach / Chroepfli	4753	855	Zurich	101
+Buelach / Seematt	4752	855	Zurich	101
+Buelach / Soligaenter	4753	854	Zurich	101
+Bueron	4721	809	Lucerne	101
+Buetschwil	4736	907	Saint Gallen	101
+Buhler	4737	943	Appenzell Ausserrhoden	101
+Bulle	4662	706	Fribourg	101
+Bullet	4683	655	Vaud	101
+Buochs	4697	842	Nidwalden	101
+Burchen	4628	782	Valais	101
+Buren an der Aare	4714	737	Bern	101
+Burgdorf	4706	763	Bern	101
+Burgistein	4678	750	Bern	101
+Burglen	4755	915	Thurgau	101
+Burglen	4688	867	Uri	101
+Bursins	4645	629	Vaud	101
+Buus	4751	786	Basel-Landschaft	101
+Busserach	4739	754	Solothurn	101
+Bussigny	4655	656	Vaud	101
+Buttes	4689	655	Neuchâtel	101
+Buttisholz	4711	809	Lucerne	101
+Buttwil	4727	831	Aargau	101
+Cadempino	4604	893	Ticino	101
+Cadenazzo	4615	895	Ticino	101
+Cadro	4605	899	Ticino	101
+Cagiallo	4607	897	Ticino	101
+Cazis	4672	943	Grisons	101
+Chalais	4627	751	Valais	101
+Cham	4718	846	Zug	101
+Camorino	4616	901	Ticino	101
+Chamoson	4620	722	Valais	101
+Champagne	4683	666	Vaud	101
+Champery	4618	687	Valais	101
+Chancy	4615	597	Geneva	101
+Canobbio	4604	897	Ticino	101
+Capolago	4590	898	Ticino	101
+Charrat	4612	713	Valais	101
+Chardonne	4648	683	Vaud	101
+Charmey	4662	716	Fribourg	101
+Carouge	4618	614	Geneva	101
+Cartigny	4617	602	Geneva	101
+Caslano	4597	888	Ticino	101
+Castel San Pietro	4586	901	Ticino	101
+Chateau-d'Oex	4647	713	Vaud	101
+Chatel-Saint-Denis	4653	690	Fribourg	101
+Caux	4643	694	Vaud	101
+Chavannes	4653	657	Vaud	101
+Chavornay	4670	657	Vaud	101
+Chezard-Saint-Martin	4707	693	Neuchâtel	101
+Chexbres	4648	678	Vaud	101
+Celerina	4651	986	Grisons	101
+Celigny	4635	620	Geneva	101
+Chene-Bougeries	4620	619	Geneva	101
+Chene-Bourg	4620	619	Geneva	101
+Chermignon-d'en Haut	4629	747	Valais	101
+Cernier	4706	690	Neuchâtel	101
+Cheseaux	4659	661	Vaud	101
+Chevenez	4739	700	Jura	101
+Cevio	4631	860	Ticino	101
+Cheyres	4681	679	Fribourg	101
+Chiasso	4583	903	Ticino	101
+Chippis	4628	754	Valais	101
+Claro	4626	902	Ticino	101
+Coeuve	4745	710	Jura	101
+Colla	4609	905	Ticino	101
+Collombey	4627	695	Valais	101
+Colombier	4656	647	Vaud	101
+Comano	4604	896	Ticino	101
+Concise	4685	672	Vaud	101
+Confignon	4617	608	Geneva	101
+Conthey	4622	730	Valais	101
+Contone	4615	893	Ticino	101
+Coppet	4632	619	Vaud	101
+Cordast	4688	715	Fribourg	101
+Corgemont	4719	715	Bern	101
+Corminboeuf	4681	711	Fribourg	101
+Cornaux	4704	702	Neuchâtel	101
+Cornol	4741	716	Jura	101
+Corsier	4626	622	Geneva	101
+Cortaillod	4694	684	Neuchâtel	101
+Cossonay	4661	651	Vaud	101
+Choulex	4622	623	Geneva	101
+Courrendlin	4734	737	Jura	101
+Courfaivre	4733	728	Jura	101
+Courgenay	4740	713	Jura	101
+Courgevaux	4691	711	Fribourg	101
+Courroux	4736	737	Jura	101
+Court	4724	734	Bern	101
+Courtedoux	4741	704	Jura	101
+Courtelary	4718	707	Bern	101
+Courtemaiche	4746	705	Jura	101
+Courtetelle	4734	732	Jura	101
+Couvet	4693	663	Neuchâtel	101
+Crans-Montana	4631	748	Valais	101
+Crassier	4637	616	Vaud	101
+Cremines	4728	744	Bern	101
+Cresciano	4628	900	Ticino	101
+Cressier	4705	703	Neuchâtel	101
+Crissier	4655	658	Vaud	101
+Cudrefin	4696	702	Vaud	101
+Cugnasco	4617	892	Ticino	101
+Cugy	4681	689	Fribourg	101
+Cully	4649	673	Vaud	101
+Chur	4685	953	Grisons	101
+Churwalden	4678	954	Grisons	101
+Dachsen	4767	862	Zurich	101
+Daellikon / Daellikon (Dorf)	4744	844	Zurich	101
+Daellikon / Sytenacher	4744	844	Zurich	101
+Daenikon	4745	841	Zurich	101
+Daenikon / Bifang	4745	841	Zurich	101
+Daettwil	4746	828	Aargau	101
+Dagmersellen	4721	799	Lucerne	101
+Daillens	4662	655	Vaud	101
+Dallenwil	4692	839	Nidwalden	101
+Dardagny	4620	599	Geneva	101
+Darstetten	4666	749	Bern	101
+Davos	4680	984	Grisons	101
+Degersheim	4737	920	Saint Gallen	101
+Deitingen	4722	762	Solothurn	101
+Delemont	4736	734	Jura	101
+Densbueren	4745	805	Aargau	101
+Derendingen	4720	759	Solothurn	101
+Diegten	4741	781	Basel-Landschaft	101
+Dielsdorf	4748	846	Zurich	101
+Diemtigen	4665	756	Bern	101
+Diepoldsau	4739	966	Saint Gallen	101
+Dietikon	4740	840	Zurich	101
+Dietikon / Almend	4740	839	Zurich	101
+Dietikon / Fondli	4741	839	Zurich	101
+Dietikon / Guggenbuehl	4740	841	Zurich	101
+Dietikon / Hofacker	4740	842	Zurich	101
+Dietikon / Kreuzacker	4740	840	Zurich	101
+Dietikon / Oberdorf	4740	839	Zurich	101
+Dietikon / Ruetematt	4739	840	Zurich	101
+Dietikon / Schoenenwerd	4740	843	Zurich	101
+Dietikon / Unterdorf	4741	841	Zurich	101
+Dietikon / Vorstadt	4741	840	Zurich	101
+Dietlikon / Dietlikon (Dorf)	4742	862	Zurich	101
+Dietlikon / Eichwiesen	4742	862	Zurich	101
+Dietwil	4715	839	Aargau	101
+Dinhard	4756	877	Zurich	101
+Disentis	4670	885	Grisons	101
+Doerflingen	4771	872	Schaffhausen	101
+Domat	4683	945	Grisons	101
+Dombresson	4707	696	Neuchâtel	101
+Domdidier	4687	701	Fribourg	101
+Dompierre	4685	699	Fribourg	101
+Doppleschwand	4702	806	Lucerne	101
+Dorenaz	4615	704	Valais	101
+Dorf	4757	865	Zurich	101
+Dorf	4724	874	Zurich	101
+Dornach	4748	762	Solothurn	101
+Dottikon	4738	824	Aargau	101
+Dubendorf	4740	862	Zurich	101
+Dudingen	4685	719	Fribourg	101
+Duebendorf / Aesch	4739	863	Zurich	101
+Duebendorf / Birchlen	4740	861	Zurich	101
+Duebendorf / Eglishoelzli	4741	863	Zurich	101
+Duebendorf / Gfenn	4739	865	Zurich	101
+Duebendorf / Gruezenstrasse	4739	862	Zurich	101
+Duebendorf / Heugatterstrasse	4740	861	Zurich	101
+Duebendorf / Im Zwinggarten	4740	862	Zurich	101
+Duebendorf / Zelgli	4739	861	Zurich	101
+Duebendorf / Kunklerstrasse	4740	863	Zurich	101
+Duebendorf / Meiershofstrasse	4740	861	Zurich	101
+Duebendorf / Neuhausstrasse	4740	862	Zurich	101
+Duebendorf / Frickenbuck	4739	863	Zurich	101
+Duebendorf / Sonnenberg	4739	863	Zurich	101
+Duebendorf / Staegenbuck	4740	862	Zurich	101
+Duebendorf / Wasserfurren	4739	861	Zurich	101
+Duebendorf / Vogelquartier	4740	861	Zurich	101
+Durrenasch	4732	816	Aargau	101
+Durrenroth	4709	779	Bern	101
+Durnten	4728	884	Zurich	101
+Ebikon	4708	834	Lucerne	101
+Ebmatingen	4735	864	Zurich	101
+Ebmatingen / Bachtobel	4735	864	Zurich	101
+Ebmatingen / Lebern	4735	864	Zurich	101
+Ebnat-Kappel	4726	912	Saint Gallen	101
+Echallens	4664	663	Vaud	101
+Ecublens	4653	656	Vaud	101
+Ecuvillens	4676	708	Fribourg	101
+Effingen	4749	810	Aargau	101
+Effretikon	4743	869	Zurich	101
+Effretikon / Brandenriet / Vogelsang	4742	869	Zurich	101
+Effretikon / Moosburg	4742	869	Zurich	101
+Effretikon / Rappenhalde-Bannhalde	4742	870	Zurich	101
+Effretikon / Rikon	4743	869	Zurich	101
+Effretikon / Watt	4743	870	Zurich	101
+Egg	4730	869	Zurich	101
+Egerkingen	4732	778	Solothurn	101
+Eggersriet	4744	947	Saint Gallen	101
+Eggiwil	4688	780	Bern	101
+Eglisau	4758	852	Zurich	101
+Egliswil	4735	819	Aargau	101
+Egnach	4754	938	Thurgau	101
+Ehrendingen	4750	835	Aargau	101
+Eich	4715	817	Lucerne	101
+Eichberg	4734	953	Saint Gallen	101
+Eiken	4753	799	Aargau	101
+Einsiedeln	4713	875	Schwyz	101
+Eischoll	4629	778	Valais	101
+Elgg	4750	887	Zurich	101
+Elgg / Neu-Elgg	4750	886	Zurich	101
+Elgg / Staedtchen und Umgebung	4749	887	Zurich	101
+Elm	4692	917	Glarus	101
+Elsau-Raeterschen	4750	880	Zurich	101
+Elsau-Raeterschen / Raeterschen	4750	880	Zurich	101
+Embrach	4751	859	Zurich	101
+Embrach / Baechli	4751	860	Zurich	101
+Embrach / Ebnet	4752	859	Zurich	101
+Embrach / Embrach (Dorfkern)	4750	859	Zurich	101
+Embrach / Kellersacker	4751	859	Zurich	101
+Embrach / Wildbach	4751	859	Zurich	101
+Emmen	4708	827	Lucerne	101
+Emmetten	4696	851	Nidwalden	101
+Endingen	4754	829	Aargau	101
+Ennenda	4703	908	Glarus	101
+Ennetburgen	4698	841	Nidwalden	101
+Enney	4657	708	Fribourg	101
+Engelberg	4682	840	Obwalden	101
+Engi	4698	915	Glarus	101
+Entlebuch	4700	806	Lucerne	101
+Epalinges	4655	667	Vaud	101
+Ependes	4675	715	Fribourg	101
+Eriz	4679	777	Bern	101
+Eriswil	4708	785	Bern	101
+Erlach	4704	710	Bern	101
+Erlen	4755	923	Thurgau	101
+Erlenbach	4730	860	Zurich	101
+Erlenbach im Simmental	4666	755	Bern	101
+Erlenbach / links des Dorfbachs oberhalb Bahnlinie	4730	860	Zurich	101
+Erlenbach / links des Dorfbachs unterhalb Bahnlinie	4730	859	Zurich	101
+Erlenbach / rechts des Dorfbachs oberhalb Bahnlinie	4731	860	Zurich	101
+Erlenbach / rechts des Dorfbachs unterhalb Bahnlinie	4731	859	Zurich	101
+Erlinsbach	4740	801	Solothurn	101
+Ermatingen	4767	909	Thurgau	101
+Erschwil	4737	754	Solothurn	101
+Ersigen	4709	760	Bern	101
+Erstfeld	4682	865	Uri	101
+Eschenbach	4724	892	Saint Gallen	101
+Eschenz	4765	887	Thurgau	101
+Eschlikon	4746	896	Thurgau	101
+Escholzmatt	4691	793	Lucerne	101
+Esslingen	4728	871	Zurich	101
+Estavayer-le-Lac	4685	685	Fribourg	101
+Ettingen	4748	755	Basel-Landschaft	101
+Ettiswil	4715	802	Lucerne	101
+Evilard	4715	724	Bern	101
+Evionnaz	4618	702	Valais	101
+Evolene	4611	749	Valais	101
+Eysins	4638	621	Vaud	101
+Fahrni	4679	766	Bern	101
+Fahrweid (noerdl. Teil)	4741	841	Zurich	101
+Fahrweid (noerdl. Teil) / Fahrweid	4741	842	Zurich	101
+Fahrweid (suedl. Teil)	4741	841	Zurich	101
+Faido	4648	880	Ticino	101
+Fallanden	4737	864	Zurich	101
+Falera	4680	923	Grisons	101
+Faoug	4691	708	Vaud	101
+Fehraltorf	4739	875	Zurich	101
+Feldmeilen	4728	862	Zurich	101
+Felsberg	4685	948	Grisons	101
+Ferenbalm	4695	721	Bern	101
+Feuerthalen	4769	864	Zurich	101
+Feusisberg	4719	875	Schwyz	101
+Fideris	4692	974	Grisons	101
+Fiesch	4640	814	Valais	101
+Filisur	4667	969	Grisons	101
+Filzbach	4712	913	Glarus	101
+Fischingen	4741	897	Thurgau	101
+Flaach	4758	861	Zurich	101
+Flaesch	4703	951	Grisons	101
+Flamatt	4689	732	Fribourg	101
+Flawil	4741	918	Saint Gallen	101
+Fleurier	4690	658	Neuchâtel	101
+Flims	4684	928	Grisons	101
+Fluehli	4688	802	Lucerne	101
+Flueelen	4690	862	Uri	101
+Flums	4709	934	Saint Gallen	101
+Flurlingen	4768	863	Zurich	101
+Fontainemelon	4705	689	Neuchâtel	101
+Fontenais	4740	708	Jura	101
+Founex	4633	619	Vaud	101
+Fraubrunnen	4709	753	Bern	101
+Frauenfeld	4756	890	Thurgau	101
+Frauenkappelen	4695	734	Bern	101
+Freienbach	4721	876	Schwyz	101
+Freienstein	4753	858	Zurich	101
+Frenkendorf	4751	772	Basel-Landschaft	101
+Fribourg	4680	715	Fribourg	101
+Frick	4751	802	Aargau	101
+Froideville	4660	668	Vaud	101
+Frutigen	4659	765	Bern	101
+Fulenbach	4727	783	Solothurn	101
+Fullinsdorf	4751	773	Basel-Landschaft	101
+Fully	4614	711	Valais	101
+Gachlingen	4770	850	Schaffhausen	101
+Gachnang	4754	885	Thurgau	101
+Gais	4736	945	Appenzell Ausserrhoden	101
+Galmiz	4695	716	Fribourg	101
+Gals	4703	705	Bern	101
+Gampel	4632	774	Valais	101
+Gampelen	4701	706	Bern	101
+Gams	4720	944	Saint Gallen	101
+Ganterschwil	4738	909	Saint Gallen	101
+Gattikon	4728	855	Zurich	101
+Gebenstorf	4748	824	Aargau	101
+Gelfingen	4721	827	Lucerne	101
+Gelterkinden	4746	785	Basel-Landschaft	101
+Gempen	4748	766	Solothurn	101
+Genestrerio	4585	896	Ticino	101
+Geneve	4620	615	Geneva	101
+Genolier	4644	622	Vaud	101
+Gerzensee	4684	755	Bern	101
+Gerlafingen	4717	757	Solothurn	101
+Geroldswil	4742	841	Zurich	101
+Geroldswil / Bergacker	4743	841	Zurich	101
+Geroldswil / Haslern	4742	842	Zurich	101
+Geroldswil / Huebwiesen	4742	841	Zurich	101
+Gersau	4699	852	Schwyz	101
+Gettnau	4714	797	Lucerne	101
+Geuensee	4720	811	Lucerne	101
+Giffers	4676	721	Fribourg	101
+Gilly	4646	630	Vaud	101
+Gimel	4651	631	Vaud	101
+Gingins	4641	618	Vaud	101
+Giornico	4640	887	Ticino	101
+Gipf-Oberfrick	4750	800	Aargau	101
+Giswil	4683	818	Obwalden	101
+Giubiasco	4617	901	Ticino	101
+Givisiez	4681	713	Fribourg	101
+Gland	4642	627	Vaud	101
+Glarus	4704	907	Glarus	101
+Glattbrugg	4743	856	Zurich	101
+Glattbrugg / Zentrum Muellacker	4743	857	Zurich	101
+Glattbrugg / Rohr/Platten-Balsberg	4744	857	Zurich	101
+Glattbrugg / Wydacker/Bettacker/Laettenwiesen	4743	857	Zurich	101
+Glattfelden	4756	850	Zurich	101
+Gletterens	4689	694	Fribourg	101
+Glovelier	4734	721	Jura	101
+Gnosca	4623	902	Ticino	101
+Gockhausen	4738	860	Zurich	101
+Gockhausen / Meisenrain	4738	860	Zurich	101
+Goldach	4747	947	Saint Gallen	101
+Goldau	4705	855	Schwyz	101
+Goldingen	4726	896	Saint Gallen	101
+Gollion	4659	651	Vaud	101
+Gommiswald	4723	902	Saint Gallen	101
+Gondiswil	4715	787	Bern	101
+Gonten	4733	935	Appenzell Innerrhoden	101
+Gontenschwil	4727	814	Aargau	101
+Gordevio	4623	874	Ticino	101
+Gordola	4618	887	Ticino	101
+Gorduno	4622	903	Ticino	101
+Gorgier	4690	678	Neuchâtel	101
+Gossau	4742	925	Saint Gallen	101
+Gossau	4731	876	Zurich	101
+Goumoens-la-Ville	4666	660	Vaud	101
+Grabs	4718	944	Saint Gallen	101
+Grachen	4620	784	Valais	101
+Graenichen	4736	810	Aargau	101
+Grafstal	4744	870	Zurich	101
+Grandcour	4687	693	Vaud	101
+Grand-Savagnier	4705	695	Neuchâtel	101
+Grandson	4681	665	Vaud	101
+Grandvillard	4654	709	Fribourg	101
+Granges	4676	689	Vaud	101
+Gravesano	4604	892	Ticino	101
+Greifensee	4737	868	Zurich	101
+Greifensee / Muellerwis / Seilerwis	4737	868	Zurich	101
+Greifensee / Ocht	4737	868	Zurich	101
+Greifensee / Pfisterhoelzli	4736	869	Zurich	101
+Grellingen	4744	759	Basel-Landschaft	101
+Grenchen	4719	740	Solothurn	101
+Greppen	4705	843	Lucerne	101
+Grimisuat	4626	738	Valais	101
+Grindelwald	4662	804	Bern	101
+Grolley	4683	707	Fribourg	101
+Grone	4625	746	Valais	101
+Grono	4625	915	Grisons	101
+Grossacker/Opfikon	4743	858	Zurich	101
+Grossaffoltern	4707	736	Bern	101
+Grosswangen	4713	805	Lucerne	101
+Gruesch	4698	965	Grisons	101
+Gruet	4731	878	Zurich	101
+Gruyeres	4658	708	Fribourg	101
+Gryon	4627	706	Vaud	101
+Gstaad	4647	729	Bern	101
+Gsteig	4667	787	Bern	101
+Guggisberg	4677	733	Bern	101
+Gunzgen	4731	783	Solothurn	101
+Gunzwil	4721	818	Lucerne	101
+Gurtnellen	4674	863	Uri	101
+Gutenswil	4738	872	Zurich	101
+Guttingen	4760	929	Thurgau	101
+Habkern	4673	786	Bern	101
+Hadlikon	4729	886	Zurich	101
+Hagenbuch	4752	889	Zurich	101
+Hagendorf	4733	784	Solothurn	101
+Haggenschwil	4749	934	Saint Gallen	101
+Hagglingen	4739	825	Aargau	101
+Haag (Rheintal)	4721	949	Saint Gallen	101
+Hallau	4770	846	Schaffhausen	101
+Haldenstein	4688	953	Grisons	101
+Hasle	4698	805	Lucerne	101
+Haslen	4737	937	Appenzell Innerrhoden	101
+Hausen	4746	821	Aargau	101
+Hausen am Albis / Hausen (Dorf)	4724	853	Zurich	101
+Hausen / Heisch	4725	853	Zurich	101
+Hauteville	4667	711	Fribourg	101
+Hedingen	4730	845	Zurich	101
+Hegnau	4739	867	Zurich	101
+Hegnau / Alt-Hegnau	4739	867	Zurich	101
+Hegnau / Dammboden-Grindel	4739	867	Zurich	101
+Hegnau / Im Zentrum	4739	868	Zurich	101
+Hegnau / Sunnebueel-Eich	4739	868	Zurich	101
+Heiden	4744	953	Appenzell Ausserrhoden	101
+Heiligenschwendi	4675	768	Bern	101
+Heimberg	4679	760	Bern	101
+Heimiswil	4707	767	Bern	101
+Heitenried	4683	730	Fribourg	101
+Hemberg	4730	918	Saint Gallen	101
+Hemmental	4773	859	Schaffhausen	101
+Hendschiken	4739	822	Aargau	101
+Henggart	4756	868	Zurich	101
+Herbetswil	4730	759	Solothurn	101
+Herdern	4760	891	Thurgau	101
+Heremence	4618	740	Valais	101
+Hergiswil	4698	831	Nidwalden	101
+Herisau	4739	928	Appenzell Ausserrhoden	101
+Herzogenbuchsee	4719	771	Bern	101
+Herrliberg	4729	861	Zurich	101
+Hermance	4630	624	Geneva	101
+Hermiswil	4683	748	Bern	101
+Hettlingen	4755	871	Zurich	101
+Hettlingen / Dorfkern	4755	871	Zurich	101
+Hettlingen / Guebel	4755	872	Zurich	101
+Hildisrieden	4715	823	Lucerne	101
+Hilterfingen	4674	766	Bern	101
+Himmelried	4742	760	Solothurn	101
+Hindelbank	4704	754	Bern	101
+Hinteregg	4731	868	Zurich	101
+Hinwil	4729	884	Zurich	101
+Hitzkirch	4722	826	Lucerne	101
+Hittnau / Hittnau (Dorf)	4736	882	Zurich	101
+Hochdorf	4717	829	Lucerne	101
+Hochfelden	4752	852	Zurich	101
+Hochwald	4745	764	Solothurn	101
+Hoeri	4751	851	Zurich	101
+Hofstetten	4748	851	Zurich	101
+Hohenrain	4718	832	Lucerne	101
+Holderbank	4733	775	Solothurn	101
+Holstein	4742	777	Basel-Landschaft	101
+Hombrechtikon	4725	877	Zurich	101
+Hombrechtikon / Bochslen	4725	878	Zurich	101
+Hombrechtikon / Eichberg	4725	877	Zurich	101
+Hombrechtikon / Grossacher	4725	878	Zurich	101
+Hombrechtikon / Tobel	4725	878	Zurich	101
+Homburg	4763	901	Thurgau	101
+Horgen	4726	860	Zurich	101
+Horgen / Allmend	4725	861	Zurich	101
+Horgen / Horgen (Dorfkern)	4726	860	Zurich	101
+Horgen / Kaepfnach	4725	861	Zurich	101
+Horgen / Oberdorf	4726	859	Zurich	101
+Horgen / Scheller-Stockerstrasse	4727	859	Zurich	101
+Horn	4749	946	Thurgau	101
+Hornussen	4750	806	Aargau	101
+Horw	4702	831	Lucerne	101
+Hundwil	4736	932	Appenzell Ausserrhoden	101
+Hunenberg	4718	842	Zug	101
+Huntwangen	4760	849	Zurich	101
+Huttlingen	4758	898	Thurgau	101
+Huttwil	4712	786	Bern	101
+Huttwilen	4761	887	Thurgau	101
+Ibach	4701	865	Schwyz	101
+Igis	4695	957	Grisons	101
+Ilanz	4677	920	Grisons	101
+Illgau	4699	873	Schwyz	101
+Illnau	4741	872	Zurich	101
+Illnau / Unter-Illnau	4741	873	Zurich	101
+Illnau / Ober-Illnau	4741	872	Zurich	101
+Ingenbohl	4700	862	Schwyz	101
+Ins	4701	711	Bern	101
+Interlaken	4668	787	Bern	101
+Intragna	4618	870	Ticino	101
+Inwil	4713	835	Lucerne	101
+Iragna	4633	897	Ticino	101
+Isenthal	4691	856	Uri	101
+Iserables	4616	724	Valais	101
+Itingen	4747	779	Basel-Landschaft	101
+Zaziwil	4690	766	Bern	101
+Jaun	4661	728	Fribourg	101
+Jegenstorf	4705	751	Bern	101
+Zeglingen	4742	791	Basel-Landschaft	101
+Zeihen	4748	809	Aargau	101
+Zell	4714	792	Lucerne	101
+Jenaz	4693	971	Grisons	101
+Jenins	4700	956	Grisons	101
+Zermatt	4602	775	Valais	101
+Zernez	4670	1009	Grisons	101
+Jeuss	4690	716	Fribourg	101
+Zizers	4694	956	Grisons	101
+Zimmerwald	4688	748	Bern	101
+Zimikon / Ruetiwies	4738	867	Zurich	101
+Zofingen	4729	795	Aargau	101
+Zollikerberg	4735	860	Zurich	101
+Zollikofen	4700	746	Bern	101
+Zollikon	4734	857	Zurich	101
+Jona	4723	884	Saint Gallen	101
+Jonen	4730	839	Aargau	101
+Jongny	4648	684	Vaud	101
+Jonschwil	4742	909	Saint Gallen	101
+Zuchwil	4720	757	Solothurn	101
+Zuerich	4737	855	Zurich	101
+Zuerich (Kreis 1)	4737	854	Zurich	101
+Zuerich (Kreis 11)	4742	852	Zurich	101
+Zuerich (Kreis 10)	4741	850	Zurich	101
+Zuerich (Kreis 10) / Hoengg	4740	850	Zurich	101
+Zuerich (Kreis 10) / Ruetihof	4741	848	Zurich	101
+Zuerich (Kreis 10) / Wipkingen	4740	853	Zurich	101
+Zuerich (Kreis 12)	4740	858	Zurich	101
+Zuerich (Kreis 12) / Auzelg	4742	857	Zurich	101
+Zuerich (Kreis 12) / Hirzenbach	4740	859	Zurich	101
+Zuerich (Kreis 12) / Saatlen	4741	856	Zurich	101
+Zuerich (Kreis 12) / Schwamendingen-Mitte	4741	857	Zurich	101
+Zuerich (Kreis 11) / Affoltern	4742	851	Zurich	101
+Zuerich (Kreis 1) / City	4737	854	Zurich	101
+Zuerich (Kreis 1) / Hochschulen	4737	855	Zurich	101
+Zuerich (Kreis 1) / Lindenhof	4737	854	Zurich	101
+Zuerich (Kreis 11) / Oerlikon	4741	854	Zurich	101
+Zuerich (Kreis 1) / Rathaus	4737	855	Zurich	101
+Zuerich (Kreis 11) / Schwandenholz	4742	852	Zurich	101
+Zuerich (Kreis 11) / Seebach	4742	855	Zurich	101
+Zuerich (Kreis 2)	4734	852	Zurich	101
+Zuerich (Kreis 2) / Enge	4736	853	Zurich	101
+Zuerich (Kreis 2) / Mittel-Leimbach	4733	851	Zurich	101
+Zuerich (Kreis 2) / Unter-Leimbach	4733	851	Zurich	101
+Zuerich (Kreis 2) / Wollishofen	4734	853	Zurich	101
+Zuerich (Kreis 3)	4736	850	Zurich	101
+Zuerich (Kreis 3) / Alt-Wiedikon	4736	851	Zurich	101
+Zuerich (Kreis 3) / Friesenberg	4736	850	Zurich	101
+Zuerich (Kreis 3) / Sihlfeld	4737	851	Zurich	101
+Zuerich (Kreis 4) / Aussersihl	4738	852	Zurich	101
+Zuerich (Kreis 4) / Hard	4738	851	Zurich	101
+Zuerich (Kreis 4) / Langstrasse	4738	853	Zurich	101
+Zuerich (Kreis 4) / Werd	4737	853	Zurich	101
+Zuerich (Kreis 5)	4739	852	Zurich	101
+Zuerich (Kreis 5) / Escher-Wyss	4739	851	Zurich	101
+Zuerich (Kreis 5) / Gewerbeschule	4738	853	Zurich	101
+Zuerich (Kreis 6)	4739	854	Zurich	101
+Zuerich (Kreis 6) / Oberstrass	4739	855	Zurich	101
+Zuerich (Kreis 6) / Unterstrass	4740	854	Zurich	101
+Zuerich (Kreis 7)	4737	858	Zurich	101
+Zuerich (Kreis 7) / Fluntern	4738	856	Zurich	101
+Zuerich (Kreis 7) / Hirslanden	4736	857	Zurich	101
+Zuerich (Kreis 7) / Hottingen	4737	856	Zurich	101
+Zuerich (Kreis 7) / Looren	4736	859	Zurich	101
+Zuerich (Kreis 7) / Witikon	4736	859	Zurich	101
+Zuerich (Kreis 8)	4735	856	Zurich	101
+Zuerich (Kreis 8) / Muehlebach	4736	856	Zurich	101
+Zuerich (Kreis 8) / Seefeld	4735	856	Zurich	101
+Zuerich (Kreis 8) / Weinegg	4735	857	Zurich	101
+Zuerich (Kreis 9)	4738	848	Zurich	101
+Zuerich (Kreis 9) / Albisrieden	4737	849	Zurich	101
+Zuerich (Kreis 9) / Altstetten	4739	849	Zurich	101
+Zug	4717	852	Zug	101
+Zuzgen	4753	790	Aargau	101
+Zuzwil	4747	911	Saint Gallen	101
+Zullwil	4739	760	Solothurn	101
+Zumikon	4733	862	Zurich	101
+Zumikon / Froeschguellen	4734	862	Zurich	101
+Zunzgen	4745	781	Basel-Landschaft	101
+Zuoz	4660	996	Grisons	101
+Jussy	4624	627	Geneva	101
+Zweisimmen	4656	737	Bern	101
+Zwillikon	4729	843	Zurich	101
+Zwingen	4744	753	Basel-Landschaft	101
+Kaiseraugst	4754	773	Aargau	101
+Kaisten	4754	804	Aargau	101
+Kallnach	4702	724	Bern	101
+Kaltbrunn	4721	903	Saint Gallen	101
+Kandergrund	4656	766	Bern	101
+Kandersteg	4649	767	Bern	101
+Kappelen	4706	727	Bern	101
+Kehlhof	4723	874	Zurich	101
+Kehrsatz	4691	747	Bern	101
+Kerzers	4698	720	Fribourg	101
+Kerns	4690	828	Obwalden	101
+Kesswil	4759	932	Thurgau	101
+Kiesen	4682	758	Bern	101
+Kilchberg	4732	855	Zurich	101
+Kilchberg / Baechler-Stocken	4733	854	Zurich	101
+Kilchberg / Bendlikon	4732	855	Zurich	101
+Kilchberg / Kilchberg (Dorfkern)	4732	854	Zurich	101
+Kilchberg / Hornhalden	4733	854	Zurich	101
+Kilchberg / Schwanden	4732	855	Zurich	101
+Killwangen	4743	835	Aargau	101
+Kindhausen / Kindhausen (Dorf)	4741	868	Zurich	101
+Kirchberg	4741	904	Saint Gallen	101
+Kirchberg	4709	758	Bern	101
+Kirchdorf	4682	755	Bern	101
+Kirchlindach	4700	742	Bern	101
+Kleinandelfingen	4760	868	Zurich	101
+Kleindietwil	4715	779	Bern	101
+Kleinlutzel	4743	742	Solothurn	101
+Klingnau	4758	825	Aargau	101
+Klosters Serneus	4689	984	Grisons	101
+Kloten	4745	858	Zurich	101
+Kloten / Balsberg	4744	857	Zurich	101
+Kloten / Bramen	4744	858	Zurich	101
+Kloten / Freienberg (Chanzler-Chlini Chaseren)	4747	858	Zurich	101
+Kloten / Geissberg	4745	859	Zurich	101
+Kloten / Holberg	4745	858	Zurich	101
+Kloten / Horainli	4745	858	Zurich	101
+Kloten / Hostrass	4745	859	Zurich	101
+Kloten / Kloten (Zentrum)	4745	859	Zurich	101
+Kloten / Ruetlen	4745	859	Zurich	101
+Kloten / Spitz	4744	859	Zurich	101
+Knonau	4722	846	Zurich	101
+Knutwil	4720	807	Lucerne	101
+Koblenz	4761	824	Aargau	101
+Koeniz	4692	741	Bern	101
+Kollbrunn	4746	878	Zurich	101
+Kollbrunn / Kollbrunn (Dorfkern)	4746	877	Zurich	101
+Kolliken	4733	802	Aargau	101
+Konolfingen	4688	762	Bern	101
+Koppigen	4713	761	Bern	101
+Krattigen	4666	773	Bern	101
+Krauchthal	4701	757	Bern	101
+Kreuzlingen	4765	918	Thurgau	101
+Kriegstetten	4717	760	Solothurn	101
+Kriens	4703	829	Lucerne	101
+Krummenau	4725	917	Saint Gallen	101
+Quarten	4711	924	Saint Gallen	101
+Kueblis	4691	978	Grisons	101
+Kuesnacht	4732	858	Zurich	101
+Kuessnacht	4709	844	Schwyz	101
+Kuesnacht / Allmend	4731	860	Zurich	101
+Kuesnacht / Dorf	4732	858	Zurich	101
+Kuesnacht / Heslibach	4731	859	Zurich	101
+Kuesnacht / Goldbach	4733	858	Zurich	101
+Kuesnacht / Itschnach	4733	860	Zurich	101
+Kuesnacht / Schiedhalden	4732	859	Zurich	101
+Kunten	4739	833	Aargau	101
+Kuttigen	4741	805	Aargau	101
+La Brevine	4698	661	Neuchâtel	101
+La Chaux-de-Fonds	4710	683	Neuchâtel	101
+Lachen	4719	885	Schwyz	101
+La Cote-aux-Fees	4687	649	Neuchâtel	101
+Lajoux	4728	714	Jura	101
+Laax	4680	926	Grisons	101
+Lalden	4630	790	Valais	101
+Lamboing	4712	713	Bern	101
+Lampenberg	4743	776	Basel-Landschaft	101
+Lancy	4619	611	Geneva	101
+Landiswil	4696	768	Bern	101
+Landquart	4695	957	Grisons	101
+La Neuveville	4707	710	Bern	101
+Langenbruck	4735	777	Basel-Landschaft	101
+Langendorf	4722	751	Solothurn	101
+Langenthal	4722	780	Bern	101
+Langnau	4694	779	Bern	101
+Langnau am Albis	4729	854	Zurich	101
+Langnau / Langnau (Dorf)	4729	854	Zurich	101
+Langnau / Vitaquartier	4729	854	Zurich	101
+Langrickenbach	4759	925	Thurgau	101
+Langwiesen	4768	866	Zurich	101
+La Roche	4670	714	Fribourg	101
+La Sagne	4705	681	Neuchâtel	101
+La Sarraz	4666	651	Vaud	101
+La Tour-de-Peilz	4645	686	Vaud	101
+La Tour-de-Treme	4661	706	Fribourg	101
+Laubisser	4745	848	Zurich	101
+Lauerz	4703	858	Schwyz	101
+Laufelfingen	4739	786	Basel-Landschaft	101
+Laufen	4742	750	Basel-Landschaft	101
+Laufenburg	4756	806	Aargau	101
+Lauffohr (Brugg)	4750	823	Aargau	101
+Laupen	4690	724	Bern	101
+Laupen	4726	893	Zurich	101
+Laupersdorf	4731	765	Solothurn	101
+Lauperswil	4697	774	Bern	101
+Lausanne	4652	663	Vaud	101
+Lausen	4747	776	Basel-Landschaft	101
+Lauterbrunnen	4659	791	Bern	101
+Lavertezzo	4626	884	Ticino	101
+Le Bouveret	4638	686	Valais	101
+Lechelles	4683	702	Fribourg	101
+Le Chenit	4661	623	Vaud	101
+Le Grand-Saconnex	4623	612	Geneva	101
+Leibstadt	4759	818	Aargau	101
+Leissigen	4665	778	Bern	101
+Le Landeron	4706	707	Neuchâtel	101
+Le Locle	4706	675	Neuchâtel	101
+Le Mont-sur-Lausanne	4656	663	Vaud	101
+Lengnau	4718	737	Bern	101
+Lenzburg	4739	818	Aargau	101
+Lenzerheide	4672	956	Grisons	101
+Lenk	4646	744	Bern	101
+Le Noirmont	4722	696	Jura	101
+Lens	4628	745	Valais	101
+Les Avanchets	4622	611	Geneva	101
+Les Bois	4718	690	Jura	101
+Les Brenets	4707	670	Neuchâtel	101
+Les Breuleux	4721	701	Jura	101
+Les Geneveys-sur-Coffrane	4702	685	Neuchâtel	101
+Les Ponts-de-Martel	4700	673	Neuchâtel	101
+Les Verrieres	4690	648	Neuchâtel	101
+Leuzigen	4717	746	Bern	101
+Leuk	4632	763	Valais	101
+Leukerbad	4638	763	Valais	101
+Leutwil	4731	817	Aargau	101
+Le Vaud	4648	624	Vaud	101
+Leysin	4634	701	Vaud	101
+Leytron	4619	721	Valais	101
+Lichtensteig	4732	909	Saint Gallen	101
+Liddes	4599	719	Valais	101
+Liebistorf	4691	720	Fribourg	101
+Liesberg	4740	743	Basel-Landschaft	101
+Liestal	4748	773	Basel-Landschaft	101
+Ligerz	4708	713	Bern	101
+Lignieres	4708	707	Neuchâtel	101
+Ligornetto	4586	895	Ticino	101
+Lindau	4744	867	Zurich	101
+Linden	4685	768	Bern	101
+Linthal	4692	900	Glarus	101
+Littau	4705	826	Lucerne	101
+Locarno	4617	880	Ticino	101
+Lodrino	4630	898	Ticino	101
+Loehningen	4770	855	Schaffhausen	101
+Lohn	4776	867	Schaffhausen	101
+Lommis	4752	900	Thurgau	101
+Losone	4617	876	Ticino	101
+Lostallo	4631	920	Grisons	101
+Lostorf	4738	795	Solothurn	101
+Lotzwil	4719	779	Bern	101
+Lucens	4671	684	Vaud	101
+Luchsingen	4697	904	Glarus	101
+Lugano	4601	896	Ticino	101
+Luzein	4692	976	Grisons	101
+Luzern	4705	831	Lucerne	101
+Lully	4683	685	Fribourg	101
+Lully VD	4651	646	Vaud	101
+Lumino	4623	906	Ticino	101
+Lungern	4679	816	Obwalden	101
+Luterbach	4721	758	Solothurn	101
+Luthern	4706	792	Lucerne	101
+Lutisburg	4739	908	Saint Gallen	101
+Lutzelfluh	4701	769	Bern	101
+Lutry	4650	669	Vaud	101
+Lyss	4707	731	Bern	101
+Lyssach	4706	758	Bern	101
+Madiswil	4716	780	Bern	101
+Maennedorf	4726	870	Zurich	101
+Maennedorf / Ausserfeld	4725	871	Zurich	101
+Maennedorf / Dorfkern	4726	869	Zurich	101
+Maerstetten-Dorf	4759	907	Thurgau	101
+Magadino	4615	886	Ticino	101
+Magden	4753	781	Aargau	101
+Maggia	4625	871	Ticino	101
+Magglingen	4714	721	Bern	101
+Maienfeld	4700	953	Grisons	101
+Maisprach	4752	785	Basel-Landschaft	101
+Maladers	4684	956	Grisons	101
+Malans	4698	958	Grisons	101
+Malleray	4724	727	Bern	101
+Malix	4681	953	Grisons	101
+Malters	4704	818	Lucerne	101
+Malvaglia	4641	898	Ticino	101
+Mammern	4765	892	Thurgau	101
+Maracon	4655	687	Vaud	101
+Marin-Epagnier	4701	700	Neuchâtel	101
+Marly	4678	716	Fribourg	101
+Marsens	4666	706	Fribourg	101
+Marthalen	4763	865	Zurich	101
+Marthalen / Dorfkern	4763	865	Zurich	101
+Martigny-Combe	4608	705	Valais	101
+Martigny-Ville	4610	707	Valais	101
+Massagno	4601	894	Ticino	101
+Mastrils	4697	954	Grisons	101
+Matten	4668	787	Bern	101
+Mattenbach (Kreis 7)	4749	875	Zurich	101
+Mattenbach (Kreis 7) / Deutweg	4749	874	Zurich	101
+Mattenbach (Kreis 7) / Endliker	4749	875	Zurich	101
+Mattenbach (Kreis 7) / Gutschick	4749	875	Zurich	101
+Matzendorf	4730	763	Solothurn	101
+Matzingen	4752	893	Thurgau	101
+Mauensee	4717	807	Lucerne	101
+Meggen	4705	837	Lucerne	101
+Meierskappel	4712	844	Lucerne	101
+Meilen	4727	865	Zurich	101
+Meilen / Halten	4727	866	Zurich	101
+Meinier	4625	623	Geneva	101
+Meinisberg	4716	735	Bern	101
+Meiringen	4673	819	Bern	101
+Meisterschwanden	4729	823	Aargau	101
+Mezieres	4668	693	Fribourg	101
+Mex	4619	700	Valais	101
+Melano	4592	898	Ticino	101
+Melchnau	4718	785	Bern	101
+Melide	4595	895	Ticino	101
+Mellingen	4742	827	Aargau	101
+Mendrisio	4587	898	Ticino	101
+Menziken	4724	819	Aargau	101
+Menzingen	4718	859	Zug	101
+Menznau	4708	804	Lucerne	101
+Merenschwand	4726	838	Aargau	101
+Merishausen	4776	861	Schaffhausen	101
+Merlischachen	4707	841	Schwyz	101
+Mervelier	4734	750	Jura	101
+Messen	4709	745	Solothurn	101
+Mesocco	4639	923	Grisons	101
+Mettmenstetten	4725	846	Zurich	101
+Meyrin	4623	608	Geneva	101
+Miege	4631	755	Valais	101
+Minusio	4618	881	Ticino	101
+Moenchaltorf / Dorf	4730	872	Zurich	101
+Moenchaltorf / Hohfurren	4732	872	Zurich	101
+Mogelsberg	4736	914	Saint Gallen	101
+Mohlin	4756	784	Aargau	101
+Mollis	4709	907	Glarus	101
+Monchaltorf	4731	872	Zurich	101
+Montagnola	4598	892	Ticino	101
+Montagny	4679	661	Vaud	101
+Montana	4631	749	Valais	101
+Monte Carasso	4619	900	Ticino	101
+Monthey	4625	695	Valais	101
+Montpreveyres	4658	674	Vaud	101
+Montreux	4643	691	Vaud	101
+Montricher	4660	638	Vaud	101
+Morbio Inferiore	4585	902	Ticino	101
+Morbio Superiore	4586	902	Ticino	101
+Morcote	4592	892	Ticino	101
+Morges	4651	650	Vaud	101
+Morgins	4624	685	Valais	101
+Morigen	4709	721	Bern	101
+Morschach	4698	862	Schwyz	101
+Morschwil	4747	942	Saint Gallen	101
+Mosnang	4736	904	Saint Gallen	101
+Motiers	4691	661	Neuchâtel	101
+Moudon	4667	680	Vaud	101
+Moutier	4728	737	Jura	101
+Muehlehalde	4728	853	Zurich	101
+Muehlethurnen	4681	751	Bern	101
+Muenchwilen	4748	900	Thurgau	101
+Muentschemier	4700	715	Bern	101
+Muestair	4663	1045	Grisons	101
+Muhen	4734	806	Aargau	101
+Muhlau	4723	839	Aargau	101
+Muhleberg	4695	726	Bern	101
+Mullheim	4760	900	Thurgau	101
+Mumpf	4755	792	Aargau	101
+Munchenbuchsee	4702	745	Bern	101
+Munchenstein	4752	761	Basel-Landschaft	101
+Mund	4632	794	Valais	101
+Munsingen	4687	756	Bern	101
+Munsterlingen	4763	923	Thurgau	101
+Muolen	4752	932	Saint Gallen	101
+Muotathal	4698	876	Schwyz	101
+Muralto	4617	880	Ticino	101
+Murgenthal	4727	784	Aargau	101
+Muri	4727	834	Aargau	101
+Muri	4693	749	Bern	101
+Murten/Morat	4693	712	Fribourg	101
+Muttenz	4752	765	Basel-Landschaft	101
+Naenikon / Naenikon (Dorfkern)	4737	869	Zurich	101
+Nafels	4710	906	Glarus	101
+Nanikon	4737	869	Zurich	101
+Naters	4633	799	Valais	101
+Nebikon	4719	798	Lucerne	101
+Neftenbach / Dorf Neftenbach	4753	866	Zurich	101
+Neerach	4751	847	Zurich	101
+Netstal	4706	906	Glarus	101
+Neuchatel	4699	693	Neuchâtel	101
+Neudorf	4718	821	Lucerne	101
+Neuenhof	4745	833	Aargau	101
+Neuenkirch	4710	820	Lucerne	101
+Neuhausen	4769	861	Schaffhausen	101
+Neunkirch	4769	850	Schaffhausen	101
+Neu-Rheinau	4763	861	Zurich	101
+Nidau	4713	724	Bern	101
+Niederhasli	4748	849	Zurich	101
+Niederbipp	4727	770	Bern	101
+Niederbuchsiten	4730	777	Solothurn	101
+Niederburen	4747	921	Saint Gallen	101
+Niederhelfenschwil	4747	919	Saint Gallen	101
+Niedergesteln	4631	778	Valais	101
+Niederglatt	4749	850	Zurich	101
+Niederglatt / Grafschaft	4749	850	Zurich	101
+Niederglatt / Niederglatt (Dorfkern)	4749	850	Zurich	101
+Niederglatt / Noeschikon	4750	849	Zurich	101
+Niedergosgen	4737	799	Solothurn	101
+Niederlenz	4740	818	Aargau	101
+Niederrohrdorf	4742	830	Aargau	101
+Niederurnen	4713	905	Glarus	101
+Niederweningen	4751	838	Zurich	101
+Nods	4711	708	Bern	101
+Noiraigue	4696	672	Neuchâtel	101
+Noreaz	4680	703	Fribourg	101
+Nottwil	4713	814	Lucerne	101
+Novaggio	4601	886	Ticino	101
+Novazzano	4584	898	Ticino	101
+Nunningen	4739	762	Solothurn	101
+Nurensdorf	4745	865	Zurich	101
+Nyon	4638	624	Vaud	101
+Oberhasli / Birch	4747	850	Zurich	101
+Oberbalm	4687	740	Bern	101
+Oberbipp	4726	766	Bern	101
+Oberbuchsiten	4731	777	Solothurn	101
+Oberburg	4704	763	Bern	101
+Oberdiessbach	4684	762	Bern	101
+Oberdorf	4739	775	Basel-Landschaft	101
+Oberduernten	4728	886	Zurich	101
+Oberegg	4743	955	Appenzell Innerrhoden	101
+Oberhelfenschwil	4736	911	Saint Gallen	101
+Oberembrach	4749	862	Zurich	101
+Oberengstringen	4741	847	Zurich	101
+Oberengstringen / Eggbuehl	4741	847	Zurich	101
+Oberengstringen / Zentrum	4741	846	Zurich	101
+Oberengstringen / Kirchweg	4741	847	Zurich	101
+Oberengstringen / Rauchacher	4741	846	Zurich	101
+Oberengstringen / Sonnenberg	4741	846	Zurich	101
+Oberentfelden	4736	805	Aargau	101
+Oberglatt	4748	852	Zurich	101
+Oberglatt / Bahnhofquartier	4747	851	Zurich	101
+Oberglatt / Bellen-Grafschaft	4748	852	Zurich	101
+Oberglatt / Oberglatt (Dorfkern)	4748	852	Zurich	101
+Obergosgen	4737	795	Solothurn	101
+Oberiberg	4704	878	Schwyz	101
+Oberrieden	4727	858	Zurich	101
+Oberrieden / Berg	4728	857	Zurich	101
+Oberrieden / Mitte	4727	858	Zurich	101
+Oberrieden / See	4727	858	Zurich	101
+Oberriet	4732	957	Saint Gallen	101
+Oberhittnau	4736	882	Zurich	101
+Oberkempten	4733	882	Zurich	101
+Oberkirch	4716	812	Lucerne	101
+Oberlunkhofen	4731	839	Aargau	101
+Obermeilen	4727	866	Zurich	101
+Ober-Hoeri	4750	850	Zurich	101
+Oberrohrdorf	4742	832	Aargau	101
+Ober-Ohringen	4753	871	Zurich	101
+Oberonz	4718	769	Bern	101
+Obersaxen	4675	910	Grisons	101
+Oberschrot	4674	728	Fribourg	101
+Obersiggenthal	4749	830	Aargau	101
+Oberstammheim	4763	880	Zurich	101
+Oberuzwil	4743	913	Saint Gallen	101
+Ober Urdorf	4739	843	Zurich	101
+Oberurnen	4711	906	Glarus	101
+Oberruti	4717	839	Aargau	101
+Oberweningen	4750	841	Zurich	101
+Oberwil	4751	756	Basel-Landschaft	101
+Oberwinterthur (Kreis 2)	4752	877	Zurich	101
+Oberwinterthur (Kreis 2) / Grueze	4750	876	Zurich	101
+Oberwinterthur (Kreis 2) / Guggenbuehl	4751	876	Zurich	101
+Oberwinterthur (Kreis 2) / Hegi	4751	877	Zurich	101
+Oberwinterthur (Kreis 2) / Hegmatten	4751	876	Zurich	101
+Oberwinterthur (Kreis 2) / Zinzikon	4752	876	Zurich	101
+Oberwinterthur (Kreis 2) / Talacker	4751	875	Zurich	101
+Obfelden	4726	842	Zurich	101
+Obfelden / Bickwil	4727	842	Zurich	101
+Obfelden / Oberlunnern	4726	842	Zurich	101
+Obfelden / Toussen	4727	843	Zurich	101
+Ochlenberg	4715	774	Bern	101
+Oensingen	4729	772	Solothurn	101
+Oetwil am See	4727	872	Zurich	101
+Oetwil / Zelgliacker	4727	872	Zurich	101
+Oetwil / Oetwil an der Limmat	4743	839	Zurich	101
+Oetwil / Vogelsang	4727	873	Zurich	101
+Oftringen	4731	793	Aargau	101
+Ollon	4630	699	Vaud	101
+Olten	4735	790	Solothurn	101
+Onex	4618	610	Geneva	101
+Opfikon	4743	858	Zurich	101
+Orbe	4673	653	Vaud	101
+Ormalingen	4747	787	Basel-Landschaft	101
+Oron-la-Ville	4657	683	Vaud	101
+Orpund	4714	731	Bern	101
+Orsieres	4603	714	Valais	101
+Orvin	4716	721	Bern	101
+Ossingen	4761	873	Zurich	101
+Osogna	4631	899	Ticino	101
+Otelfingen	4746	839	Zurich	101
+Ottenbach	4728	840	Zurich	101
+Othmarsingen	4740	821	Aargau	101
+Palezieux	4654	684	Vaud	101
+Pampigny	4658	643	Vaud	101
+Paudex	4651	667	Vaud	101
+Payerne	4682	694	Vaud	101
+Penthalaz	4661	653	Vaud	101
+Perrefitte	4728	734	Bern	101
+Perroy	4647	635	Vaud	101
+Pery	4719	725	Bern	101
+Peseux	4699	689	Neuchâtel	101
+Pfaeffikon	4736	879	Zurich	101
+Pfaeffikon	4720	878	Schwyz	101
+Pfaeffikon / Irgenhausen	4736	879	Zurich	101
+Pfaeffikon / Pfaeffikon (Dorfkern)	4737	878	Zurich	101
+Pfaffhausen	4736	862	Zurich	101
+Pfaffnau	4723	790	Lucerne	101
+Pfeffikon	4725	818	Lucerne	101
+Pfeffingen	4746	759	Basel-Landschaft	101
+Pfungen	4751	864	Zurich	101
+Pfyn	4760	895	Thurgau	101
+Pianezzo	4617	903	Ticino	101
+Pieterlen	4718	734	Bern	101
+Pilgerhof	4727	887	Zurich	101
+Plaffeien	4674	729	Fribourg	101
+Plan-les-Ouates	4617	612	Geneva	101
+Plasselb	4673	725	Fribourg	101
+Ponthaux	4682	704	Fribourg	101
+Pontresina	4650	990	Grisons	101
+Porrentruy	4742	708	Jura	101
+Poschiavo	4632	1006	Grisons	101
+Prangins	4640	625	Vaud	101
+Praroman	4675	718	Fribourg	101
+Pratteln	4752	769	Basel-Landschaft	101
+Pregassona	4602	897	Ticino	101
+Presinge	4622	626	Geneva	101
+Preverenges	4652	653	Vaud	101
+Prilly	4654	660	Vaud	101
+Puidoux	4650	678	Vaud	101
+Pully	4651	666	Vaud	101
+Puplinge	4621	623	Geneva	101
+Pura	4599	887	Ticino	101
+Radelfingen	4702	727	Bern	101
+Rhaezuens	4680	940	Grisons	101
+Rafz	4760	854	Zurich	101
+Rain	4744	841	Lucerne	101
+Ramismuhle	4744	882	Zurich	101
+Ramsen	4771	881	Schaffhausen	101
+Randogne	4631	750	Valais	101
+Rapperswil	4723	882	Saint Gallen	101
+Raron	4631	780	Valais	101
+Rebstein	4740	959	Saint Gallen	101
+Rebwies	4735	859	Zurich	101
+Reconvilier	4723	722	Bern	101
+Rechthalten	4677	724	Fribourg	101
+Regensdorf	4743	847	Zurich	101
+Regensdorf / Feldblumen-Riedthofstrasse	4744	847	Zurich	101
+Regensdorf / Hofacher-Geeren	4744	846	Zurich	101
+Regensdorf / Hubacher	4743	846	Zurich	101
+Regensdorf / Zentrum	4743	847	Zurich	101
+Regensdorf / Obstgarten	4743	847	Zurich	101
+Regensdorf / Watterstrasse	4743	847	Zurich	101
+Rehetobel	4743	948	Appenzell Ausserrhoden	101
+Reichenburg	4717	898	Schwyz	101
+Reiden	4725	797	Lucerne	101
+Reigoldswil	4740	769	Basel-Landschaft	101
+Reinach	4726	818	Aargau	101
+Reinach	4750	759	Basel-Landschaft	101
+Rheineck	4747	959	Saint Gallen	101
+Rheinfelden	4755	779	Aargau	101
+Rekingen	4757	832	Aargau	101
+Renens	4654	659	Vaud	101
+Reutigen	4669	762	Bern	101
+Riaz	4664	706	Fribourg	101
+Richenthal	4722	794	Lucerne	101
+Rickenbach	4755	880	Zurich	101
+Rickenbach bei Wil	4745	905	Thurgau	101
+Richterswil	4721	870	Zurich	101
+Richterswil / Burghalde	4721	869	Zurich	101
+Richterswil / Dorfkern	4721	871	Zurich	101
+Richterswil / Richterswil (Dorfkern)	4720	871	Zurich	101
+Riddes	4617	722	Valais	101
+Riedikon	4733	871	Zurich	101
+Riedholz	4723	757	Solothurn	101
+Riedt	4750	847	Zurich	101
+Riehen	4758	765	Basel-City	101
+Rietgrabenhang	4742	858	Zurich	101
+Rifferswil	4724	850	Zurich	101
+Riggisberg	4681	748	Bern	101
+Rikon / Rikon (Dorfkern)	4745	880	Zurich	101
+Ringgenberg	4670	789	Bern	101
+Riva San Vitale	4590	897	Ticino	101
+Riviera	4613	872	Ticino	101
+Roche	4636	693	Vaud	101
+Rodersdorf	4748	746	Solothurn	101
+Roemerswil	4717	825	Lucerne	101
+Roggwil	4750	940	Thurgau	101
+Roggwil	4724	782	Bern	101
+Rohr	4741	795	Solothurn	101
+Rohrbach	4714	781	Bern	101
+Rolle	4646	633	Vaud	101
+Romanel-sur-Lausanne	4656	661	Vaud	101
+Romanshorn	4757	938	Thurgau	101
+Romont	4670	692	Fribourg	101
+Ronco sopra Ascona	4615	873	Ticino	101
+Rorbas	4753	858	Zurich	101
+Rorschach	4748	949	Saint Gallen	101
+Roschenz	4742	748	Basel-Landschaft	101
+Rossiniere	4647	708	Vaud	101
+Root	4711	839	Lucerne	101
+Rothenthurm	4710	868	Schwyz	101
+Rotkreuz	4714	843	Zug	101
+Rothrist	4731	789	Aargau	101
+Rougemont	4649	721	Vaud	101
+Rovio	4593	899	Ticino	101
+Rubigen	4690	754	Bern	101
+Ruderswil	4698	772	Bern	101
+Rudolfstetten	4737	838	Aargau	101
+Rue	4662	682	Fribourg	101
+Rueggisberg	4682	744	Bern	101
+Ruemikon	4750	879	Zurich	101
+Ruemlang / Ruemlang (Dorfkern)	4745	853	Zurich	101
+Ruemlang / Saentisstrasse-Aegler	4745	853	Zurich	101
+Ruemlang / Huebacher	4745	853	Zurich	101
+Rueschlikon / Alte Landstrasse	4730	855	Zurich	101
+Rueti	4726	886	Zurich	101
+Rueti / Dorfzentrum, Suedl. Teil	4725	886	Zurich	101
+Ruetihof	4744	827	Aargau	101
+Rueti / Oberdorf	4726	887	Zurich	101
+Rueti / Westlicher Dorfteil	4726	884	Zurich	101
+Rueun	4678	915	Grisons	101
+Rumlang	4745	853	Zurich	101
+Runenberg	4743	788	Basel-Landschaft	101
+Rupperswil	4740	813	Aargau	101
+Ruschegg	4678	739	Bern	101
+Ruschlikon	4731	855	Zurich	101
+Russikon	4740	878	Zurich	101
+Ruswil	4708	813	Lucerne	101
+Ruthi	4729	954	Saint Gallen	101
+Sachseln	4687	823	Obwalden	101
+Safenwil	4732	798	Aargau	101
+Saicourt	4724	721	Bern	101
+Saignelegier	4726	700	Jura	101
+Saillon	4617	719	Valais	101
+Saint-Aubin-Sauges	4689	677	Neuchâtel	101
+Saint-Blaise	4702	699	Neuchâtel	101
+Saint-Cergue	4645	616	Vaud	101
+Sainte-Croix	4682	650	Vaud	101
+Saint-Gingolph	4639	681	Valais	101
+Saint-Imier	4715	700	Bern	101
+Saint-Leonard	4625	742	Valais	101
+Saint-Livres	4651	639	Vaud	101
+Saint-Martin	4617	744	Valais	101
+Saint-Maurice	4622	700	Valais	101
+Saint-Prex	4648	646	Vaud	101
+Saint-Sulpice	4691	656	Neuchâtel	101
+Saint-Ursanne	4736	715	Jura	101
+Saxon	4615	718	Valais	101
+Saland	4739	885	Zurich	101
+Sales	4663	697	Fribourg	101
+Salgesch	4631	757	Valais	101
+Salmsach	4755	937	Thurgau	101
+Salvan	4612	702	Valais	101
+Samedan	4653	987	Grisons	101
+Samnaun	4694	1036	Grisons	101
+Samstagern	4719	868	Zurich	101
+San Nazzaro	4613	880	Ticino	101
+Sand	4744	848	Zurich	101
+Saanen	4649	726	Bern	101
+Sankt Antoni	4682	726	Fribourg	101
+Sankt Gallen	4742	937	Saint Gallen	101
+Sankt Gallenkappel	4724	896	Saint Gallen	101
+Sankt Margrethen	4745	964	Saint Gallen	101
+Sankt Niklaus	4618	780	Valais	101
+Sankt Peterzell	4732	918	Saint Gallen	101
+Sankt Stephan	4651	740	Bern	101
+San Vittore	4624	911	Grisons	101
+Sargans	4705	944	Saint Gallen	101
+Sarmenstorf	4731	825	Aargau	101
+Sarnen	4690	825	Obwalden	101
+Saas-Fee	4611	793	Valais	101
+Saas-Grund	4612	794	Valais	101
+Saas im Praettigau	4691	981	Grisons	101
+Sattel	4708	864	Schwyz	101
+Satigny	4621	604	Geneva	101
+Saviese	4625	735	Valais	101
+Savigny	4654	673	Vaud	101
+Savognin	4660	960	Grisons	101
+Schachen	4732	847	Zurich	101
+Schaffhausen	4770	863	Schaffhausen	101
+Schafisheim	4738	814	Aargau	101
+Scanfs	4661	998	Grisons	101
+Schangnau	4683	786	Bern	101
+Schanis	4716	905	Saint Gallen	101
+Scharans	4672	946	Grisons	101
+Schattdorf	4687	865	Uri	101
+Schenkon	4718	813	Lucerne	101
+Scheuren	4732	866	Zurich	101
+Schibler	4749	845	Zurich	101
+Schiers	4697	969	Grisons	101
+Schindellegi	4717	871	Schwyz	101
+Schinznach Bad	4745	817	Aargau	101
+Schinznach Dorf	4745	814	Aargau	101
+Schleitheim	4775	848	Schaffhausen	101
+Schlieren	4740	845	Zurich	101
+Schlieren / Boden	4740	846	Zurich	101
+Schlieren / Engstringerquartier	4740	844	Zurich	101
+Schlieren / Freiestrasse	4740	844	Zurich	101
+Schlieren / Halde	4740	846	Zurich	101
+Schlieren / Industrie Ost	4740	846	Zurich	101
+Schlieren / Zentrum	4740	845	Zurich	101
+Schlieren / Kamp	4739	844	Zurich	101
+Schlieren / Pflugstrasse	4740	844	Zurich	101
+Schlieren / Spital	4739	843	Zurich	101
+Schlossrued	4729	809	Aargau	101
+Schmerikon	4723	895	Saint Gallen	101
+Schmitten	4686	725	Fribourg	101
+Schnottwil	4711	739	Solothurn	101
+Schoetz	4717	799	Lucerne	101
+Schoftland	4731	805	Aargau	101
+Schonenbuch	4754	751	Basel-Landschaft	101
+Schonenwerd	4737	800	Solothurn	101
+Schonholzerswilen	4752	914	Thurgau	101
+Schottikon	4750	882	Zurich	101
+Schubelbach	4717	893	Schwyz	101
+Schuepfheim	4695	802	Lucerne	101
+Scuol	4680	1030	Grisons	101
+Schupfen	4704	738	Bern	101
+Schwaderloch	4759	814	Aargau	101
+Schwanden	4700	907	Glarus	101
+Schwarzenberg	4702	817	Lucerne	101
+Schwellbrunn	4735	925	Appenzell Ausserrhoden	101
+Schwerzenbach	4738	866	Zurich	101
+Schwerzenbach / Blatten	4738	865	Zurich	101
+Schwerzenbach / Chimli	4739	866	Zurich	101
+Schwerzenbach / Chropfacher	4738	866	Zurich	101
+Schwerzenbach / Widacher	4738	866	Zurich	101
+Schwyz	4702	865	Schwyz	101
+Seeberg	4716	767	Bern	101
+Seedorf	4703	731	Bern	101
+Seedorf	4688	862	Uri	101
+Seftigen	4679	754	Bern	101
+Seglingen	4757	852	Zurich	101
+Seglingen / Ober-Seglingen	4757	853	Zurich	101
+Sellenbueren	4734	848	Zurich	101
+Seelisberg	4697	859	Uri	101
+Selzach	4721	746	Solothurn	101
+Seltisberg	4746	772	Basel-Landschaft	101
+Sembrancher	4608	715	Valais	101
+Sementina	4618	899	Ticino	101
+Sempach	4714	819	Lucerne	101
+Semsales	4657	693	Fribourg	101
+Seengen	4733	821	Aargau	101
+Seen (Kreis 3)	4748	877	Zurich	101
+Seen (Kreis 3) / Bueelwiesen	4748	877	Zurich	101
+Seen (Kreis 3) / Ganzenbuehl	4748	876	Zurich	101
+Seen (Kreis 3) / Iberg	4746	878	Zurich	101
+Seen (Kreis 3) / Oberseen	4748	877	Zurich	101
+Seen (Kreis 3) / Sennhof	4747	876	Zurich	101
+Seen (Kreis 3) / Sonnenberg	4749	877	Zurich	101
+Seen (Kreis 3) / Waldegg	4748	876	Zurich	101
+Seen (Kreis 3) / Waser	4749	876	Zurich	101
+Sent	4682	1034	Grisons	101
+Sennwald	4726	950	Saint Gallen	101
+Seon	4735	816	Aargau	101
+Sessa	4600	882	Ticino	101
+Seuzach Dorf	4754	873	Zurich	101
+Seuzach Dorf / Brandbueel	4754	874	Zurich	101
+Seuzach Dorf / Breite-Weid	4753	873	Zurich	101
+Seuzach Dorf / Hochgruet-Scheidweg	4753	873	Zurich	101
+Seuzach Dorf / Puenten-Ifang	4754	873	Zurich	101
+Seuzach / Seuzach (Dorf)	4754	874	Zurich	101
+Sevelen	4712	949	Saint Gallen	101
+Siebnen	4717	890	Schwyz	101
+Sierre	4629	754	Valais	101
+Siglistorf	4754	838	Aargau	101
+Signau	4692	772	Bern	101
+Sigriswil	4672	771	Bern	101
+Silenen	4679	867	Uri	101
+Sils-Segl Maria	4643	976	Grisons	101
+Sils im Domleschg	4670	945	Grisons	101
+Silvaplana	4646	980	Grisons	101
+Sins	4719	839	Aargau	101
+Sirnach	4746	900	Thurgau	101
+Sissach	4746	781	Basel-Landschaft	101
+Siselen	4703	719	Bern	101
+Sitten	4623	736	Valais	101
+Siviriez	4666	688	Fribourg	101
+Solothurn	4721	754	Solothurn	101
+Sonnhalde	4745	846	Zurich	101
+Soral	4614	604	Geneva	101
+Sorengo	4600	894	Ticino	101
+Sorens	4667	705	Fribourg	101
+Speicher	4741	944	Appenzell Ausserrhoden	101
+Spiez	4668	769	Bern	101
+Spiringen	4687	873	Uri	101
+Spreitenbach	4742	837	Aargau	101
+Stabio	4585	894	Ticino	101
+Stadel	4753	846	Zurich	101
+Stadt Winterthur (Kreis 1)	4749	872	Zurich	101
+Stadt Winterthur (Kreis 1) / Altstadt	4750	873	Zurich	101
+Stadt Winterthur (Kreis 1) / Bruehlberg	4750	871	Zurich	101
+Stadt Winterthur (Kreis 1) / Heiligberg	4749	872	Zurich	101
+Stadt Winterthur (Kreis 1) / Lind	4751	873	Zurich	101
+Stadt Winterthur (Kreis 1) / Neuwiesen	4750	872	Zurich	101
+Stadt Winterthur (Kreis 1) / Toessfeld	4749	872	Zurich	101
+Stafa	4724	872	Zurich	101
+Staffelbach	4728	804	Aargau	101
+Stalden	4623	787	Valais	101
+Staldenried	4623	788	Valais	101
+Stampa	4634	959	Grisons	101
+Stans	4696	837	Nidwalden	101
+Stansstad	4698	834	Nidwalden	101
+Staufen	4738	817	Aargau	101
+Steckborn	4767	898	Thurgau	101
+Steffisburg	4678	763	Bern	101
+Stein	4754	795	Aargau	101
+Stein am Rhein	4766	886	Schaffhausen	101
+Steinen	4705	861	Schwyz	101
+Steinerberg	4705	859	Schwyz	101
+Steinhausen	4720	849	Zug	101
+Steinmaur	4750	845	Zurich	101
+Steinmaur / Nieder-Steinmaur	4749	845	Zurich	101
+Stetten	4774	866	Schaffhausen	101
+Stettfurt	4753	895	Thurgau	101
+Stettlen	4696	753	Bern	101
+St. Moritz	4650	984	Grisons	101
+Strengelbach	4728	793	Aargau	101
+Subingen	4720	762	Solothurn	101
+Suhr	4737	808	Aargau	101
+Sulgen	4754	919	Thurgau	101
+Sulz	4754	810	Aargau	101
+Sulz	4754	879	Zurich	101
+Sumiswald	4703	775	Bern	101
+Sursee	4717	811	Lucerne	101
+Tafers	4681	722	Fribourg	101
+Tagelswangen	4743	867	Zurich	101
+Tagerwilen	4766	914	Thurgau	101
+Thal	4747	957	Saint Gallen	101
+Thalheim	4744	810	Aargau	101
+Thalwil	4729	856	Zurich	101
+Thalwil / Berg	4729	856	Zurich	101
+Thalwil / Dorfkern	4729	857	Zurich	101
+Thalwil / Nord	4730	856	Zurich	101
+Thalwil / See	4729	857	Zurich	101
+Thalwil / Sued	4728	857	Zurich	101
+Tamins	4683	941	Grisons	101
+Tann	4727	885	Zurich	101
+Tanay	4635	683	Valais	101
+Tann / Tann (Dorfkern)	4726	885	Zurich	101
+Tasch	4607	778	Valais	101
+Tauffelen	4707	720	Bern	101
+Tavannes	4722	720	Bern	101
+Thayngen	4775	871	Schaffhausen	101
+Tecknau	4745	788	Basel-Landschaft	101
+Tegerfelden	4756	829	Aargau	101
+Termen	4633	802	Valais	101
+Therwil	4750	756	Basel-Landschaft	101
+Tesserete	4607	897	Ticino	101
+Teufen	4739	939	Appenzell Ausserrhoden	101
+Teufenthal	4733	812	Aargau	101
+Thierachern	4675	757	Bern	101
+Thierrens	4670	676	Vaud	101
+Toess (Kreis 4) / Eichliacker	4749	871	Zurich	101
+Toess (Kreis 4) / Schlosstal	4749	870	Zurich	101
+Toess (Kreis 4) / Steig	4747	870	Zurich	101
+Toess (Kreis 4) / Vorder-Daettnau	4748	870	Zurich	101
+Toffen	4686	749	Bern	101
+Thonex	4619	620	Geneva	101
+Torbel	4624	785	Valais	101
+Toss	4748	870	Zurich	101
+Trachselwald	4702	774	Bern	101
+Tramelan	4722	710	Bern	101
+Trasadingen	4767	843	Schaffhausen	101
+Travers	4694	668	Neuchâtel	101
+Trelex	4642	621	Vaud	101
+Treyvaux	4673	714	Fribourg	101
+Triengen	4724	808	Lucerne	101
+Trimbach	4737	789	Solothurn	101
+Trimmis	4690	956	Grisons	101
+Trogen	4741	946	Appenzell Ausserrhoden	101
+Troinex	4616	615	Geneva	101
+Troistorrents	4623	692	Valais	101
+Trub	4694	788	Bern	101
+Trubschachen	4692	785	Bern	101
+Trullikon	4764	869	Zurich	101
+Trun	4674	899	Grisons	101
+Tuggen	4720	895	Schwyz	101
+Thun	4675	762	Bern	101
+Thundorf	4755	896	Thurgau	101
+Turbenthal	4744	885	Zurich	101
+Turgi	4749	825	Aargau	101
+Turtmann	4630	770	Valais	101
+Thusis	4670	944	Grisons	101
+Twann	4709	716	Bern	101
+Udligenswil	4709	840	Lucerne	101
+Ueberstorf	4687	731	Fribourg	101
+Uerikon	4724	876	Zurich	101
+Uerkheim	4730	802	Aargau	101
+Uetendorf	4677	757	Bern	101
+Uetikon	4726	868	Zurich	101
+Uetikon / Chlidorf	4726	868	Zurich	101
+Uetikon / Grossdorf	4727	868	Zurich	101
+Ufhusen	4712	790	Lucerne	101
+Uffikon	4721	802	Lucerne	101
+Uhwiesen	4767	864	Zurich	101
+Uitikon	4737	846	Zurich	101
+Uitikon / Halde	4737	846	Zurich	101
+Uitikon / Uitikon (Dorfkern)	4737	845	Zurich	101
+Uitikon / Waldegg	4736	846	Zurich	101
+Uznach	4722	898	Saint Gallen	101
+Uzwil	4744	913	Saint Gallen	101
+Unterageri	4714	859	Zug	101
+Unterengstringen	4741	845	Zurich	101
+Unteriberg	4706	881	Schwyz	101
+Unterkulm	4731	811	Aargau	101
+Unterlunkhofen	4732	838	Aargau	101
+Unterschachen	4686	877	Uri	101
+Unterseen	4669	785	Bern	101
+Untersiggenthal	4750	826	Aargau	101
+Unterstammheim	4764	879	Zurich	101
+Untervaz	4693	953	Grisons	101
+Unterwasser	4720	931	Saint Gallen	101
+Urdorf / Fadmatt	4738	843	Zurich	101
+Urdorf / Baumgarten	4738	842	Zurich	101
+Urdorf / Bodenfeld	4739	842	Zurich	101
+Urdorf / Heidenkeller	4738	843	Zurich	101
+Urdorf / Zentrum	4739	842	Zurich	101
+Urdorf / Moos	4739	843	Zurich	101
+Urdorf / Nieder-Urdorf	4739	842	Zurich	101
+Urdorf / Ob der Bahn	4739	843	Zurich	101
+Urdorf / Oberurdorf	4738	842	Zurich	101
+Urnasch	4732	928	Appenzell Ausserrhoden	101
+Ursenbach	4714	777	Bern	101
+Urtenen	4703	750	Bern	101
+Uster	4735	872	Zurich	101
+Uster / Gschwader	4736	871	Zurich	101
+Uster / Kirch-Uster	4735	872	Zurich	101
+Uster / Nieder-Uster	4735	870	Zurich	101
+Uster / Nossikon	4734	873	Zurich	101
+Uster / Ober-Uster	4735	873	Zurich	101
+Uttigen	4679	758	Bern	101
+Utzenstorf	4713	755	Bern	101
+Uttwil	4758	934	Thurgau	101
+Waedenswil	4723	867	Zurich	101
+Waedenswil / Boller-Giessen	4722	868	Zurich	101
+Waedenswil / Bueelen	4723	866	Zurich	101
+Waedenswil / Dorf (Waedenswil)	4723	867	Zurich	101
+Waedenswil / Eichweid	4722	867	Zurich	101
+Waedenswil / Leihof-Muehlebach	4722	867	Zurich	101
+Waedenswil / Hangenmoos	4723	865	Zurich	101
+Waedenswil / Untermosen-Fuhr	4723	866	Zurich	101
+Wagenhausen	4766	885	Thurgau	101
+Wahlen	4740	752	Basel-Landschaft	101
+Walchwil	4710	852	Zug	101
+Wald	4728	891	Zurich	101
+Waldenburg	4738	775	Basel-Landschaft	101
+Waldi	4763	910	Thurgau	101
+Waldkirch	4747	929	Saint Gallen	101
+Waldstatt	4736	928	Appenzell Ausserrhoden	101
+Walenstadt	4712	931	Saint Gallen	101
+Wallisellen	4741	860	Zurich	101
+Wallisellen / Hof	4741	860	Zurich	101
+Wallisellen / Rieden	4742	860	Zurich	101
+Wallisellen / Wallisellen-Ost	4741	860	Zurich	101
+Wallisellen / Wallisellen-West	4742	859	Zurich	101
+Walzenhausen	4745	960	Appenzell Ausserrhoden	101
+Walkringen	4695	762	Bern	101
+Vallorbe	4671	638	Vaud	101
+Vals Platz	4662	918	Grisons	101
+Waltenschwil	4733	830	Aargau	101
+Walterswil	4711	778	Bern	101
+Vandoeuvres	4622	620	Geneva	101
+Wangen	4734	787	Solothurn	101
+Wangen	4741	865	Zurich	101
+Wangen an der Aare	4723	765	Bern	101
+Wangi	4750	895	Thurgau	101
+Varen	4632	761	Valais	101
+Wasterkingen	4759	847	Zurich	101
+Wattenwil	4677	751	Bern	101
+Wattwil	4730	909	Saint Gallen	101
+Vaulruz	4662	699	Fribourg	101
+Wauwil	4718	802	Lucerne	101
+Vechigen	4695	756	Bern	101
+Wegenstetten	4750	793	Aargau	101
+Weggis	4703	843	Lucerne	101
+Weiach	4756	843	Zurich	101
+Weiach / Weiach (Dorfkern)	4756	844	Zurich	101
+Weid (bei Adetswil)	4734	885	Zurich	101
+Weinfelden	4757	910	Thurgau	101
+Weiningen	4742	844	Zurich	101
+Weisslingen	4743	877	Zurich	101
+Vex	4621	740	Valais	101
+Welschenrohr	4728	753	Solothurn	101
+Veltheim	4751	872	Zurich	101
+Veltheim	4744	815	Aargau	101
+Veltheim (Kreis 5) / Blumenau	4751	872	Zurich	101
+Veltheim (Kreis 5) / Rosenberg	4751	872	Zurich	101
+Vendlincourt	4745	715	Jura	101
+Wengi	4708	740	Bern	101
+Verbier	4610	723	Valais	101
+Wermatswil	4736	874	Zurich	101
+Vernayaz	4614	704	Valais	101
+Wernetshausen	4730	886	Zurich	101
+Vernier	4622	608	Geneva	101
+Verscio	4618	873	Ticino	101
+Versoix	4628	616	Geneva	101
+Werthenstein	4706	810	Lucerne	101
+Weesen	4713	910	Saint Gallen	101
+Wettingen	4747	833	Aargau	101
+Wetzikon	4733	880	Zurich	101
+Wetzikon / Kempten	4733	881	Zurich	101
+Wetzikon / Ober-Wetzikon	4733	880	Zurich	101
+Wetzikon / Robenhausen	4733	879	Zurich	101
+Wetzikon / Unter-Wetzikon	4732	879	Zurich	101
+Vetroz	4622	728	Valais	101
+Wettswil / Ausser-Dorf	4733	848	Zurich	101
+Wettswil / Wettswil (Dorf)	4734	847	Zurich	101
+Vevey	4646	684	Vaud	101
+Veyrier	4617	618	Geneva	101
+Veytaux	4642	693	Vaud	101
+Vicques	4735	741	Jura	101
+Wichtrach	4685	758	Bern	101
+Widum	4733	879	Zurich	101
+Wiedlisbach	4725	765	Bern	101
+Wiesendangen / Steinegg	4753	878	Zurich	101
+Wiesendangen / Wiesendangen (Dorf)	4752	879	Zurich	101
+Viganello	4601	897	Ticino	101
+Wigoltingen	4760	903	Thurgau	101
+Wikon	4726	797	Lucerne	101
+Wil	4760	851	Zurich	101
+Wil	4746	905	Saint Gallen	101
+Wila	4742	885	Zurich	101
+Villaz-Saint-Pierre	4672	696	Fribourg	101
+Villars-Burquin	4685	663	Vaud	101
+Villars-sur-Glane	4679	712	Fribourg	101
+Villars-sur-Ollon	4630	706	Vaud	101
+Wilchingen	4767	847	Schaffhausen	101
+Wildhaus	4721	935	Saint Gallen	101
+Wilderswil	4666	786	Bern	101
+Villeneuve	4640	693	Vaud	101
+Wiler	4640	778	Valais	101
+Villeret	4716	702	Bern	101
+Villigen	4753	821	Aargau	101
+Willisau	4712	799	Lucerne	101
+Villmergen	4735	825	Aargau	101
+Villnachern	4747	816	Aargau	101
+Wimmis	4668	764	Bern	101
+Windisch	4748	822	Aargau	101
+Winikon	4724	805	Lucerne	101
+Winkel	4749	855	Zurich	101
+Winterberg	4746	869	Zurich	101
+Winterthur	4751	872	Zurich	101
+Vionnaz	4631	690	Valais	101
+Vira	4614	884	Ticino	101
+Visp	4629	788	Valais	101
+Visperterminen	4626	790	Valais	101
+Wittenbach	4746	939	Saint Gallen	101
+Vitznau	4701	848	Lucerne	101
+Wittnau	4748	798	Aargau	101
+Woelflinswil	4746	800	Aargau	101
+Wohlen	4735	828	Aargau	101
+Wohlen	4697	736	Bern	101
+Wollerau	4719	872	Schwyz	101
+Wolfenschiessen	4690	839	Nidwalden	101
+Wolfhausen	4726	880	Zurich	101
+Wolfwil	4727	780	Solothurn	101
+Wolhusen	4706	807	Lucerne	101
+Volketswil / Volketswil (Dorf)	4739	869	Zurich	101
+Worb	4693	756	Bern	101
+Worben	4710	730	Bern	101
+Vordemwald	4728	790	Aargau	101
+Vorderthal	4712	890	Schwyz	101
+Vouvry	4634	689	Valais	101
+Vuadens	4662	702	Fribourg	101
+Wuelflingen (Kreis 6)	4751	868	Zurich	101
+Wuelflingen (Kreis 6) / Haerti	4751	868	Zurich	101
+Wuelflingen (Kreis 6) / Lindenplatz	4751	869	Zurich	101
+Wuelflingen (Kreis 6) / Niederfeld	4751	868	Zurich	101
+Wuelflingen (Kreis 6) / Oberfeld	4750	870	Zurich	101
+Wuelflingen (Kreis 6) / Weinberg	4751	870	Zurich	101
+Vufflens-le-Chateau	4653	647	Vaud	101
+Wuppenau	4750	911	Thurgau	101
+Wurenlingen	4753	826	Aargau	101
+Wurenlos	4744	836	Aargau	101
+Wynau	4726	782	Bern	101
+Wynigen	4711	767	Bern	101
+Wyssachen	4708	783	Bern	101
+Yens	4652	642	Vaud	101
+Yverdon-les-Bains	4678	664	Vaud	101
+Yvonand	4680	674	Vaud	101
+Yvorne	4633	696	Vaud	101

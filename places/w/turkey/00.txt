@@ -1,0 +1,3115 @@
+Abacilar	3843	4030	Diyarbakır Province	344
+Abazli	3955	3302	Ankara	344
+Abalar	4155	2674	Edirne	344
+Abana	4198	3401	Kastamonu	344
+Abdioglu	3691	3557	Adana	344
+Abdipasa	4152	3256	Bartın	344
+Acarlar	3782	2775	Aydın	344
+Acarmantas	3747	3592	Adana	344
+Acigoel	3855	3451	Nevşehir Province	344
+Acikdere	3622	3626	Hatay	344
+Acipayam	3742	2935	Denizli	344
+Acipinar	3853	3385	Aksaray	344
+Acirli	3746	4130	Mardin	344
+Adalan	4088	2909	Istanbul	344
+Adalar	4087	2913	Istanbul	344
+Adana	3699	3533	Adana	344
+Adapazari	4078	3040	Sakarya	344
+Adatepe	4118	3545	Samsun	344
+Adayazi	3906	3127	Afyonkarahisar Province	344
+Adilcevaz	3880	4273	Bitlis	344
+Adiyaman	3776	3828	Adıyaman Province	344
+Afsin	3825	3691	Kahramanmaraş	344
+Afyonkarahisar	3876	3054	Afyonkarahisar Province	344
+Agaceli	3898	4070	Bingöl	344
+Agacoeren	3887	3392	Aksaray	344
+Agakoey	4027	2715	Canakkale	344
+Agilbogazi	3748	3583	Adana	344
+Agin	3894	3871	Elazığ	344
+Agzikara	3858	3056	Afyonkarahisar Province	344
+Aglasun	3765	3053	Burdur	344
+Agri	3971	4304	Ağrı	344
+Agva	4114	2986	Istanbul	344
+Ahacik	4080	3413	Çorum	344
+Ahlat	3875	4248	Bitlis	344
+Ahmet Taner Kislali	3850	2708	İzmir Province	344
+Ahmetbey	4029	2900	Bursa Province	344
+Ahmetciler	4096	3144	Düzce	344
+Ahmet Efendi	3852	2704	İzmir Province	344
+Ahmetli	3852	2794	Manisa	344
+Ahmetli	3775	4095	Diyarbakır Province	344
+Azdavay	4164	3330	Kastamonu	344
+Azizabat	3788	2857	Aydın	344
+Aziziye	3742	3026	Burdur	344
+Akalan	3737	2935	Denizli	344
+Akarca	3687	3441	Mersin	344
+Akarcay	3692	3803	Şanlıurfa	344
+Akarsu	3723	4105	Mardin	344
+Akbas	3798	4106	Diyarbakır Province	344
+Akbas	3706	3115	Antalya	344
+Akbas	4137	3232	Bartın	344
+Akbez	3686	3652	Hatay	344
+Akbulak	3839	4099	Diyarbakır Province	344
+Akca	3785	4118	Batman	344
+Akca	3761	4129	Batman	344
+Akcaabat	4102	3957	Trabzon	344
+Akcabel	3780	3780	Adıyaman Province	344
+Akcaburc	3725	3732	Gaziantep	344
+Akcadag	3834	3797	Malatya	344
+Akcadere	3863	2998	Afyonkarahisar Province	344
+Akcagoeze	3726	3730	Gaziantep	344
+Akcakale	3671	3895	Şanlıurfa	344
+Akcakale	3809	3970	Diyarbakır Province	344
+Akcakaya	3958	2787	Balıkesir	344
+Akcakent	3808	3409	Aksaray	344
+Akcakoca	4109	3112	Düzce	344
+Akcakoey	3796	2802	Aydın	344
+Akcakonak	3770	2737	Aydın	344
+Akcakoyun	3982	2716	Canakkale	344
+Akcaliusagi	3769	3603	Adana	344
+Akcam	3986	4198	Erzurum	344
+Akcamescit	4153	3236	Bartın	344
+Akcaova	3750	2803	Aydın	344
+Akcaova	3723	2830	Muğla	344
+Akcapinar	3993	2632	Canakkale	344
+Akcapinar	3895	3894	Tunceli	344
+Akcatekir	3738	3481	Adana	344
+Akcatepe	3781	3802	Adıyaman Province	344
+Akcay	3660	2975	Antalya	344
+Akcayir	3799	4099	Diyarbakır Province	344
+Akcayol	3753	4302	Şırnak	344
+Akcira	3885	4310	Bitlis	344
+Akcoerten	3792	3950	Diyarbakır Province	344
+Akdagmadeni	3966	3588	Yozgat	344
+Akdam	3755	3562	Adana	344
+Akdam	3664	3181	Antalya	344
+Akdere	3624	3375	Mersin	344
+Akdizgin	3744	4200	Şırnak	344
+Akdiken	3672	3931	Şanlıurfa	344
+Akkecili	3793	2995	Afyonkarahisar Province	344
+Akkent	3815	2938	Denizli	344
+Akgedik	3669	3326	Mersin	344
+Akgedik	3696	3491	Mersin	344
+Akin	3846	3405	Aksaray	344
+Akincilar	3754	4014	Mardin	344
+Akincilar	4007	3834	Sivas	344
+Akincilar	4152	3230	Bartın	344
+Akhisar	3829	3410	Aksaray	344
+Akhisar	3892	2784	Manisa	344
+Akhisar	4012	2947	Bursa Province	344
+Akkisla	3900	3617	Kayseri	344
+Akziyaret	3720	4051	Mardin	344
+Akmanlar	4154	3223	Bartın	344
+Akoba	3794	4106	Diyarbakır Province	344
+Akoeren	3745	3545	Adana	344
+Akoeren	4080	3576	Amasya	344
+Akoeren	4119	3546	Samsun	344
+Akkoey	3796	2908	Denizli	344
+Akkoey	3749	2727	Aydın	344
+Akkonak	3852	3089	Afyonkarahisar Province	344
+Akpinar	3776	3773	Adıyaman Province	344
+Aksaagac	3791	3621	Adana	344
+Aksaz	4044	2717	Canakkale	344
+Aksar	4035	3997	Bayburt Province	344
+Aksaray	3837	3403	Aksaray	344
+Aksaray	4101	2895	Istanbul	344
+Aksehir	3836	3142	Konya	344
+Akseki	3705	3179	Antalya	344
+Aksoy	3722	4168	Mardin	344
+Aksu	3808	2833	Aydın	344
+Aksu	3780	3107	Isparta	344
+Aksu	4009	3803	Sivas	344
+Aktas	3795	4181	Siirt	344
+Aktoprak	3719	3729	Gaziantep	344
+Akkuzulu	4021	3314	Ankara	344
+Akkus	4079	3702	Ordu	344
+Akkuyu	3709	3542	Adana	344
+Akyazi	3716	4057	Mardin	344
+Akyazi	4068	3062	Sakarya	344
+Akyamac	4147	3210	Zonguldak Province	344
+Akyar	3946	2800	Balıkesir	344
+Akyar	3716	3018	Antalya	344
+Akyenikoey	3749	2730	Aydın	344
+Akyurt	4014	3309	Ankara	344
+Akyuva	3854	3048	Afyonkarahisar Province	344
+Alabas	3777	4009	Diyarbakır Province	344
+Alabayir	3754	2816	Aydın	344
+Alabugday	3800	3948	Diyarbakır Province	344
+Alaca	4017	3484	Çorum	344
+Alacabuek	3838	4274	Bitlis	344
+Alacami	3659	3230	Antalya	344
+Alacati	3828	2637	İzmir Province	344
+Aladag	3755	3540	Adana	344
+Alahaci	3722	3777	Gaziantep	344
+Alakamis	3716	4179	Şırnak	344
+Alamut	3781	2829	Aydın	344
+Alancik	3804	3856	Adıyaman Province	344
+Alankoey	4114	3513	Samsun	344
+Alanseyhi	4111	3513	Samsun	344
+Alanya	3654	3200	Antalya	344
+Alanyurt	4011	2952	Bursa Province	344
+Alapli	4118	3139	Zonguldak Province	344
+Alasehir	3835	2852	Manisa	344
+Alatepe	3906	4076	Bingöl	344
+Alayhani	3853	3433	Aksaray	344
+Alayli	3706	3088	Antalya	344
+Alci	3715	2919	Denizli	344
+Alemler	3776	2856	Aydın	344
+Aliaga	3880	2697	İzmir Province	344
+Alibardak	3810	4042	Diyarbakır Province	344
+Alibey	3794	4082	Diyarbakır Province	344
+Alibey	3724	4009	Mardin	344
+Alibeyli	3711	3485	Mersin	344
+Alicoeren	4077	3176	Bolu	344
+Aliefendi	3644	3219	Antalya	344
+Aliefendioglu	3688	3491	Mersin	344
+Alifaki	3688	3499	Mersin	344
+Alihocali	3693	3540	Adana	344
+Alikoey	4140	3203	Zonguldak Province	344
+Alitasi	3781	3967	Diyarbakır Province	344
+Aliveren	3721	2943	Denizli	344
+Almus	4038	3690	Tokat Province	344
+Alpagut	3988	2921	Bursa Province	344
+Alparslan	4081	3634	Amasya	344
+Alpu	3977	3096	Eskişehir	344
+Altinekin	3831	3287	Konya	344
+Altinkaya	3862	3378	Aksaray	344
+Altinkum	3826	4106	Diyarbakır Province	344
+Altinkum	3736	2729	Aydın	344
+Altinoezue	3612	3625	Hatay	344
+Altinoluk	3958	2674	Balıkesir	344
+Altinova	3808	2993	Afyonkarahisar Province	344
+Altinova	4069	2951	Yalova	344
+Altinpinar	4081	3123	Düzce	344
+Altinsehir	3774	3823	Adıyaman Province	344
+Altinsu	3732	4455	Hakkâri	344
+Altintas	3986	2882	Bursa Province	344
+Altintas	3762	2831	Aydın	344
+Altinuezuem	3693	3657	Gaziantep	344
+Altinyayla	3927	3675	Sivas	344
+Altinyayla	3700	2955	Burdur	344
+Altinyurt	3693	3749	Gaziantep	344
+Altpinar	3920	3275	Ankara	344
+Altunhisar	3799	3437	Niğde Province	344
+Altunizade	4102	2905	Istanbul	344
+Alucra	4032	3876	Giresun	344
+Amasra	4175	3239	Bartın	344
+Amasya	4065	3583	Amasya	344
+Ambar	3785	4053	Diyarbakır Province	344
+Anadoluhisari	4109	2907	Istanbul	344
+Anadolukavagi	4117	2909	Istanbul	344
+Anamas	3777	3080	Isparta	344
+Anamur	3608	3284	Mersin	344
+Anayazi	3632	3619	Hatay	344
+Andac	3736	4326	Şırnak	344
+Andirin	3758	3635	Kahramanmaraş	344
+Anil	3840	4034	Diyarbakır Province	344
+Ankara	3992	3285	Ankara	344
+Anonu	4161	3219	Bartın	344
+Antakya	3621	3616	Hatay	344
+Antalya	3691	3070	Antalya	344
+Apa	3751	2936	Denizli	344
+Araban	3743	3769	Gaziantep	344
+Arac	4124	3333	Kastamonu	344
+Arakli	4094	4006	Trabzon	344
+Aralik	3783	4068	Diyarbakır Province	344
+Aran	3745	4075	Mardin	344
+Arapgir	3904	3850	Malatya	344
+Arhavi	4135	4130	Artvin	344
+Ardahan	4111	4270	Ardahan	344
+Ardanuc	4112	4207	Artvin	344
+Ardesen	4119	4098	Rize Province	344
+Ardickaya	3655	3275	Karaman	344
+Ardicli	3673	3652	Hatay	344
+Arguvan	3877	3826	Malatya	344
+Arica	4114	3537	Samsun	344
+Aricak	3856	4012	Elazığ	344
+Arifkoey	3652	3005	Antalya	344
+Arikaya	3697	2936	Denizli	344
+Arikli	3704	4019	Mardin	344
+Arikoey	4123	2900	Istanbul	344
+Arikuyusu	3644	3344	Mersin	344
+Arkum	3635	3406	Mersin	344
+Armutlu	3819	3390	Aksaray	344
+Armutlu	3826	4148	Batman	344
+Arnavutkoey	4118	2874	Istanbul	344
+Arnavutkoey	4107	2904	Istanbul	344
+Arpacay	4085	4333	Kars Province	344
+Arpacbahsis	3665	3435	Mersin	344
+Arpali	3705	3660	Gaziantep	344
+Arpatepe	3714	4080	Mardin	344
+Arsin	4095	3993	Trabzon	344
+Arslanbey	4069	3003	Kocaeli	344
+Arslanli	3732	3577	Adana	344
+Arslanli	3699	3810	Şanlıurfa	344
+Arsuz	3641	3589	Hatay	344
+Artova	4012	3630	Tokat Province	344
+Artvin	4118	4182	Artvin	344
+Asagi Azikli	3725	4068	Mardin	344
+Asagi Begdes	3681	3892	Şanlıurfa	344
+Asagibeylerbeyi	3670	3752	Kilis	344
+Asagidandiri	3896	3044	Afyonkarahisar Province	344
+Asagiderekoey	3751	4312	Şırnak	344
+Asagidoruklu	3690	4013	Şanlıurfa	344
+Asagi Hisar	3678	3145	Antalya	344
+Asagi Karafakili	3678	3656	Hatay	344
+Asagikaraman	3691	3057	Antalya	344
+Asagi Kocayatak	3691	3096	Antalya	344
+Asagimuelk	3744	3748	Kahramanmaraş	344
+Asagioba	3711	3064	Antalya	344
+Asagiokcular	3618	3614	Hatay	344
+Asagi Oylum	3686	3854	Şanlıurfa	344
+Asagisamli	3791	2903	Denizli	344
+Asagiisikli	3905	4335	Van	344
+Asagiyakacik	3809	2849	Aydın	344
+Asarcik	4104	3624	Samsun	344
+Ascibekirli	3763	3497	Adana	344
+Askale	3992	4070	Erzurum	344
+Askale	3980	4303	Ağrı	344
+Askeriye	3775	3036	Burdur	344
+Aslanapa	3922	2987	Kütahya	344
+Aslihantepecigi	3958	2802	Balıkesir	344
+Asmadere	3791	4137	Batman	344
+Asmali	3676	3553	Adana	344
+Aspendos	3694	3117	Antalya	344
+Atabey	3795	3064	Isparta	344
+Ataeymir	3770	2877	Aydın	344
+Atakent	3760	3820	Adıyaman Province	344
+Atakent	3640	3406	Mersin	344
+Atakent	3846	2709	İzmir Province	344
+Atakoey	3927	3252	Ankara	344
+Atakoey	3774	2870	Aydın	344
+Atalar	3685	3485	Mersin	344
+Atalar	3717	3702	Gaziantep	344
+Atasehir	4098	2912	Istanbul	344
+Atasehir	3849	2706	İzmir Province	344
+Atatuerk	4096	3145	Düzce	344
+Atayurdu	3618	3628	Hatay	344
+Atayurt	3638	3402	Mersin	344
+Atburgazi	3764	2725	Aydın	344
+Atca	3789	2822	Aydın	344
+Atik	3651	3622	Hatay	344
+Atkaracalar	4082	3308	Çankırı	344
+Atli	3719	4014	Mardin	344
+Atlihisar	3845	3058	Afyonkarahisar Province	344
+Atmali	3771	3798	Adıyaman Province	344
+Avanos	3872	3485	Nevşehir Province	344
+Avcilar	3794	3570	Adana	344
+Avcili	3693	4017	Şanlıurfa	344
+Avdali	3759	4022	Diyarbakır Province	344
+Avdan	3789	2966	Denizli	344
+Avdan	4119	3542	Samsun	344
+Avine	3757	4073	Mardin	344
+Avliyan	4089	3098	Düzce	344
+Avsallar	3662	3177	Antalya	344
+Avsuyu	3619	3631	Hatay	344
+Avuttepe	3605	3628	Hatay	344
+Ayazini	3902	3058	Afyonkarahisar Province	344
+Ayazli	4103	3748	Ordu	344
+Ayancik	4194	3459	Sinop	344
+Ayas	3648	3418	Mersin	344
+Ayas	4002	3233	Ankara	344
+Ayaskent	3919	2733	İzmir Province	344
+Aydin	3741	3554	Adana	344
+Aydin	3785	2784	Aydın	344
+Aydincik	3614	3332	Mersin	344
+Aydincik	4013	3529	Yozgat	344
+Aydinkonak	3789	4116	Batman	344
+Aydinlikevler	3849	2708	İzmir Province	344
+Aydinocak	3839	4284	Van	344
+Aydinpinar	4076	3111	Düzce	344
+Aydintepe	4038	4014	Bayburt Province	344
+Aydinyurdu	3712	3555	Adana	344
+Aydogdu	3816	2895	Denizli	344
+Aydogdu	3695	4014	Şanlıurfa	344
+Ayguen	3843	4125	Diyarbakır Province	344
+Aynali	3810	3946	Diyarbakır Province	344
+Aysehoca	3726	3585	Adana	344
+Ayvacik	3960	2640	Canakkale	344
+Ayvacik	4099	3663	Samsun	344
+Ayvazlar	4140	3206	Zonguldak Province	344
+Ayvali	4075	4188	Erzurum	344
+Ayvalibag	3796	4248	Siirt	344
+Ayvalik	3932	2669	Balıkesir	344
+Ayvalik	3748	4311	Şırnak	344
+Ayveri	3774	4009	Diyarbakır Province	344
+Babadag	3781	2886	Denizli	344
+Babaeski	4143	2710	Kırklareli	344
+Babakoey	3940	2804	Balıkesir	344
+Babayagmur	3936	3548	Yozgat	344
+Bademagaci	3662	3209	Antalya	344
+Bademler	3827	2683	İzmir Province	344
+Bademli	3793	4096	Diyarbakır Province	344
+Bademli	3903	2682	İzmir Province	344
+Bademli	3839	2696	İzmir Province	344
+Bademli	3808	2806	İzmir Province	344
+Bafra	4157	3590	Samsun	344
+Bagarasi	3771	2755	Aydın	344
+Bagarasi	3683	3706	Kilis	344
+Bagbasi	3728	3727	Gaziantep	344
+Bagbasi	3710	3245	Konya	344
+Bagcilar	4104	2886	Istanbul	344
+Bagcilar	3773	2764	Aydın	344
+Bagcilli	3805	2841	Aydın	344
+Bagdere	3775	3820	Adıyaman Province	344
+Bagli	3827	3407	Aksaray	344
+Baglica	3753	4069	Mardin	344
+Baglica	3780	4189	Siirt	344
+Baggoeze	3771	4192	Siirt	344
+Bagribuetuen	3713	4029	Mardin	344
+Bahce	3813	4110	Diyarbakır Province	344
+Bahce	3720	3658	Adana	344
+Bahcebasi	3711	4123	Mardin	344
+Bahcecik	4067	2991	Kocaeli	344
+Bahcedere	3880	4264	Bitlis	344
+Bahcekoey	3922	4091	Bingöl	344
+Bahcekoey	4118	2899	Istanbul	344
+Bahcekoey	4082	3108	Düzce	344
+Bahcekonak	4110	3554	Samsun	344
+Bahceli	3921	2682	İzmir Province	344
+Bahcelievler	3992	3283	Ankara	344
+Bahcelievler	4100	2886	Istanbul	344
+Bahcesaray	3812	4280	Van	344
+Bahsilar	3824	4002	Diyarbakır Province	344
+Bahsis	3682	3489	Mersin	344
+Bahtili	3689	3057	Antalya	344
+Bakioglu	4144	3235	Bartın	344
+Baklan	3798	2961	Denizli	344
+Balaban	3817	4021	Diyarbakır Province	344
+Balaban	4069	3008	Kocaeli	344
+Balarmudu	3664	3641	Hatay	344
+Balat	3751	2728	Aydın	344
+Balatcik	3852	2705	İzmir Province	344
+Balatcik	3791	2749	Aydın	344
+Balcesme	4083	4283	Ardahan	344
+Balci	3797	3446	Niğde Province	344
+Balcik	4087	2943	Kocaeli	344
+Balcikhisar	3844	3052	Afyonkarahisar Province	344
+Balli	3741	4284	Şırnak	344
+Ballibostan	3968	4319	Ağrı	344
+Ballica	4078	3110	Düzce	344
+Ballik	3829	3024	Afyonkarahisar Province	344
+Balikesir	3965	2789	Balıkesir	344
+Balikhisar	4010	3300	Ankara	344
+Balikli	4046	2763	Balıkesir	344
+Baliklidere	3612	3610	Hatay	344
+Ballikpinar	3973	3271	Ankara	344
+Baliksu	3969	4330	Ağrı	344
+Baliseyh	3991	3372	Kırıkkale	344
+Balkat	3687	3899	Şanlıurfa	344
+Balkica	3732	2910	Denizli	344
+Baloglu	3847	4111	Diyarbakır Province	344
+Baloluk	3973	4308	Ağrı	344
+Balpinar	3787	4106	Batman	344
+Baltakoey	3778	2788	Aydın	344
+Baltasi	3859	3979	Elazığ	344
+Balveren	3748	4255	Şırnak	344
+Balya	3975	2758	Balıkesir	344
+Banaz	3874	2975	Uşak	344
+Bandirma	4035	2798	Balıkesir	344
+Baristepe	3748	4140	Mardin	344
+Barkacboz	4146	3235	Bartın	344
+Bartin	4164	3234	Bartın	344
+Basak	3714	4040	Mardin	344
+Basakli	3783	4046	Diyarbakır Province	344
+Basaksehir	4111	2879	Istanbul	344
+Basalan	3752	2841	Aydın	344
+Bashan	3770	4091	Diyarbakır Province	344
+Basaran	3786	2854	Aydın	344
+Basaran	3748	4313	Şırnak	344
+Bascayir	3796	2807	Aydın	344
+Basciftlik	4055	3717	Tokat Province	344
+Basdegirmen	3813	4119	Diyarbakır Province	344
+Baskale	3805	4402	Van	344
+Baskavak	3756	4089	Mardin	344
+Baskil	3857	3882	Elazığ	344
+Baskoey	3706	3066	Antalya	344
+Basmakci	3790	3001	Afyonkarahisar Province	344
+Basoeren	3846	3043	Afyonkarahisar Province	344
+Basri	3960	3211	Ankara	344
+Bastepe	3845	3013	Afyonkarahisar Province	344
+Basverimli	3720	4254	Şırnak	344
+Basyayla	3675	3268	Karaman	344
+Basyurt	3743	4164	Mardin	344
+Battal	3710	3765	Gaziantep	344
+Batikent	3997	3273	Ankara	344
+Batisandal	3656	3418	Mersin	344
+Batman	3789	4113	Batman	344
+Bayat	3898	3092	Afyonkarahisar Province	344
+Bayat	4065	3426	Çorum	344
+Bayatli	3716	3705	Gaziantep	344
+Bayburt	4026	4022	Bayburt Province	344
+Bayindir	3822	2765	İzmir Province	344
+Bayindir	3619	2968	Antalya	344
+Bayir	3727	2822	Muğla	344
+Bayirkonagi	3759	4010	Diyarbakır Province	344
+Bayiryuezue	4153	3245	Bartın	344
+Baykan	3816	4177	Siirt	344
+Bayraklar	3664	2989	Antalya	344
+Bayrakli	3799	4118	Batman	344
+Bayraktutan	4001	4391	Iğdır	344
+Bayramhacili	3709	3532	Adana	344
+Bayramoeren	4094	3320	Çankırı	344
+Baysu	3815	4010	Diyarbakır Province	344
+Bebek	4108	2904	Istanbul	344
+Bedil	4148	3229	Bartın	344
+Begendik	3798	4265	Siirt	344
+Begendik	3728	3783	Gaziantep	344
+Begerli	3776	2839	Aydın	344
+Behram	3949	2633	Canakkale	344
+Bezirhane	3948	3285	Ankara	344
+Bezirgan	3628	2946	Antalya	344
+Bekilli	3823	2942	Denizli	344
+Bektas	3844	3034	Afyonkarahisar Province	344
+Belcinar	3716	3466	Mersin	344
+Beldibi	3672	3056	Antalya	344
+Belek	3686	3107	Antalya	344
+Belen	3842	4035	Diyarbakır Province	344
+Belen	3704	3471	Mersin	344
+Belen	3649	3619	Hatay	344
+Belenli	3620	2970	Antalya	344
+Belenobasi	3682	3159	Antalya	344
+Belenoluk	3792	4278	Siirt	344
+Belevi	3802	2745	İzmir Province	344
+Bellitas	3769	4017	Diyarbakır Province	344
+Belkis	3692	3115	Antalya	344
+Beloeren	3681	3556	Adana	344
+Beneklitas	3771	4006	Diyarbakır Province	344
+Bereket	3689	3122	Antalya	344
+Bereketli	3814	3982	Diyarbakır Province	344
+Bergama	3912	2718	İzmir Province	344
+Berkkoey	4070	3161	Bolu	344
+Besbudak	3714	4021	Mardin	344
+Beseyluel	3793	2843	Aydın	344
+Besikci	3636	3034	Antalya	344
+Besikduezue	4105	3923	Trabzon	344
+Besiri	3792	4129	Batman	344
+Besni	3769	3786	Adıyaman Province	344
+Bespinar	3784	4160	Batman	344
+Bespinar	3778	4036	Diyarbakır Province	344
+Bespinar	4114	3522	Samsun	344
+Besyol	3772	3830	Adıyaman Province	344
+Beycik	3649	3044	Antalya	344
+Beykent	3788	4169	Siirt	344
+Beykoey	3785	2802	Aydın	344
+Beykonak	3633	3030	Antalya	344
+Beylerbeyi	4104	2905	Istanbul	344
+Beylerli	3770	2964	Denizli	344
+Beylice	3709	3477	Mersin	344
+Beylikduezue	4098	2864	Istanbul	344
+Beylikkoeprue	3960	3195	Ankara	344
+Beylikova	3969	3121	Eskişehir	344
+Beymelek	3625	3002	Antalya	344
+Beynam	3969	3290	Ankara	344
+Beypazari	4017	3192	Ankara	344
+Beyreli	3643	3223	Antalya	344
+Beysehir	3768	3172	Konya	344
+Beytuessebap	3756	4317	Şırnak	344
+Bicakci	3798	4115	Batman	344
+Biga	4023	2724	Canakkale	344
+Bigadic	3939	2813	Balıkesir	344
+Bilecik	4014	2998	Bilecik	344
+Bilek	3713	3754	Gaziantep	344
+Bilgi	3810	4326	Van	344
+Bilginler	3700	3111	Antalya	344
+Binatli	3785	4122	Batman	344
+Binatli	3693	3838	Şanlıurfa	344
+Bingoel	3888	4049	Bingöl	344
+Binpinar	3936	4205	Erzurum	344
+Birecik	3703	3798	Şanlıurfa	344
+Birgi	3825	2806	İzmir Province	344
+Bisbin	3734	4257	Şırnak	344
+Bismil	3785	4066	Diyarbakır Province	344
+Bitez	3704	2739	Muğla	344
+Bitlis	3840	4211	Bitlis	344
+Biyikli	3776	2758	Aydın	344
+Bodrum	3704	2743	Muğla	344
+Boelcek	3918	2743	İzmir Province	344
+Boelme	3862	2937	Uşak	344
+Boeluecek	4124	3145	Zonguldak Province	344
+Boeluekyazi	3833	4217	Bitlis	344
+Boeluekyayla	3788	3848	Adıyaman Province	344
+Boerezli	3950	2703	Balıkesir	344
+Boergenek	3769	3810	Adıyaman Province	344
+Bogazkent	3685	3116	Antalya	344
+Bogazkoey	3896	3389	Aksaray	344
+Bogazoeren	3753	4301	Şırnak	344
+Bogakoey	4064	3571	Amasya	344
+Bogali	3692	4016	Şanlıurfa	344
+Bozalan	3733	4226	Şırnak	344
+Bozan	3979	3110	Eskişehir	344
+Bozarmut	3731	2817	Muğla	344
+Bozcaada	3984	2607	Canakkale	344
+Bozdag	3834	2807	İzmir Province	344
+Bozdogan	3767	2831	Aydın	344
+Bozdogan	3669	3322	Mersin	344
+Bozhueyuek	3896	3058	Afyonkarahisar Province	344
+Bozhueyuek	3798	4141	Siirt	344
+Bozkir	3879	3412	Aksaray	344
+Bozkir	3719	3225	Konya	344
+Bozkoey	3794	2763	Aydın	344
+Bozkurt	3782	2961	Denizli	344
+Bozkurt	4196	3401	Kastamonu	344
+Bozoen	3680	3450	Mersin	344
+Bozok	3729	4036	Mardin	344
+Bozova	3736	3853	Şanlıurfa	344
+Bozova	3722	3029	Antalya	344
+Boztahta	3737	3546	Adana	344
+Boztepe	3718	4072	Mardin	344
+Boztepe	3667	3167	Antalya	344
+Boztepe	3722	3549	Adana	344
+Bozueyuek	3991	3004	Bilecik	344
+Bozyazi	3611	3296	Mersin	344
+Bozyer	3818	3976	Diyarbakır Province	344
+Bozyurt	3794	2834	Aydın	344
+Bolacalikoyuncu	3634	3390	Mersin	344
+Bolagac	3750	4305	Şırnak	344
+Bolatlar	3677	3895	Şanlıurfa	344
+Bolatli	3695	3490	Mersin	344
+Bolayir	4051	2676	Canakkale	344
+Bolu	4074	3161	Bolu	344
+Bolvadin	3871	3105	Afyonkarahisar Province	344
+Bor	3789	3456	Niğde Province	344
+Boraboy	4081	3618	Amasya	344
+Borcka	4136	4167	Artvin	344
+Boruk	4109	3535	Samsun	344
+Bostanbuekue	4121	3269	Karabük Province	344
+Bostanci	3718	4233	Şırnak	344
+Bostanli	3846	2710	İzmir Province	344
+Boyabat	4147	3477	Sinop	344
+Boyakli	3723	4031	Mardin	344
+Boyalica	4048	2956	Bursa Province	344
+Boyalik	4126	2863	Istanbul	344
+Boybeyi	3690	3871	Şanlıurfa	344
+Boydere	3711	3888	Şanlıurfa	344
+Boynuyogun	3707	3541	Adana	344
+Boynuyogun	3617	3634	Hatay	344
+Boyuncuk	3743	4191	Şırnak	344
+Boyundere	3777	3794	Adıyaman Province	344
+Boyunlu	3823	4098	Diyarbakır Province	344
+Bucak	3746	3060	Burdur	344
+Bucakseyhler	3685	3147	Antalya	344
+Budakduezue	4156	3234	Bartın	344
+Budakli	3738	4135	Mardin	344
+Bueget	3832	3345	Aksaray	344
+Buenyan	3885	3586	Kayseri	344
+Bueyuekkarabag	3878	3125	Afyonkarahisar Province	344
+Bueyuekkaracaoeren	3676	3754	Gaziantep	344
+Bueyuek Kardes	3727	4103	Mardin	344
+Bueyuekboyalik	3957	3324	Ankara	344
+Bueyuekcat	3612	3608	Hatay	344
+Bueyuekcavuslu	4124	2806	Istanbul	344
+Bueyuek Cayli	3684	3954	Şanlıurfa	344
+Bueyuekcekmece	4102	2859	Istanbul	344
+Bueyuek Dalyan	3629	3621	Hatay	344
+Bueyuekdere	4116	2904	Istanbul	344
+Bueyuekdikili	3701	3517	Adana	344
+Bueyuekdoelluek	4176	2660	Edirne	344
+Bueyuekkoey	3716	3031	Antalya	344
+Bueyuek Sinekli	4123	2821	Istanbul	344
+Bueyueksofulu	3755	3516	Adana	344
+Bueyuektas	3673	3934	Şanlıurfa	344
+Bueyuek Tokac	3675	3950	Şanlıurfa	344
+Bueyuek Yenice	3699	4010	Şanlıurfa	344
+Bueyuekyildiz	3679	3953	Şanlıurfa	344
+Bugdayli	3769	4323	Şırnak	344
+Bugdayli	3717	4241	Şırnak	344
+Buharkent	3796	2874	Aydın	344
+Bulancak	4094	3823	Giresun	344
+Bulanik	3909	4227	Muş	344
+Buldan	3804	2883	Denizli	344
+Bulgurca	3822	2723	İzmir Province	344
+Bulgurlu	4018	4226	Erzurum	344
+Bulutceker	3763	4016	Diyarbakır Province	344
+Bulutlu	3674	3939	Şanlıurfa	344
+Burhaniye	3950	2697	Balıkesir	344
+Burcukaya	3881	4222	Bitlis	344
+Burdur	3772	3029	Burdur	344
+Burgaz	4088	2906	Istanbul	344
+Burmadere	4130	4279	Ardahan	344
+Burmagecit	3896	3954	Tunceli	344
+Bursa	4020	2906	Bursa Province	344
+Buruk	3704	3546	Adana	344
+Buruncayir	3776	3779	Adıyaman Province	344
+Burunkoey	3770	2751	Aydın	344
+Burunucu	3635	3392	Mersin	344
+Buyuransu	3779	4009	Diyarbakır Province	344
+Cadirli	3717	4029	Mardin	344
+Caga	4013	3221	Ankara	344
+Cagdas	3851	2706	İzmir Province	344
+Cagil	3712	4068	Mardin	344
+Caglayancerit	3775	3729	Kahramanmaraş	344
+Cakallar	3669	3173	Antalya	344
+Cakartas	3809	3967	Diyarbakır Province	344
+Cakirbeyli	3774	2782	Aydın	344
+Cakirca	4047	2966	Bursa Province	344
+Cakirkadi	4159	3228	Bartın	344
+Cakirkas	3877	3997	Elazığ	344
+Cakirkaya	3765	4017	Diyarbakır Province	344
+Cakirli	4052	2945	Bursa Province	344
+Cakirpinar	3846	4154	Batman	344
+Cakirtas	4002	4407	Iğdır	344
+Cakis	3692	3119	Antalya	344
+Cakmak	3815	3996	Diyarbakır Province	344
+Calca	3867	2998	Afyonkarahisar Province	344
+Caldere	3730	4127	Mardin	344
+Calli	3768	2768	Aydın	344
+Caliskan	3730	4264	Şırnak	344
+Calisli	3716	4077	Mardin	344
+Calisli	3771	2757	Aydın	344
+Calpinar	3737	4119	Mardin	344
+Calti	3765	2803	Aydın	344
+Calti	4004	3025	Bilecik	344
+Caltibozkir	3651	3392	Mersin	344
+Camas	4090	3753	Ordu	344
+Cambazli	3658	3403	Mersin	344
+Camdere	3794	3851	Adıyaman Province	344
+Camili	3693	3543	Adana	344
+Camili	3698	3498	Mersin	344
+Camili	3734	3561	Adana	344
+Camkalabak	3951	2619	Canakkale	344
+Camkoey	3796	2759	Aydın	344
+Camkoey	3726	2954	Burdur	344
+Camlica	3639	3243	Antalya	344
+Camlidere	3761	2843	Aydın	344
+Camlidere	4049	3247	Ankara	344
+Camlik	3749	3070	Burdur	344
+Camyuva	3655	3056	Antalya	344
+Can	4003	2705	Canakkale	344
+Canakkale	4016	2641	Canakkale	344
+Canakduezue	3847	4264	Bitlis	344
+Canakoluk	3617	3606	Hatay	344
+Candarli	3894	2693	İzmir Province	344
+Cankaya	3992	3286	Ankara	344
+Cankiri	4060	3362	Çankırı	344
+Canta	4108	2808	Istanbul	344
+Canveren	3812	3991	Diyarbakır Province	344
+Cardakli	3834	4037	Diyarbakır Province	344
+Cardakli	3723	4258	Şırnak	344
+Cardakkoey	3697	3129	Antalya	344
+Cariklar	3611	3288	Mersin	344
+Carikli	3805	4121	Batman	344
+Carsamba	4120	3672	Samsun	344
+Cat	3961	4097	Erzurum	344
+Cat	4095	2981	Kocaeli	344
+Catagil	3769	3039	Burdur	344
+Catak	3800	3597	Adana	344
+Catalca	4114	2846	Istanbul	344
+Catalcam	3819	3608	Adana	344
+Catalzeytin	4195	3422	Kastamonu	344
+Cataloezue	3710	4121	Mardin	344
+Catalpinar	3683	3557	Adana	344
+Catbahce	3797	3861	Adıyaman Province	344
+Cavdar	3760	2764	Aydın	344
+Cavdir	3637	2935	Antalya	344
+Cavuskoey	3960	4196	Erzurum	344
+Cavuskoey	3633	3043	Antalya	344
+Cavuslu	3750	4125	Mardin	344
+Cay	3859	3103	Afyonkarahisar Province	344
+Cayagzi	4122	2922	Istanbul	344
+Cayagzi	4110	3122	Düzce	344
+Cayyazi	3681	3146	Antalya	344
+Caybuekue	4086	3098	Düzce	344
+Caycuma	4143	3208	Zonguldak Province	344
+Cayeli	4109	4072	Rize Province	344
+Caygoekpinar	4071	3172	Bolu	344
+Cayir	4146	3200	Zonguldak Province	344
+Cayiralan	3930	3564	Yozgat	344
+Cayirhan	4010	3167	Ankara	344
+Cayirdere	3822	3957	Diyarbakır Province	344
+Caykara	4074	4023	Trabzon	344
+Caykoey	3634	2939	Antalya	344
+Cayli	3815	2814	İzmir Province	344
+Cayoenue	3814	4150	Batman	344
+Cayyolu	3988	3271	Ankara	344
+Caytepe	3880	4068	Bingöl	344
+Cekerek	4007	3549	Yozgat	344
+Cekicler	3861	3408	Aksaray	344
+Cekirdekli	3938	2804	Balıkesir	344
+Celaliye	4105	2842	Istanbul	344
+Cele	4077	3129	Düzce	344
+Celemli	3685	3565	Adana	344
+Celikhan	3803	3824	Adıyaman Province	344
+Celtik	3902	3179	Konya	344
+Celtikci	3680	3148	Antalya	344
+Celtikci	3636	3398	Mersin	344
+Celtiksuyu	3886	4058	Bingöl	344
+Cemberlitas	3781	3834	Adıyaman Province	344
+Cengelkoey	4105	2906	Istanbul	344
+Cenger	3669	3162	Antalya	344
+Cepni	3861	3003	Afyonkarahisar Province	344
+Cerrah	4007	2945	Bursa Province	344
+Ceralan	3810	3600	Adana	344
+Ceritler	3747	3539	Adana	344
+Cerityeniyapan	3718	3715	Gaziantep	344
+Cerkezkoey	4129	2800	Tekirdağ	344
+Cerkes	4081	3289	Çankırı	344
+Cerkesli	4044	2997	Bilecik	344
+Cermik	3814	3944	Diyarbakır Province	344
+Cesme	3833	2631	İzmir Province	344
+Cesmeli	3669	3442	Mersin	344
+Cestepe	3783	2785	Aydın	344
+Cevizli	3702	2930	Denizli	344
+Cevizli	3720	3176	Antalya	344
+Cevizlik	3739	4057	Mardin	344
+Cevizpinari	3737	4078	Mardin	344
+Cevreli	4077	4146	Artvin	344
+Cevrik	4087	3096	Düzce	344
+Cevriksu	3805	4116	Diyarbakır Province	344
+Cevrimova	3784	4127	Batman	344
+Cey	3726	4404	Hakkâri	186
+Ceyhan	3702	3582	Adana	344
+Ceylanpinar	3685	4005	Şanlıurfa	344
+Cibri	3728	4210	Şırnak	344
+Cicekli	3688	3509	Mersin	344
+Cicekli	4041	2978	Bursa Province	344
+Ciceklidag	4130	4273	Ardahan	344
+Cicektepe	3829	3054	Afyonkarahisar Province	344
+Cide	4189	3300	Kastamonu	344
+Ciflikkoey	3683	3780	Gaziantep	344
+Cifteler	3938	3104	Eskişehir	344
+Ciftepinar	3671	3435	Mersin	344
+Ciftlikkoey	4066	2932	Yalova	344
+Ciftlikkoey	4089	3122	Düzce	344
+Ciftlikkoeyue	3717	4242	Şırnak	344
+Cigdemtepe	3739	3716	Kahramanmaraş	344
+Cigiltepe	3857	3027	Afyonkarahisar Province	344
+Cigir	3716	4174	Şırnak	344
+Cigli	3732	4337	Hakkâri	344
+Cigli	3850	2707	İzmir Province	344
+Ciglica	3762	4314	Şırnak	344
+Cigri	3781	3005	Afyonkarahisar Province	344
+Cihadiye	3705	3556	Adana	344
+Cihanbeyli	3866	3292	Konya	344
+Cizre	3733	4218	Şırnak	344
+Cikcilli	3655	3203	Antalya	344
+Cimin	3971	3970	Erzincan	344
+Cinaralti	3739	4086	Mardin	344
+Cinarcik	4065	2912	Yalova	344
+Cinarduezue	4074	3116	Düzce	344
+Cinarkoey	3763	4010	Diyarbakır Province	344
+Cinarli	4005	2639	Canakkale	344
+Cinaroenue	3760	4068	Mardin	344
+Cincin	3773	2776	Aydın	344
+Cine	3761	2806	Aydın	344
+Cipkoey	3869	3908	Elazığ	344
+Ciplak	3694	4024	Mardin	344
+Ciplakli	3656	3205	Antalya	344
+Cirali	3642	3048	Antalya	344
+Ciralik	3780	3854	Adıyaman Province	344
+Ciris	3663	3421	Mersin	344
+Cirtiman	3653	3618	Hatay	344
+Civril	3830	2974	Denizli	344
+Cobanisa	3793	2849	Aydın	344
+Cobanoezue	3873	3013	Afyonkarahisar Province	344
+Cobanpinari	3793	3886	Adıyaman Province	344
+Cobanpinari	3739	3077	Burdur	344
+Cobantasi	3907	4081	Bingöl	344
+Coburlar	4151	3214	Zonguldak Province	344
+Coegender	4000	4154	Erzurum	344
+Coemceli	3763	4000	Diyarbakır Province	344
+Coemlekci	3949	2804	Balıkesir	344
+Coemlekci	4153	3208	Zonguldak Province	344
+Coereler	3994	2895	Bursa Province	344
+Coglu	3743	3330	Karaman	344
+Colakli	3684	3132	Antalya	344
+Comak	3752	3799	Adıyaman Province	344
+Comakli	3729	3024	Antalya	344
+Comranli	4148	3207	Zonguldak Province	344
+Corlu	4116	2780	Tekirdağ	344
+Corum	4055	3495	Çorum	344
+Cotlu	3687	3548	Adana	344
+Cubuk	4024	3303	Ankara	344
+Cubuklu	4110	2908	Istanbul	344
+Cuengues	3821	3929	Diyarbakır Province	344
+Cukurasma	3638	3341	Mersin	344
+Cukurbag	3656	2963	Antalya	344
+Cukurca	3725	4361	Hakkâri	344
+Cukurkoey	4060	2941	Yalova	344
+Cukurkoey	3845	4034	Diyarbakır Province	344
+Cukuroba	3676	3714	Kilis	344
+Cukuroez	4079	3410	Çorum	344
+Cukuroeren	4136	3199	Zonguldak Province	344
+Cukuryurt	3759	4148	Batman	344
+Cumaalani	3716	2939	Denizli	344
+Cumali	3691	3107	Antalya	344
+Cumayani	3798	2810	Aydın	344
+Cumayeri	4087	3095	Düzce	344
+Cumhuriyet	3848	2710	İzmir Province	344
+Cumra	3757	3277	Konya	344
+Dadak	3860	3045	Afyonkarahisar Province	344
+Dadali	4105	3120	Düzce	344
+Daday	4148	3347	Kastamonu	344
+Dagarasi	3822	3961	Diyarbakır Province	344
+Dagci	4090	4290	Ardahan	344
+Dagdibi	3765	3501	Adana	344
+Dagdibi	3739	4310	Şırnak	344
+Dagli	3671	3426	Mersin	344
+Daglica	3743	4278	Şırnak	344
+Dagyeni	3798	2755	Aydın	344
+Dazkiri	3792	2986	Afyonkarahisar Province	344
+Dalama	3779	2807	Aydın	344
+Dalaman	3677	2880	Muğla	344
+Dalliagac	3730	4106	Mardin	344
+Dallica	4166	3233	Bartın	344
+Dallica	3791	2828	Aydın	344
+Dalyan	3683	2864	Muğla	344
+Damal	4134	4284	Ardahan	344
+Damlacik	3791	3865	Adıyaman Province	344
+Damlacik	3692	4010	Şanlıurfa	344
+Damlasu	3678	3943	Şanlıurfa	344
+Danali	3788	4126	Batman	344
+Danisment	4024	2710	Canakkale	344
+Darbogaz	3747	3456	Niğde Province	344
+Darende	3855	3751	Malatya	344
+Dargecit	3755	4172	Mardin	344
+Daripinari	3714	3472	Mersin	344
+Datca	3674	2768	Muğla	344
+Davulga	3898	3137	Afyonkarahisar Province	344
+Davulga	3858	2989	Afyonkarahisar Province	344
+Davutkoey	3947	4368	Ağrı	344
+Davutlar	3773	2729	Aydın	344
+Dedebagi	3730	2945	Denizli	344
+Dedekoey	4075	3504	Amasya	344
+Dedekoey	3776	2766	Aydın	344
+Dedemli	3702	3232	Konya	344
+Dedepinari	3693	3548	Adana	344
+Degermenoglu	3978	4280	Ağrı	344
+Degirmenalti	3843	4218	Bitlis	344
+Degirmendere	3658	3207	Antalya	344
+Degirmenoenue	3860	3954	Elazığ	344
+Delice	3995	3403	Kırıkkale	344
+Delice	3969	2866	Balıkesir	344
+Deliktas	3899	2693	İzmir Province	344
+Demirhan	3797	2822	Aydın	344
+Demirci	3980	2902	Bursa Province	344
+Demirci	3905	2866	Manisa	344
+Demirciler	3798	2844	Aydın	344
+Demirciler	3679	3151	Antalya	344
+Demirciler	4137	4162	Artvin	344
+Demirdoeven	4004	4174	Erzurum	344
+Demirkapi	3909	4191	Muş	344
+Demirkoeprue	3625	3635	Hatay	344
+Demirkoeprue	3847	2710	İzmir Province	344
+Demirkonak	3658	3653	Hatay	344
+Demirli	3740	3997	Mardin	344
+Demirlipinar	3796	4118	Batman	344
+Demiroezue	4016	3989	Bayburt Province	344
+Demiroeren	3608	3267	Mersin	344
+Demirtas	3682	3582	Adana	344
+Demirtas	3643	3219	Antalya	344
+Demirtas	4027	2910	Bursa Province	344
+Demiryol	3792	4115	Batman	344
+Demre	3624	2998	Antalya	344
+Denizciler	3664	3621	Hatay	344
+Denizli	3777	2909	Denizli	344
+Deniztepesi	3698	3113	Antalya	344
+Denizyaka	3686	3118	Antalya	344
+Derbent	3801	3202	Konya	344
+Derdil	3765	4149	Batman	344
+Dereagzi	3795	2832	Aydın	344
+Dereboyu	3818	3993	Diyarbakır Province	344
+Derebucak	3739	3151	Konya	344
+Derekarabag	3871	3119	Afyonkarahisar Province	344
+Derekoey	3835	4139	Batman	344
+Derekoey	4066	2956	Kocaeli	344
+Dereli	4074	3844	Giresun	344
+Derenti	3999	2708	Canakkale	344
+Deresinek	3856	3115	Afyonkarahisar Province	344
+Dereyani	3742	4086	Mardin	344
+Derince	4076	2981	Kocaeli	344
+Derinkuyu	3838	3473	Nevşehir Province	344
+Derinsu	3746	4008	Mardin	344
+Dernekpazari	4080	4024	Trabzon	344
+Deveciusagi	3676	3563	Adana	344
+Devedami	3893	3403	Aksaray	344
+Develi	3839	3549	Kayseri	344
+Devlethan	3856	2996	Afyonkarahisar Province	344
+Devrek	4122	3196	Zonguldak Province	344
+Devrekani	4160	3384	Kastamonu	344
+Dibektas	3817	3962	Diyarbakır Province	344
+Dicle	3837	4006	Diyarbakır Province	344
+Dicle	3729	4207	Şırnak	344
+Didim	3738	2726	Aydın	344
+Dikbogaz	3769	4211	Siirt	344
+Dikici	3802	3018	Afyonkarahisar Province	344
+Dikili	3907	2689	İzmir Province	344
+Dikilitas	3811	3509	Niğde Province	344
+Dikmen	3816	3411	Aksaray	344
+Dikmen	3709	4041	Mardin	344
+Dikmen	3691	3100	Antalya	344
+Dikmen	3697	3178	Antalya	344
+Dikkoey	3884	4065	Bingöl	344
+Diktepe	3792	4106	Diyarbakır Province	344
+Dilek	3844	3825	Malatya	344
+Dilektepe	3803	3851	Adıyaman Province	344
+Dinar	3806	3017	Afyonkarahisar Province	344
+Dipevler	3873	3110	Afyonkarahisar Province	344
+Dirazali	4040	2971	Bursa Province	344
+Dirazlar	4149	3230	Bartın	344
+Dirgenler	3636	2979	Antalya	344
+Dislibasak	3767	3999	Diyarbakır Province	344
+Divrigi	3937	3811	Sivas	344
+Diyadin	3954	4367	Ağrı	344
+Diyarbakir	3791	4022	Diyarbakır Province	344
+Dodurga	3980	2992	Bilecik	344
+Doelekli	3759	3530	Adana	344
+Doengeli	4108	3118	Düzce	344
+Doertboeluek	3845	4141	Batman	344
+Doertdivan	4072	3206	Bolu	344
+Doertler	3710	3525	Adana	344
+Doertyol	3684	3623	Hatay	344
+Doga	4015	2811	Balıkesir	344
+Doganbey	3762	2718	Aydın	344
+Doganbeyli	3813	3614	Adana	344
+Doganca	3780	4233	Siirt	344
+Dogancam	3676	3153	Antalya	344
+Dogancayir	3953	3083	Eskişehir	344
+Doganci	4077	3206	Bolu	344
+Doganhisar	3815	3168	Konya	344
+Dogankavak	3796	4123	Batman	344
+Dogankent	3684	3534	Adana	344
+Dogankent	4081	3892	Giresun	344
+Dogankoey	3776	4279	Siirt	344
+Dogankoey	3623	3611	Hatay	344
+Doganli	3828	3044	Afyonkarahisar Province	344
+Doganli	3825	3613	Adana	344
+Doganli	4080	3124	Düzce	344
+Doganpinar	3684	3762	Gaziantep	344
+Dogansar	4021	3753	Sivas	344
+Dogansehir	3809	3787	Malatya	344
+Dogantas	3645	2984	Antalya	344
+Dogantepe	4060	3560	Amasya	344
+Doganyol	3831	3903	Malatya	344
+Doganyurt	4200	3346	Kastamonu	344
+Doglu	3675	3442	Mersin	344
+Dogrular	3696	3776	Gaziantep	344
+Dogubayazit	3955	4408	Ağrı	344
+Dolbazlar	3684	3142	Antalya	344
+Dolucanak	3802	4073	Diyarbakır Province	344
+Doluharman	3799	4192	Siirt	344
+Dolunca	3791	3859	Adıyaman Province	344
+Domanic	3980	2961	Kütahya	344
+Donduran	3783	2824	Aydın	344
+Doruk	3770	4079	Diyarbakır Province	344
+Doruklu	3734	4238	Şırnak	344
+Dorumali	3680	3885	Şanlıurfa	344
+Doski Vadisi	3742	4411	Hakkâri	344
+Doyran	3767	3815	Adıyaman Province	344
+Doyran	4149	2661	Edirne	344
+Doyuran	3712	4064	Mardin	344
+Duaci	3697	3065	Antalya	344
+Duedenkoey	3668	2991	Antalya	344
+Dueger	3758	3003	Burdur	344
+Duegrek	3721	2841	Muğla	344
+Duezce	4084	3116	Düzce	344
+Duezkoey	4138	4161	Artvin	344
+Duezkoey	4092	3115	Düzce	344
+Duezkoey	4087	3942	Trabzon	344
+Duezluek	3820	4024	Diyarbakır Province	344
+Duezoba	3739	4127	Mardin	344
+Duezova	3735	4209	Şırnak	344
+Dueztas	3748	4001	Mardin	344
+Dugurk	3723	4043	Mardin	344
+Dumanlar	3701	3090	Antalya	344
+Dumanli	3737	4169	Şırnak	344
+Dumanli	3733	4016	Mardin	344
+Dumlupinar	3885	2998	Kütahya	344
+Dumlupinar	4012	3294	Ankara	344
+Durabeyler	3967	2861	Balıkesir	344
+Duragan	4142	3505	Sinop	344
+Durak	3752	3820	Adıyaman Province	344
+Duraklar	4079	3112	Düzce	344
+Durakli	3725	3775	Gaziantep	344
+Durankaya	3799	4218	Siirt	344
+Dursunbey	3959	2863	Balıkesir	344
+Dursunlar	4139	3221	Zonguldak Province	344
+Dursunlu	3617	3616	Hatay	344
+Duruca	3709	4131	Mardin	344
+Duruca	3676	3703	Kilis	344
+Durukoey	3722	4192	Şırnak	344
+Durusu	4130	2868	Istanbul	344
+Eber	3860	3113	Afyonkarahisar Province	344
+Eceabat	4018	2636	Canakkale	344
+Ecikler	4143	3231	Bartın	344
+Edirne	4168	2656	Edirne	344
+Edremit	3842	4326	Van	344
+Edremit	3960	2702	Balıkesir	344
+Efekoey	3860	3063	Afyonkarahisar Province	344
+Eflani	4142	3296	Karabük Province	344
+Egekent	3851	2706	İzmir Province	344
+Egerci	4110	3182	Zonguldak Province	344
+Egil	3826	4007	Diyarbakır Province	344
+Egirdir	3787	3085	Isparta	344
+Egribucak	3674	3645	Hatay	344
+Egrice	3736	3733	Kahramanmaraş	344
+Ezine	3979	2634	Canakkale	344
+Ekince	3783	3990	Diyarbakır Province	344
+Ekinciler	3815	3998	Diyarbakır Province	344
+Ekinoezue	3806	3719	Kahramanmaraş	344
+Ekinyazi	3673	3914	Şanlıurfa	344
+Ekinyolu	3891	4057	Bingöl	344
+Ekmekciler	3788	4213	Siirt	344
+Elacmaz	3847	4399	Van	344
+Elazig	3867	3922	Elazığ	344
+Elaldi	4105	3545	Samsun	344
+Elbeyli	3718	4064	Mardin	344
+Elbeyli	3667	3747	Kilis	344
+Elbeyli	3661	3344	Mersin	344
+Elbeyli	4049	2972	Bursa Province	344
+Elbistan	3821	3720	Kahramanmaraş	344
+Eldivan	4053	3350	Çankırı	344
+Eleskirt	3980	4268	Ağrı	344
+Eliacik	3974	4314	Ağrı	344
+Eliacik	3791	4059	Diyarbakır Province	344
+Ellibas	4146	3226	Bartın	344
+Elifkoey	3738	3788	Gaziantep	344
+Elifoglu	3695	3799	Gaziantep	344
+Elikesik	3659	3193	Antalya	344
+Elmacik	3822	3418	Aksaray	344
+Elmacik	4083	3098	Düzce	344
+Elmadag	3992	3323	Ankara	344
+Elmali	3903	4077	Bingöl	344
+Elmali	3674	2992	Antalya	344
+Elmali	3695	2923	Denizli	344
+Elmali	4052	2988	Bursa Province	344
+Elsazi	3745	3082	Burdur	344
+Elvanli	3670	3437	Mersin	344
+Elyapan	3944	2800	Balıkesir	344
+Emet	3934	2926	Kütahya	344
+Eminciler	3690	3107	Antalya	344
+Eminoenue	4102	2897	Istanbul	344
+Emirdag	3902	3115	Afyonkarahisar Province	344
+Emirdogan	3786	2795	Aydın	344
+Emirgazi	3790	3384	Konya	344
+Emirler	3946	2823	Balıkesir	344
+Emirler	3905	3234	Ankara	344
+Emirsah	3608	3279	Mersin	344
+Emisbeleni	3662	3188	Antalya	344
+Enez	4072	2608	Edirne	344
+Enginalan	3996	4403	Iğdır	344
+Erbaa	4067	3657	Tokat Province	344
+Erbeyli	3787	2768	Aydın	344
+Ercis	3903	4336	Van	344
+Erdek	4040	2779	Balıkesir	344
+Erdemli	3660	3431	Mersin	344
+Erduragi	3790	4158	Siirt	344
+Eregli	3751	3405	Konya	344
+Eregli	4128	3142	Zonguldak Province	344
+Erenkaya	3764	4206	Siirt	344
+Erentepe	3642	3036	Antalya	344
+Erfelek	4188	3492	Sinop	344
+Ergani	3827	3975	Diyarbakır Province	344
+Ergoezue	3974	4279	Ağrı	344
+Erikli	3720	3728	Gaziantep	344
+Erikli	3787	3880	Adıyaman Province	344
+Erzin	3695	3620	Hatay	344
+Erzincan	3974	3949	Erzincan	344
+Erzurum	3991	4128	Erzurum	344
+Erkoeklue	3786	4114	Batman	344
+Erler	3848	4173	Bitlis	344
+Ermenek	3664	3289	Karaman	344
+Eruh	3774	4217	Siirt	344
+Eryeri	3729	4075	Mardin	344
+Esen	4110	3535	Samsun	344
+Esenboga	4013	3299	Ankara	344
+Esencay	3778	2857	Aydın	344
+Esenkoey	3781	2835	Aydın	344
+Esenler	4104	2888	Istanbul	344
+Esenpinar	3659	3411	Mersin	344
+Esentepe	3740	3771	Gaziantep	344
+Esentepe	3769	2763	Aydın	344
+Esentepe	4101	3614	Samsun	344
+Esentepe	3704	3523	Adana	344
+Esentepe	3851	2706	İzmir Province	344
+Esenyurt	3706	3034	Antalya	344
+Esenyurt	4155	3225	Bartın	344
+Esenyurt	4103	2868	Istanbul	344
+Eskicine	3754	2807	Aydın	344
+Eskihamidiye	4149	3235	Bartın	344
+Eskiharran	3693	3906	Şanlıurfa	344
+Eskihisar	3790	2813	Aydın	344
+Eskihisar	3679	2981	Antalya	344
+Eskikabasakal	3745	3583	Adana	344
+Eskimantas	3754	3591	Adana	344
+Eskin	3721	4068	Mardin	344
+Eskisehir	3978	3052	Eskişehir	344
+Esme	3840	2897	Uşak	344
+Esme	3804	4090	Diyarbakır Province	344
+Esme	3715	4064	Mardin	344
+Espiye	4095	3870	Giresun	344
+Etekli	3742	3524	Adana	344
+Etiler	4108	2904	Istanbul	344
+Etler	3714	3106	Antalya	344
+Etlik	3998	3282	Ankara	344
+Evciler	3978	2677	Canakkale	344
+Evciler	3804	2989	Afyonkarahisar Province	344
+Evciler	3616	3291	Mersin	344
+Evciler	3760	2806	Aydın	344
+Evka-Bes	3852	2705	İzmir Province	344
+Evka-Iki	3850	2709	İzmir Province	344
+Evka-Alti	3850	2709	İzmir Province	344
+Evkuran	3766	4096	Mardin	344
+Evren	4025	3918	Gümüşhane Province	344
+Evrenseki	3684	3136	Antalya	344
+Eyerli	3763	3773	Adıyaman Province	344
+Eymir	3667	2989	Antalya	344
+Eymirli	3717	4069	Mardin	344
+Eymuer	4085	3887	Gümüşhane Province	344
+Eynesil	4106	3914	Giresun	344
+Fakilar	3718	3465	Mersin	344
+Fatsa	4103	3750	Ordu	344
+Faydali	3723	3558	Adana	344
+Feke	3781	3591	Adana	344
+Felahiye	3909	3557	Kayseri	344
+Ferhatli	3750	3588	Adana	344
+Ferizli	4094	3049	Sakarya	344
+Fersin	3681	3175	Antalya	344
+Fettahli	3699	3081	Antalya	344
+Fethiye	3664	2913	Muğla	344
+Fevzipasa	3709	3664	Gaziantep	344
+Findikpinari	3692	3437	Mersin	344
+Finike	3630	3014	Antalya	344
+Foca	3867	2676	İzmir Province	344
+Gazi	3730	3585	Adana	344
+Gaziantep	3706	3738	Gaziantep	344
+Gaziler	3726	3118	Antalya	344
+Gaziosmanpasa	3990	3287	Ankara	344
+Gazipasa	3627	3232	Antalya	344
+Garip	3878	4056	Bingöl	344
+Garipce	3877	3035	Afyonkarahisar Province	344
+Garipkoey	3747	2901	Denizli	344
+Gebze	4080	2943	Kocaeli	344
+Gecitboyu	3749	4252	Şırnak	344
+Gecitli	3695	3563	Adana	344
+Gediz	3899	2939	Kütahya	344
+Gedik	3692	3108	Antalya	344
+Gedikli	3763	3766	Adıyaman Province	344
+Gedikli	3752	3587	Adana	344
+Geldibuldu	3773	3887	Adıyaman Province	344
+Gelemis	3628	2932	Antalya	344
+Gelendost	3812	3102	Isparta	344
+Gelibolu	4041	2667	Canakkale	344
+Gelincik	3842	4016	Diyarbakır Province	344
+Gelinkaya	3742	4127	Mardin	344
+Gemerek	3918	3607	Sivas	344
+Gemlik	4043	2916	Bursa Province	344
+Genc	3875	4055	Bingöl	344
+Gencelli	3796	2866	Aydın	344
+Gencellidere	3794	2867	Aydın	344
+Gencosman	3841	3407	Aksaray	344
+Gerali	3790	2891	Denizli	344
+Gercebahsis	3615	3288	Mersin	344
+Gercues	3756	4138	Batman	344
+Gerdibi	3751	3516	Adana	344
+Gerede	4080	3220	Bolu	344
+Gereli	3820	2805	İzmir Province	344
+Gerenkova	3785	2774	Aydın	344
+Gerger	3803	3903	Adıyaman Province	344
+Geris	4157	3244	Bartın	344
+Geris	4137	3211	Zonguldak Province	344
+Geriskatirci	4155	3244	Bartın	344
+Gerze	4180	3520	Sinop	344
+Germencik	3787	2760	Aydın	344
+Gevas	3829	4310	Van	344
+Gevence	3691	3784	Gaziantep	344
+Geyikbayiri	3688	3046	Antalya	344
+Geyikli	3980	2621	Canakkale	344
+Geyre	3771	2871	Aydın	344
+Geyve	4051	3029	Sakarya	344
+Giresun	4092	3839	Giresun	344
+Goecbeyli	3922	2740	İzmir Province	344
+Goecek	3675	2895	Muğla	344
+Goecerli	3830	3045	Afyonkarahisar Province	344
+Goezekaya	3829	3987	Diyarbakır Province	344
+Goezene	3606	3601	Hatay	344
+Goezer	3895	4056	Bingöl	344
+Goezler	3811	2915	Denizli	344
+Goezluekuyu	3818	3411	Aksaray	344
+Goezpinar	3798	4146	Siirt	344
+Goezpinar	4159	3220	Bartın	344
+Goezyeri	4087	3254	Karabük Province	344
+Goekkaya	3866	3400	Aksaray	344
+Goekbez	3744	3488	Adana	344
+Goekbudak	3790	4265	Siirt	344
+Goekce	3842	3417	Aksaray	344
+Goekce	3720	4070	Mardin	344
+Goekce	4082	3120	Düzce	344
+Goekcebag	3790	4188	Siirt	344
+Goekcebag	3778	3038	Burdur	344
+Goekcebey	4131	3214	Zonguldak Province	344
+Goekcedere	3717	3671	Gaziantep	344
+Goekcek	3801	2996	Afyonkarahisar Province	344
+Goekcekent	3654	3286	Karaman	344
+Goekcekiran	4153	3243	Bartın	344
+Goekcekoru	3796	4245	Siirt	344
+Goekceler	3697	3511	Adana	344
+Goekceli	3688	3770	Gaziantep	344
+Goekcen	3811	2787	İzmir Province	344
+Goekceoeren	3976	2810	Balıkesir	344
+Goekceoeren	3624	2954	Antalya	344
+Goekcepinar	3759	4152	Batman	344
+Goekceyaka	3707	2930	Denizli	344
+Goekdere	3703	3090	Antalya	344
+Goekdogan	3795	4140	Siirt	344
+Goekkiris	3798	2808	Aydın	344
+Goekkoey	3975	2835	Balıkesir	344
+Goekpinar	3675	2995	Antalya	344
+Goeksu	3783	4056	Diyarbakır Province	344
+Goeksuencuek	3720	3736	Gaziantep	344
+Goeksun	3802	3650	Kahramanmaraş	344
+Goektas	3749	4017	Mardin	344
+Goekkusagi	3692	3472	Mersin	344
+Goelbasi	3979	3281	Ankara	344
+Goelbasi	3778	3764	Adıyaman Province	344
+Goelbasi	3694	3522	Adana	344
+Goelcuek	4072	2982	Kocaeli	344
+Goelcuek	4028	2938	Bursa Province	344
+Goele	4079	4261	Ardahan	344
+Goelgelikonak	3777	4213	Siirt	344
+Goelhisar	3780	2792	Aydın	344
+Goelhisar	3715	2951	Burdur	344
+Goelkoey	4146	3374	Kastamonu	344
+Goelkoey	4070	3151	Bolu	344
+Goelmarmara	3871	2791	Manisa	344
+Goelormani	4076	3108	Düzce	344
+Goelova	3680	3004	Antalya	344
+Goelova	4006	3861	Sivas	344
+Goelovasi	3688	3589	Adana	344
+Goelpazari	4028	3032	Bilecik	344
+Goeltepesi	3896	4059	Bingöl	344
+Goellue	3845	4261	Bitlis	344
+Goellue	3725	4071	Mardin	344
+Goelluece	4037	2959	Bursa Province	344
+Goembe	3655	2967	Antalya	344
+Goemec	3939	2684	Balıkesir	344
+Goenen	3796	3051	Isparta	344
+Goenen	4010	2765	Balıkesir	344
+Goerdes	3893	2829	Manisa	344
+Goerece	3761	4007	Diyarbakır Province	344
+Goerele	4103	3900	Giresun	344
+Goereme	3864	3483	Nevşehir Province	344
+Goermeli	3654	3298	Karaman	344
+Goeruekle	4023	2884	Bursa Province	344
+Goesterli	3833	3450	Niğde Province	344
+Goeynuecek	4040	3552	Amasya	344
+Goeynuek	3666	3055	Antalya	344
+Goeynuek	4040	3079	Bolu	344
+Goeynuekoeren	4075	3213	Bolu	344
+Gokceada	4020	2591	Canakkale	344
+Goncali	3986	4287	Ağrı	344
+Guduslu	3776	2763	Aydın	344
+Guecluekonak	3747	4191	Şırnak	344
+Guecuenkaya	3838	3413	Aksaray	344
+Gueduel	4021	3225	Ankara	344
+Guezelbag	3687	3079	Antalya	344
+Guezelcamli	3771	2723	Aydın	344
+Guezelcehisar	4165	3220	Bartın	344
+Guezelhisar	3983	4198	Erzurum	344
+Guezelhisar	4006	3301	Ankara	344
+Guezeloluk	3679	3408	Mersin	344
+Guezelsu	3876	4219	Bitlis	344
+Guezelsu	3788	3892	Adıyaman Province	344
+Guezelyaka	4143	3203	Zonguldak Province	344
+Guezelyali	4004	2634	Canakkale	344
+Guezelyurt	3719	2939	Denizli	344
+Guezelyurt	3828	3437	Aksaray	344
+Guezoeren	3646	3031	Antalya	344
+Guelbaba	3684	3680	Kilis	344
+Gueldarbi	4016	3301	Ankara	344
+Guelduezue	3687	3712	Kilis	344
+Guelec	4028	2723	Canakkale	344
+Guelec	3611	3279	Mersin	344
+Guelecler	3795	4254	Siirt	344
+Guelnar	3634	3340	Mersin	344
+Guelpinar	3953	2612	Canakkale	344
+Guelsehir	3875	3463	Nevşehir Province	344
+Gueltepe	3682	3138	Antalya	344
+Guellue	3827	2910	Uşak	344
+Guelluebahce	3767	2732	Aydın	344
+Guelluece	4003	2831	Bursa Province	344
+Gueluembe	4020	2997	Bilecik	344
+Guelveren	3749	4149	Mardin	344
+Guelyazi	3739	4299	Şırnak	344
+Guemueshacikoey	4087	3521	Amasya	344
+Guemueshane	4046	3947	Gümüşhane Province	344
+Guemuesdueven	3898	4301	Bitlis	344
+Guemuesgoeze	3615	3613	Hatay	344
+Guemueskavak	3655	3225	Antalya	344
+Guemueskaya	3742	3817	Adıyaman Province	344
+Guemuesoeren	3800	4271	Siirt	344
+Guemuespinar	4082	3122	Düzce	344
+Guenbasi	4084	3124	Düzce	344
+Guencali	3646	2988	Antalya	344
+Guendas	3673	3881	Şanlıurfa	344
+Guendes	3731	4345	Hakkâri	344
+Guendogan	3688	3755	Gaziantep	344
+Guendogan	4017	2763	Balıkesir	344
+Guendogdu	3809	4180	Siirt	344
+Guendogdu	3693	3071	Antalya	344
+Guendogmus	3681	3200	Antalya	344
+Gueneren	3673	3909	Şanlıurfa	344
+Gueneri	3745	3577	Adana	344
+Guenesli	3815	3350	Aksaray	344
+Gueney	3815	2907	Denizli	344
+Gueney	3750	2955	Burdur	344
+Gueneybahsis	3619	3285	Mersin	344
+Gueneysoeguet	3617	3611	Hatay	344
+Gueneysu	4098	4060	Rize Province	344
+Guengecti	3790	4092	Diyarbakır Province	344
+Guengoeren Merter	4101	2889	Istanbul	344
+Guenguerge	3722	3747	Gaziantep	344
+Guenluece	3713	4056	Mardin	344
+Guenyazi	3623	3612	Hatay	344
+Guenyazi	3729	4460	Hakkâri	344
+Guenyurdu	3700	3510	Mersin	344
+Guerbasak	3725	3777	Gaziantep	344
+Guerbuez	3838	4036	Diyarbakır Province	344
+Guergencik	4129	4134	Artvin	344
+Guergenli	3798	3883	Adıyaman Province	344
+Guergentepe	4079	3760	Ordu	344
+Gueroymak	3858	4202	Bitlis	344
+Guerpinar	3820	4108	Diyarbakır Province	344
+Guerpinar	4099	2861	Istanbul	344
+Guerpinar	3808	4143	Batman	344
+Guersu	4022	2919	Bursa Province	344
+Gueruemze	3799	3580	Adana	344
+Gueruen	3872	3727	Sivas	344
+Guevecci	3891	3130	Afyonkarahisar Province	344
+Guevecli	3885	4052	Bingöl	344
+Guevemalani	4028	2747	Canakkale	344
+Guevercinlik	3714	2758	Muğla	344
+Guzeltepe	3850	2707	İzmir Province	344
+Gyundyukoru	3714	4050	Mardin	344
+Habibfaki	4117	3519	Samsun	344
+Haciali	4094	4292	Ardahan	344
+Haciali	3682	3526	Adana	344
+Hacialiobasi	3783	2771	Aydın	344
+Hacibektas	3894	3456	Nevşehir Province	344
+Hacibeyli	3906	3028	Afyonkarahisar Province	344
+Hacibeyli	3731	3588	Adana	344
+Haciekber	3682	3895	Şanlıurfa	344
+Hacihalilarpac	3672	3438	Mersin	344
+Hacihasan	3975	3275	Ankara	344
+Hacihueseyin	3969	2765	Balıkesir	344
+Hacikoey	4098	2655	Edirne	344
+Hacilar	3910	4082	Bingöl	344
+Hacilar	3865	3545	Kayseri	344
+Hacilar	4149	3209	Zonguldak Province	344
+Hacimehmetli	3656	3197	Antalya	344
+Hacimusali	3731	3528	Adana	344
+Haciobasi	3673	3158	Antalya	344
+Hacipasa	3607	3637	Hatay	344
+Hacisekililer	3684	3052	Antalya	344
+Haciveliler	3637	3027	Antalya	344
+Hadim	3699	3246	Konya	344
+Hafik	3986	3739	Sivas	344
+Hazro	3825	4077	Diyarbakır Province	344
+Hakkari	3757	4374	Hakkâri	344
+Haksever	3911	4133	Muş	344
+Haktanir	3685	3887	Şanlıurfa	344
+Halfeti	3725	3787	Şanlıurfa	344
+Halicilar	3771	3040	Burdur	344
+Halidere	4072	2975	Kocaeli	344
+Halkali	3853	3991	Elazığ	344
+Halkapinar	3743	3419	Konya	344
+Hamdibey	3985	2725	Canakkale	344
+Hamidiye	3937	2800	Balıkesir	344
+Hamidiye	3699	3600	Adana	344
+Hamzabey	4014	2953	Bursa Province	344
+Hamzali	3688	3586	Adana	344
+Hamzalli	3790	2842	Aydın	344
+Hamzebali	3780	2812	Aydın	344
+Hamur	3961	4298	Ağrı	344
+Hanak	4123	4284	Ardahan	344
+Hancagiz	3615	3608	Hatay	344
+Hani	3841	4039	Diyarbakır Province	344
+Hanimciftligi	3838	3833	Malatya	344
+Hankoey	3695	4020	Şanlıurfa	344
+Hanoenue	4163	3447	Kastamonu	344
+Harran	3686	3903	Şanlıurfa	344
+Harmandali	3853	2705	İzmir Province	344
+Harmanli	3773	4083	Diyarbakır Province	344
+Harmantepe	3770	4101	Mardin	344
+Hassa	3680	3652	Hatay	344
+Hasanbey	4013	2764	Balıkesir	344
+Hasanbeyli	3713	3655	Osmaniye	344
+Hasanbeyli	3705	3553	Adana	344
+Hasancali	3689	3682	Kilis	344
+Hasangazi	3754	3463	Niğde Province	344
+Hasankendi	3771	3822	Adıyaman Province	344
+Hasankeyf	3771	4140	Batman	344
+Hasantepe	3713	4149	Mardin	344
+Haskoey	3796	2830	Aydın	344
+Hasyurt	3632	3022	Antalya	344
+Hatipkislasi	3751	2783	Aydın	344
+Hatipler	3717	3078	Antalya	344
+Hatipliketenciler	4092	3118	Düzce	344
+Hatipoglutolu	3838	3391	Aksaray	344
+Hatunlu	3714	4075	Mardin	344
+Havza	4097	3566	Samsun	344
+Havran	3956	2710	Balıkesir	344
+Havsa	4155	2682	Edirne	344
+Havutlu	3692	3536	Adana	344
+Haydarli	3801	2846	Aydın	344
+Haymana	3943	3250	Ankara	344
+Hayrabolu	4121	2711	Tekirdağ	344
+Hayrat	4089	4036	Trabzon	344
+Hekimhan	3882	3793	Malatya	344
+Hendek	4080	3075	Sakarya	344
+Hendekkoey	3816	3963	Diyarbakır Province	344
+Heybeli	3895	4304	Bitlis	344
+Hidirbey	3621	3613	Hatay	344
+Hidirbeyli	3789	2759	Aydın	344
+Hidirlar	4147	3232	Bartın	344
+Hidirli	3693	3532	Adana	344
+Hizan	3822	4242	Bitlis	344
+Hizirkahya	3635	3025	Antalya	344
+Hilal	3747	4279	Şırnak	344
+Hilvan	3759	3896	Şanlıurfa	344
+Himmetli	3787	3606	Adana	344
+Himmetoglu	4024	3078	Bolu	344
+Hinis	3936	4169	Erzurum	344
+Hirkatolu	3841	3393	Aksaray	344
+Hisar	3760	4123	Batman	344
+Hisaralti	3740	4019	Mardin	344
+Hisarcandir	3676	3045	Antalya	344
+Hisarcik	3804	2837	Aydın	344
+Hisarcik	4046	2992	Bilecik	344
+Hisarkoey	3715	3690	Gaziantep	344
+Hisarlikaya	3973	3254	Ankara	344
+Hocalar	3858	2997	Afyonkarahisar Province	344
+Hozat	3910	3921	Tunceli	344
+Honaz	3776	2927	Denizli	344
+Hopa	4139	4142	Artvin	344
+Horasan	4004	4216	Erzurum	344
+Horsunlu	3791	2859	Aydın	344
+Huesametli	3666	3416	Mersin	344
+Hueseyinler	3653	3406	Mersin	344
+Hueseyinli	3806	3846	Adıyaman Province	344
+Hueyuek	3795	3160	Konya	344
+Ibecik	3699	2941	Burdur	344
+Ibradi	3710	3160	Antalya	344
+Icmeler	3680	2823	Muğla	344
+Icmeler	4085	2931	Istanbul	344
+Icoeren	3756	4110	Mardin	344
+Idil	3733	4189	Şırnak	344
+Idriskoru	4025	2728	Canakkale	344
+Igdir	3992	4404	Iğdır	344
+Igdir	3691	3464	Mersin	344
+Igdir	4184	3362	Kastamonu	344
+Ihsangazi	4120	3355	Kastamonu	344
+Ihsaniye	3903	3042	Afyonkarahisar Province	344
+Ihsaniye	4069	2983	Kocaeli	344
+Ihsaniye	4085	3108	Düzce	344
+Ihsanoglu	4153	3219	Zonguldak Province	344
+Izkent	3851	2706	İzmir Province	344
+Izmir	3841	2714	İzmir Province	344
+Izmit	4076	2993	Kocaeli	344
+Iznik	4043	2972	Bursa Province	344
+Ikizbaglar	3798	4197	Siirt	344
+Ikizce	3779	3884	Adıyaman Province	344
+Ikizce	3686	3777	Gaziantep	344
+Ikizce	3747	4234	Şırnak	344
+Ikizce	4106	3708	Ordu	344
+Ikiztepe	3789	4109	Batman	344
+Ikikoeprue	3796	4133	Batman	344
+Ilemin	3673	3431	Mersin	344
+Ilgaz	4093	3363	Çankırı	344
+Ilgin	3828	3191	Konya	344
+Ilic	3946	3856	Erzincan	344
+Ilica	3995	4110	Erzurum	344
+Ilicakoey	3748	3590	Adana	344
+Ilicakoey	3717	3065	Antalya	344
+Ilicakoey	3641	3237	Antalya	344
+Ilidag	3794	2804	Aydın	344
+Ilyas	4056	3584	Amasya	344
+Ilyaskoey	3779	3012	Burdur	344
+Ilyasli	3860	2920	Uşak	344
+Imamlar	3711	2939	Denizli	344
+Imamli	3635	3226	Antalya	344
+Imamli	3648	3397	Mersin	344
+Imamoglu	3727	3566	Adana	344
+Imamusagi	3631	3376	Mersin	344
+Imecik	3685	3022	Antalya	344
+Imrahor	3705	3022	Antalya	344
+Imranli	3988	3811	Sivas	344
+Inanoez	3771	3997	Diyarbakır Province	344
+Incealan	3796	2821	Aydın	344
+Incehidir	3802	3964	Diyarbakır Province	344
+Incek	3981	3270	Ankara	344
+Incekum	3664	3174	Antalya	344
+Incesu	3816	3380	Aksaray	344
+Incesu	3725	4012	Mardin	344
+Incesu	4116	3533	Samsun	344
+Incesu	3722	3729	Gaziantep	344
+Incirli	3726	3695	Gaziantep	344
+Incirli	3998	3284	Ankara	344
+Incirlikuyu	3695	3487	Mersin	344
+Incirliova	3785	2772	Aydın	344
+Inebolu	4198	3376	Kastamonu	344
+Inegol	4008	2951	Bursa Province	344
+Inhisar	4005	3039	Bilecik	344
+Inkoey	3724	3472	Mersin	344
+Inli	3852	3079	Afyonkarahisar Province	344
+Inlice	3799	3843	Adıyaman Province	344
+Inoenue	3732	3377	Karaman	344
+Inonu	3853	2706	İzmir Province	344
+Ipekkoey	4059	3580	Amasya	344
+Ipsala	4092	2638	Edirne	344
+Isabeyli	3790	2826	Aydın	344
+Ishakli	3643	3216	Antalya	344
+Iscehisar	3886	3075	Afyonkarahisar Province	344
+Isgoeren	3766	4066	Mardin	344
+Isiklar	3867	3074	Afyonkarahisar Province	344
+Isiklar	3806	2836	Aydın	344
+Isiklar	3775	2874	Aydın	344
+Isiklar	3699	4013	Şanlıurfa	344
+Isiklar	4015	2650	Canakkale	344
+Isikli	3784	2780	Aydın	344
+Isikli	3737	3580	Adana	344
+Isikli	3715	3719	Gaziantep	344
+Isikli	3639	3337	Mersin	344
+Iskender	4163	2667	Edirne	344
+Iskenderun	3659	3617	Hatay	344
+Iskilip	4074	3447	Çorum	344
+Islahiye	4084	3104	Düzce	344
+Islamlar	3664	2976	Antalya	344
+Isparta	3776	3055	Isparta	344
+Ispir	4048	4099	Erzurum	344
+Istanbul	4101	2895	Istanbul	344
+Istilli	4083	3109	Düzce	344
+Istinye	4111	2905	Istanbul	344
+Ivrindi	3958	2749	Balıkesir	344
+Iyidere	4101	4036	Rize Province	344
+Zafer	4144	3256	Bartın	344
+Zara	3990	3776	Sivas	344
+Zekeriya	4120	2903	Istanbul	344
+Zey	3779	3824	Adıyaman Province	344
+Zey	3781	3825	Adıyaman Province	344
+Zeyne	3644	3353	Mersin	344
+Zeytinbeli	3681	3574	Adana	344
+Zeytinburnu	4099	2890	Istanbul	344
+Zeytindag	3897	2707	İzmir Province	344
+Zeytinli	3699	3513	Adana	344
+Zeytinli	3695	3742	Gaziantep	344
+Zeytinliova	3899	2768	Manisa	344
+Zeytinoba	3672	3644	Hatay	344
+Zile	4030	3589	Tokat Province	344
+Ziyaret	3746	4109	Mardin	344
+Ziyaret	3813	4040	Diyarbakır Province	344
+Zonguldak	4145	3179	Zonguldak Province	344
+Zuemruetova	3660	2981	Antalya	344
+Kabaduez	4086	3788	Ordu	344
+Kabagoez	4162	3239	Bartın	344
+Kabakum	3913	2689	İzmir Province	344
+Kabala	3735	4080	Mardin	344
+Kabalak	4095	3117	Düzce	344
+Kabali	4122	3556	Samsun	344
+Kabasakal	3706	3523	Adana	344
+Kabatas	4075	3745	Ordu	344
+Kacit	3793	4299	Van	344
+Kadikoey	3782	2781	Aydın	344
+Kadikoey	4062	2923	Yalova	344
+Kadilar	3821	3045	Afyonkarahisar Province	344
+Kadinhani	3824	3221	Konya	344
+Kadioglu	4142	3202	Zonguldak Province	344
+Kadirler	4086	3101	Düzce	344
+Kadirli	3737	3610	Osmaniye	344
+Kadisehri	4000	3579	Yozgat	344
+Kadriye	3689	3101	Antalya	344
+Kagizman	4016	4313	Kars Province	344
+Kahraman	3760	2804	Aydın	344
+Kahramanmaras	3758	3693	Kahramanmaraş	344
+Kahta	3779	3862	Adıyaman Province	344
+Kazan	4023	3268	Ankara	344
+Kazanci	3777	4060	Diyarbakır Province	344
+Kazandagi	3818	4112	Diyarbakır Province	344
+Kazimkarabekir	3723	3296	Karaman	344
+Kaklic	3851	2699	İzmir Province	344
+Kaklik	3783	2941	Denizli	344
+Kalafat	3995	2623	Canakkale	344
+Kalafatli	4141	3201	Zonguldak Province	344
+Kaldirim	3669	3554	Adana	344
+Kaldirimbasi	4024	2721	Canakkale	344
+Kale	3903	3800	Malatya	344
+Kale	3744	2885	Denizli	344
+Kalebalta	3858	3420	Aksaray	344
+Kaleburcu	3693	3484	Mersin	344
+Kalecik	4010	3341	Ankara	344
+Kaletepe	3824	4124	Batman	344
+Kaleuecagiz	3620	2985	Antalya	344
+Kalinkoz	3713	2932	Denizli	344
+Kalkan	3627	2941	Antalya	344
+Kalkandere	4092	4044	Rize Province	344
+Kalkim	3981	2722	Canakkale	344
+Kaman	3936	3372	Kırşehir	344
+Kamisli	3843	4093	Diyarbakır Province	344
+Kandilli	3799	3604	Adana	344
+Kandira	4107	3015	Kocaeli	344
+Kangal	3923	3739	Sivas	344
+Kanlica	4110	2907	Istanbul	344
+Kapakli	3623	2989	Antalya	344
+Kapisuyu	3613	3594	Hatay	344
+Karababa	3766	4024	Diyarbakır Province	344
+Karabaglar	3838	2713	İzmir Province	344
+Karabayir	3756	4182	Mardin	344
+Karabayir	3693	2916	Denizli	344
+Karabedirler	3832	2966	Denizli	344
+Karabucak	3704	3130	Antalya	344
+Karabudak	3761	4027	Diyarbakır Province	344
+Karabuek	3715	3117	Antalya	344
+Karabuek	4120	3263	Karabük Province	344
+Karaburcak	3856	4116	Diyarbakır Province	344
+Karaburun	3776	3759	Adıyaman Province	344
+Karaburun	3864	2651	İzmir Province	344
+Karacabey	4021	2836	Bursa Province	344
+Karacaburc	3723	3735	Gaziantep	344
+Karacahayit	3760	2748	Aydın	344
+Karacaahmet	3903	3035	Afyonkarahisar Province	344
+Karacakoey	4140	2838	Istanbul	344
+Karacalar	3898	3124	Afyonkarahisar Province	344
+Karacalar	3675	3155	Antalya	344
+Karacaali	4048	2907	Bursa Province	344
+Karacali	3795	4032	Diyarbakır Province	344
+Karacali	4080	3117	Düzce	344
+Karacali	4077	3130	Düzce	344
+Karacalli	3689	3087	Antalya	344
+Karacaoeren	3813	3406	Aksaray	344
+Karacaoeren	3748	3768	Gaziantep	344
+Karacaoeren	3654	3019	Antalya	344
+Karacaoeren	4017	2645	Canakkale	344
+Karacasu	3773	2861	Aydın	344
+Karacevre	3768	4006	Diyarbakır Province	344
+Karacoban	3934	4210	Erzurum	344
+Karacubuk	3920	4046	Bingöl	344
+Karadag	3638	2987	Antalya	344
+Karadayi	4035	3379	Çankırı	344
+Karadede	3713	3716	Gaziantep	344
+Karadere	3944	2709	Balıkesir	344
+Karadiken	3652	3348	Mersin	344
+Karadinek	3721	3743	Gaziantep	344
+Karadirlik	3701	3482	Mersin	344
+Karaagackuyusu	3802	2978	Afyonkarahisar Province	344
+Karagoecer	3671	3515	Adana	344
+Karaguevec	3761	3776	Adıyaman Province	344
+Karahacili	3642	3383	Mersin	344
+Karahalli	3832	2953	Uşak	344
+Karahalli	3808	2838	Aydın	344
+Karahamzali	3944	3212	Ankara	344
+Karahamzali	3922	3303	Ankara	344
+Karahan	3706	3517	Adana	344
+Karahidirli	3673	3427	Mersin	344
+Karahisar	3761	2896	Denizli	344
+Karahueseyinli	4151	3227	Bartın	344
+Karainler	4166	3244	Bartın	344
+Karaisali	3726	3506	Adana	344
+Karaisali	3613	3299	Mersin	344
+Karaismailler	3714	2913	Denizli	344
+Karakaya	3808	4173	Siirt	344
+Karakecili	3959	3338	Kırıkkale	344
+Karakesek	3733	3724	Gaziantep	344
+Karakesli	3668	3414	Mersin	344
+Karakise	3685	3622	Hatay	344
+Karakoc	4149	3214	Zonguldak Province	344
+Karakocan	3895	4003	Elazığ	344
+Karakoeprue	4055	3578	Amasya	344
+Karakoey	3998	3000	Bilecik	344
+Karakoey	3768	4141	Batman	344
+Karakoey	4114	3511	Samsun	344
+Karakollar	3762	2804	Aydın	344
+Karakoyunlu	3987	4363	Iğdır	344
+Karakuyu	3786	3620	Adana	344
+Karakuyu	3716	4054	Mardin	344
+Karakuyu	3703	3514	Adana	344
+Karalar	3730	4168	Şırnak	344
+Karalarbahsis	3616	3286	Mersin	344
+Karamazak	4156	3222	Bartın	344
+Karaman	3718	3322	Karaman	344
+Karamanli	3737	2982	Burdur	344
+Karamik	3846	3089	Afyonkarahisar Province	344
+Karamuersel	4069	2962	Kocaeli	344
+Karanlikdere	3800	3443	Niğde Province	344
+Karaoez	3678	3152	Antalya	344
+Karaoglan	3973	3283	Ankara	344
+Karaoglan	4010	2853	Bursa Province	344
+Karapinar	3870	3143	Afyonkarahisar Province	344
+Karapinar	3787	2849	Aydın	344
+Karapinar	3772	3355	Konya	344
+Karapinar	3776	3826	Adıyaman Province	344
+Karapuercek	4064	3054	Sakarya	344
+Karasu	3971	4292	Ağrı	344
+Karasu	4166	3224	Bartın	344
+Karasu	4110	3070	Sakarya	344
+Karasueleymanli	3634	3641	Hatay	344
+Karasu Mahallesi	4107	3079	Sakarya	344
+Karasungur	3761	3999	Diyarbakır Province	344
+Karasungur	3788	4234	Siirt	344
+Karatas	3714	3063	Antalya	344
+Karatas	3658	3537	Adana	344
+Karateke	3776	2922	Denizli	344
+Karatepe	3640	3241	Antalya	344
+Karatepe	3690	3888	Şanlıurfa	344
+Karayahsilar	3822	2973	Denizli	344
+Karayazi	3970	4214	Erzurum	344
+Karayakup	3678	3437	Mersin	344
+Karayokus	3878	3111	Afyonkarahisar Province	344
+Karayuen	3783	4111	Batman	344
+Karayusuflu	3687	3524	Adana	344
+Kardeskoey	3784	2777	Aydın	344
+Kardesler	3892	4066	Bingöl	344
+Kargalik	3705	3018	Antalya	344
+Kargi	3670	2908	Muğla	344
+Kargicak	3648	3211	Antalya	344
+Kargili	3694	3508	Mersin	344
+Kargin	3938	2819	Balıkesir	344
+Karginkuere	3676	2885	Muğla	344
+Karincali	3997	2886	Bursa Province	344
+Karkamis	3683	3800	Gaziantep	344
+Karkucak	4110	3545	Samsun	344
+Karli	3749	4424	Hakkâri	344
+Karlik	3720	3551	Adana	344
+Karliova	3929	4101	Bingöl	344
+Karpuzlu	3756	2784	Aydın	344
+Kars	4060	4309	Kars Province	344
+Karsiyaka	3881	4296	Bitlis	344
+Karsiyaka	3846	2711	İzmir Province	344
+Karsiyaka	4069	2994	Kocaeli	344
+Karsli	3706	3530	Adana	344
+Kartal	3711	3698	Gaziantep	344
+Kas	3620	2964	Antalya	344
+Kasaba	3631	2973	Antalya	344
+Kaslica	3781	3796	Adıyaman Province	344
+Kasrik	3740	4218	Şırnak	344
+Kastal	3625	3624	Hatay	344
+Kastamonu	4138	3378	Kastamonu	344
+Kataro	3734	4025	Mardin	344
+Katran	3725	4211	Şırnak	344
+Katranlik	3673	3646	Hatay	344
+Kavak	4108	3604	Samsun	344
+Kavakbicki	4075	3114	Düzce	344
+Kavakdibi	3817	4136	Batman	344
+Kavakli	4109	2833	Istanbul	344
+Kavaklibag	3815	4045	Diyarbakır Province	344
+Kavaklidere	3845	2731	İzmir Province	344
+Kavaklidere	3744	2836	Muğla	344
+Kavaklidere	3991	3286	Ankara	344
+Kavakoezue	3722	4234	Şırnak	344
+Kavakkoey	3634	3026	Antalya	344
+Kavalli	3721	4242	Şırnak	344
+Kavsit	3766	2812	Aydın	344
+Kavustuk	3881	4306	Bitlis	344
+Kayabaglar	3799	4167	Siirt	344
+Kayabasi	3985	4186	Erzurum	344
+Kayabasi	3731	2886	Denizli	344
+Kayabasi	3697	2981	Antalya	344
+Kayabasi	3693	3652	Gaziantep	344
+Kayabasi	4136	3206	Zonguldak Province	344
+Kayabasi	4057	3575	Amasya	344
+Kayaboyun	3747	4210	Şırnak	344
+Kayaburnu	3693	3101	Antalya	344
+Kayaci	3664	3419	Mersin	344
+Kayadibi	3872	3040	Afyonkarahisar Province	344
+Kayagedigi	3816	3959	Diyarbakır Province	344
+Kayakoey	3821	2782	İzmir Province	344
+Kayalipinar	3733	4123	Mardin	344
+Kayaoenue	3781	3819	Adıyaman Province	344
+Kayapinar	3756	4116	Batman	344
+Kayatepe	3752	4093	Mardin	344
+Kaygisiz	3828	4030	Diyarbakır Province	344
+Kayi	3790	3440	Niğde Province	344
+Kayirli	3832	3451	Niğde Province	344
+Kayis	3755	3035	Burdur	344
+Kayisli	3689	3524	Adana	344
+Kaymakci	3817	2812	İzmir Province	344
+Kaynakkaya	3734	4093	Mardin	344
+Kaynarca	3785	3464	Niğde Province	344
+Kaynarca	3709	4028	Mardin	344
+Kaynarca	4103	3031	Sakarya	344
+Kaynarca	4041	2983	Bursa Province	344
+Kaynasli	4077	3132	Düzce	344
+Kayrak	3635	3352	Mersin	344
+Kayran	3800	2852	Aydın	344
+Kayseri	3873	3549	Kayseri	344
+Kaytazdere	4068	2953	Yalova	344
+Keban	3879	3874	Elazığ	344
+Keben	3643	3373	Mersin	344
+Keciborlu	3794	3030	Isparta	344
+Kecikiran	3697	3898	Şanlıurfa	344
+Kefken	4117	3023	Kocaeli	344
+Keklicek	4018	3340	Ankara	344
+Keklikdere	3824	4094	Diyarbakır Province	344
+Kelleci	3781	2890	Denizli	344
+Kelekli	3692	3799	Gaziantep	344
+Keles	3991	2923	Bursa Province	344
+Kelkit	4013	3943	Gümüşhane Province	344
+Kemah	3960	3902	Erzincan	344
+Kemaliye	3926	3850	Erzincan	344
+Kemalkoey	4174	2640	Edirne	344
+Kemalpasa	3843	2742	İzmir Province	344
+Kemer	3735	3006	Burdur	344
+Kemer	3660	3056	Antalya	344
+Kemer	4042	2707	Canakkale	344
+Kemeragzi	3711	3040	Antalya	344
+Kemerkasim	4092	3120	Düzce	344
+Kemerkaya	3889	3107	Afyonkarahisar Province	344
+Kemerkoey	3636	2971	Antalya	344
+Kemolar	3777	3800	Adıyaman Province	344
+Kepezli	3668	3925	Şanlıurfa	344
+Kepsut	3969	2815	Balıkesir	344
+Kerimler	4138	3217	Zonguldak Province	344
+Kerpickoey	3907	3258	Ankara	344
+Kesafli	3640	3219	Antalya	344
+Kesan	4086	2663	Edirne	344
+Kesap	4091	3850	Giresun	344
+Kesecik	3758	3805	Adıyaman Province	344
+Kesikkoeprue	3939	3340	Ankara	344
+Keskin	3967	3361	Kırıkkale	344
+Kesmekoeprue	3772	4141	Batman	344
+Kesmetepe	3755	3784	Adıyaman Province	344
+Kestane	4091	3806	Ordu	344
+Kestel	3651	3208	Antalya	344
+Kestel	4020	2921	Bursa Province	344
+Kibriscik	4041	3185	Bolu	344
+Kicak	3757	3522	Adana	344
+Kizik	3852	3028	Afyonkarahisar Province	344
+Kizik	4038	3243	Ankara	344
+Kizikhamurkesen	3726	3736	Gaziantep	344
+Kizikli	3950	2703	Balıkesir	344
+Kizilagac	3673	3153	Antalya	344
+Kizilaliler	3606	3277	Mersin	344
+Kizilay	3992	3285	Ankara	344
+Kizilbel	4139	3222	Zonguldak Province	344
+Kizilca	3784	3435	Niğde Province	344
+Kizilca	3768	2850	Aydın	344
+Kizilca	3749	2914	Denizli	344
+Kizilca	4052	3576	Amasya	344
+Kizilcaboeluek	3761	2902	Denizli	344
+Kizilcaboeluek	3757	2767	Aydın	344
+Kizilcahamam	4047	3265	Ankara	344
+Kizilcakoey	3796	2811	Aydın	344
+Kizilcasar	3982	3273	Ankara	344
+Kizilcasehir	3657	3209	Antalya	344
+Kizilcasoeguet	3865	2967	Uşak	344
+Kizildam	3753	3548	Adana	344
+Kizildere	3695	3568	Adana	344
+Kizilli	3711	3071	Antalya	344
+Kizilin	3743	3813	Adıyaman Province	344
+Kizilirmak	4035	3399	Çankırı	344
+Kizilkas	3711	3546	Adana	344
+Kizilkaya	3730	3044	Burdur	344
+Kizilkislacik	4076	3596	Amasya	344
+Kiziloeren	3826	3015	Afyonkarahisar Province	344
+Kizilsu	3745	4220	Şırnak	344
+Kiziltepe	3719	4058	Mardin	344
+Kizirli	3754	3748	Kahramanmaraş	344
+Kizkalesi	3646	3414	Mersin	344
+Kizseki	4074	3597	Amasya	344
+Kilavuz	3748	4178	Mardin	344
+Kilbasan	3732	3319	Karaman	344
+Kilcak	4117	3138	Zonguldak Province	344
+Kilic	3772	4138	Batman	344
+Kilic	4063	2939	Yalova	344
+Kilickaya	3780	4001	Diyarbakır Province	344
+Kilicli	3708	3545	Adana	344
+Killik	3719	3067	Antalya	344
+Kilis	3672	3712	Kilis	344
+Kinali	4091	2905	Istanbul	344
+Kindira	4082	3198	Bolu	344
+Kindirip	3745	4122	Mardin	344
+Kinik	3971	2893	Bursa Province	344
+Kinik	3909	2738	İzmir Province	344
+Kinik	3876	3013	Afyonkarahisar Province	344
+Kiraz	3823	2820	İzmir Province	344
+Kirazli	4010	2904	Bursa Province	344
+Kirazliyayla	3698	2920	Denizli	344
+Kiran	3798	2808	Aydın	344
+Kiranalan	4120	3516	Samsun	344
+Kiratli	3917	2686	İzmir Province	344
+Kirca	3851	3123	Afyonkarahisar Province	344
+Kirecocagi	3705	3523	Adana	344
+Kirikkale	3985	3351	Kırıkkale	344
+Kirikhan	3650	3636	Hatay	344
+Kirikdag	3756	4395	Hakkâri	344
+Kirim	3838	4045	Diyarbakır Province	344
+Kiris	3658	3058	Antalya	344
+Kirisciler	3704	3070	Antalya	344
+Kirka	3928	3053	Eskişehir	344
+Kirkagac	3911	2767	Manisa	344
+Kirkat	3756	4130	Batman	344
+Kirkgoezeler	4000	4203	Erzurum	344
+Kirklareli	4174	2723	Kırklareli	344
+Kirkoey	3883	4166	Muş	344
+Kirkkoyun	3780	3993	Diyarbakır Province	344
+Kirsehir	3915	3416	Kırşehir	344
+Kisas	3711	3893	Şanlıurfa	344
+Kisecik	3739	3301	Karaman	344
+Kisla	4141	3238	Bartın	344
+Kislak	3597	3616	Hatay	344
+Kivrikli	3708	3572	Adana	344
+Kiyikoey	4087	3091	Düzce	344
+Kocabas	3781	2933	Denizli	344
+Kocadere	4063	2903	Yalova	344
+Kocaeli	3962	2751	Balıkesir	344
+Kocaguer	3784	2791	Aydın	344
+Kocaguer	4035	2719	Canakkale	344
+Kocahasanli	3658	3427	Mersin	344
+Kocahidir	4081	2640	Edirne	344
+Kocakli	3807	4134	Batman	344
+Kocakoey	3829	4050	Diyarbakır Province	344
+Kocakoey	4169	3248	Bartın	344
+Kocalar	3727	4064	Mardin	344
+Kocaali	4105	3085	Sakarya	344
+Kocaaliler	3732	3074	Burdur	344
+Kocareis	4165	3230	Bartın	344
+Kocarli	3776	2771	Aydın	344
+Kocatepe	3704	3769	Gaziantep	344
+Kocayaka	3825	2965	Denizli	344
+Kocayer	3688	3432	Mersin	344
+Kochisar	3846	3020	Afyonkarahisar Province	344
+Kockaya	4039	4196	Erzurum	344
+Koclu	3731	3743	Gaziantep	344
+Kocoeren	3618	3610	Hatay	344
+Koctepe	3754	4187	Şırnak	344
+Kocyigit	3728	4022	Mardin	344
+Koekez	3758	3529	Adana	344
+Koekluece	3747	3762	Gaziantep	344
+Koekluece	3694	3542	Adana	344
+Koeksalan	3728	3724	Gaziantep	344
+Koemuer	3787	3843	Adıyaman Province	344
+Koemuertas	3823	3980	Diyarbakır Province	344
+Koepruebasi	3875	2840	Manisa	344
+Koepruebasi	4081	4011	Trabzon	344
+Koepruebasi	3611	3284	Mersin	344
+Koerfez	4077	2978	Kocaeli	344
+Koersu	3701	4030	Mardin	344
+Koesbucagi	3669	3425	Mersin	344
+Koese	4021	3965	Gümüşhane Province	344
+Koesecobanli	3644	3314	Mersin	344
+Koesedere	3963	2618	Canakkale	344
+Koesekoey	4074	3001	Kocaeli	344
+Koeseler	3770	3863	Adıyaman Province	344
+Koeseli	3784	4061	Diyarbakır Province	344
+Koesetarla	3789	4120	Batman	344
+Koesk	3785	2805	Aydın	344
+Koeskerler	3628	3000	Antalya	344
+Koeycegiz	3718	4188	Şırnak	344
+Koeyici	3850	2706	İzmir Province	344
+Kofcaz	4194	2716	Kırklareli	344
+Kozagaci	3695	2992	Antalya	344
+Kozan	3746	3582	Adana	344
+Kozcesme	4027	2703	Canakkale	344
+Kozlar	3725	2901	Denizli	344
+Kozlu	3764	4137	Batman	344
+Kozluca	3749	3013	Burdur	344
+Kozluk	3819	4148	Batman	344
+Kozluoeren	4013	2935	Bursa Province	344
+Kozluyazi	3719	3751	Gaziantep	344
+Konacik	3704	2741	Muğla	344
+Konak	3840	2710	İzmir Province	344
+Konakli	3811	2800	İzmir Province	344
+Konakli	3659	3190	Antalya	344
+Konakli	3681	3629	Hatay	344
+Konakpinar	3792	4163	Siirt	344
+Konalga	3787	4305	Van	344
+Konuklu	3713	3885	Şanlıurfa	344
+Konuklu	3788	2785	Aydın	344
+Konursu	4039	4025	Bayburt Province	344
+Konya	3787	3248	Konya	344
+Koparan	3973	3267	Ankara	344
+Kopuzlu	3795	4096	Diyarbakır Province	344
+Koramanlar	4141	3219	Zonguldak Province	344
+Korgan	4082	3735	Ordu	344
+Korgun	4073	3352	Çankırı	344
+Korkut	3873	4178	Muş	344
+Korkuteli	3706	3020	Antalya	344
+Kortas	3830	3966	Diyarbakır Province	344
+Korucu	3859	3952	Elazığ	344
+Korukoey	4065	2916	Yalova	344
+Kosubogazi	4005	2825	Bursa Province	344
+Kovali	3719	4025	Mardin	344
+Kovancilar	3872	3986	Elazığ	344
+Kovanli	3722	4034	Mardin	344
+Kovanlik	3714	3058	Antalya	344
+Koyulhisar	4030	3782	Sivas	344
+Koyuncular	3766	2842	Aydın	344
+Koyungueden	3807	4036	Diyarbakır Province	344
+Koyunluca	3682	3934	Şanlıurfa	344
+Koyunpinari	4124	4278	Ardahan	344
+Koyuntepe	4077	2635	Edirne	344
+Kuecuek Altinbulak	4080	4280	Ardahan	344
+Kuecuekcigli	3851	2706	İzmir Province	344
+Kuecuekkendirci	3691	3835	Şanlıurfa	344
+Kuecuek Ziyaret	3694	3846	Şanlıurfa	344
+Kuecuekkumla	4047	2910	Bursa Province	344
+Kueltuer	4085	3094	Düzce	344
+Kuellue	3707	3758	Gaziantep	344
+Kuelluek	3998	4392	Iğdır	344
+Kueplue	4111	2635	Edirne	344
+Kueplue	4010	3000	Bilecik	344
+Kuepluece	3681	3902	Şanlıurfa	344
+Kuere	4181	3371	Kastamonu	344
+Kuere	4009	3015	Bilecik	344
+Kuerkcueler	4073	3221	Bolu	344
+Kuertuen	4070	3909	Gümüşhane Province	344
+Kuetahya	3942	2998	Kütahya	344
+Kuzeytepe	3627	3615	Hatay	344
+Kuzguncuk	4103	2903	Istanbul	344
+Kuzucubelen	3684	3444	Mersin	344
+Kuzuyatagi	3728	3778	Gaziantep	344
+Kula	3855	2865	Manisa	344
+Kulak	3680	3487	Mersin	344
+Kullar	4072	2999	Kocaeli	344
+Kulp	3850	4101	Diyarbakır Province	344
+Kulu	3910	3308	Konya	344
+Kuluncak	3888	3766	Malatya	344
+Kumbag	4088	2746	Tekirdağ	344
+Kumburgaz	4103	2845	Istanbul	344
+Kumcati	3747	4232	Şırnak	344
+Kumdere	4087	2637	Edirne	344
+Kumgoelue	3823	4112	Diyarbakır Province	344
+Kumkadi	4016	2846	Bursa Province	344
+Kumkale	3998	2624	Canakkale	344
+Kumkoey	3688	3095	Antalya	344
+Kumkoey	4125	2904	Istanbul	344
+Kumla	3695	3799	Gaziantep	344
+Kumlu	3717	4074	Mardin	344
+Kumluca	4145	3247	Bartın	344
+Kumluca	4078	3133	Düzce	344
+Kumral	4126	3514	Samsun	344
+Kumru	4087	3726	Ordu	344
+Kursunlu	3708	3081	Antalya	344
+Kursunlu	4084	3326	Çankırı	344
+Kursunlu	4036	2902	Bursa Province	344
+Kursunlu	4004	2966	Bursa Province	344
+Kurt	4155	3242	Bartın	344
+Kurtalan	3793	4168	Siirt	344
+Kurttepe	3705	3528	Adana	344
+Kurtulus	3794	2862	Aydın	344
+Kurtulus	3663	3355	Mersin	344
+Kurtulus	3634	3401	Mersin	344
+Kurucasile	4184	3272	Bartın	344
+Kurucay	4061	3413	Çorum	344
+Kurucesme	4106	2903	Istanbul	344
+Kurucu	3723	4207	Şırnak	344
+Kurugoel	3765	3777	Adıyaman Province	344
+Kurukoey	3756	2807	Aydın	344
+Kusadasi	3786	2726	Aydın	344
+Kusalani	3610	3601	Hatay	344
+Kusbaba	3745	3043	Burdur	344
+Kuskan Yaylasi	3650	3323	Mersin	344
+Kuslukcayiri	3790	3957	Diyarbakır Province	344
+Kustulu	3668	3410	Mersin	344
+Kusura	3837	3023	Afyonkarahisar Province	344
+Kutlubey	3828	2935	Denizli	344
+Kutlubey	3731	4118	Mardin	344
+Kutluca	3759	3798	Adıyaman Province	344
+Kuytuca	4078	4274	Ardahan	344
+Kuytucak	3759	3571	Adana	344
+Kuyucak	3791	2846	Aydın	344
+Kuyukoey	3815	3937	Diyarbakır Province	344
+Kuyular	3843	4028	Diyarbakır Province	344
+Kuyulu	3751	3823	Adıyaman Province	344
+Kuyulu	3716	4079	Mardin	344
+Kuyulu	3784	2779	Aydın	344
+Kuyulusebil	3865	3253	Konya	344
+Kuyumcular	3703	3515	Adana	344
+Lacin	4077	3488	Çorum	344
+Ladik	4091	3589	Samsun	344
+Lalapasa	4184	2674	Edirne	344
+Lapseki	4034	2669	Canakkale	344
+Leblebitasi	3763	3998	Diyarbakır Province	344
+Levent	4108	2902	Istanbul	344
+Lice	3846	4064	Diyarbakır Province	344
+Limonlu	3657	3424	Mersin	344
+Lueleburgaz	4140	2736	Kırklareli	344
+Macarlar	3953	2782	Balıkesir	344
+Macka	4081	3960	Trabzon	344
+Madenler	4139	3227	Zonguldak Province	344
+Magarali	3697	3807	Şanlıurfa	344
+Mahmutkoey	3850	3054	Afyonkarahisar Province	344
+Mahmutlar	3649	3209	Antalya	344
+Mahmutlar	3695	3619	Hatay	344
+Mahmutseydi	3663	3203	Antalya	344
+Mazgirt	3902	3960	Tunceli	344
+Mazidagi	3748	4048	Mardin	344
+Mazmanli	3666	3653	Hatay	344
+Makaraci	4173	3245	Bartın	344
+Malazgirt	3915	4254	Muş	344
+Malazgirt	3777	3827	Adıyaman Province	344
+Malaklar	3613	3285	Mersin	344
+Malatya	3835	3832	Malatya	344
+Malgac Emir	3794	2817	Aydın	344
+Malihidirli	3725	3543	Adana	344
+Malkara	4089	2690	Tekirdağ	344
+Maltepe	4094	2916	Istanbul	344
+Maltepe	3849	2707	İzmir Province	344
+Mamak	4149	3237	Bartın	344
+Manavgat	3679	3144	Antalya	344
+Manisa	3861	2743	Manisa	344
+Mansurlu	3622	3623	Hatay	344
+Manyas	4005	2797	Balıkesir	344
+Mardin	3731	4074	Mardin	344
+Marmara	4059	2756	Balıkesir	344
+Marmaracik	4121	2775	Tekirdağ	344
+Marmara Ereglisi	4097	2796	Tekirdağ	344
+Marmaris	3685	2827	Muğla	344
+Masat	4020	4055	Bayburt Province	344
+Maslak	4111	2902	Istanbul	344
+Mavikent	3632	3035	Antalya	344
+Mavisehir	3847	2708	İzmir Province	344
+Mebusevleri	3993	3283	Ankara	344
+Mecitoezue	4052	3530	Çorum	344
+Mezraa	3765	4319	Şırnak	344
+Mezraa	3741	3738	Kahramanmaraş	344
+Menderes	3825	2713	İzmir Province	344
+Menekse	3708	3535	Adana	344
+Menemen	3861	2707	İzmir Province	344
+Menzil	3778	3878	Adıyaman Province	344
+Mentes	3831	3012	Afyonkarahisar Province	344
+Meric	4119	2642	Edirne	344
+Merzifon	4087	3546	Amasya	344
+Merkez	4077	3132	Düzce	344
+Merkez	4084	3095	Düzce	344
+Merkezefendi	3781	2904	Denizli	344
+Mersin	3681	3464	Mersin	344
+Mersinbeleni	3764	2769	Aydın	344
+Merter Keresteciler	4101	2889	Istanbul	344
+Mesciler	4069	3164	Bolu	344
+Mesedibi	4099	4268	Ardahan	344
+Meseli	4108	3550	Samsun	344
+Mesudiye	4045	3777	Ordu	344
+Meydandere	3793	4210	Siirt	344
+Meydankapi	3678	3916	Şanlıurfa	344
+Meydanlik	3775	4065	Diyarbakır Province	344
+Midyat	3742	4134	Mardin	344
+Mihalgazi	4003	3058	Eskişehir	344
+Milas	3732	2778	Muğla	344
+Milkoey	3684	3878	Şanlıurfa	344
+Mimarsinan	4101	2856	Istanbul	344
+Minare	3693	3900	Şanlıurfa	344
+Molladavut	3925	4193	Erzurum	344
+Mollaahmetler	3780	2893	Denizli	344
+Mollasueleyman	3981	4273	Ağrı	344
+Morkoyun	3821	3990	Diyarbakır Province	344
+Mucur	3906	3438	Kırşehir	344
+Mudanya	4038	2888	Bursa Province	344
+Mudurnu	4047	3121	Bolu	344
+Muerseloglu	3681	3516	Adana	344
+Mugla	3722	2837	Muğla	344
+Muharremsah	4136	3220	Zonguldak Province	344
+Muhsinler	4138	3214	Zonguldak Province	344
+Muncurlu	4082	3126	Düzce	344
+Muradiyemengencik	4078	3123	Düzce	344
+Murat	3968	4325	Ağrı	344
+Muratbey	4110	2849	Istanbul	344
+Muratlar	3906	3036	Afyonkarahisar Province	344
+Muratli	3696	4010	Şanlıurfa	344
+Muratpasa	3689	3076	Antalya	344
+Murgul	4128	4156	Artvin	344
+Mursalli	3785	2756	Aydın	344
+Mus	3873	4148	Muş	344
+Musababa	4083	3125	Düzce	344
+Musabeyli	3689	3692	Kilis	344
+Mustafabeyli	3708	3607	Adana	344
+Mustafakemalpasa	4004	2841	Bursa Province	344
+Mustafalar	3711	3551	Adana	344
+Mustafali	4093	3807	Ordu	344
+Mut	3664	3344	Mersin	344
+Mutaflar	3761	2809	Aydın	344
+Mutki	3841	4192	Bitlis	344
+Nazilli	3792	2832	Aydın	344
+Nazimiye	3918	3983	Tunceli	344
+Nallihan	4019	3135	Ankara	344
+Narince	3786	3844	Adıyaman Province	344
+Narli	3739	3714	Kahramanmaraş	344
+Narlica	3624	3621	Hatay	344
+Narlica	4039	2948	Bursa Province	344
+Narlidere	3823	4189	Bitlis	344
+Narlikuyu	3644	3411	Mersin	344
+Narman	4034	4186	Erzurum	344
+Nasirli	4092	3122	Düzce	344
+Nebioglu	4097	4292	Ardahan	344
+Nesetiye	3789	2754	Aydın	344
+Nevsehir	3862	3471	Nevşehir Province	344
+Nigde	3797	3468	Niğde Province	344
+Nizip	3701	3779	Gaziantep	344
+Nikfer	3741	2914	Denizli	344
+Niksar	4059	3695	Tokat Province	344
+Niluefer	4021	2892	Bursa Province	344
+Nimet	3677	3873	Şanlıurfa	344
+Nuezhetiye	4064	2986	Kocaeli	344
+Nuh	3860	3033	Afyonkarahisar Province	344
+Nurhak	3796	3744	Kahramanmaraş	344
+Nurdagi	3717	3674	Gaziantep	344
+Nurluca	4103	4091	Rize Province	344
+Nusaybin	3707	4121	Mardin	344
+Oba	3655	3206	Antalya	344
+Ocakli	3793	2828	Aydın	344
+Odabasi	3703	3068	Antalya	344
+Odabasi	3710	4146	Mardin	344
+OEdemis	3823	2797	İzmir Province	344
+OEzalp	3865	4399	Van	344
+OEzbasi	4137	3243	Bartın	344
+OEzbek	3846	4094	Diyarbakır Province	344
+OEzbek	3718	4169	Şırnak	344
+OEzbek	3697	3494	Mersin	344
+OEzbilek	3825	3985	Diyarbakır Province	344
+OEzdemir	3998	4405	Iğdır	344
+OEzdere	3802	2713	İzmir Province	344
+OEzekli	3823	4039	Diyarbakır Province	344
+OEzen	3726	4198	Şırnak	344
+OElcek	4113	4286	Ardahan	344
+OEluedeniz	3657	2914	Muğla	344
+OEmerbeyli	3788	2766	Aydın	344
+OEmerli	3740	4095	Mardin	344
+OEmerli	4031	2805	Balıkesir	344
+OEncuel	3671	3903	Şanlıurfa	344
+OErencay	3863	3905	Elazığ	344
+OErence	4012	4038	Bayburt Province	344
+OErencik	3721	3890	Şanlıurfa	344
+OErencik	3978	3283	Ankara	344
+OErencik	4169	3364	Kastamonu	344
+OErenkaya	3837	3016	Afyonkarahisar Province	344
+OErenkuyu	3797	3943	Diyarbakır Province	344
+OErenli	3698	3928	Şanlıurfa	344
+OErensehir	3670	3166	Antalya	344
+OErentaht	3753	2836	Aydın	344
+OErtueluece	4038	2721	Canakkale	344
+OEvecek	3790	4288	Van	344
+OEvuendueler	3788	3992	Diyarbakır Province	344
+Of	4094	4026	Trabzon	344
+Oglakli	3788	3994	Diyarbakır Province	344
+Oguz	3718	4095	Mardin	344
+Oguzeli	3697	3751	Gaziantep	344
+Oguzkoey	3746	2934	Denizli	344
+Ogulbey	3969	3283	Ankara	344
+Ogulpasa	4046	2988	Bilecik	344
+Ogurlu	4110	3517	Samsun	344
+Ozan	3782	3768	Adıyaman Province	344
+Ozancik	3867	3420	Aksaray	344
+Ozanlar	3694	3890	Şanlıurfa	344
+Ozanlar	4082	3111	Düzce	344
+Okcular	3886	4012	Elazığ	344
+Okcular	3774	4244	Siirt	344
+Okurcalar	3665	3170	Antalya	344
+Olgun	3809	3985	Diyarbakır Province	344
+Oltu	4054	4199	Erzurum	344
+Olukbasi	3766	2849	Aydın	344
+Olukkoyagi	3723	3469	Mersin	344
+Olur	4082	4213	Erzurum	344
+Orhaneli	3990	2899	Bursa Province	344
+Orhangazi	4049	2931	Bursa Province	344
+Orhangazi	4095	3138	Düzce	344
+Orhaniye	4051	2966	Bursa Province	344
+Ordu	4098	3789	Ordu	344
+Ormandali	3794	4249	Siirt	344
+Ormankadi	4015	2845	Bursa Province	344
+Orta	4062	3311	Çankırı	344
+Ortabag	3740	4291	Şırnak	344
+Ortaca	3747	4156	Mardin	344
+Ortaca	3684	2876	Muğla	344
+Ortakoey	3722	4194	Şırnak	344
+Ortakoey	3874	3404	Aksaray	344
+Ortakoey	3733	4328	Şırnak	344
+Ortakoey	3722	4078	Mardin	344
+Ortakoey	3720	4245	Şırnak	344
+Ortakoey	3645	3028	Antalya	344
+Ortakoey	4110	2838	Istanbul	344
+Ortakoey	3718	2842	Muğla	344
+Ortaova	4081	3552	Amasya	344
+Ortapinar	3853	3050	Afyonkarahisar Province	344
+Ortasar	3774	4029	Diyarbakır Province	344
+Ortasu	3737	4296	Şırnak	344
+Oruclu	3792	3568	Adana	344
+Osmanbuekue	3782	2776	Aydın	344
+Osmancik	4098	3480	Çorum	344
+Osmaneli	4036	3001	Bilecik	344
+Osmaniye	3707	3625	Osmaniye	344
+Osmankoey	3901	3029	Afyonkarahisar Province	344
+Otlukbeli	3997	4002	Erzincan	344
+Otluoglu	4082	3113	Düzce	344
+Otluyazi	3891	4243	Bitlis	344
+Ovacik	3935	3921	Tunceli	344
+Ovacik	3807	2854	Aydın	344
+Ovacik	3618	3367	Mersin	344
+Ovacik	3804	2843	Aydın	344
+Ovakavagi	3771	3293	Konya	344
+Ovakoey	3785	2802	Aydın	344
+Ovakozlu	3941	4186	Erzurum	344
+Oyali	3722	4174	Mardin	344
+Oyali	3814	4004	Diyarbakır Province	344
+Oymaagac	4121	3544	Samsun	344
+Oymakaya	3742	4323	Şırnak	344
+Oymaki	3725	4186	Şırnak	344
+Oymapinar	3687	3152	Antalya	344
+Oymatas	3780	4102	Batman	344
+Oyratli	3763	3784	Adıyaman Province	344
+Oyuklu	3832	4078	Diyarbakır Province	344
+Oyuktas	3804	4151	Batman	344
+Oyumsoeguet	3712	3728	Gaziantep	344
+Pazar	4028	3628	Tokat Province	344
+Pazarcik	3749	3730	Kahramanmaraş	344
+Pazarkoey	3980	2643	Canakkale	344
+Pazarlar	3899	2913	Kütahya	344
+Pazaryeri	3999	2990	Bilecik	344
+Pazaryolu	4041	4077	Erzurum	344
+Palamutlu	3790	4220	Siirt	344
+Palu	3869	3992	Elazığ	344
+Pamukkale	3792	2912	Denizli	344
+Pamukcular	4079	4183	Artvin	344
+Pamukoeren	3792	2854	Aydın	344
+Pamukova	4051	3017	Sakarya	344
+Parapara	3695	3895	Şanlıurfa	344
+Parmaksiz	3957	4090	Erzurum	344
+Parmakkurdu	3697	3467	Mersin	344
+Pasabahce	4111	2910	Istanbul	344
+Pasakoey	4109	3540	Samsun	344
+Pasalar	3997	2830	Bursa Province	344
+Pasali	3777	3599	Adana	344
+Pasaormani	4080	3120	Düzce	344
+Pasinler	3998	4167	Erzurum	344
+Patnos	3922	4286	Ağrı	344
+Payallar	3660	3185	Antalya	344
+Pehlivankoey	4135	2693	Kırklareli	344
+Pekmezli	3815	3605	Adana	344
+Pekmezli	3675	3945	Şanlıurfa	344
+Peksimet	3704	2727	Muğla	344
+Persembe	4107	3777	Ordu	344
+Pertek	3887	3932	Tunceli	344
+Pervari	3794	4255	Siirt	344
+Petekkaya	3809	3944	Diyarbakır Province	344
+Pinarbasi	3670	3436	Mersin	344
+Pinarbasi	3872	3639	Kayseri	344
+Pinarbasi	3721	4189	Şırnak	344
+Pinarbasi	4160	3311	Kastamonu	344
+Pinarcik	3700	3104	Antalya	344
+Pinardere	3747	4083	Mardin	344
+Pinardere	3787	2792	Aydın	344
+Pinarhisar	4163	2751	Kırklareli	344
+Pinarkent	3780	2922	Denizli	344
+Pinarlar	3751	2908	Denizli	344
+Pinaroenue	3728	4233	Şırnak	344
+Pinaroenue	4119	3196	Zonguldak Province	344
+Pinaryazi	3740	2936	Denizli	344
+Pinaryayla	3790	3846	Adıyaman Province	344
+Piraziz	4092	3812	Giresun	344
+Pirincli	3752	4304	Şırnak	344
+Pirincli	3746	3998	Mardin	344
+Pirlibey	3786	2843	Aydın	344
+Pozanti	3743	3487	Adana	344
+Polatli	3958	3214	Ankara	344
+Posof	4151	4273	Ardahan	344
+Postkabasakal	3749	3567	Adana	344
+Poyracik	3909	2735	İzmir Province	344
+Pugkaracadag	3694	3470	Mersin	344
+Pulumer	3948	3990	Tunceli	344
+Refahiye	3989	3877	Erzincan	344
+Rezip	3787	3828	Adıyaman Province	344
+Resadiye	3849	4254	Bitlis	344
+Resadiye	3842	3017	Afyonkarahisar Province	344
+Resulkoey	3688	3459	Mersin	344
+Reyhanli	3627	3657	Hatay	344
+Rize	4102	4052	Rize Province	344
+Rumelifeneri	4123	2911	Istanbul	344
+Rumelikavagi	4118	2907	Istanbul	344
+Sabanoezue	4048	3328	Çankırı	344
+Safranbolu	4125	3269	Karabük Province	344
+Sagirin	3701	3123	Antalya	344
+Saglikli	3703	3491	Mersin	344
+Sahinbey	3691	3720	Gaziantep	344
+Sahintepe	3754	3732	Kahramanmaraş	344
+Sahnali	3779	2794	Aydın	344
+Sahne	4161	3226	Bartın	344
+Saide	3678	3941	Şanlıurfa	344
+Saimbeyli	3799	3609	Adana	344
+Saipbeyli	3800	4151	Siirt	344
+Saziye	4084	3105	Düzce	344
+Sazlidere	4161	2668	Edirne	344
+Sakalli	3785	3988	Diyarbakır Province	344
+Sakarkaya	3765	3740	Kahramanmaraş	344
+Sakcagoez	3717	3692	Gaziantep	344
+Salacak	4102	2901	Istanbul	344
+Salat	3784	4089	Diyarbakır Province	344
+Salavatli	3789	2810	Aydın	344
+Salda	3753	2963	Burdur	344
+Salihli	3848	2815	Manisa	344
+Salihli	3824	3966	Diyarbakır Province	344
+Salin	4064	3270	Ankara	344
+Salkim	3715	3769	Gaziantep	344
+Salkimbagi	3783	3857	Adıyaman Province	344
+Salkimli	3840	4116	Diyarbakır Province	344
+Salpazari	4094	3919	Trabzon	344
+Salur	3677	2979	Antalya	344
+Samandag	3608	3598	Hatay	344
+Samandoeken	4084	4251	Ardahan	344
+Samandoeken	3704	3785	Gaziantep	344
+Samankaya	3615	3613	Hatay	344
+Samanyolu	3811	4122	Batman	344
+Samat	4069	3221	Bolu	344
+Sambayadi	3704	3520	Adana	344
+Sambayat	3768	3805	Adıyaman Province	344
+Samsat	3758	3847	Adıyaman Province	344
+Samsun	4128	3634	Samsun	344
+Samukalan	4115	3529	Samsun	344
+Sancaktepe	4100	2923	Istanbul	344
+Sancarli	3726	4063	Mardin	344
+Sandallar	4140	3222	Zonguldak Province	344
+Sandikli	3846	3027	Afyonkarahisar Province	344
+Sandikli	3785	2773	Aydın	344
+Sanliurfa	3717	3879	Şanlıurfa	344
+Sansarak	4049	2983	Bursa Province	344
+Sapanca	4069	3027	Sakarya	344
+Saphane	3903	2922	Kütahya	344
+Sapanoezue	3686	3658	Hatay	344
+Sapmaz	3853	3389	Aksaray	344
+Saracalarciftligi	4007	3297	Ankara	344
+Saracli	3685	3159	Antalya	344
+Saraycik	4123	3522	Samsun	344
+Saraykent	3969	3551	Yozgat	344
+Saraykoey	3792	2893	Denizli	344
+Saraykoey	4006	3263	Ankara	344
+Saraykoey	3703	3796	Gaziantep	344
+Sarayoenue	3826	3240	Konya	344
+Sariabali	3696	3117	Antalya	344
+Sarialan	4119	3519	Samsun	344
+Saribelen	3627	2948	Antalya	344
+Saribugday	3814	4078	Diyarbakır Province	344
+Sarica	3817	4025	Diyarbakır Province	344
+Saricaeli	4012	2644	Canakkale	344
+Saricaali	4099	2638	Edirne	344
+Saricam	3715	3551	Adana	344
+Saricam	3799	2810	Aydın	344
+Saridibek	4111	3507	Samsun	344
+Sarigerme	3672	2870	Muğla	344
+Sarigoel	3824	2870	Manisa	344
+Sarihacilar	3702	3177	Antalya	344
+Sarihamzali	3698	3523	Adana	344
+Sariharman	3772	3846	Adıyaman Province	344
+Sariz	3848	3650	Kayseri	344
+Sarikamis	4033	4259	Kars Province	344
+Sarikaraman	3877	3420	Aksaray	344
+Sarikavak	3711	3468	Mersin	344
+Sarikaya	3676	3411	Mersin	344
+Sarikemer	3757	2736	Aydın	344
+Sarikoey	3736	4130	Mardin	344
+Sarimese	4059	3608	Amasya	344
+Sarioba	3987	3208	Ankara	344
+Sarioglan	3908	3597	Kayseri	344
+Saritepe	3739	3784	Gaziantep	344
+Saritoprak	3784	4047	Diyarbakır Province	344
+Sariveliler	3670	3262	Karaman	344
+Sariyahsi	3898	3384	Aksaray	344
+Sariyaprak	3759	3771	Adıyaman Province	344
+Sariyer	4077	3131	Düzce	344
+Sarkikaraagac	3808	3137	Isparta	344
+Sarkisla	3935	3641	Sivas	344
+Sarkoey	3948	2698	Balıkesir	344
+Sarmasik	3828	4017	Diyarbakır Province	344
+Sartmahmut	3850	2804	Manisa	344
+Saruhanli	3873	2757	Manisa	344
+Sasalli	3850	2695	İzmir Province	344
+Sason	3833	4141	Batman	344
+Satirli	3698	3095	Antalya	344
+Satirhueyuek	3722	3697	Gaziantep	344
+Savastepe	3938	2766	Balıkesir	344
+Savran	3781	3754	Adıyaman Province	344
+Savsat	4125	4236	Artvin	344
+Savulca	3774	2740	Aydın	344
+Savur	3754	4088	Mardin	344
+Saygecit	3725	3563	Adana	344
+Sayoeren	3749	3815	Adıyaman Province	344
+Seben	4041	3157	Bolu	344
+Sebil	3713	3456	Mersin	344
+Sebin Karahisar	4029	3842	Giresun	344
+Seckoey	4032	2920	Bursa Province	344
+Sefaatli	3950	3476	Yozgat	344
+Seferihisar	3820	2684	İzmir Province	344
+Seferler	3752	2797	Aydın	344
+Seki	3644	3216	Antalya	344
+Sekili	3698	3767	Gaziantep	344
+Seksenoeren	3697	3907	Şanlıurfa	344
+Selalmaz	3681	3913	Şanlıurfa	344
+Selamlar	4085	3097	Düzce	344
+Selcikler	3850	2965	Uşak	344
+Selcuk	3795	2737	İzmir Province	344
+Seldiren	3623	3599	Hatay	344
+Selecikoese	3837	3393	Aksaray	344
+Selendi	3874	2887	Manisa	344
+Selim	4046	4278	Kars Province	344
+Selimaga	3958	2854	Balıkesir	344
+Selimiye	3671	2809	Muğla	344
+Selimpasa	4106	2837	Istanbul	344
+Semdinli	3731	4457	Hakkâri	344
+Semikler	3847	2710	İzmir Province	344
+Senemoglu	4078	4266	Ardahan	344
+Senirkent	3810	3055	Isparta	344
+Senkaya	4056	4234	Erzurum	344
+Senkoey	3746	4119	Mardin	344
+Senkoey	3605	3614	Hatay	344
+Senkoey	4140	3221	Zonguldak Province	344
+Senkoey	3755	2778	Aydın	344
+Senoba	3746	4272	Şırnak	344
+Senocak	3765	4069	Mardin	344
+Senyurt	3708	4064	Mardin	344
+Sepetli	4083	3626	Amasya	344
+Serhatta	3766	4214	Siirt	344
+Sercin	3755	2739	Aydın	344
+Serdar	4162	3244	Bartın	344
+Serefler	3675	2883	Muğla	344
+Serefli	3750	4009	Mardin	344
+Sereflikochisar	3894	3354	Ankara	344
+Sergen	3830	4036	Diyarbakır Province	344
+Serik	3692	3110	Antalya	344
+Serinhisar	3758	2927	Denizli	344
+Serintepe	3726	3720	Gaziantep	344
+Serinyol	3636	3621	Hatay	344
+Sevinc	3978	3069	Eskişehir	344
+Sevincli	3727	3559	Adana	344
+Sevincli	3835	3413	Aksaray	344
+Sevindik	3774	4000	Diyarbakır Province	344
+Seydiler	4162	3372	Kastamonu	344
+Seydiler	3677	3154	Antalya	344
+Seydisehir	3742	3185	Konya	344
+Seyhler	3650	3224	Antalya	344
+Seyhler	4145	3217	Zonguldak Province	344
+Seyhoglu	4137	3206	Zonguldak Province	344
+Seyitgazi	3944	3069	Eskişehir	344
+Seyitler	4120	4184	Artvin	344
+Side	3677	3139	Antalya	344
+Sigma	3792	2897	Denizli	344
+Sile	4118	2961	Istanbul	344
+Silifke	3638	3393	Mersin	344
+Silivri	4107	2825	Istanbul	344
+Silopi	3724	4246	Şırnak	344
+Silvan	3814	4101	Diyarbakır Province	344
+Simav	3909	2898	Kütahya	344
+Simsir	4077	3127	Düzce	344
+Sinandi	3742	3424	Konya	344
+Sinankoey	3786	4099	Diyarbakır Province	344
+Sinankoey	3703	3758	Gaziantep	344
+Sinanli	3917	3262	Ankara	344
+Sinanpasa	3874	3024	Afyonkarahisar Province	344
+Sincik	3804	3861	Adıyaman Province	344
+Sindirgi	3924	2818	Balıkesir	344
+Sinirci	4081	3116	Düzce	344
+Sinirteke	3785	2767	Aydın	344
+Sinop	4203	3516	Sinop	344
+Sirac	3676	3433	Mersin	344
+Siran	4019	3912	Gümüşhane Province	344
+Sirimkesen	3774	4003	Diyarbakır Province	344
+Sirintepe	3850	2707	İzmir Province	344
+Sirkenli	3673	3540	Adana	344
+Sirma	3761	2847	Aydın	344
+Sirnak	3751	4245	Şırnak	344
+Siirt	3793	4194	Siirt	344
+Sirvan	3806	4203	Siirt	344
+Sisli	4106	2899	Istanbul	344
+Sivas	3975	3702	Sivas	344
+Sivasli	3850	2968	Uşak	344
+Siverek	3776	3932	Şanlıurfa	344
+Sivesor	3730	4239	Şırnak	344
+Sivrice	3844	3931	Elazığ	344
+Sivrice	3728	4134	Mardin	344
+Sivrihisar	3945	3153	Eskişehir	344
+Sivritepe	3812	4018	Diyarbakır Province	344
+Soeguetalan	3990	2692	Canakkale	344
+Soeguetlue	4091	3047	Sakarya	344
+Soezveren	3799	4308	Van	344
+Soeke	3775	2741	Aydın	344
+Soekuen	3634	3401	Mersin	344
+Soelen	3828	3990	Diyarbakır Province	344
+Soeloez	4039	2942	Bursa Province	344
+Soemek	3659	3408	Mersin	344
+Sofular	3930	3309	Ankara	344
+Sofular	4116	3510	Samsun	344
+Sogucak	3778	2730	Aydın	344
+Sogukpinar	3955	4100	Erzurum	344
+Sogukpinar	4005	2912	Bursa Province	344
+Soguksu	4067	2951	Yalova	344
+Solakli	3681	3534	Adana	344
+Solakkoey	3696	3090	Antalya	344
+Solhan	3897	4105	Bingöl	344
+Solmaz	3749	2897	Denizli	344
+Soma	3919	2761	Manisa	344
+Sorgun	3981	3519	Yozgat	344
+Sorgun	3687	3414	Mersin	344
+Sorkun	3844	3005	Afyonkarahisar Province	344
+Soylu	3765	4082	Mardin	344
+Suayipsehri	3687	3938	Şanlıurfa	344
+Subasi	4027	2854	Bursa Province	344
+Subogazi	3716	3748	Gaziantep	344
+Sucati	3759	4177	Mardin	344
+Sudugunu	3905	4043	Bingöl	344
+Suelek	3682	3148	Antalya	344
+Suelek	4147	3225	Bartın	344
+Suelekler	3713	3008	Antalya	344
+Sueleymanli	3788	3683	Kahramanmaraş	344
+Sueleymanobasi	3725	3755	Gaziantep	344
+Suenlue	4019	3304	Ankara	344
+Suerekli	3720	4040	Mardin	344
+Suermene	4091	4013	Trabzon	344
+Suetcueler	3750	3098	Isparta	344
+Suetlegen	3644	2961	Antalya	344
+Sugeldi	3681	3904	Şanlıurfa	344
+Sugoezue	3684	3586	Adana	344
+Suhut	3853	3055	Afyonkarahisar Province	344
+Sulak	3741	4196	Şırnak	344
+Sulak	3730	4213	Şırnak	344
+Sulakyurt	4116	4262	Ardahan	344
+Sulakyurt	4016	3372	Kırıkkale	344
+Sultan	4103	2645	Edirne	344
+Sultanahmet	4100	2898	Istanbul	344
+Sultanbeyli	4096	2927	Istanbul	344
+Sultandagi	3853	3123	Afyonkarahisar Province	344
+Sultangazi	4111	2887	Istanbul	344
+Sultanhisar	3789	2815	Aydın	344
+Sultankoey	4102	2799	Tekirdağ	344
+Sultanlar	3735	3726	Kahramanmaraş	344
+Suluca	3698	3558	Adana	344
+Suluova	4083	3565	Amasya	344
+Sulusaray	3999	3608	Tokat Province	344
+Sungurlu	4017	3437	Çorum	344
+Suruc	3698	3843	Şanlıurfa	344
+Susehri	4016	3808	Sivas	344
+Susuz	3738	3054	Burdur	344
+Susuz	4131	3496	Samsun	344
+Susuz	4078	4313	Kars Province	344
+Susurluk	3991	2816	Balıkesir	344
+Sutasi	3608	3601	Hatay	344
+Suvarli	3754	3763	Adıyaman Province	344
+Tabaklar	3675	3500	Adana	344
+Tabanoezue	4159	3241	Bartın	344
+Tabureli	3665	3407	Mersin	344
+Tacir	4053	2974	Bursa Province	344
+Tahilalan	3685	3897	Şanlıurfa	344
+Tahtakoeprue	3995	2965	Bursa Province	344
+Tahtakoeprue	4110	3500	Samsun	344
+Tahtalikaradut	3694	3692	Kilis	344
+Takbas	3695	3484	Mersin	344
+Talas	3869	3555	Kayseri	344
+Tarabya	4113	2905	Istanbul	344
+Tarakli	4040	3049	Sakarya	344
+Tarsus	3692	3489	Mersin	344
+Tasagil	3692	3124	Antalya	344
+Tasharman	3870	4233	Bitlis	344
+Tasbasi	3741	4346	Hakkâri	344
+Tasdegirmen	3742	3781	Gaziantep	344
+Tasdelen	3738	4287	Şırnak	344
+Tasdibek	3795	4230	Siirt	344
+Taskapi	3764	3042	Burdur	344
+Taskent	3692	3249	Konya	344
+Taskesigi	3676	3164	Antalya	344
+Taskoeprue	4151	3421	Kastamonu	344
+Taskoeprue	4067	2939	Yalova	344
+Taskoeprue	4086	3111	Düzce	344
+Taskuyu	3762	3850	Adıyaman Province	344
+Tasli	3799	4214	Siirt	344
+Taslica	3734	4098	Mardin	344
+Taslica	3690	3179	Antalya	344
+Taslicay	3963	4337	Ağrı	344
+Taslidere	3822	4126	Batman	344
+Tasobasi	3709	3493	Mersin	344
+Tasova	4076	3632	Amasya	344
+Tasucu	3632	3388	Mersin	344
+Tasyayla	3752	3067	Burdur	344
+Tatkavakli	4003	2837	Bursa Province	344
+Tatkoey	3704	3024	Antalya	344
+Tatvan	3849	4228	Bitlis	344
+Tavas	3757	2907	Denizli	344
+Tavsancil	4077	2957	Kocaeli	344
+Tavsanli	3954	2950	Kütahya	344
+Tavsanli	4082	2951	Kocaeli	344
+Tece	3670	3445	Mersin	344
+Tefenni	3731	2978	Burdur	344
+Tekkale	4078	4151	Artvin	344
+Tekkekoey	3662	2987	Antalya	344
+Tekkekoey	3701	3097	Antalya	344
+Tekkekoey	4121	3646	Samsun	344
+Tekeler	3754	2779	Aydın	344
+Tekelioeren	3697	3500	Mersin	344
+Tekirdag	4098	2751	Tekirdağ	344
+Tekirova	3650	3053	Antalya	344
+Tekman	3964	4151	Erzurum	344
+Temelli	3758	4185	Mardin	344
+Tepealti	3710	4137	Mardin	344
+Tepebag	3734	4027	Mardin	344
+Tepecik	3790	4086	Diyarbakır Province	344
+Tepecik	3782	2787	Aydın	344
+Tepecik	4103	2855	Istanbul	344
+Tepecikoeren	3736	3563	Adana	344
+Tepehan	3616	3623	Hatay	344
+Tepekoey	3807	3464	Niğde Province	344
+Tepekoey	3730	4182	Şırnak	344
+Tepekoey	3909	2711	İzmir Province	344
+Tepeoeren	4114	3548	Samsun	344
+Tepetarla	4114	2915	Istanbul	344
+Tepeuestue	3711	4138	Mardin	344
+Tercan	3978	4038	Erzincan	344
+Terkehaliller	4157	3238	Bartın	344
+Terkehatipler	4156	3235	Bartın	344
+Terken	3712	3701	Gaziantep	344
+Terme	4121	3697	Samsun	344
+Tetirlik	3754	3727	Kahramanmaraş	344
+Tililan	3737	4203	Şırnak	344
+Tillo	3795	4201	Siirt	344
+Tire	3809	2774	İzmir Province	344
+Tirebolu	4101	3881	Giresun	344
+Tirtar	3705	3435	Mersin	344
+Tokacli	3726	3767	Gaziantep	344
+Tokat	4031	3655	Tokat Province	344
+Tokluca	3758	4104	Mardin	344
+Toklucak	4053	3557	Amasya	344
+Tokuslar	3876	3017	Afyonkarahisar Province	344
+Tomarza	3845	3580	Kayseri	344
+Tomruksuyu	3615	3604	Hatay	344
+Tonya	4088	3928	Trabzon	344
+Topalli	3703	3081	Antalya	344
+Topcam	3755	2825	Aydın	344
+Topcular	3846	4040	Diyarbakır Province	344
+Toplu	3812	3954	Diyarbakır Province	344
+Topluca	4165	3230	Bartın	344
+Toprakkale	3985	4282	Ağrı	344
+Toprakkale	3707	3615	Osmaniye	344
+Toptas	3641	3032	Antalya	344
+Toptepe	3726	4125	Mardin	344
+Torbali	3818	2734	İzmir Province	344
+Tortum	4029	4154	Erzurum	344
+Torul	4055	3928	Gümüşhane Province	344
+Torunsolakli	3730	3523	Adana	344
+Toskoey	4094	3968	Trabzon	344
+Toslak	3663	3191	Antalya	344
+Tosmur	3653	3205	Antalya	344
+Tosmurlu	3638	3390	Mersin	344
+Tosunpinar	3825	4147	Batman	344
+Tosya	4102	3404	Kastamonu	344
+Toygarli	3621	3607	Hatay	344
+Trabzon	4100	3973	Trabzon	344
+Tuerkbuekue	3713	2737	Muğla	344
+Tuerkeli	4195	3434	Sinop	344
+Tuerkler	3660	3182	Antalya	344
+Tuerkmenhaci	3781	4061	Diyarbakır Province	344
+Tuetenocak	3810	4168	Siirt	344
+Tufanbeyli	3826	3622	Adana	344
+Tuzburgazi	3762	2721	Aydın	344
+Tuzcular	4157	3231	Bartın	344
+Tuzla	3957	2617	Canakkale	344
+Tuzla	3670	3509	Adana	344
+Tuzlukcu	3848	3163	Konya	344
+Tunceli	3910	3954	Tunceli	344
+Turhal	4039	3608	Tokat Province	344
+Turanlar	3783	2762	Aydın	344
+Turgut	3738	2803	Muğla	344
+Turgutlu	3850	2770	Manisa	344
+Turgutlu	3751	3580	Adana	344
+Turgutreis	3702	2727	Muğla	344
+Turluk	3700	3894	Şanlıurfa	344
+Turnasuyu	4096	3798	Ordu	344
+Turpcular	4094	2644	Edirne	344
+Turunc	3677	2825	Muğla	344
+Turuncova	3637	3014	Antalya	344
+Tut	3780	3792	Adıyaman Province	344
+Ucgoz	3764	3797	Adıyaman Province	344
+Ucgol	3725	3769	Gaziantep	344
+UEcevler	3719	4062	Mardin	344
+UEckavak	3750	4097	Mardin	344
+UEctepe	3783	4054	Diyarbakır Province	344
+UEctepe	3737	3549	Adana	344
+UEctepe	3659	3424	Mersin	344
+UEcyol	4083	3105	Düzce	344
+UEnye	4114	3729	Ordu	344
+UErguep	3863	3491	Nevşehir Province	344
+UEskuedar	4102	2901	Istanbul	344
+UEskuep	4174	2741	Kırklareli	344
+Ufacikli	3741	3733	Kahramanmaraş	344
+Ugrak	3720	4176	Şırnak	344
+Ugrar	3629	2970	Antalya	344
+Ugruca	3727	3747	Gaziantep	344
+Ugurlar	4170	3240	Bartın	344
+Ugurludag	4045	3445	Çorum	344
+Ugur Mumcu	3853	2704	İzmir Province	344
+Ugurtas	3686	3864	Şanlıurfa	344
+Uzumlu	3783	2757	Aydın	344
+Uzunbag	3614	3604	Hatay	344
+Uzuncaburc	3658	3393	Mersin	344
+Uzundere	4053	4154	Erzurum	344
+Uzungecit	3749	4299	Şırnak	344
+Uzunkavak	3635	3642	Hatay	344
+Uzunkoeprue	4127	2669	Edirne	344
+Uzunkuyu	3763	3771	Adıyaman Province	344
+Uzunlar	3841	4046	Diyarbakır Province	344
+Uzunlar	3795	2820	Aydın	344
+Uzunoluk	3723	2895	Denizli	344
+Ula	3710	2842	Muğla	344
+Ulak	3727	4180	Şırnak	344
+Ulas	3944	3704	Sivas	344
+Ulas	3700	3478	Mersin	344
+Ulasli	3818	4132	Batman	344
+Ulasli	4071	2970	Kocaeli	344
+Ulasti	3812	4179	Siirt	344
+Uluagac	3684	3914	Şanlıurfa	344
+Ulubahce	3750	3736	Kahramanmaraş	344
+Ulubey	3842	2929	Uşak	344
+Ulubey	4087	3775	Ordu	344
+Uluborlu	3808	3045	Isparta	344
+Ulucak	3698	3013	Antalya	344
+Ulucanlar	3948	4227	Erzurum	344
+Uludere	3744	4285	Şırnak	344
+Ulugoez	3635	3394	Mersin	344
+Ulukapi	3681	3149	Antalya	344
+Ulukoey	4141	3252	Bartın	344
+Ulukoey	4079	3642	Amasya	344
+Ulukoey	4137	3214	Zonguldak Province	344
+Ulukonak	3760	2783	Aydın	344
+Ulupinar	3645	3043	Antalya	344
+Ulus	4158	3264	Bartın	344
+Uluyatir	3696	3769	Gaziantep	344
+Umraniye	4102	2912	Istanbul	344
+Umur	3754	2803	Aydın	344
+Umurbey	4041	2918	Bursa Province	344
+Umurlu	3785	2796	Aydın	344
+Urla	3832	2676	İzmir Province	344
+Urundu	3696	3110	Antalya	344
+Usak	3867	2941	Uşak	344
+Uskumrukoey	4122	2902	Istanbul	344
+Uyanik	3795	2898	Denizli	344
+Uygur	4056	3600	Amasya	344
+Uysalli	3695	3838	Şanlıurfa	344
+Vakfikebir	4105	3928	Trabzon	344
+Vakif	3762	2898	Denizli	344
+Vakifgecitveren	4073	3169	Bolu	344
+Van	3849	4338	Van	344
+Varimli	3719	4183	Şırnak	344
+Varsak	3699	3072	Antalya	344
+Varto	3917	4145	Muş	344
+Vezirhan	4024	3002	Bilecik	344
+Vezirkoeprue	4114	3545	Samsun	344
+Velihimmetli	3969	3266	Ankara	344
+Velikoey	4145	3207	Zonguldak Province	344
+Velimese	4125	2788	Tekirdağ	344
+Vize	4158	2777	Kırklareli	344
+Viransehir	3722	3976	Şanlıurfa	344
+Yagca	3706	3056	Antalya	344
+Yagci	4111	3552	Samsun	344
+Yagci	3868	3003	Afyonkarahisar Province	344
+Yagizlar	3723	3555	Adana	344
+Yaginoezue	4117	3540	Samsun	344
+Yaglidere	4054	3953	Gümüşhane Province	344
+Yagmurlu	3700	3934	Şanlıurfa	344
+Yahsiler	3764	2888	Denizli	344
+Yahyali	3810	3536	Kayseri	344
+Yazcicegi	3760	4038	Diyarbakır Province	344
+Yazibasi	4142	3213	Zonguldak Province	344
+Yazihan	3859	3817	Malatya	344
+Yazikarakuyu	3756	3802	Adıyaman Province	344
+Yazikent	3769	2839	Aydın	344
+Yazili	3685	3746	Gaziantep	344
+Yazir	3648	2997	Antalya	344
+Yazman	3725	4176	Şırnak	344
+Yakabasi	4085	3098	Düzce	344
+Yakacik	3690	3754	Gaziantep	344
+Yakacik	4090	3543	Amasya	344
+Yakakent	4163	3553	Samsun	344
+Yakakent	3851	2707	İzmir Province	344
+Yakakoey	3787	3005	Afyonkarahisar Province	344
+Yakakoey	4091	3114	Düzce	344
+Yakakoey	3764	2836	Aydın	344
+Yakapinar	3697	3562	Adana	344
+Yakasinek	3855	3117	Afyonkarahisar Province	344
+Yakinca	3966	4307	Ağrı	344
+Yakinca	3831	3824	Malatya	344
+Yakuplu	4099	2868	Istanbul	344
+Yalakdere	4061	2956	Kocaeli	344
+Yalankoz	3722	3741	Gaziantep	344
+Yalankoz	3783	4000	Diyarbakır Province	344
+Yalihueyuek	3730	3209	Konya	344
+Yalikavak	3711	2730	Muğla	344
+Yalikoey	3742	2722	Aydın	344
+Yalintas	3855	4167	Bitlis	344
+Yalintas	4002	2840	Bursa Province	344
+Yalmanli	3690	3530	Adana	344
+Yalniz	3647	3012	Antalya	344
+Yalova	4066	2928	Yalova	344
+Yalvac	3830	3118	Isparta	344
+Yamacoba	3717	3709	Gaziantep	344
+Yamanli	3818	3624	Adana	344
+Yanaz	4157	3243	Bartın	344
+Yanikkaya	3825	4130	Batman	344
+Yaniklar	3671	2905	Muğla	344
+Yanisli	3616	3350	Mersin	344
+Yaprakbasi	3765	4055	Diyarbakır Province	344
+Yaprakli	3783	3883	Adıyaman Province	344
+Yaprakli	4076	3378	Çankırı	344
+Yapraktepe	3782	4278	Siirt	344
+Yaras	3717	2848	Muğla	344
+Yarbasi	3739	4186	Şırnak	344
+Yardibi	3786	3610	Adana	344
+Yarimca	3866	3976	Elazığ	344
+Yarimca	3707	3556	Adana	344
+Yarimca	3699	4029	Mardin	344
+Yarimkas	3771	4014	Diyarbakır Province	344
+Yarimtepe	3671	3929	Şanlıurfa	344
+Yarisli	3855	3065	Afyonkarahisar Province	344
+Yarisli	3760	2994	Burdur	344
+Yarma	3781	3288	Konya	344
+Yarmakaya	3772	3817	Adıyaman Province	344
+Yarmasu	3638	3309	Mersin	344
+Yarpuzlu	3805	3852	Adıyaman Province	344
+Yasarkoey	3708	4054	Mardin	344
+Yassicali	3736	3583	Adana	344
+Yatagan	3734	2814	Muğla	344
+Yatir	3815	4016	Diyarbakır Province	344
+Yavaslar	3851	2996	Afyonkarahisar Province	344
+Yavrudogan	3688	3131	Antalya	344
+Yavsan	3720	4198	Şırnak	344
+Yavuzeli	3732	3757	Gaziantep	344
+Yavuzlu	3670	3727	Kilis	344
+Yayalar	3821	4132	Batman	344
+Yayci	3995	4397	Iğdır	344
+Yayiktas	3725	3742	Gaziantep	344
+Yaykin	4002	2713	Canakkale	344
+Yaylacik	3798	3928	Diyarbakır Province	344
+Yaylacik	3744	4068	Mardin	344
+Yaylacik	4017	2890	Bursa Province	344
+Yayladagi	3590	3606	Hatay	344
+Yayladere	3923	4007	Bingöl	344
+Yaylagoene	4090	2676	Tekirdağ	344
+Yaylakonak	3782	3808	Adıyaman Province	344
+Yaylali	3651	3211	Antalya	344
+Yaylapinar	3713	2926	Denizli	344
+Yaylasaray	4068	3615	Amasya	344
+Yayli	3720	4075	Mardin	344
+Yayvantepe	3730	4152	Mardin	344
+Yedigelli	4113	3142	Zonguldak Province	344
+Yedigoez	3687	3684	Kilis	344
+Yedisu	3943	4053	Bingöl	344
+Yediyol	3699	3893	Şanlıurfa	344
+Yegenli	4152	3237	Bartın	344
+Yelkesen	3766	4198	Siirt	344
+Yelkovan	3781	3855	Adıyaman Province	344
+Yelten	3722	3022	Antalya	344
+Yemisli	3737	4308	Şırnak	344
+Yeni	4088	3096	Düzce	344
+Yeni	4084	3092	Düzce	344
+Yeniaydin	3788	4243	Siirt	344
+Yenibaslar	3900	4069	Bingöl	344
+Yenicaga	4077	3203	Bolu	344
+Yenicaglar	3815	4124	Batman	344
+Yenice	3976	2891	Bursa Province	344
+Yenice	4009	2942	Bursa Province	344
+Yenice	4039	2811	Balıkesir	344
+Yenicekent	3804	2894	Denizli	344
+Yeniciftlik	4030	2718	Canakkale	344
+Yenidogan	3772	2739	Aydın	344
+Yenifakili	3921	3500	Yozgat	344
+Yenifoca	3873	2683	İzmir Province	344
+Yenikkoeprue	3873	4242	Bitlis	344
+Yenikoey	3823	2790	İzmir Province	344
+Yenikoey	3788	4105	Batman	344
+Yenikoey	3770	2752	Aydın	344
+Yenikoey	3727	4242	Şırnak	344
+Yenikoey	3623	2960	Antalya	344
+Yenikoey	3886	4062	Bingöl	344
+Yenikoey	4112	2907	Istanbul	344
+Yenikoey	4148	4282	Ardahan	344
+Yenikoey	4054	2935	Bursa Province	344
+Yenikoey	4011	3006	Bilecik	344
+Yenikoey	3713	3889	Şanlıurfa	344
+Yenikoey	3684	3139	Antalya	344
+Yenilmez	3751	4099	Mardin	344
+Yenipazar	3782	2820	Aydın	344
+Yenipazar	4018	3052	Bilecik	344
+Yenipinar	3817	3425	Aksaray	344
+Yenipinar	3784	4130	Batman	344
+Yenisakran	3889	2707	İzmir Province	344
+Yenisarbademli	3771	3139	Isparta	344
+Yenisehir	4026	2965	Bursa Province	344
+Yeniyayla	3710	3556	Adana	344
+Yeniyildiz	3747	3439	Niğde Province	344
+Yerkoey	3964	3447	Yozgat	344
+Yeserti	3685	3785	Gaziantep	344
+Yesilalan	3746	4079	Mardin	344
+Yesilbag	3771	4001	Diyarbakır Province	344
+Yesilbarak	3659	2968	Antalya	344
+Yesilcam	4081	3125	Düzce	344
+Yesildere	3716	3351	Karaman	344
+Yesildere	3703	2938	Burdur	344
+Yesildere	3698	3750	Gaziantep	344
+Yesilhisar	3835	3509	Kayseri	344
+Yesilhisar	3867	2994	Afyonkarahisar Province	344
+Yesilli	3734	4082	Mardin	344
+Yesilkaraman	3712	3080	Antalya	344
+Yesiloez	3639	3221	Antalya	344
+Yesilova	3751	2975	Burdur	344
+Yesilova	3816	3626	Adana	344
+Yesilova	3627	3625	Hatay	344
+Yesilova	3974	4282	Ağrı	344
+Yesilovacik	3619	3366	Mersin	344
+Yesiltepe	3684	3489	Mersin	344
+Yesiltepe	3694	4021	Şanlıurfa	344
+Yesilyayla	3725	3023	Antalya	344
+Yesilyurt	3830	3825	Malatya	344
+Yesilyurt	3731	4214	Şırnak	344
+Yesilyurt	3689	3656	Gaziantep	344
+Yesilyurt	3635	3011	Antalya	344
+Yesilyurt	4033	3635	Tokat Province	344
+Yesilyuva	3757	2943	Denizli	344
+Yiginli	3722	3724	Gaziantep	344
+Yigityolu	3787	3988	Diyarbakır Province	344
+Yillarca	3774	4014	Diyarbakır Province	344
+Yildiz	3694	3841	Şanlıurfa	344
+Yildiz	4105	2902	Istanbul	344
+Yildizeli	3987	3660	Sivas	344
+Yildizli	4100	3961	Trabzon	344
+Yilmazkoey	3786	2789	Aydın	344
+Yiprak	3833	3046	Afyonkarahisar Province	344
+Yoenlue	3698	3838	Şanlıurfa	344
+Yoere	3793	2853	Aydın	344
+Yogunbilek	3851	4019	Elazığ	344
+Yozgat	3982	3480	Yozgat	344
+Yolagzi	3752	4135	Batman	344
+Yolalti	3790	3863	Adıyaman Province	344
+Yolbasi	3739	4132	Mardin	344
+Yolbasi	3685	3665	Gaziantep	344
+Yolbasi	3692	3948	Şanlıurfa	344
+Yolbilen	3709	4134	Mardin	344
+Yolboyu	3763	2803	Aydın	344
+Yolbulan	3823	3963	Diyarbakır Province	344
+Yoldoendue	3839	4280	Van	344
+Yolduezue	3759	3791	Adıyaman Province	344
+Yolgecen	4145	3215	Zonguldak Province	344
+Yolindi	4014	2737	Canakkale	344
+Yomra	4095	3986	Trabzon	344
+Yontukyazi	3788	4133	Batman	344
+Yueksekkoey	3728	4194	Şırnak	344
+Yueksekova	3757	4429	Hakkâri	344
+Yueregil	3902	3103	Afyonkarahisar Province	344
+Yukariazikli	3727	4068	Mardin	344
+Yukari Aydinli	3716	4090	Mardin	344
+Yukari Balcilar	3792	4260	Siirt	344
+Yukaribatak	4149	3394	Kastamonu	344
+Yukari Begdes	3685	3890	Şanlıurfa	344
+Yukari Carikci	3996	4394	Iğdır	344
+Yukari Caykuyu	3699	3875	Şanlıurfa	344
+Yukaridere	4147	3207	Zonguldak Province	344
+Yukari Harim	3792	4071	Diyarbakır Province	344
+Yukari Karafakili	3680	3646	Hatay	344
+Yukari Karatas	3692	4006	Şanlıurfa	344
+Yukari Kuepkiran	3971	4326	Ağrı	344
+Yukarinarli	4118	3527	Samsun	344
+Yukari Suephan	3882	4286	Bitlis	344
+Yukaritandir	3893	3044	Afyonkarahisar Province	344
+Yukari Tasyalak	3696	4013	Şanlıurfa	344
+Yumaklar	3715	3099	Antalya	344
+Yumrucuk	3712	4034	Mardin	344
+Yumrukaya	4072	3150	Bolu	344
+Yumurtatepe	3856	4229	Bitlis	344
+Yunak	3881	3173	Konya	344
+Yunusoglu	3695	3498	Mersin	344
+Yunusoglu	3682	3528	Adana	344
+Yurtbeyi	3975	3287	Ankara	344
+Yusufeli	4082	4154	Artvin	344
+Yuva	3824	3415	Aksaray	344
+Yuva	4077	3179	Bolu	344
+Yuvaca	3765	2725	Aydın	344
+Yuvacik	4069	2997	Kocaeli	344

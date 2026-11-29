@@ -1,0 +1,549 @@
+Sideropolis	-2860	-4942	Santa Catarina	60
+Sidrolandia	-2093	-5496	Mato Grosso do Sul	62
+Sigefredo Pacheco	-491	-4173	Piauí	50
+Siqueira Campos	-2369	-4983	Paraná	60
+Silva Jardim	-2265	-4239	Rio de Janeiro	60
+Silvania	-1667	-4861	Goiás	60
+Silvanopolis	-1115	-4817	Tocantins	52
+Silveira Martins	-2964	-5359	Rio Grande do Sul	60
+Silveirania	-2116	-4322	Minas Gerais	60
+Silveiras	-2266	-4485	São Paulo	60
+Silves	-284	-5821	Amazonas	56
+Silvianopolis	-2203	-4584	Minas Gerais	60
+Simao Dias	-1074	-3781	Sergipe	55
+Simao Pereira	-2196	-4331	Minas Gerais	60
+Simoes	-760	-4082	Piauí	50
+Simoes Filho	-1278	-3840	Bahia	57
+Simolandia	-1447	-4648	Goiás	60
+Simonesia	-2012	-4200	Minas Gerais	60
+Simplicio Mendes	-785	-4191	Piauí	50
+Sinimbu	-2954	-5252	Rio Grande do Sul	60
+Sinop	-1186	-5550	Mato Grosso	61
+Sirinhaem	-859	-3512	Pernambuco	51
+Siriri	-1060	-3711	Sergipe	55
+Sitio dAbadia	-1481	-4625	Goiás	60
+Sitio do Quinto	-1037	-3820	Bahia	57
+Sitio do Mato	-1308	-4347	Bahia	57
+Sitio Novo	-610	-3591	Rio Grande do Norte	50
+Sitio Novo	-588	-4670	Maranhão	50
+Sitio Novo do Tocantins	-560	-4764	Tocantins	52
+Sobradinho	-947	-4080	Bahia	57
+Sobradinho	-2942	-5303	Rio Grande do Sul	60
+Sobradinho	-1565	-4779	Federal District	60
+Sobradinho	-1283	-3910	Bahia	57
+Sobradinho II	-1563	-4783	Federal District	60
+Sobrado	-715	-3524	Paraíba	50
+Sobral	-369	-4035	Ceará	50
+Sobralia	-1923	-4210	Minas Gerais	60
+Socorro	-2259	-4653	São Paulo	60
+Socorro	-2369	-4671	São Paulo	60
+Socorro do Piaui	-786	-4250	Piauí	50
+Solanea	-675	-3566	Paraíba	50
+Soledade	-706	-3636	Paraíba	50
+Soledade	-2882	-5251	Rio Grande do Sul	60
+Soledade de Minas	-2206	-4504	Minas Gerais	60
+Solidao	-760	-3765	Pernambuco	51
+Solonopole	-573	-3901	Ceará	50
+Sombrio	-2911	-4962	Santa Catarina	60
+Sonora	-1758	-5476	Mato Grosso do Sul	62
+Sooretama	-1920	-4010	Espírito Santo	60
+Sorriso	-1255	-5571	Mato Grosso	61
+Sorocaba	-2350	-4746	São Paulo	60
+Sossego	-677	-3625	Paraíba	50
+Souzas	-2288	-4696	São Paulo	60
+Soure	-72	-4852	Pará	53
+Sousa	-676	-3823	Paraíba	50
+Souto Soares	-1209	-4164	Bahia	57
+Sucupira	-1199	-4897	Tocantins	52
+Sucupira do Norte	-648	-4419	Maranhão	50
+Sucupira do Riachao	-641	-4355	Maranhão	50
+Sud Mennucci	-2069	-5092	São Paulo	60
+Sudoeste/Octagonal	-1580	-4793	Federal District	60
+Suzanapolis	-2050	-5102	São Paulo	60
+Suzano	-2354	-4631	São Paulo	60
+Sul Brasil	-2674	-5296	Santa Catarina	60
+Sulina	-2570	-5272	Paraná	60
+Sumare	-2282	-4727	São Paulo	60
+Sume	-767	-3688	Paraíba	50
+Sumidouro	-2205	-4267	Rio de Janeiro	60
+Surubim	-783	-3575	Pernambuco	51
+Sussuapara	-701	-4138	Piauí	50
+Tabai	-2964	-5168	Rio Grande do Sul	60
+Tabapora	-1131	-5682	Mato Grosso	61
+Tabapua	-2096	-4903	São Paulo	60
+Tabatinga	-2174	-4869	São Paulo	60
+Tabatinga	-423	-6994	Amazonas	56
+Tabira	-759	-3754	Pernambuco	51
+Taboao da Serra	-2363	-4679	São Paulo	60
+Tabocas do Brejo Velho	-1270	-4401	Bahia	57
+Taboleiro Grande	-593	-3804	Rio Grande do Norte	50
+Tabuleiro	-2136	-4325	Minas Gerais	60
+Tabuleiro do Norte	-525	-3813	Ceará	50
+Tacaimbo	-832	-3629	Pernambuco	51
+Tacaratu	-911	-3815	Pernambuco	51
+Taciba	-2239	-5128	São Paulo	60
+Tacima	-649	-3564	Paraíba	50
+Tacuru	-2363	-5502	Mato Grosso do Sul	62
+Taguai	-2345	-4941	São Paulo	60
+Taguatinga	-1240	-4644	Tocantins	52
+Taguatinga	-1583	-4806	Federal District	60
+Taiacu	-2114	-4851	São Paulo	60
+Tailandia	-295	-4895	Pará	53
+Taio	-2712	-5000	Santa Catarina	60
+Taiobeiras	-1581	-4223	Minas Gerais	60
+Taipas do Tocantins	-1219	-4699	Tocantins	52
+Taipu	-562	-3560	Rio Grande do Norte	50
+Taiuva	-2112	-4845	São Paulo	60
+Taquara	-2965	-5078	Rio Grande do Sul	60
+Taquaracu de Minas	-1967	-4369	Minas Gerais	60
+Taquaral	-2107	-4841	São Paulo	60
+Taquaral de Goias	-1605	-4960	Goiás	60
+Taquarana	-964	-3650	Alagoas	55
+Taquari	-2980	-5186	Rio Grande do Sul	60
+Taquaritinga	-2141	-4850	São Paulo	60
+Taquaritinga do Norte	-790	-3604	Pernambuco	51
+Taquarituba	-2353	-4924	São Paulo	60
+Taquarivai	-2392	-4869	São Paulo	60
+Taquarucu do Sul	-2740	-5347	Rio Grande do Sul	60
+Taquarussu	-2249	-5335	Mato Grosso do Sul	62
+Talisma	-1280	-4909	Tocantins	52
+Tamandare	-876	-3510	Pernambuco	51
+Tamarana	-2372	-5110	Paraná	60
+Tambau	-2170	-4727	São Paulo	60
+Tamboara	-2320	-5250	Paraná	60
+Tamboril	-483	-4032	Ceará	50
+Tamboril do Piaui	-840	-4291	Piauí	50
+Tanabi	-2063	-4965	São Paulo	60
+Tangara	-620	-3580	Rio Grande do Norte	50
+Tangara	-2710	-5125	Santa Catarina	60
+Tangara da Serra	-1462	-5749	Mato Grosso	61
+Tangua	-2273	-4271	Rio de Janeiro	60
+Tanhacu	-1402	-4125	Bahia	57
+Tanque d'Arca	-953	-3643	Alagoas	55
+Tanque do Piaui	-660	-4228	Piauí	50
+Tanque Novo	-1355	-4249	Bahia	57
+Tanquinho	-1198	-3910	Bahia	57
+Taparuba	-1976	-4162	Minas Gerais	60
+Tapaua	-563	-6318	Amazonas	56
+Tapejara	-2807	-5201	Rio Grande do Sul	60
+Tapejara	-2373	-5287	Paraná	60
+Tapera	-2863	-5287	Rio Grande do Sul	60
+Tapera	-2779	-4856	Santa Catarina	60
+Tapera	-2769	-4855	Santa Catarina	60
+Taperoa	-721	-3683	Paraíba	50
+Taperoa	-1354	-3910	Bahia	57
+Tapes	-3067	-5140	Rio Grande do Sul	60
+Tapira	-1992	-4682	Minas Gerais	60
+Tapira	-2332	-5307	Paraná	60
+Tapirai	-2396	-4751	São Paulo	60
+Tapirai	-1989	-4602	Minas Gerais	60
+Tapiramuta	-1185	-4079	Bahia	57
+Tapiratiba	-2147	-4675	São Paulo	60
+Tapurah	-1274	-5651	Mato Grosso	61
+Tarabai	-2230	-5156	São Paulo	60
+Tarrafas	-668	-3976	Ceará	50
+Tarauaca	-816	-7077	Acre	64
+Tartarugalzinho	151	-5091	Amapá	53
+Taruma	-2275	-5058	São Paulo	60
+Tarumirim	-1928	-4201	Minas Gerais	60
+Tasso Fragoso	-848	-4574	Maranhão	50
+Tatuape	-2354	-4657	São Paulo	60
+Tatui	-2336	-4786	São Paulo	60
+Taua	-600	-4029	Ceará	50
+Taubate	-2303	-4556	São Paulo	60
+Tavares	-764	-3788	Paraíba	50
+Tavares	-3129	-5109	Rio Grande do Sul	60
+Tefe	-337	-6472	Amazonas	56
+Teixeira	-722	-3725	Paraíba	50
+Teixeiras	-2065	-4286	Minas Gerais	60
+Teixeira Soares	-2537	-5046	Paraná	60
+Teixeiropolis	-1092	-6225	Rondônia	63
+Tejucuoca	-399	-3958	Ceará	50
+Tejupa	-2334	-4938	São Paulo	60
+Telemaco Borba	-2432	-5062	Paraná	60
+Telha	-1021	-3688	Sergipe	55
+Tenente Ananias	-647	-3818	Rio Grande do Norte	50
+Tenente Laurentino Cruz	-615	-3672	Rio Grande do Norte	50
+Tenente Portela	-2737	-5376	Rio Grande do Sul	60
+Tenorio	-694	-3663	Paraíba	50
+Theobroma	-1024	-6236	Rondônia	63
+Teodoro Sampaio	-2253	-5217	São Paulo	60
+Teodoro Sampaio	-1230	-3864	Bahia	57
+Teofilandia	-1148	-3900	Bahia	57
+Teofilo Otoni	-1786	-4151	Minas Gerais	60
+Teolandia	-1360	-3949	Bahia	57
+Teotonio Vilela	-991	-3636	Alagoas	55
+Terra Boa	-2377	-5244	Paraná	60
+Terra de Areia	-2959	-5007	Rio Grande do Sul	60
+Terra Alta	-104	-4791	Pará	53
+Terra Nova	-823	-3938	Pernambuco	51
+Terra Nova	-1237	-4067	Bahia	57
+Terra Nova	-1239	-3862	Bahia	57
+Terra Nova do Norte	-1052	-5523	Mato Grosso	61
+Terra Preta	-2263	-4705	São Paulo	60
+Terra Rica	-2273	-5262	Paraná	60
+Terra Roxa	-2386	-5003	Paraná	60
+Terra Roxa	-2079	-4833	São Paulo	60
+Terra Roxa	-2416	-5410	Paraná	60
+Terra Santa	-210	-5649	Pará	58
+Terezinha	-906	-3662	Pernambuco	51
+Terezopolis de Goias	-1648	-4909	Goiás	60
+Terenos	-2044	-5486	Mato Grosso do Sul	62
+Teresina	-509	-4280	Piauí	50
+Teresina de Goias	-1378	-4726	Goiás	60
+Teresopolis	-2242	-4298	Rio de Janeiro	60
+Tesouro	-1608	-5355	Mato Grosso	61
+Teutonia	-2945	-5181	Rio Grande do Sul	60
+Tiangua	-373	-4099	Ceará	50
+Tibagi	-2451	-5041	Paraná	60
+Tibau	-484	-3725	Rio Grande do Norte	50
+Tibau do Sul	-619	-3509	Rio Grande do Norte	50
+Tiete	-2310	-4771	São Paulo	60
+Tigrinhos	-2669	-5316	Santa Catarina	60
+Tijucas	-2724	-4863	Santa Catarina	60
+Tijucas do Sul	-2593	-4918	Paraná	60
+Timbauba	-751	-3532	Pernambuco	51
+Timbauba dos Batistas	-646	-3727	Rio Grande do Norte	50
+Timbe do Sul	-2883	-4985	Santa Catarina	60
+Timbiras	-426	-4394	Maranhão	50
+Timbo	-2682	-4927	Santa Catarina	60
+Timbo Grande	-2662	-5067	Santa Catarina	60
+Timburi	-2321	-4961	São Paulo	60
+Timon	-509	-4284	Maranhão	50
+Timoteo	-1958	-4265	Minas Gerais	60
+Tio Hugo	-2858	-5260	Rio Grande do Sul	60
+Tiradentes	-2111	-4418	Minas Gerais	60
+Tiradentes do Sul	-2739	-5409	Rio Grande do Sul	60
+Tiros	-1900	-4596	Minas Gerais	60
+Tobias Barreto	-1118	-3800	Sergipe	55
+Tocantinia	-956	-4838	Tocantins	52
+Tocantinopolis	-633	-4742	Tocantins	52
+Tocantins	-2118	-4302	Minas Gerais	60
+Tocos do Moji	-2237	-4610	Minas Gerais	60
+Toledo	-2471	-5374	Paraná	60
+Toledo	-2274	-4637	Minas Gerais	60
+Tomazina	-2378	-4995	Paraná	60
+Tomar do Geru	-1137	-3784	Sergipe	55
+Tombos	-2090	-4202	Minas Gerais	60
+Tome-Acu	-242	-4815	Pará	53
+Tonantins	-287	-6780	Amazonas	56
+Torre de Pedra	-2324	-4819	São Paulo	60
+Torres	-2934	-4973	Rio Grande do Sul	60
+Torixoreu	-1620	-5256	Mato Grosso	61
+Torrinha	-2243	-4817	São Paulo	60
+Toritama	-801	-3606	Pernambuco	51
+Toropi	-2948	-5423	Rio Grande do Sul	60
+Touros	-520	-3546	Rio Grande do Norte	50
+Trabiju	-2204	-4834	São Paulo	60
+Tracuateua	-108	-4690	Pará	53
+Tracunhaem	-780	-3524	Pernambuco	51
+Traipu	-997	-3700	Alagoas	55
+Trairao	-457	-5594	Pará	58
+Trairi	-328	-3927	Ceará	50
+Trajano de Morais	-2206	-4207	Rio de Janeiro	60
+Tramandai	-2998	-5013	Rio Grande do Sul	60
+Travesseiro	-2929	-5206	Rio Grande do Sul	60
+Treze de Maio	-2856	-4915	Santa Catarina	60
+Treze Tilias	-2700	-5141	Santa Catarina	60
+Tremedal	-1498	-4141	Bahia	57
+Tremembe	-2296	-4555	São Paulo	60
+Tremembe	-2346	-4663	São Paulo	60
+Tres Arroios	-2750	-5215	Rio Grande do Sul	60
+Tres Barras	-2611	-5032	Santa Catarina	60
+Tres Barras do Parana	-2542	-5318	Paraná	60
+Tres Cachoeiras	-2946	-4992	Rio Grande do Sul	60
+Tres Coracoes	-2170	-4525	Minas Gerais	60
+Tres Coroas	-2952	-5078	Rio Grande do Sul	60
+Tres de Maio	-2777	-5424	Rio Grande do Sul	60
+Tres Forquilhas	-2954	-5006	Rio Grande do Sul	60
+Tres Fronteiras	-2024	-5089	São Paulo	60
+Tres Lagoas	-2079	-5170	Mato Grosso do Sul	62
+Tres Marias	-1821	-4524	Minas Gerais	60
+Tres Palmeiras	-2761	-5284	Rio Grande do Sul	60
+Tres Passos	-2746	-5393	Rio Grande do Sul	60
+Tres Pontas	-2137	-4551	Minas Gerais	60
+Tres Ranchos	-1835	-4778	Goiás	60
+Tres Rios	-2212	-4321	Rio de Janeiro	60
+Treviso	-2852	-4946	Santa Catarina	60
+Trizidela do Vale	-457	-4462	Maranhão	50
+Trindade	-776	-4027	Pernambuco	51
+Trindade	-1665	-4949	Goiás	60
+Trindade	-2759	-4852	Santa Catarina	60
+Triunfo	-784	-3810	Pernambuco	51
+Triunfo	-657	-3860	Paraíba	50
+Triunfo	-2994	-5172	Rio Grande do Sul	60
+Triunfo Potiguar	-587	-3719	Rio Grande do Norte	50
+Trombas	-1351	-4874	Goiás	60
+Trombudo Central	-2730	-4979	Santa Catarina	60
+Tubarao	-2847	-4901	Santa Catarina	60
+Tucano	-1096	-3879	Bahia	57
+Tucuma	-15	-5006	Pará	53
+Tucuma	-675	-5116	Pará	53
+Tucunduva	-2766	-5444	Rio Grande do Sul	60
+Tucurui	-377	-4968	Pará	53
+Tucuruvi	-2348	-4661	São Paulo	60
+Tufilandia	-367	-4564	Maranhão	50
+Tuiuti	-2282	-4669	São Paulo	60
+Tumiritinga	-1898	-4165	Minas Gerais	60
+Tunapolis	-2697	-5364	Santa Catarina	60
+Tunas	-2910	-5296	Rio Grande do Sul	60
+Tunas do Parana	-2497	-4909	Paraná	60
+Tuneiras do Oeste	-2387	-5288	Paraná	60
+Tuntum	-526	-4465	Maranhão	50
+Tupa	-2193	-5051	São Paulo	60
+Tupaciguara	-1859	-4870	Minas Gerais	60
+Tupanatinga	-875	-3734	Pernambuco	51
+Tupanci do Sul	-2793	-5154	Rio Grande do Sul	60
+Tupancireta	-2908	-5384	Rio Grande do Sul	60
+Tupandi	-2948	-5142	Rio Grande do Sul	60
+Tuparendi	-2776	-5448	Rio Grande do Sul	60
+Tuparetama	-760	-3731	Pernambuco	51
+Tupassi	-2459	-5351	Paraná	60
+Tupi Paulista	-2138	-5157	São Paulo	60
+Tupirama	-897	-4819	Tocantins	52
+Tupiratins	-839	-4812	Tocantins	52
+Turaru	-360	-3943	Ceará	50
+Turiacu	-166	-4537	Maranhão	50
+Turilandia	-222	-4531	Maranhão	50
+Turiuba	-2095	-5011	São Paulo	60
+Turmalina	-2005	-5048	São Paulo	60
+Turmalina	-1729	-4273	Minas Gerais	60
+Turucu	-3142	-5218	Rio Grande do Sul	60
+Turvania	-1661	-5013	Goiás	60
+Turvelandia	-1785	-5030	Goiás	60
+Turvo	-2893	-4968	Santa Catarina	60
+Turvo	-2504	-5153	Paraná	60
+Tutoia	-276	-4227	Maranhão	50
+Uarini	-299	-6511	Amazonas	56
+Uaua	-984	-3948	Bahia	57
+Uba	-2112	-4294	Minas Gerais	60
+Ubai	-1629	-4478	Minas Gerais	60
+Ubaira	-1327	-3966	Bahia	57
+Ubaitaba	-1431	-3932	Bahia	57
+Ubajara	-385	-4092	Ceará	50
+Ubaporanga	-1964	-4211	Minas Gerais	60
+Ubarana	-2117	-4972	São Paulo	60
+Ubata	-1421	-3953	Bahia	57
+Ubatuba	-2343	-4507	São Paulo	60
+Uberaba	-1975	-4793	Minas Gerais	60
+Uberlandia	-1892	-4828	Minas Gerais	60
+Ubirajara	-2253	-4966	São Paulo	60
+Ubirata	-2455	-5299	Paraná	60
+Ubiretama	-2805	-5468	Rio Grande do Sul	60
+Uchoa	-2095	-4917	São Paulo	60
+Uibai	-1134	-4213	Bahia	57
+Uiramuta	460	-6017	Roraima	59
+Uirapuru	-1428	-4992	Goiás	60
+Uirauna	-652	-3841	Paraíba	50
+Ulianopolis	-374	-4749	Pará	53
+Umari	-665	-3870	Ceará	50
+Umarizal	-599	-3781	Rio Grande do Norte	50
+Umbauba	-1138	-3766	Sergipe	55
+Umbuzeiro	-770	-3566	Paraíba	50
+Umburanas	-1073	-4133	Bahia	57
+Umburatiba	-1726	-4057	Minas Gerais	60
+Umirim	-368	-3935	Ceará	50
+Umuarama	-2377	-5332	Paraná	60
+Una	-1529	-3908	Bahia	57
+Unai	-1636	-4691	Minas Gerais	60
+Uniao	-459	-4286	Piauí	50
+Uniao da Serra	-2880	-5204	Rio Grande do Sul	60
+Uniao da Vitoria	-2623	-5109	Paraná	60
+Uniao de Minas	-1953	-5033	Minas Gerais	60
+Uniao do Oeste	-2676	-5286	Santa Catarina	60
+Uniao dos Palmares	-916	-3603	Alagoas	55
+Uniao do Sul	-1153	-5435	Mato Grosso	61
+Uniao Paulista	-2089	-4990	São Paulo	60
+Uniflor	-2309	-5216	Paraná	60
+Unistalda	-2905	-5515	Rio Grande do Sul	60
+Universidade Rural	-2277	-4369	Rio de Janeiro	60
+Upanema	-564	-3726	Rio Grande do Norte	50
+Urai	-2320	-5080	Paraná	60
+Urandi	-1477	-4266	Bahia	57
+Urania	-2025	-5064	São Paulo	60
+Urbano Santos	-321	-4340	Maranhão	50
+Uru	-2178	-4928	São Paulo	60
+Uruacu	-1452	-4914	Goiás	60
+Uruana	-1550	-4968	Goiás	60
+Uruana de Minas	-1606	-4625	Minas Gerais	60
+Uruara	-372	-5374	Pará	58
+Urubici	-2802	-4959	Santa Catarina	60
+Uruburetama	-362	-3951	Ceará	50
+Urucania	-2035	-4274	Minas Gerais	60
+Urucara	-254	-5776	Amazonas	56
+Urucuca	-1459	-3928	Bahia	57
+Urucui	-723	-4456	Piauí	50
+Urucuia	-1613	-4574	Minas Gerais	60
+Urucurituba	-313	-5816	Amazonas	56
+Uruguaiana	-2975	-5709	Rio Grande do Sul	60
+Uruoca	-331	-4056	Ceará	50
+Urupa	-1113	-6237	Rondônia	63
+Urupema	-2795	-4987	Santa Catarina	60
+Urupes	-2120	-4929	São Paulo	60
+Urussanga	-2852	-4932	Santa Catarina	60
+Urutai	-1746	-4820	Goiás	60
+Utinga	-1208	-4109	Bahia	57
+Vacaria	-2851	-5093	Rio Grande do Sul	60
+Wagner	-1229	-4117	Bahia	57
+Vazante	-1799	-4691	Minas Gerais	60
+Vale de Sao Domingos	-1530	-5907	Mato Grosso	61
+Vale do Anari	-986	-6218	Rondônia	63
+Vale do Paraiso	-1045	-6213	Rondônia	63
+Vale do Sol	-2961	-5268	Rio Grande do Sul	60
+Valenca	-2225	-4370	Rio de Janeiro	60
+Valenca	-1337	-3907	Bahia	57
+Valenca do Piaui	-641	-4175	Piauí	50
+Valente	-1141	-3946	Bahia	57
+Valentim Gentil	-2042	-5009	São Paulo	60
+Vale Real	-2940	-5125	Rio Grande do Sul	60
+Valerio	-1163	-4823	Tocantins	52
+Vale Verde	-2978	-5218	Rio Grande do Sul	60
+Wall Ferraz	-723	-4191	Piauí	50
+Valinhos	-2297	-4700	São Paulo	60
+Valparaiso	-2123	-5087	São Paulo	60
+Valparaiso de Goias	-1607	-4798	Goiás	60
+Wanderlandia	-685	-4796	Tocantins	52
+Wanderley	-1212	-4389	Bahia	57
+Vanini	-2848	-5184	Rio Grande do Sul	60
+Varre-Sai	-2093	-4187	Rio de Janeiro	60
+Vargeao	-2686	-5216	Santa Catarina	60
+Vargem	-2289	-4641	São Paulo	60
+Vargem	-2749	-5098	Santa Catarina	60
+Vargem Alegre	-1961	-4230	Minas Gerais	60
+Vargem Alta	-2067	-4101	Espírito Santo	60
+Vargem Bonita	-2033	-4637	Minas Gerais	60
+Vargem Bonita	-2701	-5174	Santa Catarina	60
+Vargem Grande	-354	-4392	Maranhão	50
+Vargem Grande do Rio Pardo	-1540	-4231	Minas Gerais	60
+Vargem Grande do Sul	-2183	-4689	São Paulo	60
+Vargem Grande Paulista	-2360	-4703	São Paulo	60
+Varginha	-2155	-4543	Minas Gerais	60
+Varjao	-1705	-4963	Goiás	60
+Varjao	-1571	-4788	Federal District	60
+Varjao de Minas	-1838	-4603	Minas Gerais	60
+Varzea	-677	-3699	Paraíba	50
+Varzea	-635	-3538	Rio Grande do Norte	50
+Varzea Branca	-924	-4296	Piauí	50
+Varzea da Palma	-1760	-4473	Minas Gerais	60
+Varzea da Roca	-1161	-4014	Bahia	57
+Varzea do Poco	-1153	-4032	Bahia	57
+Varzea Grande	-654	-4225	Piauí	50
+Varzea Grande	-1565	-5613	Mato Grosso	61
+Varzea Alegre	-535	-4038	Ceará	50
+Varzea Alegre	-679	-3930	Ceará	50
+Varzea Nova	-1126	-4095	Bahia	57
+Varzea Paulista	-2321	-4683	São Paulo	60
+Varzedo	-1297	-3939	Bahia	57
+Varzelandia	-1570	-4403	Minas Gerais	60
+Varjota	-419	-4048	Ceará	50
+Vassouras	-2240	-4366	Rio de Janeiro	60
+Venancio Aires	-2961	-5219	Rio Grande do Sul	60
+Wenceslau Braz	-2387	-4980	Paraná	60
+Wenceslau Braz	-2253	-4536	Minas Gerais	60
+Wenceslau Guimaraes	-1369	-3948	Bahia	57
+Venha-Ver	-633	-3848	Rio Grande do Norte	50
+Ventania	-2425	-5024	Paraná	60
+Venturosa	-857	-3687	Pernambuco	51
+Vera	-1231	-5532	Mato Grosso	61
+Vera Cruz	-604	-3543	Rio Grande do Norte	50
+Vera Cruz	-2222	-4982	São Paulo	60
+Vera Cruz	-1263	-4103	Bahia	57
+Vera Cruz	-2972	-5250	Rio Grande do Sul	60
+Vera Cruz	-1296	-3861	Bahia	57
+Vera Cruz do Oeste	-2506	-5388	Paraná	60
+Vera Mendes	-760	-4148	Piauí	50
+Veranopolis	-2894	-5155	Rio Grande do Sul	60
+Verdejante	-793	-3897	Pernambuco	51
+Verdelandia	-1559	-4360	Minas Gerais	60
+Vere	-2588	-5291	Paraná	60
+Vereda	-1722	-4008	Bahia	57
+Veredinha	-1740	-4274	Minas Gerais	60
+Verissimo	-1966	-4831	Minas Gerais	60
+Vermelho Novo	-2004	-4227	Minas Gerais	60
+Vertente do Lerio	-777	-3585	Pernambuco	51
+Vertentes	-790	-3599	Pernambuco	51
+Vespasiano	-1969	-4392	Minas Gerais	60
+Vespasiano Correa	-2907	-5186	Rio Grande do Sul	60
+Westfalia	-2943	-5177	Rio Grande do Sul	60
+Viadutos	-2757	-5202	Rio Grande do Sul	60
+Viamao	-3008	-5102	Rio Grande do Sul	60
+Viana	-322	-4500	Maranhão	50
+Viana	-2039	-4050	Espírito Santo	60
+Vianopolis	-1674	-4852	Goiás	60
+Vicencia	-766	-3533	Pernambuco	51
+Vicente Dutra	-2716	-5341	Rio Grande do Sul	60
+Vicente Pires	-1581	-4803	Federal District	60
+Vicentina	-2241	-5444	Mato Grosso do Sul	62
+Vicentinopolis	-1774	-4980	Goiás	60
+Vicosa	-937	-3624	Alagoas	55
+Vicosa	-599	-3794	Rio Grande do Norte	50
+Vicosa	-2075	-4288	Minas Gerais	60
+Vicosa do Ceara	-356	-4109	Ceará	50
+Victor Graeff	-2856	-5275	Rio Grande do Sul	60
+Vidal Ramos	-2739	-4936	Santa Catarina	60
+Videira	-2701	-5115	Santa Catarina	60
+Vidigal	-2299	-4324	Rio de Janeiro	60
+Vieiras	-2087	-4224	Minas Gerais	60
+Vieiropolis	-654	-3828	Paraíba	50
+Vigia	-86	-4814	Pará	53
+Vila Bela da Santissima Trindade	-1501	-5995	Mato Grosso	61
+Vila Boa	-1504	-4706	Goiás	60
+Vila Curuca	-2351	-4642	São Paulo	60
+Vila dos Remedios	-384	-3241	Pernambuco	54
+Vila Flor	-631	-3508	Rio Grande do Norte	50
+Vila Flores	-2886	-5153	Rio Grande do Sul	60
+Vila Formosa	-2357	-4655	São Paulo	60
+Vila Galvao	-2347	-4658	São Paulo	60
+Vila Guilherme	-2351	-4661	São Paulo	60
+Vila Jacui	-2350	-4646	São Paulo	60
+Vila Langaro	-2811	-5214	Rio Grande do Sul	60
+Vila Leopoldina	-2353	-4673	São Paulo	60
+Vila Maria	-2351	-4659	São Paulo	60
+Vila Maria	-2853	-5215	Rio Grande do Sul	60
+Vila Mariana	-2359	-4663	São Paulo	60
+Vila Matilde	-2354	-4652	São Paulo	60
+Vila Medeiros	-2349	-4658	São Paulo	60
+Vila Militar Copacabana - VMC - Exercito - Army	-2296	-4318	Rio de Janeiro	60
+Vila Andrade	-2363	-4673	São Paulo	60
+Vila Nova do Piaui	-714	-4094	Piauí	50
+Vila Nova dos Martirios	-518	-4814	Maranhão	50
+Vila Nova do Sul	-3034	-5388	Rio Grande do Sul	60
+Vila Pavao	-1861	-4061	Espírito Santo	60
+Vila Propicio	-1546	-4889	Goiás	60
+Vila Prudente	-2359	-4657	São Paulo	60
+Vila Punau	-536	-3542	Rio Grande do Norte	50
+Vila Rica	-1001	-5112	Mato Grosso	61
+Vila Assis	-524	-3559	Rio Grande do Norte	50
+Vila Valerio	-1900	-4039	Espírito Santo	60
+Vila Velha	-2033	-4029	Espírito Santo	60
+Vilhena	-1274	-6015	Rondônia	63
+Vinhedo	-2303	-4698	São Paulo	60
+Viradouro	-2087	-4830	São Paulo	60
+Virgem da Lapa	-1680	-4234	Minas Gerais	60
+Virginia	-2233	-4509	Minas Gerais	60
+Virginopolis	-1882	-4270	Minas Gerais	60
+Virgolandia	-1848	-4231	Minas Gerais	60
+Virmond	-2538	-5220	Paraná	60
+Visconde do Rio Branco	-2101	-4284	Minas Gerais	60
+Viseu	-120	-4614	Pará	53
+Vista Gaucha	-2729	-5370	Rio Grande do Sul	60
+Vista Alegre	-2737	-5349	Rio Grande do Sul	60
+Vista Alegre do Alto	-2117	-4863	São Paulo	60
+Vista Alegre do Prata	-2881	-5179	Rio Grande do Sul	60
+Vista Serrana	-674	-3757	Paraíba	50
+Witmarsum	-2693	-4980	Santa Catarina	60
+Vitoria	-2032	-4034	Espírito Santo	60
+Vitoria Brasil	-2020	-5048	São Paulo	60
+Vitoria da Conquista	-1487	-4084	Bahia	57
+Vitoria das Missoes	-2835	-5450	Rio Grande do Sul	60
+Vitoria de Santo Antao	-812	-3529	Pernambuco	51
+Vitoria do Jari	-81	-5245	Amapá	53
+Vitoria do Xingu	-288	-5201	Pará	58
+Vitoria do Mearim	-346	-4487	Maranhão	50
+Vitorino	-2627	-5278	Paraná	60
+Vitorino Freire	-429	-4525	Maranhão	50
+Vitor Meireles	-2688	-4983	Santa Catarina	60
+Volta Grande	-2177	-4254	Minas Gerais	60
+Volta Redonda	-2252	-4410	Rio de Janeiro	60
+Votorantim	-2355	-4744	São Paulo	60
+Votuporanga	-2042	-4997	São Paulo	60

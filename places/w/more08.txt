@@ -1,0 +1,2534 @@
+North Macedonia	Zvan	4129	2112	Demir Hisar	228
+North Macedonia	Zurce	4128	2123	Demir Hisar	228
+North Macedonia	Zrnovci	4186	2244	Zrnovci	228
+North Macedonia	Zletovo	4199	2224	Probishtip	228
+North Macedonia	Zitose	4142	2129	Dolneni	228
+North Macedonia	Zelino	4198	2106	Zhelino	228
+North Macedonia	Zelenikovo	4188	2159	Zelenikovo	228
+North Macedonia	Zajas	4161	2094	Kichevo	228
+North Macedonia	Vrutok	4177	2084	Gostivar	228
+North Macedonia	Vratnica	4214	2112	Jegunovce	228
+North Macedonia	Vrapciste	4183	2089	Vrapchishte	228
+North Macedonia	Vranestica	4144	2103	Kichevo	228
+North Macedonia	Vozarci	4143	2192	Kavadarci	228
+North Macedonia	Vogani	4128	2134	Krivogashtani	228
+North Macedonia	Vladimirovo	4171	2279	Berovo	228
+North Macedonia	Vinicani	4160	2190	Gradsko	228
+North Macedonia	Vinica	4188	2251	Vinica	228
+North Macedonia	Vevcani	4124	2059	Vevchani	228
+North Macedonia	Veljusa	4148	2257	Strumica	228
+North Macedonia	Velesta	4124	2064	Struga	228
+North Macedonia	Vatasa	4142	2202	Kavadarci	228
+North Macedonia	Vasilevo	4147	2265	Vasilevo	228
+North Macedonia	Markov Grad	4136	2153	Prilep	228
+North Macedonia	Valandovo	4132	2256	Valandovo	228
+North Macedonia	Vaksince	4221	2166	Lipkovo	228
+North Macedonia	Usje	4196	2146	Grad Skopje	228
+North Macedonia	Tuin	4162	2105	Kichevo	228
+North Macedonia	Trnovci	4125	2133	Mogila	228
+North Macedonia	Topolcani	4123	2143	Prilep	228
+North Macedonia	Veles	4172	2177	Veles	228
+North Macedonia	Tetovo	4201	2097	Tetovo	228
+North Macedonia	Tearce	4208	2105	Tearce	228
+North Macedonia	Sveto Mitrani	4132	2131	Krushevo	228
+North Macedonia	Sveti Nikole	4187	2195	Sveti Nikole	228
+North Macedonia	Sveta	4127	2127	Demir Hisar	228
+North Macedonia	Suvodol	4121	2122	Demir Hisar	228
+North Macedonia	Sutovo	4155	2102	Kichevo	228
+North Macedonia	Susica	4144	2284	Novo Selo	228
+North Macedonia	Studenicani	4192	2153	Studenichani	228
+North Macedonia	Strumica	4144	2264	Strumica	228
+North Macedonia	Strugovo	4120	2118	Demir Hisar	228
+North Macedonia	Struga	4118	2068	Struga	228
+North Macedonia	Strelci	4154	2101	Kichevo	228
+North Macedonia	Strajane	4172	2100	Gostivar	228
+North Macedonia	Stojakovo	4116	2258	Bogdanci	228
+North Macedonia	Shtip	4175	2220	Shtip	228
+North Macedonia	Staro Nagorichane	4220	2183	Staro Nagorichane	228
+North Macedonia	Staro Konjarevo	4137	2296	Novo Selo	228
+North Macedonia	Star Dojran	4119	2272	Dojran	228
+North Macedonia	Dolno Srpci	4117	2136	Mogila	228
+North Macedonia	Srpci	4109	2121	Bitola	228
+North Macedonia	Sredno Konjari	4196	2171	Petrovec	228
+North Macedonia	Srbinovo	4171	2096	Gostivar	228
+North Macedonia	Srbica	4159	2103	Kichevo	228
+North Macedonia	Sopotnica	4130	2115	Demir Hisar	228
+North Macedonia	Sopiste	4196	2143	Sopište	228
+North Macedonia	Smolari	4137	2290	Novo Selo	228
+North Macedonia	Smilevo	4115	2111	Demir Hisar	228
+North Macedonia	Slupchane	4217	2163	Lipkovo	228
+North Macedonia	Sloestica	4127	2108	Demir Hisar	228
+North Macedonia	Slepce	4123	2118	Demir Hisar	228
+North Macedonia	Slatino	4207	2104	Tearce	228
+North Macedonia	Skopje	4200	2143	Grad Skopje	228
+North Macedonia	Sirkovo	4151	2189	Rosoman	228
+North Macedonia	Sipkovica	4204	2092	Tetovo	228
+North Macedonia	Selce	4203	2094	Tetovo	228
+North Macedonia	Sekirnik	4144	2280	Bosilovo	228
+North Macedonia	Sedlarevo	4188	2113	Zhelino	228
+North Macedonia	Saraj	4200	2133	Grad Skopje	228
+North Macedonia	Samokov	4168	2115	Makedonski Brod	228
+North Macedonia	'Rzanicino	4193	2163	Petrovec	228
+North Macedonia	Rusinovo	4169	2281	Berovo	228
+North Macedonia	Rotino	4106	2121	Bitola	228
+North Macedonia	Rostusa	4161	2060	Mavrovo and Rostuša	228
+North Macedonia	Rosoman	4152	2195	Rosoman	228
+North Macedonia	Ropotovo	4145	2137	Dolneni	228
+North Macedonia	Romanovci	4209	2169	Kumanovo	228
+North Macedonia	Resen	4109	2101	Resen	228
+North Macedonia	Rankovce	4217	2212	Rankovce	228
+North Macedonia	Radovis	4164	2246	Radovish	228
+North Macedonia	Radolista	4116	2062	Struga	228
+North Macedonia	Radishani	4206	2145	Grad Skopje	228
+North Macedonia	Prsovce	4208	2106	Tearce	228
+North Macedonia	Probishtip	4200	2218	Probishtip	228
+North Macedonia	Prilep	4135	2155	Prilep	228
+North Macedonia	Presil	4130	2131	Krushevo	228
+North Macedonia	Preglovo	4147	2112	Plasnica	228
+North Macedonia	Podmocani	4102	2105	Resen	228
+North Macedonia	Podares	4161	2254	Radovish	228
+North Macedonia	Plasnica	4147	2112	Plasnica	228
+North Macedonia	Pirok	4191	2091	Tetovo	228
+North Macedonia	Pirava	4132	2253	Valandovo	228
+North Macedonia	Petrovec	4194	2162	Petrovec	228
+North Macedonia	Pestalevo	4146	2140	Dolneni	228
+North Macedonia	Pehcevo	4176	2289	Pehchevo	228
+North Macedonia	Patiska Reka	4180	2132	Sopište	228
+North Macedonia	Pasino Ruvci	4127	2137	Krivogashtani	228
+North Macedonia	Otlja	4214	2159	Lipkovo	228
+North Macedonia	Orizari	4192	2245	Grad Skopje	228
+North Macedonia	Orese	4162	2142	Chashka	228
+North Macedonia	Orashac	4206	2180		228
+North Macedonia	Oraovica	4163	2251	Radovish	228
+North Macedonia	Oktisi	4123	2061	Struga	228
+North Macedonia	Ohrid	4112	2080	Ohrid	228
+North Macedonia	Ognjaci	4192	2158		228
+North Macedonia	Obrsani	4128	2136	Krivogashtani	228
+North Macedonia	Oblesevo	4188	2233	Češinovo-Obleševo	228
+North Macedonia	Novo Selo	4196	2116	Zhelino	228
+North Macedonia	Novo Selo	4142	2288	Novo Selo	228
+North Macedonia	Novaci	4104	2146	Novaci	228
+North Macedonia	Nospal	4118	2145	Mogila	228
+North Macedonia	Nizepole	4101	2125	Bitola	228
+North Macedonia	Nikishtane	4207	2134		228
+North Macedonia	Neraste	4211	2111	Tearce	228
+North Macedonia	Negotino	4188	2088	Vrapchishte	228
+North Macedonia	Negotino	4148	2209	Negotino	228
+North Macedonia	Nakolec	4089	2111	Resen	228
+North Macedonia	Murtino	4142	2273	Strumica	228
+North Macedonia	Demir Hisar	4122	2120	Demir Hisar	228
+North Macedonia	Mralino	4196	2160		228
+North Macedonia	Morani	4191	2155	Studenichani	228
+North Macedonia	Mogila	4111	2138	Mogila	228
+North Macedonia	Mislesevo	4118	2071	Struga	228
+North Macedonia	Mirkovci	4209	2141		228
+North Macedonia	Miravci	4131	2244	Gevgelija	228
+North Macedonia	Miletino	4191	2102	Brvenica	228
+North Macedonia	Miladinovci	4198	2165	Ilinden	228
+North Macedonia	Meseista	4124	2077	Debarca	228
+North Macedonia	Merovo	4194	2117	Zhelino	228
+North Macedonia	Melnica	4164	2159	Chashka	228
+North Macedonia	Mavrovi Anovi	4170	2076	Mavrovo and Rostuša	228
+North Macedonia	Matejce	4213	2160	Lipkovo	228
+North Macedonia	Marino	4199	2159	Ilinden	228
+North Macedonia	Malo Konjari	4134	2146	Prilep	228
+North Macedonia	Lukovo	4135	2061	Struga	228
+North Macedonia	Loznani	4121	2140	Mogila	228
+North Macedonia	Lopatica	4116	2125	Bitola	228
+North Macedonia	Lojane	4223	2167	Lipkovo	228
+North Macedonia	Logovardi	4103	2141	Bitola	228
+North Macedonia	Ljubojno	4089	2114	Resen	228
+North Macedonia	Ljubin	4200	2131	Grad Skopje	228
+North Macedonia	Lisolaj	4115	2130	Bitola	228
+North Macedonia	Lisicani	4146	2105	Plasnica	228
+North Macedonia	Lipkovo	4216	2159	Lipkovo	228
+North Macedonia	Lazani	4144	2132	Dolneni	228
+North Macedonia	Lavci	4101	2130	Bitola	228
+North Macedonia	Laskarci	4198	2121	Grad Skopje	228
+North Macedonia	Larce	4193	2113	Zhelino	228
+North Macedonia	Labunista	4127	2060	Struga	228
+North Macedonia	Kumanovo	4213	2172	Kumanovo	228
+North Macedonia	Kukurecani	4110	2132	Bitola	228
+North Macedonia	Kuklis	4141	2267	Strumica	228
+North Macedonia	Kuchkovo	4206	2130		228
+North Macedonia	Krusopek	4200	2134	Grad Skopje	228
+North Macedonia	Krusevo	4137	2125	Krushevo	228
+North Macedonia	Kruseani	4131	2135	Krivogashtani	228
+North Macedonia	Krklino	4107	2133	Bitola	228
+North Macedonia	Krivogashtani	4134	2133	Krivogashtani	228
+North Macedonia	Kriva Palanka	4220	2233	Kriva Palanka	228
+North Macedonia	Kratovo	4208	2218	Kratovo	228
+North Macedonia	Krani	4094	2111	Resen	228
+North Macedonia	Kosel	4117	2084	Ohrid	228
+North Macedonia	Korito	4181	2103	Gostivar	228
+North Macedonia	Kopacin Dol	4196	2114	Zhelino	228
+North Macedonia	Kondovo	4201	2131	Grad Skopje	228
+North Macedonia	Konce	4150	2239	Konche	228
+North Macedonia	Kochani	4192	2241	Kochani	228
+North Macedonia	Klecevce	4212	2185	Kumanovo	228
+North Macedonia	Kicevo	4151	2096	Kichevo	228
+North Macedonia	Kavadarci	4143	2201	Kavadarci	228
+North Macedonia	Katlanovo	4189	2168	Petrovec	228
+North Macedonia	Karbinci	4182	2223	Karbinci	228
+North Macedonia	Karatmanovo	4176	2187	Lozovo	228
+North Macedonia	Karamani	4106	2139	Bitola	228
+North Macedonia	Kanatlarci	4121	2150	Prilep	228
+North Macedonia	Kamenjane	4195	2093	Bogovinje	228
+North Macedonia	Makedonska Kamenica	4202	2259	Makedonska Kamenica	228
+North Macedonia	Kadino	4197	2160	Ilinden	228
+North Macedonia	Jurumleri	4197	2156	Grad Skopje	228
+North Macedonia	Jegunovce	4207	2112	Jegunovce	228
+North Macedonia	Jankovec	4111	2101	Resen	228
+North Macedonia	Jakimovo	4190	2251	Vinica	228
+North Macedonia	Izvor	4220	2158	Lipkovo	228
+North Macedonia	Izvor	4155	2170		228
+North Macedonia	Ivankovci	4185	2182	Veles	228
+North Macedonia	Ivanjevci	4121	2136	Mogila	228
+North Macedonia	Ilovica	4147	2280	Bosilovo	228
+North Macedonia	Idrizovo	4196	2158	Grad Skopje	228
+North Macedonia	Gurgurnica	4185	2111	Brvenica	228
+North Macedonia	Grupcin	4197	2113	Zhelino	228
+North Macedonia	Grncari	4102	2105	Resen	228
+North Macedonia	Grcec	4199	2133	Grad Skopje	228
+North Macedonia	Gradsko	4158	2194	Gradsko	228
+North Macedonia	Gradesnica	4108	2176	Novaci	228
+North Macedonia	Gradec	4190	2090	Vrapchishte	228
+North Macedonia	Gradec	4185	2251	Vinica	228
+North Macedonia	Gostivar	4180	2091	Gostivar	228
+North Macedonia	Gorobinci	4188	2188	Sveti Nikole	228
+North Macedonia	Gorno Strogomiste	4161	2097	Kichevo	228
+North Macedonia	Gorno Orizari	4169	2173	Veles	228
+North Macedonia	Gorno Orizari	4105	2135	Bitola	228
+North Macedonia	Gorno Kolicani	4188	2147	Studenichani	228
+North Macedonia	Gorno Jabolchishte	4172	2149		228
+North Macedonia	Gorna Bela Crkva	4105	2103	Resen	228
+North Macedonia	Golemo Konjari	4134	2144	Prilep	228
+North Macedonia	Golema Recica	4199	2095	Tetovo	228
+North Macedonia	Gevgelija	4114	2250	Gevgelija	228
+North Macedonia	Forino	4182	2096	Gostivar	228
+North Macedonia	Erekovci	4121	2148	Prilep	228
+North Macedonia	Edinakovci	4126	2125	Demir Hisar	228
+North Macedonia	Lozovo	4178	2191	Lozovo	228
+North Macedonia	Dzepciste	4203	2100	Tetovo	228
+North Macedonia	Drugovo	4148	2093	Kichevo	228
+North Macedonia	Drenovo	4142	2189	Kavadarci	228
+North Macedonia	Drazevo	4137	2292	Novo Selo	228
+North Macedonia	Dracevo	4194	2152	Grad Skopje	228
+North Macedonia	Dracevica	4188	2144	Studenichani	228
+North Macedonia	Dorfulija	4177	2189	Lozovo	228
+North Macedonia	Gjorce Petro	4201	2135	Grad Skopje	228
+North Macedonia	Dolno Sonje	4194	2138	Sopište	228
+North Macedonia	Dolno Palciste	4197	2093	Bogovinje	228
+North Macedonia	Dolno Orizari	4105	2138	Bitola	228
+North Macedonia	Dolno Konjari	4194	2171	Petrovec	228
+North Macedonia	Dolno Kolicani	4189	2149	Studenichani	228
+North Macedonia	Dolno Dupeni	4088	2112	Resen	228
+North Macedonia	Dolna Carlija	4114	2144	Mogila	228
+North Macedonia	Dolneni	4142	2145	Dolneni	228
+North Macedonia	Dolna Lesnica	4196	2106	Zhelino	228
+North Macedonia	Dolna Banjica	4179	2091	Gostivar	228
+North Macedonia	Dobrusevo	4117	2148	Mogila	228
+North Macedonia	Dobroste	4210	2108	Tetovo	228
+North Macedonia	Dobromiri	4107	2146	Novaci	228
+North Macedonia	Dobri Dol	4187	2089	Vrapchishte	228
+North Macedonia	Dihovo	4103	2126	Bitola	228
+North Macedonia	Desovo	4146	2149	Dolneni	228
+North Macedonia	Demir Kapija	4141	2224	Demir Kapija	228
+North Macedonia	Delogozda	4126	2072	Struga	228
+North Macedonia	Delcevo	4197	2277	Delchevo	228
+North Macedonia	Debar	4152	2052	Debar	228
+North Macedonia	Gavato	4108	2114	Bitola	228
+North Macedonia	Cvetovo	4186	2141	Studenichani	228
+North Macedonia	Chucher-Sandevo	4210	2138	Chucher Sandevo	228
+North Macedonia	Crn Vrv	4181	2138	Studenichani	228
+North Macedonia	Crnovec	4116	2122	Bitola	228
+North Macedonia	Crnobuki	4112	2132	Bitola	228
+North Macedonia	Crniliste	4153	2141	Dolneni	228
+North Macedonia	Cresevo	4205	2151	Grad Skopje	228
+North Macedonia	Ciflik	4195	2112	Zhelino	228
+North Macedonia	Cesinovo	4187	2229	Češinovo-Obleševo	228
+North Macedonia	Celopek	4193	2101	Brvenica	228
+North Macedonia	Cegrane	4184	2098	Gostivar	228
+North Macedonia	Caska	4165	2166	Chashka	228
+North Macedonia	Capari	4106	2118	Bitola	228
+North Macedonia	Cajlane	4196	2126	Grad Skopje	228
+North Macedonia	Buzalkovo	4174	2168	Veles	228
+North Macedonia	Bulacani	4207	2150	Grad Skopje	228
+North Macedonia	Bukovik	4197	2124	Grad Skopje	228
+North Macedonia	Bucin	4127	2132	Krushevo	228
+North Macedonia	Brvenica	4197	2098	Brvenica	228
+North Macedonia	Brusnik	4102	2129	Bitola	228
+North Macedonia	Makedonski Brod	4151	2122	Makedonski Brod	228
+North Macedonia	Brajcino	4091	2116	Resen	228
+North Macedonia	Bosilovo	4144	2273	Bosilovo	228
+North Macedonia	Bojane	4200	2119	Grad Skopje	228
+North Macedonia	Bogovinje	4192	2092	Bogovinje	228
+North Macedonia	Bogomila	4159	2147	Chashka	228
+North Macedonia	Bogdanci	4120	2258	Bogdanci	228
+North Macedonia	Blatec	4184	2258	Vinica	228
+North Macedonia	Bitola	4103	2134	Bitola	228
+North Macedonia	Bistrica	4098	2137	Bitola	228
+North Macedonia	Berovo	4170	2286	Berovo	228
+North Macedonia	Beranci	4116	2136	Mogila	228
+North Macedonia	Belcista	4130	2083	Debarca	228
+North Macedonia	Bela Crkva	4128	2135	Krivogashtani	228
+North Macedonia	Bedinje	4214	2170	Kumanovo	228
+North Macedonia	Batinci	4192	2148	Studenichani	228
+North Macedonia	Basino Selo	4175	2176	Veles	228
+North Macedonia	Bac	4093	2156	Novaci	228
+North Macedonia	Arvati	4094	2112	Resen	228
+North Macedonia	Arnakija	4199	2129	Grad Skopje	228
+North Macedonia	Arangel	4160	2102	Kichevo	228
+North Macedonia	Arachinovo	4203	2156	Arachinovo	228
+North Macedonia	Amzabegovo	4181	2199	Sveti Nikole	228
+North Macedonia	Poroj	4203	2099	Tetovo	228
+North Macedonia	Star Karaorman	4178	2220	Shtip	228
+North Macedonia	Falise	4198	2101	Tetovo	228
+North Macedonia	Strimnica	4197	2104	Zhelino	228
+North Macedonia	Dobarce	4196	2109	Zhelino	228
+North Macedonia	Sveta Petka	4194	2133	Sopište	228
+North Macedonia	Saracino	4198	2104	Tetovo	228
+North Macedonia	Zelenikovo	4187	2160	Zelenikovo	228
+North Macedonia	Suto Orizare	4204	2142	Grad Skopje	228
+North Macedonia	Butel	4203	2145	Grad Skopje	228
+North Macedonia	Cair	4202	2144	Grad Skopje	228
+North Macedonia	Ilinden	4199	2158	Ilinden	228
+North Macedonia	Gorni Dlapkin Dol	4156	2094	Kichevo	228
+North Macedonia	Rakotinci	4194	2141	Sopište	228
+North Macedonia	Kisela Voda	4195	2150	Grad Skopje	228
+North Macedonia	Prevalec	4170	2175	Veles	228
+North Macedonia	Centar Zupa	4148	2056	Centar Zhupa	228
+Northern Mariana Islands	Songsong	1414	14514	Rota	233
+Northern Mariana Islands	San Jose Village	1497	14562	Tinian	233
+Northern Mariana Islands	Saipan	1521	14575	Saipan	233
+Northern Mariana Islands	Capitol Hill Village	1521	14575	Saipan	233
+Northern Mariana Islands	China Town Village	1520	14572	Saipan	233
+Northern Mariana Islands	Garapan	1521	14572	Saipan	233
+Norway	Vardo	7037	3111	Finnmark	263
+Norway	Vadso	7007	2975	Finnmark	263
+Norway	Storslett	6977	2102	Troms	263
+Norway	Skjervoy	7003	2097	Troms	263
+Norway	Ivgobahta	6939	2027	Troms	263
+Norway	Oksfjord	7024	2235	Finnmark	263
+Norway	Mehamn	7104	2785	Finnmark	263
+Norway	Lyngseidet	6958	2022	Troms	263
+Norway	Lakselv	7005	2497	Finnmark	263
+Norway	Kjollefjord	7095	2735	Finnmark	263
+Norway	Kirkenes	6973	3005	Finnmark	263
+Norway	Kautokeino	6901	2304	Finnmark	263
+Norway	Karasjohka	6947	2551	Finnmark	263
+Norway	Honningsvag	7098	2597	Finnmark	263
+Norway	Avanuorri	7100	2466	Finnmark	263
+Norway	Hammerfest	7066	2368	Finnmark	263
+Norway	Bjornevatn	6967	2999	Finnmark	263
+Norway	Berlevag	7086	2909	Finnmark	263
+Norway	Batsfjord	7063	2972	Finnmark	263
+Norway	Alta	6997	2327	Finnmark	263
+Norway	Rypefjord	7064	2367	Finnmark	263
+Norway	A, Moskenes	6788	1298	Nordland	263
+Norway	Strai	5819	793	Agder	263
+Norway	Skalevik	5808	802	Agder	263
+Norway	Ytre Arna	6046	543	Vestland	263
+Norway	Voss	6063	641	Vestland	263
+Norway	Volda	6215	607	Møre og Romsdal	263
+Norway	Visnes	5936	524	Rogaland	263
+Norway	Vinstra	6159	975	Innlandet	263
+Norway	Vikesa	5864	609	Rogaland	263
+Norway	Vikersund	5997	999	Buskerud	263
+Norway	Vigrestad	5857	568	Rogaland	263
+Norway	Vigeland	5808	730	Agder	263
+Norway	Vestbygd	5810	659	Agder	263
+Norway	Vestby	5961	1075	Akershus	263
+Norway	Verdal	6379	1148	Trøndelag	263
+Norway	Vennesla	5827	797	Agder	263
+Norway	Vatne	6256	662	Møre og Romsdal	263
+Norway	Varhaug	5862	566	Rogaland	263
+Norway	Vanse	5810	669	Agder	263
+Norway	Valvatna	5977	542	Vestland	263
+Norway	Valer	6067	1183	Innlandet	263
+Norway	Vaksdal	6048	574	Vestland	263
+Norway	Vage	6004	552	Vestland	263
+Norway	Vagamo	6188	910	Innlandet	263
+Norway	Uskedalen	5993	586	Vestland	263
+Norway	Ulvik	6057	692	Vestland	263
+Norway	Ulsteinvik	6234	585	Møre og Romsdal	263
+Norway	Ulefoss	5928	927	Telemark	263
+Norway	Tysvaer	5933	549	Rogaland	263
+Norway	Tyssedal	6012	656	Vestland	263
+Norway	Tyristrand	6009	1010	Buskerud	263
+Norway	Tynset	6228	1078	Innlandet	263
+Norway	Tveit	5823	812	Agder	263
+Norway	Tvedestrand	5862	893	Agder	263
+Norway	Innbygda	6131	1226	Innlandet	263
+Norway	Trondheim	6343	1040	Trøndelag	263
+Norway	Tromso	6965	1896	Troms	263
+Norway	Tromsdalen	6965	1902	Troms	263
+Norway	Trofors	6553	1341	Nordland	263
+Norway	Tretten	6131	1030	Innlandet	263
+Norway	Tranby	5981	1026	Buskerud	263
+Norway	Tonstad	5866	672	Agder	263
+Norway	Tonsberg	5927	1041	Vestfold	263
+Norway	Tomter	5966	1099	Østfold	263
+Norway	Tomra	6258	693	Møre og Romsdal	263
+Norway	Tolga	6241	1100	Innlandet	263
+Norway	Tofte	5954	1056	Akershus	263
+Norway	Tjome	5911	1039	Vestfold	263
+Norway	Time	5873	570	Rogaland	263
+Norway	Terrak	6509	1237	Nordland	263
+Norway	Tau	5906	592	Rogaland	263
+Norway	Tanem	6332	1045	Trøndelag	263
+Norway	Tananger	5894	557	Rogaland	263
+Norway	Syvik	6255	630	Møre og Romsdal	263
+Norway	Sylling	5989	1029	Buskerud	263
+Norway	Syfteland	6024	545	Vestland	263
+Norway	Svolvaer	6823	1457	Nordland	263
+Norway	Svelvik	5961	1041	Buskerud	263
+Norway	Svelgen	6177	530	Vestland	263
+Norway	Sveio	5954	535	Vestland	263
+Norway	Svarstad	6170	1122	Innlandet	263
+Norway	Sunndalsora	6268	856	Møre og Romsdal	263
+Norway	Sundvollen	6006	1031	Buskerud	263
+Norway	Stryn	6190	672	Vestland	263
+Norway	Strommen	5995	1101	Akershus	263
+Norway	Straumen	6735	1560	Nordland	263
+Norway	Straumen	6387	1130	Trøndelag	263
+Norway	Stranda	6231	694	Møre og Romsdal	263
+Norway	Strand	6870	1545	Nordland	263
+Norway	Strand	5905	593	Rogaland	263
+Norway	Storsteinnes	6924	1923	Troms	263
+Norway	Storforshei	6640	1453	Nordland	263
+Norway	Storebo	6009	523	Vestland	263
+Norway	Stokmarknes	6856	1491	Nordland	263
+Norway	Stokke	5922	1030	Vestfold	263
+Norway	Stjordalshalsen	6347	1093	Trøndelag	263
+Norway	Steinkjer	6401	1150	Trøndelag	263
+Norway	Stavern	5900	1003	Vestfold	263
+Norway	Stavanger	5897	573	Rogaland	263
+Norway	Stanghelle	6055	574	Vestland	263
+Norway	Stange	6072	1119	Innlandet	263
+Norway	Stamsund	6813	1385	Nordland	263
+Norway	Spydeberg	5962	1109	Østfold	263
+Norway	Spetalen	6018	1190	Innlandet	263
+Norway	Sparbu	6392	1143	Trøndelag	263
+Norway	Sovik	6022	539	Vestland	263
+Norway	Sorumsand	5999	1124	Akershus	263
+Norway	Sortland	6870	1540	Nordland	263
+Norway	Sorland	6767	1270	Nordland	263
+Norway	Sollsvika	6044	497	Vestland	263
+Norway	Sokna	6024	993	Buskerud	263
+Norway	Sogne	5809	778	Agder	263
+Norway	Snaase	6425	1238	Trøndelag	263
+Norway	Smestad	5993	1043	Akershus	263
+Norway	Slevik	5920	1082	Østfold	263
+Norway	Skui	5993	1045	Akershus	263
+Norway	Skudeneshavn	5915	526	Rogaland	263
+Norway	Skreia	6065	1094	Innlandet	263
+Norway	Skotterud	5998	1213	Innlandet	263
+Norway	Skoppum	5939	1041	Vestfold	263
+Norway	Skogn	6370	1119	Trøndelag	263
+Norway	Skoger	5971	1025	Buskerud	263
+Norway	Skodje	6250	669	Møre og Romsdal	263
+Norway	Skjold	5950	559	Rogaland	263
+Norway	Skjeberg	5921	1119	Østfold	263
+Norway	Skjaerhalden	5903	1104	Østfold	263
+Norway	Skien	5921	961	Telemark	263
+Norway	Ski	5972	1084	Akershus	263
+Norway	Skaun	6325	1005	Trøndelag	263
+Norway	Skarnes	6025	1168	Innlandet	263
+Norway	Skanevik	5973	594	Vestland	263
+Norway	Skage	6447	1176	Trøndelag	263
+Norway	Sjovegan	6887	1785	Troms	263
+Norway	Sjoholt	6248	681	Møre og Romsdal	263
+Norway	Sistranda	6373	883	Trøndelag	263
+Norway	Sira	5842	666	Agder	263
+Norway	Siljan	5929	971	Telemark	263
+Norway	Sigerfjord	6864	1551	Nordland	263
+Norway	Setermoen	6886	1835	Troms	263
+Norway	Sesvoll	6025	1117	Akershus	263
+Norway	Sem	5928	1033	Vestfold	263
+Norway	Selvik	5957	1026	Vestfold	263
+Norway	Seljord	5948	863	Telemark	263
+Norway	Selje	6204	535	Vestland	263
+Norway	Segalstad	6123	1023	Innlandet	263
+Norway	Sauda	5965	635	Rogaland	263
+Norway	Sarpsborg	5928	1111	Østfold	263
+Norway	Sandnessjoen	6602	1263	Nordland	263
+Norway	Sandnes	5885	574	Rogaland	263
+Norway	Sandeid	5954	586	Rogaland	263
+Norway	Sandefjord	5913	1022	Vestfold	263
+Norway	Sande	6133	580	Vestland	263
+Norway	Sande	5959	1021	Vestfold	263
+Norway	Sandane	6177	621	Vestland	263
+Norway	Sand	6039	1154	Innlandet	263
+Norway	Sagvag	5978	539	Vestland	263
+Norway	Saeveland	5927	520	Rogaland	263
+Norway	Saetre	5968	1053	Akershus	263
+Norway	Saebovik	5979	571	Vestland	263
+Norway	Rykene	5841	864	Agder	263
+Norway	Rygge	5938	1075	Østfold	263
+Norway	Rubbestadneset	5982	527	Vestland	263
+Norway	Royken	5975	1039	Akershus	263
+Norway	Roverud	6025	1205	Innlandet	263
+Norway	Rotnes	6006	1086	Akershus	263
+Norway	Rosendal	5999	601	Vestland	263
+Norway	Rorvik	6486	1124	Trøndelag	263
+Norway	Roros	6257	1138	Trøndelag	263
+Norway	Rognan	6710	1539	Nordland	263
+Norway	Roald	6258	612	Møre og Romsdal	263
+Norway	Rjukan	5988	859	Telemark	263
+Norway	Risor	5872	923	Agder	263
+Norway	Rindal	6306	921	Trøndelag	263
+Norway	Rena	6113	1137	Innlandet	263
+Norway	Reinsvoll	6068	1062	Innlandet	263
+Norway	Rensvik	6310	782	Møre og Romsdal	263
+Norway	Raufoss	6073	1061	Innlandet	263
+Norway	Raudeberg	6199	514	Vestland	263
+Norway	Ranemsletta	6449	1195	Trøndelag	263
+Norway	Rakkestad	5943	1135	Østfold	263
+Norway	Raholt	6028	1118	Akershus	263
+Norway	Prestestranda	5910	906	Telemark	263
+Norway	Porsgrunn	5914	966	Telemark	263
+Norway	Oystese	6039	619	Vestland	263
+Norway	Farnes	6131	780	Vestland	263
+Norway	Otta	6177	954	Innlandet	263
+Norway	Oslo	5991	1075	Oslo	263
+Norway	Os	6250	1122	Innlandet	263
+Norway	Ornes	6687	1371	Nordland	263
+Norway	Orkanger	6331	985	Trøndelag	263
+Norway	Orje	5948	1166	Østfold	263
+Norway	Oppdal	6259	969	Trøndelag	263
+Norway	Oltedal	5883	604	Rogaland	263
+Norway	Olen	5960	581	Rogaland	263
+Norway	Odda	6007	655	Vestland	263
+Norway	Notodden	5956	926	Telemark	263
+Norway	Norheimsund	6037	615	Vestland	263
+Norway	Nordkisa	6019	1126	Akershus	263
+Norway	Nordfjordeid	6191	599	Vestland	263
+Norway	Nodeland	5816	784	Agder	263
+Norway	Nesttun	6032	535	Vestland	263
+Norway	Nesna	6620	1302	Nordland	263
+Norway	Nesbyen	6057	910	Buskerud	263
+Norway	Naustdal	6151	572	Vestland	263
+Norway	Narvik	6844	1743	Nordland	263
+Norway	Namsos	6447	1150	Trøndelag	263
+Norway	Naerbo	5867	564	Rogaland	263
+Norway	Mysen	5955	1133	Østfold	263
+Norway	Myre	6911	1596	Nordland	263
+Norway	Myra	5875	886	Agder	263
+Norway	Mosterhamn	5970	539	Vestland	263
+Norway	Moss	5943	1066	Østfold	263
+Norway	Mosjoen	6584	1319	Nordland	263
+Norway	Molde	6274	716	Møre og Romsdal	263
+Norway	Fyresdal	5918	809	Telemark	263
+Norway	Mo i Rana	6631	1414	Nordland	263
+Norway	Moi	5846	655	Rogaland	263
+Norway	Moen	6913	1861	Troms	263
+Norway	Moelv	6093	1070	Innlandet	263
+Norway	Meraker	6341	1174	Trøndelag	263
+Norway	Melsomvik	5922	1034	Vestfold	263
+Norway	Melhus	6329	1028	Trøndelag	263
+Norway	Melbu	6850	1480	Nordland	263
+Norway	Maura	6026	1103	Akershus	263
+Norway	Manger	6064	504	Vestland	263
+Norway	Mandal	5803	745	Agder	263
+Norway	Malvik	6343	1068	Trøndelag	263
+Norway	Maloy	6194	511	Vestland	263
+Norway	Malm	6408	1122	Trøndelag	263
+Norway	Magnor	5995	1220	Innlandet	263
+Norway	Lysaker	5991	1064	Akershus	263
+Norway	Lyngdal	5814	707	Agder	263
+Norway	Lunde	5930	910	Telemark	263
+Norway	Lundamo	6315	1029	Trøndelag	263
+Norway	Loten	6082	1134	Innlandet	263
+Norway	Lorenfallet	6002	1123	Akershus	263
+Norway	Lopsmarka	6731	1445	Nordland	263
+Norway	Lonevag	6053	550	Vestland	263
+Norway	Fossbergom	6184	857	Innlandet	263
+Norway	Lokken Verk	6313	971	Trøndelag	263
+Norway	Loken	5980	1147	Akershus	263
+Norway	Lofthus	6033	666	Vestland	263
+Norway	Lodingen	6841	1600	Nordland	263
+Norway	Loding	6730	1474	Nordland	263
+Norway	Lindeberg	6004	1112	Akershus	263
+Norway	Lindas	6074	516	Vestland	263
+Norway	Lillestrom	5996	1105	Akershus	263
+Norway	Lillesand	5825	838	Agder	263
+Norway	Lillehammer	6112	1047	Innlandet	263
+Norway	Liknes	5831	696	Agder	263
+Norway	Levanger	6375	1130	Trøndelag	263
+Norway	Lervik	5927	1075	Østfold	263
+Norway	Lenvik	6944	1816	Troms	263
+Norway	Lena	6067	1081	Innlandet	263
+Norway	Leland	6606	1294	Nordland	263
+Norway	Leirvik	5978	550	Vestland	263
+Norway	Leirsund	6000	1109	Akershus	263
+Norway	Leira	6097	929	Innlandet	263
+Norway	Larvik	5905	1004	Vestfold	263
+Norway	Larsnes	6220	558	Møre og Romsdal	263
+Norway	Larkollen	5933	1067	Østfold	263
+Norway	Langevag	5961	523	Vestland	263
+Norway	Langangen	5909	980	Telemark	263
+Norway	Laerdalsoyri	6110	747	Vestland	263
+Norway	Kyrksaeterora	6329	909	Trøndelag	263
+Norway	Kviteseid	5940	849	Telemark	263
+Norway	Kvinesdal	5831	696	Agder	263
+Norway	Kvelde	5919	997	Vestfold	263
+Norway	Kvam	6166	969	Innlandet	263
+Norway	Kristiansund	6311	773	Møre og Romsdal	263
+Norway	Kristiansand	5815	800	Agder	263
+Norway	Kragero	5887	941	Telemark	263
+Norway	Korgen	6608	1382	Nordland	263
+Norway	Koppang	6157	1105	Innlandet	263
+Norway	Kopervik	5928	531	Rogaland	263
+Norway	Kongsvinger	6019	1200	Innlandet	263
+Norway	Kongsberg	5967	965	Buskerud	263
+Norway	Kolvereid	6487	1160	Trøndelag	263
+Norway	Kolbu	6065	1074	Innlandet	263
+Norway	Knarvik	6055	528	Vestland	263
+Norway	Knappstad	5962	1103	Østfold	263
+Norway	Knappskog	6038	506	Vestland	263
+Norway	Klofta	6007	1114	Akershus	263
+Norway	Kjopsvik	6810	1637	Nordland	263
+Norway	Kirkenaer	6046	1206	Innlandet	263
+Norway	Kil	5889	930	Telemark	263
+Norway	Kaupanger	6118	724	Vestland	263
+Norway	Karlshus	5935	1087	Østfold	263
+Norway	Kabelvag	6821	1448	Nordland	263
+Norway	Judaberg	5917	588	Rogaland	263
+Norway	Jorpeland	5902	604	Rogaland	263
+Norway	Jordtveit	5827	851	Agder	263
+Norway	Jevnaker	6024	1039	Akershus	263
+Norway	Jessheim	6014	1118	Akershus	263
+Norway	Jaren	6039	1056	Innlandet	263
+Norway	Ise	5930	1122	Østfold	263
+Norway	Inndyr	6703	1403	Nordland	263
+Norway	Ilseng	6078	1123	Innlandet	263
+Norway	Ikornnes	6239	655	Møre og Romsdal	263
+Norway	Hylkje	6051	535	Vestland	263
+Norway	Hvittingfoss	5949	1001	Buskerud	263
+Norway	Hundorp	6156	994	Innlandet	263
+Norway	Hoyanger	6122	608	Vestland	263
+Norway	Hovin	6311	1022	Trøndelag	263
+Norway	Hov	6070	1035	Innlandet	263
+Norway	Horten	5942	1048	Vestfold	263
+Norway	Honefoss	6017	1026	Buskerud	263
+Norway	Hommelvik	6341	1079	Trøndelag	263
+Norway	Holmestrand	5949	1032	Vestfold	263
+Norway	Holme	5965	516	Vestland	263
+Norway	Hof	6055	1202	Innlandet	263
+Norway	Hjelset	6278	749	Møre og Romsdal	263
+Norway	Herre	5910	956	Telemark	263
+Norway	Hermansverk	6118	685	Vestland	263
+Norway	Hemsedal	6086	855	Buskerud	263
+Norway	Hemnesberget	6622	1362	Nordland	263
+Norway	Hemnes	5972	1146	Akershus	263
+Norway	Hellvik	5848	588	Rogaland	263
+Norway	Hell	6345	1090	Trøndelag	263
+Norway	Heias	5970	1130	Østfold	263
+Norway	Hegra	6346	1112	Trøndelag	263
+Norway	Hauknes	6628	1407	Nordland	263
+Norway	Haugesund	5941	527	Rogaland	263
+Norway	Hauge i Dalane	5834	628	Rogaland	263
+Norway	Harstad	6880	1654	Troms	263
+Norway	Hareid	6237	603	Møre og Romsdal	263
+Norway	Haram	6266	624	Møre og Romsdal	263
+Norway	Hamar	6079	1107	Innlandet	263
+Norway	Hallingby	6027	1018	Buskerud	263
+Norway	Halden	5912	1139	Østfold	263
+Norway	Ginnasluokta	6841	1731	Nordland	263
+Norway	Hagavik	6018	540	Vestland	263
+Norway	Indra Haga	6039	577	Vestland	263
+Norway	Gvarv	5939	917	Telemark	263
+Norway	Gullhaug	5950	1025	Vestfold	263
+Norway	Grua	6026	1066	Akershus	263
+Norway	Grong	6446	1232	Trøndelag	263
+Norway	Groa	6264	872	Møre og Romsdal	263
+Norway	Grimstad	5834	859	Agder	263
+Norway	Gravdal	6812	1355	Nordland	263
+Norway	Gol	6070	895	Buskerud	263
+Norway	Glomfjord	6682	1394	Nordland	263
+Norway	Justvik	5820	803	Agder	263
+Norway	Gjovik	6080	1069	Innlandet	263
+Norway	Giskemo	6248	687	Møre og Romsdal	263
+Norway	Geilo	6053	821	Buskerud	263
+Norway	Frogner	6002	1110	Akershus	263
+Norway	Frekhaug	6051	524	Vestland	263
+Norway	Fredrikstad	5922	1093	Østfold	263
+Norway	Forset	6120	1014	Innlandet	263
+Norway	Fosser	5982	1149	Akershus	263
+Norway	Forde	6145	586	Vestland	263
+Norway	Follebu	6122	1028	Innlandet	263
+Norway	Floro	6160	503	Vestland	263
+Norway	Flekkefjord	5830	666	Agder	263
+Norway	Flateby	5983	1115	Akershus	263
+Norway	Flam	6084	712	Vestland	263
+Norway	Fjellstrand	5979	1061	Akershus	263
+Norway	Fitjar	5992	532	Vestland	263
+Norway	Finnsnes	6923	1798	Troms	263
+Norway	Fillan	6361	897	Trøndelag	263
+Norway	Fevik	5838	868	Agder	263
+Norway	Fetsund	5992	1116	Akershus	263
+Norway	Fauske	6726	1539	Nordland	263
+Norway	Farsund	5809	680	Agder	263
+Norway	Fagerstrand	5974	1059	Akershus	263
+Norway	Fagernes	6099	923	Innlandet	263
+Norway	Evjen	6827	1373	Nordland	263
+Norway	Evenskjer	6858	1657	Troms	263
+Norway	Etne	5967	594	Vestland	263
+Norway	Espeland	6038	547	Vestland	263
+Norway	Elverum	6088	1156	Innlandet	263
+Norway	Eina	6063	1060	Innlandet	263
+Norway	Eike	5940	536	Rogaland	263
+Norway	Eidsvag	6278	807	Møre og Romsdal	263
+Norway	Eidfjord	6047	707	Vestland	263
+Norway	Eide	6292	745	Møre og Romsdal	263
+Norway	Egersund	5845	600	Rogaland	263
+Norway	Drobak	5966	1063	Akershus	263
+Norway	Drammen	5974	1020	Buskerud	263
+Norway	Dombas	6208	913	Innlandet	263
+Norway	Dokka	6084	1007	Innlandet	263
+Norway	Dalen	5944	800	Telemark	263
+Norway	Dale	6178	949	Innlandet	263
+Norway	Dale	6136	540	Vestland	263
+Norway	Dale	6059	582	Vestland	263
+Norway	Bykle	5935	736	Agder	263
+Norway	Bud	6291	691	Møre og Romsdal	263
+Norway	Bryne	5874	565	Rogaland	263
+Norway	Brumunddal	6088	1094	Innlandet	263
+Norway	Bronnoysund	6547	1221	Nordland	263
+Norway	Svortland	5979	517	Vestland	263
+Norway	Brekstad	6369	967	Trøndelag	263
+Norway	Brattvag	6260	644	Møre og Romsdal	263
+Norway	Botngard	6376	981	Trøndelag	263
+Norway	Borkenes	6877	1617	Troms	263
+Norway	Borgen	6009	1121	Akershus	263
+Norway	Bodo	6728	1438	Nordland	263
+Norway	Bo	5941	907	Telemark	263
+Norway	Blakstad	5982	1046	Akershus	263
+Norway	Bjorkelangen	5988	1156	Akershus	263
+Norway	Bjerkvik	6855	1756	Nordland	263
+Norway	Bismoen	6188	827	Innlandet	263
+Norway	Birkeland	5833	823	Agder	263
+Norway	Berkak	6282	1001	Trøndelag	263
+Norway	Berger	5955	1039	Buskerud	263
+Norway	Bergen	6039	532	Vestland	263
+Norway	Berg	6945	1725	Troms	263
+Norway	Beisfjord	6838	1760	Nordland	263
+Norway	Barkaker	5932	1039	Vestfold	263
+Norway	Bangsund	6439	1140	Trøndelag	263
+Norway	Ballstad	6807	1355	Nordland	263
+Norway	Ballangen	6834	1683	Nordland	263
+Norway	Balestrand	6121	654	Vestland	263
+Norway	Bagn	6082	955	Innlandet	263
+Norway	Austevoll	6011	516	Vestland	263
+Norway	Aursmoen	5993	1144	Akershus	263
+Norway	Aure	6327	853	Møre og Romsdal	263
+Norway	Aurdal	6092	941	Innlandet	263
+Norway	Auli	6003	1136	Akershus	263
+Norway	Aukra	6278	690	Møre og Romsdal	263
+Norway	Askim	5958	1116	Østfold	263
+Norway	Asker	5983	1044	Akershus	263
+Norway	Ask	6007	1104	Akershus	263
+Norway	Asgardstrand	5935	1047	Vestfold	263
+Norway	As	5966	1079	Akershus	263
+Norway	Aros	5971	1051	Akershus	263
+Norway	Arnes	6012	1147	Akershus	263
+Norway	Indre Arna	6042	547	Vestland	263
+Norway	Arendal	5846	877	Agder	263
+Norway	Ardalstangen	6124	770	Vestland	263
+Norway	Aneby	6009	1087	Akershus	263
+Norway	Andselv	6907	1852	Troms	263
+Norway	Andenes	6931	1612	Nordland	263
+Norway	Andalsnes	6257	769	Møre og Romsdal	263
+Norway	Amot	5963	837	Telemark	263
+Norway	Amli	5877	848	Agder	263
+Norway	Indre Alvik	6043	643	Vestland	263
+Norway	Alvdal	6211	1063	Innlandet	263
+Norway	Alesund	6247	615	Møre og Romsdal	263
+Norway	Al	6063	856	Buskerud	263
+Norway	Akrehamn	5926	519	Rogaland	263
+Norway	Agotnes	6040	502	Vestland	263
+Norway	Adalsbruk	6080	1131	Innlandet	263
+Norway	A i Afjord	6396	1022	Trøndelag	263
+Norway	Vormedal	5936	532	Rogaland	263
+Norway	Klokkarvik	6022	515	Vestland	263
+Norway	Tingvoll	6291	821	Møre og Romsdal	263
+Norway	Oppeid	6809	1561	Nordland	263
+Norway	Hommersak	5893	585	Rogaland	263
+Norway	Vikevag	5910	570	Rogaland	263
+Norway	Aroysund	5918	1046	Vestfold	263
+Norway	Nykirke	5942	1038	Vestfold	263
+Norway	Myre	6891	1508	Nordland	263
+Norway	Aras	6078	493	Vestland	263
+Norway	Nesoddtangen	5986	1066	Akershus	263
+Norway	Orsta	6220	613	Møre og Romsdal	263
+Norway	Ryggebyen	5938	1075	Østfold	263
+Norway	Vedavagen	5929	522	Rogaland	263
+Norway	Vestnes	6263	709	Møre og Romsdal	263
+Norway	Fjellfoten	6009	1147	Akershus	263
+Norway	Haga	6005	1137	Akershus	263
+Norway	Tomterasen	6011	1137	Akershus	263
+Norway	Neskollen	6012	1134	Akershus	263
+Norway	Sjolyststranda	5992	1068	Oslo	263
+Norway	Skoyenhagen	5992	1068	Oslo	263
+Norway	Ytrebygda	6031	528	Vestland	263
+Norway	Sandsli	6030	529	Vestland	263
+Norway	Frydenberg	5993	1079	Oslo	263
+Norway	Stjordal	6347	1092	Trøndelag	263
+Norway	Frosta	6359	1074	Trøndelag	263
+Norway	Vik	6106	658	Vestland	263
+Norway	Sogndal	6123	710	Vestland	263
+Norway	Vang	6113	857	Innlandet	263
+Norway	Kleppe	5877	563	Rogaland	263
+Norway	Sand	5948	625	Rogaland	263
+Norway	Gaupne	6140	729	Vestland	263
+Norway	Elnesvagen	6285	714	Møre og Romsdal	263
+Norway	Leknes	6815	1361	Nordland	263
+Norway	Billingstad	5988	1048	Akershus	263
+Norway	Spangereid	5805	714	Agder	263
+Norway	Luster	6144	746	Vestland	263
+Norway	Nordstranda	6251	613	Møre og Romsdal	263
+Norway	Lyefjell	5874	574	Rogaland	263
+Norway	Ensjo	5991	1079	Oslo	263
+Norway	Greverud	5977	1080	Akershus	263
+Oman	Sur	2257	5953	Southeastern Governorate	268
+Oman	Sohar	2435	5671	Al Batinah North	268
+Oman	Sufalat Sama'il	2332	5802	Ad Dakhiliyah	268
+Oman	Shinas	2474	5647	Al Batinah North	268
+Oman	Sama'il	2330	5795	Ad Dakhiliyah	268
+Oman	Salalah	1702	5409	Dhofar	268
+Oman	Saham	2417	5689	Al Batinah North	268
+Oman	Qurayyat	2326	5892	Muscat	268
+Oman	Nizwa	2293	5753	Ad Dakhiliyah	268
+Oman	Muscat	2358	5841	Muscat	268
+Oman	Khasab	2618	5625	Musandam Governorate	268
+Oman	Izki	2293	5777	Ad Dakhiliyah	268
+Oman	'Ibri	2323	5652	Ad Dhahirah	268
+Oman	Ibra'	2269	5853	Northeastern Governorate	268
+Oman	Hayma'	1996	5628	Al Wusta Governorate	268
+Oman	Dib Dibba	2620	5626	Musandam Governorate	268
+Oman	Bidbid	2341	5813	Ad Dakhiliyah	268
+Oman	Bawshar	2358	5840	Muscat	268
+Oman	Barka'	2368	5789	Al Batinah South	268
+Oman	Bahla'	2298	5730	Ad Dakhiliyah	268
+Oman	Badiyah	2245	5880	Northeastern Governorate	268
+Oman	As Suwayq	2385	5744	Al Batinah North	268
+Oman	Seeb	2367	5819	Muscat	268
+Oman	Rustaq	2339	5742	Al Batinah South	268
+Oman	Al Qabil	2257	5869	Northeastern Governorate	268
+Oman	Al Mazim	2340	5628	Ad Dhahirah	268
+Oman	Liwa	2453	5656	Al Batinah North	268
+Oman	Al Khaburah	2397	5709	Al Batinah North	268
+Oman	Al Buraymi	2425	5579	Al Buraimi	268
+Oman	Adam	2238	5753	Ad Dakhiliyah	268
+Oman	Madha' al Jadidah	2528	5633	Musandam Governorate	268
+Oman	Yanqul	2359	5654	Ad Dhahirah	268
+Oman	Bayt al `Awabi	2330	5752	Al Batinah South	268
+Oman	Al Wadan	2362	5556	Al Buraimi	1
+Oman	Madha'	2528	5633	Musandam Governorate	268
+Pakistan	Sharifabad	3343	7336	Punjab	276
+Pakistan	Inzari	3467	7139	Khyber Pakhtunkhwa	276
+Pakistan	Chuhar Jamali	2439	6799	Sindh	276
+Pakistan	Datta Khel	3291	6974	Khyber Pakhtunkhwa	276
+Pakistan	Maimola	3464	7161	Khyber Pakhtunkhwa	276
+Pakistan	Batwar Salarzai	3493	7151	Khyber Pakhtunkhwa	276
+Pakistan	Rawalakot	3386	7376	Azad Kashmir	276
+Pakistan	Pir Jo Goth	2759	6862	Sindh	276
+Pakistan	Khairpur Mir's	2753	6876	Sindh	276
+Pakistan	Adilpur	2794	6932	Sindh	276
+Pakistan	Ziarat	3038	6773	Balochistan	276
+Pakistan	Zhob	3134	6945	Balochistan	276
+Pakistan	Zaida	3406	7247	Khyber Pakhtunkhwa	276
+Pakistan	Zahir Pir	2881	7052	Punjab	276
+Pakistan	Zafarwal	3234	7490	Punjab	276
+Pakistan	Yougu	3518	7616	Gilgit-Baltistan	276
+Pakistan	Yazman	2912	7174	Punjab	276
+Pakistan	Wazirabad	3244	7412	Punjab	276
+Pakistan	Washuk	2773	6481	Balochistan	276
+Pakistan	Chak Five Hundred Seventy-five	3155	7383	Punjab	276
+Pakistan	Warah	2745	6780	Sindh	276
+Pakistan	Wana	3230	6957	Khyber Pakhtunkhwa	276
+Pakistan	Vihari	3004	7236	Punjab	276
+Pakistan	Utmanzai	3419	7176	Khyber Pakhtunkhwa	276
+Pakistan	Uthal	2581	6662	Balochistan	276
+Pakistan	Usta Muhammad	2818	6804	Balochistan	276
+Pakistan	Umarkot	2536	6974	Sindh	276
+Pakistan	Ubauro	2816	6973	Sindh	276
+Pakistan	Turbat	2600	6305	Balochistan	276
+Pakistan	Tordher	3399	7229	Khyber Pakhtunkhwa	276
+Pakistan	Topi	3407	7262	Khyber Pakhtunkhwa	276
+Pakistan	Toba Tek Singh	3097	7248	Punjab	276
+Pakistan	Thul	2824	6878	Sindh	276
+Pakistan	Thatta	2475	6792	Sindh	276
+Pakistan	Tharu Shah	2694	6812	Sindh	276
+Pakistan	Thamewali	3278	7178	Punjab	276
+Pakistan	Taunsa	3070	7065	Punjab	276
+Pakistan	Tank	3222	7038	Khyber Pakhtunkhwa	276
+Pakistan	Tangwani	2828	6900	Sindh	276
+Pakistan	Tangi	3430	7165	Khyber Pakhtunkhwa	276
+Pakistan	Tando Muhammad Khan	2512	6854	Sindh	276
+Pakistan	Tando Mitha Khan	2600	6920	Sindh	276
+Pakistan	Tando Jam	2543	6853	Sindh	276
+Pakistan	Tando Bago	2479	6897	Sindh	276
+Pakistan	Tando Allahyar	2546	6872	Sindh	276
+Pakistan	Tando Adam	2577	6866	Sindh	276
+Pakistan	Tandlianwala	3103	7313	Punjab	276
+Pakistan	Talhar	2488	6881	Sindh	276
+Pakistan	Talamba	3053	7224	Punjab	276
+Pakistan	Talagang	3293	7242	Punjab	276
+Pakistan	Thal	3548	7224	Khyber Pakhtunkhwa	276
+Pakistan	Swabi	3412	7247	Khyber Pakhtunkhwa	276
+Pakistan	Surkhpur	3272	7445	Punjab	276
+Pakistan	Surab	2849	6626	Balochistan	276
+Pakistan	Sukkur	2770	6886	Sindh	276
+Pakistan	Sukheke Mandi	3187	7351	Punjab	276
+Pakistan	Sohbatpur	2852	6854	Balochistan	276
+Pakistan	Sodhri	3246	7418	Punjab	276
+Pakistan	Sobhodero	2730	6840	Sindh	276
+Pakistan	Skardu	3530	7563	Gilgit-Baltistan	276
+Pakistan	Sita Road	2703	6785	Sindh	276
+Pakistan	Sinjhoro	2603	6881	Sindh	276
+Pakistan	Sillanwali	3183	7254	Punjab	276
+Pakistan	Sibi	2954	6788	Balochistan	276
+Pakistan	Sialkot	3249	7453	Punjab	276
+Pakistan	Shujaabad	2988	7129	Punjab	276
+Pakistan	Shorkot	3191	7088	Khyber Pakhtunkhwa	276
+Pakistan	Shinpokh	3433	7118	Khyber Pakhtunkhwa	276
+Pakistan	Shikarpur	2796	6864	Sindh	276
+Pakistan	Shekhupura	3171	7399	Punjab	276
+Pakistan	Sharqpur Sharif	3146	7410	Punjab	276
+Pakistan	Goth Shams Pir	2484	6692	Sindh	276
+Pakistan	Shakargarh	3226	7516	Punjab	276
+Pakistan	Shahr Sultan	2958	7102	Punjab	276
+Pakistan	Shahpur Chakar	2615	6865	Sindh	276
+Pakistan	Shahpur	3227	7247	Punjab	276
+Pakistan	Shahkot	3157	7349	Punjab	276
+Pakistan	Shahdadpur	2593	6862	Sindh	276
+Pakistan	Shahdad Kot	2785	6791	Sindh	276
+Pakistan	Shabqadar	3422	7155	Khyber Pakhtunkhwa	276
+Pakistan	Sehnsa	3351	7375	Azad Kashmir	276
+Pakistan	Sehwan	2642	6786	Sindh	276
+Pakistan	Sargodha	3209	7267	Punjab	276
+Pakistan	Sarai Sidhu	3059	7197	Punjab	276
+Pakistan	Sarai Naurang	3283	7078	Khyber Pakhtunkhwa	276
+Pakistan	Sarai Alamgir	3290	7376	Punjab	276
+Pakistan	Sann	2604	6814	Sindh	276
+Pakistan	Sanjwal	3376	7243	Punjab	276
+Pakistan	Sangla Hill	3172	7338	Punjab	276
+Pakistan	Sanghar	2605	6895	Sindh	276
+Pakistan	Sambrial	3248	7435	Punjab	276
+Pakistan	Samaro	2528	6940	Sindh	276
+Pakistan	Sakrand	2614	6827	Sindh	276
+Pakistan	Saidpur	3374	7307	Islamabad	276
+Pakistan	Sahiwal	3197	7233	Punjab	276
+Pakistan	Sahiwal	3067	7310	Punjab	276
+Pakistan	Saddiqabad	2831	7013	Punjab	276
+Pakistan	Rustam	2797	6880	Sindh	276
+Pakistan	Chak One Hundred Forty-one Nine Left	3052	7296	Punjab	276
+Pakistan	Rojhan	2869	6995	Punjab	276
+Pakistan	Rohri	2769	6890	Sindh	276
+Pakistan	Renala Khurd	3088	7360	Punjab	276
+Pakistan	Rawalpindi	3360	7305	Punjab	276
+Pakistan	Ratodero	2780	6829	Sindh	276
+Pakistan	Rasulnagar	3233	7378	Punjab	276
+Pakistan	Ranipur	2729	6851	Sindh	276
+Pakistan	Rajo Khanani	2498	6885	Sindh	276
+Pakistan	Rajanpur	2910	7033	Punjab	276
+Pakistan	Raja Jang	3122	7425	Punjab	276
+Pakistan	Raiwind	3125	7422	Punjab	276
+Pakistan	Rahim Yar Khan	2842	7030	Punjab	276
+Pakistan	Goth Radhan	2720	6795	Sindh	276
+Pakistan	Rabwah	3176	7291	Punjab	276
+Pakistan	Quetta	3018	6700	Balochistan	276
+Pakistan	Qubo Saeed Khan	2787	6771	Sindh	276
+Pakistan	Kambar	2759	6800	Sindh	276
+Pakistan	Qadirpur Ran	3029	7167	Punjab	276
+Pakistan	Qabula	3018	7307	Punjab	276
+Pakistan	Chak One Hundred Eighty-six Nine Left	3059	7295	Punjab	276
+Pakistan	Pithoro	2551	6938	Sindh	276
+Pakistan	Pishin	3058	6699	Balochistan	276
+Pakistan	Pir Mahal	3077	7243	Punjab	276
+Pakistan	Pindi Gheb	3324	7226	Punjab	276
+Pakistan	Pindi Bhattian	3190	7327	Punjab	276
+Pakistan	Pind Dadan Khan	3259	7304	Punjab	276
+Pakistan	Phulra	3434	7306	Khyber Pakhtunkhwa	276
+Pakistan	Goth Phulji	2688	6768	Sindh	276
+Pakistan	Phalia	3243	7358	Punjab	276
+Pakistan	Peshawar	3401	7158	Khyber Pakhtunkhwa	276
+Pakistan	Pattoki	3102	7385	Punjab	276
+Pakistan	Pasrur	3226	7466	Punjab	276
+Pakistan	Pasni	2526	6347	Balochistan	276
+Pakistan	Pano Aqil	2786	6911	Sindh	276
+Pakistan	Pallandri	3372	7368	Azad Kashmir	276
+Pakistan	Pakpattan	3034	7339	Punjab	276
+Pakistan	Paharpur	3211	7097	Khyber Pakhtunkhwa	276
+Pakistan	Bhagowal	3244	7467	Punjab	276
+Pakistan	Pad Idan	2677	6830	Sindh	276
+Pakistan	Pabbi	3401	7179	Khyber Pakhtunkhwa	276
+Pakistan	Ormara	2521	6464	Balochistan	276
+Pakistan	Okara	3081	7345	Punjab	276
+Pakistan	Nushki	2955	6602	Balochistan	276
+Pakistan	Nok Kundi	2883	6275	Balochistan	276
+Pakistan	New Mirpur City	3315	7375	Azad Kashmir	276
+Pakistan	Chak Eighty-eight -Six Right	3072	7308	Punjab	276
+Pakistan	Nawabshah	2624	6840	Sindh	276
+Pakistan	Naushahro Firoz	2684	6812	Sindh	276
+Pakistan	Naushahra Virkan	3196	7397	Punjab	276
+Pakistan	Naudero	2767	6836	Sindh	276
+Pakistan	Nasirabad	2738	6792	Sindh	276
+Pakistan	Narwanwala	3139	7358	Punjab	276
+Pakistan	Narowal	3210	7487	Punjab	276
+Pakistan	Narang Mandi	3190	7452	Punjab	276
+Pakistan	Naukot	2486	6940	Sindh	276
+Pakistan	Nankana Sahib	3145	7371	Punjab	276
+Pakistan	Chak One Hundred Forty-three Nine Left	3053	7294	Punjab	276
+Pakistan	Nabisar	2507	6964	Sindh	276
+Pakistan	Muzaffargarh	3007	7119	Punjab	276
+Pakistan	Muzaffarabad	3437	7347	Azad Kashmir	276
+Pakistan	Mustafabad	3089	7350	Punjab	276
+Pakistan	Murree	3391	7339	Punjab	276
+Pakistan	Muridke	3180	7426	Punjab	276
+Pakistan	Multan	3020	7148	Punjab	276
+Pakistan	Moro	2666	6800	Sindh	276
+Pakistan	Model Town	3148	7433	Punjab	276
+Pakistan	Mithi	2474	6980	Sindh	276
+Pakistan	Mitha Tiwana	3225	7211	Punjab	276
+Pakistan	Mirwah Gorchani	2531	6905	Sindh	276
+Pakistan	Mirpur Sakro	2455	6763	Sindh	276
+Pakistan	Mirpur Mathelo	2802	6955	Sindh	276
+Pakistan	Mirpur Khas	2553	6901	Sindh	276
+Pakistan	Mirpur Bhtoro	2473	6826	Sindh	276
+Pakistan	Miro Khan	2776	6809	Sindh	276
+Pakistan	Mirdad Muafi	3068	7293	Punjab	276
+Pakistan	Miran Shah	3300	7007	Khyber Pakhtunkhwa	276
+Pakistan	Mingora	3478	7236	Khyber Pakhtunkhwa	276
+Pakistan	Minchinabad	3016	7357	Punjab	276
+Pakistan	Mianwali	3258	7153	Punjab	276
+Pakistan	Mian Sahib	2815	6864	Sindh	276
+Pakistan	Mian Channun	3044	7236	Punjab	276
+Pakistan	Mehrabpur	2811	6803	Balochistan	276
+Pakistan	Mehar	2718	6782	Sindh	276
+Pakistan	Matli	2504	6866	Sindh	276
+Pakistan	Matiari	2560	6845	Sindh	276
+Pakistan	Mastung	2980	6685	Balochistan	276
+Pakistan	Mardan	3420	7205	Khyber Pakhtunkhwa	276
+Pakistan	Mansehra	3433	7320	Khyber Pakhtunkhwa	276
+Pakistan	Mankera	3139	7144	Punjab	276
+Pakistan	Manjhand	2591	6824	Sindh	276
+Pakistan	Manhala	3153	7455	Punjab	276
+Pakistan	Mangla	3189	7238	Punjab	276
+Pakistan	Mandi Bahauddin	3259	7349	Punjab	276
+Pakistan	Mananwala	3159	7369	Punjab	276
+Pakistan	Mamu Kanjan	3083	7280	Punjab	276
+Pakistan	Malir Cantonment	2494	6721	Sindh	276
+Pakistan	Malakwal	3255	7321	Punjab	276
+Pakistan	Mailsi	2980	7217	Punjab	276
+Pakistan	Madeji	2775	6845	Sindh	276
+Pakistan	Mach	2986	6733	Balochistan	276
+Pakistan	Loralai	3037	6860	Balochistan	276
+Pakistan	Lollianwala	3266	7356	Punjab	276
+Pakistan	Lodhran	2953	7163	Punjab	276
+Pakistan	Liliani	3220	7295	Punjab	276
+Pakistan	Layyah	3096	7094	Punjab	276
+Pakistan	Lawa	3270	7193	Punjab	276
+Pakistan	Larkana	2756	6821	Sindh	276
+Pakistan	Landi Kotal	3410	7114	Khyber Pakhtunkhwa	276
+Pakistan	Chak One Hundred Eighty-eight Nine A Left	3062	7296	Punjab	276
+Pakistan	Lalian	3182	7280	Punjab	276
+Pakistan	Lala Musa	3270	7396	Punjab	276
+Pakistan	Lakki	3261	7091	Khyber Pakhtunkhwa	276
+Pakistan	Lakhi	2785	6870	Sindh	276
+Pakistan	Lahore	3156	7435	Punjab	276
+Pakistan	Ladhewala Waraich	3216	7412	Punjab	276
+Pakistan	Lachi	3338	7134	Khyber Pakhtunkhwa	276
+Pakistan	Kuri Dulal	3338	7326	Punjab	276
+Pakistan	Kunri	2518	6957	Sindh	276
+Pakistan	Kunjah	3253	7397	Punjab	276
+Pakistan	Kundian	3246	7148	Punjab	276
+Pakistan	Kulachi	3193	7046	Khyber Pakhtunkhwa	276
+Pakistan	Kot Sultan	3077	7093	Punjab	276
+Pakistan	Kot Samaba	2855	7047	Punjab	276
+Pakistan	Kotri	2537	6831	Sindh	276
+Pakistan	Kot Rajkour	3241	7463	Punjab	276
+Pakistan	Kot Radha Kishan	3117	7410	Punjab	276
+Pakistan	Kot Mumin	3219	7303	Punjab	276
+Pakistan	Kot Malik Barkhurdar	3020	6699	Balochistan	276
+Pakistan	Kotli Loharan	3259	7449	Punjab	276
+Pakistan	Kotli	3352	7390	Azad Kashmir	276
+Pakistan	Kot Ghulam Muhammad	3233	7455	Punjab	276
+Pakistan	Kot Diji	2734	6871	Sindh	276
+Pakistan	Kot Addu	3047	7097	Punjab	276
+Pakistan	Kohlu	2990	6923	Balochistan	276
+Pakistan	Kohat	3358	7145	Khyber Pakhtunkhwa	276
+Pakistan	Khuzdar	2781	6661	Balochistan	276
+Pakistan	Khushab	3230	7235	Punjab	276
+Pakistan	Khurarianwala	3150	7327	Punjab	276
+Pakistan	Khuiratta	3336	7403	Azad Kashmir	276
+Pakistan	Khewra	3265	7301	Punjab	276
+Pakistan	Kharian	3282	7389	Punjab	276
+Pakistan	Kharan	2858	6542	Balochistan	276
+Pakistan	Karak	3312	7109	Khyber Pakhtunkhwa	276
+Pakistan	Khar	3474	7153	Khyber Pakhtunkhwa	276
+Pakistan	Khanpur	2865	7066	Punjab	276
+Pakistan	Khanpur Mahar	2784	6941	Sindh	276
+Pakistan	Khangarh	2991	7116	Punjab	276
+Pakistan	Khangah Dogran	3183	7362	Punjab	276
+Pakistan	Khandowa	3274	7273	Punjab	276
+Pakistan	Khalabat	3406	7289	Khyber Pakhtunkhwa	276
+Pakistan	Khairpur Nathan Shah	2709	6773	Sindh	276
+Pakistan	Khairpur Tamewah	2958	7224	Punjab	276
+Pakistan	Khairpur	2806	6970	Sindh	276
+Pakistan	Garhi Khairo	2806	6798	Sindh	276
+Pakistan	Khadro	2615	6872	Sindh	276
+Pakistan	Keti Bandar	2414	6745	Sindh	276
+Pakistan	Keshupur	3226	7250	Punjab	276
+Pakistan	Kaure Shah Zerin	3084	7311	Punjab	276
+Pakistan	Kasur	3112	7445	Punjab	276
+Pakistan	Kashmor	2843	6958	Sindh	276
+Pakistan	Karor	3122	7095	Punjab	276
+Pakistan	Kario Ghanwar	2481	6860	Sindh	276
+Pakistan	Karaundi	2690	6841	Sindh	276
+Pakistan	Karachi	2486	6701	Sindh	276
+Pakistan	Kanganpur	3076	7412	Punjab	276
+Pakistan	Kandiaro	2706	6821	Sindh	276
+Pakistan	Kandiari	2692	6852	Sindh	276
+Pakistan	Kandhkot	2825	6918	Sindh	276
+Pakistan	Kamra	3375	7351	Punjab	276
+Pakistan	Kamoke	3198	7422	Punjab	276
+Pakistan	Chak One Hundred Twenty Nine Left	3043	7305	Punjab	276
+Pakistan	Kamar Mushani	3284	7136	Punjab	276
+Pakistan	Kamalia	3073	7265	Punjab	276
+Pakistan	Kalur Kot	3216	7127	Punjab	276
+Pakistan	Kallar Kahar	3278	7270	Punjab	276
+Pakistan	Kaleke Mandi	3198	7360	Punjab	276
+Pakistan	Kalat	2903	6659	Balochistan	276
+Pakistan	Kalaswala	3220	7465	Punjab	276
+Pakistan	Kalabagh	3296	7155	Punjab	276
+Pakistan	Kahuta	3359	7339	Punjab	276
+Pakistan	Kahror Pakka	2962	7191	Punjab	276
+Pakistan	Kahna Nau	3137	7437	Punjab	276
+Pakistan	Kadhan	2448	6899	Sindh	276
+Pakistan	Kabirwala	3040	7186	Punjab	276
+Pakistan	Johi	2669	6761	Sindh	276
+Pakistan	Jiwani	2505	6175	Balochistan	276
+Pakistan	Chak Jhumra	3157	7318	Punjab	276
+Pakistan	Jhol	2596	6889	Sindh	276
+Pakistan	Jhelum	3293	7373	Punjab	276
+Pakistan	Jhawarian	3236	7262	Punjab	276
+Pakistan	Jhang Sadr	3127	7232	Punjab	276
+Pakistan	Jauharabad	3229	7228	Punjab	276
+Pakistan	Jatoi Shimali	2952	7084	Punjab	276
+Pakistan	Jati	2435	6827	Sindh	276
+Pakistan	Jaranwala	3133	7342	Punjab	276
+Pakistan	Jandiala Sher Khan	3182	7392	Punjab	276
+Pakistan	Jand	3343	7202	Punjab	276
+Pakistan	Jampur	2964	7060	Punjab	276
+Pakistan	Jalalpur Pirwala	2951	7122	Punjab	276
+Pakistan	Jalalpur Jattan	3264	7421	Punjab	276
+Pakistan	Jahanian Shah	3181	7228	Punjab	276
+Pakistan	Jahanian	3004	7182	Punjab	276
+Pakistan	Jahangira	3396	7222	Khyber Pakhtunkhwa	276
+Pakistan	Jaglot	3569	7462	Gilgit-Baltistan	276
+Pakistan	Jacobabad	2828	6844	Sindh	276
+Pakistan	Chak One Hundred Fifty-three -Nine Left	3045	7299	Punjab	276
+Pakistan	Islamkot	2470	7018	Sindh	276
+Pakistan	Islamabad	3372	7304	Islamabad	276
+Pakistan	Hyderabad	2540	6838	Sindh	276
+Pakistan	Hujra Shah Muqim	3074	7382	Punjab	276
+Pakistan	Hingorja	2721	6842	Sindh	276
+Pakistan	Hazro City	3391	7249	Punjab	276
+Pakistan	Havelian	3405	7316	Khyber Pakhtunkhwa	276
+Pakistan	Haveli Lakha	3045	7369	Punjab	276
+Pakistan	Hattian Bala	3417	7373	Azad Kashmir	276
+Pakistan	Hasilpur	2969	7255	Punjab	276
+Pakistan	Chak Thirty-one -Eleven Left	3042	7270	Punjab	276
+Pakistan	Harunabad	2961	7314	Punjab	276
+Pakistan	Harnoli	3228	7155	Punjab	276
+Pakistan	Harnai	3010	6794	Balochistan	276
+Pakistan	Haripur	3400	7293	Khyber Pakhtunkhwa	276
+Pakistan	Chak One Hundred Forty Nine Left	3050	7299	Punjab	276
+Pakistan	Harappa	3063	7287	Punjab	276
+Pakistan	Hangu	3353	7106	Khyber Pakhtunkhwa	276
+Pakistan	Chak One Hundred Twelve -Nine Left	3054	7314	Punjab	276
+Pakistan	Hala	2581	6842	Sindh	276
+Pakistan	Hajira	3377	7389	Azad Kashmir	276
+Pakistan	Hafizabad	3207	7369	Punjab	276
+Pakistan	Hadali	3264	7457	Punjab	276
+Pakistan	Gwadar	2512	6233	Balochistan	276
+Pakistan	Chak Sixty-eight-Four Right	3075	7320	Punjab	276
+Pakistan	Chak One Hundred Thirty-nine Nine Left	3053	7299	Punjab	276
+Pakistan	Gujrat	3257	7408	Punjab	276
+Pakistan	Gujranwala	3216	7419	Punjab	276
+Pakistan	Gujar Khan	3325	7330	Punjab	276
+Pakistan	Gojra	3115	7268	Punjab	276
+Pakistan	Gilgit	3592	7431	Gilgit-Baltistan	276
+Pakistan	Ghotki	2800	6932	Sindh	276
+Pakistan	Ghauspur	2814	6908	Sindh	276
+Pakistan	Gharo	2474	6759	Sindh	276
+Pakistan	Garh Maharaja	3083	7190	Punjab	276
+Pakistan	Garhiyasin	2791	6851	Sindh	276
+Pakistan	Goth Garelo	2744	6808	Sindh	276
+Pakistan	Gambat	2735	6852	Sindh	276
+Pakistan	Gahkuch	3618	7376	Gilgit-Baltistan	276
+Pakistan	Gadani	2512	6673	Balochistan	276
+Pakistan	Fort Abbas	2919	7286	Punjab	276
+Pakistan	Fazilpur	3218	7507	Punjab	276
+Pakistan	Fatehpur	3118	7120	Punjab	276
+Pakistan	Fatehjang	3356	7264	Punjab	276
+Pakistan	Faruka	3189	7241	Punjab	276
+Pakistan	Goth Faridabad	2746	6823	Sindh	276
+Pakistan	Faqirwali	2947	7303	Punjab	276
+Pakistan	Faisalabad	3142	7309	Punjab	276
+Pakistan	Eminabad	3204	7426	Punjab	276
+Pakistan	Dursh Khela	3500	7245	Khyber Pakhtunkhwa	276
+Pakistan	Dunyapur	2980	7174	Punjab	276
+Pakistan	Dunga Bunga	2975	7324	Punjab	276
+Pakistan	Dullewala	3183	7144	Punjab	276
+Pakistan	Duki	3015	6857	Balochistan	276
+Pakistan	Dokri	2737	6810	Sindh	276
+Pakistan	Doaba	3342	7074	Khyber Pakhtunkhwa	276
+Pakistan	Dittewal	3260	7399	Punjab	276
+Pakistan	Upper Dir	3521	7188	Khyber Pakhtunkhwa	276
+Pakistan	Diplo	2447	6958	Sindh	276
+Pakistan	Dipalpur	3067	7365	Punjab	276
+Pakistan	Dinan Bashnoian Wala	2977	7327	Punjab	276
+Pakistan	Chak Three Ten Left	3058	7288	Punjab	276
+Pakistan	Dinga	3264	7372	Punjab	276
+Pakistan	Dijkot	3122	7300	Punjab	276
+Pakistan	Digri	2516	6911	Sindh	276
+Pakistan	Dhoro Naro	2550	6957	Sindh	276
+Pakistan	Dhaunkal	3241	7414	Punjab	276
+Pakistan	Dhanot	2958	7175	Punjab	276
+Pakistan	Dera Ismail Khan	3183	7090	Khyber Pakhtunkhwa	276
+Pakistan	Dera Ghazi Khan	3005	7064	Punjab	276
+Pakistan	Dera Bugti	2904	6916	Balochistan	276
+Pakistan	Chak One Hundred Eighty-seven Nine Left	3061	7296	Punjab	276
+Pakistan	Daur	2646	6832	Sindh	276
+Pakistan	Daultala	3319	7314	Punjab	276
+Pakistan	Daulatpur	2650	6797	Sindh	276
+Pakistan	Daud Khel	3288	7157	Punjab	276
+Pakistan	Daska Kalan	3232	7435	Punjab	276
+Pakistan	Darya Khan Marri	2668	6829	Sindh	276
+Pakistan	Darya Khan	3178	7110	Punjab	276
+Pakistan	Daromehar	2479	6818	Sindh	276
+Pakistan	Dalbandin	2889	6441	Balochistan	276
+Pakistan	Dajal	2956	7038	Punjab	276
+Pakistan	Daira Din Panah	3057	7094	Punjab	276
+Pakistan	Dadu	2673	6778	Sindh	276
+Pakistan	Dadhar	2947	6765	Balochistan	276
+Pakistan	Chunian	3097	7398	Punjab	276
+Pakistan	Chuhar Kana	3175	7380	Punjab	276
+Pakistan	Chhor	2551	6978	Sindh	276
+Pakistan	Choa Saidan Shah	3272	7299	Punjab	276
+Pakistan	Chitral	3585	7179	Khyber Pakhtunkhwa	276
+Pakistan	Chishtian	2980	7286	Punjab	276
+Pakistan	Chiniot	3172	7298	Punjab	276
+Pakistan	Chichawatni	3053	7269	Punjab	276
+Pakistan	Cherat Cantonement	3382	7189	Khyber Pakhtunkhwa	276
+Pakistan	Chawinda	3234	7471	Punjab	276
+Pakistan	Charsadda	3415	7174	Khyber Pakhtunkhwa	276
+Pakistan	Chamber	2529	6881	Sindh	276
+Pakistan	Chaman	3092	6645	Balochistan	276
+Pakistan	Chakwal	3293	7285	Punjab	276
+Pakistan	Chak Azam Sahu	3075	7303	Punjab	276
+Pakistan	Chak	2786	6883	Sindh	276
+Pakistan	Burewala	3017	7265	Punjab	276
+Pakistan	Buni	3627	7226	Khyber Pakhtunkhwa	276
+Pakistan	Bulri	2487	6833	Sindh	276
+Pakistan	Bozdar Wada	2718	6864	Sindh	276
+Pakistan	Bhopalwala	3243	7436	Punjab	276
+Pakistan	Bhit Shah	2581	6849	Sindh	276
+Pakistan	Bhiria	2691	6819	Sindh	276
+Pakistan	Bhimber	3297	7408	Azad Kashmir	276
+Pakistan	Bhera	3248	7291	Punjab	276
+Pakistan	Bhawana	3157	7265	Punjab	276
+Pakistan	Bhaun	3286	7276	Punjab	276
+Pakistan	Bhan	2656	6772	Sindh	276
+Pakistan	Bhalwal	3227	7290	Punjab	276
+Pakistan	Bhakkar	3163	7106	Punjab	276
+Pakistan	Phool Nagar	3120	7395	Punjab	276
+Pakistan	Bhagwal	3282	7396	Punjab	276
+Pakistan	Bhag	2904	6782	Balochistan	276
+Pakistan	Berani	2578	6881	Sindh	276
+Pakistan	Bela	2623	6631	Balochistan	276
+Pakistan	Begowala	3244	7427	Punjab	276
+Pakistan	Bat Khela	3462	7197	Khyber Pakhtunkhwa	276
+Pakistan	Battagram	3468	7302	Khyber Pakhtunkhwa	276
+Pakistan	Basra	3237	7270	Punjab	276
+Pakistan	Basirpur	3058	7384	Punjab	276
+Pakistan	Barkhan	2990	6953	Balochistan	276
+Pakistan	Bannu	3299	7060	Khyber Pakhtunkhwa	276
+Pakistan	Banian	3262	7399	Punjab	276
+Pakistan	Bandhi	2659	6830	Sindh	276
+Pakistan	Chak One Hundred Three Seven Right	3062	7284	Punjab	276
+Pakistan	Karimabad	3633	7466	Gilgit-Baltistan	276
+Pakistan	Bakhri Ahmad Khan	3074	7084	Punjab	276
+Pakistan	Bahawalpur	2940	7168	Punjab	276
+Pakistan	Bahawalnagar	3000	7325	Punjab	276
+Pakistan	Bagh	3398	7378	Azad Kashmir	276
+Pakistan	Bagarji	2775	6876	Sindh	276
+Pakistan	Baffa	3444	7322	Khyber Pakhtunkhwa	276
+Pakistan	Badin	2466	6884	Sindh	276
+Pakistan	Baddomalhi	3199	7466	Punjab	276
+Pakistan	Attock City	3377	7236	Punjab	276
+Pakistan	Arifwala	3029	7307	Punjab	276
+Pakistan	Amangarh	3401	7193	Khyber Pakhtunkhwa	276
+Pakistan	Alizai	3354	7035	Khyber Pakhtunkhwa	276
+Pakistan	Alipur	3365	7318	Islamabad	276
+Pakistan	Alipur	2938	7091	Punjab	276
+Pakistan	Akora Khattak	3400	7213	Khyber Pakhtunkhwa	276
+Pakistan	Ahmadpur East	2914	7126	Punjab	276
+Pakistan	Abbottabad	3415	7321	Khyber Pakhtunkhwa	276
+Pakistan	Bahawalnagar	3055	7339	Punjab	276
+Pakistan	Chak Seventy-five - Five Right	3073	7325	Punjab	276
+Pakistan	Shooli Bazar	2557	6214	Balochistan	276
+Pakistan	Gulishah Kach	3267	7034	Khyber Pakhtunkhwa	276
+Pakistan	Abdul Khel	3240	7091	Khyber Pakhtunkhwa	276
+Pakistan	Nowshera Cantonment	3400	7200	Khyber Pakhtunkhwa	276
+Pakistan	Pakistan Employees Cooperative Housing Society	2487	6706	Sindh	276
+Pakistan	Alik Ghund	3049	6752	Balochistan	276
+Pakistan	Khadan Khak	3075	6771	Balochistan	276
+Pakistan	Basti Aukharvand	3077	7086	Punjab	276
+Pakistan	Pakki Shagwanwali	3079	7087	Punjab	276
+Pakistan	Ahmadpur Sial	3068	7174	Punjab	276
+Pakistan	New Badah	2734	6803	Sindh	276
+Pakistan	Abdullah Khaskheli	2528	6932	Sindh	276
+Pakistan	Dandot RS	3264	7297	Punjab	276
+Pakistan	Chak Pindi	3260	7397	Punjab	276
+Pakistan	Musa Banda/Musa khan kallay	3403	7248	Khyber Pakhtunkhwa	276
+Pakistan	Dregun	3460	7359	Khyber Pakhtunkhwa	276
+Pakistan	Khai Gala	3385	7383	Azad Kashmir	276
+Pakistan	Charhoi	3330	7395	Azad Kashmir	276
+Pakistan	Islamgarh	3319	7384	Azad Kashmir	276
+Pakistan	Chak Hundred One	3064	7293	Punjab	276
+Pakistan	Chak One Hundred Thirty-eight Nine Left	3056	7297	Punjab	276
+Pakistan	Chak One Hundred Forty-two Nine Left	3055	7295	Punjab	276
+Pakistan	Sarni	3432	7305	Khyber Pakhtunkhwa	276
+Pakistan	Arbora	3446	7306	Khyber Pakhtunkhwa	276
+Pakistan	Nao Mian Sahib	2815	6864	Sindh	276
+Pakistan	Dera Murad Jamali	2855	6822	Balochistan	276
+Pakistan	Jam Sahib	2630	6863	Sindh	276
+Pakistan	Chowki Jamali	2802	6792	Balochistan	276
+Pakistan	Setharja Old	2721	6847	Sindh	276
+Pakistan	Sook Kalan	3260	7415	Punjab	276
+Pakistan	Thakar Ke Hashim	3041	7384	Punjab	276
+Pakistan	Lalbazgaray	3360	7110	Khyber Pakhtunkhwa	276
+Pakistan	Risalpur Cantonment	3406	7199	Khyber Pakhtunkhwa	276
+Pakistan	Noorabad	3425	7197	Khyber Pakhtunkhwa	276
+Pakistan	Shingli Bala	3468	7298	Khyber Pakhtunkhwa	276
+Pakistan	Malakwal City	3255	7321	Punjab	276
+Pakistan	Nooriabad	2518	6780	Sindh	276
+Pakistan	Mehmand Chak	3279	7382	Punjab	276
+Pakistan	Basti Dosa	3079	7087	Punjab	276
+Pakistan	Basti Machi	3078	7087	Punjab	276
+Pakistan	Moza Shahwala	3081	7085	Punjab	276
+Pakistan	Dajjal wala	3078	7089	Punjab	276
+Pakistan	Karachi University Employees Co-operative Housing Society	2496	6712	Sindh	276
+Pakistan	Oghi	3450	7301	Khyber Pakhtunkhwa	276
+Pakistan	Dayal	3331	7370	Azad Kashmir	276
+Pakistan	Dhok Awan	3284	7252	Punjab	276
+Pakistan	Muhammad Moryal Sahito Jo Goth	2717	6840	Sindh	276
+Pakistan	Barishal	3632	7470	Gilgit-Baltistan	276
+Pakistan	Nazir Town	3331	7348	Punjab	276
+Pakistan	Amirabad	3419	7309	Khyber Pakhtunkhwa	276
+Pakistan	Kakad Wari Dir Upper	3500	7207	Khyber Pakhtunkhwa	276
+Pakistan	Chak Eighty Three Twelve L	3028	7250	Punjab	276
+Pakistan	Dhirkot	3404	7358	Azad Kashmir	276
+Pakistan	Garhi Dupatta	3423	7362	Azad Kashmir	276
+Pakistan	Taftan	2895	6159	Balochistan	276
+Pakistan	Fatehpur	3349	7411	Azad Kashmir	276
+Pakistan	Ashanagro Koto	3411	7225	Khyber Pakhtunkhwa	276
+Pakistan	Athhmuqam	3459	7391	Azad Kashmir	276
+Pakistan	Noorabad	2785	6954	Sindh	276
+Pakistan	Nowshera Kalan	3402	7197	Khyber Pakhtunkhwa	276
+Pakistan	Arif Wala	2632	6630	Balochistan	276
+Pakistan	Chaksawari	3326	7379	Azad Kashmir	276
+Pakistan	Alahabad	3088	7406	Punjab	276
+Pakistan	Chak Sixty-five A Gugera Distributary	3082	7323	Punjab	276
+Pakistan	Chak One Hundred Thirty-two -Nine Left	3062	7301	Punjab	276
+Pakistan	Chak One Hundred Four -Nine Left	3060	7303	Punjab	276
+Pakistan	Chak One Hundred Six -Nine Left	3057	7305	Punjab	276
+Pakistan	Chak One Hundred Twenty-nine -Nine Left	3057	7301	Punjab	276
+Pakistan	Chak One Hundred Eight -Nine Left	3056	7309	Punjab	276
+Pakistan	Chak Ninety-eight -Nine Left	3060	7311	Punjab	276
+Pakistan	Chak Ninety-nine -Nine Left	3062	7312	Punjab	276
+Pakistan	Chak One Hundred -Nine Left	3059	7309	Punjab	276
+Pakistan	Chak Fifty-six -Four Right	3074	7309	Punjab	276
+Pakistan	Chak One Hundred Ten -Nine Left	3056	7314	Punjab	276
+Pakistan	Chak Ninety-nine -Six Right	3064	7300	Punjab	276
+Pakistan	Chak One Hundred Eighteen Nine Left	3048	7306	Punjab	276
+Pakistan	Chak One Hundred Twenty-one Nine Left	3043	7301	Punjab	276
+Pakistan	Chak One Hundred Seventeen Nine Left	3050	7308	Punjab	276
+Pakistan	Chak One Hundred Four Seven Right	3062	7282	Punjab	276
+Pakistan	Chak One Hundred Eighty-five A Nine Left	3056	7293	Punjab	276
+Pakistan	Chak One Hundred Ninety Nine A Left	3063	7292	Punjab	276
+Pakistan	Wah Cantt	3377	7275	Punjab	276
+Pakistan	Mughalabad	3390	7343	Punjab	276
+Pakistan	Muhammad Pur	3071	7302	Punjab	276
+Pakistan	Tibbi Jay Singh	3088	7322	Punjab	276
+Pakistan	Dil Sher Brohi	2805	6807	Sindh	276
+Pakistan	Mehar Ali Brohi	2806	6797	Sindh	276
+Palau	Ngermid Hamlet	734	13450	Koror	284
+Palau	Ngerbeched Hamlet	733	13448	Koror	284
+Palau	Koror	734	13447	Koror	284
+Palau	Idid Hamlet	734	13448	Koror	284
+Palau	Ngerchemai Hamlet	735	13449	Koror	284
+Palau	Ulimang	762	13464	Ngaraard	284
+Palau	Meketii Hamlet	735	13448	Koror	284
+Palau	Ngerekebesang Hamlet	735	13445	Koror	284
+Palau	Ikelau Hamlet	734	13448	Koror	284
+Palau	Meyungs Hamlet	735	13446	Koror	284
+Palau	Medalaii Hamlet	734	13447	Koror	284
+Palau	Iyebukel Hamlet	735	13449	Koror	284
+Palau	Ngerkeseuaol Hamlet	734	13449	Koror	284
+Palau	Kloulklubed	704	13426	Peleliu	284
+Palau	Koror Town	734	13448	Koror	284
+Palestinian Territory	Shukat as Sufi	3126	3428	Gaza Strip	280
+Palestinian Territory	Rafah	3130	3424	Gaza Strip	280
+Palestinian Territory	An Nusayrat	3145	3439	Gaza Strip	280
+Palestinian Territory	Khuza'ah	3131	3436	Gaza Strip	280
+Palestinian Territory	Khan Yunis	3134	3431	Gaza Strip	280
+Palestinian Territory	Jabalya	3153	3448	Gaza Strip	280
+Palestinian Territory	Gaza	3150	3447	Gaza Strip	280
+Palestinian Territory	Dayr al Balah	3142	3435	Gaza Strip	280
+Palestinian Territory	Bayt Lahya	3155	3450	Gaza Strip	280
+Palestinian Territory	Bayt Hanun	3154	3454	Gaza Strip	280
+Palestinian Territory	Bani Suhayla	3134	3432	Gaza Strip	280
+Palestinian Territory	An Nazlah	3153	3448	Gaza Strip	280
+Palestinian Territory	Al Fukhkhari	3129	3433	Gaza Strip	280
+Palestinian Territory	Al Burayj	3144	3440	Gaza Strip	280
+Palestinian Territory	'Abasan al Kabirah	3132	3434	Gaza Strip	280
+Palestinian Territory	Zububah	3254	3522	West Bank	183
+Palestinian Territory	Zabdah	3245	3513	West Bank	183
+Palestinian Territory	Zayta	3239	3505	West Bank	183
+Palestinian Territory	Zayta Jamma'in	3214	3519	West Bank	183
+Palestinian Territory	Az Zawiyah	3238	3523	West Bank	183
+Palestinian Territory	Zawata	3225	3523	West Bank	183
+Palestinian Territory	Za'tarah	3167	3526	West Bank	183
+Palestinian Territory	Alei Zahav	3207	3506	West Bank	183
+Palestinian Territory	Yizhar	3217	3524	West Bank	183
+Palestinian Territory	Yatta	3145	3509	West Bank	183
+Palestinian Territory	Yatma	3211	3527	West Bank	183
+Palestinian Territory	Yasuf	3211	3524	West Bank	183
+Palestinian Territory	Yasid	3230	3528	West Bank	183
+Palestinian Territory	Yaqqir	3215	3512	West Bank	183
+Palestinian Territory	Yabrud	3197	3525	West Bank	183
+Palestinian Territory	Ya'bad	3245	3517	West Bank	183
+Palestinian Territory	Wadi Fukin	3171	3510	West Bank	183
+Palestinian Territory	'Urif	3216	3522	West Bank	183
+Palestinian Territory	Umm Safa	3201	3516	West Bank	183
+Palestinian Territory	Umm at Tut	3243	3534	West Bank	183
+Palestinian Territory	Udalah	3215	3528	West Bank	183
+Palestinian Territory	Turmus'ayya	3204	3529	West Bank	183
+Palestinian Territory	Turah al Gharbiyah	3247	3515	West Bank	183
+Palestinian Territory	Tulkarm	3231	3503	West Bank	183
+Palestinian Territory	Tubas	3232	3537	West Bank	183
+Palestinian Territory	Ti'innik	3252	3522	West Bank	183
+Palestinian Territory	Tayasir	3234	3540	West Bank	183
+Palestinian Territory	Tarqumya	3158	3501	West Bank	183
+Palestinian Territory	Tammun	3228	3538	West Bank	183
+Palestinian Territory	Talluzah	3227	3529	West Bank	183
+Palestinian Territory	Till	3220	3521	West Bank	183
+Palestinian Territory	Talfit	3209	3529	West Bank	183
+Palestinian Territory	Taffuh	3154	3505	West Bank	183
+Palestinian Territory	Suseya	3139	3511	West Bank	183
+Palestinian Territory	Surif City	3165	3506	West Bank	183
+Palestinian Territory	Surda	3194	3520	West Bank	183
+Palestinian Territory	Siris	3233	3529	West Bank	183
+Palestinian Territory	Sir	3236	3532	West Bank	183
+Palestinian Territory	Sinjil	3203	3527	West Bank	183
+Palestinian Territory	Silwad	3198	3526	West Bank	183
+Palestinian Territory	Silat az Zahr	3232	3518	West Bank	183
+Palestinian Territory	Silat al Harithiyah	3251	3523	West Bank	183
+Palestinian Territory	Sa'ir	3158	3514	West Bank	183
+Palestinian Territory	Shuqba	3199	3504	West Bank	183
+Palestinian Territory	Shufah	3228	3508	West Bank	183
+Palestinian Territory	Shave Shomeron	3226	3518	West Bank	183
+Palestinian Territory	Shabtin	3197	3505	West Bank	183
+Palestinian Territory	Sayda	3238	3512	West Bank	183
+Palestinian Territory	Sartah	3210	3509	West Bank	183
+Palestinian Territory	Sarrah	3221	3519	West Bank	183
+Palestinian Territory	Sanur	3236	3525	West Bank	183
+Palestinian Territory	Sannirya	3213	3505	West Bank	183
+Palestinian Territory	Sal'it	3224	3505	West Bank	183
+Palestinian Territory	Salim	3221	3533	West Bank	183
+Palestinian Territory	Salfit	3208	3518	West Bank	183
+Palestinian Territory	Saffarin	3226	3511	West Bank	183
+Palestinian Territory	Saffa	3191	3506	West Bank	183
+Palestinian Territory	Sabastiyah	3228	3520	West Bank	183
+Palestinian Territory	Rummanah	3252	3520	West Bank	183
+Palestinian Territory	Rujayb	3219	3529	West Bank	183
+Palestinian Territory	Rosh Zurim	3167	3513	West Bank	183
+Palestinian Territory	Ras Karkar	3194	3511	West Bank	183
+Palestinian Territory	Rantis	3203	3502	West Bank	183
+Palestinian Territory	Rammun	3193	3530	West Bank	183
+Palestinian Territory	Ramin	3229	3515	West Bank	183
+Palestinian Territory	Ramallah	3190	3520	West Bank	183
+Palestinian Territory	Rafat	3208	3504	West Bank	183
+Palestinian Territory	Rafat	3187	3519	West Bank	183
+Palestinian Territory	Raba	3239	3538	West Bank	183
+Palestinian Territory	Qusrah	3209	3533	West Bank	183
+Palestinian Territory	Qusin	3224	3518	West Bank	183
+Palestinian Territory	Qirah	3212	3517	West Bank	183
+Palestinian Territory	Qibyah	3198	3501	West Bank	183
+Palestinian Territory	Qedumim	3221	3516	West Bank	183
+Palestinian Territory	Qedar	3175	3531	West Bank	183
+Palestinian Territory	Qatanah	3183	3512	West Bank	183
+Palestinian Territory	Qaryut	3207	3529	West Bank	183
+Palestinian Territory	Qarne Shomeron	3217	3508	West Bank	183
+Palestinian Territory	Qarawat Bani Zayd	3205	3513	West Bank	183
+Palestinian Territory	Qarawat Bani Hasan	3213	3510	West Bank	183
+Palestinian Territory	Qalqilyah	3219	3497	West Bank	183
+Palestinian Territory	Qalandiya	3186	3521	West Bank	183
+Palestinian Territory	Qaffin	3243	3508	West Bank	183
+Palestinian Territory	Qabatiyah	3241	3528	West Bank	183
+Palestinian Territory	Qabalan	3210	3529	West Bank	183
+Palestinian Territory	Pesagot	3190	3522	West Bank	183
+Palestinian Territory	Pedu'el	3206	3505	West Bank	183
+Palestinian Territory	Ofra	3196	3526	West Bank	183
+Palestinian Territory	Nuba	3161	3503	West Bank	183
+Palestinian Territory	Ni'lin	3195	3502	West Bank	183
+Palestinian Territory	Neve Daniel	3168	3514	West Bank	183
+Palestinian Territory	Nazlat 'Isa	3242	3506	West Bank	183
+Palestinian Territory	Nahhalin	3169	3512	West Bank	183
+Palestinian Territory	Bat A'in	3166	3510	West Bank	183
+Palestinian Territory	Nablus	3222	3525	West Bank	183
+Palestinian Territory	Mikhmas	3187	3528	West Bank	183
+Palestinian Territory	Misliyah	3239	3529	West Bank	183
+Palestinian Territory	Mirkah	3240	3524	West Bank	183
+Palestinian Territory	Mevo Horon	3185	3504	West Bank	183
+Palestinian Territory	Bani Zayd ash Sharqiyah	3205	3517	West Bank	183
+Palestinian Territory	Maythalun	3235	3527	West Bank	183
+Palestinian Territory	Mashah	3211	3505	West Bank	183
+Palestinian Territory	Marj Na'jah	3218	3554	West Bank	183
+Palestinian Territory	Marda	3211	3520	West Bank	183
+Palestinian Territory	Majdal Bani Fadil	3208	3536	West Bank	183
+Palestinian Territory	Madama	3219	3523	West Bank	183
+Palestinian Territory	Ma'ale Mikhmas	3188	3531	West Bank	183
+Palestinian Territory	Ma'ale Efrayim	3207	3540	West Bank	183
+Palestinian Territory	Ma'ale Adummim	3178	3530	West Bank	183
+Palestinian Territory	Al Lubban ash Sharqiyah	3207	3524	West Bank	183
+Palestinian Territory	Kufayrit	3244	3520	West Bank	183
+Palestinian Territory	Kokhav Ya'aqov	3188	3524	West Bank	183
+Palestinian Territory	Kifil Haris	3212	3516	West Bank	183
+Palestinian Territory	Qila' Zayta	3155	3512	West Bank	183
+Palestinian Territory	Umm Salmunah	3164	3517	West Bank	183
+Palestinian Territory	Ar Ramadin	3138	3491	West Bank	183
+Palestinian Territory	Ras 'Atiyah	3216	3499	West Bank	183
+Palestinian Territory	Qalqas	3149	3510	West Bank	183
+Palestinian Territory	Imrish	3147	3501	West Bank	183
+Palestinian Territory	Marah Rabbah	3163	3519	West Bank	183
+Palestinian Territory	Kurzah	3144	3500	West Bank	183
+Palestinian Territory	Dayr al 'Asal at Tahta	3147	3494	West Bank	183
+Palestinian Territory	Dayr al 'Asal al Fawqa	3147	3494	West Bank	183
+Palestinian Territory	Bayt Ta'mar	3168	3524	West Bank	183
+Palestinian Territory	Bayt Hasan	3224	3540	West Bank	183
+Palestinian Territory	Bayt 'Awwa	3151	3495	West Bank	183
+Palestinian Territory	Bayt Amin	3213	3502	West Bank	183
+Palestinian Territory	Jannatah	3167	3522	West Bank	183
+Palestinian Territory	Tarramah	3148	3503	West Bank	183
+Palestinian Territory	Sikkah	3149	3494	West Bank	183
+Palestinian Territory	Ash Shaykh Sa'd	3174	3526	West Bank	183
+Palestinian Territory	Bayt ar Rush al Fawqa	3145	3493	West Bank	183
+Palestinian Territory	Nazlat ash Shaykh Zayd	3246	3518	West Bank	183
+Palestinian Territory	An Nassariyah	3224	3539	West Bank	183
+Palestinian Territory	Kharbatha al Misbah	3189	3507	West Bank	183
+Palestinian Territory	Al Majd	3148	3495	West Bank	183
+Palestinian Territory	Karmah	3145	3503	West Bank	183
+Palestinian Territory	Al Jarushiyah	3235	3505	West Bank	183
+Palestinian Territory	Al Burj	3144	3492	West Bank	183
+Palestinian Territory	Shuyukh al 'Arrub	3162	3514	West Bank	183
+Palestinian Territory	Al 'Aqrabaniyah	3225	3538	West Bank	183
+Palestinian Territory	Khirbat Abu Falah	3202	3530	West Bank	183
+Palestinian Territory	Kharbatha Bani Harith	3195	3507	West Bank	183
+Palestinian Territory	Kharas	3161	3504	West Bank	183
+Palestinian Territory	Khallat al Mayyah	3144	3514	West Bank	183
+Palestinian Territory	Kefar 'Ezyon	3165	3512	West Bank	183
+Palestinian Territory	Kefar Adummim	3183	3534	West Bank	183
+Palestinian Territory	Kubar	3199	3516	West Bank	183
+Palestinian Territory	Karme Zur	3161	3510	West Bank	183
+Palestinian Territory	Kafr Zibad	3223	3507	West Bank	183
+Palestinian Territory	Kafr Thulth	3215	3505	West Bank	183
+Palestinian Territory	Kafr Sur	3224	3506	West Bank	183
+Palestinian Territory	Kafr Ra'i	3237	3515	West Bank	183
+Palestinian Territory	Kafr Qud	3246	3523	West Bank	183
+Palestinian Territory	Kafr Qallil	3219	3528	West Bank	183
+Palestinian Territory	Kafr Qaddum	3222	3514	West Bank	183
+Palestinian Territory	Kafr Malik	3199	3531	West Bank	183
+Palestinian Territory	Kafr Laqif	3218	3509	West Bank	183
+Palestinian Territory	Kafr Jammal	3223	3504	West Bank	183
+Palestinian Territory	Kafr Dan	3248	3525	West Bank	183
+Palestinian Territory	Kafr 'Ayn	3205	3512	West Bank	183
+Palestinian Territory	Kafr al Labad	3230	3511	West Bank	183
+Palestinian Territory	Kafr ad Dik	3207	3508	West Bank	183
+Palestinian Territory	Kafr 'Abbush	3222	3509	West Bank	183
+Palestinian Territory	Jurish	3210	3532	West Bank	183
+Palestinian Territory	Jurat ash Sham'ah	3165	3517	West Bank	183
+Palestinian Territory	Al Judayyidah	3234	3530	West Bank	183
+Palestinian Territory	Jit	3221	3517	West Bank	183
+Palestinian Territory	Jiljiliya	3203	3522	West Bank	183
+Palestinian Territory	Jifna	3196	3521	West Bank	183
+Palestinian Territory	Jayyus	3220	3503	West Bank	183
+Palestinian Territory	Janin	3246	3530	West Bank	183
+Palestinian Territory	Jammalah	3197	3509	West Bank	183
+Palestinian Territory	Jamma'in	3213	3520	West Bank	183
+Palestinian Territory	Jalqamus	3242	3536	West Bank	183
+Palestinian Territory	Jalbun	3246	3542	West Bank	183
+Palestinian Territory	Al Jalamah	3251	3531	West Bank	183
+Palestinian Territory	Jaba'	3232	3522	West Bank	183
+Palestinian Territory	Jaba'	3186	3526	West Bank	183
+Palestinian Territory	'Aslah	3217	3504	West Bank	183
+Palestinian Territory	Iskaka	3210	3522	West Bank	183
+Palestinian Territory	'Iraq Burin	3220	3524	West Bank	183
+Palestinian Territory	Immatin	3219	3516	West Bank	183
+Palestinian Territory	'Immanu'el	3216	3514	West Bank	183
+Palestinian Territory	'Illar	3237	3511	West Bank	183
+Palestinian Territory	Iktabah	3233	3505	West Bank	183
+Palestinian Territory	Ijnisinya	3227	3522	West Bank	183
+Palestinian Territory	Idhna	3156	3497	West Bank	183
+Palestinian Territory	Huwwarah	3215	3526	West Bank	183
+Palestinian Territory	Husan	3171	3513	West Bank	183
+Palestinian Territory	Hizma	3183	3526	West Bank	183
+Palestinian Territory	Hinnanit	3248	3517	West Bank	183
+Palestinian Territory	Haris	3211	3514	West Bank	183
+Palestinian Territory	Har Gillo	3172	3517	West Bank	183
+Palestinian Territory	Hallamish	3200	3512	West Bank	183
+Palestinian Territory	Halhul	3158	3510	West Bank	183
+Palestinian Territory	Hajjah	3220	3513	West Bank	183
+Palestinian Territory	Hablah	3217	3498	West Bank	183
+Palestinian Territory	Far'un	3229	3502	West Bank	183
+Palestinian Territory	Farkhah	3207	3515	West Bank	183
+Palestinian Territory	Far'ata	3219	3517	West Bank	183
+Palestinian Territory	Faqqu'ah	3249	3540	West Bank	183
+Palestinian Territory	Falamyah	3222	3502	West Bank	183
+Palestinian Territory	Fahmah	3238	3518	West Bank	183
+Palestinian Territory	'Ez Efrayim	3212	3505	West Bank	183
+Palestinian Territory	Elqana	3211	3503	West Bank	183
+Palestinian Territory	Efrata	3165	3515	West Bank	183
+Palestinian Territory	Dura al Qar'	3196	3523	West Bank	183
+Palestinian Territory	Dura	3151	3503	West Bank	183
+Palestinian Territory	Duma	3206	3537	West Bank	183
+Palestinian Territory	Dhannabah	3231	3504	West Bank	183
+Palestinian Territory	Dayr Sharaf	3225	3519	West Bank	183
+Palestinian Territory	Dayr Qiddis	3195	3504	West Bank	183
+Palestinian Territory	Dayr Nizam	3200	3511	West Bank	183
+Palestinian Territory	Dayr Jarir	3197	3529	West Bank	183
+Palestinian Territory	Dayr Istiya	3213	3514	West Bank	183
+Palestinian Territory	Dayr Ibzi'	3192	3512	West Bank	183
+Palestinian Territory	Dayr Ghazalah	3250	3535	West Bank	183
+Palestinian Territory	Dayr Dibwan	3191	3527	West Bank	183
+Palestinian Territory	Dayr Ballut	3207	3502	West Bank	183
+Palestinian Territory	Dayr as Sudan	3203	3515	West Bank	183
+Palestinian Territory	Dayr al Hatab	3222	3532	West Bank	183
+Palestinian Territory	Dayr al Ghusun	3235	3508	West Bank	183
+Palestinian Territory	Dayr Abu Mash'al	3200	3507	West Bank	183
+Palestinian Territory	Dayr Abu Da'if	3246	3536	West Bank	183
+Palestinian Territory	Bruqin	3207	3510	West Bank	183
+Palestinian Territory	Birqin	3245	3526	West Bank	183
+Palestinian Territory	Burqah	3230	3519	West Bank	183
+Palestinian Territory	Burqah	3190	3525	West Bank	183
+Palestinian Territory	Burin	3218	3525	West Bank	183
+Palestinian Territory	Burham	3199	3517	West Bank	183
+Palestinian Territory	Budrus	3197	3499	West Bank	183
+Palestinian Territory	Bir Zayt	3197	3519	West Bank	183
+Palestinian Territory	Bir Nabala	3185	3520	West Bank	183
+Palestinian Territory	Bil'in	3193	3507	West Bank	183
+Palestinian Territory	Biddu	3183	3515	West Bank	183
+Palestinian Territory	Bidya	3211	3508	West Bank	183
+Palestinian Territory	Bet Arye	3203	3505	West Bank	183
+Palestinian Territory	Bazzaryah	3231	3517	West Bank	183
+Palestinian Territory	Bayt Wazan	3223	3522	West Bank	183
+Palestinian Territory	Bayt 'Ur at Tahta	3190	3508	West Bank	183
+Palestinian Territory	Bayt 'Ur al Fawqa	3189	3512	West Bank	183
+Palestinian Territory	Baytunya	3190	3517	West Bank	183
+Palestinian Territory	Bayt Imrin	3229	3522	West Bank	183
+Palestinian Territory	Bayt Surik	3182	3515	West Bank	183
+Palestinian Territory	Bayt Sira	3189	3505	West Bank	183
+Palestinian Territory	Bayt Sahur	3170	3523	West Bank	183
+Palestinian Territory	Bayt Qad	3247	3536	West Bank	183
+Palestinian Territory	Bayt Liqya	3187	3507	West Bank	183
+Palestinian Territory	Bayt Lid	3226	3513	West Bank	183
+Palestinian Territory	Bethlehem	3170	3520	West Bank	183
+Palestinian Territory	Bayt Kahil	3157	3507	West Bank	183
+Palestinian Territory	Bayt Jala	3172	3519	West Bank	183
+Palestinian Territory	Bayt 'Anan	3185	3511	West Bank	183
+Palestinian Territory	Baytin	3193	3524	West Bank	183
+Palestinian Territory	Bayt Ummar	3162	3510	West Bank	183
+Palestinian Territory	Al Ittihad	3198	3512	West Bank	183
+Palestinian Territory	Bayt Iksa	3182	3518	West Bank	183
+Palestinian Territory	Bayt Ijza	3185	3515	West Bank	183
+Palestinian Territory	Bayt Iba	3224	3521	West Bank	183
+Palestinian Territory	Bayt Hanina	3183	3523	West Bank	182
+Palestinian Territory	Bayt Furik	3218	3534	West Bank	183
+Palestinian Territory	Bayt Fajjar	3162	3515	West Bank	183
+Palestinian Territory	Bayt Duqqu	3186	3513	West Bank	183
+Palestinian Territory	Bayt Dajan	3219	3537	West Bank	183
+Palestinian Territory	Bayt Ula	3160	3503	West Bank	183
+Palestinian Territory	Bayta al Fawqa	3214	3529	West Bank	183
+Palestinian Territory	Battir	3170	3512	West Bank	183
+Palestinian Territory	Battir	3172	3514	West Bank	183
+Palestinian Territory	Barta'ah ash Sharqiyah	3247	3509	West Bank	183
+Palestinian Territory	Barqan	3211	3511	West Bank	183
+Palestinian Territory	Bardalah	3239	3548	West Bank	183
+Palestinian Territory	Baqah ash Sharqiyah	3241	3507	West Bank	183
+Palestinian Territory	Baqat al Hatab	3220	3511	West Bank	183
+Palestinian Territory	Bani Na'im	3152	3516	West Bank	183
+Palestinian Territory	Balatah	3221	3529	West Bank	183
+Palestinian Territory	Bal'a	3233	3511	West Bank	183
+Palestinian Territory	'Azzun	3217	3506	West Bank	183
+Palestinian Territory	Az Zawiyah	3210	3504	West Bank	183
+Palestinian Territory	Az Zahiriyah	3141	3497	West Bank	183
+Palestinian Territory	Az Zababidah	3239	3532	West Bank	183
+Palestinian Territory	'Azmut	3222	3531	West Bank	183
+Palestinian Territory	'Ayn Yabrud	3195	3525	West Bank	183
+Palestinian Territory	'Ayn Sinya	3197	3523	West Bank	183
+Palestinian Territory	'Ayn Qiniya	3193	3515	West Bank	183
+Palestinian Territory	'Ayn 'Arik	3191	3514	West Bank	183
+Palestinian Territory	'Aynabus	3215	3525	West Bank	183
+Palestinian Territory	Usarin	3212	3531	West Bank	183
+Palestinian Territory	'Awarta	3216	3528	West Bank	183
+Palestinian Territory	At Tirah	3187	3513	West Bank	183
+Palestinian Territory	'Attil	3237	3507	West Bank	183
+Palestinian Territory	At Taybah	3251	3519	West Bank	183
+Palestinian Territory	At Taybah	3195	3530	West Bank	183
+Palestinian Territory	'Atarah	3200	3520	West Bank	183
+Palestinian Territory	'Atarut	3187	3522	West Bank	182
+Palestinian Territory	As Sawiyah	3209	3526	West Bank	183
+Palestinian Territory	As Samu'	3140	3507	West Bank	183
+Palestinian Territory	'Asirah ash Shamaliyah	3225	3527	West Bank	183
+Palestinian Territory	'Asirah al Qibliyah	3218	3522	West Bank	183
+Palestinian Territory	Ash Shuyukh	3157	3516	West Bank	183
+Palestinian Territory	Ash Shuhada'	3243	3527	West Bank	183
+Palestinian Territory	Artas	3169	3519	West Bank	183
+Palestinian Territory	Ar Rihiyah	3147	3508	West Bank	183
+Palestinian Territory	Ar Ras	3225	3506	West Bank	183
+Palestinian Territory	'Arranah	3250	3532	West Bank	183
+Palestinian Territory	Ar Ramah	3236	3517	West Bank	183
+Palestinian Territory	Ar Ram wa Dahiyat al Barid	3185	3523	West Bank	183
+Palestinian Territory	'Arrabah	3241	3520	West Bank	183
+Palestinian Territory	Jericho	3187	3545	West Bank	183
+Palestinian Territory	Al 'Araqa	3247	3520	West Bank	183
+Palestinian Territory	'Arabbunah	3251	3536	West Bank	183
+Palestinian Territory	'Aqraba	3212	3535	West Bank	183
+Palestinian Territory	'Anzah	3236	3522	West Bank	183
+Palestinian Territory	An Nuway'imah	3189	3544	West Bank	183
+Palestinian Territory	An Nazlah ash Sharqiyah	3241	3511	West Bank	183
+Palestinian Territory	An Nazlah al Gharbiyah	3240	3508	West Bank	183
+Palestinian Territory	An Naqurah	3227	3520	West Bank	183
+Palestinian Territory	An Nabi Salih	3202	3512	West Bank	183
+Palestinian Territory	An Nabi Ilyas	3218	3502	West Bank	183
+Palestinian Territory	'Anin	3250	3517	West Bank	183
+Palestinian Territory	'Anata	3181	3526	West Bank	183
+Palestinian Territory	'Anabta	3231	3512	West Bank	183
+Palestinian Territory	Al Yamun	3249	3523	West Bank	183
+Palestinian Territory	Al Qubaybah	3184	3514	West Bank	183
+Palestinian Territory	Al Mughayyir	3242	3538	West Bank	183
+Palestinian Territory	Al Mughayyir	3202	3535	West Bank	183
+Palestinian Territory	'Almon	3183	3530	West Bank	183
+Palestinian Territory	Al Midyah	3194	3501	West Bank	183
+Palestinian Territory	Al Mazra'ah ash Sharqiyah	3200	3528	West Bank	183
+Palestinian Territory	Az Zaytuniyah	3195	3516	West Bank	183
+Palestinian Territory	Al Lubban al Gharbi	3204	3504	West Bank	183
+Palestinian Territory	Al Khadir	3169	3517	West Bank	183
+Palestinian Territory	Hebron	3153	3509	West Bank	183
+Palestinian Territory	Al Judayrah	3186	3520	West Bank	183
+Palestinian Territory	Al Jib	3185	3518	West Bank	183
+Palestinian Territory	Al Janiyah	3194	3512	West Bank	183
+Palestinian Territory	Al Hashimiyah	3246	3522	West Bank	183
+Palestinian Territory	Al Funduq	3219	3514	West Bank	183
+Palestinian Territory	Alfei Menasheh	3217	3501	West Bank	183
+Palestinian Territory	Al Fasayil	3203	3544	West Bank	183
+Palestinian Territory	Al Fandaqumiyah	3232	3520	West Bank	183
+Palestinian Territory	Al Birah	3191	3522	West Bank	183
+Palestinian Territory	Al 'Ayzariyah	3177	3527	West Bank	183
+Palestinian Territory	Al 'Awja	3195	3547	West Bank	183
+Palestinian Territory	Al 'Attarah	3233	3516	West Bank	183
+Palestinian Territory	'Ajjul	3202	3518	West Bank	183
+Palestinian Territory	'Ajjah	3236	3520	West Bank	183
+Palestinian Territory	'Ayn ad Duyuk al Fawqa	3189	3543	West Bank	183
+Palestinian Territory	'Ibwayn	3203	3520	West Bank	183
+Palestinian Territory	Abu Qashsh	3195	3518	West Bank	183
+Palestinian Territory	Abu Dis	3176	3526	West Bank	183
+Palestinian Territory	'Abud	3202	3507	West Bank	183
+Palestinian Territory	Old City	3178	3523	West Bank	182
+Palestinian Territory	An Nasr	3128	3430	Gaza Strip	280
+Palestinian Territory	'Abasan al Jadidah	3134	3435	Gaza Strip	280
+Palestinian Territory	Al Qararah	3137	3434	Gaza Strip	280
+Palestinian Territory	Umm an Nasr	3156	3452	Gaza Strip	280
+Palestinian Territory	Juhr ad Dik	3146	3444	Gaza Strip	280
+Palestinian Territory	Az Zuwaydah	3144	3438	Gaza Strip	280
+Palestinian Territory	Al Musaddar	3141	3438	Gaza Strip	280
+Palestinian Territory	Wadi as Salqa	3140	3434	Gaza Strip	280
+Palestinian Territory	Al Mughraqah	3147	3441	Gaza Strip	280
+Palestinian Territory	East Jerusalem	3178	3523	West Bank	182
+Palestinian Territory	Huwara	3215	3526	West Bank	183
+Palestinian Territory	Shokat as-Sufi	3126	3428	Gaza Strip	280
+Palestinian Territory	al-Kum	3153	3496	West Bank	183
+Palestinian Territory	Al Rashaydeh	3175	3535	West Bank	183
+Palestinian Territory	Azun Atme	3212	3502	West Bank	183
+Palestinian Territory	Jinsafut	3218	3513	West Bank	183
+Palestinian Territory	'Izbat Salman	3214	3500	West Bank	183
+Palestinian Territory	Bani Zayd	3204	3510	West Bank	183
+Palestinian Territory	Badiw al Mu'arrajat	3193	3532	West Bank	183
+Palestinian Territory	Al Ka'abinah (Tajammu' Badawi)	3181	3533	West Bank	183
+Palestinian Territory	Az Za'ayyim	3179	3527	West Bank	183
+Palestinian Territory	'Arab al Jahalin	3176	3528	West Bank	183
+Palestinian Territory	Wadi al-Joz	3179	3524	West Bank	182
+Palestinian Territory	Al 'Ubaydiyah	3172	3529	West Bank	183
+Palestinian Territory	Khallat an Nu'man	3172	3524	West Bank	182
+Palestinian Territory	Khallat Hamamah	3172	3519	West Bank	183
+Palestinian Territory	Bi'r 'Awnah	3172	3518	West Bank	183
+Palestinian Territory	Ad Dawhah	3170	3518	West Bank	183
+Palestinian Territory	Khallat al Luzah	3167	3520	West Bank	183
+Palestinian Territory	Wadi Rahhal	3167	3517	West Bank	183
+Palestinian Territory	Wadi an Nis	3165	3516	West Bank	183
+Palestinian Territory	Marah Ma'alla	3165	3517	West Bank	183
+Palestinian Territory	Al Maniyah	3162	3522	West Bank	183
+Palestinian Territory	'Arab ar Rashaydah	3157	3523	West Bank	183
+Palestinian Territory	Hatta	3162	3502	West Bank	183
+Palestinian Territory	Bayt 'Inun	3156	3512	West Bank	183
+Palestinian Territory	Bayt Maqdum	3154	3497	West Bank	183
+Palestinian Territory	Al Buq'ah	3154	3514	West Bank	183
+Palestinian Territory	Al Buwayrah	3149	3512	West Bank	183
+Palestinian Territory	Khallat ad Dar	3150	3511	West Bank	183
+Palestinian Territory	Dayr Samit	3152	3497	West Bank	183
+Palestinian Territory	Al Hilah	3147	3511	West Bank	183
+Palestinian Territory	Wadi ash Shajinah	3147	3503	West Bank	183
+Palestinian Territory	As Surrah	3147	3500	West Bank	183
+Palestinian Territory	Zif	3147	3514	West Bank	183
+Palestinian Territory	Al Buwayb	3146	3515	West Bank	183
+Palestinian Territory	Hadb al 'Alqah	3146	3499	West Bank	183
+Palestinian Territory	Bayt 'Amrah	3145	3505	West Bank	183
+Palestinian Territory	Umm ad Daraj	3145	3520	West Bank	183
+Palestinian Territory	Ad Dayrat	3144	3516	West Bank	183
+Palestinian Territory	Khashm ad Daraj	3142	3524	West Bank	183
+Palestinian Territory	Rabud	3144	3502	West Bank	183
+Palestinian Territory	Umm Lasafa	3144	3516	West Bank	183
+Palestinian Territory	Umm al Khayr	3143	3520	West Bank	183
+Palestinian Territory	Al Karmil	3142	3513	West Bank	183
+Palestinian Territory	Khallat Salih	3142	3512	West Bank	183
+Palestinian Territory	'Arab al Furayjat	3136	3492	West Bank	183
+Palestinian Territory	Umm Dar	3246	3514	West Bank	183
+Palestinian Territory	Al Khuljan	3245	3514	West Bank	183
+Palestinian Territory	Bir al Basha	3242	3523	West Bank	183
+Palestinian Territory	Al Badhan	3226	3533	West Bank	183
+Palestinian Territory	'Ayn al Bayda	3238	3551	West Bank	183
+Palestinian Territory	Ath Thaghrah	3233	3539	West Bank	183
+Palestinian Territory	Az Zubaydat	3217	3553	West Bank	183
+Palestinian Territory	Al Jiftlik	3214	3549	West Bank	183
+Palestinian Territory	Al Ma'sarah	3166	3518	West Bank	183
+Palestinian Territory	Khursa	3148	3502	West Bank	183
+Palestinian Territory	Givat Zeev	3186	3517	West Bank	183
+Palestinian Territory	Oranit	3213	3499	West Bank	183
+Palestinian Territory	Nayot	3180	3525	West Bank	182
+Palestinian Territory	Itamar	3217	3531	West Bank	183
+Palestinian Territory	Alon shvut	3165	3513	West Bank	183
+Palestinian Territory	Bruchin	3208	3509	West Bank	183
+Palestinian Territory	Geva Binyamin	3185	3527	West Bank	183
+Palestinian Territory	Shaked	3247	3517	West Bank	183
+Palestinian Territory	Otniel	3144	3503	West Bank	183
+Palestinian Territory	Beit El	3194	3522	West Bank	183
+Palestinian Territory	Ganei Modi'in	3193	3502	West Bank	183
+Panama	Yaviza	816	-7769	Darién	117
+Panama	Volcan	878	-8264	Chiriquí Province	117
+Panama	Vista Hermosa	853	-8037	Coclé	117
+Panama	Vista Alegre	893	-7970	Panamá Oeste Province	117
+Panama	Villa Rosario	878	-7987	Panamá Oeste Province	117
+Panama	Villa Carmen	880	-7987	Panamá Oeste Province	117
+Panama	Villa Alondra	939	-7978	Colón	117
+Panama	Veracruz	889	-7962	Panamá Oeste Province	117
+Panama	Veladero	843	-8257	Chiriquí Province	117
+Panama	Veladero	823	-8165	Chiriquí Province	117
+Panama	Vaquilla	870	-8020	Coclé	117
+Panama	Ustupo	913	-7793	Guna Yala	117
+Panama	Uala	899	-7806	Darién	117
+Panama	Turega	861	-8020	Coclé	117
+Panama	Tubuala	892	-7772	Guna Yala	117
+Panama	Tubuala	951	-7904	Guna Yala	117
+Panama	Tribique	799	-8132	Veraguas Province	117
+Panama	Tres Quebradas	784	-8041	Los Santos Province	117
+Panama	Tonosi	741	-8044	Los Santos Province	117
+Panama	Tole	824	-8167	Chiriquí Province	117
+Panama	Tocumen	909	-7938	Panamá	117
+Panama	Tobobe	912	-8183	Ngöbe-Buglé Comarca	117
+Panama	Toabre	865	-8032	Coclé	117
+Panama	Tinajas	856	-8246	Chiriquí Province	117
+Panama	Tijeras	847	-8255	Chiriquí Province	117
+Panama	Tebujo	840	-8173	Ngöbe-Buglé Comarca	117
+Panama	Tavidal Arriba	867	-8017	Coclé	117
+Panama	Tambo	866	-8029	Coclé	117
+Panama	San Pedro	879	-7955	Panamá	117
+Panama	Sortova	855	-8265	Chiriquí Province	117
+Panama	Sora	863	-8001	Panamá Oeste Province	117
+Panama	Sona	801	-8132	Veraguas Province	117
+Panama	Sofre	862	-8022	Coclé	117
+Panama	Siogui Arriba	854	-8268	Chiriquí Province	117
+Panama	Siogui Abajo	848	-8266	Chiriquí Province	117
+Panama	San Vicente de Bique	892	-7967	Panamá Oeste Province	117
+Panama	San Vicente	912	-7960	Panamá	117
+Panama	San Vicente	859	-8264	Chiriquí Province	117
+Panama	Santo Tomas	840	-8265	Chiriquí Province	117
+Panama	Santo Domingo	851	-8271	Chiriquí Province	117
+Panama	Santo Domingo	775	-8024	Los Santos Province	117
+Panama	Santiago de Veraguas	810	-8098	Veraguas Province	117
+Panama	Santa Rita	886	-7988	Panamá Oeste Province	117
+Panama	Santa Marta	852	-8270	Chiriquí Province	117
+Panama	Santa Maria	811	-8066	Herrera Province	117
+Panama	Santa Fe	866	-7816	Darién	117
+Panama	Santa Fe	851	-8108	Veraguas Province	117
+Panama	Santa Clara	903	-7975	Panamá Oeste Province	117
+Panama	Santa Clara	883	-8278	Chiriquí Province	117
+Panama	Santa Clara	838	-8011	Coclé	117
+Panama	Santa Catalina	763	-8125	Veraguas Province	117
+Panama	Santa Ana Arriba	793	-8036	Los Santos Province	117
+Panama	San Pedro del Espino	814	-8108	Veraguas Province	117
+Panama	San Pedro	873	-8022	Coclé	117
+Panama	San Pablo Viejo Arriba	848	-8250	Chiriquí Province	117
+Panama	San Pablo Viejo Abajo	845	-8250	Chiriquí Province	117
+Panama	San Miguelito	905	-7947	Panamá	117
+Panama	San Miguel del Yuco	854	-8262	Chiriquí Province	117
+Panama	San Miguel	923	-7926	Panamá	117
+Panama	San Miguel	846	-7894	Panamá	117
+Panama	San Lorenzo	831	-8210	Chiriquí Province	117
+Panama	San Juan del Tejal	849	-8249	Chiriquí Province	117
+Panama	San Jose	893	-7973	Panamá Oeste Province	117
+Panama	San Jose	854	-7992	Panamá Oeste Province	117
+Panama	San Jose	796	-8085	Herrera Province	117
+Panama	San Jose	768	-8024	Los Santos Province	117
+Panama	San Ignacio de Tupile	930	-7816	Guna Yala	117
+Panama	San Francisco	863	-8273	Chiriquí Province	117
+Panama	San Francisco	825	-8097	Veraguas Province	117
+Panama	San Francisco	806	-8137	Veraguas Province	117
+Panama	San Felix	829	-8187	Chiriquí Province	117
+Panama	San Felipe	895	-7954	Panamá	117
+Panama	San Carlos	847	-7996	Panamá Oeste Province	117
+Panama	San Carlitos	849	-8246	Chiriquí Province	117
+Panama	San Andres	860	-8272	Chiriquí Province	117
+Panama	Salamanca	934	-7960	Colón	117
+Panama	Sajalices	868	-7987	Panamá	117
+Panama	Sabanitas	935	-7981	Colón	117
+Panama	Sabana Grande	788	-8064	Herrera Province	117
+Panama	Sabana Grande	784	-8037	Los Santos Province	117
+Panama	Valle de Risco	923	-8243	Bocas del Toro Province	117
+Panama	Rio Sereno	882	-8286	Chiriquí Province	117
+Panama	Rio Rita	931	-7979	Colón	117
+Panama	Rio Potrero	896	-7970	Panamá Oeste Province	117
+Panama	Rio Hato	838	-8017	Coclé	117
+Panama	Rio Grande	843	-8049	Coclé	117
+Panama	Gatun	929	-7977	Colón	117
+Panama	Rio Duque	926	-7968	Colón	117
+Panama	Rio de Jesus	798	-8116	Veraguas Province	117
+Panama	Rio Congo	897	-7976	Panamá Oeste Province	117
+Panama	Rio Alejandro	937	-7979	Colón	117
+Panama	Rio Abajo	902	-7949	Panamá	117
+Panama	Rincon Largo	852	-8241	Chiriquí Province	117
+Panama	Rincon Largo	795	-8106	Veraguas Province	117
+Panama	Rincon de Las Palmas	856	-8025	Coclé	117
+Panama	Rincon	847	-8228	Chiriquí Province	117
+Panama	Remedios	823	-8183	Chiriquí Province	117
+Panama	Rancho Cafe	913	-7937	Panamá	117
+Panama	Querevalo	837	-8252	Chiriquí Province	117
+Panama	Quebrada Pastor	921	-8237	Bocas del Toro Province	117
+Panama	Canoa	844	-8178	Ngöbe-Buglé Comarca	117
+Panama	Quebrada Bonita Adentro	930	-7971	Colón	117
+Panama	Punta Pena	892	-8218	Bocas del Toro Province	117
+Panama	Punta Delgadita	811	-8094	Veraguas Province	117
+Panama	Burica	803	-8287	Chiriquí Province	117
+Panama	Punta Alegre	830	-7825	Darién	117
+Panama	Puerto Vidal	805	-8160	Veraguas Province	117
+Panama	Puerto Pina	758	-7818	Darién	117
+Panama	Puerto Pilon	936	-7979	Colón	117
+Panama	Puerto Obaldia	867	-7742	Guna Yala	117
+Panama	Puerto Escondido	919	-8010	Colón	117
+Panama	Puerto Caimito	887	-7972	Panamá Oeste Province	117
+Panama	Puerto Armuelles	828	-8286	Chiriquí Province	117
+Panama	Pueblo Viejo	825	-8166	Chiriquí Province	117
+Panama	Pueblo Nuevo	858	-8242	Chiriquí Province	117
+Panama	Pueblo Nuevo	839	-8020	Coclé	117
+Panama	Pueblo Nuevo	830	-8210	Chiriquí Province	117
+Panama	Pueblito de San Juan	826	-8197	Chiriquí Province	117
+Panama	Progreso	845	-8284	Chiriquí Province	117
+Panama	Potuga	807	-8062	Herrera Province	117
+Panama	Potrero Grande	888	-7983	Panamá Oeste Province	117
+Panama	Potrerillos Arriba	869	-8249	Chiriquí Province	117
+Panama	Potrerillos Abajo	865	-8249	Chiriquí Province	117
+Panama	Porton	857	-8279	Chiriquí Province	117
+Panama	Portobelo	955	-7966	Colón	117
+Panama	Portachuelo	848	-8242	Chiriquí Province	117
+Panama	Ponuga	788	-8098	Veraguas Province	117
+Panama	Pocri	826	-8055	Coclé	117
+Panama	Plaza de Caisan	874	-8282	Chiriquí Province	117
+Panama	Playon Chico	931	-7823	Guna Yala	117
+Panama	Playa Leona	879	-7977	Panamá Oeste Province	117
+Panama	Piedras Gordas	864	-8051	Coclé	117
+Panama	Piedra Candela	888	-8278	Chiriquí Province	117
+Panama	Pese	791	-8061	Herrera Province	117
+Panama	Penonome	852	-8036	Coclé	117
+Panama	Pena Prieta	837	-8172	Ngöbe-Buglé Comarca	117
+Panama	Pena Blanca	772	-8028	Los Santos Province	117
+Panama	Pedregal	907	-7943	Panamá	117
+Panama	Pedregal	838	-8243	Chiriquí Province	117
+Panama	Pedasi	753	-8003	Los Santos Province	117
+Panama	Paso Blanco	913	-7924	Panamá	117
+Panama	Parque Lefevre	902	-7948	Panamá	117
+Panama	Paritilla	763	-8017	Los Santos Province	117
+Panama	Parita	800	-8052	Herrera Province	117
+Panama	Paris	805	-8055	Herrera Province	117
+Panama	Paraiso	903	-7963	Panamá	117
+Panama	Panama City	899	-7952	Panamá	117
+Panama	Palo Verde	839	-8020	Coclé	117
+Panama	Palmarito	882	-8282	Chiriquí Province	117
+Panama	Palmira Centro	874	-8245	Chiriquí Province	117
+Panama	Palmira	873	-8246	Chiriquí Province	117
+Panama	Palmas Bellas	923	-8009	Colón	117
+Panama	Palenque	921	-7968	Colón	117
+Panama	Pajonal Abajo	858	-8026	Coclé	117
+Panama	Pacora	908	-7929	Panamá	117
+Panama	Orillas del Rio	836	-8251	Chiriquí Province	117
+Panama	Ocu	795	-8078	Herrera Province	117
+Panama	Nutivi	887	-8184	Ngöbe-Buglé Comarca	117
+Panama	Nuevo Vigia	924	-7961	Colón	117
+Panama	Nuevo San Juan	923	-7967	Colón	117
+Panama	Nuevo Guarare	894	-7972	Panamá Oeste Province	117
+Panama	Nuevo Emperador	900	-7973	Panamá Oeste Province	117
+Panama	Nuevo Arraijan	893	-7972	Panamá Oeste Province	117
+Panama	Nueva Gorgona	855	-7987	Panamá Oeste Province	117
+Panama	Nombre de Dios	958	-7947	Colón	117
+Panama	Nata	834	-8052	Coclé	117
+Panama	Nargana	944	-7859	Guna Yala	117
+Panama	Naranjal	913	-7923	Panamá	117
+Panama	Mulatupo	895	-7775	Guna Yala	117
+Panama	Morti	884	-7798	Darién	117
+Panama	Morti	885	-7792	Darién	117
+Panama	Montilla	846	-8248	Chiriquí Province	117
+Panama	Montijo	799	-8106	Veraguas Province	117
+Panama	Monte Lirio	879	-8282	Chiriquí Province	117
+Panama	Monagrillo	798	-8043	Herrera Province	117
+Panama	Mocambo Arriba	908	-7957	Panamá	117
+Panama	Miraflores	863	-8028	Coclé	117
+Panama	Meteti	850	-7798	Darién	117
+Panama	Mendoza	902	-7985	Panamá Oeste Province	117
+Panama	Membrillo	858	-8022	Coclé	117
+Panama	Mata del Nance	845	-8240	Chiriquí Province	117
+Panama	Mata Ahogado	863	-8010	Panamá Oeste Province	117
+Panama	Maria Chiquita	944	-7975	Colón	117
+Panama	Margarita	933	-7989	Colón	117
+Panama	Majagual	833	-8276	Chiriquí Province	117
+Panama	Mague	867	-8236	Chiriquí Province	117
+Panama	Machuca	863	-8055	Coclé	117
+Panama	Macaracas	773	-8055	Los Santos Province	117
+Panama	Los Uveros	853	-8039	Coclé	117
+Panama	Los Santos	793	-8041	Los Santos Province	117
+Panama	Los Remedios	814	-8102	Veraguas Province	117
+Panama	Los Pozos	779	-8065	Herrera Province	117
+Panama	Los Olivos	792	-8049	Los Santos Province	117
+Panama	Los Lotes	913	-7929	Panamá	117
+Panama	Los Hatillos	793	-8054	Herrera Province	117
+Panama	Los Chiricanos	898	-8221	Bocas del Toro Province	117
+Panama	Los Cerritos	780	-8061	Herrera Province	117
+Panama	Los Castillos	802	-8112	Veraguas Province	117
+Panama	Los Canelos	812	-8071	Herrera Province	117
+Panama	Los Boquerones	808	-8085	Veraguas Province	117
+Panama	Los Anastacios	853	-8242	Chiriquí Province	117
+Panama	Los Algarrobos	850	-8242	Chiriquí Province	117
+Panama	Los Algarrobos	811	-8102	Veraguas Province	117
+Panama	Loma de San Pedro	843	-8255	Chiriquí Province	117
+Panama	Llano Sanchez	820	-8070	Coclé	117
+Panama	Llano Marin	849	-8033	Coclé	117
+Panama	Llano Largo	884	-7980	Panamá Oeste Province	117
+Panama	Llano Largo	791	-8042	Los Santos Province	117
+Panama	Llano Junco	835	-8175	Ngöbe-Buglé Comarca	117
+Panama	Llano Grande	863	-7993	Panamá	117
+Panama	Llano de Santa Rosa	876	-7986	Panamá Oeste Province	117
+Panama	Llano de Piedra	767	-8056	Los Santos Province	117
+Panama	Llano Bonito	797	-8042	Herrera Province	117
+Panama	Lidice	875	-7991	Panamá	117
+Panama	La Tiza	775	-8029	Los Santos Province	117
+Panama	Las Tablas	777	-8028	Los Santos Province	117
+Panama	Las Palmitas	777	-8029	Los Santos Province	117
+Panama	Las Palmas	814	-8145	Veraguas Province	117
+Panama	La Sonadora	855	-8033	Coclé	117
+Panama	Las Ollas Abajo	884	-7991	Panamá Oeste Province	117
+Panama	La Soledad	814	-8099	Veraguas Province	117
+Panama	Las Minas	864	-8040	Coclé	117
+Panama	Las Minas	780	-8075	Herrera Province	117
+Panama	La Mata	847	-8010	Coclé	117
+Panama	Las Matas	831	-8187	Chiriquí Province	117
+Panama	Las Margaritas	919	-7909	Panamá	117
+Panama	Las Lomas	851	-8038	Coclé	117
+Panama	Las Lomas	843	-8239	Chiriquí Province	117
+Panama	Las Lajas	855	-7993	Panamá Oeste Province	117
+Panama	Las Lajas	825	-8187	Chiriquí Province	117
+Panama	Las Guabas	839	-8045	Coclé	117
+Panama	Las Delicias	854	-8037	Coclé	117
+Panama	Las Cumbres	909	-7954	Panamá	117
+Panama	Altos de San Francisco	886	-7979	Panamá Oeste Province	117
+Panama	Las Cruces	783	-8043	Los Santos Province	117
+Panama	Las Colinas	855	-8008	Panamá Oeste Province	117
+Panama	Las Barreras	810	-8100	Veraguas Province	117
+Panama	Salitrosa	821	-8064	Coclé	117
+Panama	La Raya de Santa Maria	817	-8082	Veraguas Province	117
+Panama	La Pita	881	-7985	Panamá Oeste Province	117
+Panama	La Pintada	860	-8045	Coclé	117
+Panama	La Pena	813	-8103	Veraguas Province	117
+Panama	La Pasera	780	-8030	Los Santos Province	117
+Panama	La Palma	840	-7814	Darién	117
+Panama	La Palma	773	-8038	Los Santos Province	117
+Panama	La Palma	769	-8019	Los Santos Province	117
+Panama	La Mitra	884	-7978	Panamá Oeste Province	117
+Panama	La Meseta	855	-8259	Chiriquí Province	117
+Panama	La Mesa	918	-7927	Panamá	117
+Panama	La Mesa	815	-8118	Veraguas Province	117
+Panama	La Mata	809	-8088	Veraguas Province	117
+Panama	La Loma	817	-8064	Coclé	117
+Panama	La Herradura	885	-7981	Panamá Oeste Province	117
+Panama	La Estrella	852	-8267	Chiriquí Province	117
+Panama	La Espigadilla	789	-8039	Los Santos Province	117
+Panama	La Esperanza	841	-8279	Chiriquí Province	117
+Panama	La Esmeralda	827	-7892	Panamá	117
+Panama	La Enea	783	-8027	Los Santos Province	117
+Panama	La Concepcion	852	-8262	Chiriquí Province	117
+Panama	La Colorada	898	-7992	Panamá Oeste Province	117
+Panama	La Colorada	801	-8098	Veraguas Province	117
+Panama	La Chorrera	888	-7978	Panamá Oeste Province	117
+Panama	La Candelaria	844	-8049	Coclé	117
+Panama	La Cabima	912	-7953	Panamá	117
+Panama	La Arena	797	-8046	Herrera Province	117
+Panama	Juan Gil	918	-7926	Panamá	117
+Panama	Juan Diaz	904	-7944	Panamá	117
+Panama	Juan Diaz	846	-8029	Coclé	117
+Panama	Jaque	752	-7816	Darién	117
+Panama	Jacu	848	-8282	Chiriquí Province	117
+Panama	Isla Tigre	943	-7852	Guna Yala	117
+Panama	Icanti	921	-7868	Panamá	117
+Panama	Horconcitos	831	-8215	Chiriquí Province	117
+Panama	Hicaco	765	-8120	Veraguas Province	117
+Panama	Hato Montana	892	-7974	Panamá Oeste Province	117
+Panama	Hato Chami	845	-8177	Ngöbe-Buglé Comarca	117
+Panama	Guayabal	846	-8235	Chiriquí Province	117
+Panama	Guarumal	835	-8253	Chiriquí Province	117
+Panama	Guarare	782	-8028	Los Santos Province	117
+Panama	Gualaca	853	-8230	Chiriquí Province	117
+Panama	Guadalupe	886	-7981	Panamá Oeste Province	117
+Panama	Guaca Arriba	854	-8249	Chiriquí Province	117
+Panama	Guabito	949	-8261	Bocas del Toro Province	117
+Panama	Guabas Arriba	847	-8026	Coclé	117
+Panama	Gomez	856	-8274	Chiriquí Province	117
+Panama	Gatuncillo	924	-7965	Colón	117
+Panama	Gariche	848	-8278	Chiriquí Province	117
+Panama	Garachine	807	-7836	Darién	117
+Panama	Finca Corredor	835	-8287	Chiriquí Province	117
+Panama	Finca Blanco	838	-8287	Chiriquí Province	117
+Panama	Espave	866	-7987	Panamá Oeste Province	117
+Panama	Escobal	915	-7996	Colón	117
+Panama	El Valle de La Union	924	-7966	Colón	117
+Panama	El Uvito	812	-8098	Veraguas Province	117
+Panama	El Silencio	939	-8253	Bocas del Toro Province	117
+Panama	El Sesteadero	775	-8025	Los Santos Province	117
+Panama	El Santo	857	-8268	Chiriquí Province	117
+Panama	El Roble	817	-8066	Coclé	117
+Panama	El Rincon	812	-8062	Herrera Province	117
+Panama	El Real de Santa Maria	811	-7773	Darién	117
+Panama	El Quiteno	847	-8239	Chiriquí Province	117
+Panama	El Progreso	926	-7911	Panamá	117
+Panama	El Potrero	852	-8052	Coclé	117
+Panama	Pedernal	814	-8078	Veraguas Province	117
+Panama	El Nance	847	-7997	Panamá Oeste Province	117
+Panama	El Higo	845	-8004	Panamá Oeste Province	117
+Panama	El Giral	925	-7969	Colón	117
+Panama	El Flor	857	-8244	Chiriquí Province	117
+Panama	Farallon	836	-8014	Coclé	117
+Panama	El Espino de Santa Rosa	809	-8082	Veraguas Province	117
+Panama	El Espino	884	-7985	Panamá Oeste Province	117
+Panama	El Espino	819	-8096	Veraguas Province	117
+Panama	Entradero	857	-8021	Coclé	117
+Panama	El Empalme	941	-8252	Bocas del Toro Province	117
+Panama	El Ejido	792	-8038	Los Santos Province	117
+Panama	El Cristo	825	-8062	Coclé	117
+Panama	El Cortezo	835	-8059	Coclé	117
+Panama	El Cope	862	-8058	Coclé	117
+Panama	El Coco	888	-7981	Panamá Oeste Province	117
+Panama	El Coco	840	-8035	Coclé	117
+Panama	El Cocal	774	-8028	Los Santos Province	117
+Panama	El Chorrillo	895	-7955	Panamá	117
+Panama	El Chiru	840	-8019	Coclé	117
+Panama	El Cano	841	-8052	Coclé	117
+Panama	Cacao	876	-8001	Panamá Oeste Province	117
+Panama	El Bongo	795	-8105	Veraguas Province	117
+Panama	El Barrero	816	-8069	Coclé	117
+Panama	El Banco	869	-8251	Chiriquí Province	117
+Panama	Alto de Capira	874	-7988	Panamá Oeste Province	117
+Panama	Dos Rios Arriba	855	-8240	Chiriquí Province	117
+Panama	Dolega District	857	-8241	Chiriquí Province	117
+Panama	Divala	841	-8271	Chiriquí Province	117
+Panama	David	843	-8243	Chiriquí Province	117
+Panama	Kusapin	918	-8189	Ngöbe-Buglé Comarca	117
+Panama	Curundu	897	-7955	Panamá	117
+Panama	Cucunati	858	-7826	Darién	117
+Panama	Cristobal	935	-7990	Colón	117
+Panama	El Congo	844	-8042	Coclé	117
+Panama	Coloncito	856	-7990	Panamá Oeste Province	117
+Panama	Colon	936	-7990	Colón	117
+Panama	Gannirdup	890	-7770	Guna Yala	117
+Panama	Cocle	847	-8042	Coclé	117
+Panama	Angostura de Cochea Arriba	854	-8238	Chiriquí Province	117
+Panama	Ciruelito	846	-8045	Coclé	117
+Panama	Churuquita Grande	860	-8027	Coclé	117
+Panama	Churuquita Chiquita	857	-8028	Coclé	117
+Panama	Churube Abajo	840	-8054	Coclé	117
+Panama	Chupampa	808	-8078	Herrera Province	117
+Panama	Barrio Guadalupe	887	-8256	Chiriquí Province	117
+Panama	Chitre	796	-8043	Herrera Province	117
+Panama	Chiriqui Grande	895	-8212	Bocas del Toro Province	117
+Panama	Chiriqui	840	-8232	Chiriquí Province	117
+Panama	Chiman	872	-7863	Panamá	117
+Panama	Chilibre	915	-7962	Panamá	117
+Panama	Chiguiri Arriba	868	-8019	Coclé	117
+Panama	Chigore	853	-8035	Coclé	117
+Panama	Chichica	836	-8167	Ngöbe-Buglé Comarca	117
+Panama	Chepo	917	-7910	Panamá	117
+Panama	Changuinola	943	-8252	Bocas del Toro Province	117
+Panama	Chame	858	-7988	Panamá Oeste Province	117
+Panama	Cerro Punta	885	-8257	Chiriquí Province	117
+Panama	Cerro Mosquito	835	-8169	Ngöbe-Buglé Comarca	117
+Panama	Cerro Campana	871	-7991	Panamá	117
+Panama	Cerro Cama	903	-7991	Panamá Oeste Province	117
+Panama	Cerro Azul	916	-7942	Panamá	117
+Panama	Cermeno	874	-7984	Panamá Oeste Province	117
+Panama	Celmira	855	-8280	Chiriquí Province	117
+Panama	Cativa	936	-7983	Colón	117
+Panama	Carti Sugtupu	947	-7896	Guna Yala	117
+Panama	Capira	876	-7988	Panamá Oeste Province	117
+Panama	Capellania	830	-8055	Coclé	117
+Panama	San Isidro	853	-8283	Chiriquí Province	117
+Panama	Canto del Llano	812	-8096	Veraguas Province	117
+Panama	Kankintu	885	-8181	Ngöbe-Buglé Comarca	117
+Panama	Canita	922	-7890	Panamá	117
+Panama	Canazas	890	-7822	Panamá	117
+Panama	Canazas	832	-8121	Veraguas Province	117
+Panama	Canazas Abajo	815	-8072	Veraguas Province	117
+Panama	Canaveral	852	-8043	Coclé	117
+Panama	Camaron Arriba	839	-8200	Ngöbe-Buglé Comarca	117
+Panama	Calzada Larga	917	-7956	Panamá	117
+Panama	Calobre	832	-8084	Veraguas Province	117
+Panama	Caimito	882	-7995	Panamá Oeste Province	117
+Panama	Caimito	862	-8024	Coclé	117
+Panama	Caimito	855	-8242	Chiriquí Province	117
+Panama	Caimitillo	916	-7954	Panamá	117
+Panama	Cabuya	858	-7992	Panamá Oeste Province	117
+Panama	Cabra Numero Uno	911	-7933	Panamá	117
+Panama	Bugabita Arriba	853	-8264	Chiriquí Province	117
+Panama	Bugaba	849	-8262	Chiriquí Province	117
+Panama	Buen Retiro	842	-8023	Coclé	117
+Panama	Buena Vista	927	-7970	Colón	117
+Panama	Boquete	878	-8244	Chiriquí Province	117
+Panama	Boqueron	851	-8257	Chiriquí Province	117
+Panama	Bocas del Toro	934	-8224	Bocas del Toro Province	117
+Panama	Boca de Parita	801	-8045	Herrera Province	117
+Panama	Boca de Cupe	803	-7759	Darién	117
+Panama	Bisira	890	-8186	Ngöbe-Buglé Comarca	117
+Panama	Bijagual	837	-8026	Coclé	117
+Panama	Bella Vista	774	-8023	Los Santos Province	117
+Panama	Bejuco	861	-7989	Panamá Oeste Province	117
+Panama	Isla Bastimentos	930	-8213	Bocas del Toro Province	117
+Panama	Bastimentos	935	-8221	Bocas del Toro Province	117
+Panama	Barranco	952	-8270	Bocas del Toro Province	117
+Panama	Balboa	895	-7957	Panamá	117
+Panama	Bajo Boquete	877	-8243	Chiriquí Province	117
+Panama	Bagala	847	-8253	Chiriquí Province	117
+Panama	Atalaya	804	-8092	Veraguas Province	117
+Panama	Aserrio de Gariche	849	-8279	Chiriquí Province	117
+Panama	Arraijan	894	-7964	Panamá Oeste Province	117
+Panama	Armila	866	-7745	Guna Yala	117
+Panama	Anton	840	-8026	Coclé	117
+Panama	Ancon	896	-7955	Panamá	117
+Panama	Alto Quiel	881	-8247	Chiriquí Province	117
+Panama	Alto Lino	880	-8244	Chiriquí Province	117
+Panama	Alto del Espino	885	-7984	Panamá Oeste Province	117
+Panama	Alto de La Estancia	859	-8018	Coclé	117
+Panama	Alto Boquete	874	-8243	Chiriquí Province	117
+Panama	Almirante	930	-8240	Bocas del Toro Province	117
+Panama	Alcalde Diaz	912	-7956	Panamá	117
+Panama	Alanje	840	-8256	Chiriquí Province	117
+Panama	Ailigandi	923	-7803	Guna Yala	117
+Panama	Aguas Blancas	851	-8031	Coclé	117
+Panama	Aguadulce	824	-8054	Coclé	117
+Panama	Aguacatal	847	-8246	Chiriquí Province	117
+Panama	Agua Buena	784	-8040	Los Santos Province	117
+Panama	Achutupo	920	-7799	Guna Yala	117
+Panama	Ipeti Choco	897	-7851	Panamá	117
+Panama	Santa Rita Arriba	933	-7979	Colón	117
+Panama	Union Choco	808	-7754	Embera	117
+Panama	Sambu	803	-7821	Darién	117
+Panama	Puerto Indio	802	-7821	Darién	117
+Panama	Howard	894	-7959	Panamá	117
+Panama	La Tollosa	799	-8133	Veraguas Province	117
+Panama	San Juan Bautista	796	-8042	Herrera Province	117
+Panama	Nuevo Tonosi	956	-7961	Colón	117
+Panama	Villa Unida	919	-7962	Panamá	117
+Panama	San Antonio	917	-7955	Panamá	117
+Panama	Gonzalillo	910	-7951	Panamá	117
+Panama	Nuevo Belen	909	-7939	Panamá	117
+Panama	La Colorada	911	-7941	Panamá	117
+Panama	Las Tablas Abajo	779	-8025	Los Santos Province	117
+Panama	Vista Hermosa	912	-7936	Panamá	117
+Panama	Nueva Esperanza	911	-7933	Panamá	117
+Panama	Union de Azuero	916	-7917	Panamá	117
+Panama	Torti	892	-7840	Panamá	117
+Panama	Zapallal	865	-7813	Darién	117
+Panama	Quebrada Honda	864	-7811	Darién	117
+Panama	Villa Darien	855	-7801	Darién	117
+Panama	Pueblo Nuevo	815	-7769	Darién	117
+Panama	Cayo de Agua	915	-8206	Bocas del Toro Province	117
+Panama	Isla Tigre	918	-8208	Bocas del Toro Province	117
+Panama	San Cristobal	928	-8227	Bocas del Toro Province	117
+Panama	Nuevo Paraiso	929	-8241	Bocas del Toro Province	117
+Panama	Barranco Adentro	953	-8273	Bocas del Toro Province	117
+Panama	La Mesa	950	-8268	Bocas del Toro Province	117
+Panama	Alto Quiel	873	-8289	Chiriquí Province	117
+Panama	La Bonita	862	-8276	Chiriquí Province	117
+Panama	El Roble	851	-8278	Chiriquí Province	117
+Panama	Paso Canoas Arriba	857	-8282	Chiriquí Province	117
+Panama	Cuervito Abajo	846	-8284	Chiriquí Province	117
+Panama	Santa Maria	845	-8284	Chiriquí Province	117
+Panama	Chuchupate	844	-8286	Chiriquí Province	117
+Panama	Finca Balsa	843	-8290	Chiriquí Province	117
+Panama	El Palmar	831	-8285	Chiriquí Province	117
+Panama	Agua Buena	830	-8287	Chiriquí Province	117
+Panama	Monte Verde	828	-8287	Chiriquí Province	117
+Panama	Berba	838	-8281	Chiriquí Province	117
+Panama	San Valentin	837	-8278	Chiriquí Province	117
+Panama	Manaca Norte	834	-8281	Chiriquí Province	117
+Panama	Manaca Civil	833	-8282	Chiriquí Province	117
+Panama	Pueblo Nuevo	854	-8251	Chiriquí Province	117
+Panama	Los Algarrobos Arriba	852	-8242	Chiriquí Province	117
+Panama	Nuevo San Carlitos	846	-8244	Chiriquí Province	117
+Panama	Pueblo Nuevo	888	-8222	Ngöbe-Buglé Comarca	117
+Panama	Oma	835	-8180	Ngöbe-Buglé Comarca	117
+Panama	Cerro Ceniza	834	-8177	Ngöbe-Buglé Comarca	117
+Panama	El Porvenir	823	-8183	Chiriquí Province	117
+Panama	Llano Limon	825	-8165	Chiriquí Province	117
+Panama	Miraflores	884	-8283	Chiriquí Province	117
+Panama	Lajero	829	-8177	Ngöbe-Buglé Comarca	117
+Panama	San Bartolo Linea	831	-8288	Chiriquí Province	117
+Panama	Los Pollos	841	-8016	Coclé	117
+Panama	San Miguel Centro	874	-8019	Coclé	117
+Panama	Marica Abajo	854	-8041	Coclé	117
+Panama	La Pesa	885	-7982	Panamá Oeste Province	117
+Panama	Monte Claro	893	-7967	Panamá Oeste Province	117
+Panama	La Cresta	864	-7988	Panamá Oeste Province	117
+Panama	Cerro El Castillo	896	-7968	Panamá Oeste Province	117
+Papua New Guinea	Wewak	-355	14363	East Sepik Province	273
+Papua New Guinea	Wau	-734	14672	Morobe Province	273
+Papua New Guinea	Wabag	-549	14372	Enga Province	273
+Papua New Guinea	Vanimo	-268	14130	Sandaun Province	273
+Papua New Guinea	Tari	-584	14295	Hela Province	273
+Papua New Guinea	Rabaul	-420	15216	East New Britain Province	273
+Papua New Guinea	Port Moresby	-948	14715	National Capital	273
+Papua New Guinea	Porgera	-546	14315	Enga Province	273
+Papua New Guinea	Popondetta	-877	14823	Oro Province	273
+Papua New Guinea	Panguna	-632	15548	Bougainville	274
+Papua New Guinea	Olsobip	-539	14152	Western Province	273
+Papua New Guinea	Namatanai	-366	15244	New Ireland	273
+Papua New Guinea	Mount Hagen	-586	14423	Western Highlands Province	273
+Papua New Guinea	Morehead	-871	14164	Western Province	273
+Papua New Guinea	Mendi	-615	14366	Southern Highlands Province	273
+Papua New Guinea	Manumu	-907	14757	Central Province	273
+Papua New Guinea	Madang	-522	14579	Madang Province	273
+Papua New Guinea	Lorengau	-203	14727	Manus Province	273
+Papua New Guinea	Londolovit	-307	15264	New Ireland	273
+Papua New Guinea	Laiagam	-533	14379	Enga Province	273
+Papua New Guinea	Lae	-672	14700	Morobe Province	273
+Papua New Guinea	Kundiawa	-602	14497	Chimbu Province	273
+Papua New Guinea	Kulumadau	-909	15272	Milne Bay Province	273
+Papua New Guinea	Kokopo	-434	15227	East New Britain Province	273
+Papua New Guinea	Kokoda	-888	14774	Oro Province	273
+Papua New Guinea	Kiunga	-612	14129	Western Province	273
+Papua New Guinea	Kimbe	-555	15014	West New Britain Province	273
+Papua New Guinea	Kieta	-621	15563	Bougainville	274
+Papua New Guinea	Kerema	-796	14577	Gulf Province	273
+Papua New Guinea	Kavieng	-257	15080	New Ireland	273
+Papua New Guinea	Kandrian	-621	14955	West New Britain Province	273
+Papua New Guinea	Kainantu	-629	14587	Eastern Highlands Province	273
+Papua New Guinea	Ihu	-790	14539	Gulf Province	273
+Papua New Guinea	Ialibu	-628	14399	Southern Highlands Province	273
+Papua New Guinea	Goroka	-608	14539	Eastern Highlands Province	273
+Papua New Guinea	Finschhafen	-660	14785	Morobe Province	273
+Papua New Guinea	Daru	-908	14321	Western Province	273
+Papua New Guinea	Bulolo	-720	14664	Morobe Province	273
+Papua New Guinea	Buin	-675	15569	Bougainville	274
+Papua New Guinea	Bereina	-863	14651	Central Province	273
+Papua New Guinea	Arawa	-623	15557	Bougainville	274
+Papua New Guinea	Ambunti	-422	14282	East Sepik Province	273
+Papua New Guinea	Aitape	-314	14235	Sandaun Province	273
+Papua New Guinea	Samarai	-1061	15066	Milne Bay Province	273
+Papua New Guinea	Alotau	-1032	15046	Milne Bay Province	273
+Papua New Guinea	Tabubil	-527	14123	Western Province	273
+Paraguay	Yuty	-2661	-5625	Caazapá	285
+Paraguay	Ypacarai	-2541	-5729	Central Department	285
+Paraguay	Yhu	-2506	-5592	Caaguazú Department	285
+Paraguay	Villa Ygatimi	-2412	-5564	Canindeyú	285
+Paraguay	Fulgencio Yegros	-2646	-5640	Caazapá	285
+Paraguay	Yby Yau	-2297	-5654	Concepción	285
+Paraguay	Ybytymi	-2576	-5680	Paraguarí	285
+Paraguay	Ybycui	-2602	-5702	Paraguarí	285
+Paraguay	Yataity del Norte	-2485	-5636	San Pedro Department	285
+Paraguay	Yaguaron	-2556	-5729	Paraguarí	285
+Paraguay	Villarrica	-2575	-5644	Guairá	285
+Paraguay	Villa Oliva	-2602	-5786	Ñeembucú Department	285
+Paraguay	Villa Hayes	-2509	-5753	Presidente Hayes	285
+Paraguay	Villa Florida	-2641	-5712	Misiones Department	285
+Paraguay	Villa Elisa	-2537	-5759	Central Department	285
+Paraguay	Veinticinco de Diciembre	-2470	-5655	San Pedro Department	285
+Paraguay	Valenzuela	-2559	-5687	Cordillera Department	285
+Paraguay	Union	-2481	-5652	San Pedro Department	285
+Paraguay	Trinidad	-2713	-5571	Itapúa	285
+Paraguay	Tobati	-2526	-5708	Cordillera Department	285
+Paraguay	Tacuati	-2346	-5674	San Pedro Department	285
+Paraguay	Sapucai	-2567	-5695	Paraguarí	285
+Paraguay	Santiago	-2714	-5677	Misiones Department	285
+Paraguay	Santa Rosa	-2689	-5685	Misiones Department	285
+Paraguay	Santa Rita	-2580	-5509	Alto Paraná Department	285
+Paraguay	Santa Maria	-2678	-5694	Misiones Department	285
+Paraguay	Santa Elena	-2541	-5680	Cordillera Department	285
+Paraguay	San Pedro de Ycuamandyyu	-2409	-5709	San Pedro Department	285
+Paraguay	San Pedro del Parana	-2683	-5621	Itapúa	285
+Paraguay	San Patricio	-2698	-5683	Misiones Department	285
+Paraguay	San Pablo de Ycuamandyyu	-2415	-5707	San Pedro Department	285
+Paraguay	San Miguel	-2654	-5704	Misiones Department	285
+Paraguay	San Lorenzo	-2534	-5751	Central Department	285
+Paraguay	San Lazaro	-2211	-5796	Concepción	285
+Paraguay	San Juan Nepomuceno	-2611	-5594	Caazapá	285
+Paraguay	San Juan del Parana	-2730	-5596	Itapúa	285
+Paraguay	San Juan Bautista	-2667	-5714	Misiones Department	285
+Paraguay	San Jose de los Arroyos	-2553	-5673	Caaguazú Department	285
+Paraguay	San Joaquin	-2503	-5604	Caaguazú Department	285
+Paraguay	San Isidro de Curuguaty	-2447	-5569	Canindeyú	285
+Paraguay	San Cosme y Damian	-2732	-5633	Itapúa	285
+Paraguay	San Carlos del Apa	-2225	-5729	Concepción	285
+Paraguay	San Bernardino	-2531	-5730	Cordillera Department	285
+Paraguay	San Antonio	-2542	-5755	Central Department	285
+Paraguay	San Alberto	-2497	-5490	Alto Paraná Department	285
+Paraguay	Salto del Guaira	-2406	-5431	Canindeyú	285
+Paraguay	Repatriacion	-2554	-5599	Caaguazú Department	285
+Paraguay	Quyquyho	-2623	-5699	Paraguarí	285
+Paraguay	Quiindy	-2598	-5723	Paraguarí	285
+Paraguay	Puerto Rosario	-2444	-5714	San Pedro Department	285
+Paraguay	Puerto Mayor Otano	-2640	-5470	Itapúa	285
+Paraguay	Puerto Guarani	-2128	-5792	Alto Paraguay	285
+Paraguay	Puerto Bahia Negra	-2023	-5817	Boquerón Department	285
+Paraguay	Primero de Marzo	-2515	-5693	Cordillera Department	285
+Paraguay	Presidente Franco	-2556	-5461	Alto Paraná Department	285
+Paraguay	Piribebuy	-2546	-5704	Cordillera Department	285
+Paraguay	Pirayu	-2548	-5724	Paraguarí	285
+Paraguay	Pirapo	-2686	-5554	Itapúa	285
+Paraguay	Pilar	-2686	-5831	Ñeembucú Department	285
+Paraguay	Pedro Juan Caballero	-2255	-5574	Amambay Department	285
+Paraguay	Paso de Patria	-2724	-5854	Ñeembucú Department	285
+Paraguay	Paraguari	-2562	-5715	Paraguarí	285
+Paraguay	Obligado	-2706	-5563	Itapúa	285
+Paraguay	Numi	-2595	-5633	Guairá	285
+Paraguay	Nueva Londres	-2540	-5655	Caaguazú Department	285
+Paraguay	Nueva Italia	-2561	-5747	Central Department	285
+Paraguay	Colonia Nueva Germania	-2391	-5670	San Pedro Department	285
+Paraguay	Nueva Colombia	-2519	-5731	Cordillera Department	285
+Paraguay	Nemby	-2539	-5754	Central Department	285
+Paraguay	Natalio	-2676	-5514	Itapúa	285
+Paraguay	Natalicio Talavera	-2565	-5631	Guairá	285
+Paraguay	Naranjal	-2597	-5519	Alto Paraná Department	285
+Paraguay	Nanawa	-2528	-5770	Presidente Hayes	285
+Paraguay	Nacunday	-2602	-5477	Alto Paraná Department	285
+Paraguay	Mbuyapey	-2622	-5676	Paraguarí	285
+Paraguay	Mbutuy	-2498	-5631	Caaguazú Department	285
+Paraguay	Mbocayaty	-2572	-5642	Guairá	285
+Paraguay	Maciel	-2618	-5647	Caazapá	285
+Paraguay	Los Cedrales	-2566	-5472	Alto Paraná Department	285
+Paraguay	Limpio	-2517	-5749	Central Department	285
+Paraguay	Lima	-2388	-5648	San Pedro Department	285
+Paraguay	Laureles	-2725	-5746	Ñeembucú Department	285
+Paraguay	La Paloma del Espiritu Santo	-2413	-5461	Canindeyú	285
+Paraguay	Lambare	-2535	-5761	Central Department	285
+Paraguay	La Colmena	-2589	-5684	Paraguarí	285
+Paraguay	Jesus	-2706	-5574	Itapúa	285
+Paraguay	Iturbe	-2606	-5648	Guairá	285
+Paraguay	Itaugua	-2539	-5735	Central Department	285
+Paraguay	Itakyry	-2498	-5515	Alto Paraná Department	285
+Paraguay	Itapua Poty	-2663	-5552	Itapúa	285
+Paraguay	Itape	-2585	-5661	Guairá	285
+Paraguay	Itacurubi del Rosario	-2454	-5682	San Pedro Department	285
+Paraguay	Itacurubi de la Cordillera	-2546	-5685	Cordillera Department	285
+Paraguay	Ita	-2550	-5737	Central Department	285
+Paraguay	Isla Pucu	-2531	-5690	Cordillera Department	285
+Paraguay	Independencia	-2569	-5627	Guairá	285
+Paraguay	Hohenau	-2707	-5564	Itapúa	285
+Paraguay	Guajayvi	-2453	-5640	San Pedro Department	285
+Paraguay	Guarambare	-2549	-5746	Central Department	285
+Paraguay	General Jose Eduvigis Diaz	-2720	-5837	Ñeembucú Department	285
+Paraguay	General Higinio Morinigo	-2595	-5592	Caazapá	285
+Paraguay	General Elizardo Aquino	-2445	-5690	San Pedro Department	285
+Paraguay	General Jose Maria Delgado	-2709	-5652	Itapúa	285
+Paraguay	General Artigas	-2693	-5622	Itapúa	285
+Paraguay	Fuerte Olimpo	-2104	-5787	Alto Paraguay	285
+Paraguay	Fram	-2698	-5588	Itapúa	285
+Paraguay	Fernando de la Mora	-2534	-5752	Central Department	285
+Paraguay	Felix Perez Cardozo	-2574	-5652	Guairá	285
+Paraguay	Eusebio Ayala	-2538	-5696	Cordillera Department	285
+Paraguay	Encarnacion	-2733	-5587	Itapúa	285
+Paraguay	Emboscada	-2512	-5735	Cordillera Department	285
+Paraguay	Edelira	-2677	-5528	Itapúa	285
+Paraguay	Doctor Juan Manuel Frutos	-2538	-5583	Caaguazú Department	285
+Paraguay	Doctor Juan Leon Mallorquin	-2543	-5525	Alto Paraná Department	285
+Paraguay	Doctor Cecilio Baez	-2507	-5624	Caaguazú Department	285
+Paraguay	Corpus Christi	-2408	-5494	Canindeyú	285
+Paraguay	Coronel Oviedo	-2545	-5644	Caaguazú Department	285
+Paraguay	Coronel Martinez	-2576	-5662	Guairá	285
+Paraguay	Concepcion	-2340	-5743	Concepción	285
+Paraguay	Yguazu	-2546	-5500	Alto Paraná Department	285
+Paraguay	Minga Pora	-2488	-5493	Alto Paraná Department	285
+Paraguay	Colonia Menno	-2237	-5982	Boquerón Department	285
+Paraguay	Colonia Mauricio Jose Troche	-2557	-5628	Guairá	285
+Paraguay	Mariano Roque Alonso	-2521	-5753	Central Department	285
+Paraguay	Colonia General Alfredo Stroessner	-2536	-5571	Caaguazú Department	285
+Paraguay	Katuete	-2425	-5476	Canindeyú	285
+Paraguay	Carmelo Peralta	-2168	-5791	Alto Paraguay	285
+Paraguay	Ciudad del Este	-2550	-5465	Alto Paraná Department	285
+Paraguay	Cerrito	-2734	-5764	Ñeembucú Department	285
+Paraguay	Carmen del Parana	-2722	-5615	Itapúa	285
+Paraguay	Carlos Antonio Lopez	-2640	-5476	Itapúa	285
+Paraguay	Carayao	-2520	-5640	Caaguazú Department	285
+Paraguay	Carapegua	-2576	-5725	Paraguarí	285
+Paraguay	Caraguatay	-2524	-5683	Cordillera Department	285
+Paraguay	Capitan Miranda	-2722	-5580	Itapúa	285
+Paraguay	Capitan Meza	-2702	-5557	Itapúa	285
+Paraguay	Capitan Bado	-2327	-5554	Amambay Department	285
+Paraguay	Capiibary	-2473	-5602	San Pedro Department	285
+Paraguay	Capiata	-2536	-5745	Central Department	285
+Paraguay	Cambyreta	-2736	-5576	Itapúa	285
+Paraguay	Caazapa	-2620	-5637	Caazapá	285
+Paraguay	Caapucu	-2624	-5718	Paraguarí	285
+Paraguay	Caaguazu	-2547	-5602	Caaguazú Department	285
+Paraguay	Caacupe	-2539	-5714	Cordillera Department	285
+Paraguay	Buena Vista	-2619	-5608	Caazapá	285
+Paraguay	Benjamin Aceval	-2500	-5755	Presidente Hayes	285
+Paraguay	Bella Vista	-2705	-5557	Itapúa	285
+Paraguay	Bella Vista	-2212	-5652	Amambay Department	285
+Paraguay	Belen	-2347	-5726	Concepción	285
+Paraguay	Ayolas	-2738	-5684	Misiones Department	285
+Paraguay	Atyra	-2528	-5717	Cordillera Department	285
+Paraguay	Asuncion	-2529	-5765	Asuncion	285
+Paraguay	Arroyos y Esteros	-2506	-5710	Cordillera Department	285
+Paraguay	Tomas Romero Pereira	-2653	-5526	Itapúa	285
+Paraguay	Aregua	-2531	-5738	Central Department	285
+Paraguay	Antequera	-2409	-5720	San Pedro Department	285
+Paraguay	Alto Vera	-2675	-5577	Itapúa	285
+Paraguay	Altos	-2526	-5725	Cordillera Department	285
+Paraguay	Acahay	-2591	-5711	Paraguarí	285
+Paraguay	Abai	-2604	-5595	Caazapá	285
+Paraguay	Horqueta	-2334	-5705	Concepción	285
+Paraguay	General Eugenio A. Garay	-2052	-6213	Boquerón Department	285
+Paraguay	Filadelfia	-2234	-6003	Boquerón Department	285
+Paraguay	Colonia Neuland	-2267	-6012	Boquerón Department	285
+Paraguay	Capitan Pablo Lagerenza	-1992	-6078	Alto Paraguay	285
+Paraguay	Nueva Esperanza	-2451	-5486	Canindeyú	285
+Paraguay	Colonia San Lorenzo	-2649	-5480	Itapúa	285
+Paraguay	Puerto Vallemi	-2216	-5795	Concepción	285

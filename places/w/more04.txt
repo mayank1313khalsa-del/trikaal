@@ -1,0 +1,2053 @@
+Hong Kong	Tsuen Wan	2237	11411	Tsuen Wan	171
+Hong Kong	Yung Shue Wan	2223	11411	Islands	171
+Hong Kong	Yuen Long San Hui	2243	11403	Yuen Long	171
+Hong Kong	Yuen Long Kau Hui	2245	11403	Yuen Long	171
+Hong Kong	Yuen Long	2245	11403	Yuen Long	171
+Hong Kong	Yue Kwong Chuen	2225	11416	Southern District	171
+Hong Kong	Yeung Uk Tsuen	2245	11402	Tsuen Wan	171
+Hong Kong	Yau Yat Chuen	2233	11417	Sham Shui Po District	171
+Hong Kong	Yau Tong	2230	11424	Kwun Tong District	171
+Hong Kong	Yau Ma Tei	2231	11417	Yau Tsim Mong District	171
+Hong Kong	Wong Tai Sin	2235	11418	Wong Tai Sin District	171
+Hong Kong	Wo Che	2239	11419	Sha Tin	171
+Hong Kong	Wang Tau Hom	2234	11419	Kowloon City	171
+Hong Kong	Wan Chai	2228	11417	Wan Chai	171
+Hong Kong	Wah Fu	2225	11414	Southern District	171
+Hong Kong	Tung Tau Tsuen	2245	11403	Yuen Long	171
+Hong Kong	Causeway Bay	2228	11419	Eastern District	171
+Hong Kong	Tuen Mun San Hui	2240	11398	Tuen Mun	171
+Hong Kong	Tuen Mun	2239	11397	Tuen Mun	171
+Hong Kong	Tsz Wan Shan	2235	11420	Wong Tai Sin District	171
+Hong Kong	Tsing Yi Town	2235	11410	Kwai Tsing District	171
+Hong Kong	Tsim Sha Tsui	2230	11417	Kowloon City	171
+Hong Kong	Tseung Kwan O	2233	11425	Sai Kung District	171
+Hong Kong	To Kwa Wan	2232	11419	Kowloon City	171
+Hong Kong	Tiu Keng Leng	2230	11425	Kwun Tong District	171
+Hong Kong	Tin Wan	2225	11415	Southern District	171
+Hong Kong	Tin Shui Wai	2246	11400	Yuen Long	171
+Hong Kong	Ting Kok	2247	11422	Tai Po	171
+Hong Kong	Ting Kau	2237	11408	Tsuen Wan	171
+Hong Kong	Tai Wo Hau	2237	11412	Kwai Tsing District	171
+Hong Kong	Tai Wo	2245	11416	Tai Po	171
+Hong Kong	Tai Wai	2237	11418	Sha Tin	171
+Hong Kong	Tai Shui Hang	2241	11422	Sha Tin	171
+Hong Kong	Tai Po	2245	11417	Tai Po	171
+Hong Kong	Tai O	2226	11386	Islands	171
+Hong Kong	Tai Mong Tsai	2240	11430	Sai Kung District	171
+Hong Kong	Tai Mei Tuk	2247	11423	Tai Po	171
+Hong Kong	Tai Kok Tsui	2232	11416	Yau Tsim Mong District	171
+Hong Kong	Tai Hang	2228	11419	Eastern District	171
+Hong Kong	So Kwun Wat Tsuen	2238	11400	Tuen Mun	171
+Hong Kong	So Kwun Wat	2238	11401	Tuen Mun	171
+Hong Kong	Sok Kwu Wan	2220	11413	Islands	171
+Hong Kong	Siu Lek Yuen	2238	11421	Sha Tin	171
+Hong Kong	Siu Chik Sha	2230	11427	Sai Kung District	171
+Hong Kong	Shuen Wan	2247	11421	Tai Po	171
+Hong Kong	Shouson Hill	2225	11418	Southern District	171
+Hong Kong	Sheung Shui	2252	11412	North District	171
+Hong Kong	Shek Wai Kok	2238	11412	Tsuen Wan	171
+Hong Kong	Shek Pai Wan Estate	2225	11416	Southern District	171
+Hong Kong	Shek O	2223	11425	Southern District	171
+Hong Kong	Shek Lei	2237	11414	Kwai Tsing District	171
+Hong Kong	Shek Kip Mei	2233	11417	Sham Shui Po District	171
+Hong Kong	Shau Kei Wan	2228	11423	Eastern District	171
+Hong Kong	Sha Tin Wai	2238	11420	Sha Tin	171
+Hong Kong	Sha Tin	2238	11418	Sha Tin	171
+Hong Kong	Sha Tau Kok	2255	11422	North District	171
+Hong Kong	Sham Tseng	2237	11405	Tsuen Wan	171
+Hong Kong	Sham Shui Po	2233	11416	Sham Shui Po District	171
+Hong Kong	Sau Mau Ping	2232	11423	Kwun Tong District	171
+Hong Kong	San Tin	2237	11418	Sha Tin	171
+Hong Kong	San Tin	2250	11407	Yuen Long	171
+Hong Kong	San Po Kong	2234	11420	Wong Tai Sin District	171
+Hong Kong	Sai Ying Pun	2229	11414	Central and Western	171
+Hong Kong	Sai Wan Ho	2228	11422	Eastern District	171
+Hong Kong	Sai Wan	2228	11413	Central and Western	171
+Hong Kong	Sai Kung	2238	11427	Sai Kung District	171
+Hong Kong	Quarry Bay	2229	11421	Eastern District	171
+Hong Kong	Pui O	2225	11398	Islands	171
+Hong Kong	Pok Fu Lam	2227	11413	Southern District	171
+Hong Kong	Ping Shan	2244	11401	Yuen Long	171
+Hong Kong	Peng Chau	2228	11403	Islands	171
+Hong Kong	Pak Shek Kok	2243	11420	Sha Tin	171
+Hong Kong	Ngong Ping	2226	11390	Islands	171
+Hong Kong	San Tung Chung Hang	2228	11394	Islands	171
+Hong Kong	Nai Chung	2243	11426	Sha Tin	171
+Hong Kong	Mui Wo Kau Tsuen	2227	11399	Islands	171
+Hong Kong	Mount Davis	2228	11412	Central and Western	171
+Hong Kong	Mong Kok	2232	11417	Yau Tsim Mong District	171
+Hong Kong	Mid Levels	2228	11415	Central and Western	171
+Hong Kong	Ma Wan	2235	11406	Islands	171
+Hong Kong	Ma Tau Wai	2232	11419	Kowloon City	171
+Hong Kong	Ma Tau Kok	2232	11419	Kowloon City	171
+Hong Kong	Ma On Shan	2241	11424	Sha Tin	171
+Hong Kong	Leighton Hill	2228	11418	Wan Chai	171
+Hong Kong	Lau Fau Shan	2228	11393	Islands	171
+Hong Kong	Lam Tin	2231	11424	Kwun Tong District	171
+Hong Kong	Kwun Tong	2231	11422	Kwun Tong District	171
+Hong Kong	Kwai Chung	2237	11414	Kwai Tsing District	171
+Hong Kong	Kowloon Tong	2233	11418	Kowloon City	171
+Hong Kong	Kowloon City	2233	11419	Kowloon City	171
+Hong Kong	Kowloon	2232	11418		171
+Hong Kong	Kau Wa Keng	2235	11414	Kwai Tsing District	171
+Hong Kong	Kam Tin	2244	11406	Yuen Long	171
+Hong Kong	Jardine's Lookout	2227	11419	Wan Chai	171
+Hong Kong	Hung Hom	2231	11419	Kowloon City	171
+Hong Kong	Hong Lok Yuen	2246	11416	Tai Po	171
+Hong Kong	Hong Kong	2228	11417		171
+Hong Kong	Ho Man Tin	2232	11418	Kowloon City	171
+Hong Kong	Aberdeen	2225	11415	Southern District	171
+Hong Kong	Ha Tsuen	2245	11399	Yuen Long	171
+Hong Kong	Happy Valley	2227	11419	Wan Chai	171
+Hong Kong	Hang Hau	2232	11427	Sai Kung District	171
+Hong Kong	Fo Tan	2240	11419	Sha Tin	171
+Hong Kong	Fanling	2249	11414	North District	171
+Hong Kong	Discovery Bay	2230	11402	Islands	171
+Hong Kong	Chuk Yuen	2235	11419	Wong Tai Sin District	171
+Hong Kong	Choi Hung	2234	11421	Wong Tai Sin District	171
+Hong Kong	Cheung Sha Wan	2233	11416	Sham Shui Po District	171
+Hong Kong	Cheung Chau	2221	11403	Islands	171
+Hong Kong	Chek Chue	2222	11421	Southern District	171
+Hong Kong	Che Ha	2243	11426	Tai Po	171
+Hong Kong	Victoria	2229	11414	Central and Western	171
+Hong Kong	Tai Yuen Estate	2246	11417	Tai Po	171
+Hong Kong	Fortress Hill	2229	11419	Eastern District	171
+Hong Kong	Admiralty	2228	11416	Central and Western	171
+Hong Kong	Central	2228	11416	Central and Western	171
+Hong Kong	Jordan	2231	11417	Yau Tsim Mong District	171
+Hong Kong	Kowloon Bay	2233	11421	Kwun Tong District	171
+Hong Kong	Wong Chuk Hang	2224	11417	Southern District	171
+Hong Kong	Tai Koo	2228	11422	Eastern District	171
+Hong Kong	Tung Chung	2229	11394	Islands	171
+Hong Kong	Sung Wong Toi	2232	11419	Kowloon City	171
+Hong Kong	So Uk	2234	11416	Sham Shui Po District	171
+Hong Kong	City One	2239	11420	Sha Tin	171
+Hong Kong	Mei Foo	2234	11414	Sham Shui Po District	171
+Hong Kong	Kadoorie	2232	11418	Kowloon City	171
+Hong Kong	Kai Tak	2232	11420	Kowloon City	171
+Hong Kong	The Peak	2226	11416	Central and Western	171
+Hong Kong	Lei Tung	2224	11416	Southern District	171
+Hong Kong	Hung Shui Kiu	2243	11399	Yuen Long	171
+Hong Kong	Pok Hong	2238	11420	Sha Tin	171
+Hong Kong	Shui Chuen O	2237	11420	Sha Tin	171
+Hong Kong	Prince Edward	2232	11418	Kowloon City	171
+Hong Kong	Luk Yeung	2237	11412	Tsuen Wan	171
+Hong Kong	Fuk Loi	2237	11411	Tsuen Wan	171
+Hong Kong	Discovery Park	2238	11411	Tsuen Wan	171
+Hong Kong	Nam Cheong	2233	11415	Sham Shui Po District	171
+Hong Kong	Olympic	2232	11416	Yau Tsim Mong District	171
+Hong Kong	Whampoa	2231	11419	Kowloon City	171
+Hong Kong	Laguna City	2231	11423	Kwun Tong District	171
+Hong Kong	Choi Wan	2233	11421	Wong Tai Sin District	171
+Hong Kong	Sun Tin Wai	2237	11419	Sha Tin	171
+Hong Kong	Pat Heung	2245	11409	Yuen Long	171
+Hong Kong	Butterfly	2238	11396	Tuen Mun	171
+Hong Kong	Wu King	2238	11397	Tuen Mun	171
+Hong Kong	Siu Hei	2237	11397	Tuen Mun	171
+Hong Kong	Yuet Wu	2238	11397	Tuen Mun	171
+Hong Kong	Fairview Park	2247	11405	Yuen Long	171
+Hong Kong	Lok Fu	2234	11419	Wong Tai Sin District	171
+Hong Kong	Shap Pat Heung	2242	11404	Yuen Long	171
+Hong Kong	Ap Lei Chau Estate	2224	11415	Southern District	171
+Hong Kong	South Horizons	2224	11415	Southern District	171
+Hong Kong	LOHAS Park	2229	11427	Sai Kung District	171
+Hong Kong	Mount Parker	2227	11422	Eastern District	171
+Hong Kong	Braemar Hill	2228	11420	Eastern District	171
+Hong Kong	Hok Yuen	2231	11419	Kowloon City	171
+Hong Kong	Laguna Verde	2231	11419	Kowloon City	171
+Hong Kong	Kwong Yuen	2238	11421	Sha Tin	171
+Hong Kong	Yu Chui	2238	11421	Sha Tin	171
+Hong Kong	Wu Kai Sha	2243	11424	Sha Tin	171
+Hong Kong	Lee On	2243	11424	Sha Tin	171
+Hong Kong	Kam Ying	2242	11424	Sha Tin	171
+Hong Kong	Sam Shing	2238	11398	Tuen Mun	171
+Hong Kong	Wah Kwai	2225	11414	Southern District	171
+Hong Kong	Aldrich Bay	2228	11422	Eastern District	171
+Hong Kong	Kornhill	2228	11422	Eastern District	171
+Hong Kong	City Garden	2229	11419	Eastern District	171
+Hong Kong	Victoria Park	2228	11419	Eastern District	171
+Hong Kong	Tin Hau	2228	11419	Eastern District	171
+Hong Kong	Keng Hau	2237	11417	Sha Tin	171
+Hong Kong	Jat Min Chuen	2238	11419	Sha Tin	171
+Hong Kong	Parc Oasis	2233	11417	Sham Shui Po District	171
+Hong Kong	Cosmopolitan Estate	2232	11416	Yau Tsim Mong District	171
+Hong Kong	Tai Hang Estate (East & West)	2233	11417	Sham Shui Po District	171
+Hong Kong	Un Chau Estate	2234	11416	Sham Shui Po District	171
+Hong Kong	Pak Tin Estate	2234	11417	Sham Shui Po District	171
+Hong Kong	Shek Kip Mei Estate	2233	11417	Sham Shui Po District	171
+Hong Kong	The Pacifica	2233	11415	Sham Shui Po District	171
+Hong Kong	Lei Cheng Uk Estate	2234	11416	Sham Shui Po District	171
+Hong Kong	Fortune Estate	2234	11415	Sham Shui Po District	171
+Hong Kong	Liberte	2233	11415	Sham Shui Po District	171
+Hong Kong	Banyan Garden	2233	11415	Sham Shui Po District	171
+Hong Kong	Cheung Sha Wan Estate	2233	11416	Sham Shui Po District	171
+Hong Kong	Nam Shan Estate	2233	11417	Sham Shui Po District	171
+Hong Kong	Nam Cheong Estate	2233	11416	Sham Shui Po District	171
+Hong Kong	Mei Foo Sun Chuen	2234	11414	Sham Shui Po District	171
+Hong Kong	Hoi Ying Estate	2233	11415	Sham Shui Po District	171
+Hong Kong	Hoi Tat Estate	2233	11415	Sham Shui Po District	171
+Hong Kong	Hoi Lai Estate	2233	11415	Sham Shui Po District	171
+Hong Kong	Manhattan Hill	2233	11414	Sham Shui Po District	171
+Hong Kong	Hoi Lok Court	2233	11415	Sham Shui Po District	171
+Hong Kong	Fu Cheong Estate	2233	11415	Sham Shui Po District	171
+Hong Kong	Cullinan West	2233	11415	Sham Shui Po District	171
+Hong Kong	Wing Cheong Estate	2233	11416	Sham Shui Po District	171
+Hong Kong	Aqua Marine	2233	11415	Sham Shui Po District	171
+Hong Kong	Chak On Estate	2234	11416	Sham Shui Po District	171
+Hong Kong	Lai On Estate	2233	11416	Sham Shui Po District	171
+Hong Kong	Lai Tsui Court	2233	11416	Sham Shui Po District	171
+Hong Kong	Lai Kok Estate	2233	11416	Sham Shui Po District	171
+Hong Kong	So Uk Estate	2234	11416	Sham Shui Po District	171
+Hong Kong	The Merton	2228	11413	Central and Western	171
+Hong Kong	Queen's Terrace	2229	11415	Central and Western	171
+Hong Kong	The Belcher's	2228	11413	Central and Western	171
+Hong Kong	Kwun Lung Lau	2228	11413	Central and Western	171
+Hong Kong	Lai Tak Tsuen	2228	11419	Eastern District	171
+Hong Kong	Siu Sai Wan Estate	2226	11425	Eastern District	171
+Hong Kong	Taikoo Shing	2229	11422	Eastern District	171
+Hong Kong	Tai On Lau	2228	11422	Eastern District	171
+Hong Kong	Bedford Garden	2229	11420	Eastern District	171
+Hong Kong	Heng Fa Chuen	2228	11424	Eastern District	171
+Hong Kong	Kai Tsui Court	2226	11425	Eastern District	171
+Hong Kong	Provident Centre	2229	11420	Eastern District	171
+Hong Kong	Ming Wah Dai Ha	2228	11423	Eastern District	171
+Hong Kong	Tung Yuk Court	2228	11423	Eastern District	171
+Hong Kong	Tung Hei Court	2228	11422	Eastern District	171
+Hong Kong	Tung Tao Court	2228	11423	Eastern District	171
+Hong Kong	Tung Chun Court	2228	11422	Eastern District	171
+Hong Kong	Nam Fung Sun Chuen	2228	11421	Eastern District	171
+Hong Kong	Fung Wah Estate	2226	11423	Eastern District	171
+Hong Kong	Chai Wan Estate	2226	11424	Eastern District	171
+Hong Kong	Healthy Gardens	2229	11420	Eastern District	171
+Hong Kong	Healthy Village	2229	11421	Eastern District	171
+Hong Kong	Kornhill Garden	2229	11422	Eastern District	171
+Hong Kong	Greenwood Terrace	2227	11423	Eastern District	171
+Hong Kong	Cheerful Garden	2226	11425	Eastern District	171
+Hong Kong	Harmony Garden	2227	11425	Eastern District	171
+Hong Kong	Fullview Garden	2226	11425	Eastern District	171
+Hong Kong	Fortress Garden	2229	11419	Eastern District	171
+Hong Kong	Oi Tung Estate	2228	11423	Eastern District	171
+Hong Kong	Aldrich Garden	2228	11423	Eastern District	171
+Hong Kong	Metropole Building	2229	11420	Eastern District	171
+Hong Kong	New Jade Garden	2226	11424	Eastern District	171
+Hong Kong	Grand Promenade	2228	11422	Eastern District	171
+Hong Kong	Yue Wan Estate	2227	11424	Eastern District	171
+Hong Kong	Tsui Wan Estate	2227	11424	Eastern District	171
+Hong Kong	Lok Hin Terrace	2226	11424	Eastern District	171
+Hong Kong	Hing Man Estate	2227	11423	Eastern District	171
+Hong Kong	Hing Tung Estate	2228	11422	Eastern District	171
+Hong Kong	Hing Wah Estate (I & II)	2226	11424	Eastern District	171
+Hong Kong	Wan Tsui Estate	2226	11424	Eastern District	171
+Hong Kong	Braemar Hill Mansions	2229	11420	Eastern District	171
+Hong Kong	Island Resort	2227	11425	Eastern District	171
+Hong Kong	Lei King Wan	2228	11422	Eastern District	171
+Hong Kong	Yiu Tung Estate	2228	11422	Eastern District	171
+Hong Kong	Tin Wan Estate	2225	11415	Southern District	171
+Hong Kong	Lei Tung Estate	2224	11416	Southern District	171
+Hong Kong	Residence Bel-air	2225	11413	Southern District	171
+Hong Kong	South Wave Court	2224	11417	Southern District	171
+Hong Kong	Aberdeen Centre	2225	11415	Southern District	171
+Hong Kong	South Horizons (Estate)	2224	11415	Southern District	171
+Hong Kong	Wah Kwai Estate	2225	11414	Southern District	171
+Hong Kong	Broadview Court	2224	11417	Southern District	171
+Hong Kong	Chi Fu Fa Yuen	2226	11414	Southern District	171
+Hong Kong	Ka Lung Court	2225	11414	Southern District	171
+Hong Kong	Yue On Court	2224	11416	Southern District	171
+Hong Kong	Yue Fai Court	2225	11416	Southern District	171
+Hong Kong	Baguio Villa	2226	11413	Southern District	171
+Hong Kong	Pokfulam Gardens	2226	11414	Southern District	171
+Hong Kong	Harbour Green	2232	11416	Yau Tsim Mong District	171
+Hong Kong	The Central Park	2232	11416	Yau Tsim Mong District	171
+Hong Kong	Park Avenue	2232	11416	Yau Tsim Mong District	171
+Hong Kong	The Long Beach	2232	11416	Yau Tsim Mong District	171
+Hong Kong	Hoi Fu Court	2232	11416	Yau Tsim Mong District	171
+Hong Kong	Charming Garden	2231	11416	Yau Tsim Mong District	171
+Hong Kong	Metro Harbour	2232	11416	Yau Tsim Mong District	171
+Hong Kong	The Waterfront	2230	11416	Yau Tsim Mong District	171
+Hong Kong	Island Harbourview	2232	11416	Yau Tsim Mong District	171
+Hong Kong	Sorrento	2231	11416	Yau Tsim Mong District	171
+Hong Kong	Prosperous Garden	2231	11417	Yau Tsim Mong District	171
+Hong Kong	Celestial Heights	2232	11419	Kowloon City	171
+Hong Kong	Royal Peninsula	2230	11418	Kowloon City	171
+Hong Kong	On Wo Yuen	2232	11419	Kowloon City	171
+Hong Kong	Ho Man Tin Estate	2231	11418	Kowloon City	171
+Hong Kong	Chun Man Court	2232	11418	Kowloon City	171
+Hong Kong	Hung Hom Estate	2231	11419	Kowloon City	171
+Hong Kong	Mei King Mansion	2232	11419	Kowloon City	171
+Hong Kong	Ka Wai Chuen	2231	11419	Kowloon City	171
+Hong Kong	Laguna Verde (Estate)	2231	11419	Kowloon City	171
+Hong Kong	Harbour Place	2230	11419	Kowloon City	171
+Hong Kong	Ma Tau Wai Estate	2232	11419	Kowloon City	171
+Hong Kong	Chong Chien Court - Wyler Gardens	2232	11419	Kowloon City	171
+Hong Kong	Kai Ching Estate	2233	11420	Kowloon City	171
+Hong Kong	One Kai Tak	2233	11420	Kowloon City	171
+Hong Kong	Mantin Heights	2232	11418	Kowloon City	171
+Hong Kong	Grand Waterfront	2232	11419	Kowloon City	171
+Hong Kong	Whampoa Garden	2231	11419	Kowloon City	171
+Hong Kong	Whampoa Estate	2231	11419	Kowloon City	171
+Hong Kong	Sky Tower	2232	11419	Kowloon City	171
+Hong Kong	Oi Man Estate	2231	11418	Kowloon City	171
+Hong Kong	Tak Long Estate	2233	11420	Kowloon City	171
+Hong Kong	Lok Man Sun Chuen	2232	11419	Kowloon City	171
+Hong Kong	Tin Ma Court	2234	11419	Wong Tai Sin District	171
+Hong Kong	Chuk Yuen North Estate	2235	11419	Wong Tai Sin District	171
+Hong Kong	Chuk Yuen South Estate	2234	11419	Wong Tai Sin District	171
+Hong Kong	Grand View Garden	2234	11421	Wong Tai Sin District	171
+Hong Kong	Sha Tin Pass Estate	2235	11420	Wong Tai Sin District	171
+Hong Kong	Tung Wui Estate	2233	11419	Wong Tai Sin District	171
+Hong Kong	Tung Tau Estate	2233	11419	Wong Tai Sin District	171
+Hong Kong	Rhythm Garden	2234	11420	Wong Tai Sin District	171
+Hong Kong	Galaxia	2234	11420	Wong Tai Sin District	171
+Hong Kong	Mei Tung Estate	2233	11419	Wong Tai Sin District	171
+Hong Kong	Choi Hung Estate	2234	11421	Wong Tai Sin District	171
+Hong Kong	Choi Wan Estate (I & II)	2233	11421	Wong Tai Sin District	171
+Hong Kong	Choi Fai Estate	2234	11422	Wong Tai Sin District	171
+Hong Kong	Kai Tak Garden	2234	11419	Wong Tai Sin District	171
+Hong Kong	Fu Shan Estate	2234	11421	Wong Tai Sin District	171
+Hong Kong	Fu Keung Court	2234	11418	Wong Tai Sin District	171
+Hong Kong	Upper Wong Tai Sin Estate	2234	11419	Wong Tai Sin District	171
+Hong Kong	Lower Wong Tai Sin Estate (I & II)	2234	11419	Wong Tai Sin District	171
+Hong Kong	Kingsford Terrace	2234	11421	Wong Tai Sin District	171
+Hong Kong	Tsz Ching Estate	2235	11420	Wong Tai Sin District	171
+Hong Kong	Tsz Man Estate	2235	11420	Wong Tai Sin District	171
+Hong Kong	Tsz Hong Estate	2235	11420	Wong Tai Sin District	171
+Hong Kong	Tsui Chuk Garden	2235	11419	Wong Tai Sin District	171
+Hong Kong	Fung Tak Estate	2234	11420	Wong Tai Sin District	171
+Hong Kong	Lok Fu Estate	2234	11419	Wong Tai Sin District	171
+Hong Kong	Wang Tau Hom Estate	2234	11419	Wong Tai Sin District	171
+Hong Kong	Lung Poon Court	2234	11420	Wong Tai Sin District	171
+Hong Kong	King Shan Court	2234	11421	Wong Tai Sin District	171
+Hong Kong	The Latitude	2233	11420	Wong Tai Sin District	171
+Hong Kong	New Territories	2242	11411		171
+Hong Kong	Hong Kong Island	2226	11418		171
+Hong Kong	Kowloon City Centre	2233	11419	Kowloon City	171
+Hong Kong	Kowloon West End	2233	11419	Kowloon City	171
+Hungary	Zahony	4841	2218	Szabolcs-Szatmár-Bereg	176
+Hungary	Zagyvarekas	4727	2013	Jász-Nagykun-Szolnok	176
+Hungary	Veszto	4692	2127	Bekes County	176
+Hungary	Verpelet	4785	2023	Heves County	176
+Hungary	Vasarosnameny	4813	2231	Szabolcs-Szatmár-Bereg	176
+Hungary	Vamospercs	4753	2190	Hajdú-Bihar	176
+Hungary	Vaja	4801	2217	Szabolcs-Szatmár-Bereg	176
+Hungary	Ujszentivan	4619	2018	Csongrád	176
+Hungary	Ujszeged	4625	2017		176
+Hungary	Ujszasz	4730	2008	Jász-Nagykun-Szolnok	176
+Hungary	Ujkigyos	4658	2103	Bekes County	176
+Hungary	Ujfeherto	4780	2168	Szabolcs-Szatmár-Bereg	176
+Hungary	Ujdombrad	4820	2187	Szabolcs-Szatmár-Bereg	176
+Hungary	Tyukod	4785	2256	Szabolcs-Szatmár-Bereg	176
+Hungary	Tuzser	4834	2212	Szabolcs-Szatmár-Bereg	176
+Hungary	Turkeve	4710	2075	Jász-Nagykun-Szolnok	176
+Hungary	Tunyogmatolcs	4797	2247	Szabolcs-Szatmár-Bereg	176
+Hungary	Totkomlos	4642	2073	Bekes County	176
+Hungary	Toszeg	4710	2015	Jász-Nagykun-Szolnok	176
+Hungary	Torokszentmiklos	4718	2042	Jász-Nagykun-Szolnok	176
+Hungary	Tornyospalca	4827	2218	Szabolcs-Szatmár-Bereg	176
+Hungary	Tomorkeny	4662	2004	Csongrád	176
+Hungary	Tolcsva	4828	2145	Borsod-Abaúj-Zemplén	176
+Hungary	Tokaj	4812	2141	Borsod-Abaúj-Zemplén	176
+Hungary	Tiszavasvari	4797	2135	Szabolcs-Szatmár-Bereg	176
+Hungary	Tiszaujvaros	4793	2108	Borsod-Abaúj-Zemplén	176
+Hungary	Tiszaug	4686	2005	Bács-Kiskun	176
+Hungary	Tiszaszentimre	4748	2073	Jász-Nagykun-Szolnok	176
+Hungary	Tiszasuly	4738	2040	Jász-Nagykun-Szolnok	176
+Hungary	Tiszaroff	4740	2045	Jász-Nagykun-Szolnok	176
+Hungary	Tiszapuspoki	4722	2032	Jász-Nagykun-Szolnok	176
+Hungary	Tiszanana	4757	2053	Heves County	176
+Hungary	Tiszanagyfalu	4809	2147	Szabolcs-Szatmár-Bereg	176
+Hungary	Tiszaluc	4804	2107	Borsod-Abaúj-Zemplén	176
+Hungary	Tiszalok	4802	2138	Szabolcs-Szatmár-Bereg	176
+Hungary	Tiszakeszi	4778	2100	Borsod-Abaúj-Zemplén	176
+Hungary	Tiszakecske	4693	2010	Bács-Kiskun	176
+Hungary	Tiszakarad	4820	2172	Borsod-Abaúj-Zemplén	176
+Hungary	Tiszafuered	4762	2077	Jász-Nagykun-Szolnok	176
+Hungary	Tiszafoldvar	4698	2025	Jász-Nagykun-Szolnok	176
+Hungary	Tiszaeszlar	4805	2147	Szabolcs-Szatmár-Bereg	176
+Hungary	Tiszadob	4802	2117	Szabolcs-Szatmár-Bereg	176
+Hungary	Tiszadada	4803	2125	Szabolcs-Szatmár-Bereg	176
+Hungary	Tiszacsege	4770	2100	Hajdú-Bihar	176
+Hungary	Tiszabura	4745	2047	Jász-Nagykun-Szolnok	176
+Hungary	Tiszabo	4730	2048	Jász-Nagykun-Szolnok	176
+Hungary	Tiszabezded	4837	2215	Szabolcs-Szatmár-Bereg	176
+Hungary	Tiszabercel	4815	2165	Szabolcs-Szatmár-Bereg	176
+Hungary	Teglas	4772	2168	Hajdú-Bihar	176
+Hungary	Tarpa	4810	2254	Szabolcs-Szatmár-Bereg	176
+Hungary	Tarnaoers	4759	2005	Heves County	176
+Hungary	Tarnalelesz	4805	2018	Heves County	176
+Hungary	Tard	4788	2062	Borsod-Abaúj-Zemplén	176
+Hungary	Tarcal	4813	2135	Borsod-Abaúj-Zemplén	176
+Hungary	Tallya	4823	2123	Borsod-Abaúj-Zemplén	176
+Hungary	Taktaszada	4812	2118	Borsod-Abaúj-Zemplén	176
+Hungary	Taktaharkany	4808	2113	Borsod-Abaúj-Zemplén	176
+Hungary	Szolnok	4718	2020	Jász-Nagykun-Szolnok	176
+Hungary	Szirmabesenyo	4815	2080	Borsod-Abaúj-Zemplén	176
+Hungary	Szirma	4807	2083	Borsod-Abaúj-Zemplén	176
+Hungary	Szilvasvarad	4810	2040	Heves County	176
+Hungary	Szikszo	4820	2093	Borsod-Abaúj-Zemplén	176
+Hungary	Szihalom	4777	2048	Heves County	176
+Hungary	Szerencs	4816	2121	Borsod-Abaúj-Zemplén	176
+Hungary	Szentistvan	4777	2067	Borsod-Abaúj-Zemplén	176
+Hungary	Szentes	4666	2026	Csongrád	176
+Hungary	Szendro	4840	2073	Borsod-Abaúj-Zemplén	176
+Hungary	Szekkutas	4650	2053	Csongrád	176
+Hungary	Szegvar	4659	2022	Csongrád	176
+Hungary	Szeghalom	4703	2117	Bekes County	176
+Hungary	Szeged	4625	2015	Csongrád	176
+Hungary	Szatymaz	4634	2004	Csongrád	176
+Hungary	Szarvas	4687	2055	Bekes County	176
+Hungary	Szamosszeg	4805	2237	Szabolcs-Szatmár-Bereg	176
+Hungary	Szakoly	4777	2192	Szabolcs-Szatmár-Bereg	176
+Hungary	Szajol	4718	2030	Jász-Nagykun-Szolnok	176
+Hungary	Szabadkigyos	4662	2110	Bekes County	176
+Hungary	Sirok	4793	2020	Heves County	176
+Hungary	Satoraljaujhely	4839	2166	Borsod-Abaúj-Zemplén	176
+Hungary	Sarretudvari	4723	2120	Hajdú-Bihar	176
+Hungary	Sarospatak	4832	2157	Borsod-Abaúj-Zemplén	176
+Hungary	Sarkad	4675	2138	Bekes County	176
+Hungary	Sarand	4740	2163	Hajdú-Bihar	176
+Hungary	Sap	4725	2137	Hajdú-Bihar	176
+Hungary	Sandorfalva	4636	2010	Csongrád	176
+Hungary	Saly	4795	2067	Borsod-Abaúj-Zemplén	176
+Hungary	Sajovamos	4818	2083	Borsod-Abaúj-Zemplén	176
+Hungary	Sajoszoged	4795	2100	Borsod-Abaúj-Zemplén	176
+Hungary	Sajoszentpeter	4822	2072	Borsod-Abaúj-Zemplén	176
+Hungary	Sajooeroes	4795	2103	Borsod-Abaúj-Zemplén	176
+Hungary	Sajolad	4804	2090	Borsod-Abaúj-Zemplén	176
+Hungary	Sajokaza	4828	2058	Borsod-Abaúj-Zemplén	176
+Hungary	Sajobabony	4817	2073	Borsod-Abaúj-Zemplén	176
+Hungary	Rudabanya	4838	2063	Borsod-Abaúj-Zemplén	176
+Hungary	Roszke	4619	2003	Csongrád	176
+Hungary	Ricse	4833	2197	Borsod-Abaúj-Zemplén	176
+Hungary	Recsk	4793	2012	Heves County	176
+Hungary	Rakocziujfalu	4707	2027	Jász-Nagykun-Szolnok	176
+Hungary	Rakoczifalva	4708	2023	Jász-Nagykun-Szolnok	176
+Hungary	Rakamaz	4812	2146	Szabolcs-Szatmár-Bereg	176
+Hungary	Putnok	4830	2043	Borsod-Abaúj-Zemplén	176
+Hungary	Pusztafoldvar	4653	2080	Bekes County	176
+Hungary	Puspokladany	4732	2112	Hajdú-Bihar	176
+Hungary	Prugy	4808	2125	Borsod-Abaúj-Zemplén	176
+Hungary	Poroszlo	4765	2067	Heves County	176
+Hungary	Porcsalma	4788	2257	Szabolcs-Szatmár-Bereg	176
+Hungary	Polgar	4787	2112	Hajdú-Bihar	176
+Hungary	Pocsaj	4728	2182	Hajdú-Bihar	176
+Hungary	Petnehaza	4806	2207	Szabolcs-Szatmár-Bereg	176
+Hungary	Petervasara	4802	2010	Heves County	176
+Hungary	Perkupa	4847	2070	Borsod-Abaúj-Zemplén	176
+Hungary	Penyige	4800	2256	Szabolcs-Szatmár-Bereg	176
+Hungary	Peneszlek	4763	2215	Szabolcs-Szatmár-Bereg	176
+Hungary	Pely	4748	2035	Heves County	176
+Hungary	Patyod	4787	2262	Szabolcs-Szatmár-Bereg	176
+Hungary	Patroha	4817	2200	Szabolcs-Szatmár-Bereg	176
+Hungary	Paszab	4815	2168	Szabolcs-Szatmár-Bereg	176
+Hungary	Parasznya	4817	2065	Borsod-Abaúj-Zemplén	176
+Hungary	Parad	4792	2003	Heves County	176
+Hungary	Papos	4798	2225	Szabolcs-Szatmár-Bereg	176
+Hungary	Pap	4822	2215	Szabolcs-Szatmár-Bereg	176
+Hungary	Palhaza	4847	2152	Borsod-Abaúj-Zemplén	176
+Hungary	Pacin	4833	2184	Borsod-Abaúj-Zemplén	176
+Hungary	Ozd	4822	2030	Borsod-Abaúj-Zemplén	176
+Hungary	Ostoros	4787	2043	Heves County	176
+Hungary	Oroshaza	4657	2067	Bekes County	176
+Hungary	Ormosbanya	4835	2065	Borsod-Abaúj-Zemplén	176
+Hungary	Or	4797	2219	Szabolcs-Szatmár-Bereg	176
+Hungary	Opusztaszer	4649	2009	Csongrád	176
+Hungary	Opalyi	4800	2233	Szabolcs-Szatmár-Bereg	176
+Hungary	Onod	4800	2092	Borsod-Abaúj-Zemplén	176
+Hungary	Onga	4812	2092	Borsod-Abaúj-Zemplén	176
+Hungary	Olaszliszka	4825	2143	Borsod-Abaúj-Zemplén	176
+Hungary	Okoritofulpos	4792	2251	Szabolcs-Szatmár-Bereg	176
+Hungary	Okany	4690	2135	Bekes County	176
+Hungary	Ofeherto	4793	2205	Szabolcs-Szatmár-Bereg	176
+Hungary	Ocsod	4690	2040	Jász-Nagykun-Szolnok	176
+Hungary	Nyirvasvari	4782	2219	Szabolcs-Szatmár-Bereg	176
+Hungary	Nyirtelek	4802	2163	Szabolcs-Szatmár-Bereg	176
+Hungary	Nyirtass	4812	2203	Szabolcs-Szatmár-Bereg	176
+Hungary	Nyirpazony	4798	2180	Szabolcs-Szatmár-Bereg	176
+Hungary	Nyirmihalydi	4774	2196	Szabolcs-Szatmár-Bereg	176
+Hungary	Nyirmeggyes	4792	2227	Szabolcs-Szatmár-Bereg	176
+Hungary	Nyirmartonfalva	4758	2190	Hajdú-Bihar	176
+Hungary	Nyirmada	4807	2220	Szabolcs-Szatmár-Bereg	176
+Hungary	Nyirlugos	4769	2204	Szabolcs-Szatmár-Bereg	176
+Hungary	Nyirkarasz	4809	2210	Szabolcs-Szatmár-Bereg	176
+Hungary	Nyirgyulaj	4789	2210	Szabolcs-Szatmár-Bereg	176
+Hungary	Nyiregyhaza	4796	2172	Szabolcs-Szatmár-Bereg	176
+Hungary	Nyircsaholy	4790	2234	Szabolcs-Szatmár-Bereg	176
+Hungary	Nyirbogdany	4806	2188	Szabolcs-Szatmár-Bereg	176
+Hungary	Nyirbogat	4780	2207	Szabolcs-Szatmár-Bereg	176
+Hungary	Nyirbeltek	4770	2213	Szabolcs-Szatmár-Bereg	176
+Hungary	Nyirbator	4783	2213	Szabolcs-Szatmár-Bereg	176
+Hungary	Nyiradony	4770	2192	Hajdú-Bihar	176
+Hungary	Nyiracsad	4760	2197	Hajdú-Bihar	176
+Hungary	Nyirabrany	4755	2202	Hajdú-Bihar	176
+Hungary	Nyekladhaza	4798	2083	Borsod-Abaúj-Zemplén	176
+Hungary	Napkor	4794	2187	Szabolcs-Szatmár-Bereg	176
+Hungary	Nagyszenas	4668	2067	Bekes County	176
+Hungary	Kardos	4680	2072	Bekes County	176
+Hungary	Nagyrabe	4720	2133	Hajdú-Bihar	176
+Hungary	Nagykallo	4787	2184	Szabolcs-Szatmár-Bereg	176
+Hungary	Nagyhalasz	4813	2176	Szabolcs-Szatmár-Bereg	176
+Hungary	Nagyfueged	4768	2012	Heves County	176
+Hungary	Nagyecsed	4787	2239	Szabolcs-Szatmár-Bereg	176
+Hungary	Nagydobos	4806	2230	Szabolcs-Szatmár-Bereg	176
+Hungary	Nagycserkesz	4797	2153	Szabolcs-Szatmár-Bereg	176
+Hungary	Nadudvar	4742	2117	Hajdú-Bihar	176
+Hungary	Mucsony	4827	2068	Borsod-Abaúj-Zemplén	176
+Hungary	Monostorpalyi	4740	2178	Hajdú-Bihar	176
+Hungary	Monok	4821	2115	Borsod-Abaúj-Zemplén	176
+Hungary	Miskolc	4810	2078	Borsod-Abaúj-Zemplén	176
+Hungary	Mindszent	4652	2019	Csongrád	176
+Hungary	Milota	4810	2278	Szabolcs-Szatmár-Bereg	176
+Hungary	Mikepercs	4745	2163	Hajdú-Bihar	176
+Hungary	Mezozombor	4815	2127	Borsod-Abaúj-Zemplén	176
+Hungary	Mezotur	4700	2063	Jász-Nagykun-Szolnok	176
+Hungary	Mezokovesd	4782	2058	Borsod-Abaúj-Zemplén	176
+Hungary	Mezokovacshaza	4640	2092	Bekes County	176
+Hungary	Mezokeresztes	4783	2070	Borsod-Abaúj-Zemplén	176
+Hungary	Mezohegyes	4632	2082	Bekes County	176
+Hungary	Mezocsat	4782	2092	Borsod-Abaúj-Zemplén	176
+Hungary	Mezobereny	4682	2103	Bekes County	176
+Hungary	Merk	4779	2238	Szabolcs-Szatmár-Bereg	176
+Hungary	Mehkerek	4678	2145	Bekes County	176
+Hungary	Megyaszo	4818	2105	Borsod-Abaúj-Zemplén	176
+Hungary	Medgyesegyhaza	4650	2103	Bekes County	176
+Hungary	Matraderecske	4795	2008	Heves County	176
+Hungary	Mateszalka	4796	2232	Szabolcs-Szatmár-Bereg	176
+Hungary	Maroslele	4627	2035	Csongrád	176
+Hungary	Mariapocs	4788	2203	Szabolcs-Szatmár-Bereg	176
+Hungary	Mandok	4832	2219	Szabolcs-Szatmár-Bereg	176
+Hungary	Malyinka	4815	2050	Borsod-Abaúj-Zemplén	176
+Hungary	Malyi	4802	2083	Borsod-Abaúj-Zemplén	176
+Hungary	Mako	4622	2048	Csongrád	176
+Hungary	Maklar	4780	2042	Heves County	176
+Hungary	Magyarbanhegyes	4645	2097	Bekes County	176
+Hungary	Mad	4819	2128	Borsod-Abaúj-Zemplén	176
+Hungary	Lokoshaza	4643	2123	Bekes County	176
+Hungary	Levelek	4796	2199	Szabolcs-Szatmár-Bereg	176
+Hungary	Letavertes	4738	2190	Hajdú-Bihar	176
+Hungary	Lak	4835	2087	Borsod-Abaúj-Zemplén	176
+Hungary	Kunszentmarton	4684	2029	Jász-Nagykun-Szolnok	176
+Hungary	Kunmadaras	4743	2080	Jász-Nagykun-Szolnok	176
+Hungary	Kunhegyes	4737	2063	Jász-Nagykun-Szolnok	176
+Hungary	Kunagota	4643	2105	Bekes County	176
+Hungary	Kotaj	4805	2172	Szabolcs-Szatmár-Bereg	176
+Hungary	Korostarcsa	4688	2103	Bekes County	176
+Hungary	Korosladany	4697	2108	Bekes County	176
+Hungary	Konyar	4732	2167	Hajdú-Bihar	176
+Hungary	Kondoros	4677	2080	Bekes County	176
+Hungary	Kompolt	4774	2024	Heves County	176
+Hungary	Komadi	4700	2150	Hajdú-Bihar	176
+Hungary	Kocsord	4794	2238	Szabolcs-Szatmár-Bereg	176
+Hungary	Kiszombor	4618	2043	Csongrád	176
+Hungary	Kisvarda	4822	2208	Szabolcs-Szatmár-Bereg	176
+Hungary	Kisujszallas	4722	2077	Jász-Nagykun-Szolnok	176
+Hungary	Kisleta	4784	2200	Szabolcs-Szatmár-Bereg	176
+Hungary	Kiskore	4750	2050	Heves County	176
+Hungary	Kevermes	4642	2118	Bekes County	176
+Hungary	Ketegyhaza	4653	2118	Bekes County	176
+Hungary	Kerecsend	4780	2035	Heves County	176
+Hungary	Kengyel	4708	2033	Jász-Nagykun-Szolnok	176
+Hungary	Kenderes	4725	2068	Jász-Nagykun-Szolnok	176
+Hungary	Kemecse	4808	2181	Szabolcs-Szatmár-Bereg	176
+Hungary	Kek	4812	2188	Szabolcs-Szatmár-Bereg	176
+Hungary	Kazincbarcika	4825	2063	Borsod-Abaúj-Zemplén	176
+Hungary	Kaszaper	4647	2083	Bekes County	176
+Hungary	Kardos	4623	2062	Csongrád	176
+Hungary	Karcsa	4831	2181	Borsod-Abaúj-Zemplén	176
+Hungary	Karcag	4732	2093	Jász-Nagykun-Szolnok	176
+Hungary	Karacsond	4773	2003	Heves County	176
+Hungary	Kantorjanosi	4793	2215	Szabolcs-Szatmár-Bereg	176
+Hungary	Kalmanhaza	4788	2158	Szabolcs-Szatmár-Bereg	176
+Hungary	Kallosemjen	4786	2194	Szabolcs-Szatmár-Bereg	176
+Hungary	Kal	4773	2027	Heves County	176
+Hungary	Kaba	4735	2128	Hajdú-Bihar	176
+Hungary	Jaszszentandras	4758	2018	Jász-Nagykun-Szolnok	176
+Hungary	Jaszladany	4737	2017	Jász-Nagykun-Szolnok	176
+Hungary	Jaszkiser	4745	2022	Jász-Nagykun-Szolnok	176
+Hungary	Jaszkarajeno	4705	2007	Pest County	176
+Hungary	Jaszjakohalma	4752	1999	Jász-Nagykun-Szolnok	176
+Hungary	Jaszdozsa	4757	2002	Jász-Nagykun-Szolnok	176
+Hungary	Jaszapati	4752	2015	Jász-Nagykun-Szolnok	176
+Hungary	Jaszalsoszentgyorgy	4737	2010	Jász-Nagykun-Szolnok	176
+Hungary	Jardanhaza	4815	2025	Borsod-Abaúj-Zemplén	176
+Hungary	Janoshida	4738	2007	Jász-Nagykun-Szolnok	176
+Hungary	Izsofalva	4830	2067	Borsod-Abaúj-Zemplén	176
+Hungary	Ibrany	4812	2171	Szabolcs-Szatmár-Bereg	176
+Hungary	Hosszupalyi	4739	2173	Hajdú-Bihar	176
+Hungary	Hortobagy	4758	2115	Hajdú-Bihar	176
+Hungary	Hodmezovasarhely	4642	2033	Csongrád	176
+Hungary	Hodasz	4792	2220	Szabolcs-Szatmár-Bereg	176
+Hungary	Heves	4760	2028	Heves County	176
+Hungary	Hernadnemeti	4807	2098	Borsod-Abaúj-Zemplén	176
+Hungary	Hejobaba	4790	2095	Borsod-Abaúj-Zemplén	176
+Hungary	Harsany	4797	2075	Borsod-Abaúj-Zemplén	176
+Hungary	Halmaj	4825	2100	Borsod-Abaúj-Zemplén	176
+Hungary	Hajduszovat	4738	2148	Hajdú-Bihar	176
+Hungary	Hajduszoboszlo	4745	2140	Hajdú-Bihar	176
+Hungary	Hajdusamson	4760	2177	Hajdú-Bihar	176
+Hungary	Hajdunanas	4785	2143	Hajdú-Bihar	176
+Hungary	Hajduhadhaz	4768	2167	Hajdú-Bihar	176
+Hungary	Hajdudorog	4782	2150	Hajdú-Bihar	176
+Hungary	Hajduboszormeny	4767	2152	Hajdú-Bihar	176
+Hungary	Hajdubagos	4739	2167	Hajdú-Bihar	176
+Hungary	Gyulahaza	4813	2212	Szabolcs-Szatmár-Bereg	176
+Hungary	Gyula	4665	2128	Bekes County	176
+Hungary	Gyomaendrod	4693	2083	Bekes County	176
+Hungary	Goeroemboely	4805	2078	Borsod-Abaúj-Zemplén	176
+Hungary	Gorbehaza	4783	2123	Hajdú-Bihar	176
+Hungary	Gonc	4847	2128	Borsod-Abaúj-Zemplén	176
+Hungary	Gesztely	4810	2097	Borsod-Abaúj-Zemplén	176
+Hungary	Gegeny	4815	2195	Szabolcs-Szatmár-Bereg	176
+Hungary	Gadoros	4667	2060	Bekes County	176
+Hungary	Fuzesgyarmat	4710	2122	Bekes County	176
+Hungary	Fuzesabony	4775	2042	Heves County	176
+Hungary	Foldes	4730	2137	Hajdú-Bihar	176
+Hungary	Foldeak	4632	2050	Csongrád	176
+Hungary	Fenyeslitke	4827	2210	Szabolcs-Szatmár-Bereg	176
+Hungary	Felsozsolca	4810	2087	Borsod-Abaúj-Zemplén	176
+Hungary	Felsotarkany	4797	2042	Heves County	176
+Hungary	Felsonyarad	4833	2060	Borsod-Abaúj-Zemplén	176
+Hungary	Fehergyarmat	4798	2252	Szabolcs-Szatmár-Bereg	176
+Hungary	Fegyvernek	4727	2053	Jász-Nagykun-Szolnok	176
+Hungary	Farkaslyuk	4818	2032	Borsod-Abaúj-Zemplén	176
+Hungary	Fabiansebestyen	4668	2047	Csongrád	176
+Hungary	Erdotelek	4768	2032	Heves County	176
+Hungary	Encsencs	4773	2212	Szabolcs-Szatmár-Bereg	176
+Hungary	Encs	4833	2113	Borsod-Abaúj-Zemplén	176
+Hungary	Emod	4793	2082	Borsod-Abaúj-Zemplén	176
+Hungary	Elek	4653	2125	Bekes County	176
+Hungary	Egyek	4763	2090	Hajdú-Bihar	176
+Hungary	Egerszalok	4787	2033	Heves County	176
+Hungary	Eger	4790	2037	Heves County	176
+Hungary	Edeleny	4830	2073	Borsod-Abaúj-Zemplén	176
+Hungary	Ebes	4747	2150	Hajdú-Bihar	176
+Hungary	Domoszlo	4783	2012	Heves County	176
+Hungary	Dombrad	4823	2193	Szabolcs-Szatmár-Bereg	176
+Hungary	Dombegyhaz	4633	2113	Bekes County	176
+Hungary	Domaszek	4625	2001	Csongrád	176
+Hungary	Doge	4826	2206	Szabolcs-Szatmár-Bereg	176
+Hungary	Doboz	4673	2125	Bekes County	176
+Hungary	Diosgyor	4810	2068	Borsod-Abaúj-Zemplén	176
+Hungary	Devavanya	4703	2097	Bekes County	176
+Hungary	Deszk	4622	2024	Csongrád	176
+Hungary	Derecske	4735	2157	Hajdú-Bihar	176
+Hungary	Demecser	4812	2193	Szabolcs-Szatmár-Bereg	176
+Hungary	Debrecen	4753	2162	Hajdú-Bihar	176
+Hungary	Csorvas	4663	2083	Bekes County	176
+Hungary	Csongrad	4671	2014	Csongrád	176
+Hungary	Csokmo	4703	2130	Hajdú-Bihar	176
+Hungary	Csincse	4789	2077	Borsod-Abaúj-Zemplén	176
+Hungary	Cserkeszolo	4686	2019	Jász-Nagykun-Szolnok	176
+Hungary	Csenger	4784	2268	Szabolcs-Szatmár-Bereg	176
+Hungary	Csanytelek	4660	2012	Csongrád	176
+Hungary	Csanadpalota	4625	2073	Csongrád	176
+Hungary	Csanadapaca	4655	2088	Bekes County	176
+Hungary	Cigand	4826	2189	Borsod-Abaúj-Zemplén	176
+Hungary	Cibakhaza	4696	2020	Jász-Nagykun-Szolnok	176
+Hungary	Buj	4810	2165	Szabolcs-Szatmár-Bereg	176
+Hungary	Bucsa	4720	2100	Bekes County	176
+Hungary	Borsodnadasd	4812	2025	Borsod-Abaúj-Zemplén	176
+Hungary	Boldva	4822	2080	Borsod-Abaúj-Zemplén	176
+Hungary	Bokony	4773	2175	Szabolcs-Szatmár-Bereg	176
+Hungary	Bogacs	4790	2053	Borsod-Abaúj-Zemplén	176
+Hungary	Bocs	4805	2097	Borsod-Abaúj-Zemplén	176
+Hungary	Biharnagybajom	4722	2123	Hajdú-Bihar	176
+Hungary	Biharkeresztes	4713	2172	Hajdú-Bihar	176
+Hungary	Besenyszog	4730	2027	Jász-Nagykun-Szolnok	176
+Hungary	Besenyotelek	4770	2043	Heves County	176
+Hungary	Berettyoujfalu	4722	2154	Hajdú-Bihar	176
+Hungary	Beregsurany	4817	2255	Szabolcs-Szatmár-Bereg	176
+Hungary	Belapatfalva	4805	2037	Heves County	176
+Hungary	Bekesszentandras	4687	2048	Bekes County	176
+Hungary	Bekessamson	4642	2063	Bekes County	176
+Hungary	Bekescsaba	4668	2110	Bekes County	176
+Hungary	Bekes	4677	2113	Bekes County	176
+Hungary	Bekecs	4815	2118	Borsod-Abaúj-Zemplén	176
+Hungary	Battonya	4628	2102	Bekes County	176
+Hungary	Barand	4730	2123	Hajdú-Bihar	176
+Hungary	Balmazujvaros	4762	2135	Hajdú-Bihar	176
+Hungary	Balkany	4777	2186	Szabolcs-Szatmár-Bereg	176
+Hungary	Balastya	4642	2001	Csongrád	176
+Hungary	Baktaloranthaza	4800	2208	Szabolcs-Szatmár-Bereg	176
+Hungary	Baks	4654	2010	Csongrád	176
+Hungary	Bagamer	4745	2199	Hajdú-Bihar	176
+Hungary	Atany	4762	2036	Heves County	176
+Hungary	Aszalo	4822	2097	Borsod-Abaúj-Zemplén	176
+Hungary	Artand	4712	2177	Hajdú-Bihar	176
+Hungary	Arpadhalom	4662	2055	Csongrád	176
+Hungary	Arokto	4773	2095	Borsod-Abaúj-Zemplén	176
+Hungary	Arnot	4813	2086	Borsod-Abaúj-Zemplén	176
+Hungary	Arlo	4818	2027	Borsod-Abaúj-Zemplén	176
+Hungary	Aranyosapati	4821	2226	Szabolcs-Szatmár-Bereg	176
+Hungary	Batorliget	4776	2227	Szabolcs-Szatmár-Bereg	176
+Hungary	Apatfalva	4617	2058	Csongrád	176
+Hungary	Apagy	4796	2194	Szabolcs-Szatmár-Bereg	176
+Hungary	Andornaktalya	4785	2042	Heves County	176
+Hungary	Anarcs	4818	2211	Szabolcs-Szatmár-Bereg	176
+Hungary	Ambrozfalva	4635	2073	Csongrád	176
+Hungary	Alsozsolca	4807	2088	Borsod-Abaúj-Zemplén	176
+Hungary	Alsovadasz	4825	2092	Borsod-Abaúj-Zemplén	176
+Hungary	Alsoberecki	4835	2170	Borsod-Abaúj-Zemplén	176
+Hungary	Almosd	4742	2198	Hajdú-Bihar	176
+Hungary	Almaskamaras	4647	2110	Bekes County	176
+Hungary	Aldebro	4779	2023	Heves County	176
+Hungary	Alattyan	4743	2004	Jász-Nagykun-Szolnok	176
+Hungary	Alacska	4822	2065	Borsod-Abaúj-Zemplén	176
+Hungary	Ajak	4818	2206	Szabolcs-Szatmár-Bereg	176
+Hungary	Aggtelek	4847	2052	Borsod-Abaúj-Zemplén	176
+Hungary	Abony	4719	2000	Pest County	176
+Hungary	Abaujszanto	4828	2120	Borsod-Abaúj-Zemplén	176
+Hungary	Abaujker	4830	2120	Borsod-Abaúj-Zemplén	176
+Hungary	Abasar	4780	2000	Heves County	176
+Hungary	Abadszalok	4747	2060	Jász-Nagykun-Szolnok	176
+Hungary	Zuglo	4752	1911	Budapest	176
+Hungary	Zsombo	4633	1997	Csongrád	176
+Hungary	Zsira	4746	1668	Győr-Moson-Sopron	176
+Hungary	Zsana	4641	1968	Bács-Kiskun	176
+Hungary	Zsambok	4754	1961	Pest County	176
+Hungary	Zsambek	4755	1872	Pest County	176
+Hungary	Zomba	4641	1857	Tolna County	176
+Hungary	Zirc	4726	1787	Veszprém	176
+Hungary	Zichyujfalu	4713	1868	Fejér	176
+Hungary	Zebegeny	4780	1891	Pest County	176
+Hungary	Zanka	4687	1768	Veszprém	176
+Hungary	Zamoly	4732	1841	Fejér	176
+Hungary	Zamardi	4688	1795	Somogy County	176
+Hungary	Zalaszentgrot	4694	1708	Zala County	176
+Hungary	Zalalovo	4685	1659	Zala County	176
+Hungary	Zalakomar	4654	1718	Zala County	176
+Hungary	Zalakaros	4657	1712	Zala County	176
+Hungary	Zalaegerszeg	4684	1684	Zala County	176
+Hungary	Zakanyszek	4627	1989	Csongrád	176
+Hungary	Zagyvaszanto	4778	1967	Heves County	176
+Hungary	Vonyarcvashegy	4676	1731	Zala County	176
+Hungary	Visegrad	4779	1897	Pest County	176
+Hungary	Villany	4587	1845	Baranya	176
+Hungary	Veszprem	4709	1791	Veszprém	176
+Hungary	Vertesszolos	4762	1838	Komárom-Esztergom	176
+Hungary	Veroce	4782	1903	Pest County	176
+Hungary	Veresegyhaz	4765	1930	Pest County	176
+Hungary	Vep	4723	1672	Vas County	176
+Hungary	Velence	4724	1865	Fejér	176
+Hungary	Vecses	4741	1929	Pest County	176
+Hungary	Vasvar	4705	1680	Vas County	176
+Hungary	Vaskut	4611	1899	Bács-Kiskun	176
+Hungary	Varpalota	4720	1814	Veszprém	176
+Hungary	Varosfoeld	4682	1976	Bács-Kiskun	176
+Hungary	Vanyarc	4783	1945	Nógrád	176
+Hungary	Vamosgyork	4768	1993	Heves County	176
+Hungary	Valko	4756	1951	Pest County	176
+Hungary	Val	4736	1868	Fejér	176
+Hungary	Vajszlo	4586	1798	Baranya	176
+Hungary	Vacszentlaszlo	4757	1954	Pest County	176
+Hungary	Vac	4778	1914	Pest County	176
+Hungary	Uszod	4657	1890	Bács-Kiskun	176
+Hungary	Urom	4760	1902	Pest County	176
+Hungary	Urkut	4709	1764	Veszprém	176
+Hungary	Uri	4741	1953	Pest County	176
+Hungary	UEllo	4739	1936	Pest County	176
+Hungary	Ulles	4634	1984	Csongrád	176
+Hungary	Ujszilvas	4727	1992	Pest County	176
+Hungary	Ujpest	4757	1908	Budapest	176
+Hungary	Ujhartyan	4722	1939	Pest County	176
+Hungary	Turje	4698	1711	Zala County	176
+Hungary	Tura	4761	1960	Pest County	176
+Hungary	Tortel	4712	1994	Pest County	176
+Hungary	Torony	4724	1654	Vas County	176
+Hungary	Toeroekbalint	4743	1891	Pest County	176
+Hungary	Tompa	4621	1954	Bács-Kiskun	176
+Hungary	Toltestava	4763	1773	Győr-Moson-Sopron	176
+Hungary	Tolna	4643	1878	Tolna County	176
+Hungary	Toekoel	4732	1896	Pest County	176
+Hungary	Tokod	4772	1866	Komárom-Esztergom	176
+Hungary	Toalmas	4751	1967	Pest County	176
+Hungary	Tihany	4691	1789	Veszprém	176
+Hungary	Tet	4752	1751	Győr-Moson-Sopron	176
+Hungary	Tengelic	4653	1871	Tolna County	176
+Hungary	Telki	4755	1883	Pest County	176
+Hungary	Tazlar	4655	1951	Bács-Kiskun	176
+Hungary	Tatahaza	4617	1930	Bács-Kiskun	176
+Hungary	Tatabanya	4759	1838	Komárom-Esztergom	176
+Hungary	Tata	4765	1832	Komárom-Esztergom	176
+Hungary	Tat	4774	1865	Komárom-Esztergom	176
+Hungary	Taszar	4637	1791	Somogy County	176
+Hungary	Tass	4702	1903	Bács-Kiskun	176
+Hungary	Tarnok	4737	1885	Pest County	176
+Hungary	Tarjan	4761	1851	Komárom-Esztergom	176
+Hungary	Tardos	4766	1844	Komárom-Esztergom	176
+Hungary	Tar	4795	1975	Nógrád	176
+Hungary	Tapolca	4688	1744	Veszprém	176
+Hungary	Taplanszentkereszt	4719	1670	Vas County	176
+Hungary	Tapioszolos	4730	1985	Pest County	176
+Hungary	Tapioszentmarton	4734	1975	Pest County	176
+Hungary	Tapioszele	4734	1988	Pest County	176
+Hungary	Tapioszecso	4745	1961	Pest County	176
+Hungary	Suelysap	4745	1953	Pest County	176
+Hungary	Tapiosag	4740	1963	Pest County	176
+Hungary	Tapiogyorgye	4734	1995	Pest County	176
+Hungary	Tapiobicske	4736	1969	Pest County	176
+Hungary	Tamasi	4663	1828	Tolna County	176
+Hungary	Taksony	4733	1907	Pest County	176
+Hungary	Tahitotfalu	4775	1908	Pest County	176
+Hungary	Taborfalva	4710	1948	Pest County	176
+Hungary	Tabdi	4668	1933	Bács-Kiskun	176
+Hungary	Taban	4749	1904	Pest County	176
+Hungary	Tab	4673	1803	Somogy County	176
+Hungary	Szurdokpuspoki	4786	1969	Nógrád	176
+Hungary	Szomod	4768	1834	Komárom-Esztergom	176
+Hungary	Szombathely	4723	1662	Vas County	176
+Hungary	Szodliget	4773	1915	Pest County	176
+Hungary	Szod	4772	1917	Pest County	176
+Hungary	Szob	4782	1887	Pest County	176
+Hungary	Szirak	4783	1953	Nógrád	176
+Hungary	Szigliget	4680	1744	Veszprém	176
+Hungary	Szigetvar	4605	1781	Baranya	176
+Hungary	Szigetujfalu	4723	1893	Pest County	176
+Hungary	Szigetszentmiklos	4734	1904	Pest County	176
+Hungary	Szigethalom	4732	1900	Pest County	176
+Hungary	Szigetcsep	4726	1897	Pest County	176
+Hungary	Szeremle	4614	1888	Bács-Kiskun	176
+Hungary	Szentmartonkata	4745	1970	Pest County	176
+Hungary	Szentlorinckata	4752	1975	Pest County	176
+Hungary	Szentlorinc	4604	1799	Baranya	176
+Hungary	Szentkiralyszabadja	4706	1797	Veszprém	176
+Hungary	Szentkiraly	4692	1992	Bács-Kiskun	176
+Hungary	Szentgotthard	4695	1627	Vas County	176
+Hungary	Szentgalpuszta	4637	1863	Tolna County	176
+Hungary	Szentendre	4767	1908	Pest County	176
+Hungary	Szekszard	4635	1871	Tolna County	176
+Hungary	Szekesfehervar	4719	1841	Fejér	176
+Hungary	Szedres	4648	1868	Tolna County	176
+Hungary	Szecseny	4808	1952	Nógrád	176
+Hungary	Szazhalombatta	4733	1894	Pest County	176
+Hungary	Szaszvar	4628	1838	Baranya	176
+Hungary	Szarliget	4752	1849	Fejér	176
+Hungary	Szany	4746	1730	Győr-Moson-Sopron	176
+Hungary	Szank	4656	1966	Bács-Kiskun	176
+Hungary	Szanda	4793	1944	Nógrád	176
+Hungary	Szalkszentmarton	4698	1901	Bács-Kiskun	176
+Hungary	Szalka	4628	1864	Tolna County	176
+Hungary	Szakmar	4656	1908	Bács-Kiskun	176
+Hungary	Szakcs	4654	1811	Tolna County	176
+Hungary	Szada	4763	1932	Pest County	176
+Hungary	Szabas	4629	1745	Somogy County	176
+Hungary	Szabadszallas	4688	1922	Bács-Kiskun	176
+Hungary	Szabadbattyan	4712	1837	Fejér	176
+Hungary	Sutto	4776	1845	Komárom-Esztergom	176
+Hungary	Sur	4737	1803	Komárom-Esztergom	176
+Hungary	Sumeg	4698	1728	Veszprém	176
+Hungary	Sukosd	4628	1900	Bács-Kiskun	176
+Hungary	Soskut	4741	1882	Pest County	176
+Hungary	Soshartyan	4807	1968	Nógrád	176
+Hungary	Soroksar	4741	1912	Budapest	176
+Hungary	Sopron	4769	1659	Győr-Moson-Sopron	176
+Hungary	Soponya	4701	1845	Fejér	176
+Hungary	Somoskoujfalu	4816	1982	Nógrád	176
+Hungary	Somogyvar	4658	1766	Somogy County	176
+Hungary	Somogyudvarhely	4617	1719	Somogy County	176
+Hungary	Somogyszil	4652	1800	Somogy County	176
+Hungary	Solymar	4759	1893	Pest County	176
+Hungary	Soltvadkert	4658	1939	Bács-Kiskun	176
+Hungary	Soltszentimre	4677	1929	Bács-Kiskun	176
+Hungary	Solt	4680	1900	Bács-Kiskun	176
+Hungary	Siofok	4690	1806	Somogy County	176
+Hungary	Sioagard	4639	1865	Tolna County	176
+Hungary	Simontornya	4675	1855	Tolna County	176
+Hungary	Siklos	4585	1830	Baranya	176
+Hungary	Seregelyes	4711	1857	Fejér	176
+Hungary	Sellye	4587	1785	Baranya	176
+Hungary	Segesd	4634	1735	Somogy County	176
+Hungary	Se	4724	1656	Vas County	176
+Hungary	Sashalom	4752	1917	Budapest	176
+Hungary	Sasd	4626	1811	Baranya	176
+Hungary	Sarvar	4725	1694	Vas County	176
+Hungary	Sarszentmihaly	4715	1834	Fejér	176
+Hungary	Sarpilis	4625	1874	Tolna County	176
+Hungary	Sarosd	4704	1864	Fejér	176
+Hungary	Sarmellek	4671	1717	Zala County	176
+Hungary	Sarkeresztur	4701	1854	Fejér	176
+Hungary	Sarisap	4768	1868	Komárom-Esztergom	176
+Hungary	Sarbogard	4689	1862	Fejér	176
+Hungary	Salgotarjan	4810	1980	Nógrád	176
+Hungary	Sagujfalu	4810	1968	Nógrád	176
+Hungary	Ruzsa	4629	1975	Csongrád	176
+Hungary	Rozsaszentmarton	4778	1974	Heves County	176
+Hungary	Romhany	4793	1926	Nógrád	176
+Hungary	Rimoc	4804	1953	Nógrád	176
+Hungary	Revfueloep	4683	1762	Veszprém	176
+Hungary	Retsag	4793	1914	Nógrád	176
+Hungary	Repcelak	4742	1702	Vas County	176
+Hungary	Rem	4625	1914	Bács-Kiskun	176
+Hungary	Rakosszentmihaly	4752	1916	Budapest	176
+Hungary	Rakospalota	4756	1912	Budapest	176
+Hungary	Rakosliget	4749	1926	Budapest	176
+Hungary	Rakoskeresztur	4747	1926	Pest County	176
+Hungary	Rakoshegy	4746	1924	Budapest	176
+Hungary	Rakoscsaba	4749	1930	Budapest	176
+Hungary	Rajka	4800	1720	Győr-Moson-Sopron	176
+Hungary	Rackeve	4716	1894	Pest County	176
+Hungary	Rackeresztur	4727	1883	Fejér	176
+Hungary	Racalmas	4702	1894	Fejér	176
+Hungary	Rabaszentmihaly	4758	1743	Győr-Moson-Sopron	176
+Hungary	Rabapatona	4763	1748	Győr-Moson-Sopron	176
+Hungary	Pusztavam	4743	1823	Fejér	176
+Hungary	Pusztaszer	4655	1999	Csongrád	176
+Hungary	Pusztaszabolcs	4714	1877	Fejér	176
+Hungary	Pusztahencse	4660	1872	Tolna County	176
+Hungary	Pueski	4788	1741	Győr-Moson-Sopron	176
+Hungary	Pomaz	4764	1903	Pest County	176
+Hungary	Polgardi	4706	1830	Fejér	176
+Hungary	Pirto	4651	1943	Bács-Kiskun	176
+Hungary	Pincehely	4668	1844	Tolna County	176
+Hungary	Pilisvoeroesvar	4761	1891	Pest County	176
+Hungary	Pilisszentkereszt	4769	1891	Pest County	176
+Hungary	Pilisszentivan	4761	1890	Pest County	176
+Hungary	Pilisszanto	4767	1889	Pest County	176
+Hungary	Pilismarot	4778	1888	Komárom-Esztergom	176
+Hungary	Piliscsev	4768	1882	Komárom-Esztergom	176
+Hungary	Piliscsaba	4763	1883	Pest County	176
+Hungary	Pilisborosjeno	4761	1899	Pest County	176
+Hungary	Pilis	4729	1955	Pest County	176
+Hungary	Petofiszallas	4662	1986	Bács-Kiskun	176
+Hungary	Petofibanya	4777	1970	Heves County	176
+Hungary	Petfuerdo	4717	1812	Veszprém	176
+Hungary	Peteri	4739	1941	Pest County	176
+Hungary	Pestujhely	4754	1913	Budapest	176
+Hungary	Pestlorinc	4743	1922	Budapest	176
+Hungary	Pesthidegkut	4756	1896	Budapest	176
+Hungary	Pesterzsebet	4743	1912	Budapest	176
+Hungary	Pest	4750	1908	Budapest	176
+Hungary	Perkata	4705	1879	Fejér	176
+Hungary	Perbal	4759	1876	Pest County	176
+Hungary	Per	4761	1781	Győr-Moson-Sopron	176
+Hungary	Pellerd	4603	1815	Baranya	176
+Hungary	Pecsvarad	4616	1842	Baranya	176
+Hungary	Pecs	4608	1823	Baranya	176
+Hungary	Pecel	4749	1934	Pest County	176
+Hungary	Pazmand	4729	1865	Fejér	176
+Hungary	Paty	4752	1883	Pest County	176
+Hungary	Paszto	4792	1970	Nógrád	176
+Hungary	Papa	4733	1747	Veszprém	176
+Hungary	Pannonhalma	4755	1776	Győr-Moson-Sopron	176
+Hungary	Pand	4735	1964	Pest County	176
+Hungary	Palotas	4780	1960	Nógrád	176
+Hungary	Palmonostora	4662	1995	Bács-Kiskun	176
+Hungary	Paks	4662	1886	Tolna County	176
+Hungary	Pakozd	4721	1853	Fejér	176
+Hungary	Pahi	4671	1939	Bács-Kiskun	176
+Hungary	Pacsa	4672	1701	Zala County	176
+Hungary	Ozora	4675	1840	Tolna County	176
+Hungary	Otteveny	4772	1748	Győr-Moson-Sopron	176
+Hungary	Osi	4715	1819	Veszprém	176
+Hungary	Oroszlany	4749	1831	Komárom-Esztergom	176
+Hungary	Orkeny	4713	1943	Pest County	176
+Hungary	Orgovany	4675	1947	Bács-Kiskun	176
+Hungary	OEregcserto	4652	1912	Bács-Kiskun	176
+Hungary	Ordas	4664	1895	Bács-Kiskun	176
+Hungary	Orbottyan	4769	1928	Pest County	176
+Hungary	Ocseny	4631	1876	Tolna County	176
+Hungary	Ocsa	4730	1923	Pest County	176
+Hungary	Obuda	4755	1903	Budapest	176
+Hungary	Nyul	4759	1769	Győr-Moson-Sopron	176
+Hungary	Nyergesujfalu	4776	1856	Komárom-Esztergom	176
+Hungary	Nyarlorinc	4686	1988	Bács-Kiskun	176
+Hungary	Nyaregyhaza	4726	1950	Pest County	176
+Hungary	Nogradmegyer	4807	1962	Nógrád	176
+Hungary	Nograd	4791	1905	Nógrád	176
+Hungary	Neszmely	4774	1836	Komárom-Esztergom	176
+Hungary	Nemetker	4672	1876	Tolna County	176
+Hungary	Nemesvamos	4706	1787	Veszprém	176
+Hungary	Nemesnadudvar	4634	1905	Bács-Kiskun	176
+Hungary	Nemesbuek	4682	1715	Zala County	176
+Hungary	Naszaly	4770	1826	Komárom-Esztergom	176
+Hungary	Naphegy	4749	1903	Pest County	176
+Hungary	Nagytarcsa	4753	1928	Pest County	176
+Hungary	Nagyrede	4777	1985	Heves County	176
+Hungary	Nagyrecse	4649	1705	Zala County	176
+Hungary	Nagyoroszi	4801	1909	Nógrád	176
+Hungary	Nagymaros	4779	1896	Pest County	176
+Hungary	Nagymanyok	4628	1845	Tolna County	176
+Hungary	Nagykovacsi	4758	1889	Pest County	176
+Hungary	Nagykoroes	4703	1978	Pest County	176
+Hungary	Nagykata	4742	1974	Pest County	176
+Hungary	Nagykaracsony	4687	1877	Fejér	176
+Hungary	Nagykanizsa	4645	1699	Zala County	176
+Hungary	Nagyigmand	4764	1808	Komárom-Esztergom	176
+Hungary	Nagydorog	4663	1866	Tolna County	176
+Hungary	Nagycenk	4760	1670	Győr-Moson-Sopron	176
+Hungary	Nagybaracska	4604	1891	Bács-Kiskun	176
+Hungary	Nagybajom	4639	1751	Somogy County	176
+Hungary	Nagyatad	4623	1736	Somogy County	176
+Hungary	Nadasdladany	4714	1824	Fejér	176
+Hungary	Nadasd	4697	1661	Vas County	176
+Hungary	Murakeresztur	4636	1688	Zala County	176
+Hungary	Mosonmagyarovar	4787	1727	Győr-Moson-Sopron	176
+Hungary	Morahalom	4622	1989	Csongrád	176
+Hungary	Mor	4738	1820	Fejér	176
+Hungary	Monor	4735	1945	Pest County	176
+Hungary	Mohacs	4599	1869	Baranya	176
+Hungary	Mogyorod	4760	1924	Pest County	176
+Hungary	Mocsa	4767	1819	Komárom-Esztergom	176
+Hungary	Miske	4645	1903	Bács-Kiskun	176
+Hungary	Mihalyi	4751	1710	Győr-Moson-Sopron	176
+Hungary	Mezoszilas	4681	1848	Fejér	176
+Hungary	Mezofalva	4693	1877	Fejér	176
+Hungary	Mende	4743	1946	Pest County	176
+Hungary	Melykut	4622	1938	Bács-Kiskun	176
+Hungary	Mecseknadasd	4622	1847	Baranya	176
+Hungary	Matyasfoeld	4751	1921	Budapest	176
+Hungary	Matraverebely	4797	1978	Nógrád	176
+Hungary	Matraterenye	4803	1995	Nógrád	176
+Hungary	Matranovak	4804	1998	Nógrád	176
+Hungary	Martonvasar	4732	1879	Fejér	176
+Hungary	Marcali	4658	1741	Somogy County	176
+Hungary	Many	4753	1866	Fejér	176
+Hungary	Magocs	4635	1823	Baranya	176
+Hungary	Maglod	4744	1936	Pest County	176
+Hungary	Madocsa	4669	1896	Tolna County	176
+Hungary	Madaras	4606	1926	Bács-Kiskun	176
+Hungary	Lucfalva	4803	1969	Nógrád	176
+Hungary	Lovasbereny	4731	1855	Fejér	176
+Hungary	Lovas	4699	1796	Veszprém	176
+Hungary	Lorinci	4773	1968	Heves County	176
+Hungary	Liter	4710	1800	Veszprém	176
+Hungary	Level	4789	1720	Győr-Moson-Sopron	176
+Hungary	Letenye	4643	1673	Zala County	176
+Hungary	Lepseny	4699	1824	Fejér	176
+Hungary	Lenti	4662	1654	Zala County	176
+Hungary	Lengyeltoti	4667	1764	Somogy County	176
+Hungary	Lebeny	4774	1739	Győr-Moson-Sopron	176
+Hungary	Leanyfalu	4772	1909	Pest County	176
+Hungary	Lanycsok	4601	1863	Baranya	176
+Hungary	Lakitelek	4688	2000	Bács-Kiskun	176
+Hungary	Lakihegy	4738	1901	Pest County	176
+Hungary	Lajosmizse	4702	1956	Bács-Kiskun	176
+Hungary	Lajoskomarom	4684	1834	Fejér	176
+Hungary	Lagymanyos	4747	1906	Pest County	176
+Hungary	Ladanybene	4703	1946	Bács-Kiskun	176
+Hungary	Labod	4621	1745	Somogy County	176
+Hungary	Labatlan	4775	1850	Komárom-Esztergom	176
+Hungary	Kunszentmiklos	4703	1913	Bács-Kiskun	176
+Hungary	Kunszallas	4676	1975	Bács-Kiskun	176
+Hungary	Kunpeszer	4706	1928	Bács-Kiskun	176
+Hungary	Kunfeherto	4636	1941	Bács-Kiskun	176
+Hungary	Kunbaracs	4699	1940	Bács-Kiskun	176
+Hungary	Kunbaja	4608	1942	Bács-Kiskun	176
+Hungary	Kunadacs	4696	1929	Bács-Kiskun	176
+Hungary	Kozarmisleny	4603	1829	Baranya	176
+Hungary	Koszeg	4739	1654	Vas County	176
+Hungary	Kosd	4781	1918	Pest County	176
+Hungary	Kornye	4755	1832	Komárom-Esztergom	176
+Hungary	Kormend	4701	1661	Vas County	176
+Hungary	Kony	4763	1736	Győr-Moson-Sopron	176
+Hungary	Koempoec	4646	1987	Bács-Kiskun	176
+Hungary	Komlo	4619	1826	Baranya	176
+Hungary	Komarom	4774	1812	Komárom-Esztergom	176
+Hungary	Koka	4749	1958	Pest County	176
+Hungary	Kocser	4700	1992	Pest County	176
+Hungary	Kocs	4761	1822	Komárom-Esztergom	176
+Hungary	Kobanya	4748	1914	Budapest	176
+Hungary	Kistelek	4647	1998	Csongrád	176
+Hungary	Kisszallas	4628	1949	Bács-Kiskun	176
+Hungary	Kispest	4745	1914	Budapest	176
+Hungary	Kislang	4696	1839	Fejér	176
+Hungary	Kiskunmajsa	4649	1974	Bács-Kiskun	176
+Hungary	Kiskunlachaza	4719	1901	Pest County	176
+Hungary	Kiskunhalas	4643	1948	Bács-Kiskun	176
+Hungary	Kiskunfelegyhaza	4671	1984	Bács-Kiskun	176
+Hungary	Kiskoros	4662	1929	Bács-Kiskun	176
+Hungary	Kiskanizsa	4645	1697	Zala County	176
+Hungary	Kisber	4750	1804	Komárom-Esztergom	176
+Hungary	Kincsesbanya	4726	1828	Fejér	176
+Hungary	Kimle	4782	1737	Győr-Moson-Sopron	176
+Hungary	Kethely	4665	1739	Somogy County	176
+Hungary	Kesztolc	4771	1880	Komárom-Esztergom	176
+Hungary	Keszthely	4677	1724	Zala County	176
+Hungary	Kistarcsa	4755	1926	Pest County	176
+Hungary	Kerekegyhaza	4694	1948	Bács-Kiskun	176
+Hungary	Kelenfoeld	4747	1903	Budapest	176
+Hungary	Kelebia	4620	1962	Bács-Kiskun	176
+Hungary	Kecskemet	4691	1969	Bács-Kiskun	176
+Hungary	Kecsked	4752	1831	Komárom-Esztergom	176
+Hungary	Kecel	4653	1925	Bács-Kiskun	176
+Hungary	Kazar	4805	1986	Nógrád	176
+Hungary	Katymar	4603	1921	Bács-Kiskun	176
+Hungary	Kaskantyu	4667	1939	Bács-Kiskun	176
+Hungary	Kartal	4767	1954	Pest County	176
+Hungary	Karancslapujto	4815	1973	Nógrád	176
+Hungary	Karancskeszi	4816	1970	Nógrád	176
+Hungary	Karancsbereny	4818	1975	Nógrád	176
+Hungary	Karad	4669	1784	Somogy County	176
+Hungary	Kapuvar	4759	1703	Győr-Moson-Sopron	176
+Hungary	Kaposvar	4637	1780	Somogy County	176
+Hungary	Kaposmero	4636	1770	Somogy County	176
+Hungary	Kapolnasnyek	4724	1868	Fejér	176
+Hungary	Kaloz	4695	1848	Fejér	176
+Hungary	Kalocsa	4653	1897	Bács-Kiskun	176
+Hungary	Kakucs	4724	1936	Pest County	176
+Hungary	Kadarkut	4624	1762	Somogy County	176
+Hungary	Jobbagyi	4783	1968	Nógrád	176
+Hungary	Jaszszentlaszlo	4657	1976	Bács-Kiskun	176
+Hungary	Jaszfelsoszentgyoergy	4751	1978	Jász-Nagykun-Szolnok	176
+Hungary	Jaszbereny	4750	1992	Jász-Nagykun-Szolnok	176
+Hungary	Jaszarokszallas	4764	1998	Jász-Nagykun-Szolnok	176
+Hungary	Janossomorja	4779	1714	Győr-Moson-Sopron	176
+Hungary	Janoshaza	4712	1717	Vas County	176
+Hungary	Janoshalma	4630	1933	Bács-Kiskun	176
+Hungary	Fueloepjakab	4674	1972	Bács-Kiskun	176
+Hungary	Jakabszallas	4676	1961	Bács-Kiskun	176
+Hungary	Jak	4714	1658	Vas County	176
+Hungary	Izsak	4680	1935	Bács-Kiskun	176
+Hungary	Ivancsa	4716	1882	Fejér	176
+Hungary	Ivanc	4694	1650	Vas County	176
+Hungary	Ivan	4744	1691	Győr-Moson-Sopron	176
+Hungary	Isztimer	4728	1820	Fejér	176
+Hungary	Istvandi	4602	1762	Somogy County	176
+Hungary	Isaszeg	4753	1940	Pest County	176
+Hungary	Iregszemcse	4669	1819	Tolna County	176
+Hungary	Inarcs	4726	1933	Pest County	176
+Hungary	Imrehegy	4648	1931	Bács-Kiskun	176
+Hungary	Iklad	4767	1944	Pest County	176
+Hungary	Hosszuheteny	4616	1835	Baranya	176
+Hungary	Hort	4769	1979	Heves County	176
+Hungary	Homokmegy	4649	1907	Bács-Kiskun	176
+Hungary	Hogyesz	4650	1842	Tolna County	176
+Hungary	Himeshaza	4609	1857	Baranya	176
+Hungary	Hidas	4626	1850	Baranya	176
+Hungary	Hevizgyoerk	4763	1952	Pest County	176
+Hungary	Heviz	4679	1718	Zala County	176
+Hungary	Hernad	4716	1943	Pest County	176
+Hungary	Herend	4713	1775	Veszprém	176
+Hungary	Hered	4771	1963	Heves County	176
+Hungary	Hercegszanto	4595	1894	Bács-Kiskun	176
+Hungary	Helvecia	4684	1962	Bács-Kiskun	176
+Hungary	Hegyko	4762	1680	Győr-Moson-Sopron	176
+Hungary	Hegyfalu	4735	1688	Vas County	176
+Hungary	Hegyeshalom	4791	1715	Győr-Moson-Sopron	176
+Hungary	Hedervar	4783	1745	Győr-Moson-Sopron	176
+Hungary	Hatvan	4767	1968	Heves County	176
+Hungary	Nagyvenyim	4696	1886	Fejér	176
+Hungary	Harta	4670	1903	Bács-Kiskun	176
+Hungary	Harskut	4719	1782	Veszprém	176
+Hungary	Harkany	4585	1824	Baranya	176
+Hungary	Harkakoetoeny	4646	1961	Bács-Kiskun	176
+Hungary	Harka	4763	1660	Győr-Moson-Sopron	176
+Hungary	Halasztelek	4736	1898	Pest County	176
+Hungary	Halaszi	4789	1733	Győr-Moson-Sopron	176
+Hungary	Hajos	4640	1912	Bács-Kiskun	176
+Hungary	Hajmasker	4715	1802	Veszprém	176
+Hungary	Gyorujbarat	4761	1765	Győr-Moson-Sopron	176
+Hungary	Gyorszemere	4755	1756	Győr-Moson-Sopron	176
+Hungary	Gyor	4768	1764	Győr-Moson-Sopron	176
+Hungary	Gyonk	4656	1848	Tolna County	176
+Hungary	Gyongyostarjan	4781	1987	Heves County	176
+Hungary	Gyongyossolymos	4782	1994	Heves County	176
+Hungary	Gyongyospata	4782	1979	Heves County	176
+Hungary	Gyongyoshalasz	4774	1993	Heves County	176
+Hungary	Gyongyos	4778	1993	Heves County	176
+Hungary	Gyomro	4743	1940	Pest County	176
+Hungary	Gyenesdias	4677	1729	Zala County	176
+Hungary	Gyal	4738	1922	Pest County	176
+Hungary	Gomba	4737	1953	Pest County	176
+Hungary	Godre	4629	1797	Baranya	176
+Hungary	Godollo	4760	1936	Pest County	176
+Hungary	God	4768	1913	Pest County	176
+Hungary	Gencsapati	4728	1660	Vas County	176
+Hungary	Gellerthegy	4748	1905	Budapest	176
+Hungary	Gederlak	4661	1891	Bács-Kiskun	176
+Hungary	Gardony	4721	1864	Fejér	176
+Hungary	Gara	4603	1904	Bács-Kiskun	176
+Hungary	Galgamacsa	4770	1939	Pest County	176
+Hungary	Galgaheviz	4762	1957	Pest County	176
+Hungary	Fulopszallas	4682	1924	Bács-Kiskun	176
+Hungary	Fueloephaza	4688	1942	Bács-Kiskun	176
+Hungary	Fot	4762	1919	Pest County	176
+Hungary	Forropuszta	4746	1966	Pest County	176
+Hungary	Forraskut	4637	1991	Csongrád	176
+Hungary	Fonyod	4674	1756	Somogy County	176
+Hungary	Fokto	4653	1892	Bács-Kiskun	176
+Hungary	Fertoszentmiklos	4759	1688	Győr-Moson-Sopron	176
+Hungary	Fertorakos	4772	1665	Győr-Moson-Sopron	176
+Hungary	Fertod	4762	1687	Győr-Moson-Sopron	176
+Hungary	Ferencvaros	4748	1909	Budapest	176
+Hungary	Felsotag	4739	1909	Pest County	176
+Hungary	Felsoszentivan	4620	1919	Bács-Kiskun	176
+Hungary	Felsopakony	4734	1924	Pest County	176
+Hungary	Felsolajos	4707	1950	Bács-Kiskun	176
+Hungary	Fehervarcsurgo	4729	1826	Fejér	176
+Hungary	Farmos	4736	1985	Pest County	176
+Hungary	Farad	4761	1720	Győr-Moson-Sopron	176
+Hungary	Fajsz	4642	1892	Bács-Kiskun	176
+Hungary	Fadd	4646	1882	Tolna County	176
+Hungary	Etyek	4745	1875	Fejér	176
+Hungary	Esztergom	4779	1874	Komárom-Esztergom	176
+Hungary	Erzsebetvaros	4750	1907	Budapest	176
+Hungary	Erteny	4661	1813	Tolna County	176
+Hungary	Ersekvadkert	4800	1920	Nógrád	176
+Hungary	Ersekhalma	4635	1912	Bács-Kiskun	176
+Hungary	Ersekcsanad	4625	1898	Bács-Kiskun	176
+Hungary	Erdokertes	4767	1931	Pest County	176
+Hungary	Erd	4739	1891	Pest County	176
+Hungary	Ercsi	4725	1890	Fejér	176
+Hungary	Enying	4693	1824	Fejér	176
+Hungary	Endrefalva	4813	1958	Nógrád	176
+Hungary	Eloszallas	4683	1883	Fejér	176
+Hungary	Ecser	4744	1932	Pest County	176
+Hungary	Ecseg	4790	1961	Nógrád	176
+Hungary	Ecsed	4773	1977	Heves County	176
+Hungary	Dusnok	4639	1896	Bács-Kiskun	176
+Hungary	Dunavecse	4691	1897	Bács-Kiskun	176
+Hungary	Dunavarsany	4728	1907	Pest County	176
+Hungary	Dunaujvaros	4696	1894	Fejér	176
+Hungary	Dunatetetlen	4676	1910	Bács-Kiskun	176
+Hungary	Dunasziget	4794	1735	Győr-Moson-Sopron	176
+Hungary	Dunaszentgyorgy	4653	1882	Tolna County	176
+Hungary	Dunaszentbenedek	4659	1889	Bács-Kiskun	176
+Hungary	Dunaszekcso	4609	1876	Baranya	176
+Hungary	Dunapataj	4664	1900	Bács-Kiskun	176
+Hungary	Dunakiliti	4797	1729	Győr-Moson-Sopron	176
+Hungary	Dunakeszi	4764	1914	Pest County	176
+Hungary	Dunaharaszti	4735	1910	Pest County	176
+Hungary	Dunafoldvar	4681	1893	Tolna County	176
+Hungary	Dunaegyhaza	4684	1895	Bács-Kiskun	176
+Hungary	Dunabogdany	4779	1904	Pest County	176
+Hungary	Dunaalmas	4773	1832	Komárom-Esztergom	176
+Hungary	Dorog	4772	1874	Komárom-Esztergom	176
+Hungary	Doer	4760	1730	Győr-Moson-Sopron	176
+Hungary	Domsod	4709	1901	Pest County	176
+Hungary	Doemoes	4776	1891	Komárom-Esztergom	176
+Hungary	Domony	4766	1943	Pest County	176
+Hungary	Dombovar	4638	1814	Tolna County	176
+Hungary	Nagydobsza	4603	1767	Baranya	176
+Hungary	Dobrokoz	4642	1824	Tolna County	176
+Hungary	Diosjeno	4794	1904	Nógrád	176
+Hungary	Diosd	4741	1895	Pest County	176
+Hungary	Devecser	4710	1744	Veszprém	176
+Hungary	Delegyhaza	4724	1909	Pest County	176
+Hungary	Deg	4687	1845	Fejér	176
+Hungary	Decs	4628	1876	Tolna County	176
+Hungary	Davod	4600	1892	Bács-Kiskun	176
+Hungary	Dany	4752	1954	Pest County	176
+Hungary	Danszentmiklos	4721	1955	Pest County	176
+Hungary	Dag	4766	1872	Komárom-Esztergom	176
+Hungary	Dad	4752	1823	Komárom-Esztergom	176
+Hungary	Dabas	4719	1931	Pest County	176
+Hungary	Csurgo	4625	1710	Somogy County	176
+Hungary	Csorna	4761	1725	Győr-Moson-Sopron	176
+Hungary	Csor	4721	1826	Fejér	176
+Hungary	Csopak	4698	1792	Veszprém	176
+Hungary	Csomor	4755	1923	Pest County	176
+Hungary	Csolyospalos	4642	1984	Bács-Kiskun	176
+Hungary	Csolnok	4769	1872	Komárom-Esztergom	176
+Hungary	Csokonyavisonta	4608	1744	Somogy County	176
+Hungary	Csobanka	4765	1896	Pest County	176
+Hungary	Csikeria	4613	1947	Bács-Kiskun	176
+Hungary	Cseteny	4732	1799	Veszprém	176
+Hungary	Cserszegtomaj	4680	1722	Zala County	176
+Hungary	Csepreg	4740	1671	Vas County	176
+Hungary	Csengod	4672	1927	Bács-Kiskun	176
+Hungary	Csengele	4654	1986	Csongrád	176
+Hungary	Csemo	4712	1969	Pest County	176
+Hungary	Csecse	4787	1963	Nógrád	176
+Hungary	Csavoly	4619	1915	Bács-Kiskun	176
+Hungary	Csatalja	4604	1895	Bács-Kiskun	176
+Hungary	Csaszartoltes	4642	1918	Bács-Kiskun	176
+Hungary	Csaszar	4750	1814	Komárom-Esztergom	176
+Hungary	Csany	4765	1983	Heves County	176
+Hungary	Csakvar	4739	1847	Fejér	176
+Hungary	Csabrendek	4701	1729	Veszprém	176
+Hungary	Cinkota	4752	1923	Budapest	176
+Hungary	Celldomolk	4726	1715	Vas County	176
+Hungary	Cegledbercel	4722	1967	Pest County	176
+Hungary	Cegled	4717	1980	Pest County	176
+Hungary	Cece	4677	1863	Fejér	176
+Hungary	Buekkoesd	4611	1799	Baranya	176
+Hungary	Buk	4738	1675	Vas County	176
+Hungary	Bujak	4788	1954	Nógrád	176
+Hungary	Bugyi	4723	1915	Pest County	176
+Hungary	Bugac	4669	1968	Bács-Kiskun	176
+Hungary	Budateteny	4741	1902	Budapest	176
+Hungary	Budapest	4750	1904	Budapest	176
+Hungary	Budaors	4746	1896	Pest County	176
+Hungary	Budakeszi	4751	1893	Pest County	176
+Hungary	Budakalasz	4762	1905	Pest County	176
+Hungary	Budajeno	4756	1880	Pest County	176
+Hungary	Budafok	4742	1904	Budapest	176
+Hungary	Buda	4750	1903	Budapest	176
+Hungary	Aszod	4765	1948	Pest County	176
+Hungary	Bosarkany	4769	1725	Győr-Moson-Sopron	176
+Hungary	Borota	4627	1922	Bács-Kiskun	176
+Hungary	Bordany	4632	1992	Csongrád	176
+Hungary	Bonyhad	4630	1853	Tolna County	176
+Hungary	Bony	4765	1787	Győr-Moson-Sopron	176
+Hungary	Boly	4597	1852	Baranya	176
+Hungary	Bolho	4604	1730	Somogy County	176
+Hungary	Boldog	4760	1969	Heves County	176
+Hungary	Bolcske	4674	1897	Tolna County	176
+Hungary	Bokod	4749	1825	Komárom-Esztergom	176
+Hungary	Bohonye	4641	1738	Somogy County	176
+Hungary	Bogyiszlo	4639	1883	Tolna County	176
+Hungary	Bodajk	4732	1823	Fejér	176
+Hungary	Bocsa	4661	1948	Bács-Kiskun	176
+Hungary	Bo	4737	1681	Veszprém	176
+Hungary	Bicske	4748	1864	Fejér	176
+Hungary	Biatorbagy	4747	1882	Pest County	176
+Hungary	Bezenye	4796	1722	Győr-Moson-Sopron	176
+Hungary	Berzence	4621	1715	Somogy County	176
+Hungary	Berhida	4711	1813	Veszprém	176
+Hungary	Beremend	4579	1843	Baranya	176
+Hungary	Bercel	4787	1941	Nógrád	176
+Hungary	Beloiannisz	4718	1882	Fejér	176
+Hungary	Beled	4747	1709	Győr-Moson-Sopron	176
+Hungary	Becsehely	4645	1678	Zala County	176
+Hungary	Batya	4649	1895	Bács-Kiskun	176
+Hungary	Batonyterenye	4797	1984	Nógrád	176
+Hungary	Batmonostor	4610	1893	Bács-Kiskun	176
+Hungary	Bataszek	4619	1872	Tolna County	176
+Hungary	Bata	4613	1877	Tolna County	176
+Hungary	Barna	4810	1994	Nógrád	176
+Hungary	Barcs	4596	1746	Somogy County	176
+Hungary	Baracska	4728	1876	Fejér	176
+Hungary	Baracs	4688	1891	Fejér	176
+Hungary	Bank	4793	1917	Nógrád	176
+Hungary	Band	4712	1778	Veszprém	176
+Hungary	Balotaszallas	4635	1954	Bács-Kiskun	176
+Hungary	Balloszog	4686	1957	Bács-Kiskun	176
+Hungary	Balatonvilagos	4696	1816	Somogy County	176
+Hungary	Balatonszemes	4681	1778	Somogy County	176
+Hungary	Balatonszarszo	4683	1782	Somogy County	176
+Hungary	Balatonszabadi	4689	1814	Somogy County	176
+Hungary	Balatonlelle	4678	1769	Somogy County	176
+Hungary	Balatonkenese	4704	1811	Veszprém	176
+Hungary	Balatonfuered	4696	1787	Veszprém	176
+Hungary	Balatonfoldvar	4685	1788	Somogy County	176
+Hungary	Balatonfenyves	4672	1749	Somogy County	176
+Hungary	Balatonboglar	4678	1764	Somogy County	176
+Hungary	Balatonbereny	4671	1732	Somogy County	176
+Hungary	Balatonalmadi	4704	1802	Veszprém	176
+Hungary	Balassagyarmat	4807	1930	Nógrád	176
+Hungary	Bakonyszentlaszlo	4739	1780	Győr-Moson-Sopron	176
+Hungary	Bakonycsernye	4732	1808	Fejér	176
+Hungary	Bak	4673	1685	Zala County	176
+Hungary	Bajot	4773	1856	Komárom-Esztergom	176
+Hungary	Bajna	4765	1860	Komárom-Esztergom	176
+Hungary	Baja	4618	1895	Bács-Kiskun	176
+Hungary	Baj	4765	1836	Komárom-Esztergom	176
+Hungary	Bag	4763	1948	Pest County	176
+Hungary	Badacsonytoerdemic	4681	1747	Veszprém	176
+Hungary	Badacsonytomaj	4681	1751	Veszprém	176
+Hungary	Bacsszolos	4615	1945	Bács-Kiskun	176
+Hungary	Bacsborsod	4610	1916	Bács-Kiskun	176
+Hungary	Bacsbokod	4612	1916	Bács-Kiskun	176
+Hungary	Bacsalmas	4613	1933	Bács-Kiskun	176
+Hungary	Babot	4758	1707	Győr-Moson-Sopron	176
+Hungary	Babonymegyer	4675	1810	Somogy County	176
+Hungary	Babolna	4764	1798	Komárom-Esztergom	176
+Hungary	Babocsa	4604	1734	Somogy County	176
+Hungary	Babarc	4600	1855	Baranya	176
+Hungary	Attala	4638	1806	Somogy County	176
+Hungary	Atkar	4772	1989	Heves County	176
+Hungary	Asvanyraro	4783	1749	Győr-Moson-Sopron	176
+Hungary	Asotthalom	4620	1978	Csongrád	176
+Hungary	Apostag	4688	1896	Bács-Kiskun	176
+Hungary	Aporka	4723	1902	Pest County	176
+Hungary	Apc	4779	1969	Heves County	176
+Hungary	Aparhant	4633	1845	Tolna County	176
+Hungary	Apaj	4711	1909	Pest County	176
+Hungary	Angyalfoeld	4755	1908	Budapest	176
+Hungary	Andocs	4665	1793	Somogy County	176
+Hungary	Alsoszentmarton	4579	1831	Baranya	176
+Hungary	Alsoszentivan	4679	1873	Fejér	176
+Hungary	Alsopeteny	4788	1924	Nógrád	176
+Hungary	Alsopahok	4677	1717	Zala County	176
+Hungary	Alsooers	4699	1798	Veszprém	176
+Hungary	Alsonyek	4620	1873	Tolna County	176
+Hungary	Alsonemesapati	4685	1694	Zala County	176
+Hungary	Alsonemedi	4732	1916	Pest County	176
+Hungary	Alsonana	4625	1866	Tolna County	176
+Hungary	Almasfuzito	4773	1826	Komárom-Esztergom	176
+Hungary	Alcsutdoboz	4743	1860	Fejér	176
+Hungary	Albertirsa	4724	1962	Pest County	176
+Hungary	Alap	4680	1869	Fejér	176
+Hungary	Akaszto	4669	1920	Bács-Kiskun	176
+Hungary	Ajka	4710	1756	Veszprém	176
+Hungary	Agyagosszergeny	4761	1694	Győr-Moson-Sopron	176
+Hungary	Agfalva	4769	1652	Győr-Moson-Sopron	176
+Hungary	Agasegyhaza	4684	1945	Bács-Kiskun	176
+Hungary	Adony	4712	1886	Fejér	176
+Hungary	Adasztevel	4730	1754	Veszprém	176
+Hungary	Adand	4686	1816	Somogy County	176
+Hungary	Adacs	4769	1998	Heves County	176
+Hungary	Acsteszer	4741	1801	Komárom-Esztergom	176
+Hungary	Acsad	4732	1673	Vas County	176
+Hungary	Acsa	4779	1939	Pest County	176
+Hungary	Acs	4771	1801	Komárom-Esztergom	176
+Hungary	Abrahamhegy	4681	1756	Veszprém	176
+Hungary	Abda	4769	1754	Győr-Moson-Sopron	176
+Hungary	Abaliget	4614	1812	Baranya	176
+Hungary	Aba	4703	1852	Fejér	176
+Hungary	Annavoelgy	4770	1867	Somogy County	176
+Hungary	Tiszaalpar	4681	2000	Bács-Kiskun	176
+Hungary	Aszar	4751	1800	Komárom-Esztergom	176
+Hungary	Ujpalota	4754	1914	Pest County	176
+Hungary	Budapest V. keruelet	4750	1905	Budapest	176
+Hungary	Budapest XII. keruelet	4749	1901	Budapest	176
+Hungary	Budapest XI. keruelet	4748	1904	Budapest	176
+Hungary	Budapest VIII. keruelet	4749	1907	Budapest	176
+Hungary	Budapest VI. keruelet	4750	1907	Budapest	176
+Hungary	Budapest XIII. keruelet	4753	1908	Budapest	176
+Hungary	Budapest IV. keruelet	4756	1909	Budapest	176
+Hungary	Budapest XV. keruelet	4756	1912	Budapest	176
+Hungary	Budapest XVI. keruelet	4751	1917	Budapest	176
+Hungary	Budapest XIX. keruelet	4745	1915	Budapest	176
+Hungary	Budapest XVIII. keruelet	4744	1918	Budapest	176
+Hungary	Budapest XXIII. keruelet	4740	1911	Budapest	176
+Hungary	Budapest XXII. keruelet	4743	1904	Budapest	176
+Hungary	Budapest XXI. keruelet	4742	1907	Budapest	176
+Hungary	Budapest XX. keruelet	4744	1910	Budapest	176
+Hungary	Budapest XVII. keruelet	4748	1925	Budapest	176
+Hungary	Budapest III. keruelet	4754	1905	Budapest	176
+Hungary	Budapest II. keruelet	4752	1902	Budapest	176
+Hungary	Budapest I. keruelet	4750	1904	Budapest	176
+Hungary	Algyo	4633	2021	Csongrád	176
+Hungary	Szeleveny	4680	2020	Jász-Nagykun-Szolnok	176
+Hungary	Kismaros	4784	1900	Pest County	176
+Hungary	Alsoujlak	4708	1685	Vas County	176
+Hungary	Tolmacs	4793	1911	Nógrád	176
+Hungary	Rabacsecseny	4759	1742	Győr-Moson-Sopron	176
+Hungary	Hehalom	4778	1959	Nógrád	176
+Hungary	OEtvoeskonyi	4629	1736	Somogy County	176
+Hungary	Mosonszentmiklos	4773	1743	Győr-Moson-Sopron	176
+Hungary	Ete	4753	1808	Komárom-Esztergom	176
+Hungary	Kerepes	4756	1928	Pest County	176
+Hungary	Remeteszolos	4756	1892	Pest County	176
+Hungary	Kisfalud	4753	1709	Győr-Moson-Sopron	176
+Hungary	Miskolctapolca	4806	2075	Borsod-Abaúj-Zemplén	176
+Hungary	Tiszaszolos	4756	2072	Jász-Nagykun-Szolnok	176
+Hungary	Lipotvaros	4750	1905	Budapest	176
+Hungary	Jozsefvaros	4749	1907	Budapest	176
+Hungary	Csepel-Kiralyerdo	4740	1909	Budapest	176
+Hungary	Soroksar-Ujtelep	4742	1913	Budapest	176
+Hungary	Csepel-Belvaros	4743	1907	Budapest	176
+Hungary	Csepel-Kertvaros	4742	1908	Budapest	176
+Hungary	Csepel-Ofalu	4744	1907	Budapest	176
+Hungary	Csepel-Rozsadomb	4741	1905	Budapest	176
+Hungary	Csepel-Szabotelep	4743	1908	Budapest	176
+Hungary	Csepel-Kiralymajor	4743	1909	Budapest	176
+Hungary	Csepel-Csillagtelep	4741	1906	Budapest	176
+Hungary	Csepel-Erdosor	4741	1908	Budapest	176
+Hungary	Csepel-Haros	4739	1905	Budapest	176
+Hungary	Pacsirtatelep	4742	1912	Budapest	176
+Hungary	Kossuthfalva	4744	1912	Budapest	176
+Hungary	Gubacsipuszta	4743	1914	Budapest	176
+Hungary	Gubacs	4743	1909	Budapest	176
+Hungary	Wekerletelep	4746	1913	Budapest	176
+Hungary	Kuelso-Ferencvaros	4746	1909	Budapest	176
+Hungary	Koezepso-Ferencvaros	4747	1908	Budapest	176
+Hungary	Belso-Ferencvaros	4749	1906	Budapest	176
+Hungary	Jozsef Attila-lakotelep	4746	1912	Budapest	176
+Hungary	Gubacsidulo	4745	1909	Budapest	176
+Hungary	Almaskert	4741	1921	Budapest	176
+Hungary	Belsomajor	4740	1919	Budapest	176
+Hungary	Belatelep	4746	1920	Budapest	176
+Hungary	Bokaytelep	4744	1918	Budapest	176
+Hungary	Erdoskert	4740	1921	Budapest	176
+Hungary	Erzsebettelep	4746	1918	Budapest	176
+Hungary	Ferihegy	4744	1924	Budapest	176
+Hungary	Ganzkertvaros	4742	1922	Budapest	176
+Hungary	Ganztelep	4743	1923	Budapest	176
+Hungary	Gloriett-telep	4743	1919	Budapest	176
+Hungary	Havanna-lakotelep	4744	1917	Budapest	176
+Hungary	Millenniumtelep	4738	1911	Budapest	176
+Hungary	Kossuth Ferenc-telep	4741	1918	Budapest	176
+Hungary	Krepuska Geza-telep	4741	1920	Budapest	176
+Hungary	Lakatos-lakotelep	4745	1917	Budapest	176
+Hungary	Liptaktelep	4745	1916	Budapest	176
+Hungary	Lonyaytelep	4745	1918	Budapest	176
+Hungary	Miklostelep	4745	1920	Budapest	176
+Hungary	Rendessytelep	4745	1917	Budapest	176
+Hungary	Szemeretelep	4744	1921	Budapest	176
+Hungary	Szent Imre-kertvaros	4743	1921	Budapest	176
+Hungary	Szent Lorinc-lakotelep	4743	1917	Budapest	176
+Hungary	Ujpeteritelep	4741	1919	Budapest	176
+Hungary	Akademiaujtelep	4748	1922	Budapest	176
+Hungary	Madardomb	4748	1923	Budapest	176
+Hungary	Rakoscsaba-Ujtelep	4750	1929	Pest County	176
+Hungary	Rakoskert	4746	1930	Budapest	176
+Hungary	Regiakademiatelep	4749	1925	Budapest	176
+Hungary	Nagyhangacs	4745	1922	Budapest	176
+Hungary	Felsorakos	4750	1916	Budapest	176
+Hungary	Gyardulo	4748	1912	Budapest	176
+Hungary	Kereszturidulo	4747	1919	Budapest	176
+Hungary	Kobanya-Kertvaros	4748	1920	Budapest	176
+Hungary	Laposdulo	4749	1911	Budapest	176
+Hungary	Ligettelek	4749	1913	Budapest	176
+Hungary	Nepliget	4748	1911	Budapest	176
+Hungary	Teglagyardulo	4748	1917	Budapest	176
+Hungary	Ohegy	4748	1915	Budapest	176
+Hungary	Ujhegy	4747	1917	Budapest	176
+Hungary	Corvinnegyed	4749	1907	Budapest	176
+Hungary	Csarnoknegyed	4749	1907	Budapest	176
+Hungary	Ganznegyed	4749	1910	Budapest	176
+Hungary	Kerepesdulo	4749	1910	Budapest	176
+Hungary	Losoncinegyed	4748	1908	Budapest	176
+Hungary	Magdolnanegyed	4749	1908	Budapest	176
+Hungary	Nepszinhaznegyed	4750	1908	Budapest	176
+Hungary	Orczynegyed	4749	1909	Budapest	176
+Hungary	Palotanegyed	4749	1907	Budapest	176
+Hungary	Szazadosnegyed	4749	1911	Budapest	176
+Hungary	Tisztviselotelep	4748	1910	Budapest	176
+Hungary	Istvanmezo	4750	1910	Budapest	176
+Hungary	Orbanhegy	4750	1901	Budapest	176
+Hungary	Ujlipotvaros	4752	1905	Budapest	176
+Hungary	Ujlak	4753	1904	Budapest	176
+Iceland	Vopnafjoerdur	6576	-1483	East	187
+Iceland	Vik i Myrdal	6342	-1901	South	187
+Iceland	Siglufjoerdur	6615	-1891	Northeast	187
+Iceland	Seydisfjoerdur	6526	-1401	East	187
+Iceland	Saudarkrokur	6575	-1964	Northwest	187
+Iceland	Olafsfjoerdur	6607	-1864	Northeast	187
+Iceland	Neskaupstadur	6515	-1368	East	187
+Iceland	Nordurthing	6604	-1734	Northeast	187
+Iceland	Hoefn	6425	-1521	East	187
+Iceland	Eskifjoerdur	6507	-1402	East	187
+Iceland	Egilsstadir	6527	-1439	East	187
+Iceland	Dalvik	6597	-1853	Northeast	187
+Iceland	Faskrudsfjoerdur	6493	-1402	East	187
+Iceland	Reydarfjoerdur	6503	-1422	East	187
+Iceland	Akureyri	6568	-1809	Northeast	187
+Iceland	Vogar	6398	-2238	Southern Peninsula	187
+Iceland	Vestmannaeyjar	6344	-2027	South	187
+Iceland	Patreksfjoerdur	6560	-2400	Westfjords	187
+Iceland	THorlakshoefn	6386	-2138	South	187
+Iceland	Stykkisholmur	6508	-2273	West	187
+Iceland	Selfoss	6393	-2100	South	187
+Iceland	Sandgerdi	6404	-2271	Southern Peninsula	187
+Iceland	Reykjavik	6414	-2190	Capital Region	187
+Iceland	Olafsvik	6489	-2371	West	187
+Iceland	Seltjarnarnes	6415	-2199	Capital Region	187
+Iceland	Mosfellsbaer	6417	-2170	Capital Region	187
+Iceland	Kopavogur	6411	-2191	Capital Region	187
+Iceland	Keflavik	6400	-2256	Southern Peninsula	187
+Iceland	Isafjoerdur	6607	-2313	Westfjords	187
+Iceland	Hvolsvoellur	6375	-2022	South	187
+Iceland	Hveragerdi	6400	-2119	South	187
+Iceland	Hvammstangi	6540	-2094	Northwest	187
+Iceland	Hellissandur	6492	-2389	West	187
+Iceland	Hella	6383	-2040	South	187
+Iceland	Hafnarfjoerdur	6407	-2194	Capital Region	187
+Iceland	Grundarfjoerdur	6492	-2326	West	187
+Iceland	Grindavik	6384	-2244	Southern Peninsula	187
+Iceland	Gardur	6407	-2265	Southern Peninsula	187
+Iceland	Gardabaer	6409	-2192	Capital Region	187
+Iceland	Eyrarbakki	6386	-2115	South	187
+Iceland	Alftanes	6410	-2202	Capital Region	187
+Iceland	Borgarnes	6454	-2192	West	187
+Iceland	Bolungarvik	6616	-2325	Westfjords	187
+Iceland	Bloenduos	6566	-2028	Northwest	187
+Iceland	Akranes	6432	-2207	West	187
+Iceland	Fludir	6413	-2032	South	187
+Iceland	Grundarhverfi	6424	-2184	Capital Region	187
+Iceland	Laugar	6572	-1737	Northeast	187
+Iceland	Reykjanesbaer	6400	-2256	Southern Peninsula	187
+Iceland	Borgarnes	6456	-2190	West	187
+Indonesia	Tongging	290	9852	North Sumatra	177
+Indonesia	Tomok Bolon	265	9886	North Sumatra	177
+Indonesia	Teluk Nibung	300	9982	North Sumatra	177
+Indonesia	Teluk Dalam	57	9780	North Sumatra	177
+Indonesia	Tebingtinggi	333	9916	North Sumatra	177
+Indonesia	Tarutung	201	9897	North Sumatra	177
+Indonesia	Tanjungtiram	406	9837	North Sumatra	177
+Indonesia	Tanjungbalai	297	9980	North Sumatra	177
+Indonesia	Sunggal	358	9862	North Sumatra	177
+Indonesia	Stabat	373	9845	North Sumatra	177
+Indonesia	Singkil	229	9779	Aceh	177
+Indonesia	Sinabang	248	9638	Aceh	177
+Indonesia	Sigli	538	9596	Aceh	177
+Indonesia	Sidikalang	275	9831	North Sumatra	177
+Indonesia	Sibolga	174	9878	North Sumatra	177
+Indonesia	Sabang	589	9532	Aceh	177
+Indonesia	Reuleuet	522	9628	Aceh	177
+Indonesia	Rantauprapat	210	9983	North Sumatra	177
+Indonesia	Parapat	266	9893	North Sumatra	177
+Indonesia	Percut	363	9886	North Sumatra	177
+Indonesia	Perbaungan	357	9896	North Sumatra	177
+Indonesia	Pematangsiantar	296	9907	North Sumatra	177
+Indonesia	Paropo	287	9852	North Sumatra	177
+Indonesia	Parmonangan	240	9905	North Sumatra	177
+Indonesia	Pangkalan Brandan	402	9828	North Sumatra	177
+Indonesia	Padangsidempuan	138	9927	North Sumatra	177
+Indonesia	Nainggolan	244	9889	North Sumatra	177
+Indonesia	Meulaboh	414	9613	Aceh	177
+Indonesia	Medan	358	9867	North Sumatra	177
+Indonesia	Lhokseumawe	518	9715	Aceh	177
+Indonesia	Langsa	447	9797	Aceh	177
+Indonesia	Lahewa	139	9717	North Sumatra	177
+Indonesia	Labuhan Deli	388	9863	North Sumatra	177
+Indonesia	Kisaran	298	9962	North Sumatra	177
+Indonesia	Kabanjahe	310	9849	North Sumatra	177
+Indonesia	Gunungsitoli	129	9761	North Sumatra	177
+Indonesia	Deli Tua	351	9868	North Sumatra	177
+Indonesia	Blangpidie	374	9684	Aceh	177
+Indonesia	Bireun	520	9670	Aceh	177
+Indonesia	Binjai	360	9849	North Sumatra	177
+Indonesia	Berastagi	319	9851	North Sumatra	177
+Indonesia	Belawan	378	9868	North Sumatra	177
+Indonesia	Barus	201	9840	North Sumatra	177
+Indonesia	Bandar	205	9975	North Sumatra	177
+Indonesia	Banda Aceh	554	9533	Aceh	177
+Indonesia	Ambarita	268	9883	North Sumatra	177
+Indonesia	Yogyakarta	-780	11036	Yogyakarta	177
+Indonesia	Wonosobo	-736	10990	Central Java	177
+Indonesia	Wonosari	-797	11060	Yogyakarta	177
+Indonesia	Wonopringgo	-698	10962	Central Java	177
+Indonesia	Wongsorejo	-799	11440	East Java	177
+Indonesia	Wiradesa	-689	10962	Central Java	177
+Indonesia	Weru	-671	10850	West Java	177
+Indonesia	Weleri	-697	11007	Central Java	177
+Indonesia	Welahan	-680	11072	Central Java	177
+Indonesia	Wedi	-774	11058	Central Java	177
+Indonesia	Watampone	-454	12033	South Sulawesi	178
+Indonesia	Wangon	-752	10905	Central Java	177
+Indonesia	Wanaraja	-717	10798	West Java	177
+Indonesia	Wamena	-410	13895	Highland Papua	179
+Indonesia	Waisai	-24	13051	Southwest Papua	179
+Indonesia	Waingapu	-966	12026	East Nusa Tenggara	178
+Indonesia	Utan	-618	10695	Jakarta	177
+Indonesia	Ungaran	-714	11040	Central Java	177
+Indonesia	Makassar	-515	11943	South Sulawesi	178
+Indonesia	Ubud	-851	11527	Bali	178
+Indonesia	Tulungagung	-807	11190	East Java	177
+Indonesia	Tulangan Utara	-747	11265	East Java	177
+Indonesia	Tuban	-690	11206	East Java	177
+Indonesia	Tual	-563	13275	Maluku	179
+Indonesia	Trucuk	-772	11066	Central Java	177
+Indonesia	Trenggalek	-808	11171	East Java	177
+Indonesia	Tondano	131	12491	North Sulawesi	178
+Indonesia	Tomohon	132	12480	North Sulawesi	178
+Indonesia	Tobelo	173	12801	North Maluku	179
+Indonesia	Tiom	-392	13845	Highland Papua	179
+Indonesia	Timika	-461	13668	Central Papua	179
+Indonesia	Ternate	79	12738	North Maluku	179
+Indonesia	Terbanggi Besar	-488	10522	Lampung	177
+Indonesia	Teminabuan	-144	13201	Southwest Papua	179
+Indonesia	Tegal	-687	10914	Central Java	177
+Indonesia	Tayu	-654	11105	Central Java	177
+Indonesia	Tasikmalaya	-733	10822	West Java	177
+Indonesia	Tarub	-693	10917	Central Java	177
+Indonesia	Tarakan	331	11759	North Kalimantan	178
+Indonesia	Tanjung Selor	284	11737	North Kalimantan	178
+Indonesia	Tanjung Pinang	92	10446	Riau Islands	177
+Indonesia	Tanjung Pandan	-273	10763	Bangka–Belitung Islands	177
+Indonesia	Bandar Lampung	-543	10526	Lampung	177
+Indonesia	Tanjung Balai	100	10342	Riau Islands	177
+Indonesia	Tanjungagung	-394	10380	South Sumatra	177
+Indonesia	Tanjung	-217	11541	South Kalimantan	178
+Indonesia	Tanggulangin	-750	11270	East Java	177
+Indonesia	Tangerang	-618	10663	Banten	177
+Indonesia	Taliwang	-874	11685	West Nusa Tenggara	178
+Indonesia	Tahuna	361	12549	North Sulawesi	178
+Indonesia	Tabanan	-854	11513	Bali	178
+Indonesia	Surakarta	-756	11083	Central Java	177
+Indonesia	Surabaya	-725	11275	East Java	177
+Indonesia	Sungai Raya	70	10890	West Kalimantan	180
+Indonesia	Sungai Penuh	-206	10139	Jambi	177
+Indonesia	Sungailiat	-185	10612	Bangka–Belitung Islands	177
+Indonesia	Sumenep	-701	11386	East Java	177
+Indonesia	Sumedang Utara	-685	10792	West Java	177
+Indonesia	Sumedang	-686	10792	West Java	177
+Indonesia	Sumberpucung	-816	11248	East Java	177
+Indonesia	Sumber	-676	10848	West Java	177
+Indonesia	Sumbawa Besar	-849	11742	West Nusa Tenggara	178
+Indonesia	Sokaraja	-746	10929	Central Java	177
+Indonesia	Sukabumi	-692	10693	West Java	177
+Indonesia	Subang	-657	10776	West Java	177
+Indonesia	Srono	-840	11427	East Java	177
+Indonesia	Srandakan	-794	11025	Yogyakarta	177
+Indonesia	Sragen	-743	11102	Central Java	177
+Indonesia	Sorong	-88	13126	Southwest Papua	179
+Indonesia	Insrom	-114	13603	Papua	179
+Indonesia	Soreang	-703	10752	West Java	177
+Indonesia	Solok	-80	10066	West Sumatra	177
+Indonesia	Soko	-748	11243	East Java	177
+Indonesia	Sofifi	74	12756	North Maluku	179
+Indonesia	Soe	-986	12428	East Nusa Tenggara	178
+Indonesia	Sleman	-772	11036	Yogyakarta	177
+Indonesia	Slawi	-698	10914	Central Java	177
+Indonesia	Situbondo	-771	11401	East Java	177
+Indonesia	Sintang	7	11150	West Kalimantan	180
+Indonesia	Sinjai	-512	12025	South Sulawesi	178
+Indonesia	Singosari	-789	11267	East Java	177
+Indonesia	Singojuruh	-832	11423	East Java	177
+Indonesia	Singkawang	91	10898	West Kalimantan	180
+Indonesia	Sengkang	-413	12003	South Sulawesi	178
+Indonesia	Singaraja	-811	11509	Bali	178
+Indonesia	Singaparna	-735	10811	West Java	177
+Indonesia	Simpang	-126	10410	Jambi	177
+Indonesia	Sijunjung	-70	10098	West Sumatra	177
+Indonesia	Sidoarjo	-745	11272	East Java	177
+Indonesia	Sidareja	-748	10879	Central Java	177
+Indonesia	Sewon	-788	11036	Yogyakarta	177
+Indonesia	Serui	-188	13624	Papua	179
+Indonesia	Serpong	-632	10666	West Java	177
+Indonesia	Serang	-612	10615	Banten	177
+Indonesia	Sepatan	-612	10658	West Java	177
+Indonesia	Semarang	-699	11042	Central Java	177
+Indonesia	Selong	-865	11653	West Nusa Tenggara	178
+Indonesia	Selogiri	-778	11087	Central Java	177
+Indonesia	Sawangan	-640	10677	West Java	177
+Indonesia	Saumlaki	-799	13130	Maluku	179
+Indonesia	Sarmi	-185	13875	Papua	179
+Indonesia	Sape	-857	11898	West Nusa Tenggara	178
+Indonesia	Sangkapura	-585	11265	East Java	177
+Indonesia	Sanana	-206	12598	North Maluku	179
+Indonesia	Sampit	-253	11295	Central Kalimantan	180
+Indonesia	Sampang	-719	11324	East Java	177
+Indonesia	Samarinda	-49	11715	East Kalimantan	178
+Indonesia	Salatiga	-733	11049	Central Java	177
+Indonesia	Ruteng	-861	12046	East Nusa Tenggara	178
+Indonesia	Rengasdengklok	-616	10730	West Java	177
+Indonesia	Rembangan	-670	11134	Central Java	177
+Indonesia	Rantepao	-297	11990	South Sulawesi	178
+Indonesia	Ransiki	-151	13417	West Papua	179
+Indonesia	Rangkasbitung	-636	10625	Banten	177
+Indonesia	Randudongkal	-710	10932	Central Java	177
+Indonesia	Rajapolah	-722	10819	West Java	177
+Indonesia	Raha	-484	12272	Southeast Sulawesi	178
+Indonesia	Purwokerto	-742	10923	Central Java	177
+Indonesia	Purwodadi	-709	11092	Central Java	177
+Indonesia	Purwakarta	-656	10744	West Java	177
+Indonesia	Purbalingga	-739	10936	Central Java	177
+Indonesia	Pundong	-795	11035	Yogyakarta	177
+Indonesia	Probolinggo	-775	11322	East Java	177
+Indonesia	Prigen	-768	11262	East Java	177
+Indonesia	Praya	-871	11627	West Nusa Tenggara	178
+Indonesia	Candi Prambanan	-775	11049	Central Java	177
+Indonesia	Poso	-140	12075	Central Sulawesi	178
+Indonesia	Pontianak	-3	10932	West Kalimantan	180
+Indonesia	Ponorogo	-787	11146	East Java	177
+Indonesia	Polewali	-343	11934	West Sulawesi	178
+Indonesia	Plumbon	-670	10847	West Java	177
+Indonesia	Prabumulih	-343	10423	South Sumatra	177
+Indonesia	Pemangkat	117	10897	West Kalimantan	180
+Indonesia	Pemalang	-689	10938	Central Java	177
+Indonesia	Pelabuhanratu	-699	10655	West Java	177
+Indonesia	Pekanbaru	52	10144	Riau	177
+Indonesia	Pekalongan	-689	10968	Central Java	177
+Indonesia	Pecangaan	-670	11071	Central Java	177
+Indonesia	Payakumbuh	-22	10063	West Sumatra	177
+Indonesia	Pemenang	-840	11610	West Nusa Tenggara	178
+Indonesia	Pototano	-841	11748	West Nusa Tenggara	178
+Indonesia	Pati	-676	11104	Central Java	177
+Indonesia	Pasuruan	-765	11291	East Java	177
+Indonesia	Paseh	-707	10779	West Java	177
+Indonesia	Pasarkemis	-617	10653	West Java	177
+Indonesia	Parung	-642	10673	West Java	177
+Indonesia	Pariaman	-62	10012	West Sumatra	177
+Indonesia	Parepare	-401	11963	South Sulawesi	178
+Indonesia	Pare	-777	11220	East Java	177
+Indonesia	Panji	-773	11410	East Java	177
+Indonesia	Pangkalpinang	-213	10611	Bangka–Belitung Islands	177
+Indonesia	Pangkalanbuun	-268	11163	Central Kalimantan	180
+Indonesia	Pandeglang	-631	10611	Banten	177
+Indonesia	Pandaan	-765	11269	East Java	177
+Indonesia	Pandak	-791	11029	Yogyakarta	177
+Indonesia	Panarukan	-770	11392	East Java	177
+Indonesia	Pamulang	-634	10674	West Java	177
+Indonesia	Pameungpeuk	-702	10760	West Java	177
+Indonesia	Pamekasan	-716	11347	East Java	177
+Indonesia	Pamanukan	-628	10781	West Java	177
+Indonesia	Palu	-91	11987	Central Sulawesi	178
+Indonesia	Palopo	-299	12020	South Sulawesi	178
+Indonesia	Palimanan	-671	10842	West Java	177
+Indonesia	Palembang	-292	10475	South Sumatra	177
+Indonesia	Palangkaraya	-221	11392	Central Kalimantan	180
+Indonesia	Pakisaji	-807	11260	East Java	177
+Indonesia	Pagar Alam	-403	10325	South Sumatra	177
+Indonesia	Padangpanjang	-46	10041	West Sumatra	177
+Indonesia	Padangbai	-853	11551	Bali	178
+Indonesia	Padang	-95	10035	West Sumatra	177
+Indonesia	Paciran	-688	11238	East Java	177
+Indonesia	Okaba	-805	13966	South Papua	179
+Indonesia	Nunukan	414	11765	North Kalimantan	178
+Indonesia	Ngunut	-811	11202	East Java	177
+Indonesia	Ngoro	-768	11226	East Java	177
+Indonesia	Ngawi	-740	11145	East Java	177
+Indonesia	Nganjuk	-761	11190	East Java	177
+Indonesia	Negara	-836	11462	Bali	178
+Indonesia	Namrole	-385	12673	Maluku	179
+Indonesia	Namlea	-326	12709	Maluku	179
+Indonesia	Nabire	-336	13550	Central Papua	179
+Indonesia	Muntok	-207	10516	Bangka–Belitung Islands	177
+Indonesia	Muntilan	-758	11029	Central Java	177
+Indonesia	Munduk	-827	11508	Bali	178
+Indonesia	Muncar	-843	11433	East Java	177
+Indonesia	Mulia	-371	13799	Central Papua	179
+Indonesia	Muara Teweh	-95	11490	Central Kalimantan	180
+Indonesia	Muarajawa	-63	11730		178
+Indonesia	Muara Bungo	-149	10211	Jambi	177
+Indonesia	Mranggen	-703	11052	Central Java	177
+Indonesia	Mojokerto	-747	11243	East Java	177
+Indonesia	Mojoagung	-757	11235	East Java	177
+Indonesia	Mlonggo	-653	11070	Central Java	177
+Indonesia	Miangas	555	12658	North Sulawesi	178
+Indonesia	Metro	-511	10531	Lampung	177
+Indonesia	Mertoyudan	-752	11023	Central Java	177
+Indonesia	Melati	-773	11037	Yogyakarta	177
+Indonesia	Maumere	-862	12221	East Nusa Tenggara	178
+Indonesia	Mataram	-858	11612	West Nusa Tenggara	178
+Indonesia	Masamba	-255	12033	South Sulawesi	178
+Indonesia	Martapura	-341	11486	South Kalimantan	178
+Indonesia	Maros	-501	11957	South Sulawesi	178
+Indonesia	Margasari	-709	10902	Central Java	177
+Indonesia	Margahayukencana	-697	10757	West Java	177
+Indonesia	Manokwari	-86	13406	West Papua	179
+Indonesia	Manismata	-247	11103	West Kalimantan	180
+Indonesia	Manggar	-288	10827	Bangka–Belitung Islands	177
+Indonesia	Mendaha	-102	10359	Jambi	177
+Indonesia	Manado	148	12485	North Sulawesi	178
+Indonesia	Mamuju	-268	11889	West Sulawesi	178
+Indonesia	Malinau	359	11662	North Kalimantan	178
+Indonesia	Malang	-798	11263	East Java	177
+Indonesia	Majene	-354	11897	West Sulawesi	178
+Indonesia	Majenang	-730	10876	Central Java	177
+Indonesia	Majalengka	-684	10823	West Java	177
+Indonesia	Magelang	-747	11022	Central Java	177
+Indonesia	Madiun	-763	11152	East Java	177
+Indonesia	Maba	70	12829	North Maluku	179
+Indonesia	Luwuk	-95	12279	Central Sulawesi	178
+Indonesia	Lumajang	-813	11322	East Java	177
+Indonesia	Lubuklinggau	-329	10286	South Sumatra	177
+Indonesia	Labuan Lombok	-850	11667	West Nusa Tenggara	178
+Indonesia	Loa Janan	-58	11710	East Kalimantan	178
+Indonesia	Lewoleba	-837	12342	East Nusa Tenggara	178
+Indonesia	Lembar	-873	11607	West Nusa Tenggara	178
+Indonesia	Lembang	-681	10762	West Java	177
+Indonesia	Lebaksiu	-705	10914	Central Java	177
+Indonesia	Lawang	-784	11269	East Java	177
+Indonesia	Lasem	-669	11145	Central Java	177
+Indonesia	Lamongan	-712	11242	East Java	177
+Indonesia	Laikit, Laikit II (Dimembe)	149	12497	North Sulawesi	178
+Indonesia	Lahat	-379	10354	South Sumatra	177
+Indonesia	Labuan Bajo	-850	11989	East Nusa Tenggara	178
+Indonesia	Labuan	-638	10583	Banten	177
+Indonesia	Labuha	-63	12748	North Maluku	179
+Indonesia	Kutoarjo	-772	10991	Central Java	177
+Indonesia	Kuta	-872	11517	Bali	178
+Indonesia	Kuningan	-698	10848	West Java	177
+Indonesia	Kudus	-680	11084	Central Java	177
+Indonesia	Kuala Tungkal	-82	10346	Jambi	177
+Indonesia	Kualakapuas	-301	11439	Central Kalimantan	180
+Indonesia	Kuala Cenaku	-47	10268	Riau	177
+Indonesia	Kroya	-763	10925	Central Java	177
+Indonesia	Krian	-741	11258	East Java	177
+Indonesia	Kresek	-613	10638	West Java	177
+Indonesia	Kraksaan	-776	11340	East Java	177
+Indonesia	Dabo	-49	10456	Riau Islands	177
+Indonesia	Kotabumi	-483	10488	Lampung	177
+Indonesia	Komodo	-859	11949	East Nusa Tenggara	178
+Indonesia	Klungkung	-853	11540	Bali	178
+Indonesia	Klaten	-771	11061	Central Java	177
+Indonesia	Klangenan	-671	10844	West Java	177
+Indonesia	Ketanggungan	-694	10889	Central Java	177
+Indonesia	Kertosono	-758	11210	East Java	177
+Indonesia	Kepi	-652	13932	South Papua	179
+Indonesia	Kepanjen	-813	11257	East Java	177
+Indonesia	Kendari	-398	12252	Southeast Sulawesi	178
+Indonesia	Kencong	-828	11337	East Java	177
+Indonesia	Kefamenanu	-945	12448	East Nusa Tenggara	178
+Indonesia	Kedungwuni	-697	10965	Central Java	177
+Indonesia	Kedungwaru	-807	11192	East Java	177
+Indonesia	Kediri	-782	11202	East Java	177
+Indonesia	Kebonarun	-770	11056	Central Java	177
+Indonesia	Kebomas	-717	11263	East Java	177
+Indonesia	Kawasi	-159	12741	North Maluku	179
+Indonesia	Kawalu	-738	10821	West Java	177
+Indonesia	Katobu	-483	12273	Southeast Sulawesi	178
+Indonesia	Karawang	-631	10732	West Java	177
+Indonesia	Karangsembung	-685	10864	West Java	177
+Indonesia	Amlapura	-845	11562	Bali	178
+Indonesia	Karanganom	-765	11062	Central Java	177
+Indonesia	Karangampel	-646	10845	West Java	177
+Indonesia	Kamal	-717	11272	East Java	177
+Indonesia	Kalianget	-705	11394	East Java	177
+Indonesia	Kalabahi	-822	12455	East Nusa Tenggara	178
+Indonesia	Juwana	-672	11115	Central Java	177
+Indonesia	Jombang	-755	11223	East Java	177
+Indonesia	Jogonalan	-770	11054	Central Java	177
+Indonesia	Jimbaran	-879	11516	Bali	178
+Indonesia	Jepara	-659	11067	Central Java	177
+Indonesia	Jember	-817	11370	East Java	177
+Indonesia	Jekulo	-681	11093	Central Java	177
+Indonesia	Jatiwangi	-673	10826	West Java	177
+Indonesia	Jatiroto	-788	11112	Central Java	177
+Indonesia	Jatibarang	-647	10832	West Java	177
+Indonesia	Jaten	-758	11090	Central Java	177
+Indonesia	Jambi City	-160	10362	Jambi	177
+Indonesia	Jakarta	-621	10685	Jakarta	177
+Indonesia	Indramayu	-633	10832	West Java	177
+Indonesia	Indralaya	-325	10468	South Sumatra	177
+Indonesia	Grogol	-760	11082	Central Java	177
+Indonesia	Gresik	-715	11266	East Java	177
+Indonesia	Gorontalo	54	12306	Gorontalo	178
+Indonesia	Gongdanglegi Kulon	-818	11264	East Java	177
+Indonesia	Gombong	-761	10951	Central Java	177
+Indonesia	Godean	-777	11029	Yogyakarta	177
+Indonesia	Genteng	-837	11415	East Java	177
+Indonesia	Gedangan	-739	11273	East Java	177
+Indonesia	Gebog	-674	11084	Central Java	177
+Indonesia	Garut	-724	10792	West Java	177
+Indonesia	Gampengrejo	-776	11204	East Java	177
+Indonesia	Gambiran Satu	-839	11415	East Java	177
+Indonesia	Galesong	-532	11937	South Sulawesi	178
+Indonesia	Galela	182	12779	North Maluku	179
+Indonesia	Fakfak	-292	13230	Papua	179
+Indonesia	Ende	-884	12166	East Nusa Tenggara	178
+Indonesia	Dumai	167	10144	Riau	177
+Indonesia	Dukuhturi	-690	10908	Central Java	177
+Indonesia	Driyorejo	-737	11262	East Java	177
+Indonesia	Dompu	-854	11846	West Nusa Tenggara	178
+Indonesia	Dobo	-576	13423	Maluku	179
+Indonesia	Diwek	-758	11223	East Java	177
+Indonesia	Depok	-776	11043	Yogyakarta	177
+Indonesia	Depok	-640	10682	West Java	177
+Indonesia	Denpasar	-865	11522	Bali	178
+Indonesia	Demak	-689	11064	Central Java	177
+Indonesia	Delanggu	-762	11068	Central Java	177
+Indonesia	Daruba	205	12829	North Maluku	179
+Indonesia	Dampit	-821	11275	East Java	177
+Indonesia	Curup	-347	10252	Bengkulu	177
+Indonesia	Curug	-627	10656	Banten	177
+Indonesia	Comal	-691	10953	Central Java	177
+Indonesia	Colomadu	-753	11075	Central Java	177
+Indonesia	Citeureup	-649	10688	West Java	177
+Indonesia	Cirebon	-671	10856	West Java	177
+Indonesia	Ciputat	-624	10670	West Java	177
+Indonesia	Cimahi	-687	10754	West Java	177
+Indonesia	Cileunyi	-694	10775	West Java	177
+Indonesia	Cileungsir	-639	10696	West Java	177
+Indonesia	Cilegon	-601	10605	Banten	177
+Indonesia	Cilacap	-773	10901	Central Java	177
+Indonesia	Cikarang	-626	10715	West Java	177
+Indonesia	Cikampek	-642	10746	West Java	177
+Indonesia	Cicurug	-678	10678	West Java	177
+Indonesia	Cibinong	-648	10685	West Java	177
+Indonesia	Cianjur	-682	10714	West Java	177
+Indonesia	Ciamis	-733	10835	West Java	177
+Indonesia	Cepu	-715	11159	Central Java	177
+Indonesia	Ceper	-767	11068	Central Java	177
+Indonesia	Caringin	-671	10682	West Java	177
+Indonesia	Ciampea	-655	10670	West Java	177
+Indonesia	Bungku	-255	12197	Central Sulawesi	178
+Indonesia	Bulakamba	-687	10896	Central Java	177
+Indonesia	Bukittinggi	-31	10037	West Sumatra	177
+Indonesia	Buduran	-743	11272	East Java	177
+Indonesia	Buaran	-705	10955	Central Java	177
+Indonesia	Boyolangu	-812	11189	East Java	177
+Indonesia	Boyolali	-753	11060	Central Java	177
+Indonesia	Bontang	13	11749	East Kalimantan	178
+Indonesia	Bondowoso	-791	11382	East Java	177
+Indonesia	Bojonegoro	-715	11188	East Java	177
+Indonesia	Bogor	-659	10679	West Java	177
+Indonesia	Blora	-697	11142	Central Java	177
+Indonesia	Blitar	-810	11217	East Java	177
+Indonesia	Bitung	144	12513	North Sulawesi	178
+Indonesia	Bintuni	-211	13352	West Papua	179
+Indonesia	Bima	-846	11873	West Nusa Tenggara	178
+Indonesia	Biak	-118	13608	Papua	179
+Indonesia	Besuki	-773	11370	East Java	177
+Indonesia	Bengkulu	-380	10227	Bengkulu	177
+Indonesia	Bengkayang	83	10944	West Kalimantan	180
+Indonesia	Bekasi	-623	10699	West Java	177
+Indonesia	Bejubang Dua	-179	10332	Jambi	177
+Indonesia	Baubau	-546	12260	Southeast Sulawesi	178
+Indonesia	Baturaja	-413	10417	South Sumatra	177
+Indonesia	Baturaden	-730	10922	Central Java	177
+Indonesia	Batu	-787	11253	East Java	177
+Indonesia	Batang	-648	11071	Central Java	177
+Indonesia	Barabai	-258	11538	South Kalimantan	178
+Indonesia	Banyuwangi	-823	11436	East Java	177
+Indonesia	Banyumas	-751	10929	Central Java	177
+Indonesia	Bantul	-789	11033	Yogyakarta	177
+Indonesia	Banjarmasin	-332	11459	South Kalimantan	178
+Indonesia	Banjaran	-705	10759	West Java	177
+Indonesia	Banjar	-819	11497	Bali	178
+Indonesia	Banjar	-720	10743	West Java	177
+Indonesia	Bangkalan	-705	11274	East Java	177
+Indonesia	Bangil	-760	11282	East Java	177
+Indonesia	Bandung	-692	10761	West Java	177
+Indonesia	Bambanglipuro	-795	11028	Yogyakarta	177
+Indonesia	Balung	-773	11392	East Java	177
+Indonesia	Balikpapan	-127	11683	East Kalimantan	178
+Indonesia	Balapulang	-705	10910	Central Java	177
+Indonesia	Balai Pungut	106	10129	Riau	177
+Indonesia	Baki	-761	11078	Central Java	177
+Indonesia	Baekrajan	-677	11085	Central Java	177
+Indonesia	Babat	-711	11216	East Java	177
+Indonesia	Atambua	-911	12489	East Nusa Tenggara	178
+Indonesia	Astanajapura	-680	10863	West Java	177
+Indonesia	Arjawinangun	-665	10841	West Java	177
+Indonesia	Amuntai	-242	11525	South Kalimantan	178
+Indonesia	Ambon	-370	12818	Maluku	179
+Indonesia	Ambarawa	-726	11040	Central Java	177
+Indonesia	Amahai	-334	12892	Maluku	179
+Indonesia	Agats	-555	13814	South Papua	179
+Indonesia	Adiwerna	-694	10913	Central Java	177
+Indonesia	Sanur	-868	11526	Bali	178
+Indonesia	Naisano Dua	-960	12377	East Nusa Tenggara	178
+Indonesia	Padalarang	-684	10747	West Java	177
+Indonesia	Ciranjang-hilir	-682	10726	West Java	177
+Indonesia	Gunung Kendil	-733	11040	Central Java	177
+Indonesia	Leuwiliang	-712	10750	West Java	177
+Indonesia	Cikupa	-624	10651	West Java	177
+Indonesia	Teluknaga	-610	10664	West Java	177
+Indonesia	Karangnongko	-780	11059	Central Java	177
+Indonesia	Gamping Lor	-780	11033	Yogyakarta	177
+Indonesia	Kasihan	-783	11033	Yogyakarta	177
+Indonesia	Pokak	-769	11066	Central Java	177
+Indonesia	Ngemplak	-755	11072	Central Java	177
+Indonesia	Kartasura	-755	11074	Central Java	177
+Indonesia	Gatak	-759	11070	Central Java	177
+Indonesia	Kupang	-1017	12361	East Nusa Tenggara	178
+Indonesia	Baa	-1073	12305	East Nusa Tenggara	178
+Indonesia	Sentani	-257	14051	Papua	179
+Indonesia	Merauke	-850	14041	South Papua	179
+Indonesia	Jayapura	-253	14072	Papua	179
+Indonesia	Abepura	-260	14063	Papua	179
+Indonesia	Kebon Gunung	-765	11005	Central Java	177
+Indonesia	Batam	115	10402	Riau	177
+Indonesia	Gili Air	-836	11608	West Nusa Tenggara	178
+Indonesia	Gili Meno	-835	11606	West Nusa Tenggara	178
+Indonesia	Senggigi	-849	11604	West Nusa Tenggara	178
+Indonesia	VILLA PERMATA HIJAU	-604	10608	West Java	177
+Indonesia	Subulussalam	266	9788	Aceh	177
+Indonesia	Cemorolawang	-792	11296	East Java	177
+Indonesia	Banjar Wangsian	-849	11542	Bali	178
+Indonesia	Seririt	-819	11494	Bali	178
+Indonesia	Bedugul	-845	11559	Bali	178
+Indonesia	Nusa Dua	-880	11523	Bali	178
+Indonesia	Legian	-870	11517	Bali	178
+Indonesia	Sukawati	-849	11505	Bali	178
+Indonesia	Tambolaka	-943	11924	East Nusa Tenggara	178
+Indonesia	Kondas	-858	12004	East Nusa Tenggara	178
+Indonesia	Tuktuk Sonak	267	9886	North Sumatra	177
+Indonesia	Gili Trawangan	-835	11604	West Nusa Tenggara	178
+Indonesia	Pancur Biru Lestari II	103	10406	Riau Islands	177
+Indonesia	Lovina	-815	11504	Bali	178
+Indonesia	Tobong	329	10629	Riau Islands	177
+Indonesia	Pugeran Maguwoharjo	-777	11042	Yogyakarta	177
+Indonesia	Pekan Bahapal	311	9917	North Sumatra	177
+Indonesia	Parangtritis	-801	11031	Yogyakarta	177
+Indonesia	Karubaga	-370	13846	Highland Papua	179
+Indonesia	South Tangerang	-629	10672	Banten	177
+Indonesia	Masohi	-330	12897	Maluku	179
+Indonesia	Tiakur	-815	12780	Maluku	179
+Indonesia	Kobakma	-366	13906	Highland Papua	179
+Indonesia	Kenyam	-460	13838	Highland Papua	179
+Indonesia	Elelim	-376	13971	Highland Papua	179
+Indonesia	Fef	-81	13243	Southwest Papua	179
+Indonesia	Tuapejat	-203	9959	West Sumatra	177
+Indonesia	Amlapura city	-845	11561	Bali	178
+Indonesia	Modisi	45	12444	North Sulawesi	178
+Indonesia	Ranai Kota	394	10838	Riau Islands	177
+Indonesia	Bugalaga	-362	13660	Central Papua	179
+Indonesia	Kota Sambas	136	10930	West Kalimantan	180

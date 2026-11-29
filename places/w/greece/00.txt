@@ -1,0 +1,1908 @@
+Acharavi	3979	1982	Ionian Islands	167
+Acharnes	3808	2373	Attica	167
+Achinos	4092	2366	Central Macedonia	167
+Achladochori	4132	2354	Central Macedonia	167
+Achladochori	4084	2234	Central Macedonia	167
+Adamas	3673	2445	South Aegean	167
+Adelianos Kampos	3537	2454	Crete	167
+Adendro	4067	2260	Central Macedonia	167
+Aegina	3775	2343	Attica	167
+Aerino	3933	2276	Thessaly	167
+Aetos	3725	2183	Peloponnese	167
+Aetos	4066	2155	West Macedonia	167
+Afantou	3629	2816	South Aegean	167
+Afidnes	3820	2384	Attica	167
+Afra	3962	1986	Ionian Islands	167
+Afration	3845	2369	Central Greece	167
+Afytos	4010	2344	Central Macedonia	167
+Agia	3972	2276	Thessaly	167
+Agia	3931	2036	Epirus	167
+Agia Effimia	3830	2060	Ionian Islands	167
+Agia Galini	3510	2469	Crete	167
+Agia Kyriakii Spaton	3799	2398	Attica	167
+Agia Marina	3715	2685	South Aegean	167
+Agia Marina	3552	2393	Crete	167
+Agia Marina	4060	2222	Central Macedonia	167
+Agia Marina	3782	2384	Attica	167
+Agia Anna	3886	2340	Central Greece	167
+Agia Paraskevi	3925	2627	North Aegean	167
+Agia Paraskevi	3910	2099	Epirus	167
+Agia Paraskevi	3802	2383	Attica	167
+Agia Paraskevi	4095	2346	Central Macedonia	167
+Agia Paraskevi	4048	2305	Central Macedonia	167
+Agia Paraskevi Lamieon	3890	2249	Central Greece	167
+Agiasma	4091	2466	East Macedonia and Thrace	167
+Agiasos	3908	2637	North Aegean	167
+Agia Triada	3946	2190	Thessaly	167
+Agia Triada	3836	2291	Central Greece	167
+Agia Triada	4050	2287	Central Macedonia	167
+Agia Triada	3820	2380	Attica	167
+Agia Varvara	3799	2366	Attica	167
+Agia Varvara	3514	2500	Crete	167
+Agia Varvara	4050	2224	Central Macedonia	167
+Agiofyllo	3986	2156	Thessaly	167
+Agioi Anargyroi	3914	2103	Epirus	167
+Agioi Anargyroi	3803	2372	Attica	167
+Agioi Theodoroi	3793	2314	Peloponnese	167
+Agioi Theodoroi	3532	2509	Crete	167
+Agio Pnevma	4110	2368	Central Macedonia	167
+Agios Andreas	3735	2276	Peloponnese	167
+Agios Antonios	4044	2309	Central Macedonia	167
+Agios Arsenios	3706	2539	South Aegean	167
+Agios Athanasios	4107	2425	East Macedonia and Thrace	167
+Agios Athanasios	4072	2273	Central Macedonia	167
+Agios Dimitrios	3793	2373	Attica	167
+Agios Dimitrios	4016	2223	Central Macedonia	167
+Agios Dimitrios Kropias	3781	2386	Attica	167
+Agios Georgios	3930	2184	Thessaly	167
+Agios Georgios	3927	2085	Epirus	167
+Agios Georgios	3839	2293	Central Greece	167
+Agios Georgios	3769	2152	West Greece	167
+Agios Georgios	4060	2219	Central Macedonia	167
+Agios Georgios Argyradon	3943	1995	Ionian Islands	167
+Agios Georgios Feron	3937	2278	Thessaly	167
+Agios Georgios Lichados	3884	2288	Central Greece	167
+Agios Georgios Sykousis	3832	2606	North Aegean	167
+Agios Georgis	3972	1970	Ionian Islands	167
+Agios Ioannis	3970	2081	Epirus	167
+Agios Ioannis	3768	2138	West Greece	167
+Agios Ioannis	4110	2358	Central Macedonia	167
+Agios Ioannis	3962	1985	Ionian Islands	167
+Agios Ioannis Rentis	3796	2367	Attica	167
+Agios Kirykos	3761	2629	North Aegean	167
+Agios Konstantinos	3773	2401	Attica	167
+Agios Loukas	3844	2402	Central Greece	167
+Agios Loukas	4072	2230	Central Macedonia	167
+Agios Mamas	4026	2334	Central Macedonia	167
+Agios Matthaios	3950	1987	Ionian Islands	167
+Agios Nikolaos	3887	2080	West Greece	167
+Agios Nikolaos	3519	2572	Crete	167
+Agios Nikolaos	4025	2370	Central Macedonia	167
+Aghios Panteleimon	3812	2398	Attica	167
+Agios Panteleimonas	4072	2175	West Macedonia	167
+Agios Pavlos	4064	2296	Central Macedonia	167
+Agios Petros	3733	2255	Peloponnese	167
+Agios Petros	4087	2258	Central Macedonia	167
+Agios Spyridon	3914	2086	Epirus	167
+Agios Spyridon	4021	2244	Central Macedonia	167
+Agios Stefanos	3815	2386	Attica	167
+Agios Vasileios	3831	2182	West Greece	167
+Agios Vasileios	4066	2311	Central Macedonia	167
+Agios Vissarionas	3947	2162	Thessaly	167
+Agkathia	4056	2247	Central Macedonia	167
+Agnanta	3947	2108	Epirus	167
+Agnantero	3949	2185	Thessaly	167
+Agnantia	3987	2147	Thessaly	167
+Agra	3916	2606	North Aegean	167
+Agrafa	3914	2165	Central Greece	167
+Agras	4081	2200	Central Macedonia	167
+Agria	3934	2301	Thessaly	167
+Agrinio	3862	2141	West Greece	167
+Aiani	4016	2182	West Macedonia	167
+Aianteio	3792	2346	Attica	167
+Aidipsos	3888	2305	Central Greece	167
+Aigaleo	3798	2368	Attica	167
+Aigani	3995	2261	Thessaly	167
+Aiginio	4050	2254	Central Macedonia	167
+Aigio	3825	2208	West Greece	167
+Aitoliko	3844	2135	West Greece	167
+Aiyira	3815	2235	West Greece	167
+Azoros	4000	2208	Thessaly	167
+Akhillio	3901	2296	Thessaly	167
+Akhinos	3889	2272	Central Greece	167
+Akraifnia	3846	2322	Central Greece	167
+Akrata	3815	2232	West Greece	167
+Akrini	4043	2191	West Macedonia	167
+Akrolimni	4068	2226	Central Macedonia	167
+Akropotamia	3909	2102	Epirus	167
+Akropotamos	4084	2265	Central Macedonia	167
+Akropotamos	4079	2404	East Macedonia and Thrace	167
+Axioupoli	4099	2254	Central Macedonia	167
+Axos	4080	2236	Central Macedonia	167
+Aktaio	3830	2179	West Greece	167
+Alea	3745	2242	Peloponnese	167
+Alexandreia	4063	2244	Central Macedonia	167
+Alexandroupoli	4085	2588	East Macedonia and Thrace	167
+Alepou	3962	1990	Ionian Islands	167
+Alfeiousa	3764	2154	West Greece	167
+Aliartos	3837	2310	Central Greece	167
+Alifeira	3754	2186	West Greece	167
+Alli Meria	3937	2298	Thessaly	167
+Alimos	3791	2372	Attica	167
+Alissos	3814	2159	West Greece	167
+Alistrati	4106	2396	Central Macedonia	167
+Aliveri	3842	2403	Central Greece	167
+Almyros	3918	2276	Thessaly	167
+Alonia	4039	2254	Central Macedonia	167
+Alonia	3783	2080	Ionian Islands	167
+Alpochori	3773	2137	West Greece	167
+Amaliada	3780	2135	West Greece	167
+Amaliapolis	3917	2288	Thessaly	167
+Amarynthos	3839	2388	Central Greece	167
+Ambelokipoi	3776	2087	Ionian Islands	167
+Amfikleia	3864	2259	Central Greece	167
+Amfilochia	3886	2117	West Greece	167
+Amfissa	3853	2238	Central Greece	167
+Amfithea	3969	2087	Epirus	167
+Amiklai	3703	2244	Peloponnese	167
+Amisiana	4093	2434	East Macedonia and Thrace	167
+Ammochori	4078	2148	West Macedonia	167
+Ammotopos	3927	2094	Epirus	167
+Ammoudhia	4114	2334	Central Macedonia	167
+Ammouliani	4033	2392	Central Macedonia	167
+Ampelakia	3795	2353	Attica	167
+Ampeleies	4083	2239	Central Macedonia	167
+Ampelokipoi	4047	2131	West Macedonia	167
+Ampelona	3974	2237	Thessaly	167
+Amygdaleonas	4096	2436	East Macedonia and Thrace	167
+Amyntaio	4069	2168	West Macedonia	167
+Anakasia	3938	2297	Thessaly	167
+Analipsi	4072	2317	Central Macedonia	167
+Analipsi	4061	2296	Central Macedonia	167
+Analipsi	3504	2598	Crete	167
+Analipsi	4070	2168	West Macedonia	167
+Anarachi	4049	2157	West Macedonia	167
+Anatoli	3964	2087	Epirus	167
+Anatoliko	4066	2271	Central Macedonia	167
+Anatoliko	4054	2175	West Macedonia	167
+Anavra	3919	2209	Thessaly	167
+Anavra	3907	2255	Thessaly	167
+Anavyssos	3773	2394	Attica	167
+Anayennisis	4111	2333	Central Macedonia	167
+Anchialos	4072	2278	Central Macedonia	167
+Andravida	3791	2127	West Greece	167
+Andritsaina	3748	2191	West Greece	167
+Andromachi	4027	2248	Central Macedonia	167
+Andros	3784	2494	South Aegean	167
+Androusa	3711	2194	Peloponnese	167
+Aneza	3909	2092	Epirus	167
+Angelochori	4068	2220	Central Macedonia	167
+Angelochori	4050	2283	Central Macedonia	167
+Angelokastro	3857	2130	West Greece	167
+Anifion	3766	2279	Peloponnese	167
+Anilio	3976	2119	Epirus	167
+Ano Agios Ioannis	4032	2249	Central Macedonia	167
+Ano Arhanes	3523	2517	Crete	167
+Anogeia	3529	2488	Crete	167
+Anoixi	3813	2386	Attica	167
+Ano Zervochori	4066	2222	Central Macedonia	167
+Ano Kalesia	3528	2506	Crete	167
+Ano Kamila	4106	2342	Central Macedonia	167
+Ano Kastritsi	3827	2184	West Greece	167
+Ano Komi	4023	2183	West Macedonia	167
+Ano Korakiana	3971	1979	Ionian Islands	167
+Ano Lekhonia	3933	2305	Thessaly	167
+Ano Liosia	3808	2370	Attica	167
+Ano Mera	3745	2539	South Aegean	167
+Ano Poroia	4129	2304	Central Macedonia	167
+Ano Stavros	4065	2370	Central Macedonia	167
+Ano Syros	3745	2494	South Aegean	167
+Ano Volos	3938	2298	Thessaly	167
+Antheia	4087	2599	East Macedonia and Thrace	167
+Anthi	4094	2351	Central Macedonia	167
+Antifilippoi	4095	2421	East Macedonia and Thrace	167
+Antikyra	3838	2263	Central Greece	167
+Anthili	3885	2248	Central Greece	167
+Antimacheia	3681	2710	South Aegean	167
+Antirrio	3833	2176	West Greece	167
+Antissa	3923	2598	North Aegean	167
+Anthousa	3930	2037	Epirus	167
+Anthousa	3803	2388	Attica	167
+Antroni	3780	2172	West Greece	167
+Aperathos	3707	2552	South Aegean	167
+Apollona	3626	2797	South Aegean	167
+Apollonia	3697	2472	South Aegean	167
+Apolpaina	3882	2069	Ionian Islands	167
+Apsalos	4089	2206	Central Macedonia	167
+Arachova	3848	2258	Central Greece	167
+Arakhnaion	3768	2296	Peloponnese	167
+Aratos	4108	2555	East Macedonia and Thrace	167
+Aravissos	4084	2230	Central Macedonia	167
+Archaia Olympia	3765	2163	West Greece	167
+ArchaIes Kleones	3782	2275	Peloponnese	167
+Archaio Limani	3793	2289	Peloponnese	167
+Archangelos	3621	2811	South Aegean	167
+Archangelos	4108	2228	Central Macedonia	167
+Archontochori	3870	2104	West Greece	167
+Ardani	3963	2179	Thessaly	167
+Ardassa	4048	2163	West Macedonia	167
+Areopoli	3667	2238	Peloponnese	167
+Arethousa	4074	2359	Central Macedonia	167
+Arfara	3716	2204	Peloponnese	167
+Argalasti	3923	2322	Thessaly	167
+Argasi	3776	2092	Ionian Islands	167
+Argithea	3798	2389	Attica	167
+Argolikon	3762	2280	Peloponnese	167
+Argos	3763	2273	Peloponnese	167
+Argos Orestiko	4045	2126	West Macedonia	167
+Argostolion	3818	2049	Ionian Islands	167
+Argyrades	3944	1998	Ionian Islands	167
+Argyropouli	3983	2231	Thessaly	167
+Argyroupoli	3791	2375	Attica	167
+Aria	3757	2284	Peloponnese	167
+Arriana	4108	2569	East Macedonia and Thrace	167
+Aridaia	4097	2206	Central Macedonia	167
+Aris	3710	2200	Peloponnese	167
+Aristomenis	3709	2184	Peloponnese	167
+Arisvi	4107	2559	East Macedonia and Thrace	167
+Arkhaia Korinthos	3791	2288	Peloponnese	167
+Arkalochori	3515	2527	Crete	167
+Arkitsa	3874	2303	Central Greece	167
+Arkoudi	3785	2111	West Greece	167
+Arma	3835	2349	Central Greece	167
+Armeni	3949	2270	Thessaly	167
+Armenokhorion	4080	2146	West Macedonia	167
+Arnaia	4049	2360	Central Macedonia	167
+Arnissa	4080	2184	Central Macedonia	167
+Arsenio	4071	2216	Central Macedonia	167
+Arta	3916	2099	Epirus	167
+Artemida	3797	2400	Attica	167
+Artemon	3698	2472	South Aegean	167
+Artesiano	3940	2190	Thessaly	167
+Arvi	3499	2546	Crete	167
+Asimion	3504	2509	Crete	167
+Asini	3754	2286	Peloponnese	167
+Assiros	4082	2303	Central Macedonia	167
+Askos	4075	2339	Central Macedonia	167
+Asopia	3830	2350	Central Greece	167
+Asopos	3673	2285	Peloponnese	167
+Assos	3794	2282	Peloponnese	167
+Aspro	4074	2222	Central Macedonia	167
+Asprokklisia	3985	2166	Thessaly	167
+Asprokhoma	3705	2207	Peloponnese	167
+Aspropyrgos	3806	2359	Attica	167
+Aspros	4090	2263	Central Macedonia	167
+Asprovalta	4073	2371	Central Macedonia	167
+Astakos	3854	2108	West Greece	167
+Astros	3740	2272	Peloponnese	167
+Astypalaia	3655	2635	South Aegean	167
+Asvestochori	4064	2303	Central Macedonia	167
+Atalanti	3865	2300	Central Greece	167
+Athens	3798	2373	Attica	167
+Athikia	3782	2293	Peloponnese	167
+Atsiki	3995	2522	North Aegean	167
+Atsipopoulo	3535	2443	Crete	167
+Athyra	4083	2259	Central Macedonia	167
+Avato	4096	2480	East Macedonia and Thrace	167
+Avli	4087	2418	East Macedonia and Thrace	167
+Avliotes	3978	1966	Ionian Islands	167
+Avlonas	3825	2370	Attica	167
+Avra	3971	2169	Thessaly	167
+Ayiai Paraskiai	3521	2520	Crete	167
+Ayia Trias	3764	2281	Peloponnese	167
+Ayioi Apostoloi	3829	2391	Attica	167
+Ayios	3890	2306	Central Greece	167
+Ayios Adhrianos	3760	2285	Peloponnese	167
+Ayios Andreas	3853	2155	West Greece	167
+Ayios Dhimitrios	3780	2080	Ionian Islands	167
+Ayios Serafim	3880	2270	Central Greece	167
+Ayios Ioannis	3845	2401	Central Greece	167
+Ayios Kirikos	3779	2083	Ionian Islands	167
+Ayios Konstandinos	3876	2286	Central Greece	167
+Ayios Konstandinos	3863	2140	West Greece	167
+Ayios Nikolaos	3842	2365	Central Greece	167
+Ayios Thomas	3828	2359	Central Greece	167
+Ayios Vasilios	3780	2280	Peloponnese	167
+Bafra	3960	2087	Epirus	167
+Batsion	3786	2478	South Aegean	167
+Benitses	3954	1991	Ionian Islands	167
+Bokhali	3779	2089	Ionian Islands	167
+Bolati	3796	2279	Peloponnese	167
+Bouka	3893	2114	West Greece	167
+Chaidari	3801	2367	Attica	167
+Chaironeia	3850	2284	Central Greece	167
+Chalandritsa	3811	2178	West Greece	167
+Chalastra	4063	2273	Central Macedonia	167
+Chalkeio	3833	2610	North Aegean	167
+Chalki	3957	2254	Thessaly	167
+Chalkiades	3916	2093	Epirus	167
+Chalkida	3846	2360	Central Greece	167
+Chalkidona	4073	2260	Central Macedonia	167
+Chania	3551	2403	Crete	167
+Chaniotis	4000	2358	Central Macedonia	167
+Chariessa	4065	2217	Central Macedonia	167
+Charopo	4126	2337	Central Macedonia	167
+Chavari	3785	2138	West Greece	167
+Cheimarros	4111	2326	Central Macedonia	167
+Cherso	4109	2278	Central Macedonia	167
+Chiliodendro	4049	2119	West Macedonia	167
+Chios	3837	2614	North Aegean	167
+Chloi	4054	2126	West Macedonia	167
+Cholargos	3800	2380	Attica	167
+Chora	3770	2690	North Aegean	167
+Chora	3705	2172	Peloponnese	167
+Corfu	3962	1992	Ionian Islands	167
+Choristi	4113	2421	East Macedonia and Thrace	167
+Chortero	4122	2337	Central Macedonia	167
+Chortiatis	4061	2310	Central Macedonia	167
+Chorygio	4100	2273	Central Macedonia	167
+Chrisso	3847	2247	Central Greece	167
+Christoupoli	3798	2392	Attica	167
+Chrysanthio	3810	2232	West Greece	167
+Chrysavgi	4076	2308	Central Macedonia	167
+Chrysiida	3959	1990	Ionian Islands	167
+Chryso	4106	2365	Central Macedonia	167
+Chrysochorafa	4118	2324	Central Macedonia	167
+Chrysochori	4093	2471	East Macedonia and Thrace	167
+Chrysomilia	3961	2150	Thessaly	167
+Chrysoupolis	4099	2469	East Macedonia and Thrace	167
+Dadia	4113	2622	East Macedonia and Thrace	167
+Dafia	3924	2620	North Aegean	167
+Dafni	3693	2254	Peloponnese	167
+Dhafni	3795	2373	Attica	167
+Dhalamanara	3762	2277	Peloponnese	167
+Dhamatria	3638	2808	South Aegean	167
+Daratsos	3550	2397	Crete	167
+Dasochori	3969	2242	Thessaly	167
+Dasochori	4116	2327	Central Macedonia	167
+Delphi	3848	2249	Central Greece	167
+Delvinaki	3993	2046	Epirus	167
+Dendrochori	3955	2164	Thessaly	167
+Dherveni	3813	2242	Peloponnese	167
+Desfina	3842	2253	Central Greece	167
+Deskati	3992	2181	West Macedonia	167
+Diakopto	3820	2220	West Greece	167
+Dialekto	3959	2165	Thessaly	167
+Diava	3969	2158	Thessaly	167
+Diavata	4069	2286	Central Macedonia	167
+Diavatos	4055	2227	Central Macedonia	167
+Didyma	3746	2317	Peloponnese	167
+Didymoteicho	4135	2649	East Macedonia and Thrace	167
+Dikaia	4171	2629	East Macedonia and Thrace	167
+Dilesi	3834	2367	Central Greece	167
+Dilinata	3822	2052	Ionian Islands	167
+Dimitra	3995	2166	West Macedonia	167
+Dimitritsi	4099	2341	Central Macedonia	167
+Dimitsana	3760	2204	Peloponnese	167
+Dion	4017	2248	Central Macedonia	167
+Dioni	3802	2393	Attica	167
+Dionysos	3810	2388	Attica	167
+Dispilio	4048	2129	West Macedonia	167
+Dhokimion	3861	2138	West Greece	167
+Domokos	3913	2230	Central Greece	167
+Domvraina	3825	2298	Central Greece	167
+Dorio	3729	2186	Peloponnese	167
+Dorothea	4099	2206	Central Macedonia	167
+Doukades	3969	1974	Ionian Islands	167
+Dounaiika	3774	2133	West Greece	167
+Dhrafi	3802	2391	Attica	167
+Drakotrypa	3940	2160	Thessaly	167
+Drama	4115	2415	East Macedonia and Thrace	167
+Drapetsona	3795	2362	Attica	167
+Draviskos	4092	2387	Central Macedonia	167
+Drepano	3832	2185	West Greece	167
+Drepanon	3754	2289	Peloponnese	167
+Drosato	4117	2280	Central Macedonia	167
+Drosero	3951	2174	Thessaly	167
+Drosero	4082	2225	Central Macedonia	167
+Dhrosia	3848	2355	Central Greece	167
+Drosia	3812	2386	Attica	167
+Drosochori	3963	2097	Epirus	167
+Drymos	4078	2296	Central Macedonia	167
+Echinos	4128	2497	East Macedonia and Thrace	167
+Edessa	4080	2205	Central Macedonia	167
+Efedron Anagennisi	3810	2385	Attica	167
+Efkarpia	4107	2291	Central Macedonia	167
+Efkarpia	4086	2377	Central Macedonia	167
+Efkarpia	4069	2295	Central Macedonia	167
+Efpalio	3842	2193	Central Greece	167
+Eirinoupoli	4068	2219	Central Macedonia	167
+Ekali	3811	2384	Attica	167
+Ekkara	3915	2220	Central Greece	167
+Examilia	3790	2293	Peloponnese	167
+Exaplatanos	4098	2213	Central Macedonia	167
+Exarkhos	3859	2294	Central Greece	167
+Eksochi	3969	2082	Epirus	167
+Exochi	4063	2304	Central Macedonia	167
+Elafonisos	3651	2298	Peloponnese	167
+Elafos	4037	2240	Central Macedonia	167
+Elaiochori	4082	2424	East Macedonia and Thrace	167
+Elaionas	3820	2217	West Greece	167
+Elassona	3989	2219	Thessaly	167
+Elateia	3981	2254	Thessaly	167
+Elateia	3863	2276	Central Greece	167
+Elati	3998	2182	West Macedonia	167
+Elati	3950	2154	Thessaly	167
+Elatochori	4032	2226	Central Macedonia	167
+Elefsina	3804	2354	Attica	167
+Eleftheres	3958	2234	Thessaly	167
+Eleftheres	4085	2425	East Macedonia and Thrace	167
+Eleftherio - Kordelio	4066	2290	Central Macedonia	167
+Eleftherochori	3953	2163	Thessaly	167
+Eleftheroupolis	4091	2425	East Macedonia and Thrace	167
+Eleonas	3836	2344	Central Greece	167
+Eleousa	3971	2079	Epirus	167
+Eleousa	3915	2096	Epirus	167
+Elia	3530	2523	Crete	167
+Elikistra	3822	2180	West Greece	167
+Elliniko	3789	2374	Attica	167
+Elos	3683	2270	Peloponnese	167
+Elounda	3526	2572	Crete	167
+Emmanouil Pappas	4109	2371	Central Macedonia	167
+Empesos	3902	2132	West Greece	167
+Emponas	3623	2786	South Aegean	167
+Emporeio	3636	2545	South Aegean	167
+Emporio	4049	2156	West Macedonia	167
+Epanomi	4043	2293	Central Macedonia	167
+Epiniana	3914	2161	Central Greece	167
+Episkopi	3533	2434	Crete	167
+Episkopi	3526	2524	Crete	167
+Episkopi	4069	2214	Central Macedonia	167
+Episkopi	4059	2236	Central Macedonia	167
+Epitalio	3763	2150	West Greece	167
+Eptamyloi	4110	2359	Central Macedonia	167
+Erateini	3836	2223	Central Greece	167
+Erateino	4095	2464	East Macedonia and Thrace	167
+Eratyra	4034	2151	West Macedonia	167
+Eresos	3917	2593	North Aegean	167
+Eretria	3840	2380	Central Greece	167
+Ergatikes Katoikies Attikis	3772	2404	Attica	167
+Ermioni	3738	2325	Peloponnese	167
+Ermoupolis	3744	2494	South Aegean	167
+Erythres	3822	2332	Attica	167
+Esovalta	4071	2226	Central Macedonia	167
+Evangelismos	3984	2210	Thessaly	167
+Evxinoupolis	3918	2274	Thessaly	167
+Evosmos	4067	2291	Central Macedonia	167
+Evropos	4090	2255	Central Macedonia	167
+Falaisia	3729	2217	Peloponnese	167
+Falanna	3972	2240	Thessaly	167
+Faliraki	3634	2820	South Aegean	167
+Fanari	3942	2180	Thessaly	167
+Faneromeni	3955	2189	Thessaly	167
+Fanes	3635	2798	South Aegean	167
+Faraklata	3820	2052	Ionian Islands	167
+Faros	3840	2362	Central Greece	167
+Farsala	3929	2238	Thessaly	167
+Feres	4089	2617	East Macedonia and Thrace	167
+Ferma	3502	2585	Crete	167
+Fiki	3952	2166	Thessaly	167
+Fikhtion	3772	2272	Peloponnese	167
+Filla	3844	2368	Central Greece	167
+Filia	3926	2614	North Aegean	167
+Filia	4114	2500	East Macedonia and Thrace	167
+Filiates	3960	2031	Epirus	167
+Filiatra	3716	2159	Peloponnese	167
+Filippiada	3920	2088	Epirus	167
+Filippoi	4103	2434	East Macedonia and Thrace	167
+Filiro	4069	2300	Central Macedonia	167
+Filotas	4063	2171	West Macedonia	167
+Filothei	3803	2378	Attica	167
+Filoteia	4103	2215	Central Macedonia	167
+Filotion	3705	2550	South Aegean	167
+Fillyra	4112	2563	East Macedonia and Thrace	167
+Filyra	3949	2161	Thessaly	167
+Fira	3642	2543	South Aegean	167
+Flamouli	3953	2177	Thessaly	167
+Flamouria	4075	2202	Central Macedonia	167
+Flampouro	4093	2357	Central Macedonia	167
+Florina	4078	2141	West Macedonia	167
+Foinikounta	3681	2181	Peloponnese	167
+Folegandros	3663	2492	South Aegean	167
+Folia	4081	2416	East Macedonia and Thrace	167
+Foloi	3779	2172	West Greece	167
+Fotolivos	4106	2405	East Macedonia and Thrace	167
+Fourka	4001	2342	Central Macedonia	167
+Fourna	3906	2188	Central Greece	167
+Fragko	3936	2184	Thessaly	167
+Frantzis	3885	2239	Central Greece	167
+Ftelia	4108	2419	East Macedonia and Thrace	167
+Fteri	3890	2205	Central Greece	167
+Fyli	3810	2367	Attica	167
+Fyteia	4056	2211	Central Macedonia	167
+Fyteies	3870	2118	West Greece	167
+Gaitanion	3779	2087	Ionian Islands	167
+Gazi	3533	2507	Crete	167
+Gazoros	4103	2378	Central Macedonia	167
+Galaxidhion	3838	2238	Central Greece	167
+Galatades	4076	2228	Central Macedonia	167
+Galatas	3836	2156	West Greece	167
+Galatas	3750	2345	Attica	167
+Galatas	3550	2396	Crete	167
+Galatini	4032	2155	West Macedonia	167
+Galatista	4047	2328	Central Macedonia	167
+Galatsi	3802	2375	Attica	167
+Galia	3508	2487	Crete	167
+Gallikos	4086	2288	Central Macedonia	167
+Gallos	3535	2445	Crete	167
+Ganochora	4031	2250	Central Macedonia	167
+Gardiki	3936	2056	Epirus	167
+Garefeion	4103	2205	Central Macedonia	167
+Gargalianoi	3707	2164	Peloponnese	167
+Gastouni	3785	2125	West Greece	167
+Gastouri	3956	1990	Ionian Islands	167
+Gavalou	3853	2153	West Greece	167
+Gavrio	3788	2474	South Aegean	167
+Gefyra	3669	2304	Peloponnese	167
+Gefyra	4073	2269	Central Macedonia	167
+Gefyroudi	4116	2336	Central Macedonia	167
+Gelanthi	3944	2171	Thessaly	167
+Gennadi	3602	2792	South Aegean	167
+Genissea	4106	2496	East Macedonia and Thrace	167
+Georgiani	4096	2415	East Macedonia and Thrace	167
+Georgiko	3933	2186	Thessaly	167
+Georgioupolis	3536	2426	Crete	167
+Gerakarou	4063	2322	Central Macedonia	167
+Gerakas	3802	2386	Attica	167
+Geraki	3699	2271	Peloponnese	167
+Gerani	3535	2440	Crete	167
+Gergeri	3513	2495	Crete	167
+Germas	4046	2143	West Macedonia	167
+Gialos	3524	2363	Crete	167
+Gialtra	3886	2298	Central Greece	167
+Giannades	3963	1976	Ionian Islands	167
+Giannitsa	4079	2241	Central Macedonia	167
+Giannouli	3967	2240	Thessaly	167
+Glifa	3895	2297	Central Greece	167
+Glinado	3707	2540	South Aegean	167
+Glinos	3951	2186	Thessaly	167
+Glossa	3918	2362	Thessaly	167
+Glyfada	3786	2376	Attica	167
+Gomati	4040	2380	Central Macedonia	167
+Gomfoi	3946	2169	Thessaly	167
+Gonnoi	3986	2248	Thessaly	167
+Gorgogyri	3955	2159	Thessaly	167
+Gorgopi	4096	2252	Central Macedonia	167
+Goumenissa	4095	2245	Central Macedonia	167
+Goumero	3776	2162	West Greece	167
+Gouria	3847	2126	West Greece	167
+Gournes	3533	2528	Crete	167
+Gouves	3531	2531	Crete	167
+Gouvia	3965	1984	Ionian Islands	167
+Graikochori	3950	2028	Epirus	167
+Gra Liyia	3501	2569	Crete	167
+Grammatiko	3820	2397	Attica	167
+Grammatikou	3853	2151	West Greece	167
+Grammenitsa	3918	2098	Epirus	167
+Gravia	3867	2243	Central Greece	167
+Gravouna	4100	2465	East Macedonia and Thrace	167
+Grevena	4008	2143	West Macedonia	167
+Grizano	3963	2205	Thessaly	167
+Griva	4095	2241	Central Macedonia	167
+Gymnotopos	3929	2090	Epirus	167
+Gytheio	3676	2256	Peloponnese	167
+Ialysos	3641	2816	South Aegean	167
+Iasmos	4113	2519	East Macedonia and Thrace	167
+Ida	4101	2218	Central Macedonia	167
+Ierapetra	3501	2574	Crete	167
+Ierissos	4040	2388	Central Macedonia	167
+Igoumenitsa	3950	2027	Epirus	167
+Ikaros	3792	2118	West Greece	167
+Iliokali	3962	2097	Epirus	167
+Iliokastron	3744	2327	Peloponnese	167
+Iliokentima	4095	2479	East Macedonia and Thrace	167
+Ilion	3803	2370	Attica	167
+Ilioupoli	3793	2377	Attica	167
+Inachos	3766	2275	Peloponnese	167
+Ioannina	3966	2085	Epirus	167
+Ios	3672	2528	South Aegean	167
+Iraio	3766	2688	North Aegean	167
+Irakleia	4118	2328	Central Macedonia	167
+Irakleio	3805	2377	Attica	167
+Irakleion	3533	2514	Crete	167
+Iraklion	4076	2304	Central Macedonia	167
+Istiaia	3896	2315	Central Greece	167
+Isthmia	3791	2300	Peloponnese	167
+Istro	3512	2574	Crete	167
+Ithaki	3836	2072	Ionian Islands	167
+Itea	3946	2217	Thessaly	167
+Itea	3843	2242	Central Greece	167
+Itea	4084	2151	West Macedonia	167
+Ivira	4090	2370	Central Macedonia	167
+Zacharo	3748	2165	West Greece	167
+Zagkliveri	4057	2329	Central Macedonia	167
+Zagora	3945	2310	Thessaly	167
+Zagorochoria	3988	2087	Epirus	167
+Zaimi	3930	2194	Thessaly	167
+Zakynthos	3778	2090	Ionian Islands	167
+Zarakes	3830	2419	Central Greece	167
+Zarkadia	4102	2464	East Macedonia and Thrace	167
+Zarkos	3961	2212	Thessaly	167
+Zaros	3513	2490	Crete	167
+Zefyri	3807	2372	Attica	167
+Zeli	3866	2287	Central Greece	167
+Zevgarakion	3854	2141	West Greece	167
+Zevgolateio	3793	2280	Peloponnese	167
+Zilefti	3959	2182	Thessaly	167
+Zipari	3688	2721	South Aegean	167
+Ziria	3830	2198	West Greece	167
+Zitsa	3975	2065	Epirus	167
+Zoodochos	3969	2076	Epirus	167
+Zografos	3798	2377	Attica	167
+Zoniana	3530	2483	Crete	167
+Zygos	4101	2438	East Macedonia and Thrace	167
+Kainouryion	3879	2272	Central Greece	167
+Kainouryion	3860	2149	West Greece	167
+Kaisariani	3796	2377	Attica	167
+Kala Dendra	4110	2342	Central Macedonia	167
+Kalamakion	3774	2090	Ionian Islands	167
+Kalamaria	4058	2295	Central Macedonia	167
+Kalamata	3704	2211	Peloponnese	167
+Kalamia	3917	2093	Epirus	167
+Kalamos	3828	2386	Attica	167
+Kalamoti	3823	2605	North Aegean	167
+Kalamoto	4056	2337	Central Macedonia	167
+Kalampaka	3970	2163	Thessaly	167
+Kalampaki	4105	2418	East Macedonia and Thrace	167
+Kalandra	3997	2340	Central Macedonia	167
+Khalandrion	3802	2380	Attica	167
+Kala Nera	3931	2312	Thessaly	167
+Kalavarda	3634	2795	South Aegean	167
+Kalavryta	3803	2211	West Greece	167
+Kali	4082	2218	Central Macedonia	167
+Kallifoni	3928	2196	Thessaly	167
+Kallifytos	4117	2422	East Macedonia and Thrace	167
+Kallikomo	3758	2158	West Greece	167
+Kallimasia	3829	2610	North Aegean	167
+Kalipadhon	3780	2084	Ionian Islands	167
+Kallipoli	4079	2223	Central Macedonia	167
+Kallithea	3791	2212	West Greece	167
+Kallithea	3795	2370	Attica	167
+Kallithea	3755	2182	West Greece	167
+Kallithea	4027	2258	Central Macedonia	167
+Kallithea	4007	2345	Central Macedonia	167
+Kallithea - Moustafadhes	3831	2344	Central Greece	167
+Kallitechnoupoli	3803	2396	Attica	167
+Kalliteros	3776	2090	Ionian Islands	167
+Kallithiro	3928	2190	Thessaly	167
+Kali Vrysi	4115	2391	East Macedonia and Thrace	167
+Khalkoutsion	3833	2373	Attica	167
+Kalochori	4064	2286	Central Macedonia	167
+Kalochori - Panteichi	3839	2360	Central Greece	167
+Kalogriana	3947	2187	Thessaly	167
+Kalomoira	3975	2141	Thessaly	167
+Kalon Neron	3730	2170	Peloponnese	167
+Kalloni	3923	2621	North Aegean	167
+Kalloni	3754	2329	Attica	167
+Kalos Agros	4111	2409	East Macedonia and Thrace	167
+Kalovatos	3913	2092	Epirus	167
+Kalpaki	3989	2062	Epirus	167
+Kalymnos	3695	2698	South Aegean	167
+Kalyves	3545	2418	Crete	167
+Kalyves Polygyrou	4029	2339	Central Macedonia	167
+Kalyvia	3862	2129	West Greece	167
+Kalyvia	4076	2222	Central Macedonia	167
+Kalyvia	4002	2224	Thessaly	167
+Kalyvia Thorikou	3784	2393	Attica	167
+Kamara	3716	2682	South Aegean	167
+Kamarai	3830	2200	West Greece	167
+Kamari	3809	2258	Peloponnese	167
+Kamariotissa	4048	2547	East Macedonia and Thrace	167
+Kamaroula	3863	2145	West Greece	167
+Kamateron	3806	2371	Attica	167
+Kambos	3735	2656	South Aegean	167
+Kamena Vourla	3878	2279	Central Greece	167
+Kaminia	3815	2162	West Greece	167
+Kampanis	4089	2292	Central Macedonia	167
+Kampi	3922	2090	Epirus	167
+Kampochori	4061	2237	Central Macedonia	167
+Kanalaki	3923	2060	Epirus	167
+Kanali	3907	2070	Epirus	167
+Kanali	3961	1989	Ionian Islands	167
+Kanalia	3950	2289	Thessaly	167
+Kanalia	3940	2180	Thessaly	167
+Kandila	3871	2095	West Greece	167
+Kandila	3777	2238	Peloponnese	167
+Kapandriti	3822	2388	Attica	167
+Kaparellion	3824	2321	Central Greece	167
+Kapi	3933	2631	North Aegean	167
+Karaiika	3811	2150	West Greece	167
+Karaiskakis	3858	2109	West Greece	167
+Karatoula	3774	2154	West Greece	167
+Karavomilos	3889	2271	Central Greece	167
+Kardamaina	3678	2714	South Aegean	167
+Kardamas	3777	2134	West Greece	167
+Kardamitsia	3968	2082	Epirus	167
+Kardamyla	3853	2609	North Aegean	167
+Kardia	4047	2299	Central Macedonia	167
+Kardiakafti	3788	2124	West Greece	167
+Karditsa	3936	2192	Thessaly	167
+Karditsomagoula	3939	2192	Thessaly	167
+Karellas	3793	2386	Attica	167
+Kariani	4075	2398	East Macedonia and Thrace	167
+Kariotai	3880	2071	Ionian Islands	167
+Kariotika Karyas	3806	2265	Peloponnese	167
+Karitsa	4019	2248	Central Macedonia	167
+Karoti	4141	2643	East Macedonia and Thrace	167
+Karousades	3978	1974	Ionian Islands	167
+Karpathos	3551	2721	South Aegean	167
+Karpenisi	3891	2180	Central Greece	167
+Karperi	4113	2330	Central Macedonia	167
+Karpero	3995	2162	West Macedonia	167
+Karpochori	3934	2201	Thessaly	167
+Karteros	3533	2521	Crete	167
+Karya	3876	2065	Ionian Islands	167
+Karyes	3839	2610	North Aegean	167
+Karyes	3729	2250	Peloponnese	167
+Karyotissa	4077	2231	Central Macedonia	167
+Karystos	3801	2442	Central Greece	167
+Kassandreia	4005	2341	Central Macedonia	167
+Kassiopi	3979	1992	Ionian Islands	167
+Kastanas	4082	2266	Central Macedonia	167
+Kastanea	3959	1988	Ionian Islands	167
+Kastania	4017	2202	West Macedonia	167
+Kastanies	4165	2648	East Macedonia and Thrace	167
+Kastanoussa	4128	2289	Central Macedonia	167
+Kastella	3857	2363	Central Greece	167
+Kastelli	3521	2534	Crete	167
+Kastoria	4052	2126	West Macedonia	167
+Kastraki	3972	2162	Thessaly	167
+Kastraki	3842	2190	Central Greece	167
+Kastri	3955	2027	Epirus	167
+Kastritsa	3963	2092	Epirus	167
+Kastron	3849	2316	Central Greece	167
+Katachas	4047	2254	Central Macedonia	167
+Katakolo	3766	2132	West Greece	167
+Katastarion	3783	2076	Ionian Islands	167
+Katerini	4027	2251	Central Macedonia	167
+Kato Achaia	3815	2155	West Greece	167
+Kato Agios Ioannis	4033	2253	Central Macedonia	167
+Kato Agios Markos	3971	1983	Ionian Islands	167
+Kato Alissos	3814	2158	West Greece	167
+Kato Almyri	3785	2300	Peloponnese	167
+Kato Arachovitika	3833	2184	West Greece	167
+Kato Asitai	3520	2500	Crete	167
+Kato Assos	3795	2283	Peloponnese	167
+Katochi	3841	2125	West Greece	167
+Kato Chorio	3505	2579	Crete	167
+Kato Dhiminio	3802	2273	Peloponnese	167
+Kato Examilia	3791	2294	Peloponnese	167
+Kato Figalia	3744	2177	West Greece	167
+Kato Garouna	3954	1986	Ionian Islands	167
+Kato Glykovrysi	3683	2278	Peloponnese	167
+Kato Gouves	3533	2531	Crete	167
+Kato Kalesia	3529	2506	Crete	167
+Kato Kamila	4102	2348	Central Macedonia	167
+Kato Kastritsi	3829	2180	West Greece	167
+Kato Korakiana	3969	1983	Ionian Islands	167
+Kato Lekhonia	3933	2304	Thessaly	167
+Kato Lipochori	4076	2218	Central Macedonia	167
+Kato Mazaraki	3807	2165	West Greece	167
+Kato Makrinou	3849	2163	West Greece	167
+Kato Marmara	3964	2083	Epirus	167
+Kato Milia	4025	2234	Central Macedonia	167
+Kato Neochoropoulo	3964	2084	Epirus	167
+Kato Panagia	3793	2115	West Greece	167
+Kato Pitsa	3811	2253	Peloponnese	167
+Kato Scholari	4043	2303	Central Macedonia	167
+Kato Soulion	3817	2402	Attica	167
+Kato Tithorea	3861	2271	Central Greece	167
+Kato Tritos	3909	2643	North Aegean	167
+Katouna	3879	2111	West Greece	167
+Katsikas	3962	2089	Epirus	167
+Kavvadades	3975	1968	Ionian Islands	167
+Kavala	4094	2441	East Macedonia and Thrace	167
+Kavallari	4072	2305	Central Macedonia	167
+Kavasila	3788	2126	West Greece	167
+Kavasila	4059	2233	Central Macedonia	167
+Kavos	3939	2011	Ionian Islands	167
+Kavousi	3512	2586	Crete	167
+Kavrochori	3531	2505	Crete	167
+Kavyli	4156	2651	East Macedonia and Thrace	167
+Kefalari	3760	2269	Peloponnese	167
+Kefalochori	4057	2237	Central Macedonia	167
+Kefalos	3675	2696	South Aegean	167
+Kefalovryso	3958	2169	Thessaly	167
+Kefalovryso	4001	2056	Epirus	167
+Kelli	4079	2169	West Macedonia	167
+Kentri	3503	2575	Crete	167
+Keramion	3922	2621	North Aegean	167
+Keramoti	4086	2471	East Macedonia and Thrace	167
+Keratea	3781	2398	Attica	167
+Keratsini	3796	2362	Attica	167
+Kerkini	4122	2308	Central Macedonia	167
+Khersonisos	3531	2537	Crete	167
+Kiato	3801	2275	Peloponnese	167
+Kifisia	3807	2381	Attica	167
+Khiliomodhi	3781	2287	Peloponnese	167
+Kilkis	4099	2287	Central Macedonia	167
+Kimmeria	4115	2494	East Macedonia and Thrace	167
+Kimolos	3679	2458	South Aegean	167
+Kineta	3797	2321	Attica	167
+Kipseli	3800	2374	Attica	167
+Kipseli	3782	2082	Ionian Islands	167
+Kirra	3843	2244	Central Greece	167
+Kissamos	3549	2365	Crete	167
+Kitros	4037	2258	Central Macedonia	167
+Kitsi	3785	2384	Attica	167
+Kiveri	3752	2273	Peloponnese	167
+Kleidi	4057	2259	Central Macedonia	167
+Kleitoria	3790	2212	West Greece	167
+Kleitos	4043	2186	West Macedonia	167
+Klenia	3779	2286	Peloponnese	167
+Klouvas	3745	2535	South Aegean	167
+Koila	4033	2179	West Macedonia	167
+Koilada	3957	2230	Thessaly	167
+Koilas	3741	2313	Peloponnese	167
+Koimisi	4121	2330	Central Macedonia	167
+Kozani	4030	2179	West Macedonia	167
+Kokkari	3778	2689	North Aegean	167
+Kokkini Chani	3533	2526	Crete	167
+Kokkinion	3961	1982	Ionian Islands	167
+Kokkinochoma	4093	2431	East Macedonia and Thrace	167
+Kokkinon	3848	2324	Central Greece	167
+Kokkonion	3797	2278	Peloponnese	167
+Kolchikon	4076	2313	Central Macedonia	167
+Kolindros	4048	2248	Central Macedonia	167
+Koliri	3769	2147	West Greece	167
+Kolokynthou	4051	2121	West Macedonia	167
+Kolonaki	3798	2374	Attica	167
+Kolympari	3554	2378	Crete	167
+Komara	4159	2623	East Macedonia and Thrace	167
+Kommeno	3905	2103	Epirus	167
+Komnina	4059	2178	West Macedonia	167
+Komotini	4112	2541	East Macedonia and Thrace	167
+Kompitsion	3961	1987	Ionian Islands	167
+Kompotades	3887	2235	Central Greece	167
+Kompoti	3910	2108	Epirus	167
+Konitsa	4005	2076	Epirus	167
+Konstantia	4100	2217	Central Macedonia	167
+Kontakaiika	3780	2674	North Aegean	167
+Kontariotissa	4023	2246	Central Macedonia	167
+Kontokali	3964	1985	Ionian Islands	167
+Kontovazaina	3780	2190	Peloponnese	167
+Kopanaki	3729	2182	Peloponnese	167
+Kopanos	4063	2213	Central Macedonia	167
+Korakovouni	3735	2275	Peloponnese	167
+Korinos	4032	2259	Central Macedonia	167
+Korinthos	3794	2295	Peloponnese	167
+Korisos	4050	2138	West Macedonia	167
+Kormista	4098	2406	Central Macedonia	167
+Koroni	3680	2196	Peloponnese	167
+Koronos	3712	2554	South Aegean	167
+Koropi	3790	2387	Attica	167
+Korydallos	3798	2365	Attica	167
+Koryfi	4060	2251	Central Macedonia	167
+Kos	3689	2729	South Aegean	167
+Koskinou	3639	2822	South Aegean	167
+Kosmira	3959	2081	Epirus	167
+Kostakioi	3914	2096	Epirus	167
+Koufalia	4078	2257	Central Macedonia	167
+Koufovouno	4136	2644	East Macedonia and Thrace	167
+Kouloura	4055	2232	Central Macedonia	167
+Koumani	3779	2175	West Greece	167
+Kourtesi	3798	2132	West Greece	167
+Koutselio	3959	2091	Epirus	167
+Koutsopodi	3768	2271	Peloponnese	167
+Koutsounari	3501	2583	Crete	167
+Koutsouras	3503	2595	Crete	167
+Kouvaras	3783	2397	Attica	167
+Kranea	3925	2075	Epirus	167
+Krania	3990	2128	West Macedonia	167
+Krania	3945	2183	Thessaly	167
+Krania Elassonas	3995	2197	Thessaly	167
+Kranidi	3738	2316	Peloponnese	167
+Kremasti	3641	2812	South Aegean	167
+Krestena	3759	2162	West Greece	167
+Krikellos	3895	2118	West Greece	167
+Krines	3797	2276	Peloponnese	167
+Krini	3962	2201	Thessaly	167
+Krinida	4099	2398	Central Macedonia	167
+Krinides	4101	2430	East Macedonia and Thrace	167
+Krionerion	3796	2264	Peloponnese	167
+Kristoni	4096	2286	Central Macedonia	167
+Krithia	4084	2298	Central Macedonia	167
+Kritsa	3516	2564	Crete	167
+Krokees	3688	2255	Peloponnese	167
+Krokos	4026	2182	West Macedonia	167
+Krouson	3523	2498	Crete	167
+Krya Vrysi	3932	2187	Thessaly	167
+Krya Vrysi	4069	2231	Central Macedonia	167
+Kryoneri	3814	2383	Attica	167
+Kryoneri	4102	2438	East Macedonia and Thrace	167
+Kryoneri	4081	2328	Central Macedonia	167
+Kryopigi	4004	2347	Central Macedonia	167
+Xanthi	4113	2489	East Macedonia and Thrace	167
+Xechasmeni	4057	2234	Central Macedonia	167
+Xifiani	4093	2208	Central Macedonia	167
+Xilokeriza	3788	2294	Peloponnese	167
+Xilopolis	4093	2318	Central Macedonia	167
+Xinoneri	3932	2186	Thessaly	167
+Xino Nero	4069	2162	West Macedonia	167
+Xirochori	4080	2278	Central Macedonia	167
+Xirokambion	3696	2245	Peloponnese	167
+Xirokambos	3521	2570	Crete	167
+Xirokampos	3711	2687	South Aegean	167
+Xiropotamos	4119	2410	East Macedonia and Thrace	167
+Xylagani	4097	2542	East Macedonia and Thrace	167
+Xylokastro	3808	2263	Peloponnese	167
+Ksyrovrisi	3846	2357	Central Greece	167
+Kyllini	3794	2115	West Greece	167
+Kymi	3863	2410	Central Greece	167
+Kymina	4061	2269	Central Macedonia	167
+Kynopiastes	3957	1988	Ionian Islands	167
+Kyparissia	3725	2167	Peloponnese	167
+Kyprinos	4158	2623	East Macedonia and Thrace	167
+Kypseli	3776	2345	Attica	167
+Kypseli	4056	2249	Central Macedonia	167
+Kyra Chrysikou	3964	1984	Ionian Islands	167
+Kyras Vrysi	3791	2299	Peloponnese	167
+Kyria	4110	2429	East Macedonia and Thrace	167
+Kyriaki	3835	2279	Central Greece	167
+Laganas	3773	2087	Ionian Islands	167
+Lagkada	3848	2612	North Aegean	167
+Lagkadas	4075	2307	Central Macedonia	167
+Lagkadikia	4064	2325	Central Macedonia	167
+Lagos	4145	2646	East Macedonia and Thrace	167
+Lagyna	4072	2300	Central Macedonia	167
+Laiika	3706	2210	Peloponnese	167
+Lazarata	3878	2067	Ionian Islands	167
+Lazarina	3946	2174	Thessaly	167
+Lakka Kalogirou	3799	2339	Attica	167
+Lakhanas	4096	2321	Central Macedonia	167
+Lakki	3713	2685	South Aegean	167
+Lakkoma	4039	2306	Central Macedonia	167
+Lakkopetra	3817	2146	West Greece	167
+Lalas	3771	2172	West Greece	167
+Laloukas	3763	2278	Peloponnese	167
+Lamia	3890	2243	Central Greece	167
+Langadhia	3768	2203	Peloponnese	167
+Lapas	3810	2142	West Greece	167
+Lardos	3609	2802	South Aegean	167
+Larimna	3857	2328	Central Greece	167
+Larisa	3963	2242	Thessaly	167
+Lastaiika	3769	2141	West Greece	167
+Lavara	4127	2639	East Macedonia and Thrace	167
+Lavrio	3771	2406	Attica	167
+Lechaina	3793	2127	West Greece	167
+Lechovo	4058	2149	West Macedonia	167
+Lefkada	3883	2070	Ionian Islands	167
+Lefkadia	4065	2212	Central Macedonia	167
+Lefkakia	3756	2286	Peloponnese	167
+Lefkimmi	3942	2007	Ionian Islands	167
+Lefkonas	4110	2350	Central Macedonia	167
+Lefkopetra	4114	2498	East Macedonia and Thrace	167
+Lekhaio	3793	2285	Peloponnese	167
+Leondarion	3799	2386	Attica	167
+Leonidio	3717	2286	Peloponnese	167
+Lepenou	3871	2129	West Greece	167
+Leptokarya	4006	2256	Central Macedonia	167
+Lesini	3845	2123	West Greece	167
+Levaia	4065	2170	West Macedonia	167
+Levidion	3768	2230	Peloponnese	167
+Lianokladhion	3892	2230	Central Greece	167
+Lianovergi	4064	2251	Central Macedonia	167
+Liapades	3967	1974	Ionian Islands	167
+Lidoriki	3852	2220	Central Greece	167
+Ligia	3879	2072	Ionian Islands	167
+Ligourion	3761	2304	Peloponnese	167
+Likoporia	3813	2251	Peloponnese	167
+Lixouri	3820	2044	Ionian Islands	167
+Limenaria	4063	2458	East Macedonia and Thrace	167
+Limin Khersonisou	3532	2539	Crete	167
+Limin Mesoyaias	3789	2400	Attica	167
+Limnes	3771	2288	Peloponnese	167
+Limni	3877	2332	Central Greece	167
+Limni	3966	1985	Ionian Islands	167
+Limnochori	4121	2320	Central Macedonia	167
+Limnokhorion	3814	2148	West Greece	167
+Lindos	3609	2809	South Aegean	167
+Linopotis	3687	2718	South Aegean	167
+Liparo	4075	2225	Central Macedonia	167
+Lithakia	3772	2083	Ionian Islands	167
+Liti	4075	2298	Central Macedonia	167
+Litochoro	4010	2250	Central Macedonia	167
+Lithotopos	4113	2322	Central Macedonia	167
+Livadeia	3844	2288	Central Greece	167
+Livadero	4003	2194	West Macedonia	167
+Livadi	4013	2216	Thessaly	167
+Livadia	4125	2308	Central Macedonia	167
+Livadion	3715	2451	South Aegean	167
+Livanates	3871	2305	Central Greece	167
+Lofos	4024	2238	Central Macedonia	167
+Longa	3687	2191	Peloponnese	167
+Longades	3966	2094	Epirus	167
+Longos	3829	2202	West Greece	167
+Loudias	4068	2254	Central Macedonia	167
+Loukisia	3848	2345	Central Greece	167
+Louros	3917	2076	Epirus	167
+Lousika	3811	2159	West Greece	167
+Loutra	3906	2654	North Aegean	167
+Loutra Aidhipsou	3886	2305	Central Greece	167
+Loutraki	3798	2298	Peloponnese	167
+Loutraki	4097	2195	Central Macedonia	167
+Loutra Oraias Elenis	3786	2300	Peloponnese	167
+Loutro	3997	2193	Thessaly	167
+Loutro	3895	2120	West Greece	167
+Loutropoli Thermis	3918	2649	North Aegean	167
+Loutros	4088	2605	East Macedonia and Thrace	167
+Loutros	4059	2240	Central Macedonia	167
+Lydia	4103	2428	East Macedonia and Thrace	167
+Lygaria	3949	2168	Thessaly	167
+Lygia	3786	2115	West Greece	167
+Lykeio	4106	2569	East Macedonia and Thrace	167
+Lykovrysi	3807	2378	Attica	167
+Magoula	3841	2382	Central Greece	167
+Magoula	3808	2352	Attica	167
+Magoula	3708	2240	Peloponnese	167
+Magoula	3945	2180	Thessaly	167
+Magoulitsa	3944	2176	Thessaly	167
+Mazarakia	3942	2037	Epirus	167
+Makhairadhon	3776	2081	Ionian Islands	167
+Makrakomi	3894	2212	Central Greece	167
+Makrikapa	3861	2374	Central Greece	167
+Makrinitsa	3940	2299	Thessaly	167
+Makrisia	3761	2161	West Greece	167
+Makrochori	4055	2225	Central Macedonia	167
+Makrychori	3980	2248	Thessaly	167
+Makrychori	3944	2197	Thessaly	167
+Makry-Gialos	3504	2597	Crete	167
+Makrygialos	4042	2260	Central Macedonia	167
+Makyneia	3835	2172	West Greece	167
+Malakasa	3824	2380	Attica	167
+Malakasi	3978	2128	Thessaly	167
+Malakonta	3840	2377	Central Greece	167
+Malesina	3862	2323	Central Greece	167
+Malia	3528	2546	Crete	167
+Mandalo	4086	2221	Central Macedonia	167
+Mandra	3962	2226	Thessaly	167
+Mandra	3807	2350	Attica	167
+Mandraki	3661	2713	South Aegean	167
+Manesis	3766	2283	Peloponnese	167
+Maniakoi	4050	2124	West Macedonia	167
+Manolada	3805	2135	West Greece	167
+Mantamados	3931	2634	North Aegean	167
+Mantoudi	3880	2348	Central Greece	167
+Marathea	3953	2199	Thessaly	167
+Marathokampos	3773	2669	North Aegean	167
+Marathonas	3815	2396	Attica	167
+Marathopolis	3706	2158	Peloponnese	167
+Margariti	3936	2044	Epirus	167
+Marina	4069	2210	Central Macedonia	167
+Maritsa	3636	2812	South Aegean	167
+Markopoulo	3788	2393	Attica	167
+Markopoulo Oropou	3829	2382	Attica	167
+Marmara	3966	2080	Epirus	167
+Marmari	3687	2715	South Aegean	167
+Marmarion	3805	2432	Central Greece	167
+Marmaro	3854	2611	North Aegean	167
+Marousi	3805	2380	Attica	167
+Martinon	3857	2321	Central Greece	167
+Mataranga	3852	2147	West Greece	167
+Mavrika	3934	2194	Thessaly	167
+Mavrochori	4051	2132	West Macedonia	167
+Mavrolofos	4091	2387	Central Macedonia	167
+Mavrommati	3942	2169	Thessaly	167
+Mavroneri	4089	2281	Central Macedonia	167
+Mavrothalassa	4089	2375	Central Macedonia	167
+Mavrovouni	4078	2216	Central Macedonia	167
+Mega Kefalovryso	3959	2173	Thessaly	167
+Megala Kalyvia	3950	2179	Thessaly	167
+Megali Khora	3865	2137	West Greece	167
+Megali Panagia	4045	2368	Central Macedonia	167
+Megali Vrisi	3889	2248	Central Greece	167
+Megalochori	3956	2184	Thessaly	167
+Megalochori	3771	2335	Attica	167
+Megalochori	4125	2322	Central Macedonia	167
+Megalopoli	3740	2214	Peloponnese	167
+Mega Pisto	4115	2530	East Macedonia and Thrace	167
+Megara	3799	2334	Attica	167
+Megarchi	3914	2107	Epirus	167
+Megarchis	3961	2164	Thessaly	167
+Mexiatai	3888	2231	Central Greece	167
+Melenikitsi	4115	2344	Central Macedonia	167
+Meligalas	3722	2197	Peloponnese	167
+Meliki	4052	2240	Central Macedonia	167
+Melissi	3805	2268	Peloponnese	167
+Melissi	4077	2235	Central Macedonia	167
+Melissia	3805	2383	Attica	167
+Melissochori	4077	2293	Central Macedonia	167
+Melissourgoi	3951	2115	Epirus	167
+Meliti	4083	2158	West Macedonia	167
+Melivoia	3975	2280	Thessaly	167
+Menemeni	4066	2290	Central Macedonia	167
+Menidi	3904	2112	West Greece	167
+Mesagros	3904	2645	North Aegean	167
+Mesagros	3776	2352	Attica	167
+Mesaio	4079	2286	Central Macedonia	167
+Mesaria	3640	2545	South Aegean	167
+Mesimeri	4079	2203	Central Macedonia	167
+Mesimeri	4041	2301	Central Macedonia	167
+Messini	3705	2201	Peloponnese	167
+Mesolongi	3837	2143	West Greece	167
+Mesopotamia	4050	2116	West Macedonia	167
+Mesopotamo	3924	2053	Epirus	167
+Mesotopos	3913	2600	North Aegean	167
+Metagkitsi	4032	2366	Central Macedonia	167
+Metaxades	4142	2623	East Macedonia and Thrace	167
+Metamorfosi	3807	2376	Attica	167
+Metamorfosi	3681	2292	Peloponnese	167
+Metamorfosi	4023	2360	Central Macedonia	167
+Metamorfosi	3979	2074	Epirus	167
+Methana	3758	2339	Attica	167
+Metochi	3813	2140	West Greece	167
+Metokhion	3761	2295	Peloponnese	167
+Methoni	3682	2170	Peloponnese	167
+Methoni	4045	2259	Central Macedonia	167
+Metsovo	3977	2118	Epirus	167
+Mikra Mantineia	3699	2215	Peloponnese	167
+Mikri Volvi	4068	2356	Central Macedonia	167
+Mikrokampos	4084	2277	Central Macedonia	167
+Mikrokhorion	3823	2389	Attica	167
+Mikromani	3708	2203	Peloponnese	167
+Mikro Monastiri	4070	2254	Central Macedonia	167
+Mikron Vathi	3844	2359	Central Greece	167
+Mikropolis	4119	2382	East Macedonia and Thrace	167
+Mileai	3933	2315	Thessaly	167
+Milia	4099	2214	Central Macedonia	167
+Milos	3675	2443	South Aegean	167
+Mindiloglion	3818	2170	West Greece	167
+Mitropoli	3934	2184	Thessaly	167
+Mitrousi	4107	2346	Central Macedonia	167
+Mithymna	3937	2618	North Aegean	167
+Moires	3505	2487	Crete	167
+Mokhos	3526	2542	Crete	167
+Molaoi	3681	2285	Peloponnese	167
+Molos	3881	2265	Central Greece	167
+Monastiraki	3885	2094	West Greece	167
+Monodhendrion	3817	2168	West Greece	167
+Monospita	4062	2218	Central Macedonia	167
+Monovrysi	4106	2361	Central Macedonia	167
+Moraitika	3948	1992	Ionian Islands	167
+Moria	3913	2652	North Aegean	167
+Moschopotamos	4033	2231	Central Macedonia	167
+Moskhaton	3795	2368	Attica	167
+Moskhokhorion	3883	2245	Central Greece	167
+Mouzaki	3943	2166	Thessaly	167
+Mouzaki	3774	2082	Ionian Islands	167
+Mouzouras	3554	2416	Crete	167
+Moulki	3799	2273	Peloponnese	167
+Mouria	3949	2172	Thessaly	167
+Mouries	4125	2280	Central Macedonia	167
+Mournies	3548	2401	Crete	167
+Moustheni	4086	2411	East Macedonia and Thrace	167
+Myki	4124	2492	East Macedonia and Thrace	167
+Mykonos	3745	2533	South Aegean	167
+Myloi	3755	2272	Peloponnese	167
+Myrina	3941	2196	Thessaly	167
+Myrina	3987	2506	North Aegean	167
+Myriofyto	4122	2283	Central Macedonia	167
+Myrsini	3792	2124	West Greece	167
+Myrtia	3771	2135	West Greece	167
+Mystras	3707	2237	Peloponnese	167
+Mytikas	3900	2071	Epirus	167
+Mytikas	3867	2095	West Greece	167
+Mytikas	3844	2365	Central Greece	167
+Mytilene	3911	2656	North Aegean	167
+Mytilinioi	3773	2691	North Aegean	167
+Nafpaktos	3839	2183	West Greece	167
+Nafplio	3757	2281	Peloponnese	167
+Naxos	3711	2538	South Aegean	167
+Naousa	3712	2524	South Aegean	167
+Naousa	4063	2207	Central Macedonia	167
+Nea Bafra	4099	2402	Central Macedonia	167
+Nea Chalkidona	3803	2373	Attica	167
+Nea Efesos	4023	2250	Central Macedonia	167
+Nea Epidavros	3768	2313	Peloponnese	167
+Nea Erythraia	3809	2382	Attica	167
+Nea Filadelfeia	3803	2374	Attica	167
+Nea Filadelfeia	4080	2284	Central Macedonia	167
+Nea Flogita	4026	2322	Central Macedonia	167
+Nea Fokaia	4013	2340	Central Macedonia	167
+Nea Ionia	3804	2376	Attica	167
+Nea Ionia	3938	2293	Thessaly	167
+Nea Irakleia	4035	2302	Central Macedonia	167
+Nea Iraklitsa	4086	2432	East Macedonia and Thrace	167
+Nea Zichni	4103	2383	Central Macedonia	167
+Nea Zoi	3808	2348	Attica	167
+Nea Kallikrateia	4031	2306	Central Macedonia	167
+Nea Karvali	4096	2451	East Macedonia and Thrace	167
+Nea Karya	4091	2471	East Macedonia and Thrace	167
+Nea Kerasia	4048	2287	Central Macedonia	167
+Nea Kerasounta	3916	2086	Epirus	167
+Nea Kerdylia	4079	2384	Central Macedonia	167
+Nea Kios	3759	2274	Peloponnese	167
+Nea Lampsakos	3844	2363	Central Greece	167
+Nea Lefki	4051	2124	West Macedonia	167
+Nea Alikarnassos	3534	2516	Crete	167
+Nea Lykogianni	4057	2224	Central Macedonia	167
+Nea Madytos	4062	2356	Central Macedonia	167
+Nea Magnisia	4069	2285	Central Macedonia	167
+Nea Makri	3809	2398	Attica	167
+Nea Malgara	4061	2268	Central Macedonia	167
+Nea Manolada	3805	2138	West Greece	167
+Nea Mesimvria	4075	2277	Central Macedonia	167
+Nea Michaniona	4046	2286	Central Macedonia	167
+Nea Moudhania	4024	2328	Central Macedonia	167
+Nea Anatoli	3501	2566	Crete	167
+Nea Anchialos	3928	2282	Thessaly	167
+Nea Nikomideia	4059	2225	Central Macedonia	167
+Nea Palatia	3832	2380	Attica	167
+Nea Pella	4077	2249	Central Macedonia	167
+Nea Penteli	3806	2386	Attica	167
+Nea Peramos	3801	2342	Attica	167
+Nea Peramos	4084	2430	East Macedonia and Thrace	167
+Nea Plagia	4027	2320	Central Macedonia	167
+Neapoli	3526	2560	Crete	167
+Neapoli	4065	2294	Central Macedonia	167
+Neapolis	3867	2136	West Greece	167
+Neapoli Spaton	3797	2398	Attica	167
+Nea Politeia	3830	2379	Attica	167
+Nea Apollonia	4063	2344	Central Macedonia	167
+Nea Poteidaia	4019	2333	Central Macedonia	167
+Nea Potidhaia	4019	2333	Central Macedonia	167
+Nea Raidestos	4052	2305	Central Macedonia	167
+Nea Roda	4038	2392	Central Macedonia	167
+Nea Artaki	3852	2363	Central Greece	167
+Nea Sampsounta	3909	2074	Epirus	167
+Nea Santa	4084	2292	Central Macedonia	167
+Nea Selefkeia	3952	2026	Epirus	167
+Nea Silata	4033	2313	Central Macedonia	167
+Nea Sinopi	3908	2072	Epirus	167
+Nea Skioni	3995	2353	Central Macedonia	167
+Nea Smyrni	3795	2371	Attica	167
+Nea Stira	3818	2421	Central Greece	167
+Nea Tirins	3761	2282	Peloponnese	167
+Nea Tiroloi	4111	2338	Central Macedonia	167
+Nea Trapezounta	4033	2252	Central Macedonia	167
+Nea Triglia	4031	2321	Central Macedonia	167
+Nea Avorani	3861	2145	West Greece	167
+Nea Vrasna	4071	2370	Central Macedonia	167
+Nea Vyssa	4158	2654	East Macedonia and Thrace	167
+Nemea	3782	2266	Peloponnese	167
+Nenita	3824	2609	North Aegean	167
+Neo Agioneri	4081	2271	Central Macedonia	167
+Neochori	3927	2173	Thessaly	167
+Neochori	3907	2102	Epirus	167
+Neochori	3831	2611	North Aegean	167
+Neochori	3791	2120	West Greece	167
+Neochori	4151	2646	East Macedonia and Thrace	167
+Neochori	4105	2358	Central Macedonia	167
+Neochori	4066	2245	Central Macedonia	167
+Neochori	4051	2368	Central Macedonia	167
+Neo Chorio	3542	2414	Crete	167
+Neochorion	3841	2128	West Greece	167
+Neochoropoulo	3963	2084	Epirus	167
+Neochorouda	4074	2288	Central Macedonia	167
+Neo Gynaikokastro	4092	2275	Central Macedonia	167
+Neoi Epivates	4050	2291	Central Macedonia	167
+Neoi Poroi	3998	2265	Central Macedonia	167
+Neokaisareia	3959	2088	Epirus	167
+Neokastro	4051	2242	Central Macedonia	167
+Neo Kostarazi	4044	2133	West Macedonia	167
+Neon Karlovasion	3779	2670	North Aegean	167
+Neon Monastirion	3924	2227	Central Greece	167
+Neo Petritsi	4127	2329	Central Macedonia	167
+Neo Psychiko	3801	2378	Attica	167
+Neo Rysi	4050	2299	Central Macedonia	167
+Neos Zygos	4099	2438	East Macedonia and Thrace	167
+Neos Skopos	4102	2361	Central Macedonia	167
+Neos Kouvaras	3782	2396	Attica	167
+Neos Marmaras	4010	2378	Central Macedonia	167
+Neos Mylotopos	4082	2235	Central Macedonia	167
+Neos Oropos	3915	2074	Epirus	167
+Neo Souli	4109	2364	Central Macedonia	167
+Neos Pirgos	3894	2307	Central Greece	167
+Neos Platanos	3916	2279	Thessaly	167
+Neos Pyrgos	4149	2650	East Macedonia and Thrace	167
+Neos Voutzas	3804	2398	Attica	167
+Nerantza	3798	2278	Peloponnese	167
+Nerokouros	3548	2404	Crete	167
+Nestorio	4041	2106	West Macedonia	167
+Nidhrion	3871	2071	Ionian Islands	167
+Niforeika	3814	2152	West Greece	167
+Nigrita	4091	2350	Central Macedonia	167
+Nikaia	3957	2247	Thessaly	167
+Nikaia	3797	2365	Attica	167
+Nikiana	3876	2072	Ionian Islands	167
+Nikisiani	4095	2414	East Macedonia and Thrace	167
+Nikiti	4022	2367	Central Macedonia	167
+Nikokleia	4093	2343	Central Macedonia	167
+Nikomidino	4064	2328	Central Macedonia	167
+Nipsa	4093	2602	East Macedonia and Thrace	167
+Niseli	4059	2246	Central Macedonia	167
+Nisi	4064	2239	Central Macedonia	167
+Nymfes	3976	1978	Ionian Islands	167
+Nymfopetra	4069	2333	Central Macedonia	167
+Ofrinion	4080	2391	East Macedonia and Thrace	167
+Oia	3646	2538	South Aegean	167
+Oichalia	3961	2198	Thessaly	167
+Oinofyta	3831	2364	Central Greece	167
+Oinoussa	4110	2363	Central Macedonia	167
+Oinousses	3851	2622	North Aegean	167
+Oxilithos	3858	2411	Central Greece	167
+Oxyneia	3983	2149	Thessaly	167
+Okhthia	3866	2129	West Greece	167
+Olympiada	4059	2378	Central Macedonia	167
+Olynthos	4029	2334	Central Macedonia	167
+Omolio	3990	2264	Thessaly	167
+Omvriaki	3910	2227	Central Greece	167
+Oraiokastro	4073	2292	Central Macedonia	167
+Orchomenos	3849	2298	Central Greece	167
+Oreini	4120	2359	Central Macedonia	167
+Oreoi	3895	2309	Central Greece	167
+Orestiada	4150	2653	East Macedonia and Thrace	167
+Orfanio	4078	2395	East Macedonia and Thrace	167
+Orma	4095	2193	Central Macedonia	167
+Ormenio	4172	2622	East Macedonia and Thrace	167
+Ormos Korthiou	3777	2495	South Aegean	167
+Ormylia	4029	2354	Central Macedonia	167
+Ornos	3742	2532	South Aegean	167
+Oropos	3916	2072	Epirus	167
+Oropos	3830	2376	Attica	167
+Ossa	3975	2258	Thessaly	167
+Othonoi	3984	1940	Ionian Islands	167
+Ouranoupolis	4033	2398	Central Macedonia	167
+Ovria	3819	2173	West Greece	167
+Pacheia Ammos	3511	2581	Crete	167
+Pachi	3798	2336	Attica	167
+Pachni	4131	2489	East Macedonia and Thrace	167
+Pachykalamos	3908	2101	Epirus	167
+Pagondas	3767	2683	North Aegean	167
+Pagouria	4103	2532	East Macedonia and Thrace	167
+Paiania	3796	2385	Attica	167
+Palaia Epidavros	3764	2316	Peloponnese	167
+Palaia Fokaia	3772	2395	Attica	167
+Palaifyto	4078	2227	Central Macedonia	167
+Palaio Agioneri	4081	2273	Central Macedonia	167
+Palaiochora	3523	2368	Crete	167
+Palaiochora	4050	2345	Central Macedonia	167
+Palaiochori	3947	2182	Thessaly	167
+Palaiochori	4094	2418	East Macedonia and Thrace	167
+Palaiochori	4049	2365	Central Macedonia	167
+Palaio Eleftherochori	4044	2258	Central Macedonia	167
+Palaio Faliro	3793	2370	Attica	167
+Palaiokastro	3774	2700	North Aegean	167
+Palaiokastro	4116	2341	Central Macedonia	167
+Palaio Keramidi	4031	2246	Central Macedonia	167
+Palaiokipos	3906	2645	North Aegean	167
+Palaiokklisi	3938	2186	Thessaly	167
+Palaiokomi	4087	2390	Central Macedonia	167
+Palaiomanina	3855	2124	West Greece	167
+Palaiomonastiro	3946	2166	Thessaly	167
+Palaiopyrgos	3961	2182	Thessaly	167
+Palaio Skyllitsi	4061	2233	Central Macedonia	167
+Palaios Mylotopos	4080	2233	Central Macedonia	167
+Palaiostani	4042	2246	Central Macedonia	167
+Palaio Tsifliki	4090	2435	East Macedonia and Thrace	167
+Palairos	3878	2088	West Greece	167
+Palamas	3947	2208	Thessaly	167
+Palatitsia	4048	2234	Central Macedonia	167
+Palekastro	3520	2625	Crete	167
+Paliampela	3891	2095	West Greece	167
+Pallini	3801	2388	Attica	167
+Paliouri	3994	2366	Central Macedonia	167
+Paliouri	3922	2198	Thessaly	167
+Pamfila	3916	2652	North Aegean	167
+Panagia	3980	2133	Thessaly	167
+Panagia	4090	2424	East Macedonia and Thrace	167
+Panagiouda	3915	2653	North Aegean	167
+Panaitolion	3858	2145	West Greece	167
+Panaritis	3763	2282	Peloponnese	167
+Panayia	4073	2473	East Macedonia and Thrace	167
+Pandanassa	3860	2156	West Greece	167
+Panorama	4059	2303	Central Macedonia	167
+Panormos	3542	2469	Crete	167
+Panormos	3697	2694	South Aegean	167
+Pantokrator	3773	2083	Ionian Islands	167
+Pappadhatai	3853	2145	West Greece	167
+Pappadates	3931	2079	Epirus	167
+Pappados	3904	2646	North Aegean	167
+Pappagiannis	4084	2150	West Macedonia	167
+Papagou	3799	2379	Attica	167
+Paradeisi	3640	2808	South Aegean	167
+Parakalamos	3986	2056	Epirus	167
+Parakoila	3917	2614	North Aegean	167
+Paralia	3820	2170	West Greece	167
+Paralia	4027	2260	Central Macedonia	167
+Paralia Dionysiou	4025	2325	Central Macedonia	167
+Paralia Ofryniou	4077	2390	East Macedonia and Thrace	167
+Paralia Rachon	3888	2278	Central Greece	167
+Paralia Tyrou	3725	2286	Peloponnese	167
+Paralia Vatheos	3842	2361	Central Greece	167
+Paralia Vergas	3701	2216	Peloponnese	167
+Paralia Avlidhos	3838	2363	Central Greece	167
+Paralimni	4075	2245	Central Macedonia	167
+Paralimnio	4099	2367	Central Macedonia	167
+Paralio Astros	3742	2277	Peloponnese	167
+Paramythia	3947	2051	Epirus	167
+Parapotamos	3955	2032	Epirus	167
+Paravola	3861	2152	West Greece	167
+Phares	3809	2171	West Greece	167
+Parga	3929	2040	Epirus	167
+Paros	3708	2515	South Aegean	167
+Partheni	4070	2261	Central Macedonia	167
+Pasion	3801	2273	Peloponnese	167
+Patitirion	3915	2386	Thessaly	167
+Patmos	3731	2655	South Aegean	167
+Patoulia	3953	2186	Thessaly	167
+Patra	3825	2174	West Greece	167
+Patrida	4056	2219	Central Macedonia	167
+Pedini	3960	2084	Epirus	167
+Pedino	3952	2195	Thessaly	167
+Pedino	4091	2287	Central Macedonia	167
+Pefka	4066	2299	Central Macedonia	167
+Pefki	3806	2379	Attica	167
+Pefkochori	3999	2361	Central Macedonia	167
+Pefkodasos	4104	2258	Central Macedonia	167
+Pella	4076	2253	Central Macedonia	167
+Pellana	3721	2232	Peloponnese	167
+Pelasgia	3895	2284	Central Greece	167
+Pelopi	3767	2159	West Greece	167
+Pendalofon	3848	2125	West Greece	167
+Pentalofos	4074	2285	Central Macedonia	167
+Pentaplatano	4082	2242	Central Macedonia	167
+Pentapoli	4105	2369	Central Macedonia	167
+Pentavryso	4045	2114	West Macedonia	167
+Penteli	3805	2387	Attica	167
+Penteli	3967	2084	Epirus	167
+Peplos	4096	2627	East Macedonia and Thrace	167
+Perachora	3803	2295	Peloponnese	167
+Peraia	4050	2293	Central Macedonia	167
+Perama	3969	2085	Epirus	167
+Perama	3904	2650	North Aegean	167
+Perama	3797	2357	Attica	167
+Perama	3537	2470	Crete	167
+Perama	3958	1991	Ionian Islands	167
+Peran Triovasalos	3674	2444	South Aegean	167
+Peratata	3814	2056	Ionian Islands	167
+Perdhika	3769	2345	Attica	167
+Perdika	3937	2030	Epirus	167
+Perdikaki	3905	2136	West Greece	167
+Perdikkas	4056	2170	West Macedonia	167
+Peristasi	4027	2254	Central Macedonia	167
+Peristera	4055	2317	Central Macedonia	167
+Peristeri	3802	2369	Attica	167
+Perivolakion	4074	2304	Central Macedonia	167
+Perivoli	3942	2001	Ionian Islands	167
+Perivolia	3548	2399	Crete	167
+Perivolion- PREVALE	3998	2112	West Macedonia	167
+Periyiali	3794	2284	Peloponnese	167
+Perni	4100	2464	East Macedonia and Thrace	167
+Peroulades	3979	1967	Ionian Islands	167
+Peta	3917	2103	Epirus	167
+Petalidi	3696	2193	Peloponnese	167
+Peteinos	4110	2490	East Macedonia and Thrace	167
+Petra	3933	2618	North Aegean	167
+Petra	3917	2111	Epirus	167
+Petra	3916	2082	Epirus	167
+Petraia	4072	2214	Central Macedonia	167
+Petriti	3945	2000	Ionian Islands	167
+Petrochori	4109	2484	East Macedonia and Thrace	167
+Petropigi	4099	2461	East Macedonia and Thrace	167
+Petroporo	3956	2193	Thessaly	167
+Petroto	3959	2196	Thessaly	167
+Petroto	3816	2181	West Greece	167
+Petroupolis	3804	2368	Attica	167
+Petroussa	4119	2402	East Macedonia and Thrace	167
+Pialeia	3951	2160	Thessaly	167
+Piges	4091	2467	East Macedonia and Thrace	167
+Pigi	3951	2170	Thessaly	167
+Pikermi	3800	2394	Attica	167
+Piperies	4097	2202	Central Macedonia	167
+Piraeus	3794	2365	Attica	167
+Pirgos	3707	2169	Peloponnese	167
+Pithari	3552	2409	Crete	167
+Pitsidia	3502	2478	Crete	167
+Plagia	3898	2640	North Aegean	167
+Plagia	3880	2074	West Greece	167
+Plagiari	4047	2296	Central Macedonia	167
+Plaka	3776	2402	Attica	167
+Plaka	3674	2442	South Aegean	167
+Plaka Dilesi	3835	2365	Central Greece	167
+Planos	3782	2086	Ionian Islands	167
+Plataies	3821	2327	Central Greece	167
+Platanorevma	4020	2202	West Macedonia	167
+Platanos	3966	2177	Thessaly	167
+Platanos	3767	2161	West Greece	167
+Platanos	3547	2360	Crete	167
+Platanos	4056	2255	Central Macedonia	167
+Platanotopos	4085	2406	East Macedonia and Thrace	167
+Plataria	3945	2028	Epirus	167
+Platy	4064	2253	Central Macedonia	167
+Platykampos	3962	2253	Thessaly	167
+Platys Gialos	3741	2534	South Aegean	167
+Plintri	3743	2536	South Aegean	167
+Plomari	3898	2637	North Aegean	167
+Podhokhori	4083	2402	East Macedonia and Thrace	167
+Polichni	4067	2295	Central Macedonia	167
+Polichnitos	3908	2618	North Aegean	167
+Polidhrosos	3864	2253	Central Greece	167
+Polikhronon	4002	2353	Central Macedonia	167
+Politika	3860	2354	Central Greece	167
+Polydendri	3822	2387	Attica	167
+Polygyros	4038	2344	Central Macedonia	167
+Polykarpi	4093	2202	Central Macedonia	167
+Polykarpi	4052	2132	West Macedonia	167
+Polykastro	4099	2257	Central Macedonia	167
+Polymylos	4037	2207	West Macedonia	167
+Polyplatanos	4068	2219	Central Macedonia	167
+Pompia	3501	2487	Crete	167
+Pontismeno	4121	2328	Central Macedonia	167
+Pontoirakleia	4110	2262	Central Macedonia	167
+Poreia	4049	2121	West Macedonia	167
+Poros	3815	2077	Ionian Islands	167
+Poros	3750	2345	Attica	167
+Portaria	3939	2300	Thessaly	167
+Portaria	4028	2330	Central Macedonia	167
+Porto Cheli	3733	2314	Peloponnese	167
+Potamia	4072	2473	East Macedonia and Thrace	167
+Potamos	3962	1988	Ionian Islands	167
+Potos	4061	2461	East Macedonia and Thrace	167
+Poullakidha	3765	2281	Peloponnese	167
+Poulithra	3711	2289	Peloponnese	167
+Poullitsa	3796	2277	Peloponnese	167
+Pournari	3978	2258	Thessaly	167
+Pramanta	3952	2110	Epirus	167
+Prasino	3771	2142	West Greece	167
+Preveza	3896	2075	Epirus	167
+Prines	3535	2443	Crete	167
+Prinos	3957	2161	Thessaly	167
+Prinos	4074	2458	East Macedonia and Thrace	167
+Proastio	3949	2190	Thessaly	167
+Prochoma	4080	2267	Central Macedonia	167
+Prodromos	3956	2159	Thessaly	167
+Prodromos	3938	2197	Thessaly	167
+Prodromos	4055	2240	Central Macedonia	167
+Profitis	4069	2328	Central Macedonia	167
+Profitis Ilias	3521	2510	Crete	167
+Profitis Ilias	4081	2216	Central Macedonia	167
+Prokopi	3873	2349	Central Greece	167
+Promachoi	4103	2200	Central Macedonia	167
+Prosimna	3771	2284	Peloponnese	167
+Prosotsani	4118	2397	East Macedonia and Thrace	167
+Proti	4094	2400	Central Macedonia	167
+Provatas	4107	2339	Central Macedonia	167
+Provatonas	4103	2626	East Macedonia and Thrace	167
+Psachna	3858	2364	Central Greece	167
+Psathopyrgos	3833	2187	West Greece	167
+Psychiko	3801	2377	Attica	167
+Psychiko	4100	2363	Central Macedonia	167
+Pteleos	3905	2295	Thessaly	167
+Ptolemaida	4051	2168	West Macedonia	167
+Pylaia	4060	2299	Central Macedonia	167
+Pyli	3684	2716	South Aegean	167
+Pyli	3946	2162	Thessaly	167
+Pylos	3691	2170	Peloponnese	167
+Pyrgetos	3992	2259	Thessaly	167
+Pyrgetos	3955	2175	Thessaly	167
+Pyrgion	3823	2600	North Aegean	167
+Pyrgos	3768	2144	West Greece	167
+Pyrgos	3501	2515	Crete	167
+Pythagoreio	3769	2694	North Aegean	167
+Pythio	4007	2223	Thessaly	167
+Rachi	3911	2090	Epirus	167
+Rachi	4048	2221	Central Macedonia	167
+Rachona	4081	2254	Central Macedonia	167
+Rafina	3802	2401	Attica	167
+Rakhai	3889	2278	Central Greece	167
+Raxa	3961	2175	Thessaly	167
+Rapsani	3990	2255	Thessaly	167
+Raptopoulo	3915	2148	Central Greece	167
+Renginion	3872	2271	Central Greece	167
+Rentina	3906	2198	Thessaly	167
+Rentina	4066	2361	Central Macedonia	167
+Rethymno	3537	2448	Crete	167
+Rizari	4078	2209	Central Macedonia	167
+Rizario	3954	2180	Thessaly	167
+Rizia	4162	2643	East Macedonia and Thrace	167
+Rizo	4073	2214	Central Macedonia	167
+Rizoma	3966	2174	Thessaly	167
+Rizomata	4035	2221	Central Macedonia	167
+Rizomylos	3943	2275	Thessaly	167
+Rizovouni	3944	2187	Thessaly	167
+Rizovouni	3926	2081	Epirus	167
+Rio	3830	2179	West Greece	167
+Ritini	4029	2228	Central Macedonia	167
+Roda	3979	1979	Ionian Islands	167
+Rodia	3537	2502	Crete	167
+Rodhitsa	3889	2246	Central Greece	167
+Rodochori	4069	2202	Central Macedonia	167
+Rododafni	3827	2205	West Greece	167
+Rodolivos	4092	2397	Central Macedonia	167
+Rodopoli	3812	2388	Attica	167
+Rodopoli	4126	2300	Central Macedonia	167
+Rodos	3644	2822	South Aegean	167
+Rodotopi	3971	2073	Epirus	167
+Rozena	3812	2240	Peloponnese	167
+Rokka	3917	2094	Epirus	167
+Romirion	3775	2082	Ionian Islands	167
+Rousso	3931	2190	Thessaly	167
+Roussospiti	3533	2449	Crete	167
+Rovies	3881	2323	Central Greece	167
+Royitika	3818	2168	West Greece	167
+Ryakia	4040	2239	Central Macedonia	167
+Sagiada	3962	2019	Epirus	167
+Salakos	3629	2794	South Aegean	167
+Salamina	3796	2350	Attica	167
+Samarina	4010	2102	West Macedonia	167
+Sami	3825	2065	Ionian Islands	167
+Samos	3775	2698	North Aegean	167
+Samothraki	4047	2552	East Macedonia and Thrace	167
+Sapes	4103	2569	East Macedonia and Thrace	167
+Sarakinadhon	3779	2085	Ionian Islands	167
+Sarantaporo	4007	2205	Thessaly	167
+Saravali	3819	2176	West Greece	167
+Sardinia	3889	2121	West Greece	167
+Saronida	3775	2391	Attica	167
+Sarti	4009	2398	Central Macedonia	167
+Savalia	3782	2129	West Greece	167
+Schimatari	3835	2358	Central Greece	167
+Schisma Eloundas	3526	2573	Crete	167
+Sellades	3911	2108	Epirus	167
+Selero	4113	2499	East Macedonia and Thrace	167
+Selianitika	3828	2203	West Greece	167
+Selinia	3793	2353	Attica	167
+Serres	4108	2355	Central Macedonia	167
+Servia	4018	2199	West Macedonia	167
+Servota	3950	2191	Thessaly	167
+Sevasti	4036	2255	Central Macedonia	167
+Sevastiana	4077	2212	Central Macedonia	167
+Sfakaki	3538	2458	Crete	167
+Sfendami	4041	2255	Central Macedonia	167
+Sfikia	4039	2221	Central Macedonia	167
+Siatista	4026	2154	West Macedonia	167
+Sidirokastro	4123	2339	Central Macedonia	167
+Sikyon	3798	2272	Peloponnese	167
+Simantra	4035	2331	Central Macedonia	167
+Simantra	4114	2503	East Macedonia and Thrace	167
+Sinarades	3957	1985	Ionian Islands	167
+Sindos	4067	2281	Central Macedonia	167
+Sision	3531	2552	Crete	167
+Sitagroi	4111	2403	East Macedonia and Thrace	167
+Sitaria	4079	2154	West Macedonia	167
+Sitia	3521	2610	Crete	167
+Sitochori	4088	2362	Central Macedonia	167
+Skala	3732	2654	South Aegean	167
+Skala	3685	2267	Peloponnese	167
+Skala Fourkas	4000	2338	Central Macedonia	167
+Skala Kallirachis	4071	2453	East Macedonia and Thrace	167
+Skalanion	3528	2519	Crete	167
+Skala Oropou	3832	2379	Attica	167
+Skalokhori	3926	2607	North Aegean	167
+Skarmagkas	3801	2360	Attica	167
+Skiathos	3916	2349	Thessaly	167
+Sklithro	4062	2150	West Macedonia	167
+Skopelos	3912	2373	Thessaly	167
+Skopelos	3903	2645	North Aegean	167
+Skopia	4076	2141	West Macedonia	167
+Skotina	4001	2255	Central Macedonia	167
+Skotoussa	4113	2338	Central Macedonia	167
+Skoulikado	3780	2078	Ionian Islands	167
+Skourochori	3769	2136	West Greece	167
+Skourta	3821	2355	Central Greece	167
+Skoutari	4102	2352	Central Macedonia	167
+Skoutaros	3929	2613	North Aegean	167
+Skripero	3970	1977	Ionian Islands	167
+Skydra	4077	2215	Central Macedonia	167
+Skyros	3890	2456	Central Greece	167
+Sochos	4082	2336	Central Macedonia	167
+Sofikon	3779	2305	Peloponnese	167
+Sozopoli	4028	2315	Central Macedonia	167
+Solomos	3788	2289	Peloponnese	167
+Soroni	3636	2800	South Aegean	167
+Sosandra	4100	2203	Central Macedonia	167
+Souda	3549	2407	Crete	167
+Soufli	4119	2630	East Macedonia and Thrace	167
+Souroti	4047	2309	Central Macedonia	167
+Sourpi	3910	2290	Thessaly	167
+Sparta	3707	2243	Peloponnese	167
+Spartylas	3972	1984	Ionian Islands	167
+Spata	3796	2392	Attica	167
+Spercheiada	3891	2213	Central Greece	167
+Sperchogeia	3707	2206	Peloponnese	167
+Spetses	3726	2316	Attica	167
+Spilion	3522	2453	Crete	167
+Spolaita	3870	2135	West Greece	167
+Stalis	3529	2543	Crete	167
+Stalos	3551	2394	Crete	167
+Stamata	3813	2388	Attica	167
+Stamna	3851	2128	West Greece	167
+Stanos	3880	2117	West Greece	167
+Stanos	4054	2359	Central Macedonia	167
+Stathmos Mourion	4126	2284	Central Macedonia	167
+Stavraki	3966	2082	Epirus	167
+Stavrodromi	4071	2222	Central Macedonia	167
+Stavromenos Rethymnis	3538	2459	Crete	167
+Stavros	3936	2197	Thessaly	167
+Stavros	3890	2237	Central Greece	167
+Stavros	4066	2370	Central Macedonia	167
+Stavros	4059	2231	Central Macedonia	167
+Stavroupoli	4067	2294	Central Macedonia	167
+Stefani	3918	2079	Epirus	167
+Stefanovikeio	3946	2274	Thessaly	167
+Steiri	3841	2271	Central Greece	167
+Stenimachos	4060	2213	Central Macedonia	167
+Sterna	4157	2646	East Macedonia and Thrace	167
+Sternes	3551	2415	Crete	167
+Stimanga	3791	2270	Peloponnese	167
+Stivos	4065	2330	Central Macedonia	167
+Stomio	3987	2273	Thessaly	167
+Stoupa	3684	2226	Peloponnese	167
+Stournaraiika	3945	2149	Thessaly	167
+Stratoniki	4053	2376	Central Macedonia	167
+Stratonion	4051	2382	Central Macedonia	167
+Stratos	3867	2132	West Greece	167
+Strymoniko	4104	2331	Central Macedonia	167
+Stylida	3892	2262	Central Greece	167
+Stypsi	3931	2622	North Aegean	167
+Svoronata	3812	2052	Ionian Islands	167
+Svoronos	4027	2246	Central Macedonia	167
+Sykamino	3830	2373	Attica	167
+Sykia	3676	2294	Peloponnese	167
+Sykia	4004	2394	Central Macedonia	167
+Sykiada	3846	2612	North Aegean	167
+Sykies	4065	2295	Central Macedonia	167
+Sykourio	3976	2258	Thessaly	167
+Sylivainiotika	3816	2233	West Greece	167
+Symi	3662	2784	South Aegean	167
+Synoikismos Chavariou	3786	2139	West Greece	167
+Syvota	3941	2025	Epirus	167
+Tagarades	4049	2302	Central Macedonia	167
+Taxiarches	3958	2189	Thessaly	167
+Taxiarchis	4042	2352	Central Macedonia	167
+Thasos	4078	2471	East Macedonia and Thrace	167
+Tavronitis	3553	2382	Crete	167
+Tavros	3797	2369	Attica	167
+Temeni	3824	2213	West Greece	167
+Theodorakeio	4095	2219	Central Macedonia	167
+Theodoriana	3944	2121	Epirus	167
+Theologos	4066	2469	East Macedonia and Thrace	167
+Theologos	3638	2803	South Aegean	167
+Theopetra	3967	2168	Thessaly	167
+Thermi	4055	2302	Central Macedonia	167
+Thermo	3857	2167	West Greece	167
+Terpni	4092	2348	Central Macedonia	167
+Terpsithea	3962	2235	Thessaly	167
+Thessaloniki	4064	2293	Central Macedonia	167
+Thespies	3830	2315	Central Greece	167
+Thesprotiko	3925	2079	Epirus	167
+Tilisos	3530	2502	Crete	167
+Tinos	3754	2516	South Aegean	167
+Tithorea	3858	2267	Central Greece	167
+Thivai	3833	2332	Central Greece	167
+Tzermiadon	3520	2549	Crete	167
+Toichio	4058	2130	West Macedonia	167
+Tolon	3752	2286	Peloponnese	167
+Tholopotami	3830	2607	North Aegean	167
+Tholos	4100	2378	Central Macedonia	167
+Toumpa	4102	2371	Central Macedonia	167
+Toumpa	4094	2254	Central Macedonia	167
+Thouria	3708	2205	Peloponnese	167
+Tourlos	3746	2533	South Aegean	167
+Tragakion	3781	2083	Ionian Islands	167
+Tragana	3862	2312	Central Greece	167
+Tragano	3767	2141	West Greece	167
+Traganon	3790	2131	Peloponnese	167
+Thrakomakedones	3813	2376	Attica	167
+Thrapsanon	3519	2528	Crete	167
+Triadhion	4055	2305	Central Macedonia	167
+Triandaiika	3866	2138	West Greece	167
+Triandria	4062	2297	Central Macedonia	167
+Triantafyllia	4098	2335	Central Macedonia	167
+Trifylli	4079	2226	Central Macedonia	167
+Trikala	3955	2177	Thessaly	167
+Trikala	4060	2256	Central Macedonia	167
+Trikeri	3910	2308	Thessaly	167
+Trilofo	4057	2215	Central Macedonia	167
+Trilofos	4037	2246	Central Macedonia	167
+Trilofos	4047	2297	Central Macedonia	167
+Triovasalos	3675	2443	South Aegean	167
+Tripoli	3751	2238	Peloponnese	167
+Troizina	3750	2336	Attica	167
+Tropaia	3773	2196	Peloponnese	167
+Tryfos	3882	2107	West Greece	167
+Trypiti	3674	2443	South Aegean	167
+Tsagkarada	3939	2317	Thessaly	167
+Tsakoi	4095	2204	Central Macedonia	167
+Tsaritsani	3988	2223	Thessaly	167
+Tsiflikopoulo	3966	2084	Epirus	167
+Tsikalaria	3548	2406	Crete	167
+Tsotili	4026	2133	West Macedonia	167
+Tsoukaladhes	3882	2066	Ionian Islands	167
+Tychero	4103	2629	East Macedonia and Thrace	167
+Thymari	3770	2394	Attica	167
+Thymiana	3831	2613	North Aegean	167
+Tympaki	3507	2477	Crete	167
+Thyrio	3886	2098	West Greece	167
+Tyrnavos	3974	2229	Thessaly	167
+Vafiochori	4101	2266	Central Macedonia	167
+Vagia	3832	2318	Central Greece	167
+Vainia	3502	2577	Crete	167
+Valsamata	3818	2058	Ionian Islands	167
+Valtero	4118	2332	Central Macedonia	167
+Valtino	3955	2166	Thessaly	167
+Valtotopi	4099	2360	Central Macedonia	167
+Valyra	3717	2198	Peloponnese	167
+Vamos	3541	2420	Crete	167
+Vamvakia	4108	2335	Central Macedonia	167
+Vamvakofyto	4118	2340	Central Macedonia	167
+Vamvakou	3934	2242	Thessaly	167
+Vanaton	3779	2085	Ionian Islands	167
+Varda	3803	2137	West Greece	167
+Vareia	3908	2658	North Aegean	167
+Vari	3783	2380	Attica	167
+Vari	3740	2495	South Aegean	167
+Variko	4054	2150	West Macedonia	167
+Varnavas	3822	2392	Attica	167
+Vartholomio	3786	2121	West Greece	167
+Varvara	4057	2366	Central Macedonia	167
+Varvasaina	3767	2150	West Greece	167
+Varybobi	3813	2379	Attica	167
+Vassilies	3527	2514	Crete	167
+Vasilika	4048	2314	Central Macedonia	167
+Vasiliki	3964	2170	Thessaly	167
+Vasilikon	3843	2367	Central Greece	167
+Vasilopoulo	3859	2109	West Greece	167
+Vasiloudi	4063	2319	Central Macedonia	167
+Vatheianos Kampos	3532	2524	Crete	167
+Vathi	3840	2360	Central Greece	167
+Vatoussa	3923	2605	North Aegean	167
+Vatsounia	3941	2159	Thessaly	167
+Vathy	3776	2348	Attica	167
+Vathy	3775	2698	North Aegean	167
+Vathylakkos	4077	2271	Central Macedonia	167
+Velestino	3938	2275	Thessaly	167
+Velissarios	3965	2084	Epirus	167
+Velo	3798	2276	Peloponnese	167
+Velventos	4026	2208	West Macedonia	167
+Veneraton	3520	2504	Crete	167
+Verdikoussa	3978	2198	Thessaly	167
+Vergi	4095	2340	Central Macedonia	167
+Vergina	4049	2232	Central Macedonia	167
+Veroia	4052	2220	Central Macedonia	167
+Vevi	4077	2162	West Macedonia	167
+Vilia	3817	2334	Attica	167
+Viniani	3899	2169	Central Greece	167
+Violi Charaki	3536	2444	Crete	167
+Viros	3958	1988	Ionian Islands	167
+Vivlos	3706	2541	South Aegean	167
+Vlachata	3812	2063	Ionian Islands	167
+Vlachiotis	3686	2271	Peloponnese	167
+Vlachogianni	3974	2209	Thessaly	167
+Vlachokerasia	3737	2238	Peloponnese	167
+Vlachopoulo	3703	2179	Peloponnese	167
+Vlychada	3803	2344	Attica	167
+Vogatsiko	4041	2138	West Macedonia	167
+Vokhaiko	3795	2279	Peloponnese	167
+Volakas	4132	2400	East Macedonia and Thrace	167
+Volos	3937	2295	Thessaly	167
+Vonitsa	3892	2089	West Greece	167
+Voreino	4103	2208	Central Macedonia	167
+Voroi	3507	2481	Crete	167
+Voula	3784	2378	Attica	167
+Voulgareli	3937	2118	Epirus	167
+Vouliagmeni	3781	2378	Attica	167
+Vounargo	3774	2141	West Greece	167
+Vounoplagia	3969	2079	Epirus	167
+Vouvopotamos	3931	2061	Epirus	167
+Vrachia	4066	2264	Central Macedonia	167
+Vrachnaiika	3816	2167	West Greece	167
+Vrachnaiika	3811	2148	West Greece	167
+Vrakhati	3796	2281	Peloponnese	167
+Vrana	3812	2395	Attica	167
+Vrastama	4037	2354	Central Macedonia	167
+Vrilissia	3803	2383	Attica	167
+Vrina	3757	2164	West Greece	167
+Vrisa	3904	2620	North Aegean	167
+Vrontados	3841	2613	North Aegean	167
+Vrontou	4019	2243	Central Macedonia	167
+Vrysaki	4062	2240	Central Macedonia	167
+Vryses	3538	2420	Crete	167
+Vyronas	3796	2375	Attica	167
+Vyroneia	4127	2325	Central Macedonia	167
+Vytina	3767	2218	Peloponnese	167
+Ydra	3735	2347	Attica	167
+Yimnon	3844	2388	Central Greece	167
+Ymittos	3795	2375	Attica	167
+Ypsos	3969	1984	Ionian Islands	167

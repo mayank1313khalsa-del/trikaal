@@ -1,0 +1,3184 @@
+Serbia	Zvecka	4464	2016	Central Serbia	289
+Serbia	Zujince	4232	2170	Central Serbia	289
+Serbia	Zuce	4470	2056	Central Serbia	289
+Serbia	Zrenjanin	4538	2038	Vojvodina	289
+Serbia	Zitni Potok	4309	2157	Central Serbia	289
+Serbia	Zitiste	4548	2055	Vojvodina	289
+Serbia	Zemun	4485	2040	Central Serbia	289
+Serbia	Zapadni Mojstir	4291	2041	Central Serbia	289
+Serbia	Zajecar	4390	2226	Central Serbia	289
+Serbia	Zabalj	4537	2006	Vojvodina	289
+Serbia	Vrsac	4512	2130	Vojvodina	289
+Serbia	Vrnjacka Banja	4363	2090	Central Serbia	289
+Serbia	Vrcin	4467	2059	Central Serbia	289
+Serbia	Vrbica	4601	2031	Vojvodina	289
+Serbia	Vranje	4255	2190	Central Serbia	289
+Serbia	Vranic	4460	2033	Central Serbia	289
+Serbia	Vojvodinci	4502	2135	Vojvodina	289
+Serbia	Vojvoda Stepa	4569	2066	Vojvodina	289
+Serbia	Vojka	4494	2015	Vojvodina	289
+Serbia	Vlajkovac	4507	2120	Vojvodina	289
+Serbia	Vladimirovac	4503	2087	Vojvodina	289
+Serbia	Vinca	4476	2062	Central Serbia	289
+Serbia	Vilovo	4525	2016	Vojvodina	289
+Serbia	Veliko Srediste	4518	2140	Vojvodina	289
+Serbia	Veliki Gaj	4529	2117	Vojvodina	289
+Serbia	Aleksandrovo	4564	2059	Vojvodina	289
+Serbia	Velika Mostanica	4466	2035	Central Serbia	289
+Serbia	Velika Ivanca	4443	2058	Central Serbia	289
+Serbia	Velika Greda	4524	2103	Vojvodina	289
+Serbia	Uzdin	4521	2062	Vojvodina	289
+Serbia	Umka	4468	2030	Central Serbia	289
+Serbia	Uljma	4504	2115	Vojvodina	289
+Serbia	Ugrinovci	4488	2019	Central Serbia	289
+Serbia	Turija	4452	2164	Central Serbia	289
+Serbia	Tulare	4323	2138	Central Serbia	289
+Serbia	Trstenik	4362	2100	Central Serbia	289
+Serbia	Torda	4558	2046	Vojvodina	289
+Serbia	Tomasevac	4527	2062	Vojvodina	289
+Serbia	Toba	4569	2056	Vojvodina	289
+Serbia	Titel	4521	2029	Vojvodina	289
+Serbia	Taras	4547	2020	Vojvodina	289
+Serbia	Suvi Do	4326	2133	Central Serbia	289
+Serbia	Sutjeska	4538	2070	Vojvodina	289
+Serbia	Surduk	4507	2033	Vojvodina	289
+Serbia	Surcin	4479	2028	Central Serbia	289
+Serbia	Stubline	4457	2013	Central Serbia	289
+Serbia	Stepojevac	4451	2030	Central Serbia	289
+Serbia	Stari Slankamen	4514	2026	Vojvodina	289
+Serbia	Stari Lec	4528	2096	Vojvodina	289
+Serbia	Stari Banovci	4498	2028	Vojvodina	289
+Serbia	Starcevo	4481	2071	Vojvodina	289
+Serbia	Stara Pazova	4498	2016	Vojvodina	289
+Serbia	Stajicevo	4529	2046	Vojvodina	289
+Serbia	Srpski Itebej	4557	2071	Vojvodina	289
+Serbia	Srpska Crnja	4573	2069	Vojvodina	289
+Serbia	Sremcica	4468	2039	Central Serbia	289
+Serbia	Spancevac	4236	2186	Central Serbia	289
+Serbia	Smederevska Palanka	4437	2096	Central Serbia	289
+Serbia	Smederevo	4466	2093	Central Serbia	289
+Serbia	Simanovci	4487	2009	Vojvodina	289
+Serbia	Sevica	4451	2172	Central Serbia	289
+Serbia	Senta	4593	2008	Vojvodina	289
+Serbia	Seleus	4513	2091	Vojvodina	289
+Serbia	Sefkerin	4501	2048	Vojvodina	289
+Serbia	Secanj	4537	2077	Vojvodina	289
+Serbia	Sanad	4598	2011	Vojvodina	289
+Serbia	Samos	4520	2077	Vojvodina	289
+Serbia	Samoljica	4238	2174	Central Serbia	289
+Serbia	Sakule	4515	2049	Vojvodina	289
+Serbia	Sajkas	4527	2009	Vojvodina	289
+Serbia	Sajan	4584	2028	Vojvodina	289
+Serbia	Rusanj	4468	2045	Central Serbia	289
+Serbia	Rudnik	4414	2049	Central Serbia	289
+Serbia	Ritopek	4474	2065	Central Serbia	289
+Serbia	Ritisevo	4506	2123	Vojvodina	289
+Serbia	Ripanj	4464	2052	Central Serbia	289
+Serbia	Ravni Topolovac	4546	2057	Vojvodina	289
+Serbia	Ravanica	4375	2088	Central Serbia	289
+Serbia	Ralja	4457	2056	Central Serbia	289
+Serbia	Rajince	4238	2170	Central Serbia	289
+Serbia	Radovnica	4243	2223	Central Serbia	289
+Serbia	Radojevo	4575	2079	Vojvodina	289
+Serbia	Radenka	4458	2176	Central Serbia	289
+Serbia	Prokuplje	4323	2159	Central Serbia	289
+Serbia	Progar	4472	2016	Central Serbia	289
+Serbia	Pozarevac	4462	2119	Central Serbia	289
+Serbia	Plandiste	4523	2112	Vojvodina	289
+Serbia	Pirot	4315	2259	Central Serbia	289
+Serbia	Perlez	4521	2038	Vojvodina	289
+Serbia	Pavlis	4511	2124	Vojvodina	289
+Serbia	Paracin	4386	2141	Central Serbia	289
+Serbia	Pancevo	4487	2064	Vojvodina	289
+Serbia	Padina	4512	2073	Vojvodina	289
+Serbia	Padej	4583	2016	Vojvodina	289
+Serbia	Ovca	4488	2053	Central Serbia	289
+Serbia	Ostruznica	4473	2032	Central Serbia	289
+Serbia	Ostojicevo	4589	2017	Vojvodina	289
+Serbia	Orlovat	4524	2058	Vojvodina	289
+Serbia	Opovo	4505	2043	Vojvodina	289
+Serbia	Obrenovac	4465	2020	Central Serbia	289
+Serbia	Novo Milosevo	4572	2030	Vojvodina	289
+Serbia	Novi Slankamen	4513	2024	Vojvodina	289
+Serbia	Novi Pazar	4314	2051	Central Serbia	289
+Serbia	Kozjak	4518	2086	Vojvodina	289
+Serbia	Novi Kozarci	4578	2062	Vojvodina	289
+Serbia	Novi Knezevac	4605	2010	Vojvodina	289
+Serbia	Novi Karlovci	4508	2018	Vojvodina	289
+Serbia	Novi Itebej	4556	2070	Vojvodina	289
+Serbia	Novi Banovci	4496	2028	Vojvodina	289
+Serbia	Nova Pazova	4494	2022	Vojvodina	289
+Serbia	Nova Crnja	4567	2060	Vojvodina	289
+Serbia	Nis	4332	2190	Central Serbia	289
+Serbia	Nikolinci	4505	2107	Vojvodina	289
+Serbia	Neuzina	4534	2071	Vojvodina	289
+Serbia	Negotin	4423	2253	Central Serbia	289
+Serbia	Nakovo	4588	2057	Vojvodina	289
+Serbia	Adorjan	4600	2004	Vojvodina	289
+Serbia	Mosorin	4530	2017	Vojvodina	289
+Serbia	Mol	4576	2013	Vojvodina	289
+Serbia	Mokrin	4593	2041	Vojvodina	289
+Serbia	Miratovac	4226	2166	Central Serbia	289
+Serbia	Mileticevo	4531	2106	Vojvodina	289
+Serbia	Mihajlovo	4547	2042	Vojvodina	289
+Serbia	Melenci	4552	2032	Vojvodina	289
+Serbia	Mega	4554	2081	Vojvodina	289
+Serbia	Markovac	4515	2147	Vojvodina	289
+Serbia	Margita	4522	2118	Vojvodina	289
+Serbia	Mali Zam	4521	2134	Vojvodina	289
+Serbia	Mali Pozarevac	4456	2065	Central Serbia	289
+Serbia	Mala Mostanica	4464	2031	Central Serbia	289
+Serbia	Mala Ivanca	4459	2062	Central Serbia	289
+Serbia	Majdanpek	4443	2195	Central Serbia	289
+Serbia	Lukino Selo	4530	2043	Vojvodina	289
+Serbia	Lukicevo	4534	2050	Vojvodina	289
+Serbia	Lugavcina	4452	2107	Central Serbia	289
+Serbia	Lokve	4515	2103	Vojvodina	289
+Serbia	Lok	4522	2021	Vojvodina	289
+Serbia	Ljukovo	4503	2003	Vojvodina	289
+Serbia	Ljig	4423	2024	Central Serbia	289
+Serbia	Leskovac	4300	2195	Central Serbia	289
+Serbia	Laznica	4424	2181	Central Serbia	289
+Serbia	Lazarevo	4539	2054	Vojvodina	289
+Serbia	Lazarevac	4439	2026	Central Serbia	289
+Serbia	Lapovo	4418	2110	Central Serbia	289
+Serbia	Kustilj	4503	2138	Vojvodina	289
+Serbia	Kupinovo	4471	2005	Vojvodina	289
+Serbia	Kupinik	4529	2114	Vojvodina	289
+Serbia	Kumane	4554	2023	Vojvodina	289
+Serbia	Krusevac	4358	2133	Central Serbia	289
+Serbia	Krcedin	4514	2013	Vojvodina	289
+Serbia	Kraljevo	4373	2069	Central Serbia	289
+Serbia	Krajisnik	4545	2073	Vojvodina	289
+Serbia	Kragujevac	4402	2092	Central Serbia	289
+Serbia	Kovin	4475	2098	Vojvodina	289
+Serbia	Kovilj	4523	2002	Vojvodina	289
+Serbia	Kovacica	4511	2062	Vojvodina	289
+Serbia	Konak	4532	2091	Vojvodina	289
+Serbia	Knicanin	4519	2032	Vojvodina	289
+Serbia	Klek	4542	2048	Vojvodina	289
+Serbia	Kikinda	4583	2047	Vojvodina	289
+Serbia	Kanjiza	4607	2005	Vojvodina	289
+Serbia	Jermenovci	4519	2105	Vojvodina	289
+Serbia	Jazovo	4590	2022	Vojvodina	289
+Serbia	Jasa Tomic	4545	2086	Vojvodina	289
+Serbia	Jarkovac	4527	2076	Vojvodina	289
+Serbia	Janosik	4517	2101	Vojvodina	289
+Serbia	Jankov Most	4547	2044	Vojvodina	289
+Serbia	Jakovo	4475	2026	Central Serbia	289
+Serbia	Jajinci	4474	2049	Central Serbia	289
+Serbia	Jagodina	4398	2126	Central Serbia	289
+Serbia	Jablanka	4508	2139	Vojvodina	289
+Serbia	Izbiste	4502	2118	Vojvodina	289
+Serbia	Ingija	4505	2008	Vojvodina	289
+Serbia	Ilandza	4517	2092	Vojvodina	289
+Serbia	Idvor	4519	2051	Vojvodina	289
+Serbia	Idos	4583	2032	Vojvodina	289
+Serbia	Hetin	4566	2079	Vojvodina	289
+Serbia	Hajducica	4525	2096	Vojvodina	289
+Serbia	Gudurica	4517	2144	Vojvodina	289
+Serbia	Grabovac	4460	2009	Central Serbia	289
+Serbia	Gornji Milanovac	4403	2046	Central Serbia	289
+Serbia	Gornji Breg	4592	2002	Vojvodina	289
+Serbia	Golubinci	4499	2006	Vojvodina	289
+Serbia	Golubac	4465	2163	Central Serbia	289
+Serbia	Glogovac	4404	2131	Central Serbia	289
+Serbia	Gardinovci	4520	2014	Vojvodina	289
+Serbia	Gamzigrad	4391	2218	Central Serbia	289
+Serbia	Farkazdin	4519	2047	Vojvodina	289
+Serbia	Elemir	4544	2030	Vojvodina	289
+Serbia	Ecka	4532	2044	Vojvodina	289
+Serbia	Durdevo	4533	2007	Vojvodina	289
+Serbia	Donja Dubona	4452	2073	Central Serbia	289
+Serbia	Duboka	4452	2176	Central Serbia	289
+Serbia	Donji Milanovac	4447	2215	Central Serbia	289
+Serbia	Donja Konjusa	4322	2141	Central Serbia	289
+Serbia	Dobrica	4521	2085	Vojvodina	289
+Serbia	Dobanovci	4483	2022	Central Serbia	289
+Serbia	Debeljaca	4507	2060	Vojvodina	289
+Serbia	Curug	4547	2007	Vojvodina	289
+Serbia	Cuprija	4393	2137	Central Serbia	289
+Serbia	Crna Bara	4597	2028	Vojvodina	289
+Serbia	Crepaja	4501	2064	Vojvodina	289
+Serbia	Cortanovci	4515	2002	Vojvodina	289
+Serbia	Coka	4594	2014	Vojvodina	289
+Serbia	Cestereg	4556	2053	Vojvodina	289
+Serbia	Centa	4511	2039	Vojvodina	289
+Serbia	Cacak	4389	2035	Central Serbia	289
+Serbia	Bustranje	4233	2175	Central Serbia	289
+Serbia	Brezovica	4375	2041	Central Serbia	289
+Serbia	Brezovica	4295	2218	Central Serbia	289
+Serbia	Branicevo	4470	2154	Central Serbia	289
+Serbia	Botos	4531	2064	Vojvodina	289
+Serbia	Borca	4487	2045	Central Serbia	289
+Serbia	Bor	4407	2210	Central Serbia	289
+Serbia	Boljevci	4472	2022	Central Serbia	289
+Serbia	Boka	4536	2083	Vojvodina	289
+Serbia	Bocar	4577	2028	Vojvodina	289
+Serbia	Biljaca	4235	2174	Central Serbia	289
+Serbia	Beska	4513	2007	Vojvodina	289
+Serbia	Belgrade	4480	2047	Central Serbia	289
+Serbia	Beloljin	4324	2140	Central Serbia	289
+Serbia	Belo Blato	4527	2038	Vojvodina	289
+Serbia	Belegis	4502	2033	Vojvodina	289
+Serbia	Bela Crkva	4490	2142	Vojvodina	289
+Serbia	Torak	4551	2061	Vojvodina	289
+Serbia	Becmen	4478	2021	Central Serbia	289
+Serbia	Becej	4562	2003	Vojvodina	289
+Serbia	Bavaniste	4482	2088	Vojvodina	289
+Serbia	Basaid	4564	2041	Vojvodina	289
+Serbia	Barice	4518	2108	Vojvodina	289
+Serbia	Baric	4465	2026	Central Serbia	289
+Serbia	Baranda	4508	2044	Vojvodina	289
+Serbia	Banatsko Veliko Selo	4582	2061	Vojvodina	289
+Serbia	Banatsko Karagorgevo	4559	2056	Vojvodina	289
+Serbia	Banatski Karlovac	4505	2102	Vojvodina	289
+Serbia	Banatski Dvor	4552	2051	Vojvodina	289
+Serbia	Banatski Despotovac	4537	2066	Vojvodina	289
+Serbia	Banatska Topola	4567	2047	Vojvodina	289
+Serbia	Banatska Dubica	4527	2083	Vojvodina	289
+Serbia	Backo Petrovo Selo	4571	2008	Vojvodina	289
+Serbia	Backo Gradiste	4553	2003	Vojvodina	289
+Serbia	Bace	4322	2134	Central Serbia	289
+Serbia	Arilje	4375	2010	Central Serbia	289
+Serbia	Arangelovac	4431	2056	Central Serbia	289
+Serbia	Aradac	4538	2030	Vojvodina	289
+Serbia	Alibunar	4508	2097	Vojvodina	289
+Serbia	Sokolovica	4322	2032	Central Serbia	289
+Serbia	Rusko Selo	4576	2057	Vojvodina	289
+Serbia	Padinska Skela	4494	2043	Central Serbia	289
+Serbia	Kovilovo	4491	2042	Central Serbia	289
+Serbia	Filmski Grad	4476	2044	Central Serbia	289
+Serbia	Preljina	4391	2041	Central Serbia	289
+Serbia	Prislonica	4395	2044	Central Serbia	289
+Serbia	Donja Gorevnica	4388	2050	Central Serbia	289
+Serbia	Zminjak	4476	1947	Central Serbia	289
+Serbia	Zmajevo	4545	1969	Vojvodina	289
+Serbia	Novi Zednik	4594	1967	Vojvodina	289
+Serbia	Zasavica Prva	4495	1949	Vojvodina	289
+Serbia	Vrdnik	4512	1979	Vojvodina	289
+Serbia	Vrbas	4557	1964	Vojvodina	289
+Serbia	Vladimirci	4461	1979	Central Serbia	289
+Serbia	Visnjicevo	4497	1929	Vojvodina	289
+Serbia	Veternik	4525	1976	Vojvodina	289
+Serbia	Varna	4468	1965	Central Serbia	289
+Serbia	Valjevo	4428	1990	Central Serbia	289
+Serbia	Uzvece	4488	1960	Central Serbia	289
+Serbia	Uzice	4386	1985	Central Serbia	289
+Serbia	Trsic	4450	1926	Central Serbia	289
+Serbia	Tekeris	4456	1953	Central Serbia	289
+Serbia	Tabanovic	4482	1964	Central Serbia	289
+Serbia	Subotica	4610	1967	Vojvodina	289
+Serbia	Stitar	4479	1960	Central Serbia	289
+Serbia	Stepanovicevo	4541	1970	Vojvodina	289
+Serbia	Stanisic	4594	1917	Vojvodina	289
+Serbia	Sremski Karlovci	4520	1993	Vojvodina	289
+Serbia	Sremska Raca	4492	1929	Vojvodina	289
+Serbia	Sremska Mitrovica	4498	1961	Vojvodina	289
+Serbia	Sremska Kamenica	4522	1984	Vojvodina	289
+Serbia	Sot	4516	1932	Vojvodina	289
+Serbia	Sonta	4559	1910	Vojvodina	289
+Serbia	Sombor	4577	1911	Vojvodina	289
+Serbia	Sirogojno	4369	1989	Central Serbia	289
+Serbia	Sinosevic	4462	1964	Central Serbia	289
+Serbia	Sevarice	4487	1966	Central Serbia	289
+Serbia	Sasinci	4497	1974	Vojvodina	289
+Serbia	Salas Nocajski	4495	1959	Vojvodina	289
+Serbia	Salas Crnobarski	4483	1939	Central Serbia	289
+Serbia	Sabac	4475	1969	Central Serbia	289
+Serbia	Ruski Krstur	4556	1942	Vojvodina	289
+Serbia	Rumenka	4529	1974	Vojvodina	289
+Serbia	Ruma	4501	1982	Vojvodina	289
+Serbia	Rigica	4599	1911	Vojvodina	289
+Serbia	Ribari	4471	1942	Central Serbia	289
+Serbia	Ravno Selo	4545	1962	Vojvodina	289
+Serbia	Ravnje	4494	1942	Vojvodina	289
+Serbia	Ratkovo	4546	1934	Vojvodina	289
+Serbia	Radenkovic	4492	1950	Vojvodina	289
+Serbia	Putinci	4499	1997	Vojvodina	289
+Serbia	Prnjavor	4470	1939	Central Serbia	289
+Serbia	Prigrevica	4568	1909	Vojvodina	289
+Serbia	Platicevo	4482	1979	Vojvodina	289
+Serbia	Petrovaradin	4525	1988	Vojvodina	289
+Serbia	Petkovica	4467	1944	Central Serbia	289
+Serbia	Pecinci	4491	1997	Vojvodina	289
+Serbia	Palic	4611	1976	Vojvodina	289
+Serbia	Osecina	4437	1960	Central Serbia	289
+Serbia	Obrovac	4532	1935	Vojvodina	289
+Serbia	Novo Selo	4467	1934	Central Serbia	289
+Serbia	Novi Sad	4525	1984	Vojvodina	289
+Serbia	Nikinci	4485	1982	Vojvodina	289
+Serbia	Nakucani	4460	1967	Central Serbia	289
+Serbia	Mrovska	4454	1968	Central Serbia	289
+Serbia	Mokra Gora	4379	1950	Central Serbia	289
+Serbia	Metkovic	4486	1955	Central Serbia	289
+Serbia	Majur	4477	1966	Central Serbia	289
+Serbia	Maglic	4536	1953	Vojvodina	289
+Serbia	Macvanska Mitrovica	4497	1959	Vojvodina	289
+Serbia	Loznica	4453	1924	Central Serbia	289
+Serbia	Lovcenac	4568	1969	Vojvodina	289
+Serbia	Ljubovija	4419	1938	Central Serbia	289
+Serbia	Lipolist	4470	1950	Central Serbia	289
+Serbia	Lipnicki Sor	4458	1927	Central Serbia	289
+Serbia	Lesnica	4465	1931	Central Serbia	289
+Serbia	Ledinci	4519	1981	Vojvodina	289
+Serbia	Kupusina	4574	1901	Vojvodina	289
+Serbia	Kulpin	4540	1959	Vojvodina	289
+Serbia	Krupanj	4437	1936	Central Serbia	289
+Serbia	Krivaja	4455	1959	Central Serbia	289
+Serbia	Kremna	4384	1957	Central Serbia	289
+Serbia	Kozjak	4459	1928	Central Serbia	289
+Serbia	Kolut	4589	1893	Vojvodina	289
+Serbia	Klenje	4481	1944	Central Serbia	289
+Serbia	Klenak	4479	1971	Vojvodina	289
+Serbia	Kisac	4535	1973	Vojvodina	289
+Serbia	Kamenica	4434	1972	Central Serbia	289
+Serbia	Kac	4530	1994	Vojvodina	289
+Serbia	Joseva	4459	1941	Central Serbia	289
+Serbia	Jevremovac	4472	1966	Central Serbia	289
+Serbia	Jelenca	4473	1974	Central Serbia	289
+Serbia	Jarebice	4454	1942	Central Serbia	289
+Serbia	Jarak	4492	1975	Vojvodina	289
+Serbia	Jadranska Lesnica	4459	1935	Central Serbia	289
+Serbia	Hrtkovci	4488	1976	Vojvodina	289
+Serbia	Grncara	4454	1930	Central Serbia	289
+Serbia	Grabovci	4476	1984	Vojvodina	289
+Serbia	Gornji Dobric	4458	1931	Central Serbia	289
+Serbia	Gornje Nedeljice	4452	1934	Central Serbia	289
+Serbia	Gornja Bukovica	4434	1979	Central Serbia	289
+Serbia	Glusci	4489	1955	Central Serbia	289
+Serbia	Glozan	4528	1957	Vojvodina	289
+Serbia	Glogovac	4486	1942	Central Serbia	289
+Serbia	Gakovo	4590	1906	Vojvodina	289
+Serbia	Futog	4524	1971	Vojvodina	289
+Serbia	Feketic	4566	1970	Vojvodina	289
+Serbia	Erdevik	4512	1941	Vojvodina	289
+Serbia	Dublje	4480	1951	Central Serbia	289
+Serbia	Drenovac	4487	1971	Central Serbia	289
+Serbia	Draginje	4453	1976	Central Serbia	289
+Serbia	Doroslovo	4561	1919	Vojvodina	289
+Serbia	Donji Dobric	4461	1933	Central Serbia	289
+Serbia	Donja Badanja	4451	1948	Central Serbia	289
+Serbia	Dobric	4470	1958	Central Serbia	289
+Serbia	Despotovo	4546	1953	Vojvodina	289
+Serbia	Culjkovic	4467	1955	Central Serbia	289
+Serbia	Crvenka	4566	1945	Vojvodina	289
+Serbia	Crna Bara	4487	1939	Central Serbia	289
+Serbia	Cokesina	4465	1939	Central Serbia	289
+Serbia	Cenej	4537	1980	Vojvodina	289
+Serbia	Celarevo	4527	1952	Vojvodina	289
+Serbia	Cajetina	4375	1971	Central Serbia	289
+Serbia	Bukor	4450	1957	Central Serbia	289
+Serbia	Buganovci	4489	1986	Vojvodina	289
+Serbia	Brdarica	4455	1977	Central Serbia	289
+Serbia	Brasina	4447	1916	Central Serbia	289
+Serbia	Bosut	4493	1936	Vojvodina	289
+Serbia	Bogosavac	4472	1960	Central Serbia	289
+Serbia	Bogojevo	4553	1913	Vojvodina	289
+Serbia	Bogatic	4484	1948	Central Serbia	289
+Serbia	Besenovo	4508	1970	Vojvodina	289
+Serbia	Belotic	4482	1955	Central Serbia	289
+Serbia	Belotic	4458	1972	Central Serbia	289
+Serbia	Banovo Polje	4491	1945	Central Serbia	289
+Serbia	Bajina Basta	4397	1957	Central Serbia	289
+Serbia	Badovinci	4479	1937	Central Serbia	289
+Serbia	Backi Petrovac	4536	1959	Vojvodina	289
+Serbia	Backi Breg	4592	1893	Vojvodina	289
+Serbia	Backa Topola	4582	1963	Vojvodina	289
+Serbia	Backa Palanka	4525	1940	Vojvodina	289
+Serbia	Apatin	4567	1898	Vojvodina	289
+Serbia	Stari Zednik	4595	1963	Vojvodina	289
+Serbia	Pocerski Pricinovic	4472	1971	Central Serbia	289
+Serbia	Durici	4385	1941	Central Serbia	289
+Serbia	Zlatibor	4373	1970	Central Serbia	289
+Serbia	Sokolovo Brdo	4314	1981	Central Serbia	289
+Serbia	Osjecenik	4315	1986	Central Serbia	289
+Serbia	Rumska	4457	1959	Central Serbia	289
+Serbia	Knjazevac	4357	2226	Central Serbia	289
+Serbia	Kriva Feja	4256	2217	Central Serbia	289
+Serbia	Sumulice	4239	2173	Central Serbia	289
+Serbia	Lagja e Poshtme	4239	2173	Central Serbia	289
+Serbia	Lagja e Ternovcalive	4239	2174	Central Serbia	289
+Serbia	Lagja e Korbajve	4239	2174	Central Serbia	289
+Serbia	Lagja e Shimshirve	4238	2174	Central Serbia	289
+Serbia	Dolac naselje	4330	2221	Central Serbia	289
+Serbia	Irig	4505	1984	Vojvodina	289
+Seychelles	Victoria	-462	5546	La Rivière Anglaise	319
+Seychelles	Takamaka	-477	5550	Takamaka	319
+Seychelles	Port Glaud	-466	5542	Port Glaud	319
+Seychelles	Grand'Anse	-467	5547	Grand Anse Mahe	319
+Seychelles	La Digue	-436	5584	La Digue and Inner Islands	319
+Seychelles	Cascade	-467	5550	Cascade	319
+Seychelles	Bel Ombre	-462	5542	Bel Ombre	319
+Seychelles	Beau Vallon	-462	5543	Beau Vallon	319
+Seychelles	Anse Royale	-473	5552	Anse Royale	319
+Seychelles	Anse Boileau	-472	5548	Anse Boileau	319
+Seychelles	Baie Sainte Anne	-432	5575	Baie Sainte Anne	319
+Seychelles	Grand'Anse	-433	5572	Grand Anse Praslin	319
+Seychelles	Anse aux Pins	-469	5552	Anse-aux-Pins	319
+Seychelles	Pointe La Rue	-467	5551	Pointe La Rue	319
+Seychelles	Baie Lazare	-475	5548	Baie Lazare	319
+Seychelles	Glacis	-458	5544	Glacis	319
+Seychelles	Bel Air	-463	5545	Bel Air	319
+Seychelles	Mont Buxton	-462	5545	Mont Buxton	319
+Seychelles	Saint Louis	-462	5544	Saint Louis	319
+Seychelles	Roche Caiman	-464	5547	Roche Caiman	319
+Seychelles	Perseverance	-460	5546		319
+Seychelles	English River	-461	5545	La Rivière Anglaise	319
+Seychelles	Mont Fleuri	-463	5545	Bel Air	319
+Seychelles	Plaisance	-464	5546	Mont Fleuri	319
+Seychelles	Les Mamelles	-465	5547	Les Mamelles	319
+Sierra Leone	Zimmi	731	-1131	Southern Province	328
+Sierra Leone	Yonibana	844	-1224	Northern Province	328
+Sierra Leone	Yengema	871	-1117	Eastern Province	328
+Sierra Leone	Wima	830	-1120	Eastern Province	328
+Sierra Leone	Waterloo	834	-1307	Western Area	328
+Sierra Leone	Tongole	745	-1190	Southern Province	328
+Sierra Leone	Tombu	854	-1073	Eastern Province	328
+Sierra Leone	Tombodu	814	-1062	Eastern Province	328
+Sierra Leone	Tintafor	863	-1322	Northern Province	328
+Sierra Leone	Tefeya	870	-1121	Eastern Province	328
+Sierra Leone	Sumbuya	765	-1196	Southern Province	328
+Sierra Leone	Simbakoro	861	-1101	Eastern Province	328
+Sierra Leone	Serabu	779	-1205	Southern Province	328
+Sierra Leone	Seidu	902	-1059	Northern Province	328
+Sierra Leone	Segbwema	799	-1095	Eastern Province	328
+Sierra Leone	Sawkta	863	-1320	Northern Province	328
+Sierra Leone	Rotifunk	823	-1268	Southern Province	328
+Sierra Leone	Rokupr	867	-1238	Northern Province	328
+Sierra Leone	Potoru	751	-1148	Southern Province	328
+Sierra Leone	Port Loko	877	-1279	North West	328
+Sierra Leone	Koyima	871	-1102	Eastern Province	328
+Sierra Leone	Pepel	859	-1305	Northern Province	328
+Sierra Leone	Pendembu	810	-1069	Eastern Province	328
+Sierra Leone	Panguma	819	-1113	Eastern Province	328
+Sierra Leone	Njala	823	-1202	Southern Province	328
+Sierra Leone	Giehun	856	-1104	Eastern Province	328
+Sierra Leone	Moyamba	816	-1243	Southern Province	328
+Sierra Leone	Motema	861	-1101	Eastern Province	328
+Sierra Leone	Mogbwemo	776	-1231	Southern Province	328
+Sierra Leone	Mobai	799	-1075	Eastern Province	328
+Sierra Leone	Masoyila	861	-1319	Northern Province	328
+Sierra Leone	Masingbi	878	-1195	Northern Province	328
+Sierra Leone	Masaka	866	-1180	Northern Province	328
+Sierra Leone	Manowa	817	-1075	Eastern Province	328
+Sierra Leone	Mange	892	-1286	Northern Province	328
+Sierra Leone	Mamboma	809	-1169	Southern Province	328
+Sierra Leone	Mambolo	892	-1304	Northern Province	328
+Sierra Leone	Makeni	889	-1204	Northern Province	328
+Sierra Leone	Makali	863	-1166	Northern Province	328
+Sierra Leone	Magburaka	872	-1195	Northern Province	328
+Sierra Leone	Lunsar	868	-1253	Northern Province	328
+Sierra Leone	Loma	976	-1203	Northern Province	328
+Sierra Leone	Largo	828	-1216	Southern Province	328
+Sierra Leone	Kukuna	940	-1266	Northern Province	328
+Sierra Leone	Koribundu	771	-1169	Southern Province	328
+Sierra Leone	Koidu	864	-1097	Eastern Province	328
+Sierra Leone	Kenema	788	-1119	Eastern Province	328
+Sierra Leone	Kayima	889	-1116	Eastern Province	328
+Sierra Leone	Kassiri	894	-1312	Northern Province	328
+Sierra Leone	Kambia	913	-1292	Northern Province	328
+Sierra Leone	Kamakwie	950	-1224	Northern Province	328
+Sierra Leone	Kailahun	828	-1057	Eastern Province	328
+Sierra Leone	Kabala	959	-1155	Northern Province	328
+Sierra Leone	Jojoima	788	-1079	Eastern Province	328
+Sierra Leone	Hastings	838	-1314	Western Area	328
+Sierra Leone	Hangha	794	-1114	Eastern Province	328
+Sierra Leone	Gorahun	746	-1124	Eastern Province	328
+Sierra Leone	Giehun	788	-1105	Eastern Province	328
+Sierra Leone	Gberia Fotombu	988	-1117	Northern Province	164
+Sierra Leone	Gandorhun	756	-1169	Southern Province	328
+Sierra Leone	Gandorhun	749	-1183	Southern Province	328
+Sierra Leone	Freetown	849	-1324	Western Area	328
+Sierra Leone	Foindu	741	-1154	Southern Province	328
+Sierra Leone	Dublin	814	-1319	Western Area	328
+Sierra Leone	Daru	799	-1084	Eastern Province	328
+Sierra Leone	Buedu	828	-1037	Eastern Province	328
+Sierra Leone	Bunumbu	817	-1086	Eastern Province	328
+Sierra Leone	Bumpe	789	-1191	Southern Province	328
+Sierra Leone	Bumbuna	904	-1175	Northern Province	328
+Sierra Leone	Bonthe	753	-1250	Southern Province	328
+Sierra Leone	Bomi	725	-1153	Southern Province	328
+Sierra Leone	Boajibu	819	-1134	Eastern Province	328
+Sierra Leone	Bo	796	-1174	Southern Province	328
+Sierra Leone	Blama	787	-1135	Eastern Province	328
+Sierra Leone	Binkolo	895	-1198	Northern Province	328
+Sierra Leone	Bindi	991	-1145	Northern Province	328
+Sierra Leone	Barma	835	-1133	Eastern Province	328
+Sierra Leone	Baoma	799	-1171	Southern Province	328
+Sierra Leone	Palima	812	-1151	Southern Province	328
+Sierra Leone	Baiima	811	-1185	Southern Province	328
+Sierra Leone	Alikalia	915	-1139	Northern Province	328
+Sierra Leone	Konakridee	870	-1324	Northern Province	328
+Sierra Leone	Gbewebu	755	-1161	Southern Province	328
+Sierra Leone	Pujehun	736	-1172	Southern Province	328
+Sierra Leone	Mattru Jong	760	-1217	Southern Province	328
+Sierra Leone	Goderich	843	-1329	Western Area	328
+Sierra Leone	Kent	833	-1307	Western Area	328
+Sierra Leone	Mile 91	847	-1221	Northern Province	328
+Singapore	Tanjong Pagar	128	10383		323
+Singapore	Yio Chu Kang	139	10385		323
+Singapore	Yew Tee	140	10375		323
+Singapore	West Coast Village	132	10375		323
+Singapore	Mount Vernon	134	10390		323
+Singapore	Ulu Bedok	133	10393		323
+Singapore	Tyersall Park	131	10381		323
+Singapore	Toa Payoh New Town	134	10385		323
+Singapore	Tiong Bahru Estate	128	10383		323
+Singapore	Thomson	135	10384		323
+Singapore	Tanglin	132	10382		323
+Singapore	Tampines Estate	136	10394		323
+Singapore	Tai Seng	134	10390		323
+Singapore	Sungai Simpang	144	10383		323
+Singapore	Somapah	134	10396		323
+Singapore	Singapore	129	10385		323
+Singapore	Serangoon Garden	136	10386		323
+Singapore	Serangoon	136	10390		323
+Singapore	Sennett Estate	133	10387		323
+Singapore	Sembawang Hills Estate	137	10383		323
+Singapore	Sembawang Estate	145	10383		323
+Singapore	Punggol	141	10391		323
+Singapore	Paya Lebar	135	10389		323
+Singapore	Pasir Panjang	129	10377		323
+Singapore	Nee Soon Estate	140	10382		323
+Singapore	Matilda Estate	140	10390		323
+Singapore	Marsiling	143	10377		323
+Singapore	Loyang	138	10397		323
+Singapore	Leedon Park	132	10379		323
+Singapore	Lam San Village	138	10373		323
+Singapore	Kent Ridge	129	10378		323
+Singapore	Keat Hong Village	138	10374		323
+Singapore	Kampong Ulu Pandan	135	10374		323
+Singapore	Kampong Ubi	132	10390		323
+Singapore	Radin Mas	127	10382		323
+Singapore	Kampong Potong Pasir	133	10387		323
+Singapore	Kampong Pasir Ris	138	10393		323
+Singapore	Kampong Loyang	138	10396		323
+Singapore	Kembangan	132	10391		323
+Singapore	Kampong Java Teban	133	10373		323
+Singapore	Kallang	133	10387		323
+Singapore	Hong Kah	136	10372		323
+Singapore	Holland Village	131	10379		323
+Singapore	Geylang	132	10389		323
+Singapore	Chia Keng	136	10389		323
+Singapore	Changi Village	139	10399		323
+Singapore	Bulim	137	10372		323
+Singapore	Bukit Timah	133	10379		323
+Singapore	Bukit Merah Estate	128	10382		323
+Singapore	Bukit Mandai Village	141	10376		323
+Singapore	Brickworks Estate	129	10381		323
+Singapore	Braddell Heights Estate	135	10387		323
+Singapore	Boon Lay	131	10369		323
+Singapore	Alexandra Estate	129	10382		323
+Singapore	Bishan New Town	135	10385		323
+Singapore	Bukit Batok New Town	136	10376		323
+Singapore	Bukit Ho Swee Estate	129	10383		323
+Singapore	Henderson Estate	129	10382		323
+Singapore	Hougang New Town	136	10389		323
+Singapore	Jurong East	133	10374		323
+Singapore	Jurong Town	133	10372		323
+Singapore	Jurong West	135	10372		323
+Singapore	Kaki Bukit Estate	134	10391		323
+Singapore	MacPherson	133	10388		323
+Singapore	Outram Park	128	10384		323
+Singapore	Serangoon New Town	135	10387		323
+Singapore	Simei New Town	134	10396		323
+Singapore	Tampines New Town	135	10395		323
+Singapore	Tanglin Halt	130	10380		323
+Singapore	Yishun New Town	143	10383		323
+Singapore	Woodlands	144	10379		323
+Singapore	Kangkar	138	10390		323
+Singapore	Hillcrest Park	133	10381		323
+Singapore	Pandan Valley	132	10378		323
+Singapore	Faber Hills	132	10376		323
+Singapore	Ghim Moh	131	10379		323
+Singapore	One Tree Hill	130	10383		323
+Singapore	Mount Emily Park	130	10385		323
+Singapore	Lucky Hills	133	10395		323
+Singapore	Marine Parade	130	10391		323
+Singapore	Ang Mo Kio New Town	138	10384		323
+Singapore	Bukit Panjang New Town	138	10376		323
+Singapore	Bedok New Town	133	10394		323
+Singapore	Clementi Housing Estate	132	10376		323
+Singapore	Pasir Ris New Town	137	10395		323
+Singapore	Queenstown Estate	129	10380		323
+Singapore	Telok Blangah	127	10381		323
+Singapore	Choa Chu Kang New Town	138	10375		323
+Singapore	Novena	132	10384		323
+Singapore	Eunos	132	10390		323
+Singapore	Bugis	130	10385		323
+Singapore	Admiralty	144	10380		323
+Singapore	Orchard	130	10383		323
+Singapore	Lavender	131	10386		323
+Singapore	Newton	131	10384		323
+Singapore	Sengkang New Town	139	10389		323
+Singapore	HarbourFront	127	10382		323
+Singapore	Marina Bay	128	10386		323
+Singapore	Sentosa	125	10383		323
+Singapore	River Valley	130	10384		323
+Singapore	Fajar	138	10377		323
+Singapore	Saujana	138	10377		323
+Singapore	Bangkit	138	10377		323
+Singapore	Dover	130	10378		323
+Singapore	Holland Drive	131	10379		323
+Singapore	Margaret Drive	130	10381		323
+Singapore	One North	130	10379		323
+Singapore	Institution Hill	130	10383		323
+Singapore	Leonie Hill	130	10383		323
+Singapore	Oxley	130	10384		323
+Singapore	Bencoolen	130	10385		323
+Singapore	Rochor	130	10385		323
+Singapore	Farrer Park	131	10385		323
+Singapore	Dairy Farm	137	10377		323
+Singapore	Jelebu	138	10376		323
+Singapore	Senja	139	10376		323
+Singapore	Nature Reserve	137	10378		323
+Singapore	Anak Bukit	134	10377		323
+Singapore	Peng Siang	138	10374		323
+Singapore	Teck Whye	138	10375		323
+Singapore	Woodlands North Coast	145	10378		323
+Sint Maarten	Upper Prince's Quarter	1803	-6303		332
+Sint Maarten	Simson Bay Village	1804	-6312		332
+Sint Maarten	Philipsburg	1803	-6305		332
+Sint Maarten	Lower Prince's Quarter	1805	-6304		332
+Sint Maarten	Cul de Sac	1805	-6307		332
+Sint Maarten	Koolbaai	1804	-6308		332
+Sint Maarten	Little Bay	1803	-6306		332
+Slovakia	Zupcany	4901	2116	Prešov Region	327
+Slovakia	Zlate	4934	2120	Prešov Region	327
+Slovakia	Zehra	4898	2079	Košice Region	327
+Slovakia	Zdiar	4927	2026	Prešov Region	327
+Slovakia	Zbudske Dlhe	4908	2196	Prešov Region	327
+Slovakia	Zborov	4937	2131	Prešov Region	327
+Slovakia	Zavadka	4893	2185	Prešov Region	327
+Slovakia	Zamutov	4890	2156	Prešov Region	327
+Slovakia	Zalesie	4933	2039	Prešov Region	327
+Slovakia	Zahor	4862	2220	Košice Region	327
+Slovakia	Vysoke Tatry	4914	2024	Prešov Region	327
+Slovakia	Vysoka nad Uhom	4863	2209	Košice Region	327
+Slovakia	Vysny Medzev	4871	2090	Košice Region	327
+Slovakia	Vysny Hrusov	4899	2201	Prešov Region	327
+Slovakia	Vysne Ruzbachy	4930	2057	Prešov Region	327
+Slovakia	Velke Revistia	4873	2210	Košice Region	327
+Slovakia	Vrbov	4909	2043	Prešov Region	327
+Slovakia	Vranov nad Toplou	4889	2168	Prešov Region	327
+Slovakia	Vinne	4881	2197	Košice Region	327
+Slovakia	Velky Saris	4904	2120	Prešov Region	327
+Slovakia	Velke Kapusany	4855	2208	Košice Region	327
+Slovakia	Velka Ida	4860	2117	Košice Region	327
+Slovakia	Vechec	4887	2163	Prešov Region	327
+Slovakia	Valaliky	4864	2130	Košice Region	327
+Slovakia	Udavske	4898	2197	Prešov Region	327
+Slovakia	Ubrez	4879	2213	Košice Region	327
+Slovakia	Turna nad Bodvou	4860	2088	Košice Region	327
+Slovakia	Trnava pri Laborci	4882	2193	Košice Region	327
+Slovakia	Trhoviste	4870	2180	Košice Region	327
+Slovakia	Trebisov	4863	2172	Košice Region	327
+Slovakia	Tornala	4842	2033	Banská Bystrica Region	327
+Slovakia	Topolovka	4892	2181	Prešov Region	327
+Slovakia	Tibava	4874	2221	Košice Region	327
+Slovakia	Telgart	4885	2019	Banská Bystrica Region	327
+Slovakia	Tatranska Lomnica	4917	2028	Prešov Region	327
+Slovakia	Svit	4906	2021	Prešov Region	327
+Slovakia	Svidnik	4931	2157	Prešov Region	327
+Slovakia	Sverzov	4933	2116	Prešov Region	327
+Slovakia	Kral	4833	2034	Banská Bystrica Region	327
+Slovakia	Svaeta Maria	4843	2184	Košice Region	327
+Slovakia	Stulany	4914	2140	Prešov Region	327
+Slovakia	Stropkov	4920	2165	Prešov Region	327
+Slovakia	Strba	4906	2008	Prešov Region	327
+Slovakia	Strazske	4887	2184	Košice Region	327
+Slovakia	Stary Smokovec	4914	2022	Prešov Region	327
+Slovakia	Stara Lubovna	4930	2069	Prešov Region	327
+Slovakia	Spissky Stiavnik	4899	2036	Prešov Region	327
+Slovakia	Spisske Vlachy	4895	2080	Košice Region	327
+Slovakia	Spisske Podhradie	4900	2075	Prešov Region	327
+Slovakia	Spisska Stara Ves	4938	2036	Prešov Region	327
+Slovakia	Spisska Nova Ves	4894	2056	Košice Region	327
+Slovakia	Spisska Bela	4919	2046	Prešov Region	327
+Slovakia	Sobrance	4874	2218	Košice Region	327
+Slovakia	Snina	4899	2215	Prešov Region	327
+Slovakia	Snakov	4932	2105	Prešov Region	327
+Slovakia	Smizany	4895	2052	Košice Region	327
+Slovakia	Smilno	4939	2135	Prešov Region	327
+Slovakia	Slovenske Nove Mesto	4840	2167	Košice Region	327
+Slovakia	Slovenska Volova	4898	2184	Prešov Region	327
+Slovakia	Siba	4923	2123	Prešov Region	327
+Slovakia	Secovce	4870	2166	Košice Region	327
+Slovakia	Sabinov	4910	2110	Prešov Region	327
+Slovakia	Rudnany	4888	2068	Košice Region	327
+Slovakia	Roznava	4866	2054	Košice Region	327
+Slovakia	Rokytov	4932	2119	Prešov Region	327
+Slovakia	Rimavska Sobota	4838	2002	Banská Bystrica Region	327
+Slovakia	Richvald	4928	2119	Prešov Region	327
+Slovakia	Richnava	4893	2092	Košice Region	327
+Slovakia	Revuca	4868	2012	Banská Bystrica Region	327
+Slovakia	Remetske Hamre	4885	2218	Košice Region	327
+Slovakia	Rakusy	4919	2038	Prešov Region	327
+Slovakia	Pticie	4891	2196	Prešov Region	327
+Slovakia	Presov	4900	2124	Prešov Region	327
+Slovakia	Prakovce	4882	2090	Košice Region	327
+Slovakia	Poruba pod Vihorlatom	4883	2214	Košice Region	327
+Slovakia	Poprad	4906	2030	Prešov Region	327
+Slovakia	Podolinec	4926	2054	Prešov Region	327
+Slovakia	Podhorany	4924	2048	Prešov Region	327
+Slovakia	Petrova	4939	2112	Prešov Region	327
+Slovakia	Pavlovce nad Uhom	4861	2207	Košice Region	327
+Slovakia	Papin	4909	2206	Prešov Region	327
+Slovakia	Osikov	4917	2126	Prešov Region	327
+Slovakia	Ohradzany	4900	2185	Prešov Region	327
+Slovakia	Nova lubovna	4927	2068	Prešov Region	327
+Slovakia	Nova Lesna	4912	2027	Prešov Region	327
+Slovakia	Nizny Tvarozec	4936	2119	Prešov Region	327
+Slovakia	Nalepkovo	4884	2062	Košice Region	327
+Slovakia	Myslina	4895	2186	Prešov Region	327
+Slovakia	Moldava nad Bodvou	4861	2100	Košice Region	327
+Slovakia	Mokroluh	4931	2121	Prešov Region	327
+Slovakia	Modra nad CIrochou	4894	2204	Prešov Region	327
+Slovakia	Michalovce	4875	2192	Košice Region	327
+Slovakia	Medzilaborce	4927	2190	Prešov Region	327
+Slovakia	Medzev	4870	2089	Košice Region	327
+Slovakia	Markusovce	4891	2063	Košice Region	327
+Slovakia	Marhan	4917	2145	Prešov Region	327
+Slovakia	Margecany	4889	2101	Košice Region	327
+Slovakia	Malcov	4930	2106	Prešov Region	327
+Slovakia	Lukov	4929	2108	Prešov Region	327
+Slovakia	Lubotice	4901	2127	Prešov Region	327
+Slovakia	Lubisa	4901	2195	Prešov Region	327
+Slovakia	Lubica	4912	2045	Prešov Region	327
+Slovakia	Lomnicka	4925	2057	Prešov Region	327
+Slovakia	Lipany	4915	2096	Prešov Region	327
+Slovakia	Licartovce	4888	2125	Prešov Region	327
+Slovakia	Levoca	4902	2059	Prešov Region	327
+Slovakia	Lendak	4923	2036	Prešov Region	327
+Slovakia	Lenartovce	4830	2031	Banská Bystrica Region	327
+Slovakia	Lenartov	4931	2102	Prešov Region	327
+Slovakia	Lekarovce	4860	2216	Košice Region	327
+Slovakia	Lascov	4916	2148	Prešov Region	327
+Slovakia	Lada	4904	2136	Prešov Region	327
+Slovakia	Lackovce	4894	2196	Prešov Region	327
+Slovakia	Kurov	4934	2114	Prešov Region	327
+Slovakia	Kurima	4923	2145	Prešov Region	327
+Slovakia	Kruzlov	4931	2113	Prešov Region	327
+Slovakia	Krompachy	4891	2088	Košice Region	327
+Slovakia	Krasnohorske Podhradie	4865	2060	Košice Region	327
+Slovakia	Kralovsky Chlmec	4842	2198	Košice Region	327
+Slovakia	Koskovce	4905	2195	Prešov Region	327
+Slovakia	Kosice	4871	2126	Košice Region	327
+Slovakia	Kosarovce	4904	2178	Prešov Region	327
+Slovakia	Koprivnica	4916	2139	Prešov Region	327
+Slovakia	Kochanovce	4895	2194	Prešov Region	327
+Slovakia	Kobyly	4921	2130	Prešov Region	327
+Slovakia	Klusov	4925	2126	Prešov Region	327
+Slovakia	Klokocov	4881	2203	Košice Region	327
+Slovakia	Kezmarok	4914	2043	Prešov Region	327
+Slovakia	Kavecany	4878	2121	Košice Region	327
+Slovakia	Kamienka	4891	2200	Prešov Region	327
+Slovakia	Kamenica nad Cirochou	4893	2200	Prešov Region	327
+Slovakia	Jelsava	4863	2024	Banská Bystrica Region	327
+Slovakia	Jasov	4868	2098	Košice Region	327
+Slovakia	Jarovnice	4906	2106	Prešov Region	327
+Slovakia	Huncovce	4912	2038	Prešov Region	327
+Slovakia	Humenne	4894	2192	Prešov Region	327
+Slovakia	Hranovnica	4899	2031	Prešov Region	327
+Slovakia	Hrabske	4934	2107	Prešov Region	327
+Slovakia	Hrabovec nad Laborcom	4910	2194	Prešov Region	327
+Slovakia	Hrabovec	4927	2138	Prešov Region	327
+Slovakia	Hervartov	4925	2121	Prešov Region	327
+Slovakia	Hertnik	4921	2124	Prešov Region	327
+Slovakia	Hazlin	4930	2142	Prešov Region	327
+Slovakia	Hazin nad Cirochou	4893	2196	Prešov Region	327
+Slovakia	Hanusovce nad Toplou	4903	2150	Prešov Region	327
+Slovakia	Hankovce	4903	2195	Prešov Region	327
+Slovakia	Haniska	4895	2124	Prešov Region	327
+Slovakia	Giraltovce	4911	2152	Prešov Region	327
+Slovakia	Gerlachov	4932	2112	Prešov Region	327
+Slovakia	Gerlachov	4910	2021	Prešov Region	327
+Slovakia	Gemerska Panica	4847	2035	Košice Region	327
+Slovakia	Gemer	4845	2032	Banská Bystrica Region	327
+Slovakia	Gelnica	4886	2094	Košice Region	327
+Slovakia	Gaboltov	4937	2114	Prešov Region	327
+Slovakia	Fricovce	4902	2096	Prešov Region	327
+Slovakia	Frickovce	4919	2124	Prešov Region	327
+Slovakia	Dobsina	4882	2037	Košice Region	327
+Slovakia	Cigelka	4941	2115	Prešov Region	327
+Slovakia	Chrast nad Hornadom	4893	2070	Košice Region	327
+Slovakia	Chonkovce	4878	2224	Košice Region	327
+Slovakia	Chminianska Nova Ves	4900	2108	Prešov Region	327
+Slovakia	Chlmec	4889	2194	Prešov Region	327
+Slovakia	Cecejovce	4859	2107	Košice Region	327
+Slovakia	Cana	4861	2133	Košice Region	327
+Slovakia	Bystrany	4895	2076	Košice Region	327
+Slovakia	Brestov	4896	2189	Prešov Region	327
+Slovakia	Brekov	4891	2184	Prešov Region	327
+Slovakia	Blatne Remety	4871	2210	Košice Region	327
+Slovakia	Bijacovce	4902	2080	Prešov Region	327
+Slovakia	Bezovce	4863	2215	Košice Region	327
+Slovakia	Betliar	4870	2051	Košice Region	327
+Slovakia	Beloveza	4930	2137	Prešov Region	327
+Slovakia	Bela nad Cirochou	4897	2211	Prešov Region	327
+Slovakia	Bartosovce	4920	2128	Prešov Region	327
+Slovakia	Bardejov	4929	2127	Prešov Region	327
+Slovakia	Arnutovce	4898	2049	Košice Region	327
+Slovakia	Abovce	4832	2034	Banská Bystrica Region	327
+Slovakia	Nemce	4876	1919	Banská Bystrica Region	327
+Slovakia	Zvolen	4857	1915	Banská Bystrica Region	327
+Slovakia	Zupkov	4853	1863	Banská Bystrica Region	327
+Slovakia	Zuberec	4926	1961	Žilina Region	327
+Slovakia	Zubak	4915	1822	Trenčín Region	327
+Slovakia	Zliechov	4895	1843	Trenčín Region	327
+Slovakia	Zlatniky	4871	1812	Trenčín Region	327
+Slovakia	Zlate Moravce	4839	1840	Nitra Region	327
+Slovakia	Zirany	4838	1818	Nitra Region	327
+Slovakia	Zilina	4922	1874	Žilina Region	327
+Slovakia	Zikava	4844	1838	Nitra Region	327
+Slovakia	Ziharec	4807	1789	Nitra Region	327
+Slovakia	Ziar nad Hronom	4859	1885	Banská Bystrica Region	327
+Slovakia	Zemne	4798	1799	Nitra Region	327
+Slovakia	Zemianske Kostolany	4869	1853	Trenčín Region	327
+Slovakia	Zemianska Olca	4781	1787	Nitra Region	327
+Slovakia	Zeliezovce	4805	1865	Nitra Region	327
+Slovakia	Zborov nad Bystricou	4938	1889	Žilina Region	327
+Slovakia	Zbehy	4837	1802	Nitra Region	327
+Slovakia	Zavod	4854	1703	Bratislava Region	327
+Slovakia	Zarnovica	4848	1872	Banská Bystrica Region	327
+Slovakia	Zariecie	4918	1824	Trenčín Region	327
+Slovakia	Zamarovce	4891	1805	Trenčín Region	327
+Slovakia	Zakopcie	4941	1873	Žilina Region	327
+Slovakia	Zakamenne	4939	1929	Žilina Region	327
+Slovakia	Vysoka nad Kysucou	4938	1854	Žilina Region	327
+Slovakia	Vydrany	4802	1759	Trnava Region	327
+Slovakia	Vycapy-Opatovce	4841	1808	Nitra Region	327
+Slovakia	Vrutky	4911	1892	Žilina Region	327
+Slovakia	Vrbove	4862	1772	Trnava Region	327
+Slovakia	Vrakuna	4814	1721	Bratislava Region	327
+Slovakia	Vrakun	4794	1760	Trnava Region	327
+Slovakia	Vrable	4824	1831	Nitra Region	327
+Slovakia	Vozokany	4857	1799	Nitra Region	327
+Slovakia	Voznica	4846	1870	Banská Bystrica Region	327
+Slovakia	Volkovce	4834	1846	Nitra Region	327
+Slovakia	Batorove Kosihy	4783	1842	Nitra Region	327
+Slovakia	Voderady	4828	1756	Trnava Region	327
+Slovakia	Vlkanova	4867	1915	Banská Bystrica Region	327
+Slovakia	Vlcany	4803	1795	Nitra Region	327
+Slovakia	Vistuk	4833	1740	Bratislava Region	327
+Slovakia	Visolaje	4907	1836	Trenčín Region	327
+Slovakia	Visnove	4916	1878	Žilina Region	327
+Slovakia	Vinicne	4827	1730	Bratislava Region	327
+Slovakia	Vesele	4855	1773	Trnava Region	327
+Slovakia	Velky Meder	4786	1777	Trnava Region	327
+Slovakia	Velky Lapas	4829	1818	Nitra Region	327
+Slovakia	Velky Kyr	4818	1816	Nitra Region	327
+Slovakia	Velky Krtis	4821	1935	Banská Bystrica Region	327
+Slovakia	Velky Cetin	4822	1819	Nitra Region	327
+Slovakia	Velky Biel	4821	1736	Bratislava Region	327
+Slovakia	Velke Zaluzie	4831	1794	Nitra Region	327
+Slovakia	Velke Ulany	4817	1758	Trnava Region	327
+Slovakia	Velke Rovne	4929	1858	Žilina Region	327
+Slovakia	Velke Ludince	4796	1851	Nitra Region	327
+Slovakia	Velke Levare	4850	1700	Bratislava Region	327
+Slovakia	Velke Dvorniky	4800	1766	Trnava Region	327
+Slovakia	Senkvice	4830	1735	Bratislava Region	327
+Slovakia	Velke Blahovo	4800	1758	Trnava Region	327
+Slovakia	Velke Bierovce	4885	1798	Trenčín Region	327
+Slovakia	Lehota pod Vtacnikom	4869	1860	Trenčín Region	327
+Slovakia	Velka Hradna	4877	1814	Trenčín Region	327
+Slovakia	Velka Dolina	4819	1803	Nitra Region	327
+Slovakia	Chocholna-Velcice	4887	1795	Trenčín Region	327
+Slovakia	Velcice	4841	1830	Nitra Region	327
+Slovakia	Varin	4920	1887	Žilina Region	327
+Slovakia	Valaska	4881	1957	Banská Bystrica Region	327
+Slovakia	Unin	4873	1721	Trnava Region	327
+Slovakia	Tvrdosovce	4809	1807	Nitra Region	327
+Slovakia	Tvrdosin	4934	1956	Žilina Region	327
+Slovakia	Tuzina	4889	1862	Trenčín Region	327
+Slovakia	Turzovka	4940	1862	Žilina Region	327
+Slovakia	Turen	4819	1739	Bratislava Region	327
+Slovakia	Turcianske Teplice	4886	1886	Žilina Region	327
+Slovakia	Turany	4912	1904	Žilina Region	327
+Slovakia	Tuchyna	4904	1822	Trenčín Region	327
+Slovakia	Trstin	4853	1747	Trnava Region	327
+Slovakia	Trstice	4801	1781	Trnava Region	327
+Slovakia	Trstena	4936	1961	Žilina Region	327
+Slovakia	Trnovec nad Vahom	4815	1793	Nitra Region	327
+Slovakia	Trnavka	4801	1740	Trnava Region	327
+Slovakia	Trnava	4838	1759	Trnava Region	327
+Slovakia	Trhova Hradska	4799	1776	Trnava Region	327
+Slovakia	Trencin	4889	1804	Trenčín Region	327
+Slovakia	Trencianske Teplice	4891	1817	Trenčín Region	327
+Slovakia	Trencianske Jastrabie	4880	1811	Trenčín Region	327
+Slovakia	Trencianska Turna	4885	1802	Trenčín Region	327
+Slovakia	Topolniky	4797	1779	Trnava Region	327
+Slovakia	Topolcianky	4842	1841	Nitra Region	327
+Slovakia	Topolcany	4856	1817	Nitra Region	327
+Slovakia	Tomasov	4814	1734	Bratislava Region	327
+Slovakia	Tlmace	4829	1853	Nitra Region	327
+Slovakia	Tisovec	4868	1994	Banská Bystrica Region	327
+Slovakia	Tesedikovo	4811	1785	Nitra Region	327
+Slovakia	Terchova	4926	1903	Žilina Region	327
+Slovakia	Teplicka nad Vahom	4922	1880	Žilina Region	327
+Slovakia	Tekovske Nemce	4836	1853	Nitra Region	327
+Slovakia	Tekovske Luzany	4810	1854	Nitra Region	327
+Slovakia	Tajov	4875	1907	Banská Bystrica Region	327
+Slovakia	Svrcinovec	4948	1880	Žilina Region	327
+Slovakia	Svodin	4791	1850	Nitra Region	327
+Slovakia	Svinna	4879	1816	Trenčín Region	327
+Slovakia	Svedernik	4927	1865	Žilina Region	327
+Slovakia	Svaety Peter	4784	1825	Nitra Region	327
+Slovakia	Michal na Ostrove	4802	1752	Trnava Region	327
+Slovakia	Martin nad Zitavou	4839	1836	Nitra Region	327
+Slovakia	Svaety Kriz	4905	1953	Žilina Region	327
+Slovakia	Svaety Jur	4825	1722	Bratislava Region	327
+Slovakia	Svaety Anton	4842	1894	Banská Bystrica Region	327
+Slovakia	Svaetoplukovo	4823	1806	Nitra Region	327
+Slovakia	Surianky	4842	1802	Nitra Region	327
+Slovakia	Surany	4809	1818	Nitra Region	327
+Slovakia	Sulov-Hradna	4915	1859	Žilina Region	327
+Slovakia	Hrubonovo	4844	1803	Nitra Region	327
+Slovakia	Sucha nad Parnou	4841	1749	Trnava Region	327
+Slovakia	Sucany	4910	1899	Žilina Region	327
+Slovakia	Stvrtok na Ostrove	4810	1735	Trnava Region	327
+Slovakia	Sturovo	4779	1872	Nitra Region	327
+Slovakia	Stupava	4827	1703	Bratislava Region	327
+Slovakia	Studienka	4853	1714	Bratislava Region	327
+Slovakia	Strezenice	4911	1831	Trenčín Region	327
+Slovakia	Strelniky	4872	1939	Banská Bystrica Region	327
+Slovakia	Strekov	4790	1842	Nitra Region	327
+Slovakia	Straza	4923	1891	Žilina Region	327
+Slovakia	Stiavnik	4924	1847	Žilina Region	327
+Slovakia	Stiavnicke Bane	4844	1886	Banská Bystrica Region	327
+Slovakia	Stefanov	4868	1720	Trnava Region	327
+Slovakia	Staskov	4942	1869	Žilina Region	327
+Slovakia	Stare Mesto	4815	1709	Bratislava Region	327
+Slovakia	Stare Hory	4884	1911	Banská Bystrica Region	327
+Slovakia	Stara Tura	4878	1769	Trenčín Region	327
+Slovakia	Stara Bystrica	4935	1895	Žilina Region	327
+Slovakia	Soporna	4825	1782	Trnava Region	327
+Slovakia	Solosnica	4847	1723	Bratislava Region	327
+Slovakia	Sokolniky	4838	1811	Nitra Region	327
+Slovakia	Sokolce	4785	1783	Nitra Region	327
+Slovakia	Sobotiste	4874	1741	Trnava Region	327
+Slovakia	Soblahov	4886	1807	Trenčín Region	327
+Slovakia	Sneznica	4927	1879	Žilina Region	327
+Slovakia	Smrdaky	4872	1730	Trnava Region	327
+Slovakia	Smolinske	4868	1713	Trnava Region	327
+Slovakia	Smolenice	4850	1743	Trnava Region	327
+Slovakia	Slovensky Grob	4826	1727	Bratislava Region	327
+Slovakia	Slovenske DZarmoty	4809	1930	Banská Bystrica Region	327
+Slovakia	Slovenska Lupca	4877	1928	Banská Bystrica Region	327
+Slovakia	Liptovske Sliace	4906	1939	Žilina Region	327
+Slovakia	Sliac	4862	1914	Banská Bystrica Region	327
+Slovakia	Slepcany	4831	1834	Nitra Region	327
+Slovakia	Slavnica	4900	1818	Trenčín Region	327
+Slovakia	Sladkovicovo	4820	1764	Trnava Region	327
+Slovakia	Skycov	4850	1842	Nitra Region	327
+Slovakia	Skalka nad Vahom	4893	1807	Trenčín Region	327
+Slovakia	Skalite	4950	1890	Žilina Region	327
+Slovakia	Skalica	4884	1723	Trnava Region	327
+Slovakia	Sereg	4829	1773	Trnava Region	327
+Slovakia	Senica	4868	1737	Trnava Region	327
+Slovakia	Senec	4822	1740	Bratislava Region	327
+Slovakia	Selice	4810	1796	Nitra Region	327
+Slovakia	Selec	4878	1799	Trenčín Region	327
+Slovakia	Selce	4876	1920	Banská Bystrica Region	327
+Slovakia	Sekule	4860	1700	Trnava Region	327
+Slovakia	Samorin	4803	1731	Trnava Region	327
+Slovakia	Sala	4815	1788	Nitra Region	327
+Slovakia	Sajdikove Humence	4865	1727	Trnava Region	327
+Slovakia	Sahy	4807	1895	Nitra Region	327
+Slovakia	Ruzomberok	4907	1931	Žilina Region	327
+Slovakia	Ruzindol	4837	1749	Trnava Region	327
+Slovakia	Rusovce	4805	1714	Bratislava Region	327
+Slovakia	Rumanova	4833	1787	Nitra Region	327
+Slovakia	Rudinska	4931	1872	Žilina Region	327
+Slovakia	Rudina	4929	1874	Žilina Region	327
+Slovakia	Rovinka	4810	1724	Bratislava Region	327
+Slovakia	Rosina	4918	1877	Žilina Region	327
+Slovakia	Rohoznik	4846	1717	Bratislava Region	327
+Slovakia	Rohovce	4800	1741	Trnava Region	327
+Slovakia	Risnovce	4837	1789	Nitra Region	327
+Slovakia	Riecka	4876	1908	Banská Bystrica Region	327
+Slovakia	Reca	4823	1745	Bratislava Region	327
+Slovakia	Zlate Klasy	4812	1742	Trnava Region	327
+Slovakia	Marsova-Rasov	4918	1851	Žilina Region	327
+Slovakia	Rakova	4944	1874	Žilina Region	327
+Slovakia	Rajecke Teplice	4913	1869	Žilina Region	327
+Slovakia	Rajec	4909	1864	Žilina Region	327
+Slovakia	Radostka	4932	1894	Žilina Region	327
+Slovakia	Radosovce	4877	1728	Trnava Region	327
+Slovakia	Radola	4929	1879	Žilina Region	327
+Slovakia	Rabca	4949	1948	Žilina Region	327
+Slovakia	Puste Ulany	4823	1757	Trnava Region	327
+Slovakia	Puchov	4912	1833	Trenčín Region	327
+Slovakia	Pruzina	4902	1848	Trenčín Region	327
+Slovakia	Pruske	4903	1821	Trenčín Region	327
+Slovakia	Prievidza	4877	1863	Trenčín Region	327
+Slovakia	Priechod	4878	1924	Banská Bystrica Region	327
+Slovakia	Pribylina	4910	1979	Žilina Region	327
+Slovakia	Pribeta	4790	1832	Nitra Region	327
+Slovakia	Prencov	4836	1892	Banská Bystrica Region	327
+Slovakia	Predmier	4920	1853	Žilina Region	327
+Slovakia	Pravenec	4886	1865	Trenčín Region	327
+Slovakia	Povina	4931	1881	Žilina Region	327
+Slovakia	Povazska Bystrica	4912	1842	Trenčín Region	327
+Slovakia	Poruba	4883	1859	Trenčín Region	327
+Slovakia	Poniky	4871	1929	Banská Bystrica Region	327
+Slovakia	Poltar	4843	1979	Banská Bystrica Region	327
+Slovakia	Polomka	4885	1985	Banská Bystrica Region	327
+Slovakia	Polny Kesov	4817	1807	Nitra Region	327
+Slovakia	Pohronsky Ruskov	4797	1866	Nitra Region	327
+Slovakia	Pohranice	4833	1818	Nitra Region	327
+Slovakia	Podvysoka	4941	1866	Žilina Region	327
+Slovakia	Podunajske Biskupice	4813	1721	Bratislava Region	327
+Slovakia	Podkonice	4880	1926	Banská Bystrica Region	327
+Slovakia	Podbrezova	4881	1953	Banská Bystrica Region	327
+Slovakia	Plavecky Svaety Peter	4854	1733	Trnava Region	327
+Slovakia	Plavecky Mikulas	4851	1730	Bratislava Region	327
+Slovakia	Plavecky Stvrtok	4838	1700	Bratislava Region	327
+Slovakia	Plavecke Podhradie	4849	1726	Bratislava Region	327
+Slovakia	Piestany	4859	1783	Trnava Region	327
+Slovakia	Pezinok	4829	1727	Bratislava Region	327
+Slovakia	Petrzalka	4812	1713	Bratislava Region	327
+Slovakia	Petrovice	4926	1852	Žilina Region	327
+Slovakia	Petrova Ves	4872	1716	Trnava Region	327
+Slovakia	Pernek	4837	1714	Bratislava Region	327
+Slovakia	Pata	4828	1782	Trnava Region	327
+Slovakia	Partizanske	4863	1838	Trenčín Region	327
+Slovakia	Parnica	4919	1920	Žilina Region	327
+Slovakia	Palarikovo	4804	1807	Nitra Region	327
+Slovakia	Oscadnica	4944	1888	Žilina Region	327
+Slovakia	Orechova Poton	4802	1754	Trnava Region	327
+Slovakia	Oravsky Podzamok	4926	1936	Žilina Region	327
+Slovakia	Oravske Vesele	4947	1938	Žilina Region	327
+Slovakia	Oravska Polhora	4953	1944	Žilina Region	327
+Slovakia	Opatovce nad Nitrou	4876	1857	Trenčín Region	327
+Slovakia	Omsenie	4890	1823	Trenčín Region	327
+Slovakia	Olesna	4942	1868	Žilina Region	327
+Slovakia	Okolicna na Ostrove	4780	1792	Nitra Region	327
+Slovakia	Okoc	4789	1781	Trnava Region	327
+Slovakia	Ohrady	4798	1770	Trnava Region	327
+Slovakia	Ochodnica	4935	1879	Žilina Region	327
+Slovakia	Obyce	4843	1846	Nitra Region	327
+Slovakia	Obid	4778	1865	Nitra Region	327
+Slovakia	Novot	4943	1927	Žilina Region	327
+Slovakia	Nove Zamky	4799	1816	Nitra Region	327
+Slovakia	Nove Sady	4842	1798	Nitra Region	327
+Slovakia	Nove Mesto nad Vahom	4876	1783	Trenčín Region	327
+Slovakia	Nova Dedinka	4819	1736	Bratislava Region	327
+Slovakia	Nova Ves nad Zitavou	4829	1832	Nitra Region	327
+Slovakia	Novaky	4871	1853	Trenčín Region	327
+Slovakia	Nova Dubnica	4893	1815	Trenčín Region	327
+Slovakia	Nova Bystrica	4934	1901	Žilina Region	327
+Slovakia	Nova Bana	4842	1864	Banská Bystrica Region	327
+Slovakia	Nizna	4931	1952	Žilina Region	327
+Slovakia	Nitrianske Pravno	4887	1863	Trenčín Region	327
+Slovakia	Nitrianske Hrnciarovce	4833	1813	Nitra Region	327
+Slovakia	Nitra	4831	1808	Nitra Region	327
+Slovakia	Nimnica	4914	1836	Trenčín Region	327
+Slovakia	Nevidzany	4828	1838	Nitra Region	327
+Slovakia	Neverice	4837	1827	Nitra Region	327
+Slovakia	Nesvady	4793	1813	Nitra Region	327
+Slovakia	Neslusa	4932	1874	Žilina Region	327
+Slovakia	Nemsova	4897	1812	Trenčín Region	327
+Slovakia	Nemcinany	4831	1845	Nitra Region	327
+Slovakia	Nedozery-Brezany	4882	1864	Trenčín Region	327
+Slovakia	Neded	4802	1796	Nitra Region	327
+Slovakia	Na Starom Majeri	4913	1818	Trenčín Region	327
+Slovakia	Nana	4781	1870	Nitra Region	327
+Slovakia	Namestovo	4941	1948	Žilina Region	327
+Slovakia	Myto pod DZumbierom	4885	1963	Banská Bystrica Region	327
+Slovakia	Myjava	4876	1757	Trenčín Region	327
+Slovakia	Muzla	4779	1860	Nitra Region	327
+Slovakia	Mutne	4946	1932	Žilina Region	327
+Slovakia	Most pri Bratislave	4814	1727	Bratislava Region	327
+Slovakia	Mosovce	4891	1888	Žilina Region	327
+Slovakia	Moravsky Svaety Jan	4859	1700	Trnava Region	327
+Slovakia	Moravske Lieskove	4882	1780	Trenčín Region	327
+Slovakia	Mojmirovce	4821	1807	Nitra Region	327
+Slovakia	Modry Kamen	4824	1933	Banská Bystrica Region	327
+Slovakia	Modrany	4782	1835	Nitra Region	327
+Slovakia	Modra	4833	1731	Bratislava Region	327
+Slovakia	Popudinske Mocidlany	4878	1722	Trnava Region	327
+Slovakia	Mocenok	4823	1793	Nitra Region	327
+Slovakia	Moca	4776	1841	Nitra Region	327
+Slovakia	Mnichova Lehota	4884	1806	Trenčín Region	327
+Slovakia	Tesarske Mlynany	4833	1835	Nitra Region	327
+Slovakia	Miloslavov	4811	1730	Bratislava Region	327
+Slovakia	Mikusovce	4906	1821	Trenčín Region	327
+Slovakia	Mestecko	4917	1826	Trenčín Region	327
+Slovakia	Medzibrod	4879	1935	Banská Bystrica Region	327
+Slovakia	Medne	4909	1829	Trenčín Region	327
+Slovakia	Martin	4907	1892	Žilina Region	327
+Slovakia	Marianka	4825	1706	Bratislava Region	327
+Slovakia	Marcelova	4779	1828	Nitra Region	327
+Slovakia	Mankovce	4843	1833	Nitra Region	327
+Slovakia	Maly Lapas	4830	1818	Nitra Region	327
+Slovakia	Malinovo	4815	1730	Bratislava Region	327
+Slovakia	Malinova	4885	1861	Trenčín Region	327
+Slovakia	Kosecke Podhradie	4897	1831	Trenčín Region	327
+Slovakia	Mala Mana	4815	1826	Nitra Region	327
+Slovakia	Malacky	4844	1702	Bratislava Region	327
+Slovakia	Malachov	4871	1909	Banská Bystrica Region	327
+Slovakia	Makov	4937	1848	Žilina Region	327
+Slovakia	Majcichov	4828	1763	Trnava Region	327
+Slovakia	Machulince	4841	1843	Nitra Region	327
+Slovakia	Lysa pod Makytou	4920	1820	Trenčín Region	327
+Slovakia	Luzianky	4835	1803	Nitra Region	327
+Slovakia	Luky	4919	1823	Trenčín Region	327
+Slovakia	Lukacovce	4840	1794	Nitra Region	327
+Slovakia	Lucky	4913	1940	Žilina Region	327
+Slovakia	Lucenec	4833	1967	Banská Bystrica Region	327
+Slovakia	Lucatin	4878	1932	Banská Bystrica Region	327
+Slovakia	Lubietova	4875	1936	Banská Bystrica Region	327
+Slovakia	Lozorno	4833	1704	Bratislava Region	327
+Slovakia	Lovce	4844	1836	Nitra Region	327
+Slovakia	Lodno	4933	1887	Žilina Region	327
+Slovakia	Liptovsky Trnovec	4912	1955	Žilina Region	327
+Slovakia	Liptovsky Mikulas	4908	1962	Žilina Region	327
+Slovakia	Liptovsky Hradok	4904	1972	Žilina Region	327
+Slovakia	Liptovska Sielnica	4914	1951	Žilina Region	327
+Slovakia	Lipovec	4913	1893	Žilina Region	327
+Slovakia	Likavka	4909	1931	Žilina Region	327
+Slovakia	Lietava	4917	1868	Žilina Region	327
+Slovakia	Liesek	4936	1967	Žilina Region	327
+Slovakia	Levice	4822	1861	Nitra Region	327
+Slovakia	Leopoldov	4845	1776	Trnava Region	327
+Slovakia	Lehota	4831	1799	Nitra Region	327
+Slovakia	Lehnice	4806	1746	Trnava Region	327
+Slovakia	Lednicke Rovne	4907	1828	Trenčín Region	327
+Slovakia	Lazy pod Makytou	4923	1821	Trenčín Region	327
+Slovakia	Lazany	4882	1862	Trenčín Region	327
+Slovakia	Lamac	4819	1705	Bratislava Region	327
+Slovakia	Ladice	4840	1826	Nitra Region	327
+Slovakia	Ladce	4904	1829	Trenčín Region	327
+Slovakia	Kysucky Lieskovec	4934	1882	Žilina Region	327
+Slovakia	Kysucke Nove Mesto	4930	1878	Žilina Region	327
+Slovakia	Kvetoslavov	4806	1734	Trnava Region	327
+Slovakia	Kvasov	4907	1823	Trenčín Region	327
+Slovakia	Kuty	4866	1703	Trnava Region	327
+Slovakia	Kutniky	4797	1767	Trnava Region	327
+Slovakia	Kuklov	4864	1707	Trnava Region	327
+Slovakia	Kuchyna	4841	1716	Bratislava Region	327
+Slovakia	Krusetnica	4938	1934	Žilina Region	327
+Slovakia	Krupina	4836	1906	Banská Bystrica Region	327
+Slovakia	Krizovany nad Dudvahom	4833	1767	Trnava Region	327
+Slovakia	Kremnica	4871	1892	Banská Bystrica Region	327
+Slovakia	Kravany nad Dunajom	4776	1848	Nitra Region	327
+Slovakia	Krasno nad Kysucou	4940	1883	Žilina Region	327
+Slovakia	Krasnany	4921	1889	Žilina Region	327
+Slovakia	Kralovicove Kracany	4799	1755	Trnava Region	327
+Slovakia	Kralova nad Vahom	4817	1784	Nitra Region	327
+Slovakia	Kraliky	4873	1904	Banská Bystrica Region	327
+Slovakia	Kovalov	4870	1728	Trnava Region	327
+Slovakia	Kovacova	4860	1910	Banská Bystrica Region	327
+Slovakia	Kotesova	4924	1860	Žilina Region	327
+Slovakia	Kostolne Kracany	4798	1758	Trnava Region	327
+Slovakia	Kostolna pri Dunaji	4819	1744	Bratislava Region	327
+Slovakia	Koseca	4901	1826	Trenčín Region	327
+Slovakia	Kos	4874	1859	Trenčín Region	327
+Slovakia	Kopcany	4879	1711	Trnava Region	327
+Slovakia	Komjatna	4915	1924	Žilina Region	327
+Slovakia	Komjatice	4816	1817	Nitra Region	327
+Slovakia	Komarno	4812	1832	Nitra Region	327
+Slovakia	Komarno	4776	1812	Nitra Region	327
+Slovakia	Kolta	4802	1841	Nitra Region	327
+Slovakia	Kolinany	4836	1820	Nitra Region	327
+Slovakia	Kolarovo	4792	1798	Nitra Region	327
+Slovakia	Kolarovice	4927	1853	Žilina Region	327
+Slovakia	Adamovske Kochanovce	4885	1793	Trenčín Region	327
+Slovakia	Klubina	4935	1889	Žilina Region	327
+Slovakia	Klenovec	4860	1989	Banská Bystrica Region	327
+Slovakia	Klasov	4828	1826	Nitra Region	327
+Slovakia	Klacno	4892	1866	Trenčín Region	327
+Slovakia	Karlova Ves	4815	1706	Bratislava Region	327
+Slovakia	Kaplna	4829	1746	Bratislava Region	327
+Slovakia	Kanianka	4882	1859	Trenčín Region	327
+Slovakia	Kamenny Most	4785	1866	Nitra Region	327
+Slovakia	Kamenin	4789	1864	Nitra Region	327
+Slovakia	Kamenicna	4782	1804	Nitra Region	327
+Slovakia	Kameniccany	4899	1817	Trenčín Region	327
+Slovakia	Kalna	4820	1852	Nitra Region	327
+Slovakia	Kalinkovo	4806	1725	Bratislava Region	327
+Slovakia	Jelsovce	4838	1806	Nitra Region	327
+Slovakia	Jelka	4815	1751	Trnava Region	327
+Slovakia	Jelenec	4838	1822	Nitra Region	327
+Slovakia	Jedlove Kostolany	4847	1850	Nitra Region	327
+Slovakia	Jarovce	4806	1711	Bratislava Region	327
+Slovakia	Jarok	4828	1796	Nitra Region	327
+Slovakia	Jablonove	4835	1710	Bratislava Region	327
+Slovakia	Jablonec	4833	1745	Bratislava Region	327
+Slovakia	Iza	4775	1823	Nitra Region	327
+Slovakia	Ivanovce	4883	1791	Trenčín Region	327
+Slovakia	Ivanka pri Nitre	4824	1812	Nitra Region	327
+Slovakia	Ivanka pri Dunaji	4819	1726	Bratislava Region	327
+Slovakia	Imel	4790	1814	Nitra Region	327
+Slovakia	Ilava	4900	1824	Trenčín Region	327
+Slovakia	Igram	4829	1746	Bratislava Region	327
+Slovakia	Hybe	4904	1983	Žilina Region	327
+Slovakia	Hvozdnica	4921	1849	Žilina Region	327
+Slovakia	Hviezdoslavov	4807	1735	Trnava Region	327
+Slovakia	Hurbanovo	4787	1819	Nitra Region	327
+Slovakia	Hurbanova Ves	4815	1744	Bratislava Region	327
+Slovakia	Hrustin	4932	1935	Žilina Region	327
+Slovakia	Hruby Sur	4817	1742	Bratislava Region	327
+Slovakia	Hruba Borsa	4818	1748	Bratislava Region	327
+Slovakia	Hronsek	4865	1916	Banská Bystrica Region	327
+Slovakia	Hrochot	4866	1931	Banská Bystrica Region	327
+Slovakia	Hrnciarovce nad Parnou	4834	1757	Trnava Region	327
+Slovakia	Hrinova	4858	1953	Banská Bystrica Region	327
+Slovakia	Hostovce	4842	1836	Nitra Region	327
+Slovakia	Hostie	4845	1844	Nitra Region	327
+Slovakia	Horovce	4905	1826	Trenčín Region	327
+Slovakia	Horny Vadicov	4928	1889	Žilina Region	327
+Slovakia	Horny Lieskov	4906	1844	Trenčín Region	327
+Slovakia	Horny Bar	4795	1746	Trnava Region	327
+Slovakia	Horne Srnie	4899	1810	Trenčín Region	327
+Slovakia	Sl'azany	4839	1833	Nitra Region	327
+Slovakia	Horne Saliby	4812	1776	Trnava Region	327
+Slovakia	Horne Oresany	4847	1744	Trnava Region	327
+Slovakia	Motesice	4883	1819	Trenčín Region	327
+Slovakia	Horne Lefantovce	4842	1814	Nitra Region	327
+Slovakia	Horna Suca	4897	1798	Trenčín Region	327
+Slovakia	Horna Poton	4804	1749	Trnava Region	327
+Slovakia	Horna Poruba	4894	1830	Trenčín Region	327
+Slovakia	Horna Micina	4870	1921	Banská Bystrica Region	327
+Slovakia	Horna Kralova	4825	1791	Nitra Region	327
+Slovakia	Horna Breznica	4911	1825	Trenčín Region	327
+Slovakia	Holice	4799	1748	Trnava Region	327
+Slovakia	Holic	4881	1716	Trnava Region	327
+Slovakia	Hnusta	4857	1995	Banská Bystrica Region	327
+Slovakia	Hlohovec	4843	1780	Trnava Region	327
+Slovakia	Limbach	4829	1722	Bratislava Region	327
+Slovakia	Hiadel	4881	1932	Banská Bystrica Region	327
+Slovakia	Handlova	4873	1876	Trenčín Region	327
+Slovakia	Hamuliakovo	4804	1725	Bratislava Region	327
+Slovakia	Golianovo	4827	1819	Nitra Region	327
+Slovakia	Zalesie	4817	1727	Bratislava Region	327
+Slovakia	Gbely	4872	1712	Trnava Region	327
+Slovakia	Gbelce	4785	1851	Nitra Region	327
+Slovakia	Galanta	4819	1773	Trnava Region	327
+Slovakia	Gabcikovo	4789	1758	Trnava Region	327
+Slovakia	Filakovo	4827	1982	Banská Bystrica Region	327
+Slovakia	Farna	4801	1851	Nitra Region	327
+Slovakia	Fackov	4901	1860	Žilina Region	327
+Slovakia	Dvory nad Zitavou	4799	1827	Nitra Region	327
+Slovakia	Bratislava - Vajnory	4821	1721	Bratislava Region	327
+Slovakia	Chorvatsky Grob - Cierna Voda	4822	1723	Bratislava Region	327
+Slovakia	Hajske	4825	1787	Nitra Region	327
+Slovakia	Dunajsky Klatov	4803	1770	Trnava Region	327
+Slovakia	Dunajska Streda	4799	1761	Trnava Region	327
+Slovakia	Dunajov	4936	1882	Žilina Region	327
+Slovakia	Dulovce	4787	1827	Nitra Region	327
+Slovakia	Dulov	4904	1826	Trenčín Region	327
+Slovakia	Dudince	4817	1889	Banská Bystrica Region	327
+Slovakia	Dubravka	4819	1704	Bratislava Region	327
+Slovakia	Dubova	4837	1734	Bratislava Region	327
+Slovakia	Dubodiel	4876	1811	Trenčín Region	327
+Slovakia	Dubnica nad Vahom	4896	1817	Trenčín Region	327
+Slovakia	Drietoma	4889	1795	Trenčín Region	327
+Slovakia	Plevnik-Drienove	4917	1850	Trenčín Region	327
+Slovakia	Domasa	4801	1866	Nitra Region	327
+Slovakia	Dolny Vadicov	4927	1885	Žilina Region	327
+Slovakia	Dolny Stal	4793	1772	Trnava Region	327
+Slovakia	Dolny Kubin	4921	1930	Žilina Region	327
+Slovakia	Stitare	4835	1816	Nitra Region	327
+Slovakia	Dolne Srnie	4880	1782	Trenčín Region	327
+Slovakia	Dolne Oresany	4844	1743	Trnava Region	327
+Slovakia	Dolne Obdokovce	4831	1821	Nitra Region	327
+Slovakia	Dolne Lefantovce	4842	1812	Nitra Region	327
+Slovakia	Dolne Kockovce	4909	1833	Trenčín Region	327
+Slovakia	Dolna Suca	4896	1803	Trenčín Region	327
+Slovakia	Dolna Streda	4827	1775	Trnava Region	327
+Slovakia	Dolna Poruba	4891	1830	Trenčín Region	327
+Slovakia	Dolna Breznica	4908	1826	Trenčín Region	327
+Slovakia	Dolany	4842	1738	Bratislava Region	327
+Slovakia	Dojc	4868	1725	Trnava Region	327
+Slovakia	Dohnany	4915	1829	Trenčín Region	327
+Slovakia	Dlha nad Vahom	4817	1786	Nitra Region	327
+Slovakia	Diakovce	4813	1784	Nitra Region	327
+Slovakia	Detva	4856	1942	Banská Bystrica Region	327
+Slovakia	Dedinka pri Dunaji	4818	1735	Bratislava Region	327
+Slovakia	Cilizska Radvan	4783	1770	Trnava Region	327
+Slovakia	Cigel	4871	1864	Trenčín Region	327
+Slovakia	Cifer	4832	1749	Trnava Region	327
+Slovakia	Cierny Balog	4875	1965	Banská Bystrica Region	327
+Slovakia	Cierne	4949	1882	Žilina Region	327
+Slovakia	Cierna Voda	4813	1765	Trnava Region	327
+Slovakia	Cicov	4777	1777	Nitra Region	327
+Slovakia	Chorvatsky Grob	4823	1729	Bratislava Region	327
+Slovakia	Cerveny Kamen	4909	1818	Trenčín Region	327
+Slovakia	Cerova	4857	1852	Trenčín Region	327
+Slovakia	Cenkovce	4811	1743	Trnava Region	327
+Slovakia	Celadice	4833	1824	Nitra Region	327
+Slovakia	Cechynce	4825	1816	Nitra Region	327
+Slovakia	Cataj	4827	1748	Bratislava Region	327
+Slovakia	Cata	4795	1865	Nitra Region	327
+Slovakia	Castkov	4875	1735	Trnava Region	327
+Slovakia	Casta	4840	1736	Bratislava Region	327
+Slovakia	Cary	4866	1709	Trnava Region	327
+Slovakia	Caradice	4836	1851	Nitra Region	327
+Slovakia	Calovec	4782	1799	Nitra Region	327
+Slovakia	Cakajovce	4837	1804	Nitra Region	327
+Slovakia	Cadca	4944	1879	Žilina Region	327
+Slovakia	Cachtice	4871	1779	Trenčín Region	327
+Slovakia	Cabaj-Capor	4824	1803	Nitra Region	327
+Slovakia	Cab	4841	1799	Nitra Region	327
+Slovakia	Bytca	4922	1856	Žilina Region	327
+Slovakia	Budmerice	4836	1741	Bratislava Region	327
+Slovakia	Brusno	4879	1938	Banská Bystrica Region	327
+Slovakia	Brodske	4869	1701	Trnava Region	327
+Slovakia	Brezova pod Bradlom	4866	1754	Trenčín Region	327
+Slovakia	Brezno	4880	1964	Banská Bystrica Region	327
+Slovakia	Bratislava	4815	1711	Bratislava Region	327
+Slovakia	Branc	4822	1814	Nitra Region	327
+Slovakia	Bosany	4858	1825	Trenčín Region	327
+Slovakia	Bosaca	4883	1784	Trenčín Region	327
+Slovakia	Borsky Mikulas	4863	1721	Trnava Region	327
+Slovakia	Borsky Svaety Jur	4861	1705	Trnava Region	327
+Slovakia	Borinka	4826	1709	Bratislava Region	327
+Slovakia	Borcice	4898	1814	Trenčín Region	327
+Slovakia	Bolesov	4899	1816	Trenčín Region	327
+Slovakia	Boleraz	4847	1749	Trnava Region	327
+Slovakia	Bojnice	4879	1859	Trenčín Region	327
+Slovakia	Bohunice	4902	1820	Trenčín Region	327
+Slovakia	Bohdanovce nad Trnavou	4843	1754	Trnava Region	327
+Slovakia	Bobot	4881	1819	Trenčín Region	327
+Slovakia	Blatne	4827	1742	Bratislava Region	327
+Slovakia	Bina	4792	1864	Nitra Region	327
+Slovakia	Biely Kostol	4837	1753	Trnava Region	327
+Slovakia	Besenova	4910	1943	Žilina Region	327
+Slovakia	Bernolakovo	4820	1730	Bratislava Region	327
+Slovakia	Belusa	4906	1833	Trenčín Region	327
+Slovakia	Beladice	4834	1829	Nitra Region	327
+Slovakia	Banska Stiavnica	4845	1891	Banská Bystrica Region	327
+Slovakia	Banska Bystrica	4874	1915	Banská Bystrica Region	327
+Slovakia	Banska Bela	4847	1893	Banská Bystrica Region	327
+Slovakia	Banovce nad Bebravou	4872	1826	Trenčín Region	327
+Slovakia	Banov	4805	1819	Nitra Region	327
+Slovakia	Bajc	4793	1821	Nitra Region	327
+Slovakia	Bahon	4831	1745	Bratislava Region	327
+Slovakia	Badin	4866	1912	Banská Bystrica Region	327
+Slovakia	Babindol	4829	1824	Nitra Region	327
+Slovakia	Bab	4831	1787	Nitra Region	327
+Slovakia	Andovce	4799	1811	Nitra Region	327
+Slovakia	Aleksince	4837	1795	Nitra Region	327
+Slovakia	Abraham	4852	1862	Banská Bystrica Region	327
+Slovakia	Abraham	4825	1762	Trnava Region	327
+Slovakia	Zohor	4832	1698	Bratislava Region	327
+Slovakia	Zahorska Ves	4838	1685	Bratislava Region	327
+Slovakia	Vysoka pri Morave	4833	1691	Bratislava Region	327
+Slovakia	Suchohrad	4840	1687	Bratislava Region	327
+Slovakia	Male Levare	4850	1698	Bratislava Region	327
+Slovakia	Lab	4837	1698	Bratislava Region	327
+Slovakia	Kostoliste	4845	1698	Bratislava Region	327
+Slovakia	Jakubov	4842	1693	Bratislava Region	327
+Slovakia	Gajary	4847	1693	Bratislava Region	327
+Slovakia	Devinska Nova Ves	4821	1698	Bratislava Region	327
+Slovakia	Devin	4817	1698	Bratislava Region	327
+Slovakia	Oravska Lesna	4937	1918	Žilina Region	327
+Slovakia	Kralova pri Senci	4820	1745	Bratislava Region	327
+Slovakia	Vagfuezes	4785	1805	Nitra Region	327
+Slovakia	Spisska Sobota	4906	2032	Prešov Region	327
+Slovakia	Dunajska Luzna	4808	1726	Bratislava Region	327
+Slovakia	Sastin-Straze	4864	1715	Trnava Region	327
+Slovakia	Vinosady	4831	1729	Bratislava Region	327
+Slovakia	Dlhe diely	4815	1705	Bratislava Region	327
+Slovakia	Cierne Klacany	4835	1842	Nitra Region	327
+Slovakia	Kostolna-Zariecie	4888	1797	Trenčín Region	327
+Slovakia	Trencianske Stankovce	4884	1799	Trenčín Region	327
+Slovakia	Kecerovce	4883	2141	Košice Region	327
+Slovakia	Harmanec	4879	1908	Banská Bystrica Region	327
+Slovenia	Zuzemberk	4583	1493	Municipality of Žužemberk	325
+Slovenia	Zrkovci	4655	1571	Urban Municipality of Maribor	325
+Slovenia	Zlatolicje	4646	1579	Municipality of Starše	325
+Slovenia	Zirovnica	4640	1414	Municipality of Žirovnica	325
+Slovenia	Ziri	4604	1411	Municipality of Žiri	325
+Slovenia	Zimica	4653	1575	Municipality of Duplek	325
+Slovenia	Zice	4632	1548	Municipality of Slovenske Konjice	325
+Slovenia	Zgornji Duplek	4651	1572	Municipality of Duplek	325
+Slovenia	Zgornji Brnik	4624	1448	Municipality of Cerklje na Gorenjskem	325
+Slovenia	Zgornje Pirnice	4614	1443	Municipality of Medvode	325
+Slovenia	Zgornje Jezersko	4639	1451	Municipality of Jezersko	325
+Slovenia	Zgornje Hoce	4649	1562	Municipality of Hoče–Slivnica	325
+Slovenia	Zgornje Gorje	4638	1407	Gorje	325
+Slovenia	Zgornje Duplje	4631	1429	Municipality of Naklo	325
+Slovenia	Zgornje Bitnje	4622	1434	Urban Municipality of Kranj	325
+Slovenia	Zgornja Volicina	4653	1578	Municipality of Duplek	325
+Slovenia	Zgornja Velka	4668	1577	Municipality of Šentilj	325
+Slovenia	Zgornja Polskava	4643	1561	Municipality of Slovenska Bistrica	325
+Slovenia	Zgornja Kungota	4664	1561	Municipality of Kungota	325
+Slovenia	Zgornja Hajdina	4641	1584	Hajdina	325
+Slovenia	Zgornja Bistrica	4640	1554	Municipality of Slovenska Bistrica	325
+Slovenia	Zgornja Besnica	4627	1428	Urban Municipality of Kranj	325
+Slovenia	Zeljne	4566	1489	Municipality of Kočevje	325
+Slovenia	Zelezniki	4622	1417	Municipality of Železniki	325
+Slovenia	Zbilje	4617	1442	Urban Municipality of Kranj	325
+Slovenia	Zalec	4625	1516	Municipality of Žalec	325
+Slovenia	Zagorje ob Savi	4613	1500	Municipality of Zagorje ob Savi	325
+Slovenia	Zabukovica	4621	1516	Municipality of Žalec	325
+Slovenia	Zabreznica	4640	1415	Municipality of Žirovnica	325
+Slovenia	Vuzenica	4660	1516	Municipality of Vuzenica	325
+Slovenia	Vuhred	4659	1524	Municipality of Radlje ob Dravi	325
+Slovenia	Vrzdenec	4602	1427	Municipality of Horjul	325
+Slovenia	Vrtojba	4591	1363	Municipality of Šempeter–Vrtojba	325
+Slovenia	Vrhpolje pri Kamniku	4623	1463	Municipality of Kamnik	325
+Slovenia	Vrhpolje	4586	1396	Municipality of Vipava	325
+Slovenia	Vrhnika	4596	1429	Municipality of Vrhnika	325
+Slovenia	Vrbje	4625	1515	Municipality of Žalec	325
+Slovenia	Vransko	4624	1495	Municipality of Vransko	325
+Slovenia	Volcja Draga	4591	1368	Municipality of Renče–Vogrsko	325
+Slovenia	Volce	4618	1371	Municipality of Tolmin	325
+Slovenia	Voklo	4622	1442	Municipality of Šenčur	325
+Slovenia	Vojnik	4629	1530	Municipality of Vojnik	325
+Slovenia	Vogrsko	4591	1370	Municipality of Renče–Vogrsko	325
+Slovenia	Voglje	4622	1444	Municipality of Šenčur	325
+Slovenia	Vodice	4619	1449	Municipality of Vodice	325
+Slovenia	Vnanje Gorice	4601	1442	Municipality of Brezovica	325
+Slovenia	Vitovlje	4594	1377	Urban Municipality of Nova Gorica	325
+Slovenia	Vitanje	4638	1530	Municipality of Vitanje	325
+Slovenia	Visoko	4627	1442	Municipality of Šenčur	325
+Slovenia	Visnja Gora	4595	1475	Municipality of Ivančna Gorica	325
+Slovenia	Virmase	4618	1433	Škofja Loka	325
+Slovenia	Vipava	4585	1396	Municipality of Vipava	325
+Slovenia	Videm	4585	1469	Municipality of Dobrepolje	325
+Slovenia	Verzej	4658	1616	Municipality of Veržej	325
+Slovenia	Verd	4596	1431	Municipality of Vrhnika	325
+Slovenia	Veliko Mlacevo	4594	1468	Municipality of Grosuplje	325
+Slovenia	Velike Lasce	4583	1464	Municipality of Velike Lašče	325
+Slovenia	Velike Brusnice	4580	1526	Urban Municipality of Novo Mesto	325
+Slovenia	Velika Polana	4657	1635	Municipality of Velika Polana	325
+Slovenia	Valburga	4617	1443	Municipality of Medvode	325
+Slovenia	Ursna Sela	4572	1513	Urban Municipality of Novo Mesto	325
+Slovenia	Unec	4582	1429	Municipality of Cerknica	325
+Slovenia	Turnisce	4663	1631	Municipality of Turnišče	325
+Slovenia	Trzin	4614	1456	Municipality of Trzin	325
+Slovenia	Trzic	4636	1431	Municipality of Tržič	325
+Slovenia	Tropovci	4665	1610	Municipality of Tišina	325
+Slovenia	Trnovlje pri Celju	4626	1530	Urban Municipality of Celje	325
+Slovenia	Trnje	4659	1631	Municipality of Črenšovci	325
+Slovenia	Trebnje	4590	1502	Trebnje	325
+Slovenia	Trbovlje	4615	1505	Municipality of Trbovlje	325
+Slovenia	Trboje	4620	1442	Municipality of Šenčur	325
+Slovenia	Topolsica	4640	1502	Municipality of Šoštanj	325
+Slovenia	Tolmin	4618	1373	Municipality of Tolmin	325
+Slovenia	Velenje	4636	1511	Urban Municipality of Velenje	325
+Slovenia	Tepanje	4635	1548	Municipality of Slovenske Konjice	325
+Slovenia	Sveti Duh	4618	1433	Škofja Loka	325
+Slovenia	Sveti Anton	4553	1383	Urban Municipality of Koper	325
+Slovenia	Suhadole	4618	1455	Komenda	325
+Slovenia	Strunjan	4552	1361	Municipality of Piran	325
+Slovenia	Strahinj	4628	1432	Municipality of Naklo	325
+Slovenia	Store	4622	1531	Municipality of Štore	325
+Slovenia	Stojnci	4638	1598	Municipality of Markovci	325
+Slovenia	Sticna	4596	1481	Municipality of Ivančna Gorica	325
+Slovenia	Starse	4647	1577	Municipality of Starše	325
+Slovenia	Stari Trg pri Lozu	4571	1447	Municipality of Loška Dolina	325
+Slovenia	Stari Trg	4650	1507	Urban Municipality of Slovenj Gradec	325
+Slovenia	Stara Vrhnika	4597	1428	Municipality of Vrhnika	325
+Slovenia	Stara Loka	4617	1430	Škofja Loka	325
+Slovenia	Stanezice	4612	1443	Ljubljana	325
+Slovenia	Srednje Jarse	4616	1460	Municipality of Domžale	325
+Slovenia	Srednje Bitnje	4622	1433	Urban Municipality of Kranj	325
+Slovenia	Srednja Vas v Bohinju	4630	1392	Radovljica	325
+Slovenia	Sredisce ob Dravi	4639	1627	Municipality of Središče ob Dravi	325
+Slovenia	Spuhlja	4641	1592	Urban Municipality of Ptuj	325
+Slovenia	Spodnji Slemen	4657	1553	Municipality of Selnica ob Dravi	325
+Slovenia	Spodnji Duplek	4650	1575	Municipality of Duplek	325
+Slovenia	Spodnje Pirnice	4613	1444	Municipality of Medvode	325
+Slovenia	Spodnje Jarse	4615	1460	Municipality of Domžale	325
+Slovenia	Spodnje Hoce	4650	1565	Municipality of Hoče–Slivnica	325
+Slovenia	Spodnje Gorje	4641	1404	Gorje	325
+Slovenia	Spodnje Gameljne	4612	1450	Ljubljana	325
+Slovenia	Spodnje Duplje	4630	1430	Municipality of Naklo	325
+Slovenia	Spodnja Volicina	4654	1582	Municipality of Lenart	325
+Slovenia	Spodnja Slivnica	4592	1466	Municipality of Grosuplje	325
+Slovenia	Spodnja Polskava	4641	1564	Municipality of Slovenska Bistrica	325
+Slovenia	Spodnja Idrija	4603	1403	Municipality of Idrija	325
+Slovenia	Spodnja Besnica	4626	1431	Municipality of Naklo	325
+Slovenia	Sostanj	4638	1505	Municipality of Šoštanj	325
+Slovenia	Sodrazica	4576	1464	Municipality of Sodražica	325
+Slovenia	Smrjene	4594	1459	Municipality of Škofljica	325
+Slovenia	Smlednik	4616	1443	Municipality of Medvode	325
+Slovenia	Smartno pri Slovenj Gradcu	4649	1511	Urban Municipality of Slovenj Gradec	325
+Slovenia	Smartno pri Litiji	4604	1484	Municipality of Šmartno pri Litiji	325
+Slovenia	Smartno ob Paki	4633	1503	Municipality of Šmartno ob Paki	325
+Slovenia	Smarje pri Jelsah	4623	1552	Municipality of Šmarje pri Jelšah	325
+Slovenia	Smarje-Sap	4598	1461	Municipality of Grosuplje	325
+Slovenia	Smarje	4550	1372	Urban Municipality of Koper	325
+Slovenia	Smarca	4619	1460	Municipality of Kamnik	325
+Slovenia	Slovenske Konjice	4634	1542	Municipality of Slovenske Konjice	325
+Slovenia	Slovenska Bistrica	4639	1557	Municipality of Slovenska Bistrica	325
+Slovenia	Slovenj Gradec	4651	1508	Urban Municipality of Slovenj Gradec	325
+Slovenia	Slovenja Vas	4645	1580	Hajdina	325
+Slovenia	Slivnica pri Mariboru	4648	1566	Municipality of Hoče–Slivnica	325
+Slovenia	Sladki Vrh	4669	1574	Municipality of Apače	325
+Slovenia	Skoke	4649	1569	Municipality of Hoče–Slivnica	325
+Slovenia	Skofljica	4598	1457	Municipality of Škofljica	325
+Slovenia	Skofja Loka	4617	1431	Škofja Loka	325
+Slovenia	Zgornje Skofije	4557	1380	Urban Municipality of Koper	325
+Slovenia	Skocjan	4553	1376	Urban Municipality of Koper	325
+Slovenia	Skale	4638	1510	Urban Municipality of Velenje	325
+Slovenia	Sinja Gorica	4598	1432	Municipality of Vrhnika	325
+Slovenia	Sezana	4571	1387	Municipality of Sežana	325
+Slovenia	Sevnica	4601	1532	Municipality of Sevnica	325
+Slovenia	Serdica	4682	1603	Municipality of Rogašovci	325
+Slovenia	Sentvid pri Sticni	4595	1484	Municipality of Ivančna Gorica	325
+Slovenia	Sentjur	4622	1540	Sentjur	325
+Slovenia	Sentjernej	4584	1533	Municipality of Šentjernej	325
+Slovenia	Sentjanz pri Dravogradu	4656	1504	Municipality of Dravograd	325
+Slovenia	Sentilj v Slov. Goricah	4668	1565	Municipality of Šentilj	325
+Slovenia	Senozeti	4609	1473	Dol pri Ljubljani	325
+Slovenia	Senozece	4572	1404	Municipality of Divača	325
+Slovenia	Senovo	4602	1548	Urban Municipality of Krško	325
+Slovenia	Sencur	4625	1442	Municipality of Šenčur	325
+Slovenia	Sempeter v Savinjski Dolini	4626	1512	Municipality of Žalec	325
+Slovenia	Sempeter pri Gorici	4593	1364	Municipality of Šempeter–Vrtojba	325
+Slovenia	Sempas	4593	1374	Urban Municipality of Nova Gorica	325
+Slovenia	Semic	4565	1518	Municipality of Semič	325
+Slovenia	Selnica ob Muri	4668	1570	Municipality of Šentilj	325
+Slovenia	Selca	4622	1421	Municipality of Železniki	325
+Slovenia	Sela pri Dobovi	4592	1563	Municipality of Brežice	325
+Slovenia	Secovlje	4548	1362	Municipality of Piran	325
+Slovenia	Salka Vas	4565	1488	Municipality of Kočevje	325
+Slovenia	Ruse	4654	1552	Municipality of Ruše	325
+Slovenia	Rovte	4599	1418	Logatec	325
+Slovenia	Rogoza	4650	1568	Municipality of Hoče–Slivnica	325
+Slovenia	Rogatec	4623	1570	Municipality of Rogatec	325
+Slovenia	Rogaska Slatina	4624	1564	Municipality of Rogaška Slatina	325
+Slovenia	Rimske Toplice	4612	1519	Municipality of Laško	325
+Slovenia	Ribno	4633	1411	Municipality of Bled	325
+Slovenia	Ribnica	4574	1473	Municipality of Ribnica	325
+Slovenia	Renkovci	4664	1630	Municipality of Turnišče	325
+Slovenia	Rence	4589	1367	Municipality of Renče–Vogrsko	325
+Slovenia	Recica ob Savinji	4632	1492	Municipality of Rečica ob Savinji	325
+Slovenia	Spodnja Recica	4616	1522	Municipality of Laško	325
+Slovenia	Razvanje	4651	1564	Urban Municipality of Maribor	325
+Slovenia	Ravne na Koroskem	4654	1497	Municipality of Ravne na Koroškem	325
+Slovenia	Ravne	4641	1506	Municipality of Šoštanj	325
+Slovenia	Ratece	4647	1371	Municipality of Kranjska Gora	325
+Slovenia	Rakitna	4589	1444	Municipality of Brezovica	325
+Slovenia	Rakican	4665	1620	Urban Municipality of Murska Sobota	325
+Slovenia	Rakek	4581	1431	Municipality of Cerknica	325
+Slovenia	Radovljica	4634	1418	Radovljica	325
+Slovenia	Radomlje	4617	1461	Municipality of Domžale	325
+Slovenia	Radlje ob Dravi	4662	1522	Municipality of Radlje ob Dravi	325
+Slovenia	Radenci	4664	1604	Municipality of Radenci	325
+Slovenia	Radece	4607	1518	Municipality of Radeče	325
+Slovenia	Race	4645	1568	Municipality of Rače–Fram	325
+Slovenia	Puconci	4670	1616	Municipality of Puconci	325
+Slovenia	Ptuj	4642	1587	Urban Municipality of Ptuj	325
+Slovenia	Prvacina	4589	1372	Urban Municipality of Nova Gorica	325
+Slovenia	Prevoje pri Sentvidu	4617	1467	Lukovica	325
+Slovenia	Prevalje	4655	1492	Municipality of Prevalje	325
+Slovenia	Prestranek	4573	1419	Municipality of Postojna	325
+Slovenia	Preserje pri Radomljah	4617	1460	Municipality of Mengeš	325
+Slovenia	Prepolje	4644	1576	Municipality of Starše	325
+Slovenia	Predoslje	4627	1439	Urban Municipality of Kranj	325
+Slovenia	Preddvor	4630	1442	Municipality of Preddvor	325
+Slovenia	Prebold	4624	1509	Prebold	325
+Slovenia	Pragersko	4640	1566	Municipality of Slovenska Bistrica	325
+Slovenia	Bonini	4553	1378	Urban Municipality of Koper	325
+Slovenia	Postojna	4577	1422	Municipality of Postojna	325
+Slovenia	Portoroz	4551	1359	Municipality of Piran	325
+Slovenia	Pongrac	4622	1513	Municipality of Žalec	325
+Slovenia	Polzela	4628	1507	Municipality of Polzela	325
+Slovenia	Poljcane	4631	1558	Municipality of Poljčane	325
+Slovenia	Polica	4598	1470	Municipality of Grosuplje	325
+Slovenia	Polhov Gradec	4607	1432	Municipality of Dobrova–Polhov Gradec	325
+Slovenia	Podvinci	4643	1592	Urban Municipality of Ptuj	325
+Slovenia	Podreca	4617	1441	Urban Municipality of Kranj	325
+Slovenia	Podpec	4597	1442	Municipality of Brezovica	325
+Slovenia	Podljubelj	4641	1428	Municipality of Tržič	325
+Slovenia	Podkraj pri Velenju	4635	1509	Urban Municipality of Velenje	325
+Slovenia	Podgrad	4552	1415	Municipality of Ilirska Bistrica	325
+Slovenia	Podgorje	4647	1508	Urban Municipality of Slovenj Gradec	325
+Slovenia	Podgorje	4622	1458	Municipality of Kamnik	325
+Slovenia	Podgorci	4643	1606	Municipality of Ormož	325
+Slovenia	Podcetrtek	4616	1560	Municipality of Podčetrtek	325
+Slovenia	Podbrezje	4630	1428	Municipality of Naklo	325
+Slovenia	Podbrdo	4621	1396	Municipality of Tolmin	325
+Slovenia	Pobrezje	4638	1588	Municipality of Videm	325
+Slovenia	Plavje	4557	1380	Urban Municipality of Koper	325
+Slovenia	Planina	4583	1425	Municipality of Postojna	325
+Slovenia	Pivka	4568	1420	Pivka	325
+Slovenia	Piran	4553	1357	Municipality of Piran	325
+Slovenia	Pijava Gorica	4595	1457	Municipality of Škofljica	325
+Slovenia	Petrovce	4624	1519	Municipality of Žalec	325
+Slovenia	Petisovci	4653	1646	Municipality of Lendava	325
+Slovenia	Petanjci	4665	1607	Municipality of Tišina	325
+Slovenia	Pesnica	4661	1568	Pesnica	325
+Slovenia	Pekre	4655	1560	Urban Municipality of Maribor	325
+Slovenia	Zgornje Partinje	4660	1576	Municipality of Sveti Jurij v Slovenskih Goricah	325
+Slovenia	Pamece	4653	1508	Urban Municipality of Slovenj Gradec	325
+Slovenia	Ozeljan	4594	1373	Urban Municipality of Nova Gorica	325
+Slovenia	Otocec	4584	1523	Municipality of Šmarješke Toplice	325
+Slovenia	Otiski Vrh	4657	1503	Municipality of Dravograd	325
+Slovenia	Ormoz	4641	1615	Municipality of Ormož	325
+Slovenia	Oplotnica	4639	1545	Municipality of Oplotnica	325
+Slovenia	Odranci	4659	1628	Municipality of Odranci	325
+Slovenia	Obrez	4640	1623	Municipality of Središče ob Dravi	325
+Slovenia	Novo Mesto	4580	1517	Urban Municipality of Novo Mesto	325
+Slovenia	Nova Gorica	4596	1365	Urban Municipality of Nova Gorica	325
+Slovenia	Notranje Gorice	4599	1440	Municipality of Brezovica	325
+Slovenia	Njiverce	4640	1581	Hajdina	325
+Slovenia	Nedelica	4662	1633	Municipality of Turnišče	325
+Slovenia	Naklo	4627	1432	Municipality of Naklo	325
+Slovenia	Muta	4661	1517	Municipality of Muta	325
+Slovenia	Murska Sobota	4666	1617	Urban Municipality of Murska Sobota	325
+Slovenia	Mozirje	4634	1496	Municipality of Mozirje	325
+Slovenia	Moste	4642	1413	Municipality of Žirovnica	325
+Slovenia	Moste	4620	1455	Komenda	325
+Slovenia	Moskanjci	4642	1599	Municipality of Gorišnica	325
+Slovenia	Morje	4644	1562	Municipality of Rače–Fram	325
+Slovenia	Moravske Toplice	4668	1622	Municipality of Moravske Toplice	325
+Slovenia	Moravce	4614	1474	Municipality of Moravče	325
+Slovenia	Mokronog	4594	1514	Municipality of Mokronog–Trebelno	325
+Slovenia	Mojstrana	4642	1388	Municipality of Kranjska Gora	325
+Slovenia	Mlaka pri Kranju	4628	1435	Urban Municipality of Kranj	325
+Slovenia	Mislinjska Dobrava	4647	1512	Urban Municipality of Slovenj Gradec	325
+Slovenia	Mislinja	4644	1520	Municipality of Mislinja	325
+Slovenia	Mirna Pec	4586	1508	Municipality of Mirna Peč	325
+Slovenia	Mirna	4595	1506	Municipality of Mirna	325
+Slovenia	Miren	4590	1361	Municipality of Miren–Kostanjevica	325
+Slovenia	Miklavz na Dravskem Polju	4651	1570	Municipality of Miklavž na Dravskem Polju	325
+Slovenia	Migojnice	4623	1517	Municipality of Žalec	325
+Slovenia	Mezica	4652	1485	Municipality of Mežica	325
+Slovenia	Metlika	4565	1531	Municipality of Metlika	325
+Slovenia	Menges	4617	1457	Municipality of Mengeš	325
+Slovenia	Melinci	4657	1624	Municipality of Beltinci	325
+Slovenia	Mekinje	4623	1462	Municipality of Kamnik	325
+Slovenia	Medvode	4614	1441	Municipality of Medvode	325
+Slovenia	Martjanci	4669	1620	Municipality of Moravske Toplice	325
+Slovenia	Maribor	4656	1565	Urban Municipality of Maribor	325
+Slovenia	Majsperk	4635	1573	Municipality of Majšperk	325
+Slovenia	Lukavci	4654	1615	Municipality of Križevci	325
+Slovenia	Loz	4572	1447	Municipality of Loška Dolina	325
+Slovenia	Lovrenc na Pohorju	4654	1539	Municipality of Lovrenc na Pohorju	325
+Slovenia	Lovrenc na Dravskem Polju	4637	1578	Municipality of Kidričevo	325
+Slovenia	Lokve	4560	1517	Municipality of Črnomelj	325
+Slovenia	Lokovica	4636	1505	Municipality of Šoštanj	325
+Slovenia	Lokev	4566	1393	Municipality of Sežana	325
+Slovenia	Lokavec	4590	1388	Municipality of Ajdovščina	325
+Slovenia	Loka pri Mengsu	4615	1457	Municipality of Mengeš	325
+Slovenia	Log pri Brezovici	4602	1437	Log–Dragomer	325
+Slovenia	Loce	4630	1550	Municipality of Slovenske Konjice	325
+Slovenia	Ljutomer	4652	1620	Ljutomer	325
+Slovenia	Ljubno ob Savinji	4634	1483	Municipality of Ljubno	325
+Slovenia	Ljubljana	4605	1451	Ljubljana	325
+Slovenia	Ljubecna	4626	1532	Urban Municipality of Celje	325
+Slovenia	Litija	4606	1482	Municipality of Litija	325
+Slovenia	Lipovci	4663	1623	Municipality of Beltinci	325
+Slovenia	Lipa	4661	1629	Municipality of Beltinci	325
+Slovenia	Limbus	4655	1558	Urban Municipality of Maribor	325
+Slovenia	Liboje	4621	1520	Municipality of Žalec	325
+Slovenia	Letus	4632	1502	Municipality of Braslovče	325
+Slovenia	Leskovec pri Krskem	4594	1547	Urban Municipality of Krško	325
+Slovenia	Leskovec	4638	1563	Municipality of Slovenska Bistrica	325
+Slovenia	Lesce	4636	1416	Radovljica	325
+Slovenia	Lendava	4656	1645	Municipality of Lendava	325
+Slovenia	Lenart v Slovenskih Goricah	4658	1583	Municipality of Lenart	325
+Slovenia	Lasko	4615	1524	Municipality of Laško	325
+Slovenia	Lancova Vas	4637	1586	Municipality of Videm	325
+Slovenia	Krtina	4615	1465	Lukovica	325
+Slovenia	Krsko	4596	1549	Urban Municipality of Krško	325
+Slovenia	Krska Vas	4590	1557	Municipality of Brežice	325
+Slovenia	Kropa	4630	1420	Radovljica	325
+Slovenia	Kromberk	4596	1367	Urban Municipality of Nova Gorica	325
+Slovenia	Krog	4664	1614	Urban Municipality of Murska Sobota	325
+Slovenia	Krmelj	4598	1519	Municipality of Sevnica	325
+Slovenia	Krize	4634	1430	Municipality of Tržič	325
+Slovenia	Kriz	4574	1387	Municipality of Sežana	325
+Slovenia	Kresnice	4610	1479	Municipality of Moravče	325
+Slovenia	Krcevina pri Vurbergu	4648	1581	Urban Municipality of Ptuj	325
+Slovenia	Kranjska Gora	4646	1378	Municipality of Kranjska Gora	325
+Slovenia	Kranj	4624	1436	Urban Municipality of Kranj	325
+Slovenia	Kozje	4607	1556	Municipality of Kozje	325
+Slovenia	Kozjak nad Pesnico	4661	1563	Municipality of Kungota	325
+Slovenia	Kozina	4561	1394	Municipality of Hrpelje–Kozina	325
+Slovenia	Kovor	4635	1428	Municipality of Tržič	325
+Slovenia	Kotlje	4652	1499	Municipality of Ravne na Koroškem	325
+Slovenia	Kostanjevica na Krki	4585	1542	Municipality of Kostanjevica na Krki	325
+Slovenia	Kosnica pri Celju	4622	1523	Urban Municipality of Celje	325
+Slovenia	Koper	4555	1373	Urban Municipality of Koper	325
+Slovenia	Komen	4582	1375	Municipality of Komen	325
+Slovenia	Kokrica	4627	1436	Urban Municipality of Kranj	325
+Slovenia	Kocevje	4564	1486	Municipality of Kočevje	325
+Slovenia	Kobilje	4669	1639	Municipality of Kobilje	325
+Slovenia	Kobarid	4625	1358	Municipality of Kobarid	325
+Slovenia	Kidricevo	4640	1580	Municipality of Kidričevo	325
+Slovenia	Kasaze	4623	1520	Municipality of Žalec	325
+Slovenia	Kanizarica	4555	1517	Municipality of Črnomelj	325
+Slovenia	Kanal	4609	1363	Municipality of Kanal ob Soči	325
+Slovenia	Kamnik pod Krimom	4595	1441	Municipality of Brezovica	325
+Slovenia	Kamnik	4623	1461	Municipality of Kamnik	325
+Slovenia	Kamnica	4657	1561	Urban Municipality of Maribor	325
+Slovenia	Kamna Gorica	4632	1420	Radovljica	325
+Slovenia	Kalce	4590	1419	Logatec	325
+Slovenia	Jezero	4597	1443	Municipality of Brezovica	325
+Slovenia	Jesenice	4643	1406	Municipality of Jesenice	325
+Slovenia	Izola	4554	1366	Municipality of Izola	325
+Slovenia	Izlake	4615	1495	Municipality of Zagorje ob Savi	325
+Slovenia	Izakovci	4659	1622	Municipality of Beltinci	325
+Slovenia	Ivancna Gorica	4594	1481	Municipality of Ivančna Gorica	325
+Slovenia	Ilirska Bistrica	4557	1425	Municipality of Ilirska Bistrica	325
+Slovenia	Ihan	4612	1462	Municipality of Domžale	325
+Slovenia	Ig	4596	1453	Municipality of Ig	325
+Slovenia	Idrija	4600	1403	Municipality of Idrija	325
+Slovenia	Hrvatini	4558	1376	Urban Municipality of Koper	325
+Slovenia	Hrusica	4644	1402	Municipality of Jesenice	325
+Slovenia	Hrpelje	4561	1394	Municipality of Hrpelje–Kozina	325
+Slovenia	Hrastnik	4615	1508	Municipality of Hrastnik	325
+Slovenia	Hrastje	4622	1440	Municipality of Šenčur	325
+Slovenia	Hotiza	4655	1636	Municipality of Lendava	325
+Slovenia	Hotinja Vas	4647	1567	Municipality of Hoče–Slivnica	325
+Slovenia	Hotemaze	4628	1442	Municipality of Šenčur	325
+Slovenia	Hotedrsica	4593	1414	Logatec	325
+Slovenia	Horjul	4602	1430	Municipality of Horjul	325
+Slovenia	Homec	4618	1460	Municipality of Domžale	325
+Slovenia	Grosuplje	4596	1466	Municipality of Grosuplje	325
+Slovenia	Grize	4623	1515	Municipality of Žalec	325
+Slovenia	Grgar	4600	1367	Urban Municipality of Nova Gorica	325
+Slovenia	Grajenscak	4648	1582	Urban Municipality of Ptuj	325
+Slovenia	Sv. Trojica v Slov. Goricah	4658	1588	Municipality of Sveta Trojica v Slovenskih Goricah	325
+Slovenia	Grad	4680	1610	Grad	325
+Slovenia	Gozd-Martuljek	4648	1386	Municipality of Kranjska Gora	325
+Slovenia	Gotovlje	4627	1515	Municipality of Žalec	325
+Slovenia	Gortina	4661	1513	Municipality of Muta	325
+Slovenia	Gornji Grad	4630	1481	Municipality of Gornji Grad	325
+Slovenia	Gornja Radgona	4667	1599	Municipality of Gornja Radgona	325
+Slovenia	Gornja Bistrica	4657	1627	Municipality of Črenšovci	325
+Slovenia	Gorisnica	4641	1601	Municipality of Gorišnica	325
+Slovenia	Gorica pri Smartnem	4627	1523	Urban Municipality of Celje	325
+Slovenia	Goricane	4614	1439	Municipality of Medvode	325
+Slovenia	Gorenja Vas	4611	1415	Municipality of Gorenja Vas–Poljane	325
+Slovenia	Straza	4578	1508	Municipality of Straža	325
+Slovenia	Gomilica	4660	1631	Municipality of Turnišče	325
+Slovenia	Golo	4591	1454	Municipality of Ig	325
+Slovenia	Golnik	4633	1433	Urban Municipality of Kranj	325
+Slovenia	Godovic	4596	1409	Municipality of Idrija	325
+Slovenia	Godic	4626	1461	Municipality of Kamnik	325
+Slovenia	Godesic	4617	1435	Škofja Loka	325
+Slovenia	Gerecja Vas	4643	1582	Hajdina	325
+Slovenia	Gazon	4552	1370	Urban Municipality of Koper	325
+Slovenia	Gancani	4663	1625	Municipality of Beltinci	325
+Slovenia	Gacnik	4662	1570	Pesnica	325
+Slovenia	Gabrje	4578	1528	Urban Municipality of Novo Mesto	325
+Slovenia	Gaberke	4640	1508	Municipality of Šoštanj	325
+Slovenia	Gaberje	4655	1640	Municipality of Lendava	325
+Slovenia	Fram	4646	1563	Municipality of Rače–Fram	325
+Slovenia	Dutovlje	4576	1383	Municipality of Sežana	325
+Slovenia	Drenov Gric	4600	1433	Municipality of Vrhnika	325
+Slovenia	Drazenci	4638	1585	Municipality of Videm	325
+Slovenia	Draza Vas	4633	1548	Municipality of Slovenske Konjice	325
+Slovenia	Dravograd	4659	1502	Municipality of Dravograd	325
+Slovenia	Dragomer	4602	1438	Log–Dragomer	325
+Slovenia	Dragomelj	4611	1459	Municipality of Domžale	325
+Slovenia	Dovje	4647	1397	Municipality of Kranjska Gora	325
+Slovenia	Dornberk	4589	1374	Urban Municipality of Nova Gorica	325
+Slovenia	Dornava	4644	1595	Municipality of Dornava	325
+Slovenia	Domzale	4614	1459	Municipality of Domžale	325
+Slovenia	Dolsko	4609	1468	Dol pri Ljubljani	325
+Slovenia	Dol pri Hrastniku	4614	1511	Municipality of Hrastnik	325
+Slovenia	Dolnji Zemon	4555	1427	Municipality of Ilirska Bistrica	325
+Slovenia	Dolga Vas	4659	1644	Municipality of Lendava	325
+Slovenia	Dolga Vas	4562	1488	Municipality of Kočevje	325
+Slovenia	Dolenjske Toplice	4576	1506	Dolenjske Toplice	325
+Slovenia	Dolenja Vas	4571	1475	Municipality of Ribnica	325
+Slovenia	Doklezovje	4660	1618	Municipality of Beltinci	325
+Slovenia	Dogose	4652	1571	Urban Municipality of Maribor	325
+Slovenia	Dobrovnik	4665	1635	Municipality of Dobrovnik	325
+Slovenia	Dobrovce	4648	1570	Municipality of Miklavž na Dravskem Polju	325
+Slovenia	Dobrova	4605	1439	Municipality of Dobrova–Polhov Gradec	325
+Slovenia	Dobrna	4634	1523	Dobrna	325
+Slovenia	Dobova	4590	1566	Municipality of Brežice	325
+Slovenia	Dob	4615	1463	Municipality of Domžale	325
+Slovenia	Divaca	4568	1397	Municipality of Divača	325
+Slovenia	Deskle	4605	1361	Municipality of Kanal ob Soči	325
+Slovenia	Depala Vas	4613	1458	Municipality of Domžale	325
+Slovenia	Dekani	4555	1381	Urban Municipality of Koper	325
+Slovenia	Cven	4655	1622	Ljutomer	325
+Slovenia	Crnomelj	4557	1519	Municipality of Črnomelj	325
+Slovenia	Crni Vrh	4592	1404	Municipality of Idrija	325
+Slovenia	Crnece	4659	1500	Municipality of Dravograd	325
+Slovenia	Crna Vas	4600	1447	Ljubljana	325
+Slovenia	Crna na Koroskem	4647	1485	Municipality of Črna na Koroškem	325
+Slovenia	Cresnjevec	4638	1562	Municipality of Slovenska Bistrica	325
+Slovenia	Cresnjevci	4665	1600	Municipality of Gornja Radgona	325
+Slovenia	Crensovci	4656	1630	Municipality of Črenšovci	325
+Slovenia	Cezarji	4554	1381	Urban Municipality of Koper	325
+Slovenia	Cersak	4670	1567	Municipality of Šentilj	325
+Slovenia	Cernelavci	4667	1613	Urban Municipality of Murska Sobota	325
+Slovenia	Cerknica	4580	1436	Municipality of Cerknica	325
+Slovenia	Cerklje na Gorenjskem	4625	1449	Municipality of Cerklje na Gorenjskem	325
+Slovenia	Centiba	4656	1650	Municipality of Lendava	325
+Slovenia	Celje	4623	1526	Urban Municipality of Celje	325
+Slovenia	Bukovci	4639	1596	Municipality of Markovci	325
+Slovenia	Budanje	4587	1395	Municipality of Ajdovščina	325
+Slovenia	Buc	4622	1472	Municipality of Kamnik	325
+Slovenia	Britof	4626	1439	Urban Municipality of Kranj	325
+Slovenia	Brezovica pri Ljubljani	4602	1441	Municipality of Brezovica	325
+Slovenia	Brezje pri Grosupljem	4595	1464	Municipality of Grosuplje	325
+Slovenia	Brezje	4633	1423	Radovljica	325
+Slovenia	Brezice	4591	1559	Municipality of Brežice	325
+Slovenia	Bresternica	4657	1558	Urban Municipality of Maribor	325
+Slovenia	Brestanica	4600	1548	Urban Municipality of Krško	325
+Slovenia	Breg	4640	1413	Municipality of Žirovnica	325
+Slovenia	Brdinje	4653	1500	Municipality of Ravne na Koroškem	325
+Slovenia	Bratonci	4662	1622	Municipality of Beltinci	325
+Slovenia	Branik	4586	1378	Urban Municipality of Nova Gorica	325
+Slovenia	Bovec	4634	1355	Municipality of Bovec	325
+Slovenia	Borovnica	4592	1436	Municipality of Borovnica	325
+Slovenia	Bohinjska Bistrica	4627	1395	Municipality of Bohinj	325
+Slovenia	Bohinjska Bela	4635	1406	Municipality of Bled	325
+Slovenia	Bogojina	4668	1628	Municipality of Moravske Toplice	325
+Slovenia	Bocna	4629	1486	Municipality of Gornji Grad	325
+Slovenia	Blejska Dobrava	4640	1410	Municipality of Bled	325
+Slovenia	Bled	4637	1412	Municipality of Bled	325
+Slovenia	Bizeljsko	4601	1569	Municipality of Brežice	325
+Slovenia	Bistrica pri Trzicu	4635	1429	Municipality of Tržič	325
+Slovenia	Bilje	4589	1363	Municipality of Miren–Kostanjevica	325
+Slovenia	Bezina	4636	1543	Municipality of Slovenske Konjice	325
+Slovenia	Bevke	4598	1436	Municipality of Vrhnika	325
+Slovenia	Bertoki	4555	1377	Urban Municipality of Koper	325
+Slovenia	Benedikt	4661	1589	Municipality of Benedikt	325
+Slovenia	Beltinci	4661	1624	Municipality of Beltinci	325
+Slovenia	Begunje pri Cerknici	4582	1438	Municipality of Cerknica	325
+Slovenia	Begunje na Gorenjskem	4638	1422	Radovljica	325
+Slovenia	Bakovci	4662	1615	Urban Municipality of Murska Sobota	325
+Slovenia	Apace	4670	1591	Municipality of Apače	325
+Slovenia	Apace	4638	1580	Municipality of Kidričevo	325
+Slovenia	Andraz nad Polzelo	4632	1509	Municipality of Polzela	325
+Slovenia	Ajdovscina	4589	1391	Municipality of Ajdovščina	325
+Slovenia	Korte	4549	1367	Municipality of Izola	325
+Slovenia	Sared	4551	1365	Municipality of Izola	325
+Slovenia	Solkan	4597	1365	Urban Municipality of Nova Gorica	325
+Slovenia	Gradisce nad Prvacino	4589	1370	Urban Municipality of Nova Gorica	325
+Slovenia	Dravski Dvor	4647	1572	Municipality of Miklavž na Dravskem Polju	325
+Slovenia	Slovenski Javornik	4643	1409	Municipality of Jesenice	325
+Slovenia	Koroska Bela	4645	1411	Municipality of Jesenice	325
+Slovenia	Cerkno	4613	1398	Municipality of Cerkno	325
+Slovenia	Ponova Vas	4594	1463	Municipality of Grosuplje	325
+Slovenia	Leskova Dolina	4562	1446	Municipality of Loška Dolina	325
+Slovenia	Logatec	4592	1423	Logatec	325
+Slovenia	Dolnja Bistrica	4654	1629	Municipality of Črenšovci	325
+Slovenia	Ankaran	4558	1374	Municipality of Ankaran	325
+Slovenia	Gorica pri Slivnici	4619	1543	Sentjur	325
+Slovenia	Latkova Vas	4625	1509	Prebold	325
+Slovenia	Galicija	4630	1520	Municipality of Žalec	325
+Slovenia	Zgornje Poljcane	4630	1558	Municipality of Poljčane	325
+Slovenia	Gornji Dolic	4642	1518	Municipality of Mislinja	325
+Slovenia	Legen	4651	1514	Urban Municipality of Slovenj Gradec	325
+Slovenia	Zrece	4638	1538	Municipality of Zreče	325
+Slovenia	Radizel	4647	1566	Municipality of Hoče–Slivnica	325
+Slovenia	Dvorjane	4649	1576	Municipality of Duplek	325
+Slovenia	Mestni Vrh	4644	1587	Urban Municipality of Ptuj	325
+Slovenia	Kicar	4645	1591	Urban Municipality of Ptuj	325
+Slovenia	Selnica ob Dravi	4655	1549	Municipality of Selnica ob Dravi	325
+Slovenia	Malecnik	4655	1570	Urban Municipality of Maribor	325
+Slovenia	Zgornja Scavnica	4666	1584	Municipality of Sveta Ana	325
+Slovenia	Hrastovec v Slovenskih Goricah	4656	1579	Municipality of Lenart	325
+Slovenia	Dolenji Bostanj	4601	1529	Municipality of Sevnica	325
+Slovenia	Lucija	4551	1360	Municipality of Piran	325
+Slovenia	Jagodje	4553	1365	Municipality of Izola	325
+Slovenia	Vanganel	4552	1378	Urban Municipality of Koper	325
+Slovenia	Pobegi	4554	1380	Urban Municipality of Koper	325
+Slovenia	Spodnje Skofije	4557	1379	Urban Municipality of Koper	325
+Slovenia	Rozna Dolina	4594	1367	Municipality of Šempeter–Vrtojba	325
+Slovenia	Smarjeske Toplice	4586	1522	Municipality of Šmarješke Toplice	325
+Slovenia	Kisovec	4614	1496	Municipality of Zagorje ob Savi	325
+Slovenia	Komenda	4620	1454	Komenda	325
+Slovenia	Nazarje	4632	1495	Municipality of Nazarje	325
+Slovenia	Kostel	4551	1491	Municipality of Kostel	325
+Slovenia	Vir	4615	1461	Municipality of Domžale	325
+Slovenia	Lavrica	4600	1456	Municipality of Škofljica	325
+Slovenia	Seca	4550	1361	Municipality of Piran	325
+Slovenia	Prade	4554	1378	Urban Municipality of Koper	325
+Slovenia	Zasip	4639	1411	Municipality of Bled	325
+Slovenia	Parecag	4548	1361	Municipality of Piran	325
+Slovenia	Breg pri Polzeli	4627	1509	Municipality of Polzela	325
+Slovenia	Gradiska	4662	1565	Municipality of Kungota	325
+Slovenia	Pristava	4635	1430	Municipality of Tržič	325
+Slovenia	Zadobrova	4627	1530	Urban Municipality of Celje	325
+Slovenia	Rodica	4615	1459	Municipality of Domžale	325
+Slovenia	Florjan	4639	1501	Municipality of Šoštanj	325
+Slovenia	Locica ob Savinji	4626	1510	Municipality of Polzela	325
+Slovenia	Zaborst	4614	1461	Municipality of Domžale	325
+Slovenia	Gradisce	4592	1459	Municipality of Škofljica	325
+Slovenia	Videm	4608	1464	Dol pri Ljubljani	325
+Slovenia	Trcova	4654	1572	Urban Municipality of Maribor	325
+Slovenia	Parizlje	4628	1506	Municipality of Braslovče	325
+Slovenia	Dobja Vas	4654	1494	Municipality of Ravne na Koroškem	325
+Slovenia	Kampel	4551	1375	Urban Municipality of Koper	325
+Slovenia	Pivola	4650	1562	Municipality of Hoče–Slivnica	325
+Slovenia	Plintovec	4664	1562	Municipality of Kungota	325
+Slovenia	Prelog	4613	1461	Municipality of Domžale	325
+Slovenia	Gaj	4641	1567	Municipality of Kidričevo	325
+Slovenia	Lendavske Gorice	4656	1647	Municipality of Lendava	325
+Slovenia	Nova Stifta	4627	1475	Municipality of Gornji Grad	325
+Slovenia	Pustal	4615	1431	Škofja Loka	325
+Slovenia	Retece	4616	1437	Škofja Loka	325
+Slovenia	Hajdose	4643	1583	Hajdina	325
+Slovenia	Lopata	4626	1523	Urban Municipality of Celje	325
+Slovenia	Studence	4631	1516	Municipality of Žalec	325
+Slovenia	Stara Fuzina	4629	1389	Municipality of Bohinj	325
+Slovenia	Zizki	4657	1631	Municipality of Črenšovci	325
+Slovenia	Lese	4653	1489	Municipality of Prevalje	325
+Slovenia	Dolenja Vas	4624	1509	Prebold	325
+Slovenia	Nozice	4618	1460	Municipality of Domžale	325
+Slovenia	Gabernik	4643	1559	Municipality of Slovenska Bistrica	325
+Slovenia	Mihovci pri Vel. Nedelji	4641	1611	Municipality of Ormož	325
+Slovenia	Hrastje	4653	1557	Urban Municipality of Maribor	325
+Slovenia	Kovaca Vas	4641	1556	Municipality of Slovenska Bistrica	325
+Slovenia	Salara	4552	1372	Urban Municipality of Koper	325
+Slovenia	Slovenska Vas	4596	1509	Municipality of Šentrupert	325
+Slovenia	Bosamarin	4552	1374	Urban Municipality of Koper	325
+Slovenia	Pusca	4666	1614	Urban Municipality of Murska Sobota	325
+Slovenia	Visole	4640	1553	Municipality of Slovenska Bistrica	325
+Slovenia	Cesta	4589	1387	Municipality of Ajdovščina	325
+Slovenia	Zlebe	4612	1440	Municipality of Medvode	325
+Slovenia	Vase	4613	1440	Municipality of Medvode	325
+Slovenia	Rocevnica	4635	1429	Municipality of Tržič	325
+Slovenia	Smokuc	4639	1416	Municipality of Žirovnica	325
+Slovenia	Kolomban	4559	1375	Urban Municipality of Koper	325
+Slovenia	Zamusani	4642	1603	Municipality of Gorišnica	325
+Slovenia	Verje	4615	1442	Municipality of Medvode	325
+Slovenia	Arja Vas	4626	1519	Municipality of Žalec	325
+Slovenia	Bezena	4655	1553	Municipality of Ruše	325
+Slovenia	Pernovo	4629	1519	Municipality of Žalec	325
+Slovenia	Bistrica ob Dravi	4655	1555	Municipality of Ruše	325
+Slovenia	Srednje Gameljne	4613	1450	Ljubljana	325
+Slovenia	Spodnje Poljcane	4631	1559	Municipality of Poljčane	325
+Slovenia	Lukovica pri Brezovici	4602	1439	Log–Dragomer	325
+Solomon Islands	Vavaea	-944	15996	Honiara	318
+Solomon Islands	Tulagi	-910	16015	Central Province	318
+Solomon Islands	Panatina	-943	16001	Honiara	318
+Solomon Islands	Noro	-822	15720	Western Province	318
+Solomon Islands	Nggosi	-943	15992	Guadalcanal Province	318
+Solomon Islands	Munda	-833	15727	Western Province	318
+Solomon Islands	Mbumburu	-943	15993	Honiara	318
+Solomon Islands	Mataniko	-944	15996	Honiara	318
+Solomon Islands	Malango	-970	15972	Guadalcanal Province	318
+Solomon Islands	Kukum	-943	15998	Honiara	318
+Solomon Islands	Honiara	-943	15995	Honiara	318
+Solomon Islands	Gizo	-810	15684	Western Province	318
+Solomon Islands	Buala	-814	15959	Isabel Province	318
+Solomon Islands	Auki	-877	16070	Malaita Province	318
+Solomon Islands	Lata	-1072	16580	Temotu Province	318
+Solomon Islands	Kirakira	-1045	16192	Makira-Ulawa Province	318
+Solomon Islands	Taro	-671	15640	Choiseul Province	318
+Solomon Islands	Vuhokesa	-944	15996	Honiara	318
+Solomon Islands	Kola'a	-944	15997	Honiara	318
+Solomon Islands	Vura	-944	15999	Honiara	318
+Solomon Islands	Rove - Lengakiki	-943	15994	Honiara	318
+Solomon Islands	Malango	-942	16005	Guadalcanal Province	318
+Solomon Islands	Tandai	-945	15995	Guadalcanal Province	318
+Somalia	Yeed	455	4303	Bakool	144
+Somalia	Yagoori	875	4696	Sool	144
+Somalia	Xuddur	412	4389	Bakool	144
+Somalia	Xarardheere	465	4786	Mudug	144
+Somalia	Wanlaweyn	262	4489	Lower Shabeelle	144
+Somalia	Waajid	381	4325	Bakool	144
+Somalia	Tog Wajaale	960	4334	Woqooyi Galbeed	144
+Somalia	Tayeeglow	402	4451	Bakool	144
+Somalia	Saylac	1135	4347	Awdal	144
+Somalia	Saacow	163	4244	Middle Juba	144
+Somalia	Ruqi	997	4343	Awdal	144
+Somalia	Qoryooley	179	4453	Lower Shabeelle	144
+Somalia	Qandala	1147	4987	Bari	144
+Somalia	Oodweyne	941	4506	Togdheer	144
+Somalia	Mogadishu	204	4534	Banaadir	144
+Somalia	Marka	172	4477	Lower Shabeelle	144
+Somalia	Mahaddayweyne	297	4553	Middle Shabele	144
+Somalia	Luuq	380	4254	Gedo	144
+Somalia	Las Khorey	1116	4820	Sanaag	144
+Somalia	Kismayo	-36	4255	Lower Juba	144
+Somalia	Kaambooni	-164	4159	Lower Juba	144
+Somalia	Jilib	49	4279	Middle Juba	144
+Somalia	Jawhar	278	4550	Middle Shabele	144
+Somalia	Jamaame	7	4274	Lower Juba	144
+Somalia	Jalalaqsi	338	4560	Hiiraan	144
+Somalia	Iskushuban	1028	5023	Bari	144
+Somalia	Hobyo	535	4853	Mudug	144
+Somalia	Hargeysa	956	4406	Woqooyi Galbeed	144
+Somalia	Gorayacowl	987	4323	Awdal	144
+Somalia	Gebiley	970	4362	Woqooyi Galbeed	144
+Somalia	Garoowe	840	4848	Nugaal	144
+Somalia	Garbahaarrey	333	4222	Gedo	144
+Somalia	Garadag	949	4687	Sanaag	144
+Somalia	Gaalkacyo	677	4743	Mudug	144
+Somalia	Eyl	798	4982	Nugaal	144
+Somalia	El Dibir	1177	5122	Bari	144
+Somalia	Dujuuma	125	4257	Middle Juba	144
+Somalia	Diinsoor	241	4298	Bay	144
+Somalia	Dhuusamarreeb	554	4639	Galguduud	144
+Somalia	Dhummay	833	4706	Sool	144
+Somalia	Dhamas	315	4134	Gedo	144
+Somalia	Ceerigaabo	1062	4737	Sanaag	144
+Somalia	Ceeldheer	385	4718	Galguduud	144
+Somalia	Ceelbuur	469	4662	Galguduud	144
+Somalia	Ceek	900	4536	Togdheer	144
+Somalia	Caluula	1197	5076	Bari	144
+Somalia	Cadale	276	4632	Middle Shabele	144
+Somalia	Cabudwaaq	625	4622	Galguduud	144
+Somalia	Buurhakaba	280	4408	Bay	144
+Somalia	Buur Gaabo	-122	4184	Lower Juba	144
+Somalia	Buulobarde	385	4557	Hiiraan	144
+Somalia	Buhodle	823	4633	Togdheer	144
+Somalia	Burao	952	4553	Togdheer	144
+Somalia	Bosaso	1128	4918	Bari	144
+Somalia	Borama	994	4318	Awdal	144
+Somalia	Bereeda	1187	5106	Bari	144
+Somalia	Berbera	1044	4501	Woqooyi Galbeed	144
+Somalia	Beledweyne	474	4520	Hiiraan	144
+Somalia	Baidoa	311	4365	Bay	144
+Somalia	Bargaal	1129	5108	Bari	144
+Somalia	Bandarbeyla	949	5081	Bari	144
+Somalia	Baardheere	234	4228	Gedo	144
+Somalia	Agabar	993	4392	Woqooyi Galbeed	144
+Somalia	Afgooye	214	4512	Lower Shabeelle	144
+Somalia	Balanbale	577	4576	Galguduud	144
+Somalia	Laascaanood	848	4736	Sool	144
+Somalia	Saaxo	677	4680	Mudug	144
+Somalia	Dhabad	643	4646	Galguduud	144
+Somalia	Baki	989	4339	Awdal	144
+Somalia	Dhobley	41	4101	Lower Juba	144
+Somalia	Beled Hawo	393	4188	Gedo	144
+Somalia	Diga gaw	570	4847	Mudug	144
+South Africa	Roodepoort	-2616	2787	Gauteng	70
+South Africa	Zoar	-3350	2144	Western Cape	70
+South Africa	Zeerust	-2554	2608	North West	70
+South Africa	Zastron	-3030	2708	Free State	70
+South Africa	Xanthia	-2483	3115	Limpopo	70
+South Africa	Wolmaransstad	-2720	2598	North West	70
+South Africa	Wittedrif	-3400	2333	Western Cape	70
+South Africa	White River	-2533	3101	Mpumalanga	70
+South Africa	Witpoort	-2717	2613	North West	70
+South Africa	Emalahleni	-2587	2923	Mpumalanga	70
+South Africa	Winterton	-2881	2954	KwaZulu-Natal	70
+South Africa	Winburg	-2852	2701	Free State	70
+South Africa	Willowvale	-3227	2851	Eastern Cape	70
+South Africa	Willowmore	-3329	2349	Eastern Cape	70
+South Africa	Williston	-3134	2092	Northern Cape	70
+South Africa	Wilderness	-3399	2258	Western Cape	70
+South Africa	Whittlesea	-3218	2682	Eastern Cape	70
+South Africa	Westonaria	-2632	2765	Gauteng	70
+South Africa	Western Areas	-2635	2770	Gauteng	70
+South Africa	Westbrook	-2959	3117	KwaZulu-Natal	70
+South Africa	Wesselsbron	-2785	2637	Free State	70
+South Africa	Wesley	-3332	2734	Eastern Cape	70
+South Africa	Wepener	-2973	2704	Free State	70
+South Africa	Wembesi	-2905	2978	KwaZulu-Natal	70
+South Africa	Welverdiend	-2639	2728	Gauteng	70
+South Africa	Welverdiend	-2458	3133	Limpopo	70
+South Africa	Welkom	-2798	2674	Free State	70
+South Africa	Weenen	-2885	3008	KwaZulu-Natal	70
+South Africa	Waterval	-2778	3027	KwaZulu-Natal	70
+South Africa	Wasbank	-2831	3011	KwaZulu-Natal	70
+South Africa	Warrenton	-2811	2485	Northern Cape	70
+South Africa	Bela Bela	-2488	2828	Limpopo	70
+South Africa	Warden	-2785	2897	Free State	70
+South Africa	Walkerville	-2642	2795	Gauteng	70
+South Africa	Wales	-2470	3098	Mpumalanga	70
+South Africa	Wakkerstroom	-2735	3014	Mpumalanga	70
+South Africa	Arniston	-3467	2023	Western Cape	70
+South Africa	Waay Hoek	-2853	3010	KwaZulu-Natal	70
+South Africa	Vryheid	-2777	3079	KwaZulu-Natal	70
+South Africa	Vryburg	-2696	2473	North West	70
+South Africa	Vredefort	-2701	2736	Free State	70
+South Africa	Vrede	-2743	2917	Free State	70
+South Africa	Volksrust	-2737	2988	Mpumalanga	70
+South Africa	Virginia	-2810	2687	Free State	70
+South Africa	Villiers	-2703	2860	Free State	70
+South Africa	Viljoenskroon	-2721	2695	Free State	70
+South Africa	Victoria West	-3140	2311	Northern Cape	70
+South Africa	Verkeerdevlei	-2883	2678	Free State	70
+South Africa	Verena	-2548	2903	Gauteng	70
+South Africa	Vereeniging	-2667	2793	Gauteng	70
+South Africa	Venterstad	-3078	2580	Eastern Cape	70
+South Africa	Ventersdorp	-2631	2682	North West	70
+South Africa	Ventersburg	-2809	2714	Free State	70
+South Africa	Van Wyksvlei	-3035	2182	Northern Cape	70
+South Africa	Van Stadensrus	-2999	2702	Free State	70
+South Africa	Vanderbijlpark	-2671	2784	Gauteng	70
+South Africa	Vaalwater	-2430	2811	Limpopo	70
+South Africa	Utrecht	-2766	3032	KwaZulu-Natal	70
+South Africa	Upington	-2845	2126	Northern Cape	70
+South Africa	Uniondale	-3366	2312	Western Cape	70
+South Africa	Underberg	-2979	2949	KwaZulu-Natal	70
+South Africa	eMuziwezinto	-3031	3066	KwaZulu-Natal	70
+South Africa	Mthatha	-3159	2878	Eastern Cape	70
+South Africa	eMkhomazi	-3021	3080	KwaZulu-Natal	70
+South Africa	eMdloti	-2966	3112	KwaZulu-Natal	70
+South Africa	Ulundi	-2834	3142	KwaZulu-Natal	70
+South Africa	Kariega	-3376	2540	Eastern Cape	70
+South Africa	Ugie	-3120	2823	Eastern Cape	70
+South Africa	Tzaneen	-2383	3016	Limpopo	70
+South Africa	Tyusha	-3276	2732	Eastern Cape	70
+South Africa	Tweespruit	-2919	2703	Free State	70
+South Africa	Tweeling	-2756	2852	Free State	70
+South Africa	Tutuka	-2678	2935	Mpumalanga	70
+South Africa	Tugela	-2918	3142	KwaZulu-Natal	70
+South Africa	Tswafeng	-2477	3098	Mpumalanga	70
+South Africa	Tsomo	-3204	2782	Eastern Cape	70
+South Africa	Tsolo	-3131	2876	Eastern Cape	70
+South Africa	Tshituni	-2290	3003	Limpopo	70
+South Africa	Tshandama	-2275	3051	Limpopo	70
+South Africa	Trompsburg	-3003	2578	Free State	70
+South Africa	Trichardt	-2649	2923	Mpumalanga	70
+South Africa	Touwsrivier	-3334	2003	Western Cape	70
+South Africa	Tongaat	-2957	3112	KwaZulu-Natal	70
+South Africa	Tokoza	-2636	2813	Gauteng	70
+South Africa	Thulani	-2464	3141	Limpopo	70
+South Africa	Thulamahashi	-2472	3120	Limpopo	70
+South Africa	Thohoyandou	-2295	3048	Limpopo	70
+South Africa	Theunissen	-2841	2670	Free State	70
+South Africa	Thabazimbi	-2459	2741	Limpopo	70
+South Africa	Thaba Nchu	-2921	2684	Free State	70
+South Africa	Thembisa	-2600	2823	Gauteng	70
+South Africa	Teko Springs	-3238	2830	Eastern Cape	70
+South Africa	Tarkastad	-3201	2626	Eastern Cape	70
+South Africa	Ntabankulu	-3096	2930	Eastern Cape	70
+South Africa	Swellendam	-3402	2044	Western Cape	70
+South Africa	Swartruggens	-2565	2669	North West	70
+South Africa	Swartklip	-2494	2716	Limpopo	70
+South Africa	Suurbraak	-3400	2065	Western Cape	70
+South Africa	Sundumbili	-2913	3140	KwaZulu-Natal	70
+South Africa	Stutterheim	-3257	2742	Eastern Cape	70
+South Africa	Struisbaai	-3480	2005	Western Cape	70
+South Africa	Stormsrivier	-3397	2388	Eastern Cape	70
+South Africa	Stilfontein	-2684	2677	North West	70
+South Africa	Stilbaai	-3437	2141	Western Cape	70
+South Africa	Steytlerville	-3333	2435	Eastern Cape	70
+South Africa	Steynsrus	-2795	2756	Free State	70
+South Africa	Steynsburg	-3130	2582	Eastern Cape	70
+South Africa	Sterkstroom	-3156	2655	Eastern Cape	70
+South Africa	Stella	-2655	2487	North West	70
+South Africa	Steelpoort	-2473	3021	Mpumalanga	70
+South Africa	KwaDukuza	-2933	3129	KwaZulu-Natal	70
+South Africa	Standerton	-2693	2924	Mpumalanga	70
+South Africa	Springs	-2625	2840	Gauteng	70
+South Africa	Springs	-2626	2847	Gauteng	70
+South Africa	Springfontein	-3026	2570	Free State	70
+South Africa	Soweto	-2627	2786	Gauteng	70
+South Africa	Southbroom	-3091	3033	KwaZulu-Natal	70
+South Africa	Soshanguve	-2547	2810	Gauteng	70
+South Africa	Somerset East	-3272	2559	Eastern Cape	70
+South Africa	Smithfield	-3021	2653	Free State	70
+South Africa	Siyabuswa	-2511	2904	Mpumalanga	70
+South Africa	Sheepmoor	-2672	3030	Mpumalanga	70
+South Africa	Shakaskraal	-2945	3122	KwaZulu-Natal	70
+South Africa	Sezela	-3041	3068	KwaZulu-Natal	70
+South Africa	Seymour	-3256	2677	Eastern Cape	70
+South Africa	Senekal	-2832	2762	Free State	70
+South Africa	Sedgefield	-3402	2281	Western Cape	70
+South Africa	Secunda	-2655	2917	Mpumalanga	70
+South Africa	Sebayeng	-2376	2967	Limpopo	70
+South Africa	Scottburgh	-3029	3075	KwaZulu-Natal	70
+South Africa	Schweizer-Reneke	-2719	2533	North West	70
+South Africa	Hlengesha	-2575	3154	Mpumalanga	70
+South Africa	Schoemansdal	-2571	3151	Mpumalanga	70
+South Africa	Sasolburg	-2681	2782	Free State	70
+South Africa	Sannieshof	-2653	2581	North West	70
+South Africa	Sanddrif	-3398	2400	Eastern Cape	70
+South Africa	Saint Lucia	-2838	3241	KwaZulu-Natal	70
+South Africa	Sabie	-2510	3078	Mpumalanga	70
+South Africa	Rustenburg	-2567	2724	North West	70
+South Africa	Rouxville	-3042	2684	Free State	70
+South Africa	Rosendal	-2850	2793	Free State	70
+South Africa	Roossenekal	-2519	2993	Mpumalanga	70
+South Africa	Rooiboklaagte B	-2466	3106	Mpumalanga	70
+South Africa	Rooiberg	-2478	2773	Limpopo	70
+South Africa	Riversdale	-3409	2126	Western Cape	70
+South Africa	Ritchie	-2904	2460	Northern Cape	70
+South Africa	Rietvlei	-3051	2983	Eastern Cape	70
+South Africa	Rietkuil	-2593	2981	Mpumalanga	70
+South Africa	Rietbron	-3290	2315	Eastern Cape	70
+South Africa	Richmond	-2987	3027	KwaZulu-Natal	70
+South Africa	Richards Bay	-2878	3204	KwaZulu-Natal	70
+South Africa	Rheenendal	-3395	2295	Western Cape	70
+South Africa	Reitz	-2780	2843	Free State	70
+South Africa	Reddersburg	-2965	2617	Free State	70
+South Africa	Rayton	-2574	2853	Gauteng	70
+South Africa	Randfontein	-2618	2770	Gauteng	70
+South Africa	Randburg	-2609	2800	Gauteng	70
+South Africa	Qumbu	-3116	2887	Eastern Cape	70
+South Africa	Queenstown	-3190	2688	Eastern Cape	70
+South Africa	Queensdale	-3187	2698	Eastern Cape	70
+South Africa	Prince Albert	-3322	2203	Western Cape	70
+South Africa	Prieska	-2967	2274	Northern Cape	70
+South Africa	Pretoria	-2574	2819	Gauteng	70
+South Africa	Mokopane	-2419	2901	Limpopo	70
+South Africa	Potchefstroom	-2672	2710	North West	70
+South Africa	Postmasburg	-2833	2307	Northern Cape	70
+South Africa	Port Shepstone	-3074	3045	KwaZulu-Natal	70
+South Africa	Port Saint John's	-3162	2954	Eastern Cape	70
+South Africa	Gqeberha	-3396	2561	Eastern Cape	70
+South Africa	Port Edward	-3105	3023	KwaZulu-Natal	70
+South Africa	Port Alfred	-3359	2688	Eastern Cape	70
+South Africa	Pongola	-2738	3162	KwaZulu-Natal	70
+South Africa	Pomfret	-2582	2352	North West	70
+South Africa	Solomon Linda	-2855	3043	KwaZulu-Natal	70
+South Africa	Plettenberg Bay	-3405	2337	Western Cape	70
+South Africa	Pinetown	-2982	3089	KwaZulu-Natal	70
+South Africa	Pilgrim's Rest	-2491	3075	Mpumalanga	70
+South Africa	Piet Retief	-2701	3081	Mpumalanga	70
+South Africa	Piet Plessis	-2616	2441	North West	70
+South Africa	Polokwane	-2390	2947	Limpopo	70
+South Africa	Pietermaritzburg	-2962	3039	KwaZulu-Natal	70
+South Africa	Pienaarsrivier	-2520	2830	Limpopo	70
+South Africa	Phuthaditjhaba	-2852	2882	Free State	70
+South Africa	Philipstown	-3044	2447	Northern Cape	70
+South Africa	Philippolis	-3027	2527	Free State	70
+South Africa	Phalaborwa	-2394	3114	Limpopo	70
+South Africa	Mamafubedu	-2767	2813	Free State	70
+South Africa	Petrusburg	-2912	2541	Free State	70
+South Africa	Perdekop	-2717	2962	Mpumalanga	70
+South Africa	Penge	-2439	3029	Limpopo	70
+South Africa	Peddie	-3320	2711	Eastern Cape	70
+South Africa	Pearston	-3258	2514	Eastern Cape	70
+South Africa	Paul Roux	-2830	2795	Free State	70
+South Africa	Paulpietersburg	-2742	3082	KwaZulu-Natal	70
+South Africa	Paterson	-3344	2597	Eastern Cape	70
+South Africa	Patensie	-3376	2481	Eastern Cape	70
+South Africa	Parys	-2690	2746	Free State	70
+South Africa	Pampierstad	-2778	2469	Northern Cape	70
+South Africa	Oudtshoorn	-3360	2220	Western Cape	70
+South Africa	Ottosdal	-2681	2601	North West	70
+South Africa	Orkney	-2698	2667	North West	70
+South Africa	Oranjeville	-2699	2821	Free State	70
+South Africa	Orania	-2981	2441	Northern Cape	70
+South Africa	Orange Farm	-2648	2787	Gauteng	70
+South Africa	Ogies	-2605	2906	Mpumalanga	70
+South Africa	Odendaalsrus	-2787	2669	Free State	70
+South Africa	Oakley	-2493	3123	Mpumalanga	70
+South Africa	Modimolle	-2470	2840	Limpopo	70
+South Africa	Nqutu	-2821	3068	KwaZulu-Natal	70
+South Africa	Ngqamakhwe	-3220	2794	Eastern Cape	70
+South Africa	Noupoort	-3119	2495	Northern Cape	70
+South Africa	Nottingham Road	-2935	2998	KwaZulu-Natal	70
+South Africa	Northam	-2496	2727	Limpopo	70
+South Africa	Nongoma	-2791	3165	KwaZulu-Natal	70
+South Africa	Nondweni	-2819	3082	KwaZulu-Natal	70
+South Africa	Nkowakowa	-2389	3029	Limpopo	70
+South Africa	Nkandla	-2862	3109	KwaZulu-Natal	70
+South Africa	Nigel	-2643	2848	Gauteng	70
+South Africa	Nieu-Bethesda	-3187	2455	Eastern Cape	70
+South Africa	Ngqeleni	-3167	2903	Eastern Cape	70
+South Africa	Ngagane	-2784	3000	KwaZulu-Natal	70
+South Africa	New Hanover	-2936	3053	KwaZulu-Natal	70
+South Africa	New Forest A	-2475	3112	Limpopo	70
+South Africa	Newcastle	-2776	2993	KwaZulu-Natal	70
+South Africa	Mbombela	-2548	3097	Mpumalanga	70
+South Africa	Nelspoort	-3209	2301	Western Cape	70
+South Africa	Namakgale	-2393	3103	Limpopo	70
+South Africa	Mookgophong	-2452	2872	Limpopo	70
+South Africa	Murraysburg	-3196	2376	Western Cape	70
+South Africa	Murchison	-2390	3069	Limpopo	70
+South Africa	Muldersdriseloop	-2604	2784	Gauteng	70
+South Africa	Mtunzini	-2896	3175	KwaZulu-Natal	70
+South Africa	Mtubatuba	-2842	3218	KwaZulu-Natal	70
+South Africa	Mtititi	-2309	3090	Limpopo	70
+South Africa	Mqanduli	-3182	2876	Eastern Cape	70
+South Africa	Mpumalanga	-2981	3064	KwaZulu-Natal	70
+South Africa	Mpophomeni	-2957	3019	KwaZulu-Natal	70
+South Africa	Mpakeni	-2549	3126	Mpumalanga	70
+South Africa	Mount Frere	-3090	2899	Eastern Cape	70
+South Africa	Tlokoeng	-3069	2851	Eastern Cape	70
+South Africa	Mount Ayliff	-3081	2937	Eastern Cape	70
+South Africa	Motetema	-2509	2946	Mpumalanga	70
+South Africa	Mossel Bay	-3418	2215	Western Cape	70
+South Africa	Morolaneng	-2476	3097	Mpumalanga	70
+South Africa	Morgenzon	-2674	2962	Mpumalanga	70
+South Africa	Mooi River	-2921	2999	KwaZulu-Natal	70
+South Africa	Mooinooi	-2575	2756	North West	70
+South Africa	Montagu	-3379	2012	Western Cape	70
+South Africa	Monnakato	-2535	2727	North West	70
+South Africa	Mondlo	-2798	3072	KwaZulu-Natal	70
+South Africa	Molteno	-3140	2636	Eastern Cape	70
+South Africa	Moloto South	-2546	2865	Mpumalanga	70
+South Africa	Moloro	-2461	3098	Mpumalanga	70
+South Africa	Mogwase	-2519	2727	North West	70
+South Africa	Modderfontein	-2609	2817	Gauteng	70
+South Africa	Mmametlhake	-2511	2855	Mpumalanga	70
+South Africa	Mmabatho	-2585	2563	North West	70
+South Africa	eMkhuze	-2762	3203	KwaZulu-Natal	70
+South Africa	Migdol	-2690	2545	North West	70
+South Africa	Middledrift	-3282	2699	Eastern Cape	70
+South Africa	Middelplaas	-2572	3155	Mpumalanga	70
+South Africa	Middelburg	-3149	2501	Eastern Cape	70
+South Africa	Middelburg	-2578	2946	Mpumalanga	70
+South Africa	Merweville	-3267	2152	Western Cape	70
+South Africa	Merry Pebble Stream	-2477	3122	Limpopo	70
+South Africa	Memel	-2768	2957	Free State	70
+South Africa	Melmoth	-2859	3140	KwaZulu-Natal	70
+South Africa	Melkhoutfontein	-3433	2142	Western Cape	70
+South Africa	Meetse	-2485	3134	Limpopo	70
+South Africa	Mdantsane	-3293	2778	Eastern Cape	70
+South Africa	Maviljan A	-2485	3109	Mpumalanga	70
+South Africa	Matsulu	-2552	3136	Mpumalanga	70
+South Africa	Matatiele	-3034	2881	KwaZulu-Natal	70
+South Africa	Marquard	-2866	2743	Free State	70
+South Africa	Marite	-2497	3111	Mpumalanga	70
+South Africa	Margate	-3086	3037	KwaZulu-Natal	70
+South Africa	Marble Hall	-2497	2929	Mpumalanga	70
+South Africa	Mankoeng	-2390	2982	Limpopo	70
+South Africa	Manguzi	-2699	3275	KwaZulu-Natal	70
+South Africa	Malelane	-2549	3151	Mpumalanga	70
+South Africa	Makwassie	-2732	2599	North West	70
+South Africa	Maile	-2544	2728	North West	70
+South Africa	Mahlabatini	-2826	3144	KwaZulu-Natal	70
+South Africa	Magogeni	-2579	3161	Mpumalanga	70
+South Africa	Magaliesburg	-2599	2756	Gauteng	70
+South Africa	Magabeni	-3017	3077	KwaZulu-Natal	70
+South Africa	Mafikeng	-2587	2564	North West	70
+South Africa	Madyembeni	-2477	3103	Mpumalanga	70
+South Africa	Madras A	-2499	3115	Mpumalanga	70
+South Africa	Madikwe	-2535	2653	North West	70
+South Africa	Maclear	-3107	2835	Eastern Cape	70
+South Africa	Machadodorp	-2567	3025	Mpumalanga	70
+South Africa	Mabopane	-2551	2806	Gauteng	70
+South Africa	Lydenburg	-2510	3044	Mpumalanga	70
+South Africa	Lusikisiki	-3136	2957	Eastern Cape	70
+South Africa	Luphisi	-2541	3128	Mpumalanga	70
+South Africa	Ludlow	-2467	3128	Limpopo	70
+South Africa	Luckhoff	-2975	2479	Free State	70
+South Africa	Louwsburg	-2758	3129	KwaZulu-Natal	70
+South Africa	Louterwater	-3380	2366	Eastern Cape	70
+South Africa	Louis Trichardt	-2304	2990	Limpopo	70
+South Africa	Lothair	-2639	3044	Mpumalanga	70
+South Africa	Masakeng	-2482	3105	Mpumalanga	70
+South Africa	eMbangweni	-2614	3078	Mpumalanga	70
+South Africa	Lindley	-2788	2791	Free State	70
+South Africa	Lillydale	-2487	3137	Limpopo	70
+South Africa	Lidgetton	-2944	3010	KwaZulu-Natal	70
+South Africa	Lichtenburg	-2615	2616	North West	70
+South Africa	Libode	-3154	2902	Eastern Cape	70
+South Africa	Leslie	-2637	2892	Mpumalanga	70
+South Africa	Lenyenye	-2397	3027	Limpopo	70
+South Africa	Leeupoort	-2492	2773	Limpopo	70
+South Africa	Leeu-Gamka	-3277	2198	Western Cape	70
+South Africa	Leeudoringstad	-2724	2624	North West	70
+South Africa	Thuli	-2637	2892	Mpumalanga	70
+South Africa	Emtfuntini	-2568	3164	Mpumalanga	70
+South Africa	La Mercy	-2964	3113	KwaZulu-Natal	70
+South Africa	Laingsburg	-3319	2086	Western Cape	70
+South Africa	Ladysmith	-2856	2978	KwaZulu-Natal	70
+South Africa	Lady Grey	-3071	2722	Eastern Cape	70
+South Africa	Lady Frere	-3170	2723	Eastern Cape	70
+South Africa	Ladybrand	-2919	2746	Free State	70
+South Africa	Ladismith	-3349	2127	Western Cape	70
+South Africa	KwaMbonambi	-2860	3209	KwaZulu-Natal	70
+South Africa	Kwaggafontein	-2533	2894	Mpumalanga	70
+South Africa	Kutloanong	-2783	2675	Free State	70
+South Africa	Kuruman	-2746	2344	Northern Cape	70
+South Africa	Kruisfontein	-3400	2473	Eastern Cape	70
+South Africa	Krugersdorp	-2609	2778	Gauteng	70
+South Africa	Kroonstad	-2765	2723	Free State	70
+South Africa	Kriel	-2625	2926	Mpumalanga	70
+South Africa	Kranskop	-2897	3087	KwaZulu-Natal	70
+South Africa	Krakeelrivier	-3382	2374	Eastern Cape	70
+South Africa	Kragbron	-2691	2789	Free State	70
+South Africa	Koster	-2586	2690	North West	70
+South Africa	Koppies	-2724	2757	Free State	70
+South Africa	Komga	-3258	2789	Eastern Cape	70
+South Africa	Komatipoort	-2543	3195	Mpumalanga	70
+South Africa	Komati	-2610	2946	Mpumalanga	70
+South Africa	Kokstad	-3055	2942	KwaZulu-Natal	70
+South Africa	Koffiefontein	-2941	2500	Free State	70
+South Africa	Knysna	-3404	2305	Western Cape	70
+South Africa	Klipplaat	-3302	2434	Eastern Cape	70
+South Africa	Klerksdorp	-2685	2667	North West	70
+South Africa	Kirkwood	-3340	2544	Eastern Cape	70
+South Africa	Kinross	-2642	2909	Mpumalanga	70
+South Africa	Qonce	-3288	2739	Eastern Cape	70
+South Africa	Kimberley	-2873	2476	Northern Cape	70
+South Africa	Kestell	-2831	2870	Free State	70
+South Africa	Kenton	-3367	2665	Eastern Cape	70
+South Africa	Centane	-3251	2832	Eastern Cape	70
+South Africa	Kenhardt	-2935	2116	Northern Cape	70
+South Africa	Keiskammahoek	-3268	2715	Eastern Cape	70
+South Africa	Kei Road	-3271	2755	Eastern Cape	70
+South Africa	Kei Mouth	-3268	2838	Eastern Cape	70
+South Africa	Kathu	-2770	2305	Northern Cape	70
+South Africa	Kareedouw	-3395	2429	Eastern Cape	70
+South Africa	Ka-Mhinga	-2276	3090	Limpopo	70
+South Africa	Kakamas	-2877	2061	Northern Cape	70
+South Africa	Justicia	-2488	3141	Limpopo	70
+South Africa	Joubertina	-3383	2386	Eastern Cape	70
+South Africa	Johannesburg	-2620	2804	Gauteng	70
+South Africa	Embhojeni	-2572	3148	Mpumalanga	70
+South Africa	Jeffreys Bay	-3405	2492	Eastern Cape	70
+South Africa	Jansenville	-3294	2467	Eastern Cape	70
+South Africa	Jan Kempdorp	-2792	2483	North West	70
+South Africa	James Calata	-3112	2681	Eastern Cape	70
+South Africa	Jagersfontein	-2976	2543	Free State	70
+South Africa	Jacobsdal	-2913	2477	Free State	70
+South Africa	Ixopo	-3015	3008	KwaZulu-Natal	70
+South Africa	Itsoseng	-2608	2588	North West	70
+South Africa	Ingwavuma	-2713	3200	KwaZulu-Natal	70
+South Africa	Indwe	-3147	2733	Eastern Cape	70
+South Africa	Inanda	-2961	3093	KwaZulu-Natal	70
+South Africa	Ilinge	-3198	2704	Eastern Cape	70
+South Africa	Dutywa	-3210	2830	Eastern Cape	70
+South Africa	Hundzukani	-2492	3141	Limpopo	70
+South Africa	Humansdorp	-3403	2477	Eastern Cape	70
+South Africa	Howick	-2948	3023	KwaZulu-Natal	70
+South Africa	Hopewell	-2979	3040	KwaZulu-Natal	70
+South Africa	Hoopstad	-2783	2591	Free State	70
+South Africa	Hogsback	-3260	2694	Eastern Cape	70
+South Africa	Hofmeyr	-3165	2580	Eastern Cape	70
+South Africa	Hoedspruit	-2435	3095	Limpopo	70
+South Africa	Hobhouse	-2953	2714	Free State	70
+South Africa	Hluvukani	-2465	3134	Limpopo	70
+South Africa	Hluhluwe	-2802	3227	KwaZulu-Natal	70
+South Africa	Hlobane	-2772	3100	KwaZulu-Natal	70
+South Africa	Hlabisa	-2815	3188	KwaZulu-Natal	70
+South Africa	Himeville	-2975	2951	KwaZulu-Natal	70
+South Africa	Hilton	-2955	3030	KwaZulu-Natal	70
+South Africa	Hillshaven	-2636	2766	Gauteng	70
+South Africa	Hibberdene	-3057	3057	KwaZulu-Natal	70
+South Africa	Hertzogville	-2813	2550	Free State	70
+South Africa	Hennenman	-2798	2702	Free State	70
+South Africa	Hendrina	-2616	2972	Mpumalanga	70
+South Africa	Heilbron	-2728	2797	Free State	70
+South Africa	Heidelberg	-3409	2096	Western Cape	70
+South Africa	Heidelberg	-2650	2836	Gauteng	70
+South Africa	Hectorspruit	-2544	3168	Mpumalanga	70
+South Africa	Hazyview	-2504	3113	Mpumalanga	70
+South Africa	Hartbeespoort	-2573	2787	North West	70
+South Africa	Hartbeesfontein	-2677	2642	North West	70
+South Africa	Harrismith	-2827	2913	Free State	70
+South Africa	Harding	-3058	2988	KwaZulu-Natal	70
+South Africa	Hanover	-3282	2748	Eastern Cape	70
+South Africa	Hankey	-3383	2488	Eastern Cape	70
+South Africa	Hammanskraal	-2541	2829	North West	70
+South Africa	Hamburg	-3329	2747	Eastern Cape	70
+South Africa	Ha-Mavhunga	-2292	3012	Limpopo	70
+South Africa	Haarlem	-3373	2334	Western Cape	70
+South Africa	Grootvlei	-2676	2848	Mpumalanga	70
+South Africa	Groot-Marico	-2560	2642	North West	70
+South Africa	Groot-Brakrivier	-3404	2223	Western Cape	70
+South Africa	Groenpunt	-2683	2804	Gauteng	70
+South Africa	Groblersdal	-2517	2939	Mpumalanga	70
+South Africa	Greytown	-2906	3059	KwaZulu-Natal	70
+South Africa	Nthrowane	-2675	2875	Mpumalanga	70
+South Africa	Gravelotte	-2395	3062	Limpopo	70
+South Africa	Graskop	-2493	3084	Mpumalanga	70
+South Africa	Grahamstown	-3330	2653	Eastern Cape	70
+South Africa	Graaff Reinet	-3225	2453	Eastern Cape	70
+South Africa	Gonubie	-3294	2801	Eastern Cape	70
+South Africa	Glenharvie	-2639	2762	Gauteng	70
+South Africa	Glencoe	-2818	3015	KwaZulu-Natal	70
+South Africa	Glaudina	-2704	2563	North West	70
+South Africa	Giyani	-2330	3072	Limpopo	70
+South Africa	KwaGingindlovu	-2903	3158	KwaZulu-Natal	70
+South Africa	Geysdorp	-2654	2530	North West	70
+South Africa	Germiston	-2623	2818	Gauteng	70
+South Africa	George	-3396	2246	Western Cape	70
+South Africa	Ga-Rankuwa	-2562	2799	North West	70
+South Africa	Ga-Maotole	-2461	3099	Limpopo	70
+South Africa	Ga-Kgapane	-2364	3022	Limpopo	70
+South Africa	Ga-Boelang	-2460	3097	Mpumalanga	70
+South Africa	Fraserburg	-3192	2151	Northern Cape	70
+South Africa	Franklin	-3032	2945	KwaZulu-Natal	70
+South Africa	Frankfort	-3273	2747	Eastern Cape	70
+South Africa	Frankfort	-2728	2850	Free State	70
+South Africa	Fouriesburg	-2862	2821	Free State	70
+South Africa	Fort Beaufort	-3277	2663	Eastern Cape	70
+South Africa	Fochville	-2649	2749	North West	70
+South Africa	Flagstaff	-3108	2950	Eastern Cape	70
+South Africa	Ficksburg	-2887	2788	Free State	70
+South Africa	Felixton	-2883	3189	KwaZulu-Natal	70
+South Africa	Fauresmith	-2975	2532	Free State	70
+South Africa	Excelsior	-2894	2706	Free State	70
+South Africa	Evaton	-2653	2785	Gauteng	70
+South Africa	Evander	-2647	2911	Mpumalanga	70
+South Africa	Estcourt	-2901	2987	KwaZulu-Natal	70
+South Africa	eSikhaleni	-2887	3190	KwaZulu-Natal	70
+South Africa	Eshowe	-2889	3147	KwaZulu-Natal	70
+South Africa	Ermelo	-2653	2998	Mpumalanga	70
+South Africa	Enon	-3340	2555	Eastern Cape	70
+South Africa	Ngcobo	-3168	2800	Eastern Cape	70
+South Africa	Empangeni	-2876	3189	KwaZulu-Natal	70
+South Africa	eMbalenhle	-2653	2907	Mpumalanga	70
+South Africa	Eloff	-2617	2861	Mpumalanga	70
+South Africa	Elliotdale	-3196	2868	Eastern Cape	70
+South Africa	Khowa	-3133	2785	Eastern Cape	70
+South Africa	Elandshoek	-2550	3071	Mpumalanga	70
+South Africa	Ekuvukeni	-2847	3016	KwaZulu-Natal	70
+South Africa	Edenville	-2755	2768	Free State	70
+South Africa	Edenvale	-2614	2815	Gauteng	70
+South Africa	Edenburg	-2974	2594	Free State	70
+South Africa	East London	-3302	2791	Eastern Cape	70
+South Africa	Dysselsdorp	-3358	2244	Western Cape	70
+South Africa	Dwarsloop	-2479	3110	Limpopo	70
+South Africa	Durban	-2986	3103	KwaZulu-Natal	70
+South Africa	Dundee	-2817	3023	KwaZulu-Natal	70
+South Africa	Dullstroom	-2542	3011	Mpumalanga	70
+South Africa	Duiwelskloof	-2369	3014	Limpopo	70
+South Africa	Driekoppies	-2570	3156	Mpumalanga	70
+South Africa	Driefontein	-2697	3044	Mpumalanga	70
+South Africa	Dordrecht	-3137	2705	Eastern Cape	70
+South Africa	Dirkiesdorp	-2717	3040	Mpumalanga	70
+South Africa	Dimbaza	-3283	2722	Eastern Cape	70
+South Africa	Dewetsdorp	-2958	2667	Free State	70
+South Africa	Devon	-2636	2878	Gauteng	70
+South Africa	De Rust	-3349	2254	Western Cape	70
+South Africa	Derby	-2591	2704	North West	70
+South Africa	Deneysville	-2689	2810	Free State	70
+South Africa	Dendron	-2337	2932	Limpopo	70
+South Africa	Delmas	-2615	2868	Mpumalanga	70
+South Africa	Delareyville	-2669	2546	North West	70
+South Africa	Dealesville	-2867	2577	Free State	70
+South Africa	De Aar	-3065	2401	Northern Cape	70
+South Africa	Davel	-2644	2967	Mpumalanga	70
+South Africa	Darnall	-2927	3136	KwaZulu-Natal	70
+South Africa	Dannhauser	-2802	3006	KwaZulu-Natal	70
+South Africa	Danielskuil	-2819	2354	Northern Cape	70
+South Africa	Dalton	-2934	3063	KwaZulu-Natal	70
+South Africa	Cullinan	-2567	2852	Gauteng	70
+South Africa	Cradock	-3216	2562	Eastern Cape	70
+South Africa	Coronation	-2767	3105	KwaZulu-Natal	70
+South Africa	Cornelia	-2723	2885	Free State	70
+South Africa	Cookhouse	-3274	2580	Eastern Cape	70
+South Africa	Coligny	-2633	2632	North West	70
+South Africa	Colesberg	-3072	2510	Northern Cape	70
+South Africa	Colenso	-2874	2983	KwaZulu-Natal	70
+South Africa	Coldstream	-3396	2372	Eastern Cape	70
+South Africa	Cofimvaba	-3200	2758	Eastern Cape	70
+South Africa	Clydesdale	-3030	2994	Eastern Cape	70
+South Africa	Hlohlolwane	-2892	2757	Free State	70
+South Africa	Clarkson	-3402	2434	Eastern Cape	70
+South Africa	Clarens	-2852	2842	Free State	70
+South Africa	Cintsa Mouth West	-3285	2812	Eastern Cape	70
+South Africa	Christiana	-2791	2516	North West	70
+South Africa	Chrissiesmeer	-2628	3021	Mpumalanga	70
+South Africa	Charlestown	-2741	2987	KwaZulu-Natal	70
+South Africa	Charl Cilliers	-2666	2919	Mpumalanga	70
+South Africa	Cedarville	-3038	2904	KwaZulu-Natal	70
+South Africa	Cato Ridge	-2973	3058	KwaZulu-Natal	70
+South Africa	Cathcart	-3230	2714	Eastern Cape	70
+South Africa	Carolina	-2607	3011	Mpumalanga	70
+South Africa	Carnarvon	-3097	2213	Northern Cape	70
+South Africa	Carletonville	-2636	2740	Gauteng	70
+South Africa	Camperdown	-2973	3054	KwaZulu-Natal	70
+South Africa	Camden	-2660	3009	Mpumalanga	70
+South Africa	Calitzdorp	-3353	2168	Western Cape	70
+South Africa	Calcutta	-2498	3123	Mpumalanga	70
+South Africa	Cala	-3152	2770	Eastern Cape	70
+South Africa	Butterworth	-3233	2815	Eastern Cape	70
+South Africa	Burgersfort	-2468	3033	Mpumalanga	70
+South Africa	Burgersdorp	-3100	2633	Eastern Cape	70
+South Africa	Bulwer	-2981	2977	KwaZulu-Natal	70
+South Africa	Bultfontein	-2829	2615	Free State	70
+South Africa	Mhlambanyatsi	-2566	3152	Mpumalanga	70
+South Africa	Buffeljagsrivier	-3405	2053	Western Cape	70
+South Africa	Bronkhorstspruit	-2581	2874	Gauteng	70
+South Africa	Brits	-2563	2778	North West	70
+South Africa	Breyten	-2630	2999	Mpumalanga	70
+South Africa	Bredasdorp	-3453	2004	Western Cape	70
+South Africa	Brandwag	-3407	2206	Western Cape	70
+South Africa	Brandvlei	-3047	2049	Northern Cape	70
+South Africa	Winnie Mandela	-2870	2646	Free State	70
+South Africa	Brakpan	-2624	2837	Gauteng	70
+South Africa	Botshabelo	-2927	2673	Free State	70
+South Africa	Bothaville	-2739	2662	Free State	70
+South Africa	Botha's Hill	-2972	3073	KwaZulu-Natal	70
+South Africa	Boshof	-2854	2524	Free State	70
+South Africa	Bosfontein	-2574	3162	Mpumalanga	70
+South Africa	Bosbokrand	-2484	3107	Mpumalanga	70
+South Africa	Bontrug	-3340	2548	Eastern Cape	70
+South Africa	Bonnievale	-3393	2010	Western Cape	70
+South Africa	Boksburg	-2621	2826	Gauteng	70
+South Africa	Bochum	-2329	2914	Limpopo	70
+South Africa	Bloemhof	-2765	2561	North West	70
+South Africa	Bloemfontein	-2912	2621	Free State	70
+South Africa	Blinkpan	-2608	2943	Mpumalanga	70
+South Africa	Bizana	-3086	2985	Eastern Cape	70
+South Africa	Bhisho	-3285	2744	Eastern Cape	70
+South Africa	Bethulie	-3050	2597	Free State	70
+South Africa	Bethlehem	-2823	2831	Free State	70
+South Africa	Bethal	-2646	2947	Mpumalanga	70
+South Africa	Bertha Shaft Village	-2675	2794	Free State	70
+South Africa	Ntabozuko	-3288	2758	Eastern Cape	70
+South Africa	Bergville	-2873	2935	KwaZulu-Natal	70
+South Africa	Bergnek	-2419	2934	Limpopo	70
+South Africa	Berea	-2985	3099	KwaZulu-Natal	70
+South Africa	Benoni	-2619	2832	Gauteng	70
+South Africa	Belfast	-2569	3004	Mpumalanga	70
+South Africa	Bedford	-3268	2609	Eastern Cape	70
+South Africa	Beaufort West	-3236	2258	Western Cape	70
+South Africa	Bathurst	-3350	2683	Eastern Cape	70
+South Africa	Barrydale	-3391	2072	Western Cape	70
+South Africa	Barkly West	-2854	2452	Northern Cape	70
+South Africa	Barkly East	-3097	2760	Eastern Cape	70
+South Africa	Barberton	-2579	3105	Mpumalanga	70
+South Africa	Ballitoville	-2954	3121	KwaZulu-Natal	70
+South Africa	Balfour	-3254	2668	Eastern Cape	70
+South Africa	Balfour	-2666	2859	Mpumalanga	70
+South Africa	eManzana	-2595	3056	Mpumalanga	70
+South Africa	Babanango	-2838	3109	KwaZulu-Natal	70
+South Africa	Augrabies	-2863	2035	Northern Cape	70
+South Africa	Ashton	-3383	2006	Western Cape	70
+South Africa	Arthur's Seat	-2465	3102	Mpumalanga	70
+South Africa	Arlington	-2803	2785	Free State	70
+South Africa	eMvelo	-2662	3066	Mpumalanga	70
+South Africa	Amersfoort	-2701	2987	Mpumalanga	70
+South Africa	Amandelbult	-2482	2730	Limpopo	70
+South Africa	Amalia	-2725	2505	North West	70
+South Africa	Alldays	-2266	2909	Limpopo	70
+South Africa	Allanridge	-2775	2664	Free State	70
+South Africa	Allandale A	-2471	3128	Limpopo	70
+South Africa	Aliwal North	-3069	2671	Eastern Cape	70
+South Africa	Alicedale	-3332	2609	Eastern Cape	70
+South Africa	Alice	-3279	2683	Eastern Cape	70
+South Africa	Alexandria	-3365	2641	Eastern Cape	70
+South Africa	Hlanganani	-2496	3117	Mpumalanga	70
+South Africa	Alexandra	-2611	2810	Gauteng	70
+South Africa	Alberton	-2627	2812	Gauteng	70
+South Africa	Albertina	-3421	2158	Western Cape	70
+South Africa	Albert Falls	-2944	3043	KwaZulu-Natal	70
+South Africa	Adelaide	-3271	2630	Eastern Cape	70
+South Africa	Addo	-3355	2569	Eastern Cape	70
+South Africa	Acornhoek	-2459	3109	Limpopo	70
+South Africa	Aberdeen	-3248	2407	Eastern Cape	70
+South Africa	Ekangala	-2567	2873	Gauteng	70
+South Africa	Kwamhlanga	-2543	2871	Gauteng	70
+South Africa	Somaroboro	-2535	2883	Mpumalanga	70
+South Africa	Allemansdrif	-2511	2891	Mpumalanga	70
+South Africa	Midrand	-2598	2812	Gauteng	70
+South Africa	Centurion	-2586	2819	Gauteng	70
+South Africa	Yzerfontein	-3334	1816	Western Cape	70
+South Africa	Worcester	-3365	1945	Western Cape	70
+South Africa	Wolseley	-3341	1920	Western Cape	70
+South Africa	Wellington	-3364	1901	Western Cape	70
+South Africa	Vredendal	-3167	1850	Western Cape	70
+South Africa	Vredenburg	-3291	1799	Western Cape	70
+South Africa	Villiersdorp	-3399	1929	Western Cape	70
+South Africa	Velddrif	-3279	1818	Western Cape	70
+South Africa	Vanrhynsdorp	-3161	1874	Western Cape	70
+South Africa	Tulbagh	-3329	1914	Western Cape	70
+South Africa	Tesselaarsdal	-3433	1953	Western Cape	70
+South Africa	Stellenbosch	-3393	1887	Western Cape	70
+South Africa	Stanford	-3444	1946	Western Cape	70
+South Africa	Springbok	-2966	1789	Northern Cape	70
+South Africa	Simon's Town	-3419	1844	Western Cape	70
+South Africa	Saron	-3318	1901	Western Cape	70
+South Africa	Saldanha	-3301	1794	Western Cape	70
+South Africa	Saint Helena Bay	-3277	1803	Western Cape	70
+South Africa	Rosebank	-3396	1847	Western Cape	70
+South Africa	Robertson	-3380	1989	Western Cape	70
+South Africa	Riviersonderend	-3415	1991	Western Cape	70
+South Africa	Riebeek West	-3335	1887	Western Cape	70
+South Africa	Riebeek-Kasteel	-3338	1890	Western Cape	70
+South Africa	Rawsonville	-3369	1931	Western Cape	70
+South Africa	Prince Alfred Hamlet	-3330	1932	Western Cape	70
+South Africa	Porterville	-3302	1899	Western Cape	70
+South Africa	Pofadder	-2913	1939	Northern Cape	70
+South Africa	Pniel	-3389	1896	Western Cape	70
+South Africa	Piketberg	-3290	1876	Western Cape	70
+South Africa	Pearly Beach	-3466	1950	Western Cape	70
+South Africa	Paternoster	-3281	1789	Western Cape	70
+South Africa	Paarl	-3373	1898	Western Cape	70
+South Africa	Op-die-Berg	-3302	1931	Western Cape	70
+South Africa	Napier	-3447	1990	Western Cape	70
+South Africa	Nababeep	-2959	1779	Northern Cape	70
+South Africa	Muizenberg	-3410	1848	Western Cape	70
+South Africa	Moorreesburg	-3315	1866	Western Cape	70
+South Africa	Melkbosstrand	-3373	1844	Western Cape	70
+South Africa	McGregor	-3395	1983	Western Cape	70
+South Africa	Mamre	-3351	1847	Western Cape	70
+South Africa	Malmesbury	-3346	1873	Western Cape	70
+South Africa	Lutzville	-3156	1834	Western Cape	70
+South Africa	Lansdowne	-3399	1850	Western Cape	70
+South Africa	Langebaan	-3310	1803	Western Cape	70
+South Africa	Lamberts Bay	-3210	1831	Western Cape	70
+South Africa	Kylemore	-3392	1895	Western Cape	70
+South Africa	Kuils River	-3394	1871	Western Cape	70
+South Africa	Kraaifontein	-3385	1872	Western Cape	70
+South Africa	Koringberg	-3302	1868	Western Cape	70
+South Africa	Koekenaap	-3153	1829	Western Cape	70
+South Africa	Klipheuwel	-3370	1870	Western Cape	70
+South Africa	Kleinmond	-3434	1903	Western Cape	70
+South Africa	Klawer	-3178	1862	Western Cape	70
+South Africa	Kalbaskraal	-3357	1865	Western Cape	70
+South Africa	Hopefield	-3306	1835	Western Cape	70
+South Africa	Hermanus	-3442	1923	Western Cape	70
+South Africa	Greyton	-3405	1961	Western Cape	70
+South Africa	Grabouw	-3415	1902	Western Cape	70
+South Africa	Graafwater	-3215	1860	Western Cape	70
+South Africa	Gouda	-3330	1904	Western Cape	70
+South Africa	Goedverwag	-3287	1869	Western Cape	70
+South Africa	Genadendal	-3404	1956	Western Cape	70
+South Africa	Gansbaai	-3458	1935	Western Cape	70
+South Africa	Franschhoek	-3391	1912	Western Cape	70
+South Africa	eNduli	-3336	1934	Western Cape	70
+South Africa	Elim	-3459	1976	Western Cape	70
+South Africa	Elandsbaai	-3231	1834	Western Cape	70
+South Africa	Eendekuil	-3269	1888	Western Cape	70
+South Africa	Ebenhaeser	-3158	1823	Western Cape	70
+South Africa	Durbanville	-3383	1865	Western Cape	70
+South Africa	Doringbaai	-3182	1824	Western Cape	70
+South Africa	De Doorns	-3348	1967	Western Cape	70
+South Africa	Darling	-3338	1838	Western Cape	70
+South Africa	Constantia	-3403	1842	Western Cape	70
+South Africa	Claremont	-3398	1847	Western Cape	70
+South Africa	Clanwilliam	-3218	1889	Western Cape	70
+South Africa	Citrusdal	-3259	1902	Western Cape	70
+South Africa	Chatsworth	-3355	1858	Western Cape	70
+South Africa	Ceres	-3337	1931	Western Cape	70
+South Africa	Cape Town	-3393	1842	Western Cape	70
+South Africa	Calvinia	-3147	1978	Northern Cape	70
+South Africa	Caledon	-3423	1943	Western Cape	70
+South Africa	Brandvlei	-3373	1940	Western Cape	70
+South Africa	Botrivier	-3423	1920	Western Cape	70
+South Africa	Betty's Bay	-3435	1891	Western Cape	70
+South Africa	Bergvliet	-3405	1845	Western Cape	70
+South Africa	Atlantis	-3357	1848	Western Cape	70
+South Africa	Athlone	-3397	1850	Western Cape	70
+South Africa	Alexander Bay	-2860	1649	Northern Cape	70
+South Africa	Pennington	-3037	3070	KwaZulu-Natal	70
+South Africa	Century City	-3389	1851	Western Cape	70
+South Africa	Sunset Beach	-3385	1849	Western Cape	70
+South Africa	Somerset West	-3408	1882	Western Cape	70
+South Africa	Marloth Park	-2537	3178	Mpumalanga	70
+South Africa	Eden Glen	-2613	2817	Gauteng	70
+South Africa	Rondebosch	-3396	1848	Western Cape	70
+South Africa	Herolds Bay	-3405	2240	Western Cape	70
+South Africa	Newlands	-3398	1845	Western Cape	70
+South Africa	Lephalale	-2367	2774	Limpopo	70
+South Africa	Musina	-2235	3004	Limpopo	70
+South Africa	Midstream	-2592	2820	Gauteng	70
+South Africa	Mandeni	-2915	3141	KwaZulu-Natal	70
+South Africa	St Francis Bay	-3416	2483	Eastern Cape	70
+South Africa	Vierlanden	-3381	1866	Western Cape	70
+South Africa	Klapmuts	-3381	1886	Western Cape	70
+South Africa	Retreat	-3406	1848	Western Cape	70
+South Africa	Hartbeestfontein-A	-2544	2751	North West	70
+South Africa	Marapong	-2366	2762	Limpopo	70
+South Africa	Colchester	-3369	2582	Eastern Cape	70
+South Africa	Diepsloot	-2593	2801	Gauteng	70
+South Africa	Kurland	-3394	2349	Western Cape	70
+South Africa	Tjakastad	-2599	3082	Mpumalanga	70
+South Africa	Leeuwfontein-C	-2517	2890	Mpumalanga	70
+South Africa	Etwatwa	-2613	2845	Gauteng	70
+South Africa	Marikana	-2570	2747	North West	70
+South Africa	Ga-Malakhe	-3081	3033	KwaZulu-Natal	70
+South Africa	Ivory Park	-2600	2820	Gauteng	70
+South Africa	Lukwatini	-2606	3082	Mpumalanga	70
+South Africa	Mankweng	-2388	2971	Limpopo	70
+South Africa	Phatsima	-2539	2701	North West	70
+South Africa	Mkhuhlu	-2499	3124	Mpumalanga	70
+South Africa	Trust Feed	-2940	3054	KwaZulu-Natal	70
+South Africa	Eastleigh	-2613	2816	Gauteng	70
+South Africa	Kamaqhekeza	-2567	3186	Mpumalanga	70
+South Africa	Phola	-2600	2903	Mpumalanga	70
+South Africa	Ntuzuma	-2974	3095	KwaZulu-Natal	70
+South Africa	Ncotshane	-2734	3158	KwaZulu-Natal	70
+South Africa	Skoonplaas	-2576	3164	Mpumalanga	70
+South Africa	Lehurutshe	-2548	2597	North West	70
+South Africa	Malamulele	-2297	3067	Limpopo	70
+South Africa	Maluti	-3026	2879	Eastern Cape	70
+South Africa	Tukakgomo	-2474	3011	Limpopo	70
+South Africa	Poortje	-2646	2777	Gauteng	70
+South Africa	Folweni	-3000	3081	KwaZulu-Natal	70
+South Africa	Shatale	-2480	3105	Mpumalanga	70
+South Africa	Eden Glen Ext 60	-2613	2816	Gauteng	70
+South Africa	Tongaat Beach	-2961	3115	KwaZulu-Natal	70
+South Africa	Lebohang	-2638	2892	Mpumalanga	70
+South Africa	Cool Air	-2936	3063	KwaZulu-Natal	70
+South Africa	Mathibela	-2431	2931	Limpopo	70
+South Africa	Thornhill	-3390	2514	Eastern Cape	70
+South Africa	Khaya Mnandi	-3383	2545	Eastern Cape	70
+South Africa	Gariep Dam	-3060	2550	Free State	70
+South Africa	Santombe	-3082	2936	Eastern Cape	70
+South Africa	Glenmore	-3313	2687	Eastern Cape	70
+South Africa	Mkukwini	-3197	2743	Eastern Cape	70
+South Africa	Msobomvu	-3270	2686	Eastern Cape	70
+South Africa	Woodlands	-3400	2417	Eastern Cape	70
+South Africa	Clarendon Marine	-3401	2537	Eastern Cape	70
+South Africa	Ngabangu	-3263	2740	Eastern Cape	70
+South Africa	Loerieheuwel	-3388	2502	Eastern Cape	70
+South Africa	Ducats	-3293	2790	Eastern Cape	70
+South Africa	Phakamisa	-3293	2746	Eastern Cape	70
+South Africa	Ilitha	-3289	2753	Eastern Cape	70
+South Africa	Nomathamasanqa	-3352	2571	Eastern Cape	70
+South Africa	Ndevana	-3291	2751	Eastern Cape	70
+South Africa	Ikgomotseng	-2873	2611	Free State	70
+South Africa	Tshiame	-2833	2899	Free State	70
+South Africa	Phomolong	-2801	2708	Free State	70
+South Africa	Mamello	-2687	2825	Gauteng	70
+South Africa	Kameelkraal	-2590	2853	Gauteng	70
+South Africa	Onverwacht	-2560	2860	Gauteng	70
+South Africa	Orient Hills	-2603	2760	Gauteng	70
+South Africa	Leeudoorn Mine	-2644	2757	Gauteng	70
+South Africa	Randvaal	-2643	2809	Gauteng	70
+South Africa	Seberuberung	-2641	2770	Gauteng	70
+South Africa	Elsburg Gold Mine	-2641	2768	Gauteng	70
+South Africa	Thembisile	-2560	2889	Gauteng	70
+South Africa	Rethabiseng	-2572	2872	Gauteng	70
+South Africa	Bagale	-2607	2765	Gauteng	70
+South Africa	Hlalanathi	-2749	3218	KwaZulu-Natal	70
+South Africa	Loss	-2810	3082	KwaZulu-Natal	70
+South Africa	Ocean Drive-In	-2959	3115	KwaZulu-Natal	70
+South Africa	Thembalethu	-2762	3203	KwaZulu-Natal	70
+South Africa	Hambanathi	-2955	3111	KwaZulu-Natal	70
+South Africa	Drummond	-2976	3069	KwaZulu-Natal	70
+South Africa	Randgate	-2840	3222	KwaZulu-Natal	70
+South Africa	Glen Mill	-2929	3114	KwaZulu-Natal	70
+South Africa	Mpungamhlophe	-2827	3125	KwaZulu-Natal	70
+South Africa	Cibelichle	-2963	2979	KwaZulu-Natal	70
+South Africa	Emona	-2955	3110	KwaZulu-Natal	70
+South Africa	Greylands	-2953	3115	KwaZulu-Natal	70
+South Africa	Ashburton	-2967	3046	KwaZulu-Natal	70
+South Africa	Emaqeleni	-2893	3171	KwaZulu-Natal	70
+South Africa	Ezibomvu	-2809	3078	KwaZulu-Natal	70
+South Africa	Nkongolwane	-2769	3104	KwaZulu-Natal	70
+South Africa	Ibisikululwa	-3041	2989	KwaZulu-Natal	70
+South Africa	Hazelmere	-2960	3104	KwaZulu-Natal	70
+South Africa	Kgwaripe	-2837	3235	KwaZulu-Natal	70
+South Africa	Craigieburn	-3020	3075	KwaZulu-Natal	70
+South Africa	Frischgewaagd	-2739	3095	KwaZulu-Natal	70
+South Africa	KaNdengeza	-2326	3040	Limpopo	70
+South Africa	Thusang	-2462	2904	Limpopo	70
+South Africa	Louis Trichardt Airforce Base	-2315	2970	Limpopo	70
+South Africa	Lwamondo	-2304	3040	Limpopo	70
+South Africa	Moshate	-2386	2984	Limpopo	70
+South Africa	Mvelaphanda	-2307	3040	Limpopo	70
+South Africa	Phaweni	-2288	3078	Limpopo	70
+South Africa	Laersdrift	-2537	2986	Limpopo	70
+South Africa	Thabo Mbeki	-2334	2801	Limpopo	70
+South Africa	Morbeng	-2349	2994	Limpopo	70
+South Africa	Ka-Xihosana	-2316	3058	Limpopo	70
+South Africa	Mokgoba	-2371	3013	Limpopo	70
+South Africa	Nthabiseng	-2348	2991	Limpopo	70
+South Africa	Vuwani	-2314	3042	Limpopo	70
+South Africa	Saselamani	-2286	3083	Limpopo	70
+South Africa	Ka-Mahonisi	-2306	3064	Limpopo	70
+South Africa	Babirwa	-2343	2861	Limpopo	70
+South Africa	GaSekhaolelo	-2396	2898	Limpopo	70
+South Africa	Senwamokgope	-2341	3016	Limpopo	70
+South Africa	Nthabalala	-2322	2999	Limpopo	70
+South Africa	Elandskraal	-2472	2941	Limpopo	70
+South Africa	Tshitereke	-2288	3049	Limpopo	70
+South Africa	Praktiseer	-2458	3032	Limpopo	70
+South Africa	Lebowakgomo	-2431	2950	Limpopo	70
+South Africa	Bosoord	-2523	3033	Mpumalanga	70
+South Africa	Sizanane	-2611	2941	Mpumalanga	70
+South Africa	Betty's Goed	-2625	3091	Mpumalanga	70
+South Africa	Kriel Power Station	-2627	2917	Mpumalanga	70
+South Africa	Iswepe	-2684	3054	Mpumalanga	70
+South Africa	Warburton	-2623	3048	Mpumalanga	70
+South Africa	Wolfenkop	-2552	2899	Mpumalanga	70
+South Africa	Pullens Hope	-2602	2959	Mpumalanga	70
+South Africa	Ngodwana	-2557	3068	Mpumalanga	70
+South Africa	KwaDela	-2646	2967	Mpumalanga	70
+South Africa	Mapulaneng View	-2485	3107	Mpumalanga	70
+South Africa	Masakhane	-2595	2933	Mpumalanga	70
+South Africa	Ekulindeni	-2605	3102	Mpumalanga	70
+South Africa	Doornkop	-2561	2943	Mpumalanga	70
+South Africa	Emgwenya	-2564	3032	Mpumalanga	70
+South Africa	Kamhlushwa	-2566	3168	Mpumalanga	70
+South Africa	Gemsbokspruit	-2540	2888	Mpumalanga	70
+South Africa	Empuluzu	-2630	3077	Mpumalanga	70
+South Africa	Daggakraal	-2713	2998	Mpumalanga	70
+South Africa	Thubelihle	-2622	2929	Mpumalanga	70
+South Africa	Tekwane	-2548	3115	Mpumalanga	70
+South Africa	Vaalbank	-2515	2886	Mpumalanga	70
+South Africa	Redhill	-2626	3083	Mpumalanga	70
+South Africa	Sun City	-2534	2710	North West	70
+South Africa	Sun Village	-2536	2710	North West	70
+South Africa	Bray	-2546	2370	North West	70
+South Africa	Boipelo	-2757	2418	North West	70
+South Africa	Itekeng	-2636	2591	North West	70
+South Africa	Umzimhle	-2694	2673	North West	70
+South Africa	Carousel View	-2532	2829	North West	70
+South Africa	Letlhabile	-2548	2784	North West	70
+South Africa	Philandersbron	-2681	2009	Northern Cape	70
+South Africa	Leerkrans	-2841	2152	Northern Cape	70
+South Africa	Gannaput	-2875	2185	Northern Cape	70
+South Africa	Swartkop	-2852	2120	Northern Cape	70
+South Africa	Cillie	-2874	2059	Northern Cape	70
+South Africa	Wegdraai	-2884	2187	Northern Cape	70
+South Africa	Grootdrink	-2856	2175	Northern Cape	70
+South Africa	Raaswater	-2859	2119	Northern Cape	70
+South Africa	Oakglen	-3105	2443	Northern Cape	70
+South Africa	Nuwerus NC	-2847	2127	Northern Cape	70
+South Africa	Wemmershoek	-3387	1904	Western Cape	70
+South Africa	Hugenote	-3391	1912	Western Cape	70
+South Africa	Friemersheim	-3396	2214	Western Cape	70
+South Africa	Pella WC	-3354	1852	Western Cape	70
+South Africa	Wiesiesdraai	-3389	1908	Western Cape	70
+South Africa	Victor Verster	-3384	1900	Western Cape	70
+South Africa	Slangrivier	-3414	2086	Western Cape	70
+South Africa	Abbotsdale	-3349	1868	Western Cape	70
+South Africa	Languedoc	-3390	1897	Western Cape	70
+South Africa	Kranshoek	-3409	2328	Western Cape	70
+South Africa	Fisantekraal	-3379	1871	Western Cape	70
+South Africa	Le Roux	-3389	1910	Western Cape	70
+South Africa	Nhlazatje	-2604	3079	Mpumalanga	70
+South Africa	Mooiplaas	-2606	3088	Mpumalanga	70
+South Africa	Swalluwnest	-2623	3087	Mpumalanga	70
+South Africa	Glenmore	-2626	3084	Mpumalanga	70
+South Africa	Dundonald	-2625	3082	Mpumalanga	70
+South Africa	Fernie	-2639	3079	Mpumalanga	70
+South Africa	KwaThandeka	-2665	3068	Mpumalanga	70
+South Africa	KwaNgema	-2701	3049	Mpumalanga	70
+South Africa	Ngema Tribal Trust	-2707	3054	Mpumalanga	70
+South Africa	Palmietfontein	-2711	2994	Mpumalanga	70
+South Africa	Sidlamafa	-2567	3169	Mpumalanga	70
+South Africa	Matsamo	-2572	3161	Mpumalanga	70
+South Africa	Louieville	-2568	3131	Mpumalanga	70
+South Africa	Hlalakahle	-2462	3143	Mpumalanga	70
+South Africa	Thorndale	-2465	3145	Mpumalanga	70
+South Africa	Seville A	-2467	3142	Mpumalanga	70
+South Africa	Seville B	-2468	3145	Mpumalanga	70
+South Africa	Utlha B	-2469	3145	Mpumalanga	70
+South Africa	Utlha A	-2470	3144	Mpumalanga	70
+South Africa	Hlavekisa	-2463	3138	Mpumalanga	70
+South Africa	Eglington A	-2466	3136	Mpumalanga	70
+South Africa	Humulani	-2471	3135	Mpumalanga	70
+South Africa	Clare C	-2465	3133	Mpumalanga	70
+South Africa	Clare A	-2463	3130	Mpumalanga	70
+South Africa	Eglington B	-2467	3132	Mpumalanga	70
+South Africa	Islington	-2462	3127	Mpumalanga	70
+South Africa	Burlington	-2462	3122	Mpumalanga	70
+South Africa	Edinburgh B	-2468	3123	Mpumalanga	70
+South Africa	Edinburgh A	-2469	3118	Mpumalanga	70
+South Africa	Dumfries C	-2475	3131	Mpumalanga	70
+South Africa	Dumfries A	-2477	3132	Mpumalanga	70
+South Africa	Dumfries B	-2477	3130	Mpumalanga	70
+South Africa	Kumana	-2475	3122	Mpumalanga	70
+South Africa	Thulamahashe	-2472	3121	Mpumalanga	70
+South Africa	Godide	-2473	3124	Mpumalanga	70
+South Africa	New Forest B	-2472	3115	Mpumalanga	70
+South Africa	Dingleydale A	-2470	3112	Mpumalanga	70
+South Africa	Dingleydale B	-2468	3114	Mpumalanga	70
+South Africa	Bolla-Tau	-2463	3113	Mpumalanga	70
+South Africa	Xikhusese	-2460	3113	Mpumalanga	70
+South Africa	Mapaleng B	-2462	3112	Mpumalanga	70
+South Africa	Rooiboklaagte A	-2463	3108	Mpumalanga	70
+South Africa	Tsakani	-2462	3105	Mpumalanga	70
+South Africa	Kgapamadi	-2461	3102	Mpumalanga	70
+South Africa	Mamelodi	-2460	3102	Mpumalanga	70
+South Africa	Mapaleng A	-2460	3101	Mpumalanga	70
+South Africa	Pelindaba	-2461	3101	Mpumalanga	70
+South Africa	New Line	-2464	3101	Mpumalanga	70
+South Africa	Motlamogatsane	-2464	3102	Mpumalanga	70
+South Africa	Ga-Josepha	-2467	3103	Mpumalanga	70
+South Africa	Setlhake	-2466	3098	Mpumalanga	70
+South Africa	Graigieburn	-2467	3100	Mpumalanga	70
+South Africa	Motlamogale	-2470	3100	Mpumalanga	70
+South Africa	Maboke	-2473	3102	Mpumalanga	70
+South Africa	Violetbank D	-2474	3102	Mpumalanga	70
+South Africa	Rivoni	-2474	3103	Mpumalanga	70
+South Africa	Orinoco A	-2476	3107	Mpumalanga	70
+South Africa	Relani	-2477	3106	Mpumalanga	70
+South Africa	Shata	-2477	3104	Mpumalanga	70
+South Africa	Thabakgolo	-2480	3103	Mpumalanga	70
+South Africa	Mafemani	-2479	3108	Mpumalanga	70
+South Africa	Orinoco B	-2473	3107	Mpumalanga	70
+South Africa	Orinoco C	-2474	3110	Mpumalanga	70
+South Africa	Buyisonto	-2479	3113	Mpumalanga	70
+South Africa	Maviljan B	-2482	3109	Mpumalanga	70
+South Africa	Masana	-2485	3106	Mpumalanga	70
+South Africa	Mphenyatsatsi	-2484	3104	Mpumalanga	70
+South Africa	Matsavana	-2482	3126	Mpumalanga	70
+South Africa	Manyakatana	-2481	3128	Mpumalanga	70
+South Africa	Croquet Lawn B	-2483	3126	Mpumalanga	70
+South Africa	Croquet Lawn A	-2485	3129	Mpumalanga	70
+South Africa	Matshaye	-2481	3131	Mpumalanga	70
+South Africa	Khomanani	-2484	3131	Mpumalanga	70
+South Africa	Sabi-Sand Game Reserve	-2480	3150	Mpumalanga	70
+South Africa	Rulani	-2488	3138	Mpumalanga	70
+South Africa	Mabharule	-2490	3139	Mpumalanga	70
+South Africa	Mahlobyanini	-2490	3139	Mpumalanga	70
+South Africa	eMakhazeni B	-2495	3137	Mpumalanga	70
+South Africa	Khokhamoya	-2495	3132	Mpumalanga	70
+South Africa	Kamalamule	-2488	3131	Mpumalanga	70
+South Africa	Malamule	-2488	3130	Mpumalanga	70
+South Africa	Tiyimeleni B	-2489	3126	Mpumalanga	70
+South Africa	Tiyimeleni A	-2490	3121	Mpumalanga	70
+South Africa	Fayini	-2492	3130	Mpumalanga	70
+South Africa	Teka Mahala	-2496	3121	Mpumalanga	70
+South Africa	Mahukule B	-2501	3118	Mpumalanga	70
+South Africa	Jim Brown	-2498	3109	Mpumalanga	70
+South Africa	Sekrepeng	-2496	3109	Mpumalanga	70
+South Korea	Heunghae	3611	12935	Gyeongsangbuk-do	201
+South Korea	Yeonil	3600	12932	Gyeongsangbuk-do	201
+South Korea	Neietsu	3718	12847	Gangwon-do	201
+South Korea	Yeongju	3682	12863	Gyeongsangbuk-do	201
+South Korea	Yeonggwang	3528	12651	Jeollanam-do	201
+South Korea	Yeongdong	3617	12778	North Chungcheong	201
+South Korea	Eisen	3597	12893	Gyeongsangbuk-do	201
+South Korea	Yeoju	3730	12763	Gyeonggi-do	201
+South Korea	Yesan	3668	12684	Chungcheongnam-do	201
+South Korea	Yecheon	3666	12846	Gyeongsangbuk-do	201
+South Korea	Yangsan	3534	12903	Gyeongsangnam-do	201
+South Korea	Yangp'yong	3749	12749	Gyeonggi-do	201
+South Korea	Yangju	3783	12706	Gyeonggi-do	201
+South Korea	Yanggu	3811	12799	Gangwon-do	201
+South Korea	Wonju	3735	12795	Gangwon-do	201
+South Korea	Tallang-dong	3349	12648	Jeju-do	201
+South Korea	Wanju	3585	12715	Jeollabuk-do	201
+South Korea	Waegwan	3599	12840	Gyeongsangbuk-do	201
+South Korea	Ulsan	3554	12932	Ulsan	201
+South Korea	Uijeongbu-si	3774	12705	Gyeonggi-do	201
+South Korea	Tangjin	3689	12663	Chungcheongnam-do	201
+South Korea	Damyang	3532	12698	Jeollanam-do	201
+South Korea	Taesal-li	3697	12645	Chungcheongnam-do	201
+South Korea	Daejeon	3635	12738	Daejeon	201
+South Korea	Daegu	3587	12859	Daegu	201
+South Korea	Boryeong	3635	12660	Chungcheongnam-do	201
+South Korea	T'aebaek	3718	12899	Gangwon-do	201
+South Korea	Suwon	3729	12701	Gyeonggi-do	201
+South Korea	Suncheon	3495	12749	Jeollanam-do	201
+South Korea	Seoul	3757	12698	Seoul	201
+South Korea	Seosan	3678	12645	Chungcheongnam-do	201
+South Korea	Jenzan	3624	12830	Gyeongsangbuk-do	201
+South Korea	Seonghwan	3692	12713	Chungcheongnam-do	201
+South Korea	Sokcho	3821	12859	Gangwon-do	201
+South Korea	Sintansin	3645	12743	Daejeon	201
+South Korea	Siheungdong	3745	12691	Seoul	201
+South Korea	Sanji	3352	12653	Jeju-do	201
+South Korea	Sangju	3642	12816	Gyeongsangbuk-do	201
+South Korea	Santyoku	3744	12917	Gangwon-do	201
+South Korea	Pyeongtaek	3699	12709	Gyeonggi-do	201
+South Korea	Pyeongchang	3737	12839	Gangwon-do	201
+South Korea	Buyeo	3627	12691	Chungcheongnam-do	201
+South Korea	Busan	3510	12903	Busan	201
+South Korea	Bucheon-si	3750	12678	Gyeonggi-do	201
+South Korea	Puan	3573	12673	Jeollabuk-do	201
+South Korea	Beolgyo	3485	12734	Jeollanam-do	201
+South Korea	Pohang	3603	12936	Gyeongsangbuk-do	201
+South Korea	Osan	3715	12707	Gyeonggi-do	201
+South Korea	Asan	3678	12700	Chungcheongnam-do	201
+South Korea	Okcheon	3630	12757	North Chungcheong	201
+South Korea	Kosong	3838	12847	Gangwon-do	201
+South Korea	Nonsan	3620	12708	Chungcheongnam-do	201
+South Korea	Nangen	3541	12739	Jeollabuk-do	201
+South Korea	Namsa	3593	12705	Jeollabuk-do	201
+South Korea	Naju	3503	12672	Jeollanam-do	201
+South Korea	Munsan	3786	12678	Gyeonggi-do	201
+South Korea	Mungyeong	3659	12820	Gyeongsangbuk-do	201
+South Korea	Muan	3499	12648	Jeollanam-do	201
+South Korea	Mokpo	3481	12639	Jeollanam-do	201
+South Korea	Miryang	3549	12875	Gyeongsangnam-do	201
+South Korea	Masan	3513	12683	Gwangju	201
+South Korea	Gyeongsan-si	3582	12874	Gyeongsangbuk-do	201
+South Korea	Gyeongju	3584	12921	Gyeongsangbuk-do	201
+South Korea	Kwangyang	3498	12759	Jeollanam-do	201
+South Korea	Gwangju	3741	12726	Gyeonggi-do	201
+South Korea	Gwangju	3515	12692	Gwangju	201
+South Korea	Kurye	3521	12746	Jeollanam-do	201
+South Korea	Guri-si	3760	12714	Gyeonggi-do	201
+South Korea	Kunwi	3623	12857	Gyeongsangbuk-do	201
+South Korea	Gunsan	3598	12671	Jeollabuk-do	201
+South Korea	Gunpo	3737	12695	Gyeonggi-do	201
+South Korea	Kinzan	3610	12749	Chungcheongnam-do	201
+South Korea	Gumi	3611	12834	Gyeongsangbuk-do	201
+South Korea	Goyang-si	3766	12684	Gyeonggi-do	201
+South Korea	Goseong	3498	12832	Gyeongsangnam-do	201
+South Korea	Gongju	3646	12712	Chungcheongnam-do	201
+South Korea	Kyosai	3485	12859	Gyeongsangnam-do	201
+South Korea	Koesan	3681	12779	North Chungcheong	201
+South Korea	Koch'ang	3543	12670	Jeollabuk-do	201
+South Korea	Gimpo-si	3762	12671	Gyeonggi-do	201
+South Korea	Kimje	3580	12689	Jeollabuk-do	201
+South Korea	Kimhae	3523	12888	Gyeongsangnam-do	201
+South Korea	Gimcheon	3612	12812	Gyeongsangbuk-do	201
+South Korea	Gijang	3524	12921	Busan	201
+South Korea	Gapyeong	3783	12751	Gyeonggi-do	201
+South Korea	Gangneung	3775	12887	Gangwon-do	201
+South Korea	Ganghwa-gun	3775	12649	Incheon	201
+South Korea	Iksan	3594	12695	Jeollabuk-do	201
+South Korea	Incheon	3746	12671	Incheon	201
+South Korea	Imsil	3561	12728	Jeollabuk-do	201
+South Korea	Icheon-si	3728	12744	Gyeonggi-do	201
+South Korea	Hwasun	3506	12699	Jeollanam-do	201
+South Korea	Hwaseong-si	3721	12682	Gyeonggi-do	201
+South Korea	Hwacheon	3811	12771	Gangwon-do	201
+South Korea	Hongseong	3660	12666	Chungcheongnam-do	201
+South Korea	Hongch'on	3769	12789	Gangwon-do	201
+South Korea	Hayang	3591	12882	Gyeongsangbuk-do	201
+South Korea	Haenam	3457	12660	Jeollanam-do	201
+South Korea	Jungpyong	3678	12758	North Chungcheong	201
+South Korea	Tongyeong	3485	12843	Gyeongsangnam-do	201
+South Korea	Chungju	3698	12793	North Chungcheong	201
+South Korea	Chuncheon	3787	12773	Gangwon-do	201
+South Korea	Jumunjin	3789	12883	Gangwon-do	201
+South Korea	Cheorwon	3821	12722	Gangwon-do	201
+South Korea	Jeonju	3582	12715	Jeollabuk-do	201
+South Korea	Cheongsong gun	3643	12906	Gyeongsangbuk-do	201
+South Korea	Cheongju-si	3664	12749	North Chungcheong	201
+South Korea	Cheonan	3681	12715	Chungcheongnam-do	201
+South Korea	Chinju	3519	12808	Gyeongsangnam-do	201
+South Korea	Chinch'on	3686	12744	North Chungcheong	201
+South Korea	Jinan-gun	3579	12743	Jeollabuk-do	201
+South Korea	Jeju City	3351	12652	Jeju-do	201
+South Korea	Changwon	3523	12868	Gyeongsangnam-do	201
+South Korea	Changsu	3565	12752	Jeollabuk-do	201
+South Korea	Jangseong	3530	12678	Jeollanam-do	201
+South Korea	Jangheung	3468	12691	Jeollanam-do	201
+South Korea	Ara-dong	3347	12653	Jeju-do	201
+South Korea	Anyang-si	3739	12693	Gyeonggi-do	201
+South Korea	Anseong	3701	12727	Gyeonggi-do	201
+South Korea	Ansan-si	3732	12682	Gyeonggi-do	201
+South Korea	Andong	3657	12872	Gyeongsangbuk-do	201
+South Korea	Gaigeturi	3346	12632	Jeju-do	201
+South Korea	Sinhyeon	3488	12863	Gyeongsangnam-do	201
+South Korea	Ponggae-dong	3349	12659	Jeju-do	201
+South Korea	Yeosu	3476	12766	Jeollanam-do	201
+South Korea	Gwangyang	3494	12770	Jeollanam-do	201
+South Korea	Yonmu	3613	12710	Chungcheongnam-do	201
+South Korea	Donghae City	3754	12911	Gangwon-do	201
+South Korea	Pubal	3729	12751	Gyeonggi-do	201
+South Korea	Seongnam-si	3744	12714	Gyeonggi-do	201
+South Korea	Hanam	3754	12721	Gyeonggi-do	201
+South Korea	Hwado	3765	12731	Gyeonggi-do	201
+South Korea	Namyangju	3764	12721	Gyeonggi-do	201
+South Korea	Ungsang	3541	12917	Gyeongsangnam-do	201
+South Korea	Wabu	3759	12722	Gyeonggi-do	201
+South Korea	Naeso	3525	12852	Gyeongsangnam-do	201
+South Korea	Hwawon	3580	12850	Daegu	201
+South Korea	Gwangmyeong	3748	12687	Gyeonggi-do	201
+South Korea	Seodong	3348	12649	Jeju-do	201
+South Korea	Ido-dong	3350	12653	Jeju-do	201
+South Korea	Ora-dong	3348	12651	Jeju-do	201
+South Korea	Sinan	3483	12611	Jeollanam-do	201
+South Korea	Uiwang	3737	12695	Gyeonggi-do	201
+South Korea	Seogwipo	3325	12656	Jeju-do	201
+South Korea	Yongsan-dong	3754	12698	Seoul	201
+South Korea	Songgangdong	3643	12738	Daejeon	201
+South Korea	Changnyeong	3554	12850	Gyeongsangnam-do	201
+South Korea	Geoje	3481	12871	Gyeongsangnam-do	201
+South Korea	Sejong	3659	12729	Sejong-si	201
+South Korea	Boseong	3477	12708	Jeollanam-do	201
+South Korea	Jeongeup	3560	12692	Jeollabuk-do	201
+South Korea	Yeongam	3480	12670	Jeollanam-do	201
+South Korea	Hadong	3507	12775	Gyeongsangnam-do	201
+South Korea	Dodong-ri	3750	13090	Gyeongsangbuk-do	201
+South Korea	Baengnyeongdo	3795	12467	Incheon	201
+South Sudan	Yirol	655	3050	Lakes	321
+South Sudan	Yei	409	3068	Central Equatoria	321
+South Sudan	Yambio	457	2839	Western Equatoria	321
+South Sudan	Winejok	901	2757	Northern Bahr al Ghazal	321
+South Sudan	Wau	770	2799	Western Bahr al Ghazal	321
+South Sudan	Aweil	876	2739	Northern Bahr al Ghazal	321
+South Sudan	Torit	441	3257	Eastern Equatoria	321
+South Sudan	Tonj	727	2868	Warrap	321
+South Sudan	Tambura	560	2747	Western Equatoria	321
+South Sudan	Rumbek	681	2968	Lakes	321
+South Sudan	Raja	847	2568	Western Bahr al Ghazal	321
+South Sudan	Maridi	492	2947	Western Equatoria	321
+South Sudan	Malakal	953	3166	Upper Nile	321
+South Sudan	Leer	830	3014	Unity	321
+South Sudan	Kuacjok	830	2798	Warrap	321
+South Sudan	Kodok	989	3211	Upper Nile	321
+South Sudan	Kapoeta	477	3359	Eastern Equatoria	321
+South Sudan	Kafia Kingi	927	2442	Western Bahr al Ghazal	321
+South Sudan	Juba	485	3158	Central Equatoria	321
+South Sudan	Gogrial	853	2810	Warrap	321
+South Sudan	Pajok	387	3248	Eastern Equatoria	321
+South Sudan	Bor	621	3156	Jonglei	321
+South Sudan	Bentiu	926	2980	Unity	321

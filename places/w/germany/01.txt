@@ -1,0 +1,4672 @@
+Lichtenberg	5251	1350	State of Berlin	126
+Lichtenberg	5118	1397	Saxony	126
+Lichtenberg	5083	1342	Saxony	126
+Lichtenberg	5038	1168	Bavaria	126
+Lichtenfels	5015	1106	Bavaria	126
+Lichtenrade	5240	1341	State of Berlin	126
+Lichtenstein	5076	1263	Saxony	126
+Lichtentanne	5069	1243	Saxony	126
+Lichterfeld	5160	1378	Brandenburg	126
+Lichterfelde	5243	1331	State of Berlin	126
+Liebenau	5260	910	Lower Saxony	126
+Liebenau	5150	928	Hesse	126
+Liebenburg	5202	1043	Lower Saxony	126
+Liebenscheid	5070	810	Rheinland-Pfalz	126
+Liebenwalde	5287	1339	Brandenburg	126
+Lieberose	5198	1430	Brandenburg	126
+Lieblingshof	5403	1233	Mecklenburg-Vorpommern	126
+Lieblos	5021	914	Hesse	126
+Liebshausen	5003	763	Rheinland-Pfalz	126
+Liebschwitz	5083	1209	Thuringia	126
+Liebsdorf	5077	1203	Thuringia	126
+Liebstadt	5086	1386	Saxony	126
+Liederbach	5012	849	Hesse	126
+Lienen	5215	798	North Rhine-Westphalia	126
+Liepe	5286	1397	Brandenburg	126
+Liepgarten	5372	1403	Mecklenburg-Vorpommern	126
+Lierschied	5017	775	Rheinland-Pfalz	126
+Liessem	5065	716	North Rhine-Westphalia	126
+Lieser	4992	702	Rheinland-Pfalz	126
+Lieskau	5150	1186	Saxony-Anhalt	126
+Liessow	5389	1234	Mecklenburg-Vorpommern	126
+Lietzen	5247	1434	Brandenburg	126
+Lilienthal	5314	890	Lower Saxony	126
+Limbach	5058	1225	Saxony	126
+Limbach-Oberfrohna	5086	1276	Saxony	126
+Limburg an der Lahn	5038	805	Hesse	126
+Limburgerhof	4942	839	Rheinland-Pfalz	126
+Limmer	5238	969	Lower Saxony	126
+Linn	5134	664	North Rhine-Westphalia	126
+Linau	5364	1047	Schleswig-Holstein	126
+Linda	5186	1310	Saxony-Anhalt	126
+Lindau	5439	990	Schleswig-Holstein	126
+Lindau	5204	1211	Saxony-Anhalt	126
+Lindau	4755	968	Bavaria	126
+Lindberg	4904	1325	Bavaria	126
+Linden	5236	971	Lower Saxony	126
+Linden	5425	918	Schleswig-Holstein	126
+Linden	4935	765	Rheinland-Pfalz	126
+Lindenau	5140	1373	Brandenburg	126
+Lindenberg	5225	1056	Lower Saxony	126
+Lindenberg	4760	989	Bavaria	126
+Lindenberg	4938	810	Rheinland-Pfalz	126
+Lindenfels	4968	878	Hesse	126
+Lindenhorst	5155	745	North Rhine-Westphalia	126
+Lindenkreuz	5085	1192	Thuringia	126
+Linden-Mitte	5237	970	Lower Saxony	126
+Linden-Nord	5237	971	Lower Saxony	126
+Linden-Sued	5236	971	Lower Saxony	126
+Lindewitt	5470	920	Schleswig-Holstein	126
+Lindlar	5102	738	North Rhine-Westphalia	126
+Lindhorst	5236	928	Lower Saxony	126
+Lindow	5297	1298	Brandenburg	126
+Lindstedt	5259	1153	Saxony-Anhalt	126
+Lindwedel	5261	969	Lower Saxony	126
+Lingen	5252	732	Lower Saxony	126
+Lingenfeld	4925	834	Rheinland-Pfalz	126
+Lingerhahn	5009	756	Rheinland-Pfalz	126
+Linnich	5098	627	North Rhine-Westphalia	126
+Linz am Rhein	5057	728	Rheinland-Pfalz	126
+Linkenheim-Hochstetten	4913	841	Baden-Wurttemberg	126
+Linsburg	5259	930	Lower Saxony	126
+Linthe	5215	1278	Brandenburg	126
+Lintig	5360	888	Lower Saxony	126
+Lipprechterode	5146	1055	Thuringia	126
+Lippstadt	5167	834	North Rhine-Westphalia	126
+Lissendorf	5032	660	Rheinland-Pfalz	126
+List	5502	843	Schleswig-Holstein	126
+Litzelstetten	4771	917	Baden-Wurttemberg	126
+Litzendorf	4991	1101	Bavaria	126
+Lobbach	4938	889	Baden-Wurttemberg	126
+Lobichau	5089	1226	Thuringia	126
+Lobnitz	5159	1246	Saxony	126
+Lobstaedt	5113	1245	Saxony	126
+Loburg	5212	1208	Saxony-Anhalt	126
+Lochau	5140	1205	Saxony-Anhalt	126
+Lochgau	4900	911	Baden-Wurttemberg	126
+Loddin	5402	1401	Mecklenburg-Vorpommern	126
+Lodla	5100	1238	Thuringia	126
+Loebau	5110	1467	Saxony	126
+Loebejuen	5164	1190	Saxony-Anhalt	126
+Loeberitz	5165	1215	Saxony-Anhalt	126
+Loebnitz	5430	1272	Mecklenburg-Vorpommern	126
+Loebtau	5104	1369	Saxony	126
+Loecknitz	5329	1178	Mecklenburg-Vorpommern	126
+Loehne	5219	869	North Rhine-Westphalia	126
+Loeningen	5274	776	Lower Saxony	126
+Loerrach	4761	766	Baden-Wurttemberg	126
+Loessnitz	5062	1273	Saxony	126
+Loewenstedt	5462	917	Schleswig-Holstein	126
+Loewenstein	4910	938	Baden-Wurttemberg	126
+Lof	5023	743	Rheinland-Pfalz	126
+Loffenau	4877	838	Baden-Wurttemberg	126
+Loffingen	4788	834	Baden-Wurttemberg	126
+Lohbarbek	5395	964	Schleswig-Holstein	126
+Lohberg	4918	1311	Bavaria	126
+Lohe-Fohrden	5433	953	Schleswig-Holstein	126
+Lohe-Rickelshof	5419	907	Schleswig-Holstein	126
+Lohfelden	5127	953	Hesse	126
+Lohkirchen	4832	1245	Bavaria	126
+Lohmar	5084	721	North Rhine-Westphalia	126
+Lohme	5458	1361	Mecklenburg-Vorpommern	126
+Lohmen	5368	1209	Mecklenburg-Vorpommern	126
+Lohmen	5099	1400	Saxony	126
+Lohnberg	5051	827	Hesse	126
+Lohne	5267	824	Lower Saxony	126
+Lohne	5250	723	Lower Saxony	126
+Lohnsfeld	4955	785	Rheinland-Pfalz	126
+Lohnweiler	4963	761	Rheinland-Pfalz	126
+Lohra	5073	863	Hesse	126
+Lohr am Main	4999	957	Bavaria	126
+Lohrheim	5032	805	Rheinland-Pfalz	126
+Lohsa	5138	1440	Saxony	126
+Loiching	4862	1243	Bavaria	126
+Loissin	5411	1353	Mecklenburg-Vorpommern	126
+Loitz	5344	1339	Mecklenburg-Vorpommern	126
+Loitzendorf	4908	1266	Bavaria	126
+Loitsche	5230	1170	Saxony-Anhalt	126
+Loxstedt	5347	865	Lower Saxony	126
+Lollar	5065	870	Hesse	126
+Lommatzsch	5120	1331	Saxony	126
+Lonnerstadt	4970	1077	Bavaria	126
+Longkamp	4989	712	Rheinland-Pfalz	126
+Longuich	4981	677	Rheinland-Pfalz	126
+Lonnig	5031	741	Rheinland-Pfalz	126
+Lonsee	4854	992	Baden-Wurttemberg	126
+Lonsheim	4978	808	Rheinland-Pfalz	126
+Lorch	4880	969	Baden-Wurttemberg	126
+Lorzweiler	4990	829	Rheinland-Pfalz	126
+Lorsch	4965	857	Hesse	126
+Lorscheid	4973	685	Rheinland-Pfalz	126
+Lorup	5292	764	Lower Saxony	126
+Lossa	5122	1141	Saxony-Anhalt	126
+Lossburg	4840	845	Baden-Wurttemberg	126
+Loschwitz	5105	1381	Saxony	126
+Loose	5452	988	Schleswig-Holstein	126
+Losheim	4951	675	Saarland	126
+Lostau	5221	1174	Saxony-Anhalt	126
+Lotte	5228	792	North Rhine-Westphalia	126
+Lottstetten	4763	857	Baden-Wurttemberg	126
+Lubberstedt	5334	881	Lower Saxony	126
+Lubin	5194	1389	Brandenburg	126
+Lubmin	5414	1362	Mecklenburg-Vorpommern	126
+Lubnjow	5186	1395	Brandenburg	126
+Lubbow	5291	1118	Lower Saxony	126
+Lucka	5110	1233	Thuringia	126
+Luckau	5293	1105	Lower Saxony	126
+Luckau	5185	1371	Brandenburg	126
+Luckenau	5109	1208	Saxony-Anhalt	126
+Luckenbach	5070	783	Rheinland-Pfalz	126
+Luckenwalde	5209	1317	Brandenburg	126
+Luckow	5371	1416	Mecklenburg-Vorpommern	126
+Ludenberg	5126	687	North Rhine-Westphalia	126
+Luder	5281	1067	Lower Saxony	126
+Ludersburg	5332	1057	Lower Saxony	126
+Ludersfeld	5236	925	Lower Saxony	126
+Ludweiler-Warndt	4922	681	Saarland	126
+Ludwigshafen am Rhein	4948	845	Rheinland-Pfalz	126
+Ludwigsburg	4890	919	Baden-Wurttemberg	126
+Ludwigschorgast	5013	1156	Bavaria	126
+Ludwigsfelde	5230	1325	Brandenburg	126
+Ludwigslust	5332	1150	Mecklenburg-Vorpommern	126
+Ludwigsstadt	5049	1139	Bavaria	126
+Ludwigswinkel	4908	767	Rheinland-Pfalz	126
+Luebars	5262	1335	State of Berlin	126
+Luebeck	5387	1069	Schleswig-Holstein	126
+Luebbecke	5231	861	North Rhine-Westphalia	126
+Luebesse	5349	1146	Mecklenburg-Vorpommern	126
+Luebz	5346	1203	Mecklenburg-Vorpommern	126
+Lueblow	5342	1145	Mecklenburg-Vorpommern	126
+Luebow	5385	1152	Mecklenburg-Vorpommern	126
+Luebstorf	5373	1141	Mecklenburg-Vorpommern	126
+Luebtheen	5330	1108	Mecklenburg-Vorpommern	126
+Lueckstedt	5282	1159	Saxony-Anhalt	126
+Luechow	5297	1116	Lower Saxony	126
+Luedenscheid	5122	763	North Rhine-Westphalia	126
+Luederitz	5251	1174	Saxony-Anhalt	126
+Luedershagen	5372	1226	Mecklenburg-Vorpommern	126
+Luedersdorf	5387	1175	Mecklenburg-Vorpommern	126
+Luedinghausen	5177	744	North Rhine-Westphalia	126
+Luegde	5196	925	North Rhine-Westphalia	126
+Luehmannsdorf	5400	1363	Mecklenburg-Vorpommern	126
+Luelsfeld	4987	1032	Bavaria	126
+Luenne	5243	743	Lower Saxony	126
+Lueneburg	5325	1042	Lower Saxony	126
+Luenen	5162	753	North Rhine-Westphalia	126
+Luerdissen	5195	962	Lower Saxony	126
+Luessow	5428	1303	Mecklenburg-Vorpommern	126
+Luessow	5384	1214	Mecklenburg-Vorpommern	126
+Luettchendorf	5150	1163	Saxony-Anhalt	126
+Luetgendortmund	5150	735	North Rhine-Westphalia	126
+Luettgenrode	5197	1066	Saxony-Anhalt	126
+Luetzelbach	4974	877	Hesse	126
+Luetzen	5126	1214	Saxony-Anhalt	126
+Luetjenburg	5429	1059	Schleswig-Holstein	126
+Luetzow	5365	1118	Mecklenburg-Vorpommern	126
+Luettringen	5148	795	North Rhine-Westphalia	126
+Luftkurort Arendsee	5288	1149	Saxony-Anhalt	126
+Lug	4918	790	Rheinland-Pfalz	126
+Lugau	5074	1275	Saxony	126
+Luhden	5223	909	Lower Saxony	126
+Luhe-Wildenau	4958	1215	Bavaria	126
+Luisenthal	5078	1073	Thuringia	126
+Luisenthal	4925	690	Saarland	126
+Lumpzig	5095	1227	Thuringia	126
+Lunden	5433	903	Schleswig-Holstein	126
+Lunebach	5013	635	Rheinland-Pfalz	126
+Lunestedt	5344	875	Lower Saxony	126
+Lunzenau	5096	1276	Saxony	126
+Lupburg	4916	1176	Bavaria	126
+Lurschau	5454	950	Schleswig-Holstein	126
+Lurup	5359	988	Free and Hanseatic City of Hamburg	126
+Lusan	5084	1207	Thuringia	126
+Lustadt	4924	827	Rheinland-Pfalz	126
+Lutau	5343	1055	Schleswig-Holstein	126
+Lutter	5133	1012	Thuringia	126
+Lutter am Barenberge	5199	1027	Lower Saxony	126
+Lutetsburg	5360	725	Lower Saxony	126
+Lutjensee	5365	1036	Schleswig-Holstein	126
+Lutjenwestedt	5414	949	Schleswig-Holstein	126
+Lutzerath	5013	701	Rheinland-Pfalz	126
+Lutzhorn	5382	977	Schleswig-Holstein	126
+Lutzingen	4865	1055	Bavaria	126
+Lychen	5321	1332	Brandenburg	126
+Machern	5137	1263	Saxony	126
+Mackenbach	4947	758	Rheinland-Pfalz	126
+Maerkisch Buchholz	5211	1377	Brandenburg	126
+Maerkisches Viertel	5260	1336	State of Berlin	126
+Magdala	5091	1145	Thuringia	126
+Magdeburg	5213	1163	Saxony-Anhalt	126
+Magstadt	4874	897	Baden-Wurttemberg	126
+Mahlberg	4829	781	Baden-Wurttemberg	126
+Mahlow	5236	1341	Brandenburg	126
+Mahlsdorf	5251	1361	State of Berlin	126
+Mahlwinkel	5239	1179	Saxony-Anhalt	126
+Mahring	4991	1252	Bavaria	126
+Maierhofen	4765	1005	Bavaria	126
+Maihingen	4893	1050	Bavaria	126
+Maikammer	4931	813	Rheinland-Pfalz	126
+Mainaschaff	4998	909	Bavaria	126
+Mainbernheim	4971	1022	Bavaria	126
+Mainburg	4864	1178	Bavaria	126
+Mainhardt	4908	956	Baden-Wurttemberg	126
+Mainz	4998	828	Rheinland-Pfalz	126
+Mainzweiler	4942	712	Saarland	126
+Mainleus	5010	1138	Bavaria	126
+Mainstockheim	4977	1015	Bavaria	126
+Maintal	5015	883	Hesse	126
+Maisach	4822	1127	Bavaria	126
+Maitenbeth	4815	1209	Bavaria	126
+Maxsain	5054	779	Rheinland-Pfalz	126
+Maxdorf	4949	829	Rheinland-Pfalz	126
+Maxen	5092	1380	Saxony	126
+Maxhutte-Haidhof	4920	1209	Bavaria	126
+Malberg	5005	658	Rheinland-Pfalz	126
+Malborn	4972	698	Rheinland-Pfalz	126
+Malchin	5374	1277	Mecklenburg-Vorpommern	126
+Malching	4831	1319	Bavaria	126
+Malchow	5258	1348	State of Berlin	126
+Malchow	5347	1242	Mecklenburg-Vorpommern	126
+Malente	5417	1056	Schleswig-Holstein	126
+Mallentin	5388	1108	Mecklenburg-Vorpommern	126
+Mallersdorf-Pfaffenberg	4877	1223	Bavaria	126
+Malgersdorf	4853	1275	Bavaria	126
+Malliss	5321	1133	Mecklenburg-Vorpommern	126
+Malsch	4925	868	Baden-Wurttemberg	126
+Malsch	4888	833	Baden-Wurttemberg	126
+Malschwitz	5124	1452	Saxony	126
+Malsfeld	5109	954	Hesse	126
+Malterdingen	4816	779	Baden-Wurttemberg	126
+Mammelzen	5070	767	Rheinland-Pfalz	126
+Mammendorf	4821	1116	Bavaria	126
+Mamming	4865	1261	Bavaria	126
+Manching	4872	1149	Bavaria	126
+Mandel	4985	777	Rheinland-Pfalz	126
+Mandern	4960	677	Rheinland-Pfalz	126
+Manderscheid	5010	681	Rheinland-Pfalz	126
+Mannheim	4949	847	Baden-Wurttemberg	126
+Manschnow	5255	1455	Brandenburg	126
+Mansfeld	5159	1145	Saxony-Anhalt	126
+Mantel	4965	1204	Bavaria	126
+Marbach am Neckar	4894	926	Baden-Wurttemberg	126
+Marburg an der Lahn	5081	877	Hesse	126
+Margetshochheim	4984	986	Bavaria	126
+Mariaposching	4883	1280	Bavaria	126
+Mariaveen	5184	709	North Rhine-Westphalia	126
+Marienberg	5065	1316	Saxony	126
+Marienborn	5220	1111	Saxony-Anhalt	126
+Mariendorf	5244	1338	State of Berlin	126
+Marienfelde	5242	1337	State of Berlin	126
+Marienhafe	5352	727	Lower Saxony	126
+Marienhagen	5204	969	Lower Saxony	126
+Marienheide	5108	753	North Rhine-Westphalia	126
+Marienrachdorf	5055	772	Rheinland-Pfalz	126
+Mariental	5228	1098	Lower Saxony	126
+Marienthal	5357	1008	Free and Hanseatic City of Hamburg	126
+Marienwerder	5284	1360	Brandenburg	126
+Marienwerder	5241	962	Lower Saxony	126
+Maring-Noviand	4993	700	Rheinland-Pfalz	126
+Marzahn	5255	1357	State of Berlin	126
+Marzling	4841	1179	Bavaria	126
+Markdorf	4772	939	Baden-Wurttemberg	126
+Markersbach	5054	1286	Saxony	126
+Markersdorf	5113	1488	Saxony	126
+Markgroningen	4890	908	Baden-Wurttemberg	126
+Markkleeberg	5128	1237	Saxony	126
+Marklkofen	4855	1257	Bavaria	126
+Marklohe	5267	914	Lower Saxony	126
+Markneukirchen	5031	1233	Saxony	126
+Markranstaedt	5130	1222	Saxony	126
+Marxen	5331	1000	Lower Saxony	126
+Marxheim	4874	1095	Bavaria	126
+Marksuhl	5092	1020	Thuringia	126
+Markt Taschendorf	4970	1056	Bavaria	126
+Marktbergel	4944	1036	Bavaria	126
+Markt Berolzheim	4901	1084	Bavaria	126
+Markt Bibart	4965	1042	Bavaria	126
+Marktbreit	4967	1015	Bavaria	126
+Marktheidenfeld	4985	960	Bavaria	126
+Markt Einersheim	4969	1029	Bavaria	126
+Markt Erlbach	4949	1065	Bavaria	126
+Marktgoelitz	5056	1134	Thuringia	126
+Marktgraitz	5018	1119	Bavaria	126
+Markt Indersdorf	4836	1138	Bavaria	126
+Marktzeuln	5017	1117	Bavaria	126
+Marktl	4826	1284	Bavaria	126
+Marktleugast	5017	1163	Bavaria	126
+Marktleuthen	5013	1200	Bavaria	126
+Markt Nordheim	4959	1036	Bavaria	126
+Marktoberdorf	4778	1062	Bavaria	126
+Marktoffingen	4893	1047	Bavaria	126
+Marktredwitz	5000	1209	Bavaria	126
+Markt Rettenbach	4795	1040	Bavaria	126
+Marktrodach	5025	1138	Bavaria	126
+Marktschellenberg	4770	1304	Bavaria	126
+Marktschorgast	5009	1165	Bavaria	126
+Markt Schwaben	4819	1187	Bavaria	126
+Marktsteft	4970	1014	Bavaria	126
+Markt Wald	4814	1058	Bavaria	126
+Marquartstein	4776	1246	Bavaria	126
+Markwerben	5122	1194	Saxony-Anhalt	126
+Markvippach	5108	1117	Thuringia	126
+Marl	5248	837	Lower Saxony	126
+Marl	5166	709	North Rhine-Westphalia	126
+Marloffstein	4962	1106	Bavaria	126
+Marlow	5415	1257	Mecklenburg-Vorpommern	126
+Marnheim	4963	804	Rheinland-Pfalz	126
+Marnitz	5332	1193	Mecklenburg-Vorpommern	126
+Maroldsweisach	5020	1066	Bavaria	126
+Marpingen	4945	706	Saarland	126
+Marsberg	5146	885	North Rhine-Westphalia	126
+Marschacht	5342	1038	Lower Saxony	126
+Marten	5151	738	North Rhine-Westphalia	126
+Martensrade	5428	1039	Schleswig-Holstein	126
+Martfeld	5288	906	Lower Saxony	126
+Martinhagen	5129	929	Hesse	126
+Martinroda	5072	1089	Thuringia	126
+Martinsheim	4962	1015	Bavaria	126
+Martinshohe	4937	748	Rheinland-Pfalz	126
+Massbach	5018	1028	Bavaria	126
+Maasbuell	5478	952	Schleswig-Holstein	126
+Masburg	5024	712	Rheinland-Pfalz	126
+Mascherode	5222	1057	Lower Saxony	126
+Maselheim	4813	988	Baden-Wurttemberg	126
+Maasen	5269	888	Lower Saxony	126
+Massenbachhausen	4918	904	Baden-Wurttemberg	126
+Masserberg	5052	1097	Thuringia	126
+Massing	4839	1261	Bavaria	126
+Maasholm	5468	999	Schleswig-Holstein	126
+Mastershausen	5007	735	Rheinland-Pfalz	126
+Massweiler	4927	753	Rheinland-Pfalz	126
+Matzenbach	4950	747	Rheinland-Pfalz	126
+Matzlow-Garwitz	5345	1170	Mecklenburg-Vorpommern	126
+Mattstedt	5105	1152	Thuringia	126
+Mauchenheim	4972	805	Rheinland-Pfalz	126
+Mauer	4934	880	Baden-Wurttemberg	126
+Mauern	4852	1190	Bavaria	126
+Mauerstetten	4789	1067	Bavaria	126
+Maulbronn	4900	880	Baden-Wurttemberg	126
+Maulburg	4765	778	Baden-Wurttemberg	126
+Mauth	4889	1358	Bavaria	126
+Mayen	5033	722	Rheinland-Pfalz	126
+Mayschoss	5052	702	Rheinland-Pfalz	126
+Mechernich	5059	665	North Rhine-Westphalia	126
+Meckenbeuren	4770	957	Baden-Wurttemberg	126
+Meckenheim	5062	703	North Rhine-Westphalia	126
+Meckenheim	4940	824	Rheinland-Pfalz	126
+Meckesheim	4932	882	Baden-Wurttemberg	126
+Mechtersen	5328	1032	Lower Saxony	126
+Mechterstaedt	5094	1052	Thuringia	126
+Medard	4967	762	Rheinland-Pfalz	126
+Medebach	5120	871	North Rhine-Westphalia	126
+Medelby	5481	917	Schleswig-Holstein	126
+Meeder	5032	1091	Bavaria	126
+Meddersheim	4978	762	Rheinland-Pfalz	126
+Meddewade	5381	1044	Schleswig-Holstein	126
+Medlingen	4857	1032	Bavaria	126
+Meggerdorf	5435	939	Schleswig-Holstein	126
+Megesheim	4893	1065	Bavaria	126
+Mehlbach	4952	772	Rheinland-Pfalz	126
+Mehlingen	4949	785	Rheinland-Pfalz	126
+Mehlmeisel	4997	1186	Bavaria	126
+Mehltheuer	5055	1204	Saxony	126
+Mehren	5068	750	Rheinland-Pfalz	126
+Mehren	5018	688	Rheinland-Pfalz	126
+Mehring	4980	683	Rheinland-Pfalz	126
+Mehring	4818	1278	Bavaria	126
+Mehringen	5173	1151	Saxony-Anhalt	126
+Mehrhoog	5174	651	North Rhine-Westphalia	126
+Mehrstetten	4838	957	Baden-Wurttemberg	126
+Meiderich	5147	677	North Rhine-Westphalia	126
+Meinerzhagen	5111	765	North Rhine-Westphalia	126
+Meinersen	5247	1035	Lower Saxony	126
+Meineweh	5108	1199	Saxony-Anhalt	126
+Meinheim	4903	1082	Bavaria	126
+Meiningen	5057	1042	Thuringia	126
+Meissen	5116	1347	Saxony	126
+Meisenheim	4971	767	Rheinland-Pfalz	126
+Meissenheim	4841	777	Baden-Wurttemberg	126
+Meitingen	4855	1085	Bavaria	126
+Meitzendorf	5221	1156	Saxony-Anhalt	126
+Melbach	5038	881	Hesse	126
+Melbeck	5318	1041	Lower Saxony	126
+Melchow	5278	1371	Brandenburg	126
+Meldorf	5409	907	Schleswig-Holstein	126
+Melle	5220	834	Lower Saxony	126
+Mellenbach-Glasbach	5062	1110	Thuringia	126
+Mellinghausen	5271	890	Lower Saxony	126
+Mellingen	5094	1140	Thuringia	126
+Mellrichstadt	5043	1030	Bavaria	126
+Melsbach	5048	748	Rheinland-Pfalz	126
+Melsdorf	5432	1003	Schleswig-Holstein	126
+Melsungen	5113	955	Hesse	126
+Melverode	5223	1053	Lower Saxony	126
+Memmelsdorf	4993	1096	Bavaria	126
+Memmingen	4798	1019	Bavaria	126
+Memmingerberg	4799	1022	Bavaria	126
+Memleben	5127	1149	Saxony-Anhalt	126
+Menden	5144	778	North Rhine-Westphalia	126
+Mendig	5037	728	Rheinland-Pfalz	126
+Mengede	5157	738	North Rhine-Westphalia	126
+Mengen	4805	933	Baden-Wurttemberg	126
+Mengenich	5098	687	North Rhine-Westphalia	126
+Mengerschied	4992	750	Rheinland-Pfalz	126
+Mengersgereuth-Haemmern	5040	1112	Thuringia	126
+Mengerskirchen	5056	816	Hesse	126
+Mengkofen	4872	1244	Bavaria	126
+Menglinghausen	5147	743	North Rhine-Westphalia	126
+Menz	5212	1176	Saxony-Anhalt	126
+Menslage	5268	782	Lower Saxony	126
+Menteroda	5131	1056	Thuringia	126
+Meppen	5269	729	Lower Saxony	126
+Meerane	5085	1246	Saxony	126
+Meerbeck	5234	915	Lower Saxony	126
+Meerbusch	5125	669	North Rhine-Westphalia	126
+Merching	4825	1099	Bavaria	126
+Merchweiler	4935	705	Saarland	126
+Merdingen	4802	768	Baden-Wurttemberg	126
+Meerdorf	5235	1032	Lower Saxony	126
+Merenberg	5051	819	Hesse	126
+Mering	4827	1098	Bavaria	126
+Merzalben	4924	773	Rheinland-Pfalz	126
+Merzdorf	5140	1353	Brandenburg	126
+Merzen	5248	783	Lower Saxony	126
+Merzhausen	4797	783	Baden-Wurttemberg	126
+Merzig	4944	664	Saarland	126
+Merzkirchen	4958	648	Rheinland-Pfalz	126
+Merkenbach	5066	830	Hesse	126
+Merkendorf	4920	1070	Bavaria	126
+Merklingen	4851	975	Baden-Wurttemberg	126
+Merxheim	4979	756	Rheinland-Pfalz	126
+Meersburg	4769	927	Baden-Wurttemberg	126
+Merseburg	5135	1199	Saxony-Anhalt	126
+Mertendorf	5112	1186	Saxony-Anhalt	126
+Mertesdorf	4977	673	Rheinland-Pfalz	126
+Mertingen	4866	1081	Bavaria	126
+Mertloch	5027	731	Rheinland-Pfalz	126
+Meschede	5135	828	North Rhine-Westphalia	126
+Mescherin	5325	1443	Brandenburg	126
+Messdorf	5272	1156	Saxony-Anhalt	126
+Mesekenhagen	5415	1332	Mecklenburg-Vorpommern	126
+Messel	4994	874	Hesse	126
+Messenkamp	5226	938	Lower Saxony	126
+Messingen	5247	747	Lower Saxony	126
+Messkirch	4799	911	Baden-Wurttemberg	126
+Mespelbrunn	4991	929	Bavaria	126
+Messstetten	4818	897	Baden-Wurttemberg	126
+Mestlin	5358	1193	Mecklenburg-Vorpommern	126
+Metelen	5214	721	North Rhine-Westphalia	126
+Metten	4886	1292	Bavaria	126
+Mettendorf	4995	633	Rheinland-Pfalz	126
+Mettenheim	4974	833	Rheinland-Pfalz	126
+Mettenheim	4827	1247	Bavaria	126
+Mettingen	5232	778	North Rhine-Westphalia	126
+Metzels	5065	1043	Thuringia	126
+Metzingen	4854	928	Baden-Wurttemberg	126
+Mettlach	4949	659	Saarland	126
+Mettmann	5125	698	North Rhine-Westphalia	126
+Meudt	5050	790	Rheinland-Pfalz	126
+Meuro	5172	1269	Saxony-Anhalt	126
+Meuselbach	5057	1109	Thuringia	126
+Meuselwitz	5104	1230	Thuringia	126
+Meyenburg	5305	1424	Brandenburg	126
+Meyn	5476	922	Schleswig-Holstein	126
+Michelau	5016	1111	Bavaria	126
+Michelau	4991	1043	Bavaria	126
+Michelbach	5068	767	Rheinland-Pfalz	126
+Michelbach	5023	806	Hesse	126
+Michelbach an der Bilz	4907	976	Baden-Wurttemberg	126
+Michelfeld	4910	968	Baden-Wurttemberg	126
+Micheln	5181	1197	Saxony-Anhalt	126
+Michelsneukirchen	4912	1255	Bavaria	126
+Michelstadt	4968	900	Hesse	126
+Michendorf	5231	1303	Brandenburg	126
+Mickhausen	4824	1064	Bavaria	126
+Mickten	5108	1371	Saxony	126
+Midlum	5373	862	Lower Saxony	126
+Miehlen	5023	783	Rheinland-Pfalz	126
+Mielkendorf	5428	1004	Schleswig-Holstein	126
+Miesbach	4779	1183	Bavaria	126
+Mieste	5248	1121	Saxony-Anhalt	126
+Miesterhorst	5246	1114	Saxony-Anhalt	126
+Mietingen	4818	990	Baden-Wurttemberg	126
+Mihla	5108	1033	Thuringia	126
+Mixdorf	5220	1440	Brandenburg	126
+Milda	5086	1146	Thuringia	126
+Mildenau	5059	1307	Saxony	126
+Mildstedt	5446	910	Schleswig-Holstein	126
+Milz	5038	1054	Thuringia	126
+Milzau	5138	1190	Saxony-Anhalt	126
+Milmersdorf	5311	1364	Brandenburg	126
+Milse	5206	862	North Rhine-Westphalia	126
+Miltach	4916	1277	Bavaria	126
+Miltenberg	4970	927	Bavaria	126
+Mindelheim	4805	1049	Bavaria	126
+Minden	5229	891	North Rhine-Westphalia	126
+Minderlittgen	5002	683	Rheinland-Pfalz	126
+Minfeld	4907	815	Rheinland-Pfalz	126
+Minheim	4986	694	Rheinland-Pfalz	126
+Mintraching	4895	1224	Bavaria	126
+Mirow	5350	1150	Mecklenburg-Vorpommern	126
+Misburg	5239	985	Lower Saxony	126
+Misburg-Nord	5240	986	Lower Saxony	126
+Misburg-Sued	5238	987	Lower Saxony	126
+Misselwarden	5368	852	Lower Saxony	126
+Missen-Wilhams	4760	1012	Bavaria	126
+Mistelgau	4991	1147	Bavaria	126
+Mistorf	5388	1214	Mecklenburg-Vorpommern	126
+Mitte	5252	1340	State of Berlin	126
+Mitte	5237	974	Lower Saxony	126
+Mittegrossefehn	5339	756	Lower Saxony	126
+Mittelbiberach	4808	975	Baden-Wurttemberg	126
+Mittelbrunn	4937	755	Rheinland-Pfalz	126
+Mitteleschenbach	4921	1080	Bavaria	126
+Mittel-Gruendau	5023	911	Hesse	126
+Mittelhausen	5143	1146	Saxony-Anhalt	126
+Mittelherwigsdorf	5092	1477	Saxony	126
+Mittelhof	5078	780	Rheinland-Pfalz	126
+Mittelneufnach	4818	1060	Bavaria	126
+Mittelnkirchen	5354	962	Lower Saxony	126
+Mittelreidenbach	4973	744	Rheinland-Pfalz	126
+Mittelschefflenz	4940	928	Baden-Wurttemberg	126
+Mittelschontal	4895	940	Baden-Wurttemberg	126
+Mittelsinn	5019	962	Bavaria	126
+Mittelstenahe	5365	904	Lower Saxony	126
+Mittelstetten	4825	1110	Bavaria	126
+Mittenaar	5070	838	Hesse	126
+Mittenwald	4744	1126	Bavaria	126
+Mittenwalde	5226	1354	Brandenburg	126
+Mitterfels	4898	1268	Bavaria	126
+Mitterskirchen	4835	1273	Bavaria	126
+Mitterteich	4995	1224	Bavaria	126
+Mittweida	5099	1298	Saxony	126
+Mitwitz	5025	1121	Bavaria	126
+Moabit	5253	1334	State of Berlin	126
+Mochau	5193	1268	Saxony-Anhalt	126
+Mochau	5113	1318	Saxony	126
+Mockmuhl	4932	936	Baden-Wurttemberg	126
+Mockrehna	5151	1281	Saxony	126
+Moeckern	5214	1195	Saxony-Anhalt	126
+Moedingen	4864	1043	Bavaria	126
+Moehlau	5173	1235	Saxony-Anhalt	126
+Moehrenbach	5062	1100	Thuringia	126
+Moellenbeck	5339	1334	Mecklenburg-Vorpommern	126
+Moellenhagen	5352	1293	Mecklenburg-Vorpommern	126
+Moelln	5362	1069	Schleswig-Holstein	126
+Moelln	5359	1309	Mecklenburg-Vorpommern	126
+Moelschow	5408	1383	Mecklenburg-Vorpommern	126
+Moenchengladbach	5119	644	North Rhine-Westphalia	126
+Moenchenholzhausen	5097	1115	Thuringia	126
+Moenchhagen	5415	1222	Mecklenburg-Vorpommern	126
+Moenchweiler	4810	842	Baden-Wurttemberg	126
+Moenkebude	5377	1397	Mecklenburg-Vorpommern	126
+Moerfelden-Walldorf	4999	858	Hesse	126
+Moeringen	5259	1175	Saxony-Anhalt	126
+Moers	5145	663	North Rhine-Westphalia	126
+Moersbach	5073	778	Rheinland-Pfalz	126
+Moerschied	4979	730	Rheinland-Pfalz	126
+Moersdorf	5010	735	Rheinland-Pfalz	126
+Mogendorf	5049	776	Rheinland-Pfalz	126
+Mogglingen	4882	996	Baden-Wurttemberg	126
+Moglingen	4889	913	Baden-Wurttemberg	126
+Mohlsdorf	5067	1227	Thuringia	126
+Mohnesee	5150	813	North Rhine-Westphalia	126
+Mohnsen	5356	1047	Schleswig-Holstein	126
+Mohrendorf	4963	1100	Bavaria	126
+Mohrkirch	5467	971	Schleswig-Holstein	126
+Moisburg	5341	970	Lower Saxony	126
+Molau	5106	1178	Saxony-Anhalt	126
+Molbergen	5286	793	Lower Saxony	126
+Molfsee	5426	1007	Schleswig-Holstein	126
+Molzhain	5075	785	Rheinland-Pfalz	126
+Molschleben	5100	1078	Thuringia	126
+Molsheim	4965	817	Rheinland-Pfalz	126
+Mombris	5007	916	Bavaria	126
+Mommenheim	4988	826	Rheinland-Pfalz	126
+Momlingen	4986	908	Bavaria	126
+Monakam	4879	875	Baden-Wurttemberg	126
+Monchberg	4979	927	Bavaria	126
+Monchsdeggingen	4878	1058	Bavaria	126
+Monchsroth	4902	1036	Bavaria	126
+Monheim	4884	1086	Bavaria	126
+Monheim am Rhein	5109	689	North Rhine-Westphalia	126
+Monzelfeld	4989	707	Rheinland-Pfalz	126
+Monzernheim	4972	823	Rheinland-Pfalz	126
+Monzingen	4980	759	Rheinland-Pfalz	126
+Monkhagen	5390	1056	Schleswig-Holstein	126
+Monkeberg	5435	1020	Schleswig-Holstein	126
+Monreal	5030	717	Rheinland-Pfalz	126
+Monschau	5055	624	North Rhine-Westphalia	126
+Monsheim	4964	821	Rheinland-Pfalz	126
+Monsheim	4887	887	Baden-Wurttemberg	126
+Monstab	5100	1235	Thuringia	126
+Montabaur	5044	782	Rheinland-Pfalz	126
+Moraas	5342	1130	Mecklenburg-Vorpommern	126
+Morbach	4981	713	Rheinland-Pfalz	126
+Moordorf	5347	740	Lower Saxony	126
+Moorrege	5367	966	Schleswig-Holstein	126
+Moorenweis	4816	1108	Bavaria	126
+Moorfleet	5350	1008	Free and Hanseatic City of Hamburg	126
+Morgenroethe-Rautenkranz	5045	1251	Saxony	126
+Moringen	5170	987	Lower Saxony	126
+Moritzburg	5116	1368	Saxony	126
+Morl	5155	1192	Saxony-Anhalt	126
+Morlen	5070	788	Rheinland-Pfalz	126
+Morlenbach	4960	873	Hesse	126
+Morsbach	5087	773	North Rhine-Westphalia	126
+Morscheid	4973	675	Rheinland-Pfalz	126
+Morschheim	4970	803	Rheinland-Pfalz	126
+Morsfeld	4975	793	Rheinland-Pfalz	126
+Morstadt	4966	825	Rheinland-Pfalz	126
+Morsum	5487	844	Schleswig-Holstein	126
+Morsum	5295	908	Lower Saxony	126
+Moorweg	5363	758	Lower Saxony	126
+Moos	4772	893	Baden-Wurttemberg	126
+Moosach	4803	1188	Bavaria	126
+Moosbach	4959	1241	Bavaria	126
+Mosbach	4935	915	Baden-Wurttemberg	126
+Moosburg	4847	1194	Bavaria	126
+Moschheim	5048	784	Rheinland-Pfalz	126
+Moselkern	5019	737	Rheinland-Pfalz	126
+Moser	5221	1179	Saxony-Anhalt	126
+Mossingen	4841	905	Baden-Wurttemberg	126
+Moosinning	4828	1184	Bavaria	126
+Moosthenning	4868	1250	Bavaria	126
+Motten	5040	977	Bavaria	126
+Mottingen	4881	1059	Bavaria	126
+Motzing	4889	1237	Bavaria	126
+Motzingen	4853	877	Baden-Wurttemberg	126
+Much	5090	740	North Rhine-Westphalia	126
+Mucheln	5425	1044	Schleswig-Holstein	126
+Mucka	5132	1470	Saxony	126
+Mudau	4953	920	Baden-Wurttemberg	126
+Muden	5253	1036	Lower Saxony	126
+Mudenbach	5067	773	Rheinland-Pfalz	126
+Mudersbach	5083	794	Rheinland-Pfalz	126
+Muecheln	5130	1181	Saxony-Anhalt	126
+Mueden	5018	734	Rheinland-Pfalz	126
+Muegeln	5124	1305	Saxony	126
+Muehbrook	5416	1001	Schleswig-Holstein	126
+Muehlanger	5185	1275	Saxony-Anhalt	126
+Muehlbeck	5164	1238	Saxony-Anhalt	126
+Muehlberg	5143	1322	Brandenburg	126
+Muehldorf	4825	1252	Bavaria	126
+Muehlenberg	5234	969	Lower Saxony	126
+Muehlen Eichsen	5376	1125	Mecklenburg-Vorpommern	126
+Muehlhausen	5121	1045	Thuringia	126
+Muehlheim am Main	5012	883	Hesse	126
+Muehl Rosin	5376	1221	Mecklenburg-Vorpommern	126
+Muehltroff	5054	1193	Saxony	126
+Muellenbach	5022	707	Rheinland-Pfalz	126
+Muelheim	5143	688	North Rhine-Westphalia	126
+Muelheim	4991	702	Rheinland-Pfalz	126
+Muelheim	5097	700	North Rhine-Westphalia	126
+Muellheim-Feldberg	4777	764	Baden-Wurttemberg	126
+Muelheim-Kaerlich	5039	750	Rheinland-Pfalz	126
+Muellrose	5225	1442	Brandenburg	126
+Muelverstedt	5112	1050	Thuringia	126
+Muencheberg	5251	1414	Brandenburg	126
+Muenchehofe	5215	1383	Brandenburg	126
+Muenchenbernsdorf	5082	1193	Thuringia	126
+Muenchhausen	5096	872	Hesse	126
+Muenchsteinach	4964	1060	Bavaria	126
+Muenchweiler an der Rodalb	4922	770	Rheinland-Pfalz	126
+Muenzenberg	5045	877	Hesse	126
+Muenster	5196	763	North Rhine-Westphalia	126
+Muenstermaifeld	5025	736	Rheinland-Pfalz	126
+Muenster-Sarmsheim	4994	789	Rheinland-Pfalz	126
+Muenstertal/Schwarzwald	4785	778	Baden-Wurttemberg	126
+Muetzel	5238	1218	Saxony-Anhalt	126
+Muggelheim	5241	1366	State of Berlin	126
+Muggensturm	4887	828	Baden-Wurttemberg	126
+Muhlacker	4895	884	Baden-Wurttemberg	126
+Muhlau	5090	1277	Saxony	126
+Muhlenbach	4825	812	Baden-Wurttemberg	126
+Muhlhausen	4975	1078	Bavaria	126
+Muhlhausen	4925	873	Baden-Wurttemberg	126
+Muhlhausen	4858	966	Baden-Wurttemberg	126
+Muhlhausen-Ehingen	4781	881	Baden-Wurttemberg	126
+Muhlheim am Bach	4838	870	Baden-Wurttemberg	126
+Muhlingen	4792	902	Baden-Wurttemberg	126
+Muhr am See	4915	1072	Bavaria	126
+Mulda	5081	1341	Saxony	126
+Muldenstein	5167	1235	Saxony-Anhalt	126
+Mulfingen	4934	980	Baden-Wurttemberg	126
+Mullheim	4781	763	Baden-Wurttemberg	126
+Mulsen	5075	1257	Saxony	126
+Mumsdorf	5106	1227	Thuringia	126
+Munchberg	5019	1179	Bavaria	126
+Munchsmunster	4877	1168	Bavaria	126
+Munchweiler an der Alsenz	4955	788	Rheinland-Pfalz	126
+Mundelsheim	4900	921	Baden-Wurttemberg	126
+Munderkingen	4824	964	Baden-Wurttemberg	126
+Mundersbach	5061	773	Rheinland-Pfalz	126
+Munnerstadt	5025	1020	Bavaria	126
+Munich	4814	1158	Bavaria	126
+Munningen	4892	1060	Bavaria	126
+Munkbrarup	5480	957	Schleswig-Holstein	126
+Munsing	4790	1137	Bavaria	126
+Munsingen	4841	950	Baden-Wurttemberg	126
+Munster	5299	1009	Lower Saxony	126
+Munster	4992	887	Hesse	126
+Munster	4823	1064	Bavaria	126
+Munsterappel	4973	788	Rheinland-Pfalz	126
+Munsterhausen	4831	1046	Bavaria	126
+Munsterdorf	5390	954	Schleswig-Holstein	126
+Murr	4896	926	Baden-Wurttemberg	126
+Murrhardt	4898	957	Baden-Wurttemberg	126
+Murchin	5391	1374	Mecklenburg-Vorpommern	126
+Murg	4755	802	Baden-Wurttemberg	126
+Murlenbach	5015	660	Rheinland-Pfalz	126
+Murnau am Staffelsee	4768	1120	Bavaria	126
+Muschenbach	5068	778	Rheinland-Pfalz	126
+Muschwitz	5119	1212	Saxony-Anhalt	126
+Mussen	5349	1056	Schleswig-Holstein	126
+Mustin	5370	1197	Mecklenburg-Vorpommern	126
+Mustin	5369	1088	Schleswig-Holstein	126
+Mutterstadt	4944	836	Rheinland-Pfalz	126
+Mutzschen	5126	1289	Saxony	126
+Mutlangen	4883	980	Baden-Wurttemberg	126
+Mylau	5062	1227	Saxony	126
+Nabburg	4945	1218	Bavaria	126
+Nack	4975	800	Rheinland-Pfalz	126
+Nackenheim	4992	834	Rheinland-Pfalz	126
+Nachrodt-Wiblingwerde	5132	762	North Rhine-Westphalia	126
+Nachterstedt	5180	1133	Saxony-Anhalt	126
+Nachtsheim	5032	707	Rheinland-Pfalz	126
+Nagel	4998	1192	Bavaria	126
+Nagold	4855	872	Baden-Wurttemberg	126
+Nahe	5379	1014	Schleswig-Holstein	126
+Nahrendorf	5317	1081	Lower Saxony	126
+Naila	5033	1170	Bavaria	126
+Nazza	5111	1033	Thuringia	126
+Nalbach	4938	678	Saarland	126
+Namborn	4952	714	Saarland	126
+Nandlstadt	4854	1181	Bavaria	126
+Nannhausen	4997	748	Rheinland-Pfalz	126
+Nanzdietschweiler	4945	745	Rheinland-Pfalz	126
+Narsdorf	5102	1272	Saxony	126
+Nassau	5031	780	Rheinland-Pfalz	126
+Nastaetten	5020	786	Rheinland-Pfalz	126
+Nattheim	4870	1024	Baden-Wurttemberg	126
+Natendorf	5308	1047	Lower Saxony	126
+Nauen	5261	1287	Brandenburg	126
+Nauendorf	5160	1189	Saxony-Anhalt	126
+Nauheim	4995	846	Hesse	126
+Naumburg	5125	917	Hesse	126
+Naumburg	5115	1181	Saxony-Anhalt	126
+Naundorf	5126	1311	Saxony	126
+Naundorf	5071	1141	Thuringia	126
+Naunhof	5128	1259	Saxony	126
+Nauort	5047	763	Rheinland-Pfalz	126
+Nauroth	5070	788	Rheinland-Pfalz	126
+Nauwalde	5142	1341	Saxony	126
+Nebel	5465	835	Schleswig-Holstein	126
+Nebelschuetz	5126	1416	Saxony	126
+Nebra	5129	1158	Saxony-Anhalt	126
+Neckarbischofsheim	4930	896	Baden-Wurttemberg	126
+Neckargemund	4939	880	Baden-Wurttemberg	126
+Neckargerach	4940	907	Baden-Wurttemberg	126
+Neckarzimmern	4932	913	Baden-Wurttemberg	126
+Neckarsteinach	4941	884	Hesse	126
+Neckarsulm	4919	923	Baden-Wurttemberg	126
+Neckartailfingen	4861	926	Baden-Wurttemberg	126
+Neckartenzlingen	4859	923	Baden-Wurttemberg	126
+Neckarwestheim	4905	919	Baden-Wurttemberg	126
+Nedlitz	5213	1183	Saxony-Anhalt	126
+Neef	5010	713	Rheinland-Pfalz	126
+Negenborn	5255	963	Lower Saxony	126
+Negernbotel	5398	1025	Schleswig-Holstein	126
+Neheim	5145	797	North Rhine-Westphalia	126
+Nehms	5402	1036	Schleswig-Holstein	126
+Nehren	4843	907	Baden-Wurttemberg	126
+Neidenbach	5010	655	Rheinland-Pfalz	126
+Neidenfels	4939	805	Rheinland-Pfalz	126
+Neidenstein	4932	888	Baden-Wurttemberg	126
+Neidlingen	4858	956	Baden-Wurttemberg	126
+Neinstedt	5175	1109	Saxony-Anhalt	126
+Neitersen	5067	759	Rheinland-Pfalz	126
+Nellingen	4854	979	Baden-Wurttemberg	126
+Nemsdorf-Goehrendorf	5135	1165	Saxony-Anhalt	126
+Nenndorf	5309	733	Lower Saxony	126
+Nennhausen	5260	1250	Brandenburg	126
+Nennslingen	4905	1113	Bavaria	126
+Neenstetten	4855	1002	Baden-Wurttemberg	126
+Nentershausen	5102	993	Hesse	126
+Nentershausen	5042	793	Rheinland-Pfalz	126
+Nerchau	5127	1279	Saxony	126
+Neresheim	4876	1033	Baden-Wurttemberg	126
+Neroth	5020	675	Rheinland-Pfalz	126
+Nersingen	4843	1012	Bavaria	126
+Nessa	5115	1201	Saxony-Anhalt	126
+Neschwitz	5127	1433	Saxony	126
+Nesselwang	4762	1050	Bavaria	126
+Nette	5156	739	North Rhine-Westphalia	126
+Nettersheim	5049	663	North Rhine-Westphalia	126
+Nettetal	5132	628	North Rhine-Westphalia	126
+Netze	5122	909	Hesse	126
+Neetzow	5388	1341	Mecklenburg-Vorpommern	126
+Netzschkau	5061	1224	Saxony	126
+Netphen	5092	810	North Rhine-Westphalia	126
+Neu-Anspach	5032	850	Hesse	126
+Neu-Bamberg	4980	792	Rheinland-Pfalz	126
+Neuberend	5455	953	Schleswig-Holstein	126
+Neubeuern	4777	1214	Bavaria	126
+Neubiberg	4808	1166	Bavaria	126
+Neu Boltenhagen	5407	1361	Mecklenburg-Vorpommern	126
+Neuborger	5296	745	Lower Saxony	126
+Neubrandenburg	5356	1326	Mecklenburg-Vorpommern	126
+Neubrueck	5237	1042	Lower Saxony	126
+Neubrueck	5113	664	North Rhine-Westphalia	126
+Neubrunn	5050	1047	Thuringia	126
+Neubrunn	4973	967	Bavaria	126
+Neubulach	4866	870	Baden-Wurttemberg	126
+Neuburg	5341	1192	Mecklenburg-Vorpommern	126
+Neuburg	4899	825	Rheinland-Pfalz	126
+Neuburg	4851	1345	Bavaria	126
+Neuburg	4777	1036	Bavaria	126
+Neuburg an der Donau	4873	1119	Bavaria	126
+Neu Darchau	5323	1089	Lower Saxony	126
+Neudenau	4929	927	Baden-Wurttemberg	126
+Neudietendorf	5091	1091	Thuringia	126
+Neudorf	5161	1111	Saxony-Anhalt	126
+Neudorf-Bornstein	5443	995	Schleswig-Holstein	126
+Neudrossenfeld	5002	1150	Bavaria	126
+Neuehrenfeld	5096	694	North Rhine-Westphalia	126
+Neue Kolonie Westhausen	5155	737	North Rhine-Westphalia	126
+Neuenbrook	5386	953	Schleswig-Holstein	126
+Neuenburg	4885	860	Baden-Wurttemberg	126
+Neuenburg am Rhein	4781	756	Baden-Wurttemberg	126
+Neuendeich	5368	960	Schleswig-Holstein	126
+Neuendettelsau	4928	1078	Bavaria	126
+Neuendorf	5374	956	Schleswig-Holstein	126
+Neuendorf	5003	965	Bavaria	126
+Neue Neustadt	5215	1163	Saxony-Anhalt	126
+Neuenfelde	5352	980	Free and Hanseatic City of Hamburg	126
+Neuengonna	5098	1165	Thuringia	126
+Neuengors	5390	1038	Schleswig-Holstein	126
+Neuenhagen	5253	1369	Brandenburg	126
+Neuenhaus	5250	697	Lower Saxony	126
+Neuenhofe	5230	1146	Saxony-Anhalt	126
+Neuenkirchen	5360	1337	Mecklenburg-Vorpommern	126
+Neuenkirchen	5353	961	Lower Saxony	126
+Neuenkirchen	5323	852	Lower Saxony	126
+Neuenkirchen	5303	971	Lower Saxony	126
+Neuenkirchen	5278	875	Lower Saxony	126
+Neuenkirchen	5251	806	Lower Saxony	126
+Neuenkirchen	5224	737	North Rhine-Westphalia	126
+Neuenkirchen	5214	839	Lower Saxony	126
+Neuenmarkt	5009	1158	Bavaria	126
+Neuenrade	5128	778	North Rhine-Westphalia	126
+Neuensalz	5050	1222	Saxony	126
+Neuenstadt am Kocher	4923	933	Baden-Wurttemberg	126
+Neuenstein	4920	958	Baden-Wurttemberg	126
+Neuental	5100	922	Hesse	126
+Neuerburg	5000	695	Rheinland-Pfalz	126
+Neues Hochschulviertel	5228	1054	Lower Saxony	126
+Neufahrn	4826	1244	Bavaria	126
+Neufahrn bei Freising	4832	1166	Bavaria	126
+Neufeld	5391	902	Schleswig-Holstein	126
+Neuffen	4855	938	Baden-Wurttemberg	126
+Neufra	4813	948	Baden-Wurttemberg	126
+Neufraunhofen	4840	1222	Bavaria	126
+Neugattersleben	5185	1171	Saxony-Anhalt	126
+Neugersdorf	5098	1461	Saxony	126
+Neugraben-Fischbek	5347	984	Free and Hanseatic City of Hamburg	126
+Neu Guelze	5338	1079	Mecklenburg-Vorpommern	126
+Neuhaeusel	5038	771	Rheinland-Pfalz	126
+Neuhardenberg	5260	1424	Brandenburg	126
+Neuharlingersiel	5370	770	Lower Saxony	126
+Neuhaus	5068	1093	Thuringia	126
+Neuhaus am Inn	4846	1342	Bavaria	126
+Neuhaus am Rennweg	5051	1114	Thuringia	126
+Neuhaus an der Oste	5380	903	Lower Saxony	126
+Neuhaus an der Pegnitz	4963	1155	Bavaria	126
+Neuhaus-Schierschnitz	5031	1124	Thuringia	126
+Neuhausen	5068	1347	Saxony	126
+Neuhausen	4879	878	Baden-Wurttemberg	126
+Neuhausen	4784	877	Baden-Wurttemberg	126
+Neuhausen auf den Fildern	4868	928	Baden-Wurttemberg	126
+Neuhemsbach	4952	792	Rheinland-Pfalz	126
+Neuhof	5045	962	Hesse	126
+Neuhof an der Zenn	4946	1065	Bavaria	126
+Neuhofen	4943	842	Rheinland-Pfalz	126
+Neu-Hohenschoenhausen	5257	1351	State of Berlin	126
+Neuhuetten	4964	701	Rheinland-Pfalz	126
+Neuhutten	5000	942	Bavaria	126
+Neu-Isenburg	5005	869	Hesse	126
+Neu Zauche	5193	1409	Brandenburg	126
+Neuzelle	5209	1465	Brandenburg	126
+Neukalen	5382	1279	Mecklenburg-Vorpommern	126
+Neu Kaliss	5317	1129	Mecklenburg-Vorpommern	126
+Neukamperfehn	5334	756	Lower Saxony	126
+Neukieritzsch	5115	1241	Saxony	126
+Neukirch	5128	1398	Saxony	126
+Neukirch	4766	970	Baden-Wurttemberg	126
+Neukirchen	5487	873	Schleswig-Holstein	126
+Neukirchen	5422	1055	Schleswig-Holstein	126
+Neukirchen	5087	935	Hesse	126
+Neukirchen	5080	1238	Saxony	126
+Neukirchen	5078	1287	Saxony	126
+Neukirchen	4926	1297	Bavaria	126
+Neukirchen	4898	1276	Bavaria	126
+Neukirchen-Balbini	4929	1244	Bavaria	126
+Neukirchen beim Heiligen Blut	4926	1297	Bavaria	126
+Neukirchen-Vluyn	5145	655	North Rhine-Westphalia	126
+Neukirch/Lausitz	5110	1431	Saxony	126
+Neukloster	5387	1169	Mecklenburg-Vorpommern	126
+Neukoelln	5248	1343	State of Berlin	126
+Neu Kosenow	5379	1375	Mecklenburg-Vorpommern	126
+Neuland	5347	1003	Free and Hanseatic City of Hamburg	126
+Neulehe	5300	741	Lower Saxony	126
+Neuleiningen	4954	814	Rheinland-Pfalz	126
+Neuler	4893	1007	Baden-Wurttemberg	126
+Neulewin	5272	1428	Brandenburg	126
+Neu-Ulm	4839	1001	Bavaria	126
+Neulussheim	4929	852	Baden-Wurttemberg	126
+Neumagen-Dhron	4986	690	Rheinland-Pfalz	126
+Neumark	5066	1236	Saxony	126
+Neumarkt in der Oberpfalz	4928	1146	Bavaria	126
+Neumarkt-Sankt Veit	4836	1251	Bavaria	126
+Neumuehle	5363	1137	Mecklenburg-Vorpommern	126
+Neumuenster	5407	998	Schleswig-Holstein	126
+Neunburg vorm Wald	4935	1239	Bavaria	126
+Neundorf	5182	1157	Saxony-Anhalt	126
+Neundorf	5044	1160	Thuringia	126
+Neunheilingen	5119	1068	Thuringia	126
+Neunkhausen	5071	790	Rheinland-Pfalz	126
+Neunkirchen	5080	800	North Rhine-Westphalia	126
+Neunkirchen	5055	810	Rheinland-Pfalz	126
+Neunkirchen	4939	901	Baden-Wurttemberg	126
+Neunkirchen	4934	718	Saarland	126
+Neunkirchen am Main	4992	1165	Bavaria	126
+Neunkirchen am Brand	4961	1113	Bavaria	126
+Neunkirchen am Sand	4952	1132	Bavaria	126
+Neuotting	4824	1269	Bavaria	126
+Neu-Pattern	5089	628	North Rhine-Westphalia	126
+Neu Poserin	5355	1216	Mecklenburg-Vorpommern	126
+Neupotz	4912	832	Rheinland-Pfalz	126
+Neureichenau	4875	1375	Bavaria	126
+Neuried	4809	1147	Bavaria	126
+Neuruppin	5293	1280	Brandenburg	126
+Neuss	5120	669	North Rhine-Westphalia	126
+Neusaess	4839	1083	Bavaria	126
+Neusalza-Spremberg	5104	1454	Saxony	126
+Neuschonau	4888	1348	Bavaria	126
+Neusitz	4937	1023	Bavaria	126
+Neusorg	4993	1197	Bavaria	126
+Neustadt	5355	999	Free and Hanseatic City of Hamburg	126
+Neustadt	5147	1047	Thuringia	126
+Neustadt	5227	1052	Lower Saxony	126
+Neustadt am Main	4993	957	Bavaria	126
+Neustadt am Kulm	4983	1184	Bavaria	126
+Neustadt am Rennsteig	5058	1093	Thuringia	126
+Neustadt am Ruebenberge	5250	946	Lower Saxony	126
+Neustadt an der Aisch	4958	1061	Bavaria	126
+Neustadt an der Donau	4881	1177	Bavaria	126
+Neustadt an der Orla	5074	1175	Thuringia	126
+Neustadt an der Waldnaab	4973	1218	Bavaria	126
+Neustadt an der Weinstrasse	4935	814	Rheinland-Pfalz	126
+Neustadt bei Coburg	5033	1112	Bavaria	126
+Neustadt (Hessen)	5085	912	Hesse	126
+Neustadt-Glewe	5338	1159	Mecklenburg-Vorpommern	126
+Neustadt in Holstein	5411	1081	Schleswig-Holstein	126
+Neustadt in Sachsen	5103	1422	Saxony	126
+Neustadt/Nord	5095	695	North Rhine-Westphalia	126
+Neustadt/Sued	5093	695	North Rhine-Westphalia	126
+Neustadt/Westerwald	5063	804	Rheinland-Pfalz	126
+Neustadt Vogtland	5046	1233	Saxony	126
+Neustrelitz	5336	1307	Mecklenburg-Vorpommern	126
+Neutz-Lettewitz	5161	1184	Saxony-Anhalt	126
+Neutraubling	4899	1220	Bavaria	126
+Neutrebbin	5266	1423	Brandenburg	126
+Neuweiler	4867	860	Baden-Wurttemberg	126
+Neuwied	5043	747	Rheinland-Pfalz	126
+Neuwittenbek	5437	1003	Schleswig-Holstein	126
+Neu Wulmstorf	5347	980	Lower Saxony	126
+Newel	4981	658	Rheinland-Pfalz	126
+Neverin	5362	1333	Mecklenburg-Vorpommern	126
+Neversdorf	5386	1029	Schleswig-Holstein	126
+Nickenich	5041	733	Rheinland-Pfalz	126
+Nidda	5041	901	Hesse	126
+Nideggen	5069	648	North Rhine-Westphalia	126
+Nidderau	5024	887	Hesse	126
+Nieblum	5469	849	Schleswig-Holstein	126
+Niebuell	5479	883	Schleswig-Holstein	126
+Niedenstein	5123	931	Hesse	126
+Niederrad	5008	863	Hesse	126
+Niederahr	5049	786	Rheinland-Pfalz	126
+Niederaichbach	4860	1232	Bavaria	126
+Niederalteich	4877	1302	Bavaria	126
+Niederau	5118	1355	Saxony	126
+Niederaula	5080	960	Hesse	126
+Niederhausen	4980	778	Rheinland-Pfalz	126
+Niederbachem	5065	718	North Rhine-Westphalia	126
+Niederbergkirchen	4832	1250	Bavaria	126
+Niederbiel	5056	840	Hesse	126
+Niederbreitbach	5053	742	Rheinland-Pfalz	126
+Niederbrombach	4968	725	Rheinland-Pfalz	126
+Niederburg	5012	770	Rheinland-Pfalz	126
+Niedercunnersdorf	5105	1466	Saxony	126
+Niederdorf	5073	1279	Saxony	126
+Niederdorfelden	5019	880	Hesse	126
+Niederdorla	5116	1045	Thuringia	126
+Niederdreisbach	5075	792	Rheinland-Pfalz	126
+Niederdurenbach	5045	718	Rheinland-Pfalz	126
+Niederheimbach	5003	780	Rheinland-Pfalz	126
+Niederelbert	5041	781	Rheinland-Pfalz	126
+Niedererbach	5043	797	Rheinland-Pfalz	126
+Niedereschach	4813	853	Baden-Wurttemberg	126
+Niederfell	5028	747	Rheinland-Pfalz	126
+Niederfinow	5283	1393	Brandenburg	126
+Niederfischbach	5085	787	Rheinland-Pfalz	126
+Nieder-Florstadt	5032	886	Hesse	126
+Niederfrohna	5090	1272	Saxony	126
+Niederfuellbach	5022	1099	Bavaria	126
+Niedergebra	5142	1060	Thuringia	126
+Niedergorsdorf	5198	1299	Brandenburg	126
+Nieder-Gruendau	5021	911	Hesse	126
+Niederrieden	4806	1018	Bavaria	126
+Nieder-Hilbersheim	4991	804	Rheinland-Pfalz	126
+Nieder-Ingelheim	4998	807	Rheinland-Pfalz	126
+Niederzier	5088	647	North Rhine-Westphalia	126
+Niederzimmern	5100	1119	Thuringia	126
+Niederzissen	5046	722	Rheinland-Pfalz	126
+Niederkassel	5082	704	North Rhine-Westphalia	126
+Niederkirchen	4958	770	Rheinland-Pfalz	126
+Niederkirchen bei Deidesheim	4942	821	Rheinland-Pfalz	126
+Niederklein	5079	900	Hesse	126
+Niederkruchten	5120	622	North Rhine-Westphalia	126
+Niederlangen	5286	728	Lower Saxony	126
+Niederlauer	5029	1018	Bavaria	126
+Niedermerz	5088	627	North Rhine-Westphalia	126
+Niedermohr	4946	747	Rheinland-Pfalz	126
+Niedermoschel	4973	780	Rheinland-Pfalz	126
+Niedermurach	4945	1238	Bavaria	126
+Niedernberg	4991	914	Bavaria	126
+Niederndodeleben	5213	1150	Saxony-Anhalt	126
+Niederneisen	5033	805	Rheinland-Pfalz	126
+Niedernhall	4930	962	Baden-Wurttemberg	126
+Niedernhausen	5016	831	Hesse	126
+Niedernwohren	5235	915	Lower Saxony	126
+Nieder-Olm	4991	821	Rheinland-Pfalz	126
+Niederhorbach	4912	803	Rheinland-Pfalz	126
+Niederorschel	5137	1042	Thuringia	126
+Niederrossbach	5064	803	Rheinland-Pfalz	126
+Niederrossla	5103	1148	Thuringia	126
+Niederpoellnitz	5076	1196	Thuringia	126
+Niedersachswerfen	5155	1077	Thuringia	126
+Niederschoena	5097	1342	Saxony	126
+Niederschoeneweide	5246	1352	State of Berlin	126
+Niederschoenhausen	5258	1340	State of Berlin	126
+Niederschonenfeld	4872	1093	Bavaria	126
+Niederstetten	4940	992	Baden-Wurttemberg	126
+Niederstotzingen	4854	1024	Baden-Wurttemberg	126
+Niederstriegis	5108	1315	Saxony	126
+Niedertaufkirchen	4833	1255	Bavaria	126
+Niederwambach	5063	760	Rheinland-Pfalz	126
+Niederwangen	4767	980	Baden-Wurttemberg	126
+Niederwerrn	5006	1018	Bavaria	126
+Niederwerth	5040	762	Rheinland-Pfalz	126
+Niederviehbach	4862	1238	Bavaria	126
+Niederwiesa	5087	1302	Saxony	126
+Nieder-Wiesen	4973	798	Rheinland-Pfalz	126
+Niederwinkling	4888	1280	Bavaria	126
+Niederworresbach	4977	733	Rheinland-Pfalz	126
+Niefern-Oschelbronn	4892	878	Baden-Wurttemberg	126
+Nieheim	5180	911	North Rhine-Westphalia	126
+Niemberg	5155	1209	Saxony-Anhalt	126
+Niemegk	5207	1269	Brandenburg	126
+Nienborstel	5414	962	Schleswig-Holstein	126
+Nienburg	5265	922	Lower Saxony	126
+Nienburg/Saale	5184	1177	Saxony-Anhalt	126
+Niendorf	5362	995	Free and Hanseatic City of Hamburg	126
+Nienhagen	5415	1217	Mecklenburg-Vorpommern	126
+Nienstadt	5229	916	Lower Saxony	126
+Nienstedten	5356	984	Free and Hanseatic City of Hamburg	126
+Niepars	5431	1292	Mecklenburg-Vorpommern	126
+Niersbach	4994	674	Rheinland-Pfalz	126
+Nierstein	4987	834	Rheinland-Pfalz	126
+Niesgrau	5474	981	Schleswig-Holstein	126
+Niesky	5129	1482	Saxony	126
+Nievern	5033	768	Rheinland-Pfalz	126
+Nikolassee	5242	1319	State of Berlin	126
+Nindorf	5413	970	Schleswig-Holstein	126
+Nindorf	5409	912	Schleswig-Holstein	126
+Nippes	5097	695	North Rhine-Westphalia	126
+Nister	5068	784	Rheinland-Pfalz	126
+Nittel	4965	645	Rheinland-Pfalz	126
+Nittenau	4919	1227	Bavaria	126
+Nittendorf	4902	1196	Bavaria	126
+Nobitz	5098	1249	Thuringia	126
+Nochern	5017	772	Rheinland-Pfalz	126
+Noda	5107	1102	Thuringia	126
+Noebdenitz	5087	1228	Thuringia	126
+Noer	5446	1000	Schleswig-Holstein	126
+Noerdlingen	4885	1049	Bavaria	126
+Noerten-Hardenberg	5163	994	Lower Saxony	126
+Nohfelden	4959	714	Saarland	126
+Nohra	5143	1070	Thuringia	126
+Nohra	5096	1126	Thuringia	126
+Nomborn	5043	792	Rheinland-Pfalz	126
+Nonnenhorn	4757	961	Bavaria	126
+Nonnewitz	5109	1212	Saxony-Anhalt	126
+Nonnweiler	4961	697	Saarland	126
+Nordhackstedt	5473	917	Schleswig-Holstein	126
+Nordhalben	5037	1151	Bavaria	126
+Nordhastedt	5417	918	Schleswig-Holstein	126
+Nordhausen	5150	1080	Thuringia	126
+Nordbahnhof	5228	1052	Lower Saxony	126
+Norddeich	5361	716	Lower Saxony	126
+Nordheim	4986	1019	Bavaria	126
+Nordheim	4911	913	Baden-Wurttemberg	126
+Norden	5360	721	Lower Saxony	126
+Nordendorf	4859	1083	Bavaria	126
+Nordenham	5350	849	Lower Saxony	126
+Nordenstadt	5006	834	Hesse	126
+Norderbrarup	5465	977	Schleswig-Holstein	126
+Norderney	5371	716	Lower Saxony	126
+Norderstapel	5436	924	Schleswig-Holstein	126
+Norderstedt	5370	999	Schleswig-Holstein	126
+Nordgermersleben	5221	1134	Saxony-Anhalt	126
+Nordkirchen	5174	752	North Rhine-Westphalia	126
+Nordleda	5377	882	Lower Saxony	126
+Nordhofen	5052	775	Rheinland-Pfalz	126
+Nordholz	5378	861	Lower Saxony	126
+Norddorf	5468	833	Schleswig-Holstein	126
+Nordhorn	5243	707	Lower Saxony	126
+Nordrach	4840	808	Baden-Wurttemberg	126
+Nordseeheilbad Wangerooge	5379	790	Lower Saxony	126
+Nordsehl	5235	918	Lower Saxony	126
+Nordstadt	5239	972	Lower Saxony	126
+Nordstemmen	5216	978	Lower Saxony	126
+Nordwalde	5208	748	North Rhine-Westphalia	126
+Norheim	4981	781	Rheinland-Pfalz	126
+Norken	5067	790	Rheinland-Pfalz	126
+Northeim	5171	1000	Lower Saxony	126
+Nortershausen	5022	748	Rheinland-Pfalz	126
+Nortmoor	5325	757	Lower Saxony	126
+Nortorf	5417	985	Schleswig-Holstein	126
+Nortrup	5262	786	Lower Saxony	126
+Norvenich	5081	664	North Rhine-Westphalia	126
+Nossen	5106	1330	Saxony	126
+Nossendorf	5396	1296	Mecklenburg-Vorpommern	126
+Nossentiner Huette	5353	1242	Mecklenburg-Vorpommern	126
+Nostorf	5341	1065	Mecklenburg-Vorpommern	126
+Nottensdorf	5349	960	Lower Saxony	126
+Notzingen	4867	946	Baden-Wurttemberg	126
+Nottuln	5193	735	North Rhine-Westphalia	126
+Nubbel	5427	962	Schleswig-Holstein	126
+Nudersdorf	5193	1260	Saxony-Anhalt	126
+Nudlingen	5022	1012	Bavaria	126
+Nuembrecht	5090	754	North Rhine-Westphalia	126
+Nuenschweiler	4922	751	Rheinland-Pfalz	126
+Nuernberg	4945	1108	Bavaria	126
+Nufringen	4862	889	Baden-Wurttemberg	126
+Nunchritz	5130	1339	Saxony	126
+Nurtingen	4863	934	Baden-Wurttemberg	126
+Nussbach	4963	770	Rheinland-Pfalz	126
+Nussdorf	4791	1260	Bavaria	126
+Nussdorf am Inn	4774	1216	Bavaria	126
+Nusse	5366	1058	Schleswig-Holstein	126
+Nussloch	4932	870	Baden-Wurttemberg	126
+Nutzen	5386	992	Schleswig-Holstein	126
+Obhausen	5139	1165	Saxony-Anhalt	126
+Oberhaching	4802	1160	Bavaria	126
+Oberraden	5055	753	Rheinland-Pfalz	126
+Oberahr	5050	787	Rheinland-Pfalz	126
+Oberhaid	5013	1181	Bavaria	126
+Oberhain	5063	1113	Thuringia	126
+Oberammergau	4760	1107	Bavaria	126
+Ober-Ramstadt	4983	875	Hesse	126
+Oberharmersbach	4837	813	Baden-Wurttemberg	126
+Oberasbach	4942	1096	Bavaria	126
+Oberaudorf	4765	1217	Bavaria	126
+Oberaula	5085	947	Hesse	126
+Oberhausen	5148	686	North Rhine-Westphalia	126
+Oberhausen	4872	1111	Bavaria	126
+Oberhausen	4778	1113	Bavaria	126
+Oberhausen-Rheinhausen	4927	847	Baden-Wurttemberg	126
+Oberbergkirchen	4830	1238	Bavaria	126
+Oberbettingen	5028	663	Rheinland-Pfalz	126
+Oberbiel	5055	843	Hesse	126
+Oberbillig	4971	651	Rheinland-Pfalz	126
+Oberboihingen	4865	937	Baden-Wurttemberg	126
+Oberbrombach	4970	727	Rheinland-Pfalz	126
+Obercunnersdorf	5092	1356	Saxony	126
+Oberdachstetten	4942	1043	Bavaria	126
+Oberderdingen	4907	880	Baden-Wurttemberg	126
+Oberdiebach	5003	778	Rheinland-Pfalz	126
+Oberding	4832	1185	Bavaria	126
+Oberdischingen	4830	983	Baden-Wurttemberg	126
+Oberdorla	5117	1042	Thuringia	126
+Oberdreis	5063	767	Rheinland-Pfalz	126
+Oberdurenbach	5047	717	Rheinland-Pfalz	126
+Oberreichenbach	4959	1077	Bavaria	126
+Oberreichenbach	4873	867	Baden-Wurttemberg	126
+Oberreidenbach	4971	746	Rheinland-Pfalz	126
+Oberheimbach	5002	778	Rheinland-Pfalz	126
+Oberelbert	5039	782	Rheinland-Pfalz	126
+Oberheldrungen	5128	1125	Thuringia	126
+Oberellen	5095	1019	Thuringia	126
+Oberelsbach	5044	1012	Bavaria	126
+Oberems	5024	840	Hesse	126
+Obererbach	5072	766	Rheinland-Pfalz	126
+Obererbach	5045	797	Rheinland-Pfalz	126
+Oberreute	4756	994	Bavaria	126
+Oberfell	5026	744	Rheinland-Pfalz	126
+Ober-Florsheim	4968	816	Rheinland-Pfalz	126
+Obergebra	5141	1058	Thuringia	126
+Obergriesbach	4842	1107	Bavaria	126
+Obergrochlitz	5064	1218	Thuringia	126
+Obergunzburg	4785	1042	Bavaria	126
+Obergurig	5113	1440	Saxony	126
+Oberickelsheim	4960	1013	Bavaria	126
+Oberricklingen	5234	971	Lower Saxony	126
+Oberried	4793	795	Baden-Wurttemberg	126
+Oberrieden	4809	1043	Bavaria	126
+Oberriexingen	4893	903	Baden-Wurttemberg	126
+Ober-Hilbersheim	4990	803	Rheinland-Pfalz	126
+Oberirsen	5072	758	Rheinland-Pfalz	126
+Oberzent	4957	897	Hesse	126
+Oberjettingen	4857	878	Baden-Wurttemberg	126
+Oberzissen	5045	720	Rheinland-Pfalz	126
+Oberkail	5003	668	Rheinland-Pfalz	126
+Oberkassel	5071	717	North Rhine-Westphalia	126
+Oberkirch	4853	808	Baden-Wurttemberg	126
+Oberkochen	4878	1011	Baden-Wurttemberg	126
+Oberkotzau	5026	1193	Bavaria	126
+Oberlahr	5062	752	Rheinland-Pfalz	126
+Oberlangen	5285	728	Lower Saxony	126
+Oberleichtersbach	5028	980	Bavaria	126
+Oberlichtenau	5122	1399	Saxony	126
+Oberloedla	5100	1239	Thuringia	126
+Oberlungwitz	5078	1271	Saxony	126
+Obermaiselstein	4745	1023	Bavaria	126
+Obermarchtal	4823	957	Baden-Wurttemberg	126
+Obermassfeld-Grimmenthal	5053	1044	Thuringia	126
+Obermehler	5127	1060	Thuringia	126
+Obermeitingen	4815	1081	Bavaria	126
+Obermichelbach	4953	1091	Bavaria	126
+Ober-Morlen	5037	869	Hesse	126
+Obermoschel	4973	777	Rheinland-Pfalz	126
+Obernbeck	5220	870	North Rhine-Westphalia	126
+Obernbreit	4966	1016	Bavaria	126
+Obernburg am Main	4984	913	Bavaria	126
+Oberndorf	5375	914	Lower Saxony	126
+Oberndorf	4867	1087	Bavaria	126
+Oberndorf	4829	857	Baden-Wurttemberg	126
+Oberneukirchen	4818	1252	Bavaria	126
+Obernfeld	5155	1023	Lower Saxony	126
+Obernheim	4816	886	Baden-Wurttemberg	126
+Obernheim-Kirchenarnbach	4935	758	Rheinland-Pfalz	126
+Obernholz	5277	1060	Lower Saxony	126
+Obernzell	4855	1364	Bavaria	126
+Obernzenn	4945	1047	Bavaria	126
+Obernkirchen	5227	913	Lower Saxony	126
+Oberrod	5058	813	Rheinland-Pfalz	126
+Oberroeblingen	5144	1131	Saxony-Anhalt	126
+Oberroeppisch	5083	1207	Thuringia	126
+Oberhof	5070	1073	Thuringia	126
+Ober-Olm	4994	819	Rheinland-Pfalz	126
+Oberhonnefeld-Gierend	5056	752	Rheinland-Pfalz	126
+Oberostendorf	4794	1074	Bavaria	126
+Oberrot	4901	967	Baden-Wurttemberg	126
+Oberroth	4818	1019	Bavaria	126
+Oberotterbach	4907	797	Rheinland-Pfalz	126
+Oberottmarshausen	4824	1086	Bavaria	126
+Oberrotweil	4809	764	Baden-Wurttemberg	126
+Oberpframmern	4802	1181	Bavaria	126
+Oberpleichfeld	4988	1009	Bavaria	126
+Oberpleis	5071	727	North Rhine-Westphalia	126
+Oberpoellnitz	5074	1188	Thuringia	126
+Oberporing	4870	1282	Bavaria	126
+Ober-Saulheim	4986	814	Rheinland-Pfalz	126
+Oberschefflenz	4942	928	Baden-Wurttemberg	126
+Oberscheinfeld	4971	1043	Bavaria	126
+Oberschleissheim	4825	1157	Bavaria	126
+Oberschneiding	4880	1264	Bavaria	126
+Oberschoena	5090	1325	Saxony	126
+Oberschoenau	5072	1062	Thuringia	126
+Oberschoeneweide	5246	1352	State of Berlin	126
+Oberschonegg	4811	1030	Bavaria	126
+Oberschwarzach	4986	1041	Bavaria	126
+Oberschweinbach	4824	1116	Bavaria	126
+Obersdorf	5152	1133	Saxony-Anhalt	126
+Oberseifersdorf	5094	1480	Saxony	126
+Obersimten	4917	758	Rheinland-Pfalz	126
+Obersinn	5021	962	Bavaria	126
+Obersochering	4773	1122	Bavaria	126
+Obersontheim	4906	990	Baden-Wurttemberg	126
+Oberstadion	4819	969	Baden-Wurttemberg	126
+Oberstadtfeld	5018	677	Rheinland-Pfalz	126
+Oberstaufen	4756	1002	Bavaria	126
+Oberstdorf	4741	1028	Bavaria	126
+Oberstenfeld	4903	932	Baden-Wurttemberg	126
+Oberstreu	5040	1029	Bavaria	126
+Obersulzen	4957	821	Rheinland-Pfalz	126
+Obersussbach	4862	1195	Bavaria	126
+Oberthal	4951	708	Saarland	126
+Obertaufkirchen	4826	1228	Bavaria	126
+Oberteuringen	4772	947	Baden-Wurttemberg	126
+Obertraubling	4897	1217	Bavaria	126
+Obertrubach	4970	1135	Bavaria	126
+Obertshausen	5007	885	Hesse	126
+Oberthulba	5020	996	Bavaria	126
+Oberurff-Schiffelborn	5104	916	Hesse	126
+Oberursel	5021	858	Hesse	126
+Oberweid	5059	1006	Thuringia	126
+Oberweis	4997	642	Rheinland-Pfalz	126
+Oberweissbach	5058	1114	Thuringia	126
+Oberwesel	5011	773	Rheinland-Pfalz	126
+Oberviechtach	4946	1242	Bavaria	126
+Oberwiera	5089	1254	Saxony	126
+Oberwolfach	4832	822	Baden-Wurttemberg	126
+Obing	4800	1241	Bavaria	126
+Obrigheim	4959	820	Rheinland-Pfalz	126
+Obrigheim	4935	909	Baden-Wurttemberg	126
+Ockenfels	5058	728	Rheinland-Pfalz	126
+Ockenheim	4994	797	Rheinland-Pfalz	126
+Ockfen	4962	658	Rheinland-Pfalz	126
+Ochsenfurt	4966	1006	Bavaria	126
+Ochsenhausen	4807	995	Baden-Wurttemberg	126
+Ochsenwerder	5348	1010	Free and Hanseatic City of Hamburg	126
+Ochtendung	5035	738	Rheinland-Pfalz	126
+Ochtmersleben	5216	1141	Saxony-Anhalt	126
+Ochtrup	5221	719	North Rhine-Westphalia	126
+Odelzhausen	4831	1120	Bavaria	126
+Odenbach	4968	765	Rheinland-Pfalz	126
+Odenthal	5103	712	North Rhine-Westphalia	126
+Oderberg	5287	1405	Brandenburg	126
+Odernheim	4977	770	Rheinland-Pfalz	126
+Odisheim	5370	894	Lower Saxony	126
+Oebisfelde	5243	1099	Saxony-Anhalt	126
+Oechlitz	5132	1176	Saxony-Anhalt	126
+Oechsen	5075	1006	Thuringia	126
+Oedheim	4924	925	Baden-Wurttemberg	126
+Oederan	5086	1317	Saxony	126
+Oederquart	5380	924	Lower Saxony	126
+OElbronn-Duerrn	4897	875	Baden-Wurttemberg	126
+Oelde	5183	815	North Rhine-Westphalia	126
+Oelixdorf	5393	956	Schleswig-Holstein	126
+OElper	5229	1050	Lower Saxony	126
+OElper - Holz	5228	1047	Lower Saxony	126
+Oelsberg	5020	784	Rheinland-Pfalz	126
+Oelsnitz	5073	1270	Saxony	126
+Oelsnitz	5041	1217	Saxony	126
+Oepfershausen	5064	1024	Thuringia	126
+Oerel	5348	906	Lower Saxony	126
+Oer-Erkenschwick	5164	726	North Rhine-Westphalia	126
+Oerlenbach	5015	1013	Bavaria	126
+Oerlinghausen	5195	866	North Rhine-Westphalia	126
+Oersdorf	5384	999	Schleswig-Holstein	126
+Oespel	5149	738	North Rhine-Westphalia	126
+OEsterfeld	4874	912	Baden-Wurttemberg	126
+Oestrich	5156	737	North Rhine-Westphalia	126
+Oettersdorf	5060	1182	Thuringia	126
+Oettingen in Bayern	4895	1060	Bavaria	126
+Oetzen	5296	908	Lower Saxony	126
+Oevenum	5471	853	Schleswig-Holstein	126
+Oeversee	5470	943	Schleswig-Holstein	126
+Offenau	4925	916	Baden-Wurttemberg	126
+Offenbach	5010	877	Hesse	126
+Offenbach an der Queich	4920	820	Rheinland-Pfalz	126
+Offenbach-Hundheim	4962	755	Rheinland-Pfalz	126
+Offenberg	4886	1286	Bavaria	126
+Offenburg	4847	794	Baden-Wurttemberg	126
+Offenhausen	4945	1141	Bavaria	126
+Offenheim	4973	803	Rheinland-Pfalz	126
+Offingen	4848	1036	Bavaria	126
+Offstein	4961	824	Rheinland-Pfalz	126
+Ofterdingen	4842	903	Baden-Wurttemberg	126
+Ofterschwang	4750	1023	Bavaria	126
+Oftersheim	4937	858	Baden-Wurttemberg	126
+Oggelshausen	4807	965	Baden-Wurttemberg	126
+Ohligs	5115	700	North Rhine-Westphalia	126
+Ohlsbach	4843	799	Baden-Wurttemberg	126
+Ohlsdorf	5363	1003	Free and Hanseatic City of Hamburg	126
+Ohlstadt	4763	1123	Bavaria	126
+Ohmbach	4945	735	Rheinland-Pfalz	126
+Ohmden	4865	953	Baden-Wurttemberg	126
+Ohne	5227	728	Lower Saxony	126
+Ohningen	4766	889	Baden-Wurttemberg	126
+Ohorn	5117	1405	Saxony	126
+Ohrenbach	4947	1021	Bavaria	126
+Ohringen	4920	951	Baden-Wurttemberg	126
+Ohrum	5212	1056	Lower Saxony	126
+Olbernhau	5066	1334	Saxony	126
+Olbersdorf	5087	1477	Saxony	126
+Olbersleben	5115	1133	Thuringia	126
+Olching	4820	1133	Bavaria	126
+Oldenburg	5314	821	Lower Saxony	126
+Oldenburg in Holstein	5429	1089	Schleswig-Holstein	126
+Oldendorf	5395	946	Schleswig-Holstein	126
+Oldendorf	5359	925	Lower Saxony	126
+Oldendorf	5316	1022	Lower Saxony	126
+Oldenswort	5437	894	Schleswig-Holstein	126
+Oldersbek	5445	917	Schleswig-Holstein	126
+Oldersum	5333	734	Lower Saxony	126
+Oldisleben	5131	1117	Thuringia	126
+Oldsum	5473	844	Schleswig-Holstein	126
+Olfen	5171	738	North Rhine-Westphalia	126
+Ollingen	4853	1015	Baden-Wurttemberg	126
+Olzheim	5027	646	Rheinland-Pfalz	126
+Olpe	5103	785	North Rhine-Westphalia	126
+Olsberg	5136	849	North Rhine-Westphalia	126
+Olsbruecken	4954	766	Rheinland-Pfalz	126
+Oppach	5107	1450	Saxony	126
+Oppenau	4847	816	Baden-Wurttemberg	126
+Oppenheim	4985	836	Rheinland-Pfalz	126
+Oppenweiler	4898	946	Baden-Wurttemberg	126
+Opfenbach	4763	983	Bavaria	126
+Opfingen	4829	980	Baden-Wurttemberg	126
+Oppin	5155	1203	Saxony-Anhalt	126
+Opladen	5107	700	North Rhine-Westphalia	126
+Oppum	5132	662	North Rhine-Westphalia	126
+Oppurg	5071	1165	Thuringia	126
+Oranienbaum	5180	1241	Saxony-Anhalt	126
+Oranienburg	5276	1324	Brandenburg	126
+Orbis	4970	800	Rheinland-Pfalz	126
+Orenhofen	4990	665	Rheinland-Pfalz	126
+Orlamuende	5077	1152	Thuringia	126
+Ornbau	4918	1066	Bavaria	126
+Orscholz	4951	653	Saarland	126
+Orsingen-Nenzingen	4784	896	Baden-Wurttemberg	126
+Ortenberg	5036	906	Hesse	126
+Ortenberg	4845	797	Baden-Wurttemberg	126
+Ortenburg	4855	1322	Bavaria	126
+Ortrand	5138	1376	Brandenburg	126
+Osann-Monzel	4992	695	Rheinland-Pfalz	126
+Osburg	4972	678	Rheinland-Pfalz	126
+Oschatz	5130	1311	Saxony	126
+Oschersleben	5203	1123	Saxony-Anhalt	126
+Osdorf	5358	986	Free and Hanseatic City of Hamburg	126
+Osdorf	5443	1002	Schleswig-Holstein	126
+Ossendorf	5097	691	North Rhine-Westphalia	126
+Ossling	5136	1417	Saxony	126
+Osloss	5247	1068	Lower Saxony	126
+Ossmannstedt	5102	1143	Thuringia	126
+Osnabrueck	5227	805	Lower Saxony	126
+Osthausen-Wulfershausen	5085	1108	Thuringia	126
+Ostbevern	5204	784	North Rhine-Westphalia	126
+Ostheim	5046	1023	Bavaria	126
+Ostheim	5093	704	North Rhine-Westphalia	126
+Osteel	5354	725	Lower Saxony	126
+Ostelsheim	4873	885	Baden-Wurttemberg	126
+Osten	5370	919	Lower Saxony	126
+Ostenfeld	5446	923	Schleswig-Holstein	126
+Ostenfeld	5431	978	Schleswig-Holstein	126
+Osterhausen	5145	1150	Saxony-Anhalt	126
+Osterberg	4815	1017	Bavaria	126
+Osterbruch	5378	894	Lower Saxony	126
+Osterburg	5279	1175	Saxony-Anhalt	126
+Osterburken	4943	942	Baden-Wurttemberg	126
+Osterby	5445	975	Schleswig-Holstein	126
+Ostercappeln	5235	823	Lower Saxony	126
+Ostereistedt	5330	917	Lower Saxony	126
+Osterfeld	5108	1193	Saxony-Anhalt	126
+Osterzell	4788	1075	Bavaria	126
+Osternienburg	5179	1203	Saxony-Anhalt	126
+Osternienburger Land	5180	1202	Saxony-Anhalt	126
+Osterhofen	4870	1302	Bavaria	126
+Oster-Ohrstedt	5452	922	Schleswig-Holstein	126
+Osterholz-Scharmbeck	5323	879	Lower Saxony	126
+Osterronfeld	5429	970	Schleswig-Holstein	126
+Osterspai	5024	761	Rheinland-Pfalz	126
+Osterstedt	5411	957	Schleswig-Holstein	126
+Osterwieck	5197	1071	Saxony-Anhalt	126
+Osterwohle	5284	1101	Saxony-Anhalt	126
+Ostfildern	4873	925	Baden-Wurttemberg	126
+Osthofen	4970	832	Rheinland-Pfalz	126
+Ostrach	4795	938	Baden-Wurttemberg	126
+Ostramondra	5120	1133	Thuringia	126
+Ostrau	5131	1206	Saxony-Anhalt	126
+Ostrau	5121	1288	Saxony	126
+Ostrhauderfehn	5314	762	Lower Saxony	126
+Ostringen	4922	871	Baden-Wurttemberg	126
+Ostritz	5101	1493	Saxony	126
+Ostrohe	5422	913	Schleswig-Holstein	126
+Ostseebad Ahrenshoop	5438	1242	Mecklenburg-Vorpommern	126
+Ostseebad Baabe	5436	1370	Mecklenburg-Vorpommern	126
+Ostseebad Binz	5440	1361	Mecklenburg-Vorpommern	126
+Ostseebad Boltenhagen	5399	1120	Mecklenburg-Vorpommern	126
+Ostseebad Goehren	5434	1374	Mecklenburg-Vorpommern	126
+Ostseebad Dierhagen	5429	1236	Mecklenburg-Vorpommern	126
+Ostseebad Zinnowitz	5408	1391	Mecklenburg-Vorpommern	126
+Ostseebad Kuehlungsborn	5415	1174	Mecklenburg-Vorpommern	126
+Ostseebad Prerow	5444	1258	Mecklenburg-Vorpommern	126
+Oststadt	5238	975	Lower Saxony	126
+Oststeinbek	5354	1017	Schleswig-Holstein	126
+Ottenbach	4874	975	Baden-Wurttemberg	126
+Ottenbuttel	5397	950	Schleswig-Holstein	126
+Ottendorf	5434	1005	Schleswig-Holstein	126
+Ottendorf-Okrilla	5118	1383	Saxony	126
+Ottenhofen	4822	1188	Bavaria	126
+Ottenhofen	4874	813	Baden-Wurttemberg	126
+Ottensen	5355	992	Free and Hanseatic City of Hamburg	126
+Ottensoos	4951	1134	Bavaria	126
+Ottenstein	5195	941	Lower Saxony	126
+Otter	5324	974	Lower Saxony	126
+Otterbach	4949	773	Rheinland-Pfalz	126
+Otterberg	4950	777	Rheinland-Pfalz	126
+Otterfing	4791	1168	Bavaria	126
+Otterndorf	5381	890	Lower Saxony	126
+Ottersberg	5311	915	Lower Saxony	126
+Ottersheim	4919	823	Rheinland-Pfalz	126
+Otterstadt	4937	845	Rheinland-Pfalz	126
+Ottersweier	4867	811	Baden-Wurttemberg	126
+Otterwisch	5120	1262	Saxony	126
+Otigheim	4889	823	Baden-Wurttemberg	126
+Otting	4887	1080	Bavaria	126
+Otisheim	4897	880	Baden-Wurttemberg	126
+Otzing	4876	1281	Bavaria	126
+Otzingen	5050	783	Rheinland-Pfalz	126
+Othmarschen	5355	989	Free and Hanseatic City of Hamburg	126
+Ottobeuren	4794	1030	Bavaria	126
+Ottobrunn bei Muenchen	4806	1166	Bavaria	126
+Ottrau	5081	939	Hesse	126
+Ottweiler	4940	716	Saarland	126
+Ovelgonne	5334	842	Lower Saxony	126
+Owen	4859	945	Baden-Wurttemberg	126
+Overath	5093	728	North Rhine-Westphalia	126
+Owingen	4781	917	Baden-Wurttemberg	126
+Owschlag	5439	959	Schleswig-Holstein	126
+Oy-Mittelberg	4763	1043	Bavaria	126
+Oyten	5305	902	Lower Saxony	126
+Padenstedt	5405	992	Schleswig-Holstein	126
+Paderborn	5172	875	North Rhine-Westphalia	126
+Pahl	4790	1118	Bavaria	126
+Pahlen	5427	930	Schleswig-Holstein	126
+Painten	4900	1182	Bavaria	126
+Palling	4800	1264	Bavaria	126
+Palzem	4957	637	Rheinland-Pfalz	127
+Pampow	5375	1261	Mecklenburg-Vorpommern	126
+Panker	5433	1057	Schleswig-Holstein	126
+Pankow	5257	1340	State of Berlin	126
+Panrod	5026	813	Hesse	126
+Panschwitz-Kuckau	5123	1420	Saxony	126
+Pantelitz	5430	1297	Mecklenburg-Vorpommern	126
+Panten	5366	1062	Schleswig-Holstein	126
+Pappelau	4837	981	Baden-Wurttemberg	126
+Pappelberg	5228	1057	Lower Saxony	126
+Papenburg	5308	742	Lower Saxony	126
+Papendorf	5404	1213	Mecklenburg-Vorpommern	126
+Pappenheim	4893	1097	Bavaria	126
+Paradies	4767	916	Baden-Wurttemberg	126
+Parchim	5343	1185	Mecklenburg-Vorpommern	126
+Parchtitz	5444	1340	Mecklenburg-Vorpommern	126
+Parkstein	4973	1207	Bavaria	126
+Parkstetten	4892	1260	Bavaria	126
+Parsau	5253	1089	Lower Saxony	126
+Parsberg	4916	1172	Bavaria	126
+Partenheim	4988	808	Rheinland-Pfalz	126
+Partenstein	5004	952	Bavaria	126
+Passau	4857	1343	Bavaria	126
+Pasewalk	5351	1399	Mecklenburg-Vorpommern	126
+Pasing	4814	1146	Bavaria	126
+Passow	5351	1205	Mecklenburg-Vorpommern	126
+Pastetten	4820	1194	Bavaria	126
+Pattensen	5226	976	Lower Saxony	126
+Patersdorf	4902	1298	Bavaria	126
+Patzig	5446	1340	Mecklenburg-Vorpommern	126
+Paulinenaue	5268	1271	Brandenburg	126
+Paulsstadt	5363	1140	Mecklenburg-Vorpommern	126
+Paunzhausen	4847	1156	Bavaria	126
+Pausa	5058	1200	Saxony	126
+Pawesin	5252	1272	Brandenburg	126
+Pech	5065	711	North Rhine-Westphalia	126
+Pechbrunn	4997	1217	Bavaria	126
+Pegau	5117	1225	Saxony	126
+Pegestorf	5193	950	Lower Saxony	126
+Pegnitz	4975	1154	Bavaria	126
+Peine	5232	1024	Lower Saxony	126
+Peissen	5174	1176	Saxony-Anhalt	126
+Peissen	5150	1206	Saxony-Anhalt	126
+Peissenberg	4780	1107	Bavaria	126
+Peiting	4780	1093	Bavaria	126
+Peitz	5186	1441	Brandenburg	126
+Pellingen	4968	667	Rheinland-Pfalz	126
+Pelm	5023	669	Rheinland-Pfalz	126
+Pellworm	5452	865	Schleswig-Holstein	126
+Pemfling	4927	1262	Bavaria	126
+Pennewitz	5066	1105	Thuringia	126
+Penig	5093	1270	Saxony	126
+Pennigsehl	5264	903	Lower Saxony	126
+Penzberg	4775	1138	Bavaria	126
+Penzing	4807	1093	Bavaria	126
+Penzlin	5350	1309	Mecklenburg-Vorpommern	126
+Penkun	5330	1424	Mecklenburg-Vorpommern	126
+Pentling	4898	1206	Bavaria	126
+Perach	4827	1277	Bavaria	126
+Perasdorf	4895	1280	Bavaria	126
+Perkam	4886	1244	Bavaria	126
+Perleberg	5308	1186	Brandenburg	126
+Perlesreut	4878	1344	Bavaria	126
+Pessin	5264	1267	Brandenburg	126
+Pettendorf	4935	1236	Bavaria	126
+Petershagen	5252	1379	Brandenburg	126
+Petershagen	5238	897	North Rhine-Westphalia	126
+Petersaurach	4930	1075	Bavaria	126
+Petershausen	4841	1147	Bavaria	126
+Petershausen-Ost	4767	919	Baden-Wurttemberg	126
+Petershausen-West	4767	918	Baden-Wurttemberg	126
+Petersberg	5056	971	Hesse	126
+Petersberg	5160	1195	Saxony-Anhalt	126
+Petersdorf	4852	1103	Bavaria	126
+Petersroda	5157	1229	Saxony-Anhalt	126
+Peterswald-Loffelscheid	5000	730	Rheinland-Pfalz	126
+Petting	4791	1282	Bavaria	126
+Petkum	5333	728	Lower Saxony	126
+Petritor - Nord	5228	1050	Lower Saxony	126
+Petritor - Ost	5227	1051	Lower Saxony	126
+Petritor - West	5227	1049	Lower Saxony	126
+Pettstadt	4983	1093	Bavaria	126
+Peuschen	5066	1164	Thuringia	126
+Pewsum	5343	710	Lower Saxony	126
+Pfaffenhausen	4812	1046	Bavaria	126
+Pfaffenhofen	4906	898	Baden-Wurttemberg	126
+Pfaffenhofen	4839	1121	Bavaria	126
+Pfaffenhofen an der Ilm	4853	1150	Bavaria	126
+Pfaffenhofen an der Roth	4835	1016	Bavaria	126
+Pfaffen-Schwabenheim	4985	795	Rheinland-Pfalz	126
+Pfaffenwald	4875	910	Baden-Wurttemberg	126
+Pfaffenweiler	4793	775	Baden-Wurttemberg	126
+Pfaffing	4805	1211	Bavaria	126
+Pfaffroda	5086	1251	Saxony	126
+Pfakofen	4886	1223	Bavaria	126
+Pfalzfeld	5011	758	Rheinland-Pfalz	126
+Pfalzgrafenweiler	4853	857	Baden-Wurttemberg	126
+Pfarrkirchen	4843	1294	Bavaria	126
+Pfarrweisach	5015	1073	Bavaria	126
+Pfatter	4896	1238	Bavaria	126
+Pfedelbach	4918	951	Baden-Wurttemberg	126
+Pfeffelbach	4954	733	Rheinland-Pfalz	126
+Pfeffenhausen	4866	1197	Bavaria	126
+Pfiffelbach	5106	1144	Thuringia	126
+Pfofeld	4911	1084	Bavaria	126
+Pforzen	4793	1061	Bavaria	126
+Pforzheim	4888	870	Baden-Wurttemberg	126
+Pfreimd	4949	1218	Bavaria	126
+Pfronstetten	4828	936	Baden-Wurttemberg	126
+Pfronten	4758	1055	Bavaria	126
+Pfullendorf	4793	926	Baden-Wurttemberg	126
+Pfullingen	4846	923	Baden-Wurttemberg	126
+Pfungstadt	4981	860	Hesse	126
+Picher	5335	1135	Mecklenburg-Vorpommern	126
+Piding	4777	1292	Bavaria	126
+Pielenhofen	4907	1196	Bavaria	126
+Piesau	5052	1122	Thuringia	126
+Piesport	4989	692	Rheinland-Pfalz	126
+Piesteritz	5187	1260	Saxony-Anhalt	126
+Pillig	5024	731	Rheinland-Pfalz	126
+Philippsburg	4923	846	Baden-Wurttemberg	126
+Philippsreut	4887	1368	Bavaria	126
+Philippsthal	5084	1001	Hesse	126
+Pillnitz	5101	1388	Saxony	126
+Pilsach	4932	1150	Bavaria	126
+Pilsting	4870	1265	Bavaria	126
+Pinneberg	5366	980	Schleswig-Holstein	126
+Pingelshagen	5368	1134	Mecklenburg-Vorpommern	126
+Pinzberg	4969	1110	Bavaria	126
+Pinnow	5360	1155	Mecklenburg-Vorpommern	126
+Pirk	4963	1217	Bavaria	126
+Pirmasens	4920	761	Rheinland-Pfalz	126
+Pirna	5096	1394	Saxony	126
+Pirow	5322	1190	Brandenburg	126
+Pittenhart	4798	1239	Bavaria	126
+Plaenterwald	5248	1347	State of Berlin	126
+Plaidt	5039	739	Rheinland-Pfalz	126
+Plaaz	5384	1234	Mecklenburg-Vorpommern	126
+Planegg	4811	1142	Bavaria	126
+Plankenfels	4988	1133	Bavaria	126
+Plankstadt	4939	860	Baden-Wurttemberg	126
+Plate	5355	1151	Mecklenburg-Vorpommern	126
+Platten	4995	695	Rheinland-Pfalz	126
+Plattenburg	5296	1203	Brandenburg	126
+Plattling	4878	1288	Bavaria	126
+Plau am See	5346	1226	Mecklenburg-Vorpommern	126
+Plaue	5078	1090	Thuringia	126
+Plauen	5050	1214	Saxony	126
+Pleckhausen	5060	754	Rheinland-Pfalz	126
+Pleidelsheim	4896	920	Baden-Wurttemberg	126
+Plein	5003	687	Rheinland-Pfalz	126
+Pleinfeld	4910	1098	Bavaria	126
+Pleiskirchen	4831	1260	Bavaria	126
+Pleisweiler-Oberhofen	4912	801	Rheinland-Pfalz	126
+Pless	4809	1015	Bavaria	126
+Plessa	5147	1362	Brandenburg	126
+Plettenberg	5121	787	North Rhine-Westphalia	126
+Pleystein	4965	1241	Bavaria	126
+Pliezhausen	4856	921	Baden-Wurttemberg	126
+Pliening	4820	1180	Bavaria	126
+Plochingen	4871	942	Baden-Wurttemberg	126
+Ploen	5416	1043	Schleswig-Holstein	126
+Ploetz	5164	1195	Saxony-Anhalt	126
+Ploetzky	5205	1180	Saxony-Anhalt	126
+Plossberg	4992	1187	Bavaria	126
+Plotzkau	5175	1168	Saxony-Anhalt	126
+Pluderhausen	4880	960	Baden-Wurttemberg	126
+Plueschow	5383	1127	Mecklenburg-Vorpommern	126
+Pluwig	4969	671	Rheinland-Pfalz	126
+Pobershau	5064	1322	Saxony	126
+Pockau	5070	1323	Saxony	126
+Pocking	4840	1331	Bavaria	126
+Pocking	4797	1130	Bavaria	126
+Podelzig	5247	1453	Brandenburg	126
+Poehla	5051	1282	Saxony	126
+Poelitz	5377	1038	Schleswig-Holstein	126
+Poellwitz	5062	1204	Thuringia	126
+Poemmelte	5199	1184	Saxony-Anhalt	126
+Poessneck	5069	1159	Thuringia	126
+Poetenitz	5395	1092	Mecklenburg-Vorpommern	126
+Pohle	5227	934	Lower Saxony	126
+Pohlitz	5094	1203	Thuringia	126
+Pohlitz	5066	1222	Thuringia	126
+Pohnsdorf	5424	1025	Schleswig-Holstein	126
+Poing	4817	1182	Bavaria	126
+Pokrent	5365	1115	Mecklenburg-Vorpommern	126
+Poxdorf	4994	1112	Bavaria	126
+Poll	5091	699	North Rhine-Westphalia	126
+Polch	5030	731	Rheinland-Pfalz	126
+Polle	5190	940	Lower Saxony	126
+Polleben	5158	1160	Saxony-Anhalt	126
+Poley	5178	1182	Saxony-Anhalt	126
+Pollhagen	5239	919	Lower Saxony	126
+Polling	4822	1257	Bavaria	126
+Polling	4781	1113	Bavaria	126
+Polzig	5095	1220	Thuringia	126
+Polsingen	4892	1071	Bavaria	126
+Pommelsbrunn	4950	1151	Bavaria	126
+Pommersfelden	4977	1082	Bavaria	126
+Ponitz	5086	1242	Thuringia	126
+Poppenbuettel	5366	1008	Free and Hanseatic City of Hamburg	126
+Poppenhausen	5049	987	Hesse	126
+Poppenhausen	5010	1014	Bavaria	126
+Poppenricht	4948	1180	Bavaria	126
+Porz am Rhein	5089	706	North Rhine-Westphalia	126
+Pornbach	4862	1147	Bavaria	126
+Porschdorf	5094	1413	Saxony	126
+Porta Westfalica	5223	892	North Rhine-Westphalia	126
+Poseritz	5430	1327	Mecklenburg-Vorpommern	126
+Posing	4923	1255	Bavaria	126
+Postau	4865	1233	Bavaria	126
+Postbauer-Heng	4931	1136	Bavaria	126
+Posterstein	5087	1227	Thuringia	126
+Postfeld	5421	1021	Schleswig-Holstein	126
+Postmunster	4842	1290	Bavaria	126
+Pottenstein	4977	1141	Bavaria	126
+Pottmes	4858	1109	Bavaria	126
+Potsdam	5240	1307	Brandenburg	126
+Pottum	5060	800	Rheinland-Pfalz	126
+Pouch	5162	1240	Saxony-Anhalt	126
+Prackenbach	4910	1283	Bavaria	126
+Pracht	5076	765	Rheinland-Pfalz	126
+Pragsdorf	5354	1339	Mecklenburg-Vorpommern	126
+Pratau	5184	1264	Saxony-Anhalt	126
+Prebitz	4983	1168	Bavaria	126
+Preist	4991	663	Rheinland-Pfalz	126
+Prezelle	5297	1140	Lower Saxony	126
+Prem	4768	1080	Bavaria	126
+Premnitz	5253	1235	Brandenburg	126
+Prenzlau	5332	1386	Brandenburg	126
+Prenzlauer Berg Bezirk	5254	1342	State of Berlin	126
+Pressath	4977	1194	Bavaria	126
+Presseck	5023	1156	Bavaria	126
+Pressig	5035	1131	Bavaria	126
+Prettin	5166	1292	Saxony-Anhalt	126
+Preetz	5435	1299	Mecklenburg-Vorpommern	126
+Preetz	5424	1028	Schleswig-Holstein	126
+Pretzfeld	4975	1117	Bavaria	126
+Pretzien	5205	1183	Saxony-Anhalt	126
+Pretzier	5283	1126	Saxony-Anhalt	126
+Pretzsch	5171	1281	Saxony-Anhalt	126
+Pretzschendorf	5087	1352	Saxony	126
+Preussisch Oldendorf	5231	849	North Rhine-Westphalia	126
+Preusslitz	5173	1181	Saxony-Anhalt	126
+Prichsenstadt	4982	1035	Bavaria	126
+Prien am Chiemsee	4786	1235	Bavaria	126
+Priesendorf	4991	1071	Bavaria	126
+Priestewitz	5125	1352	Saxony	126
+Prinzenpark	5227	1055	Lower Saxony	126
+Prinzhofte	5295	856	Lower Saxony	126
+Prisannewitz	5398	1222	Mecklenburg-Vorpommern	126
+Prisdorf	5368	977	Schleswig-Holstein	126
+Prislich	5327	1162	Mecklenburg-Vorpommern	126
+Prittitz	5115	1193	Saxony-Anhalt	126
+Pritzier	5338	1108	Mecklenburg-Vorpommern	126
+Pritzwalk	5315	1217	Brandenburg	126
+Prittriching	4820	1093	Bavaria	126
+Probsteierhagen	5436	1029	Schleswig-Holstein	126
+Probstzella	5053	1138	Thuringia	126
+Prohn	5437	1302	Mecklenburg-Vorpommern	126
+Pronsfeld	5016	634	Rheinland-Pfalz	126
+Pronstorf	5396	1047	Schleswig-Holstein	126
+Prosselsheim	4986	1013	Bavaria	126
+Prosigk	5170	1206	Saxony-Anhalt	126
+Protzel	5264	1399	Brandenburg	126
+Pruchten	5438	1267	Mecklenburg-Vorpommern	126
+Pruezen	5375	1203	Mecklenburg-Vorpommern	126
+Pruem	5021	642	Rheinland-Pfalz	126
+Prumzurlay	4987	643	Rheinland-Pfalz	126
+Prutting	4789	1220	Bavaria	126
+Puchersreuth	4975	1223	Bavaria	126
+Puchheim	4815	1135	Bavaria	126
+Puderbach	5060	762	Rheinland-Pfalz	126
+Puenderich	5004	713	Rheinland-Pfalz	126
+Puettlingen	4929	689	Saarland	126
+Pullach im Isartal	4806	1152	Bavaria	126
+Pullenreuth	4993	1200	Bavaria	126
+Pulheim	5100	681	North Rhine-Westphalia	126
+Puls	5408	952	Schleswig-Holstein	126
+Pulsnitz	5118	1401	Saxony	126
+Purgen	4802	1092	Bavaria	126
+Puschendorf	4952	1083	Bavaria	126
+Puschwitz	5126	1430	Saxony	126
+Putbus	5435	1348	Mecklenburg-Vorpommern	126
+Putzbrunn	4808	1172	Bavaria	126
+Putlitz	5325	1204	Brandenburg	126
+Pyrbaum	4930	1129	Bavaria	126
+Rabel	5469	995	Schleswig-Holstein	126
+Rabenau	5096	1364	Saxony	126
+Rabenau	5068	886	Hesse	126
+Rabenkirchen-Faulueck	5464	987	Schleswig-Holstein	126
+Raben Steinfeld	5360	1150	Mecklenburg-Vorpommern	126
+Raa-Besenbek	5375	959	Schleswig-Holstein	126
+Rabke	5220	1088	Lower Saxony	126
+Rackith	5180	1269	Saxony-Anhalt	126
+Rackwitz	5143	1238	Saxony	126
+Radbruch	5331	1029	Lower Saxony	126
+Rhade	5333	911	Lower Saxony	126
+Radeberg	5111	1391	Saxony	126
+Radebeul	5111	1366	Saxony	126
+Radeburg	5122	1373	Saxony	126
+Radegast	5166	1209	Saxony-Anhalt	126
+Raddestorf	5245	897	Lower Saxony	126
+Radevormwald	5120	736	North Rhine-Westphalia	126
+Radibor	5124	1440	Saxony	126
+Radis	5175	1251	Saxony-Anhalt	126
+Radolfzell	4774	897	Baden-Wurttemberg	126
+Raduhn	5348	1168	Mecklenburg-Vorpommern	126
+Raeckelwitz	5126	1422	Saxony	126
+Raesfeld	5177	685	North Rhine-Westphalia	126
+Raetzlingen	5240	1111	Saxony-Anhalt	126
+Raguhn	5171	1228	Saxony-Anhalt	126
+Rahden	5243	861	North Rhine-Westphalia	126
+Rahlstedt	5360	1016	Free and Hanseatic City of Hamburg	126
+Rahm	5152	739	North Rhine-Westphalia	126
+Rahnsdorf	5244	1369	State of Berlin	126
+Rain	4890	1247	Bavaria	126
+Rain	4869	1092	Bavaria	126
+Raisdorf	5428	1025	Schleswig-Holstein	126
+Raisting	4792	1110	Bavaria	126
+Raitenbuch	4901	1112	Bavaria	126
+Ralingen	4982	650	Rheinland-Pfalz	126
+Ramberg	4926	801	Rheinland-Pfalz	126
+Rambin	5436	1320	Mecklenburg-Vorpommern	126
+Rammelsbach	4954	744	Rheinland-Pfalz	126
+Rammenau	5115	1413	Saxony	126
+Ramerberg	4802	1215	Bavaria	126
+Rammingen	4852	1017	Baden-Wurttemberg	126
+Ramsau	4817	1223	Bavaria	126
+Ramsau	4762	1290	Bavaria	126
+Ramsau bei Berchtesgaden	4761	1290	Bavaria	126
+Ramsen	4954	801	Rheinland-Pfalz	126
+Ramsin	5161	1224	Saxony-Anhalt	126
+Ramsthal	5014	1007	Bavaria	126
+Ramstein-Miesenbach	4944	756	Rheinland-Pfalz	126
+Randersacker	4976	998	Bavaria	126
+Rangendingen	4838	889	Baden-Wurttemberg	126
+Rangsdorf	5229	1342	Brandenburg	126
+Ranis	5066	1157	Thuringia	126
+Rankwitz	5395	1393	Mecklenburg-Vorpommern	126
+Ransbach-Baumbach	5046	773	Rheinland-Pfalz	126
+Ranschbach	4920	803	Rheinland-Pfalz	126
+Ranstadt	5036	898	Hesse	126
+Rantrum	5444	913	Schleswig-Holstein	126
+Rantum	5485	829	Schleswig-Holstein	126
+Rannungen	5017	1020	Bavaria	126
+Raschau	5053	1283	Saxony	126
+Rascheid	4972	693	Rheinland-Pfalz	126
+Rasdorf	5072	990	Hesse	126
+Rasephas	5101	1244	Thuringia	126
+Rassnitz	5139	1209	Saxony-Anhalt	126
+Rastatt	4886	821	Baden-Wurttemberg	126
+Rastdorf	5291	771	Lower Saxony	126
+Rastede	5325	820	Lower Saxony	126
+Rastenberg	5117	1142	Thuringia	126
+Rastorf	5428	1034	Schleswig-Holstein	126
+Rastow	5346	1143	Mecklenburg-Vorpommern	126
+Rath	5092	709	North Rhine-Westphalia	126
+Rath-Anhoven	5111	633	North Rhine-Westphalia	126
+Ratekau	5395	1073	Schleswig-Holstein	126
+Rattelsdorf	5002	1089	Bavaria	126
+Rattenberg	4909	1275	Bavaria	126
+Rattenkirchen	4824	1232	Bavaria	126
+Rathenow	5261	1234	Brandenburg	126
+Ratingen	5130	685	North Rhine-Westphalia	126
+Rattiszell	4903	1266	Bavaria	126
+Ratzeburg	5370	1077	Schleswig-Holstein	126
+Ratzlingen	5298	1068	Lower Saxony	126
+Rathmannsdorf	5093	1414	Saxony	126
+Rathmannsdorf	5182	1163	Saxony-Anhalt	126
+Ratshausen	4819	880	Baden-Wurttemberg	126
+Raubach	5057	762	Rheinland-Pfalz	126
+Raubling	4779	1211	Bavaria	126
+Rauen	5233	1403	Brandenburg	126
+Rauenberg	4927	870	Baden-Wurttemberg	126
+Rhaunen	4986	734	Rheinland-Pfalz	126
+Raunheim	5001	845	Hesse	126
+Rauschenberg	5088	892	Hesse	126
+Rautheim	5224	1059	Lower Saxony	126
+Ravengiersburg	4993	748	Rheinland-Pfalz	126
+Ravensburg	4778	961	Baden-Wurttemberg	126
+Rech	5052	703	Rheinland-Pfalz	126
+Rechberghausen	4873	964	Baden-Wurttemberg	126
+Rechenberg-Bienenmuehle	5074	1354	Saxony	126
+Recke	5237	772	North Rhine-Westphalia	126
+Recklinghausen	5161	720	North Rhine-Westphalia	126
+Rechlin	5334	1273	Mecklenburg-Vorpommern	126
+Rechtenbach	4998	951	Bavaria	126
+Rechtmehring	4812	1216	Bavaria	126
+Rechtsupweg	5353	732	Lower Saxony	126
+Rheda-Wiedenbrueck	5185	830	North Rhine-Westphalia	126
+Rhede	5306	727	Lower Saxony	126
+Rhede	5184	670	North Rhine-Westphalia	126
+Reddeber	5187	1080	Saxony-Anhalt	126
+Redefin	5335	1120	Mecklenburg-Vorpommern	126
+Redekin	5247	1208	Saxony-Anhalt	126
+Reddelich	5409	1185	Mecklenburg-Vorpommern	126
+Rheden	5206	979	Lower Saxony	126
+Rednitzhembach	4930	1108	Bavaria	126
+Redwitz an der Rodach	5017	1121	Bavaria	126
+Regen	4897	1313	Bavaria	126
+Regensburg	4902	1210	Bavaria	126
+Regenstauf	4912	1213	Bavaria	126
+Regesbostel	5338	965	Lower Saxony	126
+Regis-Breitingen	5109	1244	Saxony	126
+Regnitzlosau	5030	1205	Bavaria	126
+Rehau	5025	1203	Bavaria	126
+Rehborn	4973	768	Rheinland-Pfalz	126
+Rehburg-Loccum	5247	920	Lower Saxony	126
+Rehden	5261	848	Lower Saxony	126
+Rehe	5063	812	Rheinland-Pfalz	126
+Reher	5407	957	Schleswig-Holstein	126
+Rehfelde	5253	1391	Brandenburg	126
+Rehling	4848	1093	Bavaria	126
+Rehlingen	5311	1022	Lower Saxony	126
+Rehm-Flehde-Bargen	5428	902	Schleswig-Holstein	126
+Rehna	5378	1105	Mecklenburg-Vorpommern	126
+Rehungen	5138	1052	Thuringia	126
+Reichardtswerben	5125	1195	Saxony-Anhalt	126
+Reichartshausen	4936	895	Baden-Wurttemberg	126
+Reichelsheim	5036	887	Hesse	126
+Reichelsheim	4971	884	Hesse	126
+Reichenau	4769	906	Baden-Wurttemberg	126
+Reichenbach	4793	823	Baden-Wurttemberg	126
+Reichenbach	5114	1480	Saxony	126
+Reichenbach	5068	1144	Thuringia	126
+Reichenbach	5024	1150	Bavaria	126
+Reichenbach	4964	729	Rheinland-Pfalz	126
+Reichenbach	4918	1235	Bavaria	126
+Reichenbach an der Fils	4871	946	Baden-Wurttemberg	126
+Reichenbach-Steegen	4950	755	Rheinland-Pfalz	126
+Reichenbach/Vogtland	5062	1230	Saxony	126
+Reichenberg	4973	991	Bavaria	126
+Reichenschwand	4951	1137	Bavaria	126
+Reichenwalde	5227	1400	Brandenburg	126
+Reichersbeuern	4777	1163	Bavaria	126
+Reichertshausen	4790	1156	Bavaria	126
+Reichertsheim	4820	1228	Bavaria	126
+Reichertshofen	4866	1147	Bavaria	126
+Reichling	4792	1093	Bavaria	126
+Reichmannsdorf	5055	1126	Thuringia	126
+Reichweiler	4953	728	Rheinland-Pfalz	126
+Reifenberg	4928	751	Rheinland-Pfalz	126
+Reifferscheid	5041	688	Rheinland-Pfalz	126
+Reil	5002	712	Rheinland-Pfalz	126
+Reilingen	4929	857	Baden-Wurttemberg	126
+Reimershagen	5367	1218	Mecklenburg-Vorpommern	126
+Reimlingen	4882	1052	Bavaria	126
+Rheinau	4887	819	Baden-Wurttemberg	126
+Rheinau	4867	794	Baden-Wurttemberg	126
+Rheinbach	5063	695	North Rhine-Westphalia	126
+Reinbek	5352	1025	Schleswig-Holstein	126
+Reinberg	5368	1315	Mecklenburg-Vorpommern	126
+Rheinberg	5155	660	North Rhine-Westphalia	126
+Rheinbollen	5001	767	Rheinland-Pfalz	126
+Rheinbreitbach	5062	723	Rheinland-Pfalz	126
+Rheinbrohl	5050	733	Rheinland-Pfalz	126
+Rheine	5229	744	North Rhine-Westphalia	126
+Reinfeld	5383	1049	Schleswig-Holstein	126
+Rheinfelden	4756	779	Baden-Wurttemberg	126
+Reinhardshausen	5111	908	Hesse	126
+Reinhardtsgrimma	5089	1376	Saxony	126
+Reinhausen	4903	1211	Bavaria	126
+Rheinhausen	5140	671	North Rhine-Westphalia	126
+Reinheim	4983	884	Hesse	126
+Reinholterode	5142	1019	Thuringia	126
+Reinickendorf	5256	1334	State of Berlin	126
+Rheinzabern	4912	828	Rheinland-Pfalz	126
+Reinsberg	5101	1337	Saxony	126
+Rheinsberg	5310	1290	Brandenburg	126
+Reinsdorf	5189	1260	Saxony-Anhalt	126
+Reinsdorf	5070	1256	Saxony	126
+Reinsdorf	5068	1185	Thuringia	126
+Reinsfeld	4968	688	Rheinland-Pfalz	126
+Reinstadt	5081	1147	Thuringia	126
+Rheinstetten	4897	831	Baden-Wurttemberg	126
+Reinstorf	5323	1057	Lower Saxony	126
+Reisbach	4857	1263	Bavaria	126
+Reischach	4829	1273	Bavaria	126
+Reiskirchen	5060	883	Hesse	126
+Reitbrook	5347	1015	Free and Hanseatic City of Hamburg	126
+Reit im Winkl	4768	1247	Bavaria	126
+Reitwein	5250	1458	Brandenburg	126
+Rellingen	5365	983	Schleswig-Holstein	126
+Remagen	5058	723	Rheinland-Pfalz	126
+Remlingen	5211	1067	Lower Saxony	126
+Remlingen	4980	969	Bavaria	126
+Remplin	5375	1270	Mecklenburg-Vorpommern	126
+Remptendorf	5053	1165	Thuringia	126
+Remscheid	5118	719	North Rhine-Westphalia	126
+Remse	5085	1257	Saxony	126
+Remseck am Neckar	4887	927	Baden-Wurttemberg	126
+Remstaedt	5098	1069	Thuringia	126
+Rennau	5230	1091	Lower Saxony	126
+Renchen	4859	801	Baden-Wurttemberg	126
+Rendsburg	5430	967	Schleswig-Holstein	126
+Rendswuhren	5408	1018	Schleswig-Holstein	126
+Renneritz	5160	1223	Saxony-Anhalt	126
+Rennerod	5061	807	Rheinland-Pfalz	126
+Rennertshofen	4876	1105	Bavaria	126
+Rengsdorf	5050	750	Rheinland-Pfalz	126
+Renningen	4877	894	Baden-Wurttemberg	126
+Renkenberge	5291	738	Lower Saxony	126
+Renquishausen	4808	890	Baden-Wurttemberg	126
+Rhens	5028	762	Rheinland-Pfalz	126
+Rentweinsdorf	5006	1080	Bavaria	126
+Reppenstedt	5325	1035	Lower Saxony	126
+Rees	5176	640	North Rhine-Westphalia	126
+Reesen	5228	1194	Saxony-Anhalt	126
+Reessum	5313	921	Lower Saxony	126
+Rethem	5279	938	Lower Saxony	126
+Rethen	5238	1048	Lower Saxony	126
+Rettenbach	4907	1245	Bavaria	126
+Rettenbach	4846	1035	Bavaria	126
+Rettenberg	4757	1029	Bavaria	126
+Retgendorf	5373	1150	Mecklenburg-Vorpommern	126
+Retzow	5262	1269	Brandenburg	126
+Retzstadt	4991	988	Bavaria	126
+Retschow	5405	1188	Mecklenburg-Vorpommern	126
+Rethwisch	5387	959	Schleswig-Holstein	126
+Reudnitz	5068	1228	Thuringia	126
+Rheurdt	5147	647	North Rhine-Westphalia	126
+Reurieth	5045	1065	Thuringia	126
+Reussen	5150	1213	Saxony-Anhalt	126
+Reut	4859	1312	Bavaria	126
+Reuth	5062	1222	Saxony	126
+Reuth	4999	1169	Bavaria	126
+Reutlingen	4849	920	Baden-Wurttemberg	126
+Ribbesbuttel	5243	1051	Lower Saxony	126
+Ribnitz-Damgarten	5424	1246	Mecklenburg-Vorpommern	126
+Rickenbach	4762	798	Baden-Wurttemberg	126
+Rickert	5433	967	Schleswig-Holstein	126
+Rickling	5401	1017	Schleswig-Holstein	126
+Ricklingen	5235	973	Lower Saxony	126
+Richtenberg	5420	1289	Mecklenburg-Vorpommern	126
+Riddagshausen	5227	1057	Lower Saxony	126
+Riebelsdorf	5088	931	Hesse	126
+Ried	4848	1126	Bavaria	126
+Riedhausen	4791	943	Baden-Wurttemberg	126
+Riede	5297	895	Lower Saxony	126
+Riedelberg	4918	745	Rheinland-Pfalz	126
+Rieden	5040	718	Rheinland-Pfalz	126
+Rieden	4932	1194	Bavaria	126
+Rieden	4795	1065	Bavaria	126
+Rieden an der Koetz	4838	1026	Bavaria	126
+Riedenberg	4874	921	Baden-Wurttemberg	126
+Riedenberg	5032	986	Bavaria	126
+Riedenburg	4896	1169	Bavaria	126
+Riedenheim	4956	998	Bavaria	126
+Rieder	5173	1117	Saxony-Anhalt	126
+Riederich	4856	927	Baden-Wurttemberg	126
+Riedering	4784	1221	Bavaria	126
+Riedlingen	4815	948	Baden-Wurttemberg	126
+Riedstadt	4983	850	Hesse	126
+Riegel	4815	775	Baden-Wurttemberg	126
+Riegelsberg	4930	693	Saarland	126
+Riegsee	4770	1123	Bavaria	126
+Riehl	5097	698	North Rhine-Westphalia	126
+Riekofen	4892	1235	Bavaria	126
+Rielasingen-Worblingen	4773	884	Baden-Wurttemberg	126
+Rieneck	5009	965	Bavaria	126
+Riepsdorf	5423	1097	Schleswig-Holstein	126
+Riesa	5131	1329	Saxony	126
+Rieschweiler-Muehlbach	4923	750	Rheinland-Pfalz	126
+Rieseby	5454	982	Schleswig-Holstein	126
+Rieste	5248	802	Lower Saxony	126
+Riestedt	5149	1136	Saxony-Anhalt	126
+Riesweiler	4996	756	Rheinland-Pfalz	126
+Rietberg	5181	843	North Rhine-Westphalia	126
+Rietheim-Weilheim	4802	877	Baden-Wurttemberg	126
+Rietz Neuendorf	5223	1417	Brandenburg	126
+Riethnordhausen	5142	1124	Saxony-Anhalt	126
+Riethnordhausen	5108	1100	Thuringia	126
+Rietschen	5140	1478	Saxony	126
+Rimbach	4962	876	Hesse	126
+Rimbach	4923	1288	Bavaria	126
+Rimbach	4847	1265	Bavaria	126
+Rimpar	4986	996	Bavaria	126
+Rimschweiler	4922	738	Rheinland-Pfalz	126
+Rimsting	4788	1234	Bavaria	126
+Rinchnach	4895	1320	Bavaria	126
+Ringelai	4881	1347	Bavaria	126
+Ringenhain	5108	1433	Saxony	126
+Ringleben	5137	1122	Thuringia	126
+Ringleben	5110	1095	Thuringia	126
+Ringsberg	5481	960	Schleswig-Holstein	126
+Ringsheim	4825	778	Baden-Wurttemberg	126
+Ringstedt	5356	885	Lower Saxony	126
+Rhinow	5275	1234	Brandenburg	126
+Rinnthal	4922	792	Rheinland-Pfalz	126
+Rinteln	5219	908	Lower Saxony	126
+Riol	4979	679	Rheinland-Pfalz	126
+Rippach	5123	1206	Saxony-Anhalt	126
+Rippershausen	5060	1035	Thuringia	126
+Rissen	5358	977	Free and Hanseatic City of Hamburg	126
+Risum-Lindholm	5476	887	Schleswig-Holstein	126
+Rittersdorf	5000	650	Rheinland-Pfalz	126
+Rittersgruen	5048	1279	Saxony	126
+Ritterhude	5318	874	Lower Saxony	126
+Ritzerow	5366	1296	Mecklenburg-Vorpommern	126
+Rivenich	4988	685	Rheinland-Pfalz	126
+Rochau	5271	1174	Saxony-Anhalt	126
+Rockenberg	5043	874	Hesse	126
+Rockendorf	5067	1152	Thuringia	126
+Rockenhausen	4963	782	Rheinland-Pfalz	126
+Rochlitz	5105	1280	Saxony	126
+Rodalben	4924	764	Rheinland-Pfalz	126
+Rodelsee	4973	1024	Bavaria	126
+Roden	4990	963	Bavaria	126
+Rodenbach	5015	903	Hesse	126
+Rodenbach	4957	811	Rheinland-Pfalz	126
+Rodenberg	5231	936	Lower Saxony	126
+Rodenkirchen	5340	845	Lower Saxony	126
+Rodenkirchen	5089	699	North Rhine-Westphalia	126
+Rodental	5030	1104	Bavaria	126
+Rodersheim-Gronau	4943	826	Rheinland-Pfalz	126
+Rodewisch	5053	1241	Saxony	126
+Rodgau	5003	889	Hesse	126
+Roding	4919	1252	Bavaria	126
+Rodinghausen	5225	848	North Rhine-Westphalia	126
+Rodleben	5190	1220	Saxony-Anhalt	126
+Rhodt unter Rietburg	4927	811	Rheinland-Pfalz	126
+Roebel	5338	1260	Mecklenburg-Vorpommern	126
+Roeblingen am See	5146	1167	Saxony-Anhalt	126
+Roecken	5124	1212	Saxony-Anhalt	126
+Roeckingen	4906	1056	Bavaria	126
+Roechling-Hoehe	4927	683	Saarland	126
+Roedelmaier	5032	1028	Bavaria	126
+Roehrnbach	4874	1352	Bavaria	126
+Roemhild	5040	1054	Thuringia	126
+Roes	5024	726	Rheinland-Pfalz	126
+Roesa	5162	1249	Saxony-Anhalt	126
+Roesrath	5090	718	North Rhine-Westphalia	126
+Roetha	5120	1241	Saxony	126
+Roetgen	5065	620	North Rhine-Westphalia	126
+Roetz	4934	1253	Bavaria	126
+Roetsweiler-Nockenthal	4972	727	Rheinland-Pfalz	126
+Roevershagen	5418	1224	Mecklenburg-Vorpommern	126
+Rofingen	4842	1044	Bavaria	126
+Rogatz	5232	1177	Saxony-Anhalt	126
+Roggenburg	4828	1023	Bavaria	126
+Roggendorf	5369	1101	Mecklenburg-Vorpommern	126
+Roggentin	5407	1220	Mecklenburg-Vorpommern	126
+Roggentin	5333	1288	Mecklenburg-Vorpommern	126
+Rogling	4885	1095	Bavaria	126
+Rohr	5058	1050	Thuringia	126
+Rohr	4934	1089	Bavaria	126
+Rohr	4877	1197	Bavaria	126
+Rohr	4872	909	Baden-Wurttemberg	126
+Rohrbach	4914	813	Rheinland-Pfalz	126
+Rohrbach	4862	1157	Bavaria	126
+Rohrbach	4829	1256	Bavaria	126
+Rohrberg	5271	1104	Saxony-Anhalt	126
+Rohrdorf	4857	870	Baden-Wurttemberg	126
+Rohrdorf	4780	1217	Bavaria	126
+Rohrenfels	4869	1116	Bavaria	126
+Rohrmoos	4833	1145	Bavaria	126
+Rohrsen	5271	923	Lower Saxony	126
+Roigheim	4936	934	Baden-Wurttemberg	126
+Roitzsch	5158	1226	Saxony-Anhalt	126
+Roklum	5207	1074	Lower Saxony	126
+Roxel	5195	754	North Rhine-Westphalia	126
+Roxheim	4986	781	Rheinland-Pfalz	126
+Rollbach	4977	925	Bavaria	126
+Rollshausen	5157	1022	Lower Saxony	126
+Rollwitz	5347	1398	Mecklenburg-Vorpommern	126
+Rom	5344	1195	Mecklenburg-Vorpommern	126
+Rombergpark-Luecklemberg	5146	747	North Rhine-Westphalia	126
+Rommelsried	4837	1071	Bavaria	126
+Rommersheim	5020	645	Rheinland-Pfalz	126
+Rommerskirchen	5103	668	North Rhine-Westphalia	126
+Romrod	5071	922	Hesse	126
+Romstedt	5310	1065	Lower Saxony	126
+Rondeshagen	5375	1063	Schleswig-Holstein	126
+Ronneburg	5086	1219	Thuringia	126
+Ronnenberg	5232	966	Lower Saxony	126
+Ronshausen	5095	985	Hesse	126
+Ronsberg	4790	1042	Bavaria	126
+Rosa	5071	1025	Thuringia	126
+Rossau	5100	1307	Saxony	126
+Rosshaupten	4843	1047	Bavaria	126
+Rossbach	4858	1295	Bavaria	126
+Rossbach	5058	742	Rheinland-Pfalz	126
+Rosbach vor der Hoehe	5030	869	Hesse	126
+Roschbach	4925	812	Rheinland-Pfalz	126
+Rosche	5299	1075	Lower Saxony	126
+Roschuetz	5091	1208	Thuringia	126
+Rosdorf	5150	990	Lower Saxony	126
+Rossdorf	5243	1221	Saxony-Anhalt	126
+Rossdorf	5070	1022	Thuringia	126
+Rossdorf	4986	876	Hesse	126
+Rosenberg	4902	1003	Baden-Wurttemberg	126
+Rosenfeld	4829	872	Baden-Wurttemberg	126
+Rosenheim	4786	1212	Bavaria	126
+Rosenheim	5071	785	Rheinland-Pfalz	126
+Rosenow	5363	1304	Mecklenburg-Vorpommern	126
+Rosental	4873	909	Baden-Wurttemberg	126
+Rosenthal	5260	1338	State of Berlin	126
+Rosenthal	5097	887	Hesse	126
+Rosenthal	5040	1170	Thuringia	126
+Rosian	5210	1215	Saxony-Anhalt	126
+Rositz	5102	1236	Thuringia	126
+Roskow	5247	1272	Brandenburg	126
+Rossla	5146	1108	Saxony-Anhalt	126
+Roslau	5008	1198	Bavaria	126
+Rosslau	5189	1224	Saxony-Anhalt	126
+Rossleben	5130	1143	Thuringia	126
+Rossow	5364	1336	Mecklenburg-Vorpommern	126
+Rosstal	4940	1089	Bavaria	126
+Rostock	5409	1214	Mecklenburg-Vorpommern	126
+Rosswein	5107	1318	Saxony	126
+Rot	4926	863	Baden-Wurttemberg	126
+Rot	4792	910	Baden-Wurttemberg	126
+Roth	5076	770	Rheinland-Pfalz	126
+Roth	4925	1109	Bavaria	126
+Rott	4792	1209	Bavaria	126
+Rotta	5176	1260	Saxony-Anhalt	126
+Rottach-Egern	4769	1177	Bavaria	126
+Rotthalmunster	4836	1320	Bavaria	126
+Rot am See	4925	1002	Baden-Wurttemberg	126
+Rothemark	5188	1262	Saxony-Anhalt	126
+Rottenacker	4823	969	Baden-Wurttemberg	126
+Rothenbach	5056	790	Rheinland-Pfalz	126
+Rothenbach	4762	997	Bavaria	126
+Rottenbach	5069	1117	Thuringia	126
+Rottenbach	4966	1093	Bavaria	126
+Rottenbach	4915	1103	Bavaria	126
+Rothenbach an der Pegnitz	4948	1124	Bavaria	126
+Rothenberg	4950	892	Hesse	126
+Rothenbergen	5020	911	Hesse	126
+Rothenbuch	4997	939	Bavaria	126
+Rottenbuch	4773	1097	Bavaria	126
+Rotenburg	5311	940	Lower Saxony	126
+Rothenburg	5165	1176	Saxony-Anhalt	126
+Rothenburg	5133	1497	Saxony	126
+Rothenburg	5224	1048	Lower Saxony	126
+Rottenburg	4848	894	Baden-Wurttemberg	126
+Rotenburg an der Fulda	5100	973	Hesse	126
+Rottenburg an der Laaber	4870	1203	Bavaria	126
+Rothenburg ob der Tauber	4938	1019	Bavaria	126
+Rothenburgsort	5354	1004	Free and Hanseatic City of Hamburg	126
+Rottendorf	4979	1003	Bavaria	126
+Rothenfelde	5243	1079	Lower Saxony	126
+Rothenfels	4989	959	Bavaria	126
+Rotenhain	5060	788	Rheinland-Pfalz	126
+Rothenschirmbach	5146	1155	Saxony-Anhalt	126
+Rothenstein	5085	1160	Thuringia	126
+Rotherbaum	5357	999	Free and Hanseatic City of Hamburg	126
+Rotterode	5071	1055	Thuringia	126
+Rotgesbuttel	5242	1053	Lower Saxony	126
+Rottingen	4951	997	Bavaria	126
+Rottleben	5136	1105	Thuringia	126
+Rottleberode	5152	1095	Saxony-Anhalt	126
+Rothlein	4998	1022	Bavaria	126
+Rottmersleben	5221	1140	Saxony-Anhalt	126
+Rothselberg	4955	760	Rheinland-Pfalz	126
+Rottweil	4817	863	Baden-Wurttemberg	126
+Ruber	5030	737	Rheinland-Pfalz	126
+Rubkow	5394	1372	Mecklenburg-Vorpommern	126
+Rubow	5376	1157	Mecklenburg-Vorpommern	126
+Ruckersdorf	4950	1125	Bavaria	126
+Ruckholz	4767	1055	Bavaria	126
+Rudelzhausen	4860	1177	Bavaria	126
+Rudenau	4971	918	Bavaria	126
+Rudenhausen	4977	1034	Bavaria	126
+Ruderatshofen	4782	1058	Bavaria	126
+Rudersberg	4889	953	Baden-Wurttemberg	126
+Ruderting	4865	1342	Bavaria	126
+Rudesheim	4985	781	Rheinland-Pfalz	126
+Rudnitz	5272	1363	Brandenburg	126
+Rudolstadt	5072	1134	Thuringia	126
+Rudow	5242	1349	State of Berlin	126
+Ruebeland	5176	1085	Saxony-Anhalt	126
+Rueckersdorf	5157	1357	Brandenburg	126
+Rueckersdorf	5082	1222	Thuringia	126
+Rueckersdorf	5074	1148	Thuringia	126
+Ruedershausen	5158	1027	Lower Saxony	126
+Ruedersdorf	5090	1196	Thuringia	126
+Ruedesheim am Rhein	4998	792	Hesse	126
+Ruehme - Lincolnsdlg.	5231	1052	Lower Saxony	126
+Ruehme - Vorwerksdlg.	5230	1052	Lower Saxony	126
+Ruehn	5382	1194	Mecklenburg-Vorpommern	126
+Ruelzheim	4915	829	Rheinland-Pfalz	126
+Ruemmingen	4764	764	Baden-Wurttemberg	126
+Rueningen	5222	1050	Lower Saxony	126
+Ruescheid	5052	757	Rheinland-Pfalz	126
+Ruesselsheim am Main	4999	842	Hesse	126
+Ruethen	5149	844	North Rhine-Westphalia	126
+Rueting	5379	1122	Mecklenburg-Vorpommern	126
+Rugendorf	5020	1147	Bavaria	126
+Rugland	4940	1058	Bavaria	126
+Ruhen	5249	1089	Lower Saxony	126
+Ruhla	5089	1037	Thuringia	126
+Ruhland	5146	1387	Brandenburg	126
+Ruhmannsfelden	4898	1298	Bavaria	126
+Ruhpolding	4777	1265	Bavaria	126
+Ruhstadt	5292	1187	Brandenburg	126
+Ruhstorf	4854	1268	Bavaria	126
+Ruhwinkel	5409	1022	Schleswig-Holstein	126
+Rullstorf	5329	1053	Lower Saxony	126
+Rumbach	4910	779	Rheinland-Pfalz	126
+Rummelsburg	5250	1349	State of Berlin	126
+Rummelsheim	4993	786	Rheinland-Pfalz	126
+Rumohr	5426	1002	Schleswig-Holstein	126
+Rumpel	5379	1035	Schleswig-Holstein	126
+Rhumspringe	5158	1030	Lower Saxony	126
+Runding	4922	1276	Bavaria	126
+Runkel	5041	815	Hesse	126
+Ruppach-Goldhausen	5047	788	Rheinland-Pfalz	126
+Ruppertsberg	4940	820	Rheinland-Pfalz	126
+Ruppertshofen	4888	982	Baden-Wurttemberg	126
+Ruppertsweiler	4920	769	Rheinland-Pfalz	126
+Ruppichteroth	5084	748	North Rhine-Westphalia	126
+Rurberg	5061	638	North Rhine-Westphalia	126
+Ruschberg	4962	729	Rheinland-Pfalz	126
+Russingen	4962	809	Rheinland-Pfalz	126
+Rust	4827	773	Baden-Wurttemberg	126
+Rustenfelde	5140	1000	Thuringia	126
+Rutesheim	4881	895	Baden-Wurttemberg	126
+Ruthnick	5288	1300	Brandenburg	126
+Ruthweiler	4955	737	Rheinland-Pfalz	126
+Rysum	5338	704	Lower Saxony	126
+Sachsen bei Ansbach	4929	1066	Bavaria	126
+Sachsenhagen	5240	927	Lower Saxony	126
+Sachsenhausen	5124	901	Hesse	126
+Sachsenheim	4896	906	Baden-Wurttemberg	126
+Sachsenkam	4781	1164	Bavaria	126
+Saeffelen	5104	596	North Rhine-Westphalia	126
+Saerbeck	5217	763	North Rhine-Westphalia	126
+Saffig	5038	742	Rheinland-Pfalz	126
+Sagard	5453	1355	Mecklenburg-Vorpommern	126
+Sahlkamp	5242	977	Lower Saxony	126
+Sailauf	5002	926	Bavaria	126
+Saal	5431	1250	Mecklenburg-Vorpommern	126
+Saal	4890	1193	Bavaria	126
+Salach	4869	974	Baden-Wurttemberg	126
+Saal an der Saale	5032	1036	Bavaria	126
+Saalburg	5050	1173	Thuringia	126
+Salching	4881	1257	Bavaria	126
+Saldenburg	4877	1336	Bavaria	126
+Salem	5366	1083	Schleswig-Holstein	126
+Salem	4776	929	Baden-Wurttemberg	126
+Saalfeld	5065	1137	Thuringia	126
+Sallgast	5159	1385	Brandenburg	126
+Salgen	4813	1048	Bavaria	126
+Salz	5051	796	Rheinland-Pfalz	126
+Salz	5031	1021	Bavaria	126
+Salzbergen	5233	735	Lower Saxony	126
+Salzfurtkapelle	5169	1218	Saxony-Anhalt	126
+Salzgitter	5216	1042	Lower Saxony	126
+Salzhausen	5322	1017	Lower Saxony	126
+Salzhemmendorf	5207	959	Lower Saxony	126
+Salzkotten	5167	860	North Rhine-Westphalia	126
+Salzmuende	5153	1183	Saxony-Anhalt	126
+Salzweg	4862	1348	Bavaria	126
+Salmtal	4993	685	Rheinland-Pfalz	126
+Samerberg	4778	1219	Bavaria	126
+Samern	5230	726	Lower Saxony	126
+Samswegen	5226	1156	Saxony-Anhalt	126
+Samtens	5435	1329	Mecklenburg-Vorpommern	126
+Sand	4999	1059	Bavaria	126
+Sandau	5279	1205	Saxony-Anhalt	126
+Sandhausen	4934	866	Baden-Wurttemberg	126
+Sandberg	5035	1001	Bavaria	126
+Sandbostel	5341	913	Lower Saxony	126
+Sande	5350	801	Lower Saxony	126
+Sandersdorf	5163	1226	Saxony-Anhalt	126
+Sandersleben	5168	1157	Saxony-Anhalt	126
+Sandesneben	5369	1049	Schleswig-Holstein	126
+Sandstedt	5336	852	Lower Saxony	126
+Sangerhausen	5147	1130	Saxony-Anhalt	126
+Sankelmark	5472	944	Schleswig-Holstein	126
+Sankt Aldegund	5008	713	Rheinland-Pfalz	126
+Sankt Andreasberg	5171	1052	Lower Saxony	126
+Sankt Augustin	5078	720	North Rhine-Westphalia	126
+Sankt Blasien	4776	813	Baden-Wurttemberg	126
+Sankt Egidien	5079	1262	Saxony	126
+Sankt Englmar	4900	1283	Bavaria	126
+Sankt Gangloff	5086	1189	Thuringia	126
+Sankt Georgen im Schwarzwald	4813	834	Baden-Wurttemberg	126
+Sankt Goar	5015	771	Rheinland-Pfalz	126
+Sankt Goarshausen	5016	771	Rheinland-Pfalz	126
+Sankt Ingbert	4928	712	Saarland	126
+Sankt Johann	5035	720	Rheinland-Pfalz	126
+Sankt Johann	4987	801	Rheinland-Pfalz	126
+Sankt Johann	4845	934	Baden-Wurttemberg	126
+Sankt Julian	4962	752	Rheinland-Pfalz	126
+Sankt Katharinen	5058	738	Rheinland-Pfalz	126
+Sankt Kilian	5053	1076	Thuringia	126
+Sankt Leon	4927	860	Baden-Wurttemberg	126
+Sankt Leonhard am Wonneberg	4792	1272	Bavaria	126
+Sankt Leon-Rot	4927	862	Baden-Wurttemberg	126
+Sankt Margarethen	5389	925	Schleswig-Holstein	126
+Sankt Margen	4801	809	Baden-Wurttemberg	126
+Sankt Martin	4930	811	Rheinland-Pfalz	126
+Sankt Michaelisdonn	5398	912	Schleswig-Holstein	126
+Sankt Peter	4801	803	Baden-Wurttemberg	126
+Sankt Peter-Ording	5430	864	Schleswig-Holstein	126
+Sankt Sebastian	5041	756	Rheinland-Pfalz	126
+Sankt Wendel	4947	717	Saarland	126
+Sankt Wolfgang	4822	1213	Bavaria	126
+Saara	5093	1242	Thuringia	126
+Saara	5085	1197	Thuringia	126
+Saarbruecken	4923	701	Saarland	126
+Saarburg	4961	654	Rheinland-Pfalz	126
+Sargenroth	4993	752	Rheinland-Pfalz	126
+Sargstedt	5194	1099	Saxony-Anhalt	126
+Sarzbuttel	5412	918	Schleswig-Holstein	126
+Sarlhusen	5402	979	Schleswig-Holstein	126
+Saarlouis	4931	675	Saarland	126
+Sarmstorf	5384	1221	Mecklenburg-Vorpommern	126
+Saarhoelzbach	4952	661	Saarland	126
+Sarow	5379	1310	Mecklenburg-Vorpommern	126
+Sarstedt	5223	985	Lower Saxony	126
+Saarwellingen	4935	680	Saarland	126
+Sasbach	4864	809	Baden-Wurttemberg	126
+Sasbach	4814	762	Baden-Wurttemberg	126
+Sasbachwalden	4862	813	Baden-Wurttemberg	126
+Sasel	5365	1011	Free and Hanseatic City of Hamburg	126
+Sassen	5402	1319	Mecklenburg-Vorpommern	126
+Sassenberg	5199	804	North Rhine-Westphalia	126
+Sassenburg	5252	1063	Lower Saxony	126
+Sassnitz	5452	1364	Mecklenburg-Vorpommern	126
+Satteldorf	4917	1008	Baden-Wurttemberg	126
+Satrup	5469	961	Schleswig-Holstein	126
+Saubach	5121	1152	Saxony-Anhalt	126
+Sauensiek	5338	960	Lower Saxony	126
+Sauerlach	4797	1165	Bavaria	126
+Sauldorf	4794	911	Baden-Wurttemberg	126
+Saulgrub	4767	1102	Bavaria	126
+Sayda	5071	1342	Saxony	126
+Schackendorf	5396	1027	Schleswig-Holstein	126
+Schackensleben	5220	1142	Saxony-Anhalt	126
+Schacht-Audorf	5431	972	Schleswig-Holstein	126
+Schadeleben	5184	1136	Saxony-Anhalt	126
+Schaafheim	4992	901	Hesse	126
+Schafflund	5476	918	Schleswig-Holstein	126
+Schafstaedt	5138	1177	Saxony-Anhalt	126
+Schaftlarn	4799	1146	Bavaria	126
+Schallbach	4765	763	Baden-Wurttemberg	126
+Schaalby	5455	963	Schleswig-Holstein	126
+Schalkham	4848	1242	Bavaria	126
+Schalkau	5040	1101	Thuringia	126
+Schalkenbach	5049	715	Rheinland-Pfalz	126
+Schalkenmehren	5017	686	Rheinland-Pfalz	126
+Schalkholz	5425	926	Schleswig-Holstein	126
+Schalksmuehle	5124	753	North Rhine-Westphalia	126
+Schallodenbach	4955	772	Rheinland-Pfalz	126
+Schallstadt	4796	776	Baden-Wurttemberg	126
+Schapen	5240	757	Lower Saxony	126
+Schapen	5228	1061	Lower Saxony	126
+Schaprode	5451	1317	Mecklenburg-Vorpommern	126
+Scharbeutz	5402	1075	Schleswig-Holstein	126
+Scharfenstein	5070	1306	Saxony	126
+Scharnebeck	5329	1050	Lower Saxony	126
+Scharnhorst	5155	754	North Rhine-Westphalia	126
+Scharnhorst	5295	927	Lower Saxony	126
+Scharnhorst-Ost	5155	753	North Rhine-Westphalia	126
+Schashagen	5414	1088	Schleswig-Holstein	126
+Schauenstein	5028	1174	Bavaria	126
+Schaufling	4885	1307	Bavaria	126
+Schauren	4981	724	Rheinland-Pfalz	126
+Schechen	4793	1212	Bavaria	126
+Schechingen	4887	992	Baden-Wurttemberg	126
+Scheden	5145	973	Lower Saxony	126
+Scheibe-Alsbach	5049	1106	Thuringia	126
+Scheibenberg	5054	1291	Saxony	126
+Scheibenhardt	4898	814	Rheinland-Pfalz	126
+Scheidegg	4758	985	Bavaria	126
+Scheinfeld	4967	1047	Bavaria	126
+Schellbach	5098	1212	Saxony-Anhalt	126
+Schellerten	5219	1010	Lower Saxony	126
+Schelfstadt	5363	1142	Mecklenburg-Vorpommern	126
+Schellhorn	5423	1029	Schleswig-Holstein	126
+Schelklingen	4838	973	Baden-Wurttemberg	126
+Schellweiler	4951	739	Rheinland-Pfalz	126
+Schenefeld	5405	948	Schleswig-Holstein	126
+Schenkelberg	5058	778	Rheinland-Pfalz	126
+Schenkenberg	5336	1395	Brandenburg	126
+Schenkendoebern	5196	1464	Brandenburg	126
+Schenkenzell	4831	837	Baden-Wurttemberg	126
+Schenklengsfeld	5082	985	Hesse	126
+Scheer	4807	929	Baden-Wurttemberg	126
+Schermbeck	5168	687	North Rhine-Westphalia	126
+Schermcke	5206	1129	Saxony-Anhalt	126
+Schermen	5223	1181	Saxony-Anhalt	126
+Schernberg	5133	1077	Thuringia	126
+Scherstetten	4818	1064	Bavaria	126
+Scheessel	5317	948	Lower Saxony	126
+Schesslitz	4998	1103	Bavaria	126
+Scheubengrobsdorf	5087	1203	Thuringia	126
+Scheuerfeld	5079	784	Rheinland-Pfalz	126
+Scheuring	4817	1090	Bavaria	126
+Scheyern	4850	1147	Bavaria	126
+Schieder-Schwalenberg	5188	920	North Rhine-Westphalia	126
+Schielo	5162	1122	Saxony-Anhalt	126
+Schierau	5175	1228	Saxony-Anhalt	126
+Schierke	5176	1066	Saxony-Anhalt	126
+Schierling	4883	1214	Bavaria	126
+Schierstein	5004	820	Hesse	126
+Schiffdorf	5353	866	Lower Saxony	126
+Schifferstadt	4938	838	Rheinland-Pfalz	126
+Schiffweiler	4937	713	Saarland	126
+Schilda	5160	1338	Brandenburg	126
+Schildau	5146	1293	Saxony	126
+Schillig	5370	802	Lower Saxony	126
+Schillingen	4963	678	Rheinland-Pfalz	126
+Schillingsfurst	4929	1026	Bavaria	126
+Schilksee	5442	1017	Schleswig-Holstein	126
+Schillsdorf	5412	1012	Schleswig-Holstein	126
+Schiltach	4829	834	Baden-Wurttemberg	126
+Schiltberg	4846	1125	Bavaria	126
+Schindhard	4914	782	Rheinland-Pfalz	126
+Schipkau	5152	1390	Brandenburg	126
+Schiphorst	5371	1046	Schleswig-Holstein	126
+Schirgiswalde	5108	1443	Saxony	126
+Schirmitz	4965	1217	Bavaria	126
+Schirnding	5008	1223	Bavaria	126
+Schkeuditz	5140	1222	Saxony	126
+Schkoelen	5104	1182	Thuringia	126
+Schkoena	5168	1254	Saxony-Anhalt	126
+Schkopau	5139	1195	Saxony-Anhalt	126
+Schkortleben	5124	1202	Saxony-Anhalt	126
+Schladen	5202	1054	Lower Saxony	126
+Schlagenthin	5246	1228	Saxony-Anhalt	126
+Schlagsdorf	5373	1083	Mecklenburg-Vorpommern	126
+Schlaitdorf	4860	922	Baden-Wurttemberg	126
+Schlaitz	5166	1243	Saxony-Anhalt	126
+Schlammersdorf	4980	1173	Bavaria	126
+Schlangen	5181	885	North Rhine-Westphalia	126
+Schlangenbad	5009	810	Hesse	126
+Schlat	4865	971	Baden-Wurttemberg	126
+Schleching	4772	1239	Bavaria	126
+Schlegel	5098	1488	Saxony	126
+Schlehdorf	4766	1131	Bavaria	126
+Schleid	5070	997	Thuringia	126
+Schleiden	5088	624	North Rhine-Westphalia	126
+Schleiden	5053	648	North Rhine-Westphalia	126
+Schleife	5153	1453	Saxony	126
+Schleiz	5058	1181	Thuringia	126
+Schlepzig	5203	1390	Brandenburg	126
+Schleesen	5178	1249	Saxony-Anhalt	126
+Schlesen	5432	1033	Schleswig-Holstein	126
+Schleswig	5452	957	Schleswig-Holstein	126
+Schlettau	5056	1295	Saxony	126
+Schleusingen	5051	1076	Thuringia	126
+Schlieben	5172	1338	Brandenburg	126
+Schliemannstadt Neubukow	5403	1167	Mecklenburg-Vorpommern	126
+Schliengen	4776	758	Baden-Wurttemberg	126
+Schlier	4777	967	Baden-Wurttemberg	126
+Schlierbach	4867	952	Baden-Wurttemberg	126
+Schliersee	4774	1186	Bavaria	126
+Schlitz	5067	956	Hesse	126
+Schloben	5089	1169	Thuringia	126
+Schlossvippach	5110	1115	Thuringia	126
+Schlotheim	5125	1066	Thuringia	126
+Schluchsee	4782	818	Baden-Wurttemberg	126
+Schluechtern	5035	953	Hesse	126
+Schlusselfeld	4976	1062	Bavaria	126
+Schmalenberg	4933	773	Rheinland-Pfalz	126
+Schmallenberg	5115	829	North Rhine-Westphalia	126
+Schmalfeld	5388	998	Schleswig-Holstein	126
+Schmalkalden	5072	1044	Thuringia	126
+Schmargendorf	5248	1329	State of Berlin	126
+Schmelz	4943	685	Saarland	126
+Schmidgaden	4942	1209	Bavaria	126
+Schmidmuhlen	4927	1192	Bavaria	126
+Schmiechen	4822	1097	Bavaria	126
+Schmiedeberg	5084	1368	Saxony	126
+Schmiedefeld	5053	1122	Thuringia	126
+Schmiedefeld am Rennsteig	5061	1081	Thuringia	126
+Schmilau	5366	1076	Schleswig-Holstein	126
+Schmitten	5027	845	Hesse	126
+Schmoeckwitz	5238	1365	State of Berlin	126
+Schmoelln	5090	1235	Thuringia	126
+Schmon	5134	1154	Saxony-Anhalt	126
+Schnabelwaid	4981	1158	Bavaria	126
+Schnackenburg	5304	1156	Lower Saxony	126
+Schnaittach	4956	1134	Bavaria	126
+Schnaittenbach	4955	1200	Bavaria	126
+Schnaitsee	4807	1237	Bavaria	126
+Schnakenbek	5339	1050	Schleswig-Holstein	126
+Schnarup-Thumby	5465	965	Schleswig-Holstein	126
+Schneeberg	5059	1264	Saxony	126
+Schneckenhausen	4954	775	Rheinland-Pfalz	126
+Schneckenlohe	5021	1119	Bavaria	126
+Schnega	5289	1089	Lower Saxony	126
+Schneidlingen	5189	1144	Saxony-Anhalt	126
+Schneizlreuth	4768	1280	Bavaria	126
+Schnelldorf	4920	1018	Bavaria	126
+Schnelsen	5364	992	Free and Hanseatic City of Hamburg	126
+Schneppenhausen	4993	858	Hesse	126
+Schneverdingen	5312	979	Lower Saxony	126
+Schnurpflingen	4827	999	Baden-Wurttemberg	126
+Schobuell	5451	901	Schleswig-Holstein	126
+Schochwitz	5153	1175	Saxony-Anhalt	126
+Schoden	4963	658	Rheinland-Pfalz	126
+Schoeffengrund	5049	847	Hesse	126
+Schoenau am Koenigssee	4760	1299	Bavaria	126
+Schoenau-Berzdorf	5106	1488	Saxony	126
+Schoenau im Schwarzwald	4779	789	Baden-Wurttemberg	126
+Schoenbeck	5358	1357	Mecklenburg-Vorpommern	126
+Schoenberg	5289	1182	Saxony-Anhalt	126
+Schoenberg	5087	1249	Saxony	126
+Schoenbrunn	5047	1165	Thuringia	126
+Schoenburg	5117	1187	Saxony-Anhalt	126
+Schoenebeck	5202	1173	Saxony-Anhalt	126
+Schoeneberg	5250	1334	State of Berlin	126
+Schoeneberg	5301	1414	Brandenburg	126
+Schoeneck	5039	1233	Saxony	126
+Schoenefeld	5239	1350	Brandenburg	126
+Schoeneiche	5247	1369	Brandenburg	126
+Schoenenberg-Kuebelberg	4941	737	Rheinland-Pfalz	126
+Schoenewalde	5168	1360	Brandenburg	126
+Schoenewerda	5132	1137	Thuringia	126
+Schoenfeld	5065	1224	Thuringia	126
+Schoenhausen	5258	1204	Saxony-Anhalt	126
+Schoenheide	5050	1252	Saxony	126
+Schoeningen	5214	1097	Lower Saxony	126
+Schoenstedt	5112	1058	Thuringia	126
+Schoenwald	5020	1209	Bavaria	126
+Schoenwalde	5354	1390	Mecklenburg-Vorpommern	126
+Schoeppenstedt	5214	1077	Lower Saxony	126
+Schofweg	4884	1323	Bavaria	126
+Schollbrunn	4984	946	Bavaria	126
+Scholen	5273	877	Lower Saxony	126
+Schollkrippen	5009	925	Bavaria	126
+Schollnach	4875	1318	Bavaria	126
+Schomberg	4879	864	Baden-Wurttemberg	126
+Schomberg	4821	876	Baden-Wurttemberg	126
+Schonach im Schwarzwald	4814	820	Baden-Wurttemberg	126
+Schonaich	4866	906	Baden-Wurttemberg	126
+Schonau	5008	972	Bavaria	126
+Schonau	4944	881	Baden-Wurttemberg	126
+Schonau	4848	1285	Bavaria	126
+Schonbach	5107	1457	Saxony	126
+Schonberg	5368	1043	Schleswig-Holstein	126
+Schonberg	4806	1229	Bavaria	126
+Schonborn	5160	1349	Brandenburg	126
+Schonborn	5030	799	Rheinland-Pfalz	126
+Schondorf am Ammersee	4805	1109	Bavaria	126
+Schondra	5027	986	Bavaria	126
+Schoneberg	4992	775	Rheinland-Pfalz	126
+Schonecken	5016	647	Rheinland-Pfalz	126
+Schonermark	5301	1312	Brandenburg	126
+Schoneworde	5263	1063	Lower Saxony	126
+Schonfeld	5130	1370	Saxony	126
+Schongau	4781	1090	Bavaria	126
+Schongeising	4814	1120	Bavaria	126
+Schongleina	5091	1172	Thuringia	126
+Schonkirchen	5433	1023	Schleswig-Holstein	126
+Schonsee	4951	1255	Bavaria	126
+Schonstett	4798	1225	Bavaria	126
+Schonthal	4935	1260	Bavaria	126
+Schonungen	5005	1031	Bavaria	126
+Schonwald	4811	820	Baden-Wurttemberg	126
+Schonwalde am Bungsberg	5419	1075	Schleswig-Holstein	126
+Schopp	4935	768	Rheinland-Pfalz	126
+Schopfheim	4765	782	Baden-Wurttemberg	126
+Schopfloch	4912	1031	Bavaria	126
+Schopfloch	4845	855	Baden-Wurttemberg	126
+Schoppingen	5210	723	North Rhine-Westphalia	126
+Schorndorf	4916	1259	Bavaria	126
+Schorndorf	4881	953	Baden-Wurttemberg	126
+Schornsheim	4985	818	Rheinland-Pfalz	126
+Schortens	5354	795	Lower Saxony	126
+Schortewitz	5165	1202	Saxony-Anhalt	126
+Schotten	5050	913	Hesse	126
+Schraden	5143	1369	Brandenburg	126
+Schramberg	4822	839	Baden-Wurttemberg	126
+Schraplau	5144	1167	Saxony-Anhalt	126
+Schrecksbach	5083	928	Hesse	126
+Schrenz	5159	1207	Saxony-Anhalt	126
+Schriesheim	4947	866	Baden-Wurttemberg	126
+Schrobenhausen	4856	1126	Bavaria	126
+Schrozberg	4935	998	Baden-Wurttemberg	126
+Schuby	5452	948	Schleswig-Holstein	126
+Schueren	5149	754	North Rhine-Westphalia	126
+Schuettorf	5232	722	Lower Saxony	126
+Schuld	5045	689	Rheinland-Pfalz	126
+Schulldorf	5430	973	Schleswig-Holstein	126
+Schulzendorf	5236	1360	Brandenburg	126
+Schulp bei Rendsburg	5426	963	Schleswig-Holstein	126
+Schuntersdlg - West	5230	1054	Lower Saxony	126
+Schuttertal	4827	795	Baden-Wurttemberg	126
+Schutterwald	4845	788	Baden-Wurttemberg	126
+Schwabach	4933	1102	Bavaria	126
+Schwabhausen	5089	1073	Thuringia	126
+Schwabenheim	4993	810	Rheinland-Pfalz	126
+Schwabmunchen	4818	1076	Bavaria	126
+Schwabbruck	4783	1084	Bavaria	126
+Schwabsoien	4783	1083	Bavaria	126
+Schwabstedt	5440	919	Schleswig-Holstein	126
+Schwaebisch Gmuend	4880	980	Baden-Wurttemberg	126
+Schwaebisch Hall	4911	974	Baden-Wurttemberg	126
+Schwaforden	5274	883	Lower Saxony	126
+Schwaig	4947	1120	Bavaria	126
+Schwaigen	4762	1115	Bavaria	126
+Schwaigern	4914	906	Baden-Wurttemberg	126
+Schwaikheim	4888	935	Baden-Wurttemberg	126
+Schwalbach	5050	847	Hesse	126
+Schwalbach	4930	682	Saarland	126
+Schwalbach am Taunus	5015	853	Hesse	126
+Schwalmstadt	5093	922	Hesse	126
+Schwalmtal	5122	627	North Rhine-Westphalia	126
+Schwalmtal	5068	922	Hesse	126
+Schwallungen	5069	1036	Thuringia	126
+Schwaan	5394	1211	Mecklenburg-Vorpommern	126
+Schwanau	4837	776	Baden-Wurttemberg	126
+Schwandorf in Bayern	4933	1211	Bavaria	126
+Schwanebeck	5197	1112	Saxony-Anhalt	126
+Schwanewede	5322	859	Lower Saxony	126
+Schwanfeld	4992	1014	Bavaria	126
+Schwangau	4758	1073	Bavaria	126
+Schwanheide	5343	1068	Mecklenburg-Vorpommern	126
+Schwanheim	4917	788	Rheinland-Pfalz	126
+Schwarza	5085	1132	Thuringia	126
+Schwarzach	4892	1281	Bavaria	126
+Schwarzach	4875	804	Baden-Wurttemberg	126
+Schwarzach	4937	898	Baden-Wurttemberg	126
+Schwarzbach	5145	1393	Brandenburg	126
+Schwarzburg	5064	1119	Thuringia	126
+Schwarzenbach	4984	1238	Bavaria	126
+Schwarzenbach an der Saale	5022	1194	Bavaria	126
+Schwarzenbek	5351	1048	Schleswig-Holstein	126
+Schwarzenberg	5054	1279	Saxony	126
+Schwarzenborn	5091	945	Hesse	126
+Schwarzenbruck	4936	1124	Bavaria	126
+Schwarzenfeld	4939	1213	Bavaria	126
+Schwarzer Berg	5229	1051	Lower Saxony	126
+Schwarzheide	5148	1386	Brandenburg	126
+Schwarzhofen	4938	1234	Bavaria	126
+Schwarme	5290	902	Lower Saxony	126
+Schwarmstedt	5268	962	Lower Saxony	126
+Schwartbuck	5436	1048	Schleswig-Holstein	126
+Schwebheim	4999	1025	Bavaria	126
+Schwedelbach	4950	759	Rheinland-Pfalz	126
+Schwedt (Oder)	5306	1428	Brandenburg	126
+Schwegenheim	4927	833	Rheinland-Pfalz	126
+Schweich	4982	675	Rheinland-Pfalz	126
+Schweigen-Rechtenbach	4905	796	Rheinland-Pfalz	126
+Schweighofen	4904	799	Rheinland-Pfalz	126
+Schweina	5083	1034	Thuringia	126
+Schweinfurt	5005	1022	Bavaria	126
+Schweitenkirchen	4850	1160	Bavaria	126
+Schwelm	5129	729	North Rhine-Westphalia	126
+Schwemsal	5163	1256	Saxony-Anhalt	126
+Schwenda	5156	1102	Saxony-Anhalt	126
+Schwendi	4817	998	Baden-Wurttemberg	126
+Schwenningen	4865	1065	Bavaria	126
+Schwenningen	4810	900	Baden-Wurttemberg	126
+Schweppenhausen	4993	780	Rheinland-Pfalz	126
+Schwepnitz	5133	1396	Saxony	126
+Schwerin	5363	1141	Mecklenburg-Vorpommern	126
+Schweringen	5275	918	Lower Saxony	126
+Schwerinsdorf	5331	766	Lower Saxony	126
+Schwerz	5157	1213	Saxony-Anhalt	126
+Schwerstedt	5116	1092	Thuringia	126
+Schwerte	5144	757	North Rhine-Westphalia	126
+Schwesing	5449	914	Schleswig-Holstein	126
+Schwetzingen	4938	858	Baden-Wurttemberg	126
+Schwieberdingen	4888	907	Baden-Wurttemberg	126
+Schwienau	5301	1045	Lower Saxony	126
+Schwieringhausen	5158	740	North Rhine-Westphalia	126
+Schwifting	4805	1093	Bavaria	126
+Schwindegg	4827	1226	Bavaria	126
+Schworstadt	4759	788	Baden-Wurttemberg	126
+Schwueblingsen	5241	1014	Lower Saxony	126
+Seebach	5117	1051	Thuringia	126
+Seebach	4858	817	Baden-Wurttemberg	126
+Seebad Heringsdorf	5395	1417	Mecklenburg-Vorpommern	126
+Seebad Zempin	5406	1395	Mecklenburg-Vorpommern	126
+Seebergen	5092	1080	Thuringia	126
+Sebnitz	5098	1428	Saxony	126
+Seeburg	5157	1015	Lower Saxony	126
+Seeburg	5149	1170	Saxony-Anhalt	126
+Seck	5058	805	Rheinland-Pfalz	126
+Seckach	4944	933	Baden-Wurttemberg	126
+Seedorf	5405	1041	Schleswig-Holstein	126
+Seedorf	5362	1087	Schleswig-Holstein	126
+Seedorf	5335	923	Lower Saxony	126
+Seedorf	4825	849	Baden-Wurttemberg	126
+Seefeld	4804	1121	Bavaria	126
+Seeg	4765	1060	Bavaria	126
+Seggebruch	5230	909	Lower Saxony	126
+Segnitz	4967	1014	Bavaria	126
+Seehausen	5289	1175	Saxony-Anhalt	126
+Seehausen	5210	1129	Saxony-Anhalt	126
+Seehausen am Staffelsee	4769	1118	Bavaria	126
+Seeheilbad Graal-Mueritz	5425	1225	Mecklenburg-Vorpommern	126
+Seeheim-Jugenheim	4976	865	Hesse	126
+Sehestedt	5436	982	Schleswig-Holstein	126
+Sehlde	5204	1027	Lower Saxony	126
+Sehlem	5201	998	Lower Saxony	126
+Sehlem	4990	683	Rheinland-Pfalz	126
+Sehlen	5438	1339	Mecklenburg-Vorpommern	126
+Sehnde	5231	997	Lower Saxony	126
+Seehof	5369	1143	Mecklenburg-Vorpommern	126
+Seibersbach	4997	772	Rheinland-Pfalz	126
+Seiffen	5065	1345	Saxony	126
+Seifhennersdorf	5093	1460	Saxony	126
+Seigertshausen	5091	936	Hesse	126
+Seinsheim	4964	1022	Bavaria	126
+Seitingen-Oberflacht	4802	872	Baden-Wurttemberg	126
+Sexau	4810	791	Baden-Wurttemberg	126
+Selb	5017	1213	Bavaria	126
+Seelbach	4831	794	Baden-Wurttemberg	126
+Selbach	5075	777	Rheinland-Pfalz	126
+Selbitz	5032	1175	Bavaria	126
+Selent	5429	1043	Schleswig-Holstein	126
+Seligenstadt	5004	897	Hesse	126
+Sellin	5438	1369	Mecklenburg-Vorpommern	126
+Seelingstaedt	5077	1224	Thuringia	126
+Seelitz	5103	1282	Saxony	126
+Seelze	5240	960	Lower Saxony	126
+Selzen	4986	826	Rheinland-Pfalz	126
+Selk	5447	958	Schleswig-Holstein	126
+Selm	5170	747	North Rhine-Westphalia	126
+Selmsdorf	5388	1086	Mecklenburg-Vorpommern	126
+Seelow	5253	1438	Brandenburg	126
+Selpin	5399	1250	Mecklenburg-Vorpommern	126
+Selsingen	5337	921	Lower Saxony	126
+Selters	5053	776	Rheinland-Pfalz	126
+Selters	5052	829	Hesse	126
+Sembach	4951	787	Rheinland-Pfalz	126
+Semmenstedt	5209	1070	Lower Saxony	126
+Semlow	5418	1266	Mecklenburg-Vorpommern	126
+Senden	5186	748	North Rhine-Westphalia	126
+Senden	4832	1004	Bavaria	126
+Sendenhorst	5184	783	North Rhine-Westphalia	126
+Sennewitz	5154	1195	Saxony-Anhalt	126
+Sennfeld	5004	1026	Bavaria	126
+Senftenberg	5153	1400	Brandenburg	126
+Sengenthal	4923	1147	Bavaria	126
+Senheim	5008	722	Rheinland-Pfalz	126
+Sensweiler	4978	720	Rheinland-Pfalz	126
+Seeon-Seebruck	4797	1247	Bavaria	126
+Serba	5095	1182	Thuringia	126
+Serrig	4958	657	Rheinland-Pfalz	126
+Serkenrode	5121	808	North Rhine-Westphalia	126
+Sersheim	4897	902	Baden-Wurttemberg	126
+Seeshaupt	4782	1130	Bavaria	126
+Seesbach	4985	755	Rheinland-Pfalz	126
+Seesen	5189	1018	Lower Saxony	126
+Sessenbach	5048	764	Rheinland-Pfalz	126
+Sessenhausen	5053	771	Rheinland-Pfalz	126
+Sesslach	5019	1084	Bavaria	126
+Seester	5372	960	Schleswig-Holstein	126
+Seestermuhe	5370	957	Schleswig-Holstein	126
+Seeth	5373	973	Schleswig-Holstein	126
+Seth	5385	1017	Schleswig-Holstein	126
+Seeth-Ekholt	5374	973	Schleswig-Holstein	126
+Setzin	5341	1108	Mecklenburg-Vorpommern	126
+Setzingen	4854	1013	Baden-Wurttemberg	126
+Seubersdorf	4916	1163	Bavaria	126
+Seukendorf	4949	1088	Bavaria	126
+Seulingen	5154	1016	Lower Saxony	126
+Seevetal	5340	997	Lower Saxony	126
+Seybothenreuth	4989	1171	Bavaria	126
+Seyda	5188	1291	Saxony-Anhalt	126
+Sibbesse	5205	990	Lower Saxony	126
+Sickenhausen	4853	918	Baden-Wurttemberg	126
+Sickte	5222	1064	Lower Saxony	126
+Siebeldingen	4921	805	Rheinland-Pfalz	126
+Siebenbaumen	5375	1053	Schleswig-Holstein	126
+Siebigerode	5156	1143	Saxony-Anhalt	126
+Siedenbollentin	5373	1338	Mecklenburg-Vorpommern	126
+Siedenburg	5269	894	Lower Saxony	126
+Siefersheim	4980	795	Rheinland-Pfalz	126
+Siegburg	5080	721	North Rhine-Westphalia	126
+Siegelsbach	4927	909	Baden-Wurttemberg	126
+Siegen	5087	802	North Rhine-Westphalia	126
+Siegenburg	4875	1185	Bavaria	126
+Siegfriedviertel	5229	1053	Lower Saxony	126
+Siegsdorf	4782	1264	Bavaria	126
+Siek	5364	1030	Schleswig-Holstein	126
+Sielenbach	4840	1117	Bavaria	126
+Siemensstadt	5254	1326	State of Berlin	126
+Sien	4969	750	Rheinland-Pfalz	126
+Sierksdorf	5407	1077	Schleswig-Holstein	126
+Siershahn	5049	778	Rheinland-Pfalz	126
+Siersdorf	5090	623	North Rhine-Westphalia	126
+Siersleben	5160	1154	Saxony-Anhalt	126
+Siestedt	5232	1109	Saxony-Anhalt	126
+Sietzsch	5149	1218	Saxony-Anhalt	126
+Sietow	5345	1256	Mecklenburg-Vorpommern	126
+Sieverstedt	5464	947	Schleswig-Holstein	126
+Sievershuetten	5384	1011	Schleswig-Holstein	126
+Siggelkow	5339	1194	Mecklenburg-Vorpommern	126
+Sigmaringen	4809	923	Baden-Wurttemberg	126
+Sigmaringendorf	4807	926	Baden-Wurttemberg	126
+Sigmarszell	4758	977	Bavaria	23
+Silbach	5123	848	North Rhine-Westphalia	126
+Silberhausen	5131	1034	Thuringia	126
+Silberstedt	5452	937	Schleswig-Holstein	126
+Silbitz	5095	1200	Thuringia	126
+Sillenstede	5357	798	Lower Saxony	126
+Silz	4915	795	Rheinland-Pfalz	126
+Simbach	4857	1274	Bavaria	126
+Simbach am Inn	4827	1302	Bavaria	126
+Simmelsdorf	4960	1134	Bavaria	126
+Simmerath	5060	630	North Rhine-Westphalia	126
+Simmern	5039	767	Rheinland-Pfalz	126
+Simmern	4998	752	Rheinland-Pfalz	126
+Simmersfeld	4862	852	Baden-Wurttemberg	126
+Simmershofen	4953	1013	Bavaria	126
+Simmertal	4981	752	Rheinland-Pfalz	126
+Simmozheim	4875	881	Baden-Wurttemberg	126
+Simonsberg	5443	898	Schleswig-Holstein	126
+Sinn	5065	833	Hesse	126
+Sindelfingen	4870	902	Baden-Wurttemberg	126
+Sindelsdorf	4772	1133	Bavaria	126
+Sinnersdorf	5102	682	North Rhine-Westphalia	126
+Singen	4776	884	Baden-Wurttemberg	126
+Singhofen	5027	783	Rheinland-Pfalz	126
+Sinzheim	4877	817	Baden-Wurttemberg	126
+Sinzig	5054	725	Rheinland-Pfalz	126
+Sinzing	4900	1203	Bavaria	126
+Sinsheim	4925	888	Baden-Wurttemberg	126
+Sippersfeld	4955	793	Rheinland-Pfalz	126
+Sipplingen	4780	910	Baden-Wurttemberg	126
+Siptenfelde	5164	1105	Saxony-Anhalt	126
+Sittensen	5328	950	Lower Saxony	126
+Sitzendorf	5063	1117	Thuringia	126
+Sochtenau	4793	1223	Bavaria	126
+Soderstorf	5314	1015	Lower Saxony	126
+Soedel	5039	880	Hesse	126
+Soelde	5150	759	North Rhine-Westphalia	126
+Soelderholz	5148	759	North Rhine-Westphalia	126
+Soellichau	5164	1265	Saxony-Anhalt	126
+Soellingen	5209	1093	Lower Saxony	126
+Soemmerda	5116	1112	Thuringia	126
+Soest	5158	811	North Rhine-Westphalia	126
+Sogel	5284	752	Lower Saxony	126
+Sohland	5104	1442	Saxony	126
+Sohland am Rotstein	5112	1478	Saxony	126
+Sohlde	5219	1023	Lower Saxony	126
+Sohren	4993	732	Rheinland-Pfalz	126
+Solden	4793	782	Baden-Wurttemberg	126
+Solingen	5117	708	North Rhine-Westphalia	126
+Solms	5054	841	Hesse	126
+Solnhofen	4890	1100	Bavaria	126
+Solpke	5251	1129	Saxony-Anhalt	126
+Sollstedt	5131	1049	Thuringia	126
+Soltau	5299	984	Lower Saxony	126
+Soltendieck	5287	1076	Lower Saxony	126
+Sommerach	4983	1021	Bavaria	126
+Sommerhausen	4970	1003	Bavaria	126
+Sommerkahl	5007	926	Bavaria	126
+Sommerland	5380	954	Schleswig-Holstein	126
+Sommersdorf	5217	1108	Saxony-Anhalt	126
+Sondheim vor der Rhoen	5047	1016	Bavaria	126
+Sonderhofen	4959	1000	Bavaria	126
+Sondershausen	5137	1087	Thuringia	126
+Sonneberg	5036	1117	Thuringia	126
+Sonneborn	5099	1059	Thuringia	126
+Sonnefeld	5022	1113	Bavaria	126
+Sonnen	4868	1372	Bavaria	126
+Sonnenberg	5302	1309	Brandenburg	126
+Sonnenberg	5010	826	Hesse	126
+Sonnenberg-Winnenberg	4967	728	Rheinland-Pfalz	126
+Sonnewalde	5169	1365	Brandenburg	126
+Sonsbeck	5161	638	North Rhine-Westphalia	126
+Sontheim	4801	1035	Bavaria	126
+Sontheim an der Brenz	4855	1029	Baden-Wurttemberg	126
+Sonthofen	4752	1028	Bavaria	126
+Sontra	5107	994	Hesse	126
+Sorgenloch	4988	820	Rheinland-Pfalz	126
+Sorup	5472	967	Schleswig-Holstein	126
+Sosa	5050	1265	Saxony	126
+Sottrum	5311	923	Lower Saxony	126
+Soyen	4811	1221	Bavaria	126
+Spabrucken	4990	772	Rheinland-Pfalz	126
+Spadenland	5349	1005	Free and Hanseatic City of Hamburg	126
+Spaichingen	4807	874	Baden-Wurttemberg	126
+Spalt	4918	1092	Bavaria	126
+Spandau	5255	1320	State of Berlin	126
+Spangdahlem	4998	668	Rheinland-Pfalz	126
+Spangenberg	5112	966	Hesse	126
+Spantekow	5378	1352	Mecklenburg-Vorpommern	126
+Spardorf	4961	1106	Bavaria	126
+Sparneck	5016	1184	Bavaria	126
+Spatzenhausen	4772	1120	Bavaria	126
+Spay	5026	765	Rheinland-Pfalz	126
+Spechbach	4935	888	Baden-Wurttemberg	126
+Speicher	4993	663	Rheinland-Pfalz	126
+Speichersdorf	4987	1178	Bavaria	126
+Speinshart	4979	1182	Bavaria	126
+Spelle	5237	747	Lower Saxony	126
+Spenge	5214	848	North Rhine-Westphalia	126
+Sperenberg	5214	1336	Brandenburg	126
+Spergau	5129	1202	Saxony-Anhalt	126
+Spessart	5044	711	Rheinland-Pfalz	126
+Speyer	4932	843	Rheinland-Pfalz	126
+Spickendorf	5155	1213	Saxony-Anhalt	126
+Spiegelau	4892	1336	Bavaria	126
+Spiegelberg	4904	944	Baden-Wurttemberg	126
+Spiekeroog	5377	769	Lower Saxony	126
+Spiesheim	4981	813	Rheinland-Pfalz	126
+Spiesen-Elversberg	4932	713	Saarland	126
+Spirkelbach	4920	788	Rheinland-Pfalz	126
+Splietsdorf	5412	1293	Mecklenburg-Vorpommern	126
+Spoeren	5160	1212	Saxony-Anhalt	126
+Sponheim	4984	773	Rheinland-Pfalz	126
+Spornitz	5341	1172	Mecklenburg-Vorpommern	126
+Spraitbach	4888	976	Baden-Wurttemberg	126
+Sprakensehl	5277	1049	Lower Saxony	126
+Sprendlingen	4987	798	Rheinland-Pfalz	126
+Spreenhagen	5234	1388	Brandenburg	126
+Springe	5221	955	Lower Saxony	126
+Springstille	5069	1053	Thuringia	126
+Sprockhoevel	5135	724	North Rhine-Westphalia	126
+Sproetau	5112	1120	Thuringia	126
+Staad	4768	921	Baden-Wurttemberg	126
+Stadecken-Elsheim	4991	813	Rheinland-Pfalz	126
+Stadelhofen	5000	1120	Bavaria	126
+Stadensen	5288	1056	Lower Saxony	126
+Stadlern	4951	1261	Bavaria	126
+Stadthagen	5232	920	Lower Saxony	126
+Stadtallendorf	5082	901	Hesse	126
+Stadtbergen	4837	1085	Bavaria	126
+Stadtilm	5078	1108	Thuringia	126
+Stadtkern	5226	1052	Lower Saxony	126
+Stadtkyll	5035	653	Rheinland-Pfalz	126
+Stadtlauringen	5019	1036	Bavaria	126
+Stadtlengsfeld	5078	1013	Thuringia	126
+Stadtlohn	5199	692	North Rhine-Westphalia	126
+Stadtoldendorf	5188	963	Lower Saxony	126
+Stadtprozelten	4978	941	Bavaria	126
+Stadtrandsiedlung Malchow	5258	1348	State of Berlin	126
+Stadtroda	5086	1173	Thuringia	126
+Stadtsteinach	5016	1150	Bavaria	126
+Stadt Wehlen	5096	1403	Saxony	126
+Stadum	5473	905	Schleswig-Holstein	126
+Staebelow	5404	1202	Mecklenburg-Vorpommern	126
+Staffhorst	5272	897	Lower Saxony	126
+Stahnsdorf	5238	1322	Brandenburg	126
+Staig	4830	999	Baden-Wurttemberg	126
+Staaken	5254	1315	State of Berlin	126
+Stallwang	4856	1223	Bavaria	126
+Stammbach	5015	1169	Bavaria	126
+Stammham	4830	1187	Bavaria	126
+Stammham	4825	1288	Bavaria	126
+Stamsried	4927	1253	Bavaria	126
+Stapelburg	5190	1066	Saxony-Anhalt	126
+Stapelfeld	5361	1021	Schleswig-Holstein	126
+Starkenberg	5098	1231	Thuringia	126
+Starnberg	4800	1134	Bavaria	126
+Starsiedel	5122	1214	Saxony-Anhalt	126
+Stassfurt	5185	1159	Saxony-Anhalt	126
+Stauchitz	5124	1321	Saxony	126
+Staudach-Egerndach	4778	1248	Bavaria	126
+Staudernheim	4978	769	Rheinland-Pfalz	126
+Staudt	5047	783	Rheinland-Pfalz	126
+Staufenberg	5066	873	Hesse	126
+Staven	5363	1340	Mecklenburg-Vorpommern	126
+Stecklenberg	5173	1109	Saxony-Anhalt	126
+Steeden	5042	813	Hesse	126
+Stedesand	5474	893	Schleswig-Holstein	126
+Stedesdorf	5362	767	Lower Saxony	126
+Stedten	5144	1169	Saxony-Anhalt	126
+Steffeln	5028	657	Rheinland-Pfalz	126
+Steffenshagen	5410	1182	Mecklenburg-Vorpommern	126
+Stegaurach	4987	1084	Bavaria	126
+Stegen	4798	797	Baden-Wurttemberg	126
+Steglitz Bezirk	5246	1333	State of Berlin	126
+Steigra	5130	1167	Saxony-Anhalt	126
+Steilshoop	5361	1006	Free and Hanseatic City of Hamburg	126
+Steimbke	5265	939	Lower Saxony	126
+Steimel	5062	763	Rheinland-Pfalz	126
+Stein	4942	1102	Bavaria	126
+Stein	5442	1027	Schleswig-Holstein	126
+Steina	5120	1405	Saxony	126
+Steinach	5043	1116	Thuringia	126
+Steinach	4895	1261	Bavaria	126
+Steinach	4830	805	Baden-Wurttemberg	126
+Steinau	5376	859	Lower Saxony	126
+Steinau an der Strasse	5031	946	Hesse	126
+Steinbach	5142	1022	Thuringia	126
+Steinbach	5083	1036	Thuringia	126
+Steinbach	5015	1165	Bavaria	126
+Steinbach am Donnersberg	4960	795	Rheinland-Pfalz	126
+Steinbach am Taunus	5017	857	Hesse	126
+Steinbach-Hallenberg	5070	1057	Thuringia	126
+Steinberg	5476	978	Schleswig-Holstein	126
+Steinbergkirche	5475	976	Schleswig-Holstein	126
+Stein-Bockenheim	4977	797	Rheinland-Pfalz	126
+Steindorf	4822	1100	Bavaria	126
+Steinebach	5061	781	Rheinland-Pfalz	126
+Steinefrenz	5046	793	Rheinland-Pfalz	126
+Steinen	4764	774	Baden-Wurttemberg	126
+Steinenbronn	4867	912	Baden-Wurttemberg	126
+Steineroth	5076	785	Rheinland-Pfalz	126
+Steinfeld	5383	1043	Schleswig-Holstein	126
+Steinfeld	5259	821	Lower Saxony	126
+Steinfeld	4995	967	Bavaria	126
+Steinfeld	4905	804	Rheinland-Pfalz	126
+Steinfurt	5215	734	North Rhine-Westphalia	126
+Steingaden	4770	1087	Bavaria	126
+Steinhagen	5423	1299	Mecklenburg-Vorpommern	126
+Steinhagen	5200	840	North Rhine-Westphalia	126
+Steinheid	5047	1108	Thuringia	126
+Steinheim	5187	909	North Rhine-Westphalia	126
+Steinheim	5044	892	Hesse	126
+Steinheim	4801	1016	Bavaria	126
+Steinheim am Albuch	4869	1006	Baden-Wurttemberg	126
+Steinheim an der Murr	4897	928	Baden-Wurttemberg	126
+Steinhofel	5240	1417	Brandenburg	126
+Steinhoring	4809	1203	Bavaria	126
+Steinhorst	5372	1049	Schleswig-Holstein	126
+Steinhorst	5268	1040	Lower Saxony	126
+Steinigtwolmsdorf	5106	1435	Saxony	126
+Steinkirchen	5357	961	Lower Saxony	126
+Steinkirchen	4838	1208	Bavaria	126
+Steinmauern	4890	820	Baden-Wurttemberg	126
+Steinrode	5150	1049	Thuringia	126
+Steinsdorf	5075	1205	Thuringia	126
+Steinsfeld	4942	1022	Bavaria	126
+Steinthaleben	5140	1102	Thuringia	126
+Steinweiler	4912	814	Rheinland-Pfalz	126
+Steinwenden	4946	753	Rheinland-Pfalz	126
+Steinwiesen	5029	1146	Bavaria	126
+Steisslingen	4780	893	Baden-Wurttemberg	126
+Stelle	5338	1011	Lower Saxony	126
+Stellingen	5359	993	Free and Hanseatic City of Hamburg	126
+Stelzenberg	4938	774	Rheinland-Pfalz	126
+Stemmen	5322	955	Lower Saxony	126
+Stemshorn	5245	837	Lower Saxony	126
+Stendal	5261	1186	Saxony-Anhalt	126
+Stephanskirchen	4785	1219	Bavaria	126
+Stephansposching	4882	1280	Bavaria	126
+Stepfershausen	5060	1030	Thuringia	126
+Sterley	5362	1082	Schleswig-Holstein	126
+Sternberg	5371	1183	Mecklenburg-Vorpommern	126
+Sternenfels	4905	885	Baden-Wurttemberg	126
+Sternschanze	5356	997	Free and Hanseatic City of Hamburg	126
+Sterup	5473	974	Schleswig-Holstein	126
+Stetten	4967	809	Rheinland-Pfalz	126
+Stetten	4802	1044	Bavaria	126
+Stetten	4769	930	Baden-Wurttemberg	126
+Stetten am Kalten Markt	4812	908	Baden-Wurttemberg	126
+Stettfeld	4997	1072	Bavaria	126
+Steuden	5142	1177	Saxony-Anhalt	126
+Steutz	5188	1208	Saxony-Anhalt	126
+Steyerberg	5257	902	Lower Saxony	126
+St. Georg	5356	1001	Free and Hanseatic City of Hamburg	126
+Stiefenhofen	4759	1000	Bavaria	126
+Stiege	5167	1088	Saxony-Anhalt	126
+Stimpfach	4906	1009	Baden-Wurttemberg	126
+Stinstedt	5347	871	Lower Saxony	126
+Stipshausen	4985	728	Rheinland-Pfalz	126
+Stockach	4785	901	Baden-Wurttemberg	126
+Stockheim	5046	1027	Bavaria	126
+Stockheim	5031	1128	Bavaria	126
+Stockelsdorf	5389	1065	Schleswig-Holstein	126
+Stockse	5264	934	Lower Saxony	126
+Stockstadt am Main	4997	907	Bavaria	126
+Stockstadt am Rhein	4981	847	Hesse	126
+Stockum-Puschen	5060	790	Rheinland-Pfalz	126
+Stodtlen	4900	1030	Baden-Wurttemberg	126
+Stoeckheim	5221	1052	Lower Saxony	126
+Stoeckelsberg	4938	1144	Bavaria	126
+Stoecken	5241	966	Lower Saxony	126
+Stoernstein	4973	1221	Bavaria	126
+Stoessen	5111	1192	Saxony-Anhalt	126
+Stoetze	5307	1079	Lower Saxony	126
+Stolberg	5157	1096	Saxony-Anhalt	126
+Stolberg	5077	623	North Rhine-Westphalia	126
+Stollberg	5071	1278	Saxony	126
+Stolzenau	5252	907	Lower Saxony	126
+Stolk	5460	955	Schleswig-Holstein	126
+Stolpe	5413	1022	Schleswig-Holstein	126
+Stolpen	5105	1408	Saxony	126
+Stoltebull	5470	988	Schleswig-Holstein	126
+Stoltenhagen	5416	1308	Mecklenburg-Vorpommern	126
+Storkau	5123	1192	Saxony-Anhalt	126
+Storkow	5226	1393	Brandenburg	126
+Stossdorf	5078	725	North Rhine-Westphalia	126
+Stotten am Auerberg	4774	1069	Bavaria	126
+Stottwang	4788	1072	Bavaria	126
+St. Pauli	5356	996	Free and Hanseatic City of Hamburg	126
+Straach	5195	1260	Saxony-Anhalt	126
+Straelen	5144	627	North Rhine-Westphalia	126
+Strahlungen	5028	1023	Bavaria	126
+Strahwalde	5103	1472	Saxony	126
+Stralendorf	5357	1130	Mecklenburg-Vorpommern	126
+Stralsund	5431	1308	Mecklenburg-Vorpommern	126
+Strande	5444	1017	Schleswig-Holstein	126
+Strassberg	5162	1105	Saxony-Anhalt	126
+Strassberg	4818	909	Baden-Wurttemberg	126
+Strasburg	5351	1374	Mecklenburg-Vorpommern	126
+Strassgraebchen	5135	1406	Saxony	126
+Strasskirchen	4883	1272	Bavaria	126
+Strasslach-Dingharting	4800	1151	Bavaria	126
+Straubing	4888	1257	Bavaria	126
+Straupitz	5191	1412	Brandenburg	126
+Strausberg	5258	1389	Brandenburg	126
+Straussfurt	5117	1098	Thuringia	126
+Strehla	5135	1323	Saxony	126
+Streithausen	5069	782	Rheinland-Pfalz	126
+Stroebeck	5191	1094	Saxony-Anhalt	126
+Stromberg	5046	760	Rheinland-Pfalz	126
+Struckum	5458	900	Schleswig-Holstein	126
+Struxdorf	5463	964	Schleswig-Holstein	126
+Strullendorf	4984	1097	Bavaria	126
+Struppen	5093	1402	Saxony	126
+Struvenhutten	5387	1006	Schleswig-Holstein	126
+Stubenberg	4832	1308	Bavaria	126
+Stubbendorf	5395	1281	Mecklenburg-Vorpommern	126
+Stublach	5092	1204	Thuringia	126
+Stuetzerbach	5063	1087	Thuringia	126
+Stuhlingen	4775	845	Baden-Wurttemberg	126
+Stuhr	5303	875	Lower Saxony	126
+Stulln	4942	1213	Bavaria	126
+Stumsdorf	5162	1206	Saxony-Anhalt	126
+Stuttgart	4878	918	Baden-Wurttemberg	126
+Stuttgart Feuerbach	4881	916	Baden-Wurttemberg	126
+Stuttgart Muehlhausen	4884	923	Baden-Wurttemberg	126
+Stuttgart-Ost	4878	921	Baden-Wurttemberg	126
+Stutzengrun	5053	1253	Saxony	126
+Stuvenborn	5385	1013	Schleswig-Holstein	126
+Suddendorf	5230	723	Lower Saxony	126
+Suderbrarup	5464	977	Schleswig-Holstein	126
+Suderburg	5290	1045	Lower Saxony	126
+Suderfahrenstedt	5459	959	Schleswig-Holstein	126
+Sudergellersen	5321	1030	Lower Saxony	126
+Sudlohn	5194	687	North Rhine-Westphalia	126
+Sudwalde	5279	884	Lower Saxony	126
+Suederhastedt	5405	921	Schleswig-Holstein	126
+Suederau	5382	951	Schleswig-Holstein	126
+Suederheistedt	5424	915	Schleswig-Holstein	126
+Suederluegum	5487	891	Schleswig-Holstein	126
+Suederstapel	5435	922	Schleswig-Holstein	126
+Suedstadt	5236	975	Lower Saxony	126
+Suedstadt	5223	1056	Lower Saxony	126
+Suelldorf	5358	980	Free and Hanseatic City of Hamburg	126
+Suelzbach	4915	934	Baden-Wurttemberg	126
+Suelzfeld	5052	1036	Thuringia	126
+Suelstorf	5351	1138	Mecklenburg-Vorpommern	126
+Sueplingen	5229	1132	Saxony-Anhalt	126
+Suesel	5408	1070	Schleswig-Holstein	126
+Suestedt	5286	892	Lower Saxony	126
+Sugenheim	4960	1044	Bavaria	126
+Suhl	5061	1069	Thuringia	126
+Suhlendorf	5293	1077	Lower Saxony	126
+Sukow	5354	1156	Mecklenburg-Vorpommern	126
+Sulfeld	5380	1023	Schleswig-Holstein	126
+Sulingen	5268	881	Lower Saxony	126
+Sulz am Neckar	4836	863	Baden-Wurttemberg	126
+Sulzbach	5013	853	Hesse	126
+Sulzbach	4930	706	Saarland	126
+Sulzbach am Main	4991	915	Bavaria	126
+Sulzbach an der Murr	4900	950	Baden-Wurttemberg	126
+Sulzbach-Rosenberg	4950	1175	Bavaria	126
+Sulzberg	4766	1035	Bavaria	126
+Sulzburg	4784	771	Baden-Wurttemberg	126
+Sulzdorf	4965	990	Bavaria	126
+Sulzemoos	4829	1126	Bavaria	126
+Sulzfeld	5026	1041	Bavaria	126
+Sulzfeld	4910	886	Baden-Wurttemberg	126
+Sulzfeld am Main	4971	1013	Bavaria	126
+Sulzheim	4995	1033	Bavaria	126
+Sulzheim	4984	809	Rheinland-Pfalz	126
+Sulzthal	5013	1003	Bavaria	126
+Sunching	4888	1235	Bavaria	126
+Sundern	5133	800	North Rhine-Westphalia	126
+Supplingen	5223	1090	Lower Saxony	126
+Supplingenburg	5225	1091	Lower Saxony	126
+Surberg	4787	1270	Bavaria	126
+Surwold	5298	752	Lower Saxony	126
+Sussen	4868	976	Baden-Wurttemberg	126
+Sustrum	5291	728	Lower Saxony	126
+Syburg	5143	749	North Rhine-Westphalia	126
+Syke	5291	882	Lower Saxony	126
+Sylda	5168	1143	Saxony-Anhalt	126
+Syrau	5054	1208	Saxony	126
+Tabarz	5088	1052	Thuringia	126
+Taben-Rodt	4955	658	Rheinland-Pfalz	126
+Tacherting	4808	1257	Bavaria	126
+Taching am See	4796	1273	Bavaria	126
+Taferrot	4885	984	Baden-Wurttemberg	126
+Tagewerben	5124	1195	Saxony-Anhalt	126
+Tagmersheim	4882	1097	Bavaria	126
+Thaining	4797	1096	Bavaria	126
+Thal	5092	1039	Thuringia	126
+Thale	5175	1104	Saxony-Anhalt	126
+Thaleischweiler-Froschen	4927	758	Rheinland-Pfalz	126
+Thalfang	4975	700	Rheinland-Pfalz	126
+Thalhausen	5050	758	Rheinland-Pfalz	126
+Talheim	4908	919	Baden-Wurttemberg	126
+Talheim	4802	867	Baden-Wurttemberg	126
+Thalheim	5165	1223	Saxony-Anhalt	126
+Thalheim	5070	1285	Saxony	126
+Thallichtenberg	4956	735	Rheinland-Pfalz	126
+Talkau	5358	1057	Schleswig-Holstein	126
+Thalmassing	4909	1122	Bavaria	126
+Thalmassing	4891	1216	Bavaria	126
+Thallwitz	5143	1268	Saxony	126
+Tamm	4892	912	Baden-Wurttemberg	126
+Tambach-Dietharz	5079	1062	Thuringia	126
+Tann	5064	1002	Hesse	126
+Tann	4831	1289	Bavaria	126
+Tanna	5049	1186	Thuringia	126
+Tanne	5170	1072	Saxony-Anhalt	126
+Tannenberg	5061	1294	Saxony	126
+Tannenbergsthal	5044	1246	Saxony	126
+Tannesberg	4953	1233	Bavaria	126
+Tangermuende	5254	1198	Saxony-Anhalt	126
+Tangerhuette	5244	1181	Saxony-Anhalt	126
+Tangstedt	5373	1009	Schleswig-Holstein	126
+Tangstedt	5368	985	Schleswig-Holstein	126
+Tannhausen	4898	1036	Baden-Wurttemberg	126
+Thannhausen	4828	1047	Bavaria	126
+Tannheim	4800	1008	Baden-Wurttemberg	126
+Thanstein	4938	1247	Bavaria	126
+Tantow	5327	1435	Brandenburg	126
+Tappenbeck	5247	1074	Lower Saxony	126
+Tapfheim	4867	1068	Bavaria	126
+Tharandt	5099	1358	Saxony	126
+Tarforst	4974	669	Rheinland-Pfalz	126
+Tarmstedt	5323	908	Lower Saxony	126
+Tarnow	5378	1202	Mecklenburg-Vorpommern	126
+Tarp	5467	940	Schleswig-Holstein	126
+Taarstedt	5457	969	Schleswig-Holstein	126
+Tarthun	5193	1147	Saxony-Anhalt	126
+Tating	5433	871	Schleswig-Holstein	126
+Tauberbischofsheim	4962	966	Baden-Wurttemberg	126
+Tauberrettersheim	4949	994	Bavaria	126
+Taucha	5138	1248	Saxony	126
+Taucha	5119	1208	Saxony-Anhalt	126
+Tauche	5215	1417	Brandenburg	126
+Tauer	5190	1445	Brandenburg	126
+Taufkirchen	4835	1213	Bavaria	126
+Taufkirchen	4815	1245	Bavaria	126
+Taufkirchen	4805	1162	Bavaria	126
+Taugwitz	5113	1164	Saxony-Anhalt	126
+Taunusstein	5015	815	Hesse	126
+Taura	5092	1285	Saxony	126
+Tauscha	5127	1380	Saxony	126
+Tautenhain	5092	1192	Thuringia	126
+Tautenhain	5091	1251	Thuringia	126
+Tawern	4967	652	Rheinland-Pfalz	126
+Techentin	5359	1199	Mecklenburg-Vorpommern	126
+Tecklenburg	5222	781	North Rhine-Westphalia	126
+Thedinghausen	5296	902	Lower Saxony	126
+Tegel	5258	1329	State of Berlin	126
+Tegernheim	4902	1217	Bavaria	126
+Tegernsee	4771	1176	Bavaria	126
+Teicha	5156	1195	Saxony-Anhalt	126
+Teichwolframsdorf	5072	1225	Thuringia	126
+Theilheim	4975	1003	Bavaria	126
+Theisbergstegen	4952	745	Rheinland-Pfalz	126
+Theisseil	4969	1223	Bavaria	126
+Theissen	5109	1211	Saxony-Anhalt	126
+Teisendorf	4785	1282	Bavaria	126
+Teising	4823	1261	Bavaria	126
+Teisnach	4904	1299	Bavaria	126
+Teistungen	5147	1027	Thuringia	126
+Telgte	5198	778	North Rhine-Westphalia	126
+Tellingstedt	5422	928	Schleswig-Holstein	126
+Thelkow	5404	1256	Mecklenburg-Vorpommern	126
+Teltow	5240	1326	Brandenburg	126
+Themar	5050	1062	Thuringia	126
+Temmels	4969	647	Rheinland-Pfalz	126
+Tempelhof	5247	1340	State of Berlin	126
+Templin	5312	1350	Brandenburg	126
+Tennenbronn	4819	835	Baden-Wurttemberg	126
+Tengen	4782	866	Baden-Wurttemberg	126
+Teningen	4813	781	Baden-Wurttemberg	126
+Tensbuttel-Rost	5410	923	Schleswig-Holstein	126
+Tensfeld	5404	1032	Schleswig-Holstein	126
+Teschendorf	5346	1336	Mecklenburg-Vorpommern	126
+Theessen	5224	1205	Saxony-Anhalt	126
+Tessenow	5371	1259	Mecklenburg-Vorpommern	126
+Tessin	5403	1247	Mecklenburg-Vorpommern	126
+Tespe	5340	1041	Lower Saxony	126
+Testorf-Steinfort	5378	1127	Mecklenburg-Vorpommern	126
+Tettau	5143	1373	Brandenburg	126
+Tettau	5047	1126	Bavaria	126
+Tetenbull	5435	883	Schleswig-Holstein	126
+Tetenhusen	5435	950	Schleswig-Holstein	126
+Tettenweis	4844	1327	Bavaria	126
+Teterow	5377	1258	Mecklenburg-Vorpommern	126
+Tettnang	4767	959	Baden-Wurttemberg	126
+Teublitz	4922	1209	Bavaria	126
+Teuchel	5189	1265	Saxony-Anhalt	126
+Teuchern	5112	1202	Saxony-Anhalt	126
+Teugn	4889	1201	Bavaria	126
+Theuma	5047	1222	Saxony	126
+Teunz	4948	1238	Bavaria	126
+Teupitz	5213	1362	Brandenburg	126
+Teuschnitz	5040	1138	Bavaria	126
+Teutschenthal	5145	1180	Saxony-Anhalt	126
+Tiddische	5252	1080	Lower Saxony	126
+Tiefenbach	4994	754	Rheinland-Pfalz	126
+Tiefenbach	4919	1232	Bavaria	126
+Tiefenbach	4850	1210	Bavaria	126
+Tiefenbach	4808	965	Baden-Wurttemberg	126
+Tiefenbronn	4882	880	Baden-Wurttemberg	126
+Tiefenort	5084	1017	Thuringia	126
+Tiefenthal	4954	810	Rheinland-Pfalz	126
+Thiendorf	5129	1374	Saxony	126
+Thierhaupten	4857	1091	Bavaria	126
+Tiergarten	5252	1337	State of Berlin	126
+Thiersheim	5008	1213	Bavaria	126
+Thierstein	5011	1210	Bavaria	126
+Thiessen	5196	1230	Saxony-Anhalt	126
+Tilleda	5142	1114	Saxony-Anhalt	126
+Timmaspe	5414	989	Schleswig-Holstein	126
+Timmendorfer Strand	5400	1078	Schleswig-Holstein	126
+Timmenrode	5177	1101	Saxony-Anhalt	126
+Timmerlah	5224	1045	Lower Saxony	126
+Tinz	5090	1207	Thuringia	126
+Tinnum	5490	833	Schleswig-Holstein	126
+Tirpersdorf	5043	1225	Saxony	126
+Tirschenreuth	4988	1233	Bavaria	126
+Tiste	5329	953	Lower Saxony	126
+Titisee-Neustadt	4792	819	Baden-Wurttemberg	126
+Titz	5101	642	North Rhine-Westphalia	126
+Tittling	4873	1338	Bavaria	126
+Tittmoning	4806	1277	Bavaria	126
+Todenbuttel	5413	956	Schleswig-Holstein	126
+Todendorf	5369	1035	Schleswig-Holstein	126
+Todesfelde	5389	1018	Schleswig-Holstein	126
+Toddin	5342	1114	Mecklenburg-Vorpommern	126
+Todtenweis	4852	1093	Bavaria	126
+Todtmoos	4774	800	Baden-Wurttemberg	126
+Todtnau	4783	794	Baden-Wurttemberg	126
+Toenning	5432	894	Schleswig-Holstein	126
+Toenisvorst	5132	649	North Rhine-Westphalia	126
+Toeppeln	5089	1201	Thuringia	126
+Toepen	5039	1187	Bavaria	126
+Toging am Inn	4826	1258	Bavaria	126
+Tholey	4948	704	Saarland	126
+Tolk	5458	964	Schleswig-Holstein	126
+Tollwitz	5129	1210	Saxony-Anhalt	126
+Thomm	4974	680	Rheinland-Pfalz	126
+Thomasburg	5323	1066	Lower Saxony	126
+Tonndorf	5089	1120	Thuringia	126
+Thonhausen	5083	1232	Thuringia	126
+Toppenstedt	5326	1011	Lower Saxony	126
+Topfstedt	5127	1097	Thuringia	126
+Torgau	5156	1300	Saxony	126
+Torgelow	5363	1401	Mecklenburg-Vorpommern	126
+Tornau	5172	1218	Saxony-Anhalt	126
+Tornesch	5370	972	Schleswig-Holstein	126
+Tornitz	5193	1185	Saxony-Anhalt	126
+Tostedt	5327	972	Lower Saxony	126
+Tosterglope	5321	1082	Lower Saxony	126
+Traben-Trarbach	4995	712	Rheinland-Pfalz	126
+Trabitz	4980	1190	Bavaria	126
+Train	4873	1183	Bavaria	126
+Traisen	4982	782	Rheinland-Pfalz	126
+Traitsching	4915	1265	Bavaria	126
+Tramm	5352	1165	Mecklenburg-Vorpommern	126
+Trappenkamp	5404	1021	Schleswig-Holstein	126
+Trappstadt	5032	1057	Bavaria	126
+Trassem	4958	653	Rheinland-Pfalz	126
+Trassenheide	5408	1386	Mecklenburg-Vorpommern	126
+Traunreut	4796	1259	Bavaria	126
+Traunstein	4787	1264	Bavaria	126
+Trausnitz	4952	1226	Bavaria	126
+Trautskirchen	4946	1059	Bavaria	126
+Travemuende	5396	1087	Schleswig-Holstein	126
+Traventhal	5390	1032	Schleswig-Holstein	126
+Trebel	5299	1132	Lower Saxony	126
+Treben	5105	1242	Thuringia	126
+Trebendorf	5153	1457	Saxony	126
+Trebgast	5007	1155	Bavaria	126
+Trebbin	5222	1322	Brandenburg	126
+Trebitz	5159	1192	Saxony-Anhalt	126
+Trebnitz	5109	1207	Saxony-Anhalt	126
+Trebsen	5129	1275	Saxony	126
+Trebur	4993	841	Hesse	126
+Trechtingshausen	5001	785	Rheinland-Pfalz	126
+Treffelstein	4942	1262	Bavaria	126
+Treffurt	5114	1023	Thuringia	126
+Treia	5452	932	Schleswig-Holstein	126
+Treis-Karden	5017	730	Rheinland-Pfalz	126
+Tremsbuttel	5374	1031	Schleswig-Holstein	126
+Trendelburg	5157	942	Hesse	126
+Trent	5452	1326	Mecklenburg-Vorpommern	126
+Treptow	5249	1344	State of Berlin	126
+Treuchtlingen	4895	1091	Bavaria	126
+Treuen	5054	1230	Saxony	126
+Treuenbrietzen	5210	1287	Brandenburg	126
+Triberg	4813	823	Baden-Wurttemberg	126
+Tribsees	5410	1276	Mecklenburg-Vorpommern	126
+Triebel	5037	1212	Saxony	126
+Triebes	5068	1202	Thuringia	126
+Trier	4976	664	Rheinland-Pfalz	126
+Trierweiler	4976	656	Rheinland-Pfalz	126
+Triftern	4839	1301	Bavaria	126
+Triglitz	5321	1210	Brandenburg	126
+Trimbs	5032	730	Rheinland-Pfalz	126
+Trinwillershagen	5425	1262	Mecklenburg-Vorpommern	126
+Trippstadt	4936	777	Rheinland-Pfalz	126
+Triptis	5074	1187	Thuringia	126
+Trittau	5361	1041	Schleswig-Holstein	126
+Trittenheim	4982	690	Rheinland-Pfalz	126
+Trobitz	5160	1343	Brandenburg	126
+Trockenborn-Wolfersdorf	5078	1170	Thuringia	126
+Trochtelfingen	4831	924	Baden-Wurttemberg	126
+Troestau	5002	1195	Bavaria	126
+Trogen	5037	1195	Bavaria	126
+Trohe	5061	875	Hesse	126
+Troisdorf	5081	715	North Rhine-Westphalia	126
+Trollenhagen	5361	1329	Mecklenburg-Vorpommern	126
+Trossin	5162	1282	Saxony	126
+Trossingen	4808	864	Baden-Wurttemberg	126
+Trostberg an der Alz	4803	1256	Bavaria	126
+Trulben	4914	754	Rheinland-Pfalz	126
+Trunkelsberg	4800	1022	Bavaria	126
+Trusetal	5078	1042	Thuringia	126
+Tschernitz	5158	1462	Brandenburg	126
+Tschirn	5040	1145	Bavaria	126
+Tucheim	5229	1218	Saxony-Anhalt	126
+Tuchenbach	4953	1086	Bavaria	126
+Tuebingen	4852	905	Baden-Wurttemberg	126
+Thuer	5036	728	Rheinland-Pfalz	126
+Tuerkenfeld	4811	1108	Bavaria	126
+Tuernich	5086	676	North Rhine-Westphalia	126
+Tuessling	4821	1260	Bavaria	126
+Tuetzpatz	5372	1314	Mecklenburg-Vorpommern	126
+Tuettleben	5095	1079	Thuringia	126
+Thuine	5250	748	Lower Saxony	126
+Tulau	5258	1088	Lower Saxony	126
+Thulendorf	5409	1230	Mecklenburg-Vorpommern	126
+Thum	5067	1295	Saxony	126
+Thumby	5459	991	Schleswig-Holstein	126
+Thundorf in Unterfranken	5020	1032	Bavaria	126
+Thune	5233	1051	Lower Saxony	126
+Thungen	4994	986	Bavaria	126
+Tungendorf	5410	1000	Schleswig-Holstein	126
+Thungersheim	4988	985	Bavaria	126
+Tuningen	4803	860	Baden-Wurttemberg	126
+Tuntenhausen	4794	1202	Bavaria	126
+Turkheim	4806	1064	Bavaria	126
+Thurmansbang	4877	1332	Bavaria	126
+Thurnau	5003	1139	Bavaria	126
+Tussenhausen	4810	1056	Bavaria	126
+Tuttendorf	5439	999	Schleswig-Holstein	126
+Tutzing	4791	1128	Bavaria	126
+Tuttlingen	4798	882	Baden-Wurttemberg	126
+Tutow	5392	1325	Mecklenburg-Vorpommern	126
+Twedt	5460	968	Schleswig-Holstein	126
+Twieflingen	5212	1092	Lower Saxony	126
+Twist	5264	707	Lower Saxony	126
+Twistringen	5280	864	Lower Saxony	126
+Tyrlaching	4807	1267	Bavaria	126
+Thyrnau	4862	1353	Bavaria	126
+Uberherrn	4924	670	Saarland	126
+Uberlingen	4777	917	Baden-Wurttemberg	126
+Ubersee	4782	1248	Bavaria	126
+Ubstadt-Weiher	4916	863	Baden-Wurttemberg	126
+Uckerath	5073	737	North Rhine-Westphalia	126
+Uchte	5250	891	Lower Saxony	126
+Uchtelhausen	5009	1027	Bavaria	126
+Uchtspringe	5254	1160	Saxony-Anhalt	126
+Udenhausen	5146	946	Hesse	126
+Udenheim	4986	817	Rheinland-Pfalz	126
+Uder	5136	1007	Thuringia	126
+Udersdorf	5015	680	Rheinland-Pfalz	126
+Udestedt	5105	1113	Thuringia	126
+UEbach-Palenberg	5092	612	North Rhine-Westphalia	126
+Uebernthal	5072	843	Hesse	126
+UEberruhr-Holthausen	5142	708	North Rhine-Westphalia	126
+Uebigau	5159	1330	Brandenburg	126
+UEckeritz	5392	1318	Mecklenburg-Vorpommern	126
+Ueckermuende	5374	1404	Mecklenburg-Vorpommern	126
+Uedem	5167	627	North Rhine-Westphalia	126
+Uehlfeld	4967	1072	Bavaria	126
+Uehrde	5210	1077	Lower Saxony	126
+Uelzen	5296	1057	Lower Saxony	126
+Uelsen	5250	688	Lower Saxony	126
+Uelversheim	4981	829	Rheinland-Pfalz	126
+Uenglingen	5262	1181	Saxony-Anhalt	126
+Uerdingen	5135	664	North Rhine-Westphalia	126
+Uersfeld	5025	702	Rheinland-Pfalz	126
+Uetersen	5369	966	Schleswig-Holstein	126
+Uettingen	4979	973	Bavaria	126
+Uetze	5247	1020	Lower Saxony	126
+Uffenheim	4954	1023	Bavaria	126
+Uffing	4771	1115	Bavaria	126
+Uftrungen	5150	1098	Saxony-Anhalt	126
+Uhingen	4870	959	Baden-Wurttemberg	126
+Uhldingen-Muhlhofen	4773	925	Baden-Wurttemberg	126
+Uhlingen-Birkendorf	4772	832	Baden-Wurttemberg	126
+Uhyst	5136	1451	Saxony	126
+Uichteritz	5121	1192	Saxony-Anhalt	126
+Uxheim	5035	675	Rheinland-Pfalz	126
+Ulm	4840	999	Baden-Wurttemberg	126
+Ulmen	5021	698	Rheinland-Pfalz	126
+Ulmet	4958	745	Rheinland-Pfalz	126
+Ulrichstein	5058	919	Hesse	126
+Ulsnis	5457	975	Schleswig-Holstein	126
+Ummanz	5444	1321	Mecklenburg-Vorpommern	126
+Ummendorf	5216	1118	Saxony-Anhalt	126
+Ummendorf	4807	983	Baden-Wurttemberg	126
+Ummern	5259	1043	Lower Saxony	126
+Ummerstadt	5026	1081	Thuringia	126
+Umkirch	4803	777	Baden-Wurttemberg	126
+Umpferstedt	5098	1142	Thuringia	126
+Unna	5154	769	North Rhine-Westphalia	126
+Unnau	5065	791	Rheinland-Pfalz	126
+Undeloh	5320	998	Lower Saxony	126
+Undenheim	4984	822	Rheinland-Pfalz	126
+Ungerhausen	4801	1027	Bavaria	126
+Universitats- und Hansestadt Greifswald	5409	1340	Mecklenburg-Vorpommern	126
+Unkel	5060	722	Rheinland-Pfalz	126
+Unlingen	4817	952	Baden-Wurttemberg	126
+Unseburg	5193	1151	Saxony-Anhalt	126
+Unsleben	5038	1025	Bavaria	126
+Unter-Abtsteinach	4953	879	Hesse	126
+Unterhaching	4807	1162	Bavaria	126
+Unterammergau	4762	1103	Bavaria	126
+Unterhausen	4843	926	Baden-Wurttemberg	126
+Unterbreizbach	5082	998	Thuringia	126
+Unterdiessen	4798	1083	Bavaria	126
+Unterdietfurt	4838	1267	Bavaria	126
+Unteregg	4797	1047	Bavaria	126
+Unterreichenbach	4882	871	Baden-Wurttemberg	126
+Untereisesheim	4921	920	Baden-Wurttemberg	126
+Unterreit	4812	1233	Bavaria	126
+Unterellen	5097	1016	Thuringia	126
+Unterensingen	4865	936	Baden-Wurttemberg	126
+Unterfoehring	4819	1164	Bavaria	126
+Untergriesbach	4857	1367	Bavaria	126
+Untergriesheim	4927	922	Baden-Wurttemberg	126
+Untergruppenbach	4909	928	Baden-Wurttemberg	126
+Unterjettingen	4856	878	Baden-Wurttemberg	126
+Unterkirnach	4808	837	Baden-Wurttemberg	126
+Unterkrozingen	4792	769	Baden-Wurttemberg	126
+Unterleinleiter	4982	1119	Bavaria	126
+Unterluess	5283	1030	Lower Saxony	126
+Untermarchtal	4824	961	Baden-Wurttemberg	126
+Untermassfeld	5053	1042	Thuringia	126
+Untermeitingen	4816	1081	Bavaria	126
+Untermerzbach	5013	1086	Bavaria	126
+Untermhaus	5089	1207	Thuringia	126
+Untermunkheim	4915	973	Baden-Wurttemberg	126
+Unterneukirchen	4817	1262	Bavaria	126
+Unterroth	4820	1017	Bavaria	126
+Unterpleichfeld	4987	1004	Bavaria	126
+Untershausen	5040	784	Rheinland-Pfalz	126
+Unterschefflenz	4939	927	Baden-Wurttemberg	126
+Unterschleissheim	4828	1158	Bavaria	126
+Unterschneidheim	4893	1037	Baden-Wurttemberg	126
+Unterschoenau	5072	1058	Thuringia	126
+Unterschwaningen	4908	1062	Bavaria	126
+Untersiemau	5019	1097	Bavaria	126
+Unterstadion	4820	969	Baden-Wurttemberg	126
+Untersteinach	5013	1152	Bavaria	126
+Unterthingau	4777	1050	Bavaria	126
+Unterweid	5061	1006	Thuringia	126
+Unterweissbach	5061	1117	Thuringia	126
+Unterwellenborn	5065	1143	Thuringia	126
+Unterwossen	4773	1247	Bavaria	126
+Untrasried	4783	1038	Bavaria	126
+Upahl	5382	1122	Mecklenburg-Vorpommern	126
+Upgant-Schott	5351	727	Lower Saxony	126
+Urbach	5129	1061	Thuringia	126
+Urbach	4882	958	Baden-Wurttemberg	126
+Urbach-UEberdorf	5056	759	Rheinland-Pfalz	126
+Urbar	5038	763	Rheinland-Pfalz	126
+Urbar	5013	772	Rheinland-Pfalz	126
+Urzig	4998	701	Rheinland-Pfalz	126
+Urmitz	5042	752	Rheinland-Pfalz	126
+Urnshausen	5073	1017	Thuringia	126
+Ursberg	4826	1045	Bavaria	126
+Ursensollen	4940	1176	Bavaria	126
+Urspringen	4990	967	Bavaria	126
+Usedom	5388	1392	Mecklenburg-Vorpommern	126
+Userin	5334	1298	Mecklenburg-Vorpommern	126
+Usingen	5034	854	Hesse	126
+Uslar	5166	964	Lower Saxony	126
+Ustersbach	4832	1065	Bavaria	126
+Utarp	5361	748	Lower Saxony	126
+Utendorf	5062	1043	Thuringia	126
+Uttenreuth	4960	1107	Bavaria	126
+Uttenweiler	4815	962	Baden-Wurttemberg	126
+Utting am Ammersee	4803	1109	Bavaria	126
+Utzenfeld	4780	792	Baden-Wurttemberg	126
+Uthleben	5145	1084	Thuringia	126
+Uthlede	5331	858	Lower Saxony	126
+Utscheid	5000	635	Rheinland-Pfalz	126
+Wabern	5110	935	Hesse	126
+Waabs	5453	999	Schleswig-Holstein	126
+Vacha	5083	1002	Thuringia	126
+Wachau	5116	1391	Saxony	126
+Vachdorf	5053	1054	Thuringia	126
+Vachendorf	4784	1261	Bavaria	126
+Wachenheim	4944	818	Rheinland-Pfalz	126
+Wachenheim	4964	817	Rheinland-Pfalz	126
+Wachenroth	4975	1071	Bavaria	126
+Wacken	5402	938	Schleswig-Holstein	126
+Wackernheim	4997	812	Rheinland-Pfalz	126
+Wackerow	5368	1298	Mecklenburg-Vorpommern	126
+Wackersberg	4773	1155	Bavaria	126
+Wackersdorf	4932	1218	Bavaria	126
+Wackersleben	5207	1102	Saxony-Anhalt	126
+Wachstedt	5130	1025	Thuringia	126
+Wachtberg	5063	710	North Rhine-Westphalia	126
+Wachtendonk	5141	634	North Rhine-Westphalia	126
+Wadern	4954	689	Saarland	126
+Wadersloh	5173	825	North Rhine-Westphalia	126
+Waddeweitz	5300	1096	Lower Saxony	126
+Wadgassen	4927	678	Saarland	126
+Waechtersbach	5026	930	Hesse	126
+Waffenbrunn	4927	1267	Bavaria	126
+Waghausel	4925	851	Baden-Wurttemberg	126
+Vagen	4787	1188	Bavaria	126
+Wagenfeld	5255	858	Lower Saxony	126
+Wagenhoff	5255	1052	Lower Saxony	126
+Waging am See	4793	1273	Bavaria	126
+Waggum	5233	1056	Lower Saxony	126
+Vahlberg	5213	1072	Lower Saxony	126
+Vahlbruch	5192	934	Lower Saxony	126
+Vahlde	5319	963	Lower Saxony	126
+Vahldorf	5226	1150	Saxony-Anhalt	126
+Wahlheim	4972	811	Rheinland-Pfalz	126
+Wahlitz	5210	1178	Saxony-Anhalt	126
+Wahlrod	5065	772	Rheinland-Pfalz	126
+Wahlstedt	5395	1021	Schleswig-Holstein	126
+Wahlstorf (Dorf)	5418	1029	Schleswig-Holstein	126
+Wahn-Heide	5086	711	North Rhine-Westphalia	126
+Wahns	5063	1030	Thuringia	126
+Wahnwegen	4948	738	Rheinland-Pfalz	126
+Vahrenheide	5242	975	Lower Saxony	126
+Wahrenholz	5262	1060	Lower Saxony	126
+Waiblingen	4883	932	Baden-Wurttemberg	126
+Waibstadt	4930	892	Baden-Wurttemberg	126
+Waidhaus	4964	1250	Bavaria	126
+Waidmannslust	5261	1332	State of Berlin	126
+Waidhofen	4858	1134	Bavaria	126
+Waigolshausen	4996	1012	Bavaria	126
+Vaihingen an der Enz	4894	896	Baden-Wurttemberg	126
+Vaihingen-Mitte	4873	911	Baden-Wurttemberg	126
+Wain	4819	1002	Baden-Wurttemberg	126
+Waischenfeld	4985	1135	Bavaria	126
+Waake	5156	1006	Lower Saxony	126
+Waakirchen	4777	1167	Bavaria	126
+Waxweiler	5009	636	Rheinland-Pfalz	126
+Waal	4800	1078	Bavaria	126
+Walbeck	5228	1107	Saxony-Anhalt	126
+Walbeck	5167	1147	Saxony-Anhalt	126
+Walchum	5293	728	Lower Saxony	126
+Wald	4915	1235	Bavaria	126
+Wald	4797	1030	Bavaria	126
+Wald	4793	917	Baden-Wurttemberg	126
+Waldalgesheim	4995	783	Rheinland-Pfalz	126
+Waldaschaff	4998	930	Bavaria	126
+Waldau	5106	1193	Saxony-Anhalt	126
+Waldhausen	5235	976	Lower Saxony	126
+Waldbockelheim	4982	772	Rheinland-Pfalz	126
+Waldbreitbach	5055	742	Rheinland-Pfalz	126
+Waldbroel	5088	762	North Rhine-Westphalia	126
+Waldbrunn	4976	980	Bavaria	126
+Waldbrunn	5052	811	Hesse	126
+Waldburg	4775	972	Baden-Wurttemberg	126
+Waldbuttelbrunn	4979	985	Bavaria	126
+Waldeck	5121	906	Hesse	126
+Waldheim	5235	978	Lower Saxony	126
+Waldheim	5107	1302	Saxony	126
+Waldems	5025	833	Hesse	126
+Waldenbuch	4864	913	Baden-Wurttemberg	126
+Waldenburg	5088	1260	Saxony	126
+Waldenburg	4918	964	Baden-Wurttemberg	126
+Walderbach	4918	1238	Bavaria	126
+Waldershof	4998	1206	Bavaria	126
+Waldfeucht	5107	599	North Rhine-Westphalia	126
+Waldfischbach-Burgalben	4928	767	Rheinland-Pfalz	126
+Waldkappel	5114	988	Hesse	126
+Waldkirch	4810	796	Baden-Wurttemberg	126
+Waldkirchen	5077	1311	Saxony	126
+Waldkirchen	5060	1238	Saxony	126
+Waldkirchen	4873	1360	Bavaria	126
+Waldkraiburg	4821	1240	Bavaria	126
+Waldlaubersheim	4993	783	Rheinland-Pfalz	126
+Wald-Michelbach	4957	883	Hesse	126
+Waldmohr	4938	733	Rheinland-Pfalz	126
+Waldmunchen	4938	1271	Bavaria	126
+Waldorf	5048	723	Rheinland-Pfalz	126
+Walldorf	5062	1038	Thuringia	126
+Walldorf	4931	864	Baden-Wurttemberg	126
+Waldrach	4975	675	Rheinland-Pfalz	126
+Waldsassen	5000	1230	Bavaria	126
+Waldsee	4940	844	Rheinland-Pfalz	126
+Waldsieversdorf	5254	1407	Brandenburg	126
+Waldstetten	4877	982	Baden-Wurttemberg	126
+Waldstetten	4835	1029	Bavaria	126
+Waldshut-Tiengen	4762	822	Baden-Wurttemberg	126
+Waldthurn	4967	1233	Bavaria	126
+Walldurn	4958	937	Baden-Wurttemberg	126
+Waldweiler	4962	680	Rheinland-Pfalz	126
+Vaale	5400	938	Schleswig-Holstein	126
+Vallendar	5040	762	Rheinland-Pfalz	126
+Wallendorf	5136	1208	Saxony-Anhalt	126
+Wallenfels	5027	1147	Bavaria	126
+Wallenhorst	5235	802	Lower Saxony	126
+Wallerfangen	4933	671	Saarland	126
+Wallerfing	4868	1288	Bavaria	126
+Wallersdorf	4874	1275	Bavaria	126
+Wallersheim	5020	653	Rheinland-Pfalz	126
+Wallerstaedten	4990	845	Hesse	126
+Wallerstein	4889	1048	Bavaria	126
+Wallertheim	4984	805	Rheinland-Pfalz	126
+Valley	4789	1178	Bavaria	126
+Wallgau	4752	1128	Bavaria	126
+Wallgraben-West	4873	912	Baden-Wurttemberg	126
+Wallhalben	4932	752	Rheinland-Pfalz	126
+Wallhausen	5146	1121	Saxony-Anhalt	126
+Wallhausen	4988	777	Rheinland-Pfalz	126
+Wallhausen	4921	1006	Baden-Wurttemberg	126
+Wallhausen	4775	913	Baden-Wurttemberg	126
+Walheim	4901	915	Baden-Wurttemberg	126
+Walkendorf	5395	1255	Mecklenburg-Vorpommern	126
+Walkenried	5158	1062	Lower Saxony	126
+Walkertshofen	4823	1059	Bavaria	126
+Wallmenroth	5080	783	Rheinland-Pfalz	126
+Wallmerod	5048	795	Rheinland-Pfalz	126
+Walpertskirchen	4826	1198	Bavaria	126
+Wallsbuell	5478	924	Schleswig-Holstein	126
+Walschleben	5107	1093	Thuringia	126
+Walsdorf	5028	672	Rheinland-Pfalz	126
+Walsdorf	4987	1078	Bavaria	126
+Walsheim	4924	813	Rheinland-Pfalz	126
+Walsleben	5294	1266	Brandenburg	126
+Walsrode	5286	959	Lower Saxony	126
+Waltenhausen	4819	1036	Bavaria	126
+Waltenhofen	4767	1031	Bavaria	126
+Walternienburg	5197	1194	Saxony-Anhalt	126
+Waltershausen	5090	1056	Thuringia	126
+Waltrop	5162	740	North Rhine-Westphalia	126
+Walluf	5004	816	Hesse	126
+Wallwitz	5158	1193	Saxony-Anhalt	126
+Wambel	5152	753	North Rhine-Westphalia	126
+Wanna	5374	881	Lower Saxony	126
+Wandersleben	5090	1085	Thuringia	126
+Wanderup	5468	933	Schleswig-Holstein	126
+Wandlitz	5274	1346	Brandenburg	126
+Wandsbek	5358	1008	Free and Hanseatic City of Hamburg	126
+Wanfried	5118	1017	Hesse	126
+Wang	4850	1194	Bavaria	126
+Wangelnstedt	5187	968	Lower Saxony	126
+Wangels	5427	1076	Schleswig-Holstein	126
+Wangen	4769	983	Baden-Wurttemberg	126
+Wangen	5127	1155	Saxony-Anhalt	126
+Wangen	4873	961	Baden-Wurttemberg	126
+Wangenheim	5102	1062	Thuringia	126
+Wanzleben	5206	1144	Saxony-Anhalt	126
+Wankendorf	5411	1021	Schleswig-Holstein	126
+Wannsee	5242	1316	State of Berlin	126
+Wansleben	5146	1175	Saxony-Anhalt	126
+Wannweil	4852	915	Baden-Wurttemberg	126
+Warberg	5218	1092	Lower Saxony	126
+Warburg	5149	915	North Rhine-Westphalia	126
+Wardenburg	5306	820	Lower Saxony	126
+Warder	5421	988	Schleswig-Holstein	126
+Wardow	5393	1241	Mecklenburg-Vorpommern	126
+Varel	5340	814	Lower Saxony	126
+Varrel	5262	873	Lower Saxony	126
+Waren	5352	1268	Mecklenburg-Vorpommern	126
+Warendorf	5195	799	North Rhine-Westphalia	126
+Warin	5380	1171	Mecklenburg-Vorpommern	126
+Warza	5100	1068	Thuringia	126
+Warlow	5334	1141	Mecklenburg-Vorpommern	126
+Warmensteinach	4999	1178	Bavaria	126
+Warmsen	5246	885	Lower Saxony	126
+Warnemuende	5418	1208	Mecklenburg-Vorpommern	126
+Warngau	4783	1172	Bavaria	126
+Warnow	5379	1188	Mecklenburg-Vorpommern	126
+Warpe	5273	910	Lower Saxony	126
+Warsow	5385	1281	Mecklenburg-Vorpommern	126
+Warstein	5144	835	North Rhine-Westphalia	126
+Warthausen	4813	980	Baden-Wurttemberg	126
+Wartenberg	5258	1352	State of Berlin	126
+Wartenberg	4841	1199	Bavaria	126
+Wartenberg-Rohrbach	4953	785	Rheinland-Pfalz	126
+Wartenburg	5181	1278	Saxony-Anhalt	126
+Wartin	5325	1416	Brandenburg	126
+Wartmannsroth	5017	978	Bavaria	126
+Wasbek	5407	990	Schleswig-Holstein	126
+Wasbuttel	5241	1059	Lower Saxony	126
+Waschenbeuren	4876	969	Baden-Wurttemberg	126
+Wassenach	5043	728	Rheinland-Pfalz	126
+Wassenberg	5110	615	North Rhine-Westphalia	126
+Wasserburg	4757	963	Bavaria	126
+Wasserburg	4844	1027	Bavaria	126
+Wasserburg am Inn	4805	1222	Bavaria	126
+Wasserleben	5192	1076	Saxony-Anhalt	126
+Wasserliesch	4971	654	Rheinland-Pfalz	126
+Wasserlosen	5009	1003	Bavaria	126
+Wassertrudingen	4904	1060	Bavaria	126
+Vastorf	5320	1055	Lower Saxony	126
+Wasungen	5066	1037	Thuringia	126
+Wattenbek	5416	1005	Schleswig-Holstein	126
+Watenbuettel	5231	1047	Lower Saxony	126
+Wattendorf	5003	1113	Bavaria	126
+Wattenheim	4952	806	Rheinland-Pfalz	126
+Vatterode	5160	1143	Saxony-Anhalt	126
+Vaterstetten	4811	1177	Bavaria	126
+Wathlingen	5254	1015	Lower Saxony	126
+Wattmannshagen	5378	1241	Mecklenburg-Vorpommern	126
+Wawern	4965	655	Rheinland-Pfalz	126
+Weberstedt	5111	1051	Thuringia	126
+Vechelde	5226	1036	Lower Saxony	126
+Wechingen	4889	1061	Bavaria	126
+Veckenstedt	5190	1073	Saxony-Anhalt	126
+Wechselburg	5100	1278	Saxony	126
+Vechta	5273	829	Lower Saxony	126
+Weede	5392	1037	Schleswig-Holstein	126
+Veddel	5352	1004	Free and Hanseatic City of Hamburg	126
+Wedel	5358	970	Schleswig-Holstein	126
+Weddelbrook	5390	983	Schleswig-Holstein	126
+Weddersleben	5177	1109	Saxony-Anhalt	126
+Wedderstedt	5184	1124	Saxony-Anhalt	126
+Wedding	5255	1336	State of Berlin	126
+Weddingstedt	5423	909	Schleswig-Holstein	126
+Wefensleben	5218	1116	Saxony-Anhalt	126
+Weferlingen	5231	1106	Saxony-Anhalt	126
+Wegberg	5114	628	North Rhine-Westphalia	126
+Wegeleben	5188	1117	Saxony-Anhalt	126
+Vegesack	5318	862	Free Hanseatic City of Bremen	126
+Wegscheid	4860	1379	Bavaria	126
+Wehingen	4815	879	Baden-Wurttemberg	126
+Wehnsen	5242	1026	Lower Saxony	126
+Wehr	5042	722	Rheinland-Pfalz	126
+Wehr	4763	790	Baden-Wurttemberg	126
+Wehrbleck	5263	869	Lower Saxony	126
+Wehrda	5084	876	Hesse	126
+Wehrheim	5030	857	Hesse	126
+Wehringen	4825	1080	Bavaria	126
+Weibern	5041	715	Rheinland-Pfalz	126
+Weibersbrunn	4993	937	Bavaria	126
+Weichering	4872	1132	Bavaria	126
+Weichs	4838	1142	Bavaria	126
+Weida	5077	1206	Thuringia	126
+Weidhausen bei Coburg	5020	1114	Bavaria	126
+Weiden	4968	1216	Bavaria	126
+Weidenbach	4920	1064	Bavaria	126
+Weidenhahn	5055	783	Rheinland-Pfalz	126
+Weidenstetten	4855	1000	Baden-Wurttemberg	126
+Weidenthal	4942	800	Rheinland-Pfalz	126
+Weiding	4926	1276	Bavaria	126
+Weifa	5108	1436	Saxony	126
+Weigendorf	4950	1157	Bavaria	126
+Weigenheim	4958	1026	Bavaria	126
+Weihenzell	4935	1062	Bavaria	126
+Weiherhammer	4963	1207	Bavaria	126
+Weihmichl	4860	1205	Bavaria	126
+Weikersheim	4948	990	Baden-Wurttemberg	126
+Weil	4812	1092	Bavaria	126
+Weil am Rhein	4759	762	Baden-Wurttemberg	126
+Weilar	5077	1015	Thuringia	126
+Weilbach	4967	922	Bavaria	126
+Weilburg	5048	826	Hesse	126
+Weil der Stadt	4875	887	Baden-Wurttemberg	126
+Weilen unter den Rinnen	4819	876	Baden-Wurttemberg	126
+Weiler	5032	712	Rheinland-Pfalz	126
+Weiler	4996	786	Rheinland-Pfalz	126
+Weilerbach	4948	763	Rheinland-Pfalz	126
+Weiler bei Weinsberg	4912	940	Baden-Wurttemberg	126
+Weilersbach	4975	1112	Bavaria	126
+Weiler-Simmerberg	4758	991	Bavaria	126
+Weilerswist	5075	685	North Rhine-Westphalia	126
+Weilheim	4784	1115	Bavaria	126
+Weilheim	4767	823	Baden-Wurttemberg	126
+Weilheim an der Teck	4862	954	Baden-Wurttemberg	126
+Weil im Schonbuch	4862	906	Baden-Wurttemberg	126
+Weilmuenster	5043	838	Hesse	126
+Veilsdorf	5041	1081	Thuringia	126
+Weiltingen	4904	1045	Bavaria	126
+Weimar	5098	1133	Thuringia	126
+Weinbach	5044	829	Hesse	126
+Weinberg	5226	1047	Lower Saxony	126
+Weinbohla	5117	1357	Saxony	126
+Weingarten	4926	829	Rheinland-Pfalz	126
+Weingarten	4905	853	Baden-Wurttemberg	126
+Weingarten	4781	964	Baden-Wurttemberg	126
+Weinheim	4955	867	Baden-Wurttemberg	126
+Weinolsheim	4982	827	Rheinland-Pfalz	126
+Weinsberg	4915	929	Baden-Wurttemberg	126
+Weinsheim	5023	647	Rheinland-Pfalz	126
+Weinsheim	4983	777	Rheinland-Pfalz	126
+Weinstadt-Endersbach	4881	936	Baden-Wurttemberg	126
+Weissach	4885	893	Baden-Wurttemberg	126
+Weissandt-Goelzau	5167	1207	Saxony-Anhalt	126
+Weissbach	4930	960	Baden-Wurttemberg	126
+Weischlitz	5045	1207	Saxony	126
+Weissdorf	5018	1185	Bavaria	126
+Weisel	5012	780	Rheinland-Pfalz	126
+Weisen	5303	1179	Brandenburg	126
+Weisenbach	4873	835	Baden-Wurttemberg	126
+Weissenberg	5120	1466	Saxony	126
+Weissenborn	5092	1188	Thuringia	126
+Weissenborn	5074	1247	Saxony	126
+Weissenborn-Luederode	5153	1042	Thuringia	126
+Weissenbrunn	5020	1135	Bavaria	126
+Weissenburg in Bayern	4903	1097	Bavaria	126
+Weisendorf	4962	1083	Bavaria	126
+Weissenfels	5120	1197	Saxony-Anhalt	126
+Weissenhorn	4831	1016	Bavaria	126
+Weissenohe	4963	1125	Bavaria	126
+Weissensberg	4758	973	Bavaria	126
+Weissenschirmbach	5131	1155	Saxony-Anhalt	126
+Weissensee	5120	1107	Thuringia	126
+Weissensee	5256	1347	State of Berlin	126
+Weissenstadt	5010	1189	Bavaria	126
+Weissenthurm	5042	745	Rheinland-Pfalz	126
+Weissig	5129	1344	Saxony	126
+Weisskeissel	5149	1472	Saxony	126
+Weiskirchen	4955	682	Saarland	126
+Weismain	5009	1124	Bavaria	126
+Weisswasser	5150	1464	Saxony	126
+Weisweil	4820	768	Baden-Wurttemberg	126
+Weitefeld	5073	793	Rheinland-Pfalz	126
+Weiten	4953	654	Saarland	126
+Weitendorf	5390	1135	Mecklenburg-Vorpommern	126
+Weiten-Gesaess	4970	905	Hesse	126
+Weitenhagen	5405	1341	Mecklenburg-Vorpommern	126
+Weitersburg	5042	760	Rheinland-Pfalz	126
+Weiterstadt	4990	859	Hesse	126
+Weitnau	4764	1013	Bavaria	126
+Weitramsdorf	5026	1088	Bavaria	126
+Veitsbronn	4951	1089	Bavaria	126
+Veitshochheim	4983	988	Bavaria	126
+Veitsrodt	4976	730	Rheinland-Pfalz	126
+Weeze	5163	620	North Rhine-Westphalia	126
+Vellahn	5340	1097	Mecklenburg-Vorpommern	126
+Vellberg	4908	988	Baden-Wurttemberg	126
+Velbert	5134	704	North Rhine-Westphalia	126
+Veelboeken	5375	1118	Mecklenburg-Vorpommern	126
+Welbsleben	5171	1142	Saxony-Anhalt	126
+Velburg	4923	1167	Bavaria	126
+Velden	4961	1151	Bavaria	126
+Velden	4837	1226	Bavaria	126
+Welden	4846	1066	Bavaria	126
+Veldenz	4989	702	Rheinland-Pfalz	126
+Welle	5324	980	Lower Saxony	126
+Velen	5189	699	North Rhine-Westphalia	126
+Wellen	5215	1144	Saxony-Anhalt	126
+Wellen	4967	643	Rheinland-Pfalz	126
+Wellendingen	4815	870	Baden-Wurttemberg	126
+Velgast	5427	1281	Mecklenburg-Vorpommern	126
+Welgesheim	4988	797	Rheinland-Pfalz	126
+Welling	5033	732	Rheinland-Pfalz	126
+Wellinghofen	5147	749	North Rhine-Westphalia	126
+Wellingsbuettel	5364	1008	Free and Hanseatic City of Hamburg	126
+Welzheim	4888	963	Baden-Wurttemberg	126
+Welzow	5158	1417	Brandenburg	126
+Vellmar	5136	948	Hesse	126
+Velpke	5241	1094	Lower Saxony	126
+Welschbillig	4985	657	Rheinland-Pfalz	126
+Welschneudorf	5037	780	Rheinland-Pfalz	126
+Welsleben	5200	1164	Saxony-Anhalt	126
+Veltheim	5222	1068	Lower Saxony	126
+Velten	5269	1318	Brandenburg	126
+Veltenhof	5231	1049	Lower Saxony	126
+Welterod	5013	788	Rheinland-Pfalz	126
+Welver	5162	797	North Rhine-Westphalia	126
+Wemb	5159	618	North Rhine-Westphalia	126
+Wemding	4887	1072	Bavaria	126
+Wendeburg	5233	1039	Lower Saxony	126
+Wendelsheim	4977	800	Rheinland-Pfalz	126
+Wendelstein	4935	1115	Bavaria	126
+Wenden	5232	1051	Lower Saxony	126
+Wenden	5097	787	North Rhine-Westphalia	126
+Vendersheim	4987	807	Rheinland-Pfalz	126
+Wendisch Baggendorf	5407	1294	Mecklenburg-Vorpommern	126
+Wendisch Evern	5322	1047	Lower Saxony	126
+Wendisch Rietz	5222	1401	Brandenburg	126
+Wendlingen am Neckar	4867	938	Baden-Wurttemberg	126
+Wendorf	5426	1308	Mecklenburg-Vorpommern	126
+Wendtorf	5441	1029	Schleswig-Holstein	126
+Weener	5317	735	Lower Saxony	126
+Weng	4866	1237	Bavaria	126
+Wengelsdorf	5128	1204	Saxony-Anhalt	126
+Veenhusen	5329	749	Lower Saxony	126
+Wennigsen	5227	957	Lower Saxony	126
+Venningen	4928	817	Rheinland-Pfalz	126
+Wenze	5256	1113	Saxony-Anhalt	126
+Wenzenbach	4908	1220	Bavaria	126
+Wenzendorf	5335	977	Lower Saxony	126
+Wenzlow	5230	1245	Brandenburg	126
+Wensin	5398	1042	Schleswig-Holstein	126
+Wentorf	5368	1047	Schleswig-Holstein	126
+Wentorf bei Hamburg	5350	1025	Schleswig-Holstein	126
+Ventschow	5379	1158	Mecklenburg-Vorpommern	126
+Venusberg	5070	1302	Saxony	126
+Werbach	4967	964	Baden-Wurttemberg	126
+Werben	5286	1198	Saxony-Anhalt	126
+Werben	5182	1418	Brandenburg	126
+Werda	5044	1230	Saxony	126
+Werdau	5074	1238	Saxony	126
+Verden	5292	924	Lower Saxony	126
+Werder	5350	1201	Mecklenburg-Vorpommern	126
+Werder	5238	1293	Brandenburg	126
+Werdervorstadt	5364	1143	Mecklenburg-Vorpommern	126
+Werdohl	5126	777	North Rhine-Westphalia	126
+Werdum	5366	772	Lower Saxony	126
+Werftpfuhl	5266	1379	Brandenburg	126
+Veringenstadt	4819	921	Baden-Wurttemberg	126
+Verl	5188	852	North Rhine-Westphalia	126
+Werl	5155	791	North Rhine-Westphalia	126
+Werlaburgdorf	5205	1054	Lower Saxony	126
+Werlte	5285	767	Lower Saxony	126
+Wermelskirchen	5114	722	North Rhine-Westphalia	126
+Wermsdorf	5128	1295	Saxony	126
+Wernau	4869	942	Baden-Wurttemberg	126
+Wernberg-Koblitz	4954	1216	Bavaria	126
+Wernburg	5068	1160	Thuringia	126
+Werne	5166	763	North Rhine-Westphalia	126
+Werneck	4998	1010	Bavaria	126
+Wernersberg	4919	793	Rheinland-Pfalz	126
+Werneuchen	5263	1373	Brandenburg	126
+Wernigerode	5184	1078	Saxony-Anhalt	126
+Werningshausen	5114	1100	Thuringia	126
+Wernshausen	5072	1035	Thuringia	126
+Werpeloh	5287	751	Lower Saxony	126
+Versmold	5204	815	North Rhine-Westphalia	126
+Wershofen	5044	681	Rheinland-Pfalz	126
+Wersten	5118	681	North Rhine-Westphalia	126
+Wertach	4760	1041	Bavaria	126
+Wertheim	4976	951	Baden-Wurttemberg	126
+Werther	5208	842	North Rhine-Westphalia	126
+Wertingen	4856	1068	Bavaria	126
+Wees	5481	952	Schleswig-Holstein	126
+Wesel	5167	662	North Rhine-Westphalia	126
+Weselberg	4934	761	Rheinland-Pfalz	126
+Wesselburen	5421	892	Schleswig-Holstein	126
+Wesseling	5083	697	North Rhine-Westphalia	126
+Wesseln	5421	908	Schleswig-Holstein	126
+Wesenberg	5328	1297	Mecklenburg-Vorpommern	126
+Wesenberg	5383	1055	Schleswig-Holstein	126
+Wesendorf	5260	1053	Lower Saxony	126
+Wessin	5357	1173	Mecklenburg-Vorpommern	126
+Wessling	4807	1125	Bavaria	126
+Wessobrunn	4787	1102	Bavaria	126
+Westhagen	5240	1074	Lower Saxony	126
+Westhausen	5102	1068	Thuringia	126
+Westhausen	5032	1066	Thuringia	126
+Westhausen	4888	1018	Baden-Wurttemberg	126
+Westdorf	5174	1144	Saxony-Anhalt	126
+Weste	5306	1070	Lower Saxony	126
+Westheim	4925	832	Rheinland-Pfalz	126
+Westheim	4900	1067	Bavaria	126
+Westheim	4839	1082	Bavaria	126
+Vestenbergsgreuth	4969	1065	Bavaria	126
+Westend	5252	1328	State of Berlin	126
+Westendorf	4857	1084	Bavaria	126
+Westendorf	4793	1072	Bavaria	126
+Westensee	5427	990	Schleswig-Holstein	126
+Westerrade	5393	1046	Schleswig-Holstein	126
+Westerau	5378	1049	Schleswig-Holstein	126
+Westerhausen	5181	1106	Saxony-Anhalt	126
+Westerburg	5056	797	Rheinland-Pfalz	126
+Westerdeichstrich	5416	886	Schleswig-Holstein	126
+Westeregeln	5196	1139	Saxony-Anhalt	126
+Westerheim	4852	962	Baden-Wurttemberg	126
+Westerheim	4802	1030	Bavaria	126
+Westerfilde	5154	737	North Rhine-Westphalia	126
+Westergellersen	5323	1025	Lower Saxony	126
+Westerkappeln	5232	788	North Rhine-Westphalia	126
+Westerland	5491	830	Schleswig-Holstein	126
+Westernohe	5059	810	Rheinland-Pfalz	126
+Wester-Ohrstedt	5451	919	Schleswig-Holstein	126
+Westerholz	5449	927	Schleswig-Holstein	126
+Westerholt	5359	746	Lower Saxony	126
+Westerronfeld	5428	965	Schleswig-Holstein	126
+Westerhorn	5386	968	Schleswig-Holstein	126
+Westerstede	5326	793	Lower Saxony	126
+Westerstetten	4852	995	Baden-Wurttemberg	126
+Westertimke	5324	913	Lower Saxony	126
+Westerwalsede	5303	936	Lower Saxony	126
+Westfeld	5205	992	Lower Saxony	126
+Westhofen	4970	825	Rheinland-Pfalz	126
+Westrich	5152	735	North Rhine-Westphalia	126
+Weststadt	5363	1140	Mecklenburg-Vorpommern	126
+Wethau	5114	1186	Saxony-Anhalt	126
+Wettbergen	5233	969	Lower Saxony	126
+Wettelrode	5152	1129	Saxony-Anhalt	126
+Vettelschoss	5062	735	Rheinland-Pfalz	126
+Wetter	5139	739	North Rhine-Westphalia	126
+Wetter	5090	872	Hesse	126
+Wetterzeube	5100	1202	Saxony-Anhalt	126
+Wettin	5159	1181	Saxony-Anhalt	126
+Wetzendorf	4947	1104	Bavaria	126
+Wetzlar	5056	850	Hesse	126
+Wettringen	5221	732	North Rhine-Westphalia	126
+Wettringen	4926	1016	Bavaria	126
+Wettrup	5259	760	Lower Saxony	126
+Vetschau	5179	1408	Brandenburg	126
+Wetschen	5261	845	Lower Saxony	126
+Vettweiss	5073	660	North Rhine-Westphalia	126
+Wewelsfleth	5385	941	Schleswig-Holstein	126
+Weyarn	4786	1180	Bavaria	126
+Weyer	5018	772	Rheinland-Pfalz	126
+Weyerbusch	5072	755	Rheinland-Pfalz	126
+Weyhausen	5246	1072	Lower Saxony	126
+Weyher	4927	809	Rheinland-Pfalz	126
+Wickede	5153	762	North Rhine-Westphalia	126
+Wickede	5150	787	North Rhine-Westphalia	126
+Wickerstedt	5106	1154	Thuringia	126
+Wichlinghofen	5145	749	North Rhine-Westphalia	126
+Widdern	4932	942	Baden-Wurttemberg	126
+Wieck	5441	1258	Mecklenburg-Vorpommern	126
+Viechtach	4908	1289	Bavaria	126
+Wied	5064	776	Rheinland-Pfalz	126
+Wieda	5163	1059	Lower Saxony	126
+Wiedemar	5147	1220	Saxony	126
+Wieden	4784	788	Baden-Wurttemberg	126
+Wiedensahl	5238	912	Lower Saxony	126
+Wiedergeltingen	4804	1067	Bavaria	126
+Wiederstedt	5167	1153	Saxony-Anhalt	126
+Wiednitz	5139	1403	Saxony	126
+Wiefelstede	5326	812	Lower Saxony	126
+Wiehe	5127	1141	Thuringia	126
+Wiehl	5095	755	North Rhine-Westphalia	126
+Wiek	5462	1329	Mecklenburg-Vorpommern	126
+Vielank	5324	1114	Mecklenburg-Vorpommern	126
+Vielbach	5051	777	Rheinland-Pfalz	126
+Wielen	5255	672	Lower Saxony	126
+Vielist	5355	1264	Mecklenburg-Vorpommern	126
+Wiemersdorf	5396	990	Schleswig-Holstein	126
+Wiendorf	5395	1215	Mecklenburg-Vorpommern	126
+Vienenburg	5195	1056	Lower Saxony	126
+Wienhausen	5258	1019	Lower Saxony	126
+Wienrode	5177	1097	Saxony-Anhalt	126
+Vierden	5333	951	Lower Saxony	126
+Viereck	5355	1404	Mecklenburg-Vorpommern	126
+Wieren	5289	1066	Lower Saxony	126
+Viereth-Trunstadt	4992	1078	Bavaria	126
+Vierkirchen	4837	1147	Bavaria	126
+Viernau	5066	1056	Thuringia	126
+Viernheim	4954	858	Hesse	126
+Wiernsheim	4888	885	Baden-Wurttemberg	126
+Vierhofen	5327	1022	Lower Saxony	126
+Viersen	5125	639	North Rhine-Westphalia	126
+Wies	4775	777	Baden-Wurttemberg	126
+Wiesa	5061	1301	Saxony	126
+Wiesau	4991	1219	Bavaria	126
+Wiesbaden	5009	824	Hesse	126
+Wiesbaum	5034	667	Rheinland-Pfalz	126
+Wieseck	5061	870	Hesse	126
+Wiesen	5012	937	Bavaria	126
+Wiesenau	5223	1459	Brandenburg	126
+Wiesenbach	4936	880	Baden-Wurttemberg	126
+Wiesenbronn	4975	1030	Bavaria	126
+Wiesenburg	5211	1246	Brandenburg	126
+Wiesenfelden	4904	1254	Bavaria	126
+Wiesensteig	4856	963	Baden-Wurttemberg	126
+Wiesent	4902	1238	Bavaria	126
+Wiesenthal	5070	1017	Thuringia	126
+Wiesenthau	4971	1114	Bavaria	126
+Wiesentheid	4979	1035	Bavaria	126
+Wieslet	4769	780	Baden-Wurttemberg	126
+Wiesloch	4930	870	Baden-Wurttemberg	126
+Wiesmoor	5342	774	Lower Saxony	126
+Wiesthal	5003	943	Bavaria	126
+Wietze	5265	983	Lower Saxony	126
+Wietzen	5272	908	Lower Saxony	126
+Wietzendorf	5292	998	Lower Saxony	126
+Wietmarschen	5252	713	Lower Saxony	126
+Viewegs Garten	5226	1054	Lower Saxony	126
+Wiggensbach	4775	1023	Bavaria	126
+Wixhausen	4993	865	Hesse	126
+Willanzheim	4968	1023	Bavaria	126
+Wilburgstetten	4902	1040	Bavaria	126
+Wildberg	5365	1312	Mecklenburg-Vorpommern	126
+Wildberg	4862	875	Baden-Wurttemberg	126
+Wildemann	5183	1028	Lower Saxony	126
+Wildenberg	4873	1190	Bavaria	126
+Wildenfels	5067	1261	Saxony	126
+Wildenhain	5131	1348	Saxony	126
+Wildeshausen	5289	843	Lower Saxony	126
+Wildetaube	5072	1212	Thuringia	126
+Wildflecken	5038	991	Bavaria	126
+Wildpoldsried	4777	1040	Bavaria	126
+Wildsteig	4770	1094	Bavaria	126
+Willebadessen	5163	904	North Rhine-Westphalia	126
+Villenbach	4851	1061	Bavaria	126
+Wilgartswiesen	4921	787	Rheinland-Pfalz	126
+Vilgertshofen	4795	1092	Bavaria	126
+Wilhelmitor - Nord	5226	1050	Lower Saxony	126
+Wilhelmitor - Sued	5225	1051	Lower Saxony	126
+Wilhelmshaven	5355	810	Lower Saxony	126
+Wilhelmsburg	5350	1002	Free and Hanseatic City of Hamburg	126
+Wilhelmsburg	5364	1386	Mecklenburg-Vorpommern	126
+Wilhelmsdorf	4956	1074	Bavaria	126
+Wilhelmsdorf	4787	943	Baden-Wurttemberg	126
+Wilhelmsfeld	4947	875	Baden-Wurttemberg	126
+Wilhelmsruh	5259	1337	State of Berlin	126
+Wilhelmstadt	5252	1319	State of Berlin	126
+Wilhelmsthal	5031	1137	Bavaria	126
+Wilhermsdorf	4948	1072	Bavaria	126
+Willich	5126	655	North Rhine-Westphalia	126
+Willingen	5129	861	Hesse	126
+Villingendorf	4820	858	Baden-Wurttemberg	126
+Villingen-Schwenningen	4806	849	Baden-Wurttemberg	126
+Willingshausen	5085	920	Hesse	126
+Wilkau-Hasslau	5068	1251	Saxony	126
+Villmar	5039	819	Hesse	126
+Willmars	5050	1025	Bavaria	126
+Willmenrod	5054	798	Rheinland-Pfalz	126
+Willmering	4925	1267	Bavaria	126
+Wilmersdorf	5248	1332	State of Berlin	126
+Wilnsdorf	5082	810	North Rhine-Westphalia	126
+Willroth	5057	753	Rheinland-Pfalz	126
+Willsbach	4914	936	Baden-Wurttemberg	126
+Vilsbiburg	4845	1236	Bavaria	126
+Wilsdruff	5105	1354	Saxony	126
+Vilseck	4961	1180	Bavaria	126
+Vilsheim	4845	1211	Bavaria	126
+Wilsleben	5180	1143	Saxony-Anhalt	126
+Vilshofen	4863	1319	Bavaria	126
+Willstaett	4854	789	Baden-Wurttemberg	126
+Wilstedt	5319	910	Lower Saxony	126
+Wilster	5392	937	Schleswig-Holstein	126
+Wilsum	5253	685	Lower Saxony	126
+Wilthen	5110	1439	Saxony	126
+Wiltingen	4966	659	Rheinland-Pfalz	126
+Wimmelburg	5152	1151	Saxony-Anhalt	126
+Wimsheim	4885	883	Baden-Wurttemberg	126
+Wincheringen	4961	643	Rheinland-Pfalz	126
+Windach	4807	1103	Bavaria	126
+Windhagen	5064	735	Rheinland-Pfalz	126
+Windhausen	5179	1021	Lower Saxony	126
+Windberg	4894	1275	Bavaria	126
+Windbergen	5405	912	Schleswig-Holstein	126
+Windeby	5446	978	Schleswig-Holstein	126
+Windehausen	5147	1087	Thuringia	126
+Windelsbach	4940	1030	Bavaria	126
+Winden	5033	783	Rheinland-Pfalz	126
+Winden	4910	812	Rheinland-Pfalz	126
+Windesheim	4990	782	Rheinland-Pfalz	126
+Windischenbernsdorf	5086	1202	Thuringia	126
+Windischeschenbach	4980	1216	Bavaria	126
+Windischleuba	5102	1247	Thuringia	126
+Windsbach	4925	1083	Bavaria	126
+Winnemark	5462	992	Schleswig-Holstein	126
+Winnenden	4888	940	Baden-Wurttemberg	126
+Winnert	5443	920	Schleswig-Holstein	126
+Wingerode	5139	1024	Thuringia	126
+Wingst	5374	908	Lower Saxony	126
+Winhoring	4827	1265	Bavaria	126
+Winnigstedt	5207	1077	Lower Saxony	126
+Vinningen	4916	755	Rheinland-Pfalz	126
+Winningen	5182	1145	Saxony-Anhalt	126
+Winningen	5032	752	Rheinland-Pfalz	126
+Winzenburg	5193	993	Lower Saxony	126
+Winzer	4872	1308	Bavaria	126
+Winkelhaid	4939	1130	Bavaria	126
+Winkelsett	5287	853	Lower Saxony	126
+Winklarn	4943	1248	Bavaria	126
+Winsen	5336	1021	Lower Saxony	126
+Winsen	5268	991	Lower Saxony	126
+Winterhausen	4971	1002	Bavaria	126
+Winterbach	4987	763	Rheinland-Pfalz	126
+Winterbach	4930	747	Rheinland-Pfalz	126
+Winterbach	4880	948	Baden-Wurttemberg	126
+Winterbach	4847	1048	Bavaria	126
+Winterberg	5119	853	North Rhine-Westphalia	126
+Winterfeld	5274	1125	Saxony-Anhalt	126
+Winterrieden	4812	1023	Bavaria	126
+Winterlingen	4818	912	Baden-Wurttemberg	126
+Wintersdorf	5105	1235	Thuringia	126
+Winterspelt	5022	622	Rheinland-Pfalz	126
+Winterhude	5359	1001	Free and Hanseatic City of Hamburg	126
+Wintzingerode	5144	1033	Thuringia	126
+Wintrich	4988	695	Rheinland-Pfalz	126
+Winnweiler	4957	785	Rheinland-Pfalz	126
+Viol	5457	918	Schleswig-Holstein	126
+Vippachedelhausen	5108	1121	Thuringia	126
+Wipperdorf	5146	1064	Thuringia	126
+Wipperfuerth	5112	740	North Rhine-Westphalia	126
+Wipfeld	4992	1017	Bavaria	126
+Wippingen	5292	741	Lower Saxony	126
+Wippra	5157	1127	Saxony-Anhalt	126
+Wirdum	5348	721	Lower Saxony	126
+Wirges	5047	780	Rheinland-Pfalz	126
+Wirsberg	5011	1161	Bavaria	126
+Visbek	5284	831	Lower Saxony	126
+Wisch	5441	1034	Schleswig-Holstein	126
+Wischhafen	5378	932	Lower Saxony	126
+Wischroda	5116	1155	Saxony-Anhalt	126
+Visselhoevede	5299	958	Lower Saxony	126
+Wissen	5078	773	Rheinland-Pfalz	126
+Wissmannsdorf	4998	645	Rheinland-Pfalz	126
+Wismar	5389	1146	Mecklenburg-Vorpommern	126
+Wistedt	5327	968	Lower Saxony	126
+Wittbek	5447	921	Schleswig-Holstein	126
+Wittdun	5463	839	Schleswig-Holstein	126
+Wittelshofen	4906	1048	Bavaria	126
+Witten	5144	735	North Rhine-Westphalia	126
+Wittenau	5259	1332	State of Berlin	126
+Wittenbeck	5412	1179	Mecklenburg-Vorpommern	126
+Wittenberg	5187	1265	Saxony-Anhalt	126
+Wittenberge	5300	1175	Brandenburg	126
+Wittenborn	5392	1022	Schleswig-Holstein	126
+Wittenburg	5351	1108	Mecklenburg-Vorpommern	126
+Wittenfoerden	5363	1133	Mecklenburg-Vorpommern	126
+Wittenhagen	5418	1307	Mecklenburg-Vorpommern	126
+Witterda	5104	1089	Thuringia	126
+Wittgendorf	5098	1219	Saxony-Anhalt	126
+Wittgensdorf	5088	1287	Saxony	126
+Wittgert	5050	770	Rheinland-Pfalz	126
+Wittichenau	5138	1424	Saxony	126
+Wittingen	5273	1074	Lower Saxony	126
+Wittislingen	4862	1042	Bavaria	126
+Witzeeze	5345	1061	Schleswig-Holstein	126
+Vitzenburg	5130	1157	Saxony-Anhalt	126
+Witzenhausen	5134	986	Hesse	126
+Witzhave	5357	1034	Schleswig-Holstein	126
+Witzin	5372	1192	Mecklenburg-Vorpommern	126
+Witzleben	5082	1112	Thuringia	126
+Witzmannsberg	4862	1349	Bavaria	126
+Witzwort	5440	898	Schleswig-Holstein	126
+Wittlich	4999	689	Rheinland-Pfalz	126
+Wittlingen	4766	765	Baden-Wurttemberg	126
+Wittmar	5213	1064	Lower Saxony	126
+Wittmund	5358	778	Lower Saxony	126
+Wittnau	4795	782	Baden-Wurttemberg	126
+Wittorf	5406	997	Schleswig-Holstein	126
+Wittorf	5333	1038	Lower Saxony	126
+Wittorf	5301	952	Lower Saxony	126
+Wittstock	5316	1248	Brandenburg	126
+Vlotho	5217	886	North Rhine-Westphalia	126
+Vockerode	5185	1235	Saxony-Anhalt	126
+Woebbelin	5340	1150	Mecklenburg-Vorpommern	126
+Voegelsen	5327	1035	Lower Saxony	126
+Woelfis	5081	1078	Thuringia	126
+Voelkenrode	5230	1044	Lower Saxony	126
+Voelkershausen	5080	1005	Thuringia	126
+Voelklingen	4925	686	Saarland	126
+Voelschow	5388	1334	Mecklenburg-Vorpommern	126
+Voerde	5160	669	North Rhine-Westphalia	126
+Woerlitz	5184	1242	Saxony-Anhalt	126
+Woerth am Rhein	4905	826	Rheinland-Pfalz	126
+Woerthsee	4807	1120	Bavaria	126
+Woessingen	4901	861	Baden-Wurttemberg	126
+Vogelsang	5218	1466	Brandenburg	126
+Vogelsberg	5113	1125	Thuringia	126
+Woggersin	5361	1323	Mecklenburg-Vorpommern	126
+Vogt	4777	977	Baden-Wurttemberg	126
+Vogtareuth	4795	1218	Bavaria	126
+Vogtsburg	4810	764	Baden-Wurttemberg	126
+Vohburg an der Donau	4877	1162	Bavaria	126
+Vohenstrauss	4962	1234	Bavaria	126
+Vohl	5121	895	Hesse	126
+Wohlde	5441	930	Schleswig-Holstein	126
+Wohldorf-Ohlstedt	5369	1013	Free and Hanseatic City of Hamburg	126
+Wohlmirstedt	5125	1146	Saxony-Anhalt	126
+Wohlsborn	5103	1137	Thuringia	126
+Wohlsdorf	5176	1187	Saxony-Anhalt	126
+Wohltorf	5352	1029	Schleswig-Holstein	126
+Wohnbach	5043	883	Hesse	126
+Wohnste	5336	953	Lower Saxony	126
+Wohrden	5417	899	Schleswig-Holstein	126
+Vohrenbach	4805	830	Baden-Wurttemberg	126
+Vohringen	4833	866	Baden-Wurttemberg	126
+Vohringen	4828	1008	Bavaria	126
+Voigtstedt	5139	1131	Thuringia	126
+Wollbach	5037	1023	Bavaria	126
+Wollbrandshausen	5158	1017	Lower Saxony	126
+Wolde	5368	1308	Mecklenburg-Vorpommern	126
+Woldegk	5346	1358	Mecklenburg-Vorpommern	126
+Woldert	5060	765	Rheinland-Pfalz	126
+Vollersode	5333	891	Lower Saxony	126
+Wolfach	4829	822	Baden-Wurttemberg	126
+Wolfegg	4782	979	Baden-Wurttemberg	126
+Wolfen	5166	1227	Saxony-Anhalt	126
+Wolfenbuettel	5216	1054	Lower Saxony	126
+Wolferlingen	5056	785	Rheinland-Pfalz	126
+Wolferode	5151	1151	Saxony-Anhalt	126
+Wolfersdorf	4848	1171	Bavaria	126
+Wolfersheim	5040	882	Hesse	126
+Wolferstadt	4890	1078	Bavaria	126
+Wolferstedt	5143	1143	Saxony-Anhalt	126
+Wolfertschwenden	4789	1027	Bavaria	126
+Wolfhagen	5133	917	Hesse	126
+Wolframs-Eschenbach	4923	1073	Bavaria	126
+Wolfratshausen	4791	1142	Bavaria	126
+Wolfsburg	5242	1078	Lower Saxony	126
+Wolfsburg-Unkeroda	5093	1027	Thuringia	126
+Wolfschlugen	4865	928	Baden-Wurttemberg	126
+Wolfsegg	4911	1198	Bavaria	126
+Wolfsheim	4987	804	Rheinland-Pfalz	126
+Wolfstein	4958	760	Rheinland-Pfalz	126
+Wolgast	5405	1377	Mecklenburg-Vorpommern	126
+Wollin	5228	1247	Brandenburg	126
+Volkach	4986	1023	Bavaria	126
+Wolken	5033	747	Rheinland-Pfalz	126
+Volkenschwand	4860	1188	Bavaria	126
+Wolkenstein	5066	1307	Saxony	126
+Volkersweiler	4917	793	Rheinland-Pfalz	126
+Volkertshausen	4782	887	Baden-Wurttemberg	126
+Volkesfeld	5040	715	Rheinland-Pfalz	126
+Volkmarode	5229	1060	Lower Saxony	126
+Volkmarsen	5141	912	Hesse	126
+Wolkramshausen	5142	1074	Thuringia	126
+Volksdorf	5365	1018	Free and Hanseatic City of Hamburg	126
+Volxheim	4982	793	Rheinland-Pfalz	126
+Volkstedt	5156	1156	Saxony-Anhalt	126
+Wollmatingen	4769	915	Baden-Wurttemberg	126
+Vollmersbach	4973	732	Rheinland-Pfalz	126
+Wolmirsleben	5195	1148	Saxony-Anhalt	126
+Wolmirstedt	5225	1163	Saxony-Anhalt	126
+Wolnzach	4860	1163	Bavaria	126
+Wolpertshausen	4917	984	Baden-Wurttemberg	126
+Wolpertswende	4789	961	Baden-Wurttemberg	126
+Wolpinghausen	5242	923	Lower Saxony	126
+Volpke	5214	1110	Saxony-Anhalt	126
+Vollrathsruhe	5364	1249	Mecklenburg-Vorpommern	126
+Wolsdorf	5219	1094	Lower Saxony	126
+Wolsfeld	4991	647	Rheinland-Pfalz	126
+Wollstein	4982	797	Rheinland-Pfalz	126
+Woltershausen	5198	995	Lower Saxony	126
+Woltersdorf	5295	1122	Lower Saxony	126
+Woltersdorf	5246	1375	Brandenburg	126
+Voltlage	5243	775	Lower Saxony	126
+Wonfurt	5002	1047	Bavaria	126
+Wonsheim	4978	797	Rheinland-Pfalz	126
+Wonsees	4998	1130	Bavaria	126
+Vorra	4956	1149	Bavaria	126
+Vorbach	4982	1174	Bavaria	126
+Worbis	5142	1036	Thuringia	126
+Vorderweidenthal	4913	788	Rheinland-Pfalz	126
+Vordorf	5237	1052	Lower Saxony	126
+Woringen	4792	1020	Bavaria	126
+Worringen	5106	686	North Rhine-Westphalia	126
+Worms	4963	836	Rheinland-Pfalz	126
+Wormsdorf	5213	1119	Saxony-Anhalt	126
+Worpswede	5322	893	Lower Saxony	126
+Worrstadt	4985	812	Rheinland-Pfalz	126
+Vorstetten	4807	785	Baden-Wurttemberg	126
+Wort	4903	1027	Baden-Wurttemberg	126
+Worth	4825	1190	Bavaria	126
+Worth am Main	4980	915	Bavaria	126
+Worth an der Donau	4900	1241	Bavaria	126
+Worth an der Isar	4862	1234	Bavaria	126
+Vorwerk	5319	915	Lower Saxony	126
+Vreden	5204	683	North Rhine-Westphalia	126
+Wredenhagen	5329	1252	Mecklenburg-Vorpommern	126
+Wremen	5365	852	Lower Saxony	126
+Vrees	5289	777	Lower Saxony	126
+Wrestedt	5290	1057	Lower Saxony	126
+Wriedel	5303	1030	Lower Saxony	126
+Wriezen	5272	1413	Brandenburg	126
+Wrixum	5470	855	Schleswig-Holstein	126
+Wrist	5393	975	Schleswig-Holstein	126
+Wrohm	5421	938	Schleswig-Holstein	126
+Wuelfel	5233	978	Lower Saxony	126
+Wuelferode	5233	985	Lower Saxony	126
+Wuelfershausen	5033	1034	Bavaria	126
+Wuelfrath	5128	704	North Rhine-Westphalia	126
+Wuelperode	5198	1060	Saxony-Anhalt	126
+Wuenschendorf	5080	1210	Thuringia	126
+Wuerchwitz	5102	1223	Saxony-Anhalt	126
+Wuerzburg	4979	995	Bavaria	126
+Wuerselen	5082	613	North Rhine-Westphalia	126
+Wuestheuterode	5132	1006	Thuringia	126
+Wulfen	5182	1193	Saxony-Anhalt	126
+Wulferstedt	5202	1113	Saxony-Anhalt	126
+Wulfsen	5330	1014	Lower Saxony	126
+Wulften	5166	1017	Lower Saxony	126
+Wulkenzin	5354	1317	Mecklenburg-Vorpommern	126
+Wulknitz	5137	1340	Saxony	126
+Wulsbuettel	5332	867	Lower Saxony	126
+Wundersleben	5115	1104	Thuringia	126
+Wunsiedel	5004	1200	Bavaria	126
+Wunstorf	5242	944	Lower Saxony	126
+Wuppertal	5126	715	North Rhine-Westphalia	126
+Wurzbach	5046	1154	Thuringia	126
+Wurzen	5137	1274	Saxony	126
+Wurmannsquick	4835	1279	Bavaria	126
+Wurmberg	4887	882	Baden-Wurttemberg	126
+Wurmlingen	4800	878	Baden-Wurttemberg	126
+Wurmsham	4835	1233	Bavaria	126
+Wust	5255	1211	Saxony-Anhalt	126
+Wustenrot	4908	946	Baden-Wurttemberg	126
+Wusterhausen	5289	1246	Brandenburg	126
+Wustermark	5255	1295	Brandenburg	126
+Wusterhusen	5411	1362	Mecklenburg-Vorpommern	126
+Wusterwitz	5237	1238	Brandenburg	126
+Wustrow	5348	1316	Mecklenburg-Vorpommern	126
+Wustrow	5292	1113	Lower Saxony	126
+Wutoeschingen	4766	837	Baden-Wurttemberg	126
+Wyhl	4817	765	Baden-Wurttemberg	126
+Wyk auf Foehr	5469	857	Schleswig-Holstein	126
+Yach	4816	809	Baden-Wurttemberg	126

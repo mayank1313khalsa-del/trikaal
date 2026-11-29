@@ -1,0 +1,256 @@
+Aihol	2393	9398	560	42
+Andro	2475	9404			t
+Angbrashu	2439	9401	4203	11
+Angem	2506	9409	2259	16
+Atengba	2492	9335	367	17
+Bhalok	2499	9352	367	5
+Berabak	2474	9312	5589	7
+Bishenpur	2463	9376	4259	1
+Bishnupur	2463	9376			t
+Boljang	2462	9440	6319	31
+Bongba Khulen	2484	9448	193	34
+Bongbal Khulen	2472	9416	6319	11
+Bukpi	2421	9324	3095	45
+Bungte Chiru	2464	9373	4259	3
+Buri Bazar	2471	9384	4298	3
+Chahong Khuno	2488	9464	193	38
+Chakpi Karong	2421	9390	560	10
+Chalong	2424	9407	560	21
+Chammu	2506	9465	193	30
+Chandel	2433	9400	4203	13
+Changmun	2457	9325	5589	29
+Charoi Chakoklong	2477	9364	4201	20
+Chassud	2480	9451	193	39
+Chaton	2530	9373	2259	29
+Chattrik	2497	9462	193	31
+Chilivai Phaibung	2541	9435	5677	19
+Chingai	2531	9450	193	26
+Chingjui	2540	9442	5677	22
+Chingmai Khullen	2547	9436	5677	13
+Churachandpur	2433	9367			t
+fekku	2567	9450			aPhek
+Gaziphema	2550	9439	5677	12
+Gouthang	2448	9357	6320	17
+Hanggou	2490	9440	193	25
+Haochong	2488	9369	5670	20
+Heingang	2486	9395			t
+Heirok	2459	9407	39	1
+Hengken	2429	9387	560	1
+Henglep	2450	9350	6320	24
+Hengtam	2408	9360	3095	28
+Hill Town	2434	9369	3095	2
+Humine	2472	9457	6319	49
+Humpum	2507	9435	193	6
+Hungphun	2512	9436			aUkhrul
+IMF	2481	9394			aImphal
+Imphal	2481	9394			t
+imphala	2481	9394			aImphal
+Impkhal	2481	9394			aImphal
+Ishok	2468	9384	4298	2
+Jessami	2562	9454	1067	6
+Zhobumai	2547	9437	5677	13
+Jiribam	2480	9312			t
+Joipi	2528	9344	367	30
+Jun	2418	9393	560	14
+Kadi	2530	9377	2259	26
+Kaiphundai	2479	9322	5589	10
+kakacim khunau	2440	9390			aKakching Khunou
+kakacina khuno'u	2440	9390			aKakching Khunou
+Kakching	2450	9398			t
+Kakching Khunou	2440	9390			t
+ka ke qin ge ku nuo wu	2440	9390			aKakching Khunou
+Kalapahar	2513	9396	2259	3
+Kamjong	2486	9452	193	33
+Kampha	2509	9423	193	14
+Kampang	2444	9424	4928	22
+Khamson	2520	9415	2259	18
+Kandihang	2503	9332	367	17
+Khangabok	2462	9401	307	3
+Kangchup Geljang	2487	9381	5670	9
+Kangchup Khul	2487	9377	5670	12
+Kanglatongbi	2498	9389	4200	4
+Kangpat	2468	9449	6319	41
+Kangpokpi	2515	9397			t
+Kangreng	2445	9311	4198	36
+Kang-gum	2460	9441	6319	33
+Kangvai	2443	9372	6320	2
+Kanjang	2548	9392	1873	18
+Kharasom	2547	9447	5677	21
+Karong	2530	9404	2259	18
+Kasom Khullen	2496	9425	193	21
+Kasom Khullen	2468	9427	6319	18
+Katang	2519	9356	367	21
+Khebuching	2493	9352	367	10
+Keirao Bitra	2471	9397			t
+Kekrima	2558	9422	5677	8
+Khengoi	2403	9410	4928	31
+Kiyamgei	2474	9394			t
+Khoinoi	2422	9378	560	13
+Koiri	2524	9445	193	16
+Kolhen	2444	9350	3095	21
+Khubung Khulen	2417	9401	560	19
+Khullakpam	2462	9401	307	2
+Kumbi	2443	9381			t
+Khunpham	2468	9386	4298	4
+Khunthak	2420	9411	4928	20
+Kwakta	2445	9373			t
+Lagairong	2470	9352	4259	26
+Laitonjam	2470	9388	6324	3
+Lakhan Khuman	2483	9450	193	35
+Lamdanmai	2473	9366	4259	15
+Lamjaotongba	2482	9387			aLamshang
+Lamshang	2482	9387			t
+Langga	2503	9377	4200	15
+Langjing	2479	9388			aPatsoi
+Langkhong	2487	9355	367	18
+Laphurak	2503	9410	2259	19
+Leimapokam	2467	9386	5669	4
+Leishan	2513	9419	193	17
+Lhungtin	2508	9412	2259	17
+Lilong	2471	9397			aKeirao Bitra
+Long	2531	9369	1873	29
+Longbi Hirei	2521	9446	193	14
+Longpi	2462	9334	5589	30
+Lourembam	2469	9387	5669	3
+Lukhambi	2489	9361	367	19
+Lunghan	2517	9444	193	10
+Luwangsangbam	2487	9392	6318	3
+Machi	2451	9414	39	12
+Maibi Khunou	2449	9413	39	13
+Makeng	2511	9403	2259	8
+Maohing	2520	9390	2259	8
+Mao Songsang	2551	9414	5677	17
+Maram	2542	9411	5677	25
+Mawlashin	2491	9469	193	40
+Mayang Imphal	2461	9389			t
+Meiring	2475	9434	6319	27
+Meiti	2470	9449	6319	40
+Metikumi	2558	9458	1067	12
+Moirang	2450	9378			t
+Molnom	2419	9339	3095	33
+Molvailup	2480	9462	193	44
+Mombi	2411	9394	560	22
+Mongon	2429	9337	3095	31
+Moreh	2425	9430			t
+Mulam	2419	9368	3095	16
+Munpi	2432	9351	3095	16
+Nalong	2541	9380	1873	18
+Nambashi	2459	9436	6319	27
+Nambol	2470	9382			t
+Naorem	2474	9392	6316	2
+Ngarikhunaw	2534	9433	193	25
+Ngawar	2528	9426	193	21
+Ningthoukhong	2457	9376			t
+Nungba	2474	9342	5589	31
+Nungkuinu	2404	9408	4928	32
+Nungon	2501	9441	193	13
+Nungtak	2452	9417	39	13
+Oinam	2469	9381			t
+Oinamlong	2475	9327	5589	16
+Pabram	2495	9337	367	14
+Phaibak	2456	9315	5589	28
+Phaiphengmun	2434	9346	3095	22
+Phaiyeng	2485	9382	5670	6
+pa ke	2567	9450			aPhek
+Palel	2445	9402	2325	7
+Pangkibot	2488	9347	367	16
+Paomata	2545	9421	5677	16
+Parbung	2425	9311	2013	43
+Patsoi	2479	9388			t
+Phek	2567	9450			t
+Phellong	2510	9344	367	10
+Phering	2518	9437	193	6
+Pherzawl	2426	9319	3095	49
+Pkhek	2567	9450			aPhek
+Poi	2528	9456	193	26
+Phoipi	2452	9360	6320	15
+Pukhrambam	2468	9388	5669	2
+Pulomi	2558	9391	1873	15
+Phungta	2509	9471	193	35
+Phungyar	2481	9435	6321	32
+Purul	2538	9422	5677	23
+Purura Khulen	2440	9398	4203	8
+Raipalomei	2535	9432	5677	24
+Ringui	2505	9425	193	14
+Sagolmang	2496	9402	6318	14
+Saibom	2443	9410	2325	15
+Saichang	2445	9341	3095	30
+Saikul	2506	9403	2259	12
+Saitu	2503	9389	4200	10
+Sakok	2487	9431	193	28
+Samulamlan	2436	9381	4202	8
+Samurou	2470	9390			t
+Sanjenbam	2479	9402	6321	5
+Shartang	2407	9373	560	29
+Sawombung	2487	9401	6318	7
+Sekmai Bazar	2495	9388			aSengmai
+Shelkai	2402	9380	560	32
+Shelkui Khunou	2406	9387	560	26
+Sempang	2486	9343	367	19
+Sengmai	2495	9388			t
+Sibapurikhal	2457	9309	5589	26
+Sibong	2433	9425	4928	10
+Sikhong Sekmai	2464	9409			t
+Singhat	2414	9359	3095	23
+Singkap	2486	9425	6321	25
+Sochumei	2548	9423	5677	12
+Sokpao	2498	9427	193	18
+Somdal	2517	9429	193	9
+Songchal	2416	9337	3095	36
+Songkong	2409	9368	3095	27
+Songpekmun	2432	9329	3095	39
+Songsang	2449	9332	3095	40
+Songsong	2550	9414	5677	18
+Sonparam	2502	9359	367	11
+Shorbung	2526	9413	2259	20
+Shuganu	2430	9387			t
+Sugnu	2430	9387			aShuganu
+Tadubi	2548	9414	5677	19
+Tairenpokpi	2464	9367	4259	9
+Taloulong	2511	9364	367	19
+Talphoi	2432	9362	3095	5
+Tallui	2519	9432	193	9
+Tamma	2518	9372	2259	26
+Tamei	2516	9368	367	25
+Tamenglong	2502	9349			t
+Thanga	2453	9384	1551	7
+Teikhang	2459	9337	5589	35
+Tengnoupal	2439	9415	2325	21
+Thilon	2499	9341	367	8
+Tinsong	2429	9320	3095	48
+Tipaimukh	2424	9302	2013	35
+Thiyam	2469	9386	5669	4
+Thlanship	2414	9321	3095	51
+Toichum	2416	9380	560	16
+Tolbol	2427	9328	3095	40
+Tolbung	2438	9315	4198	41
+Thongju	2476	9394			t
+Thongkhong Laxmi Bazar	2467	9390			aWangoi
+Thonglang	2524	9392	2259	11
+Tonglon	2424	9354	3095	17
+Torban	2477	9395			t
+Thoubal	2464	9400			t
+Tousem	2509	9337	367	14
+Toushen Khund	2512	9338	367	15
+Tsutuho	2581	9461	5676	19
+Tulihal	2475	9389	5667	4
+Tuphema	2548	9414	5677	19
+Tupul	2473	9348	4259	31
+Tusom	2479	9443	193	37
+Tusora Khulan	2540	9459	1067	31
+T Vaichong	2521	9382	2259	16
+Ukha	2446	9365	6320	9
+ukharula	2512	9436			aUkhrul
+Ukhrul	2512	9436			t
+ukhrula	2512	9436			aUkhrul
+Wabagai	2453	9394	2325	6
+Waheng Khuman	2467	9386	5669	4
+Vanczin	2459	9406			aWangjing
+Wangjing	2459	9406			t
+Wangoi	2467	9390			t
+Wilong	2547	9397	1873	24
+Viswema	2556	9415	2022	13
+Yaingangpokpi	2491	9412	6318	18
+Yairipok	2468	9405			t
+Yamua Khunov	2449	9374	1551	4
+Youpi	2410	9398	560	25

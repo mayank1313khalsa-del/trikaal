@@ -1,0 +1,161 @@
+Aberdeen	1167	9274	1010	1
+Adazig	1226	9280	4953	30
+Adakamaranahalli	1327	9300			aDiglipur
+Alipur	1173	9267	3618	6
+Anowa	796	9356
+Arainj-laka-punga	1260	9272	4953	24
+Arong	917	9272
+Atlanta Point	1167	9275	1010	1
+Austinabad	1163	9275	5694	3
+Bahua	802	9350
+Bajajag	1172	9267	3618	6
+Bakultala	1250	9286	4953	6
+Bamboo Flat	1170	9272			t
+Bananga	695	9390	5681	7
+Beadonabad	1158	9273	5694	4
+Bejoygarh RV	1224	9279	4953	32
+Betapur	1272	9290	1597	21
+Bindraban	1172	9267	3618	6
+Birchganj	1162	9275	5694	3
+Bonington	1292	9290	1597	1
+Brookesabad	1162	9275	5694	3
+Bumlitan	1162	9270	5695	1
+Calicut	1160	9273	5694	2
+Campbell Bay	701	9389			t
+Changua	803	9350
+Chanumia	835	9310
+Chanumla	832	9308
+Chetamale	1072	9255
+Chingenh	681	9385	5681	23
+Dakoank	703	9372	5681	20
+Dak-omkeh	708	9365	5681	28
+digalipura	1327	9300			aDiglipur
+Diglipur	1327	9300			t
+Dit-dak	732	9363	5681	45
+Dolyganj	1163	9263	5695	8
+Endea-geleda	1068	9235
+Enfak	736	9363	5681	49
+Enounga	802	9353
+Eoya	828	9310
+Ferrargunj	1172	9265	3618	7
+Garacharma	1161	9270			t
+Garacherama	1161	9270	5695	1
+Geinyale	1057	9253
+Goplakabang	1177	9272	3618	7
+Haddo	1168	9272	3618	2
+Haoin	832	9310
+Hastmatabad	1160	9263	5695	8
+Henhoaha	682	9382	5681	23
+Henpoin	687	9377	5681	21
+Herbertabad	1172	9262	3618	11
+Heya	742	9370	5681	50
+Hinam	825	9308
+Hindra	797	9354
+Hobdaypur	1165	9265	5695	7
+Homfrayganj	1160	9267	5695	4
+Hope Town RV	1171	9274	3618	2
+Ignoitijala	1055	9235
+IXZ	1167	9275			aPort Blair
+Ilichar	1322	9287	2917	15
+Inaka	807	9353
+Ingoie	1052	9248
+Inroak/Chinlak	798	9356
+Itoi	799	9353
+Jalebar	1202	9293	3618	42
+Janglighat	1166	9273	1010	2
+Kakana	912	9280
+Kanalla	697	9392	5681	5
+Kanchangarh	1219	9277	4953	39
+Karen	1285	9288	1597	7
+Kartara	1273	9273	1597	27
+Keaiya	818	9347
+Kemios	913	9278
+Kerawa	825	9312
+Kire-Henpoan	798	9338
+Kishorinagar	1316	9288	2917	18
+Koi-hoa	820	9348
+Koi-mekeah	792	9335
+Kola-rue	823	9317
+Kwachengui	1058	9260
+Kwate tu Kwage	1062	9257
+Laful	717	9387	5681	18
+Laksi	822	9315
+Lapat	798	9353
+Lapate	922	9280
+Maimyo	1160	9263	5695	8
+Malacca	917	9282
+Malappuram	1178	9272	3618	9
+Mannar Ghat	1177	9272	3618	7
+Manglutan	1158	9265	5695	6
+Manjeri	1158	9267	5695	5
+Manpur	1168	9262	3618	11
+Maru	810	9348
+Mattai-ta-hoe	798	9357
+Matait-anla	683	9388	5681	19
+Mathura	1172	9268	3618	4
+Mayabandar	1291	9290			t
+Mayabunder	1291	9290			aMayabandar
+Mitha Khari	1165	9267	5695	6
+Mohean	797	9332
+Moshoit	817	9352
+Mt Harriet RV	1171	9273	3618	2
+Mus	923	9278
+Mus	794	9358
+Nachuge	1078	9235
+Namunaghar	1165	9268	5695	5
+Nancowry	798	9355
+Navasari	1225	9281	4953	30
+Neang	798	9358
+Oal-hetaih	792	9332
+Obate	1080	9260
+Ogechai	1085	9245
+Olenchi	793	9345
+Oukchaung	915	9272
+Pahiala	827	9311
+Pahlagaon	1283	9287	1597	9
+Pahua	737	9362	5681	50
+Phaiapong	1328	9295	2917	6
+Palalankwe	1087	9248
+Passa	920	9275
+Patua	733	9370	5681	42
+Perka	918	9282
+Poahat	825	9322
+Port Blair	1167	9275			t
+Port Bler	1167	9275			aPort Blair
+Port Bleras	1167	9275			aPort Blair
+Protheroepur	1162	9272	5694	1
+Prothrapur	1162	9272			t
+Pulo Bakka	684	9378	5681	22
+Pulo Kunji	703	9367	5681	25
+Rangachang	1158	9274	5694	4
+Rangat	1251	9292			t
+Rongat	1247	9293	4953	5
+Sabari	1250	9290	4953	2
+Shadipur	1166	9274	1010	1
+Shake	788	9335
+Sanenya	847	9303
+Sawi	920	9272
+Stewartganj	1172	9272	3618	2
+Tae-angha	693	9375	5681	18
+Tafwap	738	9372	5681	46
+Taka-roait	822	8353
+Talarom	817	9345
+Tamalu	920	9282
+Tambe-e-bui	1083	9254
+Tapani	799	9352
+Tapiyang	807	9357
+Tapuye	790	9345
+Taylerabad	1160	9270	5695	2
+Temain	725	9363	5681	39
+Tenlaa	702	9390	5681	1
+Tiden	725	9365	5681	38
+tiklipur	1327	9300			aDiglipur
+Titaije	1072	9253
+Tochangedu	1070	9235
+Toibalawe	1053	9250
+Toinyugeda	1068	9263
+Tusonabad	1168	9264	3618	9
+Wimberleyganj	1174	9271	3618	5
+Wrightmyo	1178	9272	3618	9
+Yadita	1247	9272	4953	22
+Yat-kirana	823	9323
