@@ -507,11 +507,21 @@ textarea.input{font-size:15.5px}
 
 .tablewrap table.wrapok td,.tablewrap table.wrapok th{white-space:normal}
 .tablewrap table.wrapok td:nth-child(3){min-width:0}
+/* people strip above the composer: who this chat is about */
+.pbar{display:flex;gap:6px;align-items:center;overflow-x:auto;scrollbar-width:none;padding:0 0 10px;margin-inline:-20px;padding-inline:20px}
+.pbar::-webkit-scrollbar{display:none}
+.pbar .pb-l{font:700 10.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-right:2px;flex:none}
+.chip.sm{min-height:34px;padding:0 12px;font-size:13px;gap:6px;flex:none}
+.chip.sm .ic,.chip.sm svg{width:14px;height:14px}
+.chip .pb-r{font-weight:500;font-size:11px;color:var(--muted);margin-left:2px}
+.chip.add{border-style:dashed;color:var(--gold)}
+.typing .pbar{display:none}
+.li.someone{border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);border-radius:16px;padding:14px 16px;margin:18px 0 6px;background:color-mix(in srgb,var(--gold) 6%,transparent)}
 
 </style>
-
 </head>
 <body>
+
 <div id="app"></div>
 <nav class="nav" id="nav" aria-label="Main" hidden></nav>
 
@@ -3468,9 +3478,9 @@ function openAbout(){
   openSheet('How Trikaal works', `<div class="stack g16 about">
     <p class="lead" style="color:var(--fg)">Trikaal means three times: past, present and future. It reads your birth chart and explains it in plain words.</p>
     <div><h4>What is calculated</h4><p class="muted">Planet positions come from an astronomy library and were checked against the Swiss Ephemeris, the reference used by professional software. On 11,793 test births from 1800 to 2050, run from the local clock time to the finished chart, every planet matched within 23 arc-seconds and the rising degree within 19. By default the sky uses the Lahiri ayanamsa and the mean lunar node, and you can change both in Calculation style. From that Trikaal works out your 16 divisional charts, life chapters (dashas), planet movements, Ashtakavarga, Bhava Chalit, Sade Sati, the daily panchang and choghadiya, your numerology numbers and a daily tarot card.</p><p class="small muted" style="margin-top:8px">Village and town names come from GeoNames (geonames.org), shared under a Creative Commons Attribution 4.0 licence.</p></div>
-    <div><h4>What is written by Claude</h4><p class="muted">Written readings and answers are created by Claude from those calculated facts. Claude explains and combines them, and says how confident it is.</p></div>
+    <div><h4>Who writes the answers</h4><p class="muted">Every answer in Ask starts from Trikaal’s own rule engine, which works on this device and needs no internet: it picks the parts of the chart your question is about (or the two charts, for a question about someone else) and gives a lean, the reasons and the dates. When the page is open inside Claude, Claude then writes the answer in fuller, warmer words from the same facts and keeps the same lean and dates. Long 12-month and 16-chart readings need Claude.</p></div>
     <div><h4>How accurate it is</h4><p class="muted">The calculations are exact. The meanings are traditional rules, and astrology has not been shown to predict events better than chance. I tested the dated windows on 40 real life events of six public figures and they matched no better than random dates (an average rank of 53 where pure chance is 50). Use windows as prompts to plan and pay attention, not as predictions. The “Check this against your life” tool lets you test them on your own past.</p></div>
-    <div><h4>Your privacy</h4><p class="muted">Your details are saved only in this browser. When you ask for a written reading, the facts of your chart are sent to Claude to write it.</p></div>
+    <div><h4>Your privacy</h4><p class="muted">Your details, and the people you add, are saved only in this browser. Answers from the built-in engine never leave the device. When the page is open inside Claude, the chart facts a question needs are sent to Claude to write the answer.</p></div>
     <div><h4>Please remember</h4><p class="muted">Trikaal is not medical, legal or financial advice. If you are going through a hard time, talk to someone you trust. In India, Tele-MANAS (14416) is free and open day and night.</p></div></div>`);
 }
 
@@ -3954,7 +3964,7 @@ function renderPeople(pane, p, c){
         <p class="small muted gl" style="margin-top:16px">18 is the traditional minimum and 28 or more is considered excellent. Mangal dosha: ${esc(first(boyIsP ? p.name : o.name))} ${res.boyMangal ? 'has it' : 'does not'}, ${esc(first(boyIsP ? o.name : p.name))} ${res.girlMangal ? 'has it' : 'does not'}. This score is only a first filter. The 7th house, the Navamsa and both life chapters matter more.</p>
         <div style="margin-top:18px"><button class="btn primary" type="button" id="askMatch">Get the full compatibility reading ${ic('spark', 's')}</button></div></div>`;
       glossify($('matchOut'));
-      $('askMatch').onclick = () => { matchWith = o.id; goAsk(`Give me a full compatibility reading between ${p.name} and ${o.name} in simple words, including the strengths, the friction points and the best timing for marriage if it applies.`); };
+      $('askMatch').onclick = () => { matchWith = o.id; store.askWith = o.id; save(); goAsk(`Give me a full compatibility reading between ${p.name} and ${o.name} in simple words, including the strengths, the friction points and the best timing for marriage if it applies.`); };
     };
     $('partnerChips').onclick = e => { const b = e.target.closest('[data-partner]'); if (!b) return; partnerSel = b.dataset.partner; $('partnerChips').querySelectorAll('[data-partner]').forEach(x => x.setAttribute('aria-pressed', x === b)); run(); };
     run();
@@ -3986,6 +3996,540 @@ function renderNumbers(pane, p, c){
   $('drawBtn').onclick = () => { const dr = {spread: spreadSel, q: $('tq').value.trim(), at: Date.now(), cards: draw(spreadSel)}; store.tarot[p.id] = dr; save(); show(dr); $('spreadOut').scrollIntoView({block: 'center', behavior: 'smooth'}); };
 }
 
+// ================= BUILT-IN ANSWER ENGINE =================
+// Answers questions straight from the computed charts, on any website, with no AI call.
+// Inside Claude the same findings are handed to the AI as ground truth, so both paths agree.
+
+// ---------- people and relations ----------
+const RELS = [
+  ['partner', 'Partner', 'romance'], ['spouse', 'Husband or wife', 'romance'], ['crush', 'Crush', 'romance'], ['ex', 'Ex', 'romance'],
+  ['friend', 'Friend', 'friend'], ['mother', 'Mother', 'family'], ['father', 'Father', 'family'], ['sibling', 'Brother or sister', 'family'],
+  ['child', 'Son or daughter', 'family'], ['relative', 'Other family', 'family'], ['colleague', 'Boss or colleague', 'work'], ['other', 'Someone else', 'other']
+];
+const REL_BY = Object.fromEntries(RELS.map(r => [r[0], {id: r[0], label: r[1], kind: r[2]}]));
+const relKind = p => (p && REL_BY[p.rel]) ? REL_BY[p.rel].kind : 'other';
+const relLabel = p => (p && REL_BY[p.rel]) ? REL_BY[p.rel].label : '';
+// words people use for each relation, in English, Hinglish and Hindi
+const REL_WORDS = {
+  partner: ['boyfriend', 'girlfriend', 'bf', 'gf', 'partner', 'lover', 'fiance', 'fiancee', 'fiancé', 'fiancée', 'bae', 'babe', 'jaan', 'premi', 'premika', 'होने वाले पति', 'होने वाली पत्नी', 'बॉयफ्रेंड', 'गर्लफ्रेंड', 'प्रेमी', 'प्रेमिका'],
+  spouse: ['husband', 'wife', 'spouse', 'pati', 'patni', 'hubby', 'wifey', 'पति', 'पत्नी'],
+  crush: ['crush', 'pasand', 'क्रश'],
+  ex: ['ex', 'ex-boyfriend', 'ex-girlfriend', 'exbf', 'exgf', 'ex bf', 'ex gf', 'ex husband', 'ex wife', 'ex-husband', 'ex-wife', 'purana', 'पुराना', 'एक्स'],
+  friend: ['friend', 'best friend', 'bestie', 'dost', 'yaar', 'दोस्त', 'सहेली', 'saheli'],
+  mother: ['mother', 'mom', 'mum', 'mummy', 'maa', 'mata', 'mataji', 'माँ', 'मां', 'मम्मी', 'माता'],
+  father: ['father', 'dad', 'daddy', 'papa', 'pita', 'pitaji', 'पापा', 'पिता', 'पिताजी'],
+  sibling: ['brother', 'sister', 'bro', 'sis', 'bhai', 'bhaiya', 'behen', 'behan', 'didi', 'दीदी', 'भाई', 'बहन', 'भैया'],
+  child: ['son', 'daughter', 'beta', 'beti', 'kid', 'child', 'बेटा', 'बेटी'],
+  relative: ['uncle', 'aunt', 'aunty', 'chacha', 'chachi', 'mama', 'mami', 'nana', 'nani', 'dada', 'dadi', 'grandfather', 'grandmother', 'cousin', 'in-law', 'saas', 'sasur', 'jiju', 'bhabhi'],
+  colleague: ['boss', 'manager', 'colleague', 'coworker', 'co-worker', 'business partner', 'senior']
+};
+const REL_GENDER = {mother: 'f', father: 'm', husband: 'm', wife: 'f', boyfriend: 'm', girlfriend: 'f', bf: 'm', gf: 'f', pati: 'm', patni: 'f', brother: 'm', sister: 'f', bhai: 'm', behen: 'f', behan: 'f', didi: 'f', bhaiya: 'm', son: 'm', daughter: 'f', beta: 'm', beti: 'f', mom: 'f', dad: 'm', mummy: 'f', papa: 'm', maa: 'f', 'ex-boyfriend': 'm', 'ex-girlfriend': 'f', exbf: 'm', exgf: 'f', 'ex bf': 'm', 'ex gf': 'f', 'ex husband': 'm', 'ex wife': 'f', 'ex-husband': 'm', 'ex-wife': 'f', premi: 'm', premika: 'f', hubby: 'm', wifey: 'f', fiance: 'm', fiancee: 'f', 'fiancé': 'm', 'fiancée': 'f', saheli: 'f', uncle: 'm', aunt: 'f', aunty: 'f'};
+const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const wordRe = w => new RegExp('(^|[^\\p{L}\\p{M}])' + escRe(w) + '(?=$|[^\\p{L}\\p{M}])', 'iu');
+function relWordIn(text){
+  let best = null;
+  for (const [rel, words] of Object.entries(REL_WORDS)) for (const w of words){ const m = text.match(wordRe(w)); if (m && (!best || w.length > best.w.length)) best = {rel, w, at: m.index}; }
+  if (best && best.rel === 'partner' && /\bex[\s-]?$/i.test(text.slice(Math.max(0, best.at - 4), best.at + 1))) best.rel = 'ex';
+  return best;
+}
+const others = () => store.profiles.filter(x => !x.example && x.id !== active().id);
+// which saved person a message is about: by name first, then by relation word ("my crush")
+function mentionedPeople(text){
+  const out = [], list = others();
+  for (const o of list){ const n = first(o.name); if (n.length >= 2 && wordRe(n).test(text)) out.push(o); }
+  if (!out.length){ const r = relWordIn(text); if (r && !/\b(a|an|the|right|new|future|ideal|life|next|any|perfect|true)\s+$/i.test(text.slice(0, r.at + 1))){ const hit = list.filter(o => o.rel === r.rel); if (hit.length === 1) out.push(hit[0]); else if (hit.length > 1){ const recent = hit.find(o => o.id === store.askWith); out.push(recent || hit[hit.length - 1]); } } }
+  return out;
+}
+
+// ---------- reading birth details out of a chat message ----------
+const MON = {jan: 1, january: 1, feb: 2, february: 2, mar: 3, march: 3, apr: 4, april: 4, may: 5, jun: 6, june: 6, jul: 7, july: 7, aug: 8, august: 8, sep: 9, sept: 9, september: 9, oct: 10, october: 10, nov: 11, november: 11, dec: 12, december: 12,
+  'जनवरी': 1, 'फरवरी': 2, 'फ़रवरी': 2, 'मार्च': 3, 'अप्रैल': 4, 'मई': 5, 'जून': 6, 'जुलाई': 7, 'अगस्त': 8, 'सितंबर': 9, 'सितम्बर': 9, 'अक्टूबर': 10, 'नवंबर': 11, 'नवम्बर': 11, 'दिसंबर': 12, 'दिसम्बर': 12};
+const devDigits = s => s.replace(/[०-९]/g, d => '०१२३४५६७८९'.indexOf(d));
+const y4 = y => { y = +y; if (y < 100) y += y > (new Date().getFullYear() % 100) ? 1900 : 2000; return y; };
+function parseDate(t){
+  let m, y, mo, d;
+  if ((m = t.match(/\b(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})\b/))){ y = +m[1]; mo = +m[2]; d = +m[3]; }
+  else if ((m = t.match(/\b(\d{1,2})[-/.](\d{1,2})[-/.](\d{2,4})\b/))){ d = +m[1]; mo = +m[2]; y = y4(m[3]); if (mo > 12 && d <= 12){ [d, mo] = [mo, d]; } }
+  else if ((m = t.match(/\b(\d{1,2})(?:st|nd|rd|th)?\s*(?:of\s+)?([A-Za-z]{3,9}|[ऀ-ॿ]+)[,\s]+(\d{4}|'\d{2})\b/u)) && MON[m[2].toLowerCase()]){ d = +m[1]; mo = MON[m[2].toLowerCase()]; y = y4(m[3].replace("'", '')); }
+  else if ((m = t.match(/\b([A-Za-z]{3,9})\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{4})\b/)) && MON[m[1].toLowerCase()]){ mo = MON[m[1].toLowerCase()]; d = +m[2]; y = +m[3]; }
+  if (!y) return null;
+  const dt = new Date(Date.UTC(y, mo - 1, d));
+  if (dt.getUTCMonth() !== mo - 1 || dt.getUTCDate() !== d || dt > new Date() || y < 1900) return {bad: true, raw: m[0]};
+  return {date: `${y}-${pad2(mo)}-${pad2(d)}`, raw: m[0]};
+}
+function parseTime(t, dateRaw){
+  const s = dateRaw ? t.replace(dateRaw, ' ') : t;
+  if (/(time\s*(is\s*)?(not known|unknown|pata nahi|nahi pata)|don'?t know (the |his |her )?(birth )?time|no (birth )?time|समय (नहीं पता|पता नहीं))/i.test(s)) return {unknown: true};
+  let m = s.match(/\b(\d{1,2})(?:[:.](\d{2}))?\s*(am|pm|a\.m\.|p\.m\.)/i);
+  if (m){ let h = +m[1] % 12; if (/p/i.test(m[3])) h += 12; const mi = +(m[2] || 0); if (h < 24 && mi < 60) return {time: `${pad2(h)}:${pad2(mi)}`}; }
+  m = s.match(/\b(subah|morning|sham|shaam|evening|raat|night|dopahar|afternoon|सुबह|शाम|रात|दोपहर)\s*(\d{1,2})(?:[:.](\d{2}))?|\b(\d{1,2})(?:[:.](\d{2}))?\s*(?:baje\s*)?(subah|morning|sham|shaam|evening|raat|night|dopahar|afternoon|सुबह|शाम|रात|दोपहर)/i);
+  if (m){ const w = (m[1] || m[6]).toLowerCase(), hh = +(m[2] || m[4]), mi = +(m[3] || m[5] || 0); let h = hh % 12; if (/sham|shaam|evening|raat|night|dopahar|afternoon|शाम|रात|दोपहर/.test(w) && !(/raat|night|रात/.test(w) && hh >= 1 && hh <= 4)) h += 12; if (/dopahar|afternoon|दोपहर/.test(w) && hh === 12) h = 12; return {time: `${pad2(h)}:${pad2(mi)}`}; }
+  m = s.match(/\b(?:at|time|@|samay|baje)\s*:?\s*([01]?\d|2[0-3])[:.]([0-5]\d)\b/i) || s.match(/\b([01]?\d|2[0-3]):([0-5]\d)\b/);
+  if (m) return {time: `${pad2(+m[1])}:${m[2]}`};
+  return null;
+}
+const STOP = new Set(['born', 'birth', 'date', 'time', 'place', 'at', 'in', 'on', 'my', 'his', 'her', 'is', 'was', 'the', 'and', 'of', 'he', 'she', 'name', 'named', 'called', 'am', 'pm', 'india', 'mera', 'meri', 'mere', 'uska', 'uski', 'hai', 'tha', 'thi', 'ka', 'ki', 'ke', 'ko', 'details', 'detail', 'chart', 'kundli', 'add', 'please', 'check', 'our', 'we', 'us', 'will', 'compatibility', 'match']);
+function parsePerson(text){
+  const t = devDigits(String(text || '')).replace(/\s+/g, ' ').trim(), dt = parseDate(t);
+  if (!dt) return null;
+  const self = /\b(i was born|my (birth|dob|date of birth)|i am born|main .{0,12}paida|मेरा जन्म)/i.test(t) && !relWordIn(t);
+  if (self) return null;
+  const tm = dt.bad ? null : parseTime(t, dt.raw), rw = relWordIn(t);
+  let name = '';
+  let m = t.match(/\b(?:name(?:\s+is)?|named|called|naam(?:\s+hai)?|नाम)\s*[:\-]?\s*([A-Zऀ-ॿ][\p{L}\p{M}]+(?:\s+[A-Z][\p{L}\p{M}]+)?)/u);
+  if (m) name = m[1];
+  if (!name && rw){ const after = t.slice(rw.at + rw.w.length + 1).match(/^\s*(?:is\s+|,\s*)?([A-Z][a-z\p{M}]+(?:\s+[A-Z][a-z]+)?)/u); if (after && !STOP.has(after[1].toLowerCase())) name = after[1]; }
+  if (!name){ m = t.match(/\b([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)\s*(?:'s|ki|ka|का|की)\b/); if (m && !STOP.has(m[1].toLowerCase()) && !MON[m[1].toLowerCase()]) name = m[1]; }
+  if (!name){ m = t.match(/^([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)\s*[,:-]/); if (m && !STOP.has(m[1].toLowerCase()) && !MON[m[1].toLowerCase()]) name = m[1]; }
+  name = name.split(/\s+/).filter(w => !MON[w.toLowerCase()] && !STOP.has(w.toLowerCase())).join(' ');
+  let place = '';
+  m = t.replace(dt.raw, ' ').match(/\b(?:in|at|from|place(?:\s+is)?|born in|janm(?:a)?\s*sthan|jagah|शहर|में)\s*[:\-]?\s*([A-Za-zऀ-ॿ][\p{L}\p{M} .'-]{1,40}?)(?=\s*(?:[,.;!?]|\bat\b|\bon\b|\baround\b|\btime\b|\b\d|$|\bwill\b|\band\b|\bis\b|\bwhat\b|\bhow\b|\bcan\b|\bdo\b|\bkya\b))/u);
+  if (m){ const pq = m[1].trim(); if (!/^(the|a|an|morning|evening|night|subah|sham|raat|am|pm|\d)/i.test(pq) && !MON[pq.toLowerCase()]) place = pq; }
+  if (!place){ m = t.match(/\b([A-Z][a-z]{2,}(?:\s+[A-Z][a-z]+)?)\s+(?:mein|me|mai|में)\b/); if (m && m[1] !== name && !MON[m[1].toLowerCase()]) place = m[1]; }
+  if (!place){ const cands = (t.replace(dt.raw, ' , ').match(/\b[A-Z][a-z]{2,}(?: [A-Z][a-z]+)?\b/g) || []).filter(w => w !== name && !STOP.has(w.toLowerCase()) && !MON[w.toLowerCase()] && !relWordIn(w)); for (const w of cands.reverse()){ try { if (typeof plCities === 'function' && plCities(w).length){ place = w; break; } } catch(e){} } }
+  if (!name){ m = t.match(/^([A-Z][a-z]+)\s*,?\s+(?=\d)/); if (m && m[1] !== place && !STOP.has(m[1].toLowerCase())) name = m[1]; }
+  let gender = 'o'; if (rw && REL_GENDER[rw.w.toLowerCase()]) gender = REL_GENDER[rw.w.toLowerCase()]; else if (/\b(he|him|his|uska|woh ladka|ladka)\b/i.test(t)) gender = 'm'; else if (/\b(she|her|hers|uski|ladki|hui|thi)\b|हुई|थी/i.test(t)) gender = 'f'; else if (/\b(hua|tha)\b|हुआ|था/i.test(t)) gender = 'm';
+  return {name, rel: rw ? rw.rel : '', gender, date: dt.bad ? '' : dt.date, badDate: !!dt.bad, time: tm && tm.time || '', unknown: !!(tm && tm.unknown), place};
+}
+
+// ---------- what the question is about ----------
+const TOPICS = [
+  ['compat', /compatib|match|work out|go(ne)? wrong|weak spot|problems? (between|with)|fight|clash|issues? (between|with)|get along|bond with|working out|together|future (with|together)|end ?game|hit it|let it|forever|soulmate|marry (him|her|them)|shaadi .{0,20}(us|hum|uss|usse|unse|unke)|hum dono|humara|hamara|hamari|humari|our (relationship|future|bond|marriage|love)|are we|will we|should we|chalega|nibhegi|nibhega|milan|guna|kundli match|रिश्ता|मिलान|हम दोनों|साथ/i],
+  ['back', /come back|comeback|get back|back together|return to me|reconcil|patch ?up|wapas|vapas|lautega|lautegi|लौट|वापस/i],
+  ['feel', /love me|likes? me|feel(s|ings)? (for|about) me|into me|interested in me|miss(es)? me|think(s)? (of|about) me|cheat|loyal|faithful|pyar karta|pyaar karta|pyar karti|pyaar karti|pasand karta|pasand karti|mujhse pyar|याद|प्यार करता|प्यार करती/i],
+  ['nature', /nature|personality|really like|like as a person|what is (he|she|they) like|what are (they) like|kind of person|kaisa (hai|insaan)|kaisi (hai|insaan)|swabhav|svabhav|स्वभाव|traits|character/i],
+  ['dosha', /dosh|manglik|mangal|sade ?sati|sadhe ?sati|saade|shani|kaal ?sarp|kal ?sarp|pitr|pitra|pitru|dhaiya|ढैया|साढ़े|मांगलिक|दोष/i],
+  ['today', /\btoday\b|\baaj\b|tonight|right now|this (morning|evening)|rahu ?kaal|muhurat|muhurt|choghadiya|\bhora\b|आज|मुहूर्त/i],
+  ['tarot', /tarot|pull a card|card for me|card nikal|कार्ड/i],
+  ['remedy', /remed|upay|upaay|gemstone|stone|ratna|mantra|puja|pooja|उपाय|रत्न/i],
+  ['marriage', /marri|marry|wedding|commit|engage|shaadi|shadi|vivah|spouse|husband|wife|life ?partner|rishta|शादी|विवाह|जीवनसाथी/i],
+  ['love', /\blove\b|relationship|romance|dating|partner|girlfriend|boyfriend|breakup|break up|pyar|pyaar|ishq|प्यार|प्रेम/i],
+  ['career', /career|\bjobs?\b|\bwork\b|\bworking\b|office|promotion|business|naukri|interview|startup|salary|hike|boss|profession|government job|sarkari|नौकरी|करियर|व्यापार/i],
+  ['money', /money|finance|wealth|income|rich|paisa|paise|savings|debt|loan|invest|stock|property deal|profit|loss|dhan|पैसा|पैसे|धन/i],
+  ['health', /health|\bill\b|illness|sick|disease|surgery|hospital|sehat|tabiyat|bimari|स्वास्थ्य|सेहत|बीमारी/i],
+  ['study', /study|studies|exam|education|college|admission|degree|padhai|result|competitive|upsc|neet|jee|पढ़ाई|परीक्षा/i],
+  ['children', /child|children|baby|pregnan|conceive|kids|santan|bachcha|bacche|संतान|बच्चा/i],
+  ['home', /house|home|\bflat\b|apartment|property|\bland\b|\bcar\b|vehicle|ghar|makaan|makan|plot|घर|मकान|वाहन/i],
+  ['abroad', /abroad|foreign|visa|overseas|videsh|settle|relocat|move to|canada|\busa\b|america|\buk\b|australia|germany|dubai|europe|विदेश/i],
+  ['dasha', /dasha|dasa|mahadasha|antardasha|period am i|life chapter|दशा/i],
+  ['month', /this month|next month|this year|next year|coming months|focus|is mahine|agle mahine|is saal|agle saal|year ahead|इस महीने|इस साल/i],
+  ['today', /good time to|auspicious|shubh|start (something|a)|शुभ/i],
+  ['self', /\babout (me|myself)\b|my chart|my kundli|full reading|my nature|who am i|mera swabhav|meri kundli/i]
+];
+function intentOf(text){
+  const t = String(text || ''), hit = TOPICS.filter(([, re]) => re.test(t)).map(([k]) => k);
+  const when = /\bwhen\b|\bkab\b|which (year|month)|what (year|month|age)|how (long|soon)|timing|by when|कब|किस साल/i.test(t);
+  const yesno = /^\s*(will|is|are|am|should|can|could|do|does|did|kya|क्या)\b/i.test(t) || /\b(kya)\b.*\b(hoga|hogi|honge|milega|milegi|chalega|karega|karegi)\b|क्या/i.test(t);
+  return {topics: hit, topic: hit[0] || 'general', when, yesno, text: t};
+}
+const AREA_OF = {career: ['career', 'career'], money: ['money', 'money'], love: ['love', 'love'], marriage: ['love', 'love'], health: ['health', 'health'], study: ['growth', 'learning'], children: ['family', 'children'], home: ['family', 'home'], abroad: ['growth', 'abroad']};
+const TOPIC_NAME = {career: 'career', money: 'money', love: 'love life', marriage: 'marriage', health: 'health', study: 'studies', children: 'children', home: 'home and property', abroad: 'travel and moving abroad'};
+
+// ---------- small helpers ----------
+const FRIENDS = {Sun: ['Moon', 'Mars', 'Jupiter'], Moon: ['Sun', 'Mercury'], Mars: ['Sun', 'Moon', 'Jupiter'], Mercury: ['Sun', 'Venus'], Jupiter: ['Sun', 'Moon', 'Mars'], Venus: ['Mercury', 'Saturn'], Saturn: ['Mercury', 'Venus']};
+const ENEMIES = {Sun: ['Venus', 'Saturn'], Moon: [], Mars: ['Mercury'], Mercury: ['Moon'], Jupiter: ['Mercury', 'Venus'], Venus: ['Sun', 'Moon'], Saturn: ['Sun', 'Moon', 'Mars']};
+const rel2 = (a, b) => a === b ? 1 : FRIENDS[a].includes(b) ? 1 : ENEMIES[a].includes(b) ? -1 : 0;
+const pairFriend = (a, b) => { const x = rel2(a, b) + rel2(b, a); return x >= 1 ? 'friendly' : x <= -1 ? 'at odds' : 'neutral'; };
+const sgOf = (c, k) => E.signOf(c.planets[k].sid);
+const dist = (from, to) => ((to - from + 12) % 12) + 1;
+const nm1 = p => p.example ? 'you' : first(p.name);
+const pron = (p, kind) => { const g = p.gender, n = first(p.name) || 'they'; const t = {sub: g === 'm' ? 'he' : g === 'f' ? 'she' : n, obj: g === 'm' ? 'him' : g === 'f' ? 'her' : n, pos: g === 'm' ? 'his' : g === 'f' ? 'her' : n + '’s'}; return t[kind]; };
+const MOON_DIST = {
+  1: [0.5, 'Both Moons sit in the same sign, so you feel things in a similar way. Easy understanding, though you can mirror each other’s moods.'],
+  7: [1, 'Your Moons sit opposite each other (1-7), a classic pull of attraction: you complete each other.'],
+  5: [1, 'Your Moons are in a 5-9 trine, one of the warmest links: shared values and natural goodwill.'],
+  9: [1, 'Your Moons are in a 5-9 trine, one of the warmest links: shared values and natural goodwill.'],
+  3: [0.4, 'Your Moons are 3-11 apart: friendly and supportive, more like good companions.'],
+  11: [0.4, 'Your Moons are 3-11 apart: friendly and supportive, more like good companions.'],
+  4: [0, 'Your Moons are 4-10 apart: workable, with different priorities (home versus ambition).'],
+  10: [0, 'Your Moons are 4-10 apart: workable, with different priorities (home versus ambition).'],
+  2: [-0.5, 'Your Moons are 2-12 apart (dwi-dwadash): money, habits and spending can cause quiet friction.'],
+  12: [-0.5, 'Your Moons are 2-12 apart (dwi-dwadash): money, habits and spending can cause quiet friction.'],
+  6: [-1, 'Your Moons are 6-8 apart (shadashtak), the hardest Moon link: misunderstandings and ego clashes come easily, so patience is needed.'],
+  8: [-1, 'Your Moons are 6-8 apart (shadashtak), the hardest Moon link: misunderstandings and ego clashes come easily, so patience is needed.']
+};
+const confWord = (a, b) => (a.unknown || (b && b.unknown)) ? 'Low' : 'Medium';
+const lab = r => LABELS[r] || 'Steady';
+const spanOf = w => winSpan(w);
+const soon = (w, months) => w && w.start - Date.now() < months * 30.44 * 864e5;
+const REMEDY = {Sun: 'offer water to the rising Sun and keep your word with your father and seniors', Moon: 'keep Monday calm, call your mother, and give milk or rice to someone in need', Mars: 'recite the Hanuman Chalisa on Tuesdays and put your anger into exercise', Mercury: 'give green moong on Wednesdays and keep your paperwork clean', Jupiter: 'respect teachers, give yellow dal or turmeric on Thursdays and keep promises', Venus: 'keep yourself and your home clean and beautiful, and give white sweets on Fridays', Saturn: 'help workers and older people, light a mustard-oil lamp on Saturdays and stay disciplined', Rahu: 'avoid shortcuts and gossip, and recite a Durga prayer on Saturdays', Ketu: 'pray to Ganesha, feed a stray dog and finish what you start'};
+
+// ---------- one person ----------
+function areaAnswer(p, c, topic, it, who){
+  const [fa, ea] = AREA_OF[topic], F = forecastData(p, c), A = F.cur.areas[fa], ew = ewFor(p, c), W = ew.areas.find(a => a.id === ea);
+  const youW = who ? nm1(p) : 'you', yourW = who ? nm1(p) + '’s' : 'your', nm = TOPIC_NAME[topic];
+  const cur = W && W.now.inWindow, nx = W ? W.next.filter(w => w.start > Date.now()).slice(0, 3) : [], conf = confWord(p), care = !!(W && W.care);
+  if (care){
+    const out = {head: '', why: [], timing: [], todo: [], follow: who ? [`What is ${nm1(p)} like as a person?`] : ['What should I focus on this month?', 'Give me a simple remedy']};
+    const r = A ? A.rating : 3;
+    out.head = `**${uc1(yourW)} chart rates health and energy as ${lab(r).toLowerCase()} right now (${r} of 5).**${cur ? ` It also shows a take-extra-care stretch until ${fmtD(new Date(cur.end))}: rest, routine and check-ups, not fear.` : ''}`;
+    if (A) out.why.push(...[...new Set(A.why)].slice(0, 3).map(s => (who ? s.replace(/\byour\b/g, pron(p, 'pos')) : s)).map(s => uc1(s) + '.'));
+    if (W) out.why.push(`Birth-chart resilience: **${W.promise.grade}** (${W.promise.varga} ${W.promise.vgGrade}).`);
+    for (const w of nx.slice(0, 2)) out.timing.push(`${spanOf(w)}: a period to take extra care (${w.md}/${w.ad} periods).`);
+    out.todo.push(KALYUG.health[r >= 3 ? 'up' : 'down'], 'Astrology can’t diagnose anything. For any symptom, see a doctor.');
+    return out;
+  }
+  const out = {head: '', why: [], timing: [], todo: [], follow: []};
+  const r = A ? A.rating : 3;
+  const thisYear = /this year|is saal|iss saal|इस साल|this month|is mahine|इस महीने|next few months|soon|jaldi|जल्दी/i.test(it.text || '');
+  if (thisYear && (it.yesno || it.when)){
+    const endY = /month|mahine|महीने/i.test(it.text) ? Date.now() + 35 * 864e5 : /soon|jaldi|जल्दी|few months/i.test(it.text) ? Date.now() + 183 * 864e5 : new Date(new Date().getFullYear() + (new Date().getMonth() >= 10 ? 1 : 0), 11, 31).getTime();
+    const inSpan = cur || nx.find(w => w.start < endY);
+    out.head = inSpan ? `**Yes, it is possible: ${yourW} chart has a ${(inSpan.level || 'supportive').toLowerCase()} window for ${nm} ${cur ? 'running now, until ' + fmtD(new Date(cur.end)) : spanOf(inSpan)}.**` : `**Not in that time frame, by the chart.** The next window for ${nm} is ${nx[0] ? spanOf(nx[0]) : 'not within the next few years'}.`;
+  } else if (it.when || topic === 'marriage'){
+    const now = `Right now ${yourW} chart rates ${nm} as ${lab(r).toLowerCase()} (${r} of 5).`;
+    if (cur) out.head = `**${uc1(yourW)} chart is in a ${cur.level.toLowerCase()} window for ${nm} right now, until ${fmtD(new Date(cur.end))}.** ${now.trim()}`;
+    else if (nx.length && soon(nx[0], 36)) out.head = `**The next window ${yourW} chart points to for ${nm} is ${spanOf(nx[0])}${nx[0].level === 'Strong' ? ', a strong one' : ''}.** ${now.trim()}`;
+    else if (nx.length) out.head = `**No sharp turning point for ${nm} shows in the next three years; the next clear window is ${spanOf(nx[0])}.** ${now.trim()} So this is a time for steady effort rather than waiting for one big moment.`;
+    else out.head = `**I don’t see a clear ${nm} window in the next few years**, so this looks like steady effort rather than one big turning point. ${now.trim()}`;
+  } else if (it.yesno){
+    const lean = r >= 4 ? (who ? 'Yes, the chart leans that way' : 'Yes, the chart leans in your favour') : r === 3 ? 'Possible, but it needs steady effort' : 'Not easily right now';
+    out.head = `**${lean}.** ${uc1(yourW)} chart rates ${nm} as ${lab(r).toLowerCase()} right now (${r} of 5)${cur ? ' and inside an active window' : nx[0] && soon(nx[0], 36) ? `; the next push comes ${spanOf(nx[0])}` : ''}.`;
+  } else out.head = `**${uc1(yourW)} chart rates ${nm} as ${lab(r).toLowerCase()} right now (${r} of 5)${cur ? ', inside an active window until ' + fmtD(new Date(cur.end)) : ''}.**`;
+  const forWho = s => who ? s.replace(/\byour\b/g, pron(p, 'pos')).replace(/\bYour\b/g, uc1(pron(p, 'pos'))).replace(/\byou\b/g, pron(p, 'obj')) : s;
+  if (A) out.why.push(...[...new Set(A.why)].slice(0, 3).map(s => forWho(uc1(s)) + '.'));
+  if (W) out.why.push(`Birth-chart promise for ${nm}: **${W.promise.grade}** (${W.promise.varga} divisional chart ${W.promise.vgGrade}).`);
+  const run = E.runningDasha(c.dasha, new Date()); if (run && out.why.length < 5) out.why.push(`Running life chapter: ${run.md.lord}, sub-period ${run.ad.lord} until ${fmtM(run.ad.end)}.`);
+  if (cur) out.timing.push(`Now until ${fmtD(new Date(cur.end))}: ${cur.level.toLowerCase()} window (${cur.md}/${cur.ad} periods).`);
+  for (const w of nx) out.timing.push(`${spanOf(w)}: ${w.level.toLowerCase()} window, ${w.md}/${w.ad} periods.`);
+  if (out.timing.length) out.timing.push(`Confidence: **${conf}**. These windows are traditional timing rules, not guarantees${p.unknown ? ', and without a birth time they are rougher' : ''}.`);
+  const K = KALYUG[fa]; if (K) out.todo.push(r >= 3 ? K.up : K.down);
+  if (run) out.todo.push(`Simple remedy for the ${run.ad.lord} sub-period: ${REMEDY[run.ad.lord] || 'keep a steady routine'}.`);
+  out.follow = who ? [`What is ${nm1(p)} like as a person?`, `Are ${nm1(p)} and I compatible?`] : (topic === 'career' ? ['Should I switch jobs this year?', 'Is business or a job better for me?', 'When is my next promotion window?'] : topic === 'money' ? ['When will my income rise?', 'Is it a good time to invest?', 'What should I avoid with money?'] : topic === 'love' || topic === 'marriage' ? ['When will I get married?', 'What kind of partner suits me?', 'Do I have Mangal dosha?'] : ['What should I focus on this month?', 'Which period is best for me this year?', 'Give me a simple remedy']);
+  return out;
+}
+function doshaAnswer(p, c){
+  const d = E.doshas(c), m = d.mangal, now = Date.now(), out = {head: '', why: [], timing: [], todo: [], follow: ['How do Mangal dosha matches work?', 'What should I do during Sade Sati?', 'Give me a simple remedy']};
+  let S = null; try { S = E.sadeSati(c, new Date(now + 30 * 365.25 * 864e5)); } catch(e){}
+  const curSS = S && S.cycles.find(x => x.now), nextSS = S && S.cycles.find(x => x.s > now), dh = S && S.dhaiya.find(x => x.now);
+  const parts = [];
+  parts.push(m.level === 'none' ? 'no Mangal dosha' : `Mangal dosha: ${m.level}`);
+  parts.push(curSS ? 'Sade Sati is running now' : 'no Sade Sati right now');
+  if (d.kaalSarp.present) parts.push(`${d.kaalSarp.name} Kaal Sarp`);
+  out.head = `**${uc1(parts.join(', '))}.**`;
+  out.why.push(`Mangal (Mars): ${MANGAL_TXT[m.level]}${m.cancels.length ? ' ' + m.cancels.join('. ') + '.' : ''} Mars is in house ${m.fromLagna === null ? '?' : m.fromLagna} from the rising sign and ${m.fromMoon} from the Moon.`);
+  if (curSS) out.why.push(`Sade Sati: running ${fmtM(new Date(curSS.s))} to ${fmtM(new Date(curSS.e))}. Saturn is crossing the signs around your Moon (${SG[S.moonSign]}): a long stretch of hard work and patience, not a curse.`);
+  else if (nextSS) out.why.push(`Sade Sati: next one ${fmtM(new Date(nextSS.s))} to ${fmtM(new Date(nextSS.e))}.`);
+  if (dh) out.why.push(`Shani Dhaiya running now: ${dh.name.split(' (')[0]} until ${fmtM(new Date(dh.e))}.`);
+  out.why.push(d.kaalSarp.present ? `Kaal Sarp: all seven planets sit on one side of Rahu and Ketu (${d.kaalSarp.name} type). Tradition reads it as intense, fated themes and breakthroughs after struggle.` : 'Kaal Sarp: not present, the planets sit on both sides of the Rahu-Ketu line.');
+  out.why.push(d.pitru.level === 'none' ? 'Pitru dosha: none of the usual signs.' : `Pitru dosha (${d.pitru.level}): ${d.pitru.indicators.join('; ')}.`);
+  out.todo.push('These are traditional markers. Astrologers disagree on how much they matter, and none of them is a reason for fear or an expensive puja.');
+  if (m.level !== 'none' && m.level !== 'cancelled') out.todo.push('For marriage, tradition simply matches with a partner whose chart balances Mars. Use the Match tool with their birth details.');
+  if (curSS || dh) out.todo.push(`For Saturn: ${REMEDY.Saturn}.`);
+  return out;
+}
+function todayAnswer(p, c){
+  const T = todayData(p, c), {di, v, hn, pl} = T, tz = pl.tz, f = x => `${hmT(x.start, tz)} to ${hmT(x.end, tz)}`, slots = E.bestSlots(di);
+  const out = {head: `**Today is ${v.label === 'Go gently' ? 'a go-gently day' : v.label.toLowerCase() === 'supportive' ? 'a supportive day' : 'a mixed day'} for you.**${v.chandrashtama ? ' The Moon is in your 8th from the birth Moon (Chandrashtama), so avoid big starts.' : ''}`, why: [], timing: [], todo: [], follow: ['Is tomorrow better?', 'What should I focus on this month?', 'Pull a tarot card for me']};
+  out.why.push(`Moon today: ${v.chandra > 0 ? 'well placed' : v.chandra < 0 ? 'weak' : 'neutral'} from your birth Moon; star strength (tara): ${v.tara}.`);
+  out.why.push(`Panchang: ${di.tithi.paksha} ${di.tithi.name}, ${di.nak.name} nakshatra, ${di.vedic}.`);
+  out.timing.push(`Avoid starting things in Rahu Kaal: **${f(di.rahu)}**.`);
+  if (di.abhijit) out.timing.push(`Abhijit (a good midday window): ${f(di.abhijit)}.`);
+  if (slots.length) out.timing.push(`Good hours (hora): ${slots.slice(0, 3).map(s => `${s.lord} ${f(s)}`).join(', ')}.`);
+  out.timing.push(`Now: ${hn.hora.lord} hora until ${hmT(hn.hora.end, tz)}, good for ${HORA_USE[hn.hora.lord] || 'routine work'}.`);
+  out.todo.push(v.score >= 1 ? 'Good day to start, ask or sign, ideally in a good hour above.' : 'Use today for routine work and preparation; keep big launches for a better day.');
+  return out;
+}
+function monthAnswer(p, c){
+  const F = forecastData(p, c), m0 = F.months[0], m1 = F.months[1], best = F.months.slice().sort((a, b) => b.lvl - a.lvl)[0];
+  const out = {head: `**This month is ${lab(m0.rating).toLowerCase()} (${m0.rating} of 5). Put your energy into ${m0.best.A.name.toLowerCase()}, and go carefully with ${m0.worst.A.name.toLowerCase()}.**`, why: [], timing: [], todo: [], follow: ['When will my career improve?', 'How is my money outlook?', 'Is today a good day to start something?']};
+  out.why.push(...m0.best.why.slice(0, 2).map(s => uc1(s) + '.'));
+  if (m0.run) out.why.push(`Running periods: ${m0.run.md.lord}/${m0.run.ad.lord}/${m0.run.pd.lord}.`);
+  if (m1) out.timing.push(`Next month: ${lab(m1.rating).toLowerCase()} (${m1.rating} of 5), strongest area ${m1.best.A.name.toLowerCase()}.`);
+  out.timing.push(`Best month in the next year: **${fmtM(best.d)}** (${lab(best.rating).toLowerCase()}).`);
+  const K = KALYUG[m0.best.A.id]; if (K) out.todo.push(K.up); const K2 = KALYUG[m0.worst.A.id]; if (K2) out.todo.push(K2.down);
+  return out;
+}
+function dashaAnswer(p, c){
+  const run = E.runningDasha(c.dasha, new Date()), out = {head: '', why: [], timing: [], todo: [], follow: ['What will my next period bring?', 'When will my career improve?', 'Give me a simple remedy']};
+  if (!run){ out.head = 'I could not place the running period for this date.'; return out; }
+  const md = run.md.lord, owns = owned(c, md), ad = run.ad.lord;
+  out.head = `**You are in a ${md} life chapter (mahadasha) until ${fmtM(run.md.end)}, with a ${ad} sub-period until ${fmtM(run.ad.end)}.**`;
+  out.why.push(`${md} sits in your ${ORD(c.houses[md])} house${owns.length ? ' and rules your ' + oList(owns) : ''}, so this chapter brings those parts of life forward.`);
+  out.why.push(`${ad} sits in your ${ORD(c.houses[ad])} house${owned(c, ad).length ? ' and rules your ' + oList(owned(c, ad)) : ''}: the current flavour.`);
+  const next = c.dasha.mds.find(m => m.start > Date.now()); if (next) out.timing.push(`Next chapter: ${next.lord}, from ${fmtM(next.start)}.`);
+  out.todo.push(`Remedy for ${ad}: ${REMEDY[ad] || 'keep a steady routine'}.`);
+  return out;
+}
+function natureAnswer(p, c, isSelf){
+  const out = {head: isSelf ? '**Here is how your chart describes you.**' : `**Here is how ${nm1(p)}’s chart describes ${pron(p, 'obj')}.**`, why: [], timing: [], todo: [], follow: isSelf ? ['What should I focus on this month?', 'When will my career improve?'] : [`Are ${nm1(p)} and I compatible?`, `What is ${nm1(p)}’s life chapter now?`]};
+  const fix = s => isSelf ? s : s.split('.')[0] + '.';
+  const moon = sgOf(c, 'Moon');
+  if (!p.unknown) out.why.push(`**Rising sign ${SG[c.ascSign]}** (how ${isSelf ? 'you come' : pron(p, 'sub') + ' comes'} across): ${fix(SIGN_INFO[c.ascSign].v)}`);
+  out.why.push(`**Moon sign ${SG[moon]}** (the inner, emotional side): ${fix(SIGN_INFO[moon].v)}`);
+  out.why.push(`**Birth star ${c.nak.Moon.name}**, temperament (gana) ${c.nak.Moon.gana}.`);
+  const ven = sgOf(c, 'Venus'), mars = sgOf(c, 'Mars');
+  out.why.push(`**In love** (Venus in ${SG[ven]}, Mars in ${SG[mars]}): ${lc1(SIGN_INFO[ven].v.split('.')[0])} in affection, ${lc1(SIGN_INFO[mars].v.split('.')[0])} in desire and drive.`);
+  const run = E.runningDasha(c.dasha, new Date()); if (run) out.timing.push(`${isSelf ? 'Your' : uc1(pron(p, 'pos'))} life chapter now: ${run.md.lord}, sub-period ${run.ad.lord} until ${fmtM(run.ad.end)}.`);
+  if (p.unknown) out.todo.push(`Without a birth time I read ${isSelf ? 'you' : pron(p, 'obj')} from the Moon sign, so the rising sign is missing. Add the time for a sharper picture.`);
+  return out;
+}
+function tarotAnswer(p){
+  const dr = {spread: 'one', q: '', at: Date.now(), cards: draw('one')}; store.tarot[p.id] = dr; save();
+  const c0 = dr.cards[0], card = DECK.find(d => d.name === c0.card) || {up: '', rev: ''};
+  return {head: `**You drew ${c0.card}${c0.rev ? ' (reversed)' : ''}.**`, why: [uc1(c0.rev ? card.rev : card.up) + '.'], timing: [], todo: ['Hold your question in mind and read the card as advice for the next few days, not a fixed fate. Cards are chosen at random, which is how tarot works.'], follow: ['Pull another card', 'What should I focus on this month?']};
+}
+function overviewAnswer(p, c, isOther){
+  const F = forecastData(p, c), areas = Object.values(F.cur.areas).sort((a, b) => b.total - a.total), best = areas[0], worst = areas[areas.length - 1], run = E.runningDasha(c.dasha, new Date());
+  const ew = ewFor(p, c), nextW = ew.areas.filter(a => !a.care).flatMap(a => a.next.slice(0, 1).map(w => ({a, w}))).sort((x, y) => x.w.start - y.w.start)[0];
+  const yr = isOther ? first(p.name) + '’s' : 'your', fw = s => isOther ? s.replace(/\byour\b/g, pron(p, 'pos')) : s;
+  const out = {head: `**Right now ${yr} strongest area is ${best.A.name.toLowerCase()} (${best.rating} of 5); ${worst.A.name.toLowerCase()} needs the most care (${worst.rating} of 5).**`, why: [], timing: [], todo: [], follow: isOther ? [`What is ${first(p.name)} like as a person?`, `How do ${first(p.name)} and I get along?`] : ['When will my career improve?', 'What does my love life look like?', 'Do I have any doshas?']};
+  out.why.push(...best.why.slice(0, 2).map(s => fw(uc1(s)) + '.'));
+  if (run) out.why.push(`Life chapter: ${run.md.lord}, sub-period ${run.ad.lord} until ${fmtM(run.ad.end)}.`);
+  if (isOther){ const K = KALYUG[worst.A.id]; if (K) out.todo.push(`Where ${first(p.name)} may need support: ${worst.A.name.toLowerCase()}.`); if (nextW) out.timing.push(`Next window to watch: ${nextW.a.short.toLowerCase()}, ${spanOf(nextW.w)} (confidence ${confWord(p)}).`); return out; }
+  if (nextW) out.timing.push(`Next window to watch: ${nextW.a.short.toLowerCase()}, ${spanOf(nextW.w)} (confidence ${confWord(p)}).`);
+  const K = KALYUG[best.A.id]; if (K) out.todo.push(K.up); const K2 = KALYUG[worst.A.id]; if (K2) out.todo.push(K2.down);
+  return out;
+}
+
+// ---------- two people ----------
+function pairFacts(p, c, o, co){
+  const kind = relKind(o), romance = kind === 'romance', A = [], score = [];
+  const mA = sgOf(c, 'Moon'), mB = sgOf(co, 'Moon'), d = dist(mA, mB), md = MOON_DIST[d];
+  let res = null;
+  if (romance){
+    const pIsBoy = p.gender === 'm' || (p.gender !== 'f' && o.gender === 'f');
+    res = pIsBoy ? E.gunaMilan(c, co) : E.gunaMilan(co, c);
+    const tot = res.total, row = k => res.rows.find(r => r[0].split(' (')[0] === k);
+    score.push(tot >= 28 ? 2 : tot >= 24 ? 1 : tot >= 18 ? 0 : -1.5);
+    A.push(`**Guna milan ${tot % 1 ? tot.toFixed(1) : tot} of 36** (${tot >= 28 ? 'excellent' : tot >= 18 ? 'workable, above the traditional 18' : 'below the traditional 18'}).`);
+    const nadi = row('Nadi'), bh = row('Bhakoot');
+    if (nadi && nadi[1] === 0){ score.push(-0.75); A.push('Nadi scores 0 (Nadi dosha): tradition flags health and children matters; many astrologers cancel it when the birth stars differ.'); }
+    if (bh && bh[1] === 0){ score.push(-0.5); A.push('Bhakoot scores 0: emotional and money rhythms can clash.'); }
+    const gm = row('Graha Maitri'); if (gm && gm[1] >= 4){ score.push(0.25); A.push(`Graha Maitri ${gm[1]} of 5: your minds get along.`); }
+    const dA = E.doshas(c).mangal, dB = E.doshas(co).mangal, hard = x => x.level === 'strong' || x.level === 'moderate';
+    if (hard(dA) !== hard(dB)){ score.push(-0.5); A.push(`Mangal dosha is on one side only (you: ${dA.level}, ${first(o.name)}: ${dB.level}): tradition says that needs care.`); }
+    else A.push(hard(dA) ? 'Both of you have Mangal dosha, which tradition says balances out.' : `Mangal dosha is balanced (you: ${dA.level}, ${first(o.name)}: ${dB.level}).`);
+  }
+  score.push(md[0]); A.push(md[1]);
+  if (romance){
+    const vA = sgOf(c, 'Venus'), vB = sgOf(co, 'Venus'), maA = sgOf(c, 'Mars'), maB = sgOf(co, 'Mars');
+    const spark = [maB === vA || dist(vA, maB) === 7 ? `${first(o.name)}’s Mars meets your Venus` : '', maA === vB || dist(vB, maA) === 7 ? `your Mars meets ${first(o.name)}’s Venus` : ''].filter(Boolean);
+    if (spark.length){ score.push(0.5); A.push(`Physical spark: ${spark.join(', and ')}.`); }
+    const s7A = (c.ascSign + 6) % 12, s7B = (co.ascSign + 6) % 12, links = [];
+    if (!p.unknown && (mB === s7A || (!o.unknown && co.ascSign === s7A))) links.push(`${first(o.name)}’s ${mB === s7A ? 'Moon' : 'rising sign'} falls on your 7th house (the partner house)`);
+    if (!o.unknown && (mA === s7B || (!p.unknown && c.ascSign === s7B))) links.push(`your ${mA === s7B ? 'Moon' : 'rising sign'} falls on ${first(o.name)}’s 7th house`);
+    if (links.length){ score.push(0.75); A.push(`Partner-house link: ${links.join(', and ')}.`); }
+  }
+  const lA = p.unknown ? E.SIGN_LORD[mA] : E.SIGN_LORD[c.ascSign], lB = o.unknown ? E.SIGN_LORD[mB] : E.SIGN_LORD[co.ascSign], fr = pairFriend(lA, lB);
+  score.push(fr === 'friendly' ? 0.5 : fr === 'at odds' ? -0.5 : 0);
+  A.push(`Your ${p.unknown || o.unknown ? 'Moon-sign' : 'rising-sign'} lords, ${lA} and ${lB}, are ${fr === 'friendly' ? 'friends' : fr === 'at odds' ? 'at odds' : 'neutral to each other'}${fr === 'at odds' ? ': different instincts, so talk things through' : ''}.`);
+  // timing for both
+  let tA = null, tB = null;
+  if (romance){
+    const wa = ewFor(p, c).areas.find(a => a.id === 'love'), wb = ewFor(o, co).areas.find(a => a.id === 'love');
+    tA = wa && (wa.now.inWindow || wa.next.find(w => w.start > Date.now())); tB = wb && (wb.now.inWindow || wb.next.find(w => w.start > Date.now()));
+    if (tA && tB && soon(tA, 18) && soon(tB, 18)){ score.push(0.5); }
+  }
+  const total = score.reduce((a, b) => a + b, 0);
+  const lean = total >= 3 ? 'strong' : total >= 1 ? 'good' : total >= -1 ? 'mixed' : 'hard';
+  return {kind, romance, res, lines: A, total, lean, tA, tB, moonD: d};
+}
+function pairAnswer(p, c, o, co, it){
+  const f = pairFacts(p, c, o, co), on = first(o.name), conf = confWord(p, o), q = it.when && (it.topics.includes('marriage') || it.topics.includes('love')) ? 'marriage' : it.topic;
+  const LEAN = {strong: ['Strong match on paper', 'yes, the charts support this'], good: ['Good match, with some work', 'it can work, and the charts mostly help'], mixed: ['Mixed', 'it can work only if both of you put in real effort'], hard: ['Hard on paper', 'the charts show real friction, so go in with open eyes']};
+  const out = {head: '', why: f.lines.slice(0, 6), timing: [], todo: [], follow: []};
+  if (!f.romance){
+    out.head = `**You and ${on} (${relLabel(o).toLowerCase() || 'connection'}): ${f.lean === 'strong' || f.lean === 'good' ? 'a naturally supportive bond' : f.lean === 'mixed' ? 'a workable bond with different styles' : 'a bond that needs patience'}.**`;
+    out.todo.push(f.moonD === 6 || f.moonD === 8 ? 'Your emotional timing differs. Pick calm moments for big talks and don’t settle things over text.' : 'Lean on what you share. Say clearly what you need instead of expecting the other to guess.');
+    out.follow = [`What is ${on} like as a person?`, `How is ${on}’s year looking?`, 'What should I focus on this month?'];
+    return out;
+  }
+  if (q === 'back'){
+    const open = f.tA && soon(f.tA, 12);
+    out.head = `**${open ? 'There is an opening' : 'The charts don’t show a clear opening soon'}${open ? ' around ' + spanOf(f.tA) : ''}.** Overall match: ${LEAN[f.lean][0].toLowerCase()}. No chart can decide what ${on} chooses, so treat this as weather, not a promise.`;
+  } else if (q === 'feel'){
+    out.head = `**No chart can read ${on}’s mind, but it can show the pull between you: ${f.lean === 'strong' || f.lean === 'good' ? 'there is a real natural attraction' : f.lean === 'mixed' ? 'there is attraction mixed with friction' : 'the natural pull is weak and friction is high'}.** The surest way to know is to ask ${pron(o, 'obj')} kindly and directly.`;
+  } else if (q === 'marriage' && it.when){
+    out.head = f.tA && f.tB ? `**For commitment, your next window is ${spanOf(f.tA)} and ${on}’s is ${spanOf(f.tB)}.** When both fall close together, tradition calls it a good time to decide.` : `**I don’t see a clear shared marriage window soon for the two of you.**`;
+  } else {
+    out.head = `**${LEAN[f.lean][0]}: ${LEAN[f.lean][1]}.** You and ${on}${o.rel === 'ex' ? ' (ex)' : o.rel === 'crush' ? ' (crush)' : ''}, confidence ${conf}.`;
+  }
+  if (f.tA) out.timing.push(`Your next love and commitment window: ${f.tA.end > Date.now() && f.tA.start <= Date.now() ? 'running now until ' + fmtD(new Date(f.tA.end)) : spanOf(f.tA)}.`);
+  if (f.tB) out.timing.push(`${on}’s: ${f.tB.start <= Date.now() ? 'running now until ' + fmtD(new Date(f.tB.end)) : spanOf(f.tB)}.`);
+  if (out.timing.length) out.timing.push(`Confidence: **${conf}**${p.unknown || o.unknown ? ' (a birth time is missing, so houses and windows are rougher)' : ''}. Timing windows are traditional rules, not guarantees.`);
+  out.todo.push(f.lean === 'hard' ? 'Don’t chase or decide in emotion. Watch how the other person treats you on ordinary days; that tells you more than any chart.' : 'Build on the strengths above, and agree early on money, family and future plans, where most couples clash.');
+  if (f.moonD === 6 || f.moonD === 8 || f.moonD === 2 || f.moonD === 12) out.todo.push('When things get tense, pause and talk the next day. Your emotional rhythms run on different clocks.');
+  out.todo.push('Never share private photos or chats you would not want resurfacing, whatever the stars say.');
+  out.follow = q === 'back' ? [`What is ${on} like as a person?`, 'When will I find the right partner?', `Are ${on} and I compatible?`] : [`When is a good time to commit with ${on}?`, `What is ${on} like as a person?`, `What could go wrong between ${on} and me?`];
+  return out;
+}
+
+// ---------- put it together ----------
+function fmtAnswer(a, extra){
+  const L = [a.head];
+  if (a.why.length) L.push('', '### Why I say this', ...a.why.map(s => '- ' + s));
+  if (a.timing.length) L.push('', '### Timing', ...a.timing.map(s => '- ' + s));
+  if (a.todo.length) L.push('', '### What to do', ...a.todo.map(s => '- ' + s));
+  if (extra) L.push('', extra);
+  return L.join('\n');
+}
+// returns {text, follow, who, facts} for the question
+function localAnswer(text, withP){
+  const p = active(), c = chartFor(p), it = intentOf(text);
+  let o = withP || null;
+  const ment = mentionedPeople(text); if (ment.length) o = ment[0];
+  const pairish = /\b(we|us|our|together|both|hum|humara|hamara|humari|hamari|dono|with (him|her|them|me))\b|हम|हमारा/i.test(text);
+  const aboutO = !!o && (ment.length > 0 || /\b(he|she|him|her|his|hers|uska|uski|uske|usko|unka|unki|woh|wo)\b|उसका|उसकी|वह/i.test(text));
+  const pairQ = !!o && (['compat', 'back', 'feel'].includes(it.topic) || ((it.topic === 'marriage' || it.topic === 'love') && (pairish || aboutO)) || (it.topic === 'general' && pairish));
+  let a, who = o;
+  if (pairQ) a = pairAnswer(p, c, o, chartFor(o), it);
+  else if (aboutO && (it.topic === 'month' || (it.topic === 'general' && /year|month|life|future|time|saal|mahina/i.test(text)))) a = overviewAnswer(o, chartFor(o), true);
+  else if (aboutO && (it.topic === 'general' || it.topic === 'nature' || it.topic === 'self')) a = natureAnswer(o, chartFor(o), false);
+  else if (aboutO && AREA_OF[it.topic]) a = areaAnswer(o, chartFor(o), it.topic, it, true);
+  else if (o && it.topic === 'dosha' && /between|and me|and i\b|dono|both|hum/i.test(text)) a = pairAnswer(p, c, o, chartFor(o), it);
+  else if (aboutO && it.topic === 'dosha') a = doshaAnswer(o, chartFor(o));
+  else if (aboutO && it.topic === 'dasha') a = dashaAnswer(o, chartFor(o));
+  else {
+    who = null;
+    const run = E.runningDasha(c.dasha, new Date());
+    if (['compat', 'back', 'feel'].includes(it.topic)) a = {head: '**Tell me who, and I’ll read both charts.**', why: ['Tap **Add a person** below the chat, or just type their details, for example: “My boyfriend Rahul, born 12 March 1998 at 10:30 pm in Delhi”.', 'Their details stay on this device only.'], timing: [], todo: [], follow: []};
+    else if (AREA_OF[it.topic]) a = areaAnswer(p, c, it.topic, it, false);
+    else if (it.topic === 'dosha') a = doshaAnswer(p, c);
+    else if (it.topic === 'today') a = todayAnswer(p, c);
+    else if (it.topic === 'month') a = monthAnswer(p, c);
+    else if (it.topic === 'dasha') a = dashaAnswer(p, c);
+    else if (it.topic === 'tarot') a = tarotAnswer(p);
+    else if (it.topic === 'nature' || it.topic === 'self') a = natureAnswer(p, c, true);
+    else if (it.topic === 'remedy' && run){ const F = forecastData(p, c), w = Object.values(F.cur.areas).sort((x, y) => x.total - y.total)[0]; a = {head: `**One simple remedy for now: ${REMEDY[run.ad.lord]}.**`, why: [`It is for ${run.ad.lord}, the planet running your current sub-period (until ${fmtM(run.ad.end)}).`, `Your weakest area right now is ${w.A.name.toLowerCase()} (${w.rating} of 5).`], timing: [], todo: [KALYUG[w.A.id] ? KALYUG[w.A.id].down : '', 'Gemstones only after a careful look at the full chart; never pay for fear-based pujas.'].filter(Boolean), follow: ['Do I have any doshas?', 'What should I focus on this month?']}; }
+    else a = overviewAnswer(p, c);
+  }
+  const subj = who || p, note = subj.unknown ? `*${subj === p ? 'Your' : first(subj.name) + '’s'} birth time is missing, so I read from the Moon sign. Houses and dates are rougher.*` : '';
+  return {text: fmtAnswer(a, note), follow: a.follow.slice(0, 3), who, intent: it};
+}
+
+// ================= FOCUSED AI CONTEXT (inside Claude) =================
+// Only the data the question needs, plus the built-in engine's findings as ground truth.
+// The old full context (rules()) is still used when the person picks "Deeper and slower".
+const coreCache = {};
+function coreText(p, c, label){
+  const k = p.id + '|' + label + '|' + new Date().toDateString(); if (coreCache[k]) return coreCache[k];
+  const P = c.planets, L = [], now = new Date();
+  L.push(`### ${label}: ${p.name}${p.rel ? ' (' + (REL_BY[p.rel] ? REL_BY[p.rel].label : p.rel) + ' of the asker)' : ''}, ${p.gender === 'f' ? 'female' : p.gender === 'm' ? 'male' : 'gender not given'}`);
+  L.push(`Born ${p.date} ${p.unknown ? '(TIME UNKNOWN: Chandra lagna used; houses, D9 and timing are tentative)' : p.time + ' local (accuracy: ' + ACC_TXT[accOf(p)] + ')'}, ${p.place}. Age ${ageOn(p, now)}. ${E.AYAN[store.calc.ayanamsa].name} ayanamsa, ${store.calc.node} node. Positions checked against the Swiss Ephemeris.`);
+  L.push(`Lagna ${SG[c.ascSign]} ${E.dms(E.degIn(P.Ascendant.sid))}, lord ${E.SIGN_LORD[c.ascSign]} in H${c.houses[E.SIGN_LORD[c.ascSign]]}. Moon ${SG[E.signOf(P.Moon.sid)]}, nakshatra ${c.nak.Moon.name}-${c.nak.Moon.pada} (gana ${c.nak.Moon.gana}, nadi ${c.nak.Moon.nadi}). D9 lagna ${SG[c.d9.Ascendant]}.`);
+  L.push('Planets (sign deg | house | nakshatra | dignity | flags | D9): ' + [...E.BODIES, 'Rahu', 'Ketu'].map(b => { const f = [P[b].retro && b !== 'Rahu' && b !== 'Ketu' ? 'R' : '', c.combust[b] ? 'combust' : '', c.vargottama.includes(b) ? 'vargottama' : ''].filter(Boolean).join(','); return `${b} ${pos(P[b].sid)} H${c.houses[b]} ${c.nak[b].name} ${c.dignity[b] || '-'}${f ? ' ' + f : ''} D9 ${SG[c.d9[b]]}`; }).join('; ') + '.');
+  const lords = []; for (let h = 1; h <= 12; h++){ const s = (c.ascSign + h - 1) % 12, lo = E.SIGN_LORD[s]; lords.push(`H${h} ${SG[s].slice(0, 3)}:${lo}→H${c.houses[lo]}`); }
+  L.push('House lords: ' + lords.join(', ') + '.');
+  L.push('Yogas: ' + (c.yogas.map(y => y.name).join(', ') || 'none') + '.');
+  const d = E.doshas(c); L.push(`Doshas: Mangal ${d.mangal.level}; Kaal Sarp ${d.kaalSarp.present ? d.kaalSarp.name : 'no'}; Pitru ${d.pitru.level}.`);
+  const run = E.runningDasha(c.dasha, now);
+  if (run){
+    L.push(`RUNNING: ${run.md.lord} MD until ${iso(run.md.end)} / ${run.ad.lord} AD ${iso(run.ad.start)}→${iso(run.ad.end)} / ${run.pd.lord} PD until ${iso(run.pd.end)}.`);
+    const ads = []; for (const md of c.dasha.mds) for (const ad of md.sub) if (ad.end > now && ad.start < new Date(now.getTime() + 4 * 365.25 * 864e5)) ads.push(`${md.lord}/${ad.lord} ${iso(ad.start)}`);
+    L.push('Next sub-periods: ' + ads.join('; ') + '.');
+  }
+  const t = E.transitsNow(c, now);
+  L.push(`Transits today (house from lagna/Moon): ` + t.rows.filter(r => !E.OUTER.includes(r.planet)).map(r => `${r.planet} ${SG[E.signOf(r.sid)]} H${r.houseFromLagna}/M${r.houseFromMoon}`).join('; ') + `. Shani: ${t.sadeSati}.`);
+  return coreCache[k] = L.join('\n');
+}
+function topicText(p, c, it){
+  const L = [], tp = new Set(it.topics.length ? it.topics : ['general']);
+  const ew = ewFor(p, c), f = w => `${iso(new Date(w.start))} to ${iso(new Date(w.end))} ${w.level} (${w.md}/${w.ad}/${w.pd}): ${w.why.slice(0, 2).join(' ')}`;
+  const areaLine = id => { const a = ew.areas.find(x => x.id === id); if (!a) return; const cur = a.now.inWindow; L.push(`${a.short} windows: promise ${a.promise.grade} (${a.promise.varga} ${a.promise.vgGrade})${cur ? '; IN A WINDOW NOW until ' + iso(new Date(cur.end)) : ''}. Next: ${a.next.slice(0, 3).map(f).join(' | ') || 'none in 9 years'}. Past: ${a.past.slice(0, 2).map(w => iso(new Date(w.start))).join(', ') || 'none'}.`); };
+  const ids = new Set(), fids = new Set(); for (const t of tp){ if (AREA_OF[t]){ ids.add(AREA_OF[t][1]); fids.add(AREA_OF[t][0]); } if (['compat', 'back', 'feel'].includes(t)){ ids.add('love'); fids.add('love'); } }
+  if (ids.size) L.push('DATED WINDOWS (traditional indicators; backtest matched chance, so Low/Medium confidence only):');
+  for (const id of ids) areaLine(id);
+  const F = forecastData(p, c);
+  if (tp.has('general') || tp.has('month') || tp.has('self') || ids.size){
+    const areas = Object.values(F.cur.areas).filter(a => tp.has('general') || tp.has('month') || tp.has('self') || fids.has(a.A.id));
+    L.push('Scores now (1-5): ' + areas.map(a => `${a.A.name} ${a.rating}/5 (${a.why.join(', ')})`).join(' || '));
+  }
+  if (tp.has('month') || tp.has('general')) L.push('Month ratings: ' + F.months.slice(0, 6).map(m => `${fmtM(m.d)} ${m.rating}/5 best ${m.best.A.id}, weak ${m.worst.A.id}`).join('; '));
+  if (tp.has('today')) L.push(todayText(p, c));
+  if (tp.has('dosha') || tp.has('remedy')){ try { L.push(extrasText(p, c)); } catch(e){} }
+  if (tp.has('self')) L.push(vargaText(p, c));
+  if (tp.has('tarot')){ const tr = store.tarot[p.id]; if (tr) L.push(`Latest tarot draw: ${tr.cards.map(x => `${x.pos}: ${x.card}${x.rev ? ' (reversed)' : ''}`).join('; ')}.`); }
+  return L.join('\n');
+}
+function focusedRules(text, la){
+  const p = active(), c = chartFor(p), it = la ? la.intent : intentOf(text), o = la && la.who;
+  let ctx = coreText(p, c, 'ASKER') + '\n' + topicText(p, c, it);
+  if (o){
+    const co = chartFor(o); ctx += '\n\n' + coreText(o, co, 'OTHER PERSON') + '\n' + topicText(o, co, it);
+    try { const pf = pairFacts(p, c, o, co); ctx += `\n\nPAIR (${relKind(o)}): lean ${pf.lean} (score ${pf.total.toFixed(1)}). ` + pf.lines.join(' ') + (pf.res ? ' Guna rows: ' + pf.res.rows.map(r => `${r[0].split(' (')[0]} ${r[1]}/${r[2]}`).join(', ') + '.' : ''); } catch(e){ console.error(e); }
+  }
+  const fam = p.family && p.family.length ? '\nFAMILY given by the asker: ' + p.family.map(f => `${f.rel}${f.name ? ' ' + f.name : ''}`).join(', ') + '.' : '';
+  return `You are TRIKAAL, a Vedic astrologer (Parashari, nakshatras, dashas, transits; practical Lal Kitab-style remedies). Warm, sharp, honest and plain-spoken, like a trusted elder.
+
+HOW TO ANSWER
+- Answer exactly the question asked, about exactly the person or pair asked about. Do not drift into other life areas, numerology, tarot or Western astrology unless the person asks.
+- First line: the direct answer in one sentence: a clear lean (Yes / Likely / Mixed / Not yet / Unlikely) or a date window. Bold it.
+- Then "Why I say this": 2-4 bullets, each naming a concrete placement, period or date from the DATA.
+- Then "What to do": 2-3 practical, modern, doable steps (one may be a simple remedy). 120-260 words in total unless a full reading is asked for.
+- ENGINE FINDINGS below were computed from the charts by Trikaal's rule engine. Treat them as authoritative: keep the same lean, the same dates and the same confidence, and add judgement and plain explanation on top. Never invent placements or dates that are not in the DATA.
+- WRITE FOR A BEGINNER: explain each astrology term in a few everyday words the first time (for example "life chapter (dasha)").
+- RELATIONSHIPS: when another person is in the DATA, use both charts and the PAIR block. Be kind and honest about ex partners and crushes: no chart can read another person's mind or force their choice; say so briefly, then give the reading. Never encourage stalking, pressure, revenge or anything that harms anyone.
+- HONESTY: dated windows are traditional indicators, not validated predictions (a backtest matched chance). Give dates as windows with Low or Medium confidence${p.unknown || (o && o.unknown) ? ' (a birth time is missing here, so say timing is rougher)' : ''}. Never present marriage, breakup, pregnancy, illness, death or money outcomes as certain.
+- Health: never diagnose; suggest a doctor. If the person sounds in crisis or mentions self-harm, drop astrology, respond with care and point to a trusted person or Tele-MANAS 14416 (India).
+- LANGUAGE: ${langRule()}
+- END EVERY REPLY with one final line exactly like: FOLLOWUPS: <q1> | <q2> | <q3>  (3 short next questions, first person, in the person's language, max 8 words each).
+
+# DATA (computed ${new Date().toString()})
+${ctx}${fam}
+
+# ENGINE FINDINGS (for the latest question)
+${la ? la.text : '(none)'}`;
+}
+
+// ================= PEOPLE IN THE CHAT: add a partner, crush, ex, friend or family member, kept on this device =================
+const relChip = p => { const r = REL_BY[p.rel]; return r ? r.label : 'Saved'; };
+const savedPeople = () => store.profiles.filter(x => !x.example && x.id !== active().id);
+const askWithP = () => { const o = store.askWith && store.profiles.find(x => x.id === store.askWith); return o && o.id !== active().id && !o.example ? o : null; };
+
+function openPersonSheet(pre, onDone){
+  pre = pre || {};
+  const d = {name: pre.name || '', rel: pre.rel || '', gender: pre.gender || 'o', unknown: !!pre.unknown, acc: 'close'};
+  const st = {ok: false};
+  if (pre.place){ const hit = plCities(pre.place)[0], ql = pre.place.trim().toLowerCase(); if (hit && ql.length >= 3 && (skel(hit.n) === skel(pre.place) || wordRe(ql).test(hit.n.toLowerCase()))) Object.assign(st, {n: hit.label, lat: hit.lat, lon: hit.lon, tz: hit.tz, ok: true, sub: hit.sub, region: hit.region, area: ''}); }
+  const inClaude = !!(window.claude && window.claude.use);
+  const body = openSheet(pre.name ? `Add ${pre.name}` : 'Add a person', `<div class="stack g24">
+    <p class="muted small" style="margin-top:-8px">Partner, crush, ex, friend or family. I build their full chart the same way as yours, then answer about them and about the two of you.</p>
+    <div class="field"><label for="pName">Their name</label><input class="input" id="pName" value="${esc(d.name)}" maxlength="60" autocomplete="off" autocapitalize="words" placeholder="A first name or nickname is enough"></div>
+    <div class="field"><label>Who are they to you?</label><div class="chips" id="pRel">${RELS.map(([v, l]) => `<button type="button" class="chip" data-rel="${v}" aria-pressed="${v === d.rel}">${esc(l)}</button>`).join('')}</div></div>
+    <div class="field"><label>They are</label>${chipRow('pgen', [['f', 'A woman'], ['m', 'A man'], ['o', 'Not saying']], d.gender)}<p class="hint">Used for marriage matching (guna milan) only.</p></div>
+    <div class="field"><label>Date of birth</label>${dobHTML('pDob', pre.date || '')}</div>
+    <div class="field"><label>Time of birth</label><div id="pTobBox">${tobHTML('pTob', pre.time || '')}</div><label class="check"><input type="checkbox" id="pUnknown" ${d.unknown ? 'checked' : ''}> I don’t know their birth time</label><p class="hint" id="pTobHint">Without a time I read them from the Moon sign. Their nature and the match still work; houses and dates are rougher.</p></div>
+    <div class="field"><label>Birth place</label>${finderHTML('pPlace', st, {q: st.ok ? '' : (pre.place || '')})}</div>
+    <div class="note small" style="display:flex;gap:10px;align-items:flex-start">${ic('shield', 's')}<span>Saved only on this device, in this browser. Nothing is uploaded${inClaude ? ', except that a written answer from Claude includes the chart details it needs' : ''}. You can delete them any time.</span></div>
+    <div class="err" id="pErr" role="alert"></div>
+    <button class="btn primary block" id="pSave" type="button">Build their chart ${ic('spark', 's')}</button></div>`);
+  const syncU = () => { const u = $('pUnknown').checked; $('pTobBox').style.opacity = u ? .4 : 1; $('pTobBox').style.pointerEvents = u ? 'none' : ''; $('pTobHint').hidden = !u; };
+  syncU(); $('pUnknown').onchange = syncU;
+  $('pRel').onclick = e => { const b = e.target.closest('[data-rel]'); if (!b) return; d.rel = b.dataset.rel; $('pRel').querySelectorAll('[data-rel]').forEach(x => x.setAttribute('aria-pressed', x === b)); };
+  wireChips(body, 'pgen', v => { d.gender = v; });
+  bindFinder('pPlace', st, {});
+  if (!st.ok && pre.place){ const inp = $('pPlace'); inp.value = pre.place; setTimeout(() => inp.dispatchEvent(new Event('input')), 30); }
+  $('pSave').onclick = () => {
+    const err = m => { $('pErr').textContent = m; }; err('');
+    const name = $('pName').value.trim(); if (!name){ err('Add their name or a nickname.'); return; }
+    if (!d.rel){ err('Choose who they are to you.'); return; }
+    const dob = readDob('pDob'); if (!dob || dob === 'bad' || dob === 'future'){ err(dob === 'bad' ? 'That date does not exist.' : dob === 'future' ? 'That date is in the future.' : 'Choose the day, month and year.'); return; }
+    const unknown = $('pUnknown').checked; let time = '12:00'; if (!unknown){ time = readTob('pTob'); if (!time){ err('Choose the birth time, or tick “I don’t know their birth time”.'); return; } }
+    const pl = readFinder('pPlace', st, err); if (!pl) return;
+    const o = {id: 'p' + Date.now().toString(36), name, rel: d.rel, gender: d.gender, date: dob, time, unknown, acc: unknown ? 'none' : 'close', place: pl.n, lat: pl.lat, lon: pl.lon, tz: pl.tz, region: pl.region, area: pl.area, off: pl.off, family: [], via: 'ask', of: active().id};
+    try { chartFor(o); } catch(e){ console.error(e); err('Those details did not work. Check the date, the time and the place.'); return; }
+    store.profiles.push(o); store.askWith = o.id; save(); closeSheet(); toast(`${first(name)}’s chart is ready`);
+    if (onDone) onDone(o);
+  };
+}
+
+// the strip above the composer: who this conversation is about
+function renderPeopleBar(){
+  const bar = $('pbar'); if (!bar) return;
+  const list = savedPeople(), w = askWithP(), p = active();
+  if (p.example){ bar.hidden = true; return; }
+  bar.hidden = false;
+  bar.innerHTML = `<span class="pb-l">About</span><button type="button" class="chip sm" data-with="" aria-pressed="${!w}">${ic('user', 's')} Me</button>${list.map(o => `<button type="button" class="chip sm" data-with="${esc(o.id)}" aria-pressed="${w && w.id === o.id}">${o.rel && relKind(o) === 'romance' ? ic('heart', 's') + ' ' : ''}${esc(first(o.name))}<span class="pb-r">${esc(relChip(o))}</span></button>`).join('')}<button type="button" class="chip sm add" id="pbAdd">${ic('plus', 's')} Add a person</button>`;
+  bar.querySelectorAll('[data-with]').forEach(b => b.onclick = () => { store.askWith = b.dataset.with || null; save(); renderPeopleBar(); if (!hist().length) renderChat(); const o = askWithP(); if (o) toast(`Now asking about you and ${first(o.name)}`); });
+  $('pbAdd').onclick = () => openPersonSheet({}, o => { renderPeopleBar(); afterAdd(o, ''); });
+}
+// right after a person is added: a first reading about them, or the question the person had asked
+function afterAdd(o, pending){
+  const q = pending || (relKind(o) === 'romance' ? `Are ${first(o.name)} and I compatible? Will it work out?` : `What is ${first(o.name)} like, and how do we get along?`);
+  ask(q, pending ? {noEcho: true} : {});
+}
+
 // ================= ASK: a calm, simple chat =================
 const hist = () => (store.chats[active().id] ||= []);
 const Q_SETS = {
@@ -4003,8 +4547,8 @@ function buildAsk(){
   v.innerHTML = `<div class="ask empty" id="ask">
     <div class="ask-bar"><p class="eyebrow">Your conversation</p><button class="btn quiet sm" id="newChat" type="button">${ic('refresh', 's')} New chat</button></div>
     <div class="msgs" id="msgs" aria-live="polite"></div>
-    <div class="composer-wrap" id="cw"><div class="fchips" id="fchips" hidden></div>
-      <div class="composer"><textarea id="input" rows="1" maxlength="1200" placeholder="Ask anything about your life…" aria-label="Your question" enterkeyhint="send"></textarea><button class="send" id="send" type="button" aria-label="Send question">${ic('send')}</button><button class="send stop" id="stop" type="button" aria-label="Stop writing" hidden><i></i></button></div></div></div>`;
+    <div class="composer-wrap" id="cw"><div class="fchips" id="fchips" hidden></div><div class="pbar" id="pbar" hidden></div>
+      <div class="composer"><textarea id="input" rows="1" maxlength="1200" placeholder="Ask anything…" aria-label="Your question" enterkeyhint="send"></textarea><button class="send" id="send" type="button" aria-label="Send question">${ic('send')}</button><button class="send stop" id="stop" type="button" aria-label="Stop writing" hidden><i></i></button></div></div></div>`;
   const inp = $('input'), grow = () => { inp.style.height = 'auto'; inp.style.height = Math.min(inp.scrollHeight, 132) + 'px'; };
   const submit = () => { const t = inp.value.trim(); if (!t) return; inp.value = ''; grow(); inp.blur(); ask(t); };
   inp.addEventListener('input', grow);
@@ -4021,6 +4565,7 @@ function setBusy(b){ busy = b; const s = $('send'), x = $('stop'); if (s) s.hidd
 
 function showAsk(){
   if (!$('ask')) buildAsk();
+  setTimeout(() => { try { const p = active(), c = chartFor(p); forecastData(p, c); ewFor(p, c); } catch(e){} }, 120);
   if (!busy) renderChat();
   if (hist().length) requestAnimationFrame(() => toEnd(false)); else window.scrollTo({top: 0});
 }
@@ -4028,8 +4573,10 @@ function emptyHTML(p){
   const nm = p.example ? '' : first(p.name), qs = Q_SETS[langKey()];
   return `<div class="ask-empty"><div class="ae-art">${ringArt(96, {spin: true})}</div>
     <h1>${nm ? esc(nm) + ', what would you like to know?' : 'What would you like to know?'}</h1>
-    <p class="lead">Ask in your own words. You get a plain answer and the reasons behind it.</p>${(window.claude && window.claude.use) ? '' : '<p class="note" style="margin-top:14px"><b>Written answers need Claude.</b> On this website the AI astrologer cannot write replies, because it runs only when Trikaal is opened inside Claude. Every calculation works here: your chart, Today, Future, divisional charts, panchang, numerology and tarot.</p>'}
-    <div class="qlist">${qs.map(([i, q], k) => `<button type="button" class="li" ${k === qs.length - 1 ? 'data-card' : 'data-q="' + esc(q) + '"'}><span class="ic">${ic(i)}</span><div><div class="t">${esc(q)}</div></div><span class="gold">${ic('arrowR', 's')}</span></button>`).join('')}</div>
+    <p class="lead">Ask in your own words. You get a plain answer and the reasons behind it.</p>
+    ${p.example ? '' : `<button type="button" class="li someone" id="aeAdd"><span class="ic">${ic('heart')}</span><div><div class="t">${savedPeople().length ? 'Add another person' : 'Add a partner, crush, ex or family member'}</div><div class="s">I build their full chart and read the two of you together. Saved only on this device.</div></div><span class="gold">${ic('plus', 's')}</span></button>`}
+    ${askWithP() ? `<p class="small muted" style="margin:6px 0 0">Asking about you and <b>${esc(first(askWithP().name))}</b>. Tap “Me” below to switch back.</p>` : ''}
+    <div class="qlist">${(askWithP() ? pairQs(askWithP()) : qs).map(([i, q], k) => `<button type="button" class="li" ${k === qs.length - 1 ? 'data-card' : 'data-q="' + esc(q) + '"'}><span class="ic">${ic(i)}</span><div><div class="t">${esc(q)}</div></div><span class="gold">${ic('arrowR', 's')}</span></button>`).join('')}</div>
 </div>`;
 }
 function renderChat(){
@@ -4040,10 +4587,18 @@ function renderChat(){
     box.innerHTML = emptyHTML(p);
     box.querySelectorAll('[data-q]').forEach(b => b.onclick = () => ask(b.dataset.q));
     const cb = box.querySelector('[data-card]'); if (cb) cb.onclick = quickCard;
+    const ad = $('aeAdd'); if (ad) ad.onclick = () => openPersonSheet({}, o => { renderPeopleBar(); afterAdd(o, ''); });
   } else {
     box.innerHTML = ''; for (const m of h){ const el = addMsg(m.role, m.content); if (m.role !== 'user') glossify(el); }
   }
-  renderChips();
+  renderChips(); renderPeopleBar(); if (!h.length && !savedPeople().length && $('pbar')) $('pbar').hidden = true;
+}
+function pairQs(o){
+  const n = first(o.name), k = relKind(o);
+  const L = k === 'romance' ? (o.rel === 'ex' ? [['heart', `Will ${n} come back to me?`], ['shield', `Why did things go wrong with ${n}?`], ['spark', `What is ${n} really like?`], ['calendar', 'When will I find the right partner?']]
+    : [['heart', `Are ${n} and I compatible? Will it work out?`], ['spark', `What is ${n} really like?`], ['calendar', `When is a good time to commit with ${n}?`], ['shield', `Is there Mangal dosha between ${n} and me?`]])
+    : [['heart', `How do ${n} and I get along?`], ['spark', `What is ${n} really like?`], ['briefcase', `How is ${n}’s career looking?`], ['pulse', `What is ${n}’s life chapter now?`]];
+  return [...L, ['cards', 'Pull a tarot card for me']];
 }
 function renderAskEmpty(){ if ($('msgs') && !busy && !hist().length) renderChat(); }
 function addMsg(role, text){
@@ -4054,42 +4609,60 @@ function addMsg(role, text){
 }
 function renderChips(){
   const c = $('fchips'); if (!c) return;
-  const p = active(), f = store.follow[p.id] || [], list = hist().length ? [SIMPLER[langKey()], ...f] : [];
+  const p = active(), f = store.follow[p.id] || [], list = hist().length ? [...(sample ? [SIMPLER[langKey()]] : []), ...f] : [];
   c.innerHTML = list.map(t => `<button type="button" class="chip" data-f="${esc(t)}">${esc(t)}</button>`).join(''); c.hidden = !list.length; c.scrollLeft = 0;
   c.querySelectorAll('[data-f]').forEach(b => b.onclick = () => ask(b.dataset.f));
 }
 function newChat(){ if (busy) return; const id = active().id; store.chats[id] = []; store.follow[id] = []; matchWith = null; save(); renderChat(); window.scrollTo({top: 0}); }
-function quickCard(){
-  const p = active(), dr = {spread: 'one', q: '', at: Date.now(), cards: draw('one')}; store.tarot[p.id] = dr; save(); const c0 = dr.cards[0];
-  ask(`I just pulled a card: ${c0.card}${c0.rev ? ' (reversed)' : ''}. What is it telling me right now, given my chart and my current life chapter? Explain it in simple words.`);
+function quickCard(){ ask(Q_SETS[langKey()][Q_SETS[langKey()].length - 1][1]); }
+function finishLocal(el, la, p, h, note){
+  const body = el.querySelector('.ab'); body.innerHTML = md(la.text) + `<div class="meta">${esc(note || 'Worked out from the charts on this device.')}</div>`; glossify(el);
+  h.push({role: 'assistant', content: la.text}); store.follow[p.id] = la.follow;
 }
-async function ask(text){
-  text = String(text || '').trim(); if (!text) return;
+function offerPerson(np, text){
+  const el = addMsg('assistant', ''), body = el.querySelector('.ab'), nm = np.name || 'this person';
+  const bits = [np.date ? fmtD(new Date(np.date + 'T00:00')) : '', np.unknown ? 'time unknown' : np.time ? timeLabel(np.time) : 'no time yet', np.place || 'place not given'].filter(Boolean);
+  const msg = np.badDate ? `That birth date doesn’t look right. Check the day, month and year, or add ${esc(nm)} with the button below.` : `I found birth details for <b>${esc(nm)}</b>${np.rel ? ' (' + esc(REL_BY[np.rel].label.toLowerCase()) + ')' : ''}: ${esc(bits.join(' · '))}. Check them once and I’ll build the full chart, then answer.`;
+  body.innerHTML = `<p>${msg}</p><div class="row g8" style="margin-top:12px;flex-wrap:wrap"><button class="btn primary sm" type="button" data-addp>${ic('plus', 's')} Check and add ${esc(first(nm))}</button></div><p class="tiny muted" style="margin-top:8px">Saved only on this device.</p>`;
+  hist().push({role: 'assistant', content: np.badDate ? 'That birth date doesn’t look right.' : `I found birth details for ${nm}. Check them and I’ll build the chart.`}); save();
+  const asked = /\?|\b(will|would|should|is|are|can|kya|how|what|when|kab|kaisa|kaisi)\b/i.test(text.replace(/\b(born|time|date)\b/gi, ''));
+  body.querySelector('[data-addp]').onclick = () => openPersonSheet(np, o => { renderPeopleBar(); afterAdd(o, asked ? text : ''); });
+  toEnd(true);
+}
+async function ask(text, opts){
+  text = String(text || '').trim(); if (!text) return; opts = opts || {};
   if (busy){ toast('One moment, still writing your last answer'); return; }
-  const s = await getSample();
   if (!$('msgs')) return;
   const p = active(), h = hist();
-  if (!s){
-    if (!h.length) $('msgs').innerHTML = ''; $('ask').classList.remove('empty'); $('newChat').hidden = !h.length;
-    addMsg('user', text); const m = addMsg('assistant', ''); m.classList.add('err');
-    m.querySelector('.ab').innerHTML = '<p>Written answers work when this page is open in Claude. Today, Future and You work everywhere, so have a look around.</p>'; toEnd(true); return;
-  }
   if (!h.length){ $('msgs').innerHTML = ''; $('ask').classList.remove('empty'); }
-  h.push({role: 'user', content: text}); addMsg('user', text); save();
+  if (!opts.noEcho){ h.push({role: 'user', content: text}); addMsg('user', text); save(); }
+  $('newChat').hidden = false; $('fchips').hidden = true; renderPeopleBar();
+  // someone else's birth details typed into the chat: offer to add them
+  const np = !p.example && !opts.noParse && !opts.noEcho ? parsePerson(text) : null;
+  if (np && (np.badDate || (np.date && (np.rel || np.name || np.place || np.time)))){ const known = np.name && store.profiles.some(x => x.name.toLowerCase() === np.name.toLowerCase() && x.date === np.date); if (!known){ offerPerson(np, text); renderChips(); return; } }
+  let la = null; try { la = localAnswer(text, askWithP()); } catch(e){ console.error(e); }
+  if (la && la.who && la.who.id !== store.askWith){ store.askWith = la.who.id; save(); renderPeopleBar(); }
+  const s = await getSample();
   const el = addMsg('assistant', ''), body = el.querySelector('.ab');
-  body.innerHTML = `<span class="thinking"><i></i><i></i><i></i> Reading your chart${store.deep ? ' closely' : ''}</span>`;
-  $('newChat').hidden = false; $('fchips').hidden = true; setBusy(true); ctl = new AbortController(); toEnd(true);
+  if (!s){
+    if (la) finishLocal(el, la, p, h); else { body.innerHTML = '<p>I could not read that one. Try asking about career, love, money, health, a person you added, or today.</p>'; el.classList.add('err'); }
+    save(); renderChips(); toEnd(true); return;
+  }
+  body.innerHTML = `<span class="thinking"><i></i><i></i><i></i> Reading ${la && la.who ? 'both charts' : 'your chart'}${store.deep ? ' closely' : ''}</span>`;
+  setBusy(true); ctl = new AbortController(); toEnd(true);
   try {
-    const r = await s([{role: 'user', content: rules()}, ...h.slice(-16)], {cache: false, signal: ctl.signal, modelTier: store.deep ? 'complex' : 'default', onText: ({text: t}) => { body.innerHTML = md(splitFollow(t).body); if (nearBottom()) toEnd(false); }});
-    const sf = splitFollow(r.text); h.push({role: 'assistant', content: sf.body}); store.follow[p.id] = sf.f;
+    let sys; try { sys = store.deep ? rules() + '\n\n# ENGINE FINDINGS (for the latest question)\n' + (la ? la.text : '(none)') : focusedRules(text, la); } catch(e){ console.error(e); sys = rules(); }
+    const r = await s([{role: 'user', content: sys}, ...h.slice(-12)], {cache: false, signal: ctl.signal, modelTier: store.deep ? 'complex' : 'default', onText: ({text: t}) => { body.innerHTML = md(splitFollow(t).body); if (nearBottom()) toEnd(false); }});
+    const sf = splitFollow(r.text); h.push({role: 'assistant', content: sf.body}); store.follow[p.id] = sf.f.length ? sf.f : (la ? la.follow : []);
     body.innerHTML = md(sf.body) + (r.truncated ? '<div class="meta">Cut short. Ask me to continue.</div>' : ''); glossify(el);
     if (!store.tipTerm && el.querySelector('.term')){ store.tipTerm = 1; body.insertAdjacentHTML('beforeend', '<div class="meta">Tip: tap an underlined word to see what it means.</div>'); }
   } catch(e){
-    const part = e && e.text ? splitFollow(e.text).body : '', code = e && e.code, msg = ERR[code] || 'Something interrupted the answer. Please ask again.', inp = $('input');
+    const part = e && e.text ? splitFollow(e.text).body : '', code = e && e.code, msg = ERR[code] || 'Something interrupted the answer.', inp = $('input');
     if (code === 'cancelled'){
       if (part){ h.push({role: 'assistant', content: part}); body.innerHTML = md(part) + '<div class="meta">Stopped.</div>'; }
       else { const u = el.previousElementSibling; el.remove(); if (u) u.remove(); h.pop(); if (inp && !inp.value) inp.value = text; if (!h.length) renderChat(); }
     } else if (part && code !== 'refused'){ h.push({role: 'assistant', content: part}); body.innerHTML = md(part) + `<div class="meta">${esc(msg)}</div>`; }
+    else if (la && code !== 'refused') finishLocal(el, la, p, h, msg + ' This answer comes straight from the chart calculations.');
     else { h.pop(); body.innerHTML = `<p>${esc(msg)}</p>`; el.classList.add('err'); if (inp && !inp.value) inp.value = text; }
   } finally { setBusy(false); ctl = null; save(); renderChips(); }
 }
