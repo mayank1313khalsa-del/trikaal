@@ -3,13 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Trikaal: past, present, future. A Vedic birth chart, panchang, divisional charts, dashas, numerology and tarot, calculated in your browser and checked against the Swiss Ephemeris.">
-<meta property="og:title" content="Kaalchakra · Trikaal Vedic astrology">
-<meta property="og:description" content="Three dimensions of time. One map of your sky.">
-<meta property="og:image" content="thumb.png">
+<meta name="description" content="KaalChakra: free Vedic astrology in plain words. Your birth chart, today's panchang and best times, life chapters, 16 divisional charts, compatibility with a partner or crush, numerology and tarot. Calculated in your browser and checked against the Swiss Ephemeris.">
+<link rel="canonical" href="https://mayank1313khalsa-del.github.io/trikaal/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KaalChakra">
+<meta property="og:title" content="KaalChakra · Vedic astrology in plain words">
+<meta property="og:description" content="Past, present, future. Your birth sky, read simply. Free, private, works on any phone.">
+<meta property="og:url" content="https://mayank1313khalsa-del.github.io/trikaal/">
+<meta property="og:image" content="https://mayank1313khalsa-del.github.io/trikaal/thumb.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="thumb.png">
 <meta name="theme-color" content="#0b0a10">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2214%22 fill=%22%230b0a10%22 stroke=%22%23d9b46a%22 stroke-width=%222%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23d9b46a%22/%3E%3C/svg%3E">
-<title>Kaalchakra · Trikaal Vedic astrology</title>
+<title>KaalChakra · Vedic astrology in plain words</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -517,6 +523,16 @@ textarea.input{font-size:15.5px}
 .chip.add{border-style:dashed;color:var(--gold)}
 .typing .pbar{display:none}
 .li.someone{border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);border-radius:16px;padding:14px 16px;margin:18px 0 6px;background:color-mix(in srgb,var(--gold) 6%,transparent)}
+
+/* landing section below the welcome */
+.w-more{margin-top:40px;padding:28px 0 20px;border-top:1px solid var(--line)}
+.w-feats{display:grid;gap:12px;margin:18px 0 22px}
+@media (min-width:640px){.w-feats{grid-template-columns:1fr 1fr}}
+.w-feat{display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:start;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.w-feat .ic{color:var(--gold);display:grid;place-items:center;height:28px}
+.w-feat .t{font-weight:600}
+.w-feat .s{color:var(--muted);font-size:14px;margin-top:3px;line-height:1.45}
+.w-honest{text-align:center;max-width:52ch;margin:0 auto 20px;line-height:1.5}
 
 </style>
 </head>
@@ -2300,7 +2316,7 @@ function glossify(root){
 }
 function openTerm(key){
   const g = GLOSS[key]; if (!g) return;
-  const body = openSheet(g.t, `<p class="lead" style="font-size:17px;color:var(--fg)">${esc(g.d)}</p><div class="row" style="margin-top:22px"><button class="btn primary sm" type="button" data-askterm>Ask Trikaal about this ${ic('arrowR','s')}</button></div>`);
+  const body = openSheet(g.t, `<p class="lead" style="font-size:17px;color:var(--fg)">${esc(g.d)}</p><div class="row" style="margin-top:22px"><button class="btn primary sm" type="button" data-askterm>Ask KaalChakra about this ${ic('arrowR','s')}</button></div>`);
   body.querySelector('[data-askterm]').onclick = () => { closeSheet(); goAsk(`Explain "${g.t}" in simple words and tell me what it means for my own chart.`); };
 }
 document.addEventListener('click', e => { const t = e.target.closest && e.target.closest('.term'); if (t){ e.preventDefault(); openTerm(t.dataset.t); } });
@@ -2875,7 +2891,7 @@ function tzAskHTML(lt, time){
   const head = lt.status === 'ambiguous' ? tx(`Clocks showed ${t} twice on this date, because daylight saving time ended. Which one was it?`, `इस दिन घड़ी में ${t} दो बार आया था, क्योंकि डेलाइट सेविंग समय खत्म हुआ। कौन सा?`)
     : tx(`Clocks skipped ${t} on this date, because daylight saving time began. The record may use the old clock or the new one. Which offset should I use?`, `इस दिन घड़ी ने ${t} छोड़ दिया था, क्योंकि डेलाइट सेविंग समय शुरू हुआ। कौन सा समय-अंतर लें?`);
   const lab = (a, i) => lt.status === 'ambiguous' ? (i === 0 ? tx('The first time', 'पहली बार') : tx('The second time', 'दूसरी बार')) + ` (${offLabel(a.offset)})` : offLabel(a.offset);
-  return `<div class="note tz-ask" role="group" style="margin-top:12px"><b>${tx('Please check the clock.', 'घड़ी जाँचें।')}</b> ${head}<div class="row g8" style="margin-top:10px;flex-wrap:wrap">${alts.map((a, i) => `<button type="button" class="btn sm" data-tzpick="${a.offset}">${lab(a, i)}</button>`).join('')}</div><p class="tiny muted" style="margin-top:6px">${tx('Until you choose, Trikaal uses the first option.', 'जब तक आप न चुनें, पहला विकल्प लिया जाएगा।')}</p></div>`;
+  return `<div class="note tz-ask" role="group" style="margin-top:12px"><b>${tx('Please check the clock.', 'घड़ी जाँचें।')}</b> ${head}<div class="row g8" style="margin-top:10px;flex-wrap:wrap">${alts.map((a, i) => `<button type="button" class="btn sm" data-tzpick="${a.offset}">${lab(a, i)}</button>`).join('')}</div><p class="tiny muted" style="margin-top:6px">${tx('Until you choose, KaalChakra uses the first option.', 'जब तक आप न चुनें, पहला विकल्प लिया जाएगा।')}</p></div>`;
 }
 function parseOffset(s){
   s = String(s || '').trim(); if (!s) return null; const m = s.match(/^([+-])?\s*(\d{1,2})(?::?(\d{2}))?$/); if (!m) return NaN;
@@ -3012,7 +3028,7 @@ const calcName = () => `${E.AYAN[store.calc.ayanamsa].name}, ${store.calc.node} 
 function openCalcSheet(){
   const cur = store.calc, ayOpts = Object.entries(E.AYAN).map(([k, v]) => [k, v.name]);
   const body = openSheet('Calculation style', `<div class="stack g24">
-    <p class="muted">Astrologers differ on two technical choices. Trikaal starts with the most common ones. Change them to match another app or your own astrologer.</p>
+    <p class="muted">Astrologers differ on two technical choices. KaalChakra starts with the most common ones. Change them to match another app or your own astrologer.</p>
     <div class="field"><label>Zodiac setting (ayanamsa)</label>${chipRow('ay', ayOpts, cur.ayanamsa)}<p class="hint" id="cxAyN"></p></div>
     <div class="field"><label>Rahu and Ketu</label>${chipRow('nd', [['mean', 'Mean node'], ['true', 'True node']], cur.node)}<p class="hint" id="cxNdN"></p></div>
     <p class="note" id="cxWarn" hidden>Saved written readings were cleared, because the positions they described have moved.</p>
@@ -3035,7 +3051,7 @@ const hms = h => { let s = Math.round(h * 3600); const hh = Math.floor(s / 3600)
 function openHow(){
   const p = active(), c = chartFor(p), I = calcInfo(p, c), P = c.planets, cs = store.calc, offOverride = typeof p.off === 'number';
   const off = c.offsetMin, tzLine = offOverride ? `a fixed clock offset of ${offLabel(off)} that you entered` : `${p.tz} at that date, ${offLabel(off)}`;
-  const tzWarn = (!offOverride && c.tzStatus && c.tzStatus !== 'ok') ? `<p class="note" style="margin-top:10px"><b>Clock check needed.</b> ${c.tzStatus === 'ambiguous' ? 'This clock time happened twice on that date because daylight saving time ended.' : 'This clock time was skipped on that date because daylight saving time began.'} Trikaal used ${offLabel(off)}. The other reading is ${c.tzAlternatives.filter(a => a.offset !== off).map(a => offLabel(a.offset)).join(' or ')}. Edit the birth details to choose.</p>` : '';
+  const tzWarn = (!offOverride && c.tzStatus && c.tzStatus !== 'ok') ? `<p class="note" style="margin-top:10px"><b>Clock check needed.</b> ${c.tzStatus === 'ambiguous' ? 'This clock time happened twice on that date because daylight saving time ended.' : 'This clock time was skipped on that date because daylight saving time began.'} KaalChakra used ${offLabel(off)}. The other reading is ${c.tzAlternatives.filter(a => a.offset !== off).map(a => offLabel(a.offset)).join(' or ')}. Edit the birth details to choose.</p>` : '';
   const diff = Math.abs(E.norm(I.rahuMean - I.rahuTrue + 180) - 180);
   const body = openSheet('How this chart was calculated', `<div class="stack g16 about">
     <p class="lead" style="color:var(--fg)">Every number comes from astronomy, not from tables. Here is the working for ${esc(p.example ? 'the sample chart' : first(p.name) + '’s chart')}, so you can check it against any other app.</p>
@@ -3048,9 +3064,9 @@ function openHow(){
       <li><b>Rahu and Ketu.</b> Mean or true node, up to 1.7° apart. Change it in Calculation style.</li>
       <li><b>Zodiac setting.</b> Lahiri, Raman, KP and others differ by up to 1.4°.</li>
       <li><b>Birth time and clock.</b> Four minutes of time moves the rising sign by about one degree. A wrong time zone, or a missing daylight-saving hour, shifts everything by an hour. Before 1955 some Indian cities ran their own time.</li>
-      <li><b>Houses.</b> Trikaal uses whole-sign houses. Some apps use Placidus or Bhava Chalit. See Charts, Bhava Chalit for that view.</li>
-      <li><b>Life chapters (dasha).</b> Trikaal uses 365.2425-day years. Apps that use 360-day years show dates months earlier.</li></ul></div>
-    <div class="row g12"><button class="btn grow" id="hwCalc" type="button">Calculation style</button><button class="btn quiet" id="hwAsk" type="button">Ask Trikaal ${ic('arrowR', 's')}</button></div></div>`);
+      <li><b>Houses.</b> KaalChakra uses whole-sign houses. Some apps use Placidus or Bhava Chalit. See Charts, Bhava Chalit for that view.</li>
+      <li><b>Life chapters (dasha).</b> KaalChakra uses 365.2425-day years. Apps that use 360-day years show dates months earlier.</li></ul></div>
+    <div class="row g12"><button class="btn grow" id="hwCalc" type="button">Calculation style</button><button class="btn quiet" id="hwAsk" type="button">Ask KaalChakra ${ic('arrowR', 's')}</button></div></div>`);
   $('hwCalc').onclick = () => { closeSheet(); openCalcSheet(); };
   $('hwAsk').onclick = () => { closeSheet(); goAsk('Explain how my chart was calculated and why another app might show different planet positions. Use the DATA, in simple words.'); };
   glossify(body);
@@ -3258,12 +3274,24 @@ function chipRow(name, opts, val){ return `<div class="chips" role="group" aria-
 function wireChips(root, name, onSet){ root.querySelectorAll(`[data-${name}]`).forEach(b => b.onclick = () => { root.querySelectorAll(`[data-${name}]`).forEach(x => x.setAttribute('aria-pressed', x === b)); onSet(b.dataset[name]); }); }
 
 // ---------- welcome ----------
+const W_FEATS = [
+  ['sun', 'Today, for you', 'आज, आपके लिए', 'Your best time to begin, Rahu Kaal, the panchang and a day rating from your own Moon.', 'शुरू करने का सबसे अच्छा समय, राहु काल, पंचांग और आपके चंद्रमा से आज का हाल।'],
+  ['chat', 'Ask anything', 'कुछ भी पूछें', 'Career, money, marriage, health. A clear answer, the reasons from your chart and what to do.', 'करियर, पैसा, शादी, सेहत। साफ़ जवाब, कुंडली से कारण और क्या करें।'],
+  ['heart', 'You and them', 'आप और वो', 'Add a partner, crush, ex or family member and ask how the two of you fit.', 'पार्टनर, क्रश, एक्स या परिवार के किसी सदस्य को जोड़ें और पूछें कि आपकी कैसी बनती है।'],
+  ['compass', 'Your year ahead', 'आने वाला साल', 'Month-by-month outlook, life chapters (dashas), Sade Sati and dated windows.', 'महीने-दर-महीने हाल, दशाएँ, साढ़ेसाती और समय की खिड़कियाँ।'],
+  ['chart', 'Your full kundli', 'पूरी कुंडली', 'North Indian chart, Navamsa, all 16 divisional charts, doshas and planet strength.', 'उत्तर भारतीय कुंडली, नवांश, सभी 16 वर्ग चार्ट, दोष और ग्रह बल।'],
+  ['shield', 'Private by design', 'आपकी निजता', 'No sign-up. Everything is worked out and saved on your own device.', 'कोई साइन-अप नहीं। सब कुछ आपके अपने फ़ोन में निकाला और रखा जाता है।']];
 function showWelcome(){
   view = 'welcome'; hideNav();
-  mount(`<div class="page bare welcome enter"><div class="top"><div class="brand">${LOGO}Trikaal</div><button class="btn quiet sm" id="wLang" type="button" lang="${hiUI() ? 'en' : 'hi'}" aria-label="${hiUI() ? 'Show in English' : 'हिन्दी में दिखाएँ'}">${hiUI() ? 'English' : 'हिन्दी'}</button></div>
+  mount(`<div class="page bare welcome enter"><div class="top"><div class="brand">${LOGO}KaalChakra</div><button class="btn quiet sm" id="wLang" type="button" lang="${hiUI() ? 'en' : 'hi'}" aria-label="${hiUI() ? 'Show in English' : 'हिन्दी में दिखाएँ'}">${hiUI() ? 'English' : 'हिन्दी'}</button></div>
     <div class="w-art">${ringArt(300, {spin: true})}</div>
     <div class="w-copy"><p class="eyebrow">${tx('Past · Present · Future', 'अतीत · वर्तमान · भविष्य')}</p><h1>${hiUI() ? 'आपका जन्म-आकाश,<br><span class="gold-text">सरल भाषा में।</span>' : 'Your birth sky,<br><span class="gold-text">read simply.</span>'}</h1><p class="lead">${tx('Vedic astrology, numerology and tarot, explained in plain words. You do not need to know anything about astrology.', 'वैदिक ज्योतिष, अंकशास्त्र और टैरो, आसान शब्दों में। ज्योतिष की कोई जानकारी ज़रूरी नहीं।')}</p></div>
-    <div class="stack g8 w-cta"><button class="btn primary block" id="wBegin" type="button">${tx('Begin your reading', 'अपनी कुंडली देखें')} ${ic('arrowR', 's')}</button><button class="btn quiet block" id="wSample" type="button">${tx('See a sample reading', 'नमूना देखें')}</button><p class="tiny muted" style="text-align:center;margin-top:6px">${tx('Takes one minute. Your details stay on this device.', 'सिर्फ़ एक मिनट लगता है। आपकी जानकारी इसी फ़ोन में रहती है।')}</p></div></div>`);
+    <div class="stack g8 w-cta"><button class="btn primary block" id="wBegin" type="button">${tx('Begin your reading', 'अपनी कुंडली देखें')} ${ic('arrowR', 's')}</button><button class="btn quiet block" id="wSample" type="button">${tx('See a sample reading', 'नमूना देखें')}</button><p class="tiny muted" style="text-align:center;margin-top:6px">${tx('Takes one minute. Your details stay on this device.', 'सिर्फ़ एक मिनट लगता है। आपकी जानकारी इसी फ़ोन में रहती है।')}</p></div>
+    <section class="w-more" aria-label="${tx('What you get', 'आपको क्या मिलता है')}"><p class="eyebrow" style="text-align:center">${tx('What you get', 'आपको क्या मिलता है')}</p>
+      <div class="w-feats">${W_FEATS.map(([i, en, hi, den, dhi]) => `<div class="w-feat"><span class="ic">${ic(i)}</span><div><div class="t">${esc(tx(en, hi))}</div><div class="s">${esc(tx(den, dhi))}</div></div></div>`).join('')}</div>
+      <p class="tiny muted w-honest">${tx('Planet positions are calculated in your browser and match the Swiss Ephemeris, the reference used by professional software, within a few arc-seconds. The meanings are traditional, and astrology has not been shown to predict events better than chance, so use it for reflection and planning.', 'ग्रहों की स्थिति आपके ब्राउज़र में निकाली जाती है और स्विस एफ़िमेरिस से कुछ ही आर्क-सेकंड में मेल खाती है। अर्थ पारंपरिक हैं, और ज्योतिष को घटनाएँ संयोग से बेहतर बताते हुए सिद्ध नहीं किया गया है, इसलिए इसे सोचने और योजना बनाने के लिए इस्तेमाल करें।')}</p>
+      <button class="btn primary block" id="wBegin2" type="button">${tx('Begin your reading', 'अपनी कुंडली देखें')} ${ic('arrowR', 's')}</button></section></div>`);
+  $('wBegin2').onclick = () => startWizard();
   $('wLang').onclick = () => { store.ui = hiUI() ? 'en' : 'hi'; if (store.ui === 'hi' && !store.lang) store.lang = 'auto'; save(); showWelcome(); };
   $('wBegin').onclick = () => startWizard();
   $('wSample').onclick = () => { store.sample = true; store.active = 'example'; save(); tab = 'today'; showApp(); };
@@ -3343,7 +3371,7 @@ function bigThree(p, c){
 function renderReveal(p, add){
   const c = chartFor(p);
   const run = E.runningDasha(c.dasha, new Date()), n = c.numerology, [y, m, d] = p.date.split('-').map(Number);
-  mount(`<div class="page bare reveal-done enter"><div class="top"><div class="brand">${LOGO}Trikaal</div><span></span></div>
+  mount(`<div class="page bare reveal-done enter"><div class="top"><div class="brand">${LOGO}KaalChakra</div><span></span></div>
     <p class="eyebrow">${add ? 'Birth sky' : 'Your birth sky'}</p><h1 style="margin-top:10px">${add ? esc(first(p.name)) + '’s sky.' : 'Welcome, ' + esc(first(p.name)) + '.'}</h1>
     <p class="lead" style="margin-top:14px">On ${esc(fmtD(new Date(p.date + 'T00:00')))}${p.unknown ? '' : ' at ' + esc(timeLabel(p.time))} in ${esc(p.place)}, the sky looked like this. These are the three signs that describe ${add ? 'them' : 'you'} best.</p>
     <div class="b3s-wrap">${bigThree(p, c)}</div>
@@ -3428,10 +3456,10 @@ function setTab(t){ if (t === tab && view === 'app') { window.scrollTo({top: 0, 
 function showApp(){
   view = 'app'; closeSheet(); document.body.classList.remove('typing'); window.scrollTo({top: 0});
   const p = active();
-  mount(`<div class="page" id="pg"><header class="top"><button class="brand" id="brandBtn" type="button" aria-label="Trikaal, go to Today">${LOGO}Trikaal</button><button class="avatar" id="avatarBtn" type="button" aria-label="Profile and settings">${p.example ? ic('user') : esc(initial(p))}</button></header>
+  mount(`<div class="page" id="pg"><header class="top"><button class="brand" id="brandBtn" type="button" aria-label="KaalChakra, go to Today">${LOGO}KaalChakra</button><button class="avatar" id="avatarBtn" type="button" aria-label="Profile and settings">${p.example ? ic('user') : esc(initial(p))}</button></header>
     ${p.example ? `<div class="sample-bar"><span>You are viewing a sample reading.</span><button class="btn sm" id="sampleMake" type="button">Make it yours</button></div>` : ''}
     <main class="main" id="main"></main><section id="askView" hidden></section>
-    <footer class="foot" id="foot"><p>Trikaal offers guidance for reflection and planning. Astrology has not been shown to predict events better than chance. For health, legal and money decisions, speak to a qualified professional.</p><p style="margin-top:10px"><button type="button" id="aboutBtn">How Trikaal works and how accurate it is</button></p></footer></div>`);
+    <footer class="foot" id="foot"><p>KaalChakra offers guidance for reflection and planning. Astrology has not been shown to predict events better than chance. For health, legal and money decisions, speak to a qualified professional.</p><p style="margin-top:10px"><button type="button" id="aboutBtn">How KaalChakra works and how accurate it is</button></p></footer></div>`);
   showNav(); $('avatarBtn').onclick = openProfileSheet; $('brandBtn').onclick = () => setTab('today'); $('aboutBtn').onclick = openAbout;
   if ($('sampleMake')) $('sampleMake').onclick = () => startWizard();
   buildAsk(); renderTab(true);
@@ -3454,7 +3482,7 @@ const refresh = () => { matchWith = null; showApp(); };
 function openProfileSheet(){
   const p = active(), people = store.profiles, theme = lsGet('trikaal.theme', 'dark'), lang = store.lang || 'auto';
   const born = p.example ? 'Sample reading' : `${fmtD(new Date(p.date + 'T00:00'))} · ${p.unknown ? 'time unknown' : timeLabel(p.time)} · ${p.place}`;
-  const body = openSheet(p.example ? 'Trikaal' : first(p.name), `<div class="stack g24">
+  const body = openSheet(p.example ? 'KaalChakra' : first(p.name), `<div class="stack g24">
     <div class="muted small" style="margin-top:-8px">${esc(born)}</div>
     <div class="list">${people.map(x => `<button class="li" type="button" data-who="${esc(x.id)}"><span class="mini-av">${x.example ? ic('user', 's') : esc(initial(x))}</span><div><div class="t">${esc(x.name)}</div><div class="s">${x.example ? 'Sample reading' : esc(fmtD(new Date(x.date + 'T00:00')))}</div></div>${x.id === p.id ? `<span class="gold">${ic('check', 's')}</span>` : '<span></span>'}</button>`).join('')}</div>
     <div class="row g12"><button class="btn grow" id="psEdit" type="button" style="padding:0 14px;white-space:nowrap">${p.example ? 'Add my details' : 'Edit details'}</button><button class="btn grow" id="psAdd" type="button" style="padding:0 14px;white-space:nowrap">${ic('plus', 's')} Add someone</button></div>
@@ -3462,7 +3490,7 @@ function openProfileSheet(){
     <div class="field"><label>App language</label>${chipRow('ui', [['en', 'English'], ['hi', 'हिन्दी']], hiUI() ? 'hi' : 'en')}<p class="hint">Sign-up, place search and the menu. Written answers follow the language below.</p></div>
     <div class="field"><label>Language of written answers</label>${chipRow('lang', [['auto', 'Match my question'], ['en', 'English'], ['hi', 'हिन्दी'], ['hinglish', 'Hinglish']], lang)}</div>
     <div class="field"><label>Answer style</label>${chipRow('depth', [['quick', 'Quick and clear'], ['deep', 'Deeper and slower']], store.deep ? 'deep' : 'quick')}</div>
-    <div class="list"><button class="li" type="button" id="psCalc"><span class="ic">${ic('sliders')}</span><div><div class="t">Calculation style</div><div class="s">${esc(calcName())}</div></div><span class="gold">${ic('chevR', 's')}</span></button><button class="li" type="button" id="psHow"><span class="ic">${ic('compass')}</span><div><div class="t">How this chart was calculated</div></div><span class="gold">${ic('chevR', 's')}</span></button><button class="li" type="button" id="psAbout"><span class="ic">${ic('info')}</span><div><div class="t">How Trikaal works and how accurate it is</div></div><span class="gold">${ic('chevR', 's')}</span></button><button class="li" type="button" id="psWelcome"><span class="ic">${ic('spark')}</span><div><div class="t">Show the welcome again</div></div><span class="gold">${ic('chevR', 's')}</span></button></div></div>`);
+    <div class="list"><button class="li" type="button" id="psCalc"><span class="ic">${ic('sliders')}</span><div><div class="t">Calculation style</div><div class="s">${esc(calcName())}</div></div><span class="gold">${ic('chevR', 's')}</span></button><button class="li" type="button" id="psHow"><span class="ic">${ic('compass')}</span><div><div class="t">How this chart was calculated</div></div><span class="gold">${ic('chevR', 's')}</span></button><button class="li" type="button" id="psAbout"><span class="ic">${ic('info')}</span><div><div class="t">How KaalChakra works and how accurate it is</div></div><span class="gold">${ic('chevR', 's')}</span></button><button class="li" type="button" id="psWelcome"><span class="ic">${ic('spark')}</span><div><div class="t">Show the welcome again</div></div><span class="gold">${ic('chevR', 's')}</span></button></div></div>`);
   body.querySelectorAll('[data-who]').forEach(b => b.onclick = () => { store.active = b.dataset.who; matchWith = null; save(); showApp(); });
   $('psEdit').onclick = () => { closeSheet(); if (p.example) startWizard(); else openEdit(p); };
   $('psAdd').onclick = () => { closeSheet(); startWizard({add: true}); };
@@ -3475,13 +3503,13 @@ function openProfileSheet(){
   $('psWelcome').onclick = () => { closeSheet(); showWelcome(); };
 }
 function openAbout(){
-  openSheet('How Trikaal works', `<div class="stack g16 about">
-    <p class="lead" style="color:var(--fg)">Trikaal means three times: past, present and future. It reads your birth chart and explains it in plain words.</p>
-    <div><h4>What is calculated</h4><p class="muted">Planet positions come from an astronomy library and were checked against the Swiss Ephemeris, the reference used by professional software. On 11,793 test births from 1800 to 2050, run from the local clock time to the finished chart, every planet matched within 23 arc-seconds and the rising degree within 19. By default the sky uses the Lahiri ayanamsa and the mean lunar node, and you can change both in Calculation style. From that Trikaal works out your 16 divisional charts, life chapters (dashas), planet movements, Ashtakavarga, Bhava Chalit, Sade Sati, the daily panchang and choghadiya, your numerology numbers and a daily tarot card.</p><p class="small muted" style="margin-top:8px">Village and town names come from GeoNames (geonames.org), shared under a Creative Commons Attribution 4.0 licence.</p></div>
-    <div><h4>Who writes the answers</h4><p class="muted">Every answer in Ask starts from Trikaal’s own rule engine, which works on this device and needs no internet: it picks the parts of the chart your question is about (or the two charts, for a question about someone else) and gives a lean, the reasons and the dates. When the page is open inside Claude, Claude then writes the answer in fuller, warmer words from the same facts and keeps the same lean and dates. Long 12-month and 16-chart readings need Claude.</p></div>
+  openSheet('How KaalChakra works', `<div class="stack g16 about">
+    <p class="lead" style="color:var(--fg)">KaalChakra means the wheel of time. It reads your past, present and future from your birth chart and explains it in plain words.</p>
+    <div><h4>What is calculated</h4><p class="muted">Planet positions come from an astronomy library and were checked against the Swiss Ephemeris, the reference used by professional software. On 11,793 test births from 1800 to 2050, run from the local clock time to the finished chart, every planet matched within 23 arc-seconds and the rising degree within 19. By default the sky uses the Lahiri ayanamsa and the mean lunar node, and you can change both in Calculation style. From that KaalChakra works out your 16 divisional charts, life chapters (dashas), planet movements, Ashtakavarga, Bhava Chalit, Sade Sati, the daily panchang and choghadiya, your numerology numbers and a daily tarot card.</p><p class="small muted" style="margin-top:8px">Village and town names come from GeoNames (geonames.org), shared under a Creative Commons Attribution 4.0 licence.</p></div>
+    <div><h4>Who writes the answers</h4><p class="muted">Every answer in Ask starts from KaalChakra’s own rule engine, which works on this device and needs no internet: it picks the parts of the chart your question is about (or the two charts, for a question about someone else) and gives a lean, the reasons and the dates. When the page is open inside Claude, Claude then writes the answer in fuller, warmer words from the same facts and keeps the same lean and dates. Long 12-month and 16-chart readings need Claude.</p></div>
     <div><h4>How accurate it is</h4><p class="muted">The calculations are exact. The meanings are traditional rules, and astrology has not been shown to predict events better than chance. I tested the dated windows on 40 real life events of six public figures and they matched no better than random dates (an average rank of 53 where pure chance is 50). Use windows as prompts to plan and pay attention, not as predictions. The “Check this against your life” tool lets you test them on your own past.</p></div>
     <div><h4>Your privacy</h4><p class="muted">Your details, and the people you add, are saved only in this browser. Answers from the built-in engine never leave the device. When the page is open inside Claude, the chart facts a question needs are sent to Claude to write the answer.</p></div>
-    <div><h4>Please remember</h4><p class="muted">Trikaal is not medical, legal or financial advice. If you are going through a hard time, talk to someone you trust. In India, Tele-MANAS (14416) is free and open day and night.</p></div></div>`);
+    <div><h4>Please remember</h4><p class="muted">KaalChakra is not medical, legal or financial advice. If you are going through a hard time, talk to someone you trust. In India, Tele-MANAS (14416) is free and open day and night.</p></div></div>`);
 }
 
 // ================= TODAY =================
@@ -3537,7 +3565,7 @@ function renderToday(){
       <span class="face front"><span class="eyebrow">${esc(cod.card.suit)}</span><span class="fr-num">${rank || ic('spark', 'l')}</span><span class="fr-name">${esc(cod.card.name)}</span>${cod.rev ? '<span class="pill warn">Reversed</span>' : ''}</span></span></button>
       <div class="cd-tease" id="cdTease" ${seen ? 'hidden' : ''}><p class="eyebrow m">Your card for today</p><p class="cd-m">Take a breath, hold one question in mind, then turn the card over.</p><button class="btn sm" id="turnCard" type="button" style="margin-top:14px">Turn the card</button></div>
       <div class="cd-text" id="cdText" ${seen ? '' : 'hidden'}><p class="eyebrow m">${cod.rev ? 'Reversed' : 'Upright'}</p><p class="cd-m">${esc(uc1(cod.rev ? cod.card.rev : cod.card.up))}.</p><button class="btn sm" id="readCod" type="button" style="margin-top:14px">Read it with my chart ${ic('arrowR', 's')}</button></div></div></section>
-  <section class="sect"><div class="sh"><h3>Ask Trikaal</h3></div><p class="muted" style="margin-bottom:14px">Anything on your mind, in your own words.</p><div class="chips">${['What should I focus on today?', 'Is this a good time for a big decision?', 'What does my current chapter mean for me?'].map(q => `<button class="chip wrap" type="button" data-q="${esc(q)}">${esc(q)}</button>`).join('')}</div></section>
+  <section class="sect"><div class="sh"><h3>Ask KaalChakra</h3></div><p class="muted" style="margin-bottom:14px">Anything on your mind, in your own words.</p><div class="chips">${['What should I focus on today?', 'Is this a good time for a big decision?', 'What does my current chapter mean for me?'].map(q => `<button class="chip wrap" type="button" data-q="${esc(q)}">${esc(q)}</button>`).join('')}</div></section>
   <section class="sect"><details class="acc"><summary><div class="grow"><div class="acc-title">Today’s panchang</div><div class="acc-sub">The traditional calendar details for the day</div></div>${ic('chevD', 'chev')}</summary><div class="body gl">
     ${kv('Sunrise', hmT(di.rise, tz))}${kv('Sunset', hmT(di.set, tz))}${kv('Lunar day (tithi)', `${di.tithi.paksha} ${di.tithi.name} until ${esc(whenT(di.tithi.end, tz, now))}`)}${kv('Birth star of the day (nakshatra)', `${di.nak.name} until ${esc(whenT(di.nak.end, tz, now))}`)}${kv('Yoga', `${di.yoga.name} until ${esc(whenT(di.yoga.end, tz, now))}`)}${kv('Karana', `${di.karana.name} until ${esc(whenT(di.karana.end, tz, now))}`)}${kv('Ruled by', `${di.wd}, the day of ${di.vedic}`)}${kv('Yamaganda', rng(di.yama))}${kv('Gulika', rng(di.gulika))}${kv('Moon now', `${SG[mn.sign]}, ${mn.nak.name}, until ${esc(whenT(mn.signEnd, tz, now))}`)}${kv('Your number today', `${pd.day}: ${esc(E.PD_TEXT[pd.day])}`)}
     ${di.approx ? '<p class="tiny muted" style="margin-top:10px">Sunrise and sunset are approximate at this latitude.</p>' : ''}</div></details>
@@ -3668,8 +3696,8 @@ function renderYear(pane, p, c){
         ${sel.run ? `<div class="li"><span class="ic">${ic('clock')}</span><div><div class="t gl">${sel.run.ad.lord} sub-chapter inside your ${sel.run.md.lord} chapter</div><div class="s gl">Adds ${esc(SUB_PLAIN[sel.run.ad.lord])}.</div></div><span></span></div>` : ''}
         <div class="li"><span class="ic">${ic('hash')}</span><div><div class="t gl">Personal month ${sel.pm}</div><div class="s">${esc(uc1(PY_TEXT[sel.pm]))}.</div></div><span></span></div>
         ${evs.map(e => `<div class="li"><span class="ic">${ic('star')}</span><div><div class="t gl">${esc(e.title.replace(' (sidereal)', ''))}</div><div class="s gl">${esc(e.mean || '')}</div></div><span></span></div>`).join('')}
-      </div>${isPast ? '<p class="note" style="margin-top:18px">Looking back is a good way to test Trikaal. If this month felt very different from what is described, treat the forecast as light guidance.</p>' : ''}</section>
-    <section class="sect"><div class="sh"><h3>Your 12-month reading</h3></div><p class="muted">Trikaal reads everything together and writes your year in plain words, with dates and how sure it is.</p><div style="margin-top:16px"><button class="btn primary" type="button" id="aiBtn">${saved ? 'Write it again' : 'Write my reading'} ${ic('spark', 's')}</button></div><div class="ai md" id="aiOut" ${saved ? '' : 'hidden'}>${saved ? md(saved.text) + `<div class="meta">Written ${fmtD(new Date(saved.at))}</div>` : ''}</div></section>`;
+      </div>${isPast ? '<p class="note" style="margin-top:18px">Looking back is a good way to test KaalChakra. If this month felt very different from what is described, treat the forecast as light guidance.</p>' : ''}</section>
+    <section class="sect"><div class="sh"><h3>Your 12-month reading</h3></div><p class="muted">KaalChakra reads everything together and writes your year in plain words, with dates and how sure it is.</p><div style="margin-top:16px"><button class="btn primary" type="button" id="aiBtn">${saved ? 'Write it again' : 'Write my reading'} ${ic('spark', 's')}</button></div><div class="ai md" id="aiOut" ${saved ? '' : 'hidden'}>${saved ? md(saved.text) + `<div class="meta">Written ${fmtD(new Date(saved.at))}</div>` : ''}</div></section>`;
   const set = k => { yearSel = Math.max(0, Math.min(all.length - 1, k)); const y = window.scrollY; renderFutureBody(); window.scrollTo({top: y}); };
   $('yPrev').onclick = () => set(yearSel - 1); $('yNext').onclick = () => set(yearSel + 1);
   $('curve').addEventListener('pointerdown', e => { const r = $('curve').getBoundingClientRect(), x = (e.clientX - r.left) / r.width * 360, L = 42, pw = 360 - 42 - 12; set(Math.round((x - L) / (pw / (all.length - 1)))); });
@@ -3678,7 +3706,7 @@ function renderYear(pane, p, c){
 async function writePrediction(){
   const s = await getSample(), out = $('aiOut'), btn = $('aiBtn'), p = active();
   out.hidden = false;
-  if (!s){ const sv = store.ai[p.id]; out.innerHTML = (sv ? md(sv.text) + `<div class="meta">Written ${fmtD(new Date(sv.at))}</div>` : '') + '<p class="muted" style="margin-top:14px">Writing a new reading needs this page to be open in Claude. The charts, months and timeline work everywhere.</p>'; return; }
+  if (!s){ try { const body = localYearReading(p, chartFor(p)); store.ai[p.id] = {text: body, at: Date.now(), local: true}; save(); out.innerHTML = md(body) + `<div class="meta">Worked out from your chart on this device, ${fmtD(new Date())}</div>`; glossify(out); btn.innerHTML = `Write it again ${ic('spark', 's')}`; } catch(e){ console.error(e); out.innerHTML = '<p class="muted">This reading could not be worked out. Try again.</p>'; } return; }
   btn.disabled = true; out.innerHTML = '<p class="thinking"><i></i><i></i><i></i> Reading your chart, life chapters, planets, numbers and cards together. This can take a minute.</p>';
   const prompt = `Write my complete 12-month prediction from today, for someone who knows nothing about astrology. Structure:
 ## The big picture (3-4 plain sentences: the main theme of this period and why)
@@ -3740,7 +3768,7 @@ function eventsHTML(p, c){
   const evs = p.events || [], by = +p.date.slice(0, 4), cy = new Date().getFullYear();
   const rows = evs.map((e, i) => ({e, f: E.eventFit(c, e.area, Date.parse(e.ym + '-15T12:00:00Z')), i}));
   const strong = rows.filter(r => r.f.verdict === 'Strong fit').length, part = rows.filter(r => r.f.verdict === 'Partial fit').length;
-  let h = `<section class="sect"><div class="sh"><h3>Check this against your life</h3></div><p class="muted">Add things you remember, with the month they happened. Trikaal checks each one against your own chart. About 15 of every 100 random dates also look strong, so look for a pattern across several events, not one hit.${c.lagnaIsMoon ? ' An unknown birth time makes this check weaker.' : ''}</p>
+  let h = `<section class="sect"><div class="sh"><h3>Check this against your life</h3></div><p class="muted">Add things you remember, with the month they happened. KaalChakra checks each one against your own chart. About 15 of every 100 random dates also look strong, so look for a pattern across several events, not one hit.${c.lagnaIsMoon ? ' An unknown birth time makes this check weaker.' : ''}</p>
     <div class="stack g12" style="margin-top:18px"><div class="field"><label for="evKind">What happened</label><span class="sel"><select class="select" id="evKind">${E.AREAS.map(a => `<option value="${a.id}">${esc(a.ev)}</option>`).join('')}</select>${ic('chevD')}</span></div>
     <div class="picks" style="grid-template-columns:1.3fr 1fr">${selHTML('evM', MONTHS.map((n, i) => [i + 1, n]), undefined, 'Month')}${selHTML('evY', range(by + 12, cy).reverse().map(x => [x, x]), undefined, 'Year')}</div><button class="btn" type="button" id="evAdd">Add this event</button><div class="err" id="evErr" role="alert"></div></div><div style="margin-top:10px">`;
   if (!rows.length) h += '<p class="muted small">No events yet. Try a job start, a move, a marriage or a loss you remember clearly.</p>';
@@ -3903,7 +3931,7 @@ function renderDeep(pane, p, c){
         <div style="margin-top:12px">${x.bullets.map(b => `<p class="find ${b.tone === 'good' ? 'good' : b.tone === 'bad' ? 'bad' : ''} ${b.now ? 'now' : ''}">${esc(b.text)}</p>`).join('')}${x.rel.ok ? '' : `<p class="note" style="margin-top:12px">${esc(x.rel.why)} Treat this chart as tentative.</p>`}</div>
         <div style="margin-top:14px"><button class="btn sm" type="button" data-askv="${x.id}">Explain ${x.id} in simple words ${ic('arrowR', 's')}</button></div></div></details>`).join('')}
       <details class="acc" style="margin-top:16px"><summary><div class="grow"><div class="acc-title">Full table: every planet in every chart</div></div>${ic('chevD', 'chev')}</summary><div class="body"><div class="tablewrap"><table class="matrix"><thead><tr><th>Planet</th>${E.VARGAS.map(v => `<th>${v.id}</th>`).join('')}</tr></thead><tbody>${pack.matrix.map(r => `<tr><td>${r.body === 'Ascendant' ? 'Rising' : r.body}</td>${r.cells.map(x => `<td><span class="cx ${x.key || ''}">${SG[x.s].slice(0, 3)}</span></td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="small muted" style="margin-top:10px">Gold background: own or exalted sign. Red background: debilitated. Gold text: a friend’s sign. Red text: an enemy’s sign.</p></div></details></section>
-    <section class="sect"><div class="sh"><h3>Your full reading</h3></div><p class="muted">Trikaal reads all 16 charts together with your life chapter and writes the detailed reading in plain words, naming the placements it uses.</p>
+    <section class="sect"><div class="sh"><h3>Your full reading</h3></div><p class="muted">KaalChakra reads all 16 charts together with your life chapter and writes the detailed reading in plain words, naming the placements it uses.</p>
       <div style="margin-top:16px"><button class="btn primary" type="button" id="vgAiBtn">${saved ? 'Write it again' : 'Write my reading'} ${ic('spark', 's')}</button></div><div class="ai md" id="vgAi" ${saved ? '' : 'hidden'}>${saved ? md(saved.text) + `<div class="meta">Written ${fmtD(new Date(saved.at))}</div>` : ''}</div></section>`;
   pane.querySelectorAll('[data-acc]').forEach(b => b.onclick = () => { p.acc = b.dataset.acc; save(); const y = window.scrollY; renderYouBody(); window.scrollTo({top: y}); });
   pane.querySelectorAll('[data-askv]').forEach(b => b.onclick = () => { const v = E.VBY[b.dataset.askv]; goAsk(`Explain my ${v.id} ${v.name} chart in simple words from the SHODASHAVARGA data: what it shows for ${v.short.toLowerCase()}, how it agrees or disagrees with my main chart and Navamsa, how my running life chapter activates it, and what I should do about it.`); });
@@ -3914,7 +3942,7 @@ async function writeVargaReading(){
   const s = await getSample(), out = $('vgAi'), btn = $('vgAiBtn'), p = active();
   if (!out || !btn) return;
   out.hidden = false;
-  if (!s){ const sv = store.ai[p.id + ':v']; out.innerHTML = (sv ? md(sv.text) + `<div class="meta">Written ${fmtD(new Date(sv.at))}</div>` : '') + '<p class="muted" style="margin-top:14px">Writing a new reading needs this page to be open in Claude. The charts and scores above work everywhere.</p>'; return; }
+  if (!s){ try { const body = localVargaReading(p, chartFor(p)); store.ai[p.id + ':v'] = {text: body, at: Date.now(), local: true}; save(); out.innerHTML = md(body) + `<div class="meta">Worked out from your chart on this device, ${fmtD(new Date())}</div>`; glossify(out); btn.innerHTML = `Write it again ${ic('spark', 's')}`; } catch(e){ console.error(e); out.innerHTML = '<p class="muted">This reading could not be worked out. Try again.</p>'; } return; }
   btn.disabled = true; out.innerHTML = '<p class="thinking"><i></i><i></i><i></i> Reading all 16 charts together. This can take a minute.</p>';
   const prompt = `Write my complete Shodashavarga reading from the SHODASHAVARGA data, for someone who knows nothing about astrology. Structure:
 ## What stands out (4 plain sentences: the strongest and weakest planets, the best-supported and most testing parts of life)
@@ -3945,7 +3973,7 @@ function renderPeople(pane, p, c){
   if (!partnerSel || !others.some(o => o.id === partnerSel)) partnerSel = others[0] ? others[0].id : null;
   pane.innerHTML = `<section><p class="lead">The people close to you, and how well your charts fit together.</p></section>
     <section class="sect"><div class="sh"><h3>Your family</h3>${p.example ? '' : '<button class="btn quiet sm" id="famEdit" type="button" style="height:36px;padding:0">' + (fam.length ? 'Edit' : 'Add') + '</button>'}</div>
-      ${p.example ? '<p class="muted">Add your own details first, then your parents and siblings.</p>' : !fam.length ? '<p class="muted">Add your parents and siblings and Trikaal can check your chart against real people and events. It makes family answers much sharper.</p><div style="margin-top:16px"><button class="btn" type="button" id="famAdd">Add family details</button></div>'
+      ${p.example ? '<p class="muted">Add your own details first, then your parents and siblings.</p>' : !fam.length ? '<p class="muted">Add your parents and siblings and KaalChakra can check your chart against real people and events. It makes family answers much sharper.</p><div style="margin-top:16px"><button class="btn" type="button" id="famAdd">Add family details</button></div>'
       : `<div class="list">${fam.map(f => `<div class="li" style="grid-template-columns:28px 1fr"><span class="ic">${ic('users')}</span><div><div class="t">${esc(f.rel)}${f.name ? ' · ' + esc(f.name) : ''}</div><div class="s">${esc(famPlain(f, p).join(' · ') || 'No details yet')}</div></div></div>`).join('')}</div><div style="margin-top:16px"><button class="btn sm" type="button" id="askFam">What does my chart say about my family? ${ic('arrowR', 's')}</button></div>`}</section>
     <section class="sect"><div class="sh"><h3>Saved charts</h3></div>${others.length ? `<div class="list">${others.map(o => `<button class="li" type="button" data-open="${esc(o.id)}"><span class="mini-av">${esc(initial(o))}</span><div><div class="t">${esc(o.name)}</div><div class="s">Born ${esc(fmtD(new Date(o.date + 'T00:00')))}</div></div><span class="gold">${ic('chevR', 's')}</span></button>`).join('')}</div>` : '<p class="muted">Add a partner, a friend or a family member to keep their chart here and to match it with yours.</p>'}
       <div style="margin-top:16px"><button class="btn sm" type="button" id="addPerson">${ic('plus', 's')} Add someone</button></div></section>
@@ -4396,6 +4424,81 @@ function localAnswer(text, withP){
   }
   const subj = who || p, note = subj.unknown ? `*${subj === p ? 'Your' : first(subj.name) + '’s'} birth time is missing, so I read from the Moon sign. Houses and dates are rougher.*` : '';
   return {text: fmtAnswer(a, note), follow: a.follow.slice(0, 3), who, intent: it};
+}
+
+// ================= LONG READINGS BUILT ON THE DEVICE: the 12-month reading and the 16-chart reading =================
+// Written from the same engine findings the screens show, so they work on any website and offline.
+// Inside Claude the person can still ask Claude to write them in fuller words.
+const ORDER_AREAS = ['career', 'money', 'love', 'health', 'family', 'growth'];
+const EW_OF = {career: 'career', money: 'money', love: 'love', health: 'health', family: 'home', growth: 'learning'};
+const toneWord = r => r >= 5 ? 'strong' : r === 4 ? 'good' : r === 3 ? 'steady' : r === 2 ? 'careful' : 'tough';
+const spanTxt = w => winSpan(w);
+function localYearReading(p, c){
+  const F = forecastData(p, c), ew = ewFor(p, c), tl = timeline(p, c), now = new Date(), run = E.runningDasha(c.dasha, now), conf = p.unknown ? 'Low' : 'Medium';
+  const fut = F.months, best = fut.slice().sort((a, b) => b.lvl - a.lvl).slice(0, 2).sort((a, b) => a.d - b.d), low = fut.slice().sort((a, b) => a.lvl - b.lvl)[0];
+  const areas = ORDER_AREAS.map(id => F.cur.areas[id]).filter(Boolean), top = areas.slice().sort((a, b) => b.total - a.total)[0], weak = areas.slice().sort((a, b) => a.total - b.total)[0];
+  const L = [];
+  L.push('## The big picture');
+  if (run) L.push(`You are in a **${run.md.lord} life chapter (mahadasha)** until ${fmtM(run.md.end)}, with a **${run.ad.lord} sub-chapter** running until ${fmtM(run.ad.end)}. ${DASHA_PLAIN[run.md.lord]} The ${run.ad.lord} sub-chapter adds ${SUB_PLAIN[run.ad.lord]}.`);
+  L.push(`Right now **${top.A.name.toLowerCase()}** has the most support and **${weak.A.name.toLowerCase()}** asks for the most care. ${fut.length ? `The strongest months ahead look like **${best.map(m => fmtM(m.d)).join(' and ')}**, and the month to take extra care is **${fmtM(low.d)}**.` : ''}`);
+  L.push(`Dated windows below are traditional timing signals with **${conf}** confidence at most. A test on 40 real life events matched no better than chance, so use them to plan and pay attention, not as certainties.${p.unknown ? ' Your birth time is unknown, so houses and timing are rougher.' : ''}`);
+  L.push('## Area by area');
+  for (const a of areas){
+    const w = ew.areas.find(x => x.id === EW_OF[a.A.id]), adv = a.total >= 0 ? KALYUG[a.A.id].up : KALYUG[a.A.id].down;
+    L.push(`### ${a.A.name}: ${toneWord(a.rating)} now`);
+    if (a.why.length) L.push(`- **Why:** ${a.why.slice(0, 3).join('; ')}.`);
+    if (w){
+      const cur = w.now.inWindow, nx = w.next.filter(x => x.start > Date.now()).slice(0, 2);
+      if (cur) L.push(`- **${a.A.id === 'health' ? 'Care window' : 'Window'} now:** until ${fmtD(new Date(cur.end))} (${cur.level.toLowerCase()}, ${cur.md}/${cur.ad} periods).`);
+      if (nx.length) L.push(`- **Next ${a.A.id === 'health' ? 'care windows' : 'windows'}:** ${nx.map(x => `${spanTxt(x)} (${x.level.toLowerCase()})`).join('; ')}. Confidence ${conf}.`);
+      else if (!cur) L.push('- **Timing:** no clear window in the next few years, so steady effort matters more than dates here.');
+      L.push(`- **How much the chart supports it:** ${w.promise.grade.toLowerCase()} (${w.promise.varga === 'D1' ? 'main chart' : w.promise.varga + ' chart'}).`);
+    }
+    L.push(`- **Reality check:** ${adv}`);
+  }
+  L.push('## Month by month');
+  for (const m of fut){
+    const ev = evMonth(tl, m.d).map(e => e.title.replace(' (sidereal)', '')).slice(0, 2);
+    L.push(`- **${fmtM(m.d)}: ${LABELS[m.rating]}.** Best for ${m.best.A.name.toLowerCase()}, go easy on ${m.worst.A.name.toLowerCase()}.${m.run ? ` ${m.run.ad.lord}/${m.run.pd.lord} periods.` : ''}${ev.length ? ' Sky: ' + ev.join('; ') + '.' : ''}`);
+  }
+  const past = tl.filter(e => e.date < now && e.date > new Date(now.getTime() - 6 * 365.25 * 864e5) && ((e.kind === 'transit' && e.slow && (e.pl === 'Saturn' || e.pl === 'Jupiter')) || e.big)).slice(-3);
+  if (past.length){
+    L.push('## Looking back');
+    L.push('Check these past turning points against your own life. If they match how those years felt, the chart and birth time are probably right.');
+    for (const e of past) L.push(`- **${fmtM(e.date)}: ${e.title.replace(' (sidereal)', '')}.** ${e.mean || ''}`);
+  }
+  L.push('## What to do');
+  const steps = [KALYUG[top.A.id].up, KALYUG[weak.A.id].down];
+  if (fut.length) steps.push(`Put big starts, launches or proposals in ${best.map(m => fmtM(m.d)).join(' or ')}, and keep ${fmtM(low.d)} for routine and rest.`);
+  steps.push('Each day, use the Today screen: start important things in the golden window and avoid Rahu Kaal.');
+  steps.push('Add two or three past events under Future, Life areas, “Check this against your life”, to see how well the timing fits you.');
+  if (run && REMEDY[run.ad.lord]) steps.push(`Simple remedy for the ${run.ad.lord} sub-chapter: ${REMEDY[run.ad.lord]}.`);
+  steps.forEach((s, i) => L.push(`${i + 1}. ${s}`));
+  return L.join('\n');
+}
+function localVargaReading(p, c){
+  const acc = accOf(p), run = E.runningDasha(c.dasha, new Date()), pack = E.vargaPack(c, {acc, run});
+  const vim = E.P7.slice().sort((a, b) => c.vim[b].shodasa.score - c.vim[a].shodasa.score), top = vim[0], low = vim[vim.length - 1];
+  const good = pack.list.filter(x => /Strong|Good/.test(x.grade)), hard = pack.list.filter(x => /Tests you|Weak/.test(x.grade)), shaky = pack.list.filter(x => !x.rel.ok).map(x => x.id);
+  const L = [];
+  L.push('## What stands out');
+  L.push(`Your strongest planet across all 16 divisional charts (vargas) is **${top}** (${c.vim[top].shodasa.score.toFixed(1)} of 20), which supports ${PLANET_ROLE[top]}. The one that needs most care is **${low}** (${c.vim[low].shodasa.score.toFixed(1)} of 20), linked to ${PLANET_ROLE[low]}.`);
+  if (good.length) L.push(`The best-supported parts of life: ${good.slice(0, 4).map(x => `**${x.short.toLowerCase()}** (${x.id}, ${x.grade.toLowerCase()})`).join(', ')}.`);
+  if (hard.length) L.push(`The parts that ask for more effort: ${hard.slice(0, 4).map(x => `**${x.short.toLowerCase()}** (${x.id}, ${x.grade.toLowerCase()})`).join(', ')}. A weak grade is not a failure, it marks where patience pays.`);
+  L.push(c.lagnaIsMoon ? 'Your birth time is unknown, so every chart here starts from your Moon and the finer charts are tentative.' : shaky.length ? `With your birth time ${accDict[acc]}, ${shaky.join(', ')} could change, so read ${shaky.length > 1 ? 'them' : 'it'} as tentative.` : 'All 16 charts are stable for the birth-time accuracy you gave.');
+  L.push('## The 16 charts, one by one');
+  for (const x of pack.list){
+    const b = x.bullets.slice(0, 2).map(y => y.text.replace(/\.$/, '')).join('. ');
+    L.push(`- **${x.id} ${x.name}, ${x.short.toLowerCase()}: ${x.grade}.** ${b ? b + '.' : ''}${x.rel.ok ? '' : ' Tentative, the birth time could change it.'}`);
+  }
+  if (pack.finds.length){ L.push('## Where the charts agree or disagree'); for (const f of pack.finds.slice(0, 5)) L.push(`- ${plainFind(f.text)}`); }
+  L.push('## What to do');
+  const steps = [`Lean on ${PLANET_ROLE[top]}: this is where effort returns the most.`, `Give ${low} areas (${PLANET_ROLE[low]}) slow, steady attention rather than big bets.`];
+  if (REMEDY[low]) steps.push(`Simple remedy for ${low}: ${REMEDY[low]}.`);
+  if (run) steps.push(`Your ${run.md.lord} chapter makes ${run.md.lord}'s charts matter most right now; its strength is ${c.vim[run.md.lord] ? c.vim[run.md.lord].shodasa.score.toFixed(1) + ' of 20' : 'shown above'}.`);
+  steps.push('If you know your birth time only roughly, treat D16 and finer charts as background and lean on D1, D9 and D10.');
+  steps.forEach((s, i) => L.push(`${i + 1}. ${s}`));
+  return L.join('\n');
 }
 
 // ================= FOCUSED AI CONTEXT (inside Claude) =================
