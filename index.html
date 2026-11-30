@@ -534,6 +534,33 @@ textarea.input{font-size:15.5px}
 .w-feat .s{color:var(--muted);font-size:14px;margin-top:3px;line-height:1.45}
 .w-honest{text-align:center;max-width:52ch;margin:0 auto 20px;line-height:1.5}
 
+/* new-generation touches: topic tiles, systems strip, today's vibe */
+.ae-pick{margin:22px 0 10px;text-align:center}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.tile{display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 4px 12px;border-radius:18px;border:1px solid var(--line);background:var(--surface);color:var(--fg);font:inherit;cursor:pointer;transition:transform .15s,border-color .15s,background .15s}
+.tile:hover,.tile:focus-visible{border-color:var(--gold);transform:translateY(-2px)}
+.tile:active{transform:scale(.96)}
+.tile .ti{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:var(--gold);background:radial-gradient(circle at 30% 30%,rgba(217,180,106,.22),rgba(217,180,106,.05));border:1px solid var(--line2)}
+.tile .tl{font-size:13px;font-weight:600;letter-spacing:.01em}
+.sysbar{border:1px solid var(--line2);border-radius:16px;padding:12px 12px 10px;margin:0 0 14px;background:linear-gradient(180deg,rgba(217,180,106,.08),rgba(217,180,106,.02))}
+.sb-top{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.sb-meter{display:flex;gap:4px}.sb-meter i{width:18px;height:6px;border-radius:3px;background:var(--line2)}.sb-meter i.on{background:var(--gold)}
+.sb-l{font-size:13px;font-weight:700;letter-spacing:.02em}
+.sb-row{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.sb{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;color:var(--muted);padding:6px 2px;border-radius:10px;background:var(--surface)}
+.sb .ic{color:var(--muted)}.sb b{font-size:12px;color:var(--fg)}
+.sb.up b{color:var(--gold)}.sb.up .ic{color:var(--gold)}.sb.down b{color:var(--bad)}
+.vb-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.vb{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:16px 6px 14px;border-radius:18px;border:1px solid var(--line);background:var(--surface)}
+.vb-sw{width:34px;height:34px;border-radius:50%;box-shadow:0 0 0 3px var(--bg),0 0 0 4px var(--line2),0 0 22px rgba(255,255,255,.08)}
+.vb-n{font-size:34px;line-height:34px;color:var(--gold)}
+.vb-ic{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:var(--gold);border:1px solid var(--line2)}
+.vb-k{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.vb-v{font-size:14px}
+.vb-do{margin-top:12px;display:grid;gap:8px}.vb-do p{display:flex;gap:10px;align-items:baseline}
+@media (max-width:360px){.tiles{grid-template-columns:repeat(4,1fr);gap:6px}.tile .tl{font-size:12px}}
+.is-ask ~ .toast,body:has(.is-ask) .toast{bottom:calc(var(--navh) + 190px + env(safe-area-inset-bottom,0px))}
+
 </style>
 </head>
 <body>
@@ -3534,6 +3561,19 @@ function greetWord(tz){
 const frow = (icon, label, value, note) => `<div class="frow"><span class="fi">${ic(icon)}</span><div class="fm"><div class="fl">${label}</div><div class="fv">${value}</div>${note ? `<div class="fs gl">${note}</div>` : ''}</div></div>`;
 const kv = (k, v) => `<div class="kvr"><span>${k}</span><b>${v}</b></div>`;
 
+// ---------- today's vibe: lucky colour (from the day's planet), lucky number (personal day), power hour (next good planet hour) ----------
+const DAY_COLOUR = {Sun: ['Saffron', '#E8892B'], Moon: ['White', '#F2EFE6'], Mars: ['Red', '#D0463B'], Mercury: ['Green', '#3FA66B'], Jupiter: ['Yellow', '#E6C34A'], Venus: ['Pink', '#E8A6C1'], Saturn: ['Blue', '#3F63C9']};
+function vibeHTML(di, now, tz, pd, slots, v){
+  const lord = (di.horas && di.horas[0] && di.horas[0].lord) || 'Sun', col = DAY_COLOUR[lord] || DAY_COLOUR.Sun;
+  const nx = slots.find(s => s.end > now) || null, rk = di.rahu;
+  const doTxt = v.chandrashtama ? 'Rest, routine and small tasks.' : DAY_LINE[v.moonHouseLagna] || 'Steady effort.';
+  return `<section class="sect vibe" aria-label="Today’s vibe"><div class="sh"><h3>Today’s vibe</h3><span class="tiny muted">${esc(lord)}’s day</span></div>
+    <div class="vb-grid"><div class="vb"><span class="vb-sw" style="background:${col[1]}"></span><span class="vb-k">Lucky colour</span><b class="vb-v">${col[0]}</b></div>
+      <div class="vb"><span class="vb-n serif">${pd.day}</span><span class="vb-k">Lucky number</span><b class="vb-v">${esc(lc1(String(E.PD_TEXT[pd.day] || '').split(',').slice(0, 2).join(',')))}</b></div>
+      <div class="vb"><span class="vb-ic">${ic('spark', 's')}</span><span class="vb-k">Power hour</span><b class="vb-v">${nx ? hmT(Math.max(nx.start, now), tz) : 'Tomorrow'}</b></div></div>
+    <div class="vb-do"><p><span class="pill gold">Do</span> ${esc(doTxt)}</p><p><span class="pill bad">Avoid</span> New starts ${hmT(rk.start, tz)} to ${hmT(rk.end, tz)} (Rahu Kaal).</p></div>
+    <p class="tiny muted" style="margin-top:8px">Colour from the planet that rules the day, number from your numerology, power hour from the next Jupiter, Venus or Mercury hour.</p></section>`;
+}
 function renderToday(){
   const p = active(), c = chartFor(p), T = todayData(p, c), {di, v, mn, hn, pl, now, pd, run} = T, tz = pl.tz;
   const dayKey = `${T.L.y}-${T.L.m}-${T.L.d}`, cod = cardOfDay(p, dayKey), slots = E.bestSlots(di), dw = dayWords(v), CS = choSet(di, pl);
@@ -3546,6 +3586,7 @@ function renderToday(){
   <section class="hero day" aria-label="Today at a glance"><div class="dh-top">${gaugeHTML(dw.pct, dw.word)}<div class="grow"><h2 class="dh-title">${esc(dw.head)}</h2><p class="dh-sub gl">${esc(dw.sub)}</p></div></div>
     <div class="frows">${frow('sunrise', 'Best time to begin', best.v, best.n)}${frow('pause', 'Pause time (Rahu Kaal)', rng(di.rahu), 'Avoid starting anything important in this window. Routine work is fine.')}${frow('clock', 'This hour', `${hr.lord} until ${hmT(hr.end, tz)}`, `Good for ${HORA_PLAIN[hr.lord]}.`)}</div>
     <div class="dh-foot"><button class="btn primary" id="askToday" type="button">${ic('spark', 's')} Ask about today</button><button class="btn quiet sm" id="chCity" type="button">${esc(pl.n || 'Birth city')} · change</button></div></section>
+  ${vibeHTML(di, now, tz, pd, slots, v)}
   <section class="sect" aria-label="The day as a clock"><div class="sh"><h3>The day as a clock</h3><span class="tiny muted">Noon at the top</span></div>
     <div class="dialwrap"><div id="dialBox">${dayDialHTML(di, now, tz, CS.dial)}</div>${DIAL_LEGEND}<div class="cho-now" id="choNow" aria-live="polite">${choNowHTML(CS.all, now, tz)}</div></div>
     <div class="moonrow" id="moonRow">${moonRowHTML(now, mn)}</div></section>
@@ -4423,7 +4464,85 @@ function localAnswer(text, withP){
     else a = overviewAnswer(p, c);
   }
   const subj = who || p, note = subj.unknown ? `*${subj === p ? 'Your' : first(subj.name) + '’s'} birth time is missing, so I read from the Moon sign. Houses and dates are rougher.*` : '';
-  return {text: fmtAnswer(a, note), follow: a.follow.slice(0, 3), who, intent: it};
+  let x = null, extra = '';
+  try {
+    const nat = ['nature', 'self'].includes(it.topic) || (it.topic === 'general' && aboutO && !pairQ);
+    if (nat) extra = natureExtras(subj, chartFor(subj));
+    else if (!['tarot', 'dosha', 'compat', 'back', 'feel'].includes(it.topic) || pairQ){ x = pairQ ? crossCheck(p, c, it, o, text, a) : crossCheck(subj, chartFor(subj), it, null, text, a); extra = crossText(x); }
+  } catch(e){ console.error(e); }
+  return {text: fmtAnswer(a, [extra, note].filter(Boolean).join('\n\n')), follow: a.follow.slice(0, 3), who, intent: it, sys: x ? x.sys : null, lean: a.lean || null};
+}
+
+// ================= ALL SYSTEMS: Vedic first, then numerology, tarot and Chinese astrology as cross-checks =================
+// Every vote comes from something calculated: the chart scores, the personal year and month, a tarot card drawn for the
+// question (seeded by the question and the day, so asking again today gives the same card) and the Chinese animal signs.
+const CN_ANIMALS = ['Rat', 'Ox', 'Tiger', 'Rabbit', 'Dragon', 'Snake', 'Horse', 'Goat', 'Monkey', 'Rooster', 'Dog', 'Pig'];
+const CN_HARMONY = {0: 1, 1: 0, 2: 11, 11: 2, 3: 10, 10: 3, 4: 9, 9: 4, 5: 8, 8: 5, 6: 7, 7: 6};
+const CN_HARM = {0: 7, 7: 0, 1: 6, 6: 1, 2: 5, 5: 2, 3: 4, 4: 3, 8: 11, 11: 8, 9: 10, 10: 9};
+const CN_TRAIT = {Rat: 'quick, resourceful and sharp with opportunities', Ox: 'steady, patient and dependable', Tiger: 'brave, restless and big-hearted', Rabbit: 'gentle, careful and diplomatic', Dragon: 'confident, ambitious and magnetic', Snake: 'deep, private and strategic', Horse: 'free, energetic and direct', Goat: 'kind, creative and sensitive', Monkey: 'clever, playful and inventive', Rooster: 'precise, proud and hard-working', Dog: 'loyal, honest and protective', Pig: 'warm, generous and easy-going'};
+const cnIdx = c => CN_ANIMALS.indexOf(String(c.chinese || '').split(' ').pop());
+function cnYearIdx(d){ const y = d.getMonth() === 0 || (d.getMonth() === 1 && d.getDate() < 4) ? d.getFullYear() - 1 : d.getFullYear(); return ((y - 4) % 12 + 12) % 12; }
+function cnRel(a, b){
+  if (a < 0 || b < 0) return {v: 0, t: 'no clear link'};
+  if (a === b) return {v: 0, t: 'the same sign'};
+  if ((a - b + 12) % 12 === 6) return {v: -1, t: 'opposite signs, a classic clash'};
+  if ((a - b + 12) % 4 === 0) return {v: 1, t: 'in the same harmony group, a natural fit'};
+  if (CN_HARMONY[a] === b) return {v: 1, t: 'a “secret friend” pair, a quiet strong bond'};
+  if (CN_HARM[a] === b) return {v: -1, t: 'a “harm” pair, small frictions that need patience'};
+  return {v: 0, t: 'neither friends nor rivals'};
+}
+const LP_GROUP = n => { n = +n; if (n > 9) n = n === 11 ? 2 : n === 22 ? 4 : n === 33 ? 6 : n % 9 || 9; return [1, 5, 7].includes(n) ? 0 : [2, 4, 8].includes(n) ? 1 : 2; };
+function questionCard(p, text){
+  const day = new Date().toISOString().slice(0, 10), s = seeded(p.id + '|' + day + '|' + String(text).toLowerCase().replace(/[^a-z0-9ऀ-ॿ]/g, ''));
+  const card = DECK[s % DECK.length], rev = seeded('r' + s) % 100 < 30;
+  const base = card.num !== undefined ? (CARD_POL[card.num] ?? 0) : (card.suit === 'Swords' ? -0.2 : 0.4);
+  const pol = rev ? (card.num === 15 || card.num === 16 ? 0.3 : -Math.abs(base) - 0.1) : base;
+  return {card, rev, v: pol > 0.15 ? 1 : pol < -0.15 ? -1 : 0, mean: rev ? card.rev : card.up};
+}
+const VOTE_WORD = v => v > 0 ? 'positive' : v < 0 ? 'testing' : 'neutral';
+// returns {sys: [{k, v, t}], line} or null
+function crossCheck(p, c, it, o, text, a){
+  const now = new Date(), [, bm, bd] = p.date.split('-').map(Number), sys = [];
+  const topic = it.topic, qc = questionCard(p, text);
+  if (o){
+    const co = chartFor(o); let pf = null; try { pf = pairFacts(p, c, o, co); } catch(e){}
+    const vv = pf ? (pf.lean === 'strong' || pf.lean === 'good' ? 1 : pf.lean === 'hard' ? -1 : 0) : 0;
+    sys.push({k: 'Vedic', v: vv, t: pf ? `both charts together lean ${pf.lean}` : 'both charts read'});
+    const g1 = LP_GROUP(c.numerology.lifePath), g2 = LP_GROUP(co.numerology.lifePath);
+    sys.push({k: 'Numerology', v: g1 === g2 ? 1 : 0, t: `life paths ${c.numerology.lifePath} and ${co.numerology.lifePath} ${g1 === g2 ? 'belong to the same family, an easy rhythm together' : 'move at different rhythms, which takes patience'}`});
+    sys.push({k: 'Tarot', v: qc.v, t: `${qc.card.name}${qc.rev ? ' reversed' : ''}: ${qc.mean}`});
+    const r = cnRel(cnIdx(c), cnIdx(co));
+    sys.push({k: 'Chinese', v: r.v, t: `${String(c.chinese).split(' ').pop()} and ${String(co.chinese).split(' ').pop()} are ${r.t}`});
+  } else {
+    const who = p, F = forecastData(who, c), areaId = AREA_OF[topic] ? AREA_OF[topic][0] : null;
+    const areas = Object.values(F.cur.areas), avg = areas.reduce((s, x) => s + x.total, 0) / areas.length;
+    const ar = areaId ? F.cur.areas[areaId] : null, sg = x => x > 0.15 ? 1 : x < -0.15 ? -1 : 0;
+    if (!ar && !['general', 'month', 'today', 'self', 'nature', 'remedy', 'dasha'].includes(topic)) return null;
+    let vv = ar ? sg(ar.ved) : sg(areas.reduce((s, x) => s + x.ved, 0) / areas.length);
+    if (topic === 'today'){ try { const T = todayData(who, c); vv = T.v.chandrashtama ? -1 : T.v.tone === 'good' ? 1 : T.v.tone === 'bad' ? -1 : 0; } catch(e){} }
+    const hd = String(a && a.head || '').replace(/\*/g, '');
+    const hv = /^(Yes|Likely|Good|Strong)\b/i.test(hd) ? 1 : /^(No\b|Not yet|Not in that|Unlikely|Not now|Go gently|Careful)/i.test(hd) ? -1 : /^Mixed/i.test(hd) ? 0 : null;
+    if (hv !== null && it.yesno){ sys.push({k: 'Vedic', v: hv, t: `${hv > 0 ? 'the timing supports it' : hv < 0 ? 'the timing does not support it yet' : 'the timing is mixed'} (life chapters plus the Jupiter and Saturn windows)${ar ? `; ${ar.A.name.toLowerCase()} itself rates ${ar.rating} of 5 right now` : ''}`}); }
+    else sys.push({k: 'Vedic', v: vv, t: ar ? `${ar.A.name.toLowerCase()} rates ${ar.rating} of 5 from your dasha and transits` : topic === 'today' ? 'from today’s Moon and birth star' : `your overall rating is ${toRating(avg)} of 5`});
+    const py = personalYear(who, now.getFullYear()), pm = personalMonth(who, now.getFullYear(), now.getMonth() + 1);
+    const nv = ar ? sg(ar.num) : sg(areas.reduce((s, x) => s + x.num, 0) / areas.length);
+    sys.push({k: 'Numerology', v: nv, t: `personal year ${py} (${PY_TEXT[py]}), personal month ${pm} (${PY_TEXT[pm]})`});
+    sys.push({k: 'Tarot', v: qc.v, t: `${qc.card.name}${qc.rev ? ' reversed' : ''}: ${qc.mean}`});
+    const yi = cnYearIdx(now), r = cnRel(cnIdx(c), yi), ben = cnIdx(c) === yi;
+    sys.push({k: 'Chinese', v: ben ? -1 : r.v, t: `you are a ${c.chinese}; this is the year of the ${CN_ANIMALS[yi]}, ${ben ? 'your own sign’s year, traditionally a year to move carefully' : r.v > 0 ? 'a friendly year for you' : r.v < 0 ? 'a clashing year for you, so go steady' : 'a neutral year for you'}`});
+  }
+  const ved = sys[0].v, agree = sys.filter(s => s.v === ved).length;
+  const line = ved === 0 ? `Vedic reading is mixed; of the other three, ${sys.slice(1).filter(s => s.v > 0).length} look positive and ${sys.slice(1).filter(s => s.v < 0).length} look testing.` : `${agree} of 4 systems agree with the Vedic reading.`;
+  return {sys, line, card: qc};
+}
+function crossText(x){
+  if (!x) return '';
+  return ['### All four systems', `**${x.line}** The Vedic chart leads; the others are lighter cross-checks.`, ...x.sys.map(s => `- **${s.k}** (${VOTE_WORD(s.v)}): ${s.t}.`)].join('\n');
+}
+// nature questions: describe, no votes
+function natureExtras(p, c){
+  const n = c.numerology, an = String(c.chinese).split(' ').pop(), [y, m, d] = p.date.split('-').map(Number);
+  return ['### Through the other systems', `- **Numerology:** life path ${n.lifePath}: ${lc1(numPlain(n.lifePath))}`, `- **Chinese astrology:** ${c.chinese}: ${CN_TRAIT[an] || ''}.`, `- **Tarot birth card:** ${DECK[birthCardIdx(y, m, d)].name}: ${DECK[birthCardIdx(y, m, d)].up}.`].join('\n');
 }
 
 // ================= LONG READINGS BUILT ON THE DEVICE: the 12-month reading and the 16-chart reading =================
@@ -4556,7 +4675,8 @@ function focusedRules(text, la){
   return `You are TRIKAAL, a Vedic astrologer (Parashari, nakshatras, dashas, transits; practical Lal Kitab-style remedies). Warm, sharp, honest and plain-spoken, like a trusted elder.
 
 HOW TO ANSWER
-- Answer exactly the question asked, about exactly the person or pair asked about. Do not drift into other life areas, numerology, tarot or Western astrology unless the person asks.
+- Answer exactly the question asked, about exactly the person or pair asked about. Do not drift into other life areas.
+- ALL SYSTEMS: lead with the Vedic chart. Then, when the ENGINE FINDINGS include an "All four systems" block, add one short line saying how many of Vedic, numerology, tarot and Chinese astrology agree, naming the tarot card and the Chinese signs from that block. Never invent other cards or numbers.
 - First line: the direct answer in one sentence: a clear lean (Yes / Likely / Mixed / Not yet / Unlikely) or a date window. Bold it.
 - Then "Why I say this": 2-4 bullets, each naming a concrete placement, period or date from the DATA.
 - Then "What to do": 2-3 practical, modern, doable steps (one may be a simple remedy). 120-260 words in total unless a full reading is asked for.
@@ -4672,14 +4792,18 @@ function showAsk(){
   if (!busy) renderChat();
   if (hist().length) requestAnimationFrame(() => toEnd(false)); else window.scrollTo({top: 0});
 }
+const TILES = [['heart', 'Love', 'What does my love and marriage outlook look like?'], ['briefcase', 'Career', 'When will my career or job improve?'], ['rupee', 'Money', 'How is my money outlook?'], ['sun', 'Today', 'Is today a good time to start something important?'], ['calendar', 'Month', 'What should I focus on this month?'], ['pulse', 'Health', 'How is my health and energy right now?'], ['shield', 'Doshas', 'Do I have Mangal dosha or Sade Sati, and does it matter?'], ['cards', 'Tarot', '']];
+const TILES_HI = {Love: 'प्यार', Career: 'करियर', Money: 'पैसा', Today: 'आज', Month: 'महीना', Health: 'सेहत', Doshas: 'दोष', Tarot: 'टैरो'};
+function tilesHTML(){ return `<p class="eyebrow ae-pick">Tap a topic</p><div class="tiles">${TILES.map(([i, l, q]) => `<button type="button" class="tile" ${q ? 'data-q="' + esc(q) + '"' : 'data-card'}><span class="ti">${ic(i)}</span><span class="tl">${esc(hiUI() ? TILES_HI[l] : l)}</span></button>`).join('')}</div>`; }
+function qlistHTML(p, qs){ return `<div class="qlist">${(askWithP() ? pairQs(askWithP()) : qs).map(([i, q], k) => `<button type="button" class="li" ${k === qs.length - 1 ? 'data-card' : 'data-q="' + esc(q) + '"'}><span class="ic">${ic(i)}</span><div><div class="t">${esc(q)}</div></div><span class="gold">${ic('arrowR', 's')}</span></button>`).join('')}</div>`; }
 function emptyHTML(p){
   const nm = p.example ? '' : first(p.name), qs = Q_SETS[langKey()];
   return `<div class="ask-empty"><div class="ae-art">${ringArt(96, {spin: true})}</div>
     <h1>${nm ? esc(nm) + ', what would you like to know?' : 'What would you like to know?'}</h1>
-    <p class="lead">Ask in your own words. You get a plain answer and the reasons behind it.</p>
+    <p class="lead">Ask in your own words. One clear answer, with your Vedic chart, numerology, tarot and Chinese sign checked together.</p>
     ${p.example ? '' : `<button type="button" class="li someone" id="aeAdd"><span class="ic">${ic('heart')}</span><div><div class="t">${savedPeople().length ? 'Add another person' : 'Add a partner, crush, ex or family member'}</div><div class="s">I build their full chart and read the two of you together. Saved only on this device.</div></div><span class="gold">${ic('plus', 's')}</span></button>`}
     ${askWithP() ? `<p class="small muted" style="margin:6px 0 0">Asking about you and <b>${esc(first(askWithP().name))}</b>. Tap “Me” below to switch back.</p>` : ''}
-    <div class="qlist">${(askWithP() ? pairQs(askWithP()) : qs).map(([i, q], k) => `<button type="button" class="li" ${k === qs.length - 1 ? 'data-card' : 'data-q="' + esc(q) + '"'}><span class="ic">${ic(i)}</span><div><div class="t">${esc(q)}</div></div><span class="gold">${ic('arrowR', 's')}</span></button>`).join('')}</div>
+    ${askWithP() || langKey() !== 'en' ? qlistHTML(p, qs) : tilesHTML()}
 </div>`;
 }
 function renderChat(){
@@ -4692,7 +4816,7 @@ function renderChat(){
     const cb = box.querySelector('[data-card]'); if (cb) cb.onclick = quickCard;
     const ad = $('aeAdd'); if (ad) ad.onclick = () => openPersonSheet({}, o => { renderPeopleBar(); afterAdd(o, ''); });
   } else {
-    box.innerHTML = ''; for (const m of h){ const el = addMsg(m.role, m.content); if (m.role !== 'user') glossify(el); }
+    box.innerHTML = ''; for (const m of h){ const el = addMsg(m.role, m.content, m.sys); if (m.role !== 'user') glossify(el); }
   }
   renderChips(); renderPeopleBar(); if (!h.length && !savedPeople().length && $('pbar')) $('pbar').hidden = true;
 }
@@ -4704,10 +4828,18 @@ function pairQs(o){
   return [...L, ['cards', 'Pull a tarot card for me']];
 }
 function renderAskEmpty(){ if ($('msgs') && !busy && !hist().length) renderChat(); }
-function addMsg(role, text){
+const SYS_SHORT = {Numerology: 'Numbers'};
+const withStrip = (sys, html) => { const s = sysStripHTML(sys); if (!s) return html; const i = html.indexOf('</p>'); return i < 0 ? s + html : html.slice(0, i + 4) + s + html.slice(i + 4); };
+const SYS_IC = {Vedic: 'chart', Numerology: 'hash', Tarot: 'cards', Chinese: 'globe'};
+function sysStripHTML(sys){
+  if (!sys || !sys.length) return '';
+  const ved = sys[0].v, agree = sys.filter(s => s.v === ved).length, dot = v => v > 0 ? 'up' : v < 0 ? 'down' : 'mid';
+  return `<div class="sysbar" role="img" aria-label="${agree} of 4 systems agree"><div class="sb-top"><span class="sb-meter">${sys.map(s => `<i class="${(ved === 0 ? s.v > 0 : s.v === ved) ? 'on' : ''}"></i>`).join('')}</span><span class="sb-l">${ved === 0 ? 'Mixed: ' + sys.filter(s => s.v > 0).length + ' of 4 look good' : agree + ' of 4 systems agree'}</span></div><div class="sb-row">${sys.map(s => `<span class="sb ${dot(s.v)}">${ic(SYS_IC[s.k] || 'star', 's')}${esc(SYS_SHORT[s.k] || s.k)}<b>${s.v > 0 ? 'Good' : s.v < 0 ? 'Tough' : 'Even'}</b></span>`).join('')}</div></div>`;
+}
+function addMsg(role, text, sys){
   const d = document.createElement('div');
   if (role === 'user'){ d.className = 'm u'; d.textContent = text; }
-  else { d.className = 'm a'; d.innerHTML = `<span class="av" aria-hidden="true">${ic('spark', 's')}</span><div class="md ab"></div>`; d.querySelector('.ab').innerHTML = md(text); }
+  else { d.className = 'm a'; d.innerHTML = `<span class="av" aria-hidden="true">${ic('spark', 's')}</span><div class="md ab"></div>`; d.querySelector('.ab').innerHTML = md(text); if (sys) d.querySelector('.ab').innerHTML = withStrip(sys, md(text)); }
   $('msgs').append(d); return d;
 }
 function renderChips(){
@@ -4719,8 +4851,8 @@ function renderChips(){
 function newChat(){ if (busy) return; const id = active().id; store.chats[id] = []; store.follow[id] = []; matchWith = null; save(); renderChat(); window.scrollTo({top: 0}); }
 function quickCard(){ ask(Q_SETS[langKey()][Q_SETS[langKey()].length - 1][1]); }
 function finishLocal(el, la, p, h, note){
-  const body = el.querySelector('.ab'); body.innerHTML = md(la.text) + `<div class="meta">${esc(note || 'Worked out from the charts on this device.')}</div>`; glossify(el);
-  h.push({role: 'assistant', content: la.text}); store.follow[p.id] = la.follow;
+  const body = el.querySelector('.ab'); body.innerHTML = withStrip(la.sys, md(la.text)) + `<div class="meta">${esc(note || 'Worked out from the charts on this device.')}</div>`; glossify(el);
+  h.push({role: 'assistant', content: la.text, sys: la.sys || undefined}); store.follow[p.id] = la.follow;
 }
 function offerPerson(np, text){
   const el = addMsg('assistant', ''), body = el.querySelector('.ab'), nm = np.name || 'this person';
@@ -4756,8 +4888,8 @@ async function ask(text, opts){
   try {
     let sys; try { sys = store.deep ? rules() + '\n\n# ENGINE FINDINGS (for the latest question)\n' + (la ? la.text : '(none)') : focusedRules(text, la); } catch(e){ console.error(e); sys = rules(); }
     const r = await s([{role: 'user', content: sys}, ...h.slice(-12)], {cache: false, signal: ctl.signal, modelTier: store.deep ? 'complex' : 'default', onText: ({text: t}) => { body.innerHTML = md(splitFollow(t).body); if (nearBottom()) toEnd(false); }});
-    const sf = splitFollow(r.text); h.push({role: 'assistant', content: sf.body}); store.follow[p.id] = sf.f.length ? sf.f : (la ? la.follow : []);
-    body.innerHTML = md(sf.body) + (r.truncated ? '<div class="meta">Cut short. Ask me to continue.</div>' : ''); glossify(el);
+    const sf = splitFollow(r.text); h.push({role: 'assistant', content: sf.body, sys: la && la.sys || undefined}); store.follow[p.id] = sf.f.length ? sf.f : (la ? la.follow : []);
+    body.innerHTML = withStrip(la && la.sys, md(sf.body)) + (r.truncated ? '<div class="meta">Cut short. Ask me to continue.</div>' : ''); glossify(el);
     if (!store.tipTerm && el.querySelector('.term')){ store.tipTerm = 1; body.insertAdjacentHTML('beforeend', '<div class="meta">Tip: tap an underlined word to see what it means.</div>'); }
   } catch(e){
     const part = e && e.text ? splitFollow(e.text).body : '', code = e && e.code, msg = ERR[code] || 'Something interrupted the answer.', inp = $('input');
