@@ -561,6 +561,15 @@ textarea.input{font-size:15.5px}
 @media (max-width:360px){.tiles{grid-template-columns:repeat(4,1fr);gap:6px}.tile .tl{font-size:12px}}
 .is-ask ~ .toast,body:has(.is-ask) .toast{bottom:calc(var(--navh) + 190px + env(safe-area-inset-bottom,0px))}
 
+/* chart depth and Lo Shu grid */
+.dp{padding:10px 0;border-bottom:1px solid var(--line)}.dp:last-child{border-bottom:none}.dp .why{margin-top:6px}
+.loshu{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:280px;margin:0 auto}
+.ls{aspect-ratio:1;border:1px solid var(--line2);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--surface);position:relative}
+.ls .lsn{font-family:var(--serif);font-size:26px;color:var(--gold);letter-spacing:.04em}
+.ls .lsd{position:absolute;top:6px;left:9px;font-size:10px;color:var(--faint);font-weight:700}
+.ls:not(.on){background:transparent;border-style:dashed}
+.ask-steps{list-style:none;padding:0;margin:0;display:grid;gap:6px}.ask-steps li{font-size:14px;color:var(--muted);display:flex;gap:8px;align-items:center}.ask-steps li.done{color:var(--fg)}.ask-steps li.done::before{content:'✓';color:var(--gold)}.ask-steps li:not(.done)::before{content:'·';color:var(--faint)}
+
 </style>
 </head>
 <body>
@@ -3914,6 +3923,7 @@ function renderMe(pane, p, c){
       <p class="tiny muted" style="margin-top:12px">Strength is measured across all 16 of your divisional charts. See the Deep dive tab for every planet.</p></section>
     <section class="sect"><div class="sh"><h3>Special combinations</h3></div><p class="muted" style="margin-bottom:8px">Traditional patterns of planets that are said to give a particular result.</p>${ys.length ? ys.map(y => { const [lab, cls] = tone(y.tone); return `<div class="yg"><div class="row between" style="flex-wrap:nowrap;gap:12px"><b class="gl">${esc(y.name)}</b><span class="pill ${cls}">${lab}</span></div><p class="small muted gl" style="margin-top:6px">${esc(y.detail)}</p></div>`; }).join('') : '<p class="muted">No major classical combinations were found in your chart.</p>'}</section>
     <section class="sect"><div class="sh"><h3>Traditional markers</h3></div>${doshasHTML(c)}</section>
+    <section class="sect"><div class="sh"><h3>Your chart in depth</h3></div><p class="muted" style="margin-bottom:8px">The full working: every aspect, where each house lord sits, which planet rules which, and what is moving over your chart now.</p>${depthHTML(p, c)}</section>
     <section class="sect"><details class="acc"><summary><div class="grow"><div class="acc-title">Your planets in plain words</div><div class="acc-sub">What each of the nine planets does in your chart</div></div>${ic('chevD', 'chev')}</summary><div class="body"><div class="list">${pl9.map(k => {
       const s = E.signOf(P[k].sid), h = c.houses[k], dg = c.dignity[k] || '', good = /Exalted|Own|Moola/.test(dg), weak = /Debil/.test(dg);
       return `<div class="li" style="grid-template-columns:1fr auto"><div><div class="t gl">${k} in ${SG[s]} ${good || weak ? `<span class="pill ${good ? 'gold' : 'warn'}" style="margin-left:4px">${good ? 'Strong sign' : 'Weak sign'}</span>` : ''}</div><div class="s">${esc(uc1(PLANET_ROLE[k]))}, shown through ${esc(HOUSE_THEME[h])}.</div></div><span class="pill">House ${h}</span></div>`; }).join('')}</div></div></details></section>`;
@@ -4046,6 +4056,7 @@ function renderNumbers(pane, p, c){
   const nameNum = n.chaldeanName ? String(n.chaldeanName).split('→').pop().trim() : '';
   const row = (num, kick, title, text) => `<div class="numrow"><div class="nm serif">${esc(num)}</div><div class="grow"><div class="k">${kick}</div><div class="t gl">${title}</div><div class="s gl">${esc(text)}</div></div></div>`;
   pane.innerHTML = `<section><p class="lead">Numbers worked out from your birth date and name, and the tarot cards.</p></section>
+    <section class="sect"><div class="sh"><h3>Your Lo Shu grid</h3></div><p class="muted" style="margin-bottom:14px">The magic square of numerology. Numbers you have show strengths, missing numbers show what to build, and full lines show special gifts.</p>${loShuHTML(p, c)}</section>
     <section class="sect"><div class="sh"><h3>Your numbers</h3></div>
       ${row(n.moolank, 'Your basic nature', 'Birth number (moolank)', numPlain(n.moolank))}${row(n.bhagyank, 'Your life direction', 'Destiny number (bhagyank)', numPlain(n.bhagyank))}${row(n.lifePath, 'The road you are on', 'Life path number', numPlain(n.lifePath))}${row(py, 'The theme of this year', `Personal year ${cy}`, uc1(PY_TEXT[py]) + '.')}${nameNum ? row(nameNum, 'The feel of your name', 'Name number', numPlain(nameNum)) : ''}
       <div class="numrow"><div class="nm serif">${ic('cards', 'l')}</div><div class="grow"><div class="k">Your tarot card</div><div class="t">Birth card: ${esc(bc.name)}</div><div class="s">${esc(uc1(bc.up))}.</div></div></div>
@@ -4063,6 +4074,155 @@ function renderNumbers(pane, p, c){
   show(store.tarot[p.id]);
   $('spreadChips').onclick = e => { const b = e.target.closest('[data-sp]'); if (!b) return; spreadSel = b.dataset.sp; $('spreadChips').querySelectorAll('[data-sp]').forEach(x => x.setAttribute('aria-pressed', x === b)); };
   $('drawBtn').onclick = () => { const dr = {spread: spreadSel, q: $('tq').value.trim(), at: Date.now(), cards: draw(spreadSel)}; store.tarot[p.id] = dr; save(); show(dr); $('spreadOut').scrollIntoView({block: 'center', behavior: 'smooth'}); };
+}
+
+// ================= DEEP CHART READING: aspects, house lords, dispositors, transits over the birth chart, Lo Shu grid, tarot spread =================
+// Everything here is read from the calculated chart. The stories are classical Parashari meanings in plain words.
+const NAT_BEN = {Sun: false, Moon: true, Mars: false, Mercury: true, Jupiter: true, Venus: true, Saturn: false, Rahu: false, Ketu: false};
+const ASPECT_STORY = {
+  Sun: {7: 'puts a spotlight on it and brings pride, authority and sometimes ego clashes'},
+  Moon: {7: 'brings feeling, changeability and public attention to it'},
+  Mars: {4: 'pushes heat and fast action into it, with a risk of quarrels', 7: 'brings drive and friction, so it moves fast but can flare up', 8: 'adds intensity and sudden turns, asking for control and patience'},
+  Mercury: {7: 'brings talk, deals, learning and quick thinking to it'},
+  Jupiter: {5: 'blesses it with wisdom, good advice and protection', 7: 'protects and expands it, a classic saving grace', 9: 'brings luck, mentors and faith to it'},
+  Venus: {7: 'brings charm, comfort, love and money-sense to it'},
+  Saturn: {3: 'demands steady effort here and rewards hard work late', 7: 'slows and tests it, giving lasting results after delay', 10: 'adds duty and pressure here, building something solid over years'},
+  Rahu: {5: 'creates hunger and obsession around it, with unusual openings', 7: 'brings restless, unconventional energy to it', 9: 'stirs unorthodox choices and foreign links around it'},
+  Ketu: {5: 'brings detachment and sharp intuition to it', 7: 'creates distance or a spiritual turn in it', 9: 'brings old wisdom and a sense of “done with this” to it'}
+};
+const HOUSE_SHORT = {1: 'self and health', 2: 'money and family', 3: 'courage and effort', 4: 'home and peace of mind', 5: 'love, creativity and children', 6: 'work, rivals and health', 7: 'partner and marriage', 8: 'sudden change and secrets', 9: 'luck and higher learning', 10: 'career and status', 11: 'gains and friends', 12: 'expenses, rest and abroad'};
+const KIND = h => [1, 4, 7, 10].includes(h) ? 'kendra' : [5, 9].includes(h) ? 'trikona' : [6, 8, 12].includes(h) ? 'dusthana' : [3, 11].includes(h) ? 'upachaya' : 'maraka';
+const LORD_IN = {1: 'tie into your own effort and personality, and you drive them yourself', 2: 'link to money, family and the way you speak', 3: 'need courage, initiative and your own push', 4: 'link to home, mother, property and peace of mind', 5: 'link to intelligence, creativity, romance and past merit', 6: 'come through competition, service, debts or beating obstacles', 7: 'come through partners, clients and other people', 8: 'go through sudden changes, hidden turns and research', 9: 'are backed by luck, teachers, father and faith', 10: 'show up in your career and public standing', 11: 'bring gains, income and wishes through your network', 12: 'involve expense, distance, foreign lands or letting go'};
+const LORD_TONE = {kendra: 'a strong, visible placement', trikona: 'a lucky placement that tends to flow', dusthana: 'a hard placement that brings delays but rewards resilience', upachaya: 'a placement that grows better with effort and age', maraka: 'a placement tied to resources and family'};
+const LORD_FLOW = {kendra: 'become visible and strong in life', trikona: 'are blessed and tend to flow with luck', dusthana: 'come with struggle, delays or hidden turns, and reward resilience', upachaya: 'grow steadily with effort and time', maraka: 'tie into money, family and speech'};
+const dig = (c, k) => c.dignity[k] ? ` (${String(c.dignity[k]).toLowerCase()})` : '';
+const occupants = (c, h) => [...E.BODIES, 'Rahu', 'Ketu'].filter(k => c.houses[k] === h);
+function aspectsOn(c, h){ const out = []; for (const [k, hs] of Object.entries(c.drishti)) hs.forEach((t, i) => { if (t === h) out.push({k, n: (E.SPECIAL_ASPECTS[k] || [7])[i], from: c.houses[k]}); }); return out; }
+function aspectLine(c, a, h){
+  const st = (ASPECT_STORY[a.k] || {})[a.n] || ASPECT_STORY[a.k][7];
+  const weak = /Debil/.test(c.dignity[a.k] || ''), strong = /Exalted|Own|Moola/.test(c.dignity[a.k] || '');
+  return `${a.k}${dig(c, a.k)} looks at your ${ORD(h)} house (${HOUSE_SHORT[h]}) from the ${ORD(a.from)} with its ${ORD(a.n)} aspect: it ${st}.${NAT_BEN[a.k] ? (weak ? ' It is weak by sign, so the help is partial.' : strong ? ' It is strong by sign, so the help is real.' : '') : (strong ? ' A tough planet, but strong by sign, so the pressure pays off.' : ' A tough planet’s look, so expect effort before results.')}`;
+}
+function lordLine(c, h){
+  const s = (c.ascSign + h - 1) % 12, lo = E.SIGN_LORD[s], at = c.houses[lo];
+  const sp = HOUSE_SHORT[h] + ' matters';
+  const vry = [6, 8, 12].includes(h) && [6, 8, 12].includes(at) && at !== h ? ' Two hard houses linked like this make a Viparita Raja Yoga: trouble cancels trouble, and bad patches can turn into gains.' : '';
+  const dg = /Debil/.test(c.dignity[lo] || '') ? ' The lord is weak by sign, so results come late or need extra work.' : /Exalted|Own|Moola/.test(c.dignity[lo] || '') && at !== h ? ' The lord is strong by sign, which keeps this reliable.' : '';
+  return `Lord of your ${ORD(h)} house (${HOUSE_SHORT[h]}) is ${lo}${dig(c, lo)}, sitting in your ${ORD(at)} house (${HOUSE_SHORT[at]}). So ${sp} ${at === h ? 'are guarded by their own lord, which is a real strength' : LORD_IN[at] + '; ' + LORD_TONE[KIND(at)]}.${vry || dg}`;
+}
+function dispositorChain(c, k){
+  const seen = [k], path = []; let cur = k;
+  for (let i = 0; i < 9; i++){ const lo = E.SIGN_LORD[E.signOf(c.planets[cur].sid)]; if (lo === cur){ path.push(`${cur} rests in its own sign`); break; } path.push(`${cur}’s sign is ruled by ${lo} (in your ${ORD(c.houses[lo])})`); if (seen.includes(lo)){ path.push(`${lo} loops back, a mutual link`); break; } seen.push(lo); cur = lo; }
+  return path;
+}
+function finalDispositor(c){
+  const ends = new Set(); for (const k of E.BODIES){ let cur = k; for (let i = 0; i < 9; i++){ const lo = E.SIGN_LORD[E.signOf(c.planets[cur].sid)]; if (lo === cur){ ends.add(cur); break; } cur = lo; if (i === 8) ends.add(null); } }
+  return ends.size === 1 && !ends.has(null) ? [...ends][0] : null;
+}
+// current slow transits touching a house: occupy or aspect, counted from the lagna
+function transitOn(c, h, t){
+  t = t || E.transitsNow(c, new Date()); const out = [];
+  for (const r of t.rows.filter(r => ['Jupiter', 'Saturn', 'Rahu', 'Ketu'].includes(r.planet))){
+    const asp = (E.SPECIAL_ASPECTS[r.planet] || [7]).map(n => ((r.houseFromLagna + n - 2) % 12) + 1);
+    if (r.houseFromLagna === h) out.push({p: r.planet, how: 'is moving through'}); else if (asp.includes(h)) out.push({p: r.planet, how: 'is looking at'});
+  }
+  return out;
+}
+const TR_TONE = {Jupiter: 'growth and openings', Saturn: 'pressure, duty and slow building', Rahu: 'restless hunger and sudden change', Ketu: 'detachment and letting go'};
+function houseStory(c, h, opts){
+  opts = opts || {}; const L = [lordLine(c, h)], occ = occupants(c, h), asp = aspectsOn(c, h), tr = transitOn(c, h);
+  if (occ.length) L.push(`Planets in your ${ORD(h)}: ${occ.map(k => k + dig(c, k)).join(', ')}. ${occ.some(k => NAT_BEN[k]) ? 'Gentle planets here help.' : 'Only tough planets here, so it builds through effort.'}`);
+  else L.push(`No planet sits in your ${ORD(h)}, so its lord and the planets looking at it decide the story.`);
+  for (const a of asp.slice(0, opts.max || 3)) L.push(aspectLine(c, a, h));
+  try { const av = E.ashtakavarga(c).savByHouse[h - 1]; L.push(`Support score (Ashtakavarga) for this house: ${av} points, ${av >= 28 ? 'well supported' : av >= 25 ? 'average' : 'below average, so it needs more care'}.`); } catch(e){}
+  if (tr.length) L.push(`Right now ${tr.map(x => `${x.p} ${x.how} it (${TR_TONE[x.p]})`).join('; ')}.`);
+  return L;
+}
+function dashaLink(c, h){
+  const run = E.runningDasha(c.dasha, new Date()); if (!run) return '';
+  const lo = E.SIGN_LORD[(c.ascSign + h - 1) % 12], rel = k => k === lo ? 'is the lord of this house' : c.houses[k] === h ? 'sits in this house' : (c.drishti[k] || []).includes(h) ? 'looks at this house' : owned(c, k).length && owned(c, k).some(x => c.houses[lo] === x) ? 'rules the house where its lord sits' : '';
+  const md = rel(run.md.lord), ad = rel(run.ad.lord);
+  return md || ad ? `Your running ${[md ? run.md.lord + ' chapter (' + md + ')' : '', ad ? run.ad.lord + ' sub-chapter (' + ad + ')' : ''].filter(Boolean).join(' and ')} switches this house on now.` : `Neither your ${run.md.lord} chapter nor ${run.ad.lord} sub-chapter is directly tied to this house, so big events here are less likely right now.`;
+}
+const TOPIC_HOUSE = {career: [10, 6], money: [2, 11], love: [5, 7], marriage: [7, 2], health: [1, 6], study: [5, 4], children: [5], home: [4], abroad: [12, 9], compat: [7], back: [7], feel: [7, 5], general: [1, 10], month: [1, 10], self: [1], nature: [1], dasha: [1]};
+const forOther = (s, o) => o ? s.replace(/\byour\b/g, first(o.name) + '’s').replace(/\bYour\b/g, first(o.name) + '’s') : s;
+function workingText(p, c, topic){
+  const hs = TOPIC_HOUSE[topic]; if (!hs) return '';
+  const other = p.id !== active().id ? p : null;
+  const h = hs[0], L = houseStory(c, h, {max: 2}), dl = dashaLink(c, h);
+  if (dl) L.push(dl);
+  if (hs[1]) L.push(lordLine(c, hs[1]));
+  return ['### How I worked it out', ...L.map(s => '- ' + forOther(s, other))].join('\n');
+}
+function transitStory(c){
+  const t = E.transitsNow(c, new Date()), L = [];
+  for (const r of t.rows.filter(r => ['Jupiter', 'Saturn', 'Rahu', 'Ketu'].includes(r.planet))){
+    const asp = (E.SPECIAL_ASPECTS[r.planet] || [7]).map(n => ((r.houseFromLagna + n - 2) % 12) + 1);
+    const hitP = [...E.BODIES, 'Rahu', 'Ketu'].filter(k => k !== r.planet && (c.houses[k] === r.houseFromLagna || asp.includes(c.houses[k])));
+    L.push({p: r.planet, h: r.houseFromLagna, m: r.houseFromMoon, asp, hitP, sign: SG[E.signOf(r.sid)], retro: r.retro});
+  }
+  return {rows: L, hits: t.hits, sadeSati: t.sadeSati};
+}
+// ---------- Lo Shu grid (Vedic numerology adds the birth number and destiny number) ----------
+const LOSHU_POS = [[4, 9, 2], [3, 5, 7], [8, 1, 6]];
+const LOSHU_MISS = {1: 'expressing yourself and being heard; practise speaking up', 2: 'patience and sensitivity to others; slow down in relationships', 3: 'imagination and planning; write plans down', 4: 'order and discipline; build routines', 5: 'balance and grounding; keep a steady centre', 6: 'home, family duty and comfort; invest in relationships', 7: 'learning from setbacks; reflect before reacting', 8: 'money management and patience with results; track spending', 9: 'drive and idealism; set big goals'};
+const LOSHU_REP = {1: 'very talkative or very guarded about feelings', 2: 'highly sensitive, easily hurt', 3: 'over-thinking, strong imagination', 4: 'very hard-working, can get stuck in routine', 5: 'restless, strong will, can be stubborn', 6: 'over-responsible for family', 7: 'many lessons through loss or disappointment', 8: 'strong with money but can be rigid', 9: 'very idealistic, can be impatient or critical'};
+const LOSHU_PLANES = [['Mind', [4, 9, 2], 'sharp memory and planning'], ['Emotion', [3, 5, 7], 'emotional balance and spiritual depth'], ['Practical', [8, 1, 6], 'practical, material success'], ['Thought', [4, 3, 8], 'good ideas and planning'], ['Will', [9, 5, 1], 'strong determination'], ['Action', [2, 7, 6], 'turning plans into action'], ['Success', [4, 5, 6], 'the classic success line'], ['Property', [2, 5, 8], 'property and steady wealth']];
+function loShu(p, c){
+  const digits = p.date.replace(/-/g, '').split('').map(Number).filter(d => d > 0), n = c.numerology;
+  const all = [...digits, n.moolank, n.bhagyank].filter(d => d > 0 && d < 10), count = {}; for (let d = 1; d <= 9; d++) count[d] = 0; for (const d of all) count[d]++;
+  const missing = Object.keys(count).filter(d => !count[d]).map(Number), rep = Object.keys(count).filter(d => count[d] > 1).map(Number);
+  const planes = LOSHU_PLANES.filter(([, ds]) => ds.every(d => count[d])), empty = LOSHU_PLANES.filter(([, ds]) => ds.every(d => !count[d]));
+  return {count, missing, rep, planes, empty};
+}
+function loShuHTML(p, c){
+  const g = loShu(p, c);
+  return `<div class="loshu" role="img" aria-label="Lo Shu grid">${LOSHU_POS.flat().map(d => `<div class="ls ${g.count[d] ? 'on' : ''}"><span class="lsn">${g.count[d] ? String(d).repeat(g.count[d]) : ''}</span><span class="lsd">${d}</span></div>`).join('')}</div>
+    <p class="tiny muted" style="text-align:center;margin-top:8px">Digits of your birth date plus your birth number (${c.numerology.moolank}) and destiny number (${c.numerology.bhagyank}).</p>
+    <div class="list" style="margin-top:12px">${g.planes.map(([nm, ds, t]) => `<div class="li" style="grid-template-columns:1fr auto"><div><div class="t">${nm} line complete (${ds.join('-')})</div><div class="s">${esc(uc1(t))}.</div></div><span class="pill gold">Strength</span></div>`).join('')}
+    ${g.missing.map(d => `<div class="li" style="grid-template-columns:1fr auto"><div><div class="t">Missing ${d}</div><div class="s">Work on ${esc(LOSHU_MISS[d])}.</div></div><span class="pill warn">Grow</span></div>`).join('')}
+    ${g.rep.map(d => `<div class="li" style="grid-template-columns:1fr auto"><div><div class="t">${d} appears ${g.count[d]} times</div><div class="s">${esc(uc1(LOSHU_REP[d]))}.</div></div><span class="pill">Strong</span></div>`).join('')}</div>`;
+}
+function loShuText(p, c){ const g = loShu(p, c); return `Lo Shu grid: ${g.planes.length ? 'complete lines ' + g.planes.map(x => x[0]).join(', ') : 'no complete line'}; missing ${g.missing.join(', ') || 'none'}; repeated ${g.rep.map(d => d + '×' + g.count[d]).join(', ') || 'none'}.`; }
+// ---------- three-card tarot spread for a question, seeded so the same question on the same day gives the same cards ----------
+function questionSpread(p, text){
+  const day = new Date().toISOString().slice(0, 10), base = seeded(p.id + '|' + day + '|' + String(text).toLowerCase().replace(/[^a-z0-9ऀ-ॿ]/g, ''));
+  const used = new Set(), out = [];
+  for (const [i, pos] of ['Situation', 'Challenge', 'Advice'].entries()){
+    let s = seeded(base + ':' + i) % DECK.length; while (used.has(s)) s = (s + 7) % DECK.length; used.add(s);
+    const card = DECK[s], rev = seeded('r' + base + ':' + i) % 100 < 30;
+    const pol = card.num !== undefined ? (CARD_POL[card.num] ?? 0) : (card.suit === 'Swords' ? -0.2 : 0.4);
+    out.push({pos, card, rev, pol: rev ? -Math.abs(pol) - 0.1 : pol, mean: rev ? card.rev : card.up});
+  }
+  return out;
+}
+// ---------- the "Your chart in depth" panel for the You tab ----------
+function depthHTML(p, c){
+  const fd = finalDispositor(c), tr = transitStory(c);
+  const asp = [...E.BODIES, 'Rahu', 'Ketu'].map(k => `<div class="dp"><b>${k}</b> <span class="tiny muted">in your ${ORD(c.houses[k])}${dig(c, k)}</span><ul class="why">${(c.drishti[k] || []).map((h, i) => `<li class="gl">${esc(aspectLine(c, {k, n: (E.SPECIAL_ASPECTS[k] || [7])[i], from: c.houses[k]}, h))}${occupants(c, h).length ? ` <span class="muted">It also falls on ${occupants(c, h).join(', ')}.</span>` : ''}</li>`).join('')}</ul></div>`).join('');
+  const lords = Array.from({length: 12}, (_, i) => i + 1).map(h => `<li class="gl">${esc(lordLine(c, h))}</li>`).join('');
+  const disp = E.BODIES.map(k => `<li class="gl"><b>${k}:</b> ${esc(dispositorChain(c, k).join(' → '))}.</li>`).join('');
+  const trs = tr.rows.map(r => `<li class="gl"><b>${r.p}</b> is in ${r.sign}, your ${ORD(r.h)} house (${HOUSE_SHORT[r.h]})${r.retro && r.p !== 'Rahu' && r.p !== 'Ketu' ? ', moving backward' : ''}, ${ORD(r.m)} from your Moon. It looks at houses ${r.asp.join(', ')}${r.hitP.length ? ' and touches your birth ' + r.hitP.join(', ') : ''}: ${TR_TONE[r.p]}.</li>`).join('');
+  return `<details class="acc"><summary><div class="grow"><div class="acc-title">How your planets look at each other</div><div class="acc-sub">Every aspect (drishti), and what each one means</div></div>${ic('chevD', 'chev')}</summary><div class="body">${asp}</div></details>
+    <details class="acc"><summary><div class="grow"><div class="acc-title">House by house: where each lord sits</div><div class="acc-sub">The lord of each house and the house it rules from</div></div>${ic('chevD', 'chev')}</summary><div class="body"><ul class="why">${lords}</ul></div></details>
+    <details class="acc"><summary><div class="grow"><div class="acc-title">Dispositor chains</div><div class="acc-sub">Which planet each planet answers to${fd ? `. The final boss of your chart is ${fd}` : ''}</div></div>${ic('chevD', 'chev')}</summary><div class="body"><ul class="why">${disp}</ul>${fd ? `<p class="small muted gl" style="margin-top:10px">Every chain ends at <b>${fd}</b>, so ${fd} (${PLANET_ROLE[fd]}) has the final say in your chart.</p>` : ''}</div></details>
+    <details class="acc"><summary><div class="grow"><div class="acc-title">Planets moving over your chart now</div><div class="acc-sub">Jupiter, Saturn, Rahu and Ketu against your birth chart</div></div>${ic('chevD', 'chev')}</summary><div class="body"><ul class="why">${trs}</ul><p class="small muted gl" style="margin-top:10px">${esc(tr.sadeSati)}.${tr.hits.length ? ' Close contacts: ' + esc(tr.hits.slice(0, 4).join('; ')) + '.' : ''}</p></div></details>`;
+}
+function depthText(p, c){
+  const L = ['House lords: ' + Array.from({length: 12}, (_, i) => lordLine(c, i + 1)).join(' ')];
+  L.push('Aspects: ' + [...E.BODIES, 'Rahu', 'Ketu'].map(k => `${k} H${c.houses[k]}→${(c.drishti[k] || []).join('/')}`).join('; ') + '.');
+  const fd = finalDispositor(c); if (fd) L.push(`Final dispositor: ${fd}.`);
+  L.push(loShuText(p, c));
+  return L.join('\n');
+}
+
+function pairWorking(p, c, o, co){
+  const L = [`You: ${lordLine(c, 7)}`, `${first(o.name)}: ${forOther(lordLine(co, 7), o)}`];
+  const a1 = aspectsOn(c, 7)[0], a2 = aspectsOn(co, 7)[0];
+  if (a1) L.push('You: ' + aspectLine(c, a1, 7)); if (a2) L.push(`${first(o.name)}: ` + forOther(aspectLine(co, a2, 7), o));
+  const vs = E.signOf(c.planets.Venus.sid), ms = E.signOf(co.planets.Mars.sid), d = ((ms - vs + 12) % 12) + 1;
+  L.push(`Your Venus is in ${SG[vs]} and ${first(o.name)}’s Mars is in ${SG[ms]}, ${ORD(d)} from it: ${[1, 5, 7, 9].includes(d) ? 'a strong spark' : [6, 8, 12].includes(d) ? 'attraction with friction' : 'a mild pull'}.`);
+  return ['### How I worked it out', ...L.map(s => '- ' + s)].join('\n');
 }
 
 // ================= BUILT-IN ANSWER ENGINE =================
@@ -4425,8 +4585,9 @@ function pairAnswer(p, c, o, co, it){
 }
 
 // ---------- put it together ----------
-function fmtAnswer(a, extra){
+function fmtAnswer(a, extra, pre){
   const L = [a.head];
+  if (pre) L.push('', pre);
   if (a.why.length) L.push('', '### Why I say this', ...a.why.map(s => '- ' + s));
   if (a.timing.length) L.push('', '### Timing', ...a.timing.map(s => '- ' + s));
   if (a.todo.length) L.push('', '### What to do', ...a.todo.map(s => '- ' + s));
@@ -4464,13 +4625,15 @@ function localAnswer(text, withP){
     else a = overviewAnswer(p, c);
   }
   const subj = who || p, note = subj.unknown ? `*${subj === p ? 'Your' : first(subj.name) + '’s'} birth time is missing, so I read from the Moon sign. Houses and dates are rougher.*` : '';
-  let x = null, extra = '';
+  let x = null, extra = '', pre = '';
   try {
     const nat = ['nature', 'self'].includes(it.topic) || (it.topic === 'general' && aboutO && !pairQ);
+    const wk = pairQ ? pairWorking(p, c, o, chartFor(o)) : workingText(subj, chartFor(subj), AREA_OF[it.topic] ? it.topic : it.topic);
     if (nat) extra = natureExtras(subj, chartFor(subj));
     else if (!['tarot', 'dosha', 'compat', 'back', 'feel'].includes(it.topic) || pairQ){ x = pairQ ? crossCheck(p, c, it, o, text, a) : crossCheck(subj, chartFor(subj), it, null, text, a); extra = crossText(x); }
+    if (wk) pre = wk;
   } catch(e){ console.error(e); }
-  return {text: fmtAnswer(a, [extra, note].filter(Boolean).join('\n\n')), follow: a.follow.slice(0, 3), who, intent: it, sys: x ? x.sys : null, lean: a.lean || null};
+  return {text: fmtAnswer(a, [extra, note].filter(Boolean).join('\n\n'), pre), follow: a.follow.slice(0, 3), who, intent: it, sys: x ? x.sys : null, lean: a.lean || null};
 }
 
 // ================= ALL SYSTEMS: Vedic first, then numerology, tarot and Chinese astrology as cross-checks =================
@@ -4492,6 +4655,7 @@ function cnRel(a, b){
   return {v: 0, t: 'neither friends nor rivals'};
 }
 const LP_GROUP = n => { n = +n; if (n > 9) n = n === 11 ? 2 : n === 22 ? 4 : n === 33 ? 6 : n % 9 || 9; return [1, 5, 7].includes(n) ? 0 : [2, 4, 8].includes(n) ? 1 : 2; };
+function spreadVote(p, text){ const sp = questionSpread(p, text), sum = sp.reduce((s, x) => s + x.pol, 0); return {v: sum > 0.3 ? 1 : sum < -0.3 ? -1 : 0, t: sp.map(x => `${x.pos}: ${x.card.name}${x.rev ? ' reversed' : ''} (${x.mean.split(',').slice(0, 2).join(',')})`).join('; ')}; }
 function questionCard(p, text){
   const day = new Date().toISOString().slice(0, 10), s = seeded(p.id + '|' + day + '|' + String(text).toLowerCase().replace(/[^a-z0-9ऀ-ॿ]/g, ''));
   const card = DECK[s % DECK.length], rev = seeded('r' + s) % 100 < 30;
@@ -4510,7 +4674,7 @@ function crossCheck(p, c, it, o, text, a){
     sys.push({k: 'Vedic', v: vv, t: pf ? `both charts together lean ${pf.lean}` : 'both charts read'});
     const g1 = LP_GROUP(c.numerology.lifePath), g2 = LP_GROUP(co.numerology.lifePath);
     sys.push({k: 'Numerology', v: g1 === g2 ? 1 : 0, t: `life paths ${c.numerology.lifePath} and ${co.numerology.lifePath} ${g1 === g2 ? 'belong to the same family, an easy rhythm together' : 'move at different rhythms, which takes patience'}`});
-    sys.push({k: 'Tarot', v: qc.v, t: `${qc.card.name}${qc.rev ? ' reversed' : ''}: ${qc.mean}`});
+    { const sv = spreadVote(p, text); sys.push({k: 'Tarot', v: sv.v, t: sv.t}); }
     const r = cnRel(cnIdx(c), cnIdx(co));
     sys.push({k: 'Chinese', v: r.v, t: `${String(c.chinese).split(' ').pop()} and ${String(co.chinese).split(' ').pop()} are ${r.t}`});
   } else {
@@ -4526,8 +4690,8 @@ function crossCheck(p, c, it, o, text, a){
     else sys.push({k: 'Vedic', v: vv, t: ar ? `${ar.A.name.toLowerCase()} rates ${ar.rating} of 5 from your dasha and transits` : topic === 'today' ? 'from today’s Moon and birth star' : `your overall rating is ${toRating(avg)} of 5`});
     const py = personalYear(who, now.getFullYear()), pm = personalMonth(who, now.getFullYear(), now.getMonth() + 1);
     const nv = ar ? sg(ar.num) : sg(areas.reduce((s, x) => s + x.num, 0) / areas.length);
-    sys.push({k: 'Numerology', v: nv, t: `personal year ${py} (${PY_TEXT[py]}), personal month ${pm} (${PY_TEXT[pm]})`});
-    sys.push({k: 'Tarot', v: qc.v, t: `${qc.card.name}${qc.rev ? ' reversed' : ''}: ${qc.mean}`});
+    { const g = loShu(who, c); sys.push({k: 'Numerology', v: nv, t: `personal year ${py} (${PY_TEXT[py]}), personal month ${pm} (${PY_TEXT[pm]}); Lo Shu grid ${g.planes.length ? 'has the ' + g.planes.map(x => x[0].toLowerCase()).join(' and ') + ' line' + (g.planes.length > 1 ? 's' : '') : 'has no complete line'}${g.missing.length ? ', missing ' + g.missing.join(', ') : ''}`}); }
+    { const sv = spreadVote(p, text); sys.push({k: 'Tarot', v: sv.v, t: sv.t}); }
     const yi = cnYearIdx(now), r = cnRel(cnIdx(c), yi), ben = cnIdx(c) === yi;
     sys.push({k: 'Chinese', v: ben ? -1 : r.v, t: `you are a ${c.chinese}; this is the year of the ${CN_ANIMALS[yi]}, ${ben ? 'your own sign’s year, traditionally a year to move carefully' : r.v > 0 ? 'a friendly year for you' : r.v < 0 ? 'a clashing year for you, so go steady' : 'a neutral year for you'}`});
   }
@@ -4634,6 +4798,7 @@ function coreText(p, c, label){
   const lords = []; for (let h = 1; h <= 12; h++){ const s = (c.ascSign + h - 1) % 12, lo = E.SIGN_LORD[s]; lords.push(`H${h} ${SG[s].slice(0, 3)}:${lo}→H${c.houses[lo]}`); }
   L.push('House lords: ' + lords.join(', ') + '.');
   L.push('Yogas: ' + (c.yogas.map(y => y.name).join(', ') || 'none') + '.');
+  try { L.push(depthText(p, c)); } catch(e){}
   const d = E.doshas(c); L.push(`Doshas: Mangal ${d.mangal.level}; Kaal Sarp ${d.kaalSarp.present ? d.kaalSarp.name : 'no'}; Pitru ${d.pitru.level}.`);
   const run = E.runningDasha(c.dasha, now);
   if (run){
@@ -4661,6 +4826,7 @@ function topicText(p, c, it){
   if (tp.has('today')) L.push(todayText(p, c));
   if (tp.has('dosha') || tp.has('remedy')){ try { L.push(extrasText(p, c)); } catch(e){} }
   if (tp.has('self')) L.push(vargaText(p, c));
+  for (const t of tp){ const hs = TOPIC_HOUSE[t]; if (hs) { L.push(`HOUSE ${hs[0]} WORKING: ` + houseStory(c, hs[0], {max: 4}).join(' ')); break; } }
   if (tp.has('tarot')){ const tr = store.tarot[p.id]; if (tr) L.push(`Latest tarot draw: ${tr.cards.map(x => `${x.pos}: ${x.card}${x.rev ? ' (reversed)' : ''}`).join('; ')}.`); }
   return L.join('\n');
 }
@@ -4676,6 +4842,7 @@ function focusedRules(text, la){
 
 HOW TO ANSWER
 - Answer exactly the question asked, about exactly the person or pair asked about. Do not drift into other life areas.
+- SHOW THE WORKING: in "Why I say this", name the house lord and where it sits, the planets in and aspecting the key house, the running dasha link and the current Jupiter/Saturn transit on it, using the HOUSE WORKING line. Think it through before answering; be specific, not generic.
 - ALL SYSTEMS: lead with the Vedic chart. Then, when the ENGINE FINDINGS include an "All four systems" block, add one short line saying how many of Vedic, numerology, tarot and Chinese astrology agree, naming the tarot card and the Chinese signs from that block. Never invent other cards or numbers.
 - First line: the direct answer in one sentence: a clear lean (Yes / Likely / Mixed / Not yet / Unlikely) or a date window. Bold it.
 - Then "Why I say this": 2-4 bullets, each naming a concrete placement, period or date from the DATA.
@@ -4850,6 +5017,14 @@ function renderChips(){
 }
 function newChat(){ if (busy) return; const id = active().id; store.chats[id] = []; store.follow[id] = []; matchWith = null; save(); renderChat(); window.scrollTo({top: 0}); }
 function quickCard(){ ask(Q_SETS[langKey()][Q_SETS[langKey()].length - 1][1]); }
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+async function thinkSteps(body, la){
+  const hs = TOPIC_HOUSE[la.intent && la.intent.topic], who = la.who ? 'both charts' : 'your chart';
+  const steps = [`Placing the planets in ${who}`, hs ? `Reading your ${ORD(hs[0])} house: its lord, planets and aspects` : 'Reading the houses, lords and aspects', 'Checking the running life chapter (dasha)', 'Checking Jupiter, Saturn, Rahu and Ketu over the chart', ...(la.sys ? ['Cross-checking numerology, tarot and the Chinese sign'] : [])];
+  body.innerHTML = `<ul class="ask-steps">${steps.map(s => `<li>${esc(s)}</li>`).join('')}</ul>`; toEnd(true);
+  const lis = body.querySelectorAll('li'); for (const li of lis){ await sleep(320); li.classList.add('done'); }
+  await sleep(200);
+}
 function finishLocal(el, la, p, h, note){
   const body = el.querySelector('.ab'); body.innerHTML = withStrip(la.sys, md(la.text)) + `<div class="meta">${esc(note || 'Worked out from the charts on this device.')}</div>`; glossify(el);
   h.push({role: 'assistant', content: la.text, sys: la.sys || undefined}); store.follow[p.id] = la.follow;
@@ -4880,7 +5055,7 @@ async function ask(text, opts){
   const s = await getSample();
   const el = addMsg('assistant', ''), body = el.querySelector('.ab');
   if (!s){
-    if (la) finishLocal(el, la, p, h); else { body.innerHTML = '<p>I could not read that one. Try asking about career, love, money, health, a person you added, or today.</p>'; el.classList.add('err'); }
+    if (la){ setBusy(true); await thinkSteps(body, la); setBusy(false); finishLocal(el, la, p, h); } else { body.innerHTML = '<p>I could not read that one. Try asking about career, love, money, health, a person you added, or today.</p>'; el.classList.add('err'); }
     save(); renderChips(); toEnd(true); return;
   }
   body.innerHTML = `<span class="thinking"><i></i><i></i><i></i> Reading ${la && la.who ? 'both charts' : 'your chart'}${store.deep ? ' closely' : ''}</span>`;
