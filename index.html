@@ -569,6 +569,22 @@ textarea.input{font-size:15.5px}
 .ls .lsd{position:absolute;top:6px;left:9px;font-size:10px;color:var(--faint);font-weight:700}
 .ls:not(.on){background:transparent;border-style:dashed}
 .ask-steps{list-style:none;padding:0;margin:0;display:grid;gap:6px}.ask-steps li{font-size:14px;color:var(--muted);display:flex;gap:8px;align-items:center}.ask-steps li.done{color:var(--fg)}.ask-steps li.done::before{content:'✓';color:var(--gold)}.ask-steps li:not(.done)::before{content:'·';color:var(--faint)}
+/* 50-point checklist inside answers */
+.ckbox{border:1px solid var(--line2);border-radius:16px;padding:12px 14px;margin:6px 0 16px;background:var(--surface)}
+.ck-top{display:flex;align-items:center;gap:12px}.ck-top b{font-size:14px;white-space:nowrap}
+.ck-meter{flex:1;display:flex;height:8px;border-radius:4px;overflow:hidden;background:var(--line)}
+.ck-meter i{display:block;height:100%}.ck-meter i.up{background:var(--gold)}.ck-meter i.eq{background:var(--line2)}.ck-meter i.dn{background:var(--bad)}
+.ck-leg{display:flex;gap:14px;font-size:12.5px;margin-top:8px;color:var(--muted)}
+.ck-leg span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:6px;vertical-align:1px;background:var(--line2)}
+.ck-leg .up::before{background:var(--gold)}.ck-leg .dn::before{background:var(--bad)}
+.ck-more{margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+.ck-more summary{cursor:pointer;font-size:13.5px;font-weight:700;color:var(--gold);list-style:none;padding:4px 0;min-height:32px;display:flex;align-items:center}
+.ck-more summary::-webkit-details-marker{display:none}.ck-more summary::after{content:"＋";margin-left:auto;font-weight:400}.ck-more[open] summary::after{content:"−"}
+.ck-g{margin-top:12px}.ck-gh{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.ck-i{display:grid;grid-template-columns:22px 1fr;gap:8px;padding:6px 0;border-bottom:1px dashed var(--line)}.ck-i:last-child{border-bottom:0}
+.ck-d{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:800;background:var(--line);color:var(--muted);margin-top:1px}
+.ck-d.up{background:var(--accent-soft);color:var(--gold)}.ck-d.dn{background:var(--bad-soft);color:var(--bad)}
+.ck-k{font-size:13.5px;font-weight:700;line-height:1.35}.ck-t{font-size:13px;color:var(--muted);line-height:1.45}
 
 </style>
 </head>
@@ -4144,7 +4160,7 @@ function dashaLink(c, h){
   const md = rel(run.md.lord), ad = rel(run.ad.lord);
   return md || ad ? `Your running ${[md ? run.md.lord + ' chapter (' + md + ')' : '', ad ? run.ad.lord + ' sub-chapter (' + ad + ')' : ''].filter(Boolean).join(' and ')} switches this house on now.` : `Neither your ${run.md.lord} chapter nor ${run.ad.lord} sub-chapter is directly tied to this house, so big events here are less likely right now.`;
 }
-const TOPIC_HOUSE = {career: [10, 6], money: [2, 11], love: [5, 7], marriage: [7, 2], health: [1, 6], study: [5, 4], children: [5], home: [4], abroad: [12, 9], compat: [7], back: [7], feel: [7, 5], general: [1, 10], month: [1, 10], self: [1], nature: [1], dasha: [1]};
+const TOPIC_HOUSE = {career: [10, 6], money: [2, 11], love: [5, 7], marriage: [7, 2], health: [1, 6], study: [5, 4], children: [5, 9], home: [4, 11], abroad: [12, 9], compat: [7], back: [7], feel: [7, 5], general: [1, 10], month: [1, 10], self: [1, 9], nature: [1, 9], dasha: [1, 10]};
 const forOther = (s, o) => o ? s.replace(/\byour\b/g, first(o.name) + '’s').replace(/\bYour\b/g, first(o.name) + '’s') : s;
 function workingText(p, c, topic){
   const hs = TOPIC_HOUSE[topic]; if (!hs) return '';
@@ -4633,7 +4649,9 @@ function localAnswer(text, withP){
     else if (!['tarot', 'dosha', 'compat', 'back', 'feel'].includes(it.topic) || pairQ){ x = pairQ ? crossCheck(p, c, it, o, text, a) : crossCheck(subj, chartFor(subj), it, null, text, a); extra = crossText(x); }
     if (wk) pre = wk;
   } catch(e){ console.error(e); }
-  return {text: fmtAnswer(a, [extra, note].filter(Boolean).join('\n\n'), pre), follow: a.follow.slice(0, 3), who, intent: it, sys: x ? x.sys : null, lean: a.lean || null};
+  let chk = null;
+  try { if (!['tarot', 'remedy'].includes(it.topic)){ chk = pairQ ? runChecks(p, c, ['compat', 'back', 'feel', 'love', 'marriage'].includes(it.topic) ? it.topic : 'compat', text, o, chartFor(o)) : runChecks(subj, chartFor(subj), it.topic, text); pre = [checksText(chk, a.head), pre].filter(Boolean).join('\n\n'); } } catch(e){ console.error(e); chk = null; }
+  return {text: fmtAnswer(a, [extra, note].filter(Boolean).join('\n\n'), pre), follow: a.follow.slice(0, 3), who, intent: it, sys: x ? x.sys : null, chk, lean: a.lean || null};
 }
 
 // ================= ALL SYSTEMS: Vedic first, then numerology, tarot and Chinese astrology as cross-checks =================
@@ -4707,6 +4725,209 @@ function crossText(x){
 function natureExtras(p, c){
   const n = c.numerology, an = String(c.chinese).split(' ').pop(), [y, m, d] = p.date.split('-').map(Number);
   return ['### Through the other systems', `- **Numerology:** life path ${n.lifePath}: ${lc1(numPlain(n.lifePath))}`, `- **Chinese astrology:** ${c.chinese}: ${CN_TRAIT[an] || ''}.`, `- **Tarot birth card:** ${DECK[birthCardIdx(y, m, d)].name}: ${DECK[birthCardIdx(y, m, d)].up}.`].join('\n');
+}
+
+// ================= THE CHECKLIST: 50+ calculated factors behind every answer =================
+// Each check is read from the calculated chart, the running dasha, today's sky, the numbers, the tarot spread and the Chinese signs.
+// v: +1 supports, -1 tests, 0 neutral. w: weight (Vedic factors count more than the cross-checks).
+const CK_KARAKA = {career: ['Sun', 'Saturn'], money: ['Jupiter', 'Venus'], love: ['Venus'], marriage: ['Venus'], health: ['Sun', 'Moon'], study: ['Mercury', 'Jupiter'], children: ['Jupiter'], home: ['Moon', 'Venus'], abroad: ['Rahu', 'Saturn'], compat: ['Venus'], back: ['Venus'], feel: ['Venus', 'Moon'], general: ['Sun', 'Moon'], month: ['Sun', 'Moon'], self: ['Sun', 'Moon'], nature: ['Sun', 'Moon'], dasha: ['Sun', 'Moon'], today: ['Moon']};
+const CK_VARGA = {career: 'D10', money: 'D2', love: 'D9', marriage: 'D9', compat: 'D9', back: 'D9', feel: 'D9', children: 'D7', study: 'D24', home: 'D4', abroad: 'D9', health: 'D1', general: 'D9', month: 'D9', self: 'D9', nature: 'D9', dasha: 'D9', today: 'D1'};
+const CK_VARGA_NAME = {D1: 'main chart', D2: 'wealth chart (D2)', D4: 'property chart (D4)', D7: 'children chart (D7)', D9: 'navamsa (D9), the inner strength chart', D10: 'career chart (D10)', D24: 'education chart (D24)'};
+// Lo Shu square areas (classical bagua reading of the grid)
+const CK_LOSHU = {career: [1, 'career'], money: [4, 'wealth'], love: [2, 'relationships'], marriage: [2, 'relationships'], compat: [2, 'relationships'], back: [2, 'relationships'], feel: [2, 'relationships'], health: [5, 'health and balance'], study: [8, 'knowledge'], children: [7, 'children and creativity'], home: [3, 'family'], abroad: [6, 'travel and helpful people'], general: [9, 'fame and recognition'], month: [9, 'fame and recognition'], self: [5, 'balance'], nature: [5, 'balance'], dasha: [9, 'recognition'], today: [5, 'balance']};
+const CK_PY_FIT = {career: [1, 4, 8], money: [4, 8, 1], love: [2, 6], marriage: [2, 6], compat: [2, 6], back: [2, 6], feel: [2, 6], health: [4, 6], study: [3, 7, 1], children: [6, 2], home: [4, 6], abroad: [5, 9], general: [1, 3, 5, 8], month: [1, 3, 5, 8], self: [1, 3, 5, 8], nature: [1, 3, 5, 8], dasha: [1, 3, 5, 8], today: [1, 3, 5, 8]};
+const CK_EL = ['Wood', 'Fire', 'Earth', 'Metal', 'Water'];
+const ckGood = d => /Exalted|Own|Moola/.test(d || ''), ckBad = d => /Debil|Enemy/.test(d || '');
+const ckDigV = d => ckGood(d) ? 1 : ckBad(d) ? -1 : 0;
+const ckHouseV = h => [1, 4, 5, 7, 9, 10, 11].includes(h) ? 1 : [6, 8, 12].includes(h) ? -1 : 0;
+const ckHouseW = h => [1, 5, 9].includes(h) ? 'a lucky trine house' : [4, 7, 10].includes(h) ? 'a strong angle house' : h === 11 ? 'the house of gains' : [6, 8, 12].includes(h) ? 'a hard house' : h === 3 ? 'the effort house' : 'the house of money and family';
+const ckLower = s => String(s || '').toLowerCase();
+function ckLordOf(c, h){ return E.SIGN_LORD[(c.ascSign + h - 1) % 12]; }
+function ckD9Dig(c, k){ try { return c.d9[k] === undefined ? '' : E.dignity(k, c.d9[k] * 30 + 29); } catch(e){ return ''; } }
+function ckHouseChecks(c, h, add, tr){
+  const g = `Your ${ORD(h)} house (${HOUSE_SHORT[h]})`, lo = ckLordOf(c, h), at = c.houses[lo], dg = c.dignity[lo] || '';
+  const vry = [6, 8, 12].includes(h) && [6, 8, 12].includes(at);
+  add(g, `Where its lord ${lo} sits`, vry ? 1 : at === h ? 1 : ckHouseV(at), `${lo} sits in your ${ORD(at)} house, ${at === h ? 'its own house, which protects it' : ckHouseW(at)}${vry ? '; two hard houses linked make a Viparita Raja Yoga, so trouble turns into gain' : ''}`);
+  add(g, `Strength of ${lo} by sign`, ckDigV(dg), `${lo} is in ${SG[E.signOf(c.planets[lo].sid)]}, ${ckLower(dg) || 'a neutral sign'}`);
+  add(g, `${lo} close to the Sun?`, c.combust[lo] ? -1 : 0, c.combust[lo] ? `${lo} is combust (too close to the Sun), so its results are weaker or hidden` : `${lo} is clear of the Sun`);
+  if (c.planets[lo].retro) add(g, `${lo} moving backward`, 0, `${lo} was retrograde at birth, so these matters revisit and come in a second round`);
+  const d9 = ckD9Dig(c, lo); add(g, `${lo} in the navamsa (D9)`, ckDigV(d9), `In the navamsa (the inner-strength chart) ${lo} is in ${SG[c.d9[lo]]}${d9 ? ', ' + ckLower(d9) : ''}`);
+  if ((c.vargottama || []).includes(lo)) add(g, `${lo} vargottama`, 1, `${lo} is in the same sign in D1 and D9 (vargottama), which makes it reliable`);
+  const dl = E.SIGN_LORD[E.signOf(c.planets[lo].sid)];
+  if (dl !== lo) add(g, `${lo}’s dispositor`, ckHouseV(c.houses[dl]) || ckDigV(c.dignity[dl]), `${lo} answers to ${dl}, which sits in your ${ORD(c.houses[dl])} house${c.dignity[dl] ? ' (' + ckLower(c.dignity[dl]) + ')' : ''}`);
+  const nl = c.nak[lo] && c.nak[lo].lord; if (nl) add(g, `${lo}’s star lord`, ckHouseV(c.houses[nl]), `${lo} is in ${c.nak[lo].name} nakshatra, ruled by ${nl}, which sits in your ${ORD(c.houses[nl])} house`);
+  if (c.sh60 && c.sh60[lo]) add(g, `${lo}’s fine degree (D60)`, c.sh60[lo].good ? 1 : -1, `${lo} falls in the ${c.sh60[lo].name} part of its sign, a ${c.sh60[lo].good ? 'kind' : 'harsh'} one`);
+  if (c.vim && c.vim[lo]) { const s = c.vim[lo].shodasa.score; add(g, `${lo} across all 16 charts`, s >= 14 ? 1 : s < 10 ? -1 : 0, `${lo} scores ${s.toFixed(1)} of 20 across the 16 divisional charts`); }
+  const occ = occupants(c, h), ben = occ.filter(k => NAT_BEN[k]), mal = occ.filter(k => !NAT_BEN[k]), up = [3, 6, 10, 11].includes(h);
+  add(g, 'Planets sitting in it', !occ.length ? 0 : ben.length && !mal.length ? 1 : mal.length && !ben.length ? (up ? 1 : -1) : 0, !occ.length ? 'No planet sits here, so the lord decides' : `${occ.join(', ')} ${occ.length > 1 ? 'sit' : 'sits'} here${mal.length && up ? '; tough planets do well in this growth house' : ''}`);
+  const asp = aspectsOn(c, h), ab = asp.filter(a => NAT_BEN[a.k]), am = asp.filter(a => !NAT_BEN[a.k]), ju = asp.some(a => a.k === 'Jupiter');
+  add(g, 'Planets looking at it', ju || ab.length > am.length ? 1 : am.length > ab.length ? -1 : 0, asp.length ? `${asp.map(a => `${a.k} (${ORD(a.n)} aspect)`).join(', ')}${ju ? '; Jupiter’s look protects it' : ''}` : 'No planet aspects it');
+  try { const av = E.ashtakavarga(c).savByHouse[h - 1]; add(g, 'Ashtakavarga points', av >= 28 ? 1 : av < 25 ? -1 : 0, `${av} points (28 is average)`); } catch(e){}
+  const ms = E.signOf(c.planets.Moon.sid), mlo = E.SIGN_LORD[(ms + h - 1) % 12], mh = ((E.signOf(c.planets[mlo].sid) - ms + 12) % 12) + 1;
+  add(g, 'Same house counted from the Moon', ckHouseV(mh), `From your Moon sign its lord is ${mlo}, sitting ${ORD(mh)} from the Moon`);
+  const t = transitOn(c, h, tr), tj = t.find(x => x.p === 'Jupiter'), ts = t.find(x => x.p === 'Saturn');
+  add(g, 'Jupiter moving over it now', tj ? 1 : 0, tj ? `Jupiter ${tj.how} it now, opening doors` : 'Jupiter is not touching it right now');
+  add(g, 'Saturn moving over it now', ts ? (up ? 1 : 0) : 0, ts ? `Saturn ${ts.how} it now: slow, serious work that ${up ? 'pays off here' : 'tests patience'}` : 'Saturn is not touching it right now');
+  const lh = c.houses[lo], tl = transitOn(c, lh, tr), dj = (tj || tl.some(x => x.p === 'Jupiter')) && (ts || tl.some(x => x.p === 'Saturn'));
+  add(g, 'Double transit (Jupiter and Saturn together)', dj ? 1 : 0, dj ? 'Both Jupiter and Saturn touch this house or its lord now, the classic sign that events can happen' : 'Jupiter and Saturn are not both touching it, so big events here are less likely right now');
+  const rk = t.filter(x => x.p === 'Rahu' || x.p === 'Ketu'); if (rk.length) add(g, 'Rahu or Ketu over it', 0, `${rk.map(x => x.p + ' ' + x.how + ' it').join('; ')}: sudden or unusual turns`);
+}
+function ckDashaChecks(c, hs, add){
+  const run = E.runningDasha(c.dasha, new Date()); if (!run) return;
+  const g = 'Life chapters (dasha) now', lords = hs.map(h => ckLordOf(c, h));
+  const link = k => { const r = []; for (const h of hs){ if (ckLordOf(c, h) === k) r.push(`rules your ${ORD(h)}`); else if (c.houses[k] === h) r.push(`sits in your ${ORD(h)}`); else if ((c.drishti[k] || []).includes(h)) r.push(`looks at your ${ORD(h)}`); } if (!r.length && lords.some(l => E.SIGN_LORD[E.signOf(c.planets[l].sid)] === k)) r.push('rules the sign your house lord sits in'); return r; };
+  for (const [lab, x, w] of [['Main chapter', run.md, 1], ['Sub-chapter', run.ad, 1.2], ['Short period', run.pd, 0.6]]){
+    const L = link(x.lord), dg = c.dignity[x.lord] || '';
+    add(g, `${lab}: ${x.lord}, tied to this topic?`, L.length ? 1 : 0, L.length ? `${x.lord} ${L.join(' and ')}, so this period switches it on (until ${fmtD(new Date(x.end))})` : `${x.lord} is not tied to these houses (until ${fmtD(new Date(x.end))})`, w);
+    if (lab !== 'Short period') add(g, `${lab}: ${x.lord}, strength`, ckDigV(dg) || ckHouseV(c.houses[x.lord]), `${x.lord} sits in your ${ORD(c.houses[x.lord])} house${dg ? ', ' + ckLower(dg) : ''}`, w);
+  }
+  const d = ((c.houses[run.ad.lord] - c.houses[run.md.lord] + 12) % 12) + 1;
+  add(g, `${run.md.lord} and ${run.ad.lord} working together?`, [6, 8].includes(d) ? -1 : [1, 4, 5, 7, 9, 10].includes(d) ? 1 : 0, `${run.ad.lord} is ${ORD(d)} from ${run.md.lord}${[6, 8].includes(d) ? ', a 6/8 friction that brings mixed results' : [1, 5, 9].includes(d) ? ', a smooth trine link' : [4, 7, 10].includes(d) ? ', a supportive angle link' : ''}`);
+}
+function ckTransitChecks(c, tr, add){
+  const g = 'Planets moving now', ju = tr.rows.find(r => r.planet === 'Jupiter'), sa = tr.rows.find(r => r.planet === 'Saturn'), ra = tr.rows.find(r => r.planet === 'Rahu');
+  add(g, 'Jupiter counted from your Moon', [2, 5, 7, 9, 11].includes(ju.houseFromMoon) ? 1 : -1, `Jupiter is ${ORD(ju.houseFromMoon)} from your Moon; ${[2, 5, 7, 9, 11].includes(ju.houseFromMoon) ? 'a good spot for growth and luck' : 'not one of its helpful spots (2, 5, 7, 9, 11)'}`);
+  add(g, 'Saturn counted from your Moon', [3, 6, 11].includes(sa.houseFromMoon) ? 1 : [1, 2, 12, 4, 8].includes(sa.houseFromMoon) ? -1 : 0, `Saturn is ${ORD(sa.houseFromMoon)} from your Moon. ${tr.sadeSati}`);
+  add(g, 'Rahu counted from your Moon', [3, 6, 11].includes(ra.houseFromMoon) ? 1 : [1, 8].includes(ra.houseFromMoon) ? -1 : 0, `Rahu is ${ORD(ra.houseFromMoon)} from your Moon`);
+  const hits = (tr.hits || []).filter(h => /Jupiter|Saturn|Rahu|Ketu/.test(h.split(' natal')[0]));
+  if (hits.length) add(g, 'Exact contacts to birth planets', hits.some(h => /^transit Jupiter/.test(h)) ? 1 : hits.some(h => /^transit (Saturn|Rahu|Ketu)/.test(h)) ? -1 : 0, hits.slice(0, 2).join('; '));
+}
+function ckFoundation(c, topic, add, p){
+  const g = 'Chart foundation', ll = ckLordOf(c, 1);
+  add(g, `Lagna lord ${ll}`, ckDigV(c.dignity[ll]) || ckHouseV(c.houses[ll]), `${ll}, ruler of your rising sign, is in your ${ORD(c.houses[ll])} house${c.dignity[ll] ? ', ' + ckLower(c.dignity[ll]) : ''}`);
+  const ph = c.panchang ? c.panchang.moonPhaseDeg : null;
+  if (ph !== null) add(g, 'Moon’s brightness at birth', ph >= 120 && ph <= 240 ? 1 : ph < 72 || ph > 288 ? -1 : 0, `${ph < 180 ? 'Waxing' : 'Waning'} Moon, ${Math.round(Math.abs(180 - Math.abs(180 - ph)))}° from the Sun${ph < 72 || ph > 288 ? ', a dim Moon, so emotions need care' : ph >= 120 && ph <= 240 ? ', a bright, strong Moon' : ''}`);
+  add(g, 'Moon’s sign', ckDigV(c.dignity.Moon) || ckHouseV(c.houses.Moon), `Moon in ${SG[E.signOf(c.planets.Moon.sid)]}, your ${ORD(c.houses.Moon)} house, in ${c.nak.Moon.name} nakshatra`);
+  const fd = finalDispositor(c); if (fd) add(g, `Final dispositor ${fd}`, ckDigV(c.dignity[fd]) || ckHouseV(c.houses[fd]), `Every planet’s chain ends at ${fd}, in your ${ORD(c.houses[fd])} house`);
+  for (const k of (CK_KARAKA[topic] || ['Sun']).map(k => k === 'Venus' && topic === 'marriage' && p.gender === 'f' ? 'Jupiter' : k)){
+    add(g, `${k}, the natural signifier`, ckDigV(c.dignity[k]) || ckHouseV(c.houses[k]), `${k} naturally shows this topic; it is in your ${ORD(c.houses[k])} house${c.dignity[k] ? ', ' + ckLower(c.dignity[k]) : ''}${c.combust[k] ? ', combust' : ''}`);
+  }
+  try {
+    const j = E.jaimini(c), pick = ['career', 'money'].includes(topic) ? ['Amatyakaraka', j.amk] : ['love', 'marriage', 'compat', 'back', 'feel'].includes(topic) ? ['Darakaraka', j.dk] : ['Atmakaraka', j.ak];
+    add(g, `${pick[0]} ${pick[1]} (Jaimini)`, ckDigV(c.dignity[pick[1]]) || ckHouseV(c.houses[pick[1]]), `${pick[1]} is your ${pick[0]} (${pick[0] === 'Amatyakaraka' ? 'career helper' : pick[0] === 'Darakaraka' ? 'partner signifier' : 'soul planet'}), in your ${ORD(c.houses[pick[1]])} house`);
+    if (['love', 'marriage', 'compat', 'back', 'feel'].includes(topic)) { const ul = j.ul, ulo = ckLordOf(c, ul); add(g, 'Upapada (marriage point)', ckHouseV(c.houses[ulo]), `Upapada in your ${ORD(ul)} house; its lord ${ulo} sits in your ${ORD(c.houses[ulo])}`); }
+    else { const al = j.al; add(g, 'Arudha lagna (how the world sees you)', [1, 4, 5, 7, 9, 10, 11].includes(al) ? 1 : [6, 8, 12].includes(al) ? -1 : 0, `Your image point falls in your ${ORD(al)} house`); }
+  } catch(e){}
+  const vg = CK_VARGA[topic] || 'D9', vs = c.vscore ? c.vscore[vg] : null;
+  if (vs !== null && vs !== undefined) add(g, `The ${CK_VARGA_NAME[vg] || vg}`, vs > 0.1 ? 1 : vs < -0.1 ? -1 : 0, `Overall ${vs > 0.1 ? 'supportive' : vs < -0.1 ? 'testing' : 'balanced'} for this topic`);
+  const ys = c.yogas || [], gy = ys.filter(y => y.tone === 'good'), by = ys.filter(y => y.tone !== 'good');
+  add(g, 'Yogas (special combinations)', gy.length > by.length ? 1 : by.length > gy.length ? -1 : 0, ys.length ? `${gy.length} helpful (${gy.slice(0, 3).map(y => y.name.replace(/ \(.*\)/, '')).join(', ') || 'none'}), ${by.length} testing${by.length ? ' (' + by.slice(0, 2).map(y => y.name.replace(/ \(.*\)/, '')).join(', ') + ')' : ''}` : 'No classic yoga found');
+  try {
+    const d = E.doshas(c);
+    if (['love', 'marriage', 'compat', 'back', 'feel'].includes(topic)) add(g, 'Mangal dosha', ['strong', 'moderate'].includes(d.mangal.level) ? -1 : 0, d.mangal.level === 'none' ? 'Not present' : `Level: ${d.mangal.level}${d.mangal.cancels.length ? ' (' + d.mangal.cancels[0].toLowerCase() + ')' : ''}`);
+    else add(g, 'Kaal Sarp pattern', d.kaalSarp.present ? -1 : 0, d.kaalSarp.present ? `${d.kaalSarp.name}: all planets on one side of Rahu and Ketu, so effort comes in waves` : 'Not present');
+  } catch(e){}
+}
+function ckNumbers(p, c, topic, add){
+  const g = 'Numerology', now = new Date(), py = personalYear(p, now.getFullYear()), pm = personalMonth(p, now.getFullYear(), now.getMonth() + 1), fit = CK_PY_FIT[topic] || [1, 3, 5, 8];
+  add(g, `Personal year ${py}`, fit.includes(py) ? 1 : [7, 9].includes(py) ? -1 : 0, `${PY_TEXT[py]}${fit.includes(py) ? ', which suits this' : [7, 9].includes(py) ? ', a year for reflecting or finishing, not big new starts' : ''}`, 0.5);
+  add(g, `Personal month ${pm}`, fit.includes(pm) ? 1 : [7, 9].includes(pm) ? -1 : 0, PY_TEXT[pm], 0.5);
+  const g2 = loShu(p, c), [n, lab] = CK_LOSHU[topic] || [5, 'balance'];
+  add(g, `Lo Shu: ${lab} square (${n})`, g2.count[n] ? 1 : -1, g2.count[n] ? `You have ${String(n).repeat(g2.count[n])} in the ${lab} square` : `${n} is missing, so ${lab} needs conscious work`, 0.5);
+  add(g, 'Lo Shu complete lines', g2.planes.length ? 1 : 0, g2.planes.length ? g2.planes.map(x => x[0]).join(' and ') + ' line' + (g2.planes.length > 1 ? 's' : '') : 'No full line', 0.5);
+  const nm = c.numerology, same = LP_GROUP(nm.moolank) === LP_GROUP(nm.bhagyank);
+  add(g, `Birth number ${nm.moolank} with destiny ${nm.bhagyank}`, same ? 1 : 0, same ? 'Same family, so effort and destiny pull together' : 'Different families, so what you want and what life asks can differ', 0.5);
+  const cn = parseInt(String(nm.chaldeanName).split('→').pop(), 10);
+  if (cn) add(g, `Name number ${cn}`, LP_GROUP(cn) === LP_GROUP(nm.moolank) ? 1 : 0, `Chaldean name number ${cn}${LP_GROUP(cn) === LP_GROUP(nm.moolank) ? ' matches your birth number' : ' sits apart from your birth number'}`, 0.5);
+}
+function ckTarot(p, text, add){
+  for (const x of questionSpread(p, text)) add('Tarot spread', `${x.pos}: ${x.card.name}${x.rev ? ' reversed' : ''}`, x.pol > 0.15 ? 1 : x.pol < -0.15 ? -1 : 0, x.mean.split(',').slice(0, 2).join(','), 0.4);
+}
+function ckChinese(c, add, co){
+  const g = 'Chinese astrology', now = new Date(), yi = cnYearIdx(now), me = cnIdx(c), an = String(c.chinese).split(' ').pop();
+  if (co){ const r = cnRel(me, cnIdx(co)); add(g, 'Your sign with theirs', r.v, `${an} and ${String(co.chinese).split(' ').pop()}: ${r.t}`, 0.4); }
+  const r = cnRel(me, yi), ben = me === yi; add(g, `${an} in the year of the ${CN_ANIMALS[yi]}`, ben ? -1 : r.v, ben ? 'Your own sign’s year, traditionally one to move carefully' : r.t, 0.4);
+  const y = now.getMonth() === 0 || (now.getMonth() === 1 && now.getDate() < 4) ? now.getFullYear() - 1 : now.getFullYear();
+  const ye = Math.floor((((y - 4) % 10) + 10) % 10 / 2), pe = CK_EL.indexOf(String(c.chinese).split(' ')[0]);
+  if (pe >= 0){ const v = (ye + 1) % 5 === pe || ye === pe ? 1 : (ye + 2) % 5 === pe ? -1 : 0; add(g, `${CK_EL[pe]} element in a ${CK_EL[ye]} year`, v, v > 0 ? (ye === pe ? 'Same element, so the year backs you' : `${CK_EL[ye]} feeds ${CK_EL[pe]}, a supportive year`) : v < 0 ? `${CK_EL[ye]} controls ${CK_EL[pe]}, so expect pressure` : 'A neutral element mix', 0.4); }
+}
+// run every check for a question; o/co = other person for pair questions
+const CK_TIMING = /moving over|Double transit|Rahu or Ketu over|chapter|Short period|working together|counted from your Moon|Exact contacts|Personal year|Personal month|Today|Moon today|in the year of/;
+const CK_CROSS = g => /Numerology|Tarot|Chinese/.test(g);
+const CK_HEAVY = /^Where its lord|^Strength of|tied to this topic|Double transit|^Lagna lord|natural signifier|^Today’s/;
+function ckToday(p, c, add){
+  const T = todayData(p, c), v = T.v, g = 'Today’s sky';
+  add(g, 'Moon today from your Moon (Chandra bala)', v.chandrashtama ? -1 : v.chandra > 0 ? 1 : v.chandra < 0 ? -1 : 0, `Today’s Moon is ${ORD(v.moonHouseMoon)} from your birth Moon${v.chandrashtama ? ', the 8th (Chandrashtama), the one day-type to avoid big starts' : ''}`, 1.5);
+  add(g, `Today’s star (Tara bala): ${v.tara}`, v.taraV > 0 ? 1 : v.taraV < 0 ? -1 : 0, `Today’s nakshatra is the ${ORD(v.taraN)} star from yours (${v.tara})`, 1.5);
+  try { add(g, `Personal day ${T.pd.day}`, [1, 3, 5, 8].includes(T.pd.day) ? 1 : [7, 9].includes(T.pd.day) ? -1 : 0, `${PD_TEXT_OF(T.pd.day)}`, 0.5); } catch(e){}
+}
+function ckPair(p, c, o, co, add){
+  const f = pairFacts(p, c, o, co), g = 'The two charts together';
+  if (f.res){
+    const t = f.res.total; add(g, `Guna milan ${t % 1 ? t.toFixed(1) : t} of 36`, t >= 24 ? 1 : t >= 18 ? 0 : -1, `Guna milan ${t % 1 ? t.toFixed(1) : t} of 36, ${t >= 28 ? 'an excellent match by the traditional test' : t >= 18 ? 'above the traditional pass mark of 18' : 'below the traditional pass mark of 18'}`, 2);
+    for (const r of f.res.rows) add(g, `${r[0].split(' (')[0]}: ${r[1]} of ${r[2]}`, r[1] >= r[2] * 0.75 ? 1 : r[1] === 0 ? -1 : 0, `${uc1(r[0].split('(')[1] ? r[0].split('(')[1].replace(')', '') : r[0])}: ${r[1] >= r[2] * 0.75 ? 'matches well' : r[1] === 0 ? 'no points' : 'partly matches'}`, r[2] >= 7 ? 1.5 : 1);
+  }
+  for (const L of f.lines.slice(f.res ? 1 : 0)){
+    const t = L.replace(/\*\*/g, ''); if (/^Guna|^Nadi scores|^Bhakoot scores|^Graha Maitri/.test(t)) continue;
+    const v = /one side only|at odds|clash|friction|6\/8|2\/12|hard/i.test(t) ? -1 : /spark|Partner-house|friends|balances out|balanced|easy|support|harmon|natural/i.test(t) ? 1 : 0;
+    add(g, t.split(/[:.]/)[0].slice(0, 60), v, t.replace(/\.$/, ''), 1.5);
+  }
+  return f;
+}
+const PD_TEXT_OF = n => (typeof E.PD_TEXT !== 'undefined' && E.PD_TEXT[n]) || PY_TEXT[n] || '';
+function runChecks(p, c, topic, text, o, co){
+  const out = [], add = (g, k, v, t, w) => out.push({g, k, v: v > 0 ? 1 : v < 0 ? -1 : 0, t, w: w || (CK_HEAVY.test(k) ? 1.5 : 1)});
+  if (topic === 'today') try { ckToday(p, c, add); } catch(e){ console.error(e); }
+  const hs = TOPIC_HOUSE[topic] || [1, 10], tr = E.transitsNow(c, new Date());
+  try { for (const h of hs.slice(0, 2)) ckHouseChecks(c, h, add, tr); } catch(e){ console.error(e); }
+  try { ckDashaChecks(c, hs.slice(0, 2), add); } catch(e){ console.error(e); }
+  try { ckTransitChecks(c, tr, add); } catch(e){ console.error(e); }
+  try { ckFoundation(c, topic, add, p); } catch(e){ console.error(e); }
+  if (o && co){
+    try { ckPair(p, c, o, co, add); } catch(e){ console.error(e); }
+    try { const sub = []; ckHouseChecks(co, 7, (g, k, v, t, w) => sub.push({g: `${first(o.name)}’s 7th house`, k, v: v > 0 ? 1 : v < 0 ? -1 : 0, t: forOther(t, o), w: w || 1}), E.transitsNow(co, new Date())); out.push(...sub.filter(x => !/moving over|Double transit|Rahu or Ketu/.test(x.k))); } catch(e){ console.error(e); }
+  }
+  try { ckNumbers(p, c, topic, add); } catch(e){ console.error(e); }
+  try { ckTarot(p, text, add); } catch(e){ console.error(e); }
+  try { ckChinese(c, add, co); } catch(e){ console.error(e); }
+  const other = p.id !== active().id ? p : null;
+  for (const x of out){ x.kind = x.g === 'Today’s sky' ? 'day' : x.g === 'The two charts together' ? 'pair' : CK_CROSS(x.g) ? 'cross' : CK_TIMING.test(x.k) || x.g === 'Today’s sky' ? 'timing' : 'promise'; if (other){ x.t = forOther(x.t, other); x.g = forOther(x.g, other); x.k = forOther(x.k, other); } }
+  return out;
+}
+function checkSummary(list){
+  const pos = list.filter(x => x.v > 0), neg = list.filter(x => x.v < 0), neu = list.filter(x => !x.v);
+  const sw = list.reduce((s, x) => s + x.w, 0) || 1, score = list.reduce((s, x) => s + x.v * x.w, 0) / sw;
+  const lean = score > 0.15 ? 'leans positive' : score < -0.15 ? 'leans testing' : score > 0.05 ? 'is slightly positive' : score < -0.05 ? 'is slightly testing' : 'is evenly balanced';
+  const top = arr => { const seen = new Set(); return arr.slice().sort((a, b) => b.w - a.w).filter(x => !seen.has(x.t) && seen.add(x.t)).slice(0, 3); };
+  const part = kind => { const L = list.filter(x => x.kind === kind), w = L.reduce((s, x) => s + x.w, 0) || 1, sc = L.reduce((s, x) => s + x.v * x.w, 0) / w; return {n: L.length, pos: L.filter(x => x.v > 0).length, neg: L.filter(x => x.v < 0).length, sc}; };
+  const pr = part('promise'), tm = part('timing'), cr = part('cross'), pa = part('pair'), dy = part('day');
+  dy.word = dy.sc > 0.2 ? 'supportive' : dy.sc < -0.2 ? 'testing' : 'mixed';
+  pa.word = pa.sc > 0.3 ? 'a strong match' : pa.sc > 0.1 ? 'a good match' : pa.sc > -0.1 ? 'a mixed match' : 'a hard match';
+  pr.word = pr.sc > 0.3 ? 'strong' : pr.sc > 0.1 ? 'good' : pr.sc > -0.1 ? 'moderate' : 'weak';
+  tm.word = tm.sc > 0.25 ? 'open now' : tm.sc > 0.05 ? 'fairly open' : tm.sc > -0.1 ? 'mixed' : 'not yet';
+  cr.word = cr.sc > 0.15 ? 'agree it looks good' : cr.sc < -0.15 ? 'lean cautious' : 'are mixed';
+  return {n: list.length, pos: pos.length, neg: neg.length, neu: neu.length, score, lean, best: top(pos), worst: top(neg), pr, tm, cr, pa, dy};
+}
+// head = the answer's verdict line, so the summary can say how the checks fit it
+function checksText(list, head){
+  if (!list || !list.length) return '';
+  const s = checkSummary(list), hd = String(head || '').replace(/\*/g, '');
+  const hv = /^(Yes|Likely|Good|Strong|There is an opening|Your chart rates .* as (strong|good)|This month is (strong|good)|Today is a (good|supportive))/i.test(hd) ? 1 : /^(No\b|Not yet|Not in that|Unlikely|Not now|Go gently|Careful|Hard on paper|Today is a go-gently|The charts don’t show|This month is (tough|careful|testing))/i.test(hd) ? -1 : 0;
+  let fit = '';
+  if (s.dy.n) fit = s.dy.sc < -0.2 ? `Today’s own sky (the Moon’s position and today’s star) decides a day question, and it is testing today${s.pr.sc > 0.1 ? ', even though your bigger picture is good' : ''}. Keep big starts for a better day.` : s.dy.sc > 0.2 ? 'Today’s own sky (the Moon’s position and today’s star) is supportive, which is what matters most for a day question.' : 'Today’s own sky is mixed, so use the good hours and avoid Rahu Kaal.';
+  else if (s.pa.n) fit = s.pa.sc < -0.1 ? 'The match checks are where the friction shows, which is why the answer is cautious even if each chart is fine on its own.' : s.pa.sc > 0.1 ? 'The match checks back the answer: the two charts work together.' : 'The match checks are mixed, so how you both handle the hard parts matters most.';
+  else if (hv < 0 && s.tm.sc > 0.05) fit = 'Some timing signs are active now, but the dated-window method needs the dasha periods and the slow planets to line up together, and it does not see that yet. Read now as a build-up stage rather than the event itself.';
+  else if (hv > 0 && s.tm.sc < -0.05) fit = 'The window method shows an opening, but many timing checks are testing, so expect it to take effort and patience.';
+  else if (hv > 0 && s.pr.sc <= -0.1) fit = 'The opening is real, but the birth-chart promise here is modest, so results may be smaller than hoped.';
+  else if (hv !== 0) fit = 'The checks agree with the answer above.';
+  return [`### I checked ${s.n} things first`, `${s.pos} point the good way, ${s.neg} the hard way and ${s.neu} are neutral.`,
+    s.dy.n ? `- **Today’s sky:** ${s.dy.word} (${s.dy.pos} for, ${s.dy.neg} against).` : '',
+    s.pa.n ? `- **The two charts together:** ${s.pa.word} (${s.pa.pos} for, ${s.pa.neg} against, from ${s.pa.n} matching checks).` : '',
+    `- **What ${s.pa.n ? 'your chart promises for partnership' : 'the birth chart promises'}:** ${s.pr.word} (${s.pr.pos} for, ${s.pr.neg} against, from ${s.pr.n} checks on the houses, their lords, dispositors, star lords, divisional charts and yogas).`,
+    `- **Timing right now:** ${s.tm.word} (${s.tm.pos} for, ${s.tm.neg} against, from ${s.tm.n} checks on the dasha periods and moving planets).`,
+    s.cr.n ? `- **Numbers, tarot and Chinese signs:** ${s.cr.word} (${s.cr.pos} for, ${s.cr.neg} against).` : '',
+    s.best.length ? `- **Strongest support:** ${s.best.map(x => x.t).join('; ')}.` : '',
+    s.worst.length ? `- **Biggest tests:** ${s.worst.map(x => x.t).join('; ')}.` : '',
+    fit ? `- **How this fits the answer:** ${fit}` : ''].filter(Boolean).join('\n');
+}
+function checksHTML(list){
+  if (!list || !list.length) return '';
+  const s = checkSummary(list), groups = [];
+  for (const x of list){ let g = groups.find(y => y.g === x.g); if (!g) groups.push(g = {g: x.g, items: []}); g.items.push(x); }
+  const pct = n => (100 * n / s.n).toFixed(1);
+  return `<div class="ckbox"><div class="ck-top"><b>${s.n} checks</b><span class="ck-meter" aria-hidden="true"><i class="up" style="width:${pct(s.pos)}%"></i><i class="eq" style="width:${pct(s.neu)}%"></i><i class="dn" style="width:${pct(s.neg)}%"></i></span></div>
+  <div class="ck-leg"><span class="up">${s.pos} support</span><span class="eq">${s.neu} neutral</span><span class="dn">${s.neg} test</span></div>
+  <details class="ck-more"><summary>See all ${s.n} checks</summary>${groups.map(g => `<div class="ck-g"><div class="ck-gh">${esc(g.g)}</div>${g.items.map(x => `<div class="ck-i"><span class="ck-d ${x.v > 0 ? 'up' : x.v < 0 ? 'dn' : 'eq'}" aria-label="${x.v > 0 ? 'supports' : x.v < 0 ? 'tests' : 'neutral'}">${x.v > 0 ? '+' : x.v < 0 ? '−' : '·'}</span><div><div class="ck-k">${esc(x.k)}</div><div class="ck-t">${esc(uc1(x.t))}.</div></div></div>`).join('')}</div>`).join('')}</details></div>`;
 }
 
 // ================= LONG READINGS BUILT ON THE DEVICE: the 12-month reading and the 16-chart reading =================
@@ -4827,6 +5048,7 @@ function topicText(p, c, it){
   if (tp.has('dosha') || tp.has('remedy')){ try { L.push(extrasText(p, c)); } catch(e){} }
   if (tp.has('self')) L.push(vargaText(p, c));
   for (const t of tp){ const hs = TOPIC_HOUSE[t]; if (hs) { L.push(`HOUSE ${hs[0]} WORKING: ` + houseStory(c, hs[0], {max: 4}).join(' ')); break; } }
+  try { const ck = runChecks(p, c, it.topic, it.text || ''), s = checkSummary(ck); L.push(`CHECKLIST (${s.n} factors; promise ${s.pr.word}, timing now ${s.tm.word}, cross-checks ${s.cr.word}): ` + ck.map(x => `${x.v > 0 ? '+' : x.v < 0 ? '-' : '0'} ${x.k}: ${x.t}`).join(' | ')); } catch(e){}
   if (tp.has('tarot')){ const tr = store.tarot[p.id]; if (tr) L.push(`Latest tarot draw: ${tr.cards.map(x => `${x.pos}: ${x.card}${x.rev ? ' (reversed)' : ''}`).join('; ')}.`); }
   return L.join('\n');
 }
@@ -4842,6 +5064,7 @@ function focusedRules(text, la){
 
 HOW TO ANSWER
 - Answer exactly the question asked, about exactly the person or pair asked about. Do not drift into other life areas.
+- CHECKLIST: open with one line saying how many factors were checked and how they split (promise, timing now, cross-checks), name the 2-3 strongest for and against from the CHECKLIST line, and make the verdict consistent with it; if the dated windows and the checklist differ, say which is which.
 - SHOW THE WORKING: in "Why I say this", name the house lord and where it sits, the planets in and aspecting the key house, the running dasha link and the current Jupiter/Saturn transit on it, using the HOUSE WORKING line. Think it through before answering; be specific, not generic.
 - ALL SYSTEMS: lead with the Vedic chart. Then, when the ENGINE FINDINGS include an "All four systems" block, add one short line saying how many of Vedic, numerology, tarot and Chinese astrology agree, naming the tarot card and the Chinese signs from that block. Never invent other cards or numbers.
 - First line: the direct answer in one sentence: a clear lean (Yes / Likely / Mixed / Not yet / Unlikely) or a date window. Bold it.
@@ -4983,7 +5206,7 @@ function renderChat(){
     const cb = box.querySelector('[data-card]'); if (cb) cb.onclick = quickCard;
     const ad = $('aeAdd'); if (ad) ad.onclick = () => openPersonSheet({}, o => { renderPeopleBar(); afterAdd(o, ''); });
   } else {
-    box.innerHTML = ''; for (const m of h){ const el = addMsg(m.role, m.content, m.sys); if (m.role !== 'user') glossify(el); }
+    box.innerHTML = ''; for (const m of h){ const el = addMsg(m.role, m.content, m.sys, m.chk); if (m.role !== 'user') glossify(el); }
   }
   renderChips(); renderPeopleBar(); if (!h.length && !savedPeople().length && $('pbar')) $('pbar').hidden = true;
 }
@@ -4996,17 +5219,24 @@ function pairQs(o){
 }
 function renderAskEmpty(){ if ($('msgs') && !busy && !hist().length) renderChat(); }
 const SYS_SHORT = {Numerology: 'Numbers'};
-const withStrip = (sys, html) => { const s = sysStripHTML(sys); if (!s) return html; const i = html.indexOf('</p>'); return i < 0 ? s + html : html.slice(0, i + 4) + s + html.slice(i + 4); };
+const withStrip = (sys, html, chk) => {
+  const s = sysStripHTML(sys);
+  if (s){ const i = html.indexOf('</p>'); html = i < 0 ? s + html : html.slice(0, i + 4) + s + html.slice(i + 4); }
+  const ck = chk && chk.length ? checksHTML(chk) : ''; if (!ck) return html;
+  const a = html.indexOf('I checked '), b = a < 0 ? -1 : html.indexOf('<h3', a);
+  if (a >= 0) return b < 0 ? html + ck : html.slice(0, b) + ck + html.slice(b);
+  const i = html.indexOf('</p>', s ? html.indexOf('sysbar') : 0); return i < 0 ? ck + html : html.slice(0, i + 4) + ck + html.slice(i + 4);
+};
 const SYS_IC = {Vedic: 'chart', Numerology: 'hash', Tarot: 'cards', Chinese: 'globe'};
 function sysStripHTML(sys){
   if (!sys || !sys.length) return '';
   const ved = sys[0].v, agree = sys.filter(s => s.v === ved).length, dot = v => v > 0 ? 'up' : v < 0 ? 'down' : 'mid';
   return `<div class="sysbar" role="img" aria-label="${agree} of 4 systems agree"><div class="sb-top"><span class="sb-meter">${sys.map(s => `<i class="${(ved === 0 ? s.v > 0 : s.v === ved) ? 'on' : ''}"></i>`).join('')}</span><span class="sb-l">${ved === 0 ? 'Mixed: ' + sys.filter(s => s.v > 0).length + ' of 4 look good' : agree + ' of 4 systems agree'}</span></div><div class="sb-row">${sys.map(s => `<span class="sb ${dot(s.v)}">${ic(SYS_IC[s.k] || 'star', 's')}${esc(SYS_SHORT[s.k] || s.k)}<b>${s.v > 0 ? 'Good' : s.v < 0 ? 'Tough' : 'Even'}</b></span>`).join('')}</div></div>`;
 }
-function addMsg(role, text, sys){
+function addMsg(role, text, sys, chk){
   const d = document.createElement('div');
   if (role === 'user'){ d.className = 'm u'; d.textContent = text; }
-  else { d.className = 'm a'; d.innerHTML = `<span class="av" aria-hidden="true">${ic('spark', 's')}</span><div class="md ab"></div>`; d.querySelector('.ab').innerHTML = md(text); if (sys) d.querySelector('.ab').innerHTML = withStrip(sys, md(text)); }
+  else { d.className = 'm a'; d.innerHTML = `<span class="av" aria-hidden="true">${ic('spark', 's')}</span><div class="md ab"></div>`; d.querySelector('.ab').innerHTML = md(text); if (sys || chk) d.querySelector('.ab').innerHTML = withStrip(sys, md(text), chk); }
   $('msgs').append(d); return d;
 }
 function renderChips(){
@@ -5020,14 +5250,18 @@ function quickCard(){ ask(Q_SETS[langKey()][Q_SETS[langKey()].length - 1][1]); }
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function thinkSteps(body, la){
   const hs = TOPIC_HOUSE[la.intent && la.intent.topic], who = la.who ? 'both charts' : 'your chart';
-  const steps = [`Placing the planets in ${who}`, hs ? `Reading your ${ORD(hs[0])} house: its lord, planets and aspects` : 'Reading the houses, lords and aspects', 'Checking the running life chapter (dasha)', 'Checking Jupiter, Saturn, Rahu and Ketu over the chart', ...(la.sys ? ['Cross-checking numerology, tarot and the Chinese sign'] : [])];
+  let steps;
+  if (la.chk && la.chk.length){
+    const gs = []; for (const x of la.chk){ const g = gs.find(y => y.g === x.g); if (g) g.n++; else gs.push({g: x.g, n: 1}); }
+    steps = [`Placing the planets in ${who}`, ...gs.map(g => `Checking ${/^(Chinese|Tarot|[A-Z][a-z]+’s)/.test(g.g) ? g.g : lc1(g.g)}: ${g.n} factor${g.n > 1 ? 's' : ''}`), `Weighing all ${la.chk.length} checks before answering`];
+  } else steps = [`Placing the planets in ${who}`, hs ? `Reading your ${ORD(hs[0])} house: its lord, planets and aspects` : 'Reading the houses, lords and aspects', 'Checking the running life chapter (dasha)', 'Checking Jupiter, Saturn, Rahu and Ketu over the chart', ...(la.sys ? ['Cross-checking numerology, tarot and the Chinese sign'] : [])];
   body.innerHTML = `<ul class="ask-steps">${steps.map(s => `<li>${esc(s)}</li>`).join('')}</ul>`; toEnd(true);
   const lis = body.querySelectorAll('li'); for (const li of lis){ await sleep(320); li.classList.add('done'); }
   await sleep(200);
 }
 function finishLocal(el, la, p, h, note){
-  const body = el.querySelector('.ab'); body.innerHTML = withStrip(la.sys, md(la.text)) + `<div class="meta">${esc(note || 'Worked out from the charts on this device.')}</div>`; glossify(el);
-  h.push({role: 'assistant', content: la.text, sys: la.sys || undefined}); store.follow[p.id] = la.follow;
+  const body = el.querySelector('.ab'); body.innerHTML = withStrip(la.sys, md(la.text), la.chk) + `<div class="meta">${esc(note || 'Worked out from the charts on this device.')}</div>`; glossify(el);
+  h.push({role: 'assistant', content: la.text, sys: la.sys || undefined, chk: la.chk || undefined}); store.follow[p.id] = la.follow;
 }
 function offerPerson(np, text){
   const el = addMsg('assistant', ''), body = el.querySelector('.ab'), nm = np.name || 'this person';
@@ -5063,8 +5297,8 @@ async function ask(text, opts){
   try {
     let sys; try { sys = store.deep ? rules() + '\n\n# ENGINE FINDINGS (for the latest question)\n' + (la ? la.text : '(none)') : focusedRules(text, la); } catch(e){ console.error(e); sys = rules(); }
     const r = await s([{role: 'user', content: sys}, ...h.slice(-12)], {cache: false, signal: ctl.signal, modelTier: store.deep ? 'complex' : 'default', onText: ({text: t}) => { body.innerHTML = md(splitFollow(t).body); if (nearBottom()) toEnd(false); }});
-    const sf = splitFollow(r.text); h.push({role: 'assistant', content: sf.body, sys: la && la.sys || undefined}); store.follow[p.id] = sf.f.length ? sf.f : (la ? la.follow : []);
-    body.innerHTML = withStrip(la && la.sys, md(sf.body)) + (r.truncated ? '<div class="meta">Cut short. Ask me to continue.</div>' : ''); glossify(el);
+    const sf = splitFollow(r.text); h.push({role: 'assistant', content: sf.body, sys: la && la.sys || undefined, chk: la && la.chk || undefined}); store.follow[p.id] = sf.f.length ? sf.f : (la ? la.follow : []);
+    body.innerHTML = withStrip(la && la.sys, md(sf.body), la && la.chk) + (r.truncated ? '<div class="meta">Cut short. Ask me to continue.</div>' : ''); glossify(el);
     if (!store.tipTerm && el.querySelector('.term')){ store.tipTerm = 1; body.insertAdjacentHTML('beforeend', '<div class="meta">Tip: tap an underlined word to see what it means.</div>'); }
   } catch(e){
     const part = e && e.text ? splitFollow(e.text).body : '', code = e && e.code, msg = ERR[code] || 'Something interrupted the answer.', inp = $('input');
