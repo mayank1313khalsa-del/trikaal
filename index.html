@@ -901,7 +901,7 @@ body.rp-open{overflow:hidden}
 .rp-kv th{text-align:left;font:600 12.5px/1.4 var(--sans);letter-spacing:0;text-transform:none;background:none;color:#5E574A;width:42%;padding:6px 10px 6px 0;vertical-align:top;border-bottom:1px solid #EFE9DB}
 .rp-kv th,.rp-kv td{white-space:normal;overflow-wrap:anywhere}
 .rp-kv td{padding:6px 0;border-bottom:1px solid #EFE9DB;line-height:1.4}
-.rp-kv tr:last-child td{border-bottom:0}
+.rp-kv tr:last-child th,.rp-kv tr:last-child td{border-bottom:0}
 .rp-t th{text-align:left;font:700 10.5px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#5E574A;padding:6px 8px;border-bottom:1px solid #CDC6B3;background:#F6F2E8}
 .rp-t td{padding:6px 8px;border-bottom:1px solid #EFE9DB;font-variant-numeric:tabular-nums}
 .rp-t th,.rp-t td{white-space:normal}
@@ -1194,6 +1194,21 @@ details.ck-i[open]>summary::after{transform:rotate(-135deg);margin-top:9px}
 .ch18{margin:14px 0}
 .src18 .pill{margin-top:8px;display:inline-block}
 .st18 p+p{margin-top:8px}
+
+/* the report laid out at A4 width, off screen, for the PDF (same on phones) */
+.rp-paper.rp-a4{position:fixed;left:-12000px;top:0;width:714px;max-width:none;margin:0;padding:0;border-radius:0;box-shadow:none;background:none;font-size:13.5px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.rp-a4 .rp-head{padding-top:0}
+.rp-paper.rp-a4 h1{font-size:40px}
+.rp-a4 .rp-cover{flex-direction:row;align-items:center}
+.rp-a4 .rp-md{width:170px}
+.rp-a4 .rp-charts{grid-template-columns:repeat(3,minmax(0,1fr))}
+.rp-a4 .rp-t{font-size:12.5px}
+.rp-a4 .rp-t th,.rp-a4 .rp-t td{padding:5px 7px}
+.rp-a4 .rp-t th{font-size:10px;letter-spacing:.06em}
+.rp-a4 .rp-t .hide-sm{display:table-cell}
+.rp-a4 .rp-s{overflow:visible}
+@media (max-width:640px){.rp-bar .btn{white-space:nowrap}}
+.rp-s>p+table{margin-top:8px}
 
 </style>
 </head>
@@ -9143,10 +9158,10 @@ function reportHTML(p, c){
   return `<header class="rp-head"><div class="rp-brand">${LOGO}<span>KaalChakra</span></div><span class="rp-date">Report made ${esc(fmtD(new Date(now)))}</span></header>
     <div class="rp-cover"><div class="grow"><p class="rp-eye">Janam kundli</p><h1>${esc(p.example ? 'Sample chart' : p.name)}</h1><p class="rp-born">${esc(born)}</p><p class="rp-place">${esc(p.place || '')} · ${(+p.lat).toFixed(3)}°, ${(+p.lon).toFixed(3)}° · ${esc(c.input.tz || '')}</p><p class="rp-place">${esc(E.AYAN[store.calc.ayanamsa].name)} zodiac setting ${E.dms(c.ayanamsa)} · ${store.calc.node === 'true' ? 'true' : 'mean'} node</p></div><div class="rp-md">${mandalaSVG(c, {label: 'Birth mandala'})}</div></div>
     ${sect('At a glance', `<table class="rp-kv">${row('Rising sign (lagna)', c.lagnaIsMoon ? 'Needs the birth time' : `${SG[c.ascSign]} (${E.RASHI[c.ascSign]}) ${E.dms(E.degIn(P.Ascendant.sid))}`)}${row('Moon sign (rashi)', `${SG[E.signOf(P.Moon.sid)]} (${E.RASHI[E.signOf(P.Moon.sid)]})`)}${row('Birth star (nakshatra)', `${c.nak.Moon.name}, pada ${c.nak.Moon.pada}, ruled by ${c.nak.Moon.lord}`)}${row('Sun sign', `${SG[E.signOf(P.Sun.sid)]} (${E.RASHI[E.signOf(P.Sun.sid)]})`)}${row('Day of birth', `${c.panchang.tithi}, ${c.panchang.vara}`)}${row('Yoga and karana', `${c.panchang.yoga}, ${c.panchang.karana}`)}${row('Soul planet (atmakaraka)', c.karakas[0].planet)}${row('Gana, yoni, nadi', `${av.gana}, ${av.yoni}, ${av.nadi}`)}${row('Varna, vashya, tatva', `${av.varna}, ${av.vashya}, ${av.tatva}`)}${row('Name letters', av.naamAll.join(', '))}${row('Birth number, destiny number', `${c.numerology.moolank}, ${c.numerology.bhagyank}`)}</table>`)}
-    ${sect('Charts', `<div class="rp-charts"><figure>${kchart(q => E.signOf(P[q].sid), c.ascSign, 'D1', c)}<figcaption>Main chart (D1), rising ${SG[c.ascSign]}</figcaption></figure><figure>${kchart(q => c.d9[q], c.d9.Ascendant, 'D9', c)}<figcaption>Navamsa (D9), rising ${SG[c.d9.Ascendant]}</figcaption></figure><figure>${kchart(q => c.d10[q], c.d10.Ascendant, 'D10', c)}<figcaption>Career chart (D10), rising ${SG[c.d10.Ascendant]}</figcaption></figure></div>`)}
+    ${sect('Charts', `<div class="rp-charts"><figure>${kchart(q => E.signOf(P[q].sid), c.ascSign, 'D1', c)}<figcaption>Main chart (D1), rising ${SG[c.ascSign]}</figcaption></figure><figure>${kchart(q => c.d9[q], c.d9.Ascendant, 'D9', c)}<figcaption>Navamsa (D9), rising ${SG[c.d9.Ascendant]}</figcaption></figure><figure>${kchart(q => c.d10[q], c.d10.Ascendant, 'D10', c)}<figcaption>Career chart (D10), rising ${SG[c.d10.Ascendant]}</figcaption></figure></div><p class="rp-n">In the main chart, the number after a planet is its degree in the sign. For example, Ra6 means Rahu at 6 degrees.</p>`)}
     ${sect('Planet positions', `<table class="rp-t"><thead><tr><th>Planet</th><th>Position</th><th>House</th><th>Star, pada</th><th>Dignity</th><th class="hide-sm">D9</th>${sb ? '<th>Strength</th>' : ''}</tr></thead><tbody>${['Ascendant', ...P9].map(q => `<tr><td><b>${q === 'Ascendant' ? 'Rising' : q}</b>${P[q].retro && q !== 'Rahu' && q !== 'Ketu' ? ' (R)' : ''}${c.combust[q] ? ' (comb.)' : ''}</td><td>${pos(P[q].sid)}</td><td>${c.houses[q]}</td><td>${c.nak[q].name} ${c.nak[q].pada}</td><td>${esc(dg(q))}${c.vargottama.includes(q) ? (dg(q) ? ', ' : '') + 'vargottama' : ''}</td><td class="hide-sm">${SG[c.d9[q]].slice(0, 3)}</td>${sb ? `<td>${sb.planets[q] ? Math.round(sb.planets[q].ratio * 100) + '%' : ''}</td>` : ''}</tr>`).join('')}</tbody></table><p class="rp-n">(R) moving backward, (comb.) combust, meaning too close to the Sun. Strength is Shadbala as a share of the classical minimum.</p>`)}
     ${sect('Birth star and padas', `<p><b>${esc(nkName(NX.profile(c).moon))}, “${esc(NX.profile(c).moon.story.title)}”.</b> ${esc(NX.profile(c).moon.story.story)} Gift: ${esc(NX.profile(c).moon.story.gift)}. Watch for ${esc(NX.profile(c).moon.story.watch)}. ${esc(NX.profile(c).moon.story.love)}</p><table class="rp-t"><thead><tr><th>Planet</th><th>Star, pada</th><th>Pada story</th><th>Star lord</th></tr></thead><tbody>${NX.profile(c).bodies.map(b => { const s = NX.profile(c).stars[b]; return `<tr><td><b>${b === 'Ascendant' ? 'Rising' : b}</b></td><td>${s.name} ${s.pada}</td><td>${esc(s.story.title)}</td><td>${s.starLord}, house ${s.starLordHouse}</td></tr>`; }).join('')}</tbody></table>`)}
-    ${sect('Life chapters (Vimshottari dasha)', `<table class="rp-t"><thead><tr><th>Chapter</th><th>From</th><th>To</th><th>Age</th></tr></thead><tbody>${c.dasha.mds.filter(m => ageOn(p, m.start) < 100).map(m => `<tr class="${run && m === run.md ? 'cur' : ''}"><td><b>${m.lord}</b>${run && m === run.md ? ' (now)' : ''}</td><td>${esc(fmtM(m.start))}</td><td>${esc(fmtM(m.end))}</td><td>${Math.max(0, ageOn(p, m.start))} to ${ageOn(p, m.end)}</td></tr>`).join('')}</tbody></table>
+    ${sect('Life chapters (Vimshottari dasha)', !c.dasha.mds.length ? '<p>The life chapters need the birth time.</p>' : `<table class="rp-t"><thead><tr><th>Chapter</th><th>From</th><th>To</th><th>Age</th></tr></thead><tbody>${c.dasha.mds.filter(m => ageOn(p, m.start) < 100).map(m => `<tr class="${run && m === run.md ? 'cur' : ''}"><td><b>${m.lord}</b>${run && m === run.md ? ' (now)' : ''}</td><td>${esc(fmtM(m.start))}</td><td>${esc(fmtM(m.end))}</td><td>${Math.max(0, ageOn(p, m.start))} to ${ageOn(p, m.end)}</td></tr>`).join('')}</tbody></table>
       ${run ? `<p class="rp-sub">Inside the ${run.md.lord} chapter</p><table class="rp-t"><tbody>${run.md.sub.map(a => `<tr class="${a === run.ad ? 'cur' : ''}"><td>${run.md.lord} / <b>${a.lord}</b>${a === run.ad ? ' (now)' : ''}</td><td>${esc(fmtM(a.start))}</td><td>${esc(fmtM(a.end))}</td></tr>`).join('')}</tbody></table>` : ''}`)}
     ${sect('Combinations and markers', `${(c.yogas || []).length ? `<ul class="rp-ul">${c.yogas.map(y => `<li><b>${esc(y.name)}</b>: ${esc(y.detail)}</li>`).join('')}</ul>` : '<p>No major classical combinations found.</p>'}<table class="rp-kv">${row('Mangal dosha', esc(mang))}${row('Kaal Sarp', d.kaalSarp.present ? esc(d.kaalSarp.name) : 'Not present')}${row('Pitru dosha', esc(uc1(d.pitru.level)))}${row('Sade Sati', esc(sade))}</table>`)}
     ${k ? sect('KP: what the chart promises', `<table class="rp-t"><thead><tr><th>Area</th><th>Cusp sub-lord</th><th>Links to houses</th><th>Reading</th></tr></thead><tbody>${Object.keys(E.KP_EVENTS).map(e => E.kpPromise(c, e)).filter(Boolean).map(r => `<tr><td>${esc(r.label)}</td><td>${r.csl} (cusp ${r.cusp})</td><td>${r.houses.join(', ')}</td><td>${(KPV[r.verdict] || [r.verdict])[0]}</td></tr>`).join('')}</tbody></table><p class="rp-sub">The 12 cusps (${esc(k.system)})</p><table class="rp-t"><thead><tr><th>House</th><th>Cusp</th><th>Star</th><th>Sub</th></tr></thead><tbody>${k.cusps.map(x => `<tr><td>${x.house}</td><td>${pos(x.lon)}</td><td>${x.star}</td><td>${x.sub}</td></tr>`).join('')}</tbody></table>`) : ''}
@@ -9159,14 +9174,133 @@ function openReport(){
   closeReport();
   const el = document.createElement('div'); el.id = 'rp'; el.className = 'rp'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Full kundli report');
   let inner; try { inner = reportHTML(p, c); } catch(e){ console.error(e); inner = `<p>The report could not be built: ${esc((e && e.message) || e)}</p>`; }
-  el.innerHTML = `<div class="rp-bar"><button class="btn sm" type="button" id="rpClose">${ic('x', 's')} Close</button><button class="btn primary sm" type="button" id="rpPrint">${ic('book', 's')} Print or save as PDF</button></div><article class="rp-paper">${inner}</article><p class="rp-hint">In the print window choose “Save as PDF”. If nothing opens, open KaalChakra in your browser and try there.</p>`;
+  el.innerHTML = `<div class="rp-bar"><button class="btn sm" type="button" id="rpClose">${ic('x', 's')} Close</button><div class="row g8">${inFrame ? '' : '<button class="btn sm" type="button" id="rpPrint">Print</button>'}<button class="btn primary sm" type="button" id="rpSave">${ic('book', 's')} Save as PDF</button></div></div><article class="rp-paper">${inner}</article><p class="rp-hint">The PDF is made on your own device. If nothing is saved, open KaalChakra in Safari or Chrome and try there.</p>`;
   document.body.appendChild(el); document.body.classList.add('rp-open'); window.scrollTo({top: 0});
   $('rpClose').onclick = closeReport;
-  $('rpPrint').onclick = () => { try { window.print(); } catch(e){ toast('Printing is blocked here. Open KaalChakra in your browser to save a PDF.'); } };
+  if ($('rpPrint')) $('rpPrint').onclick = () => { try { window.print(); } catch(e){ toast('Printing is blocked here. Use Save as PDF.'); } };
+  $('rpSave').onclick = e => saveReport(p, c, e.currentTarget);
   el.addEventListener('keydown', e => { if (e.key === 'Escape') closeReport(); });
   try { $('rpClose').focus({preventScroll: true}); } catch(e){}
 }
 function closeReport(){ const el = $('rp'); if (el) el.remove(); document.body.classList.remove('rp-open'); }
+
+// ================= report as a real PDF, made on the device =================
+// Claude shows the page in a locked frame where window.print() is ignored without any error, so the report is
+// drawn page by page on a canvas and written into a PDF file here. The same button works on the website.
+const PDFW = 714, PDFH = 1023, PDFM = 40, PDFK = 2.5; // content box and margin in CSS px (A4 is 794 x 1123), pixels per px
+// plain letters only in the file name: some browsers replace the whole name when it holds Hindi letters
+const pdfName = p => 'Kundli ' + (String(p.example ? 'Sample chart' : p.name || '').normalize('NFKD').replace(/[^\x20-\x7e]+/g, '').replace(/[\\/:*?"<>|\u0000-\u001f.]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 60) || 'report') + '.pdf';
+
+function pdfSvgImage(svg, box, vars, color){
+  let s = new XMLSerializer().serializeToString(svg);
+  s = s.replace(/var\(--([a-z0-9-]+)\)/g, (m, n) => (vars.getPropertyValue('--' + n).trim() || '#17140E').replace(/"/g, "'")).replace(/currentColor/g, color)
+    .replace(/<svg\b([^>]*)>/, (m, a) => `<svg${a.replace(/\s(width|height)="[^"]*"/g, '')} width="${Math.round(box.width * PDFK)}" height="${Math.round(box.height * PDFK)}">`);
+  return new Promise(res => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(s); });
+}
+// Everything visible in the paper as a flat list of things to draw, in page-free coordinates.
+async function pdfCollect(root){
+  const o = root.getBoundingClientRect(), vars = getComputedStyle(root), out = [], imgs = [], rel = r => ({x: r.left - o.left, y: r.top - o.top, w: r.width, h: r.height});
+  const solid = c => c && c !== 'transparent' && !/,\s*0\)$/.test(c) && !/\/\s*0\)$/.test(c);
+  for (const el of root.querySelectorAll('*')){
+    if (el.closest('svg')){
+      if (el.tagName.toLowerCase() === 'svg' && !(el.parentElement && el.parentElement.closest('svg'))){ const b = el.getBoundingClientRect(); if (b.width) imgs.push(pdfSvgImage(el, b, vars, getComputedStyle(el).color).then(im => im && out.push({t: 'img', im, ...rel(b)}))); }
+      continue;
+    }
+    const cs = getComputedStyle(el), b = rel(el.getBoundingClientRect()); if (!b.w || cs.display === 'none') continue;
+    if (solid(cs.backgroundColor)) out.push({t: 'box', c: cs.backgroundColor, ...b});
+    const bt = parseFloat(cs.borderTopWidth) || 0, bb = parseFloat(cs.borderBottomWidth) || 0;
+    if (bt && cs.borderTopStyle !== 'none') out.push({t: 'rule', c: cs.borderTopColor, x: b.x, y: b.y, w: b.w, h: bt});
+    if (bb && cs.borderBottomStyle !== 'none') out.push({t: 'rule', c: cs.borderBottomColor, x: b.x, y: b.y + b.h - bb, w: b.w, h: bb});
+    if (el.tagName === 'LI'){ const fs = parseFloat(cs.fontSize), lh = parseFloat(cs.lineHeight) || fs * 1.5; out.push({t: 'dot', c: cs.color, x: b.x - 10, y: b.y + lh / 2, w: 0, h: 0}); }
+  }
+  const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), rg = document.createRange(); let n;
+  while ((n = tw.nextNode())){
+    const pe = n.parentElement; if (!n.data.trim() || pe.closest('svg')) continue;
+    const cs = getComputedStyle(pe), up = cs.textTransform === 'uppercase', sp = parseFloat(cs.letterSpacing) || 0;
+    const font = `${cs.fontStyle === 'italic' ? 'italic ' : ''}${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`, fs = parseFloat(cs.fontSize), spaced = sp && /^[\x20-\x7e\s]*$/.test(n.data), re = spaced ? /\S/g : /\S+/g; let m, line = null;
+    const at = (a, b) => { rg.setStart(n, a); rg.setEnd(n, b); const r = [...rg.getClientRects()].filter(q => q.width); return r.length ? {top: r[r.length - 1].top, r: r[r.length - 1], all: r} : null; };
+    // words on the same line are drawn as one run, so joined letters (Hindi) and spaces stay as the font makes them
+    const put = (str, r, gap) => { if (up) str = str.toUpperCase(); if (line && !spaced && Math.abs(line.top - r.top) < fs * .5){ line.s += (gap ? ' ' : '') + str; line.w = r.right - o.left - line.x; return; } line = {t: 'text', s: str, font, fs, c: cs.color, top: r.top, ...rel(r)}; out.push(line); };
+    while ((m = re.exec(n.data))){
+      const q = at(m.index, m.index + m[0].length); if (!q) continue; const a = q.all;
+      if (a.every(r => Math.abs(r.top - a[0].top) < fs * .5)){ put(m[0], {top: a[0].top, left: a[0].left, right: a[a.length - 1].right, width: a[a.length - 1].right - a[0].left, height: a[0].height}, true); continue; }
+      let i = m.index, first = true; for (const ch of m[0]){ const r = at(i, i + ch.length); i += ch.length; if (r) put(ch, r.r, first); first = false; } // a long word broken over lines
+    }
+  }
+  await Promise.all(imgs); return out;
+}
+// Page ends: never through a table row, a line of a list, a paragraph, a chart, or right after a heading.
+function pdfBreaks(root){
+  const top = root.getBoundingClientRect().top, H = root.scrollHeight, at = el => { const r = el.getBoundingClientRect(); return [r.top - top, r.bottom - top]; }, keep = [];
+  root.querySelectorAll('tr,li,p,figure,.rp-head,.rp-cover,.rp-foot').forEach(el => keep.push(at(el)));
+  root.querySelectorAll('h2,.rp-sub,thead').forEach(el => { let nx = el.nextElementSibling; if (!nx) return; const r = nx.matches('table') ? (nx.querySelectorAll('tr')[2] || nx.querySelector('tr')) : nx.matches('tbody') ? nx.querySelector('tr') : nx; if (r) keep.push([at(el)[0], Math.min(at(r)[1], at(el)[0] + 420)]); });
+  root.querySelectorAll('.rp-s').forEach(el => { const a = at(el); if (a[1] - a[0] < PDFH * .42) keep.push(a); });
+  const pages = []; let y = 0;
+  while (H - y > PDFH){
+    let cut = y + PDFH, moved = true, g = 0;
+    while (moved && g++ < 200){ moved = false; for (const [a, b] of keep) if (a < cut - .5 && b > cut + .5 && a > y + 60){ cut = a; moved = true; } }
+    pages.push([y, cut]); y = cut;
+  }
+  if (H - y > 4) pages.push([y, H]);
+  return pages;
+}
+const PDFCH = {'‘': 0x91, '’': 0x92, '“': 0x93, '”': 0x94, '•': 0x95, '–': 0x96, '—': 0x97, '…': 0x85};
+// Text for search and copy: plain Latin letters only, laid invisibly over the picture.
+const pdfStr = s => { let r = ''; for (const ch of s){ let k = PDFCH[ch] || ch.codePointAt(0); if (k > 255){ const q = ch.normalize('NFKD').replace(/[\u0300-\u036f]/g, ''); k = q.length === 1 && q.charCodeAt(0) < 256 ? q.charCodeAt(0) : 0; } if (!k) continue; r += k < 32 || k > 126 || k === 40 || k === 41 || k === 92 ? '\\' + k.toString(8).padStart(3, '0') : String.fromCharCode(k); } return r; };
+
+async function reportPDF(p, c, tick){
+  try { await document.fonts.ready; } catch(e){}
+  const el = document.createElement('div'); el.className = 'rp-paper rp-a4'; el.setAttribute('aria-hidden', 'true'); el.innerHTML = reportHTML(p, c); document.body.appendChild(el);
+  let items, pages; try { await new Promise(r => setTimeout(r, 30)); pages = pdfBreaks(el); items = await pdfCollect(el); } finally { el.remove(); }
+  const cv = document.createElement('canvas'), W = Math.round((PDFW + 2 * PDFM) * PDFK), HH = Math.round((PDFH + 100) * PDFK); cv.width = W; cv.height = HH;
+  const x = cv.getContext('2d', {alpha: false}), pt = .75, P = [], mv = document.createElement('canvas').getContext('2d'), asc = {};
+  for (let i = 0; i < pages.length; i++){
+    if (tick) tick(i + 1, pages.length); await new Promise(r => setTimeout(r, 0));
+    const [a, b] = pages[i], dy = PDFM - a, on = q => q.y < b - .5 && q.y + q.h > a + .5; let tx = '';
+    x.setTransform(PDFK, 0, 0, PDFK, 0, 0); x.fillStyle = '#FFFFFF'; x.fillRect(0, 0, W, HH); x.textBaseline = 'alphabetic'; x.textAlign = 'left';
+    for (const q of items) if (q.t === 'box' && on(q)){ const y0 = Math.max(q.y, a), y1 = Math.min(q.y + q.h, b); x.fillStyle = q.c; x.fillRect(q.x + PDFM, y0 + dy, q.w, y1 - y0); }
+    for (const q of items){
+      if (q.t === 'box' || !(q.t === 'dot' ? q.y > a && q.y < b : on(q))) continue;
+      if (q.t === 'rule'){ x.fillStyle = q.c; x.fillRect(q.x + PDFM, q.y + dy, q.w, q.h); }
+      else if (q.t === 'dot'){ x.fillStyle = q.c; x.beginPath(); x.arc(q.x + PDFM, q.y + dy, 2, 0, 7); x.fill(); }
+      else if (q.t === 'img') x.drawImage(q.im, q.x + PDFM, q.y + dy, q.w, q.h);
+      else {
+        x.font = q.font; x.fillStyle = q.c; let f = asc[q.font]; if (!f){ const t = x.measureText('Hg'), u = t.fontBoundingBoxAscent || q.fs * .95, d = t.fontBoundingBoxDescent || q.fs * .25; f = asc[q.font] = [u, d]; }
+        const base = q.y + dy + (q.h - f[0] - f[1]) / 2 + f[0]; x.fillText(q.s, q.x + PDFM, base);
+        const s = pdfStr(q.s); if (s){ mv.font = `${q.fs}px Helvetica, Arial, sans-serif`; const mw = mv.measureText(q.s).width || q.w; tx += `/F1 ${(q.fs * pt).toFixed(2)} Tf ${Math.max(20, Math.min(300, q.w / mw * 100)).toFixed(1)} Tz 1 0 0 1 ${((q.x + PDFM) * pt).toFixed(2)} ${(841.89 - base * pt).toFixed(2)} Tm (${s}${q.s.length > 1 ? ' ' : ''}) Tj\n`; }
+      }
+    }
+    x.font = '500 10px Manrope, system-ui, sans-serif'; x.fillStyle = '#5E574A'; x.textAlign = 'center'; x.fillText(`KaalChakra · page ${i + 1} of ${pages.length}`, PDFM + PDFW / 2, PDFM + PDFH + 34);
+    const blob = await new Promise(r => cv.toBlob(r, 'image/jpeg', .9)); if (!blob) throw new Error('page picture failed');
+    P.push({img: new Uint8Array(await blob.arrayBuffer()), tx});
+  }
+  cv.width = cv.height = 1;
+  const enc = new TextEncoder(), parts = [], off = []; let len = 0;
+  const w = d => { const u = typeof d === 'string' ? enc.encode(d) : d; parts.push(u); len += u.length; }, obj = (n, fn) => { off[n] = len; w(`${n} 0 obj\n`); fn(); w('\nendobj\n'); };
+  w('%PDF-1.4\n%'); w(new Uint8Array([226, 227, 207, 211, 10]));
+  obj(1, () => w('<</Type/Catalog/Pages 2 0 R>>')); obj(2, () => w(`<</Type/Pages/Count ${P.length}/Kids[${P.map((_, i) => `${5 + i * 3} 0 R`).join(' ')}]>>`));
+  obj(3, () => w('<</Type/Font/Subtype/Type1/BaseFont/Helvetica/Encoding/WinAnsiEncoding>>')); obj(4, () => w('<</Title(KaalChakra kundli report)/Creator(KaalChakra)>>'));
+  P.forEach((g, i) => { const n = 5 + i * 3, st = `q 595.28 0 0 841.89 0 0 cm /I Do Q\nBT 3 Tr\n${g.tx}ET`;
+    obj(n, () => w(`<</Type/Page/Parent 2 0 R/MediaBox[0 0 595.28 841.89]/Resources<</Font<</F1 3 0 R>>/XObject<</I ${n + 1} 0 R>>>>/Contents ${n + 2} 0 R>>`));
+    obj(n + 1, () => { w(`<</Type/XObject/Subtype/Image/Width ${W}/Height ${HH}/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length ${g.img.length}>>stream\n`); w(g.img); w('\nendstream'); });
+    obj(n + 2, () => w(`<</Length ${enc.encode(st).length}>>stream\n${st}\nendstream`)); });
+  const at = len, N = off.length; w(`xref\n0 ${N}\n0000000000 65535 f \n${off.slice(1).map(v => String(v).padStart(10, '0') + ' 00000 n \n').join('')}trailer\n<</Size ${N}/Root 1 0 R/Info 4 0 R>>\nstartxref\n${at}\n%%EOF`);
+  return new Blob(parts, {type: 'application/pdf'});
+}
+const PDFWEB = 'Open KaalChakra on its website in Safari or Chrome to save the PDF.';
+async function saveReport(p, c, btn){
+  if (btn.disabled) return; const old = btn.innerHTML; btn.disabled = true; btn.textContent = 'Making your PDF…';
+  try {
+    const ns = await dlP; if (!ns && inFrame){ toast('Saving files is not available here. ' + PDFWEB); return; }
+    if (!btn.pdf) btn.pdf = await reportPDF(p, c, (i, n) => { btn.textContent = `Making page ${i} of ${n}…`; });
+    const blob = btn.pdf, filename = pdfName(p);
+    if (ns){ btn.textContent = 'Saving…'; const r = await ns.save({filename, data: blob}); if (r && r.status === 'saved') toast('PDF saved. Look in your Downloads.'); }
+    else { const u = URL.createObjectURL(blob), l = document.createElement('a'); l.href = u; l.download = filename; document.body.appendChild(l); l.click(); l.remove(); setTimeout(() => URL.revokeObjectURL(u), 60000); toast('PDF ready. Look in your Downloads.'); }
+  } catch(e){
+    const k = e && e.code; if (k === 'declined') return; console.warn(e);
+    toast(k === 'rate_limited' ? 'One moment, then try again.' : k ? 'Saving files is not available here. ' + PDFWEB : 'The PDF could not be made on this device. ' + PDFWEB);
+  } finally { btn.disabled = false; btn.innerHTML = old; }
+}
 
 // ================= NAKSHATRA AND PADA: the personal star report, the 27-star library and the Ask answers =================
 const NX = E.NAKX;
