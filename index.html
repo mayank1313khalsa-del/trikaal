@@ -1807,11 +1807,16 @@ html.w22:not(.gl22):not([data-theme="light"]) body{background:#020204}
 [data-theme="light"] .pb21.pb21{background:var(--surface)!important;border-color:var(--line2)}[data-theme="light"] .pb21 .pc21{color:#fff}
 @media(max-width:359px){.nq23.nq23{grid-template-columns:repeat(3,1fr);gap:8px}.sk23.m-ask{height:180px}}
 
+/* the balance */
+.bal23{all:unset;box-sizing:border-box;margin-left:auto;margin-right:8px;height:46px;min-width:46px;padding:0 13px;display:grid;place-items:center;border-radius:23px;border:1px solid var(--gold);color:var(--gold-hi);font:680 15.5px/1 var(--sans);font-variant-numeric:tabular-nums;cursor:pointer;white-space:nowrap}.bal23:focus-visible,.am23:focus-visible{outline:2px solid var(--gold);outline-offset:3px}[data-theme="light"] .bal23{color:var(--fg)}.hc23.nb23{margin-left:0;margin-right:8px}
+.bs23 h3{margin:26px 0 12px;font-size:17px}.bb23{font-size:58px;line-height:1;color:var(--gold-hi);margin:4px 0 12px}[data-theme="light"] .bb23{color:var(--fg)}.ag-23{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}.am23{all:unset;box-sizing:border-box;cursor:pointer;min-height:78px;padding:14px 16px;border:1px solid var(--line2);border-radius:10px;text-decoration:none;color:var(--fg)}.am23 b{display:block;font:680 25px/1.1 var(--disp);color:var(--gold-hi)}[data-theme="light"] .am23 b{color:var(--fg)}.am23 small{display:block;margin-top:5px;font-size:14px;color:var(--muted)}.am23:hover{border-color:var(--gold)}.wt23{margin-top:12px;color:var(--gold-hi)}.bs23 #bc23{margin-top:18px;padding-left:0}
+@media(max-width:429px){.top:has(.bal23) .brand{font-size:0;gap:0}}
+
 </style>
 </head>
 <body>
 
-<script>window.KC_SELL=0</script>
+
 <div id="app"></div>
 <nav class="nav" id="nav" aria-label="Main" hidden></nav>
 
@@ -13423,6 +13428,30 @@ showReveal = function(p, add){
 const rr23 = renderReveal; renderReveal = function(p, add){
   rr23(p, add); const pg = $('app').querySelector('.reveal-done'); if (!pg) return; const o = pg.querySelector('.sc20'); if (!o) return; const d = document.createElement('div'); d.innerHTML = skyHTML23('birth'); (o.parentNode !== pg ? o.parentNode : o).replaceWith(d); d.className = 'rs23'; const c = chartFor(p), S = wireSky23(d.firstElementChild, p, c, {mid: 1, top: 14}); S.t = c.utc.getTime(); const e = pg.querySelector('.pt20'); if (e) e.remove();
 };
+
+// ================= v23: the balance, always in sight, topped up in one tap =================
+let open23 = PAY21 === 'test'; // is adding money possible right now? The server says so on the website
+const showBal23 = () => PAY21 === 'test' || (PAY21 === 'web' && SELL22 && (open23 || pay.bal > 0 || pay.waiting > 0));
+const chip23 = () => { const a = document.querySelector('.hc23'); let b = $('bal23'); if (!a || !showBal23()){ if (b) b.remove(); return; } if (!b){ a.insertAdjacentHTML('beforebegin', '<button type="button" id="bal23" class="bal23"></button>'); b = $('bal23'); b.onclick = () => openBal23(); a.classList.add('nb23'); } const t = `₹${pay.bal}`; if (b.dataset.v === t) return; const up = b.dataset.v && +b.dataset.v.slice(1) < pay.bal; b.dataset.v = t; b.textContent = t; b.setAttribute('aria-label', tx(`Your balance is ${t}. Add money`, `आपका बैलेंस ${t}। पैसे जोड़ें`)); if (up && !calm19()) b.animate([{transform: 'scale(1)'}, {transform: 'scale(1.22)'}, {transform: 'scale(1)'}], {duration: 520, easing: 'ease-out'}); };
+const ownName23 = id => { const b = base22(id), S = SHOP22[b]; if (!S) return ''; if (b === 'kundli'){ const p = store.profiles.find(q => q.id === id.slice(7)); return p ? `${S[1].replace('Your ', '')}, ${first(p.name)}` : S[1].replace('Your ', ''); } if (b === 'book'){ const T = TOOLS23().find(z => z.k === id.slice(5)); return `${T ? T.n : 'Tool'} book`; } return S[1]; };
+function openBal23(){
+  const m = mins21(pay.bal, pay.used), own = Object.keys(pay.own || {}).filter(k => SHOP22[base22(k)]), left = passOn22() ? Math.ceil((pay.pass - Date.now()) / 864e5) : 0; if (PAY21 === 'web') payIds();
+  const A = [[11, tx('One small tool', 'एक छोटा साधन')], [51, tx('A deep tool', 'एक बड़ा साधन')], [101, tx('Tools and questions', 'साधन और सवाल')], [251, tx('Everything, 30 days', '30 दिन सब कुछ')]], cell = ([a, w]) => PAY21 === 'test' ? `<button type="button" class="am23" data-am="${a}"><b>₹${a}</b><small>${w}</small></button>` : `<a class="am23" href="${PAY_PAGE}#w=${pay.id}&k=${pay.k}&a=${a}" target="_blank" rel="noopener"><b>₹${a}</b><small>${w}</small></a>`;
+  const box = openSheet(tx('Your balance', 'आपका बैलेंस'), `<div class="bs23"><p class="bb23 tn23">₹${pay.bal}</p><p class="muted">${left ? tx(`Every tool is open for ${left} more day${left > 1 ? 's' : ''}.`, `सभी साधन ${left} दिन और खुले हैं।`) + ' ' : ''}${pay.bal ? tx(`Enough for ${m} minute${m === 1 ? '' : 's'} of questions, or spend it on any tool.`, `${m} मिनट के सवालों के लिए काफ़ी, या किसी भी साधन पर लगाएँ।`) : tx('Money you add works for questions and for every tool.', 'जोड़े गए पैसे सवालों और हर साधन पर चलते हैं।')}</p>
+    ${pay.waiting ? `<p class="wt23">${tx(`₹${pay.waiting} is being checked. It shows here once we see it.`, `₹${pay.waiting} जाँचे जा रहे हैं। मिलते ही यहाँ दिखेंगे।`)}</p>` : ''}
+    ${open23 ? `<h3>${tx('Tap an amount to add', 'जोड़ने के लिए रकम दबाएँ')}</h3><div class="ag-23">${A.map(cell).join('')}</div><p class="small muted">${PAY21 === 'test' ? 'Preview only: this is pretend money, nothing is paid.' : tx('Opens the payment page. Come back here and your new balance is waiting.', 'भुगतान पेज खुलेगा। वापस आते ही नया बैलेंस यहाँ दिखेगा।')}</p>` : `<p class="small muted">${tx('Adding money is closed for the moment. Your balance is safe.', 'अभी पैसे जोड़ना बंद है। आपका बैलेंस सुरक्षित है।')}</p>`}
+    ${own.length ? `<h3>${tx('Yours to open', 'आपके खुले साधन')}</h3><div class="chips">${own.map(k => `<button type="button" class="chip" data-ow="${esc(k)}">${esc(ownName23(k))}</button>`).join('')}</div>` : ''}
+    ${PAY21 === 'web' && (pay.bal || pay.waiting || own.length) ? `<button type="button" class="btn quiet sm" id="bc23">${tx('Use this balance on another phone', 'यही बैलेंस दूसरे फ़ोन पर चलाएँ')}</button>` : ''}</div>`);
+  box.querySelectorAll('button[data-am]').forEach(b => b.onclick = () => { pay.bal += +b.dataset.am; psave(); bar21(); chip23(); openBal23(); burst22('#FFB673'); });
+  box.querySelectorAll('[data-ow]').forEach(b => b.onclick = () => { const k = b.dataset.ow, q = base22(k); closeSheet(); if (q === 'kundli'){ const p = store.profiles.find(z => z.id === k.slice(7)); if (p && store.active !== p.id){ store.active = p.id; save(); showApp(); } openReport(); } else xpOpen(q === 'book' ? k.slice(5) : q); });
+  const c = box.querySelector('#bc23'); if (c) c.onclick = async () => { try { await navigator.clipboard.writeText(`${SITE21}#w=${pay.id}&k=${pay.k}`); toast(tx('Link copied. Open it on the other phone, and keep it to yourself.', 'लिंक कॉपी हो गया। इसे दूसरे फ़ोन पर खोलें, किसी को न दें।')); } catch(e){ toast(tx('Could not copy here', 'यहाँ कॉपी नहीं हो पाया')); } };
+}
+const sync23 = async () => { if (PAY21 !== 'web' || !SELL22 || document.hidden) return; const a = pay.bal + '|' + pay.waiting; if (pay.id) await sync21(true); chip23(); if (a !== pay.bal + '|' + pay.waiting && document.querySelector('.bs23')) openBal23(); };
+const info23 = async () => { if (PAY21 !== 'web' || !SELL22) return; try { const r = await fetch(PAY_API + 'info', {method: 'POST', body: '{}', signal: AbortSignal.timeout(12000), referrerPolicy: 'no-referrer'}); open23 = r.ok && !!(await r.json()).ready; } catch(e){ open23 = false; } chip23(); };
+const showApp23w = showApp; showApp = function(){ showApp23w.apply(this, arguments); chip23(); };
+setInterval(() => { if (view === 'app') chip23(); }, 700); setInterval(() => { if (pay.waiting && !on21()) sync23(); }, 30000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) setTimeout(sync23, 200); }); setTimeout(() => { info23(); sync23(); }, 900);
+const ps23 = openProfileSheet; openProfileSheet = function(){ ps23.apply(this, arguments); const l = document.querySelector('#psCalc'); if (!l || !showBal23()) return; l.insertAdjacentHTML('beforebegin', `<button class="li" type="button" id="psBal"><span class="ic"><b>₹</b></span><div><div class="t">${tx('Your balance', 'आपका बैलेंस')}: ₹${pay.bal}</div><div class="s">${tx('See it or add money', 'देखें या पैसे जोड़ें')}</div></div><span class="gold">${ic('chevR', 's')}</span></button>`); $('psBal').onclick = () => openBal23(); };
 
 // ================= BOOT =================
 applyTheme(); makeStars();
