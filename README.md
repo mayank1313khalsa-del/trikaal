@@ -1,14 +1,14 @@
-# KaalChakra · Vedic astrology in plain words
+# Astransh · Vedic astrology in plain words
 
 Past, present, future. Your birth sky, read simply.
 
 **Live:** https://mayank1313khalsa-del.github.io/trikaal/
 
-KaalChakra is a free Vedic astrology app that runs entirely in your browser. No sign-up, no server: your details and the people you add are saved only on your own device. It can be installed on a phone's home screen like an app, and it opens without the internet once loaded.
+Astransh is a Vedic astrology app that runs in your browser. No sign-up: your details and the people you add are saved only on your own device. Today, your birth chart, rashifal and panchang are free. Longer questions, the deeper tools and the full reports are paid from a small balance, which is kept on our payment server. It can be installed on a phone's home screen like an app, and it opens without the internet once loaded.
 
 ## What it does
 
-- **Today:** eight story cards for your day (love, work, health, timing, lucky colour and number, your life chapter, card of the day), the best time to begin (Abhijit), Rahu Kaal, the planet hour and the panchang. A share card for your day, and an accuracy meter: rate how yesterday felt and KaalChakra keeps score of how often its call matched, next to the 33% you would get by guessing.
+- **Today:** eight story cards for your day (love, work, health, timing, lucky colour and number, your life chapter, card of the day), the best time to begin (Abhijit), Rahu Kaal, the planet hour and the panchang. A share card for your day, and an accuracy meter: rate how yesterday felt and Astransh keeps score of how often its call matched, next to the 33% you would get by guessing.
 - **Ask:** questions in your own words (career, money, marriage, health, timing), in English, Hinglish or Hindi. About 70 checks run across Vedic astrology, KP, Yogini dasha, Jaimini, Nadi, the yearly chart, numerology, tarot and Chinese astrology, and every answer shows what was checked, for and against, which divisional charts back it, and which timing methods point to the same months. Answers are worded as tradition, not as verdicts, and health, legal and investment questions are sent to a professional.
 - **Deep answers:** what your partner will be like (7th house, Darakaraka, navamsa, Upapada), love or arranged marriage (with the KP 7th cusp sub-lord rule), government job, business or job and the best-fit fields (including Varahamihira's navamsa-lord rule), wealth (Indu Lagna, Lakshmi, Vasumati and other dhana yogas), life purpose (Atmakaraka, karakamsa, the Rahu-Ketu axis) and any planet in any house. Each score is placed against 3,000 random charts. A question with a year in it ("Will I marry in 2027?") gets a straight answer for that year.
 - **KP number, tarot and angel numbers:** pick a number from 1 to 249 for a KP prashna with up to three dated windows, name the tarot cards you drew for a reading on love, work, advice, yes or no and timing, or ask what a number you keep seeing means.
@@ -33,6 +33,6 @@ Every minute in the birth-time range you give is tried, and a result that change
 
 ## How answers are written
 
-Every answer comes from KaalChakra's built-in rule engine, on the device. The same question always gets the same answer. When the app is opened inside Claude, Claude can write fuller answers from the same facts.
+Every answer comes from Astransh's built-in rule engine, on the device. The same question always gets the same answer. When the app is opened inside Claude, Claude can write fuller answers from the same facts.
 
 Credits: astronomy-engine (MIT, Don Cross), place names from GeoNames (CC BY 4.0), time-zone history from the IANA tz database (public domain).
