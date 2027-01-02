@@ -1,7 +1,7 @@
 // Astransh service worker: lets the site open offline and install as an app.
 // Network first, so people always get the newest version when they are online;
 // the saved copy is used only when the network is not there.
-const CACHE = 'astransh-c8fdded6aa';
+const CACHE = 'astransh-c706223553';
 const CORE = ['./', './index.html', './vendor/astronomy-engine-2.1.19.min.js', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', event => {

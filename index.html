@@ -1812,6 +1812,16 @@ html.w22:not(.gl22):not([data-theme="light"]) body{background:#020204}
 .bs23 h3{margin:26px 0 12px;font-size:17px}.bb23{font-size:58px;line-height:1;color:var(--gold-hi);margin:4px 0 12px}[data-theme="light"] .bb23{color:var(--fg)}.ag-23{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}.am23{all:unset;box-sizing:border-box;cursor:pointer;min-height:78px;padding:14px 16px;border:1px solid var(--line2);border-radius:10px;text-decoration:none;color:var(--fg)}.am23 b{display:block;font:680 25px/1.1 var(--disp);color:var(--gold-hi)}[data-theme="light"] .am23 b{color:var(--fg)}.am23 small{display:block;margin-top:5px;font-size:14px;color:var(--muted)}.am23:hover{border-color:var(--gold)}.wt23{margin-top:12px;color:var(--gold-hi)}.bs23 #bc23{margin-top:18px;padding-left:0}
 @media(max-width:429px){.top:has(.bal23) .brand{font-size:0;gap:0}}
 
+/* talk to a real person */
+.tb25{all:unset;box-sizing:border-box;cursor:pointer;height:46px;padding:0 17px 0 13px;display:flex;align-items:center;gap:8px;border-radius:23px;background:var(--gold);color:var(--on-gold);font:700 15.5px/1 var(--sans);white-space:nowrap;margin-left:auto;margin-right:8px;flex:none}
+.tb25 svg{flex:none}.tb25:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.tb25~:is(.hc23,.bal23){margin-left:0;margin-right:8px}.top .tb25~#wLang{margin-left:0}
+@media(max-width:429px){#pg>.top:has(.tb25) .brand{font-size:0;gap:0}}
+@media(max-width:359px){#pg>.top .tb25,.w23 .top .tb25{width:46px;padding:0;justify-content:center}.tb25 span{display:none}}
+.st25.st25{display:flex;align-items:flex-end;gap:16px;margin-top:34px;padding-top:26px}.st25 .fa25{flex:none;width:104px;height:150px;overflow:hidden;display:block}.st25 .fa25 img{height:190px;width:auto;max-width:none;display:block;margin-left:50%;transform:translateX(-50%)}
+.st25 .tx25{flex:1;min-width:0;padding-bottom:6px}.st25 h3{font:680 24px/1.15 var(--disp);margin:0 0 8px;text-wrap:balance}.st25 p{margin:0 0 16px;color:var(--muted);max-width:44ch}.st25 .row{flex-wrap:wrap}.st25 .btn,.tk25 .btn{text-decoration:none}.st25 .btn svg,.tk25 .btn svg{flex:none}.st25 .btn.quiet{padding-left:8px;padding-right:8px}.st25 .row{gap:8px}
+.pl25{list-style:none;margin:20px 0;padding:0;border-top:1px solid var(--line2)}.pl25 li{display:flex;align-items:baseline;gap:18px;padding:14px 0;border-bottom:1px solid var(--line2)}.pl25 b{font:680 25px/1 var(--disp);min-width:74px;color:var(--gold-hi)}[data-theme="light"] .pl25 b{color:var(--fg)}.tk25 .btn.block+.btn.block{margin-top:10px}.tk25 .small{margin-top:16px}
+@media(min-width:1000px){.st25.st25{max-width:1240px;margin-left:auto;margin-right:auto;width:100%}.st25 .fa25{width:140px;height:180px}}
+
 </style>
 </head>
 <body>
@@ -13452,6 +13462,52 @@ const showApp23w = showApp; showApp = function(){ showApp23w.apply(this, argumen
 setInterval(() => { if (view === 'app') chip23(); }, 700); setInterval(() => { if (pay.waiting && !on21()) sync23(); }, 30000);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) setTimeout(sync23, 200); }); setTimeout(() => { info23(); sync23(); }, 900);
 const ps23 = openProfileSheet; openProfileSheet = function(){ ps23.apply(this, arguments); const l = document.querySelector('#psCalc'); if (!l || !showBal23()) return; l.insertAdjacentHTML('beforebegin', `<button class="li" type="button" id="psBal"><span class="ic"><b>₹</b></span><div><div class="t">${tx('Your balance', 'आपका बैलेंस')}: ₹${pay.bal}</div><div class="s">${tx('See it or add money', 'देखें या पैसे जोड़ें')}</div></div><span class="gold">${ic('chevR', 's')}</span></button>`); $('psBal').onclick = () => openBal23(); };
+
+// ================= v24: pay right here, without leaving the page =================
+// On when the page sets window.KC_PAY_HERE = 1. Otherwise the links open the separate payment page.
+const HERE24 = PAY21 === 'web' && SELL22 && window.KC_PAY_HERE === 1; let last24 = '', busy24 = false;
+const buy24 = buy22; buy22 = function(id){ last24 = id; return buy24.apply(this, arguments); };
+const lib24 = () => window.Razorpay ? Promise.resolve() : new Promise((ok, no) => { const s = document.createElement('script'); s.src = 'https://checkout.razorpay.com/v1/checkout.js'; s.onload = ok; s.onerror = () => { s.remove(); no(new Error(tx('The payment window did not load. Please try again.', 'भुगतान की खिड़की नहीं खुली। फिर कोशिश करें।'))); }; document.head.append(s); });
+async function pay24(a, back){
+  const [o] = await Promise.all([api21('top', {amount: a, via: 'rzp'}), lib24()]); let why = '';
+  await new Promise((ok, no) => {
+    const z = new window.Razorpay({key: o.key, order_id: o.order, amount: o.amount, currency: 'INR', name: 'Astransh', description: tx('Add to your balance', 'आपका बैलेंस'), theme: {color: '#3B4BC8', backdrop_color: 'rgba(4,5,15,.85)'},
+      modal: {ondismiss: () => no(new Error(why || tx('You closed the payment window. Nothing was added.', 'आपने खिड़की बंद कर दी। कुछ नहीं जुड़ा।')))},
+      handler: async r => { const v = {top: o.top, order: r.razorpay_order_id, payment: r.razorpay_payment_id, signature: r.razorpay_signature};
+        for (let i = 0; ; i++){ try { take21(await api21('verify', v)); return ok(); } catch(e){ if (i > 2) return no(Object.assign(new Error(tx('You have paid. We are still confirming it, so please don’t pay again. Your balance will update here by itself.', 'भुगतान हो गया है। पुष्टि हो रही है, दोबारा भुगतान न करें। बैलेंस यहीं अपने आप दिखेगा।')), {paid: 1})); await new Promise(r => setTimeout(r, 1500 * (i + 1))); } } }});
+    z.on('payment.failed', x => { why = (x.error && x.error.description) || tx('That payment did not go through. Please try again.', 'भुगतान नहीं हुआ। फिर कोशिश करें।'); }); z.open(); });
+  chip23(); bar21(); burst22('#FFB673'); toast(tx(`₹${a} is in. Your balance is ₹${pay.bal}.`, `₹${a} जुड़ गए। आपका बैलेंस ₹${pay.bal} है।`)); back();
+}
+if (HERE24) document.addEventListener('click', async e => {
+  const l = e.target.closest && e.target.closest(`a[href^="${PAY_PAGE}"]`); if (!l) return; e.preventDefault(); if (busy24) return;
+  const a = +(/[&#]a=(\d+)/.exec(l.hash) || [])[1]; if (!a) return openBal23(); // no amount yet: choose one first
+  const id = l.closest('.by22') ? last24 : '', chat = on21 && !!l.closest('.sheet') && !id && !l.closest('.bs23'); busy24 = true; const t = l.innerHTML; l.setAttribute('aria-busy', 'true'); if (id) l.textContent = tx('Opening…', 'खुल रहा है…');
+  try { await pay24(a, () => id ? buy22(id) : chat ? sheet21() : openBal23()); }
+  catch(x){ if (x.paid) openSheet(tx('Payment received', 'भुगतान हो गया'), `<p class="paid24">${x.message}</p>`); else toast(x.message === 'server' || x.name === 'TypeError' || x.name === 'TimeoutError' ? tx('Could not reach the payment counter. Nothing was taken.', 'भुगतान काउंटर तक नहीं पहुँच पाए। कुछ नहीं कटा।') : x.message); setTimeout(() => sync21(true).then(chip23), 4000); }
+  finally { busy24 = false; l.removeAttribute('aria-busy'); if (l.isConnected) l.innerHTML = t; }
+}, true);
+
+// ================= v25: a real person, one tap away on every page =================
+const IG25 = 'https://ig.me/m/astransh3', TEL25 = '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h2.6l1.6 4.3-2 1.5a12 12 0 0 0 5.9 5.9l1.5-2 4.3 1.6v2.6a2.1 2.1 0 0 1-2.3 2.1A16.4 16.4 0 0 1 4.5 5.8 2.1 2.1 0 0 1 6.6 3.5z"/></svg>';
+const book25 = (t, c = 'btn primary') => `<a class="${c}" href="${esc(CALL20)}" target="_blank" rel="noopener">${t}</a>`;
+function openTalk25(){
+  openSheet(tx('Talk to Astransh, one to one', 'Astransh से सीधे बात करें'), `<div class="tk25"><p class="lead">${tx('A private audio call about your own kundli. You ask, a real person answers.', 'अपनी कुंडली पर निजी ऑडियो कॉल। आप पूछें, जवाब एक असली इंसान देगा।')}</p>
+    <ul class="pl25"><li><b>₹399</b><span>${tx('30 minutes', '30 मिनट')}</span></li><li><b>₹799</b><span>${tx('45 minutes and your Kundli report', '45 मिनट और आपकी कुंडली रिपोर्ट')}</span></li></ul>
+    ${book25(TEL25 + tx('Choose a time and book', 'समय चुनें और बुक करें'), 'btn primary block')}
+    <a class="btn block" href="${IG25}" target="_blank" rel="noopener">${tx('Ask a question first, on Instagram', 'पहले Instagram पर पूछें')}</a>
+    <p class="small muted">${tx('The call opens in your browser at the time you pick. On Instagram we are @astransh3.', 'कॉल आपके चुने समय पर ब्राउज़र में ही खुलेगी। Instagram पर हम @astransh3 हैं।')}</p></div>`);
+}
+const strip25 = () => `<section class="sect st25"><span class="fa25" aria-hidden="true">${im20('guru-palm', 190)}</span><div class="tx25"><h3>${tx('Talk to Astransh, one to one', 'Astransh से सीधे बात करें')}</h3><p>${tx('A private audio call about your kundli, from ₹399.', 'अपनी कुंडली पर निजी ऑडियो कॉल, ₹399 से।')}</p><div class="row g8">${book25(TEL25 + tx('Book a call', 'कॉल बुक करें'), 'btn primary sm')}<a class="btn sm quiet" href="${IG25}" target="_blank" rel="noopener">${tx('Message us', 'मैसेज करें')}</a></div></div></section>`;
+if (CALL20){
+  const btn25 = () => `<button type="button" class="tb25" data-talk25 aria-label="${tx('Talk to Astransh one to one', 'Astransh से सीधे बात करें')}">${TEL25}<span>${tx('Talk', 'बात करें')}</span></button>`;
+  document.addEventListener('click', e => { if (e.target.closest && e.target.closest('[data-talk25]')) openTalk25(); });
+  const A25 = showApp; showApp = function(){ A25.apply(this, arguments); const h = document.querySelector('#pg > .top'), b = h && h.querySelector('.brand'); if (b && !h.querySelector('.tb25')) b.insertAdjacentHTML('afterend', btn25()); };
+  const put25 = (m, at, pos) => { if (!m || m.querySelector('.st25')) return; (at || m.lastElementChild || m).insertAdjacentHTML(at || m.lastElementChild ? pos || 'afterend' : 'beforeend', strip25()); };
+  const T25 = renderToday; renderToday = function(){ T25.apply(this, arguments); const m = $('main'), o = m.querySelector('.cl-c20'); if (o) o.closest('section').remove(); put25(m, m.querySelector('.tdx23 > .br23')); };
+  const X25 = renderExplore; renderExplore = function(){ X25.apply(this, arguments); const m = $('main'); if (!xpView) put25(m, null); };
+  const F25 = renderFuture; renderFuture = function(){ F25.apply(this, arguments); put25($('main'), null); };
+  const W25 = showWelcome; showWelcome = function(){ W25.apply(this, arguments); const p = document.querySelector('.w23'); if (!p) return; const l = p.querySelector('#wLang'); l.insertAdjacentHTML('beforebegin', btn25()); const t = p.querySelector('.tdx23'); if (t) t.insertAdjacentHTML('beforebegin', strip25()); };
+}
 
 // ================= BOOT =================
 applyTheme(); makeStars();
